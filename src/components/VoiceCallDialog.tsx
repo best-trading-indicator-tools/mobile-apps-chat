@@ -17,6 +17,8 @@ import { ReplyContent } from './ReplyContent';
 import { ImageZoom } from './ChatImageViewer';
 import { CallVisualCard, CallVisualSource } from './CallVisualCard';
 import { CallIcon } from './CallIcon';
+import { PRODUCT_DESIGN_MENTOR, showProductDesignAction } from '@/lib/product-design';
+import { MAX_GUEST_MENTORS } from '@/lib/mentor-mentions';
 import { spokenText, VOICE_SPEEDS } from '@/lib/voice';
 import { FISH_VOICE_INFO } from '@/lib/voice-info';
 import { asrCost, fishSpeechCost, sumCosts, costLabel, type CallReplyCost } from '@/lib/voice-cost';
@@ -161,6 +163,9 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     setError(''); setMobileHistory(false);
     void session.current?.send(question);
   };
+  const designMentor = people.length <= MAX_GUEST_MENTORS && showProductDesignAction(messages, people.map(p => p.slug), true)
+    ? roster.find(p => p.slug === PRODUCT_DESIGN_MENTOR) : undefined;
+  const designInvitation = designMentor && <button type="button" onClick={() => onPeopleChange([...people, designMentor])} disabled={state === 'connecting'} className="min-h-10 cursor-pointer rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225]">Invite Tim Gabe for a design review</button>;
   const speaker = (message: HistoryMessage) => message.role === 'user' ? 'You' : roster.find(persona => persona.slug === (message.personaSlug || founder.slug))?.name || founder.name;
   const llmCost = sumCosts(Object.values(replyCosts)), speechCost = fishSpeechCost(settings.fishModel, bytes), recognitionCost = asrCost(asrSeconds);
   const total = sumCosts([llmCost, speechCost, recognitionCost]);
@@ -181,6 +186,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     </header>
     <div className={`flex shrink-0 items-center gap-2 px-5 pb-4 sm:px-8 ${connected || presenting ? 'overflow-x-auto [&>*]:flex-none sm:flex-wrap' : 'flex-wrap'}`} aria-label="Call workspace">
       <button type="button" onClick={() => openWorkspace('app')} disabled={state === 'connecting'} className="flex min-h-10 min-w-0 max-w-full flex-1 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225] disabled:opacity-40 sm:flex-none"><CallIcon name="app" size={16} /><span className="min-w-0 text-left"><span className="block">Product context</span><span className="block truncate text-[10px] text-zinc-500 sm:hidden">{appProfile?.name || 'None selected'}</span></span><span className="hidden max-w-40 truncate text-zinc-500 sm:inline">{appProfile?.name || 'None selected'}</span></button>
+      {designInvitation && (setup || !captions ? designInvitation : !mobileHistory && <div className="lg:hidden">{designInvitation}</div>)}
       <button type="button" onClick={() => openWorkspace('mentors')} disabled={state === 'connecting'} className="flex min-h-10 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225] disabled:opacity-40"><CallIcon name="invite" size={16} />Invite mentors<span className="text-zinc-500">{people.length}/8</span></button>
       <label title={MODES.find(m => m.id === mode)?.blurb} className="flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] pl-3 pr-2 text-xs text-zinc-500 focus-within:border-zinc-500 hover:bg-[#222225]">Mode
         <select aria-label="Call mode" value={mode} onChange={event => chooseMode(event.target.value as ModeId)} className="cursor-pointer bg-[#151517] py-2 text-zinc-300 outline-none">{MODES.map(m => <option key={m.id} value={m.id}>{m.emoji} {m.label}</option>)}</select>
@@ -283,6 +289,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
               text={splitReply(message.content).text} app={messages.slice(0, i).findLast(m => m.role === 'user')?.appContext} />}
             {connected && (message.replyStatus === 'stopped' || message.replyStatus === 'error') && <button type="button" disabled={state !== 'listening'} onClick={() => { setError(''); void session.current?.retry(i); }}
               className="mt-2 text-xs text-muted underline disabled:opacity-40">Retry this mentor</button>}
+            {i === messages.length - 1 && designInvitation && <div className="mt-3">{designInvitation}</div>}
             {i === messages.length - 1 && suggestions.length > 0 && <div aria-label="Follow-up questions" className="mt-3 grid gap-2">{suggestions.map(q =>
               <button type="button" key={q} onClick={() => nextQuestion(q)} className="rounded-lg border border-line bg-panel px-3 py-2 text-left text-xs text-muted hover:text-text">{q}</button>)}</div>}
           </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>

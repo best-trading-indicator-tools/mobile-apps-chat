@@ -1,3 +1,4 @@
+import timStyle from '../../content/founders/tim-gabe/writing-style.json';
 import writingAudit from '../../content/research/persona-writing-styles-2026-10-29.json';
 
 // Shared delivery rules, applied after persona research and mode instructions.
@@ -22,8 +23,10 @@ These delivery rules govern readability, formatting and length. The selected mod
 // The dated audit is the single source for casing. Only editorial conclusions
 // enter the prompt, never raw posts or Grok output. Do not lowercase rendered text:
 // that would damage quotations, product names, code and case-sensitive identifiers.
+export const writingProfiles = [...writingAudit.personas, timStyle];
+
 export function replyStyle(slug: string): string {
-  const profile = writingAudit.personas.find(persona => persona.slug === slug);
+  const profile = writingProfiles.find(persona => persona.slug === slug);
   let casing: string;
   if (!profile || profile.chatCase === 'neutral') {
     casing = 'There is not enough reliable recent personal X evidence to assign a casing habit. Use plain conversational sentence case. Do not invent a lowercase persona from age, slang or industry.';

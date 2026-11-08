@@ -1,5 +1,5 @@
 import { readFileSync, writeFileSync } from 'node:fs';
-const notes = JSON.parse(readFileSync('content/research/marketing-knowledge.json', 'utf8')).filter(note => note.visuals.length);
+const notes = ['marketing-knowledge', 'product-design-knowledge'].flatMap(name => JSON.parse(readFileSync(`content/research/${name}.json`, 'utf8'))).filter(note => note.visuals.length);
 const visuals = notes.flatMap(note => note.visuals.map(visual => ({ ...visual, note })));
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const options = (field, label) => `<label>${label}<select id="${field}" name="${field}"><option value="">All</option>${[...new Set(visuals.map(v => v[field]).filter(Boolean))].sort().map(v => `<option value="${escape(v)}">${escape(v)}</option>`).join('')}</select></label>`;

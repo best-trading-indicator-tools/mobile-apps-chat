@@ -25933,5 +25933,434 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "",
       "checkedAt": "2026-11-07"
     }
+  ],
+  "tim-gabe": [
+    {
+      "id": "tim-gabe-visual-trust",
+      "title": "Why People Trust Products That Look Made With Care",
+      "url": "https://www.youtube.com/watch?v=pqWPKgfBDiw",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "visual trust",
+        "premium design",
+        "brand identity",
+        "Juno",
+        "SaaS landing page"
+      ],
+      "summary": "At 2:22–3:38 Tim describes translating Juno’s brief into a warm, calm direction for people with limited energy. At 5:57–6:40 he suggests giving a design tool real screen references and choosing one distinctive element. At 8:33–9:07 he shows how Undertone and GameBlazers reuse actual product elements on their websites. He reports a 20% increase in Juno onboarding conversions. No baseline, denominator, comparison period or isolation of visual design is supplied.",
+      "publishedAt": "2026-11-07",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-solcard",
+      "title": "I Redesigned a Neobank App (Here's Why People Started Funding It)",
+      "url": "https://www.youtube.com/watch?v=0GMQRCnOQmo",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "Solcard",
+        "financial trust",
+        "first deposit",
+        "payment uncertainty",
+        "rewards"
+      ],
+      "summary": "At 2:30 the card page answers questions about issuance and fees before someone has to ask. Around 4:06 Tim walks through uncertainty before depositing. At 7:55 he gives rewards a single predictable home so a user who paid through Apple Pay can find them later. Zipzap reports a 79% rise in card deposit volume after the redesign. The walkthrough does not isolate which change caused it.",
+      "publishedAt": "2026-10-22",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-premium-states",
+      "title": "The Psychology of Premium Apps",
+      "url": "https://www.youtube.com/watch?v=8EAYZe6y3I8",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "premium design",
+        "error recovery",
+        "undo",
+        "empty states",
+        "visual consistency",
+        "SaaS"
+      ],
+      "summary": "At 2:17 Tim points to system status, undo and recovery as neglected parts of a premium experience. Around 4:30 he compares screens built far apart that users see together. At 6:49–8:28 he contrasts a considered offline state with a failed transaction that leaves the user without a next step. Audit the happy path beside the failure, loading and recovery states. These are design criteria, not pricing evidence.",
+      "publishedAt": "2026-10-15",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-category-assumptions",
+      "title": "The Secret Behind Apps Big Players Can't Copy",
+      "url": "https://www.youtube.com/watch?v=zH0SVLzLBpU",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "differentiation",
+        "category assumptions",
+        "Timeleft",
+        "Speak",
+        "writing workflow"
+      ],
+      "summary": "Around 0:55 Tim uses Timeleft to question the assumption that people want to choose their dinner companions. At 3:37 he describes grant writers who wanted to work on a paragraph while a tool assumed they wanted a whole draft. Ask which step users would gladly delegate and which they need to control. The examples do not show that reversing an incumbent’s approach always wins.",
+      "publishedAt": "2026-10-11",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-paywall-structure",
+      "title": "How Top Apps Scientifically Design Paywalls That Convert",
+      "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "paywall structure",
+        "plan choice",
+        "Mojo",
+        "annual plan",
+        "offer testing"
+      ],
+      "summary": "At 0:48 Tim discusses reducing the options on Mojo’s first paywall. At 1:53 he describes a separate team leading with annual and putting monthly one tap away. His distinction is the number, order and timing of choices at a given price. App-specific results have different interventions and metrics. Compare downstream paid revenue and retention before generalizing to another app.",
+      "publishedAt": "2026-10-09",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-undertone-activation",
+      "title": "How Top 1% Apps Earn Your Second Visit",
+      "url": "https://www.youtube.com/watch?v=YA3QpYIKqNI",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "Undertone",
+        "second visit",
+        "onboarding completion",
+        "first recording",
+        "delayed value",
+        "recap"
+      ],
+      "summary": "At 2:17 Tim and the Undertone team distinguish high onboarding completion from actually recording a session. Around 5:36 they look for the moment people reopen the app voluntarily after therapy. At 13:25 the design focuses on giving a useful recap back after the session. Separate the steps from signup to first action and from action to first result. The walkthrough does not establish a controlled retention lift.",
+      "publishedAt": "2026-10-07",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-return-after-miss",
+      "title": "Retention 101: How Top 1% Apps Keep Users for Years",
+      "url": "https://www.youtube.com/watch?v=IKrLPhaFcp4",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "return loop",
+        "existing routine",
+        "missed day",
+        "streak recovery",
+        "forgiveness"
+      ],
+      "summary": "At 1:50 Tim suggests attaching a small core action to an existing routine. At 4:52–6:59 he analyzes how freezes or flexible deadlines let someone return after missing a day. Choose a cue the user already has and design the re-entry screen as carefully as the success screen. A result from one habit product does not give another product an expected lift.",
+      "publishedAt": "2026-09-29",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-time-based-return",
+      "title": "Why Irresistible Apps Are Designed This Way (It's Genius)",
+      "url": "https://www.youtube.com/watch?v=VkFDdGGGA-s",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "timed content",
+        "return visit",
+        "FarmVille",
+        "scheduled event",
+        "task completion"
+      ],
+      "summary": "Around 1:44 he explains how crops change between FarmVille sessions. At 7:00–7:44 he describes a scheduled battle in a task app tied to tasks completed between visits. The design question is whether anything worth seeing has genuinely changed since the user left. A clock alone supplies no evidence of lasting value.",
+      "publishedAt": "2026-09-15",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-design-rubric",
+      "title": "The Only Formula Behind Truly Great Apps",
+      "url": "https://www.youtube.com/watch?v=YS7uOXjmJTA",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "design critique",
+        "consistency",
+        "point of view",
+        "execution",
+        "product differentiation"
+      ],
+      "summary": "Across 6:08–11:46 Tim critiques alternative executions on three dimensions: a recognizable point of view, consistency across screens, and execution in actual interactions. A distinctive first screen can still lead into a generic or mismatched second one. Compare the same journey across variants. The walkthrough scores represent his editorial judgment.",
+      "publishedAt": "2026-09-01",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-identity-sharing",
+      "title": "The Twisted Psychology Behind Top 1% Apps",
+      "url": "https://www.youtube.com/watch?v=nQKWYmrixCU",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "personalized result",
+        "identity",
+        "social sharing",
+        "Airbuds",
+        "invitation"
+      ],
+      "summary": "Around 5:14 he distinguishes an initial personal reveal from a result a user wants to keep or show someone. At 9:43 he describes Airbuds as a case where sharing something about yourself also invites someone into the experience. Check what a recipient learns from the artifact. An identity hook does not validate the truth of the underlying personalized result.",
+      "publishedAt": "2026-07-08",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-remove-input",
+      "title": "The Weird Design Playbook of 6 App Outliers",
+      "url": "https://www.youtube.com/watch?v=HA4yB_sd62Q",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "accessible interface",
+        "visual timeline",
+        "Tiimo",
+        "Cal AI",
+        "input friction"
+      ],
+      "summary": "At 2:35 Tim describes a visual timeline that conveys duration through the size of a task block. At 5:07 he contrasts manual database searching and confirmation with a camera-first meal entry in Cal AI. Identify what information a person needs at a glance and what work the interface can remove. A simpler input still needs a way to check and correct its result.",
+      "publishedAt": "2026-06-24",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-leaderboard",
+      "title": "Why Leaderboards Kill App Retention (How To Fix It)",
+      "url": "https://www.youtube.com/watch?v=BxhsCu9hNpY",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "leaderboards",
+        "personal best",
+        "comparison group",
+        "Strava",
+        "novice retention"
+      ],
+      "summary": "At 2:13–2:35 Tim describes Strava comparisons for one segment, against friends or neighbors. At 3:27 he turns to recognition by a Peloton instructor. Offer a meaningful reference group or personal benchmark at the moment of effort. Global ranks and their effect on beginners need separate testing.",
+      "publishedAt": "2026-06-16",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-product-personality",
+      "title": "How Top 1% Indie Apps Beats Giants",
+      "url": "https://www.youtube.com/watch?v=MAvKHToGiVY",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "product personality",
+        "CARROT Weather",
+        "Forest",
+        "Day One",
+        "core interaction"
+      ],
+      "summary": "At 2:29 he describes CARROT Weather putting personality inside the forecast itself. At 4:36 Forest turns a focus session into a growing tree. At 8:09 he compares Day One’s writing experience to a physical notebook. Choose a detail that belongs to the repeated task and evaluate whether it helps or distracts during that task.",
+      "publishedAt": "2026-06-10",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-onboarding-length",
+      "title": "How To Solve The App Onboarding Paradox",
+      "url": "https://www.youtube.com/watch?v=Aa89MC8jX2c",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "onboarding length",
+        "personalization",
+        "first session",
+        "questionnaire",
+        "SaaS onboarding"
+      ],
+      "summary": "At 1:06 Tim recommends doing useful work during onboarding when a product can deliver value without many answers. At 3:23–4:12 he considers a longer quiz when the answers materially personalize the first experience. A high completion or buyer rate among finishers can reflect selection. Compare activation and retained paid users per entrant across variants.",
+      "publishedAt": "2026-06-03",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-paywall-clarity",
+      "title": "I Studied 10,000 Paywall Screens (THIS Makes People Pay)",
+      "url": "https://www.youtube.com/watch?v=sYRhXB_ZcLI",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "paywall clarity",
+        "trial timing",
+        "billing date",
+        "plan structure"
+      ],
+      "summary": "At 5:25 and 8:09 Tim asks whether users can tell exactly when they will be billed. He describes moving the timing and what the charge is for into prominent copy, and treats plan structure as a separate test from price. His cited benchmarks span products and his reported case outcomes have different denominators.",
+      "publishedAt": "2026-05-18",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-gamification",
+      "title": "I Studied 500+ Gamified Apps (Here's What Actually Works)",
+      "url": "https://www.youtube.com/watch?v=LXX_qOA5D8E",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "gamification",
+        "points",
+        "badges",
+        "challenges",
+        "progress",
+        "task completion"
+      ],
+      "summary": "At 2:47 Tim uses a Strava segment to explain comparison tied to a real activity. At 5:35 he warns that overlapping reward systems can bury the action people came for. At 10:27 he describes showing progress toward a finish. Try one mechanism around a useful behavior and measure actual completion alongside return visits.",
+      "publishedAt": "2026-05-11",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-short-player",
+      "title": "How a Chinese Unicorn App “Out-Addicts” Netflix",
+      "url": "https://www.youtube.com/watch?v=7dCZrtH15zc",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "short-form player",
+        "navigation",
+        "ReelShort",
+        "pricing transparency",
+        "defaults"
+      ],
+      "summary": "At 5:01 Tim shows how bundles and per-episode coins make spending difficult to estimate. At 8:26–9:42 he shifts to the playback decision: a short vertical episode can start directly without a long browse screen. Removing a redundant playback choice and obscuring cumulative cost are different design decisions.",
+      "publishedAt": "2026-05-06",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-reward-sequence",
+      "title": "The 3-Stage Trick Behind Every Addictive App",
+      "url": "https://www.youtube.com/watch?v=uoLpH_20qKw",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "anticipation",
+        "feedback",
+        "completion screen",
+        "reward",
+        "interaction design"
+      ],
+      "summary": "At 2:22 Tim separates what happens before a meaningful action, at the result, and just afterward. A result screen can let someone absorb what happened and decide what to do next. Tie any celebration to the value of the user’s action and allow time to read it. Examples do not establish a universal effect of animation.",
+      "publishedAt": "2026-04-13",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-design-process",
+      "title": "Our World Class App Design Formula",
+      "url": "https://www.youtube.com/watch?v=wmTkiF23GRQ",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "product design process",
+        "workshop",
+        "prototype",
+        "usability",
+        "handoff"
+      ],
+      "summary": "At 3:53 Tim describes agreeing outcomes, constraints and a success metric in discovery. At 5:51–7:14 he uses low-fidelity layouts for agreement and prototypes for interactions a static screen cannot convey. Around 12:12 he chooses emotional moments in service of a specific journey goal. This is Zipzap’s workflow, not a required project schedule.",
+      "publishedAt": "2026-04-02",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-netflix-friction",
+      "title": "How Netflix Made Us All Binge (Design Breakdown)",
+      "url": "https://www.youtube.com/watch?v=hIm3d3JAsPw",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "Netflix",
+        "interaction friction",
+        "discovery",
+        "personalization",
+        "user control"
+      ],
+      "summary": "At 2:39 Tim explains how repeated small interruptions accumulate in the viewing journey. At 5:24 he shifts from playback friction to helping a viewer recognize something they might want to watch. These are separate decisions. Transfer the relevant friction to a product where failing to choose or stop has different consequences.",
+      "publishedAt": "2026-01-15",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-spotify-share",
+      "title": "Viral Design Tricks from Spotify (Founder Playbook)",
+      "url": "https://www.youtube.com/watch?v=Tpg0pxKHrCA",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "Spotify Wrapped",
+        "sharing",
+        "recap",
+        "identity",
+        "opt-in",
+        "Discover Weekly"
+      ],
+      "summary": "At 3:17 he points out that Discover Weekly uses the familiar playlist interface for an unfamiliar recommendation. At 7:20–7:52 Wrapped turns listening history into personal story cards. Around 10:01 he adapts this to a workout pattern a user may recognize in themselves. A shareable recap needs a meaningful personal observation and a voluntary audience choice.",
+      "publishedAt": "2026-01-07",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-gesture-feedback",
+      "title": "What Founders Can Learn From Apple's Design Domination",
+      "url": "https://www.youtube.com/watch?v=doiaMtD80p8",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "gesture design",
+        "haptics",
+        "interface consistency",
+        "navigation",
+        "feedback"
+      ],
+      "summary": "Around 3:04 Tim uses the iPhone home indicator as an affordance for a gesture. At 6:12 he explains how sound or touch can confirm an action. At 9:25–11:43 he treats short paths and familiar interactions as ways to reduce relearning. Count the work of finding and completing a task, not only its taps.",
+      "publishedAt": "2025-12-26",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-end-state",
+      "title": "The Tiny Design Rule Behind Top 1% Apps",
+      "url": "https://www.youtube.com/watch?v=11h4H3TAGkM",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "completion screen",
+        "peak-end rule",
+        "final impression",
+        "success state"
+      ],
+      "summary": "Around 7:36–9:26 Tim asks teams to identify the peak of an experience and its final state. Replace an abrupt generic confirmation with a clear account of what the user finished, what changed and an appropriate next action. A memorable ending cannot compensate for an unfinished task.",
+      "publishedAt": "2025-12-14",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-outcome-first",
+      "title": "The Future of App Design is Invisible",
+      "url": "https://www.youtube.com/watch?v=zRUoPIwCxfw",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "outcome-first design",
+        "AI interface",
+        "editing workflow",
+        "oversight",
+        "dashboard"
+      ],
+      "summary": "At 5:00 Tim uses Intercom Fin to illustrate a shift from operating tools to receiving an outcome. At 7:33 he identifies repeatable editing steps an interface could automate. At 9:21 he considers surfacing unusual activity when attention is warranted. Specify what needs human review and how users can inspect or correct the result.",
+      "publishedAt": "2025-12-03",
+      "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "tim-gabe-core-loop",
+      "title": "How Tinder’s Design Hacked Society",
+      "url": "https://www.youtube.com/watch?v=4yKtlOWClhA",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "core loop",
+        "gestures",
+        "matching",
+        "success feedback",
+        "contextual upgrade"
+      ],
+      "summary": "At 5:39 Tim contrasts setup work with getting to Tinder’s basic interaction. Around 8:40 he considers why the match itself deserves meaningful feedback. At 10:48 he discusses offering paid features when someone already understands the core action. His interpretation of Tinder is not a firsthand redesign or a causal growth study.",
+      "publishedAt": "2025-11-28",
+      "checkedAt": "2026-11-07"
+    }
   ]
 };

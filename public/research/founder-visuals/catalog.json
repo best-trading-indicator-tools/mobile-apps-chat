@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-07",
-  "count": 150,
+  "count": 153,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -7270,6 +7270,109 @@
           "decision": "Hold on the chat long enough to see the chess reference, then show how the suggested reply carries that detail forward. A viewer can imagine trying it with their own conversation.",
           "caption": "A conversation about chess appears above two possible replies in RizzGPT, listed on the App Store as Plug AI: Texting Assistant.",
           "credit": "Vert Media Partners LLC · Plug AI App Store listing"
+        }
+      ]
+    },
+    {
+      "id": "tim-gabe-product-design-trust",
+      "title": "Tim Gabe on premium app design and a website that looks like the product",
+      "author": "Tim Gabe, Zipzap",
+      "url": "https://www.youtube.com/watch?v=pqWPKgfBDiw",
+      "type": "youtube",
+      "evidence": "verified",
+      "attribution": "background",
+      "publishedAt": "2026-11-07",
+      "checkedAt": "2026-11-07",
+      "topics": [
+        "product design",
+        "premium design",
+        "visual trust",
+        "brand identity",
+        "generic UI",
+        "product website",
+        "design references",
+        "mood board",
+        "Juno",
+        "Undertone",
+        "GameBlazers"
+      ],
+      "activationTopics": [
+        "premium design",
+        "visual trust",
+        "brand identity",
+        "product website",
+        "design references",
+        "mood board",
+        "Juno",
+        "Undertone",
+        "GameBlazers",
+        "generic UI"
+      ],
+      "activationPhrases": [
+        "product design",
+        "feel premium",
+        "look premium",
+        "looks generic"
+      ],
+      "coverage": "Full original English transcript reviewed (0:00–10:18), with selected original frames from the 10:20 player. Juno 2:50, Undertone 8:48 and GameBlazers 8:57 are cropped source frames. No generated pixels or AI cleanup.",
+      "summary": "At 2:22–3:38 Tim describes translating Juno’s brief into a warm, calm direction for people with limited energy. At 5:57–6:40 he suggests giving a design tool real screen references and choosing one distinctive element. At 8:33–9:07 he shows how Undertone and GameBlazers reuse actual product elements on their websites. He reports a 20% increase in Juno onboarding conversions. No baseline, denominator, comparison period or isolation of visual design is supplied.",
+      "application": "Sauce synthesis: Ask a target buyer what would give them confidence at the first high-stakes step. Choose a reference screen and one visual detail specific to this product. For a web-led SaaS, preview the actual control or result on the landing page. For store-led acquisition, start with what users see in the listing and first session.",
+      "limits": "Designer-reported client experience. The 20% is an onboarding conversion claim with no disclosed starting rate, denominator, period or experiment design. The visual examples show interface choices only. External surveys mentioned in the video were not independently verified or used as benchmarks.",
+      "visuals": [
+        {
+          "id": "tim-gabe-juno",
+          "title": "Juno’s product screens and visual direction",
+          "timestampSeconds": 170,
+          "publisher": "Tim Gabe",
+          "speaker": "Tim Gabe",
+          "basis": "product-example",
+          "topics": [
+            "visual direction",
+            "brand identity",
+            "Juno",
+            "health app",
+            "mood board"
+          ],
+          "caption": "Juno’s design board assembles the palette, type, illustrations and actual screens for a symptom tracker. The board shows the direction of the redesign.",
+          "credit": "Tim Gabe, Why People Trust Products That Look Made With Care",
+          "url": "https://gimmethesauce.com/research/tim-gabe-product-design/juno.webp",
+          "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw&t=170"
+        },
+        {
+          "id": "tim-gabe-undertone",
+          "title": "Undertone previews the recording step",
+          "timestampSeconds": 528,
+          "publisher": "Tim Gabe",
+          "speaker": "Tim Gabe",
+          "basis": "product-example",
+          "topics": [
+            "Undertone",
+            "product website",
+            "product preview",
+            "recording controls"
+          ],
+          "caption": "The website illustrates its first step with a waveform and recording controls drawn from the product. This is a design example for site-to-product continuity.",
+          "credit": "Tim Gabe, Why People Trust Products That Look Made With Care",
+          "url": "https://gimmethesauce.com/research/tim-gabe-product-design/undertone.webp",
+          "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw&t=528"
+        },
+        {
+          "id": "tim-gabe-gameblazers",
+          "title": "GameBlazers shows the starter pack",
+          "timestampSeconds": 537,
+          "publisher": "Tim Gabe",
+          "speaker": "Tim Gabe",
+          "basis": "product-example",
+          "topics": [
+            "GameBlazers",
+            "landing page",
+            "pack art",
+            "product website"
+          ],
+          "caption": "The offer uses the fantasy sports game’s own pack art, so a visitor knows what the starter pack looks like before opening the game.",
+          "credit": "Tim Gabe, Why People Trust Products That Look Made With Care",
+          "url": "https://gimmethesauce.com/research/tim-gabe-product-design/gameblazers.webp",
+          "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw&t=537"
         }
       ]
     }

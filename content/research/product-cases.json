@@ -398,5 +398,42 @@
         "outcome": null
       }
     ]
+  },
+  {
+    "name": "Juno",
+    "niche": "Symptom tracking for chronic illness",
+    "audience": "People living with chronic illness, including people with limited energy",
+    "platform": "Mobile app",
+    "businessModel": "Free symptom tracker as described in the video",
+    "stage": "YC Spring 2026",
+    "mentorSlugs": [
+      "tim-gabe"
+    ],
+    "milestone": {
+      "asOf": "2026-11-07",
+      "signal": "Zipzap identifies Juno as a YC Spring 2026 client.",
+      "source": "https://zipzap.design/"
+    },
+    "cases": [
+      {
+        "id": "juno-onboarding-visual-trust",
+        "funnel": "Activation",
+        "topics": [
+          "Juno",
+          "onboarding",
+          "product design",
+          "visual trust",
+          "premium design",
+          "health app",
+          "brand identity"
+        ],
+        "date": "2026-11-07",
+        "source": "https://www.youtube.com/watch?v=pqWPKgfBDiw",
+        "attribution": "Tim Gabe, designer at Zipzap",
+        "action": "The team used mood boards and screen iterations to develop a calm visual identity that still felt playful to people using a symptom tracker.",
+        "outcome": "Tim reports a 20% increase in onboarding conversions after the redesign. He does not disclose the baseline, denominator, time window, relative versus absolute change, or a comparison group.",
+        "proposedTest": "Compare the current onboarding and a revised visual treatment for the same incoming audience. Keep copy and steps fixed. Track completion per entrant and successful first symptom entry."
+      }
+    ]
   }
 ]

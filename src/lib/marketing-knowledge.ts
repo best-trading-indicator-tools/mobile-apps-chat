@@ -1,5 +1,6 @@
 import 'server-only';
 import sources from '../../content/research/marketing-knowledge.json';
+import designKnowledge from '../../content/research/product-design-knowledge.json';
 import epKnowledge from '../../content/research/ep-marketing-knowledge.json';
 import shortFormArchive from '../../content/research/shortformsavage-archive.json';
 import { knowledgeTokens, rankKnowledge, recencyWeight, retrieveKnowledge, type KnowledgeDocument, type KnowledgeQuery } from './knowledge';
@@ -34,7 +35,7 @@ const archivedDocuments: MarketingKnowledgeDocument[] = shortFormArchive.posts.f
   application: 'Sauce synthesis: use this excerpt as a discovery lead; inspect the original source and relevant media before turning it into a creator brief.',
   limits: 'Partial public archive; no claim of all tweets. A short reply may lack context. Claims and metrics are unaudited; the post’s X engagement is not the referenced creator’s reach. Do not infer account handles, platform rules or video content from an excerpt.', visuals: [],
 }));
-const documents = [...sources as MarketingKnowledgeDocument[], ...epKnowledge.documents as MarketingKnowledgeDocument[], ...archivedDocuments];
+const documents = [...sources as MarketingKnowledgeDocument[], ...designKnowledge as MarketingKnowledgeDocument[], ...epKnowledge.documents as MarketingKnowledgeDocument[], ...archivedDocuments];
 /** Reviewed shared research is indexed separately, never impersonating a mentor. */
 export const sharedMarketingDocuments = () => documents.filter(note => note.evidence === 'verified' || note.evidence === 'curated');
 // A broad background library must not fill the prompt on one incidental word.

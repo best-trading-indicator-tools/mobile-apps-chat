@@ -566,5 +566,17 @@
     "headline": "Personal brand & lifestyle design · YouTube creator",
     "accent": "#f97316",
     "avatar": "/avatars/jack-hopkins.jpg"
+  },
+  {
+    "slug": "tim-gabe",
+    "kind": "expert",
+    "name": "Tim Gabe",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@TimGabe/videos"
+    },
+    "headline": "Product Design · Zipzap",
+    "accent": "#E89161",
+    "avatar": "/avatars/tim-gabe.jpg"
   }
 ]

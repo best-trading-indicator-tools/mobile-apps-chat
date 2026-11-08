@@ -1,6 +1,7 @@
 import type { Founder } from "./founders";
 
 export const PERSONA_TOPICS = [
+  { id: "product-design", label: "Product Design", keywords: "premium UI UX product design visual hierarchy interaction design usability design system app SaaS interface critiques" },
   { id: "acquisitions", label: "App & SaaS acquisitions", keywords: "buy sell buying selling acquisition acquisitions exit valuation SDE EBITDA LOI diligence escrow handover" },
   { id: "account-warming", label: "Account warm-up & mass posting", keywords: "warming social accounts TikTok Instagram Reels niche warmup bulk organic posting at scale account health" },
   { id: "clipping", label: "Clipper agencies for apps", keywords: "clipping clipper clippers mobile apps original slideshows short videos creator teams Content Rewards" },
@@ -31,6 +32,7 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "adapty-meta-ads": { topics: ["ads"], products: ["mobile"], bestFor: "Meta campaign costs, creative and D7 ROAS.", aliases: ["Adapty Meta Ads", "Facebook Ads", "Instagram Ads", "Q3 2026", "CPM", "CTR", "CPC", "CPI", "Subscribe", "Start Trial", "paid acquisition benchmarks"] },
   "andrew-gazdecki": { topics: ["acquisitions", "operations"], products: ["mobile", "saas"], bestFor: "App/SaaS valuation, diligence, deal terms and exits.", aliases: ["agazdecki", "Acquire.com", "MicroAcquire", "Bizness Apps", "SaaS acquisitions", "app acquisitions", "exit", "M&A"] },
+  "tim-gabe": { topics: ["product-design", "retention"], products: ["mobile", "saas"], bestFor: "Review app and SaaS interfaces, make a product feel premium, and improve onboarding, recovery states and interaction feedback.", aliases: ["Tim Gabrielsson", "TimGabe", "Zipzap", "premium design", "UI/UX", "visual hierarchy", "design critique"] },
   "sean-cannell": { topics: ["youtube", "organic", "creators"], products: ["mobile", "saas"], bestFor: "Build a YouTube community.", aliases: ["Sean Cannel", "Think Media Podcast", "Primal Branding", "YouTube community"] },
   "max-crakanthorp": { topics: ["google-ads", "ads"], products: ["mobile", "saas"], bestFor: "Google Ads tracking, keywords and ROAS.", aliases: ["lifemaximised", "Max Google Ads", "Kraken Digital", "PPC", "AdWords", "Performance Max", "PMax", "YouTube Ads"] },
   "tyler-denk": {"topics": ["organic", "x-growth", "launch", "operations"], "products": ["mobile", "saas"], "bestFor": "Grow a newsletter with useful founder content, audience-matched referral rewards and measurable distribution.", "aliases": ["beehiiv", "denk_tweets"]},

@@ -32776,5 +32776,587 @@ export const FOUNDERS: Founder[] = [
         "topics": []
       }
     ]
+  },
+  {
+    "slug": "tim-gabe",
+    "kind": "expert",
+    "name": "Tim Gabe",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@TimGabe/videos"
+    },
+    "headline": "Product Design · Zipzap",
+    "accent": "#E89161",
+    "avatar": "/avatars/tim-gabe.jpg",
+    "bio": "Independent AI mentor based on Tim Gabe’s product design teaching at Zipzap. Review a mobile or SaaS screen, choose what makes a product feel premium, and design the first experience, recovery state or shareable result.",
+    "apps": [
+      {
+        "name": "Zipzap",
+        "note": "Product design studio. Juno, Undertone and Solcard are client examples."
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No verified personal or studio revenue figure in the reviewed material.",
+    "exit": null,
+    "tags": [
+      "Product Design",
+      "Premium UI",
+      "App onboarding",
+      "Design systems",
+      "Interaction design",
+      "SaaS",
+      "UX"
+    ],
+    "starters": [
+      "Our SaaS looks polished at signup. Why does the rest of the product still feel cheap?",
+      "How do I make our health app feel premium and trustworthy without copying another brand?",
+      "Should I cut the onboarding questionnaire or keep it to personalize the first experience?",
+      "Our leaderboard discourages beginners. What could we show them after their first workout?",
+      "What would make our year-in-review worth sharing like Spotify Wrapped?"
+    ],
+    "sources": [
+      {
+        "title": "Why People Trust Products That Look Made With Care",
+        "url": "https://www.youtube.com/watch?v=pqWPKgfBDiw",
+        "type": "youtube"
+      },
+      {
+        "title": "I Redesigned a Neobank App (Here's Why People Started Funding It)",
+        "url": "https://www.youtube.com/watch?v=0GMQRCnOQmo",
+        "type": "youtube"
+      },
+      {
+        "title": "The Psychology of Premium Apps",
+        "url": "https://www.youtube.com/watch?v=8EAYZe6y3I8",
+        "type": "youtube"
+      },
+      {
+        "title": "The Secret Behind Apps Big Players Can't Copy",
+        "url": "https://www.youtube.com/watch?v=zH0SVLzLBpU",
+        "type": "youtube"
+      },
+      {
+        "title": "How Top Apps Scientifically Design Paywalls That Convert",
+        "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0",
+        "type": "youtube"
+      },
+      {
+        "title": "How Top 1% Apps Earn Your Second Visit",
+        "url": "https://www.youtube.com/watch?v=YA3QpYIKqNI",
+        "type": "youtube"
+      },
+      {
+        "title": "Retention 101: How Top 1% Apps Keep Users for Years",
+        "url": "https://www.youtube.com/watch?v=IKrLPhaFcp4",
+        "type": "youtube"
+      },
+      {
+        "title": "Why Irresistible Apps Are Designed This Way (It's Genius)",
+        "url": "https://www.youtube.com/watch?v=VkFDdGGGA-s",
+        "type": "youtube"
+      },
+      {
+        "title": "The Only Formula Behind Truly Great Apps",
+        "url": "https://www.youtube.com/watch?v=YS7uOXjmJTA",
+        "type": "youtube"
+      },
+      {
+        "title": "The Twisted Psychology Behind Top 1% Apps",
+        "url": "https://www.youtube.com/watch?v=nQKWYmrixCU",
+        "type": "youtube"
+      },
+      {
+        "title": "The Weird Design Playbook of 6 App Outliers",
+        "url": "https://www.youtube.com/watch?v=HA4yB_sd62Q",
+        "type": "youtube"
+      },
+      {
+        "title": "Why Leaderboards Kill App Retention (How To Fix It)",
+        "url": "https://www.youtube.com/watch?v=BxhsCu9hNpY",
+        "type": "youtube"
+      },
+      {
+        "title": "How Top 1% Indie Apps Beats Giants",
+        "url": "https://www.youtube.com/watch?v=MAvKHToGiVY",
+        "type": "youtube"
+      },
+      {
+        "title": "How To Solve The App Onboarding Paradox",
+        "url": "https://www.youtube.com/watch?v=Aa89MC8jX2c",
+        "type": "youtube"
+      },
+      {
+        "title": "I Studied 10,000 Paywall Screens (THIS Makes People Pay)",
+        "url": "https://www.youtube.com/watch?v=sYRhXB_ZcLI",
+        "type": "youtube"
+      },
+      {
+        "title": "I Studied 500+ Gamified Apps (Here's What Actually Works)",
+        "url": "https://www.youtube.com/watch?v=LXX_qOA5D8E",
+        "type": "youtube"
+      },
+      {
+        "title": "How a Chinese Unicorn App “Out-Addicts” Netflix",
+        "url": "https://www.youtube.com/watch?v=7dCZrtH15zc",
+        "type": "youtube"
+      },
+      {
+        "title": "The 3-Stage Trick Behind Every Addictive App",
+        "url": "https://www.youtube.com/watch?v=uoLpH_20qKw",
+        "type": "youtube"
+      },
+      {
+        "title": "Our World Class App Design Formula",
+        "url": "https://www.youtube.com/watch?v=wmTkiF23GRQ",
+        "type": "youtube"
+      },
+      {
+        "title": "How Netflix Made Us All Binge (Design Breakdown)",
+        "url": "https://www.youtube.com/watch?v=hIm3d3JAsPw",
+        "type": "youtube"
+      },
+      {
+        "title": "Viral Design Tricks from Spotify (Founder Playbook)",
+        "url": "https://www.youtube.com/watch?v=Tpg0pxKHrCA",
+        "type": "youtube"
+      },
+      {
+        "title": "What Founders Can Learn From Apple's Design Domination",
+        "url": "https://www.youtube.com/watch?v=doiaMtD80p8",
+        "type": "youtube"
+      },
+      {
+        "title": "The Tiny Design Rule Behind Top 1% Apps",
+        "url": "https://www.youtube.com/watch?v=11h4H3TAGkM",
+        "type": "youtube"
+      },
+      {
+        "title": "The Future of App Design is Invisible",
+        "url": "https://www.youtube.com/watch?v=zRUoPIwCxfw",
+        "type": "youtube"
+      },
+      {
+        "title": "How Tinder’s Design Hacked Society",
+        "url": "https://www.youtube.com/watch?v=4yKtlOWClhA",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "tim-gabe-visual-trust",
+        "title": "Why People Trust Products That Look Made With Care",
+        "url": "https://www.youtube.com/watch?v=pqWPKgfBDiw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "visual trust",
+          "premium design",
+          "brand identity",
+          "Juno",
+          "SaaS landing page",
+          "product",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "tim-gabe-solcard",
+        "title": "I Redesigned a Neobank App (Here's Why People Started Funding It)",
+        "url": "https://www.youtube.com/watch?v=0GMQRCnOQmo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "Solcard",
+          "financial trust",
+          "first deposit",
+          "payment uncertainty",
+          "rewards"
+        ]
+      },
+      {
+        "id": "tim-gabe-premium-states",
+        "title": "The Psychology of Premium Apps",
+        "url": "https://www.youtube.com/watch?v=8EAYZe6y3I8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "premium design",
+          "error recovery",
+          "undo",
+          "empty states",
+          "visual consistency",
+          "SaaS",
+          "pricing"
+        ]
+      },
+      {
+        "id": "tim-gabe-category-assumptions",
+        "title": "The Secret Behind Apps Big Players Can't Copy",
+        "url": "https://www.youtube.com/watch?v=zH0SVLzLBpU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-10-11",
+        "topics": [
+          "differentiation",
+          "category assumptions",
+          "Timeleft",
+          "Speak",
+          "writing workflow"
+        ]
+      },
+      {
+        "id": "tim-gabe-paywall-structure",
+        "title": "How Top Apps Scientifically Design Paywalls That Convert",
+        "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "paywall structure",
+          "plan choice",
+          "Mojo",
+          "annual plan",
+          "offer testing",
+          "paywall",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "tim-gabe-undertone-activation",
+        "title": "How Top 1% Apps Earn Your Second Visit",
+        "url": "https://www.youtube.com/watch?v=YA3QpYIKqNI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-10-07",
+        "topics": [
+          "Undertone",
+          "second visit",
+          "onboarding completion",
+          "first recording",
+          "delayed value",
+          "recap",
+          "onboarding",
+          "retention"
+        ]
+      },
+      {
+        "id": "tim-gabe-return-after-miss",
+        "title": "Retention 101: How Top 1% Apps Keep Users for Years",
+        "url": "https://www.youtube.com/watch?v=IKrLPhaFcp4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-09-29",
+        "topics": [
+          "return loop",
+          "existing routine",
+          "missed day",
+          "streak recovery",
+          "forgiveness",
+          "product"
+        ]
+      },
+      {
+        "id": "tim-gabe-time-based-return",
+        "title": "Why Irresistible Apps Are Designed This Way (It's Genius)",
+        "url": "https://www.youtube.com/watch?v=VkFDdGGGA-s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-09-15",
+        "topics": [
+          "timed content",
+          "return visit",
+          "FarmVille",
+          "scheduled event",
+          "task completion"
+        ]
+      },
+      {
+        "id": "tim-gabe-design-rubric",
+        "title": "The Only Formula Behind Truly Great Apps",
+        "url": "https://www.youtube.com/watch?v=YS7uOXjmJTA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-09-01",
+        "topics": [
+          "design critique",
+          "consistency",
+          "point of view",
+          "execution",
+          "product differentiation"
+        ]
+      },
+      {
+        "id": "tim-gabe-identity-sharing",
+        "title": "The Twisted Psychology Behind Top 1% Apps",
+        "url": "https://www.youtube.com/watch?v=nQKWYmrixCU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-07-08",
+        "topics": [
+          "personalized result",
+          "identity",
+          "social sharing",
+          "Airbuds",
+          "invitation"
+        ]
+      },
+      {
+        "id": "tim-gabe-remove-input",
+        "title": "The Weird Design Playbook of 6 App Outliers",
+        "url": "https://www.youtube.com/watch?v=HA4yB_sd62Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-06-24",
+        "topics": [
+          "accessible interface",
+          "visual timeline",
+          "Tiimo",
+          "Cal AI",
+          "input friction",
+          "ai"
+        ]
+      },
+      {
+        "id": "tim-gabe-leaderboard",
+        "title": "Why Leaderboards Kill App Retention (How To Fix It)",
+        "url": "https://www.youtube.com/watch?v=BxhsCu9hNpY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-06-16",
+        "topics": [
+          "leaderboards",
+          "personal best",
+          "comparison group",
+          "Strava",
+          "novice retention"
+        ]
+      },
+      {
+        "id": "tim-gabe-product-personality",
+        "title": "How Top 1% Indie Apps Beats Giants",
+        "url": "https://www.youtube.com/watch?v=MAvKHToGiVY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "product personality",
+          "CARROT Weather",
+          "Forest",
+          "Day One",
+          "core interaction"
+        ]
+      },
+      {
+        "id": "tim-gabe-onboarding-length",
+        "title": "How To Solve The App Onboarding Paradox",
+        "url": "https://www.youtube.com/watch?v=Aa89MC8jX2c",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-06-03",
+        "topics": [
+          "onboarding length",
+          "personalization",
+          "first session",
+          "questionnaire",
+          "SaaS onboarding",
+          "onboarding",
+          "product"
+        ]
+      },
+      {
+        "id": "tim-gabe-paywall-clarity",
+        "title": "I Studied 10,000 Paywall Screens (THIS Makes People Pay)",
+        "url": "https://www.youtube.com/watch?v=sYRhXB_ZcLI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-05-18",
+        "topics": [
+          "paywall clarity",
+          "trial timing",
+          "billing date",
+          "plan structure"
+        ]
+      },
+      {
+        "id": "tim-gabe-gamification",
+        "title": "I Studied 500+ Gamified Apps (Here's What Actually Works)",
+        "url": "https://www.youtube.com/watch?v=LXX_qOA5D8E",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-05-11",
+        "topics": [
+          "gamification",
+          "points",
+          "badges",
+          "challenges",
+          "progress",
+          "task completion"
+        ]
+      },
+      {
+        "id": "tim-gabe-short-player",
+        "title": "How a Chinese Unicorn App “Out-Addicts” Netflix",
+        "url": "https://www.youtube.com/watch?v=7dCZrtH15zc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-05-06",
+        "topics": [
+          "short-form player",
+          "navigation",
+          "ReelShort",
+          "pricing transparency",
+          "defaults"
+        ]
+      },
+      {
+        "id": "tim-gabe-reward-sequence",
+        "title": "The 3-Stage Trick Behind Every Addictive App",
+        "url": "https://www.youtube.com/watch?v=uoLpH_20qKw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-04-13",
+        "topics": [
+          "anticipation",
+          "feedback",
+          "completion screen",
+          "reward",
+          "interaction design"
+        ]
+      },
+      {
+        "id": "tim-gabe-design-process",
+        "title": "Our World Class App Design Formula",
+        "url": "https://www.youtube.com/watch?v=wmTkiF23GRQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-04-02",
+        "topics": [
+          "product design process",
+          "workshop",
+          "prototype",
+          "usability",
+          "handoff"
+        ]
+      },
+      {
+        "id": "tim-gabe-netflix-friction",
+        "title": "How Netflix Made Us All Binge (Design Breakdown)",
+        "url": "https://www.youtube.com/watch?v=hIm3d3JAsPw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-01-15",
+        "topics": [
+          "Netflix",
+          "interaction friction",
+          "discovery",
+          "personalization",
+          "user control",
+          "product"
+        ]
+      },
+      {
+        "id": "tim-gabe-spotify-share",
+        "title": "Viral Design Tricks from Spotify (Founder Playbook)",
+        "url": "https://www.youtube.com/watch?v=Tpg0pxKHrCA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-01-07",
+        "topics": [
+          "Spotify Wrapped",
+          "sharing",
+          "recap",
+          "identity",
+          "opt-in",
+          "Discover Weekly"
+        ]
+      },
+      {
+        "id": "tim-gabe-gesture-feedback",
+        "title": "What Founders Can Learn From Apple's Design Domination",
+        "url": "https://www.youtube.com/watch?v=doiaMtD80p8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-12-26",
+        "topics": [
+          "gesture design",
+          "haptics",
+          "interface consistency",
+          "navigation",
+          "feedback"
+        ]
+      },
+      {
+        "id": "tim-gabe-end-state",
+        "title": "The Tiny Design Rule Behind Top 1% Apps",
+        "url": "https://www.youtube.com/watch?v=11h4H3TAGkM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-12-14",
+        "topics": [
+          "completion screen",
+          "peak-end rule",
+          "final impression",
+          "success state"
+        ]
+      },
+      {
+        "id": "tim-gabe-outcome-first",
+        "title": "The Future of App Design is Invisible",
+        "url": "https://www.youtube.com/watch?v=zRUoPIwCxfw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-12-03",
+        "topics": [
+          "outcome-first design",
+          "AI interface",
+          "editing workflow",
+          "oversight",
+          "dashboard"
+        ]
+      },
+      {
+        "id": "tim-gabe-core-loop",
+        "title": "How Tinder’s Design Hacked Society",
+        "url": "https://www.youtube.com/watch?v=4yKtlOWClhA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-11-28",
+        "topics": [
+          "core loop",
+          "gestures",
+          "matching",
+          "success feedback",
+          "contextual upgrade"
+        ]
+      }
+    ]
   }
 ];

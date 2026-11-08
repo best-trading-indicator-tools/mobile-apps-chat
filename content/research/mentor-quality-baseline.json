@@ -1674,6 +1674,14 @@
         "question": "My latest YouTube upload ranks 10 out of 10. Should I change the thumbnail or move on?",
         "guidance": "Check the upload’s original purpose first. If broad reach mattered, inspect packaging and the actual retention dip, then decide if a revision warrants the team’s time.",
         "answerBoundary": "Ruslan KD reports his channel’s experience. A slow start or relative rank alone cannot identify a bad thumbnail or predict lifetime performance."
+      },
+      {
+        "sourceId": "tim-gabe-product-design-trust",
+        "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw",
+        "sourceTitle": "Tim Gabe on premium app design and a website that looks like the product",
+        "question": "How can a health app like Juno use a mood board to make its design feel premium?",
+        "guidance": "Define what confidence means to this buyer, then choose real references and a distinctive element that carries from the website into the app. Check the direction on a difficult screen as well as on the landing page.",
+        "answerBoundary": "Tim reports a 20% increase in Juno onboarding conversions after a redesign. Its baseline, period, denominator and causal contribution are unknown."
       }
     ]
   },
@@ -4538,6 +4546,58 @@
           "answerBoundary": "Jack describes this as his own way of avoiding boom and bust cycles. The figures he uses in the video are illustrations, not a forecast.",
           "sourceUrl": "https://www.youtube.com/watch?v=ypoc7rtNTuQ",
           "sourceTitle": "Jack’s method for planning the rest of the year (2026)"
+        }
+      ]
+    },
+    {
+      "slug": "tim-gabe",
+      "reviewedAt": "2026-11-07",
+      "reviewBasis": "Reviewed timestamped passages in the original English caption tracks of 25 distinct channel videos. The Juno walkthrough also received a full transcript read and selected frame inspection. Zipzap’s client portfolio was checked against the studio cases.",
+      "gaps": [
+        "Outside product teardowns are Tim’s analysis. Client outcome claims are unaudited and lack controls.",
+        "Captions can be imperfect. The other 24 videos had selected passage review, not end-to-end visual review.",
+        "No personal revenue data or controlled transfer study was available."
+      ],
+      "decisions": [
+        {
+          "sourceId": "tim-gabe-premium-states",
+          "question": "Our SaaS looks polished at signup. Why does the rest of the product still feel cheap?",
+          "guidance": "Inspect the loading, undo and failure states in the same workflow as the polished first screen. Show what happened, what is safe to do next, and how to recover. Test whether a new user can complete the task after a failure.",
+          "answerBoundary": "A visual audit gives a design hypothesis. It does not measure willingness to pay.",
+          "sourceUrl": "https://www.youtube.com/watch?v=8EAYZe6y3I8",
+          "sourceTitle": "The Psychology of Premium Apps"
+        },
+        {
+          "sourceId": "tim-gabe-visual-trust",
+          "question": "How do I make our health app feel premium and trustworthy without copying another brand?",
+          "guidance": "Define what confidence means to this buyer, then choose real references and a distinctive element that carries from the website into the app. Check the direction on a difficult screen as well as on the landing page.",
+          "answerBoundary": "Tim reports a 20% increase in Juno onboarding conversions after a redesign. Its baseline, period, denominator and causal contribution are unknown.",
+          "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw",
+          "sourceTitle": "Why People Trust Products That Look Made With Care"
+        },
+        {
+          "sourceId": "tim-gabe-onboarding-length",
+          "question": "Should I cut the onboarding questionnaire or keep it to personalize the first experience?",
+          "guidance": "For each question, name the visible change its answer makes to the first experience. Defer questions that do no work yet. Compare a shorter path with a personalized path using all entrants as the denominator.",
+          "answerBoundary": "People who finish a long quiz are self-selected. Their conversion rate alone cannot settle which flow works better.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Aa89MC8jX2c",
+          "sourceTitle": "How To Solve The App Onboarding Paradox"
+        },
+        {
+          "sourceId": "tim-gabe-leaderboard",
+          "question": "Our leaderboard discourages beginners. What could we show them after their first workout?",
+          "guidance": "Start with a personal benchmark or a comparison to a relevant peer group at the point of effort. Test whether beginners return to complete another useful activity.",
+          "answerBoundary": "Strava segments and Peloton recognition illustrate alternatives. They do not predict a retention lift for this product.",
+          "sourceUrl": "https://www.youtube.com/watch?v=BxhsCu9hNpY",
+          "sourceTitle": "Why Leaderboards Kill App Retention (How To Fix It)"
+        },
+        {
+          "sourceId": "tim-gabe-spotify-share",
+          "question": "What would make our year-in-review worth sharing like Spotify Wrapped?",
+          "guidance": "Find one pattern the person recognizes in their own history. Put it on a card they can understand and choose to share, and check whether a recipient understands it without the app.",
+          "answerBoundary": "Spotify is an outside product example. Tim’s interpretation does not establish referral conversion or a growth forecast.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Tpg0pxKHrCA",
+          "sourceTitle": "Viral Design Tricks from Spotify (Founder Playbook)"
         }
       ]
     }

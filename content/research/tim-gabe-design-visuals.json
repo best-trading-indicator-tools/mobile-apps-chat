@@ -1,0 +1,53 @@
+{
+  "author": "Tim Gabe",
+  "sourceTitle": "Why People Trust Products That Look Made With Care",
+  "checkedAt": "2026-11-07",
+  "processing": "Original rendered video frames. Coordinates are left, top, right, bottom of the crop within each captured frame. Cropped to the product example, then encoded as WebP. No AI cleanup or added captions.",
+  "assets": [
+    {
+      "visualId": "tim-gabe-juno",
+      "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw&t=170",
+      "captureSeconds": 170.350439,
+      "frameCrop": [
+        135,
+        73,
+        950,
+        545
+      ],
+      "path": "public/research/tim-gabe-product-design/juno.webp",
+      "width": 815,
+      "height": 472,
+      "savedSha256": "4be149e300ff83dae8e62323344cc36f63c2523a11dceeb29f82ea74b822234a"
+    },
+    {
+      "visualId": "tim-gabe-undertone",
+      "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw&t=528",
+      "captureSeconds": 528.789711,
+      "frameCrop": [
+        143,
+        61,
+        586,
+        522
+      ],
+      "path": "public/research/tim-gabe-product-design/undertone.webp",
+      "width": 443,
+      "height": 461,
+      "savedSha256": "099fbb32b8520ff6259b7fd77add5a2eaa856e3f094fe536127ceac30f3f30f5"
+    },
+    {
+      "visualId": "tim-gabe-gameblazers",
+      "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw&t=537",
+      "captureSeconds": 537.329047,
+      "frameCrop": [
+        29,
+        107,
+        857,
+        481
+      ],
+      "path": "public/research/tim-gabe-product-design/gameblazers.webp",
+      "width": 828,
+      "height": 374,
+      "savedSha256": "7041bc8e7cf9da1c4efc471d5efe5d6acdc50c41561f874a01b65b7c4d21ded9"
+    }
+  ]
+}

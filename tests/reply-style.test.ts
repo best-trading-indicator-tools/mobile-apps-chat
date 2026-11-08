@@ -1,12 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import roster from '../content/roster.json';
-import audit from '../content/research/persona-writing-styles-2026-10-29.json';
-import { replyStyle } from '../src/lib/reply-style';
+import { replyStyle, writingProfiles } from '../src/lib/reply-style';
 
 test('every persona has a dated casing decision with evidence or an explicit limit', () => {
-  assert.deepEqual(audit.personas.map(p => p.slug).sort(), roster.map(p => p.slug).sort());
-  for (const profile of audit.personas) {
+  assert.deepEqual(writingProfiles.map(p => p.slug).sort(), roster.map(p => p.slug).sort());
+  for (const profile of writingProfiles) {
     if (['lowercase', 'mixed', 'sentence'].includes(profile.classification)) {
       assert.ok(profile.sources.length >= 2, `${profile.slug}: representative original posts`);
     }

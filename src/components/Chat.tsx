@@ -40,6 +40,7 @@ import { splitReply, followupSuggestions } from "@/lib/chat-followups";
 import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 
 import { MentorPicker } from "@/components/MentorPicker";
+import { PRODUCT_DESIGN_MENTOR, showProductDesignAction } from '@/lib/product-design';
 import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS, DEFAULT_MENTOR_TEAM_SIZE } from "@/lib/mentor-mentions";
 import { chatRespondents } from "@/lib/call-routing";
 import { mentorRetryContext, runMentorRound } from "@/lib/mentor-round";
@@ -531,6 +532,8 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
   const suggestionPersona = roster.find(persona => persona.slug === lastAnswer?.personaSlug) || founder;
   const suggestions = streaming || error ? [] : followupSuggestions(messages.filter(message => !["error", "stopped"].includes(message.replyStatus || "")), suggestionPersona.tags);
 
+  const designMentor = !streaming && !error && showProductDesignAction(messages, [founder.slug, ...guests.map(p => p.slug)])
+    ? roster.find(p => p.slug === PRODUCT_DESIGN_MENTOR) : undefined;
   const composerSuggestions = video ? ["Review this video. What should I keep, change, or test first?"]
     : images.length ? ["Review these images. What should I keep, change, or test first?"]
     : messages.length ? suggestions.map(question => suggestionPersona.slug === founder.slug ? question : `@${suggestionPersona.slug} ${question}`)
@@ -615,6 +618,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               </div>
             )}
 
+            {designMentor && <button type="button" onClick={() => setReferral(designMentor)} className="mt-4 cursor-pointer rounded-full border border-line bg-panel px-4 py-2 text-sm hover:bg-panel-strong">Invite Tim Gabe for a design review</button>}
             <ChatSponsorPlacement conversationId={`${founder.slug}/${thread.id}`} messages={messages} streaming={streaming} />
 
             {freeRoastDone && !conn && (

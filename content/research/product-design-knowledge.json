@@ -1,0 +1,239 @@
+[
+  {
+    "id": "tim-gabe-product-design-trust",
+    "title": "Tim Gabe on premium app design and a website that looks like the product",
+    "author": "Tim Gabe, Zipzap",
+    "url": "https://www.youtube.com/watch?v=pqWPKgfBDiw",
+    "type": "youtube",
+    "evidence": "verified",
+    "attribution": "background",
+    "publishedAt": "2026-11-07",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "product design",
+      "premium design",
+      "visual trust",
+      "brand identity",
+      "generic UI",
+      "product website",
+      "design references",
+      "mood board",
+      "Juno",
+      "Undertone",
+      "GameBlazers"
+    ],
+    "activationTopics": [
+      "premium design",
+      "visual trust",
+      "brand identity",
+      "product website",
+      "design references",
+      "mood board",
+      "Juno",
+      "Undertone",
+      "GameBlazers",
+      "generic UI"
+    ],
+    "activationPhrases": [
+      "product design",
+      "feel premium",
+      "look premium",
+      "looks generic"
+    ],
+    "coverage": "Full original English transcript reviewed (0:00–10:18), with selected original frames from the 10:20 player. Juno 2:50, Undertone 8:48 and GameBlazers 8:57 are cropped source frames. No generated pixels or AI cleanup.",
+    "summary": "At 2:22–3:38 Tim describes translating Juno’s brief into a warm, calm direction for people with limited energy. At 5:57–6:40 he suggests giving a design tool real screen references and choosing one distinctive element. At 8:33–9:07 he shows how Undertone and GameBlazers reuse actual product elements on their websites. He reports a 20% increase in Juno onboarding conversions. No baseline, denominator, comparison period or isolation of visual design is supplied.",
+    "application": "Sauce synthesis: Ask a target buyer what would give them confidence at the first high-stakes step. Choose a reference screen and one visual detail specific to this product. For a web-led SaaS, preview the actual control or result on the landing page. For store-led acquisition, start with what users see in the listing and first session.",
+    "limits": "Designer-reported client experience. The 20% is an onboarding conversion claim with no disclosed starting rate, denominator, period or experiment design. The visual examples show interface choices only. External surveys mentioned in the video were not independently verified or used as benchmarks.",
+    "visuals": [
+      {
+        "id": "tim-gabe-juno",
+        "title": "Juno’s product screens and visual direction",
+        "timestampSeconds": 170,
+        "publisher": "Tim Gabe",
+        "speaker": "Tim Gabe",
+        "basis": "product-example",
+        "topics": [
+          "visual direction",
+          "brand identity",
+          "Juno",
+          "health app",
+          "mood board"
+        ],
+        "caption": "Juno’s design board assembles the palette, type, illustrations and actual screens for a symptom tracker. The board shows the direction of the redesign.",
+        "credit": "Tim Gabe, Why People Trust Products That Look Made With Care",
+        "url": "https://gimmethesauce.com/research/tim-gabe-product-design/juno.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw&t=170"
+      },
+      {
+        "id": "tim-gabe-undertone",
+        "title": "Undertone previews the recording step",
+        "timestampSeconds": 528,
+        "publisher": "Tim Gabe",
+        "speaker": "Tim Gabe",
+        "basis": "product-example",
+        "topics": [
+          "Undertone",
+          "product website",
+          "product preview",
+          "recording controls"
+        ],
+        "caption": "The website illustrates its first step with a waveform and recording controls drawn from the product. This is a design example for site-to-product continuity.",
+        "credit": "Tim Gabe, Why People Trust Products That Look Made With Care",
+        "url": "https://gimmethesauce.com/research/tim-gabe-product-design/undertone.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw&t=528"
+      },
+      {
+        "id": "tim-gabe-gameblazers",
+        "title": "GameBlazers shows the starter pack",
+        "timestampSeconds": 537,
+        "publisher": "Tim Gabe",
+        "speaker": "Tim Gabe",
+        "basis": "product-example",
+        "topics": [
+          "GameBlazers",
+          "landing page",
+          "pack art",
+          "product website"
+        ],
+        "caption": "The offer uses the fantasy sports game’s own pack art, so a visitor knows what the starter pack looks like before opening the game.",
+        "credit": "Tim Gabe, Why People Trust Products That Look Made With Care",
+        "url": "https://gimmethesauce.com/research/tim-gabe-product-design/gameblazers.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=pqWPKgfBDiw&t=537"
+      }
+    ]
+  },
+  {
+    "id": "wyatt-feaster-progress-and-choice",
+    "title": "Wyatt Feaster on onboarding progress and crowded navigation",
+    "author": "Wyatt Feaster",
+    "url": "https://www.youtube.com/watch?v=MVOpq3WRnbo",
+    "type": "youtube",
+    "evidence": "verified",
+    "attribution": "background",
+    "publishedAt": "2026-09-08",
+    "checkedAt": "2026-11-08",
+    "topics": [
+      "onboarding progress",
+      "choice overload",
+      "navigation hierarchy",
+      "progress indicators"
+    ],
+    "activationTopics": [
+      "onboarding progress",
+      "choice overload",
+      "progress indicators",
+      "crowded navigation"
+    ],
+    "activationPhrases": [
+      "progress bar",
+      "too many navigation options",
+      "how many steps are left"
+    ],
+    "coverage": "Full English auto-caption transcript reviewed via https://prepublish.ai/youtube-transcript/MVOpq3WRnbo. Selected compatible guidance from this video.",
+    "summary": "Feaster suggests showing how much of a multi-step task remains. In crowded navigation he recommends grouping choices or offering search. His examples illustrate interface decisions. They supply no measured lift.",
+    "application": "Sauce proposal: Keep the onboarding questions fixed and compare a truthful step count with the existing prompt. Measure first useful task completions per entrant. For a crowded menu, measure whether newcomers find the intended destination and whether returning users can still reach frequent actions.",
+    "limits": "Complements Tim Gabe’s onboarding-question review (https://www.youtube.com/watch?v=Aa89MC8jX2c) and recovery-state walkthrough (https://www.youtube.com/watch?v=8EAYZe6y3I8). A progress cue does not justify extending onboarding. The suggestion to deliberately delay instant results is excluded. No controlled outcome is supplied.",
+    "visuals": []
+  },
+  {
+    "id": "wyatt-feaster-empty-states-and-motion",
+    "title": "Wyatt Feaster on useful empty states and selective motion",
+    "author": "Wyatt Feaster",
+    "url": "https://www.youtube.com/watch?v=SAxKK5fbjbc",
+    "type": "youtube",
+    "evidence": "verified",
+    "attribution": "background",
+    "publishedAt": "2026-09-22",
+    "checkedAt": "2026-11-08",
+    "topics": [
+      "premium app design",
+      "empty states",
+      "error recovery",
+      "interaction design"
+    ],
+    "activationTopics": [
+      "empty states",
+      "error recovery",
+      "selective animation"
+    ],
+    "activationPhrases": [
+      "empty state",
+      "first invoice",
+      "when to animate",
+      "make my app feel premium"
+    ],
+    "coverage": "Full English auto-caption transcript reviewed via https://prepublish.ai/youtube-transcript/SAxKK5fbjbc.",
+    "summary": "Feaster uses an invoicing product to show how an empty list can lead directly to creating a first invoice. He recommends actionable errors and reserves animation for moments where it helps, avoiding interruptions during payment entry.",
+    "application": "Sauce proposal: Give a first-time user one relevant action in the empty view. Test whether they create the first item. On an error screen, observe whether they recover unaided. Keep transitions short enough that frequent users can continue immediately.",
+    "limits": "Complements Tim Gabe’s recovery-state walkthrough (https://www.youtube.com/watch?v=8EAYZe6y3I8). The invoice example and selective use of motion add implementation detail. Neither video measures willingness to pay or the causal effect of animation.",
+    "visuals": []
+  },
+  {
+    "id": "wyatt-feaster-ai-screen-revisions",
+    "title": "Wyatt Feaster on briefing and revising one AI-designed screen",
+    "author": "Wyatt Feaster",
+    "url": "https://www.youtube.com/watch?v=q_lPRsCF7AU",
+    "type": "youtube",
+    "evidence": "verified",
+    "attribution": "background",
+    "publishedAt": "2026-06-09",
+    "checkedAt": "2026-11-08",
+    "topics": [
+      "AI screen design",
+      "design references",
+      "visual hierarchy",
+      "design brief",
+      "UI consistency"
+    ],
+    "activationTopics": [
+      "AI screen design",
+      "AI-generated UI",
+      "design brief",
+      "reference screenshot"
+    ],
+    "activationPhrases": [
+      "AI generated screen",
+      "AI design looks generic",
+      "prompt for a screen",
+      "one reference image"
+    ],
+    "coverage": "English caption passages on the design brief, screen-by-screen revisions and the BlockWalk milestone demo reviewed at https://prepublish.ai/youtube-transcript/q_lPRsCF7AU.",
+    "summary": "Feaster supplies the product and audience brief, then works on one screen at a time. In BlockWalk he tries a focused reference for a milestone screen and inspects what gets visual priority. He also changes the model and prompt between versions.",
+    "application": "Sauce proposal: Specify the user’s next action and the existing type and color choices. For one screen, name the property to borrow from a reference. Check whether a newcomer can identify the action, then revise the hierarchy before carrying the pattern into another screen.",
+    "limits": "Complements Tim Gabe’s reference-led product design (https://www.youtube.com/watch?v=pqWPKgfBDiw). Exploring several products can establish a direction. A focused reference can guide one screen after that decision. The BlockWalk demo does not isolate the effect of the reference count or establish a universal rule.",
+    "visuals": []
+  },
+  {
+    "id": "wyatt-feaster-prototype-gestures",
+    "title": "Wyatt Feaster on testing map gestures before design handoff",
+    "author": "Wyatt Feaster",
+    "url": "https://www.youtube.com/watch?v=KucPWK3Fq00",
+    "type": "youtube",
+    "evidence": "verified",
+    "attribution": "background",
+    "publishedAt": "2026-06-29",
+    "checkedAt": "2026-11-08",
+    "topics": [
+      "interaction prototype",
+      "map gestures",
+      "design handoff",
+      "usability testing"
+    ],
+    "activationTopics": [
+      "map gestures",
+      "design handoff",
+      "interaction prototype"
+    ],
+    "activationPhrases": [
+      "pinch to zoom",
+      "prototype a map",
+      "test map gestures",
+      "handoff for a gesture"
+    ],
+    "coverage": "Selected English caption passages on Diner’s interaction handoff reviewed at https://prepublish.ai/youtube-transcript/KucPWK3Fq00.",
+    "summary": "In the Diner walkthrough, Feaster describes delivering interactive prototypes for maps with scrolling, swiping and zooming alongside static design files. The prototype lets the team feel where manipulating the map becomes awkward.",
+    "application": "Sauce proposal: Give a newcomer the task of finding an offer on the map, opening it and returning to the same area. Observe unintended swipes or lost map position on a phone. Use those observations to revise the interaction and document the expected behavior for engineering.",
+    "limits": "Complements Tim Gabe’s advice to walk the full task, including recovery (https://www.youtube.com/watch?v=8EAYZe6y3I8). Diner is Feaster’s client example. The walkthrough does not isolate an effect of prototyping on usability, onboarding or funding.",
+    "visuals": []
+  }
+]

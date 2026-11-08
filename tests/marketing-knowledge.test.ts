@@ -1,9 +1,11 @@
+import timDesignVisuals from '../content/research/tim-gabe-design-visuals.json';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
+import designKnowledge from '../content/research/product-design-knowledge.json';
 import sourceRecords from '../content/research/marketing-knowledge.json';
 import qualityBaseline from '../content/research/mentor-quality-baseline.json';
 import shortFormArchive from '../content/research/shortformsavage-archive.json';
@@ -23,7 +25,7 @@ import { executeIntegrationTool } from '../src/lib/integrations/tools';
 import { POST as apiPost } from '../src/app/api/integrations/route';
 import { KNOWLEDGE } from '../src/data/knowledge.generated';
 
-const sources = sourceRecords as MarketingKnowledgeDocument[];
+const sources = [...sourceRecords, ...designKnowledge] as MarketingKnowledgeDocument[];
 
 const query = (focus: string, previous = '', app = '') => ({ focus, previous, app });
 const video = 'https://x.com/victorgu0/status/2117693795076854052';
@@ -546,7 +548,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {

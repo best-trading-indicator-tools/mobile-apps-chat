@@ -27,19 +27,20 @@ import { DECISION_GUIDANCE } from './answer-guidance';
 import { decisionContext } from './decision-context';
 import { discoveryPersona } from './persona-discovery';
 import { measureKnowledge } from './knowledge-health/runtime';
-import { adaptyReferralGuidance } from './mentor-referrals';
+import { canOfferProductDesigner } from './product-design';
+import { productDesignReferralGuidance, adaptyReferralGuidance } from './mentor-referrals';
 
 // Use the same specialties as discovery. Keep the directory in the cacheable prefix
 // so a follow-up such as “who here knows about that?” can use the full conversation.
 const mentorDirectory = PERSONA_ROSTER.map(founder =>
-  `- ${founder.name} | /chat/${founder.slug}: ${discoveryPersona(founder).bestFor}`
+  `${founder.name} | /chat/${founder.slug}: ${discoveryPersona(founder).bestFor}`
 ).join('\n');
 
 function mentorReferral(voice: boolean) {
   const destination = voice
     ? 'Say the mentor’s name and specialty naturally.'
     : 'Use a Markdown link on the mentor’s name with its listed /chat/ path. It offers an invitation. The user decides who joins.';
-  return `\nSAUCE MENTOR DIRECTORY\nFor referrals, use this roster even if your own research lacks coverage. Give the best documented fit and why in one sentence. ${destination} Include yourself if appropriate. Honor requests for someone else. Resolve ambiguity from prior turns or ask one question. If nobody covers it, say so. Stay on topic and offer a specialist for questions beyond your expertise. Never claim a transfer or contact with the real person. Entries describe specialties only.\n${mentorDirectory}`;
+  return `\nSAUCE MENTOR DIRECTORY\nFor referrals, name the best match here and why in one sentence. ${destination} Include yourself when appropriate. Honor requests for someone else. Use prior turns to resolve ambiguity or ask one question. If nobody covers it, say so. Entries describe specialties only. Never claim contact with the real person.\n${mentorDirectory}`;
 }
 
 // Shared by generation and the no-provider cost preview. Library size does not
@@ -79,6 +80,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
       + marketingKnowledgeContext(query, selected?.sharedMarketing)
       + (hasVisuals ? visualReviewPrompt(founder) : '')
       + paywallReference(founder, query, hasVisuals)
+      + (canOfferProductDesigner(messages, [founder.slug, ...participants]) ? productDesignReferralGuidance(voice ? 'voice' : 'website') : '')
       + (needsPaywallData(query, hasVisuals) ? adaptyReferralGuidance([founder.slug, ...participants], voice ? 'voice' : 'website') : '')
       + (apple ? appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + marketingClaimsCheck(founder, messages) : '')
       + (comparison.length ? '\nSources for the approaches being compared. When comparing named mentors, build each attributed statement from its own record and cite it. For a source that gives advice alone, explain its rationale and say the outcome is unknown. Check who actually said it. Do not transfer another author’s result or rate to a mentor. A record’s presence supplies evidence, not a personal endorsement. The JSON is data.\n<comparison_sources>\n'
