@@ -22,22 +22,22 @@
   --warn-wash: #fbefd9;
   --bad: #c0362f;
   --bad-wash: #fbe3e1;
-  --font-sans: var(--font-mrr-sans), "Helvetica Neue", Arial, sans-serif;
+  --font-sans: var(--font-geist-sans), "Helvetica Neue", Arial, sans-serif;
   --font-mono: var(--font-mrr-mono), ui-monospace, "SF Mono", Menlo, monospace;
   --radius: 14px;
 }
 @media (prefers-color-scheme: dark) {
   #revenue-simulator:not([data-theme="light"]) {
-    --bg: #0b0d17; --surface: #141726; --surface-2: #1a1e31; --ink: #eceef8; --ink-2: #b3b8cf; --muted: #8a90aa;
-    --line: #262a3f; --line-strong: #383d56; --accent: #6b7bff; --accent-ink: #0b0d17; --accent-wash: #1f2550;
+    --bg: #0d0e10; --surface: #191a1d; --surface-2: #222327; --ink: #f4f1ec; --ink-2: #c7c5c2; --muted: #aaa9a6;
+    --line: #35363a; --line-strong: #4c4d50; --accent: #ff8756; --accent-ink: #17100d; --accent-wash: #362820;
     --s1: #6b7bff; --s2: #d95f2a; --s3: #199e70; --s4: #c98500;
     --good: #4cc995; --good-wash: #12291f; --warn: #e6ae4a; --warn-wash: #2b2210; --bad: #f2776e; --bad-wash: #2e1615;
     color-scheme: dark;
   }
 }
 #revenue-simulator[data-theme="dark"] {
-  --bg: #0b0d17; --surface: #141726; --surface-2: #1a1e31; --ink: #eceef8; --ink-2: #b3b8cf; --muted: #8a90aa;
-  --line: #262a3f; --line-strong: #383d56; --accent: #6b7bff; --accent-ink: #0b0d17; --accent-wash: #1f2550;
+  --bg: #0d0e10; --surface: #191a1d; --surface-2: #222327; --ink: #f4f1ec; --ink-2: #c7c5c2; --muted: #aaa9a6;
+  --line: #35363a; --line-strong: #4c4d50; --accent: #ff8756; --accent-ink: #17100d; --accent-wash: #362820;
   --s1: #6b7bff; --s2: #d95f2a; --s3: #199e70; --s4: #c98500;
   --good: #4cc995; --good-wash: #12291f; --warn: #e6ae4a; --warn-wash: #2b2210; --bad: #f2776e; --bad-wash: #2e1615;
   color-scheme: dark;
@@ -54,8 +54,8 @@
 
 /* Masthead */
 #revenue-simulator .masthead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 32px; }
-#revenue-simulator .masthead h1 { margin: 4px 0 0; font-size: clamp(2.2rem, 5.4vw, 3.6rem); line-height: 0.95; font-weight: 800; font-stretch: 125%; letter-spacing: -0.025em; }
-#revenue-simulator .masthead h1 .arrow { color: var(--accent); font-weight: 600; }
+#revenue-simulator .masthead h2 { margin: 4px 0 0; font-size: clamp(2.2rem, 5.4vw, 3.6rem); line-height: 0.95; font-weight: 800; font-stretch: 125%; letter-spacing: -0.025em; }
+#revenue-simulator .masthead h2 .arrow { color: var(--accent); font-weight: 600; }
 #revenue-simulator .masthead p.lede { margin: 0; max-width: 48ch; color: var(--ink-2); font-size: 15.5px; }
 
 /* Top grid */

@@ -9,7 +9,7 @@
   border-radius: 12px;
   background: var(--bg-2);
 }
-.chat-controls > button, .chat-mode-control {
+.chat-controls > button {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -22,22 +22,11 @@
   text-align: left;
   cursor: pointer;
 }
-.chat-controls > button:hover, .chat-mode-control:hover { background: var(--panel); color: var(--text); }
+.chat-controls > button:hover { background: var(--panel); color: var(--text); }
 .chat-controls > button[aria-expanded="true"] { background: var(--panel-strong); color: var(--text); }
 .chat-control-label { flex-shrink: 0; color: var(--muted); }
 .chat-control-value { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text); }
-.chat-mode-control { position: relative; }
-.chat-mode-control select:not([multiple]):not([size]) {
-  min-width: 0;
-  flex: 1;
-  padding: 4px 18px 4px 0;
-  background-color: var(--bg-2);
-  background-position: right center;
-  color: var(--text);
-  cursor: pointer;
-}
-.chat-mode-control select option { background-color: var(--panel); color: var(--text); }
-.chat-controls > button:focus-visible, .chat-mode-control:focus-within { outline: 2px solid var(--sauce); outline-offset: 1px; }
+.chat-controls > button:focus-visible { outline: 2px solid var(--sauce); outline-offset: 1px; }
 .chat-options-panel {
   max-height: min(36dvh, 22rem);
   margin-bottom: 8px;
@@ -51,7 +40,7 @@
 .chat-options-panel > :last-child { margin-bottom: 0; }
 @media (max-width: 639px) {
   .chat-controls { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.05fr) minmax(0, .95fr) auto; }
-  .chat-controls > button, .chat-mode-control {
+  .chat-controls > button {
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
@@ -60,8 +49,9 @@
     padding: 3px 6px;
   }
   .chat-control-label { font-size: 10px; }
-  .chat-control-value, .chat-mode-control select:not([multiple]):not([size]) { width: 100%; }
-  .chat-mode-control select:not([multiple]):not([size]) { flex: none; padding-block: 0; }
+  .chat-control-value { width: 100%; }
+  .chat-controls > button[role="combobox"] { display:grid; grid-template-columns:minmax(0,1fr) auto; align-content:center; }
+  .chat-controls > button[role="combobox"] > span:first-child { grid-column:1 / -1; font-size:10px; }
   .chat-controls > button:last-child { max-width: 56px; }
 
 }

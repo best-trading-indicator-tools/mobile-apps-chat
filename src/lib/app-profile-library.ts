@@ -1,3 +1,4 @@
+import { cleanAppMemories, type AppMemory } from './app-memory';
 import { cleanAppProfile, type AppProfile } from './app-profile';
 export const APP_PROFILE_PREFIX = 'sauce.app.v1.';
 export const APP_DEFAULT_KEY = 'sauce.app-default.v1';
@@ -41,6 +42,16 @@ export class AppProfileLibrary {
     this.persist(() => this.storage!.setItem(APP_PROFILE_PREFIX + profile.id, JSON.stringify(profile)));
     this.publish({ profiles: [...this.snapshot.profiles.filter(p => p.id !== profile.id), profile], error: null });
     return profile;
+  }
+  updateMemories(id: string, change: (records: AppMemory[]) => AppMemory[]) {
+    const stored = this.storage?.getItem(APP_PROFILE_PREFIX + id);
+    if (!stored) throw new Error('This product is no longer available. Choose a saved product.');
+    const latest = cleanAppProfile(JSON.parse(stored));
+    // Reconcile a storage event that has not yet reached this tab before merging records.
+    if (this.snapshot.profiles.find(p => p.id === id)?.updatedAt !== latest.updatedAt) {
+      this.receive(APP_PROFILE_PREFIX + id, stored);
+    }
+    return this.save({ ...latest, memories: cleanAppMemories(change(latest.memories || [])) });
   }
   select(id: string | null) {
     if (id && !this.snapshot.profiles.some(p => p.id === id)) throw new Error('This product profile is no longer available.');

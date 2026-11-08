@@ -1,0 +1,15 @@
+.trigger { display:inline-flex; min-height:44px; min-width:0; align-items:center; gap:7px; padding:5px 10px; border-radius:8px; color:var(--text); text-align:left; cursor:pointer; font-size:12px }
+.trigger:hover,.trigger[aria-expanded=true]{background:var(--panel-strong)}
+.trigger:focus-visible {outline:2px solid var(--sauce);outline-offset:1px}
+.trigger strong {font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.caption,.chevron{color:var(--muted)}.chevron{margin-left:auto}
+.popover{position:fixed;inset:auto;margin:0;width:min(340px,calc(100vw - 16px));max-height:min(620px,calc(100dvh - 16px));padding:0;overflow:hidden;border:1px solid #49494f;border-radius:15px;background:#19191c;color:var(--text);box-shadow:0 12px 40px #050506}
+.popover:popover-open{display:flex;flex-direction:column}
+.popover header{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 6px 18px}.popover h2{font-size:20px;font-weight:650;letter-spacing:-.035em}
+.popover header button{width:34px;height:34px;border-radius:7px;color:var(--muted);font-size:21px}.popover header button:hover{background:var(--panel-strong)}
+.options{min-height:0;overflow:auto;padding:4px 7px;overscroll-behavior:contain}
+.options button{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:6px 10px;border:1px solid transparent;border-radius:8px;text-align:left;cursor:pointer;color:#b7b7bb}
+.options button[data-highlight=true]{background:#2b2b30}.options button[aria-selected=true]{background:#322824;border-color:#78503f}.options button[aria-selected=true] svg,.options i{color:var(--sauce)}
+.options b,.options small{display:block}.options b{color:var(--text);font-size:14px}.options small{color:#b7b6b4;font-size:12px}.options i{margin-left:auto;font-style:normal}
+.popover footer{border-top:1px solid var(--line);margin:3px 16px 0;padding:11px 1px 14px}.popover footer small{color:#ff956c;font-size:12px}.popover footer p{font-family:var(--font-serif),serif;font-size:19px;line-height:1.12;margin-top:5px}
+@media(max-width:639px){.popover{left:8px!important;right:8px;bottom:max(8px,env(safe-area-inset-bottom));top:auto!important;width:auto;max-height:min(610px,calc(100dvh - 20px));border-radius:18px}.trigger{min-height:44px}.popover header button{height:40px;width:40px}}

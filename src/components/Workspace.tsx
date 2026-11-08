@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { workspaceFetch } from "@/lib/workspace/client";
@@ -19,6 +19,8 @@ import type { AppMemory } from "@/lib/app-memory";
 import { openAppMemory } from "./AppMemoryDialog";
 import { getChatHistory } from "./chat-history-store";
 import { experimentReviewDraft } from "@/lib/workspace/experiments";
+import { ExperimentEditor } from "./ExperimentEditor";
+import { SauceLogo } from "./SauceLogo";
 import { TestAssets } from "./TestAssets";
 export function Workspace({
   mentors,
@@ -40,6 +42,8 @@ export function Workspace({
       apps.profiles.find((p) => p.id === productId) || apps.profiles[0],
     records = product?.memories || [],
     selected = records.find((r) => r.id === recordId);
+  const [creating, setCreating] = useState(false), [notice, setNotice] = useState("");
+  const accountPanel = useRef<HTMLDetailsElement>(null);
   // Hydrate guest records from external browser storage only after the account is known.
   useEffect(() => {
     if (!account.user) return;
@@ -70,6 +74,11 @@ export function Workspace({
   const pending = records.filter(
     (r) => r.kind === "experiment" && ["planned", "running"].includes(r.status),
   );
+  const nextTest = [...pending].sort((a,b) => (a.reviewOn || "9999").localeCompare(b.reviewOn || "9999") || b.confirmedAt.localeCompare(a.confirmedAt))[0];
+  const drafting = Boolean(product && (!records.length || creating));
+  function savedTest(record: AppMemory) {
+    setCreating(false); setRecordId(record.id); setFilter("all"); setNotice("Saved “" + record.title + "”.");
+  }
   function review(record: AppMemory) {
     if (!product) return;
     const slug = mentors.some((m) => m.slug === record.mentorSlug)
@@ -116,7 +125,7 @@ export function Workspace({
         setProductId("");
         setRecordId("");
         setGrants([]);
-        setFilter("all");
+        setFilter("all"); setCreating(false); setNotice("");
       } else setError("Could not sign out. Try again.");
     } catch {
       setError("Could not sign out. Try again.");
@@ -145,6 +154,7 @@ export function Workspace({
     });
   }
   function selectProduct(id: string) {
+    setCreating(false); setNotice("");
     setProductId(id);
     setRecordId("");
     setFilter("all");
@@ -152,8 +162,8 @@ export function Workspace({
   return (
     <main className="ws-shell ws-dashboard">
       <aside className="ws-sidebar" aria-label="Workspace navigation">
-        <Link className="ws-brand" href="/">
-          GimmeTheSauce<span aria-hidden="true">●</span>
+        <Link className="ws-brand" href="/" aria-label="Sauce home">
+          <SauceLogo compact />
         </Link>
         <nav className="ws-navigation" aria-label="Main navigation">
           <Link href="/workspace" aria-current="page">
@@ -221,23 +231,12 @@ export function Workspace({
               Sign out
             </button>
           ) : (
-            <a className="ws-private" href="#workspace-account">
+            <a className="ws-private" href="#workspace-account" onClick={()=>{if(accountPanel.current) accountPanel.current.open=true;}}>
               <WorkspaceIcon name="lock" /> Sign in
             </a>
           )}
         </header>
         <div className="ws-content">
-          <div className="ws-intro">
-            <div>
-              <h1>
-                Your workspace<span>.</span>
-              </h1>
-              <p>Good advice. A clear next step. A place to follow through.</p>
-            </div>
-            <Link className="ws-intro-link" href="/start">
-              Find your mentors <WorkspaceIcon name="arrow" />
-            </Link>
-          </div>
           {!account.ready ? (
             <p role="status" className="ws-loading">
               Loading your workspace…
@@ -302,138 +301,36 @@ export function Workspace({
                 </section>
               ))}
 
-              <div className="ws-columns">
-                <section className="ws-work" aria-label="Product activity">
-                  <div className="ws-work-heading">
-                    <div className="ws-product-heading">
-                      {product ? (
-                        <ProductMark product={product} />
-                      ) : (
-                        <span className="ws-product-mark">
-                          <WorkspaceIcon name="layers" />
-                        </span>
-                      )}
-                      <div>
-                        <p className="ws-eyebrow">
-                          {product
-                            ? product.productType === "saas"
-                              ? "SaaS / web"
-                              : product.productType === "both"
-                                ? "Mobile + web"
-                                : "Product workspace"
-                            : "YOUR NEXT CHAPTER"}
-                        </p>
-                        <h2>{product?.name || "Something worth building."}</h2>
-                      </div>
-                    </div>
-                    {product && (
-                      <button
-                        className="ws-edit"
-                        onClick={() => openAppProfiles({ id: product.id })}
-                        aria-label="Edit product"
-                      >
-                        <WorkspaceIcon name="edit" />
-                      </button>
-                    )}
-                  </div>
-                  {product && (
-                    <>
-                      <div className="ws-work-toolbar">
-                        <h3>Activity</h3>
-                        <button
-                          className="ws-primary"
-                          onClick={() =>
-                            openAppMemory(product.id, { kind: "experiment" })
-                          }
-                        >
-                          <WorkspaceIcon name="plus" /> New test
-                        </button>
-                      </div>
-                      <div
-                        className="ws-filters"
-                        role="group"
-                        aria-label="Filter activity"
-                      >
-                        {(
-                          [
-                            ["all", "All activity", records.length],
-                            ["active", "In progress", pending.length],
-                            ["completed", "Completed", completed.length],
-                          ] as const
-                        ).map(([value, label, count]) => (
-                          <button
-                            key={value}
-                            aria-pressed={filter === value}
-                            aria-controls="workspace-activity"
-                            onClick={() => {
-                              setFilter(value);
-                              setRecordId("");
-                            }}
-                          >
-                            {label}
-                            <span>{count}</span>
-                          </button>
-                        ))}
-                      </div>
-                    </>
-                  )}
-                  {!visibleRecords.length && (
-                    <div className="ws-empty">
-                      <div className="ws-empty-symbol" aria-hidden="true">
-                        <WorkspaceIcon
-                          name={filter === "completed" ? "check" : "experiment"}
-                        />
-                        <span>
-                          <WorkspaceIcon name="plus" />
-                        </span>
-                      </div>
-                      <h3>
-                        {!product
-                          ? "Big ideas start small."
-                          : !records.length
-                            ? "One test. A little more clarity."
-                            : filter === "active"
-                              ? "Room for your next experiment."
-                              : "The learning comes next."}
-                      </h3>
-                      <p>
-                        {!product
-                          ? "Add your app or SaaS. Keep the advice, experiments, and lessons that move it forward."
-                          : !records.length
-                            ? "Choose one thing to improve. Save a test from a mentor’s advice, or start with your own idea."
-                            : filter === "active"
-                              ? "Plan your next test and track it here, from the first change to the final result."
-                              : "Complete a test and capture what happened. Your results will live here."}
-                      </p>
-                      {!product ? (
-                        <button className="ws-primary" onClick={addProduct}>
-                          <WorkspaceIcon name="plus" /> Add your product
-                        </button>
-                      ) : (
-                        <Link href="/start" className="ws-secondary">
-                          Find a starting point <WorkspaceIcon name="arrow" />
-                        </Link>
-                      )}
-                      {(!product || !records.length) && (
-                        <div
-                          className="ws-loop"
-                          aria-label="Your experiment workflow"
-                        >
-                          <span>
-                            <b>01</b>Choose a change
-                          </span>
-                          <WorkspaceIcon name="forward" />
-                          <span>
-                            <b>02</b>Run your test
-                          </span>
-                          <WorkspaceIcon name="forward" />
-                          <span>
-                            <b>03</b>Keep the learning
-                          </span>
-                        </div>
-                      )}
-                    </div>
-                  )}
+              <section className="ws-studio" aria-label="Product workspace">
+                <header className="ws-product-mast">
+                  {product && <ProductMark product={product} />}
+                  <h1>{product?.name || "Your workspace"}</h1>
+                  {product && <button type="button" onClick={() => openAppProfiles({ id: product.id })}>Product details <WorkspaceIcon name="arrow" /></button>}
+                </header>
+                {notice && <p className="ws-saved-notice" role="status">{notice}</p>}
+                {apps.error && <p className="ws-error" role="alert">{apps.error}</p>}
+                {!product && <div className="ws-first-product"><h2>Add your product.</h2><p>Keep your mentor advice, experiments and results together.</p><button className="ws-primary" onClick={addProduct}>Add a product</button></div>}
+                {drafting && product && <div className="ws-drafting">
+                  <p className="ws-eyebrow">Experiments</p>
+                  <h2>{records.length ? "Draft a new" : "Draft your first"} <em>test.</em></h2>
+                  <p>One change for {product.name}. One way to tell if it worked.</p>
+                  <ExperimentEditor key={product.id} productId={product.id} workspace onSaved={savedTest}/>
+                  {records.length>0 && <button className="ws-quiet" onClick={()=>setCreating(false)}>Cancel draft</button>}
+                </div>}
+                {product && !!records.length && <>
+                  {!drafting && <div className="ws-review-heading"><div><p className="ws-eyebrow">Experiments</p><h2>{nextTest ? "Ready to review" : "Product activity"}</h2></div>
+                    <button className="ws-secondary" onClick={()=>setCreating(true)}><WorkspaceIcon name="plus"/> New test</button></div>}
+                  {nextTest && !drafting && <article className="ws-next-test">
+                    <p className="ws-eyebrow">{nextTest.status === 'running' ? 'In progress' : 'Planned'}{nextTest.reviewOn && ' · Review '+nextTest.reviewOn}</p>
+                    <h3>{nextTest.title}</h3>
+                    <div className="ws-test-facts"><div><small>What changed</small><p>{nextTest.detail || nextTest.title}</p></div>
+                      <div><small>Metric to check</small><p>{nextTest.metric || 'No metric recorded'}</p></div></div>
+                    <footer><span>{nextTest.mentorSlug ? 'From your conversation with '+(mentors.find(m=>m.slug===nextTest.mentorSlug)?.name || nextTest.mentorSlug) : 'Product experiment'}</span>
+                      <button className="ws-primary" onClick={()=>openAppMemory(product.id,undefined,nextTest.id,true)}>Add result</button></footer>
+                  </article>}
+                  <h3 className="ws-activity-title">Activity</h3>
+                  <div className="ws-filters" role="group" aria-label="Filter activity">{([["all","All activity",records.length],["active","In progress",pending.length],["completed","Completed",completed.length]] as const).map(([value,label,count])=><button key={value} aria-pressed={filter===value} aria-controls="workspace-activity" onClick={()=>{setFilter(value);setRecordId("");}}>{label}<span>{count}</span></button>)}</div>
+                  {!visibleRecords.length && <p className="ws-filter-empty">{filter==="active" ? "No tests in progress." : "No completed records."} <button className="ws-quiet" onClick={()=>setFilter("all")}>Show all activity</button></p>}
                   <div className="ws-records" id="workspace-activity">
                     {[...visibleRecords]
                       .sort((a, b) =>
@@ -481,7 +378,7 @@ export function Workspace({
                             <button
                               className="ws-secondary"
                               onClick={() =>
-                                openAppMemory(product.id, undefined, record.id)
+                                openAppMemory(product.id, undefined, record.id, record.status === "running")
                               }
                             >
                               {record.status === "running"
@@ -541,83 +438,12 @@ export function Workspace({
                       ))}
                   </div>
 
-                  <div className="ws-work-footnote">
-                    <WorkspaceIcon name={account.user ? "cloud" : "device"} />
-                    {account.user
-                      ? "Your saved product records sync to your account."
-                      : "Saved in this browser. Sign in when you’re ready to sync."}
-                  </div>
-                </section>
-                <aside
-                  className="ws-companion"
-                  aria-label="Account and mentor help"
-                >
-                  {!account.user ? (
-                    <section
-                      className="ws-account-card"
-                      id="workspace-account"
-                      tabIndex={-1}
-                    >
-                      <div className="ws-account-symbol" aria-hidden="true">
-                        <WorkspaceIcon name="cloud" />
-                      </div>
-                      <AccountSignIn />
-                      {apps.profiles.length > 0 && (
-                        <p className="ws-import-note">
-                          You choose which local products to import after
-                          signing in.
-                        </p>
-                      )}
-                    </section>
-                  ) : (
-                    <section className="ws-account-card ws-signed-in">
-                      <div className="ws-account-symbol">
-                        <WorkspaceIcon name="cloud" />
-                      </div>
-                      <h2>Right where you left off.</h2>
-                      <p className="ws-account-email">{account.user.email}</p>
-                      <p className="ws-sync-status" role="status">
-                        <WorkspaceIcon name="cloud" />
-                        {account.sync}
-                      </p>
-                      <button
-                        className="ws-quiet"
-                        onClick={() => void getProductSync()?.refresh()}
-                      >
-                        Refresh sync <WorkspaceIcon name="refresh" />
-                      </button>
-                    </section>
-                  )}
-                  <section className="ws-mentor-note">
-                    <div className="ws-mentor-portraits" aria-hidden="true">
-                      <Image
-                        src="/avatars/pieter-levels.jpg"
-                        width={36}
-                        height={36}
-                        alt=""
-                      />
-                      <Image
-                        src="/avatars/nikita-bier.jpg"
-                        width={36}
-                        height={36}
-                        alt=""
-                      />
-                      <Image
-                        src="/avatars/guillermo-rauch.jpg"
-                        width={36}
-                        height={36}
-                        alt=""
-                      />
-                      <span>AI mentor perspectives</span>
-                    </div>
-                    <h2>A fresh pair of eyes.</h2>
-                    <p>Bring your product question. Find a useful next move.</p>
-                    <Link href="/start">
-                      Ask a mentor <WorkspaceIcon name="arrow" />
-                    </Link>
-                  </section>
-                </aside>
-              </div>
+                </>}
+              </section>
+              <details className="ws-sync-panel" id="workspace-account" ref={accountPanel} open={params.has("signin") || undefined}>
+                <summary><WorkspaceIcon name={account.user ? "cloud" : "device"} />{account.user ? "Account & sync" : "Saved on this device · Sign in to sync"}</summary>
+                {account.user ? <div><p>{account.user.email}</p><p role="status">{account.sync}</p><button className="ws-quiet" onClick={()=>void getProductSync()?.refresh()}>Refresh sync</button></div> : <div><AccountSignIn />{apps.profiles.length>0 && <p className="ws-import-note">You choose which local products to import after signing in.</p>}</div>}
+              </details>
               <details className="ws-connector">
                 <summary>
                   <span className="ws-connector-symbol">

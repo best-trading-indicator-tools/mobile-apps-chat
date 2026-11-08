@@ -182,3 +182,17 @@ test('actual chat endpoint includes validated profile text and pixels in provide
   }
  } finally { globalThis.fetch = original; }
 });
+
+test('test saves merge with a second tab and do not resurrect a removed product', () => {
+ const storage = memory();
+ const first = new AppProfileLibrary(storage);
+ const app = first.save(profile);
+ const second = new AppProfileLibrary(storage);
+ const note = {id:'first-test',kind:'experiment' as const,title:'Change the trial copy',status:'planned' as const,
+   detail:'Move the charge beside the trial button',metric:'Paid starts per entrant',confirmedAt:new Date().toISOString(),observedOn:'',outcome:'',evidence:''};
+ first.updateMemories(app.id, () => [note]);
+ second.updateMemories(app.id, records => [...records,{...note,id:'next-test'}]);
+ assert.deepEqual(new AppProfileLibrary(storage).getSnapshot().profiles[0].memories?.map(r => r.id), ['first-test','next-test']);
+ first.remove(app.id);
+ assert.throws(() => second.updateMemories(app.id, () => [note]), /no longer available/);
+});

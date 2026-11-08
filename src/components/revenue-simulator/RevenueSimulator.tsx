@@ -6,6 +6,7 @@ import { DEFAULTS, FORMATS, PLAN_INTERVALS, simulate, subscriptionPlans, example
 import { mountRevenueSimulator } from './engine';
 import { simulatorMarkup } from './markup';
 import './simulator.css';
+import { RevenueOverview } from './RevenueOverview';
 import { BenchmarkPanel } from './BenchmarkPanel';
 import type { TrialBenchmark, InstallBenchmark } from '@/lib/revenue-benchmarks';
 
@@ -47,6 +48,8 @@ export function RevenueSimulator({ roster, benchmarks, installBenchmarks }: { ro
   const targetBase = exampleScenario('target');
   const targetViews = Math.ceil(targetBase.v_short * targetBase.target / simulate(targetBase)[12].mrr);
   return <>
+    <RevenueOverview values={rows.slice(1,13).map(row=>row.mrr)} views={scenario.v_short} rate={scenario.r_short}
+      update={(key,value)=>engine.current?.loadScenario({...current.current,[key]:value})}/>
     <div className="mx-auto max-w-[1240px] px-5 pt-7">
       <p className="text-sm text-muted">Free planning tool · Sample assumptions, not benchmarks. Scenario numbers stay in this browser until you send a chat.</p>
       <div className="mt-3 flex flex-wrap items-center gap-2 text-xs" aria-label="Load a hypothetical example">

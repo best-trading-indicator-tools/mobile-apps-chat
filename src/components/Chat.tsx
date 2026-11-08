@@ -20,6 +20,7 @@ import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
 import { REVENUE_PERIOD, isAdaptyExpert, isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
+import { ReplyModePicker } from "./ReplyModePicker";
 import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { VideoPlayer } from './VideoPlayer';
 import { VideoAttachmentEditor } from "@/components/VideoAttachmentEditor";
@@ -493,7 +494,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
         inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [thread.id, thread.entry, contentSource, conn, founder, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
+    [thread.id, thread.entry, contentSource, conn, founder, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo, setError],
   );
 
   async function retryReply(index: number) {
@@ -664,11 +665,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               <button type="button" aria-expanded={optionsPanel === 'product'} aria-controls="chat-product-options" onClick={() => toggleOptions('product')}>
                 <span className="chat-control-label">Product</span><span className="chat-control-value">{appProfile?.name || 'Add product'}</span>
               </button>
-              <label className="chat-mode-control"><span className="chat-control-label">Mode</span>
-                <select aria-label="Chat mode" value={mode} onChange={event => setMode(event.target.value as ModeId)}>
-                  {MODES.map(item => <option key={item.id} value={item.id} title={item.blurb}>{item.label}</option>)}
-                </select>
-              </label>
+              <ReplyModePicker mode={mode} onChange={setMode} label="Chat mode" />
               <button type="button" aria-expanded={optionsPanel === 'team'} aria-controls="chat-team-options" onClick={() => toggleOptions('team')}>
                 <span className="chat-control-label">Team</span><span className="chat-control-value">{guests.length + 1} mentor{guests.length !== 0 && 's'}</span>
               </button>

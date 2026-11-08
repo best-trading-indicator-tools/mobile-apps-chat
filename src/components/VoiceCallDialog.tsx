@@ -2,7 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
 import type { HistoryMessage } from '@/lib/chat-history';
-import { MODES, type ModeId } from '@/lib/mode-catalog';
+import type { ModeId } from '@/lib/mode-catalog';
+import { ReplyModePicker } from './ReplyModePicker';
 import type { AppProfile } from '@/lib/app-profile';
 import { Avatar } from './Avatar';
 import { activeConnection, openSettings, useSettings, writeSettings } from './settings-store';
@@ -184,14 +185,13 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
         <button onClick={close} aria-label={active ? 'End call and close' : 'Close call'} className="ml-1 grid h-9 w-9 place-items-center rounded-lg bg-[#0c0c0e] text-[#a1a1aa] transition-colors hover:bg-[#222225] hover:text-white"><CallIcon name="close" size={18} /></button>
       </div>
     </header>
+    <details className="v-controls" open={!setup || undefined}><summary>Call controls <span>{mode === 'deep' ? 'Deep dive' : mode} · Playback {speed}×</span></summary>
     <div className={`flex shrink-0 items-center gap-2 px-5 pb-4 sm:px-8 ${connected || presenting ? 'overflow-x-auto [&>*]:flex-none sm:flex-wrap' : 'flex-wrap'}`} aria-label="Call workspace">
       <button type="button" onClick={() => openWorkspace('app')} disabled={state === 'connecting'} className="flex min-h-10 min-w-0 max-w-full flex-1 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225] disabled:opacity-40 sm:flex-none"><CallIcon name="app" size={16} /><span className="min-w-0 text-left"><span className="block">Product context</span><span className="block truncate text-[10px] text-zinc-500 sm:hidden">{appProfile?.name || 'None selected'}</span></span><span className="hidden max-w-40 truncate text-zinc-500 sm:inline">{appProfile?.name || 'None selected'}</span></button>
       {designInvitation && (setup || !captions ? designInvitation : !mobileHistory && <div className="lg:hidden">{designInvitation}</div>)}
       <button type="button" onClick={() => openWorkspace('mentors')} disabled={state === 'connecting'} className="flex min-h-10 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225] disabled:opacity-40"><CallIcon name="invite" size={16} />Invite mentors<span className="text-zinc-500">{people.length}/8</span></button>
-      <label title={MODES.find(m => m.id === mode)?.blurb} className="flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] pl-3 pr-2 text-xs text-zinc-500 focus-within:border-zinc-500 hover:bg-[#222225]">Mode
-        <select aria-label="Call mode" value={mode} onChange={event => chooseMode(event.target.value as ModeId)} className="cursor-pointer bg-[#151517] py-2 text-zinc-300 outline-none">{MODES.map(m => <option key={m.id} value={m.id}>{m.emoji} {m.label}</option>)}</select>
-      </label>
-      <label title="How fast the mentor speaks" className="flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] pl-3 pr-2 text-xs text-zinc-500 focus-within:border-zinc-500 hover:bg-[#222225]">Voice speed
+      <ReplyModePicker mode={mode} onChange={chooseMode} label="Call mode" />
+      <label title="How fast the mentor speaks" className="flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] pl-3 pr-2 text-xs text-zinc-500 focus-within:border-zinc-500 hover:bg-[#222225]">Playback speed
         <select aria-label="Voice speed" value={speed} onChange={event => chooseSpeed(Number(event.target.value))} className="cursor-pointer bg-[#151517] py-2 text-zinc-300 outline-none">{VOICE_SPEEDS.map(value => <option key={value} value={value}>{value === 1 ? '1× normal' : `${value}×`}</option>)}</select>
       </label>
       <label className="flex min-h-10 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-400">Web
@@ -202,6 +202,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
       {webMode(settings.webMode) !== 'off' && !searchConnection(settings) && <button type="button" className="text-xs text-muted underline" onClick={() => openSettings({ provider: 'openai', forSearch: true })}>Connect web search</button>}
       {nextReplyNote && <p role="status" className="w-full text-[11px] text-zinc-500">Changes apply from the next reply.</p>}
     </div>
+    </details>
     <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
       <main className={`${setup ? 'hidden' : mobileHistory ? 'hidden lg:flex' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
         <div className={`flex min-h-0 flex-1 flex-col items-center justify-center-safe overflow-y-auto px-6 ${presenting ? 'gap-3 py-3' : 'py-5 sm:py-8'}`}>

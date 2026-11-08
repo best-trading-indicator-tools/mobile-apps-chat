@@ -12,6 +12,8 @@ import { CallCostPreview } from './CallCostPreview';
 import type { HistoryMessage } from '@/lib/chat-history';
 import type { AppProfile } from '@/lib/app-profile';
 import { PROVIDERS } from '@/lib/provider-catalog';
+import { asrCost, costLabel } from '@/lib/voice-cost';
+import { publicMode } from '@/lib/mode-catalog';
 import { Avatar } from './Avatar';
 
 const field = 'mt-2 w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm text-text outline-none focus:border-sauce';
@@ -136,12 +138,11 @@ export function FishVoiceSetup({ founder: host, participants, history, mode, app
       {missing.length === 0 && <button onClick={() => setStep(3)} disabled={!!busy} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900">Continue to microphone →</button>}
     </section>}
     {step === 3 && <section>
-      <h3 className="text-2xl font-medium tracking-tight">{people.length > 1 ? 'Your team is ready.' : 'You’re ready to talk.'}</h3>
-      <p className="mt-3 text-sm leading-relaxed text-muted">Choose shorter pauses with Fast, or keep transcription on your device with Local.</p>
-      <fieldset className="mt-5 grid gap-2 sm:grid-cols-2"><legend className="mb-3 text-sm font-medium">Conversation speed</legend>
-        {([{ id: 'fish', title: 'Fast · paid transcription', detail: 'Transcribes as you speak. Billed directly by Fish Audio · $0.36 / hour connected.' }, { id: 'local', title: 'Local · free transcription', detail: 'No transcription credit needed. Audio stays on your device; replies take longer.' }] as const).map(option => <label key={option.id} className={`flex cursor-pointer items-start gap-3 rounded-xl border p-4 ${(settings.callTranscription || 'local') === option.id ? 'border-zinc-500 bg-[#202023]' : 'border-line bg-bg'}`}>
-          <input type="radio" name="call-speed" value={option.id} checked={(settings.callTranscription || 'local') === option.id} onChange={() => writeSettings({ ...getSettings(), callTranscription: option.id })} className="mt-1 accent-white" />
-          <span><span className="block text-sm font-medium">{option.title}</span><span className="mt-1 block text-xs leading-relaxed text-muted">{option.detail}</span></span>
+      <div className="v-ready-mentor"><Avatar src={host.avatar} name={host.name} size={60} /><div><h3>{host.name}</h3><p>{people.length>1 ? people.length+' AI mentors' : 'AI mentor'} · {publicMode(mode).label} mode</p></div></div>
+      <fieldset className="v-transcription"><legend>Transcription</legend><p>Choose how Sauce hears your questions.</p>
+        {([{ id: 'fish', title: 'Fast', price: costLabel(asrCost(3600)) + ' / hour', detail: 'Fish transcribes as you speak. Shorter pauses.' }, { id: 'local', title: 'Local', price: 'Free', detail: 'Audio stays on this device for transcription. Replies take longer.' }] as const).map(option => <label key={option.id} data-selected={(settings.callTranscription || 'local') === option.id}>
+          <input type="radio" name="call-transcription" value={option.id} checked={(settings.callTranscription || 'local') === option.id} onChange={()=>writeSettings({...getSettings(),callTranscription:option.id})} />
+          <span><b>{option.title}</b><small>{option.detail}</small></span><strong>{option.price}</strong>
         </label>)}
       </fieldset>
       <details className="mt-4 text-xs text-muted"><summary className="cursor-pointer">Your connections · {connection ? PROVIDERS[connection.provider].label : 'AI provider'} + Fish Audio</summary><dl className="mt-2 divide-y divide-line text-xs">
@@ -149,8 +150,12 @@ export function FishVoiceSetup({ founder: host, participants, history, mode, app
         <div className="flex justify-between gap-4 py-3"><dt className="text-muted">Speech</dt><dd>{settings.fishModel === 's2.1-pro' ? 'Fish S2.1 Pro · paid' : 'Fish S2.1 Pro Free'}</dd></div>
         <div className="py-3"><dt className="text-muted">Voices</dt><dd className="mt-1">{people.map(person => `${person.name}: ${mentorVoiceFor(person.slug, settings.mentorVoices)?.title || 'Not set'}`).join(' · ')}</dd></div>
       </dl></details>
-      <CallCostPreview key={`${connection?.provider}:${connection?.model}`} settings={settings} history={history} slug={host.slug} participants={people.map(person => person.slug)} mode={mode} appProfile={appProfile} />
-      <button onClick={onStart} disabled={!connection || !settings.fishKey || missing.length > 0} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900 disabled:opacity-40">{settings.callTranscription === 'fish' ? 'Start Fast call · billed by Fish' : 'Start call & enable microphone'}</button>
+      <details className="v-cost-details"><summary>Connections, rates and billing details</summary>
+        <CallCostPreview key={`${connection?.provider}:${connection?.model}`} settings={settings} history={history} slug={host.slug} participants={people.map(person => person.slug)} mode={mode} appProfile={appProfile} />
+      </details>
+      <div className="v-cost-summary"><span>10 min of {settings.callTranscription === 'fish' ? 'Fast' : 'Local'} transcription</span><strong>{costLabel(asrCost(settings.callTranscription === 'fish' ? 600 : 0))}</strong></div>
+      <p className="v-cost-note">{settings.callTranscription === 'fish' ? 'Fish bills connected time, including silence and mute. Hang up to stop billing.' : 'Local transcription has no transcription charge.'} AI replies{settings.fishModel === 's2.1-pro' ? ' and your selected speech model are' : ' are'} billed separately.</p>
+      <button onClick={onStart} disabled={!connection || !settings.fishKey || missing.length > 0} className="v-start">{settings.callTranscription === 'fish' ? 'Start Fast call · billed by Fish' : 'Start Local call'}</button>
       <p className="mt-3 text-xs leading-relaxed text-dim">Allow microphone access when prompted. Headphones recommended. AI simulation; closing this tab ends the call.</p>
     </section>}
     <div className="flex items-center justify-between border-t border-line pt-4">
