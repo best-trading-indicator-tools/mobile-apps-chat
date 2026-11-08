@@ -1,5 +1,6 @@
 import { MAX_IMAGE_BYTES, MAX_TOTAL_IMAGE_BYTES, MAX_VISUAL_IMAGES, type ImageAttachment } from './chat-types';
 import type { HistoryMessage } from './chat-history';
+import { pastTurnMedia } from './turn-store-media';
 import { prepareImage } from './images';
 import type { VideoAttachment } from './video-types';
 
@@ -22,7 +23,7 @@ export async function prepareChatImages(sources: (File | ImageAttachment)[], {
 }: Options, resize: typeof prepareImage = prepareImage): Promise<ImageAttachment[]> {
   signal.throwIfAborted();
   // Earlier store screenshots are metadata-only in mentorRequestHistory.
-  const retained = [...history.flatMap(m => [...(m.images || []), ...(m.video?.frames || [])]), ...(video?.frames || [])];
+  const retained = [...pastTurnMedia(history).flatMap(m => [...(m.images || []), ...(m.video?.frames || [])]), ...(video?.frames || [])];
   if (retained.length + sources.length + reservedScreenshots > MAX_VISUAL_IMAGES) {
     throw new Error(`This review exceeds ${MAX_VISUAL_IMAGES} pictures, store screenshots and video frames combined. Start a new chat or remove some attachments. Nothing was added or sent.`);
   }

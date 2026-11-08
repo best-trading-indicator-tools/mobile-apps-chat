@@ -58,6 +58,9 @@ function addressedMentors(input: string, people: Mentor[], channel: 'text' | 'vo
   const separator = '(?:\\s*,\\s*(?:(?:and|et|then|puis)\\s+)?|\\s+(?:and|et|then|puis)\\s+|\\s*&\\s*)';
   const list = `(${name}(?:${separator}${name})*)`;
   const patterns = [
+    // Casual direct addresses often have no comma, especially in transcripts.
+    new RegExp(`^${list}\\s+(?:(?:thanks|thank you|cheers|merci|thx|ty|good point|got it|appreciate it|bien vu)\\b)`, 'g'),
+    new RegExp(`^(?:thanks|thank you|cheers|merci|thx|ty)\\s+${list}(?=\\s*[,!.?]|$)`, 'g'),
     new RegExp(`(?:^|[.!?]\\s*|\\b(?:ask|hey|hi|hello|okay|ok|salut|bonjour|and you|et toi|demande a|question pour)\\s*[,!:]?\\s+)${list}(?=\\s*[,.?:!;]|\\s+(?:can|could|would|what|how|help|tell|please|tu|vous|peux|pourrais|aide|dis|qu|que|comment|ton avis|your take)\\b|$)`, 'g'),
     new RegExp(`(?:[,;]|\\b(?:what do you think|what about you|(?:same )?question for(?: you)?|et toi|ton avis))\\s*${list}\\s*[?!.]?$`, 'g'),
   ];

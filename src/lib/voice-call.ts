@@ -15,15 +15,14 @@ import { splitReply } from './chat-followups';
 import { speechChunks } from './voice';
 import { callVoiceFor, mentorVoiceFor } from './prepared-voices';
 import { callRespondents, type CallRecipient } from './call-routing';
-import { prepareAppContext } from './app-profile-media';
+import { prepareProductTurn, restoreProductMedia } from './prepare-product-turn';
+import { pastTurnMedia, turnStoreMedia, type StoreChoices } from './turn-store-media';
 import type { AppProfile } from './app-profile';
 import { connectionHasImages, imageConnectionError, type ImageAttachment } from './chat-types';
-import { prepareChatImages } from './chat-images';
-import { reviewVideoAudio } from './video-audio-review';
-import { videoForRequest, type PreparedVideo } from './video-types';
+import { type PreparedVideo } from './video-types';
 
 export const ATTACHMENT_ACKNOWLEDGEMENT = 'Ok, let me check what you sent now real quick.';
-export type CallAttachments = { images: ImageAttachment[]; video: PreparedVideo | null };
+export type CallAttachments = { images: ImageAttachment[]; video: PreparedVideo | null; choices?: StoreChoices };
 type AttachmentSubmission = CallAttachments & { onSent: () => void; onProgress?: (text: string) => void };
 
 export type CallState = 'connecting' | 'listening' | 'hearing' | 'transcribing' | 'thinking' | 'synthesizing' | 'speaking' | 'ended';
@@ -155,8 +154,6 @@ export class MentorCall {
   private levelTime = 0;
   private status: CallState = 'connecting';
   private transcribing = false;
-  private preparation = new AbortController();
-  private preparedApp?: { profile: AppProfile; context: Awaited<ReturnType<typeof prepareAppContext>> };
   private spoken?: SpokenReply;
   private speechRates = loadSpeechRates();
   private hiddenTimer?: ReturnType<typeof setTimeout>;
@@ -216,12 +213,8 @@ export class MentorCall {
         stream.getAudioTracks().forEach(track => track.addEventListener('ended', () => { if (!this.ended) { this.options.onError('The microphone disconnected. Start another call to reconnect.'); this.stop(); } }));
         return stream;
       });
-      const connection = activeConnection(this.options.settings);
-      const profile = this.options.appProfile;
-      const prepareApp = profile && connection
-        ? prepareAppContext(profile, this.history, connection, this.preparation.signal).then(context => { this.preparedApp = { profile, context }; }) : Promise.resolve();
       if (fast) {
-        await Promise.all([microphone, prepareApp]);
+        await microphone;
         if (this.ended) return;
         this.streaming = new StreamingTranscriber(this.options.settings.fishKey!, this.context,
           event => this.onLiveTranscript(event), error => { if (!this.ended) { this.options.onError(error.message); this.stop(); } },
@@ -230,7 +223,7 @@ export class MentorCall {
         if (!this.ended) this.state('listening');
         return;
       }
-      const [, module] = await Promise.all([microphone, loadVad(), this.transcriber!.ready, prepareApp]);
+      const [, module] = await Promise.all([microphone, loadVad(), this.transcriber!.ready]);
       if (this.ended) return;
       const vad = await module.MicVAD.new({ model: 'v6', baseAssetPath: '/speech/', onnxWASMBasePath: '/speech/', audioContext: this.context, startOnLoad: false,
         getStream: async () => this.stream!, pauseStream: async () => {}, resumeStream: async () => this.stream!,
@@ -328,8 +321,9 @@ export class MentorCall {
     return this.send(text, 0, performance.now(), false, { ...attachments, onSent, onProgress });
   }
   async send(text: string, recognitionMs = 0, turnStarted = performance.now(), fromLiveTranscript = false, submission?: AttachmentSubmission) {
-    const hasMedia = !!(submission?.images.length || submission?.video);
-    text = text.trim() || (hasMedia ? submission?.video ? 'Review this video.' : 'Review these pictures.' : '');
+    const requested = turnStoreMedia(text, submission?.choices);
+    const hasMedia = !!(submission?.images.length || submission?.video || (this.options.appProfile && (requested.screenshots || requested.preview)));
+    text = text.trim() || (hasMedia ? submission?.video || requested.preview ? 'Review this video.' : 'Review these pictures.' : '');
     if (!text || this.ended || text.length > 12000) return;
     if (!fromLiveTranscript) { this.eager = undefined; this.userTurn = undefined; this.options.onDraft?.(''); }
     this.interrupt(); const epoch = this.epoch;
@@ -342,7 +336,7 @@ export class MentorCall {
     // Whole-team mode is a call preference, not a one-question override.
     if (this.recipient !== 'team') { this.recipient = 'auto'; this.options.onRecipientUsed?.(); }
     if (!connection || !this.options.settings.fishKey) { this.options.onError('Reconnect your AI provider and Fish Audio.'); return; }
-    if ((hasMedia || this.history.some(message => message.images?.length || message.video)) && !connectionHasImages(connection)) {
+    if (!connectionHasImages(connection) && (hasMedia || pastTurnMedia(this.history).some(m => m.images?.length || m.video))) {
       this.options.onError(imageConnectionError(connection)); return;
     }
     const missing = this.people.filter(person => respondents.includes(person.slug) && !mentorVoiceFor(person.slug, this.options.settings.mentorVoices));
@@ -351,31 +345,11 @@ export class MentorCall {
     const controller = new AbortController(); this.controller = controller;
     try {
       this.state('thinking');
-      const user: HistoryMessage = { role: 'user', content: text };
-      if (hasMedia && submission) {
-        const images = await prepareChatImages(submission.images, { history: this.history, video: submission.video,
-          reservedScreenshots: profile?.includeScreenshots ? profile.selectedScreenshots.length : 0,
-          signal: controller.signal, onProgress: submission.onProgress });
-        if (images.length) user.images = images;
-      }
-      controller.signal.throwIfAborted();
-      // One short acknowledgement per upload, spoken by the first addressed mentor, without an LLM request.
-      const acknowledgement = hasMedia ? this.acknowledgeAttachment(respondents[0], controller, epoch) : Promise.resolve();
-      const prepare = async () => {
-        if (submission?.video) {
-          const video = await reviewVideoAudio(submission.video, connection, controller.signal, submission.onProgress || (() => {}));
-          user.video = { ...videoForRequest(video), previewUrl: video.previewUrl, ...(video.audioPreviewUrl ? { audioPreviewUrl: video.audioPreviewUrl } : {}) };
-        }
-        // New uploads change the screenshot allowance, even when the selected product is unchanged.
-        return !profile ? undefined : !hasMedia && this.preparedApp?.profile === profile ? this.preparedApp.context
-          : await prepareAppContext(profile, [...this.history, user], connection, controller.signal);
-      };
-      const appContext = hasMedia ? (await Promise.all([prepare(), acknowledgement]))[0]
-        : !profile ? undefined : this.preparedApp?.profile === profile ? this.preparedApp.context
-          : await prepareAppContext(profile, this.history, connection, controller.signal);
+      const progress = submission?.onProgress || (() => {});
+      const user: HistoryMessage = !hasMedia && !profile ? { role: 'user', content: text } : await prepareProductTurn({ text, profile, choices: submission?.choices, history: this.history, images: submission?.images, video: submission?.video, connection, signal: controller.signal, progress });
+      if (hasMedia && submission) await this.acknowledgeAttachment(respondents[0], controller, epoch);
       if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
-      if (profile && appContext) this.preparedApp = { profile, context: appContext };
-      this.history.push({ ...user, ...(appContext || {}) }); this.publish(); submission?.onSent();
+      this.history.push(user); this.publish(); submission?.onSent();
       // Search once per question. Every addressed mentor and any single-speaker retry reuse this result.
       const userIndex = this.history.length - 1;
       if (searchMode !== 'off' && (!connection.device || (!connection.device.capabilities?.web && search))) {
@@ -421,6 +395,10 @@ export class MentorCall {
     this.controller = controller;
     try {
       // Reuse the question, its original sources and completed earlier opinions in this slot.
+      const originalUser = retry.history[retry.userIndex];
+      retry.history[retry.userIndex] = await restoreProductMedia(originalUser, retry.history.slice(0, retry.userIndex), connection, controller.signal, () => {});
+      if (this.ended || epoch !== this.epoch) return;
+      this.history[retry.userIndex] = retry.history[retry.userIndex]; this.publish();
       await this.reply(retry.slug, retry.history, retry.participants, connection, controller, epoch, 0, performance.now(), retry.round, index, original.mode);
     } catch (error) {
       if (!this.ended && epoch === this.epoch) this.options.onError(error instanceof Error ? error.message : 'Unable to retry this mentor.');
@@ -584,7 +562,7 @@ export class MentorCall {
   }
   stop() {
     if (this.ended) return;
-    this.ended = true; this.interrupt(); this.preparation.abort(); clearTimeout(this.speechTimer); clearTimeout(this.hiddenTimer);
+    this.ended = true; this.interrupt(); clearTimeout(this.speechTimer); clearTimeout(this.hiddenTimer);
     document.removeEventListener('visibilitychange', this.onHide); window.removeEventListener('pagehide', this.onHidePage);
     this.stream?.getTracks().forEach(track => track.stop()); this.transcriber?.dispose(); this.streaming?.dispose(); this.options.onDraft?.('');
     const close = () => { void this.context.close().catch(() => {}); void this.output.close().catch(() => {}); };

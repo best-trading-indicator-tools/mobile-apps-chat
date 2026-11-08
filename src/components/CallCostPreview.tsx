@@ -19,7 +19,7 @@ export function CallCostPreview({ settings, history, slug, participants, mode, a
     const controller = new AbortController();
     const question: HistoryMessage = { role: 'user', content: 'What should I focus on next to get my first customers?',
       ...(appProfile ? { appContext: { ...appProfile, attachedScreenshots: [], screenshotNote: 'Preview only.' } } : {}) };
-    const preview = (people: string[]) => estimateMentorCost({ history: [...history, question], hostSlug: slug, participants: people, provider, model, mode, savedImageCount: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0, signal: controller.signal, delivery: 'voice' });
+    const preview = (people: string[]) => estimateMentorCost({ history: [...history, question], hostSlug: slug, participants: people, provider, model, mode, savedImageCount: 0, signal: controller.signal, delivery: 'voice' });
     Promise.all([preview([slug]), teamKey.includes(',') ? preview(teamKey.split(',')) : Promise.resolve(undefined)])
       .then(([one, team]) => { if (!controller.signal.aborted) { setResult({ key: requestKey, one, team }); } })
       .catch(() => { if (!controller.signal.aborted) setResult({ key: requestKey, one: unknownCost, team: unknownCost }); });

@@ -13,6 +13,9 @@ import { VideoAttachmentEditor } from './VideoAttachmentEditor';
 import { CallIcon } from './CallIcon';
 import { trapDialogFocus } from './dialog-focus';
 
+import { TurnStoreMedia } from './TurnStoreMedia';
+import { turnStoreMedia, type StoreChoices } from '@/lib/turn-store-media';
+
 export function CallAttachmentDialog({ history, appProfile, connection, initialText, error: callError, notice, fast, onSend, onCancelSend, onClose }: {
   history: HistoryMessage[]; appProfile?: AppProfile; connection: import('@/lib/chat-types').VisualConnection | null;
   initialText: string; error: string; notice: string; fast: boolean;
@@ -21,6 +24,9 @@ export function CallAttachmentDialog({ history, appProfile, connection, initialT
 }) {
   const dialog = useRef<HTMLDialogElement>(null), input = useRef<HTMLInputElement>(null);
   const [text, setText] = useState(initialText), [images, setImages] = useState<ImageAttachment[]>([]);
+  const [choices, setChoices] = useState<StoreChoices>({});
+  const requested = turnStoreMedia(text, choices);
+  const hasStoreMedia = !!appProfile && (requested.screenshots || requested.preview);
   const [video, setVideo] = useState<PreparedVideo | null>(null);
   const [preparing, setPreparing] = useState(false), [transcribing, setTranscribing] = useState(false), [sending, setSending] = useState(false);
   const [status, setStatus] = useState(''), [error, setError] = useState(''), [dragging, setDragging] = useState(false);
@@ -44,7 +50,7 @@ export function CallAttachmentDialog({ history, appProfile, connection, initialT
       clip = videos[0] ? await prepareVideo(videos[0], controller.signal, setStatus) : null;
       const prepared = await prepareChatImages([...images, ...files.filter(file => !videos.includes(file))], {
         history, video: clip || video, signal: controller.signal, onProgress: setStatus,
-        reservedScreenshots: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0,
+        reservedScreenshots: appProfile && requested.screenshots ? appProfile.selectedScreenshots.length : 0,
       });
       controller.signal.throwIfAborted(); setImages(prepared);
       if (clip) { urls.current.add(clip.previewUrl); setTranscribing(!clip.audio); setVideo(clip); }
@@ -62,10 +68,10 @@ export function CallAttachmentDialog({ history, appProfile, connection, initialT
     onClose(false);
   }
   async function send() {
-    if (busy || submitting.current || !vision || (!images.length && !video)) return;
+    if (busy || submitting.current || !vision || (!images.length && !video && !hasStoreMedia)) return;
     submitting.current = true; setSending(true); setError(''); setStatus('Sending to your mentor…');
     try {
-      await onSend(text, { images, video }, () => {
+      await onSend(text, { images, video, choices }, () => {
         // The parent chat now owns these previews until the conversation unmounts.
         sent.current = true; urls.current.clear(); onClose(true);
       }, setStatus);
@@ -92,6 +98,7 @@ export function CallAttachmentDialog({ history, appProfile, connection, initialT
       <span className="text-xs text-zinc-400">Or drop files / paste a picture</span>
     </button>
     <p className="mt-2 text-xs leading-relaxed text-zinc-400">PNG, JPEG, WebP · 15 MB each<br />One MP4, MOV or WebM · up to 5 min / 250 MB</p>
+    {appProfile && <TurnStoreMedia profile={appProfile} text={text} choices={choices} onChange={setChoices} disabled={busy || !vision} />}
     {images.length > 0 && <div className="mt-5"><p className="text-xs text-zinc-400">{images.length} picture{images.length === 1 ? '' : 's'} · sent in this order</p><div className="flex gap-3 overflow-x-auto py-3 pr-2">{images.map((image, index) => <div key={image.id} className="relative shrink-0 rounded-xl border border-[#35353c] bg-[#151517] p-1">
       <ImageZoom src={image.dataUrl} label={image.name} className="block">
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -107,7 +114,7 @@ export function CallAttachmentDialog({ history, appProfile, connection, initialT
     {(error || callError) && <p role="alert" className="mt-3 text-sm text-rose-300">{error || callError}</p>}
     {notice && <p role="status" className="mt-4 text-sm leading-relaxed text-zinc-200">“{notice}”</p>}
     {(preparing || sending) && <div className="mt-3 flex items-center gap-3 text-xs text-zinc-400"><p role="status">{status}</p>{preparing && <button type="button" onClick={() => operation.current?.abort()} className="min-h-10 px-2 text-white">Cancel</button>}</div>}
-    <button type="button" onClick={() => void send()} disabled={busy || !vision || (!images.length && !video)} className="mt-5 min-h-11 w-full rounded-full bg-zinc-100 px-5 py-3 text-sm font-medium text-zinc-900 hover:bg-white disabled:bg-[#222225] disabled:text-zinc-500">{sending ? 'Sending…' : 'Send to call'}</button>
+    <button type="button" onClick={() => void send()} disabled={busy || !vision || (!images.length && !video && !hasStoreMedia)} className="mt-5 min-h-11 w-full rounded-full bg-zinc-100 px-5 py-3 text-sm font-medium text-zinc-900 hover:bg-white disabled:bg-[#222225] disabled:text-zinc-500">{sending ? 'Sending…' : 'Send to call'}</button>
     {fast && <p className="mt-3 text-center text-xs leading-relaxed text-zinc-500">Fish transcription bills connected time, including this pause.</p>}
   </dialog>;
 }

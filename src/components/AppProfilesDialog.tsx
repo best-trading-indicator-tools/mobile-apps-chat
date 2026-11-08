@@ -223,7 +223,6 @@ export function AppProfilesDialog() {
           })}</div></div>}
         {!!listing.previews?.length && <div className="mt-4 rounded-xl border border-line bg-[#18181d] p-3"><p className="text-sm font-medium">Store previews · {listing.previews.length}</p>{listing.previews.map(preview => <div key={preview.url} className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs"><a href={preview.url} target="_blank" rel="noreferrer" className="text-sauce">{preview.label} ↗</a><span className="text-muted">Linked · review in chat</span></div>)}<p className="mt-2 text-xs text-dim">Review previews in chat using sampled frames and available audio. Google Play may expose only a short clip; upload the full YouTube video for a complete review.</p></div>}
       </section>)}
-      {!!draft.listings.length && <label className="flex items-start gap-2 text-sm text-muted"><input type="checkbox" className="mt-1 accent-orange-500" checked={draft.includeScreenshots} onChange={e => update({ includeScreenshots: e.target.checked })} /><span>Include selected screenshots with vision-capable models<span className="mt-1 block text-xs text-dim">All selected screenshots are included in store order and compressed to fit. Store images are ASO assets, not a recording of the onboarding.</span></span></label>}
         </div>
       </details>}
       {editing && <button type="button" disabled={busy} className="product-profile-remove" onClick={() => { try { getAppProfiles().remove(draft.id); setRemoved(draft); setDraft(null); } catch (e) { setError((e as Error).message); } }}>

@@ -511,7 +511,7 @@ test('interruption during changed app preparation sends no stale context or ment
     const screenshot = 'https://is1-ssl.mzstatic.com/image.png';
     session.setAppProfile({ ...emptyAppProfile(), name: 'App with images', includeScreenshots: true, selectedScreenshots: [screenshot],
       listings: [cleanListing({ platform: 'apple', appId: '123456789', url: 'https://apps.apple.com/us/app/test/id123456789', country: 'us', name: 'App with images', fetchedAt: '2026-10-31T12:00:00.000Z', screenshots: [screenshot] })] });
-    const sending = session.send('Review the new app.');
+    const sending = session.send('Review my ASO screenshots.');
     assert.ok(imageSignal);
     session.interrupt(); await sending;
     assert.equal(imageSignal.aborted, true); assert.equal(requested, false); assert.equal(history.length, 0);

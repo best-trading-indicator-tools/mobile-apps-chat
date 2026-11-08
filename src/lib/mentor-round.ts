@@ -1,3 +1,4 @@
+import { pastTurnMedia } from './turn-store-media';
 import { deviceMentorReply, type DeviceConnection } from './device-connection';
 import { cleanCallVisual } from './call-visual';
 import type { CallReplyCost } from './voice-cost';
@@ -15,6 +16,7 @@ import { refreshSearchAccess } from './search-access-client';
 
 export function mentorRequestHistory(history: HistoryMessage[]) {
   const lastUser = history.findLastIndex(m => m.role === 'user');
+  history = [...pastTurnMedia(history.slice(0, lastUser)), ...history.slice(lastUser)];
   const recentLookups = history.filter(m => m.webLookup?.status === 'searched').slice(-2);
   return history.filter(m => m.content || m.images?.length || m.video || m.imageNames?.length || m.videoName).map(m => {
     const current = m === history[lastUser];

@@ -27,7 +27,7 @@ import { prepareStorePreview } from '@/lib/store-preview-client';
 import type { StorePreview } from '@/lib/store-preview-types';
 import { StorePreviewList } from './StorePreviewList';
 import { prepareVideo } from "@/lib/videos";
-import { reviewVideoAudio } from "@/lib/video-audio-review";
+
 import { type PreparedVideo } from "@/lib/video-types";
 import { prepareChatImages } from "@/lib/chat-images";
 import { connectionHasImages, imageConnectionError, type ImageAttachment } from "@/lib/chat-types";
@@ -51,7 +51,9 @@ import { openRoastStarter, roastOpeningMessage, ROAST_ENTRY } from '@/lib/roast-
 import { openTeamStarter, type TeamStarter } from '@/lib/team-starters';
 import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles } from "./app-profile-store";
-import { prepareAppContext } from "@/lib/app-profile-media";
+import { prepareProductTurn, restoreProductMedia } from '@/lib/prepare-product-turn';
+import { turnStoreMedia, type StoreChoices } from '@/lib/turn-store-media';
+import { TurnStoreMedia } from './TurnStoreMedia';
 import type { AppContext } from "@/lib/app-profile";
 import "./ChatOptions.css";
 import { ShareChat } from './ShareChat';
@@ -181,6 +183,12 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
   const [freeRoastDone, setFreeRoastDone] = useState(false);
   const [mode, setMode] = useState<ModeId>(thread.mode);
   const [input, setInput] = useState(thread.draft);
+  const [mediaChoices, setMediaChoices] = useState<StoreChoices>({});
+  const media = turnStoreMedia(input, mediaChoices);
+  function selectProduct(id: string | null) {
+    if (id !== appProfileId) { setMediaChoices({}); if (video?.storePreviewUrl) removeVideo(); }
+    setAppProfileId(id);
+  }
   const [optionsPanel, setOptionsPanel] = useState<'product' | 'team' | 'search' | null>(null);
   function toggleOptions(panel: 'product' | 'team' | 'search') {
     setOptionsPanel(current => current === panel ? null : panel);
@@ -239,11 +247,11 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
 
   useEffect(() => {
     const select = (event: Event) => {
-      if (!sendingRef.current) setAppProfileId((event as CustomEvent<string | null>).detail);
+      if (!sendingRef.current) selectProduct((event as CustomEvent<string | null>).detail);
     };
     window.addEventListener('sauce:use-app', select);
     return () => window.removeEventListener('sauce:use-app', select);
-  }, []);
+  });
 
   useEffect(() => {
     let raw: string | null = null;
@@ -304,7 +312,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
       clip = videoFiles[0] ? await prepareVideo(videoFiles[0], controller.signal, setPrepareStatus) : null;
       const prepared = await prepareChatImages([...images, ...imageFiles], {
         history: messages, video: clip || video, signal: controller.signal, onProgress: setPrepareStatus,
-        reservedScreenshots: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0,
+        reservedScreenshots: appProfile && media.screenshots ? appProfile.selectedScreenshots.length : 0,
       });
       controller.signal.throwIfAborted();
       setImages(prepared);
@@ -324,13 +332,15 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
     try {
       const clip = await prepareStorePreview(preview, appProfile.name, controller.signal, setPrepareStatus);
       videoUrls.current.add(clip.previewUrl); if (clip.audioPreviewUrl) videoUrls.current.add(clip.audioPreviewUrl); setVideo(clip);
-      if (!input.trim()) setInput("Review my store preview alongside the screenshots. What should I keep, change, or test first?");
+      setMediaChoices(current => ({ ...current, preview: true, previewUrl: preview.url }));
+      if (!input.trim()) setInput("Review my store preview. What should I keep, change, or test first?");
     } catch (e) { if (!controller.signal.aborted) setError((e as Error).message); }
     finally { preparingRef.current = false; setPreparing(false); prepareAbort.current = null; }
   }
 
   function removeVideo() {
     if (video) { for (const url of [video.previewUrl, video.audioPreviewUrl]) if (url) { URL.revokeObjectURL(url); videoUrls.current.delete(url); } }
+    if (video?.storePreviewUrl) setMediaChoices(current => ({ ...current, preview: false, previewUrl: undefined }));
     setVideo(null); setTranscribing(false);
   }
   useEffect(() => {
@@ -406,7 +416,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
 
   const send = useCallback(
     async (text: string) => {
-      const hasMedia = images.length > 0 || Boolean(video);
+      const wanted = turnStoreMedia(text, mediaChoices);
+      const hasMedia = images.length > 0 || Boolean(video) || !!(appProfile && (wanted.screenshots || wanted.preview));
       if ((!text.trim() && !hasMedia) || sendingRef.current || preparingRef.current || transcribing) return;
       const content = thread.entry === ROAST_ENTRY && !messages.length ? roastOpeningMessage(text, hasMedia) : text.trim();
       if (content === null) {
@@ -417,7 +428,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
       if (appProfileId && !appProfile) { setError("This product profile was removed. Choose another product or No product context before sending."); return; }
       // A keyless visitor's first message in a new chat is the free roast.
       const invited = conversationMentors(content, roster, founder.slug, mentorSlugs);
-      const freeRoast = !conn && !invited.length && messages.filter(m => m.role === "user").length < FREE_REPLIES_PER_DAY && !video && !freeRoastUsed();
+      const freeRoast = !conn && !invited.length && messages.filter(m => m.role === "user").length < FREE_REPLIES_PER_DAY && !video && !(appProfile && wanted.preview) && !freeRoastUsed();
       let freeAnswered = false;
       const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
       if (!connection) {
@@ -425,7 +436,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
         openSettings();
         return;
       }
-      if ((images.length || video || messages.some(m => m.images?.length || m.video)) && !connectionHasImages(connection)) {
+      if (hasMedia && !connectionHasImages(connection)) {
         setError(imageConnectionError(connection));
         return;
       }
@@ -445,36 +456,17 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
       setMentionDismissed(true);
       setInput(""); setImages([]); setVideo(null);
       beginReply(messages.length + 1);
-      const history: Msg[] = [...messages, { role: "user", content: content || (video ? "Review this video." : "Review these pictures."), ...(images.length ? { images } : {}), ...(video ? { video } : {}) }];
+      const history: Msg[] = [...messages, { role: "user", content: content || (video || wanted.preview ? "Review this video." : "Review these pictures."), ...(images.length ? { images } : {}), ...(video ? { video } : {}) }];
       const queued: Msg[] = respondents.map(slug => ({ role: "assistant", personaSlug: slug, content: "", mode, replyStatus: "queued" }));
       setMessages([...history, ...queued]);
       setStreaming(true);
       const ctrl = new AbortController();
       abortRef.current = ctrl;
-      let preparedVideo = video;
       try {
-        // Recheck after app selection or a store-video import changes the available space.
-        if (images.length) {
-          const prepared = await prepareChatImages(images, {
-            history: messages, video, signal: ctrl.signal, onProgress: setAudioStatus,
-            reservedScreenshots: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0,
-          });
-          history[history.length - 1] = { ...history[history.length - 1], images: prepared };
-          setMessages([...history, ...queued]); setAudioStatus("");
-        }
-        if (appProfile) {
-          setAudioStatus("Preparing saved product context…");
-          const context = await prepareAppContext(appProfile, history, connection, ctrl.signal);
-          history[history.length - 1] = { ...history[history.length - 1], ...context };
-          setMessages([...history, ...queued]); setAudioStatus("");
-        }
-        if (video) {
-          preparedVideo = await reviewVideoAudio(video, connection, ctrl.signal, setAudioStatus);
-          ctrl.signal.throwIfAborted();
-          history[history.length - 1] = { ...history[history.length - 1], video: preparedVideo };
-          setMessages([...history, ...queued]);
-          setAudioStatus("");
-        }
+        const user = await prepareProductTurn({ text: history[history.length - 1].content, profile: appProfile, choices: mediaChoices, history: messages, images, video, connection, signal: ctrl.signal, progress: setAudioStatus });
+        for (const url of [user.video?.previewUrl, user.video?.audioPreviewUrl]) if (url) videoUrls.current.add(url);
+        history[history.length - 1] = user;
+        setMediaChoices({}); setMessages([...history, ...queued]); setAudioStatus("");
         recordConversationUsage(thread.id, participants, !messages.length, 'text', thread.entry || 'standard', contentSource);
         recordChatEngagement(thread.id, founder.slug, messages.length ? 'submitted' : 'first_submitted', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
         if (conn && !messages.length) countUsage({ name: 'Connected Chat Started', props: { persona: founder.slug } });
@@ -507,13 +499,13 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
       } catch (e) {
         if (!ctrl.signal.aborted) setError((e as Error).message);
         // Context or audio preparation failed before any mentor request; restore the unsent material.
-        setMessages(messages); setInput(text); setImages(images); setVideo(preparedVideo);
+        setMessages(messages); setInput(text); setImages(images); setVideo(video); setMediaChoices(mediaChoices);
       } finally {
         setAudioStatus(""); setStreaming(false); sendingRef.current = false; abortRef.current = null;
         inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [thread.id, thread.entry, contentSource, conn, founder, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo, setError],
+    [thread.id, thread.entry, contentSource, conn, founder, roster, mentorSlugs, messages, mode, images, video, mediaChoices, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo, setError],
   );
 
   async function retryReply(index: number) {
@@ -528,8 +520,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
       const context = history[userIndex].appContext;
       if (context) {
         setAudioStatus("Preparing saved product context…");
-        const prepared = await prepareAppContext(context, history.slice(0, userIndex + 1), conn, ctrl.signal);
-        history[userIndex] = { ...history[userIndex], ...prepared };
+        history[userIndex] = await restoreProductMedia(history[userIndex], history.slice(0, userIndex), conn, ctrl.signal, setAudioStatus);
+        for (const url of [history[userIndex].video?.previewUrl, history[userIndex].video?.audioPreviewUrl]) if (url) videoUrls.current.add(url);
         setMessages(previous => previous.map((message, i) => i === userIndex ? history[userIndex] : message));
         setAudioStatus("");
       }
@@ -569,7 +561,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
           setReferral(null);
         }} />}
       {/* Conversation */}
-      {callOpen && <VoiceCallDialog threadId={thread.id} founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onAppChange={setAppProfileId} onModeChange={setMode} onPeopleChange={people => {
+      {callOpen && <VoiceCallDialog threadId={thread.id} founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onAppChange={selectProduct} onModeChange={setMode} onPeopleChange={people => {
         setMentorSlugs(people.filter(person => person.slug !== founder.slug).map(person => person.slug));
         setInput(current => guests.filter(person => !people.some(p => p.slug === person.slug)).reduce((text, person) => removeMention(text, person), current));
         setMentionDismissed(true);
@@ -681,10 +673,9 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
               <button type="button" aria-expanded={optionsPanel === 'search'} aria-controls="chat-search-options" onClick={() => toggleOptions('search')}>Web search</button>
             </div>
             <div id="chat-product-options" className="chat-options-panel chat-product-panel" hidden={optionsPanel !== 'product'}>
-              <ProductContextMenu profiles={apps.profiles} selectedId={appProfileId} disabled={streaming} onEdit={setAppProfileId} onSelect={id => {
-                try { getAppProfiles().select(id); setAppProfileId(id); setError(null); } catch (err) { setError((err as Error).message); }
+              <ProductContextMenu profiles={apps.profiles} selectedId={appProfileId} disabled={streaming} onEdit={selectProduct} onSelect={id => {
+                try { getAppProfiles().select(id); selectProduct(id); setError(null); } catch (err) { setError((err as Error).message); }
               }} />
-              {appProfile?.includeScreenshots && appProfile.selectedScreenshots.length > 0 && <p className="text-xs text-muted">{!conn || connectionHasImages(conn) ? appProfile.selectedScreenshots.length + ' ASO images with a vision model' : 'Text only with this model'}</p>}
             {appProfile && <StorePreviewList profile={appProfile} messages={messages} preparedUrl={video?.storePreviewUrl} disabled={streaming || preparing || transcribing || !!video} onReview={addStorePreview} onUpload={() => fileRef.current?.click()} />}
             </div>
             <div id="chat-team-options" className="chat-options-panel" hidden={optionsPanel !== 'team'}>
@@ -726,6 +717,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
               </div>
             )}
             {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= pickerLimit} canExpand={!expandedTeam && guests.length < MAX_GUEST_MENTORS} onExpand={() => { setExpandedTeam(true); inputRef.current?.focus(); }} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
+            {appProfile && <TurnStoreMedia profile={appProfile} text={input} choices={mediaChoices} onChange={setMediaChoices} disabled={streaming || preparing || transcribing} />}
             <form
               onDragOver={e => { if (e.dataTransfer.types.includes("Files")) { e.preventDefault(); setDragging(true); } }}
               onDragLeave={() => setDragging(false)}
@@ -825,7 +817,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
               ) : (
                 <button
                   type="submit"
-                  disabled={(!input.trim() && !images.length && !video) || preparing || transcribing}
+                  disabled={(!input.trim() && !images.length && !video && !(appProfile && (media.screenshots || media.preview))) || preparing || transcribing}
                   className="chat-primary-action grid h-10 w-10 shrink-0 place-items-center rounded-xl"
                   aria-label="Send"
                 >

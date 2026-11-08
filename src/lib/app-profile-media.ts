@@ -2,6 +2,7 @@ import { cleanAppProfile, type AppContext, type AppProfile } from './app-profile
 import { MAX_IMAGE_BYTES, MAX_VISUAL_IMAGES, MAX_TOTAL_IMAGE_BYTES, connectionHasImages, type ImageAttachment } from './chat-types';
 import type { HistoryMessage } from './chat-history';
 import { prepareImage } from './images';
+import { pastTurnMedia } from './turn-store-media';
 import { imageBytes } from './chat-images';
 
 /** Include every selected screenshot in store order. Fail visibly instead of quietly dropping evidence. */
@@ -15,7 +16,8 @@ export async function prepareAppContext(raw: AppProfile, history: HistoryMessage
     appContext.screenshotNote = 'Text context only: this model does not support pictures. No store screenshot pixels are attached.';
     return { appContext, appImages };
   }
-  const existing = history.flatMap(m => [...(m.images || []), ...(m.video?.frames || [])]);
+  const previous = pastTurnMedia(history.slice(0, -1));
+  const existing = [...previous, ...history.slice(-1)].flatMap(m => [...(m.images || []), ...(m.video?.frames || [])]);
   if (existing.length + profile.selectedScreenshots.length > MAX_VISUAL_IMAGES) throw new Error('These screenshots and video frames exceed the model’s image limit. Split the review into separate messages or deselect some screenshots in Edit app. Nothing has been sent.');
   let bytesLeft = MAX_TOTAL_IMAGE_BYTES - existing.reduce((sum, img) => sum + imageBytes(img), 0);
   for (let start = 0; start < profile.selectedScreenshots.length; start += 4) {
