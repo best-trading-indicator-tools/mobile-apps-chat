@@ -57,11 +57,6 @@ const HOME_FAQ = [
     answer: "Choose “Share chat” to create a read-only link to the conversation through the last completed reply. Uploads and later messages stay private. You can revoke the link whenever you want.",
   },
   {
-    question: "What can I calculate before I spend money on growth?",
-    answer: "Estimate how many views you need to reach a revenue goal, when ads will pay back, or what a creator deal needs to break even. There are also free calculators for AI app profit and subscription pricing. Bring your numbers into a mentor chat to discuss what to test.",
-    link: { href: "/tools", label: "Try the free calculators" },
-  },
-  {
     question: "Do I need the Mac app to use Sauce?",
     answer: "No. You can chat in your browser. The Mac app pairs Sauce with an assistant running on your computer. If you prefer working inside your own AI app, you can also bring Sauce’s mentor research into it with the MCP connector or the Agent Skill.",
     link: { href: "/connect", label: "See the connection options" },
