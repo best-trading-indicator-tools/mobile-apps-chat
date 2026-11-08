@@ -8,6 +8,7 @@ import { personaPrompt } from '../src/lib/prompt';
 import { getFounder } from '../src/lib/founders';
 import { PERSONAS } from '../src/data/personas.generated';
 import { POST } from '../src/app/api/chat/route';
+import { PROVIDERS } from '../src/lib/provider-catalog';
 
 const dataUrl = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=';
 const image = {id:'one',name:'paywall.png',mediaType:'image/png' as const,dataUrl};
@@ -84,11 +85,22 @@ for (const provider of ['openai','anthropic','deepseek','gemini','grok'] as cons
    return new Response(sse,{headers:{'content-type':'text/event-stream'}});
   };
   try {
-   const model={anthropic:'claude-opus-5-5',deepseek:'deepseek-flash',openai:'gpt-6-astra',gemini:'gemini-4-argon',grok:'grok-4.7'}[provider];
-   const response=await POST(request({...base,provider,model,messages:[{role:'user',content:'Review the full flow.',images:Array.from({length:12},(_,i)=>({...image,id:String(i),name:'screen-'+i+'.png'}))}]}));
-   assert.equal(response.status,200);assert.equal(response.headers.get('cache-control'),'no-store');
-   const body=await response.text();assert.match(body,/Visible annual plan/);assert.match(body,/"type":"done"/);
-   const payload=JSON.stringify(sent);assert.ok(payload.includes('Paywall design audit'));assert.equal(payload.split(dataUrl.split(',')[1]).length-1,12);
+   for (const model of PROVIDERS[provider].preferred) {
+    const screenshots = Array.from({length:12}, (_, i) => ({...image, id:String(i), name:'screen-'+i+'.png'}));
+    const video = { id:'clip', name:'clip.mp4', duration:2, width:360, height:640,
+      times:[0,1,1.95], frames:[image,image,image], transcript:'Visual matrix', transcriptSource:'provided', reviewType:'app' };
+    const expectedVisual = provider !== 'deepseek' || model === 'deepseek-flash';
+    const response = await POST(request({...base,provider,model,messages:[{role:'user',content:'Review the full flow.',images:screenshots,video}]}));
+    if (!expectedVisual) {
+     assert.equal(response.status,400,model);
+     assert.match(await response.text(),/video frames/);
+     continue;
+    }
+    assert.equal(response.status,200,model);assert.equal(response.headers.get('cache-control'),'no-store');
+    const body=await response.text();assert.match(body,/Visible annual plan/);assert.match(body,/"type":"done"/);
+    const payload=JSON.stringify(sent);assert.equal(sent.model,model);assert.ok(payload.includes('Paywall design audit'));
+    assert.ok(payload.includes('Visual matrix'));assert.equal(payload.split(dataUrl.split(',')[1]).length-1,15,model);
+   }
   } finally {globalThis.fetch=original;}
  });
 }

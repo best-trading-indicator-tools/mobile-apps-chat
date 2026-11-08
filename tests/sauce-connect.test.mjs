@@ -118,3 +118,117 @@ test('on a network-enabled runner a paired browser can receive a reviewed reply 
   } finally {server.closeAllConnections();await new Promise(ok=>server.close(ok));}
 });
 
+
+const fixtureImage = {
+  mediaType: 'image/png',
+  dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=',
+};
+const pixels = fixtureImage.dataUrl.split(',')[1];
+
+test('pairing advertises modalities and both passes receive validated images with the selected search setting', async () => {
+  const capabilities = { images: true, web: true };
+  const calls = [];
+  const server = createCompanion({ approve: async () => true, inspect: async provider => ({ provider, model: 'fixture', capabilities }),
+    reply: async (_agent, _prompt, _signal, options) => { calls.push(options); return 'review'; } });
+  const grant = await post(server, '/pair', { provider: 'openai' });
+  assert.deepEqual(grant.capabilities, capabilities);
+  const header = { authorization: 'Bearer ' + grant.token };
+  const base = { provider: 'openai', prompt: 'Mentor brief', question: 'What do you see?' };
+  for (const webMode of ['auto','always','off']) {
+    const {status} = await post(server, '/reply', { ...base, images: [fixtureImage,fixtureImage], webMode }, header);
+    assert.equal(status, 200);
+    for (const options of calls.slice(-2)) {
+      assert.equal(options.webMode, webMode);
+      assert.deepEqual(options.images, Array(2).fill({mime:'image/png',data:pixels}));
+    }
+  }
+  for (const invalid of ['file:///etc/passwd','https://outside.example/test','data:image/png;base64,AAAA']) {
+    assert.equal((await post(server,'/reply',{...base,images:[{...fixtureImage,dataUrl:invalid}]},header)).status,400);
+  }
+  assert.equal(calls.length,6);
+});
+
+test('Codex reads the actual ordered temporary images on both passes and enables only the selected web mode', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'sauce-test-codex-'));
+  try {
+    const binary = join(dir,'codex');
+    await writeFile(binary, `#!/usr/bin/env node
+const fs=require('node:fs'), args=process.argv.slice(2);
+if (args.includes('login')) {console.error('Logged in using ChatGPT'); process.exit(0);}
+const paths=args.flatMap((arg,i)=>arg==='--image'?[args[i+1]]:[]);
+if (paths.length!==2 || !args.includes('read-only') || !args.includes('features.shell_tool=false')) process.exit(1);
+console.log(JSON.stringify({files:paths,pixels:paths.map(p=>fs.readFileSync(p,'base64')),web:args.find(v=>v.startsWith('web_search='))}));`,{mode:0o700});
+    const agent = {provider:'openai', binary, capabilities:{images:true,web:true}};
+    const {access} = await import('node:fs/promises');
+    for (const webMode of ['auto','off']) {
+      const result = JSON.parse(await generate(agent,'Question',AbortSignal.timeout(5000),{images:Array(2).fill({mime:'image/png',data:pixels}),webMode}));
+      assert.deepEqual(result.pixels,[pixels,pixels]);
+      assert.equal(result.web,webMode === 'auto' ? 'web_search="live"' : 'web_search="disabled"');
+      for (const path of result.files) await assert.rejects(access(path));
+    }
+  } finally {await rm(dir,{recursive:true,force:true});}
+});
+
+for (const provider of ['gemini','grok']) {
+  test(provider + ' passes native ACP image blocks, enforces image negotiation and preserves Off', async () => {
+    const dir = await mkdtemp(join(tmpdir(),'sauce-test-acp-'));
+    try {
+      const binary = join(dir, 'agent');
+      await writeFile(binary, `#!/usr/bin/env node
+const fs=require('node:fs'), input=require('node:readline').createInterface({input:process.stdin});
+const send=v=>console.log(JSON.stringify({jsonrpc:'2.0',...v}));
+const args=process.argv.slice(2);
+input.on('line',line=>{
+  const msg=JSON.parse(line), id=msg.id;
+  if(msg.method==='initialize')send({id,result:{authMethods:[{id:'cached_token'}],agentCapabilities:{promptCapabilities:{image:true}}}});
+  if(msg.method==='authenticate')send({id,result:{}});
+  if(msg.method==='session/new')send({id,result:{sessionId:'s'}});
+  if(msg.method==='session/prompt'){
+    const blocks=msg.params.prompt;
+    const web=args.includes('acp') ? fs.readFileSync('.agents/agents/sauce-mentor.md','utf8').includes('[search_web]') : !args.includes('--disable-web-search');
+    send({method:'session/update',params:{sessionId:'s',update:{sessionUpdate:'agent_message_chunk',content:{type:'text',text:JSON.stringify({blocks,web})}}}});
+    send({id,result:{stopReason:'end_turn'}});
+  }
+});`,{mode:0o700});
+      const agent = {provider, binary, capabilities:{images:true,web:true}};
+      for (const webMode of ['auto','off']) {
+        const answer = await generate(agent,'Read the frame',AbortSignal.timeout(5000),{images:[{mime:'image/png',data:pixels}],webMode});
+        assert.deepEqual(JSON.parse(answer),{blocks:[{type:'text',text:'Read the frame'},{type:'image',mimeType:'image/png',data:pixels}],web:webMode === 'auto'});
+      }
+    } finally {await rm(dir,{recursive:true,force:true});}
+  });
+}
+
+test('local Ollama selects verified visual weights and sends images to that model without web tools',async t=>{
+  t.mock.method(globalThis,'fetch',async (url,init)=>{
+    if(String(url).endsWith('/api/tags')) return Response.json({models:[{name:'deepseek-text'},{name:'deepseek-visual'}]});
+    const body=JSON.parse(init.body);
+    if(String(url).endsWith('/api/show')) return Response.json({capabilities:body.model==='deepseek-visual'?['vision','completion']:['completion']});
+    assert.equal(body.model,'deepseek-visual');
+    assert.deepEqual(body.messages[0].images,[pixels]);
+    return Response.json({done:true,message:{content:'visual answer'}});
+  });
+  const signal=AbortSignal.timeout(5000), model=await localDeepSeek(signal);
+  assert.equal(model,'deepseek-visual');
+  assert.equal(await generate({provider:'deepseek',model,capabilities:{images:true,web:false}},'read',signal,{images:[{mime:'image/png',data:pixels}]}),'visual answer');
+});
+
+test('Claude Code accepts images on its JSON lines input and only enables WebSearch when allowed', async () => {
+  const dir=await mkdtemp(join(tmpdir(),'sauce-test-claude-'));
+  const originalPath=process.env.PATH;
+  try {
+    const binary=join(dir,'claude');
+    await writeFile(binary,`#!/usr/bin/env node
+const fs=require('node:fs'), args=process.argv.slice(2);
+if(args[0]==='auth') {console.log(JSON.stringify({loggedIn:true,authMethod:'oauth'}));process.exit(0);}
+if(args[args.indexOf('--input-format')+1]!=='stream-json'||args[args.indexOf('--output-format')+1]!=='stream-json'||!args.includes('--verbose'))process.exit(1);
+const turn=JSON.parse(fs.readFileSync(0,'utf8'));
+console.log(JSON.stringify({type:'system',subtype:'init'}));
+console.log(JSON.stringify({type:'result',subtype:'success',result:JSON.stringify({content:turn.message.content,tools:args[args.indexOf('--tools')+1]})}));`,{mode:0o700});
+    process.env.PATH=dir+':'+originalPath;
+    for (const webMode of ['auto','off']) {
+      const answer=await generate({provider:'anthropic',binary,capabilities:{images:true,web:true}},'Read',AbortSignal.timeout(5000),{images:[{mime:'image/png',data:pixels}],webMode});
+      assert.deepEqual(JSON.parse(answer),{content:[{type:'text',text:'Read'},{type:'image',source:{type:'base64',media_type:'image/png',data:pixels}}],tools:webMode==='auto'?'WebSearch':''});
+    }
+  } finally {process.env.PATH=originalPath;await rm(dir,{recursive:true,force:true});}
+});

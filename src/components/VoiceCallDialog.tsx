@@ -200,7 +200,7 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
           <option value="auto">Automatic</option><option value="always">Always</option><option value="off">Off</option>
         </select>
       </label>
-      {webMode(settings.webMode) !== 'off' && !searchConnection(settings) && <button type="button" className="text-xs text-muted underline" onClick={() => openSettings({ provider: 'openai', forSearch: true })}>Connect web search</button>}
+      {webMode(settings.webMode) !== 'off' && !settings.device && !searchConnection(settings) && <button type="button" className="text-xs text-muted underline" onClick={() => openSettings({ provider: 'openai', forSearch: true })}>Connect web search</button>}
       {nextReplyNote && <p role="status" className="w-full text-[11px] text-zinc-500">Changes apply from the next reply.</p>}
     </div>
     </details>

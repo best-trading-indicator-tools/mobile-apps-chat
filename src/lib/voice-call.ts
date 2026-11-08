@@ -17,7 +17,7 @@ import { callVoiceFor, mentorVoiceFor } from './prepared-voices';
 import { callRespondents, type CallRecipient } from './call-routing';
 import { prepareAppContext } from './app-profile-media';
 import type { AppProfile } from './app-profile';
-import { supportsImages, type ImageAttachment } from './chat-types';
+import { connectionHasImages, imageConnectionError, type ImageAttachment } from './chat-types';
 import { prepareChatImages } from './chat-images';
 import { reviewVideoAudio } from './video-audio-review';
 import { videoForRequest, type PreparedVideo } from './video-types';
@@ -342,8 +342,8 @@ export class MentorCall {
     // Whole-team mode is a call preference, not a one-question override.
     if (this.recipient !== 'team') { this.recipient = 'auto'; this.options.onRecipientUsed?.(); }
     if (!connection || !this.options.settings.fishKey) { this.options.onError('Reconnect your AI provider and Fish Audio.'); return; }
-    if ((hasMedia || this.history.some(message => message.images?.length || message.video)) && !supportsImages(connection.provider, connection.model)) {
-      this.options.onError('This model cannot read pictures or video frames. Choose a vision-capable model in Settings.'); return;
+    if ((hasMedia || this.history.some(message => message.images?.length || message.video)) && !connectionHasImages(connection)) {
+      this.options.onError(imageConnectionError(connection)); return;
     }
     const missing = this.people.filter(person => respondents.includes(person.slug) && !mentorVoiceFor(person.slug, this.options.settings.mentorVoices));
     if (missing.length) { this.options.onError(`Set up a voice for ${missing.map(person => person.name).join(', ')} before asking them to speak.`); return; }
@@ -378,7 +378,7 @@ export class MentorCall {
       this.history.push({ ...user, ...(appContext || {}) }); this.publish(); submission?.onSent();
       // Search once per question. Every addressed mentor and any single-speaker retry reuse this result.
       const userIndex = this.history.length - 1;
-      if (searchMode !== 'off') {
+      if (searchMode !== 'off' && (!connection.device || (!connection.device.capabilities?.web && search))) {
         if (search) this.state('thinking', 'Checking web sources…');
         const webLookup = await prepareWebLookup(this.history, searchMode, search, controller.signal);
         if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
@@ -543,7 +543,7 @@ export class MentorCall {
       }).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
     };
     try {
-      await runMentorRound({ history, hostSlug: this.options.founder.slug, participants, respondents: [slug], connection,
+      await runMentorRound({ history, hostSlug: this.options.founder.slug, participants, respondents: [slug], connection, deviceWebMode: webMode(this.options.settings.webMode),
         mode, delivery: 'voice', round: voiceRound, onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
         onReply: (_slug, reply) => {
           if (this.ended || epoch !== this.epoch) return;

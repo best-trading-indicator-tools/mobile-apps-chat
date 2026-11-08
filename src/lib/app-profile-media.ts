@@ -1,17 +1,17 @@
 import { cleanAppProfile, type AppContext, type AppProfile } from './app-profile';
-import { MAX_IMAGE_BYTES, MAX_VISUAL_IMAGES, MAX_TOTAL_IMAGE_BYTES, supportsImages, type ImageAttachment } from './chat-types';
+import { MAX_IMAGE_BYTES, MAX_VISUAL_IMAGES, MAX_TOTAL_IMAGE_BYTES, connectionHasImages, type ImageAttachment } from './chat-types';
 import type { HistoryMessage } from './chat-history';
 import { prepareImage } from './images';
 import { imageBytes } from './chat-images';
 
 /** Include every selected screenshot in store order. Fail visibly instead of quietly dropping evidence. */
-export async function prepareAppContext(raw: AppProfile, history: HistoryMessage[], connection: { provider: string; model: string }, signal: AbortSignal,
+export async function prepareAppContext(raw: AppProfile, history: HistoryMessage[], connection: import('@/lib/chat-types').VisualConnection, signal: AbortSignal,
   request: typeof fetch = fetch, resize: typeof prepareImage = prepareImage): Promise<{ appContext: AppContext; appImages: ImageAttachment[] }> {
   const profile = cleanAppProfile(raw);
   const appContext: AppContext = { ...profile, attachedScreenshots: [], screenshotNote: 'No store screenshot pixels are attached.' };
   const appImages: ImageAttachment[] = [];
   if (!profile.includeScreenshots || !profile.selectedScreenshots.length) return { appContext, appImages };
-  if (!supportsImages(connection.provider, connection.model)) {
+  if (!connectionHasImages(connection)) {
     appContext.screenshotNote = 'Text context only: this model does not support pictures. No store screenshot pixels are attached.';
     return { appContext, appImages };
   }

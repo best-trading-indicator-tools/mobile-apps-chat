@@ -32,7 +32,7 @@ import { prepareVideo } from "@/lib/videos";
 import { reviewVideoAudio } from "@/lib/video-audio-review";
 import { type PreparedVideo } from "@/lib/video-types";
 import { prepareChatImages } from "@/lib/chat-images";
-import { supportsImages, type ImageAttachment } from "@/lib/chat-types";
+import { connectionHasImages, imageConnectionError, type ImageAttachment } from "@/lib/chat-types";
 
 import { getChatHistory, useChatHistory } from "@/components/chat-history-store";
 import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
@@ -428,8 +428,8 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
         openSettings();
         return;
       }
-      if ((images.length || video || messages.some(m => m.images?.length || m.video)) && !supportsImages(connection.provider, connection.model)) {
-        setError("This model cannot read pictures or video frames. Choose a vision-capable model in Settings.");
+      if ((images.length || video || messages.some(m => m.images?.length || m.video)) && !connectionHasImages(connection)) {
+        setError(imageConnectionError(connection));
         return;
       }
       if (invited.length > MAX_GUEST_MENTORS) { setError(`Invite up to ${MAX_GUEST_MENTORS + 1} mentors including your host.`); return; }
@@ -536,7 +536,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
         setMessages(previous => previous.map((message, i) => i === userIndex ? history[userIndex] : message));
         setAudioStatus("");
       }
-      await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], round, connection: conn, mode: messages[index].mode || mode, signal: ctrl.signal,
+      await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], round, connection: conn, deviceWebMode: webMode(settings.webMode), mode: messages[index].mode || mode, signal: ctrl.signal,
         hybridSearch: settings.hybridSearch !== false,
         onReply: (_, reply) => {
           if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', 'connected', contentSource);
@@ -687,7 +687,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               <ProductContextMenu profiles={apps.profiles} selectedId={appProfileId} disabled={streaming} onEdit={setAppProfileId} onSelect={id => {
                 try { getAppProfiles().select(id); setAppProfileId(id); setError(null); } catch (err) { setError((err as Error).message); }
               }} />
-              {appProfile?.includeScreenshots && appProfile.selectedScreenshots.length > 0 && <p className="text-xs text-muted">{!conn || supportsImages(conn.provider, conn.model) ? appProfile.selectedScreenshots.length + ' ASO images with a vision model' : 'Text only with this model'}</p>}
+              {appProfile?.includeScreenshots && appProfile.selectedScreenshots.length > 0 && <p className="text-xs text-muted">{!conn || connectionHasImages(conn) ? appProfile.selectedScreenshots.length + ' ASO images with a vision model' : 'Text only with this model'}</p>}
             {appProfile && <StorePreviewList profile={appProfile} messages={messages} preparedUrl={video?.storePreviewUrl} disabled={streaming || preparing || transcribing || !!video} onReview={addStorePreview} onUpload={() => fileRef.current?.click()} />}
             </div>
             <div id="chat-team-options" className="chat-options-panel" hidden={optionsPanel !== 'team'}>
@@ -713,7 +713,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               <span className="absolute bottom-1 left-1 rounded bg-panel px-1.5 text-[10px] text-muted">{index + 1}</span>
               <button type="button" disabled={preparing || streaming} aria-label={`Remove ${image.name}`} onClick={() => setImages(current => current.filter(i => i.id !== image.id))} className="absolute -right-1 -top-1 grid h-6 w-6 place-items-center rounded-full bg-white text-black disabled:opacity-40">×</button>
             </div>)}</div></>}
-            {video && <VideoAttachmentEditor key={video.id} video={video} onChange={setVideo} onRemove={removeVideo} onBusy={setTranscribing} provider={conn?.provider} />}
+            {video && <VideoAttachmentEditor key={video.id} video={video} onChange={setVideo} onRemove={removeVideo} onBusy={setTranscribing} provider={conn?.apiKey ? conn.provider : undefined} />}
             {audioStatus && <p role="status" className="mb-2 text-xs text-muted">{audioStatus}</p>}
             {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
             </div>

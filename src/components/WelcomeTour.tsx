@@ -428,7 +428,7 @@ export function WelcomeTour() {
               <summary>Advanced website settings</summary>
               <div>
                 <p>
-                  Use your AI on this computer or connect a provider by API key. Video reviews need a vision-capable API connection.
+                  Use your AI on this computer or connect a provider by API key. A visual model can review screenshots and sampled video frames through either connection.
                 </p>
                 <p>
                   Keys stay in this browser and pass through Sauce to your

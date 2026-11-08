@@ -69,6 +69,10 @@ test('automatic listening covers the full timeline in bounded requests, skips un
     const result = await reviewVideoAudio(clip(61), connection, signal, () => {});
     assert.deepEqual(starts, [0, 60]); assert.equal(result.audio?.listening?.segments.at(-1)?.end, 61);
     for (const provider of ['deepseek', 'anthropic', 'grok']) await reviewVideoAudio(clip(), { ...connection, provider }, signal, () => {});
+    for (const provider of ['openai', 'gemini']) {
+      const pairedClip = clip();
+      assert.equal(await reviewVideoAudio(pairedClip, { provider, apiKey: '' }, signal, () => assert.fail('Unexpected paid listening request')), pairedClip);
+    }
     const silent = clip(); silent.audio!.state = 'silent'; await reviewVideoAudio(silent, connection, signal, () => {});
     await reviewVideoAudio(result, connection, signal, () => {}); assert.equal(starts.length, 2);
     const controller = new AbortController(); controller.abort(); await assert.rejects(reviewVideoAudio(clip(), connection, controller.signal, () => {}), { name: 'AbortError' });

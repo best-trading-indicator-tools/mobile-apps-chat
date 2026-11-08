@@ -3,7 +3,7 @@ import type { PreparedVideo } from './video-types';
 
 // Audio is sent only at Send, only to the connected provider, never to a storage API.
 export async function reviewVideoAudio(video: PreparedVideo, connection: { provider: string; apiKey: string }, signal: AbortSignal, progress: (text: string) => void): Promise<PreparedVideo> {
-  if (!supportsAudioReview(connection.provider) || video.audio?.state !== 'ready' || !video.audioSamples?.length || video.audio.listening) return video;
+  if (!connection.apiKey || !supportsAudioReview(connection.provider) || video.audio?.state !== 'ready' || !video.audioSamples?.length || video.audio.listening) return video;
   const samples = video.audioSamples, step = AUDIO_CHUNK_SECONDS * AUDIO_SAMPLE_RATE;
   const segments: { start: number; end: number; notes: string }[] = [];
   let model = '';

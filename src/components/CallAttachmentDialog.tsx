@@ -4,7 +4,7 @@ import { ImageZoom } from './ChatImageViewer';
 import { useEffect, useRef, useState } from 'react';
 import type { HistoryMessage } from '@/lib/chat-history';
 import type { AppProfile } from '@/lib/app-profile';
-import { supportsImages, type ImageAttachment } from '@/lib/chat-types';
+import { connectionHasImages, imageConnectionError, type ImageAttachment } from '@/lib/chat-types';
 import { prepareChatImages } from '@/lib/chat-images';
 import { prepareVideo } from '@/lib/videos';
 import type { PreparedVideo } from '@/lib/video-types';
@@ -14,7 +14,7 @@ import { CallIcon } from './CallIcon';
 import { trapDialogFocus } from './dialog-focus';
 
 export function CallAttachmentDialog({ history, appProfile, connection, initialText, error: callError, notice, fast, onSend, onCancelSend, onClose }: {
-  history: HistoryMessage[]; appProfile?: AppProfile; connection: { provider: string; model: string } | null;
+  history: HistoryMessage[]; appProfile?: AppProfile; connection: import('@/lib/chat-types').VisualConnection | null;
   initialText: string; error: string; notice: string; fast: boolean;
   onSend: (text: string, attachments: CallAttachments, onSent: () => void, progress: (text: string) => void) => Promise<void>;
   onCancelSend: () => void; onClose: (sent: boolean) => void;
@@ -26,7 +26,7 @@ export function CallAttachmentDialog({ history, appProfile, connection, initialT
   const [status, setStatus] = useState(''), [error, setError] = useState(''), [dragging, setDragging] = useState(false);
   const operation = useRef<AbortController | null>(null), submitting = useRef(false), sent = useRef(false);
   const urls = useRef(new Set<string>());
-  const vision = !!connection && supportsImages(connection.provider, connection.model);
+  const vision = !!connection && connectionHasImages(connection);
   const busy = preparing || transcribing || sending;
   useEffect(() => {
     const element = dialog.current, ownedUrls = urls.current;
@@ -85,7 +85,7 @@ export function CallAttachmentDialog({ history, appProfile, connection, initialT
       <button type="button" aria-label="Close attachments" onClick={close} className="grid h-10 w-10 shrink-0 place-items-center rounded-lg hover:bg-[#222225]"><CallIcon name="close" size={18} /></button>
     </div>
     <p className="mt-4 text-xs leading-relaxed text-zinc-400">Microphone paused while you prepare attachments.</p>
-    {!vision && <p role="alert" className="mt-4 text-sm text-rose-300">Choose a vision-capable model in Settings to share pictures and videos.</p>}
+    {!vision && <p role="alert" className="mt-4 text-sm text-rose-300">{connection ? imageConnectionError(connection) : 'Connect a visual model to share pictures or video.'}</p>}
     <input ref={input} type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,.mov,.m4v" multiple className="hidden" aria-label="Choose call pictures or video" onChange={event => { void addMedia(Array.from(event.target.files || [])); event.target.value = ''; }} />
     <button type="button" disabled={busy || !vision} onClick={() => input.current?.click()} className={`mt-5 flex min-h-24 w-full flex-col items-center justify-center gap-2 rounded-xl border border-dashed p-4 text-sm transition-colors hover:bg-[#222225] disabled:opacity-40 ${dragging ? 'border-zinc-100 bg-[#222225]' : 'border-[#424249] bg-[#151517]'}`}>
       <span className="flex items-center gap-2"><CallIcon name="attach" size={18} />Choose pictures or a video</span>
@@ -100,7 +100,7 @@ export function CallAttachmentDialog({ history, appProfile, connection, initialT
       <span className="absolute bottom-1 left-1 rounded bg-[#111113] px-1.5 text-xs">{index + 1}</span>
       <button type="button" disabled={busy} aria-label={`Remove ${image.name}`} onClick={() => setImages(current => current.filter(item => item.id !== image.id))} className="absolute -right-2 -top-2 grid h-8 w-8 place-items-center rounded-full border border-[#424249] bg-[#222225] text-white disabled:opacity-40"><CallIcon name="close" size={14} /></button>
     </div>)}</div></div>}
-    {video && <fieldset disabled={sending} className="mt-5 min-w-0"><VideoAttachmentEditor key={video.id} video={video} provider={connection?.provider} onChange={next => { if (next.audioPreviewUrl) urls.current.add(next.audioPreviewUrl); setVideo(next); }} onRemove={removeVideo} onBusy={setTranscribing} /></fieldset>}
+    {video && <fieldset disabled={sending} className="mt-5 min-w-0"><VideoAttachmentEditor key={video.id} video={video} provider={connection?.device ? undefined : connection?.provider} onChange={next => { if (next.audioPreviewUrl) urls.current.add(next.audioPreviewUrl); setVideo(next); }} onRemove={removeVideo} onBusy={setTranscribing} /></fieldset>}
     {video && <p className="mb-4 text-xs leading-relaxed text-zinc-400">The mentor uses sampled frames and available audio evidence, not continuous video playback.</p>}
     <label className="mt-5 block text-sm" htmlFor="call-attachment-message">What should they look at? <span className="text-zinc-400">(optional)</span></label>
     <textarea id="call-attachment-message" value={text} maxLength={12000} disabled={sending} onChange={event => setText(event.target.value)} placeholder="How could I improve this?" rows={2} className="mt-2 w-full resize-y rounded-xl border border-[#35353c] bg-[#19191c] px-3 py-3 text-sm outline-none focus:border-zinc-400" />

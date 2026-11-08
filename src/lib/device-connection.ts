@@ -3,10 +3,11 @@ import { chatReplyEvents } from './call-visual-stream';
 import type { CallVisual } from './call-visual';
 
 const localOrigin = 'http://127.0.0.1:48765';
-export type DeviceConnection = { provider: ProviderId; model: string; token: string };
+export type DeviceConnection = { provider: ProviderId; model: string; token: string; capabilities?: { images: boolean; web: boolean } };
 export function validDevice(value: unknown): value is DeviceConnection {
   if (!value || typeof value !== 'object') return false;
   const v = value as Partial<DeviceConnection>;
+  if (v.capabilities !== undefined && (!v.capabilities || typeof v.capabilities.images !== 'boolean' || typeof v.capabilities.web !== 'boolean')) return false;
   return isProvider(v.provider) && typeof v.model === 'string' && v.model.length > 0 && v.model.length <= 120 && typeof v.token === 'string' && /^[0-9a-f]{64}$/.test(v.token);
 }
 
@@ -35,8 +36,10 @@ export async function disconnectDevice(device: DeviceConnection) {
 export async function deviceMentorReply(device: DeviceConnection, body: string, signal: AbortSignal, request = fetch) {
   const prepared = await request('/api/chat/device', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, signal });
   if (!prepared.ok) return prepared;
-  const { prompt, question, visuals, apple } = await prepared.json() as { prompt: string; question: string; visuals?: CallVisual[]; apple?: unknown };
-  const result = await devicePost('/reply', { provider: device.provider, prompt, question }, signal, device.token, request);
+  const { prompt, question, visuals, apple, images = [] } = await prepared.json() as { prompt: string; question: string; images?: import('./chat-types').ImageAttachment[]; visuals?: CallVisual[]; apple?: unknown };
+  if (images.length && !device.capabilities?.images) throw new Error(device.capabilities ? 'This paired model does not accept images.' : 'Update Sauce Connect in Settings and pair again to send pictures and video.');
+  const { deviceWebMode } = JSON.parse(body);
+  const result = await devicePost('/reply', { provider: device.provider, prompt, question, ...(images.length ? { images } : {}), webMode: device.capabilities?.web ? deviceWebMode : 'off' }, signal, device.token, request);
   if (typeof result.text !== 'string' || !result.text.trim()) throw new Error('Your agent returned an empty reply.');
   const events: object[] = [];
   if (apple) events.push({ type: 'apple-policy', check: apple });

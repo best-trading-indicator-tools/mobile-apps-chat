@@ -71,7 +71,7 @@ export async function POST(request: Request) {
   }
   catch (e) { return error((e as Error).message, 400); }
   if (free && (!freeConversationAllowed(messages, participants))) {
-    return error("Free chat includes an initial answer and two follow-ups with one mentor, using text or screenshots. For more text replies and groups, pair your computer or use a provider key. Video reviews need a vision-capable API connection.", 402);
+    return error("Free chat includes an initial answer and two follow-ups with one mentor, using text or screenshots. For more text replies and groups, pair your computer or use a provider key. Video reviews need a paired visual agent or a vision-capable API model.", 402);
   }
   if (messages.some(m => m.images?.length || m.video) && !free && !supportsImages(provider, model)) {
     return error("This model cannot read images or video frames. Choose a vision-capable model in Settings.", 400);

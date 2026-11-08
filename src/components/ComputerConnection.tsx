@@ -47,6 +47,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
     {device ? <>
       <p role="status" className="mt-2 text-sm text-text">{device.model} is paired with this tab.</p>
       <p className="mt-1 text-xs leading-relaxed text-muted">Keep Sauce Connect running while you chat or call.</p>
+      {device.capabilities ? <p className="mt-2 text-xs text-muted">{device.capabilities.images ? 'Images and sampled video frames enabled.' : 'Text input only.'} {device.capabilities.web ? 'Web search available.' : 'No built-in web search.'}</p> : <p className="mt-3 text-sm text-text">Your connector supports text only. <a href="/downloads/sauce-connect.mjs" download="sauce-connect-v2.mjs" className="underline">Download the update</a>, stop the old connector with Ctrl+C, run <code>node sauce-connect-v2.mjs</code> in Downloads, then disconnect and pair again.</p>}
       <button onClick={disconnect} className="mt-3 text-sm text-sauce underline underline-offset-4">Disconnect computer</button>
     </> : <>
       <p className="mt-2 text-sm leading-relaxed text-muted">Your signed-in assistant writes the replies. No model API key is needed.</p>
@@ -58,7 +59,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
       <p className="mt-3 text-xs text-muted">When the terminal says “Sauce Connect is ready”, pair below.</p>
       <button type="button" disabled={working} onClick={() => void connect()} className="mt-4 rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white disabled:opacity-60">{working ? 'Waiting for your terminal…' : 'Pair ' + info.app}</button>
       {working && <p role="status" className="mt-2 text-xs text-muted">Allow local network access in your browser, then confirm in the terminal.</p>}
-      <p className="mt-3 text-xs leading-relaxed text-muted">Use a desktop browser on the same computer. Each reply uses a draft and a review. Pictures and video need a vision-capable API connection. Fish Audio handles call audio separately.</p>
+      <p className="mt-3 text-xs leading-relaxed text-muted">Use a desktop browser on the same computer. Each reply uses a draft and a review. Compatible agents can review pictures and sampled video frames and search the web using your account. Fish Audio handles call audio separately.</p>
       {error && <p role="alert" className="mt-2 text-sm text-red-200">{error}</p>}
       <details className="mt-4 border-t border-line pt-3" open={help} onToggle={e => setHelp(e.currentTarget.open)}>
         <summary className="w-fit cursor-pointer text-sm font-medium text-text underline underline-offset-4">Download blocked?</summary>

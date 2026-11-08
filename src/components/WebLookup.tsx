@@ -8,10 +8,15 @@ import { openSettings, writeSettings, type Settings } from './settings-store';
 export function WebLookupStatus({ settings, disabled }: { settings: Settings; disabled: boolean }) {
   const mode = webMode(settings.webMode);
   const connection = searchConnection(settings);
+  if (settings.device && (settings.device.capabilities?.web || !connection)) return <label className="mb-2 flex items-center gap-2 text-xs text-muted">Web · {settings.device.model}
+    {settings.device.capabilities?.web ? <select aria-label="Paired web search" disabled={disabled} value={mode} onChange={e => writeSettings({ ...settings, webMode: webMode(e.target.value) })} className="rounded border border-line bg-panel px-2 py-1 text-text">
+      <option value="auto">Automatic</option><option value="always">Every message</option><option value="off">Off</option>
+    </select> : <span>{settings.device.capabilities ? 'Unavailable on this connection' : 'Update Sauce Connect for web search'}</span>}
+  </label>;
   const label = mode === 'off' ? 'Web search off' : !connection ? 'Web search not connected' : mode === 'always' ? 'Web search on' : 'Web search automatic';
   return <div className="mb-2 flex flex-wrap items-center gap-2 text-[11px] text-dim">
     <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.2"><circle cx="8" cy="8" r="6" /><ellipse cx="8" cy="8" rx="2.5" ry="6" /><path d="M2 8h12" /></svg>
-    <span>{label}</span>
+    <span>{label}{settings.device && connection && mode !== 'off' ? ` · ${PROVIDERS[connection.provider].label} API` : ''}</span>
     <button type="button" disabled={disabled} onClick={() => openSettings({ provider: connection?.provider || (settings.searchProvider && settings.searchProvider !== 'auto' ? settings.searchProvider : 'openai'), forSearch: true })} aria-label={mode !== 'off' && !connection ? 'Connect web search' : 'Web search settings'} className="text-muted underline underline-offset-4 hover:text-text disabled:opacity-40">{mode !== 'off' && !connection ? 'Connect' : 'Settings'}</button>
   </div>;
 }
