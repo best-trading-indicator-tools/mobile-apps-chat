@@ -18,24 +18,53 @@ import { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
 
 const HOME_FAQ = [
   {
-    question: "Can I try Sauce for free?",
-    answer: `Yes. You can get up to ${FREE_REPLIES_PER_DAY} replies a day from one mentor without an account or API key, while the shared daily allowance lasts.`,
+    question: "Is GimmeTheSauce free forever?",
+    answer: "Yes. GimmeTheSauce is free forever. Sponsors support the site, and you can start chatting with a mentor without signing up.",
+  },
+  {
+    question: "Can I use my existing AI subscription without an API key?",
+    answer: "Yes, if your plan includes a supported assistant. For ChatGPT, sign in to Codex on your computer. For Claude, sign in to Claude Code. Open Sauce Connect on your Mac, choose the assistant, click Connect and approve the pairing. Then open a mentor chat. Your plan’s usage limits apply.",
+    link: { href: "/connect#computer", label: "Connect your assistant" },
+  },
+  {
+    question: "Why use Sauce if I already use ChatGPT or Claude?",
+    answer: "Sauce brings a mentor’s research and your product brief into the conversation. Ask where your onboarding loses people, for example. A mentor can pull up a relevant app flow, chart or slide, explain what’s worth keeping, and challenge a change that doesn’t fit your app.",
   },
   {
     question: "Who’s answering my questions?",
-    answer: "You’re chatting with an AI persona built from a founder’s public posts, interviews and product examples. Open the mentor’s source library to see what informs the replies.",
+    answer: "You’re chatting with an AI persona based on a founder’s public posts, interviews and product examples. Open the mentor’s source library to see what informed its replies.",
   },
   {
-    question: "How do I get feedback on my app?",
-    answer: "Import your app’s store listing or write a short product brief. Select that product in a chat, then ask about a specific decision. For example, upload your paywall and ask what a customer might find confusing.",
+    question: "Can a mentor review my creator ad or onboarding video?",
+    answer: "Yes. Attach a creator video and ask which shots to keep or reshoot. For onboarding, record the flow from first launch to paywall and ask where a user might drop off. A model with vision can review sampled frames and point to the moments behind its advice.",
   },
   {
-    question: "Can I ask several mentors the same question?",
-    answer: "Yes. Type @ in a chat to invite another mentor. Ask the group for different takes on your question, or address a follow-up to one mentor by name.",
+    question: "Can I choose who answers in a group chat?",
+    answer: "Yes. Type @ to invite a mentor, or accept a recommendation to bring one into the conversation. Say “Karol, what would you change?” for Karol’s take, name Marc and Pieter to hear from both, or ask everyone to weigh in.",
   },
   {
-    question: "Do I need the Sauce Connect Mac app?",
-    answer: "No. You can chat with mentors in your browser. Sauce Connect is optional and lets you use an AI assistant that’s already set up on your Mac.",
+    question: "Can I call several mentors at once?",
+    answer: "Invite the mentors into one chat, then choose Call. Your connected assistant generates their replies, and a separate Fish Audio key handles speech. The invited mentors join the same call, each with their own voice.",
+    link: { href: "/voice", label: "Set up voice calls" },
+  },
+  {
+    question: "How do I turn a mentor’s advice into a test for my app?",
+    answer: "Save your app’s store listing or a short product brief and select it in the chat. Under a useful reply, choose “Track this test.” Review the experiment and its metric, then return to your workspace to record what happened.",
+    link: { href: "/workspace", label: "Open your workspace" },
+  },
+  {
+    question: "Can I share a mentor chat with my team?",
+    answer: "Choose “Share chat” to create a read-only link to the conversation through the last completed reply. Uploads and later messages stay private. You can revoke the link whenever you want.",
+  },
+  {
+    question: "What can I calculate before I spend money on growth?",
+    answer: "Estimate how many views you need to reach a revenue goal, when ads will pay back, or what a creator deal needs to break even. There are also free calculators for AI app profit and subscription pricing. Bring your numbers into a mentor chat to discuss what to test.",
+    link: { href: "/tools", label: "Try the free calculators" },
+  },
+  {
+    question: "Do I need the Mac app to use Sauce?",
+    answer: "No. You can chat in your browser. The Mac app pairs Sauce with an assistant running on your computer. If you prefer working inside your own AI app, you can also bring Sauce’s mentor research into it with the MCP connector or the Agent Skill.",
+    link: { href: "/connect", label: "See the connection options" },
   },
 ];
 
@@ -361,13 +390,16 @@ export default function Home() {
         <div className="grid gap-6 border-t border-line pt-10 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)] lg:gap-16">
           <h2 id="faq-title" className="text-3xl font-semibold tracking-tight text-text sm:text-4xl">Frequently asked questions</h2>
           <div className="divide-y divide-line border-y border-line">
-            {HOME_FAQ.map(({ question, answer }, index) => (
+            {HOME_FAQ.map(({ question, answer, link }, index) => (
               <details key={question} className="group" open={index === 0}>
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 text-base font-medium text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce [&::-webkit-details-marker]:hidden">
                   {question}
                   <span aria-hidden="true" className="shrink-0 text-xl text-muted group-open:rotate-45">+</span>
                 </summary>
-                <p className="max-w-prose pb-5 pr-6 text-sm leading-relaxed text-muted">{answer}</p>
+                <p className="max-w-prose pb-5 pr-6 text-sm leading-relaxed text-muted">
+                  {answer}
+                  {link && <>{" "}<Link href={link.href} className="text-text underline underline-offset-4 hover:text-sauce">{link.label}</Link></>}
+                </p>
               </details>
             ))}
           </div>
