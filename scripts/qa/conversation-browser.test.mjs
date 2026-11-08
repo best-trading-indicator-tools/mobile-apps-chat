@@ -313,6 +313,24 @@ for (const spec of specs)
       assertEditedProductTurn(s.calls.slice(3), rahul, edited);
       assert.equal(await choices.count(), 3);
     });
+    scenario('edited group drafts survive selecting a different follow-up and reloading', async (s) => {
+      await s.send('Why did ten users return?', speakers);
+      const choices = s.page.getByLabel('Suggested follow-up questions');
+      await choices.getByRole('button', { name: /^@Rahul / }).click();
+      const edited = (await s.composer.inputValue()) + ' Focus on users who returned on day 7.';
+      await s.composer.fill(edited);
+      const jakeChoice = choices.getByRole('button', { name: /^@Jake / });
+      await jakeChoice.click();
+      const confirm = s.page.getByRole('group', { name: 'Replace edited draft' });
+      await confirm.getByRole('button', { name: 'Keep my draft' }).click();
+      assert.equal(await s.composer.inputValue(), edited);
+      await s.page.reload();
+      await s.page.waitForFunction(value => document.querySelector('textarea[aria-label="Your message"]')?.value === value, edited);
+      await jakeChoice.click();
+      await confirm.getByRole('button', { name: 'Use question' }).click();
+      assert.match(await s.composer.inputValue(), /^@jake-mor, /);
+      assert.equal(s.calls.length, 3);
+    });
     scenario(
       'quoted tags, third-person mentions, French direct address and excluded teammates',
       async (s) => {
@@ -507,6 +525,11 @@ for (const spec of specs)
         await input.pressSequentially(' Focus on day one.');
         assert.equal(s.calls.length, 3);
         const edited = await input.inputValue();
+        if (spec.viewport.width < 1024) await history.click();
+        await choices.getByText('@Rahul', { exact: true }).click();
+        await call.getByRole('button', { name: 'Keep my draft' }).click();
+        assert.equal(await input.inputValue(), edited);
+        assert.equal(s.calls.length, 3);
         await input.press('Enter');
         await readReply(4, host);
         assertEditedProductTurn(s.calls.slice(3), host, edited);

@@ -1,5 +1,6 @@
 "use client";
 import { flushSync } from 'react-dom';
+import { FollowupQuestions } from './FollowupQuestions';
 import { ChatSyncControl } from './CloudChats';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
@@ -297,8 +298,8 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
             {connected && (message.replyStatus === 'stopped' || message.replyStatus === 'error') && <button type="button" disabled={state !== 'listening'} onClick={() => { setError(''); void session.current?.retry(i); }}
               className="mt-2 text-xs text-muted underline disabled:opacity-40">Retry this mentor</button>}
             {i === messages.length - 1 && designInvitation && <div className="mt-3">{designInvitation}</div>}
-            {i === messages.length - 1 && suggestions.length > 0 && <div aria-label="Follow-up questions" className="mt-3 grid gap-2">{suggestions.map(({ label, question, draft }) =>
-              <button type="button" key={draft} onClick={() => draftQuestion(draft)} className="rounded-lg border border-line bg-panel px-3 py-2 text-left text-xs text-muted hover:text-text">{label && <span className="mr-1.5 text-sauce">@{label} </span>}{question}</button>)}</div>}
+            {i === messages.length - 1 && suggestions.length > 0 && <FollowupQuestions inCall
+              suggestions={suggestions} value={text} onChoose={draftQuestion} />}
           </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>
         </aside>}
     </div>

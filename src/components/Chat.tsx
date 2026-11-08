@@ -12,7 +12,7 @@ import { MentorInviteDialog } from './MentorInviteDialog';
 import { ChatImageViewer, ImageZoom } from './ChatImageViewer';
 import { CallVisualCard, CallVisualSource } from './CallVisualCard';
 import { ReplyContent } from './ReplyContent';
-import { withoutEmDashes } from "@/lib/chat-markdown";
+import { FollowupQuestions } from "./FollowupQuestions";
 import { SourceLibrary } from "@/components/SourceLibrary";
 import { useChatScroll } from './use-chat-scroll';
 import { useDossierPanel } from './use-dossier-panel';
@@ -645,24 +645,11 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
               </div>
             )}
 
-            {suggestions.length > 0 && (
-              <div aria-label="Suggested follow-up questions" className="mt-5 flex flex-wrap gap-2 pl-11">
-                {suggestions.map(({ label, question, draft }) => (
-                  <button
-                    key={draft}
-                    type="button"
-                    disabled={listening || preparing || transcribing}
-                    onClick={() => {
-                      updateInput(draft, draft.length);
-                      inputRef.current?.focus();
-                    }}
-                    className="rise rounded-full border border-line px-3.5 py-2 text-left text-[13px] text-muted transition hover:border-line-strong hover:text-text hover:bg-panel-strong bg-panel"
-                  >
-                    {label && <span className="mr-1.5 text-sauce">@{label} </span>}{withoutEmDashes(question)}
-                  </button>
-                ))}
-              </div>
-            )}
+            {suggestions.length > 0 && <FollowupQuestions suggestions={suggestions} value={input}
+              disabled={listening || preparing || transcribing} onChoose={next => {
+                updateInput(next, next.length);
+                inputRef.current?.focus();
+              }} />}
             <div ref={replySpaceRef} aria-hidden="true" />
           </div>
         </div>
