@@ -351,7 +351,10 @@ for (const spec of specs)
       });
       await s.page.getByRole('button', { name: 'Stop', exact: true }).waitFor();
       await s.waitForHold();
-      assert.equal(await s.page.getByText(prompt, { exact: true }).count(), 1);
+      const rows = s.page.locator('[data-chat-message]');
+      await rows.filter({ hasText: prompt }).first().waitFor();
+      assert.equal(await rows.filter({ hasText: prompt }).count(), 1);
+      assert.equal(await rows.count(), 2);
       assertEditedProductTurn(s.calls, rahul, prompt);
       s.release();
       await s.page.getByRole('button', { name: 'Stop', exact: true }).waitFor({ state: 'hidden' });
