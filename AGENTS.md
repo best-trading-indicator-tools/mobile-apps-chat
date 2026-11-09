@@ -57,6 +57,10 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 - Lead with the most important user workflow and show it from setup through the result. Keep calculator inputs and outputs large enough to read in the video.
 - Leave blog posts, articles and internal test results out of public launch copy and videos unless David specifically asks to include them.
 
+- Use only public products or fictional examples in launch materials. Keep David’s stealth projects, including their names, visuals and saved chat context, out of every frame and post. Feature AI mentors the X audience recognizes, such as Marc Louvion (ShipFast), Pieter Levels (Photo AI) or Blake Anderson (Cal AI). Avoid Rahul Vohra and Jesse Venticinque as launch examples.
+- Describe chat sharing as sending a link to colleagues or friends, like sharing a ChatGPT, Grok or Claude conversation.
+- Keep X launch copy lowercase, concise and easy to scan. Use the approved closing line: “Distilled sauce that is actually working to revenuemaxx”.
+
 ## Interface styling
 
 - Always embed each user-facing image and screenshot directly in the final chat response with a short label so David can see every screen without a download.
