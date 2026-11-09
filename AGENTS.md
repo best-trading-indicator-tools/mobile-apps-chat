@@ -44,7 +44,7 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 
 - Distribute Sauce Connect for Mac only after Apple notarizes it and the stapled build passes Gatekeeper. Never publish, link or stage a Developer ID–signed build that isn't notarized, even while notarization is pending. Never tell users to bypass Gatekeeper.
 - Apple revoked the Developer ID and disabled the membership on 9 November 2026 after an unnotarized preview was distributed. See `packaging/mac/README.md`. Don't sign or publish with the revoked certificate.
-- Until a notarized release exists, Mac users connect with the terminal connector. It's published to npm as `gimmethesauce-connect` from `packaging/npm`, where `prepack` copies `public/downloads/sauce-connect.mjs`. When that file changes, bump the package version and publish again.
+- Until a notarized release exists, Mac users connect with the terminal connector. The connection screen shows one command that downloads `public/downloads/sauce-connect.mjs` from the site and runs it with Node, so every deploy updates it. There's no npm package to publish.
 
 ## MCP and skill feature parity
 

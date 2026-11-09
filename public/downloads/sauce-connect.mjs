@@ -408,7 +408,7 @@ export function createCompanion({ origin = SITE, port = PORT, approve, inspect =
   return server;
 }
 
-// npx and npm installs start this file through a bin symlink, so compare real paths.
+// The file may be started through a symlink, so compare real paths.
 function launchedDirectly() {
   try { return Boolean(process.argv[1]) && import.meta.url === pathToFileURL(realpathSync(resolve(process.argv[1]))).href; }
   catch { return false; }

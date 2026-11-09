@@ -9,7 +9,7 @@ import { delimiter, join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { createCompanion, generate, inspectAgent, localDeepSeek, signIn } from '../public/downloads/sauce-connect.mjs';
 
-test('the terminal connector starts through an npx-style bin symlink', async t => {
+test('the terminal connector starts when launched through a symlink', async t => {
   const dir = await mkdtemp(join(tmpdir(), 'sauce-bin-'));
   t.after(() => rm(dir, { recursive: true, force: true }));
   const bin = join(dir, 'gimmethesauce-connect');

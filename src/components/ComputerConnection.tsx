@@ -7,6 +7,9 @@ import { NoDownloadHelp } from './NoDownloadHelp';
 import { pairDevice, disconnectDevice } from '@/lib/device-connection';
 import { isProvider, type ProviderId } from '@/lib/provider-catalog';
 
+// Fetches the current connector from this site on every run, so users always get the latest version.
+const connectCommand = 'curl -fsSL https://gimmethesauce.com/downloads/sauce-connect.mjs -o ~/.sauce-connect.mjs && node ~/.sauce-connect.mjs';
+
 export const ASSISTANTS = {
   openai: { name: 'ChatGPT', app: 'Codex', url: 'https://chatgpt.com/', install: 'https://developers.openai.com/codex/cli/', setup: 'Sign in to Codex with your ChatGPT account using codex login.' },
   anthropic: { name: 'Claude', app: 'Claude Code', url: 'https://claude.ai/new', install: 'https://code.claude.com/docs/en/setup', setup: 'Run claude auth login. You approve mentor replies in Sauce Connect.' },
@@ -90,7 +93,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
     {device ? <>
       <p role="status" className="mt-2 text-sm text-text">{device.model} is paired with {device.client === 'mac' ? 'this browser' : 'this tab'}.</p>
       <p className="mt-1 text-xs leading-relaxed text-muted">Keep Sauce Connect running while you chat or call.</p>
-      {device.capabilities ? <p className="mt-2 text-xs text-muted">{device.capabilities.images ? 'Images and sampled video frames enabled.' : 'Text input only.'} {device.capabilities.web ? 'Web search available.' : 'No built-in web search.'}</p> : <p className="mt-3 text-sm text-text">Your connector supports text only. <a href="/downloads/sauce-connect.mjs" download="sauce-connect-v2.mjs" className="underline">Download the update</a>, stop the old connector with Ctrl+C, run <code>node sauce-connect-v2.mjs</code> in Downloads, then disconnect and pair again.</p>}
+      {device.capabilities ? <p className="mt-2 text-xs text-muted">{device.capabilities.images ? 'Images and sampled video frames enabled.' : 'Text input only.'} {device.capabilities.web ? 'Web search available.' : 'No built-in web search.'}</p> : <p className="mt-3 text-sm text-text">Your connector supports text only. Stop it with Ctrl+C, run <code className="break-all">{connectCommand}</code>, then disconnect and pair again.</p>}
       <button onClick={disconnect} className="mt-3 text-sm text-sauce underline underline-offset-4">Disconnect computer</button>
     </> : !settings.pendingDisconnect && <>
       <p className="mt-2 text-sm leading-relaxed text-muted">Use the assistant already signed in on your computer for mentor chats and calls.</p>
@@ -109,14 +112,15 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
         <summary className="w-fit cursor-pointer font-medium text-text">{mac ? 'Terminal setup' : 'Set up Sauce Connect'}</summary>
         <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed">
           <li><a href={info.install} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Set up {info.app}</a>. {info.setup}</li>
-          <li><a href="/downloads/sauce-connect.mjs" download="sauce-connect.mjs" className="text-text underline underline-offset-4">Download the terminal connector</a>. With <a href="https://nodejs.org/en/download" target="_blank" rel="noreferrer" className="underline">Node.js 22+</a>, run this in the download folder and leave the terminal open.<code className="mt-2 block select-all rounded-lg border border-line bg-bg px-3 py-2 font-mono text-sm text-text">node sauce-connect.mjs</code></li>
+          <li>With <a href="https://nodejs.org/en/download" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Node.js 22+</a> installed, run this in Terminal and leave it open.<code className="mt-2 block select-all break-all rounded-lg border border-line bg-bg px-3 py-2 font-mono text-sm text-text">{connectCommand}</code>
+            <span className="mt-2 block text-xs">On Windows, <a href="/downloads/sauce-connect.mjs" download="sauce-connect.mjs" className="underline underline-offset-4">download the connector</a> and run <code>node sauce-connect.mjs</code> in that folder.</span></li>
         </ol>
       <button type="button" disabled={working} onClick={() => void connect(selected)} className="mt-4 rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white disabled:opacity-60">{working ? 'Connecting…' : 'Pair ' + info.app}</button>
       {working && <p role="status" className="mt-2 text-xs text-muted">Allow local network access if your browser asks. Check Sauce Connect for a pairing request.</p>}
       </details>
       <p className="mt-3 text-xs leading-relaxed text-muted">Use a desktop browser on the same computer. Each reply uses a draft and a review. Compatible agents can review pictures and sampled video frames and search the web using your account. Fish Audio handles call audio separately.</p>
       <details className="mt-4 border-t border-line pt-3" open={help} onToggle={e => setHelp(e.currentTarget.open)}>
-        <summary className="w-fit cursor-pointer text-sm font-medium text-text underline underline-offset-4">Download blocked?</summary>
+        <summary className="w-fit cursor-pointer text-sm font-medium text-text underline underline-offset-4">Can’t run it?</summary>
         {help && <NoDownloadHelp name={info.name} url={info.url} onUseKey={onUseKey} mentor={mentor} />}
       </details>
     </>}
