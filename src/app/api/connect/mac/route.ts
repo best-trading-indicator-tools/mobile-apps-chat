@@ -2,33 +2,42 @@ import { get, head } from '@vercel/blob';
 
 const prefix = 'sauce-connect/mac/';
 const headers = { 'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff' };
-const previewBuild = 2;
-const previewName = 'SauceConnect-1.0.1-preview.zip';
-// The publication job verifies the SHA-256 and stores these exact bytes without overwrites.
-const previewPath = prefix + 'preview/67c7b38adac8d5bcc612bef316e9233f7ef7af60666dc0542486c9dfd84a49db.zip';
+type Preview = { path: string; size: number; name: string; build: number };
+// The preview workflow verifies the Developer ID signature, stores the archive under its SHA-256
+// without overwrites and then writes preview.json. The first 1.0.1 preview is the fallback.
+const firstPreview: Preview = { build: 2, size: 38_568_617, name: 'SauceConnect-1.0.1-preview.zip',
+  path: prefix + 'preview/67c7b38adac8d5bcc612bef316e9233f7ef7af60666dc0542486c9dfd84a49db.zip' };
 
-function matchesPreview(blob: { size: number | null }) {
-  return blob.size === 38_568_617;
+async function currentPreview(signal: AbortSignal): Promise<Preview> {
+  try {
+    const record = await get(prefix + 'preview.json', { access: 'private', useCache: false, abortSignal: signal });
+    if (!record || record.statusCode !== 200) return firstPreview;
+    const entry = await new Response(record.stream).json();
+    if (typeof entry.sha256 !== 'string' || !/^[0-9a-f]{64}$/.test(entry.sha256) || !Number.isSafeInteger(entry.size) || entry.size <= 0
+      || typeof entry.version !== 'string' || !/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(entry.version)
+      || !Number.isSafeInteger(entry.build) || entry.build < 1) return firstPreview;
+    return { build: entry.build, size: entry.size, name: `SauceConnect-${entry.version}-preview.zip`, path: prefix + 'preview/' + entry.sha256 + '.zip' };
+  } catch { return firstPreview; }
 }
 
-async function hasPreview(signal: AbortSignal) {
-  try { return matchesPreview(await head(previewPath, { abortSignal: signal })); }
+async function hasPreview(preview: Preview, signal: AbortSignal) {
+  try { return (await head(preview.path, { abortSignal: signal })).size === preview.size; }
   catch { return false; }
 }
 
-async function pendingRelease(file: string | null, signal: AbortSignal) {
-  if (!file) return Response.json({ available: false, preview: await hasPreview(signal) }, { headers });
+async function pendingRelease(file: string | null, preview: Preview, signal: AbortSignal) {
+  if (!file) return Response.json({ available: false, preview: await hasPreview(preview, signal) }, { headers });
   if (file !== 'preview') return unavailable(file);
-  const blob = await get(previewPath, { access: 'private', useCache: false, abortSignal: signal });
+  const blob = await get(preview.path, { access: 'private', useCache: false, abortSignal: signal });
   if (!blob || blob.statusCode !== 200) return unavailable(file);
-  if (!matchesPreview(blob.blob)) {
+  if (blob.blob.size !== preview.size) {
     await blob.stream.cancel();
     return unavailable(file);
   }
   return new Response(blob.stream, { headers: {
     ...headers,
     'Content-Type': 'application/zip',
-    'Content-Disposition': `attachment; filename="${previewName}"`,
+    'Content-Disposition': `attachment; filename="${preview.name}"`,
     'Content-Length': String(blob.blob.size),
   } });
 }
@@ -38,16 +47,17 @@ export async function GET(request: Request) {
   const file = query.get('file'), version = query.get('version');
   try {
     // Only the release tool writes this manifest after Gatekeeper verification and notarization.
+    const preview = await currentPreview(request.signal);
     const record = await get(prefix+'current.json', { access:'private', useCache:false });
-    if (!record) return await pendingRelease(file, request.signal);
+    if (!record) return await pendingRelease(file, preview, request.signal);
     if (record.statusCode !== 200) return unavailable(file);
     const manifest = await new Response(record.stream).json();
     if (typeof manifest.build !== 'string' || !/^[1-9]\d{0,9}$/.test(manifest.build)) return unavailable(file);
-    const newerPreview = Number(manifest.build) < previewBuild;
+    const newerPreview = Number(manifest.build) < preview.build;
     if (!file) return Response.json({
-      available: true, version: manifest.version, preview: newerPreview && await hasPreview(request.signal),
+      available: true, version: manifest.version, preview: newerPreview && await hasPreview(preview, request.signal),
     }, { headers });
-    if (file === 'preview' && newerPreview && await hasPreview(request.signal)) return await pendingRelease(file, request.signal);
+    if (file === 'preview' && newerPreview && await hasPreview(preview, request.signal)) return await pendingRelease(file, preview, request.signal);
     if (file === 'preview') return new Response(null, { status: 307, headers: {
       ...headers, Location: '/api/connect/mac?file=download',
     } });

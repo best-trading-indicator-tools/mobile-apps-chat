@@ -12,9 +12,8 @@ for file in "${files[@]}"; do
   target="$work/$file"
   mkdir "$target"
   curl -fsSL --retry 2 "$base?file=$file" -o "$target/public.zip"
-  if [[ "$file" == preview ]]; then
-    echo "67c7b38adac8d5bcc612bef316e9233f7ef7af60666dc0542486c9dfd84a49db  $target/public.zip" | shasum -a 256 --check
-  fi
+  # The preview workflow pins each staged preview by SHA-256; report it so a run can be matched to that stage.
+  shasum -a 256 "$target/public.zip"
   ditto -x -k "$target/public.zip" "$target/installed"
   app="$target/installed/Sauce Connect.app"
   codesign --verify --deep --strict --verbose=2 "$app"

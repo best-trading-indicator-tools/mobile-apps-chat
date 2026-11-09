@@ -4,6 +4,10 @@ root="$(cd "$(dirname "$0")/../.." && pwd)"
 out="${1:-$root/build/mac}"
 node_bin="${SAUCE_NODE_BINARY:-$(command -v node)}"
 identity="${SAUCE_SIGN_IDENTITY:--}"
+# SAUCE_PREVIEW=1 signs with Developer ID but skips notarization, for the download offered while Apple reviews a release.
+preview="${SAUCE_PREVIEW:-}"
+if [[ "$preview" == 1 && "$identity" == "-" ]]; then echo "A preview needs the Developer ID Application identity in SAUCE_SIGN_IDENTITY." >&2; exit 1; fi
+if [[ "$preview" == 1 && -n "${SAUCE_SPARKLE_PUBLIC_KEY:-}" ]]; then echo "A preview is a standalone download without Sparkle." >&2; exit 1; fi
 runtime_root="$(cd "$(dirname "$node_bin")/.." && pwd)"
 license="${SAUCE_NODE_LICENSE:-$runtime_root/LICENSE}"
 if [[ ! -f "$license" ]]; then echo "Set SAUCE_NODE_BINARY and SAUCE_NODE_LICENSE to the official Node distribution." >&2; exit 1; fi
@@ -71,7 +75,7 @@ fi
 codesign "${sign[@]}" --entitlements "$root/packaging/mac/node.entitlements" "$contents/Helpers/node"
 codesign "${sign[@]}" "$app"
 codesign --verify --deep --strict "$app"
-if [[ "$identity" != "-" ]]; then
+if [[ "$identity" != "-" && "$preview" != 1 ]]; then
   : "${SAUCE_NOTARY_PROFILE:?A notarytool keychain profile is required for release}"
   ditto -c -k --keepParent "$app" "$scratch/submit.zip"
   xcrun notarytool submit "$scratch/submit.zip" --keychain-profile "$SAUCE_NOTARY_PROFILE" --wait --output-format json > "$scratch/notary.json"

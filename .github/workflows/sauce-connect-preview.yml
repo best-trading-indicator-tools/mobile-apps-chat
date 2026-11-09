@@ -1,13 +1,26 @@
 name: Verify and stage the signed Mac preview
+# While Apple notarizes a release, the site offers a Developer ID-signed preview.
+# Build it with SAUCE_PREVIEW=1, attach SauceConnect-macOS.zip to a private release
+# named mac-preview-<build>, then run this workflow with that tag and the ZIP's SHA-256.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/sauce-connect-preview.yml']
+    inputs:
+      tag:
+        description: Private release tag holding the signed preview ZIP (mac-preview-<build>)
+        required: true
+        type: string
+      sha256:
+        description: SHA-256 of the attached SauceConnect-macOS.zip
+        required: true
+        type: string
 permissions:
   contents: read
+concurrency:
+  group: sauce-connect-mac-preview
+  cancel-in-progress: false
 jobs:
   signed-preview:
+    if: github.ref == 'refs/heads/main'
     runs-on: macos-15
     timeout-minutes: 12
     steps:
@@ -18,45 +31,51 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Retrieve the pinned preview packaging input
+      - name: Fetch the signed preview from the release
         env:
-          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          SHA: ${{ inputs.sha256 }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          node --input-type=module <<'JS'
-          import { get } from '@vercel/blob';
-          import { createWriteStream } from 'node:fs';
-          import { pipeline } from 'node:stream/promises';
-          const source = await get('SauceConnect-1.0.1-preview.dmg', {access:'private',useCache:false});
-          if (source?.statusCode !== 200) throw Error('Missing preview source');
-          await pipeline(source.stream, createWriteStream(process.env.RUNNER_TEMP + '/source.dmg'));
-          JS
-      - name: Package and verify the original signed files
+          set -euo pipefail
+          [[ "$TAG" =~ ^mac-preview-[1-9][0-9]{0,9}$ ]]
+          [[ "$SHA" =~ ^[0-9a-f]{64}$ ]]
+          gh release download "$TAG" --pattern SauceConnect-macOS.zip --dir "$RUNNER_TEMP/release"
+          echo "$SHA  $RUNNER_TEMP/release/SauceConnect-macOS.zip" | shasum -a 256 --check
+      - name: Verify the Developer ID signature and repackage
+        id: verify
+        env:
+          TAG: ${{ inputs.tag }}
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          echo '0410478b53739d7797cd35da8ead638c8cd4d7a755ce4a518e00f9561764c721  source.dmg' | shasum -a 256 --check
-          mkdir source
-          hdiutil attach -readonly -nobrowse -mountpoint "$RUNNER_TEMP/source" source.dmg
-          trap 'hdiutil detach "$RUNNER_TEMP/source"' EXIT
-          cd "$RUNNER_TEMP/source/Sauce Connect.app/Contents"
-          shasum -a 256 --check <<'HASHES'
-          3c1dad755c6d97ef3272c36425a945ee82e25ae0a485effbe4ff0f812efedf8f  MacOS/SauceConnect
-          d2b09c8d5f03e5c854734cb990b3a4b50925f6aa977f814ed92cca77b44b2bb0  Helpers/node
-          fc4fd54a9fbb88c47ac89f01ce00443dd6ad998d11981b2c892bbd444f324f5d  _CodeSignature/CodeResources
-          HASHES
-          cd "$RUNNER_TEMP"
-          ditto -c -k --norsrc --noextattr --keepParent "source/Sauce Connect.app" preview.zip
-          ditto -x -k preview.zip extracted
-          app="extracted/Sauce Connect.app"
-          test "$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")" = 1.0.1
-          test "$(plutil -extract CFBundleVersion raw "$app/Contents/Info.plist")" = 2
+          source=release/SauceConnect-macOS.zip
+          zipinfo -1 "$source" > entries
+          zipinfo -l "$source" > listing
+          if grep -qv '^Sauce Connect\.app/' entries || grep -q '\.\./' entries || grep -q '^l' listing; then
+            echo 'Unexpected entry or link in the preview archive.' >&2; exit 1
+          fi
+          ditto -x -k "$source" unpacked
+          app="unpacked/Sauce Connect.app"
           codesign --verify --deep --strict -R '=anchor apple generic and certificate leaf[subject.OU] = "M7D53C4R5R"' "$app"
           codesign -dv --verbose=4 "$app" 2>identity
           grep -Fx 'Identifier=com.gimmethesauce.connect' identity
-          grep -Fx 'CDHash=81a61fbbc9440b82b8d8653bc197779cc3b4d459' identity
-      - name: Stage the checked archive under its SHA-256
+          version=$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")
+          build=$(plutil -extract CFBundleVersion raw "$app/Contents/Info.plist")
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "mac-preview-$build" == "$TAG" ]]
+          if plutil -extract SUFeedURL raw "$app/Contents/Info.plist" >/dev/null 2>&1; then echo 'A preview must not use Sparkle.' >&2; exit 1; fi
+          # Strip Finder metadata so the signed Node helper stays valid after download.
+          ditto -c -k --norsrc --noextattr --keepParent "$app" preview.zip
+          ditto -x -k preview.zip roundtrip
+          codesign --verify --deep --strict -R '=anchor apple generic and certificate leaf[subject.OU] = "M7D53C4R5R"' "roundtrip/Sauce Connect.app"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+      - name: Stage the checked archive and point the site at it
         env:
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+          VERSION: ${{ steps.verify.outputs.version }}
+          BUILD: ${{ steps.verify.outputs.build }}
         run: |
           node --input-type=module <<'JS'
           import { readFile } from 'node:fs/promises';
@@ -75,5 +94,8 @@ jobs:
           const hash = createHash('sha256');
           for await (const chunk of blob.stream) hash.update(chunk);
           if (hash.digest('hex') !== digest) throw Error('Stored preview digest mismatch');
-          console.log('Verified preview SHA256=' + digest + ' SIZE=' + archive.length);
+          // The download route reads this pointer, so a new preview needs no code change or deployment.
+          const manifest = {sha256: digest, size: archive.length, version: process.env.VERSION, build: Number(process.env.BUILD)};
+          await put('sauce-connect/mac/preview.json', JSON.stringify(manifest), {access:'private', addRandomSuffix:false, allowOverwrite:true, contentType:'application/json'});
+          console.log('Staged preview ' + manifest.version + ' (' + manifest.build + ') SHA256=' + digest + ' SIZE=' + archive.length);
           JS
