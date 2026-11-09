@@ -2,6 +2,8 @@ import { get, head } from '@vercel/blob';
 
 const prefix = 'sauce-connect/mac/';
 const headers = { 'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff' };
+// Unnotarized previews are off: Apple revoked the Developer ID over one. Ship notarized builds only.
+const previewsEnabled = false;
 type Preview = { path: string; size: number; name: string; build: number };
 // The preview workflow verifies the Developer ID signature, stores the archive under its SHA-256
 // without overwrites and then writes preview.json. The first 1.0.1 preview is the fallback.
@@ -21,13 +23,14 @@ async function currentPreview(signal: AbortSignal): Promise<Preview> {
 }
 
 async function hasPreview(preview: Preview, signal: AbortSignal) {
+  if (!previewsEnabled) return false;
   try { return (await head(preview.path, { abortSignal: signal })).size === preview.size; }
   catch { return false; }
 }
 
 async function pendingRelease(file: string | null, preview: Preview, signal: AbortSignal) {
   if (!file) return Response.json({ available: false, preview: await hasPreview(preview, signal) }, { headers });
-  if (file !== 'preview') return unavailable(file);
+  if (file !== 'preview' || !previewsEnabled) return unavailable(file);
   const blob = await get(preview.path, { access: 'private', useCache: false, abortSignal: signal });
   if (!blob || blob.statusCode !== 200) return unavailable(file);
   if (blob.blob.size !== preview.size) {
