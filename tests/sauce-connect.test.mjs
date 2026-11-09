@@ -2,10 +2,30 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { Readable } from 'node:stream';
 import { EventEmitter } from 'node:events';
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, symlink, writeFile } from 'node:fs/promises';
+import { spawn } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { delimiter, join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { createCompanion, generate, inspectAgent, localDeepSeek, signIn } from '../public/downloads/sauce-connect.mjs';
+
+test('the terminal connector starts through an npx-style bin symlink', async t => {
+  const dir = await mkdtemp(join(tmpdir(), 'sauce-bin-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const bin = join(dir, 'gimmethesauce-connect');
+  await symlink(fileURLToPath(new URL('../public/downloads/sauce-connect.mjs', import.meta.url)), bin);
+  const child = spawn(process.execPath, [bin], { stdio: ['pipe', 'pipe', 'pipe'] });
+  t.after(() => child.kill('SIGKILL'));
+  let output = '';
+  const started = await new Promise(resolve => {
+    const timer = setTimeout(() => resolve(false), 10000);
+    // Either message proves the CLI entry ran: ready, or another connector already holds the port.
+    const check = chunk => { output += chunk; if (/Sauce Connect is ready|already running on port 48765/.test(output)) { clearTimeout(timer); resolve(true); } };
+    child.stdout.on('data', check); child.stderr.on('data', check);
+    child.on('exit', () => { clearTimeout(timer); resolve(/already running on port 48765/.test(output)); });
+  });
+  assert.ok(started, 'The connector did not start: ' + output);
+});
 
 const origin = 'https://gimmethesauce.com';
 function post(server, path, data, options = {}) {

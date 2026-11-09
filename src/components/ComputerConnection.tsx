@@ -95,12 +95,13 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
     </> : !settings.pendingDisconnect && <>
       <p className="mt-2 text-sm leading-relaxed text-muted">Use the assistant already signed in on your computer for mentor chats and calls.</p>
       <div className="mt-4"><p className="mb-1.5 text-xs text-muted">Assistant</p><ChoicePicker field value={selected} options={choices} label="Computer assistant" title="Choose an assistant" disabled={working} onChange={id => { setSelected(id); setError(''); }} /></div>
-      {mac && <div className="mt-4 flex flex-wrap items-center gap-3">
-        {download && <a download href="/api/connect/mac?file=download" className="rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white">Download for Mac</a>}
+      {/* The Mac app works only from a notarized release. Without one, the terminal connector is the Mac path. */}
+      {mac && download && <div className="mt-4 flex flex-wrap items-center gap-3">
+        <a download href="/api/connect/mac?file=download" className="rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white">Download for Mac</a>
         <a href={`sauce-connect://open?assistant=${selected}`} className="rounded-xl border border-line-strong px-4 py-2.5 text-sm font-medium text-text hover:bg-panel-strong">Open installed Mac app ↗</a>
         <button type="button" disabled={working} onClick={() => void connect(selected, undefined, 'mac')} className="rounded-xl border border-line-strong px-4 py-2.5 text-sm font-medium text-text disabled:opacity-60">{working ? 'Connecting…' : 'Pair this browser'}</button>
       </div>}
-      {mac && working && <p role="status" className="mt-2 text-xs text-muted">Approve the pairing request in Sauce Connect on this Mac.</p>}
+      {mac && download && working && <p role="status" className="mt-2 text-xs text-muted">Approve the pairing request in Sauce Connect on this Mac.</p>}
       {mac && <p className="mt-2 text-xs text-muted">{download
         ? 'Apple silicon · macOS 14 or later. Open the app, choose your assistant and approve the connection.'
         : 'The Mac app isn’t available yet. Use Terminal setup below.'}</p>}

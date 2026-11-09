@@ -98,7 +98,8 @@ export async function subscriptionSession(browser, viewport, options) {
       return route.fulfill({json:{prompt:JSON.stringify(body.messages.map(m=>({role:m.role,content:m.content}))),
         question:last.content, images:[...(last.images||[]), ...(last.video?.frames||[])]}});
     }
-    if (path === '/api/connect/mac') return route.fulfill({json:{available:false,preview:true}});
+    // Mac-app cases run as if a notarized release exists; the app buttons are hidden without one.
+    if (path === '/api/connect/mac') return route.fulfill({json:{available:true,version:'1.0.0'}});
     if (path === '/api/chat/title') return route.fulfill({json:{title:'Subscription QA'}});
     if (path.startsWith('/api/') || !['GET','HEAD'].includes(req.method())) return route.fulfill({json:{}});
     return route.continue();

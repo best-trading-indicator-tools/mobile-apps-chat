@@ -4,7 +4,7 @@ import { createServer } from 'node:http';
 import { spawn } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
 import { mkdir, mkdtemp, rm, writeFile, access } from 'node:fs/promises';
-import { constants } from 'node:fs';
+import { constants, realpathSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { delimiter, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -408,7 +408,12 @@ export function createCompanion({ origin = SITE, port = PORT, approve, inspect =
   return server;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+// npx and npm installs start this file through a bin symlink, so compare real paths.
+function launchedDirectly() {
+  try { return Boolean(process.argv[1]) && import.meta.url === pathToFileURL(realpathSync(resolve(process.argv[1]))).href; }
+  catch { return false; }
+}
+if (launchedDirectly()) {
   if (Number(process.versions.node.split('.')[0]) < 22) { console.error('Install Node.js 22 or later.'); process.exit(1); }
   const terminal = createInterface({ input: process.stdin, output: process.stdout });
   const server = createCompanion({ approve: async (message, signal) => /^y(?:es)?$/i.test((await terminal.question(message + ' [y/N] ', { signal })).trim()) });
