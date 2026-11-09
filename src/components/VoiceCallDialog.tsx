@@ -12,6 +12,7 @@ import { Avatar } from './Avatar';
 import { activeConnection, openSettings, useSettings, writeSettings } from './settings-store';
 import { FishVoiceSetup } from './FishVoiceSetup';
 import { captionChars, MentorCall, type CallState, type CallTiming, type SpokenReply } from '@/lib/voice-call';
+import { SupportLink } from './SupportLink';
 import { trapDialogFocus } from './dialog-focus';
 import { ShareChat } from './ShareChat';
 import { MentorReplyActions } from './MentorReplyActions';
@@ -177,17 +178,18 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
   const total = sumCosts([llmCost, speechCost, recognitionCost]);
   return <dialog ref={dialog} onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus} aria-label={`AI voice call with ${people.map(person => person.name).join(', ')}`}
     className="voice-call fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none border-0 bg-[#0c0c0e] p-0 text-[#f4f4f5] backdrop:bg-[#0c0c0e] open:flex open:flex-col">
-    <header className="flex h-[76px] shrink-0 items-center justify-between gap-4 px-5 sm:px-8">
-      <div className="flex items-center gap-3">
-        <span className="grid h-9 w-9 place-items-center rounded-xl border border-[#29292e] bg-[#151517] text-[#d4d4d8]"><CallIcon size={16} /></span>
-        <div><p className="text-[13px] font-medium">Voice call</p><p className="mt-0.5 text-[11px] text-[#85858f]">{people.length > 1 ? `${people.length} AI mentors · group call` : `${founder.name} · AI mentor`}</p></div>
+    <header className="flex h-[76px] shrink-0 items-center justify-between gap-2 px-3 sm:gap-4 sm:px-8">
+      <div className="flex min-w-0 items-center gap-3">
+        <span className="hidden h-9 lg:grid w-9 place-items-center rounded-xl border border-[#29292e] bg-[#151517] text-[#d4d4d8]"><CallIcon size={16} /></span>
+        <div className="min-w-0"><p className="truncate text-[13px] font-medium">Voice call</p><p className="mt-0.5 truncate text-[11px] text-[#85858f]">{people.length > 1 ? `${people.length} AI mentors · group call` : `${founder.name} · AI mentor`}</p></div>
       </div>
-      <div className="flex items-center gap-1 sm:gap-2">
+      <div className="flex shrink-0 items-center gap-1 sm:gap-2">
         {!setup && messages.length > 0 && <button type="button" aria-label="Call transcript history" aria-pressed={mobileHistory} onClick={() => { setMobileHistory(!mobileHistory); setCaptions(true); }}
           className="h-9 rounded-lg px-2 text-xs text-zinc-300 hover:bg-[#222225] lg:hidden">{mobileHistory ? 'Back to call' : 'History'}</button>}
         <button onClick={() => { setCaptions(!captions); setMobileHistory(false); }} aria-label="Toggle call transcript" aria-pressed={captions} title="Transcript" className={`flex h-9 items-center gap-2 rounded-lg px-2.5 text-xs transition-colors hover:bg-[#222225] ${captions ? 'bg-[#202023] text-[#e4e4e7]' : 'bg-[#0c0c0e] text-[#a1a1aa]'}`}><CallIcon name="captions" size={17} /><span className="hidden sm:inline">Transcript</span></button>
         {!active && <button onClick={() => setSetup(!setup)} aria-label="Call settings" aria-pressed={setup} title="Call settings" className="grid h-9 w-9 place-items-center rounded-lg bg-[#0c0c0e] text-[#a1a1aa] transition-colors hover:bg-[#222225] hover:text-white"><CallIcon name="settings" size={17} /></button>}
         <button onClick={close} aria-label={active ? 'End call and close' : 'Close call'} className="ml-1 grid h-9 w-9 place-items-center rounded-lg bg-[#0c0c0e] text-[#a1a1aa] transition-colors hover:bg-[#222225] hover:text-white"><CallIcon name="close" size={18} /></button>
+        <SupportLink surface="call" />
       </div>
     </header>
     <details className="v-controls" open={!setup || undefined}><summary>Call controls <span>{mode === 'deep' ? 'Deep dive' : mode} · Playback {speed}×</span></summary>

@@ -37,6 +37,44 @@ const specs = [
   { name: 'mobile WebKit', engine: webkit, viewport: { width: 390, height: 844 } },
 ];
 
+async function checkSupport(page, surface) {
+  const support = page.getByRole('link', { name: 'Support', exact: true });
+  await support.waitFor();
+  // Inspect the native handoff on a real click without launching an external mail app.
+  await support.evaluate(link => link.addEventListener('click', event => {
+    event.preventDefault();
+    link.dataset.activatedHref = link.href;
+  }, { once: true }));
+  await support.click();
+  const draft = new URL(await support.getAttribute('data-activated-href'));
+  assert.equal(draft.protocol, 'mailto:');
+  assert.equal(draft.pathname, 'daveatt.attias@gmail.com');
+  assert.equal(draft.searchParams.get('subject'), '[Sauce] Feedback');
+  const body = draft.searchParams.get('body');
+  assert.match(body, /Bug report or feature request/);
+  assert.ok(body.includes('Page: ' + new URL(page.url()).pathname + (surface === 'call' ? ' (voice call)' : '') + '\r\n'));
+  assert.ok(body.includes('Device / browser: ' + await page.evaluate(() => navigator.userAgent)));
+  assert.ok(!body.includes(id), 'private chat ID is excluded');
+
+  const bounds = await support.boundingBox();
+  assert.ok(bounds.width >= 48 && bounds.height >= 48);
+  if (page.viewportSize().width < 1024) {
+    assert.equal(await support.evaluate(link => getComputedStyle(link).position), 'relative');
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    const overlap = await support.evaluate(link => {
+      const rect = link.getBoundingClientRect();
+      const root = link.closest('.chat-composer-tools') || link.closest('header');
+      return [...root.querySelectorAll('input,textarea,button,a,summary')].some(control => {
+        if (control === link || !control.checkVisibility()) return false;
+        const other = control.getBoundingClientRect();
+        return other.width && other.height && other.left < rect.right && other.right > rect.left &&
+          other.top < rect.bottom && other.bottom > rect.top;
+      });
+    });
+    assert.equal(overlap, false, 'Support has its own space on mobile');
+  }
+}
+
 function assertEditedProductTurn(calls, speaker, edited) {
   assert.equal(calls.length, 1);
   assert.equal(calls[0].speaker, speaker);
@@ -332,6 +370,21 @@ for (const spec of specs)
         }
       });
     }
+    scenario('Support email keeps the mobile composer and workspace controls clear', async (s) => {
+      const draft = 'How should I validate my next app idea?';
+      await s.composer.fill(draft);
+      const sizes = spec.viewport.width < 1024 ? [{ width: 320, height: 568 }, spec.viewport] : [spec.viewport];
+      for (const size of sizes) {
+        await s.page.setViewportSize(size);
+        await checkSupport(s.page, 'chat');
+        assert.equal(await s.composer.inputValue(), draft);
+      }
+      await mkdir('output/verified', { recursive: true });
+      await s.page.screenshot({ path: 'output/verified/support-chat-' + spec.viewport.width + '.png' });
+      await s.page.goto(origin + '/workspace');
+      await checkSupport(s.page, 'workspace');
+      await s.page.screenshot({ path: 'output/verified/support-workspace-' + spec.viewport.width + '.png' });
+    });
     scenario('resizing the conversation keeps the first reply in view', async (s) => {
       await s.send('Jesse, what should I check first?', [host]);
       const draft = 'Which acquisition channel should our team try next, and how would we measure it?';
@@ -709,6 +762,9 @@ for (const spec of specs)
         await input.fill('jesse thanks man');
         await input.press('Enter');
         await readReply(1, host);
+        if (spec.viewport.width < 1024) await history.click();
+        await checkSupport(s.page, 'call');
+        if (spec.viewport.width < 1024) await history.click();
         await call.getByRole('button', { name: 'Attach pictures or video to call' }).click();
         const attachment = s.page.getByRole('dialog', { name: 'Show your mentor' });
         await attachment.getByRole('textbox').fill('Rahul, describe the opening frame.');

@@ -16,6 +16,7 @@ import {
 import { AppProfileLibrary } from "@/lib/app-profile-library";
 import type { AppProfile } from "@/lib/app-profile";
 import type { AppMemory } from "@/lib/app-memory";
+import { SupportLink } from "./SupportLink";
 import { openAppMemory } from "./AppMemoryDialog";
 import { getChatHistory, useChatHistory } from "./chat-history-store";
 import { experimentReviewDraft, originalReplyHref } from "@/lib/workspace/experiments";
@@ -239,15 +240,18 @@ export function Workspace({
             <span aria-hidden="true">/</span>
             <span>{product?.name || "Overview"}</span>
           </div>
-          {account.user ? (
-            <button className="ws-quiet" onClick={() => void logout()}>
-              Sign out
-            </button>
-          ) : (
-            <a className="ws-private" href="#workspace-account" onClick={()=>{if(accountPanel.current) accountPanel.current.open=true;}}>
-              <WorkspaceIcon name="lock" /> Sign in
-            </a>
-          )}
+          <div className="flex shrink-0 items-center gap-2">
+            {account.user ? (
+              <button className="ws-quiet" onClick={() => void logout()}>
+                Sign out
+              </button>
+            ) : (
+              <a className="ws-private" href="#workspace-account" onClick={()=>{if(accountPanel.current) accountPanel.current.open=true;}}>
+                <WorkspaceIcon name="lock" /> Sign in
+              </a>
+            )}
+            <SupportLink surface="workspace" />
+          </div>
         </header>
         <div className="ws-content">
           {!account.ready ? (

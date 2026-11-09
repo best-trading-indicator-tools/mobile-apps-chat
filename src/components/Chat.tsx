@@ -8,6 +8,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import Link from 'next/link';
 import { ChatSponsorPlacement } from './ChatSponsorPlacement';
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { SupportLink } from './SupportLink';
 import { MentorInviteDialog } from './MentorInviteDialog';
 import { ChatImageViewer, ImageZoom } from './ChatImageViewer';
 import { CallVisualCard, CallVisualSource } from './CallVisualCard';
@@ -607,7 +608,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
           tabIndex={0}
           className="relative min-h-0 flex-1 overflow-y-auto [overflow-anchor:none] outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-sauce"
         >
-          <div ref={contentRef} className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
+          <div ref={contentRef} className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-16 pt-8">
             <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text hover:bg-panel-strong bg-panel">Find the right mentors for a problem ↗</Link>
             {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-[#5d492f] bg-[#322819] px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
             {messages.length === 0 && thread.entry === ROAST_ENTRY ? (
@@ -827,20 +828,23 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
             </form>
             </div>
             <p className={`${optionsPanel || listening ? 'block' : 'hidden'} mt-2 text-center text-[10px] text-dim sm:block`}>Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
-            <p className="mt-2 text-center text-[11px] text-dim">
-              {conn ? (
-                <>
-                  {conn.device ? conn.device.model + ' · paired computer' : <>{PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span></>} · <span title="Each written reply uses one draft call and one review call on your selected model. Both are billed by your provider; checks do not guarantee accuracy.">Draft + review · 2 AI calls per reply</span> ·{" "}
-                </>
-              ) : (
-                <>
-                  <span title="Included replies are for a single mentor, while Sauce’s shared daily allowance is available.">Up to {FREE_REPLIES_PER_DAY} replies/day included</span> ·{" "}
-                  <a href="/workspace" className="text-muted underline underline-offset-4 hover:text-text">Workspace</a> ·{" "}
-                  <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Connect your AI</button> ·{" "}
-                </>
-              )}
-              {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isAdaptyExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
-            </p>
+            <div className="mt-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2">
+              <p className="text-center text-[11px] text-dim">
+                {conn ? (
+                  <>
+                    {conn.device ? conn.device.model + ' · paired computer' : <>{PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span></>} · <span title="Each written reply uses one draft call and one review call on your selected model. Both are billed by your provider; checks do not guarantee accuracy.">Draft + review · 2 AI calls per reply</span> ·{" "}
+                  </>
+                ) : (
+                  <>
+                    <span title="Included replies are for a single mentor, while Sauce’s shared daily allowance is available.">Up to {FREE_REPLIES_PER_DAY} replies/day included</span> ·{" "}
+                    <a href="/workspace" className="text-muted underline underline-offset-4 hover:text-text">Workspace</a> ·{" "}
+                    <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Connect your AI</button> ·{" "}
+                  </>
+                )}
+                {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isAdaptyExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
+              </p>
+              {!callOpen && <SupportLink surface="chat" />}
+            </div>
             {!conn && <AssistantHandoff mentor={founder.slug} mode={mode} messages={messages} question={input} />}
           </div>
         </div>
