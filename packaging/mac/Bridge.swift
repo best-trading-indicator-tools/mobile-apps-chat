@@ -11,6 +11,7 @@ struct Assistant: Codable, Identifiable {
     let model: String?
     let capabilities: Capabilities?
     let issue: String?
+    let signIn: Bool?
     var id: String { provider }
     var name: String { Self.labels[provider] ?? provider }
     static let labels = ["openai": "Codex", "anthropic": "Claude Code", "grok": "Grok Build", "gemini": "Antigravity", "deepseek": "DeepSeek · Ollama"]
@@ -19,7 +20,7 @@ struct Assistant: Codable, Identifiable {
 private struct Event: Decodable {
     let type: String
     let agents: [Assistant]?
-    let provider, model, id, message, nonce: String?
+    let provider, model, id, message, nonce, state, url: String?
     let capabilities: Capabilities?
 }
 struct Approval {
@@ -37,6 +38,9 @@ final class Bridge: ObservableObject {
     @Published var failure: String?
     @Published var notice: String?
     @Published var approval: Approval?
+    @Published var signingIn: String?
+    @Published var signInLink: URL?
+    @Published var signInError: String?
     @Published var loginStatus = SMAppService.mainApp.status
     var showPanel: (() -> Void)?
     var onPair: (() -> Void)?
@@ -47,6 +51,7 @@ final class Bridge: ObservableObject {
     func start() {
         stop()
         failure = nil; notice = nil; ready = false; scanned = false; paired = nil; capabilities = nil; approval = nil
+        signingIn = nil; signInLink = nil; signInError = nil
         guard let resources = Bundle.main.resourceURL else { failure = "Missing app resources."; return }
         let proc = Process(), commands = Pipe(), events = Pipe()
         proc.executableURL = Bundle.main.bundleURL.appendingPathComponent("Contents/Helpers/node")
@@ -60,7 +65,7 @@ final class Bridge: ObservableObject {
         proc.terminationHandler = { [weak self] _ in
             DispatchQueue.main.async {
                 guard let self, self.requestID == id else { return }
-                self.ready = false; self.paired = nil; self.approval = nil
+                self.ready = false; self.paired = nil; self.approval = nil; self.signingIn = nil; self.signInLink = nil
                 if self.failure == nil { self.failure = "The local connection stopped. Start it again to reconnect." }
             }
         }
@@ -109,10 +114,44 @@ final class Bridge: ObservableObject {
         case "approval":
             if let id = event.id, let message = event.message { approval = Approval(id: id, message: message); showPanel?() }
         case "dismiss": if approval?.id == event.id { approval = nil }
+        case "signIn": receiveSignIn(event)
+        case "signInNeeded":
+            if let provider = event.provider, Assistant.labels[provider] != nil { select(provider) }
+            showPanel?()
         case "error": failure = event.message
         default: break
         }
     }
+    private func receiveSignIn(_ event: Event) {
+        switch event.state ?? "" {
+        case "started": signingIn = event.provider; signInLink = nil; signInError = nil
+        case "browser":
+            // Only the provider's own sign-in pages may be opened from here.
+            if let raw = event.url, let url = URL(string: raw), url.scheme == "https", let host = url.host,
+               ["claude.com", "claude.ai", "anthropic.com"].contains(where: { host == $0 || host.hasSuffix("." + $0) }) {
+                signInLink = url
+            }
+        case "hint": signInError = event.message
+        case "done": signingIn = nil; signInLink = nil; signInError = nil; scanned = false; showPanel?()
+        case "cancelled": signingIn = nil; signInLink = nil
+        default:
+            signingIn = nil; signInLink = nil
+            signInError = event.message ?? "Sign-in did not finish. Try again."
+            showPanel?()
+        }
+    }
+    func signIn() {
+        guard signingIn == nil else { return }
+        signingIn = selected; signInLink = nil; signInError = nil
+        send(["type": "signIn", "provider": selected])
+    }
+    func submitSignInCode(_ code: String) {
+        let trimmed = code.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty else { return }
+        signInError = nil
+        send(["type": "signInCode", "code": trimmed])
+    }
+    func cancelSignIn() { send(["type": "cancelSignIn"]) }
     func select(_ provider: String) { selected = provider; UserDefaults.standard.set(provider, forKey: "assistant") }
     func completeIntro() { onboarded = true; UserDefaults.standard.set(true, forKey: "introSeen") }
     func send(_ data: [String: Any]) {

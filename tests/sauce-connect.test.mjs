@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { Readable } from 'node:stream';
 import { EventEmitter } from 'node:events';
-import { mkdtemp, rm, writeFile } from 'node:fs/promises';
-import { join } from 'node:path';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { delimiter, join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { createCompanion, generate, localDeepSeek } from '../public/downloads/sauce-connect.mjs';
+import { createCompanion, generate, inspectAgent, localDeepSeek, signIn } from '../public/downloads/sauce-connect.mjs';
 
 const origin = 'https://gimmethesauce.com';
 function post(server, path, data, options = {}) {
@@ -251,4 +251,68 @@ test('the native app restores only an approved browser, persists before issuing 
   assert.equal(approvalCount,2);
   const broken=createCompanion({...options,onGrantChange:async()=>{throw new Error('Could not save');}});
   assert.equal((await post(broken,'/pair',{...pair,nonce:'user-opened'})).status,400);
+});
+
+const fakeClaude = `#!/usr/bin/env node
+const fs = require('node:fs'), path = require('node:path');
+const state = path.join(__dirname, 'signed-in');
+const args = process.argv.slice(2).join(' ');
+if (args === 'auth status') { console.log(JSON.stringify(fs.existsSync(state) ? {loggedIn:true,authMethod:'claude.ai'} : {loggedIn:false})); process.exit(0); }
+if (args !== 'auth login --claudeai') process.exit(2);
+fs.writeFileSync(path.join(__dirname, 'login-started'), '');
+console.log('Opening browser to sign in…');
+console.log("If the browser didn't open, visit: https://evil.example/phish https://claude.com/cai/oauth/authorize?code=true&state=abc");
+process.stdout.write('Paste code here if prompted > ');
+require('node:readline').createInterface({input:process.stdin}).once('line', line => {
+  if (line !== 'pasted-code#abc') process.exit(1);
+  fs.writeFileSync(state, '');
+  console.log('Login successful.');
+  process.exit(0);
+});
+`;
+async function withFakeClaude(run) {
+  const dir = await mkdtemp(join(tmpdir(),'sauce-test-claude-'));
+  const path = process.env.PATH;
+  try {
+    await writeFile(join(dir,'claude'), fakeClaude, {mode:0o700});
+    process.env.PATH = dir + delimiter + path;
+    await run(dir);
+  } finally { process.env.PATH = path; await rm(dir,{recursive:true,force:true}); }
+}
+test('a signed-out Claude Code offers the subscription sign-in, forwards only the Claude link and accepts a pasted code', () => withFakeClaude(async () => {
+  await assert.rejects(inspectAgent('anthropic',AbortSignal.timeout(5000)), error => error.signIn === true);
+  let linked;
+  const link = new Promise(resolve => { linked = resolve; });
+  const session = signIn('anthropic',AbortSignal.timeout(10000),linked);
+  assert.equal(await link,'https://claude.com/cai/oauth/authorize?code=true&state=abc');
+  assert.throws(() => session.submit('not a code'),/whole code/);
+  session.submit('pasted-code#abc');
+  const agent = await session.result;
+  assert.equal(agent.model,'Claude Code');
+  assert.equal((await inspectAgent('anthropic',AbortSignal.timeout(5000))).provider,'anthropic');
+}));
+test('signing in when Claude Code is already signed in starts no login', () => withFakeClaude(async dir => {
+  await writeFile(join(dir,'signed-in'),'');
+  assert.equal((await signIn('anthropic',AbortSignal.timeout(5000)).result).model,'Claude Code');
+  await assert.rejects(readFile(join(dir,'login-started')));
+}));
+test('cancelling Claude sign-in stops the login and keeps the account signed out', () => withFakeClaude(async () => {
+  const controller = new AbortController();
+  const session = signIn('anthropic',controller.signal,() => controller.abort());
+  await assert.rejects(session.result);
+  await assert.rejects(inspectAgent('anthropic',AbortSignal.timeout(5000)), error => error.signIn === true);
+}));
+test('pairing a signed-out Claude Code from the Mac app opens its sign-in instead of a terminal hint', async () => {
+  const needed = [];
+  const signedOut = Object.assign(new Error('Run claude auth login in your terminal.'), { signIn: true });
+  const server = createCompanion({ desktop: true, approve: async () => true, onSignInNeeded: provider => needed.push(provider), inspect: async () => { throw signedOut; } });
+  const result = await post(server,'/pair',{provider:'anthropic'});
+  assert.equal(result.status,400);
+  assert.match(result.error,/Sauce Connect window/);
+  assert.deepEqual(needed,['anthropic']);
+  const terminal = createCompanion({ approve: async () => true, inspect: async () => { throw signedOut; } });
+  assert.match((await post(terminal,'/pair',{provider:'anthropic'})).error,/claude auth login/);
+});
+test('sign-in is offered only for assistants whose CLI completes a browser login', async () => {
+  await assert.rejects(signIn('grok',AbortSignal.timeout(1000)).result,/own app or terminal/);
 });

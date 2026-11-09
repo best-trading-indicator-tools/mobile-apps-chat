@@ -4,7 +4,7 @@ import { randomBytes, randomUUID } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync, renameSync, rmSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
-import { createCompanion, inspectAgent } from './sauce-connect.mjs';
+import { createCompanion, inspectAgent, signIn } from './sauce-connect.mjs';
 
 const providers = ['openai', 'anthropic', 'grok', 'gemini', 'deepseek'];
 const home = homedir();
@@ -12,7 +12,7 @@ const directory = join(home, 'Library', 'Application Support', 'Sauce Connect');
 const grantFile = join(directory, 'pairing.json');
 const send = value => process.stdout.write(JSON.stringify(value) + '\n');
 const pending = new Map();
-let current, server, handoff;
+let current, server, handoff, login;
 function persist(next) {
   if (next) {
     mkdirSync(directory, {recursive:true,mode:0o700});
@@ -50,21 +50,36 @@ function approve(message, signal) {
     send({type:'approval', id, message});
   });
 }
-let scanning = false;
+let scanning = false, rescan = false;
 async function scan() {
-  if (scanning) return;
-  scanning = true;
+  // A scan requested mid-scan (for example, right after sign-in) runs once the current one ends.
+  if (scanning) { rescan = true; return; }
+  scanning = true; rescan = false;
   try {
     const agents = await Promise.all(providers.map(async provider => {
       try {
         const agent = await inspectAgent(provider, AbortSignal.timeout(5000));
         return {provider, model:agent.model, capabilities:agent.capabilities};
       } catch (error) {
-        return {provider, issue:error.message};
+        return {provider, issue:error.message, ...(error.signIn ? {signIn:true} : {})};
       }
     }));
     send({type:'assistants', agents});
-  } finally { scanning = false; }
+  } finally { scanning = false; if (rescan) void scan(); }
+}
+function startSignIn(provider) {
+  if (login) return;
+  const controller = new AbortController();
+  const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(600000)]);
+  const session = signIn(provider, signal, url => send({type:'signIn', provider, state:'browser', url}));
+  login = {provider, controller, session};
+  send({type:'signIn', provider, state:'started'});
+  session.result.then(() => send({type:'signIn', provider, state:'done'}), error => {
+    if (controller.signal.aborted) return send({type:'signIn', provider, state:'cancelled'});
+    const message = signal.aborted ? 'Sign-in timed out. Try again.'
+      : error.signIn ? 'Claude Code still isn’t signed in to a Claude subscription. Try again.' : error.message;
+    send({type:'signIn', provider, state:'failed', message});
+  }).finally(() => { login = undefined; void scan(); });
 }
 const lines = createInterface({input:process.stdin});
 lines.on('line', async line => {
@@ -76,6 +91,12 @@ lines.on('line', async line => {
       send({type:'handoff', provider:command.provider, nonce:handoff.nonce});
     }
     if (command.type === 'decision') pending.get(command.id)?.(command.allow === true);
+    if (command.type === 'signIn' && providers.includes(command.provider)) startSignIn(command.provider);
+    if (command.type === 'signInCode') {
+      try { login?.session.submit(command.code); }
+      catch (error) { send({type:'signIn', provider:login?.provider, state:'hint', message:error.message}); }
+    }
+    if (command.type === 'cancelSignIn') login?.controller.abort();
     if (command.type === 'disconnect') { handoff = undefined; await server?.revokePairing(); }
   } catch {send({type:'error',message:'Could not complete that action. Try again.'});}
 });
@@ -83,6 +104,7 @@ lines.on('line', async line => {
 process.env.PATH = [...new Set([process.env.PATH,join(home,'.local/bin'),join(home,'.antigravity/bin'),join(home,'.grok/bin'),
   '/opt/homebrew/bin','/usr/local/bin','/usr/bin','/bin'].filter(Boolean))].join(':');
 function shutdown() {
+  login?.controller.abort();
   server?.stopAgent();
   server?.closeAllConnections(); server?.close();
   process.exit(process.exitCode || 0);
@@ -91,6 +113,7 @@ lines.on('close',shutdown);
 process.on('SIGTERM',shutdown);
 await restore();
 server = createCompanion({desktop:true,port:48766,approve,restoredGrant:current,onGrantChange:persist,
+  onSignInNeeded: provider => { send({type:'signInNeeded', provider}); void scan(); },
   approvePair(data, agent, signal) {
     if (data.nonce === undefined) return approve('Pair gimmethesauce.com with ' + agent.model + ' on this Mac?', signal);
     if (!handoff || handoff.expires < Date.now() || handoff.provider !== agent.provider || data.nonce !== handoff.nonce) return false;

@@ -15,6 +15,10 @@ const programs = { openai: 'codex', anthropic: 'claude', grok: 'grok', gemini: '
 const loginHints = { openai: 'Run codex login and choose ChatGPT.', anthropic: 'Run claude auth login in your terminal.', grok: 'Run grok login.', gemini: 'Open agy and sign in with your Google account.' };
 const maxBytes = 512 * 1024;
 const fail = message => { throw new Error(message); };
+// The signed-in subscription login each CLI can complete in the user's browser.
+const logins = { anthropic: ['auth','login','--claudeai'] };
+const signInHosts = ['claude.com','claude.ai','anthropic.com'];
+const signedOut = provider => Object.assign(new Error(loginHints[provider]), { signIn: Object.hasOwn(logins, provider) });
 const formats = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/webp': 'webp' };
 function cleanAttachments(images = []) {
   if (!Array.isArray(images) || images.length > 100) fail('Too many images.');
@@ -109,13 +113,53 @@ export async function inspectAgent(provider, signal) {
   if (provider === 'openai') await codexAccount(binary, tmpdir(), signal);
   if (provider === 'anthropic') {
     let status;
-    try { status = JSON.parse(await run(binary, ['auth','status'], '', tmpdir(), signal)); } catch { fail(loginHints.anthropic); }
-    if (!status.loggedIn || !['claude.ai','oauth'].includes(status.authMethod)) fail(loginHints.anthropic);
+    try { status = JSON.parse(await run(binary, ['auth','status'], '', tmpdir(), signal)); } catch { throw signedOut('anthropic'); }
+    if (!status.loggedIn || !['claude.ai','oauth'].includes(status.authMethod)) throw signedOut('anthropic');
   }
   if (provider === 'grok' && process.env.XAI_API_KEY || provider === 'gemini' && (process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || process.env.GOOGLE_GENAI_USE_VERTEXAI || process.env.GOOGLE_APPLICATION_CREDENTIALS)) fail('Start Sauce Connect from a terminal using your account login without API billing environment variables.');
   // ACP agents announce their installed input modalities in the initialize response.
   const capabilities = ['grok','gemini'].includes(provider) ? await acpCapabilities(provider, binary, signal) : { images: true, web: true };
   return { provider, capabilities, model: { openai: 'Codex', anthropic: 'Claude Code', grok: 'Grok CLI', gemini: 'Antigravity' }[provider], binary };
+}
+
+// Runs the CLI's own subscription login. The CLI opens the browser and keeps the credentials;
+// Sauce only forwards the provider's sign-in link and an optional pasted code.
+export function signIn(provider, signal, onLink) {
+  let child;
+  const result = (async () => {
+    if (!Object.hasOwn(logins, provider)) fail('Sign in to this assistant in its own app or terminal.');
+    try { return await inspectAgent(provider, signal); } catch (error) { if (!error.signIn) throw error; }
+    const binary = await executable(provider);
+    await new Promise((done, reject) => {
+      child = spawn(binary, logins[provider], { cwd: tmpdir(), shell: false, windowsHide: true, stdio: ['pipe','pipe','pipe'], signal, killSignal: 'SIGTERM' });
+      let output = '', linked = false;
+      const read = part => {
+        output = (output + part).slice(-16384);
+        if (linked) return;
+        for (const [raw] of output.matchAll(/https:\/\/[^\s"'<>]+/g)) {
+          let url;
+          try { url = new URL(raw); } catch { continue; }
+          if (!signInHosts.some(host => url.hostname === host || url.hostname.endsWith('.' + host))) continue;
+          linked = true; onLink?.(url.href); return;
+        }
+      };
+      child.stdout.setEncoding('utf8').on('data', read);
+      child.stderr.setEncoding('utf8').on('data', read);
+      child.stdin.on('error', () => {});
+      child.on('error', reject);
+      // CLI output can contain account details. Report only the outcome.
+      child.on('close', code => code === 0 ? done() : reject(new Error('Sign-in did not finish. Try again.')));
+    });
+    return await inspectAgent(provider, signal);
+  })();
+  return {
+    result,
+    submit(code) {
+      if (typeof code !== 'string' || !/^[\x21-\x7e]{6,2048}$/.test(code)) fail('Paste the whole code from the sign-in page.');
+      if (!child?.stdin.writable) fail('Start signing in first.');
+      child.stdin.write(code + '\n');
+    },
+  };
 }
 
 export async function generate(agent, prompt, signal, { images = [], webMode = 'off' } = {}) {
@@ -245,7 +289,7 @@ async function readJson(req) {
 }
 
 export function createCompanion({ origin = SITE, port = PORT, approve, inspect = inspectAgent, reply = generate,
-  restoredGrant, onGrantChange, approvePair, desktop = false }) {
+  restoredGrant, onGrantChange, approvePair, onSignInNeeded, desktop = false }) {
   const grants = new Map();
   if (restoredGrant) grants.set(restoredGrant.token, restoredGrant.agent);
   let busy = false, activeRequest;
@@ -275,7 +319,12 @@ export function createCompanion({ origin = SITE, port = PORT, approve, inspect =
       const data = await readJson(req);
       if (req.url === '/pair') {
         if (!Object.hasOwn(programs, data.provider) && data.provider !== 'deepseek') fail('Choose a supported assistant.');
-        const next = await inspect(data.provider, signal);
+        const next = await inspect(data.provider, signal).catch(error => {
+          // The Mac app can run the provider's own login, so point the user there instead of a terminal.
+          if (!error.signIn || !onSignInNeeded) throw error;
+          onSignInNeeded(data.provider);
+          return fail('Sign in from the Sauce Connect window on this Mac, then pair again.');
+        });
         const allowed = approvePair ? await approvePair(data, next, signal) : await approve('Pair ' + origin + ' with ' + next.model + ' on this computer?', signal);
         if (!allowed) return json(403, { error: 'Pairing declined on this computer.' });
         const token = randomBytes(32).toString('hex');
