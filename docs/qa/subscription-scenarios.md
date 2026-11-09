@@ -4,13 +4,13 @@ Run these in order. The browser workflow uses an isolated profile, zero provider
 
 | Case | Action | Acceptance |
 |---|---|---|
-| 6 | Start at the homepage, download the Mac preview and install it. Pair Codex from a clean browser, ask Jesse about 14 of 40 returning, reload and ask for the percentage. | Verify Developer ID, first-launch policy and native approval separately. Jesse returns 35% after reload without a Sauce API key. |
+| 6 | Download and install the notarized Mac release. If none exists, use the terminal connector. Pair Codex from a clean browser, ask Jesse about 14 of 40 returning, reload and ask for the percentage. | Verify Developer ID, first-launch policy and native approval separately. Jesse returns 35% after reload without a Sauce API key. |
 | 7 | Use all three included turns in a single-mentor workout chat. Type a fourth question, open pairing from that composer, pair, and reload. | The thread, mentor, product and draft survive. No fourth turn appears until Send. Only the first three calls use the included route. |
 | 8 | Quit Sauce Connect while Rahul answers. Reopen it and choose Try again on the failed reply. | The retry uses the original message and mentor. Exactly one question and one finished answer remain. |
 | 9 | Quit the app before disconnecting from the browser. Reload, reopen Sauce Connect, then retry disconnecting. | Immediately stop sending through this grant. Show pending across reload. Clear it after the connector confirms revocation or rejects the stale grant. Probe the revoked token for HTTP 401. |
 | 10 | Upload the six-second silent fixture and ask for the three labels in chronological order. | The reviewed subscription answer reads KITE 47, PLUM 82 and CEDAR 19. The prompt, filename and soundtrack contain none of the answers. The browser regression also checks that both agent passes receive distinct sampled images. |
 
-Fixture: `tests/fixtures/subscription-review.mp4`. Each label occupies two seconds. The CI reporter saves per-case results and failure screenshots in the conversation workflow artifact. The Mac installer workflow downloads from the public site and checks signature, team, architecture and Gatekeeper assessment. A preview can pass signature verification and still lack an Apple notarization ticket.
+Fixture: `tests/fixtures/subscription-review.mp4`. Each label occupies two seconds. The CI reporter saves per-case results and failure screenshots in the conversation workflow artifact. The Mac installer workflow downloads from the public site and checks signature, team, architecture, the stapled notarization ticket and Gatekeeper assessment. The site no longer offers unnotarized previews; Apple revoked the Developer ID over one on 9 November 2026.
 
 ## Live test log · 8 November 2026
 

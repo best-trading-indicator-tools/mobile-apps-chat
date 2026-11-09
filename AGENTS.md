@@ -40,6 +40,11 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 - Retry through `gh workflow run knowledge-index.yml --ref main`, then wait for the run. Keep the $10 monthly budget, pricing expiry and evidence checks intact. Never raise the cap or repeatedly retry a blocked provider call automatically.
 - Do not force-push or promote a workflow build after `main` has advanced. Re-run against the current main revision if its concurrency guard stops publication.
 
+## Mac app distribution
+
+- Distribute Sauce Connect for Mac only after Apple notarizes it and the stapled build passes Gatekeeper. Never publish, link or stage a Developer ID–signed build that isn't notarized, even while notarization is pending. Never tell users to bypass Gatekeeper.
+- Apple revoked the Developer ID and disabled the membership on 9 November 2026 after an unnotarized preview was distributed. See `packaging/mac/README.md`. Don't sign or publish with the revoked certificate.
+
 ## MCP and skill feature parity
 
 - For every feature, check the website, MCP and portable skill together. Reuse canonical persona, research, mode and team data. If a feature depends on browser storage or the host assistant's tools, record that boundary in `get_capabilities` rather than promising unsupported access.

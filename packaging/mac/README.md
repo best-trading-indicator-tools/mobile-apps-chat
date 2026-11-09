@@ -10,9 +10,9 @@ Use the official, standalone arm64 Node distribution (22 or later) and Xcode Com
 
 For a standalone download, use the Jennifer Attias Developer ID Application identity and notarize the app in Xcode Organizer or with the build script. After Apple accepts it, export the notarized app and create the release archive with `ditto -c -k --norsrc --noextattr --keepParent "Sauce Connect.app" SauceConnect-macOS.zip`. Verify that the ticket survives extraction before release. Attach the ZIP to the private `mac-connect-<build>` release. Run **Publish notarized Sauce Connect** on main and select **Standalone download without Sparkle automatic updates**. This build offers manual downloads. Once a Sparkle update channel is published, every later release must carry a valid archive signature.
 
-### Preview while Apple notarizes
+### Notarized builds only
 
-The site can offer a Developer ID–signed preview that is not notarized yet. Build it with `SAUCE_PREVIEW=1`, the Developer ID identity, an increasing `SAUCE_BUILD` and `SAUCE_VERSION`. Attach `build/mac/SauceConnect-macOS.zip` to a private release named `mac-preview-<build>`, then run **Verify and stage the signed Mac preview** on main with that tag and the ZIP's SHA-256. The workflow checks the team, bundle identifier, version and build, strips Finder metadata, stores the archive under its own SHA-256 and updates `sauce-connect/mac/preview.json`. The download route reads that pointer, so the new preview is live without a deployment. Gatekeeper still blocks an unnotarized preview until the user allows it in System Settings → Privacy & Security.
+Never distribute a Developer ID–signed build that Apple has not notarized. Don't offer it while notarization is pending, and never ask users to bypass Gatekeeper. On 9 November 2026 Apple revoked the Developer ID certificate and disabled the membership after an unnotarized preview was offered on the website. The preview path, its staging workflow and the hourly notarization finisher have been removed. Builds signed with the revoked certificate can't be published. A new release needs reinstated membership, a new Developer ID certificate and an accepted notarization. Wait for Apple to accept it, even if review takes longer than expected.
 
 ### Sparkle updates
 

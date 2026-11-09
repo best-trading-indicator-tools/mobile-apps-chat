@@ -24,8 +24,8 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
   const [revoking, setRevoking] = useState(false);
   const [help, setHelp] = useState(false);
   const [mac, setMac] = useState(false);
-  const [download, setDownload] = useState<'download' | 'preview' | null>(null);
-  const [olderRelease, setOlderRelease] = useState(false);
+  // Only a notarized release is ever offered for download.
+  const [download, setDownload] = useState(false);
   const action = useRef<AbortController | null>(null);
   const readyAction = useRef(onReady);
   useEffect(() => { readyAction.current = onReady; }, [onReady]);
@@ -52,8 +52,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
     if (isMac) void fetch('/api/connect/mac', { signal: abort.signal }).then(r => r.ok ? r.json() : null)
       .then(info => {
         if (abort.signal.aborted) return;
-        setDownload(info?.preview === true ? 'preview' : info?.available === true ? 'download' : null);
-        setOlderRelease(info?.preview === true && info?.available === true);
+        setDownload(info?.available === true);
       }).catch(() => {});
     // The native app opens this origin after an explicit Connect click. Consume the
     // single-use proof once, before it can be saved in browser history or copied.
@@ -97,17 +96,15 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
       <p className="mt-2 text-sm leading-relaxed text-muted">Use the assistant already signed in on your computer for mentor chats and calls.</p>
       <div className="mt-4"><p className="mb-1.5 text-xs text-muted">Assistant</p><ChoicePicker field value={selected} options={choices} label="Computer assistant" title="Choose an assistant" disabled={working} onChange={id => { setSelected(id); setError(''); }} /></div>
       {mac && <div className="mt-4 flex flex-wrap items-center gap-3">
-        {download && <a download href={'/api/connect/mac?file=' + download} className="rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white">{download === 'preview' ? 'Download Mac preview' : 'Download for Mac'}</a>}
-        {olderRelease && <a download href="/api/connect/mac?file=download" className="text-sm text-muted underline underline-offset-4">Get the notarized release</a>}
+        {download && <a download href="/api/connect/mac?file=download" className="rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white">Download for Mac</a>}
         <a href={`sauce-connect://open?assistant=${selected}`} className="rounded-xl border border-line-strong px-4 py-2.5 text-sm font-medium text-text hover:bg-panel-strong">Open installed Mac app ↗</a>
         <button type="button" disabled={working} onClick={() => void connect(selected, undefined, 'mac')} className="rounded-xl border border-line-strong px-4 py-2.5 text-sm font-medium text-text disabled:opacity-60">{working ? 'Connecting…' : 'Pair this browser'}</button>
       </div>}
       {mac && working && <p role="status" className="mt-2 text-xs text-muted">Approve the pairing request in Sauce Connect on this Mac.</p>}
-      {mac && <p className="mt-2 text-xs text-muted">{download === 'preview'
-        ? 'Apple silicon · macOS 14 or later. Apple notarization is pending. macOS may block this preview from opening.'
-        : download ? 'Apple silicon · macOS 14 or later. Open the app, choose your assistant and approve the connection.'
-        : 'For Macs with Sauce Connect installed. The public installer will appear here once available.'}</p>}
-      <details className="mt-4 text-sm text-muted" open={!mac || undefined}>
+      {mac && <p className="mt-2 text-xs text-muted">{download
+        ? 'Apple silicon · macOS 14 or later. Open the app, choose your assistant and approve the connection.'
+        : 'The Mac app isn’t available yet. Use Terminal setup below.'}</p>}
+      <details className="mt-4 text-sm text-muted" open={!mac || !download || undefined}>
         <summary className="w-fit cursor-pointer font-medium text-text">{mac ? 'Terminal setup' : 'Set up Sauce Connect'}</summary>
         <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed">
           <li><a href={info.install} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Set up {info.app}</a>. {info.setup}</li>

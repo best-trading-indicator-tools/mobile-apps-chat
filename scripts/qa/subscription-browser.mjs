@@ -136,9 +136,8 @@ export function subscriptionCases(scenario) {
   scenario('subscription 6 - clean Mac pairing, Jesse reply and reload with no key',async s=>{
     await s.page.goto(origin);
     if (s.page.viewportSize().width >= 640) await s.button('Skip for now').click();
-    const download=s.page.getByRole('link',{name:/Download Sauce Connect for Mac/});
-    assert.equal(await download.getAttribute('href'),'/api/connect/mac?file=preview');
-    assert.notEqual(await download.getAttribute('download'),null);
+    // The site never links an unnotarized Mac preview.
+    assert.equal(await s.page.locator('a[href*="file=preview"]').count(),0);
     await s.page.getByRole('link',{name:/Use Sauce in your AI/}).click();
     await s.pair(); await s.chat();
     s.setAnswer('Ask what brought them back.');
