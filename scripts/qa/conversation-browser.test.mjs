@@ -332,6 +332,24 @@ for (const spec of specs)
         }
       });
     }
+    scenario('resizing the conversation keeps the first reply in view', async (s) => {
+      await s.send('Jesse, what should I check first?', [host]);
+      const draft = 'Which acquisition channel should our team try next, and how would we measure it?';
+      await s.composer.fill(draft);
+      for (const viewport of [{ width: spec.viewport.width - 90, height: spec.viewport.height - 140 }, spec.viewport]) {
+        await s.page.setViewportSize(viewport);
+        // Allow the browser to deliver size notifications and paint the updated layout.
+        await s.page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+        await s.page.waitForFunction(() => {
+          const region = document.querySelector('[aria-label="Conversation messages"]');
+          const reply = region?.querySelector('[data-chat-role="assistant"]');
+          const input = document.querySelector('textarea[aria-label="Your message"]');
+          return reply && input && input.clientHeight >= Math.min(input.scrollHeight, 200) - 1 &&
+            Math.abs(reply.getBoundingClientRect().top - region.getBoundingClientRect().top - 24) <= 1;
+        });
+      }
+      assert.equal(await s.composer.inputValue(), draft);
+    });
     scenario(
       'default team, named thank-you, explicit pair, then an unaddressed acknowledgment',
       async (s) => {

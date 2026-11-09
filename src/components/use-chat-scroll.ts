@@ -71,10 +71,22 @@ export function useChatScroll(messages: readonly unknown[], error: string | null
     target.focus({ preventScroll: true });
   }, [linkedReply, beginReply, position]);
   useLayoutEffect(() => {
-    const observer = new ResizeObserver(position);
+    // Positioning changes the reply spacer inside the observed content.
+    // Apply that layout change after the browser finishes delivering resize events.
+    let frame: number | null = null;
+    const observer = new ResizeObserver(() => {
+      if (frame !== null) return;
+      frame = requestAnimationFrame(() => {
+        frame = null;
+        position();
+      });
+    });
     if (scrollRef.current) observer.observe(scrollRef.current);
     if (contentRef.current) observer.observe(contentRef.current);
-    return () => observer.disconnect();
+    return () => {
+      observer.disconnect();
+      if (frame !== null) cancelAnimationFrame(frame);
+    };
   }, [position]);
 
   const onScroll = (event: UIEvent<HTMLDivElement>) => {

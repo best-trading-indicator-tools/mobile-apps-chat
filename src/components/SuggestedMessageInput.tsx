@@ -74,10 +74,17 @@ export function SuggestedMessageInput({
       input.setSelectionRange(value.length, value.length);
     }
     let width = box.clientWidth;
+    let frame: number | null = null;
     const observer = new ResizeObserver(() => {
       if (box.clientWidth !== width) {
         width = box.clientWidth;
-        resize();
+        // Changing the input height also changes the observed surface.
+        if (frame === null) {
+          frame = requestAnimationFrame(() => {
+            frame = null;
+            resize();
+          });
+        }
       }
     });
     observer.observe(box);
@@ -88,6 +95,7 @@ export function SuggestedMessageInput({
     return () => {
       active = false;
       observer.disconnect();
+      if (frame !== null) cancelAnimationFrame(frame);
     };
   }, [value, suggestion, inputRef]);
 
