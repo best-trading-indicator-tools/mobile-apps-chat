@@ -16,8 +16,9 @@ const loginHints = { openai: 'Run codex login and choose ChatGPT.', anthropic: '
 const maxBytes = 512 * 1024;
 const fail = message => { throw new Error(message); };
 // The signed-in subscription login each CLI can complete in the user's browser.
-const logins = { anthropic: ['auth','login','--claudeai'] };
-const signInHosts = ['claude.com','claude.ai','anthropic.com'];
+// Antigravity has no login subcommand; its ACP server signs in with the personal Google account method.
+const logins = { anthropic: ['auth','login','--claudeai'], grok: ['login'], gemini: 'acp' };
+const signInHosts = { anthropic: ['claude.com','claude.ai','anthropic.com'], grok: ['x.ai','grok.com'], gemini: ['google.com'] };
 const signedOut = provider => Object.assign(new Error(loginHints[provider]), { signIn: Object.hasOwn(logins, provider) });
 const formats = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/webp': 'webp' };
 function cleanAttachments(images = []) {
@@ -130,19 +131,20 @@ export function signIn(provider, signal, onLink) {
     if (!Object.hasOwn(logins, provider)) fail('Sign in to this assistant in its own app or terminal.');
     try { return await inspectAgent(provider, signal); } catch (error) { if (!error.signIn) throw error; }
     const binary = await executable(provider);
-    await new Promise((done, reject) => {
+    let output = '', linked = false;
+    const read = part => {
+      output = (output + part).slice(-16384);
+      if (linked) return;
+      for (const [raw] of output.matchAll(/https:\/\/[^\s"'<>]+/g)) {
+        let url;
+        try { url = new URL(raw); } catch { continue; }
+        if (!signInHosts[provider].some(host => url.hostname === host || url.hostname.endsWith('.' + host))) continue;
+        linked = true; onLink?.(url.href); return;
+      }
+    };
+    if (logins[provider] === 'acp') await acpSignIn(binary, signal, read);
+    else await new Promise((done, reject) => {
       child = spawn(binary, logins[provider], { cwd: tmpdir(), shell: false, windowsHide: true, stdio: ['pipe','pipe','pipe'], signal, killSignal: 'SIGTERM' });
-      let output = '', linked = false;
-      const read = part => {
-        output = (output + part).slice(-16384);
-        if (linked) return;
-        for (const [raw] of output.matchAll(/https:\/\/[^\s"'<>]+/g)) {
-          let url;
-          try { url = new URL(raw); } catch { continue; }
-          if (!signInHosts.some(host => url.hostname === host || url.hostname.endsWith('.' + host))) continue;
-          linked = true; onLink?.(url.href); return;
-        }
-      };
       child.stdout.setEncoding('utf8').on('data', read);
       child.stderr.setEncoding('utf8').on('data', read);
       child.stdin.on('error', () => {});
@@ -222,12 +224,41 @@ Use supplied evidence and any permitted public search.
   } finally { await rm(cwd, { recursive: true, force: true }); }
 }
 
+function acpSignIn(binary, signal, read) {
+  return new Promise((done, reject) => {
+    const child = spawn(binary, ['acp'], { cwd: tmpdir(), signal, killSignal: 'SIGTERM', windowsHide: true, stdio: ['pipe','pipe','pipe'] });
+    let buffer = '';
+    const send = message => child.stdin.write(JSON.stringify({ jsonrpc: '2.0', ...message }) + '\n');
+    const end = error => { if (error) reject(error); else done(); child.kill('SIGTERM'); };
+    child.on('error', reject); child.stdin.on('error', () => {});
+    child.stderr.setEncoding('utf8').on('data', read);
+    child.on('close', () => reject(new Error('Sign-in did not finish. Try again.')));
+    child.stdout.setEncoding('utf8').on('data', part => {
+      buffer = (buffer + part).slice(-maxBytes);
+      let index;
+      while ((index = buffer.indexOf('\n')) !== -1) {
+        const line = buffer.slice(0, index); buffer = buffer.slice(index + 1);
+        let msg;
+        try { msg = JSON.parse(line); } catch { read(line); continue; }
+        if (msg.method && msg.id != null) send({ id: msg.id, error: { code: -32601, message: 'Unsupported client capability' } });
+        else if (msg.id === 1) {
+          const method = msg.result?.authMethods?.find(option => option.id === 'oauth-personal');
+          if (!method) { end(new Error('Open agy in Terminal and sign in with your Google account.')); return; }
+          send({ id: 5, method: 'authenticate', params: { methodId: method.id } });
+        } else if (msg.id === 5) end(msg.error ? new Error('Google sign-in did not finish. Try again.') : undefined);
+      }
+    });
+    send({ id: 1, method: 'initialize', params: { protocolVersion: 1, clientCapabilities: {}, clientInfo: { name: 'sauce-connect', version: '1' } } });
+  });
+}
+
 async function acpCapabilities(provider, binary, signal) {
   const cwd = await mkdtemp(join(tmpdir(), 'sauce-probe-'));
   try {
     return await acpReply(provider, binary, '', cwd, signal, [], false, true);
   } catch (error) {
     signal.throwIfAborted();
+    if (error.signIn) throw error;
     if (provider === 'gemini') return { images: false, web: true }; // Older versions still accept headless text.
     throw error;
   } finally { await rm(cwd, { recursive: true, force: true }); }
@@ -238,7 +269,7 @@ function acpReply(provider, binary, prompt, cwd, signal, images, search, probe =
     const args = provider === 'gemini' ? ['acp','--sandbox',...(probe ? [] : ['--agent','sauce-mentor'])]
       : ['--no-auto-update','--tools','','--no-subagents','--no-memory',...(search ? [] : ['--disable-web-search']),'agent','stdio'];
     const child = spawn(binary, args, { cwd, signal, killSignal: 'SIGKILL', stdio: ['pipe','pipe','ignore'] });
-    let buffer = '', answer = '', session, finishing, complete = false;
+    let buffer = '', answer = '', session, finishing, complete = false, probed;
     const send = message => child.stdin.write(JSON.stringify({ jsonrpc: '2.0', ...message }) + '\n');
     const stop = error => { clearTimeout(finishing); reject(error); child.kill('SIGKILL'); };
     const finish = () => { clearTimeout(finishing); finishing = setTimeout(() => { done(answer.trim()); child.kill('SIGKILL'); }, 250); };
@@ -260,15 +291,22 @@ function acpReply(provider, binary, prompt, cwd, signal, images, search, probe =
             if (u.sessionUpdate === 'agent_message_chunk' && u.content.type === 'text') answer += u.content.text;
             if (answer.length > maxBytes) fail('Agent output exceeded the response limit.');
             if (complete) finish();
-          } else if (msg.error) fail('The agent could not complete this turn. ' + loginHints[provider]);
-          else if (msg.id === 1) {
+          } else if (msg.error) {
+            // A rejected cached login or an unauthenticated session means the account needs to sign in.
+            if (msg.id === 4 || msg.id === 2 && /auth|sign|log ?in|credential|token/i.test(msg.error.message || '')) throw signedOut(provider);
+            fail('The agent could not complete this turn. ' + loginHints[provider]);
+          } else if (msg.id === 1) {
             const acceptsImages = msg.result.agentCapabilities?.promptCapabilities?.image === true;
-            if (probe) { done({ images: acceptsImages, web: true }); child.kill('SIGKILL'); return; }
+            // The probe also checks the login, so a signed-out assistant can offer its sign-in.
+            if (probe) probed = { images: acceptsImages, web: true };
             if (images.length && !acceptsImages) fail('The agent no longer accepts images. Pair it again.');
             if (provider === 'gemini') { send({ id: 2, method: 'session/new', params: { cwd, mcpServers: [] } }); continue; }
-            if (!msg.result.authMethods?.some(method => method.id === 'cached_token')) fail(loginHints.grok);
+            if (!msg.result.authMethods?.some(method => method.id === 'cached_token')) throw signedOut('grok');
             send({ id: 4, method: 'authenticate', params: { methodId: 'cached_token', _meta: { headless: true } } });
-          } else if (msg.id === 4) send({ id: 2, method: 'session/new', params: { cwd, mcpServers: [] } });
+          } else if (msg.id === 4) {
+            if (probe) { done(probed); child.kill('SIGKILL'); return; }
+            send({ id: 2, method: 'session/new', params: { cwd, mcpServers: [] } });
+          } else if (msg.id === 2 && probe) { done(probed); child.kill('SIGKILL'); return; }
           else if (msg.id === 2) { session = msg.result.sessionId; send({ id: 3, method: 'session/prompt', params: { sessionId: session, prompt: [{ type: 'text', text: prompt }, ...images.map(({mime,data}) => ({type:'image',mimeType:mime,data}))] } }); }
           else if (msg.id === 3) {
             if (msg.result.stopReason !== 'end_turn') fail('The agent stopped before finishing the answer.');

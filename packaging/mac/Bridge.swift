@@ -15,6 +15,8 @@ struct Assistant: Codable, Identifiable {
     var id: String { provider }
     var name: String { Self.labels[provider] ?? provider }
     static let labels = ["openai": "Codex", "anthropic": "Claude Code", "grok": "Grok Build", "gemini": "Antigravity", "deepseek": "DeepSeek · Ollama"]
+    static let accounts = ["anthropic": "Claude", "grok": "Grok", "gemini": "Google", "openai": "ChatGPT"]
+    static let signInHosts = ["anthropic": ["claude.com", "claude.ai", "anthropic.com"], "grok": ["x.ai", "grok.com"], "gemini": ["google.com"]]
     static let setup = ["openai": "https://developers.openai.com/codex/cli/", "anthropic": "https://code.claude.com/docs/en/setup", "grok": "https://docs.x.ai/build/overview", "gemini": "https://antigravity.google/docs/install", "deepseek": "https://ollama.com/download"]
 }
 private struct Event: Decodable {
@@ -132,7 +134,8 @@ final class Bridge: ObservableObject {
         case "browser":
             // Only the provider's own sign-in pages may be opened from here.
             if let raw = event.url, let url = URL(string: raw), url.scheme == "https", let host = url.host,
-               ["claude.com", "claude.ai", "anthropic.com"].contains(where: { host == $0 || host.hasSuffix("." + $0) }) {
+               let provider = event.provider, let hosts = Assistant.signInHosts[provider],
+               hosts.contains(where: { host == $0 || host.hasSuffix("." + $0) }) {
                 signInLink = url
             }
         case "hint": signInError = event.message

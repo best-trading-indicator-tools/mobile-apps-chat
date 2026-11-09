@@ -95,7 +95,7 @@ function startSignIn(provider) {
   session.result.then(() => send({type:'signIn', provider, state:'done'}), error => {
     if (controller.signal.aborted) return send({type:'signIn', provider, state:'cancelled'});
     const message = signal.aborted ? 'Sign-in timed out. Try again.'
-      : error.signIn ? 'Claude Code still isn’t signed in to a Claude subscription. Try again.' : error.message;
+      : error.signIn ? ({anthropic:'Claude Code', grok:'Grok', gemini:'Antigravity'}[provider] ?? 'The assistant') + ' still isn’t signed in. Try again.' : error.message;
     send({type:'signIn', provider, state:'failed', message});
   }).finally(() => { login = undefined; void scan(); });
 }

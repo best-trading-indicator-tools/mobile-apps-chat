@@ -109,14 +109,18 @@ struct Panel: View {
             }.font(.system(size:12))
         }
     }
+    private var account: String { Assistant.accounts[bridge.selected] ?? "your account" }
     private var signingIn: some View {
         VStack(alignment:.leading,spacing:10) {
             HStack(spacing:8) {
                 ProgressView().controlSize(.small)
-                Text("Finish signing in to Claude in your browser.").font(.system(size:13,weight:.medium))
+                Text("Finish signing in to \(account) in your browser.").font(.system(size:13,weight:.medium))
             }
             if let link = bridge.signInLink {
                 Link("Browser didn’t open? Open the sign-in page ↗",destination:link).font(.system(size:12))
+            }
+            // Only Claude Code accepts a pasted code; the other CLIs finish in the browser.
+            if bridge.signInLink != nil && bridge.signingIn == "anthropic" {
                 Text("If the page shows a code, paste it here.").font(.system(size:12)).foregroundColor(Ink.muted)
                 HStack(spacing:8) {
                     TextField("Sign-in code",text:$signInCode).textFieldStyle(.roundedBorder).font(.system(size:12))
@@ -209,12 +213,12 @@ struct Panel: View {
                     .font(.system(size:12)).foregroundColor(Ink.muted).fixedSize(horizontal:false,vertical:true)
                 Button("Connect " + (Assistant.labels[bridge.selected] ?? "assistant")) { bridge.openSauce(connect:true) }.buttonStyle(MainAction())
             } else if bridge.chosen?.signIn == true {
-                Text("Claude Code is installed but signed out. Sign in with the Claude account you pay for. Sauce uses your subscription, not an API key.")
+                Text("\(Assistant.labels[bridge.selected] ?? "This assistant") is installed but signed out. Sign in with the \(account) account you pay for. Sauce uses your subscription, not an API key.")
                     .font(.system(size:12)).foregroundColor(Ink.muted).fixedSize(horizontal:false,vertical:true)
                 if let error = bridge.signInError {
                     Text(error).font(.system(size:12)).foregroundColor(Ink.orange).fixedSize(horizontal:false,vertical:true)
                 }
-                Button("Sign in to Claude") { signInCode = ""; bridge.signIn() }.buttonStyle(MainAction())
+                Button("Sign in to \(account)") { signInCode = ""; bridge.signIn() }.buttonStyle(MainAction())
                 HStack { Spacer(); Button("Check again") { bridge.scan() }.buttonStyle(.link) }.font(.system(size:12))
             } else {
                 Text(bridge.chosen?.issue ?? "Install this assistant and sign in, then check again.").font(.system(size:12)).foregroundColor(Ink.muted)

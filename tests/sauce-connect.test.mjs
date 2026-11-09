@@ -327,5 +327,42 @@ test('the Mac app decides Claude reply approval, so a timed allow skips the prom
   assert.equal(calls,2);
 });
 test('sign-in is offered only for assistants whose CLI completes a browser login', async () => {
-  await assert.rejects(signIn('grok',AbortSignal.timeout(1000)).result,/own app or terminal/);
+  await assert.rejects(signIn('openai',AbortSignal.timeout(1000)).result,/own app or terminal/);
 });
+
+// ACP fixtures: the cached login fails (Grok) or a new session needs auth (Antigravity) until sign-in writes the marker.
+const acpAgent = `
+const fs=require('node:fs'),path=require('node:path'),state=path.join(__dirname,'signed-in');
+const send=v=>console.log(JSON.stringify({jsonrpc:'2.0',...v}));
+require('node:readline').createInterface({input:process.stdin}).on('line',line=>{
+  const m=JSON.parse(line);
+  if(m.method==='initialize') send({id:m.id,result:{agentCapabilities:{promptCapabilities:{image:true}},authMethods:[{id:'cached_token'},{id:'oauth-personal'}]}});
+  if(m.method==='authenticate'&&m.params.methodId==='cached_token') send(fs.existsSync(state)?{id:m.id,result:{}}:{id:m.id,error:{code:-32000,message:'Not logged in'}});
+  if(m.method==='authenticate'&&m.params.methodId==='oauth-personal'){console.error('Open https://evil.example/x or https://accounts.google.com/o/oauth2/auth?client_id=agy');setTimeout(()=>{fs.writeFileSync(state,'');send({id:m.id,result:{}});},50);}
+  if(m.method==='session/new') send(fs.existsSync(state)?{id:m.id,result:{sessionId:'s'}}:{id:m.id,error:{code:-32000,message:'Authentication required'}});
+});`;
+async function withAgent(name, script, run) {
+  const dir = await mkdtemp(join(tmpdir(),'sauce-test-' + name + '-'));
+  const path = process.env.PATH;
+  try {
+    await writeFile(join(dir,name), '#!/usr/bin/env node\n' + script, {mode:0o700});
+    process.env.PATH = dir + delimiter + path;
+    await run(dir);
+  } finally { process.env.PATH = path; await rm(dir,{recursive:true,force:true}); }
+}
+test('a signed-out Grok offers sign-in, runs grok login and then passes the cached-login check', () => withAgent('grok', `
+if (process.argv[2] === 'login') { console.log('Visit https://accounts.x.ai/device?code=ABCD'); require('node:fs').writeFileSync(require('node:path').join(__dirname,'signed-in'),''); process.exit(0); }
+` + acpAgent, async () => {
+  await assert.rejects(inspectAgent('grok',AbortSignal.timeout(5000)), error => error.signIn === true);
+  const links = [];
+  const agent = await signIn('grok',AbortSignal.timeout(5000),url => links.push(url)).result;
+  assert.deepEqual(links,['https://accounts.x.ai/device?code=ABCD']);
+  assert.deepEqual(agent.capabilities,{images:true,web:true});
+}));
+test('a signed-out Antigravity signs in through its ACP personal Google account method', () => withAgent('agy', acpAgent, async () => {
+  await assert.rejects(inspectAgent('gemini',AbortSignal.timeout(5000)), error => error.signIn === true);
+  const links = [];
+  const agent = await signIn('gemini',AbortSignal.timeout(5000),url => links.push(url)).result;
+  assert.deepEqual(links,['https://accounts.google.com/o/oauth2/auth?client_id=agy']);
+  assert.equal(agent.model,'Antigravity');
+}));
