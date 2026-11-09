@@ -47,6 +47,78 @@
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "f4f22483edc82bd7",
+      "url": "https://37signals.com/podcast/competing-with-giants",
+      "title": "Competing with giants, the end of SaaS & other listener questions — REWORK",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jason Fried says small builders should not frame themselves as trying to beat Apple or Google directly; instead, they should define their own customers, build something distinct, and get early paying customers. On AI and SaaS, he argues most businesses still will not want to build or maintain bespoke software, especially when existing subscriptions are low-cost, but he allows that change is still coming. On personal social media, he says he does not think in terms of a “personal brand” and recommends posting as yourself without overengineering the message or using formulaic engagement tactics.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Source is a public transcript page; no audio/video was watched. Evidence is limited to Jason Fried’s attributed remarks on this page. No revenue claim was present in the supplied text.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-08-19",
+      "topics": [
+        "competition",
+        "SaaS",
+        "AI agents",
+        "distribution",
+        "personal social media",
+        "Basecamp"
+      ]
+    },
+    {
+      "id": "f3b83d42d23b3458",
+      "url": "https://37signals.com/podcast/one-way-doors",
+      "title": "One-way Doors — REWORK",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jason Fried says 37signals usually makes business decisions quickly, often in about five minutes, and avoids long pros-and-cons sessions. He describes most choices as reversible, so the company prefers to keep moving and adjust based on what happens next. He also says some decisions have not panned out, but he does not dwell on them or do postmortems, instead learning while moving forward. He treats truly consequential cases as exceptions, such as the 2006 Bezos investment and the 2021 no-politics move, which briefly made the business feel stuck.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched; this is based only on the supplied public page text. The page includes both Jason Fried and David Heinemeier Hansson; this extraction attributes only Jason Fried's statements. The evidence quote supports the speed of decision-making, but not every detail in the summary on its own.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-08-26",
+      "topics": [
+        "decision-making",
+        "business operations",
+        "reversibility",
+        "tradeoffs",
+        "37signals",
+        "Basecamp"
+      ]
+    },
+    {
+      "id": "8e24b4cd9edcd60f",
+      "url": "https://37signals.com/podcast/business-beyond-profit",
+      "title": "Business beyond profit — REWORK",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jason Fried says 37signals should not chase endless growth; instead, once a company has reached a workable scale, it can settle into an “orbit” and keep operating without full throttle. He says the company’s practical constraint is cost: if it spends less, it has more room for mistakes and experimentation. He also ties low costs to independence, arguing that keeping margins high helps preserve the freedom to choose projects and avoid outside pressure. The source is a podcast transcript page, so the evidence is limited to the published text and not the audio or video itself.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was reviewed; this is based on the published transcript text only. The page is a podcast episode page, not a standalone article; quotations are limited to the transcript excerpt provided. No revenue figure was stated for Jason Fried in the supplied text.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-03-18",
+      "topics": [
+        "independence",
+        "cost control",
+        "profitability",
+        "growth",
+        "company size",
+        "experimentation"
+      ]
+    },
+    {
+      "id": "6ff81b17165ae438",
+      "url": "https://37signals.com/podcast/launch-day",
+      "title": "Launch day — a little logistics, a lot of luck — REWORK",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jason Fried said 37signals usually chooses Tuesdays for launches, then keeps the date internal unless there is an external commitment like a trade show. For Fizzy, the team had not finished all pieces earlier, so they waited until the product was ready, announced it the day before, and launched while the team was on a live call. He also said public launch dates add unnecessary pressure and can become anticlimactic if missed; for their organic marketing, a short pre-announcement is enough. His comments apply to software with no hard launch window, not to products with limited supply or formal campaign commitments.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Coverage is transcript text only; no audio or video was watched. The page includes a mixed-speaker interview, so only Jason Fried’s attributed statements were used. No revenue information was stated in the supplied text.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-01-07",
+      "topics": [
+        "product launch",
+        "timing",
+        "marketing",
+        "organic distribution",
+        "Basecamp",
+        "Fizzy"
+      ]
     }
   ]
 }

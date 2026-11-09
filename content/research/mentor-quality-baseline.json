@@ -2276,7 +2276,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "810117566be904fe",
+          "sourceUrl": "https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "nikita-bier",
@@ -2328,7 +2336,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "3095b6e29b17be3d",
+          "sourceUrl": "https://jackfriks.com/wacko",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "adam-lyttle",
@@ -3009,6 +3025,18 @@
           "sourceUrl": "https://tmaker.io/blog",
           "checkedAt": "2026-11-05",
           "verification": "111 unique article bodies fetched and summarized individually; canonical URLs and coverage recorded in tibo-blog-archive-2026-11-05.json. No media playback or generated-answer evaluation."
+        },
+        {
+          "sourceId": "d28a5039d1f38134",
+          "sourceUrl": "https://tmaker.io/humans-pay",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "491949fea37fc2bf",
+          "sourceUrl": "https://tmaker.io/advisor",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -3043,6 +3071,18 @@
           "sourceUrl": "https://levels.io/2026/november",
           "checkedAt": "2026-11-02",
           "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        },
+        {
+          "sourceId": "2d8c17617abde1e6",
+          "sourceUrl": "https://levels.io/scrambling-to-chase-remaining-moats",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "86acecd593606cd5",
+          "sourceUrl": "https://levels.io/2026",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -3909,6 +3949,14 @@
           "sourceUrl": "https://www.bannerbear.com/journey-to-10k-mrr/",
           "sourceTitle": "The product and buyer behind Bannerbear’s API pivot"
         }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "bcb8bd246ae639a0",
+          "sourceUrl": "https://bannerbear.com/blog/bannerbear-vs-dynapictures",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
       ]
     },
     {
@@ -4096,6 +4144,14 @@
           "sourceUrl": "https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky",
           "sourceTitle": "Brian’s 2020 letter on returning to the core business"
         }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "288d24045ddafbd5",
+          "sourceUrl": "https://news.airbnb.com/a-letter-from-co-founder-brian-chesky",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
       ]
     },
     {
@@ -4129,6 +4185,32 @@
           "sourceId": "fried-feedback",
           "sourceUrl": "https://37signals.com/podcast/dont-write-it-down/",
           "sourceTitle": "Jason on recurring customer feedback and product judgment"
+        }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "f4f22483edc82bd7",
+          "sourceUrl": "https://37signals.com/podcast/competing-with-giants",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f3b83d42d23b3458",
+          "sourceUrl": "https://37signals.com/podcast/one-way-doors",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "8e24b4cd9edcd60f",
+          "sourceUrl": "https://37signals.com/podcast/business-beyond-profit",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6ff81b17165ae438",
+          "sourceUrl": "https://37signals.com/podcast/launch-day",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -4231,6 +4313,20 @@
           "sourceId": "lutke-ai-judgment",
           "sourceUrl": "https://fs.blog/knowledge-project-podcast/tobi-lutke-3/",
           "sourceTitle": "Tobi on AI colleagues, competing options and judgment"
+        }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "b5ea6a9d5a2acca9",
+          "sourceUrl": "https://shopify.com/news/winter-26-edition-agentic-storefronts",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "2e894fe5e29a3cc7",
+          "sourceUrl": "https://shopify.com/investors/podcasts",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -4338,6 +4434,14 @@
           "sourceId": "max-youtube-funnel-mechanisms",
           "sourceUrl": "https://x.com/lifemaximised/status/2111131613027606863",
           "sourceTitle": "Max: three YouTube creative mechanisms for different buyer objections"
+        }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "756ff544797b4528",
+          "sourceUrl": "https://linkedin.com/posts/max-crakanthorp_the-exact-structure-we-use-to-scale-ecommerce-activity-7458455677351440384-6xJR",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -4584,6 +4688,14 @@
           "answerBoundary": "Jack describes this as his own way of avoiding boom and bust cycles. The figures he uses in the video are illustrations, not a forecast.",
           "sourceUrl": "https://www.youtube.com/watch?v=ypoc7rtNTuQ",
           "sourceTitle": "Jack’s method for planning the rest of the year (2026)"
+        }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "83f4a726852d89e6",
+          "sourceUrl": "https://onewayticketjackhopkins.buzzsprout.com/2343400/episodes/20012527-controlling-my-sex-life-motivation-movie-book-of-the-week-raw-talk",
+          "checkedAt": "2026-11-09",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },

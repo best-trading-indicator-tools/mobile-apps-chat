@@ -139,3 +139,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Before-and-after growth accounts contain several simultaneous changes and do not establish treatment or health benefits.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-09)
+
+Michael Que says his bootstrapped consumer app launched in late June and had reached over 120K downloads, with TikTok UGC as the main growth channel. He says he was sharing learnings on X rather than selling a course or software, and frames the post as actionable advice for scaling B2C apps. The practical takeaway is that UGC on TikTok can be a primary acquisition channel for a consumer app, but the post does not explain the specific creative, targeting, or production process that produced the result. Revenue is mentioned, but the page does not give a month or a structured revenue metric, so it cannot be treated as a verified revenue datapoint here.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date is shown in the provided text beyond '11mo'. Revenue is mentioned, but the page does not provide an explicit YYYY-MM measurement month, so it is not eligible as verified revenue. The post does not specify the app name, technical stack, or the exact TikTok UGC process used. Coverage is public page text only; no audio/video was watched.
+
+Source: https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK

@@ -151,3 +151,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Consumer and SaaS examples have different audiences, billing and usage; historical content tactics are not platform guarantees.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-09)
+
+Jack Friks describes Wacko as a persistent AI agent running 24/7 on a mini PC at his desk, with its own memory, browser and terminal access, and Telegram communication. On the page, he says it manages Lovelee’s social content across Instagram, TikTok and YouTube using Post Bridge API, and that it also reviews competitor pages, writes tools, updates its own memory and skill files, and helps organize his notes. The page also says he packaged some Wacko skills for others through OpenClaw, including a B2C mobile app marketing coach and a social media assistant. This is a product description only; no performance results or revenue are stated.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is shown on the page text provided. Coverage is limited to extracted public page text; no audio or video was watched. No independent results, performance metrics, or revenue are stated on the page.
+
+Source: https://jackfriks.com/wacko

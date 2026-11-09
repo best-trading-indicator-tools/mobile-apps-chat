@@ -80,3 +80,11 @@ Pieter Levels’ November 2026 archive page on levels.io lists three posts dated
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Monthly archive page; individual linked posts were not opened. No revenue figures or business metrics were present on the page.
 
 Source: https://levels.io/2026/november
+
+
+### Checked source follow-up (2026-11-09)
+
+Pieter Levels says he is reorienting his projects around a few remaining moats he thinks are harder for AI companies to absorb: proprietary data, community/network effects, audience distribution, physical/IRL components, capital, and regulation. He says Nomads.com now has a paid data API and that Hoodmaps data may also become a paid API. He also says Hotelist is being expanded with new filters, VibeJam remains an annual event, and he is building hardware around a retro PC concept. The post is his own first-party republishing of an X post and includes self-reported figures, but it does not give a dated revenue measurement month for the income claim.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Self-reported figures only. No explicit revenue measurement month is given, so revenue is not recorded. Coverage is text-only; no audio/video was watched.
+
+Source: https://levels.io/scrambling-to-chase-remaining-moats

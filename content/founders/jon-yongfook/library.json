@@ -195,6 +195,24 @@
         "browser tools"
       ],
       "publishedAt": "2026-10-01"
+    },
+    {
+      "id": "bcb8bd246ae639a0",
+      "url": "https://bannerbear.com/blog/bannerbear-vs-dynapictures",
+      "title": "Bannerbear vs DynaPictures (2026): Video, AI and Pricing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jon Yongfook published a Bannerbear article comparing Bannerbear with DynaPictures. He says both products can generate images, PDFs and video from templates through APIs and no-code inputs, but Bannerbear adds keyframe motion tools, AI background removal, AI voiceover, automatic subtitles, multi-step workflows, and broader developer tooling. He also says DynaPictures is cheaper up to 5,000 images per month and offers more ways to fill templates without code, including a spreadsheet editor and embeddable widgets. The page is a source-backed feature comparison, not a benchmark of speed or quality.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page is a publisher-owned comparison article, so its feature claims reflect the author’s researched comparison rather than independent testing. No audio or video was watched; only the supplied page text was used. The article does not report revenue for Jon Yongfook or Bannerbear.",
+      "checkedAt": "2026-11-09",
+      "topics": [
+        "Bannerbear",
+        "DynaPictures",
+        "template generation",
+        "video automation",
+        "AI editing",
+        "workflows",
+        "pricing"
+      ]
     }
   ]
 }

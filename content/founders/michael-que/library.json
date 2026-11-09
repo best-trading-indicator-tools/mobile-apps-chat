@@ -506,6 +506,22 @@
         "pricing"
       ],
       "publishedAt": "2026-08-21"
+    },
+    {
+      "id": "810117566be904fe",
+      "url": "https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK",
+      "title": "Since launching in late June, my bootstrapped consumer app has gotten over 120K downloads and over $30K in revenue last month. Our main growth channel was through TikTok UGC",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Michael Que says his bootstrapped consumer app launched in late June and had reached over 120K downloads, with TikTok UGC as the main growth channel. He says he was sharing learnings on X rather than selling a course or software, and frames the post as actionable advice for scaling B2C apps. The practical takeaway is that UGC on TikTok can be a primary acquisition channel for a consumer app, but the post does not explain the specific creative, targeting, or production process that produced the result. Revenue is mentioned, but the page does not give a month or a structured revenue metric, so it cannot be treated as a verified revenue datapoint here.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date is shown in the provided text beyond '11mo'. Revenue is mentioned, but the page does not provide an explicit YYYY-MM measurement month, so it is not eligible as verified revenue. The post does not specify the app name, technical stack, or the exact TikTok UGC process used. Coverage is public page text only; no audio/video was watched.",
+      "checkedAt": "2026-11-09",
+      "topics": [
+        "consumer apps",
+        "growth",
+        "TikTok UGC",
+        "downloads",
+        "revenue"
+      ]
     }
   ]
 }

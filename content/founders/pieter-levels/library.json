@@ -147,6 +147,42 @@
         "launch"
       ],
       "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "2d8c17617abde1e6",
+      "url": "https://levels.io/scrambling-to-chase-remaining-moats",
+      "title": "I'm scrambling to chase any remaining moats as AI companies suck up everything else",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pieter Levels says he is reorienting his projects around a few remaining moats he thinks are harder for AI companies to absorb: proprietary data, community/network effects, audience distribution, physical/IRL components, capital, and regulation. He says Nomads.com now has a paid data API and that Hoodmaps data may also become a paid API. He also says Hotelist is being expanded with new filters, VibeJam remains an annual event, and he is building hardware around a retro PC concept. The post is his own first-party republishing of an X post and includes self-reported figures, but it does not give a dated revenue measurement month for the income claim.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Self-reported figures only. No explicit revenue measurement month is given, so revenue is not recorded. Coverage is text-only; no audio/video was watched.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-10-16",
+      "topics": [
+        "proprietary data",
+        "network effects",
+        "distribution",
+        "hardware",
+        "capital",
+        "real-estate",
+        "AI",
+        "Nomads.com"
+      ]
+    },
+    {
+      "id": "86acecd593606cd5",
+      "url": "https://levels.io/2026",
+      "title": "Photoai.com is a 40,870 line index.php making 105,000/mo revenue and 80,000/mo profit",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On 2026-03-06, Pieter Levels posted that Photoai.com is built as a 40,870-line index.php application and said it was making 105,000/mo in revenue with 80,000/mo profit. The page text does not provide currency, a measurement month, or details about how the figures were calculated, so the revenue claim cannot be normalized to a verified USD monthly figure from this page alone.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page text does not explicitly state USD. The page text does not specify the measurement month for the revenue figure. The quote is from a post listing; no fuller post text was provided here. Revenue cannot be validated beyond the stated claim in the page title.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-03-06",
+      "topics": [
+        "Photo AI",
+        "revenue",
+        "profit",
+        "bootstrapped software"
+      ]
     }
   ]
 }

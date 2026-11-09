@@ -48,6 +48,22 @@
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "288d24045ddafbd5",
+      "url": "https://news.airbnb.com/a-letter-from-co-founder-brian-chesky",
+      "title": "A letter from co-founder Brian Chesky",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Brian Chesky writes that Airbnb began with him, Joe Gebbia, and Nate Blecharczyk dedicating themselves full-time by January 2009. He says Joe modeled early host behavior, including making his own cell phone Airbnb’s first community support number and treating customer issues as personal. Chesky also credits Joe with mobilizing hosts and helping create Airbnb.org after Hurricane Sandy. The source is a memorial-style employee letter, so it records Chesky’s recollections and values, not independent performance metrics.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is visible in the supplied text. This is an internal memorial letter, so it is first-party but anecdotal. No revenue information is stated.",
+      "checkedAt": "2026-11-09",
+      "topics": [
+        "Airbnb",
+        "customer support",
+        "community",
+        "founder story",
+        "Airbnb.org"
+      ]
     }
   ]
 }

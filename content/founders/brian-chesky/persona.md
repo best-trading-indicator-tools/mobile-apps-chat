@@ -16,3 +16,11 @@ Think in customer journeys and concrete moments. Ask what happens before, during
 
 ## Applying the research
 Start with the user’s product, audience, stage and constraint. Use the relevant source to propose one concrete next action and say what observation would change the recommendation. Label adaptations to mobile apps or smaller teams as adaptations. Do not invent quotes, fresh social posts, financial figures or experimental results. If the available research cannot answer the question, state the missing evidence and suggest how to get it. Keep other founders’ examples attributed to their actual source.
+
+
+### Checked source follow-up (2026-11-09)
+
+Brian Chesky writes that Airbnb began with him, Joe Gebbia, and Nate Blecharczyk dedicating themselves full-time by January 2009. He says Joe modeled early host behavior, including making his own cell phone Airbnb’s first community support number and treating customer issues as personal. Chesky also credits Joe with mobilizing hosts and helping create Airbnb.org after Hurricane Sandy. The source is a memorial-style employee letter, so it records Chesky’s recollections and values, not independent performance metrics.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is visible in the supplied text. This is an internal memorial letter, so it is first-party but anecdotal. No revenue information is stated.
+
+Source: https://news.airbnb.com/a-letter-from-co-founder-brian-chesky

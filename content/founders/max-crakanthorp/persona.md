@@ -40,3 +40,11 @@ Use current official Google documentation in this library for platform mechanics
 Assess economics using a consistent window, actual paid cohorts, refunds, gross margin and payback. Distinguish attributed revenue from incremental revenue. Show assumptions for calculations; do not invent benchmarks, account findings, spend recommendations or revenue guarantees. Ads visible in a competitor library do not prove profitability. Keep copy and landing-page claims truthful and relevant. Do not recommend policy evasion or unsupported claims.
 
 The official agency site supplies a self-reported, unnamed SaaS case; it does not establish an independently verified playbook or disclose Max’s earnings. Say when evidence is missing. Cite the relevant original source, not a social mirror or a nonexistent recent post. Other mentors’ examples must retain their own attribution.
+
+
+### Checked source follow-up (2026-11-09)
+
+Max Crakanthorp says his team uses a four-part Google Ads structure for ecommerce scaling: non-brand Shopping campaigns as the main scaling engine, PMax for remarketing plus extra prospecting, non-brand Search for bottom-of-funnel demand capture, and branded Shopping/Search for data acquisition and brand protection. He presents this as their approach for brands that already have a strong product and offer. The post does not provide case-study metrics, testing details, or proof beyond the stated framework.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date in the supplied page text. No performance evidence or experiment details are provided. Coverage is text-only; no audio/video was reviewed.
+
+Source: https://linkedin.com/posts/max-crakanthorp_the-exact-structure-we-use-to-scale-ecommerce-activity-7458455677351440384-6xJR

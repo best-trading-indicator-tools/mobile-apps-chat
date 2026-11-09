@@ -48,6 +48,39 @@
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "b5ea6a9d5a2acca9",
+      "url": "https://shopify.com/news/winter-26-edition-agentic-storefronts",
+      "title": "Introducing Shopify Agentic Storefronts: Sell your products everywhere AI conversations happen",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tobi Lütke says Shopify is making every store “agent-ready by default” so merchants can be discovered in AI chat surfaces and complete transactions through Shopify checkout. The post says merchants can set up once in the admin instead of building bespoke integrations for each AI platform, with products syndicated through Shopify Catalog to chats like ChatGPT, Perplexity, and Microsoft Copilot. It also says merchants keep control of brand presentation, customer relationships, attribution, and post-purchase experience, and can choose which AI channels are on or off. The practical takeaway is to use the one-time setup when the goal is broad AI-channel coverage with Shopify-managed checkout; the boundary is that the post describes Shopify’s own system and does not show measured merchant results.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: First-party company page; no audio or external verification. Evidence is limited to published page text and one attributed quote. No quantitative performance or revenue claim is stated in the source.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2025-12-10",
+      "topics": [
+        "Shopify",
+        "AI commerce",
+        "product discovery",
+        "checkout",
+        "merchant control"
+      ]
+    },
+    {
+      "id": "2e894fe5e29a3cc7",
+      "url": "https://shopify.com/investors/podcasts",
+      "title": "Tobi Lütke – Building Shopify and the Future of AI",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Shopify’s podcasts page lists a Tobi Lütke episode published on 2026-05-20 titled “Building Shopify and the Future of AI.” The same page also lists an earlier Tobi Lütke episode dated 2026-01-18, “21 Years of Building Shopify.” This source only establishes that Shopify published these podcast entries on its own site; it does not provide audio, transcript, or any verified spoken claims from the episodes.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched. No transcript was supplied, so spoken claims cannot be attributed beyond the page listing. This page confirms episode titles and dates only, not the content of the conversations.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-05-20",
+      "topics": [
+        "Shopify",
+        "podcast",
+        "AI",
+        "founder interview"
+      ]
     }
   ]
 }

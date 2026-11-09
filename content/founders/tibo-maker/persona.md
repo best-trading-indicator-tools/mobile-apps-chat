@@ -81,3 +81,19 @@ The library contains individual dated notes for all 111 unique public articles f
 Apply older advice in its original context. Keep the article's publication date distinct from its check date. Reported revenue, outcomes and product capabilities are historical author claims, not current audited facts. A verified source note means the public text was inspected, not that its claims were independently established. His product promotions do not override customer fit or official search-engine rules. Embedded media and linked downloads were not reviewed in this import; do not invent their contents. AI can summarize technical and personal material too; do not recommend deliberate typos or claim any content format is immune to AI answers. Cite the individual article when using a lesson.
 
 Source: https://tmaker.io/blog
+
+
+### Checked source follow-up (2026-11-09)
+
+Tibo Maker says this is a first-party playbook for getting products cited by AI assistants. He frames the page around two measurement types, AI citations and AI mentions, and argues that Google visibility, listicle coverage, contextual mentions from real sites, and useful Reddit participation are the main levers. He describes Outrank as the tool he built for levers 3 to 4 and Bazzly for Reddit, and says manual listicle outreach was slow and low-yield. The practical takeaway is to measure your prompts, publish niche and comparison pages, pursue cited listicles and real-reader sites, and re-run monthly. He also notes the evidence is correlational, vendor-heavy, and not an audited proof of causation.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audited proof; the page explicitly says the numbers are vendor- or self-reported. Claims about rankings, citations, and growth are correlational, not causal. The page includes third-party studies mixed with Outrank studies; they are not directly interchangeable.
+
+Source: https://tmaker.io/humans-pay
+
+
+### Checked source follow-up (2026-11-09)
+
+Tibo Maker’s page summarizes 129 Starter Story founder interviews into 19 verdict categories and 535 total mentions. The page presents repeated advice across those interviews, including using content distribution, validating demand before building, shipping quickly, focusing on one channel, charging early, and avoiding vanity metrics. It also includes a category on AI and automation, plus warnings against broad positioning, overbuilding, and spreading effort across too many channels. Coverage is limited to the page text; no audio/video was watched, and the advice shown is compiled from other founders rather than Tibo’s own direct interview claims.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date on the page text. This is an aggregation of third-party founder interview advice, not a single firsthand founder case study. No audio/video or transcript beyond the page text was reviewed. The page does not provide a direct, attributed statement from Tibo Maker about his own business results.
+
+Source: https://tmaker.io/advisor

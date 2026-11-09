@@ -1,0 +1,2453 @@
+{
+  "mode": "knowledge",
+  "cycle": "2026-11-09",
+  "people": [
+    {
+      "slug": "tibo-maker",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 1000000,
+        "label": "$1M MRR · reported portfolio total",
+        "asOf": "Website checked October 28, 2026",
+        "source": "https://www.tmaker.io/"
+      },
+      "discovered": [
+        "https://tmaker.io/blog/life-update",
+        "https://tmaker.io/humans-pay",
+        "https://tmaker.io/advisor",
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization"
+      ],
+      "checks": [
+        {
+          "url": "https://tmaker.io/blog/life-update",
+          "hash": "1b8b8daa228824902b1fdf0a2ac66ba92730ae67fd83db2e18e6c25fef7bfc83",
+          "outcome": "needs-review",
+          "reason": "The page is first-party and from Tibo Maker, and the main summary points are supported. However, the proposed decision/guidance is an interpretation rather than a stated recommendation, and the source gives no explicit publication date or revenue/month data. Comparable-to-prior cannot be established from this page because no revenue figure is stated."
+        },
+        {
+          "url": "https://tmaker.io/humans-pay",
+          "hash": "3ee7f015f351fb7e6388f82a91d2a03b9e401c176d35609aee4424dca978de05",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://tmaker.io/advisor",
+          "hash": "929cfa0f77ff3b21f275fe9ef5eadb3cd15540c8a3d2a240524c98415d6635fe",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The page is a first-party Superwall blog post, and the summary broadly matches its content. However, the supplied text does not explicitly identify Tibo Maker as the speaker, and it does not give a publication date. The source discusses Superwall’s revenue and product claims, not Tibo Maker’s revenue, so the proposed extraction should not assign revenue. No decision is stated in the source, and the prior-revenue comparison does not apply to this excerpt."
+        }
+      ],
+      "gaps": [
+        "Search surfaced one strong new written post on Tibo’s site (“This page costs $10 for humans. Your AI reads it for free.”, published about 4 weeks ago) plus an advisor/interview-style page with embedded video and attributed quotes, but I could not verify a full published transcript from the fetched snippets alone.",
+        "X, YouTube, Instagram, TikTok, Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway coverage were only partially searchable from the available index/snippets; I did not confirm additional substantive original posts or videos after 2026-10-26 beyond the URLs listed.",
+        "Delayed indexing overlap is likely, so some late-October/early-November posts may still be missing; I excluded search-result pages, mirrors, and non-primary summaries."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "d28a5039d1f38134",
+            "url": "https://tmaker.io/humans-pay",
+            "title": "How I get my products cited by ChatGPT: a data-backed playbook",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Tibo Maker says this is a first-party playbook for getting products cited by AI assistants. He frames the page around two measurement types, AI citations and AI mentions, and argues that Google visibility, listicle coverage, contextual mentions from real sites, and useful Reddit participation are the main levers. He describes Outrank as the tool he built for levers 3 to 4 and Bazzly for Reddit, and says manual listicle outreach was slow and low-yield. The practical takeaway is to measure your prompts, publish niche and comparison pages, pursue cited listicles and real-reader sites, and re-run monthly. He also notes the evidence is correlational, vendor-heavy, and not an audited proof of causation.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audited proof; the page explicitly says the numbers are vendor- or self-reported. Claims about rankings, citations, and growth are correlational, not causal. The page includes third-party studies mixed with Outrank studies; they are not directly interchangeable.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2026-10-11",
+            "topics": [
+              "SEO",
+              "AI citations",
+              "AI mentions",
+              "Google Search",
+              "listicles",
+              "Reddit",
+              "backlinks",
+              "content strategy"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "What should a founder do first to get cited by AI assistants, according to this page?",
+            "guidance": "Start with measurement and niche clarity: run buyer prompts across assistants, log which pages are cited, then publish answer, comparison, and alternatives pages for the gaps. After that, pursue listicles, contextual links from real-reader sites, and useful Reddit replies. Treat the page’s correlations as directional rather than proof.",
+            "answerBoundary": "Use this only when you can measure prompt results and have content gaps to fill; it does not guarantee citations or prove causation."
+          },
+          "beforeMetaHash": "e66a41e9e9128c9ec18ced9a098c3a8bd69c62259ae5ecf6aed875364c0db43f",
+          "validationVersion": 2
+        },
+        {
+          "document": {
+            "id": "491949fea37fc2bf",
+            "url": "https://tmaker.io/advisor",
+            "title": "Story Debrief | Founder Verdicts",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Tibo Maker’s page summarizes 129 Starter Story founder interviews into 19 verdict categories and 535 total mentions. The page presents repeated advice across those interviews, including using content distribution, validating demand before building, shipping quickly, focusing on one channel, charging early, and avoiding vanity metrics. It also includes a category on AI and automation, plus warnings against broad positioning, overbuilding, and spreading effort across too many channels. Coverage is limited to the page text; no audio/video was watched, and the advice shown is compiled from other founders rather than Tibo’s own direct interview claims.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date on the page text. This is an aggregation of third-party founder interview advice, not a single firsthand founder case study. No audio/video or transcript beyond the page text was reviewed. The page does not provide a direct, attributed statement from Tibo Maker about his own business results.",
+            "checkedAt": "2026-11-09",
+            "topics": [
+              "founder interviews",
+              "distribution",
+              "validation",
+              "shipping fast",
+              "positioning",
+              "AI automation",
+              "pricing",
+              "customer acquisition"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "What action does this page support, and where does it stop applying?",
+            "guidance": "Use the page as a compact list of founder-repeated tactics: validate demand early, focus on one channel, and charge sooner. Treat it as an aggregated advisory digest, not proof that Tibo personally tested each tactic or that any single verdict applies to every business.",
+            "answerBoundary": "Applies to early-stage SaaS and founder-led go-to-market patterns summarized on the page; does not prove Tibo’s personal results or a universal rule for all products."
+          },
+          "beforeMetaHash": "e66a41e9e9128c9ec18ced9a098c3a8bd69c62259ae5ecf6aed875364c0db43f",
+          "validationVersion": 2
+        }
+      ]
+    },
+    {
+      "slug": "nikita-bier",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://youtube.com/watch?v=bhnfZhJWCWY"
+      ],
+      "checks": [
+        {
+          "url": "https://youtube.com/watch?v=bhnfZhJWCWY",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets.",
+          "mediaGap": "Original video metadata inaccessible, unsupported or over the 30-minute limit"
+        }
+      ],
+      "gaps": [
+        "Search did not surface any clearly new Nikita Bier original posts, X Articles, newsletters, or fresh original videos within 2026-10-26 to 2026-11-09 beyond the already-known interview.",
+        "X search/indexing is a major coverage gap here: I could not verify recent posts by date, and search results were dominated by X help pages rather than Nikita Bier content.",
+        "I did not find corroborated coverage from Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway in the returned results.",
+        "Older long interviews surfaced, but they mainly support historical consumer-app tactics; they do not establish current platform mechanics or universal age-based growth rates."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "brian-chesky",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://news.airbnb.com/about-us/leadership/brian-chesky",
+        "https://news.airbnb.com/tag/brian-chesky",
+        "https://news.airbnb.com/a-letter-from-co-founder-brian-chesky"
+      ],
+      "checks": [
+        {
+          "url": "https://news.airbnb.com/about-us/leadership/brian-chesky",
+          "hash": "22d9f20cc29aab721cba35459af31492b2989739fc969a06e3c20d1198466588",
+          "outcome": "needs-review",
+          "reason": "The source is a first-party Airbnb newsroom bio for Brian Chesky, and the person/title attribution is correct. However, the proposed summary adds interpretive advice about ‘using design-led thinking’ and a ‘practical takeaway’ that is not directly stated as a decision or tactic in the source. The page also has no explicit publication date, no revenue claim, and no prior revenue baseline to compare against."
+        },
+        {
+          "url": "https://news.airbnb.com/tag/brian-chesky",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://news.airbnb.com/a-letter-from-co-founder-brian-chesky",
+          "hash": "88c1a531671d762e13ee716df22910aa5c1a091bd90a981bdd61cc3dea12815d",
+          "outcome": "original-text-checked"
+        }
+      ],
+      "gaps": [
+        "No clearly substantive new Brian Chesky original posts, X Articles, newsletters, interviews, published transcripts, or original videos were surfaced in the available search results for 2026-10-26 to 2026-11-09.",
+        "X search results were weakly indexed; the accessible results were profile/replies pages and a third-party trending summary, not direct post permalinks or video posts with inspectable on-screen text.",
+        "YouTube, Instagram, and TikTok coverage was incomplete; TikTok was blocked by robots.txt, and no reliable original video URLs with concrete tactics/hooks/experiments/product demos were returned.",
+        "I did not find usable coverage from Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway in the returned results, and no additional older long-form interviews were surfaced beyond the known sources you provided."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "288d24045ddafbd5",
+            "url": "https://news.airbnb.com/a-letter-from-co-founder-brian-chesky",
+            "title": "A letter from co-founder Brian Chesky",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Brian Chesky writes that Airbnb began with him, Joe Gebbia, and Nate Blecharczyk dedicating themselves full-time by January 2009. He says Joe modeled early host behavior, including making his own cell phone Airbnb’s first community support number and treating customer issues as personal. Chesky also credits Joe with mobilizing hosts and helping create Airbnb.org after Hurricane Sandy. The source is a memorial-style employee letter, so it records Chesky’s recollections and values, not independent performance metrics.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is visible in the supplied text. This is an internal memorial letter, so it is first-party but anecdotal. No revenue information is stated.",
+            "checkedAt": "2026-11-09",
+            "topics": [
+              "Airbnb",
+              "customer support",
+              "community",
+              "founder story",
+              "Airbnb.org"
+            ]
+          },
+          "revenue": null,
+          "decision": null,
+          "beforeMetaHash": "d4babfdd9bd41d676e3339900069ccd7955b283a9245418f12f294edf78e8969",
+          "validationVersion": 2
+        }
+      ]
+    },
+    {
+      "slug": "dharmesh-shah",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://onstartups.com/frameworks-to-become-a-billionaire-full-video-transcript",
+        "https://unbound.hubspot.com/blog/how-they-built-hubspot"
+      ],
+      "checks": [
+        {
+          "url": "https://onstartups.com/frameworks-to-become-a-billionaire-full-video-transcript",
+          "outcome": "already-in-library"
+        },
+        {
+          "url": "https://unbound.hubspot.com/blog/how-they-built-hubspot",
+          "hash": "e82398dd54793f65c313ef1b178b9c46a0b2974b1d41791faec02332b736ccc2",
+          "outcome": "needs-review",
+          "reason": "The source only shows a page title for a HubSpot UNBOUND session naming Dharmesh Shah, but the visible body text is a different October 27, 2026 recap about Amanda Kopen and AI search experiments. There is no attributed Dharmesh Shah transcript, quote, product claim, decision, or revenue figure in the supplied text. The date evidence is also inconsistent: the title mentions Sept 16–18, 2026, while the page text shows October 27, 2026, so the proposed publication date is not securely supported. Because no revenue or decision evidence is present, those flags are false, and comparableToPrior cannot be established from this excerpt."
+        }
+      ],
+      "gaps": [
+        "I did not find a clearly indexed, substantive Dharmesh Shah post/video published since 2026-10-26 that met the evidence bar for concrete tactics, experiments, or product demos.",
+        "X/Twitter, Instagram, and TikTok direct search coverage was blocked or insufficient; one TikTok/HubSpot ecosystem result surfaced, but it was a brand partnership page rather than Dharmesh-authored evidence.",
+        "I could not verify any recent X Articles or original short-form video posts from Dharmesh Shah with readable transcript/on-screen text in the available search window.",
+        "No independent generated-answer evaluation or causal transfer study evidence was found in the retrieved originals; the older interviews/transcripts I found do not fill that gap directly.",
+        "Some proposed URLs were missing from search provenance and were discarded."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "guillermo-rauch",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "I could not verify any new post/video/transcript URLs from 2026-10-26 onward that were both primary-source and actually returned by search, so no URLs are included.",
+        "X discovery was blocked by search-result quality: results were mostly help pages, trend summaries, or generic X pages rather than specific Guillermo Rauch posts/articles with durable primary URLs.",
+        "YouTube/Instagram/TikTok coverage is incomplete here; I was unable to confirm original video posts with concrete tactics, hooks, experiments, or product demos from the target window.",
+        "Older long-form interviews/transcripts that might fill the evidence gap were not verifiable within the returned search results, so none are included.",
+        "Known-source duplicates were excluded as requested: https://rauchg.com/2020/develop-preview-test, https://rauchg.com/2025/the-ai-cloud, and https://news.theleanstartup.com/p/inside-vercel-the-3b-giant-that-s-changed-coding-forever."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jason-fried",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://37signals.com/podcast/competing-with-giants",
+        "https://37signals.com/podcast/one-way-doors",
+        "https://37signals.com/podcast/business-beyond-profit",
+        "https://37signals.com/podcast/launch-day"
+      ],
+      "checks": [
+        {
+          "url": "https://37signals.com/podcast/competing-with-giants",
+          "hash": "581ca24b3a54d8619fb1d11e99e22607d398725e510ac445ad8c83860715dad8",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://37signals.com/podcast/one-way-doors",
+          "hash": "226dfa6769aa2eb33fe66ce0b8edbd75025b242625ee68c805d63a115bce9b16",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://37signals.com/podcast/business-beyond-profit",
+          "hash": "87a1edf8877304225320fa79effbc671bd59e7d22326bbdfc18748a6d9d6ac2e",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://37signals.com/podcast/launch-day",
+          "hash": "1fe3d1d397098272c3bef18be437deae6969ddcb1fd3907bcad3df8a827b8783",
+          "outcome": "original-text-checked"
+        }
+      ],
+      "gaps": [
+        "No direct X, YouTube, Instagram, or TikTok primary-source results surfaced in the limited search window, so I could not verify recent posts/videos after 2026-10-26.",
+        "No post-2026-10-26 original Jason Fried material was returned by search; the newest surfaced primary sources were 37signals podcast transcript pages from August 2026 and earlier.",
+        "I did not find primary-source coverage from Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway in the returned results.",
+        "Known useful URLs were excluded as duplicates, and search results pages/mirrors were not used as evidence."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "f4f22483edc82bd7",
+            "url": "https://37signals.com/podcast/competing-with-giants",
+            "title": "Competing with giants, the end of SaaS & other listener questions — REWORK",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Jason Fried says small builders should not frame themselves as trying to beat Apple or Google directly; instead, they should define their own customers, build something distinct, and get early paying customers. On AI and SaaS, he argues most businesses still will not want to build or maintain bespoke software, especially when existing subscriptions are low-cost, but he allows that change is still coming. On personal social media, he says he does not think in terms of a “personal brand” and recommends posting as yourself without overengineering the message or using formulaic engagement tactics.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Source is a public transcript page; no audio/video was watched. Evidence is limited to Jason Fried’s attributed remarks on this page. No revenue claim was present in the supplied text.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2026-08-19",
+            "topics": [
+              "competition",
+              "SaaS",
+              "AI agents",
+              "distribution",
+              "personal social media",
+              "Basecamp"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "How should a small software company respond to big incumbents and AI-driven pressure?",
+            "guidance": "Build a distinct product for a specific customer, do not try to mirror giant platforms, and do not assume most buyers want to run bespoke software themselves.",
+            "answerBoundary": "This applies to early-stage and low-end/mid-market software; Jason says enterprise software and long-term AI shifts may change the landscape, but not immediately."
+          },
+          "beforeMetaHash": "d20c6f14e91cf59d2f1a59a68f0f47cc76877436a59f6ef6601a8ce1b772efb3",
+          "validationVersion": 2
+        },
+        {
+          "document": {
+            "id": "f3b83d42d23b3458",
+            "url": "https://37signals.com/podcast/one-way-doors",
+            "title": "One-way Doors — REWORK",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Jason Fried says 37signals usually makes business decisions quickly, often in about five minutes, and avoids long pros-and-cons sessions. He describes most choices as reversible, so the company prefers to keep moving and adjust based on what happens next. He also says some decisions have not panned out, but he does not dwell on them or do postmortems, instead learning while moving forward. He treats truly consequential cases as exceptions, such as the 2006 Bezos investment and the 2021 no-politics move, which briefly made the business feel stuck.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched; this is based only on the supplied public page text. The page includes both Jason Fried and David Heinemeier Hansson; this extraction attributes only Jason Fried's statements. The evidence quote supports the speed of decision-making, but not every detail in the summary on its own.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2026-08-26",
+            "topics": [
+              "decision-making",
+              "business operations",
+              "reversibility",
+              "tradeoffs",
+              "37signals",
+              "Basecamp"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "How should 37signals make routine business decisions?",
+            "guidance": "Make quick calls, avoid long deliberation and pro/con theater, then adjust from real-world results rather than overanalyzing upfront.",
+            "answerBoundary": "This applies to most reversible, low-to-moderate-risk decisions; it does not describe truly consequential ownership or strategic changes that may be one-way doors."
+          },
+          "beforeMetaHash": "d20c6f14e91cf59d2f1a59a68f0f47cc76877436a59f6ef6601a8ce1b772efb3",
+          "validationVersion": 2
+        },
+        {
+          "document": {
+            "id": "8e24b4cd9edcd60f",
+            "url": "https://37signals.com/podcast/business-beyond-profit",
+            "title": "Business beyond profit — REWORK",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Jason Fried says 37signals should not chase endless growth; instead, once a company has reached a workable scale, it can settle into an “orbit” and keep operating without full throttle. He says the company’s practical constraint is cost: if it spends less, it has more room for mistakes and experimentation. He also ties low costs to independence, arguing that keeping margins high helps preserve the freedom to choose projects and avoid outside pressure. The source is a podcast transcript page, so the evidence is limited to the published text and not the audio or video itself.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was reviewed; this is based on the published transcript text only. The page is a podcast episode page, not a standalone article; quotations are limited to the transcript excerpt provided. No revenue figure was stated for Jason Fried in the supplied text.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2026-03-18",
+            "topics": [
+              "independence",
+              "cost control",
+              "profitability",
+              "growth",
+              "company size",
+              "experimentation"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "What action does Jason Fried recommend for preserving independence and room to experiment?",
+            "guidance": "Keep costs low enough that the business maintains healthy margins and can absorb mistakes or experiments without outside pressure.",
+            "answerBoundary": "This applies to a profitable business choosing sustainability over growth-at-all-costs; it does not claim that every company can or should minimize spending the same way."
+          },
+          "beforeMetaHash": "d20c6f14e91cf59d2f1a59a68f0f47cc76877436a59f6ef6601a8ce1b772efb3",
+          "validationVersion": 2
+        },
+        {
+          "document": {
+            "id": "6ff81b17165ae438",
+            "url": "https://37signals.com/podcast/launch-day",
+            "title": "Launch day — a little logistics, a lot of luck — REWORK",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Jason Fried said 37signals usually chooses Tuesdays for launches, then keeps the date internal unless there is an external commitment like a trade show. For Fizzy, the team had not finished all pieces earlier, so they waited until the product was ready, announced it the day before, and launched while the team was on a live call. He also said public launch dates add unnecessary pressure and can become anticlimactic if missed; for their organic marketing, a short pre-announcement is enough. His comments apply to software with no hard launch window, not to products with limited supply or formal campaign commitments.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Coverage is transcript text only; no audio or video was watched. The page includes a mixed-speaker interview, so only Jason Fried’s attributed statements were used. No revenue information was stated in the supplied text.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2026-01-07",
+            "topics": [
+              "product launch",
+              "timing",
+              "marketing",
+              "organic distribution",
+              "Basecamp",
+              "Fizzy"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "Should Jason Fried publicly announce a launch date?",
+            "guidance": "Keep the date internal and announce close to launch unless there is an external requirement, fixed event, or campaign that forces a public date.",
+            "answerBoundary": "This applies to 37signals-style software launches; he noted that limited-supply products or formal marketing campaigns are different."
+          },
+          "beforeMetaHash": "d20c6f14e91cf59d2f1a59a68f0f47cc76877436a59f6ef6601a8ce1b772efb3",
+          "validationVersion": 2
+        }
+      ]
+    },
+    {
+      "slug": "luis-von-ahn",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No directly verifiable primary-source X, YouTube, Instagram, or TikTok URLs from Luis von Ahn/Duolingo were surfaced in the accessible search results within the requested 2026-10-26 to 2026-11-09 window.",
+        "TikTok access was blocked by robots.txt, so native post discovery and transcript/frame inspection could not be completed.",
+        "X search results were noisy and did not surface an identifiable Luis von Ahn primary post/article URL; the returned results skewed to unrelated accounts or generic Duolingo account pages.",
+        "The search tool hit a call limit before deeper follow-up searches for Superwall, Adapty, RevenueCat, Starter Story, Mobile Takeaway, and older long interviews/transcripts could be completed.",
+        "Known sources were excluded from duplicates: https://news.theleanstartup.com/p/luis-von-ahn, https://blog.duolingo.com/handbook/, and https://www.ted.com/talks/luis_von_ahn_how_to_make_learning_as_addictive_as_social_media."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "rahul-vohra",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://podcasts.apple.com/tw/podcast/big-ideas-by-new-economies/id1829098542",
+        "https://speedrun.substack.com/p/how-a-former-runescape-designer-built",
+        "https://podcasts.apple.com/us/podcast/155-rahul-vohra-superhuman-shares-his-playbook-for/id1558380161?i=1000650437953",
+        "https://podcasts.apple.com/us/podcast/rahul-vohra-using-emotion-to-design-great-products/id1154105909?i=1000493211576"
+      ],
+      "checks": [
+        {
+          "url": "https://podcasts.apple.com/tw/podcast/big-ideas-by-new-economies/id1829098542",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://speedrun.substack.com/p/how-a-former-runescape-designer-built",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://podcasts.apple.com/us/podcast/155-rahul-vohra-superhuman-shares-his-playbook-for/id1558380161?i=1000650437953",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://podcasts.apple.com/us/podcast/rahul-vohra-using-emotion-to-design-great-products/id1154105909?i=1000493211576",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        }
+      ],
+      "gaps": [
+        "No verified post-2026-10-26 primary-source X/YouTube/Instagram/TikTok item was returned in search; X and TikTok search coverage was effectively blocked/limited, and the run hit the tool-call limit early.",
+        "I could not confirm any new original Rahul Vohra / Superhuman video posts with concrete tactics, hooks, experiments, or product demos from Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway in this run.",
+        "Several returned results were third-party summaries or snippets rather than clean first-party transcripts, so evidence quality is uneven.",
+        "Older interviews that may help fill the requested gaps are represented by the Apple Podcasts episode pages and the 2026 Speedrun write-up, but I could not validate whether they contain full transcripts vs. partial metadata from this run."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "tobi-lutke",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://shopify.com/news/fall-26-edition-feature",
+        "https://shopify.com/news/winter-26-edition-agentic-storefronts",
+        "https://shopify.com/investors/podcasts"
+      ],
+      "checks": [
+        {
+          "url": "https://shopify.com/news/fall-26-edition-feature",
+          "hash": "84436e288cd4ab9bb2fcb98188f34f4b0f99fdfd294b12b219449670d22fd0ad",
+          "outcome": "needs-review",
+          "reason": "The page is a first-party Shopify interview published on 2026-10-28 and explicitly attributes the content to Vanessa Lee, not Tobi Lütke. The proposal correctly notes the wrong speaker and absence of any revenue claim. However, it is not evidence for Tobi, so correctPerson is false. Comparable-to-prior cannot be established because no revenue metric is claimed and prior revenue is null."
+        },
+        {
+          "url": "https://shopify.com/news/winter-26-edition-agentic-storefronts",
+          "hash": "4bd946a1797cb80f71e127cdabfad6dca20225df824cb8ea296ba5d24c4108a3",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://shopify.com/investors/podcasts",
+          "hash": "01407c74baf8e4bc0a762e34d3f8225eddf1a47d89f497f0ce36b1a7f81cf997",
+          "outcome": "original-text-checked"
+        }
+      ],
+      "gaps": [
+        "I could not verify any new post on X, YouTube, Instagram, or TikTok from Tobi Lütke after 2026-10-26 with the available search coverage; delayed indexing may still hide recent uploads/posts.",
+        "No direct, transcript-backed episode URL surfaced in search for the May 20, 2026 Shopify podcast or the January 18, 2026 episode, so I could not treat those as fully resolved evidence items.",
+        "I did not find substantiated coverage from Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway that was clearly about Tobi Lütke in the searched window.",
+        "The known older long interviews already provided remain the strongest gap-fillers; the newly found material is mostly Shopify-owned newsroom/index pages rather than stand-alone readable transcripts or tactic-heavy videos.",
+        "I did not find evidence for the specific gap statement about 'No independent generated-answer evaluation or causal transfer study is included. Historical company examples need validation against the user’s own product.' in the newly surfaced sources.",
+        "Some proposed URLs were missing from search provenance and were discarded."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "b5ea6a9d5a2acca9",
+            "url": "https://shopify.com/news/winter-26-edition-agentic-storefronts",
+            "title": "Introducing Shopify Agentic Storefronts: Sell your products everywhere AI conversations happen",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Tobi Lütke says Shopify is making every store “agent-ready by default” so merchants can be discovered in AI chat surfaces and complete transactions through Shopify checkout. The post says merchants can set up once in the admin instead of building bespoke integrations for each AI platform, with products syndicated through Shopify Catalog to chats like ChatGPT, Perplexity, and Microsoft Copilot. It also says merchants keep control of brand presentation, customer relationships, attribution, and post-purchase experience, and can choose which AI channels are on or off. The practical takeaway is to use the one-time setup when the goal is broad AI-channel coverage with Shopify-managed checkout; the boundary is that the post describes Shopify’s own system and does not show measured merchant results.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: First-party company page; no audio or external verification. Evidence is limited to published page text and one attributed quote. No quantitative performance or revenue claim is stated in the source.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2025-12-10",
+            "topics": [
+              "Shopify",
+              "AI commerce",
+              "product discovery",
+              "checkout",
+              "merchant control"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "How should a Shopify merchant reach AI shopping channels?",
+            "guidance": "Set up Agentic Storefronts once in Shopify so Catalog can syndicate products to supported AI conversations while keeping checkout, attribution, and brand controls inside Shopify.",
+            "answerBoundary": "Use this only for merchants who want Shopify-managed AI channel coverage; the post does not provide performance results or third-party validation."
+          },
+          "beforeMetaHash": "91069e88c3a9ad04f5c9cbe3ace098c8a2f27eff233137a9fe3447b99cd12e0c",
+          "validationVersion": 2
+        },
+        {
+          "document": {
+            "id": "2e894fe5e29a3cc7",
+            "url": "https://shopify.com/investors/podcasts",
+            "title": "Tobi Lütke – Building Shopify and the Future of AI",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Shopify’s podcasts page lists a Tobi Lütke episode published on 2026-05-20 titled “Building Shopify and the Future of AI.” The same page also lists an earlier Tobi Lütke episode dated 2026-01-18, “21 Years of Building Shopify.” This source only establishes that Shopify published these podcast entries on its own site; it does not provide audio, transcript, or any verified spoken claims from the episodes.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched. No transcript was supplied, so spoken claims cannot be attributed beyond the page listing. This page confirms episode titles and dates only, not the content of the conversations.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2026-05-20",
+            "topics": [
+              "Shopify",
+              "podcast",
+              "AI",
+              "founder interview"
+            ]
+          },
+          "revenue": null,
+          "decision": null,
+          "beforeMetaHash": "91069e88c3a9ad04f5c9cbe3ace098c8a2f27eff233137a9fe3447b99cd12e0c",
+          "validationVersion": 2
+        }
+      ]
+    },
+    {
+      "slug": "tyler-denk",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://podcasts.apple.com/nl/podcast/ceo-tyler-denk-wants-beehiiv-to-be-shopify-not-amazon/id1671068513?i=1000783905398",
+        "https://podcasts.apple.com/mx/podcast/tyler-denk-if-you-own-a-business-you-must-start/id1791782856?i=1000779719907",
+        "https://podcasts.apple.com/us/podcast/482-tyler-denk-stop-renting-attention-build-an/id1315477238?i=1000752873638",
+        "https://podcasts.apple.com/na/podcast/tyler-denk-beehiiv-on-how-to-grow-a-profitable/id1812712126?i=1000719603246"
+      ],
+      "checks": [
+        {
+          "url": "https://podcasts.apple.com/nl/podcast/ceo-tyler-denk-wants-beehiiv-to-be-shopify-not-amazon/id1671068513?i=1000783905398",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://podcasts.apple.com/mx/podcast/tyler-denk-if-you-own-a-business-you-must-start/id1791782856?i=1000779719907",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://podcasts.apple.com/us/podcast/482-tyler-denk-stop-renting-attention-build-an/id1315477238?i=1000752873638",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://podcasts.apple.com/na/podcast/tyler-denk-beehiiv-on-how-to-grow-a-profitable/id1812712126?i=1000719603246",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        }
+      ],
+      "gaps": [
+        "I could not verify any new X posts, X Articles, YouTube videos, Instagram posts, or TikTok videos from the requested window because search access was effectively blocked/insufficient and TikTok access was blocked by robots.txt.",
+        "No direct primary-source video URLs were surfaced in search results, so I could not confirm concrete tactic/hook/experiment/product-demo videos from Tyler Denk himself.",
+        "I did not retrieve any beehiiv-owned original posts on X or readable X article pages; only podcast platform episode pages with descriptions/timestamps were found.",
+        "Known sources provided by you were not duplicated in the output. Older interview coverage is still incomplete for the specific evidence-gap quote about independent evaluation/causal transfer studies."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "sean-cannell",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://youtube.com/watch?v=lcNhhO_d4YA",
+        "https://youtube.com/watch?v=QK5K9wJQfmc"
+      ],
+      "checks": [
+        {
+          "url": "https://youtube.com/watch?v=lcNhhO_d4YA",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets.",
+          "mediaGap": "Original video metadata inaccessible, unsupported or over the 30-minute limit"
+        },
+        {
+          "url": "https://youtube.com/watch?v=QK5K9wJQfmc",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets.",
+          "mediaGap": "Original video metadata inaccessible, unsupported or over the 30-minute limit"
+        }
+      ],
+      "gaps": [
+        "Could not verify Sean Cannell as sole teacher from a transcript/video frame for additional recent uploads; only the upload metadata and description were available in search results.",
+        "No confirmed original posts/newsletters/articles from X, Instagram, TikTok, Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway were surfaced before tool limits were reached.",
+        "The Think Media Podcast channel is a necessary discovery source, but the search results did not expose enough distinct recent solo Sean lessons to confidently expand beyond the two returned videos.",
+        "Older long interviews that fill the stated evidence gap were not located with primary-source confirmation in the available search window."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jon-yongfook",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 81000,
+        "label": "$81K MRR · self-reported SaaS",
+        "asOf": "X bio checked November 3, 2026",
+        "source": "https://x.com/yongfook"
+      },
+      "discovered": [
+        "https://bannerbear.com/blog/bannerbear-vs-dynapictures"
+      ],
+      "checks": [
+        {
+          "url": "https://bannerbear.com/blog/bannerbear-vs-dynapictures",
+          "hash": "ef03a21d0e2461045bfec703458ab82b98a2c1d054183ea500f5f86a164f87a9",
+          "outcome": "original-text-checked"
+        }
+      ],
+      "gaps": [
+        "Search coverage was limited: I found one exact primary-source post in the target date window, but no confirmed new X, YouTube, Instagram, or TikTok posts/transcripts from Jon Yongfook after 2026-10-26 within the available search results.",
+        "I could not verify any new Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway coverage for Jon in this window from the returned results.",
+        "The X search results did not surface specific post URLs with enough evidence to confirm they were new, original, and within the requested date range."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "bcb8bd246ae639a0",
+            "url": "https://bannerbear.com/blog/bannerbear-vs-dynapictures",
+            "title": "Bannerbear vs DynaPictures (2026): Video, AI and Pricing",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Jon Yongfook published a Bannerbear article comparing Bannerbear with DynaPictures. He says both products can generate images, PDFs and video from templates through APIs and no-code inputs, but Bannerbear adds keyframe motion tools, AI background removal, AI voiceover, automatic subtitles, multi-step workflows, and broader developer tooling. He also says DynaPictures is cheaper up to 5,000 images per month and offers more ways to fill templates without code, including a spreadsheet editor and embeddable widgets. The page is a source-backed feature comparison, not a benchmark of speed or quality.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page is a publisher-owned comparison article, so its feature claims reflect the author’s researched comparison rather than independent testing. No audio or video was watched; only the supplied page text was used. The article does not report revenue for Jon Yongfook or Bannerbear.",
+            "checkedAt": "2026-11-09",
+            "topics": [
+              "Bannerbear",
+              "DynaPictures",
+              "template generation",
+              "video automation",
+              "AI editing",
+              "workflows",
+              "pricing"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "When should a team choose Bannerbear instead of DynaPictures?",
+            "guidance": "Choose Bannerbear when the job needs social video or ads with motion design, post-render editing, AI voiceover or automatic subtitles, or one API call that chains multiple processing steps. Use DynaPictures when cheaper pricing below 5,000 images per month or spreadsheet/embedded-editor workflows matter more.",
+            "answerBoundary": "This applies to the features and pricing described on the page; it is not a performance test or a claim about user outcomes."
+          },
+          "beforeMetaHash": "ad2ebdbe7d2ad3114b096c3688671525d8b38d0834b17e43f21f662fe3b228ef",
+          "validationVersion": 2
+        }
+      ]
+    },
+    {
+      "slug": "andrew-gazdecki",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No substantive post/video/transcript evidence for Andrew Gazdecki after 2026-10-26 was returned in the limited search results I could access.",
+        "Search coverage was blocked by a tool-call limit before I could verify X, YouTube, Instagram, TikTok, or the relevant publisher indexes in depth.",
+        "I could not confirm any new original posts/articles/newsletters/interviews/videos from Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway within the requested window.",
+        "No exact primary-source URL was returned that clearly met the requested criteria and was not already on the known/duplicate list."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "adapty-meta-ads",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://themobiletakeaway.com/i/2026-11-05-the-mobile-takeaway",
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization"
+      ],
+      "checks": [
+        {
+          "url": "https://themobiletakeaway.com/i/2026-11-05-the-mobile-takeaway",
+          "hash": "0ed0bbe729e099083500dbfb1d3c99e036654a40da5e1394728177cbf0eb051b",
+          "outcome": "needs-review",
+          "reason": "The page does name Ben Guez and the date, and it does include the tactic that Canary uses ManyChat and then scales identified winner organic posts with paid Meta ads. However, the supplied source is a third-party episode summary, not an original transcript or direct speaker quote, so original-source evidence is missing. The proposed extraction also adds guidance about when to scale that is an inference from the summary rather than a directly quoted or fully attributed speaker statement. No revenue field is actually provided in the proposal, and there is no prior revenue baseline to compare against."
+        },
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The source is a Superwall blog keynote transcript, not Adapty material, so it does not support the proposed Adapty Meta Ads extraction. The speaker is unnamed beyond the first-person keynote narrator, so a specific ‘unnamed Superwall keynote speaker’ attribution is only partly grounded. The excerpt gives no explicit publication date. It does contain revenue figures, but they are Superwall’s own claims, not Adapty revenue evidence. No prior comparison basis is supplied, and no decision is supported."
+        }
+      ],
+      "gaps": [
+        "No exact X, Instagram, or TikTok post URLs were returned by search, so those channels remain unverified for this window.",
+        "I did not find a clearly indexed Adapty original post beyond the already-known Q3 2026 PDF, and I excluded duplicate pages from that report.",
+        "Search coverage was strongest for newsletters and company blogs; delayed indexing may still hide late-October/early-November social/video posts."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "dawson-gibbs",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+        "https://uploads.adapty.io/ebook_from_zero_to_1K_MRR.pdf"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The supplied page is a first-party Superwall blog post, but it does not attribute any statements to Dawson Gibbs, mention EVO Marketing, or support Cal AI involvement. The text is a keynote writeup by Superwall’s speaker, not evidence about the proposed person. No publication date is shown in the supplied text. Revenue figures in the post concern Superwall, not Dawson/EVO, so they do not support the proposed extraction. The proposed decision/limitations are therefore not supported by direct evidence."
+        },
+        {
+          "url": "https://uploads.adapty.io/ebook_from_zero_to_1K_MRR.pdf",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        }
+      ],
+      "gaps": [
+        "No additional Dawson Gibbs original X posts, Articles, newsletters, interviews, or original videos were surfaced in search beyond the already-known URLs; X search results were noisy and did not return new exact Dawson URLs.",
+        "Could not verify Instagram or TikTok coverage from search results, and the search tool limit prevented further browsing.",
+        "The returned Superwall and Adapty URLs are primary-source publisher pages, but they are not clearly Dawson-authored; no new direct Dawson source was confirmed."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "mauro-botanes",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 101757,
+        "label": "$101,757 MRR · Symmetry",
+        "asOf": "September 2026 interview",
+        "source": "https://www.youtube.com/watch?v=OV09yPLf8BI&t=118"
+      },
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "Blocked channels: TikTok search was non-retryably blocked by robots.txt, so I could not verify any TikTok original posts or videos.",
+        "Search quality on X and YouTube was poor for this query: returned results were mostly X help/policy pages, generic X Publish pages, or unrelated/trending content rather than Mauro Botanes/Symmetry originals.",
+        "I did not find a new primary-source X post, X Article, newsletter, interview transcript, or original video from 2026-10-26 onward that I could verify as substantive and directly about Symmetry.",
+        "I could not inspect Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway coverage beyond the already-known sources because the discovery pass did not surface a new relevant primary source.",
+        "Because the search results were insufficient, I am returning no URLs rather than risk citing an unverified or duplicate source."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "connor-burd",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 100000,
+        "label": "Payout MRR five months after launch (founder report)",
+        "asOf": "Five months after Payout launched in 2025",
+        "source": "https://www.busdownbonnor.com/"
+      },
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No qualifying new primary-source URLs were found in the returned search results. The searches mostly surfaced X Help Center pages, third-party summaries, and reposts rather than Connor Burd’s own posts, Articles, newsletters, interviews, or original videos from 2026-10-26 onward.",
+        "X search coverage was weak for exact recent posts on @BusDownBonnor, and I could not verify new original video posts, X Articles, or newsletters directly from the creator’s own channels within the search results returned.",
+        "TikTok was blocked by robots.txt, so that channel could not be checked.",
+        "Because the search tool call limit was reached, I could not do follow-up searches to confirm delayed-indexing overlap or scan Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway coverage more deeply."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jack-hopkins",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://podcasts.apple.com/us/podcast/one-way-ticket-with-jack-hopkins/id1739234371?l=es-MX",
+        "https://onewayticketjackhopkins.buzzsprout.com/2343400/episodes/20012527-controlling-my-sex-life-motivation-movie-book-of-the-week-raw-talk"
+      ],
+      "checks": [
+        {
+          "url": "https://podcasts.apple.com/us/podcast/one-way-ticket-with-jack-hopkins/id1739234371?l=es-MX",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://onewayticketjackhopkins.buzzsprout.com/2343400/episodes/20012527-controlling-my-sex-life-motivation-movie-book-of-the-week-raw-talk",
+          "hash": "acbec89ac6ae12c5da3b89a5e13fd595f569d02d89d629744940ff41a128a2a5",
+          "outcome": "original-text-checked"
+        }
+      ],
+      "gaps": [
+        "Search returned very little beyond Jack’s own podcast ecosystem; I did not find any clearly new X posts, X Articles, Instagram posts, TikToks, or YouTube uploads after 2026-10-26 that I could verify as primary-source from the available search results.",
+        "Most surfaced items were third-party transcript mirrors (TrackPodcasts/PodcastRex/Podscan) or older than the requested window; I excluded those as primary evidence.",
+        "I could not verify fresh substantive coverage from Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway within the search results returned here.",
+        "Because of the search/tool limit, this is incomplete and should be treated as a partial sweep only."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "83f4a726852d89e6",
+            "url": "https://onewayticketjackhopkins.buzzsprout.com/2343400/episodes/20012527-controlling-my-sex-life-motivation-movie-book-of-the-week-raw-talk",
+            "title": "controlling my sex life, motivation, movie & book of the week. (RAW TALK)",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Jack Hopkins presents this episode as a raw conversation about sexual transmutation, controlling urges, and redirecting that energy into productive work. He also shares a personal update and states his view that wealth does not sustainably outgrow personal development. He mentions favorite films, music, and his book of the week. The practical takeaway is to focus on self-control and personal growth as the foundation for long-term progress; the episode is conversational and does not provide a formal step-by-step method.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio was watched; evidence comes from the public page text only. The page is a podcast episode description, so the evidence is limited to the attributed show notes and title. The future-dated publishedAt is taken from the page text as provided.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2026-10-24",
+            "topics": [
+              "personal development",
+              "self-control",
+              "discipline",
+              "wealth",
+              "motivation",
+              "lifestyle"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "What action does Jack Hopkins recommend in this episode?",
+            "guidance": "Use self-control and redirect urges into productive work, while treating the episode as a conversational opinion rather than a tested framework.",
+            "answerBoundary": "Applies as a personal-development takeaway; not a quantified method or proven system."
+          },
+          "beforeMetaHash": "831b49234f1d62d161cfd13a9fdf5bc1d093ea065ac007597139665eecf11ac4",
+          "validationVersion": 2
+        }
+      ]
+    },
+    {
+      "slug": "alexxgrowth",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "Search coverage was blocked by tool limits after two search calls, so I could not fully verify recent posts since 2026-10-26 across X, YouTube, Instagram, TikTok, newsletters, or interviews.",
+        "I did not find any directly returned primary-source URLs for Alex (@alexxgrowth) that I could confidently treat as substantive new original posts, transcripts, or videos after 2026-10-26.",
+        "Most surfaced results were secondary aggregators or X Help/legal pages rather than Alex’s original content; those are not suitable as evidence URLs for this task.",
+        "No verified coverage was completed for Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway in this pass."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "max-crakanthorp",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://linkedin.com/posts/max-crakanthorp_the-exact-structure-we-use-to-scale-ecommerce-activity-7458455677351440384-6xJR",
+        "https://linkedin.com/pulse/interview-max-founder-kraken-digital-services-omar-reyes-hvqte"
+      ],
+      "checks": [
+        {
+          "url": "https://linkedin.com/posts/max-crakanthorp_the-exact-structure-we-use-to-scale-ecommerce-activity-7458455677351440384-6xJR",
+          "hash": "18b66ad6a558ec81897692b56550d3de9c24714fcd517f90a8ed3cddd4dd7129",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://linkedin.com/pulse/interview-max-founder-kraken-digital-services-omar-reyes-hvqte",
+          "hash": "785e59a1434be16462f4a1b80b732b251ab7c592fbf8d7dbe940d8fd79aed73d",
+          "outcome": "needs-review",
+          "reason": "The extracted person is Max Crakanthorp, and the source Q&A directly supports his Brisbane upbringing, Google Ads focus, ecommerce specialization, 2025 $100k+/mo goal, and the advice to choose one thing and stick to it. However, the page is a third-party LinkedIn interview page, so it is not original-source evidence. No publication date is shown. No revenue claim is present beyond a self-reported goal, so revenue evidence is unsupported. The decision guidance is supported by his explicit answer to the marketing-starter question, but it should be framed as his opinion rather than a proven causal rule."
+        }
+      ],
+      "gaps": [
+        "I could not verify any new post/video/article URLs directly on X, YouTube, Instagram, or TikTok within the 2026-10-26 to 2026-11-09 window from the available search results.",
+        "Delayed indexing likely matters here: the search surfaced LinkedIn originals, but I did not get reliable surfaced evidence for newer platform-native X/YouTube/IG/TikTok items to inspect audio/on-screen text.",
+        "Coverage of Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway did not surface in the returned results.",
+        "Search access was limited to a small number of queries, so this is incomplete rather than exhaustive."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "756ff544797b4528",
+            "url": "https://linkedin.com/posts/max-crakanthorp_the-exact-structure-we-use-to-scale-ecommerce-activity-7458455677351440384-6xJR",
+            "title": "The exact structure we use to scale ecommerce brands from $0 to over $2000/d in spend on Google Ads.",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Max Crakanthorp says his team uses a four-part Google Ads structure for ecommerce scaling: non-brand Shopping campaigns as the main scaling engine, PMax for remarketing plus extra prospecting, non-brand Search for bottom-of-funnel demand capture, and branded Shopping/Search for data acquisition and brand protection. He presents this as their approach for brands that already have a strong product and offer. The post does not provide case-study metrics, testing details, or proof beyond the stated framework.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date in the supplied page text. No performance evidence or experiment details are provided. Coverage is text-only; no audio/video was reviewed.",
+            "checkedAt": "2026-11-09",
+            "topics": [
+              "Google Ads",
+              "ecommerce",
+              "Shopping campaigns",
+              "Performance Max",
+              "Search campaigns",
+              "brand protection",
+              "demand capture"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "How does Max Crakanthorp structure Google Ads for ecommerce scaling?",
+            "guidance": "Use non-brand Shopping as the main scale driver, PMax for remarketing and incremental prospecting, non-brand Search for bottom-funnel demand capture, and branded Shopping/Search for data acquisition and brand protection. Treat this as a team-specific framework for ecommerce brands with a strong product and offer, not a universal guarantee.",
+            "answerBoundary": "Applies to ecommerce brands scaling on Google Ads; the post states a working structure, not a measured causal result."
+          },
+          "beforeMetaHash": "173424b08d86edfea6e986081cccf178e4ebc0ccf8c760b0d4d4383c03d11172",
+          "validationVersion": 2
+        }
+      ]
+    },
+    {
+      "slug": "tim-gabe",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No qualifying new primary-source URLs were found in the searched window (since 2026-10-26) for Tim Gabe / Zipzap.",
+        "Search coverage was weak for X, Instagram, and TikTok; TikTok access was blocked by robots.txt, and the best X hit was a third-party mirror, not an original source.",
+        "The only clear primary-source pages surfaced were Tim Gabe’s own site/newsletter pages, but they were crawled long before the target window and do not establish new posts in the period.",
+        "No substantive new original video/transcript evidence was surfaced from YouTube or other publisher pages in the target window.",
+        "I could not confirm relevant coverage from Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway in the available search results."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "karol-zdebel",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "X search in this run did not surface any target Karol Zdebel/Pamba original posts, videos, Articles, newsletters, or transcripts from 2026-10-26 onward; instead it returned X Help Center pages about search/video/media and other non-target pages. ([help.x.com](https://help.x.com/en/using-x/view-all-x-pictures?utm_source=openai))",
+        "I could not verify any new substantive original-source items on YouTube, Instagram, TikTok, Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway from the available search results in this run. The coverage is therefore incomplete and may miss delayed-indexed posts. ([help.x.com](https://help.x.com/en/using-x/x-search?utm_source=openai))",
+        "Blocked channels / limitations: search results were too noisy for direct discovery, and I could not inspect X media timelines or platform-native video transcripts from these results alone. ([help.x.com](https://help.x.com/en/using-x/view-all-x-pictures?utm_source=openai))"
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "max-hirsch",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 15000,
+        "label": "$15K/month · Maxed AI",
+        "asOf": "Oct 2026",
+        "source": "https://x.com/MaxHirsch13/status/2114488032653095284"
+      },
+      "discovered": [
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+        "https://starterstory.com/stories/i-make-13k-month-from-this-simple-app",
+        "https://themobiletakeaway.com/Archive",
+        "https://adapty.io/blog"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The page is a first-party Superwall blog post with substantial keynote text, so it is original-source evidence from Superwall. However, the supplied text never names Max Hirsch, so it cannot be cleanly attributed to the proposed person. The page also does not state an explicit publication date or any revenue for Max Hirsch/Maxed AI. The revenue figures on the page are about Superwall, not the target company, so they cannot support a revenue extraction or comparison to prior Maxed AI revenue."
+        },
+        {
+          "url": "https://starterstory.com/stories/i-make-13k-month-from-this-simple-app",
+          "hash": "b0e565a15baa5f7e2aad4dc6478e2391058e560802306364dbc2fe1d45642a01",
+          "outcome": "needs-review",
+          "reason": "The extraction matches the supplied Starter Story interview and attribution to Max Hirsch. The page is a third-party interview, so original=false is correct. The publication date is explicit. The revenue passage supports the app making about $14K–$15K/month over the last 28 days; the proposal’s revenue field is null, which is consistent with the lack of a precise month label. The decision guidance is supported by Max’s advice to avoid hiring UGC creators early, film himself, test formats, and analyze hold/skip rates before scaling spend. The prior revenue scope is comparable because it concerns the same company and same monthly revenue metric/currency."
+        },
+        {
+          "url": "https://themobiletakeaway.com/Archive",
+          "hash": "49afd8e26b57cae9fac89cac732b98751a66cb20e374fd218d6ffe8eb6985042",
+          "outcome": "needs-review",
+          "reason": "The archive page directly supports the title, date, and monthly $15K figure, so the revenue/date fields are supportable. However, it is only an archive index, not the underlying issue/article, so original-source evidence is missing. The page text also does not show Max Hirsch speaking; it only names him in the headline, so speaker identity is not established. No decision is stated."
+        },
+        {
+          "url": "https://adapty.io/blog",
+          "hash": "88aa45a8a29a8bb4ca621e3edcf3cf35e1476219c64e2d333a00e48639585b0d",
+          "outcome": "needs-review",
+          "reason": "The page is an Adapty blog post about iOS 27.2 App Store ads, not Max Hirsch or Maxed AI. No attributed statement by Max appears in the supplied text, and there is no revenue evidence. The page title and date (Oct 29, 2026) are explicit, but the proposed extraction does not use them and the content does not support the claimed speaker or relevance."
+        }
+      ],
+      "gaps": [
+        "No new exact primary-source URLs from X, YouTube, Instagram, or TikTok were returned by the available searches for 2026-10-26 through 2026-11-09.",
+        "Search results were sparse and mostly surfaced secondary or adjacent sources (e.g., LinkedIn, podcast directories, third-party case writeups) rather than original posts, transcripts, or original videos.",
+        "I could not verify additional Max Hirsch / Maxed AI originals because the web tool hit its call limit after two searches, blocking further coverage of delayed-indexing overlap, X Articles, newsletter archives, and video platform searches.",
+        "Known relevant channels requested for inspection (Superwall, Adapty, RevenueCat, Starter Story, Mobile Takeaway) were not exhaustively searchable within the tool limit, so coverage there is incomplete.",
+        "No duplicates were returned; one potentially useful X URL was already pre-listed by you and therefore excluded from output."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "blake-anderson",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "$6M+ ARR · 10x",
+        "asOf": "Aug 2026",
+        "source": "https://x.com/blakeandersonw/status/2093093103356068204"
+      },
+      "discovered": [
+        "https://starterstory.com/stories/i-spent-24-hours-with-ios-millionaires",
+        "https://revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+        "https://superwall.com/case-studies/cal-ai",
+        "https://themobiletakeaway.com/i/2026-09-29-the-mobile-takeaway"
+      ],
+      "checks": [
+        {
+          "url": "https://starterstory.com/stories/i-spent-24-hours-with-ios-millionaires",
+          "hash": "4e30062c317a93d9e3bba7258aad1a97f8f220b37b340fc7d1b1f1404156a706",
+          "outcome": "needs-review",
+          "reason": "The transcript directly supports Blake Anderson’s identity, his Cal AI role, the failed-apps background, the open-communication/trust explanation, the low eight-figure offer refusal, and the advice to use distinct ideas with differentiated features/distribution. The page is a third-party Starter Story interview, not Blake’s own publishing site, so originalSource is false. No explicit revenue month or measurable revenue claim is extracted, so revenueSupported is false and comparableToPrior is not established."
+        },
+        {
+          "url": "https://revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+          "hash": "53386d7d22f3d435fc5ada485184b139094585d2477e3f683baacf0d0f0c66cc",
+          "outcome": "needs-review",
+          "reason": "The source is a third-party RevenueCat article, not a first-party post or transcript. The quoted speaker in the supplied text is Jake Castillo, not Blake Anderson, though Blake is only mentioned in a separate pricing quote. No explicit publication date appears in the supplied text. No month-specific revenue figure is stated. The decision guidance goes beyond the text by turning observations about Cal AI’s fitness-creator context into broader prescriptive rules, and the prior revenue comparison is not relevant because the source is about Cal AI, not 10x."
+        },
+        {
+          "url": "https://superwall.com/case-studies/cal-ai",
+          "hash": "ff063340f574e92a30de2eab8261667f6b444ad8c71dd273ea074d2bdac2c73b",
+          "outcome": "needs-review",
+          "reason": "The source is a third-party Superwall case study, not Blake Anderson’s own writing or a transcript with Blake as the speaker. Blake is mentioned only as a co-founder, while the quoted statements are attributed to Zach Yadegari, Vahe Baghdasaryan, and Nick Godwin. The page gives revenue-related numbers, but no explicit publication date and no explicit measurement month for the revenue figures, so revenue is not eligible. The prior revenue is for 10x, not Cal AI, so it is not comparable to the prior claim scope."
+        },
+        {
+          "url": "https://themobiletakeaway.com/i/2026-09-29-the-mobile-takeaway",
+          "hash": "6599758085274304693072d6bf7d7c88b27d8b2b80ea595f71a8f25e50918c46",
+          "outcome": "needs-review",
+          "reason": "The supplied page is a third-party newsletter/summary about Jake Castillo and Cal AI, not a transcript or first-party Blake Anderson source. It does not identify Blake Anderson as a speaker, does not support any Blake-specific claims, and contains no evidence for the proposed date/revenue extraction. The prior-revenue comparison is inapplicable because the text does not concern the stated company/scope for Blake Anderson."
+        }
+      ],
+      "gaps": [
+        "Search coverage was weak for Blake Anderson’s recent content: X surfaced only profile/with-replies pages, not specific post URLs or articles, and no substantiating Umax/RizzGPT/Cal AI/10x primary posts were returned.",
+        "I could not verify any new original posts, X Articles, newsletters, interviews, published transcripts, or original videos published since 2026-10-26 from X/YouTube/Instagram/TikTok within the available search results.",
+        "TikTok was blocked by robots.txt, so that channel could not be searched directly.",
+        "The requested publisher indexes (Superwall, Adapty, RevenueCat, Starter Story, Mobile Takeaway) were not surfaced in returned results, so coverage there is incomplete.",
+        "Because only low-signal or unrelated results were returned, I am not confident enough to name a specific new primary-source URL beyond the already-known sources you supplied."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 833333.3333333334,
+        "label": "$10M subscription ARR · Visible",
+        "asOf": "August 2026",
+        "source": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible"
+      },
+      "discovered": [
+        "https://themobiletakeaway.com/i/2026-08-20-the-mobile-takeaway",
+        "https://makevisible.com/blog/whats-next-for-visible",
+        "https://makevisible.com/blog/why-we-are-building-visible",
+        "https://makevisible.com/about"
+      ],
+      "checks": [
+        {
+          "url": "https://themobiletakeaway.com/i/2026-08-20-the-mobile-takeaway",
+          "hash": "674f8fbf5e319e4acca298e2aa864975f32a2e96204fa1708b9daa256020feda",
+          "outcome": "needs-review",
+          "reason": "The page is a third-party issue page, not an original transcript or founder post, so originalSource is false. It does directly attribute the claims to Luke Martin-Fuller and includes the publication date. The $10M ARR claim is present, but the source does not give an explicit measurement month for the revenue figure, so revenueSupported is false under the stated rules. The prior and current revenue claims appear comparable on company, metric, and currency. No decision/result extraction was proposed, so decisionSupported is false."
+        },
+        {
+          "url": "https://makevisible.com/blog/whats-next-for-visible",
+          "outcome": "already-in-library"
+        },
+        {
+          "url": "https://makevisible.com/blog/why-we-are-building-visible",
+          "hash": "205774218cac9fd8877ca2b11a617b3b1ab07cac84273726b2529a3c145636c9",
+          "outcome": "needs-review",
+          "reason": "The page is a first-party Visible blog post on makevisible.com, dated September 21, 2022, and explicitly written by Harry Leeming, not Luke Martin-Fuller. The supplied text supports the topic summary about building Visible for illness, pacing, and research, but it does not support any Luke-specific claim or any revenue figure. Because no revenue is stated, there is nothing to compare to the prior ARR claim."
+        },
+        {
+          "url": "https://makevisible.com/about",
+          "hash": "1df681550468416ff3c71e4eb752fe9d98ae93fa4d47c032abb1869cf604209f",
+          "outcome": "needs-review",
+          "reason": "The page is a first-party Visible/about page and does not mention Luke Martin-Fuller, so the proposed conclusion that it cannot support attributable claims about him is supported. The quoted mission line is accurate. However, the proposal incorrectly marks the source as not original; this is an original company page, not a mirror. No publication date is shown, and no revenue figure is present, so those fields are unsupported."
+        }
+      ],
+      "gaps": [
+        "I could not verify any new substantive original X/YouTube/Instagram/TikTok posts from Luke Martin-Fuller after 2026-10-26 with the available search results and tool limits.",
+        "X/Instagram/TikTok coverage was incomplete; TikTok was blocked by robots.txt, and I did not get usable platform-specific results for X or Instagram.",
+        "The best primary-source hit returned was a publisher issue page that references the Sub Club episode; it is not a direct Luke-authored post or transcript.",
+        "I did not find any additional exact primary-source URLs beyond the Mobile Takeaway issue, and I excluded already-known duplicates such as the Sub Club episode page."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "sarah-perl",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "≈$500K/month · Stella",
+        "asOf": "Oct 2026",
+        "source": "https://x.com/hhpriestess/status/2110058342559186985"
+      },
+      "discovered": [
+        "https://starterstory.com/stories/she-built-this-300k-month-app-in-60-days"
+      ],
+      "checks": [
+        {
+          "url": "https://starterstory.com/stories/she-built-this-300k-month-app-in-60-days",
+          "hash": "12a8c9950b93853b2c86f85a8a830393eb4582de526ac1d6c96b3a0334b8d819",
+          "outcome": "needs-review",
+          "reason": "Sarah Perl is the speaker, and the page date is explicit. But the source is a Starter Story third-party interview/transcript, not Sarah’s own original publication. The extraction’s revenue framing is not fully supported as stated: the page says roughly $340K/month, later about $350K–$360K MRR, and gives no measurement month. The core build-process answer is supported: she said to create content and distribution first, then build the product, using comments/engagement to identify demand. The proposed limitation about needing an existing distribution channel is an interpretation, not directly stated as a boundary."
+        }
+      ],
+      "gaps": [
+        "X/Instagram/YouTube direct post discovery was incomplete: search surfaced help pages and no verifiable new Sarah Perl primary-source post URLs from the requested date range.",
+        "TikTok was blocked by robots.txt, so I could not inspect original video posts there.",
+        "No new readable X Articles, newsletters, or interview transcripts beyond the Starter Story video transcript were returned by search.",
+        "I avoided duplicates from the provided known URLs and did not count search-result pages or mirrors as evidence."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "zach-yadegari",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 300000,
+        "label": "$300K MRR · current company at the time",
+        "asOf": "May 2026",
+        "source": "https://x.com/zach_yadegari/status/2052456627845177386"
+      },
+      "discovered": [
+        "https://superwall.com/case-studies/cal-ai",
+        "https://revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+        "https://justindownes.substack.com/p/the-teenage-tech-titans-behind-cal",
+        "https://gotosf.substack.com/p/gen-z"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/case-studies/cal-ai",
+          "hash": "ff063340f574e92a30de2eab8261667f6b444ad8c71dd273ea074d2bdac2c73b",
+          "outcome": "needs-review",
+          "reason": "The supplied page supports that Zach Yadegari co-founded Cal AI, the paywall experimentation claims, and the quoted sentiment. But it is a third-party Superwall case study, not first-party. No explicit publication date is shown in the supplied text. The revenue claim is not usable under the requested rules because the page gives growth over 10 months and some revenue milestones, but no explicit measurement month tied to the extracted revenue figure. There is no decision field, and the prior $300K MRR cannot be cleanly compared to this page’s metrics/scope/currency."
+        },
+        {
+          "url": "https://revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+          "hash": "53386d7d22f3d435fc5ada485184b139094585d2477e3f683baacf0d0f0c66cc",
+          "outcome": "needs-review",
+          "reason": "The page is an original RevenueCat article about Jake Castillo, not Zach Yadegari, so the proposed speaker/identity exclusion is supported. The source text contains no explicit publication date and no revenue figure attributable to Zach or to any named company in the prior MRR sense. It is first-party publisher content, not a mirror. The proposed limitations are supported: there is no direct evidence about Zach, Flow, or Persona in the supplied text."
+        },
+        {
+          "url": "https://justindownes.substack.com/p/the-teenage-tech-titans-behind-cal",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://gotosf.substack.com/p/gen-z",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        }
+      ],
+      "gaps": [
+        "I could not verify any new primary-source Zach Yadegari URLs published on or after 2026-10-26 from the available search results.",
+        "Search coverage was weak for X, Instagram, TikTok, and YouTube direct post/video URLs; returned results were mostly older podcast/article metadata or third-party summaries, not new original posts/transcripts.",
+        "I was unable to inspect Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway coverage beyond the already-known references because the search tool hit its call limit early.",
+        "No exact primary-source video transcript or article URL was returned in-search for the requested date window, so returning no URLs is the safest result."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "matt-moss",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 1083333,
+        "label": "$13M ARR · Locket",
+        "asOf": "May 2026",
+        "source": "https://x.com/thefuturematt/status/2059700269118824564"
+      },
+      "discovered": [
+        "https://superwall.com/blog",
+        "https://adapty.io/blog",
+        "https://open.spotify.com/episode/0IGJfUKF5H4AH7e26glDCv",
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+        "https://adapty.io/docs/whats-new",
+        "https://starterstory.com/locket-breakdown"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/blog",
+          "hash": "c92eb99c70ac12fb4f29ebd8e48a7bb17d3bfea1a43bef4955ba7ed2a7f17b5d",
+          "outcome": "needs-review",
+          "reason": "The source is a Superwall blog index page with no post, transcript, or quote from Matt Moss, and no Locket-related evidence. The proposal’s core limitation claim is supported. However, there is no support for Matt Moss as speaker, no original-source content attributable to him, no publication date, and no revenue or product evidence. The page is an index/no-results page, so no extraction beyond source limitation is warranted."
+        },
+        {
+          "url": "https://adapty.io/blog",
+          "hash": "88aa45a8a29a8bb4ca621e3edcf3cf35e1476219c64e2d333a00e48639585b0d",
+          "outcome": "needs-review",
+          "reason": "The supplied page is a third-party Adapty blog post about App Store ads, authored by Mykola Martynovets and dated Oct 29, 2026. It does not mention Matt Moss, Locket, or any Matt Moss-specific statement, product, decision, or revenue figure. The proposal’s claim that the page contains no Matt Moss evidence is supported, but the extraction is not usable for the requested person. No revenue evidence exists, no first-party/source attribution for Matt Moss exists, and no prior-comparable revenue measurement is present."
+        },
+        {
+          "url": "https://open.spotify.com/episode/0IGJfUKF5H4AH7e26glDCv",
+          "hash": "7d65157a22f96c2d880c4ca0ebc6efca6a8a76e3fb6bc4f3c2c00cd35988c2b4",
+          "outcome": "needs-review",
+          "reason": "The Spotify page is a third-party episode listing, not an original transcript or audio review, so original-source evidence is absent. The page does identify Matt Moss as the guest/founder of Locket Widget and shows Oct 28, 2025, so the person and publication date are supported. The promo text mentions the girlfriend origin story and millions of users, but it is summary copy, not Matt Moss’s direct speech, so it cannot support stronger quotation or causal claims. No revenue or decision evidence is present, and no prior revenue comparison is actually made in the extraction."
+        },
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The source is a first-party Superwall blog post, so marking it as not original is incorrect. However, there is no explicit speaker attribution to Matt Moss, so it cannot support a Matt Moss extraction. The page text provided does not state a publication date. Revenue figures in the post are about Superwall, not Locket, so they do not support the prior revenue field. No decision about Matt Moss is supported."
+        },
+        {
+          "url": "https://adapty.io/docs/whats-new",
+          "hash": "803b2637da571237b91bb184ae4aed77feaff00cb325321ffa4a78ef95a2b617",
+          "outcome": "needs-review",
+          "reason": "The extracted summary matches the page text: this is an Adapty changelog/docs page and the supplied text contains no mention of Matt Moss, his handle, or the listed Locket/Hawkeye Access/TikTok Graveyard products. The page is first-party Adapty content, so originalSource is true, but there is no explicit page publication date, no revenue figure, no decision, and no basis for a comparable-to-prior revenue comparison."
+        },
+        {
+          "url": "https://starterstory.com/locket-breakdown",
+          "hash": "aaa5af4ccca960a31e983d4cee3061a54acda4aca4c598fe5bd88f95cb68ad5e",
+          "outcome": "needs-review",
+          "reason": "The page is a third-party article published on 2025-03-14 and it does identify Matt Moss as the founder. The supplied text directly supports the core Locket origin story, the TikTok growth claim, the 100,000-view figure, the free/no-monetization status, and future subscription plans. However, it is not first-party evidence or an original transcript, and there is no explicit revenue measurement for this page to support a revenue flag or comparison to the prior ARR. The proposed extraction is therefore only partly supported: title/date/person/origin-story claims are supported, but first-party/original-source status and any revenue-based inference are not."
+        }
+      ],
+      "gaps": [
+        "No Matt Moss / @thefuturematt primary-source post, transcript, or video URL was found in the returned search results for the 2026-10-26 to 2026-11-09 window.",
+        "TikTok search was blocked by robots.txt, so TikTok posts/videos could not be verified directly.",
+        "No exact X post URL or YouTube transcript URL for Matt Moss was returned by search; the only returned sources were broader Superwall/Adapty index pages and unrelated X/help pages.",
+        "Coverage is incomplete for X Articles, newsletters, and original videos on X/YouTube/Instagram/TikTok; delayed-indexing overlap may still hide recent posts not surfaced by the search index."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "adam-lyttle",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://themobiletakeaway.com/i/2026-10-26-the-mobile-takeaway",
+        "https://superwall.com/case-studies/how-an-indie-developer-switched-from-revenuecat-back-to-superwall",
+        "https://starterstory.com/stories/the-underdog-from-200k-in-debt-to-1m-app-maker",
+        "https://revenuecat.com/blog/growth/rip-toggle-paywall"
+      ],
+      "checks": [
+        {
+          "url": "https://themobiletakeaway.com/i/2026-10-26-the-mobile-takeaway",
+          "hash": "2170e0fd35ded107bd8f663002479722381e756341fa1b7162f7610614097e73",
+          "outcome": "needs-review",
+          "reason": "The supplied page text does contain an Adam Lyttle segment and the quoted line, so the extraction is broadly faithful to that summary. However, it is not original-source evidence: this is a third-party episode summary, not Adam’s own post or a full transcript. The page publication date is explicit (2026-10-26). The revenue claim is not verified as portfolio revenue and lacks an explicit measurement month; the figures shown are app-level monthly revenue in the summary, not validated portfolio MRR. Comparable-to-prior can be treated as true only because no prior benchmark is provided. The proposed guidance overreaches: the source supports Adam’s personal view about using AI for execution while grounding ideas in observed problems, but not a general rule answering when any indie developer “sh"
+        },
+        {
+          "url": "https://superwall.com/case-studies/how-an-indie-developer-switched-from-revenuecat-back-to-superwall",
+          "hash": "6fcd87bb1385409160fc9083fe6fe0b107505ed18c4e8b07453c78beff74e8d2",
+          "outcome": "needs-review",
+          "reason": "The source is a Superwall case study about Sebastian Szturo, not Adam Lyttle or the App All Day portfolio. It is third-party publisher content, not Adam’s own writing, and the supplied text has no explicit publication date. The revenue figures in the page concern Sebastian’s business and are not portfolio MRR for Adam; they also do not establish Adam-specific revenue or a comparable prior/current measurement frame. The proposal’s decision/relevance claims are therefore unsupported, and the limitations are directionally correct but not evidence-backed for Adam."
+        },
+        {
+          "url": "https://starterstory.com/stories/the-underdog-from-200k-in-debt-to-1m-app-maker",
+          "hash": "cc0f35f416f78646c81225e3c9230d4c9698f227f7652cc3a6b8705240d5fa32",
+          "outcome": "needs-review",
+          "reason": "The person and date match the supplied page, and the transcript directly supports Adam Lyttle saying he built apps fast, tried one-app-per-month, and changed paywall/onboarding with revenue improvement. But the source is a third-party Starter Story transcript, not Adam’s own publication, so original-source evidence is false. Revenue is not a structured, month-specific claim here: the page gives ranges and relative timing, but no explicit measurement month for the reported 10k-to-50k change. The proposed limitations are mostly fair, but the summary overstates certainty by treating narrated figures as verified structured revenue."
+        },
+        {
+          "url": "https://revenuecat.com/blog/growth/rip-toggle-paywall",
+          "hash": "99db44f59b7748391879b136b42883fdfff06d9cd4f32e6ff66846ae6bfbc5ee",
+          "outcome": "needs-review",
+          "reason": "The source is RevenueCat’s own post, so it is first-party/original and supports Adam Lyttle as the person discussed, the title, and the April 23, 2026 update date. However, the proposal incorrectly marks original as false. The revenue figure is mentioned in the post (~$2,500 to over $5,300), but the extraction leaves revenue null and the source does not give an explicit measurement month, so revenue should not be extracted as a verified revenue datapoint. The null decision is acceptable because no decision is stated. The limitations are directionally right about this being a third-party account of Adam’s actions, but not about originality."
+        }
+      ],
+      "gaps": [
+        "I could not verify direct Adam Lyttle X post URLs from the returned search results; the search mostly surfaced help pages or digest coverage rather than his original posts.",
+        "I did not get a readable YouTube transcript page for the newer Adam Lyttle videos in the tool results, so I could not confirm concrete tactics from first-party video text.",
+        "I did not find returned primary-source URLs from X Articles, newsletters, interviews, Instagram, or TikTok within the requested 2026-10-26 to 2026-11-09 window.",
+        "Coverage from Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway was only partially surfaced; more targeted searching would likely be needed to capture delayed-indexing originals."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "george-lampropoulos",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 126000,
+        "label": "$126K revenue in 30 days",
+        "asOf": "Oct 2026",
+        "source": "https://x.com/GeorgeLampro20/status/2107629227805901090"
+      },
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "Search only surfaced non-target X pages and help/index pages; no exact new primary-source posts, Articles, newsletters, interviews, or original videos from George Lampropoulos were returned by search within the 2026-10-26+ window.",
+        "Could not verify any substantive new tactics/hooks/experiments/product demos on X, YouTube, Instagram, or TikTok from the returned search results; TikTok was blocked by robots.txt in this run.",
+        "No usable results were returned from the requested relevant coverage sources (Superwall, Adapty, RevenueCat, Starter Story, Mobile Takeaway) beyond already-known or non-new items, so coverage is incomplete.",
+        "Delayed-index overlap may still hide recently published items, but I cannot confirm them from the returned search results alone."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "henry-langmack",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://themobiletakeaway.com/i/2026-11-04-the-mobile-takeaway",
+        "https://superwall.com/blog",
+        "https://superwall.com/case-studies/cal-ai",
+        "https://starterstory.com/stories/i-spent-24-hours-with-ios-millionaires",
+        "https://metacast.app/podcast/clock-speed-with-shamus-madan/sBqEwNPD/how-this-17-year-old-built-a-1m-month-business-from-his-laptop/JxAkgRnJ"
+      ],
+      "checks": [
+        {
+          "url": "https://themobiletakeaway.com/i/2026-11-04-the-mobile-takeaway",
+          "hash": "5f840c38a2641da7b376d6c431fe17502cc46edd4f53f2e5552c3ca6c122aa0e",
+          "outcome": "needs-review",
+          "reason": "The page date is explicit (2026-11-04), but the source is a third-party newsletter summary, not a primary Henry Langmack source or transcript. Henry is not identified as the speaker anywhere in the supplied text, so the extraction cannot support a Henry-specific takeaway. The Cal AI mention is a newsletter summary item, not direct Henry speech. No revenue, decision, or comparable-to-prior evidence is provided."
+        },
+        {
+          "url": "https://superwall.com/blog",
+          "hash": "c92eb99c70ac12fb4f29ebd8e48a7bb17d3bfea1a43bef4955ba7ed2a7f17b5d",
+          "outcome": "needs-review",
+          "reason": "The supplied page is only a Superwall blog index. It does not mention Henry Langmack, Cal AI, or Rift, and it contains no speaker-attributed transcript, decision, or revenue evidence. The proposed extraction is accurate in saying there is no source-backed evidence here, but the person and original-source fields are not supported by the text."
+        },
+        {
+          "url": "https://superwall.com/case-studies/cal-ai",
+          "hash": "ff063340f574e92a30de2eab8261667f6b444ad8c71dd273ea074d2bdac2c73b",
+          "outcome": "needs-review",
+          "reason": "The source is a third-party Superwall case study, not first-party Henry Langmack material. It does name Henry as a Cal AI co-founder, but there is no direct Henry quote or speaker attribution from him in the supplied text, so the proposed speaker mapping is unsupported. The page title and body support the paywall-experimentation story and some revenue growth claims, but no explicit publication date is given for the page itself, and the revenue growth lacks a clearly stated measurement month tied to the headline claim. Because prior revenue is unknown, comparableToPrior can be true, but the other evidence gates still fail."
+        },
+        {
+          "url": "https://starterstory.com/stories/i-spent-24-hours-with-ios-millionaires",
+          "hash": "4e30062c317a93d9e3bba7258aad1a97f8f220b37b340fc7d1b1f1404156a706",
+          "outcome": "needs-review",
+          "reason": "Henry Langmack is correctly identified, and the page text supports the date, his CTO role, the team-trust discussion, the acquisition decision, and the advice in Cal AI-specific terms. However, the extraction is not faithful overall because the source is a third-party Starter Story page/transcript, not an original Henry/company source, so original=false. The summary also slightly generalizes Henry’s advice beyond the specific Cal AI context, though the underlying points are supported. No explicit revenue figure for Henry is stated, so revenue remains undisclosed/null, which is consistent. With prior revenue unknown, comparableToPrior is not blocked by the source text."
+        },
+        {
+          "url": "https://metacast.app/podcast/clock-speed-with-shamus-madan/sBqEwNPD/how-this-17-year-old-built-a-1m-month-business-from-his-laptop/JxAkgRnJ",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        }
+      ],
+      "gaps": [
+        "No directly surfaced Henry Langmack original X post/video/interview URL from the 2026-10-26 to 2026-11-09 window; X search only surfaced the profile/with_replies page and unrelated/help pages.",
+        "Could not verify Instagram, TikTok, or YouTube original videos because search coverage was sparse and TikTok was blocked by robots.txt.",
+        "Starter Story, Adapty, RevenueCat, and detailed X post-by-post coverage were not successfully surfaced in the available search results.",
+        "Delayed-indexing overlap was only partially addressed; search results may still miss recent posts or videos published after 2026-10-26."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "hunter-isaacson",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The page is first-party Superwall blog content, but it does not explicitly identify Hunter Isaacson as the speaker, and it gives no publication date. The revenue figures are stated without an explicit measurement month, so they do not support verified monthly revenue extraction. The summary is broadly aligned with the text, but the person attribution and revenue/date requirements are not met, and there is no decision to support."
+        }
+      ],
+      "gaps": [
+        "Search coverage was weak for X/Instagram/TikTok direct posts and published transcripts; X search indexing did not surface Hunter Isaacson’s own recent posts in the target window.",
+        "No fresh primary-source Hunter Isaacson items could be verified from the returned search results after filtering out known sources, mirrors, and non-evidence snippets.",
+        "Delayed-index overlap may still hide late-indexed X video posts, Articles, or podcast transcripts from 2026-10-26 to 2026-11-09.",
+        "Covered secondary indexes did surface Superwall and Adapty results, but they were pre-existing or not new Hunter-authored primary sources in the requested date window.",
+        "Blocked channels: X direct search and platform-native browsing for Instagram/TikTok were insufficient from the returned results alone; no reliable original-video transcript evidence was surfaced."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jake-mor",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 750000,
+        "label": "$9M ARR · Superwall",
+        "asOf": "Aug 2026",
+        "source": "https://x.com/jakemor/status/2086895840518389965"
+      },
+      "discovered": [
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "outcome": "already-in-library"
+        }
+      ],
+      "gaps": [
+        "Could not reliably surface exact recent X posts, X Articles, YouTube, Instagram, or TikTok URLs for Jake Mor from 2026-10-26 onward because search results were sparse and X indexing/coverage was blocked in practice.",
+        "I did not find primary-source coverage for FitnessAI, Magic Edit, Supervibes, speedflight.dev, or HQuack within the allowed search window from the returned search results.",
+        "Only one strong exact primary-source URL was returned by search; I avoided duplicates and search-result pages/mirrors per instructions.",
+        "Blocked channels/limits: X search visibility was poor, and I hit the web tool call limit before I could broaden coverage to additional platforms or perform follow-up verification."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jesse-venticinque",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 1666666.6666666667,
+        "label": "$20M ARR · Fitbod",
+        "asOf": "May 2023",
+        "source": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod"
+      },
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No substantive primary-source posts, articles, transcripts, or original videos by Jesse Venticinque/related to Fitbod were returned by the accessible searches in the 2026-10-26 to 2026-11-09 window.",
+        "X discovery was limited: search surfaced X help pages and profile/index pages, not specific post URLs with usable content; delayed-indexing coverage for recent posts could not be verified.",
+        "TikTok was blocked by robots.txt, so that channel could not be searched.",
+        "No relevant Instagram, YouTube, Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway primary-source item was surfaced in the returned results.",
+        "Because no qualifying source URLs were returned, there is no evidence-backed shortlist to report."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "nicole",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 250000,
+        "label": "$250K MRR · undisclosed app",
+        "asOf": "May 2026",
+        "source": "https://x.com/madebycol/status/2056844019624456401"
+      },
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No new primary-source evidence was found from search for Nicole/@madebycol after 2026-10-26; results did not surface usable X posts, YouTube videos, Instagram posts, TikToks, newsletters, or transcripts tied to Glam Up, Sprout, or an undisclosed app.",
+        "X search was effectively blocked/insufficient for this request, so delayed-indexing overlap could not be verified from search results alone.",
+        "TikTok access was blocked by robots.txt, preventing direct search of original TikTok posts.",
+        "Coverage for Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway yielded no newly verified primary-source items in the returned search results.",
+        "Returned results included only non-target or generic pages; no exact primary-source URLs suitable for inclusion were found."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "anada-lakra",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 833333.3333333334,
+        "label": "$10M ARR · BoldVoice",
+        "asOf": "September 2026",
+        "source": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra"
+      },
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No exact primary-source items in the 2026-10-26 to 2026-11-09 window were surfaced by search for Anada Lakra, BoldVoice, or Accent Oracle.",
+        "X/Instagram/TikTok coverage was incomplete; TikTok search was blocked by robots.txt, and the available X results were profile/aggregator pages rather than clearly dated original posts in-range.",
+        "The only strong original-source hits returned were outside the date window (e.g., RevenueCat/Sub Club and LinkedIn items surfaced by search), so they were excluded.",
+        "Could not verify any new substantive original video, transcript, newsletter, or X Article published within the requested period from the returned results.",
+        "Delayed indexing overlap remains a likely blind spot, but no in-range primary URL was actually returned by search."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "lucas-carry",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 14000,
+        "label": "≈$14K/month · consumer apps",
+        "asOf": "Aug 2025",
+        "source": "https://x.com/lukecarry_/status/1960624046737121626"
+      },
+      "discovered": [
+        "https://themobiletakeaway.com/i/2026-08-28-the-mobile-takeaway"
+      ],
+      "checks": [
+        {
+          "url": "https://themobiletakeaway.com/i/2026-08-28-the-mobile-takeaway",
+          "hash": "64cd2f88b611ab274a5b5b4128b9fa1d26abd52761a46d9c50ddaaa92dbb7972",
+          "outcome": "needs-review",
+          "reason": "The page does attribute a short X reply to Lucas @lukecarry_ and is dated 2026-08-28, so the person and publication date are supported. But it is a third-party newsletter page, not Lucas’s original post, so originalSource is false. The quoted material supports only the dark-patterns reply and the follow-up question about ‘app review mode’; it does not support any revenue claim or a decision. Because no revenue is stated for Lucas, revenue and comparable-to-prior cannot be supported from this source."
+        }
+      ],
+      "gaps": [
+        "Search coverage was insufficient to verify any new Lucas (@lukecarry_) primary-source posts within 2026-10-26 to 2026-11-09 using the available indexed results. X search was particularly weak for direct post discovery, and I could not reliably surface readable original post text, X Articles, newsletters, interviews, or original videos from Lucas himself.",
+        "No verified matching primary-source URLs were returned for recent Lucas content on X, YouTube, Instagram, or TikTok, so I could not select up to 2 exact sources without risking false positives or duplicates.",
+        "Coverage of the requested relevant channels remains incomplete: Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway were not fully searchable from the available results, and no confirmed Lucas-authored item from those outlets was verified in the returned sources."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "michael-que",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK",
+        "https://linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU",
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+        "https://adapty.io/blog"
+      ],
+      "checks": [
+        {
+          "url": "https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK",
+          "hash": "a969bd6484f371f5c4732d4ad505d7349d9a2f1151501ca96191e762ce142621",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU",
+          "outcome": "already-in-library"
+        },
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The supplied text is a Superwall blog keynote post, not evidence about Michael Que or the height-prediction app. It contains first-person attribution to the Superwall speaker, but no mention of Michael Que by name, handle, or role. The page is an original first-party post, but the proposal’s ‘original:false’ is not supported. Revenue figures appear in the post, but they are Superwall-company metrics, not attributable to Michael Que or the requested product. No explicit publication date is shown in the supplied text, and there is no decision claim to support."
+        },
+        {
+          "url": "https://adapty.io/blog",
+          "hash": "88aa45a8a29a8bb4ca621e3edcf3cf35e1476219c64e2d333a00e48639585b0d",
+          "outcome": "needs-review",
+          "reason": "The supplied page is an Adapty blog article by Mykola Martynovets about iOS 27.2 App Store ads, not Michael Que or a height-prediction app. The date Oct 29, 2026 is explicit in the source, but there is no revenue, product, decision, or speaker evidence for the target person. The page appears to be the original publisher’s page, so originalSource is true, but the proposed extraction is not faithful to the requested target."
+        }
+      ],
+      "gaps": [
+        "Could not complete broad post/video discovery on X, YouTube, Instagram, or TikTok because search tooling hit its limit after two calls; I could not verify delayed-indexing coverage for the 2026-10-26 to 2026-11-09 window.",
+        "No directly returned primary-source X post, YouTube video, Instagram post, TikTok post, X Article, newsletter, interview transcript, or original video from Michael Que was surfaced by search beyond the two LinkedIn originals above.",
+        "No direct primary-source coverage was found in the returned results for Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway relevant to Michael Que in this window.",
+        "The known X and YouTube URLs provided in the prompt were not re-fetched/verified in search results, so I did not include them as returned-search evidence."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "810117566be904fe",
+            "url": "https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK",
+            "title": "Since launching in late June, my bootstrapped consumer app has gotten over 120K downloads and over $30K in revenue last month. Our main growth channel was through TikTok UGC",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Michael Que says his bootstrapped consumer app launched in late June and had reached over 120K downloads, with TikTok UGC as the main growth channel. He says he was sharing learnings on X rather than selling a course or software, and frames the post as actionable advice for scaling B2C apps. The practical takeaway is that UGC on TikTok can be a primary acquisition channel for a consumer app, but the post does not explain the specific creative, targeting, or production process that produced the result. Revenue is mentioned, but the page does not give a month or a structured revenue metric, so it cannot be treated as a verified revenue datapoint here.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date is shown in the provided text beyond '11mo'. Revenue is mentioned, but the page does not provide an explicit YYYY-MM measurement month, so it is not eligible as verified revenue. The post does not specify the app name, technical stack, or the exact TikTok UGC process used. Coverage is public page text only; no audio/video was watched.",
+            "checkedAt": "2026-11-09",
+            "topics": [
+              "consumer apps",
+              "growth",
+              "TikTok UGC",
+              "downloads",
+              "revenue"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "What growth channel did Michael Que identify as the main driver for his consumer app?",
+            "guidance": "Use TikTok UGC as the cited acquisition channel for this app, but only as a case-specific observation from a single founder post. Do not generalize it as a universal playbook without more detail on the creatives, spend, audience, or conversion funnel.",
+            "answerBoundary": "Applies to Michael Que’s bootstrapped consumer app example; not enough evidence to claim it works for all B2C apps."
+          },
+          "beforeMetaHash": "89b8ae19f53612bcb74922427cea334d8550c71bfb3d992520053541df7250e9",
+          "validationVersion": 2
+        }
+      ]
+    },
+    {
+      "slug": "patrick-stuart-constant",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 1333333.3333333333,
+        "label": "$16M annualized revenue · Sociaaal",
+        "asOf": "July 2026",
+        "source": "https://www.youtube.com/watch?v=oxr_Dz1vhdU"
+      },
+      "discovered": [
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+        "https://adapty.io/docs/paywall-onboarding-builder-deprecation"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The source is a first-party Superwall blog post and does support a company-wide revenue claim: it says Superwall, in the last 12 months, generated over $1.5 billion in revenue. However, it does not mention Patrick Stuart-Constant or any of the listed apps, so it is not attributable to the requested person. The page text provided does not include an explicit publication date, only a 2026 title. The proposed revenue is also not comparable to the prior Sociaaal revenue because it is a different company/scope and metric. No decision about the person is supported by the text."
+        },
+        {
+          "url": "https://adapty.io/docs/paywall-onboarding-builder-deprecation",
+          "hash": "dcfc0dc7ed1af3a37f98a11dd422fa311e4fc61a722d183ec4ca7d92780fa0c9",
+          "outcome": "needs-review",
+          "reason": "The Adapty docs page is an original first-party source and the summary accurately reflects its content: it says the old Paywall Builder and Onboarding Builder are deprecated on October 1, 2026, existing published items keep working, editing remains available, and new creation/support stop. However, the page does not mention Patrick Stuart-Constant or the listed apps, so it is not the correct person. It also contains no revenue information. The date is explicit, and the deprecation/action decision is explicit in the source."
+        }
+      ],
+      "gaps": [
+        "I could not verify any substantive primary-source post/interview/transcript published on or after 2026-10-26 from Patrick Stuart-Constant or Sociaaal with the searches available here. The only clearly relevant returned items were outside the window (e.g., RevenueCat on 2026-10-19) or older podcast/video entries. Direct coverage was weak for X/Instagram/TikTok, and TikTok search access was blocked by robots.txt. I also could not confirm any new X Articles or newsletter posts in-range from the returned search results. If you want, I can next focus on specific channels one-by-one (YouTube, Substack, LinkedIn, Apple Podcasts) and build a stricter in-range evidence list."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "robby-frank",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 272886,
+        "label": "$273K MRR · 1Lookup (TrustMRR)",
+        "asOf": "November 1, 2026",
+        "source": "https://trustmrr.com/startup/1lookup"
+      },
+      "discovered": [
+        "https://1lookup.io/blog/technical"
+      ],
+      "checks": [
+        {
+          "url": "https://1lookup.io/blog/technical",
+          "hash": "736312c3573d3dd136513f84d4e9b361a488a10aae0ad99ca35dd932d6c23f8b",
+          "outcome": "needs-review",
+          "reason": "The page is a first-party 1Lookup blog index that does show Robby Frank as author on the listed technical-guide posts, including the MCP vs API post dated August 10, 2026. However, the proposed extraction overreaches: it does not provide a standalone publication date for the extraction itself, contains no revenue data, and the cited index/snippet supports only the article’s framing—not the proposed recommendation to choose an interface style based on caller role and runtime discovery. That guidance is interpretive and not directly stated as a decision or causal rule on the supplied page."
+        }
+      ],
+      "gaps": [
+        "Could not verify any substantive new primary-source post/video on X, YouTube, Instagram, or TikTok within the 2026-10-26+ window from the searches I could run.",
+        "Search results were sparse and one query was blocked by robots.txt for TikTok; I also could not reliably surface X posts/articles or YouTube/Instagram originals from the returned results.",
+        "Coverage is incomplete for Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway mentions; no confirmed relevant primary-source hits were returned in-search."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "ilias-ism",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "Tool limit prevented deeper verification after initial searches, so I could not reliably extract 2 exact primary-source post URLs from X/YouTube/Instagram/TikTok.",
+        "Search surfaced Ilias Ism’s blog index and some general X/help pages, but not enough directly returned exact post/video URLs with readable original transcripts or concrete product demos.",
+        "I could not verify substantive new original posts since 2026-10-26 for MagicSpace, LinkDR, AI SEO Tracker, or GenPPT from the covered channels.",
+        "Coverage for Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway was incomplete; no exact matching primary-source URLs were confirmed from search results."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "aaron-paul",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 250000,
+        "label": "$250K+ MRR · Sprout",
+        "asOf": "May 2026",
+        "source": "https://x.com/_aaronpaul25/status/2054923222122996076"
+      },
+      "discovered": [
+        "https://starterstory.com/stories/notion-fe7a6b35-c4fa-48f3-a3ef-d76f1623e1e3"
+      ],
+      "checks": [
+        {
+          "url": "https://starterstory.com/stories/notion-fe7a6b35-c4fa-48f3-a3ef-d76f1623e1e3",
+          "hash": "8c2eeba90a5e1289c0f96dcb71f8cda66301d06508d43c3f82eb79d9326ea039",
+          "outcome": "needs-review",
+          "reason": "The page is a third-party Starter Story case study about Nicole Cheung, not Aaron Paul. It explicitly shows a publication date and includes revenue claims, but those claims are attributed to Nicole and to combined business scope, not to Aaron or to the prior Sprout-only MRR. The proposal’s identity-mismatch conclusion is supported, but it cannot be used as first-party evidence for Aaron."
+        }
+      ],
+      "gaps": [
+        "No substantive primary-source evidence found in the returned search results for Aaron Paul / Sprout / Glam Up posts since 2026-10-26. The search results were dominated by X help/product pages and unrelated or low-signal pages, not original posts, transcripts, newsletters, or videos.",
+        "Could not verify X posts, X Articles, YouTube videos, Instagram posts, or TikTok content because the available search results did not surface direct original-source items; TikTok was blocked by robots.txt.",
+        "No returned result from Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway that clearly covered Aaron Paul, Sprout, or Glam Up.",
+        "Delayed-indexing overlap was requested, but the search returned no primary-source material to inspect for concrete tactics, hooks, experiments, or product demonstrations."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "alex-slater",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "$500K/month · Quittr (historical)",
+        "asOf": "Jul 2025",
+        "source": "https://x.com/connormclarenn/status/1941338975022833850"
+      },
+      "discovered": [
+        "https://revenuecat.com/blog/growth/fix-onboarding-funnels",
+        "https://listennotes.com/podcasts/valid-app-growth/what-actually-works-to-scale-Vjp9WO0rQq8",
+        "https://uat.dazeddigital.com/life-culture/article/70018/1/quitting-porn-addiction-self-improvement-young-men-quittr-app",
+        "https://superwall.com/blog/our-no-code-apps-made-usd50m-using-this-paywall"
+      ],
+      "checks": [
+        {
+          "url": "https://revenuecat.com/blog/growth/fix-onboarding-funnels",
+          "hash": "3972d3bca6b22dd3fb66d616446dff6d17c95db8d57dade01c6bf0d8305f943f",
+          "outcome": "needs-review",
+          "reason": "The source does support Alex Slater as the QUITTR creator and the quoted onboarding claim, plus the sign-your-name example. But it is a third-party RevenueCat post, not a first-party source. No explicit publication date appears in the supplied text. The revenue claim (“over $3m ARR within its first year”) lacks a measurement month and is ARR, not the same monthly revenue metric/scope as the prior Quittr record, so it cannot be normalized or treated as comparable. No clear decision field is supported from the text."
+        },
+        {
+          "url": "https://listennotes.com/podcasts/valid-app-growth/what-actually-works-to-scale-Vjp9WO0rQq8",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://uat.dazeddigital.com/life-culture/article/70018/1/quitting-porn-addiction-self-improvement-young-men-quittr-app",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://superwall.com/blog/our-no-code-apps-made-usd50m-using-this-paywall",
+          "hash": "9308bf3c0c398e4722871cd3ce863d829e74d7d51132d76b02a9e60d21bf9cea",
+          "outcome": "needs-review",
+          "reason": "The source is a third-party Superwall recap of a podcast interview, not first-party Alex Slater writing, and the extracted text attributes the tactics to Vahe Baghdasaryan rather than Alex. The page title and body show no explicit publication date. The only monetary detail is Quittr pricing at $3.33/month ($39.96/year), which is pricing, not revenue, and it does not satisfy the required revenue rules. The recap also contains broad advice and metrics attributed to Vahe, but none are direct statements from Alex Slater, so the proposed extraction misidentifies the speaker and overstates source originality."
+        }
+      ],
+      "gaps": [
+        "Search coverage was thin for 2026-10-26 to 2026-11-09 and I could not verify any new Alex Slater primary-source originals from X, YouTube, Instagram, or TikTok in the returned results.",
+        "X discovery was especially limited: returned results were mostly help pages, mirrors, or unrelated profiles; I could not reliably surface Alex Slater’s recent posts, X Articles, or original videos.",
+        "The only clearly relevant returned coverage was a Superwall blog post about Quittr paywall tactics, but it is third-party coverage rather than a primary source from Alex Slater.",
+        "I did not retrieve usable fresh newsletters, published transcripts, or platform-native video posts with concrete tactics/product demos in this search pass.",
+        "Known-source and already-useful URLs were excluded from the return set per instructions, so this pass yielded no new exact primary-source URLs."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "guillem-ros",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://hevyapp.com/community-updates/october-26"
+      ],
+      "checks": [
+        {
+          "url": "https://hevyapp.com/community-updates/october-26",
+          "outcome": "already-in-library"
+        }
+      ],
+      "gaps": [
+        "I did not find any clearly attributable new X posts, X Articles, newsletters, interviews, or published transcripts for Guillem Ros/Hevy in the requested window that were both original and verifiable from search results.",
+        "I also did not find confirmed original YouTube/Instagram/TikTok videos with concrete tactics, hooks, experiments, or product demos; TikTok search was blocked by robots.txt in this environment.",
+        "No relevant new coverage surfaced from the requested secondary coverage lanes (Superwall, Adapty, RevenueCat, Starter Story, Mobile Takeaway) during this search pass.",
+        "Delayed-index overlap remains a risk for posts published near 2026-10-26 to 2026-11-09, so there may be additional items not yet indexed."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "roy-lee",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 433333,
+        "label": "$5.2M ARR · Cluely (historical)",
+        "asOf": "Jun 2025; corrected Mar 2026",
+        "source": "https://x.com/im_roy_lee/status/2029606868369236088"
+      },
+      "discovered": [
+        "https://podcasts.apple.com/us/podcast/building-cluely-the-viral-ai-startup-that-raised-%2415m/id842818711?i=1000714484702",
+        "https://podcasts.apple.com/us/podcast/he-got-kicked-out-of-harvard-then-grew-to-%245m-arr-in/id1602872827?i=1000720571748",
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+        "https://podcasts.apple.com/us/podcast/%24120m-ceo-you-can-make-%241m-in-a-week-the-3-hidden/id1771315770?i=1000786108579"
+      ],
+      "checks": [
+        {
+          "url": "https://podcasts.apple.com/us/podcast/building-cluely-the-viral-ai-startup-that-raised-%2415m/id842818711?i=1000714484702",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://podcasts.apple.com/us/podcast/he-got-kicked-out-of-harvard-then-grew-to-%245m-arr-in/id1602872827?i=1000720571748",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The supplied text is a first-party Superwall blog post with clear self-attribution, so originalSource is supported. But it is not about Roy Lee, Cluely, or Interview Coder; the speaker is the Superwall keynote host, not Roy, so correctPerson is false. No explicit publication date appears in the excerpt. Revenue figures are present, but they describe Superwall’s business, not Roy/Cluely, so they do not support the proposed extraction. The page does support the stated irrelevance/limitations: it is a Superwall keynote transcript/slides post, and only extracted page text was available. The main decision—this is not evidence about Roy Lee— is supported by the source."
+        },
+        {
+          "url": "https://podcasts.apple.com/us/podcast/%24120m-ceo-you-can-make-%241m-in-a-week-the-3-hidden/id1771315770?i=1000786108579",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        }
+      ],
+      "gaps": [
+        "Search returned strong interview/transcript-adjacent coverage, but I did not find fresh original X Articles, YouTube videos, Instagram, or TikTok posts from 2026-10-26 onward that were clearly substantive and primary-source for Roy Lee / Cluely-related products.",
+        "Delayed indexing overlap may mean late-October/early-November 2026 posts are still missing from search; X post-level URLs were not surfaced directly in the results, only profile/index pages.",
+        "Coverage for Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway was not found in the returned search results.",
+        "I excluded duplicates from the known-source list and avoided search-result pages and mirrors."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "david-im",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "X search was low-yield and I could not verify any exact primary-source David Im / Sume / Clawra URLs from the search results themselves; the returned X-related results were mostly mirror/index pages, not canonical posts.",
+        "TikTok was blocked by robots.txt, so that channel could not be searched.",
+        "No exact original video URLs, published transcripts, newsletters, or interview pages were surfaced in the returned search results for the 2026-10-26 to 2026-11-09 window.",
+        "Coverage of Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway could not be confirmed from the returned results in this pass."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "david-park",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://dparkmit.substack.com/p/i-built-a-dashboard-for-the-app-that",
+        "https://dparkmit.substack.com/p/your-first-pull-request-used-to-be",
+        "https://zeno.fm/podcast/eo/episodes/college-dropout-builds-30m-startup-while-fighting-cancer-jenni-ai-david-park-eo"
+      ],
+      "checks": [
+        {
+          "url": "https://dparkmit.substack.com/p/i-built-a-dashboard-for-the-app-that",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://dparkmit.substack.com/p/your-first-pull-request-used-to-be",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://zeno.fm/podcast/eo/episodes/college-dropout-builds-30m-startup-while-fighting-cancer-jenni-ai-david-park-eo",
+          "hash": "6ed3c4427344fd17d6df9fd544074105336c74f3176c2c31e83bb8cc99a576eb",
+          "outcome": "needs-review",
+          "reason": "The page is about David Park of Jenni AI, so the person matches. However, it is explicitly a fanmade third-party page, not an original source or attributable transcript. The publication date is shown on the page, but the revenue claim (ARR $3M) is only a page summary and not independently verified from David Park or a watched original transcript. No decision is supported because there is no prior revenue benchmark provided, and the cited scope/metric are not enough to establish comparability. The extraction also overstates what can be known from the source by treating summary text as verified speaker statements."
+        }
+      ],
+      "gaps": [
+        "X search only surfaced the profile/with_replies page, not a specific substantive David Park post in the date window; no exact post URL was returned.",
+        "YouTube, Instagram, and TikTok coverage was not successfully found for this query; TikTok access was blocked by robots.txt.",
+        "No direct evidence of a recent Jenni AI demo/tutorial video, X Article, newsletter, or published transcript surfaced in returned search results.",
+        "Delayed indexing overlap was requested, but available search results were sparse and did not confirm anything after 2026-10-26 specifically."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "matt-gittleson",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://podcasts.apple.com/cm/podcast/matt-gittleson-our-app-makes-%24750k-mo-thanks-to-this/id1831299632?i=1000743218910&l=en-GB",
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization"
+      ],
+      "checks": [
+        {
+          "url": "https://podcasts.apple.com/cm/podcast/matt-gittleson-our-app-makes-%24750k-mo-thanks-to-this/id1831299632?i=1000743218910&l=en-GB",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        },
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The page is a first-party Superwall blog post with first-person keynote language, but it does not mention Matt Gittleson. The visible text has no explicit publication date, and the revenue figures are company-level Superwall metrics, not Matt’s revenue. The proposal’s no-speaker/no-decision/no-revenue extraction is therefore mostly aligned, but marking the source as non-original is not supported."
+        }
+      ],
+      "gaps": [
+        "No primary-source Matt Gittleson posts/videos/newsletters/interviews on X, YouTube, Instagram, or TikTok were successfully surfaced by search within the requested 2026-10-26 to 2026-11-09 window.",
+        "Search coverage was blocked by tool limits after 2 search calls, so I could not fully inspect the delayed-index overlap or chase specific X status URLs.",
+        "Returned search results were mostly unrelated or non-evidentiary pages (e.g., X help/legal pages, Superwall/Adapty blog indexes) and did not yield a confirmed substantive new original post by Matt Gittleson.",
+        "I could not verify coverage from the requested outlets (Superwall, Adapty, RevenueCat, Starter Story, Mobile Takeaway) for Matt-specific original-source material in the available search results."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "pieter-levels",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 200000,
+        "monthlyUpper": 250000,
+        "label": "$200K–$250K/month · reported business revenue",
+        "asOf": "September 23, 2026",
+        "source": "https://x.com/levelsio/status/2102739359715774665"
+      },
+      "discovered": [
+        "https://levels.io/scrambling-to-chase-remaining-moats",
+        "https://levels.io/2026"
+      ],
+      "checks": [
+        {
+          "url": "https://levels.io/scrambling-to-chase-remaining-moats",
+          "hash": "24b9fc2135cd29ed8e69f0784f0e9a5e3661ff590fada3ad83d677eaee78b1a1",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://levels.io/2026",
+          "hash": "ba33c89d204cd7f11781d4e655a86330b65d9a3fcbdebb8333af7bd7c70ab24d",
+          "outcome": "original-text-checked"
+        }
+      ],
+      "gaps": [
+        "I found one substantive new primary-source post in-range: the Oct 16, 2026 X article about moats, data APIs, and portfolio strategy.",
+        "The 2026 archive page confirms additional in-range activity in late Oct and Nov 2026, but the search results here did not surface exact standalone URLs for the underlying posts/videos.",
+        "I did not find verified primary-source YouTube/Instagram/TikTok videos or published transcripts in this search pass that clearly taught concrete tactics, hooks, experiments, or product demos.",
+        "Coverage for Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway was not surfaced in the returned primary sources."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "2d8c17617abde1e6",
+            "url": "https://levels.io/scrambling-to-chase-remaining-moats",
+            "title": "I'm scrambling to chase any remaining moats as AI companies suck up everything else",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Pieter Levels says he is reorienting his projects around a few remaining moats he thinks are harder for AI companies to absorb: proprietary data, community/network effects, audience distribution, physical/IRL components, capital, and regulation. He says Nomads.com now has a paid data API and that Hoodmaps data may also become a paid API. He also says Hotelist is being expanded with new filters, VibeJam remains an annual event, and he is building hardware around a retro PC concept. The post is his own first-party republishing of an X post and includes self-reported figures, but it does not give a dated revenue measurement month for the income claim.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Self-reported figures only. No explicit revenue measurement month is given, so revenue is not recorded. Coverage is text-only; no audio/video was watched.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2026-10-16",
+            "topics": [
+              "proprietary data",
+              "network effects",
+              "distribution",
+              "hardware",
+              "capital",
+              "real-estate",
+              "AI",
+              "Nomads.com"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "What should he prioritize to build a moat?",
+            "guidance": "Focus on assets tied to proprietary data, community, distribution, hardware, and other scarce real-world constraints; the post says regulation is not a path he wants to pursue.",
+            "answerBoundary": "This is his stated strategic framing, not evidence that any one moat will work or outperform the others."
+          },
+          "beforeMetaHash": "1127dbfe69fcc8b2f03971d67a9679c3a39896db6f61b63469ebe793037c58ee",
+          "validationVersion": 2
+        },
+        {
+          "document": {
+            "id": "86acecd593606cd5",
+            "url": "https://levels.io/2026",
+            "title": "Photoai.com is a 40,870 line index.php making 105,000/mo revenue and 80,000/mo profit",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "On 2026-03-06, Pieter Levels posted that Photoai.com is built as a 40,870-line index.php application and said it was making 105,000/mo in revenue with 80,000/mo profit. The page text does not provide currency, a measurement month, or details about how the figures were calculated, so the revenue claim cannot be normalized to a verified USD monthly figure from this page alone.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page text does not explicitly state USD. The page text does not specify the measurement month for the revenue figure. The quote is from a post listing; no fuller post text was provided here. Revenue cannot be validated beyond the stated claim in the page title.",
+            "checkedAt": "2026-11-09",
+            "publishedAt": "2026-03-06",
+            "topics": [
+              "Photo AI",
+              "revenue",
+              "profit",
+              "bootstrapped software"
+            ]
+          },
+          "revenue": null,
+          "decision": null,
+          "beforeMetaHash": "1127dbfe69fcc8b2f03971d67a9679c3a39896db6f61b63469ebe793037c58ee",
+          "validationVersion": 2
+        }
+      ]
+    },
+    {
+      "slug": "julia-pintar",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://playkit.substack.com/p/playkits-october-recap-the-bar-for"
+      ],
+      "checks": [
+        {
+          "url": "https://playkit.substack.com/p/playkits-october-recap-the-bar-for",
+          "outcome": "already-in-library"
+        }
+      ],
+      "gaps": [
+        "I found one substantive new primary-source item in the date window: a Playkit/Substack post by Julia Pintar published Nov 2, 2026. I did not find any additional exact primary-source URLs on X, YouTube, Instagram, or TikTok that were clearly returned by search and met the bar for substantive new original content.",
+        "Coverage remains incomplete for delayed-indexing social/video posts after 2026-10-26, especially X posts, original videos, and interview/transcript appearances. The search results exposed some aggregator/index pages and older known items, but not enough exact new-source URLs to return a second confirmed primary source.",
+        "I did not find clear new coverage from Superwall, Adapty, RevenueCat, Starter Story, or The Mobile Takeaway in the returned search results for this time window."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "shamus-madan",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No primary-source posts/interviews/videos from Shamus Madan or Dealroom Media / Clock Speed were found in the searched window (since 2026-10-26) from the returned search results.",
+        "X coverage was limited: search surfaced only profile/reply pages and older/unspecified items, not a clearly dated new original post with substantial tactics or product demonstration.",
+        "YouTube, Instagram, and TikTok coverage was incomplete; TikTok was blocked by robots.txt, and the returned YouTube results did not yield a clearly new primary-source item to verify.",
+        "Relevant publisher/index coverage requested (Superwall, Adapty, RevenueCat, Starter Story, Mobile Takeaway) was not surfaced in the returned results for this query window."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "yves-benchimol",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://zeno.fm/podcast/sub-club-by-revenuecat/episodes/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
+        "https://themobiletakeaway.com/i/2026-10-01-the-mobile-takeaway"
+      ],
+      "checks": [
+        {
+          "url": "https://zeno.fm/podcast/sub-club-by-revenuecat/episodes/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
+          "hash": "8a1e0471963efb859709fb17484b10ab3a934262365f71b08ea78b8f3964185e",
+          "outcome": "needs-review",
+          "reason": "The page supports the person/name, episode title, and published date. However, it is a third-party episode listing, not an original transcript or first-party post, so speaker-level claims are only platform summaries. No revenue data is present, and there is no direct decision statement from Yves in the supplied text. Because prior revenue is unavailable, comparability cannot be established from this source."
+        },
+        {
+          "url": "https://themobiletakeaway.com/i/2026-10-01-the-mobile-takeaway",
+          "hash": "7adf5d5be083ac85bcc48010e7b92416ad7def506304ac2632c40954713789a8",
+          "outcome": "needs-review",
+          "reason": "The page text supports that this is a third-party summary about Yves Benchimol and is dated 2026-10-01, but it is not a primary transcript or first-party post. The summary does mention 30M users, $50M paid out, PR-led growth, and the B2B corporate-wellness failure, so the extraction is broadly faithful to the supplied page. However, no standalone company revenue figure with a clear measurement period is given, so revenue is not supported. Because prior revenue is unknown and no comparable revenue metric is present, comparableToPrior cannot be established. The proposal also leaves decision null, so there is no decision extraction to support."
+        }
+      ],
+      "gaps": [
+        "No additional post-2026-10-26 primary-source URLs were verified from X, YouTube, Instagram, or TikTok within the tool limits. TikTok search was blocked by robots.txt, and X/Instagram discovery was thin; only one directly surfaced primary podcast episode/transcript URL was usable. The surfaced result appears to be a September 2026 interview page rather than a clearly new post inside the requested window, so recency is uncertain and delayed indexing overlap may be the only reason it appeared. Coverage for Superwall, Adapty, Starter Story, and Mobile Takeaway specific Yves Benchimol/WeWard appearances was not confirmed."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "connor-mclaren",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "$500K/month · Quittr (historical)",
+        "asOf": "Jul 2025",
+        "source": "https://x.com/connormclarenn/status/1941338975022833850"
+      },
+      "discovered": [
+        "https://superwall.com/changelog",
+        "https://revenuecat.com/blog/growth/fix-onboarding-funnels",
+        "https://superwall.com/blog/our-no-code-apps-made-usd50m-using-this-paywall",
+        "https://starterstory.com/businesses/quittr/growth-channels",
+        "https://starterstory.com/quittr-breakdown"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/changelog",
+          "hash": "ee8b02a5a34491926b5b42e7a588f8b5a34f7f0b7b3ca0ee1d275c1d73b3d99e",
+          "outcome": "needs-review",
+          "reason": "The page is a Superwall changelog dated Nov. 6, 2026, but it contains no mention of Connor McLaren, Quittr, or Peer Pressur and no attributed speaker statement from him. The proposed extraction correctly notes the absence of evidence, but as a claim about Connor it is not supported by the source. The publication date is explicit; no revenue or decision evidence is present."
+        },
+        {
+          "url": "https://revenuecat.com/blog/growth/fix-onboarding-funnels",
+          "hash": "3972d3bca6b22dd3fb66d616446dff6d17c95db8d57dade01c6bf0d8305f943f",
+          "outcome": "needs-review",
+          "reason": "The page text is a RevenueCat article about onboarding, but it does not identify Connor McLaren as the author/speaker. No publication date appears in the supplied text. The text does mention some company metrics (e.g., Flo and QUITTR), but none are explicit Connor McLaren revenue claims tied to the requested company/measurement scope. The proposal’s limitations are broadly right about missing attribution, but the core speaker/person extraction is unsupported."
+        },
+        {
+          "url": "https://superwall.com/blog/our-no-code-apps-made-usd50m-using-this-paywall",
+          "hash": "9308bf3c0c398e4722871cd3ce863d829e74d7d51132d76b02a9e60d21bf9cea",
+          "outcome": "needs-review",
+          "reason": "The supplied text is a third-party recap of Vahe Baghdasaryan’s podcast interview, not first-party evidence from Connor McLaren. It does mention Quittr and says its annual plan was priced at $3.33/month ($39.96/year), but that is a product price, not company revenue, and no explicit publication date or measurement month is given. There is no direct support for any Connor-specific claim or decision."
+        },
+        {
+          "url": "https://starterstory.com/businesses/quittr/growth-channels",
+          "hash": "b90c5592276fb4a48f1a2e54ac93a579c61de09179c8b5f1ea1410f57241f791",
+          "outcome": "needs-review",
+          "reason": "The page is clearly about Connor McLaren/QUITTR, but it is a Starter Story compiled profile, not founder-authored primary evidence. The supplied text directly supports community/peer accountability, influencer partnerships, and organic social/content as growth channels, but it does not provide an explicit publication date or any revenue figure. The proposed guidance goes beyond the source by prescribing what to prioritize and when it applies; that causal/advisory framing is not directly stated. No revenue comparison can be made from this page."
+        },
+        {
+          "url": "https://starterstory.com/quittr-breakdown",
+          "hash": "bb7acf524d09ae89e38f364e2b9c198c1c5191cba788dfda1829cdd571aa892c",
+          "outcome": "needs-review",
+          "reason": "The proposal matches the supplied page: it correctly identifies Connor McLaren as a co-founder mentioned in the source list, and it accurately treats the page as a third-party StarterStory summary rather than first-party Connor evidence. The page publication date is explicit. However, the page does not provide an original Connor-authored source or directly attributed Connor quotes, and its revenue claims are only page-level estimates without an explicit measurement month, so revenue is not supportable as a verified extraction. Comparable-to-prior cannot be established from this text alone."
+        }
+      ],
+      "gaps": [
+        "Could not verify any new Connor McLaren primary-source posts/videos/newsletters/interviews since 2026-10-26 from the searched channels; X and TikTok access/search was blocked or unreliable, and YouTube/Instagram searches did not surface Connor-specific primary-source items.",
+        "The only clearly relevant primary-source result I found was Superwall’s changelog, which is company-authored but not Connor-authored; it may still be useful for contextual product coverage, but it does not satisfy the requested Connor source type.",
+        "I did not find usable primary-source coverage from Starter Story, Mobile Takeaway, Adapty, or RevenueCat in the returned search results for the target date window.",
+        "Search coverage remains incomplete because I could not inspect X thread pages directly or sample video transcripts/frames beyond search snippets in this run."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "ernesto-lopez",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 141667,
+        "label": "$1.7M/year · app portfolio",
+        "asOf": "Oct 2026",
+        "source": "https://x.com/ErnestoSOFTWARE/status/2114715158656200851"
+      },
+      "discovered": [
+        "https://starterstory.com/businesses/prayer-lock/sources"
+      ],
+      "checks": [
+        {
+          "url": "https://starterstory.com/businesses/prayer-lock/sources",
+          "hash": "90e44a2251f8edc490086f27239c794830676653368f70a0309213238daf9326",
+          "outcome": "needs-review",
+          "reason": "The page is a Starter Story compiled profile, explicitly not founder-authored, so it is not an original source. The app description and the fact that the profile was assembled from 14 public sources are directly supported. Ernesto Lopez is named in a cited X snippet, but the snippet is third-party surfaced content, not a verified original founder statement. No explicit publication date for the page is given in the supplied text beyond relative timestamps. The supplied text does not provide a verified founder revenue statement with explicit month, metric, and currency, so revenue is not supported. Because the source is unverified for revenue and not a direct founder source, it should not be treated as comparable evidence to the prior portfolio figure."
+        }
+      ],
+      "gaps": [
+        "No direct new X, YouTube, Instagram, TikTok, newsletter, interview, or transcript URLs from Ernesto Lopez were returned by search in this pass; only a Starter Story sources page surfaced, with snippets pointing to older X posts.",
+        "I could not verify delayed-indexing overlap coverage for the 2026-10-26 to 2026-11-09 window beyond that sources page.",
+        "Blocked/limited channels: direct X post retrieval, article indexing depth, and video/transcript inspection were not available from the returned search results."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jacob-rodri",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "X search surfaced limited/indirect results and X pages were not reliably accessible for exact primary-source post URLs in the requested date window (2026-10-26 to 2026-11-09).",
+        "No substantive new original posts, newsletters, interviews, published transcripts, or original videos could be verified from the searched results with enough confidence to return as primary-source evidence.",
+        "Blocked/insufficient channels: direct X post retrieval, readable post text/transcripts, and platform-native video inspection on X/YouTube/Instagram/TikTok for Jacob Rodri/@jacobrodri_ within the date range.",
+        "Relevant publisher indexes were identified for later follow-up (Superwall, Adapty, RevenueCat, Starter Story, Mobile Takeaway), but no exact new primary-source URLs were verified from them in this pass."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "oliver-brocato",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://newslettergrowthmemo.com/podcast/s/personal_ipo/how_he_built_three_1m_businesses_by_24_oliver_brocato"
+      ],
+      "checks": [
+        {
+          "url": "https://newslettergrowthmemo.com/podcast/s/personal_ipo/how_he_built_three_1m_businesses_by_24_oliver_brocato",
+          "outcome": "unavailable",
+          "reason": "Original text/media inaccessible; no note generated from snippets."
+        }
+      ],
+      "gaps": [
+        "Search found a recent LinkedIn profile activity page for Oliver Brocato, but not the underlying post URLs, and the returned result did not expose enough exact primary-source post links to verify substantive new items since 2026-10-26.",
+        "X/Instagram/TikTok video discovery was limited: TikTok access was blocked by robots.txt, and the X search results did not yield inspectable post or Article URLs.",
+        "The only strong original-source result returned was a May 2026 podcast episode/transcript, which is outside the requested since-date window and therefore excluded."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "vahe-baghdasaryan",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The page is an original Superwall blog/keynote source, and it does support the Tangent acquisition/welcome plus the quoted Tangent claims. However, the proposed extraction is not about Vahe Baghdasaryan speaking; he is only mentioned as a welcome, so speaker identity is wrong. The $50M and 5,000-experiment claims are attributed to Tangent by Superwall, but no explicit measurement month is given, so they cannot support revenue evidence here. No decision or prior-comparison evidence is provided."
+        }
+      ],
+      "gaps": [
+        "No verified primary-source items found in the 2026-10-26 to 2026-11-09 window for Vahe Baghdasaryan (@vahebagdasar) on X, YouTube, Instagram, or TikTok.",
+        "Search surfaced older or out-of-window primary sources (e.g., AUA newsroom profile from 2026-04-08 and the Superwall Podcast Apple listing from 2025), but nothing substantively new within the requested window.",
+        "X search results were noisy and did not expose confirmed post URLs with concrete tactics/demos in the window; delayed-index overlap was not recoverable from the returned results.",
+        "TikTok was blocked by robots.txt, so coverage there is incomplete.",
+        "Could not verify whether any relevant X Articles, newsletters, or published transcripts appeared after 2026-10-26; no direct evidence returned for Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway in-window."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "alex-vech",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 100000,
+        "label": "$100K MRR · Boost App Social (pre-exit)",
+        "asOf": "May 2025",
+        "source": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159"
+      },
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No substantive post-2026-10-26 primary-source items were surfaced in the limited search window.",
+        "Blocked/weak channels: X post search and platform-native video discovery were not fully retrieved; no confirmed new X post, YouTube video, Instagram reel, or TikTok from Alex Vech was found in the returned search results.",
+        "Coverage found was mostly older first-party interview pages (Superwall, Adapty, Apple Podcasts) outside the requested window, so I am not treating them as qualifying hits.",
+        "I could not verify delayed-indexing overlap beyond the search results returned here, and I did not find readable original transcripts for any newer interview/video in the searched sources."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jay-raavi",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 166667,
+        "label": "$2M ARR · NomadTable",
+        "asOf": "Jul 2026",
+        "source": "https://x.com/jayvraavi/status/2077832355293831214"
+      },
+      "discovered": [
+        "https://nomadtable.app/blog"
+      ],
+      "checks": [
+        {
+          "url": "https://nomadtable.app/blog",
+          "hash": "3e0176f4992224ed9a25c5fb395d3c889317626f136db0e64ad241f03e0831f3",
+          "outcome": "needs-review",
+          "reason": "The page is a first-party Nomadtable blog index and it explicitly lists the story title “Why I Built Nomadtable” with the date April 14, 2026. However, the supplied text shows no author/byline or explicit speaker attribution, so it does not establish Jay Raavi as the speaker. No revenue is present, and no decision or causal claim is supported by the text. The proposal’s limitations are directionally correct, though it should not imply speaker identity is established."
+        }
+      ],
+      "gaps": [
+        "No in-window primary-source posts/videos from Jay Raavi/Nomadtable were found in the 2026-10-26 to 2026-11-09 window via the available search results.",
+        "Search surfaced only older Nomadtable primary sources (for example, the official blog/homepage and August/October 2026 posts) but not new qualifying X/YouTube/Instagram/TikTok originals after 2026-10-26.",
+        "TikTok was blocked by robots.txt during search, so coverage there is incomplete.",
+        "No direct evidence was found from Superwall, Adapty, RevenueCat, Starter Story, or The Mobile Takeaway in the requested window that added new substantive Jay Raavi/Nomadtable originals.",
+        "Because no qualifying in-window primary-source URLs were returned, I am not returning duplicates or secondary mirrors."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "josh-mohrer",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "$6–7M ARR · Wave AI",
+        "asOf": "October 2026",
+        "source": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+        "monthlyUpper": 583333.3333333334
+      },
+      "discovered": [
+        "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+        "https://wave.co/compare/turbo-ai-alternatives"
+      ],
+      "checks": [
+        {
+          "url": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+          "outcome": "already-in-library"
+        },
+        {
+          "url": "https://wave.co/compare/turbo-ai-alternatives",
+          "hash": "205af7c22c5ed6ac9395aa336084ccb7984d02f23f3dad2f19b67666abaa4d9e",
+          "outcome": "needs-review",
+          "reason": "The page is a first-party Wave comparison page and directly supports the product-positioning summary, pricing, and the tradeoff that Wave does not make flashcards or quizzes. It also supports the decision boundary for students who mainly need recording and playback. However, the proposal’s speaker attribution to Josh Mohrer is not explicit in the supplied text, so it cannot be treated as person-attributed evidence. The page includes an explicit “as of November 2026” dating, but the proposal leaves publishedAt null. The revenue field is unsupported because this page gives product pricing, not company revenue or ARR, and it is not comparable to the prior revenue claim."
+        }
+      ],
+      "gaps": [
+        "Could not verify fresh X, Instagram, or TikTok posts because the first search attempt hit a robots block on TikTok and subsequent X-specific searching was cut off by the tool limit.",
+        "I found one strong original-video transcript and one Wave-authored post in the date window, but not enough evidence yet to confidently add Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway coverage from 2026-10-26 onward.",
+        "The YouTube title for the Oct 2026 Adapty interview exists in the known-source list, but I did not re-verify it through search results in this run, so I excluded it."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "nevo-david",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 348727,
+        "label": "$349K MRR · Postiz (reported)",
+        "asOf": "October 31, 2026",
+        "source": "https://nevo.md/"
+      },
+      "discovered": [
+        "https://nevo.md"
+      ],
+      "checks": [
+        {
+          "url": "https://nevo.md",
+          "outcome": "already-in-library"
+        }
+      ],
+      "gaps": [
+        "I could not verify any new individual X posts, X Articles, YouTube videos, Instagram posts, TikTok posts, or published transcripts from Nevo David in the 2026-10-26 to 2026-11-09 window from the limited search results returned here.",
+        "X search/indexing is especially brittle for posts older than about a week and for media discovery, so delayed-index overlap may have hidden relevant recent posts.",
+        "I did not get usable coverage from the requested supporting channels (Superwall, Adapty, RevenueCat, Starter Story, Mobile Takeaway) in this pass.",
+        "The only exact primary-source URL returned by search was Nevo’s Brain homepage; it is relevant but not a confirmed new standalone post/video in the requested window."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "joseph-choi",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+        "https://superwall.com/blog/whats-new-october-2026"
+      ],
+      "checks": [
+        {
+          "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "hash": "a521b26ec355bc703a7e522dcaf21487174e3f86635745e37e9d6a5eeefaf6d1",
+          "outcome": "needs-review",
+          "reason": "The supplied text is a Superwall blog post and clearly supports the summary that it covers a keynote about agents, monetization, experimentation, and product announcements. But it does not identify Joseph Choi as the speaker or author, so it is not evidence for him. No explicit publication date is present in the provided text, and no personal or Consumer Club revenue figure is supported. The proposal’s no-decision/relevant-false stance is consistent with the text."
+        },
+        {
+          "url": "https://superwall.com/blog/whats-new-october-2026",
+          "hash": "b80526d1bd0d2a11dc8520c1eb2c81777c5e46a9ad3b3b4e2b368d80d943a055",
+          "outcome": "needs-review",
+          "reason": "The supplied text is a Superwall product-update blog post and contains no attributable statement by Joseph Choi/JosephKChoi. The proposal correctly notes the absence of Joseph Choi evidence, but that means it cannot serve as extraction evidence for the requested person. The page does not provide an explicit publication date in the source text, only an October 2026 title, and it contains no Joseph Choi revenue figure or comparable prior metric. The quoted text and topics are about Superwall features, not Joseph Choi or Consumer Club."
+        }
+      ],
+      "gaps": [
+        "I did not find any newly surfaced Joseph Choi primary-source posts/videos from 2026-10-26 onward in the available search results.",
+        "X search was effectively blocked by indexing/retrieval limits, so JosephKChoi posts may have been missed; delayed-index overlap remains uncertain.",
+        "No primary-source coverage was found in the retrieved results for Consumer Club, Adapty, RevenueCat, Starter Story, or Mobile Takeaway within the requested window.",
+        "The returned Superwall URLs are company-authored originals, but I could not verify whether Joseph Choi is the speaker or whether they satisfy your concrete-tactics/video-inspection requirement from the retrieved metadata alone."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "lino-leighton",
+      "checkedAt": "2026-11-09",
+      "priorClaim": {
+        "monthly": 50000,
+        "label": "$50K/month · reported app revenue",
+        "asOf": "October 27, 2026",
+        "source": "https://x.com/LinoLeighton/status/2115141830446665799"
+      },
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "X’s search and advanced search support date/person filtering, and X profiles have media timelines plus Articles can include video; however, this run did not surface any verifiable new primary-source posts, Articles, newsletters, interviews, transcripts, or original videos from @LinoLeighton in the 2026-10-26 to 2026-11-09 window. ([help.x.com](https://help.x.com/en/using-x/x-advanced-search?utm_source=openai))",
+        "Blocked/limited channels: I could not complete a deeper X media-timeline or platform-native video inspection from search alone, and no primary-source Superwall, Adapty, RevenueCat, Starter Story, or Mobile Takeaway coverage beyond the already-known Starter Story page was returned in usable form during this pass."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jack-friks",
+      "checkedAt": "2026-11-09",
+      "priorClaim": null,
+      "discovered": [
+        "https://jackfriks.com/wacko",
+        "https://jackfriks.com/howmanytimeshaveifailedsofar"
+      ],
+      "checks": [
+        {
+          "url": "https://jackfriks.com/wacko",
+          "hash": "5dd26a647ba27fc56e160d7752655e423ff1a02d0778785e853716ead7206a29",
+          "outcome": "original-text-checked"
+        },
+        {
+          "url": "https://jackfriks.com/howmanytimeshaveifailedsofar",
+          "outcome": "already-in-library"
+        }
+      ],
+      "gaps": [
+        "No fresh X posts, X Articles, YouTube videos, Instagram posts, TikToks, or published transcripts were successfully verified from the 2026-10-26 cutoff onward with the available search results.",
+        "Search indexing was sparse for X/YouTube and did not surface readable primary-source video pages or transcripts; I could not confirm new concrete tactics/hooks/experiments/product demos from those channels.",
+        "Coverage for Superwall, Adapty, RevenueCat, Starter Story, and Mobile Takeaway was not substantively returned in searchable primary sources during this pass.",
+        "I avoided returning known duplicate URLs from the provided list."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "3095b6e29b17be3d",
+            "url": "https://jackfriks.com/wacko",
+            "title": "wacko",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Jack Friks describes Wacko as a persistent AI agent running 24/7 on a mini PC at his desk, with its own memory, browser and terminal access, and Telegram communication. On the page, he says it manages Lovelee’s social content across Instagram, TikTok and YouTube using Post Bridge API, and that it also reviews competitor pages, writes tools, updates its own memory and skill files, and helps organize his notes. The page also says he packaged some Wacko skills for others through OpenClaw, including a B2C mobile app marketing coach and a social media assistant. This is a product description only; no performance results or revenue are stated.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is shown on the page text provided. Coverage is limited to extracted public page text; no audio or video was watched. No independent results, performance metrics, or revenue are stated on the page.",
+            "checkedAt": "2026-11-09",
+            "topics": [
+              "AI agents",
+              "social media automation",
+              "Post Bridge",
+              "Lovelee",
+              "competitor analysis",
+              "OpenClaw",
+              "Telegram"
+            ]
+          },
+          "revenue": null,
+          "decision": null,
+          "beforeMetaHash": "de6b7431e6042e2493b8122e1e686baf932f22de0d7cd280c4c457425b7ee5c9",
+          "validationVersion": 2
+        }
+      ]
+    }
+  ],
+  "changed": [
+    "tibo-maker",
+    "brian-chesky",
+    "jason-fried",
+    "tobi-lutke",
+    "jon-yongfook",
+    "jack-hopkins",
+    "max-crakanthorp",
+    "michael-que",
+    "pieter-levels",
+    "jack-friks"
+  ],
+  "errors": [],
+  "spendBeforeUSD": 6.09239075,
+  "grok": {
+    "asked": 0,
+    "total": 70,
+    "missing": [
+      "zach-yadegari",
+      "henry-langmack",
+      "blake-anderson",
+      "matt-moss",
+      "jake-mor",
+      "roy-lee",
+      "alex-slater",
+      "connor-mclaren",
+      "sarah-perl",
+      "nicole",
+      "lucas-carry",
+      "aaron-paul",
+      "ernesto-lopez",
+      "jay-raavi",
+      "michael-que",
+      "nikita-bier",
+      "jack-friks",
+      "adam-lyttle",
+      "george-lampropoulos",
+      "max-hirsch",
+      "marc-louvion",
+      "mau-baron",
+      "ilias-ism",
+      "hunter-isaacson",
+      "josh-mohrer",
+      "jesse-venticinque",
+      "guillem-ros",
+      "patrick-stuart-constant",
+      "anada-lakra",
+      "luke-martin-fuller",
+      "yves-benchimol",
+      "alex-vech",
+      "lino-leighton",
+      "julia-pintar",
+      "matt-epstein",
+      "tibo-maker",
+      "pieter-levels",
+      "rob-hallam",
+      "vahe-baghdasaryan",
+      "nevo-david",
+      "robby-frank",
+      "joseph-choi",
+      "jacob-rodri",
+      "david-attias",
+      "david-park",
+      "matt-gittleson",
+      "jake-motyl",
+      "oliver-brocato",
+      "shamus-madan",
+      "david-im",
+      "dawson-gibbs",
+      "mauro-botanes",
+      "alexxgrowth",
+      "jon-yongfook",
+      "karol-zdebel",
+      "tyler-denk",
+      "luis-von-ahn",
+      "rahul-vohra",
+      "brian-chesky",
+      "jason-fried",
+      "dharmesh-shah",
+      "guillermo-rauch",
+      "tobi-lutke",
+      "max-crakanthorp",
+      "andrew-gazdecki",
+      "adapty-meta-ads",
+      "sean-cannell",
+      "jack-hopkins",
+      "tim-gabe",
+      "connor-burd"
+    ]
+  },
+  "hubs": [
+    {
+      "url": "https://themobiletakeaway.com/",
+      "outcome": "read-public-index",
+      "hash": "5cd2e7f16190ec73209fca0faca287862efeddf15cc4089c7b0f6d31eddaef78"
+    },
+    {
+      "url": "https://superwall.com/blog/",
+      "outcome": "read-public-index",
+      "hash": "c92eb99c70ac12fb4f29ebd8e48a7bb17d3bfea1a43bef4955ba7ed2a7f17b5d"
+    },
+    {
+      "url": "https://adapty.io/blog/",
+      "outcome": "read-public-index",
+      "hash": "88aa45a8a29a8bb4ca621e3edcf3cf35e1476219c64e2d333a00e48639585b0d"
+    },
+    {
+      "url": "https://www.revenuecat.com/blog/",
+      "outcome": "unavailable",
+      "reason": "Public index inaccessible; no logged-in browser session on GitHub."
+    },
+    {
+      "url": "https://www.starterstory.com/",
+      "outcome": "read-public-index",
+      "hash": "b46d8032b61253bfd425aca72c2465a9c88b84837f37c153f5255d7689c05b58"
+    },
+    {
+      "url": "https://www.tmaker.io/_feather/blog/sitemap-posts.xml",
+      "outcome": "read-watched-blog-sitemap",
+      "hash": "4079dd064570f3bc5c386c810f18a0a05a3b11886d381ef7317914548f1c511f",
+      "reason": "112 unique article links; 1 absent from verified/curated notes. Links are discovery leads only; original-text extraction and independent verification are still required."
+    }
+  ],
+  "deferred": {
+    "reason": "Monthly $10 research cap reached; remaining work is deferred",
+    "people": [
+      "jake-motyl",
+      "marc-louvion",
+      "mau-baron",
+      "rob-hallam",
+      "matt-epstein",
+      "david-attias"
+    ]
+  },
+  "spendUSD": 9.37888725,
+  "incrementalSpendUSD": 3.2864965
+}

@@ -8247,6 +8247,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Michael Que — public X post 6",
         "url": "https://x.com/michaelque22/status/1982225029916975163",
         "type": "x"
+      },
+      {
+        "title": "Since launching in late June, my bootstrapped consumer app has gotten over 120K downloads and over $30K in revenue last month. Our main growth channel was through TikTok UGC",
+        "url": "https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK",
+        "type": "article"
       }
     ],
     "library": [
@@ -8838,6 +8843,23 @@ export const FOUNDERS: Founder[] = [
           "integrations",
           "pricing",
           "ai"
+        ]
+      },
+      {
+        "id": "810117566be904fe",
+        "title": "Since launching in late June, my bootstrapped consumer app has gotten over 120K downloads and over $30K in revenue last month. Our main growth channel was through TikTok UGC",
+        "url": "https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "topics": [
+          "consumer apps",
+          "growth",
+          "TikTok UGC",
+          "downloads",
+          "revenue",
+          "ugc",
+          "acquisition"
         ]
       }
     ]
@@ -9488,6 +9510,11 @@ export const FOUNDERS: Founder[] = [
         "title": "He Went From Struggling to Make $1 From His App to Turning Down $1M",
         "url": "https://www.youtube.com/watch?v=CtqEbgutSb4",
         "type": "youtube"
+      },
+      {
+        "title": "wacko",
+        "url": "https://jackfriks.com/wacko",
+        "type": "article"
       }
     ],
     "library": [
@@ -9828,6 +9855,26 @@ export const FOUNDERS: Founder[] = [
           "game",
           "launch",
           "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "3095b6e29b17be3d",
+        "title": "wacko",
+        "url": "https://jackfriks.com/wacko",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "topics": [
+          "AI agents",
+          "social media automation",
+          "Post Bridge",
+          "Lovelee",
+          "competitor analysis",
+          "OpenClaw",
+          "Telegram",
+          "ai",
+          "product",
           "revenue"
         ]
       }
@@ -17446,6 +17493,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Tibo's Blog",
         "url": "https://tmaker.io/blog",
         "type": "article"
+      },
+      {
+        "title": "How I get my products cited by ChatGPT: a data-backed playbook",
+        "url": "https://tmaker.io/humans-pay",
+        "type": "article"
+      },
+      {
+        "title": "Story Debrief | Founder Verdicts",
+        "url": "https://tmaker.io/advisor",
+        "type": "article"
       }
     ],
     "library": [
@@ -19461,6 +19518,45 @@ export const FOUNDERS: Founder[] = [
           "discovery",
           "product"
         ]
+      },
+      {
+        "id": "d28a5039d1f38134",
+        "title": "How I get my products cited by ChatGPT: a data-backed playbook",
+        "url": "https://tmaker.io/humans-pay",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2026-10-11",
+        "topics": [
+          "SEO",
+          "AI citations",
+          "AI mentions",
+          "Google Search",
+          "listicles",
+          "Reddit",
+          "backlinks",
+          "content strategy",
+          "ai"
+        ]
+      },
+      {
+        "id": "491949fea37fc2bf",
+        "title": "Story Debrief | Founder Verdicts",
+        "url": "https://tmaker.io/advisor",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "topics": [
+          "founder interviews",
+          "distribution",
+          "validation",
+          "shipping fast",
+          "positioning",
+          "AI automation",
+          "pricing",
+          "customer acquisition",
+          "ai"
+        ]
       }
     ]
   },
@@ -19559,6 +19655,16 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "November 2026 — @levelsio (Pieter Levels)",
         "url": "https://levels.io/2026/november",
+        "type": "article"
+      },
+      {
+        "title": "I'm scrambling to chase any remaining moats as AI companies suck up everything else",
+        "url": "https://levels.io/scrambling-to-chase-remaining-moats",
+        "type": "article"
+      },
+      {
+        "title": "Photoai.com is a 40,870 line index.php making 105,000/mo revenue and 80,000/mo profit",
+        "url": "https://levels.io/2026",
         "type": "article"
       }
     ],
@@ -19727,6 +19833,42 @@ export const FOUNDERS: Founder[] = [
           "multiplayer",
           "port",
           "launch"
+        ]
+      },
+      {
+        "id": "2d8c17617abde1e6",
+        "title": "I'm scrambling to chase any remaining moats as AI companies suck up everything else",
+        "url": "https://levels.io/scrambling-to-chase-remaining-moats",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "proprietary data",
+          "network effects",
+          "distribution",
+          "hardware",
+          "capital",
+          "real-estate",
+          "AI",
+          "Nomads.com",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "86acecd593606cd5",
+        "title": "Photoai.com is a 40,870 line index.php making 105,000/mo revenue and 80,000/mo profit",
+        "url": "https://levels.io/2026",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2026-03-06",
+        "topics": [
+          "Photo AI",
+          "revenue",
+          "profit",
+          "bootstrapped software"
         ]
       }
     ]
@@ -29003,6 +29145,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Jon’s public profile and self-reported SaaS revenue",
         "url": "https://x.com/yongfook",
         "type": "x"
+      },
+      {
+        "title": "Bannerbear vs DynaPictures (2026): Video, AI and Pricing",
+        "url": "https://bannerbear.com/blog/bannerbear-vs-dynapictures",
+        "type": "article"
       }
     ],
     "library": [
@@ -29193,6 +29340,25 @@ export const FOUNDERS: Founder[] = [
           "privacy",
           "browser tools",
           "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "bcb8bd246ae639a0",
+        "title": "Bannerbear vs DynaPictures (2026): Video, AI and Pricing",
+        "url": "https://bannerbear.com/blog/bannerbear-vs-dynapictures",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "topics": [
+          "Bannerbear",
+          "DynaPictures",
+          "template generation",
+          "video automation",
+          "AI editing",
+          "workflows",
+          "pricing",
+          "ai",
           "revenue"
         ]
       }
@@ -30388,6 +30554,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Brian’s 2020 letter on returning to the core business",
         "url": "https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky",
         "type": "article"
+      },
+      {
+        "title": "A letter from co-founder Brian Chesky",
+        "url": "https://news.airbnb.com/a-letter-from-co-founder-brian-chesky",
+        "type": "article"
       }
     ],
     "library": [
@@ -30434,6 +30605,22 @@ export const FOUNDERS: Founder[] = [
           "resources",
           "strategy",
           "operations"
+        ]
+      },
+      {
+        "id": "288d24045ddafbd5",
+        "title": "A letter from co-founder Brian Chesky",
+        "url": "https://news.airbnb.com/a-letter-from-co-founder-brian-chesky",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "topics": [
+          "Airbnb",
+          "customer support",
+          "community",
+          "founder story",
+          "Airbnb.org",
+          "revenue"
         ]
       }
     ]
@@ -30486,6 +30673,26 @@ export const FOUNDERS: Founder[] = [
         "title": "Jason on recurring customer feedback and product judgment",
         "url": "https://37signals.com/podcast/dont-write-it-down/",
         "type": "article"
+      },
+      {
+        "title": "Competing with giants, the end of SaaS & other listener questions — REWORK",
+        "url": "https://37signals.com/podcast/competing-with-giants",
+        "type": "article"
+      },
+      {
+        "title": "One-way Doors — REWORK",
+        "url": "https://37signals.com/podcast/one-way-doors",
+        "type": "article"
+      },
+      {
+        "title": "Business beyond profit — REWORK",
+        "url": "https://37signals.com/podcast/business-beyond-profit",
+        "type": "article"
+      },
+      {
+        "title": "Launch day — a little logistics, a lot of luck — REWORK",
+        "url": "https://37signals.com/podcast/launch-day",
+        "type": "article"
       }
     ],
     "library": [
@@ -30532,6 +30739,81 @@ export const FOUNDERS: Founder[] = [
           "feature bloat",
           "customer research",
           "product"
+        ]
+      },
+      {
+        "id": "f4f22483edc82bd7",
+        "title": "Competing with giants, the end of SaaS & other listener questions — REWORK",
+        "url": "https://37signals.com/podcast/competing-with-giants",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2026-08-19",
+        "topics": [
+          "competition",
+          "SaaS",
+          "AI agents",
+          "distribution",
+          "personal social media",
+          "Basecamp",
+          "ai",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f3b83d42d23b3458",
+        "title": "One-way Doors — REWORK",
+        "url": "https://37signals.com/podcast/one-way-doors",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2026-08-26",
+        "topics": [
+          "decision-making",
+          "business operations",
+          "reversibility",
+          "tradeoffs",
+          "37signals",
+          "Basecamp"
+        ]
+      },
+      {
+        "id": "8e24b4cd9edcd60f",
+        "title": "Business beyond profit — REWORK",
+        "url": "https://37signals.com/podcast/business-beyond-profit",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2026-03-18",
+        "topics": [
+          "independence",
+          "cost control",
+          "profitability",
+          "growth",
+          "company size",
+          "experimentation",
+          "revenue"
+        ]
+      },
+      {
+        "id": "6ff81b17165ae438",
+        "title": "Launch day — a little logistics, a lot of luck — REWORK",
+        "url": "https://37signals.com/podcast/launch-day",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2026-01-07",
+        "topics": [
+          "product launch",
+          "timing",
+          "marketing",
+          "organic distribution",
+          "Basecamp",
+          "Fizzy",
+          "product",
+          "launch",
+          "revenue"
         ]
       }
     ]
@@ -30783,6 +31065,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Tobi on AI colleagues, competing options and judgment",
         "url": "https://fs.blog/knowledge-project-podcast/tobi-lutke-3/",
         "type": "article"
+      },
+      {
+        "title": "Introducing Shopify Agentic Storefronts: Sell your products everywhere AI conversations happen",
+        "url": "https://shopify.com/news/winter-26-edition-agentic-storefronts",
+        "type": "article"
+      },
+      {
+        "title": "Tobi Lütke – Building Shopify and the Future of AI",
+        "url": "https://shopify.com/investors/podcasts",
+        "type": "article"
       }
     ],
     "library": [
@@ -30831,6 +31123,41 @@ export const FOUNDERS: Founder[] = [
           "decisions",
           "workflow",
           "team",
+          "ai"
+        ]
+      },
+      {
+        "id": "b5ea6a9d5a2acca9",
+        "title": "Introducing Shopify Agentic Storefronts: Sell your products everywhere AI conversations happen",
+        "url": "https://shopify.com/news/winter-26-edition-agentic-storefronts",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2025-12-10",
+        "topics": [
+          "Shopify",
+          "AI commerce",
+          "product discovery",
+          "checkout",
+          "merchant control",
+          "ai",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "2e894fe5e29a3cc7",
+        "title": "Tobi Lütke – Building Shopify and the Future of AI",
+        "url": "https://shopify.com/investors/podcasts",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2026-05-20",
+        "topics": [
+          "Shopify",
+          "podcast",
+          "AI",
+          "founder interview",
           "ai"
         ]
       }
@@ -30984,6 +31311,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Google documentation: promotional text is not allowed on the main product image",
         "url": "https://support.google.com/merchants/answer/12158684?hl=en-GB",
+        "type": "article"
+      },
+      {
+        "title": "The exact structure we use to scale ecommerce brands from $0 to over $2000/d in spend on Google Ads.",
+        "url": "https://linkedin.com/posts/max-crakanthorp_the-exact-structure-we-use-to-scale-ecommerce-activity-7458455677351440384-6xJR",
         "type": "article"
       }
     ],
@@ -31456,6 +31788,28 @@ export const FOUNDERS: Founder[] = [
           "creative",
           "product",
           "ai"
+        ]
+      },
+      {
+        "id": "756ff544797b4528",
+        "title": "The exact structure we use to scale ecommerce brands from $0 to over $2000/d in spend on Google Ads.",
+        "url": "https://linkedin.com/posts/max-crakanthorp_the-exact-structure-we-use-to-scale-ecommerce-activity-7458455677351440384-6xJR",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "topics": [
+          "Google Ads",
+          "ecommerce",
+          "Shopping campaigns",
+          "Performance Max",
+          "Search campaigns",
+          "brand protection",
+          "demand capture",
+          "ads",
+          "brand",
+          "acquisition",
+          "product",
+          "experiment"
         ]
       }
     ]
@@ -32431,6 +32785,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Jack Hopkins YouTube channel (430 long-form uploads listed November 7, 2026)",
         "url": "https://www.youtube.com/@JackhopkinsCEO",
         "type": "youtube"
+      },
+      {
+        "title": "controlling my sex life, motivation, movie & book of the week. (RAW TALK)",
+        "url": "https://onewayticketjackhopkins.buzzsprout.com/2343400/episodes/20012527-controlling-my-sex-life-motivation-movie-book-of-the-week-raw-talk",
+        "type": "article"
       }
     ],
     "library": [
@@ -32806,6 +33165,23 @@ export const FOUNDERS: Founder[] = [
         "evidence": "reference",
         "checkedAt": "2026-11-07",
         "topics": []
+      },
+      {
+        "id": "83f4a726852d89e6",
+        "title": "controlling my sex life, motivation, movie & book of the week. (RAW TALK)",
+        "url": "https://onewayticketjackhopkins.buzzsprout.com/2343400/episodes/20012527-controlling-my-sex-life-motivation-movie-book-of-the-week-raw-talk",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-09",
+        "publishedAt": "2026-10-24",
+        "topics": [
+          "personal development",
+          "self-control",
+          "discipline",
+          "wealth",
+          "motivation",
+          "lifestyle"
+        ]
       }
     ]
   },

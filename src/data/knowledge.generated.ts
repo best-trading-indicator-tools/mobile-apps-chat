@@ -7203,6 +7203,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing"
       ],
       "publishedAt": "2026-08-21"
+    },
+    {
+      "id": "810117566be904fe",
+      "url": "https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK",
+      "title": "Since launching in late June, my bootstrapped consumer app has gotten over 120K downloads and over $30K in revenue last month. Our main growth channel was through TikTok UGC",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Michael Que says his bootstrapped consumer app launched in late June and had reached over 120K downloads, with TikTok UGC as the main growth channel. He says he was sharing learnings on X rather than selling a course or software, and frames the post as actionable advice for scaling B2C apps. The practical takeaway is that UGC on TikTok can be a primary acquisition channel for a consumer app, but the post does not explain the specific creative, targeting, or production process that produced the result. Revenue is mentioned, but the page does not give a month or a structured revenue metric, so it cannot be treated as a verified revenue datapoint here.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date is shown in the provided text beyond '11mo'. Revenue is mentioned, but the page does not provide an explicit YYYY-MM measurement month, so it is not eligible as verified revenue. The post does not specify the app name, technical stack, or the exact TikTok UGC process used. Coverage is public page text only; no audio/video was watched.",
+      "checkedAt": "2026-11-09",
+      "topics": [
+        "consumer apps",
+        "growth",
+        "TikTok UGC",
+        "downloads",
+        "revenue"
+      ]
     }
   ],
   "nikita-bier": [
@@ -8074,6 +8090,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "launch"
       ],
       "publishedAt": "2026-10-31"
+    },
+    {
+      "id": "3095b6e29b17be3d",
+      "url": "https://jackfriks.com/wacko",
+      "title": "wacko",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jack Friks describes Wacko as a persistent AI agent running 24/7 on a mini PC at his desk, with its own memory, browser and terminal access, and Telegram communication. On the page, he says it manages Lovelee’s social content across Instagram, TikTok and YouTube using Post Bridge API, and that it also reviews competitor pages, writes tools, updates its own memory and skill files, and helps organize his notes. The page also says he packaged some Wacko skills for others through OpenClaw, including a B2C mobile app marketing coach and a social media assistant. This is a product description only; no performance results or revenue are stated.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is shown on the page text provided. Coverage is limited to extracted public page text; no audio or video was watched. No independent results, performance metrics, or revenue are stated on the page.",
+      "checkedAt": "2026-11-09",
+      "topics": [
+        "AI agents",
+        "social media automation",
+        "Post Bridge",
+        "Lovelee",
+        "competitor analysis",
+        "OpenClaw",
+        "Telegram"
+      ]
     }
   ],
   "adam-lyttle": [
@@ -15752,6 +15786,45 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "checkedAt": "2026-11-05",
       "publishedAt": "2023-10-18"
+    },
+    {
+      "id": "d28a5039d1f38134",
+      "url": "https://tmaker.io/humans-pay",
+      "title": "How I get my products cited by ChatGPT: a data-backed playbook",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo Maker says this is a first-party playbook for getting products cited by AI assistants. He frames the page around two measurement types, AI citations and AI mentions, and argues that Google visibility, listicle coverage, contextual mentions from real sites, and useful Reddit participation are the main levers. He describes Outrank as the tool he built for levers 3 to 4 and Bazzly for Reddit, and says manual listicle outreach was slow and low-yield. The practical takeaway is to measure your prompts, publish niche and comparison pages, pursue cited listicles and real-reader sites, and re-run monthly. He also notes the evidence is correlational, vendor-heavy, and not an audited proof of causation.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audited proof; the page explicitly says the numbers are vendor- or self-reported. Claims about rankings, citations, and growth are correlational, not causal. The page includes third-party studies mixed with Outrank studies; they are not directly interchangeable.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-10-11",
+      "topics": [
+        "SEO",
+        "AI citations",
+        "AI mentions",
+        "Google Search",
+        "listicles",
+        "Reddit",
+        "backlinks",
+        "content strategy"
+      ]
+    },
+    {
+      "id": "491949fea37fc2bf",
+      "url": "https://tmaker.io/advisor",
+      "title": "Story Debrief | Founder Verdicts",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo Maker’s page summarizes 129 Starter Story founder interviews into 19 verdict categories and 535 total mentions. The page presents repeated advice across those interviews, including using content distribution, validating demand before building, shipping quickly, focusing on one channel, charging early, and avoiding vanity metrics. It also includes a category on AI and automation, plus warnings against broad positioning, overbuilding, and spreading effort across too many channels. Coverage is limited to the page text; no audio/video was watched, and the advice shown is compiled from other founders rather than Tibo’s own direct interview claims.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date on the page text. This is an aggregation of third-party founder interview advice, not a single firsthand founder case study. No audio/video or transcript beyond the page text was reviewed. The page does not provide a direct, attributed statement from Tibo Maker about his own business results.",
+      "checkedAt": "2026-11-09",
+      "topics": [
+        "founder interviews",
+        "distribution",
+        "validation",
+        "shipping fast",
+        "positioning",
+        "AI automation",
+        "pricing",
+        "customer acquisition"
+      ]
     }
   ],
   "pieter-levels": [
@@ -15901,6 +15974,42 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "launch"
       ],
       "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "2d8c17617abde1e6",
+      "url": "https://levels.io/scrambling-to-chase-remaining-moats",
+      "title": "I'm scrambling to chase any remaining moats as AI companies suck up everything else",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pieter Levels says he is reorienting his projects around a few remaining moats he thinks are harder for AI companies to absorb: proprietary data, community/network effects, audience distribution, physical/IRL components, capital, and regulation. He says Nomads.com now has a paid data API and that Hoodmaps data may also become a paid API. He also says Hotelist is being expanded with new filters, VibeJam remains an annual event, and he is building hardware around a retro PC concept. The post is his own first-party republishing of an X post and includes self-reported figures, but it does not give a dated revenue measurement month for the income claim.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Self-reported figures only. No explicit revenue measurement month is given, so revenue is not recorded. Coverage is text-only; no audio/video was watched.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-10-16",
+      "topics": [
+        "proprietary data",
+        "network effects",
+        "distribution",
+        "hardware",
+        "capital",
+        "real-estate",
+        "AI",
+        "Nomads.com"
+      ]
+    },
+    {
+      "id": "86acecd593606cd5",
+      "url": "https://levels.io/2026",
+      "title": "Photoai.com is a 40,870 line index.php making 105,000/mo revenue and 80,000/mo profit",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On 2026-03-06, Pieter Levels posted that Photoai.com is built as a 40,870-line index.php application and said it was making 105,000/mo in revenue with 80,000/mo profit. The page text does not provide currency, a measurement month, or details about how the figures were calculated, so the revenue claim cannot be normalized to a verified USD monthly figure from this page alone.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page text does not explicitly state USD. The page text does not specify the measurement month for the revenue figure. The quote is from a post listing; no fuller post text was provided here. Revenue cannot be validated beyond the stated claim in the page title.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-03-06",
+      "topics": [
+        "Photo AI",
+        "revenue",
+        "profit",
+        "bootstrapped software"
+      ]
     }
   ],
   "apple-reviewer": [
@@ -23314,6 +23423,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "browser tools"
       ],
       "publishedAt": "2026-10-01"
+    },
+    {
+      "id": "bcb8bd246ae639a0",
+      "url": "https://bannerbear.com/blog/bannerbear-vs-dynapictures",
+      "title": "Bannerbear vs DynaPictures (2026): Video, AI and Pricing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jon Yongfook published a Bannerbear article comparing Bannerbear with DynaPictures. He says both products can generate images, PDFs and video from templates through APIs and no-code inputs, but Bannerbear adds keyframe motion tools, AI background removal, AI voiceover, automatic subtitles, multi-step workflows, and broader developer tooling. He also says DynaPictures is cheaper up to 5,000 images per month and offers more ways to fill templates without code, including a spreadsheet editor and embeddable widgets. The page is a source-backed feature comparison, not a benchmark of speed or quality.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page is a publisher-owned comparison article, so its feature claims reflect the author’s researched comparison rather than independent testing. No audio or video was watched; only the supplied page text was used. The article does not report revenue for Jon Yongfook or Bannerbear.",
+      "checkedAt": "2026-11-09",
+      "topics": [
+        "Bannerbear",
+        "DynaPictures",
+        "template generation",
+        "video automation",
+        "AI editing",
+        "workflows",
+        "pricing"
+      ]
     }
   ],
   "karol-zdebel": [
@@ -24284,6 +24411,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "288d24045ddafbd5",
+      "url": "https://news.airbnb.com/a-letter-from-co-founder-brian-chesky",
+      "title": "A letter from co-founder Brian Chesky",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Brian Chesky writes that Airbnb began with him, Joe Gebbia, and Nate Blecharczyk dedicating themselves full-time by January 2009. He says Joe modeled early host behavior, including making his own cell phone Airbnb’s first community support number and treating customer issues as personal. Chesky also credits Joe with mobilizing hosts and helping create Airbnb.org after Hurricane Sandy. The source is a memorial-style employee letter, so it records Chesky’s recollections and values, not independent performance metrics.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is visible in the supplied text. This is an internal memorial letter, so it is first-party but anecdotal. No revenue information is stated.",
+      "checkedAt": "2026-11-09",
+      "topics": [
+        "Airbnb",
+        "customer support",
+        "community",
+        "founder story",
+        "Airbnb.org"
+      ]
     }
   ],
   "jason-fried": [
@@ -24333,6 +24476,78 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "f4f22483edc82bd7",
+      "url": "https://37signals.com/podcast/competing-with-giants",
+      "title": "Competing with giants, the end of SaaS & other listener questions — REWORK",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jason Fried says small builders should not frame themselves as trying to beat Apple or Google directly; instead, they should define their own customers, build something distinct, and get early paying customers. On AI and SaaS, he argues most businesses still will not want to build or maintain bespoke software, especially when existing subscriptions are low-cost, but he allows that change is still coming. On personal social media, he says he does not think in terms of a “personal brand” and recommends posting as yourself without overengineering the message or using formulaic engagement tactics.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Source is a public transcript page; no audio/video was watched. Evidence is limited to Jason Fried’s attributed remarks on this page. No revenue claim was present in the supplied text.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-08-19",
+      "topics": [
+        "competition",
+        "SaaS",
+        "AI agents",
+        "distribution",
+        "personal social media",
+        "Basecamp"
+      ]
+    },
+    {
+      "id": "f3b83d42d23b3458",
+      "url": "https://37signals.com/podcast/one-way-doors",
+      "title": "One-way Doors — REWORK",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jason Fried says 37signals usually makes business decisions quickly, often in about five minutes, and avoids long pros-and-cons sessions. He describes most choices as reversible, so the company prefers to keep moving and adjust based on what happens next. He also says some decisions have not panned out, but he does not dwell on them or do postmortems, instead learning while moving forward. He treats truly consequential cases as exceptions, such as the 2006 Bezos investment and the 2021 no-politics move, which briefly made the business feel stuck.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched; this is based only on the supplied public page text. The page includes both Jason Fried and David Heinemeier Hansson; this extraction attributes only Jason Fried's statements. The evidence quote supports the speed of decision-making, but not every detail in the summary on its own.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-08-26",
+      "topics": [
+        "decision-making",
+        "business operations",
+        "reversibility",
+        "tradeoffs",
+        "37signals",
+        "Basecamp"
+      ]
+    },
+    {
+      "id": "8e24b4cd9edcd60f",
+      "url": "https://37signals.com/podcast/business-beyond-profit",
+      "title": "Business beyond profit — REWORK",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jason Fried says 37signals should not chase endless growth; instead, once a company has reached a workable scale, it can settle into an “orbit” and keep operating without full throttle. He says the company’s practical constraint is cost: if it spends less, it has more room for mistakes and experimentation. He also ties low costs to independence, arguing that keeping margins high helps preserve the freedom to choose projects and avoid outside pressure. The source is a podcast transcript page, so the evidence is limited to the published text and not the audio or video itself.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was reviewed; this is based on the published transcript text only. The page is a podcast episode page, not a standalone article; quotations are limited to the transcript excerpt provided. No revenue figure was stated for Jason Fried in the supplied text.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-03-18",
+      "topics": [
+        "independence",
+        "cost control",
+        "profitability",
+        "growth",
+        "company size",
+        "experimentation"
+      ]
+    },
+    {
+      "id": "6ff81b17165ae438",
+      "url": "https://37signals.com/podcast/launch-day",
+      "title": "Launch day — a little logistics, a lot of luck — REWORK",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jason Fried said 37signals usually chooses Tuesdays for launches, then keeps the date internal unless there is an external commitment like a trade show. For Fizzy, the team had not finished all pieces earlier, so they waited until the product was ready, announced it the day before, and launched while the team was on a live call. He also said public launch dates add unnecessary pressure and can become anticlimactic if missed; for their organic marketing, a short pre-announcement is enough. His comments apply to software with no hard launch window, not to products with limited supply or formal campaign commitments.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Coverage is transcript text only; no audio or video was watched. The page includes a mixed-speaker interview, so only Jason Fried’s attributed statements were used. No revenue information was stated in the supplied text.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-01-07",
+      "topics": [
+        "product launch",
+        "timing",
+        "marketing",
+        "organic distribution",
+        "Basecamp",
+        "Fizzy"
+      ]
     }
   ],
   "dharmesh-shah": [
@@ -24483,6 +24698,39 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "b5ea6a9d5a2acca9",
+      "url": "https://shopify.com/news/winter-26-edition-agentic-storefronts",
+      "title": "Introducing Shopify Agentic Storefronts: Sell your products everywhere AI conversations happen",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tobi Lütke says Shopify is making every store “agent-ready by default” so merchants can be discovered in AI chat surfaces and complete transactions through Shopify checkout. The post says merchants can set up once in the admin instead of building bespoke integrations for each AI platform, with products syndicated through Shopify Catalog to chats like ChatGPT, Perplexity, and Microsoft Copilot. It also says merchants keep control of brand presentation, customer relationships, attribution, and post-purchase experience, and can choose which AI channels are on or off. The practical takeaway is to use the one-time setup when the goal is broad AI-channel coverage with Shopify-managed checkout; the boundary is that the post describes Shopify’s own system and does not show measured merchant results.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: First-party company page; no audio or external verification. Evidence is limited to published page text and one attributed quote. No quantitative performance or revenue claim is stated in the source.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2025-12-10",
+      "topics": [
+        "Shopify",
+        "AI commerce",
+        "product discovery",
+        "checkout",
+        "merchant control"
+      ]
+    },
+    {
+      "id": "2e894fe5e29a3cc7",
+      "url": "https://shopify.com/investors/podcasts",
+      "title": "Tobi Lütke – Building Shopify and the Future of AI",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Shopify’s podcasts page lists a Tobi Lütke episode published on 2026-05-20 titled “Building Shopify and the Future of AI.” The same page also lists an earlier Tobi Lütke episode dated 2026-01-18, “21 Years of Building Shopify.” This source only establishes that Shopify published these podcast entries on its own site; it does not provide audio, transcript, or any verified spoken claims from the episodes.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched. No transcript was supplied, so spoken claims cannot be attributed beyond the page listing. This page confirms episode titles and dates only, not the content of the conversations.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-05-20",
+      "topics": [
+        "Shopify",
+        "podcast",
+        "AI",
+        "founder interview"
+      ]
     }
   ],
   "max-crakanthorp": [
@@ -24938,6 +25186,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "756ff544797b4528",
+      "url": "https://linkedin.com/posts/max-crakanthorp_the-exact-structure-we-use-to-scale-ecommerce-activity-7458455677351440384-6xJR",
+      "title": "The exact structure we use to scale ecommerce brands from $0 to over $2000/d in spend on Google Ads.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Max Crakanthorp says his team uses a four-part Google Ads structure for ecommerce scaling: non-brand Shopping campaigns as the main scaling engine, PMax for remarketing plus extra prospecting, non-brand Search for bottom-of-funnel demand capture, and branded Shopping/Search for data acquisition and brand protection. He presents this as their approach for brands that already have a strong product and offer. The post does not provide case-study metrics, testing details, or proof beyond the stated framework.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date in the supplied page text. No performance evidence or experiment details are provided. Coverage is text-only; no audio/video was reviewed.",
+      "checkedAt": "2026-11-09",
+      "topics": [
+        "Google Ads",
+        "ecommerce",
+        "Shopping campaigns",
+        "Performance Max",
+        "Search campaigns",
+        "brand protection",
+        "demand capture"
+      ]
     }
   ],
   "andrew-gazdecki": [
@@ -25956,6 +26222,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "reference",
       "summary": "",
       "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "83f4a726852d89e6",
+      "url": "https://onewayticketjackhopkins.buzzsprout.com/2343400/episodes/20012527-controlling-my-sex-life-motivation-movie-book-of-the-week-raw-talk",
+      "title": "controlling my sex life, motivation, movie & book of the week. (RAW TALK)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jack Hopkins presents this episode as a raw conversation about sexual transmutation, controlling urges, and redirecting that energy into productive work. He also shares a personal update and states his view that wealth does not sustainably outgrow personal development. He mentions favorite films, music, and his book of the week. The practical takeaway is to focus on self-control and personal growth as the foundation for long-term progress; the episode is conversational and does not provide a formal step-by-step method.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio was watched; evidence comes from the public page text only. The page is a podcast episode description, so the evidence is limited to the attributed show notes and title. The future-dated publishedAt is taken from the page text as provided.",
+      "checkedAt": "2026-11-09",
+      "publishedAt": "2026-10-24",
+      "topics": [
+        "personal development",
+        "self-control",
+        "discipline",
+        "wealth",
+        "motivation",
+        "lifestyle"
+      ]
     }
   ],
   "tim-gabe": [
