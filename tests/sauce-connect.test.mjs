@@ -313,6 +313,19 @@ test('pairing a signed-out Claude Code from the Mac app opens its sign-in instea
   const terminal = createCompanion({ approve: async () => true, inspect: async () => { throw signedOut; } });
   assert.match((await post(terminal,'/pair',{provider:'anthropic'})).error,/claude auth login/);
 });
+test('the Mac app decides Claude reply approval, so a timed allow skips the prompt', async () => {
+  const asked = [];
+  let calls = 0;
+  const server = createCompanion({ approve: async message => { assert.match(message,/^Pair /); return true; },
+    approveReply: async (agent, question) => { asked.push(agent.provider + ':' + question); return asked.length !== 2; },
+    inspect: async provider => ({ provider, model:'Claude Code' }), reply: async () => { calls++; return 'answer'; } });
+  const grant = await post(server,'/pair',{provider:'anthropic'});
+  const headers = {authorization:'Bearer ' + grant.token};
+  assert.equal((await post(server,'/reply',{provider:'anthropic',prompt:'p',question:'first'},headers)).text,'answer');
+  assert.equal((await post(server,'/reply',{provider:'anthropic',prompt:'p',question:'second'},headers)).status,403);
+  assert.deepEqual(asked,['anthropic:first','anthropic:second']);
+  assert.equal(calls,2);
+});
 test('sign-in is offered only for assistants whose CLI completes a browser login', async () => {
   await assert.rejects(signIn('grok',AbortSignal.timeout(1000)).result,/own app or terminal/);
 });

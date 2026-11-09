@@ -12,7 +12,8 @@ const directory = join(home, 'Library', 'Application Support', 'Sauce Connect');
 const grantFile = join(directory, 'pairing.json');
 const send = value => process.stdout.write(JSON.stringify(value) + '\n');
 const pending = new Map();
-let current, server, handoff, login;
+let current, server, handoff, login, trust;
+const maxTrustMinutes = 24 * 60;
 function persist(next) {
   if (next) {
     mkdirSync(directory, {recursive:true,mode:0o700});
@@ -23,7 +24,15 @@ function persist(next) {
     } finally { rmSync(temp, {force:true}); }
   } else { rmSync(grantFile, {force:true}); }
   current = next;
+  // Any pairing change or disconnect ends an earlier "allow for a while" decision.
+  setTrust(undefined);
   reportPair();
+}
+function setTrust(next) {
+  clearTimeout(trust?.timer);
+  trust = next && {...next, timer: setTimeout(() => setTrust(undefined), next.until - Date.now())};
+  trust?.timer.unref?.();
+  send({type:'trust', provider:trust?.provider, until:trust?.until});
 }
 function reportPair() {
   const agent = current?.agent;
@@ -37,7 +46,7 @@ async function restore() {
     if (agent.model === entry.model) current = {token:entry.token,agent};
   } catch { /* A missing login or a changed model requires a fresh pairing. */ }
 }
-function approve(message, signal) {
+function ask(request, signal) {
   signal.throwIfAborted();
   const id = randomUUID();
   return new Promise(resolve => {
@@ -45,10 +54,19 @@ function approve(message, signal) {
       pending.delete(id); signal.removeEventListener('abort', cancel);
       send({type:'dismiss',id}); resolve(value);
     };
-    const cancel = () => finish(false);
+    const cancel = () => finish({allow:false, minutes:0});
     pending.set(id, finish); signal.addEventListener('abort', cancel, {once:true});
-    send({type:'approval', id, message});
+    send({...request, type:'approval', id});
   });
+}
+async function approve(message, signal) { return (await ask({message}, signal)).allow; }
+async function approveReply(agent, question, signal) {
+  if (trust && trust.token === current?.token && trust.until > Date.now()) return true;
+  const answer = await ask({kind:'reply', message:'Run this draft and review in your signed-in ' + agent.model + '?\n' + question}, signal);
+  if (answer.allow && answer.minutes > 0 && current?.agent === agent) {
+    setTrust({token:current.token, provider:agent.provider, until:Date.now() + answer.minutes * 60000});
+  }
+  return answer.allow;
 }
 let scanning = false, rescan = false;
 async function scan() {
@@ -90,7 +108,11 @@ lines.on('line', async line => {
       handoff = {provider:command.provider, nonce:randomBytes(32).toString('hex'), expires:Date.now()+90000};
       send({type:'handoff', provider:command.provider, nonce:handoff.nonce});
     }
-    if (command.type === 'decision') pending.get(command.id)?.(command.allow === true);
+    if (command.type === 'decision') {
+      const minutes = Number.isInteger(command.minutes) && command.minutes > 0 ? Math.min(command.minutes, maxTrustMinutes) : 0;
+      pending.get(command.id)?.({allow:command.allow === true, minutes});
+    }
+    if (command.type === 'revokeTrust') setTrust(undefined);
     if (command.type === 'signIn' && providers.includes(command.provider)) startSignIn(command.provider);
     if (command.type === 'signInCode') {
       try { login?.session.submit(command.code); }
@@ -112,7 +134,7 @@ function shutdown() {
 lines.on('close',shutdown);
 process.on('SIGTERM',shutdown);
 await restore();
-server = createCompanion({desktop:true,port:48766,approve,restoredGrant:current,onGrantChange:persist,
+server = createCompanion({desktop:true,port:48766,approve,approveReply,restoredGrant:current,onGrantChange:persist,
   onSignInNeeded: provider => { send({type:'signInNeeded', provider}); void scan(); },
   approvePair(data, agent, signal) {
     if (data.nonce === undefined) return approve('Pair gimmethesauce.com with ' + agent.model + ' on this Mac?', signal);

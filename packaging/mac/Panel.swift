@@ -35,6 +35,7 @@ struct Panel: View {
     @ObservedObject var bridge: Bridge
     @State private var pickerOpen = false
     @State private var signInCode = ""
+    @AppStorage("replyTrustHours") private var trustHours = 8
     var checkUpdates: (() -> Void)?
     var onResize: (CGSize) -> Void
     var body: some View {
@@ -57,7 +58,9 @@ struct Panel: View {
                 } label: { Image(systemName:"gearshape").font(.system(size:16)) }
                 .menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize().accessibilityLabel("Settings")
             }
-            if let approval = bridge.approval {
+            if let approval = bridge.approval, approval.kind == "reply" {
+                replyApproval(approval)
+            } else if let approval = bridge.approval {
                 Text(approval.message.hasPrefix("Pair ") ? "Allow this connection?" : "Allow this Claude reply?").font(.headline)
                 Text(approval.message).font(.body).foregroundColor(Ink.muted).fixedSize(horizontal:false,vertical:true)
                 Button("Allow") { bridge.decide(true) }.buttonStyle(MainAction())
@@ -86,6 +89,24 @@ struct Panel: View {
             Label("You choose the assistant and approve the connection.",systemImage:"checkmark.shield")
                 .font(.system(size:12)).fixedSize(horizontal:false,vertical:true)
             Button("Choose my assistant") { bridge.completeIntro() }.buttonStyle(MainAction()).padding(.top,3)
+        }
+    }
+    private func replyApproval(_ approval: Approval) -> some View {
+        let hours = [1, 8, 24].contains(trustHours) ? trustHours : 8
+        return VStack(alignment:.leading,spacing:12) {
+            Text("Allow Claude replies?").font(.headline)
+            Text(approval.message).font(.body).foregroundColor(Ink.muted).fixedSize(horizontal:false,vertical:true)
+            Picker("Allow for",selection:$trustHours) {
+                Text("1 hour").tag(1); Text("8 hours").tag(8); Text("24 hours").tag(24)
+            }.pickerStyle(.segmented).labelsHidden().accessibilityLabel("How long to allow replies")
+            Text("Sauce can run Claude Code replies on this Mac without asking until then. Disconnecting, pairing again or quitting stops it.")
+                .font(.system(size:12)).foregroundColor(Ink.muted).fixedSize(horizontal:false,vertical:true)
+            Button("Allow for " + (hours == 1 ? "1 hour" : String(hours) + " hours")) { bridge.decide(true, minutes: hours * 60) }.buttonStyle(MainAction())
+            HStack {
+                Button("Only this reply") { bridge.decide(true) }.buttonStyle(.link)
+                Spacer()
+                Button("Decline") { bridge.decide(false) }.buttonStyle(.link)
+            }.font(.system(size:12))
         }
     }
     private var signingIn: some View {
@@ -170,6 +191,14 @@ struct Panel: View {
                 }.font(.system(size:11)).foregroundColor(Ink.muted)
             }
             if selectedLinked {
+                if let until = bridge.trustedUntil, until > Date() {
+                    HStack(spacing:6) {
+                        Image(systemName:"checkmark.shield")
+                        Text("Replies allowed until " + until.formatted(date:.omitted,time:.shortened))
+                        Spacer()
+                        Button("Stop") { bridge.stopTrust() }.buttonStyle(.link)
+                    }.font(.system(size:12)).foregroundColor(Ink.muted)
+                }
                 Button { bridge.openSauce() } label: { Label("Open Sauce",systemImage:"arrow.up.right") }.buttonStyle(MainAction())
             } else if bridge.signingIn != nil && bridge.signingIn == bridge.selected {
                 signingIn

@@ -289,7 +289,7 @@ async function readJson(req) {
 }
 
 export function createCompanion({ origin = SITE, port = PORT, approve, inspect = inspectAgent, reply = generate,
-  restoredGrant, onGrantChange, approvePair, onSignInNeeded, desktop = false }) {
+  restoredGrant, onGrantChange, approvePair, approveReply, onSignInNeeded, desktop = false }) {
   const grants = new Map();
   if (restoredGrant) grants.set(restoredGrant.token, restoredGrant.agent);
   let busy = false, activeRequest;
@@ -338,7 +338,9 @@ export function createCompanion({ origin = SITE, port = PORT, approve, inspect =
       agent.active = controller;
       if (agent.provider === 'anthropic') {
         const question = data.question.replace(/[\x00-\x1f\x7f-\x9f\u202a-\u202e\u2066-\u2069]/g,' ').slice(0,240);
-        if (!await approve('Run this draft and review in your signed-in Claude Code?\n' + question, signal)) return json(403, { error: 'Claude Code turn declined.' });
+        const allowed = approveReply ? await approveReply(agent, question, signal)
+          : await approve('Run this draft and review in your signed-in Claude Code?\n' + question, signal);
+        if (!allowed) return json(403, { error: 'Claude Code turn declined.' });
       }
       const images = cleanAttachments(data.images);
       if (images.length && !agent.capabilities?.images) fail('This paired connection cannot read images.');

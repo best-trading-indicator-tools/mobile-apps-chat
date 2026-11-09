@@ -20,12 +20,14 @@ struct Assistant: Codable, Identifiable {
 private struct Event: Decodable {
     let type: String
     let agents: [Assistant]?
-    let provider, model, id, message, nonce, state, url: String?
+    let provider, model, id, message, nonce, state, url, kind: String?
+    let until: Double?
     let capabilities: Capabilities?
 }
 struct Approval {
     let id: String
     let message: String
+    let kind: String?
 }
 final class Bridge: ObservableObject {
     @Published var onboarded = UserDefaults.standard.bool(forKey: "introSeen")
@@ -41,6 +43,7 @@ final class Bridge: ObservableObject {
     @Published var signingIn: String?
     @Published var signInLink: URL?
     @Published var signInError: String?
+    @Published var trustedUntil: Date?
     @Published var loginStatus = SMAppService.mainApp.status
     var showPanel: (() -> Void)?
     var onPair: (() -> Void)?
@@ -51,7 +54,7 @@ final class Bridge: ObservableObject {
     func start() {
         stop()
         failure = nil; notice = nil; ready = false; scanned = false; paired = nil; capabilities = nil; approval = nil
-        signingIn = nil; signInLink = nil; signInError = nil
+        signingIn = nil; signInLink = nil; signInError = nil; trustedUntil = nil
         guard let resources = Bundle.main.resourceURL else { failure = "Missing app resources."; return }
         let proc = Process(), commands = Pipe(), events = Pipe()
         proc.executableURL = Bundle.main.bundleURL.appendingPathComponent("Contents/Helpers/node")
@@ -65,7 +68,7 @@ final class Bridge: ObservableObject {
         proc.terminationHandler = { [weak self] _ in
             DispatchQueue.main.async {
                 guard let self, self.requestID == id else { return }
-                self.ready = false; self.paired = nil; self.approval = nil; self.signingIn = nil; self.signInLink = nil
+                self.ready = false; self.paired = nil; self.approval = nil; self.signingIn = nil; self.signInLink = nil; self.trustedUntil = nil
                 if self.failure == nil { self.failure = "The local connection stopped. Start it again to reconnect." }
             }
         }
@@ -112,7 +115,8 @@ final class Bridge: ObservableObject {
                 onPair?()
             }
         case "approval":
-            if let id = event.id, let message = event.message { approval = Approval(id: id, message: message); showPanel?() }
+            if let id = event.id, let message = event.message { approval = Approval(id: id, message: message, kind: event.kind); showPanel?() }
+        case "trust": trustedUntil = event.until.map { Date(timeIntervalSince1970: $0 / 1000) }
         case "dismiss": if approval?.id == event.id { approval = nil }
         case "signIn": receiveSignIn(event)
         case "signInNeeded":
@@ -159,10 +163,11 @@ final class Bridge: ObservableObject {
         do { try input.write(contentsOf: json + Data([10])) }
         catch { failure = "The local connection stopped. Try again." }
     }
-    func decide(_ allow: Bool) {
+    func decide(_ allow: Bool, minutes: Int = 0) {
         guard let approval else { return }
-        send(["type":"decision", "id":approval.id, "allow":allow]); self.approval = nil
+        send(["type":"decision", "id":approval.id, "allow":allow, "minutes":minutes]); self.approval = nil
     }
+    func stopTrust() { send(["type":"revokeTrust"]) }
     func scan() { scanned = false; send(["type":"scan"]) }
     func stop() {
         requestID = UUID(); try? input?.close(); input = nil
