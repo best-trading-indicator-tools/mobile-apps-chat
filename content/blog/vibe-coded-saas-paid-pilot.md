@@ -47,7 +47,7 @@ At the point where your recovery promise is unclear, [review the failure path wi
 
 ## Keep payment separate from delivery
 
-You can collect a fixed pilot payment with a hosted payment link without building a complete subscription system. Stripe documents Payment Links for one-time products as well as subscriptions. Configure the intended one-time offer and verify the actual payment before starting the paid work. [Stripe Payment Links](https://docs.stripe.com/payment-links)
+You can collect a fixed pilot payment with a hosted payment link without building a complete subscription system. Stripe documents Payment Links for one-time products as well as subscriptions. Configure the intended one-time offer and verify the actual payment before starting the paid work. [Stripe Payment Links](https://docs.stripe.com/payment-links) If you later generate a checkout per order in your own backend, [rehearse a lost session-creation response and duplicate delivery attempts](/blog/stripe-checkout-session-timeout-retry) before you let buyers retry.
 
 Write down the refund condition and how the customer requests it. Rehearse the refund flow in the provider’s test environment. In a real case, record whether the refund succeeded, remains pending or failed; initiating it is not proof the customer received the money. Stripe describes those states and notes that refunds go back to the original payment method. [Stripe refund behavior](https://docs.stripe.com/refunds)
 

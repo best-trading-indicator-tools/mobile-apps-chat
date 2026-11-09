@@ -33,7 +33,7 @@ Apple’s reported estimates incorporate prior information as well as test obser
 
 **Collecting Data.** Check that you are comparing against the intended baseline. Leave the treatment running if there is still time and relevant traffic. Avoid changing the second and third screenshots mid-interpretation. You want to learn whether showing the export earlier helps.
 
-**Performing Better.** Inspect the winning creative again at phone size. Can a new user actually produce that export on the advertised plan? If so, applying the better treatment is a reasonable next step. Measure whether new users reach the promised result after installing. A result about downloads does not answer whether they keep the app.
+**Performing Better.** Inspect the winning creative again at phone size. Can a new user actually produce that export on the advertised plan? If so, applying the better treatment is a reasonable next step. Measure whether new users reach the promised result after installing. A result about downloads does not answer whether they keep the app. If you plan to request a rating after that first successful export, [check where the user’s work actually ends and what StoreKit can report](/blog/ios-rating-request-after-export).
 
 **Likely to be Inconclusive.** Apple uses this label when the current evidence suggests the test may not reach a conclusion within 90 days. Record what changed and the uncertainty. Keep the current creative if you lack a better reason to switch. For the next test, compare meaningfully different demonstrations of the customer’s job, such as starting a trip versus exporting a finished log. [Apple’s test status definitions](https://developer.apple.com/help/app-store-connect-analytics/acquisition/product-page-optimization/)
 

@@ -17,11 +17,11 @@ For each new or revised article, perform all five internal-linking checks:
 
 - Add a descriptive contextual link only where another guide answers the next question.
 - Revisit older posts for a useful incoming link. Review the exact paragraph and destination; do not force a backlink or a reciprocal pair.
-- Verify current mentor expertise and the published guide link on the mentor's public introduction. Canonical data also feeds MCP and the portable mentor skill.
+- Verify mentor expertise, the public chat destination and the editable article draft. Check released guide links in `get_persona_context.fieldNotes` and their absence before release. The chat introduction deliberately omits editorial recommendations.
 - Add an inline task-specific AI mentor invitation when useful, retaining the final CTA and editable unsent draft.
 - Maintain the article's topic section, decision note and topic introduction. Hubs require two distinct published guides; never fill a thin topic just to unlock it.
 
-Run `npm run blog:links`; inspect incoming body links separately from related navigation. Review the new release date with `node scripts/audit-blog-links.mjs --date YYYY-MM-DD`. Check that future links, pages, covers, mentor cards and sitemap entries remain embargoed. Preserve permanent URLs and original publication dates; use `updated` for a real substantive revision after publication.
+Run `npm run blog:links`; inspect incoming body links separately from related navigation. Review the new release date with `node scripts/audit-blog-links.mjs --date YYYY-MM-DD`. Check that future links, pages, covers, mentor tool results and sitemap entries remain embargoed. Preserve permanent URLs and original publication dates; use `updated` for a real substantive revision after publication.
 
 For useful calculator or demonstration opportunities, follow the canonical tool, metric and hypothetical-example rules. Distinguish the two Adapty reports, dates, denominators and gross/net revenue bases; current primary definitions take precedence over older imported summary wording. Prepare a concise, channel-specific distribution draft with an original takeaway, checked example and released canonical URL; preparation does not authorize sending posts, replies or messages.
 
