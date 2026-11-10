@@ -19,6 +19,11 @@
 
 Use the saved DeepSeek connection by default for Sauce work whenever its model supports the task. Honor an explicitly requested provider or model. If a required capability is unavailable, use a configured model that supports it for that step, then switch back to DeepSeek.
 
+## Generative media connectors
+
+- Never use the fal connector for GimmeTheSauce or PUP AI work (images, video, voice, music, transcription). fal is reserved for Benson tasks only.
+- For GimmeTheSauce media, use the Sume connector by default. If Sume lacks a capability, say so and ask David before switching to another connector.
+
 ## Live chat testing
 
 - For live GimmeTheSauce chat tests, follow `docs/sauce-testing-master-prompt.txt`. Retry failed turns after a provider 500 or connection interruption before judging the replies. Keep the local copy at `~/.codex/prompts/sauce-testing-master-prompt.txt` aligned.
