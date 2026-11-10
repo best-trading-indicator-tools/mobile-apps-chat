@@ -77,12 +77,16 @@ test('Q3 gaming benchmarks keep exact rows, the payer-table discrepancy and gate
   assert.match(cpi.summary, /\| Casino \| US \| \$24\.45 \| \$12\.68 \|/);
   assert.match(notes.find(n => n.id === 'appsflyer-gaming-q3-2026-retention')!.summary, /\| RPG \| Japan \| 43\.92% \|/);
   assert.match(notes.find(n => n.id === 'appsflyer-gaming-q3-2026-payers')!.summary, /Hypercasual is excluded.*treat Hypercasual payer values as unexplained/);
-  for (const id of ['appsflyer-state-of-gaming-2026', 'appsflyer-state-of-subscriptions-2026', 'appsflyer-performance-index-report'])
-    assert.match(notes.find(n => n.id === id)!.summary, /contact form and was not read|behind a contact form/);
+  assert.match(notes.find(n => n.id === 'appsflyer-performance-index-report')!.summary, /behind a contact form and was not read/);
+  for (const id of ['appsflyer-state-of-gaming-2026', 'appsflyer-state-of-subscriptions-2026'])
+    assert.match(notes.find(n => n.id === id)!.summary, /press-release figures from (its|AppsFlyer's) gated report/);
+  assert.match(notes.find(n => n.id === 'appsflyer-state-of-subscriptions-2026')!.summary, /Gaming pulls the most installs into trials \(12\.2%\) but only 19%/);
+  assert.equal(notes.find(n => n.id === 'appsflyer-state-of-gaming-2026-gdr')!.evidence, 'curated');
   const hits = retrieveKnowledge(notes, { focus: 'What CPI should we expect for our Match game in the US on iOS?', previous: '', app: '' });
   assert.ok(hits.some(n => n.id === 'appsflyer-gaming-q3-2026-cpi'));
   const prompt = buildChatPrompt(founder, [{ role: 'user', content: 'What install-to-paid rate does the AppsFlyer subscriptions report give?' }], 'normal', [slug], null);
-  assert.match(prompt.persona, /never invent their trial, conversion, install-to-paid or ranking figures/);
+  assert.match(prompt.persona, /never invent per-category tables, rankings or install-to-paid rates/);
+  assert.match(prompt.persona, /Adapty's State of In-App Subscriptions uses a 27\.8% global trial-to-paid default/);
 });
 
 test('per-genre gaming charts are lossless renders that answer genre questions across mentors', async () => {
@@ -98,4 +102,10 @@ test('per-genre gaming charts are lossless renders that answer genre questions a
   const retention = searchVisualKnowledge({ query: 'Match game Day 1 Day 7 retention Android', publisher: 'AppsFlyer', limit: 10 });
   assert.ok(retention.visuals.some(v => v.id === 'appsflyer-gaming-q3-retention-android-match'));
   assert.ok(retrieveMarketingKnowledge('What is good Day 1 retention for a puzzle mobile game?').some(n => n.id === 'appsflyer-gaming-q3-2026-retention'));
+});
+
+test('AppsFlyer subscription trends reach other mentors only for matching questions', () => {
+  assert.ok(retrieveMarketingKnowledge('How fast is the Short Drama subscription app category growing in India?').some(n => n.id === 'appsflyer-subscriptions-2026-trends'));
+  assert.ok(!retrieveMarketingKnowledge('How should I write my onboarding copy?').some(n => n.id.startsWith('appsflyer-')));
+  assert.ok(!retrieveMarketingKnowledge('How much UA spend should my SaaS put into LinkedIn?').some(n => n.id === 'appsflyer-gaming-2026-market'));
 });
