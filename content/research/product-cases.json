@@ -304,6 +304,45 @@
         "action": "In a sample of 126 ads and 1,025 reviews, RocketShip found many workflow demos featuring developers and founders. It counted 48 reviews praising accuracy and about one ad demonstrating it.",
         "outcome": null,
         "proposedTest": "RocketShip proposed demonstrating a difficult name or accent and comparing actual outputs. The study reported impressions and creative patterns, without conversion results for that test."
+      },
+      {
+        "id": "wispr-organic-cpm-ugc",
+        "funnel": "Acquisition",
+        "topics": [
+          "organic UGC",
+          "creator program",
+          "CPM",
+          "views",
+          "vanity metrics",
+          "students",
+          "TikTok",
+          "Instagram"
+        ],
+        "date": "2025-03-01",
+        "source": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
+        "attribution": "Hector Serrano, Wispr Flow Head of Content, on Lenny's Podcast",
+        "action": "In early 2025 an intern ran an organic UGC group: creators posted Wispr videos on secondary TikTok and Instagram accounts and were paid about $2 per 1,000 views, tapering at higher views (date approximate: 'early 2025').",
+        "outcome": "Hector recalls about 500 million views in roughly two and a half months at low CPMs, but few conversions, partly because the audience skewed to students who were hard to convert. Wispr stopped the program. No conversion counts were given."
+      },
+      {
+        "id": "wispr-paid-ugc-roster",
+        "funnel": "Acquisition",
+        "topics": [
+          "paid UGC",
+          "creator roster",
+          "Meta ads",
+          "percentage of ad spend",
+          "retainer",
+          "creative volume",
+          "ad fatigue",
+          "Trybe",
+          "B2B SaaS"
+        ],
+        "date": "2026-11-01",
+        "source": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
+        "attribution": "Hector Serrano, Wispr Flow Head of Content, on Lenny's Podcast",
+        "action": "After making Wispr's paid ads himself for about 18 months, Hector moved to a roster of creators whose videos run as Meta ads through Trybe. Creators earn a share of the spend behind their ads, with a retainer floor tied to a monthly video quota and seven-day payouts, and receive minimal briefs.",
+        "outcome": "Self-reported: about 50 creators producing 500–600 new ads a month, around 5,000 lifetime and 800–900 live ads, and top creators earning about $13,000 a month. No CAC, conversion or incrementality figures were given, and Wispr's revenue growth was not attributed to the program."
       }
     ]
   },

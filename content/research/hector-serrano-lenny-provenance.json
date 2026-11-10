@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-10",
+  "label": "shared general knowledge / paid UGC / creator programs",
+  "sourceUrl": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
+  "sourceTitle": "How a 19-year-old intern built the growth engine behind this $2B AI company | Hector Serrano",
+  "publisher": "Lenny's Podcast",
+  "speaker": "Hector Serrano (@hectorserrranoo), Head of Content at Wispr Flow",
+  "interviewer": "Lenny Rachitsky",
+  "publishedAt": "2026-11-01",
+  "durationSeconds": 5266.755918,
+  "otherUrls": {
+    "youtube": "https://youtu.be/KzS5Qs7vSMg",
+    "applePodcasts": "https://podcasts.apple.com/us/podcast/how-a-19-year-old-intern-built-the-growth-engine/id1627920305?i=1000799224596",
+    "rssFeed": "https://api.substack.com/feed/podcast/10845.rss",
+    "x": "https://x.com/hectorserrranoo"
+  },
+  "audio": {
+    "source": "Episode enclosure in the official podcast RSS feed",
+    "sha256": "2b6492423556a6f8df7de565542f426a1c6c846bbfecdc21582174d7d9dfb7c1"
+  },
+  "transcription": {
+    "method": "Local faster-whisper 1.2.1 / Whisper small.en (int8, CPU), English, VAD filter",
+    "sha256": "1c49bafb52ca5d0e3f003d5253b22f8350d81f73224f2b1b8f13cdb192c5cc13",
+    "coverage": "Complete audio, 0:00 to 1:27:45, read in full. Not committed: the transcript is copyrighted source material.",
+    "limits": "Automatic transcript, not verified verbatim. Names were misheard (Trybe as 'Tribe' or 'Chive', Wispr as 'Whisper'); Hector spells Trybe at about 11:30. Timestamps follow the RSS audio and may differ from the YouTube upload."
+  },
+  "notReviewed": [
+    "Paywalled transcript and takeaways on lennysnewsletter.com",
+    "YouTube video and any on-screen visuals",
+    "Hector's X posts and X Article (x.com returned a payment wall to the fetch tool)",
+    "Secondary write-ups of the episode, which were not used"
+  ],
+  "visuals": "None saved: the source was reviewed as audio only, so no chart, slide or product screenshot was available.",
+  "excludedFromKnowledge": [
+    "Founder-led content, YouTube packaging and team (1:08:07-1:20:06): outside the requested UGC scope",
+    "Personal biography, lightning round and sponsor reads",
+    "Secondary reports of a 7% spend share: not stated in the audio"
+  ],
+  "notes": [
+    "hector-serrano-paid-ugc-roster-model",
+    "hector-serrano-creator-pay-smart-retainer",
+    "hector-serrano-creator-recruiting",
+    "hector-serrano-open-briefs-creative-diversity",
+    "hector-serrano-creator-customer-fit",
+    "hector-serrano-creator-community-team",
+    "hector-serrano-ai-final-creative"
+  ],
+  "productCases": ["wispr-organic-cpm-ugc", "wispr-paid-ugc-roster"],
+  "comparison": {
+    "complementary": [
+      "Pay: Nick Lawton's 5-10% spend bonus for paid creative and Julia Pintar's guaranteed weekly base with bonuses; Hector adds a quota-based floor that tops up commission.",
+      "Organic CPM UGC: Julia Pintar's point that lower reach can convert better and Dawson Gibbs's doubts about CPM incentives match Wispr stopping its high-view, low-conversion organic program.",
+      "Recruiting: Julia Pintar's manual hashtag discovery and Matt Epstein's fit-over-followers sourcing.",
+      "Creator fit: Julia Pintar's customer-resemblance gate, Dawson Gibbs's creator-profile tests and George Lampropoulos's screen-recording ad.",
+      "AI: Matt Epstein's view that real-human formats resist AI replacement and David Attias's AI-attention argument."
+    ],
+    "contextDependent": [
+      "Briefs: Hector gives vetted product-user creators minimal briefs for paid Meta ads, while Julia Pintar's five-part brief, Jay Raavi and Jake Motyl favor direction for creators without product context, mostly organic. Hector first made ads himself for about 18 months, consistent with Jay Raavi's advice to make the content first.",
+      "Format repetition: Victor Guo scales a proven organic format across many creators and Julia Pintar reserves a third of production for variations of winners; Hector warns that lookalike paid ads fatigue faster on Meta.",
+      "AI production: Marcus Burke builds AI-produced Meta formats under human iteration; Hector keeps AI out of the final visible asset, partly because Wispr is an AI brand.",
+      "Running a roster: Mau Baron chose Spark Ads over a UGC program because managing creators took a solo founder too much time; Hector's program has a dedicated creative lead and media buyer."
+    ],
+    "directConflict": "None found in the material checked.",
+    "proposedTest": "For an app already profitable on Meta, split new creators into a briefed group (five-part brief) and an open group (goals, guardrails and recent results only) for four to six weeks with equal approval rules. Decision metric: cost per payer for each group's ads. Also track the share of approved ads reaching a set spend level, and concept diversity. Guardrails: claim accuracy, disclosure and refund rate. If the open group matches cost per payer with more distinct winners, loosen briefs; if it trails, keep the brief."
+  }
+}
