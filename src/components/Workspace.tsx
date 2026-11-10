@@ -15,7 +15,7 @@ import {
 } from "./app-profile-store";
 import { AppProfileLibrary } from "@/lib/app-profile-library";
 import type { AppProfile } from "@/lib/app-profile";
-import type { AppMemory } from "@/lib/app-memory";
+import { DEFAULT_REVIEW_MENTOR, type AppMemory } from "@/lib/app-memory";
 import { SupportLink } from "./SupportLink";
 import { openAppMemory } from "./AppMemoryDialog";
 import { getChatHistory, useChatHistory } from "./chat-history-store";
@@ -23,6 +23,7 @@ import { experimentReviewDraft, originalReplyHref } from "@/lib/workspace/experi
 import { WorkspaceConnections } from "./WorkspaceConnections";
 import { ExperimentEditor } from "./ExperimentEditor";
 import { SauceLogo } from "./SauceLogo";
+import { CheckInSettings } from "./CheckInSettings";
 import { WorkspaceResume,WorkspaceDrafts,ReviewCalendarControls,dueReview } from "./WorkspaceContinuity";
 import type { WorkDocument } from "@/lib/workspace/documents";
 import { SyncedChats } from "./CloudChats";
@@ -93,16 +94,19 @@ export function Workspace({
   function savedTest(record: AppMemory) {
     setCreating(false); setRecordId(record.id); setFilter("all"); setNotice("Saved “" + record.title + "”.");
   }
-  function review(record: AppMemory) {
+  function review(record: AppMemory, from?: { checkIn: true; call: boolean }) {
     if (!product) return;
     const slug = mentors.some((m) => m.slug === record.mentorSlug)
       ? record.mentorSlug!
-      : "jesse-venticinque";
+      : DEFAULT_REVIEW_MENTOR;
     const chat = getChatHistory(mentors.map((m) => m.slug)).create(
       slug,
       "normal",
       product.id,
-      { draft: experimentReviewDraft(product.name, record) },
+      {
+        draft: experimentReviewDraft(product.name, record),
+        ...(from ? { checkIn: { productId: product.id, testId: record.id } } : {}),
+      },
     );
     if (account.user)
       try {
@@ -113,8 +117,20 @@ export function Workspace({
       } catch {
         /* pictures can be reattached */
       }
-    router.push(`/chat/${slug}?chat=${chat.id}`);
+    router.push(`/chat/${slug}?chat=${chat.id}${from?.call ? "&call=1" : ""}`);
   }
+  // Check-in emails and notifications link here with discuss=chat or discuss=call.
+  const openedDiscussion = useRef("");
+  useEffect(() => {
+    const discuss = params.get("discuss");
+    const key = product?.id + "/" + selected?.id + "/" + discuss;
+    if ((discuss === "chat" || discuss === "call") && product?.id === params.get("product") && selected?.kind === "experiment"
+      && selected.id === params.get("test") && openedDiscussion.current !== key) {
+      openedDiscussion.current = key;
+      review(selected, { checkIn: true, call: discuss === "call" });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- open once per linked test; review reads current state
+  }, [params, product, selected]);
   function importGuest() {
     try {
       const library = getAppProfiles();
@@ -467,9 +483,10 @@ export function Workspace({
                 </>}
               </section>
               {product && <WorkspaceDrafts product={product} editing={product.documents?.some(d=>d.id===editing?.id)?editing:null} setEditing={setEditing}/>}
+              <CheckInSettings key={"checkins-"+(account.user?.id || "guest")} account={account.user?.id || null} email={account.user?.email} product={product}/>
               <ReviewCalendarControls key={"cal-"+(account.user?.id || "guest")} account={account.user?.id || null} product={product}/>
               {account.user && <SyncedChats key={"chats-"+account.user.id} account={account.user.id} />}
-              <details className="ws-sync-panel" id="workspace-account" ref={accountPanel} open={params.has("signin") || (!account.user && params.has("review")) || undefined}>
+              <details className="ws-sync-panel" id="workspace-account" ref={accountPanel} open={params.has("signin") || (!account.user && (params.has("review") || params.has("discuss"))) || undefined}>
                 <summary><WorkspaceIcon name={account.user ? "cloud" : "device"} />{account.user ? "Account & sync" : "Saved on this device · Sign in to sync"}</summary>
                 {account.user ? <div><p>{account.user.email}</p><p role="status">{account.sync}</p><button className="ws-quiet" onClick={()=>void getProductSync()?.refresh()}>Refresh sync</button></div> : <div><AccountSignIn next={params.size ? "/workspace?"+params.toString() : "/workspace"}/>{apps.profiles.length>0 && <p className="ws-import-note">You choose which local products to import after signing in.</p>}</div>}
               </details>

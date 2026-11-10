@@ -552,6 +552,106 @@ Connection: https://gimmethesauce.com/mcp/workspace. Authentication: workspace-o
 }
 ```
 
+### `set_test_checkins`
+
+Use only when the user explicitly asks the mentors to follow up on one saved test by email, or to stop. Choose the product with list_workspace_products and use the test ID returned by save_experiment. The first mentorSlug should be the persona whose reply proposed the test. Email goes to the user’s verified Sauce account address halfway and on the review date, within their quiet hours, with one-click unsubscribe; a test without a review date gets none. Device notifications can only be enabled on the website. Mentors are AI personas, never the real founders.
+
+Connection: https://gimmethesauce.com/mcp/workspace. Authentication: workspace-oauth. Writes only after the user requests the save.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "productId": {
+      "type": "string",
+      "pattern": "^[\\w-]{1,100}$"
+    },
+    "testId": {
+      "type": "string",
+      "pattern": "^[\\w-]{1,100}$"
+    },
+    "email": {
+      "type": "boolean"
+    },
+    "mentorSlugs": {
+      "minItems": 1,
+      "maxItems": 3,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]{1,100}$"
+      }
+    },
+    "confirmed": {
+      "type": "boolean",
+      "const": true
+    }
+  },
+  "required": [
+    "productId",
+    "testId",
+    "email",
+    "mentorSlugs",
+    "confirmed"
+  ],
+  "additionalProperties": false
+}
+```
+
+### `record_test_result`
+
+Use when the user answers a mentor check-in in this assistant and explicitly asks to record it. outcome is the user’s own report: improved (the metric moved in the intended direction), no_change, or running (too early; keeps the test open). Put the numbers they actually stated, with sample and dates, in note; never invent or round them. improved and no_change mark the test completed. A recorded result is a user report, not proof of causation.
+
+Connection: https://gimmethesauce.com/mcp/workspace. Authentication: workspace-oauth. Writes only after the user requests the save.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "productId": {
+      "type": "string",
+      "pattern": "^[\\w-]{1,100}$"
+    },
+    "testId": {
+      "type": "string",
+      "pattern": "^[\\w-]{1,100}$"
+    },
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "improved",
+        "no_change",
+        "running"
+      ]
+    },
+    "note": {
+      "default": "",
+      "type": "string",
+      "maxLength": 600
+    },
+    "observedOn": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+    },
+    "confirmed": {
+      "type": "boolean",
+      "const": true
+    }
+  },
+  "required": [
+    "productId",
+    "testId",
+    "outcome",
+    "note",
+    "confirmed"
+  ],
+  "additionalProperties": false
+}
+```
+
 <!-- END GENERATED TOOL REFERENCE -->
 
 Modes: `normal`, `unhinged`, `roast`, `deep`, `angry`, `drama`, `conspiracy`, `hype`.

@@ -51,8 +51,16 @@ export type Conversation = {
   contentSource?: ContentAttribution;
   appProfileId?: string | null;
   mentorSlugs?: string[];
+  /** Set when a mentor check-in opened this chat; the chat and call transcript show that test. */
+  checkIn?: CheckInLink;
   deletedAt?: number;
 };
+export type CheckInLink = { productId: string; testId: string };
+export function cleanCheckInLink(value: unknown): CheckInLink | undefined {
+  const v = value as Partial<CheckInLink> | null;
+  if (v && typeof v.productId === "string" && /^[\w-]{1,100}$/.test(v.productId) && typeof v.testId === "string" && /^[\w-]{1,100}$/.test(v.testId))
+    return { productId: v.productId, testId: v.testId };
+}
 
 export type ConversationChanges = Pick<Conversation, "messages" | "mode" | "draft" | "appProfileId" | "mentorSlugs">;
 export type HistorySnapshot = { conversations: Conversation[]; ready: boolean; error: string | null };
@@ -120,6 +128,7 @@ export function parseConversation(raw: string | null, slugs: Set<string>): Conve
     id: value.id, slug: value.slug, messages, draft,
     ...(cleanContentAttribution(value.contentSource) ? { contentSource: cleanContentAttribution(value.contentSource) } : {}),
     ...(value.entry === 'mobile_roast_v1' ? { entry: value.entry } : {}),
+    ...(cleanCheckInLink(value.checkIn) ? { checkIn: cleanCheckInLink(value.checkIn) } : {}),
     ...(typeof value.promptExampleId === 'string' && /^[a-z0-9-]{1,80}$/.test(value.promptExampleId) ? { promptExampleId: value.promptExampleId } : {}),
     ...(Array.isArray(value.mentorSlugs) ? { mentorSlugs: savedMentors(value.mentorSlugs, value.slug, slugs) } : {}),
     ...(value.appProfileId === null || (typeof value.appProfileId === "string" && /^[\w-]{1,100}$/.test(value.appProfileId)) ? { appProfileId: value.appProfileId } : {}),
@@ -214,10 +223,10 @@ export class ChatHistory {
     return chat;
   }
 
-  create(slug: string, mode: ModeId, appProfileId?: string | null, starter?: { entry?: 'mobile_roast_v1'; draft: string; promptExampleId?: string; contentSource?: ContentAttribution }) {
+  create(slug: string, mode: ModeId, appProfileId?: string | null, starter?: { entry?: 'mobile_roast_v1'; draft: string; promptExampleId?: string; contentSource?: ContentAttribution; checkIn?: CheckInLink }) {
     if (!this.slugs.has(slug)) throw new Error("Unknown persona");
     const time = this.now();
-    const chat: Conversation = { id: this.makeId(), slug, appProfileId: appProfileId || null, title: "New chat", renamed: false, createdAt: time, updatedAt: time, mode, messages: [], draft: starter?.draft || "", ...(starter?.entry ? { entry: starter.entry } : {}), ...(starter?.promptExampleId && /^[a-z0-9-]{1,80}$/.test(starter.promptExampleId) ? { promptExampleId: starter.promptExampleId } : {}), ...(cleanContentAttribution(starter?.contentSource) ? { contentSource: cleanContentAttribution(starter?.contentSource) } : {}) };
+    const chat: Conversation = { id: this.makeId(), slug, appProfileId: appProfileId || null, title: "New chat", renamed: false, createdAt: time, updatedAt: time, mode, messages: [], draft: starter?.draft || "", ...(starter?.entry ? { entry: starter.entry } : {}), ...(cleanCheckInLink(starter?.checkIn) ? { checkIn: cleanCheckInLink(starter?.checkIn) } : {}), ...(starter?.promptExampleId && /^[a-z0-9-]{1,80}$/.test(starter.promptExampleId) ? { promptExampleId: starter.promptExampleId } : {}), ...(cleanContentAttribution(starter?.contentSource) ? { contentSource: cleanContentAttribution(starter?.contentSource) } : {}) };
     this.save(chat);
     return chat;
   }

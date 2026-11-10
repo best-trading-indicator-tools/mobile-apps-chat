@@ -1,0 +1,14 @@
+.box{display:grid;gap:8px;margin:14px 0 4px;padding:14px;border:1px solid #3a3a3f;border-radius:12px;background:#141416;min-width:0}
+.box:disabled{opacity:.72}
+.box legend{padding:0 6px;font-size:15px;font-weight:600;color:#f2f0ed}
+.schedule{margin:0;font-size:14px;line-height:1.5;color:#e4e2de;white-space:normal!important;max-height:none!important;padding:0!important}
+.schedule strong{color:#ffac82;font-weight:600}
+.option{display:flex!important;align-items:flex-start;gap:12px;min-height:48px;margin:0!important;padding:10px 12px;border:1px solid #333438;border-radius:10px;background:#19191c;cursor:pointer;font-size:14px!important;font-weight:600!important;color:#f2f0ed!important}
+.option:has(input:checked){border-color:#bf7652;background:#1f1714}
+.option:has(input:disabled){cursor:default;color:#b1b0af!important}
+.option input{width:18px!important;height:18px;min-height:0!important;margin:2px 0 0!important;padding:0!important;accent-color:#ff7947;flex:none}
+.option input:focus-visible{outline:2px solid #ff7847;outline-offset:2px}
+.option small{display:block;margin-top:2px;font-size:12px;font-weight:400;color:#a9a7a4;line-height:1.4}
+.note{margin:0;font-size:12px;line-height:1.5;color:#a9a7a4;white-space:normal!important;max-height:none!important;padding:0!important}
+.note a{color:#ffa478;text-decoration:underline;text-underline-offset:3px}
+.error{margin:0;font-size:13px;color:#ffac9e;white-space:normal!important;padding:0!important}

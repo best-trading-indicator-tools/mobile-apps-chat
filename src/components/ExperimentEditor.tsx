@@ -3,14 +3,28 @@
 import { useId, useRef, useState, type ReactNode } from 'react';
 import { type AppMemory } from '@/lib/app-memory';
 import { getAppProfiles } from './app-profile-store';
+import { useAccount } from './AccountState';
+import { CheckInOptIn, type CheckInChoice } from './CheckInOptIn';
+import { setTestCheckin } from '@/lib/checkins/client';
+import { checkinMentors } from '@/lib/checkins/schedule';
+import roster from '../../content/roster.json';
 import styles from './ExperimentEditor.module.css';
+
+/** What happened to the optional mentor check-ins when the test was saved. */
+export type CheckInSaveResult = { channels: ('email' | 'push')[] } | { error: string } | undefined;
 
 const example = { change: 'Move the renewal price beside the trial button.', metric: 'Paid starts per paywall visitor' };
 
-export function ExperimentEditor({ productId, initial, workspace, productPicker, onSaved }: {
+export function ExperimentEditor({ productId, initial, workspace, productPicker, team, onSaved }: {
   productId: string | null; initial?: Partial<AppMemory>; workspace?: boolean; productPicker?: ReactNode;
-  onSaved: (record: AppMemory, productId: string) => void;
+  /** Mentors of the chat where the test was tracked; the reply's author leads the check-ins. */
+  team?: string[];
+  onSaved: (record: AppMemory, productId: string, checkIns?: CheckInSaveResult) => void;
 }) {
+  const account = useAccount().user;
+  const [checkIns, setCheckIns] = useState<CheckInChoice>({ email: false, push: false });
+  const mentorSlugs = checkinMentors({ mentorSlug: initial?.mentorSlug, replyOrigin: initial?.replyOrigin }, team);
+  const mentorName = roster.find(person => person.slug === mentorSlugs[0])?.name || 'Your mentor';
   const id = useId(), changeInput = useRef<HTMLTextAreaElement>(null);
   const [library] = useState(getAppProfiles);
   const [change, setChange] = useState(initial?.detail || initial?.title || ''), [metric, setMetric] = useState(initial?.metric || '');
@@ -43,7 +57,14 @@ export function ExperimentEditor({ productId, initial, workspace, productPicker,
         return record;
       };
       const record = navigator.locks ? await navigator.locks.request('sauce-experiment-' + productId, persist) : persist();
-      onSaved(record, productId);
+      let followUp: CheckInSaveResult;
+      const channels = (['email', 'push'] as const).filter(channel => checkIns[channel]);
+      // The test is already saved locally; a failed opt-in is reported without losing it.
+      if (account && reviewOn && channels.length) {
+        try { await setTestCheckin(account.id, { productId, testId: record.id, mentors: mentorSlugs, email: checkIns.email, push: checkIns.push }); followUp = { channels: [...channels] }; }
+        catch (e) { followUp = { error: (e as Error).message }; }
+      }
+      onSaved(record, productId, followUp);
     } catch (err) { setError(err instanceof Error ? err.message : 'Could not save your test. Your draft is still here.'); }
     finally { setSaving(false); }
   }
@@ -63,8 +84,9 @@ export function ExperimentEditor({ productId, initial, workspace, productPicker,
       <details className={styles.extra}><summary>Add a baseline or review date</summary>
         <label>Current baseline<input maxLength={300} value={baseline} onChange={e=>setBaseline(e.target.value)} /></label>
         <label>Review date<input type="date" value={reviewOn} onChange={e=>setReviewOn(e.target.value)} /></label>
-        <label><input type="checkbox" style={{width:'auto'}} disabled={!reviewOn} checked={remind && !!reviewOn} onChange={e=>setRemind(e.target.checked)}/> Remind me on the review date</label>
+        <label className={styles.inlineCheck}><input type="checkbox" disabled={!reviewOn} checked={remind && !!reviewOn} onChange={e=>setRemind(e.target.checked)}/> Remind me in Workspace on the review date</label>
         {remind && reviewOn && <p>See it in Workspace. Connect your calendar there for a reminder while you’re away.</p>}
+        <CheckInOptIn account={account?.id ?? null} accountEmail={account?.email} reviewOn={reviewOn} mentorName={mentorName} value={checkIns} onChange={setCheckIns} />
       </details>
       {initial?.sourceReply && <details className={styles.extra}><summary>Original recommendation</summary><p>{initial.sourceReply}</p></details>}
       {error && <p role="alert" className={styles.error}>{error}</p>}

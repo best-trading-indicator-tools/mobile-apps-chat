@@ -16,6 +16,8 @@ import { SupportLink } from './SupportLink';
 import { trapDialogFocus } from './dialog-focus';
 import { ShareChat } from './ShareChat';
 import { MentorReplyActions } from './MentorReplyActions';
+import { CheckInCard } from './CheckInCard';
+import type { CheckInLink } from '@/lib/chat-history';
 import { VideoPlayer } from './VideoPlayer';
 import { WebLookupSources } from './WebLookup';
 import { searchConnection, webMode } from '@/lib/web-lookup';
@@ -37,8 +39,8 @@ import { videoTime } from '@/lib/video-types';
 import './voice-call.css';
 
 const labels: Record<CallState, string> = { connecting: 'Preparing the call', listening: 'Listening to you', hearing: 'You’re speaking', transcribing: 'Transcribing on your device', thinking: 'Preparing a reply', synthesizing: 'Waiting for Fish Audio', speaking: 'Speaking', ended: 'Call ended' };
-export function VoiceCallDialog({ threadId, founder, roster, participants, mode, history, appProfile, onAppChange, onPeopleChange, onModeChange, onMessages, onClose }: {
-  threadId: string; founder: Founder; roster: Founder[]; participants?: Founder[]; mode: ModeId; history: HistoryMessage[]; appProfile?: AppProfile;
+export function VoiceCallDialog({ threadId, checkIn, initialText, founder, roster, participants, mode, history, appProfile, onAppChange, onPeopleChange, onModeChange, onMessages, onClose }: {
+  threadId: string; checkIn?: CheckInLink; initialText?: string; founder: Founder; roster: Founder[]; participants?: Founder[]; mode: ModeId; history: HistoryMessage[]; appProfile?: AppProfile;
   onAppChange: (id: string | null) => void; onPeopleChange: (people: Founder[]) => void; onModeChange: (mode: ModeId) => void;
   onMessages: (messages: HistoryMessage[]) => void; onClose: () => void;
 }) {
@@ -56,7 +58,7 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
   const [timing, setTiming] = useState<CallTiming>();
   const [error, setError] = useState(''), [level, setLevel] = useState(0), [seconds, setSeconds] = useState(0), [bytes, setBytes] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
-  const [text, setText] = useState(''), [messages, setMessages] = useState(history);
+  const [text, setText] = useState(initialText || ''), [messages, setMessages] = useState(history);
   const [workspace, setWorkspace] = useState<CallWorkspaceTab | 'attachments' | null>(null);
   const [attachmentNotice, setAttachmentNotice] = useState('');
   const [nextReplyNote, setNextReplyNote] = useState(false), speed = settings.voiceSpeed ?? 1;
@@ -279,6 +281,7 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
         : captions && <aside className={`mb-5 min-h-0 flex-col rounded-2xl border border-[#29292e] bg-[#111113] lg:mr-5 lg:flex lg:w-[320px] lg:flex-none ${mobileHistory ? 'mx-4 flex flex-1 lg:ml-0' : 'hidden'}`} aria-label="Call transcript">
           <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><ShareChat threadId={threadId} host={founder.slug} messages={messages} /></div>
           {threadId && <ChatSyncControl slug={founder.slug} id={threadId} />}
+          {checkIn && <div className="border-b border-[#242428] p-4"><CheckInCard link={checkIn} compact /></div>}
           <div ref={scroll} className="min-h-0 flex-1 space-y-7 overflow-y-auto p-5">{messages.length ? messages.map((message, i) => <div key={i}>
             <p className="mb-2 text-[11px] font-medium text-[#85858f]">{speaker(message)}{message.replyStatus === 'stopped' ? ' · interrupted' : message.replyStatus === 'error' ? ' · incomplete' : ''}{message.role === 'assistant' && message.callVisual && <CallVisualSource visual={message.callVisual} />}</p>
             {message.images?.length ? <div className="mb-2 flex gap-2 overflow-x-auto">{message.images.map(image => <ImageZoom key={image.id} src={image.dataUrl} download={image.name} label={image.name} className="shrink-0">
@@ -295,7 +298,7 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
             {message.role === 'user' && <WebLookupSources lookup={message.webLookup} />}
             {message.role === 'assistant' && message.callVisual && <CallVisualCard visual={message.callVisual} />}
             {message.replyStatus === 'error' && message.replyError && <p className="mt-2 text-xs leading-relaxed text-rose-300">{message.replyError}</p>}
-            {message.role === 'assistant' && message.content && (!message.replyStatus || message.replyStatus === 'complete') && <MentorReplyActions origin={{ hostSlug: founder.slug, chatId: threadId, messageIndex: i }} founder={roster.find(p => p.slug === (message.personaSlug || founder.slug)) || founder}
+            {message.role === 'assistant' && message.content && (!message.replyStatus || message.replyStatus === 'complete') && <MentorReplyActions origin={{ hostSlug: founder.slug, chatId: threadId, messageIndex: i }} team={people.map(person => person.slug)} founder={roster.find(p => p.slug === (message.personaSlug || founder.slug)) || founder}
               onPrepare={connected ? prompt=>{if(text.trim())return false;setText(prompt);return true;} : undefined} text={splitReply(message.content).text} app={messages.slice(0, i).findLast(m => m.role === 'user')?.appContext} />}
             {connected && (message.replyStatus === 'stopped' || message.replyStatus === 'error') && <button type="button" disabled={state !== 'listening'} onClick={() => { setError(''); void session.current?.retry(i); }}
               className="mt-2 text-xs text-muted underline disabled:opacity-40">Retry this mentor</button>}

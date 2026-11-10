@@ -32,6 +32,6 @@ export function registerTools(server: McpServer, registry: typeof INTEGRATION_TO
 }
 
 export function createWorkspaceMcpServer(client: SupabaseClient) {
-  const server = new McpServer({name:'sauce-workspace',title:'Sauce workspace',version:'1.0.0',websiteUrl:'https://gimmethesauce.com/workspace'}, {instructions:'Use public research as usual. Only save a planned experiment when the user asks. Call list_workspace_products to resolve the destination. Never transfer an entire conversation or provider credentials. Return the saved test link.'});
+  const server = new McpServer({name:'sauce-workspace',title:'Sauce workspace',version:'1.0.0',websiteUrl:'https://gimmethesauce.com/workspace'}, {instructions:'Use public research as usual. Only save a planned experiment, change its email check-ins or record its result when the user asks. Call list_workspace_products to resolve the destination. Never transfer an entire conversation or provider credentials. Return the saved test link.'});
   registerTools(server,{...INTEGRATION_TOOLS,...WORKSPACE_TOOLS},undefined,client);return server;
 }

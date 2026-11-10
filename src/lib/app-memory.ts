@@ -1,6 +1,8 @@
 export const APP_STAGES = ['idea', 'building', 'launched', 'scaling'] as const;
 export const BUSINESS_MODELS = ['subscription', 'paid download', 'freemium', 'advertising', 'other'] as const;
 export const MAX_APP_MEMORIES = 20;
+/** Mentor used to review or check in on a test that did not come from a mentor reply. */
+export const DEFAULT_REVIEW_MENTOR = 'jesse-venticinque';
 const memoryTerms = (text: string) => new Set((text.toLowerCase().match(/[\p{L}\p{N}]{4,}/gu) || []).filter(t => !['this', 'that', 'with', 'from', 'have', 'what', 'should', 'would', 'could', 'users', 'user', 'product', 'business', 'please'].includes(t)).map(t => t.replace(/s$/, '')));
 /** Relevance leads recency: an older failed test must not disappear behind unrelated new notes. */
 export function relevantAppMemories(memories: AppMemory[], question: string, limit = 6): AppMemory[] {

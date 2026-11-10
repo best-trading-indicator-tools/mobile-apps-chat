@@ -61,6 +61,7 @@ import type { AppContext } from "@/lib/app-profile";
 import "./ChatOptions.css";
 import { ShareChat } from './ShareChat';
 import { MentorReplyActions } from './MentorReplyActions';
+import { CheckInCard } from './CheckInCard';
 import { searchConnection, webMode } from '@/lib/web-lookup';
 import { WebLookupStatus, WebLookupSources } from './WebLookup';
 import { fetchTestAssets } from './TestAssets';
@@ -108,6 +109,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
   const closeSidebar = useCallback(() => setMobileOpen(false), []);
   const requestedId = searchParams.get("chat");
   const linkedReply = searchParams.get("reply");
+  const startCall = searchParams.get("call") === "1";
   const urlMode = searchParams.get("mode");
   const roastStarter = searchParams.get('starter') === 'free-roast' && founder.slug === 'marc-louvion';
   const teamStarter = teamStarters.find(example => example.id === searchParams.get('team') && example.mentors[0] === founder.slug);
@@ -135,6 +137,11 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
     router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
   }, [account.ready, snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamStarter, slugs, router, requestedId, linkedReply]);
 
+  // Drop the one-shot call flag so a reload does not reopen the call.
+  useEffect(() => {
+    if (startCall && active) router.replace(`/chat/${founder.slug}?chat=${active.id}`, { scroll: false });
+  }, [startCall, active, founder.slug, router]);
+
   const selectChat = useCallback((chat: Conversation) => {
     router.push(`/chat/${chat.slug}?chat=${chat.id}`, { scroll: false });
     setMobileOpen(false);
@@ -160,7 +167,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
       onRename={(chat, title) => getChatHistory(slugs).rename(chat.slug, chat.id, title)}
       onDelete={chat => getChatHistory(slugs).trash(chat.slug, chat.id)}
       onRestore={chat => getChatHistory(slugs).restore(chat.slug, chat.id)} />
-    {active ? <ConversationView key={`${accountId || 'guest'}/${founder.slug}/${active.id}`} founder={founder} roster={roster} attributionArticles={attributionArticles} thread={active} linkedReply={linkedReply}
+    {active ? <ConversationView key={`${accountId || 'guest'}/${founder.slug}/${active.id}`} founder={founder} roster={roster} attributionArticles={attributionArticles} thread={active} linkedReply={linkedReply} startCall={startCall}
       onSave={saveChat} onTitle={titleChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
       : <main className="min-w-0 flex-1 overflow-y-auto p-6 sm:p-10"><div className="mx-auto max-w-xl">
           <p className="text-sm text-muted">AI mentor</p>
@@ -173,8 +180,8 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
   </div>;
 }
 
-function ConversationView({ founder, roster, attributionArticles, thread, linkedReply, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
-  founder: Founder; roster: Founder[]; attributionArticles: string[]; thread: Conversation; linkedReply: string | null; onSave: (changes: ConversationChanges) => void;
+function ConversationView({ founder, roster, attributionArticles, thread, linkedReply, startCall, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
+  founder: Founder; roster: Founder[]; attributionArticles: string[]; thread: Conversation; linkedReply: string | null; startCall?: boolean; onSave: (changes: ConversationChanges) => void;
   onTitle: (changes: ConversationChanges, connection: TitleConnection) => void;
   onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
 }) {
@@ -242,7 +249,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
   const preparingRef = useRef(false);
   const [streaming, setStreaming] = useState(false);
   const experimentHintIndex = experimentHintReply(messages, streaming, apps.profiles.some(profile => profile.memories?.some(memory => memory.kind === "experiment" || memory.kind === "result")));
-  const [callOpen, setCallOpen] = useState(false);
+  // A check-in's "Answer on a voice call" link opens the call with the same test and draft as the chat.
+  const [callOpen, setCallOpen] = useState(!!startCall);
   const [error, setError] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
@@ -569,7 +577,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
           setReferral(null);
         }} />}
       {/* Conversation */}
-      {callOpen && <VoiceCallDialog threadId={thread.id} founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onAppChange={selectProduct} onModeChange={setMode} onPeopleChange={people => {
+      {callOpen && <VoiceCallDialog threadId={thread.id} checkIn={thread.checkIn} initialText={thread.checkIn && !messages.length ? input : undefined} founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onAppChange={selectProduct} onModeChange={setMode} onPeopleChange={people => {
         setMentorSlugs(people.filter(person => person.slug !== founder.slug).map(person => person.slug));
         setInput(current => guests.filter(person => !people.some(p => p.slug === person.slug)).reduce((text, person) => removeMention(text, person), current));
         setMentionDismissed(true);
@@ -611,6 +619,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
           <div ref={contentRef} className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-16 pt-8">
             <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text hover:bg-panel-strong bg-panel">Find the right mentors for a problem ↗</Link>
             {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-[#5d492f] bg-[#322819] px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
+            {thread.checkIn && <CheckInCard link={thread.checkIn} />}
             {messages.length === 0 && thread.entry === ROAST_ENTRY ? (
               <div className="rounded-2xl border border-line bg-panel p-5">
                 <p className="text-xs font-medium text-sauce">Your first roast with Marc</p>
@@ -625,7 +634,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
               <div className="space-y-7">
                 {messages.map((m, i) => (
                   <div key={i} data-chat-message={i} data-chat-role={m.role} tabIndex={-1} className="rounded-lg focus-visible:outline-2 focus-visible:outline-sauce">
-                    <Message origin={{ hostSlug: founder.slug, chatId: thread.id, messageIndex: i }}
+                    <Message team={mentorSlugs} origin={{ hostSlug: founder.slug, chatId: thread.id, messageIndex: i }}
                       onPrepare={prompt=>{if(input.trim() || streaming || listening)return false;updateInput(prompt,prompt.length);requestAnimationFrame(()=>inputRef.current?.focus());return true;}}
                       showExperimentHint={i === experimentHintIndex}
                       msg={m} roster={roster} onMentorClick={setReferral}
@@ -927,7 +936,7 @@ function ThinkingTime({ since }: { since: number }) {
   return <span className="text-xs text-dim" role="status">Thinking… {Math.max(0, Math.round((now - since) / 1000))}s</span>;
 }
 
-function Message({ msg, origin, founder, roster, onMentorClick, pending, waiting, onRetry, retryDisabled, app, showExperimentHint, onPrepare }: { origin: ReplyOrigin; onPrepare:(prompt:string)=>boolean; showExperimentHint: boolean; msg: Msg; founder: Founder; roster: Founder[]; onMentorClick: (mentor: Founder) => void; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
+function Message({ msg, origin, team, founder, roster, onMentorClick, pending, waiting, onRetry, retryDisabled, app, showExperimentHint, onPrepare }: { origin: ReplyOrigin; team?: string[]; onPrepare:(prompt:string)=>boolean; showExperimentHint: boolean; msg: Msg; founder: Founder; roster: Founder[]; onMentorClick: (mentor: Founder) => void; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
   if (msg.role === "user") {
     return (
       <div className="rise">
@@ -981,7 +990,7 @@ function Message({ msg, origin, founder, roster, onMentorClick, pending, waiting
         {msg.backupModel && <p className="mt-2 text-xs text-muted">Using backup · {msg.backupModel}</p>}
         {msg.callDisplay && <ReplyContent text={msg.callDisplay} roster={roster} onMentorClick={onMentorClick} />}
         {msg.callVisual && <CallVisualCard visual={msg.callVisual} />}
-        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <MentorReplyActions origin={origin} founder={founder} text={text} app={app} onPrepare={onPrepare} />}
+        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <MentorReplyActions origin={origin} team={team} founder={founder} text={text} app={app} onPrepare={onPrepare} />}
         {showExperimentHint && text && !pending && <ExperimentHint productId={app?.id} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">

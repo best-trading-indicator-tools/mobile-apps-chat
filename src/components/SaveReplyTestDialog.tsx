@@ -3,18 +3,18 @@
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import type { AppMemory } from '@/lib/app-memory';
-import { ExperimentEditor } from './ExperimentEditor';
+import { ExperimentEditor, type CheckInSaveResult } from './ExperimentEditor';
 import { openAppProfiles, useAppProfiles } from './app-profile-store';
 import { trapDialogFocus } from './dialog-focus';
 import styles from './SaveReplyTestDialog.module.css';
 
-export function SaveReplyTestDialog({ initial, contextId, mentor, onClose }: {
-  initial: Partial<AppMemory>; contextId?: string; mentor: string; onClose: () => void;
+export function SaveReplyTestDialog({ initial, contextId, mentor, team, onClose }: {
+  initial: Partial<AppMemory>; contextId?: string; mentor: string; team?: string[]; onClose: () => void;
 }) {
   const { profiles, defaultId } = useAppProfiles(), dialog = useRef<HTMLDialogElement>(null);
   const [productId, setProductId] = useState<string | null>(() => profiles.find(p=>p.id===contextId)?.id || defaultId || (profiles.length===1 ? profiles[0].id : null));
   const [choosing, setChoosing] = useState(false);
-  const [saved, setSaved] = useState<{ id:string; productId:string; title:string } | null>(null);
+  const [saved, setSaved] = useState<{ id:string; productId:string; title:string; checkIns?: CheckInSaveResult } | null>(null);
   const product = profiles.find(p=>p.id===productId);
   useEffect(()=>{ const el=dialog.current; el?.showModal(); return ()=>el?.close(); },[]);
   const picker=<div className={styles.picker}>
@@ -25,7 +25,11 @@ export function SaveReplyTestDialog({ initial, contextId, mentor, onClose }: {
   </div>;
   return <dialog ref={dialog} aria-label={saved?'Test saved':'Save this test'} className={styles.dialog} onKeyDown={trapDialogFocus} onCancel={e=>{e.preventDefault();onClose();}}>
     <header><div><h2>{saved?'Test saved':'Save this test'}</h2><p>From {mentor}’s reply</p></div><button type="button" aria-label="Close test" onClick={onClose}>×</button></header>
-    {saved ? <div className={styles.success}><strong>{saved.title}</strong><Link href={'/workspace?product='+encodeURIComponent(saved.productId)+'&test='+encodeURIComponent(saved.id)}>Open in Workspace →</Link></div> :
-      <ExperimentEditor productId={product?.id ?? null} initial={initial} productPicker={picker} onSaved={(record,id)=>setSaved({id:record.id,productId:id,title:record.title})}/>}
+    {saved ? <div className={styles.success}><strong>{saved.title}</strong>
+      {saved.checkIns && ('error' in saved.checkIns
+        ? <p role="alert" className={styles.checkinError}>Test saved, but check-ins aren’t on: {saved.checkIns.error} Turn them on from Workspace → Mentor check-ins.</p>
+        : <p className={styles.checkinOn}>{mentor}’s AI mentor will check in by {saved.checkIns.channels.map(c => c === 'email' ? 'email' : 'notification').join(' and ')}.</p>)}
+      <Link href={'/workspace?product='+encodeURIComponent(saved.productId)+'&test='+encodeURIComponent(saved.id)}>Open in Workspace →</Link></div> :
+      <ExperimentEditor productId={product?.id ?? null} initial={initial} team={team} productPicker={picker} onSaved={(record,id,checkIns)=>setSaved({id:record.id,productId:id,title:record.title,checkIns})}/>}
   </dialog>;
 }
