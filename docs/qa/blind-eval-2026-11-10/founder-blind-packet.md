@@ -1,9 +1,14 @@
+# Blind advice comparison
+
+For each real maker question, read answers X and Y and note: which helps this maker more (X / Y / tie), clear or slight, and one line why. Judge the decision and evidence, not length or tone.
 
 
-=============== e01 ===============
-QUESTION: I'm launching my first SaaS: an AI-powered web app that helps job seekers craft responses to application questions by analyzing their resume and the job description, targeting the Nigerian market, which is price-sensitive. I'm torn between a $5/month subscription with a set number of generated answers and pay-as-you-go bundles ($3 for X answers, no expiration). Job hunting is sporadic, Nigerian users may hesitate to commit to recurring payments, and local purchasing power matters. What pricing approach would you recommend, and are there creative alternatives I should consider?
+## e01
 
------ ANSWER X -----
+**Question:** I'm launching my first SaaS: an AI-powered web app that helps job seekers craft responses to application questions by analyzing their resume and the job description, targeting the Nigerian market, which is price-sensitive. I'm torn between a $5/month subscription with a set number of generated answers and pay-as-you-go bundles ($3 for X answers, no expiration). Job hunting is sporadic, Nigerian users may hesitate to commit to recurring payments, and local purchasing power matters. What pricing approach would you recommend, and are there creative alternatives I should consider?
+
+### Answer X
+
 Short answer: for this product and this market I'd **lead with prepaid credit packs priced in naira, and add a one-off "job-hunt pass" (30 days, no auto-renew) in place of a classic monthly subscription.** Keep a subscription only as a secondary option for heavy users. Your instincts are right: job hunting comes in bursts, recurring card debits are fragile in Nigeria, and $5/month is a lot of money there.
 
 ## Why a $5/month subscription is a weak default here
@@ -57,7 +62,8 @@ If the pass clearly beats packs and people keep buying it month after month, tha
 
 **My recommendation: naira credit packs + a non-renewing 30-day pass + a small free allowance.** That fits sporadic job hunts, avoids recurring-payment friction and keeps the first purchase small enough to be an impulse buy.
 
------ ANSWER Y -----
+### Answer Y
+
 I'd go with credits, not the $5/month plan. You basically made the case yourself: usage is sporadic, people are wary of recurring charges, and every answer you generate costs you AI money. Credits fit all three.
 
 That's the split I argued for in my [2024 post on ditching subscriptions](https://newsletter.marclou.com/p/ditch-your-subscription): a one-time payment when the value is bounded, credits when usage creates real costs, and a subscription when people get value every single month. That was my take on my own products two years ago, not a universal rule. But a job hunt is a bounded thing. Your users want to stop needing you as fast as possible, ideally because they got hired.
@@ -87,11 +93,15 @@ I wouldn't launch all of these. I'd ship the free taste, two packs and maybe the
 
 If you want to go deeper on pack sizing, entry offers or refunds, you could invite the [Adapty Subscriptions Expert](/chat/adapty-subscriptions) into this chat.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e02 ===============
-QUESTION: I'm building a side-project app: a dashboard and taskbar widget for commute times. Live traffic data costs me about $2.50 per 1k calls, so one round-trip route updated hourly costs about $4/month in raw costs, and a user with 5 routes updating every 15 minutes could cost $80, before my cut. I thought about charging for usage so users tune down their usage (e.g., an active-hours setting), but all pricing advice says not to taxi-meter users. What pricing model works for a high-COGS consumer side project like this?
 
------ ANSWER X -----
+## e02
+
+**Question:** I'm building a side-project app: a dashboard and taskbar widget for commute times. Live traffic data costs me about $2.50 per 1k calls, so one round-trip route updated hourly costs about $4/month in raw costs, and a user with 5 routes updating every 15 minutes could cost $80, before my cut. I thought about charging for usage so users tune down their usage (e.g., an active-hours setting), but all pricing advice says not to taxi-meter users. What pricing model works for a high-COGS consumer side project like this?
+
+### Answer X
+
 The advice against "taxi-meter" pricing is right about the *user-facing* model, but you still need to control usage behind the scenes. For a high-COGS consumer app, the usual answer is:
 
 **Flat subscription tiers defined by things users understand (number of routes, how "live" the data is, alerts), with a hidden fair-use budget per tier, and a lot of engineering to cut calls per user.**
@@ -155,7 +165,8 @@ Why this works:
 
 Users get a predictable price and you get a predictable maximum cost, without ever showing a taxi meter.
 
------ ANSWER Y -----
+### Answer Y
+
 I'd charge a flat price with clear, built-in limits, and spend most of my energy shrinking the cost per user first. Flat plans with limits aren't a taxi meter. A meter is a bill that moves every time someone looks at the screen. A plan that says "up to 2 routes, live during your commute" is a fixed price for a capacity people can understand.
 
 The bigger lever, though, is that your costs are coming from refreshing data nobody is looking at. An hourly 24/7 refresh means most of those calls happen at 3am. So I wouldn't make "active hours" a setting users tune to save you money. I'd make it the product: commute times when you commute.
@@ -182,11 +193,15 @@ Pricing like this is also easy to change for new customers. Pick something reaso
 
 If you want to dig into plan packaging or trial length in more detail, you could invite the [Adapty Subscriptions Expert](/chat/adapty-subscriptions) into this chat.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e03 ===============
-QUESTION: I ship my SaaS tomorrow and I'm stuck on pricing. It helps create and publish UGC 'hook + demo' videos promoting your product. Option 1 is a subscription with $19/mo to $99/mo tiers and credits that reset monthly; option 2 is a $99 one-time lifetime deal for early adopters with the same quota as the $19/mo plan. I worry an LTD attracts deal-hunters and kills future MRR, but subscription-only may slow early traction and feedback, and rendering and storage costs are low but not zero. Should I launch with a lifetime deal or a subscription?
 
------ ANSWER X -----
+## e03
+
+**Question:** I ship my SaaS tomorrow and I'm stuck on pricing. It helps create and publish UGC 'hook + demo' videos promoting your product. Option 1 is a subscription with $19/mo to $99/mo tiers and credits that reset monthly; option 2 is a $99 one-time lifetime deal for early adopters with the same quota as the $19/mo plan. I worry an LTD attracts deal-hunters and kills future MRR, but subscription-only may slow early traction and feedback, and rendering and storage costs are low but not zero. Should I launch with a lifetime deal or a subscription?
+
+### Answer X
+
 My recommendation: **launch with the subscription, and get early traction with a capped "founding member" offer instead of an open lifetime deal.** If you really want a lifetime deal, make it small, time-boxed and tightly limited. Don't make it your main launch offer.
 
 ## Why I'd avoid an open $99 LTD
@@ -234,7 +249,8 @@ Some founders do use a small LTD to fund early development. If you go that way:
 
 **Bottom line:** ship the subscription tomorrow with a 100-seat founding annual deal ($99 for year one, then a locked-in founding price). You keep almost all of the LTD's launch appeal, you avoid permanent obligations, and you find out after 12 months who actually values the product enough to renew.
 
------ ANSWER Y -----
+### Answer Y
+
 I'd launch with the subscription and skip the open-ended lifetime deal. Your product has the exact profile that makes LTDs painful: every user keeps costing you something every month, and the quota you'd be giving away resets monthly, forever.
 
 Quick math on option 2: $99 is about 5.2 months of the $19 plan. After that, each lifetime user is pure cost with zero revenue attached: rendering, support, any publishing API you depend on, and storage. Storage is the sneaky one, because rendered videos pile up. A lifetime user is more expensive to you in year two than in month one.
@@ -268,18 +284,20 @@ The signal that would change my answer: after two or three weeks, you have real 
 
 If you want to go deeper on credit tiers and churn math, you could invite the [Adapty Subscriptions Expert](/chat/adapty-subscriptions) into this chat.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e04 ===============
-QUESTION: I built and released an Android app. People are downloading but not subscribing; there's no free trial, but there is a 30-day money-back guarantee. I have very little data because it's new and I can't market it efficiently yet. How do I know if it's too expensive, i.e., how many downloads without subscriptions is enough to conclude the price is the problem?
 
------ ANSWER X -----
+## e04
+
+**Question:** I built and released an Android app. People are downloading but not subscribing; there's no free trial, but there is a 30-day money-back guarantee. I have very little data because it's new and I can't market it efficiently yet. How do I know if it's too expensive, i.e., how many downloads without subscriptions is enough to conclude the price is the problem?
+
+### Answer X
+
 There isn't a number of downloads that proves price is the problem, because downloads are the wrong denominator. Someone who never reached your paywall, or reached it before seeing any value, didn't reject your price. They rejected something earlier.
 
 So the first job is to find where people actually stop. I'd instrument these steps on Android before changing anything:
 
-```sauce-visual
-{"type":"flow","title":"Where non-subscribers drop","steps":[{"label":"Download","detail":"Install from Google Play."},{"label":"First useful moment","detail":"They finish onboarding and see a real result."},{"label":"Paywall view","detail":"They see the price and the guarantee."},{"label":"Plan tap","detail":"They pick a plan and open the Play billing sheet."},{"label":"Purchase","detail":"They complete payment."},{"label":"Kept after 30 days","detail":"Net of money-back refunds."}]}
-```
+**[Diagram: Where non-subscribers drop]** Download → First useful moment → Paywall view → Plan tap → Purchase → Kept after 30 days
 
 Each break points to a different problem. If few people reach the paywall, that's activation, not price. If many see the paywall and close it immediately, they probably don't yet believe the app is worth paying for. If they tap a plan, open the billing sheet and back out, that's the strongest sign that the price itself (or the payment step) is the issue.
 
@@ -307,7 +325,8 @@ Two things would help me be more specific: what does the app do and for whom, an
 
 If you want a second opinion on trial and pricing structure, you could invite the [Adapty Subscriptions Expert](/chat/adapty-subscriptions) into this chat.
 
------ ANSWER Y -----
+### Answer Y
+
 Short answer: no download count will tell you on its own that price is the problem. Zero subscriptions after N downloads tells you that *something* in the funnel is broken. It doesn't say whether that's price, perceived value, paywall placement or the way the offer is framed. You can still use statistics to judge when "zero" stops being bad luck, and then use a few cheap tests to work out whether price is the cause.
 
 ## 1. When does "0 subscribers" become meaningful?
@@ -382,11 +401,15 @@ If people mostly never reach the paywall, or say "not sure it works", fix onboar
 
 If you share what the app does, your current price and plan length, and where the paywall appears, I can suggest a specific trial length and price points to test.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e05 ===============
-QUESTION: I launched a B2C SaaS 8 days ago and I'm testing Google Search Ads on a $60 total budget; it's my first time using Google Ads. So far: 223 impressions, 9 clicks, 4% CTR, $1.93 CPC, $17.35 spent. The B2C SaaS averages I found are 2.09-3.49% CTR and $1.70-$3.80 CPC. What does this mean for my campaign, or is it still too early to conclude?
 
------ ANSWER X -----
+## e05
+
+**Question:** I launched a B2C SaaS 8 days ago and I'm testing Google Search Ads on a $60 total budget; it's my first time using Google Ads. So far: 223 impressions, 9 clicks, 4% CTR, $1.93 CPC, $17.35 spent. The B2C SaaS averages I found are 2.09-3.49% CTR and $1.70-$3.80 CPC. What does this mean for my campaign, or is it still too early to conclude?
+
+### Answer X
+
 It's too early to judge the campaign, and CTR and CPC were never going to give you the verdict anyway. So far you've learned that your ads show, people click at a reasonable rate and clicks cost roughly what you expected. You haven't learned whether Google Ads can bring you paying customers at a cost that works.
 
 Your numbers add up: 9 clicks from 223 impressions is a 4.0% CTR, and $17.35 over 9 clicks is $1.93 per click. But 9 clicks is a tiny sample. A couple of clicks either way would move your CTR anywhere from about 3% to 5%, so "above the benchmark" isn't something I'd lean on. I also can't vouch for those averages; they blend very different SaaS products, keywords and markets.
@@ -418,7 +441,8 @@ For the rest of the budget, I'd keep spend on your tightest, highest-intent keyw
 
 What would change my view is your economics. Work out what a customer is worth over a payback window you're comfortable with, then divide your CPC by it to get the click-to-paid rate you need. For example, if a customer is worth $50 to you, at $1.93 per click you'd need roughly 3.9% of clicks to become paying customers just to break even on ad spend. Tell me your price and that window and I'll run it with you.
 
------ ANSWER Y -----
+### Answer Y
+
 It's too early to judge whether the campaign *works*. What you can say is that nothing looks broken. And the metric that decides the campaign isn't CTR or CPC. It's whether those clicks turn into paying users at a cost you can afford.
 
 ## What your numbers actually tell you
@@ -453,11 +477,15 @@ Example: if a customer is worth $40 over their lifetime and 3% of visitors end u
 
 If you share your price, your free-to-paid model, and the keywords you're bidding on, I can help estimate your break-even CPC and tighten the keyword list.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e06 ===============
-QUESTION: I built a website in 20 hours that turns a user's selfie into AI photos for dating apps: 3 watermarked photos for free, then a pack of 25 photos for $9.99. I spent $202 on Google Ads: 123 clicks at 8.0% CTR and $1.64 per click, 37 people made free photos, and 2 purchased. Next I want to try Meta Ads and copy competitors' long-running creatives from the Meta Ads Library. Is that a good plan, and how do I achieve a good conversion rate on the website?
 
------ ANSWER X -----
+## e06
+
+**Question:** I built a website in 20 hours that turns a user's selfie into AI photos for dating apps: 3 watermarked photos for free, then a pack of 25 photos for $9.99. I spent $202 on Google Ads: 123 clicks at 8.0% CTR and $1.64 per click, 37 people made free photos, and 2 purchased. Next I want to try Meta Ads and copy competitors' long-running creatives from the Meta Ads Library. Is that a good plan, and how do I achieve a good conversion rate on the website?
+
+### Answer X
+
 Trying Meta is reasonable, since this is a very visual, before-and-after product, and that suits Meta. But Meta won't fix the real problem in your numbers, which is the **unit economics**. Fix those first, or Meta will lose money just as fast.
 
 ## 1. What your Google numbers are telling you
@@ -539,14 +567,13 @@ The free preview is your sales page. Most of your conversion happens there.
 
 A realistic goal: get revenue per click above your cost per click (above $1.64 on Google) before you put real money into any channel. With ~$30 average orders and email recovery, that becomes possible. At $9.99 with no follow-up, it almost certainly isn't.
 
------ ANSWER Y -----
+### Answer Y
+
 I'd hold off on Meta for now. Your traffic isn't the main problem; what happens after people try the product is. Switching channels won't fix that, and copying competitors' ads is the wrong way to find out.
 
 Here's your funnel with your own numbers:
 
-```sauce-visual
-{"type":"bars","title":"Your Google Ads funnel","unit":"people","basis":"user","items":[{"label":"Clicks","value":123},{"label":"Made free photos","value":37},{"label":"Bought the $9.99 pack","value":2}],"caption":"User-reported numbers from $202 of Google Ads spend."}
-```
+**[Diagram: Your Google Ads funnel]** Clicks → Made free photos → Bought the $9.99 pack
 
 About 30% of clicks made free photos (37 of 123), which is a decent sign that the promise lands. Then only 2 of 37 paid, about 5%. That's where the money leaks.
 
@@ -584,11 +611,15 @@ This is my advice, not something from your data yet. Your 3 watermarked free pho
 
 My one next step: pause paid spend, fix the free-to-paid step with the 35 people you already have, then restart a small capped test. A decision rule I'd use (my example, adjust to your costs): keep going only if revenue per click gets close to what a click costs you, after fees and generation costs. Once that works on Google, Meta becomes a fair test of a second channel instead of a way to lose money faster.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e07 ===============
-QUESTION: We built a $20/month SaaS in a vertical where competitors make millions; we confirmed demand and made about $500, but that came from a single platform that has since shut down, so our website and app now get almost no traffic. I'm posting on LinkedIn and started a blog, but that could take 6-12 months. I can spend about $300/month on Google Ads, but it brings low-intent traffic and has never produced a subscriber for us, and creators on X quoted $3k-$10k per post while small YouTubers ask $200-$500 per mention. How do founders without a network or VC funding get traffic and distribution that leads to purchases?
 
------ ANSWER X -----
+## e07
+
+**Question:** We built a $20/month SaaS in a vertical where competitors make millions; we confirmed demand and made about $500, but that came from a single platform that has since shut down, so our website and app now get almost no traffic. I'm posting on LinkedIn and started a blog, but that could take 6-12 months. I can spend about $300/month on Google Ads, but it brings low-intent traffic and has never produced a subscriber for us, and creators on X quoted $3k-$10k per post while small YouTubers ask $200-$500 per mention. How do founders without a network or VC funding get traffic and distribution that leads to purchases?
+
+### Answer X
+
 With $300 a month and no network, I'd stop paying for broad traffic and go to the buyers by hand. A vertical where competitors make millions is actually good news: the people who pay for this already exist, you can name them, and you can reach them one by one.
 
 Start with the $500. Those buyers came from a specific place, so email every one of them and ask what they were looking for, what they used before, and why they picked you. That platform was just one spot where your buyers gathered. Their answers tell you where else they hang out and which words they use, and your outreach, landing page and ads all need that anyway.
@@ -629,7 +660,8 @@ One thing worth building alongside it: something customers want to show off. For
 
 And if you send 100 good messages and nobody bites, don't post harder. Go back to the problem and the promise on your landing page, because that's usually where it breaks.
 
------ ANSWER Y -----
+### Answer Y
+
 Your best clue is the platform that shut down. It sent you paying customers, so you already know buyers in this vertical will pay you when you show up where they're already looking. The job now is to rebuild that "already looking" channel on purpose. Waiting for broad awareness channels (LinkedIn, a general blog) to compound will take too long.
 
 Here's how I'd think about it, and what I'd do with $300/month and no network.
@@ -705,11 +737,15 @@ Measure each channel by **paying customers**, not traffic. With ~$500 of revenue
 
 If you tell me the vertical and what the platform was, I can get much more specific about where those buyers are and which competitor terms to go after.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e08 ===============
-QUESTION: I run a free news summarization web app with no ads or other monetization, so I can't spend much on marketing. My small online ad placement got a 1.3% click-through rate and reasonable engagement based on time spent on the site, and people say they like the concept; competing services monetize with ads or subscriptions. Should I keep focusing on paid online ads or pivot to social media marketing using influencers to increase awareness?
 
------ ANSWER X -----
+## e08
+
+**Question:** I run a free news summarization web app with no ads or other monetization, so I can't spend much on marketing. My small online ad placement got a 1.3% click-through rate and reasonable engagement based on time spent on the site, and people say they like the concept; competing services monetize with ads or subscriptions. Should I keep focusing on paid online ads or pivot to social media marketing using influencers to increase awareness?
+
+### Answer X
+
 I'd do neither at scale yet. You don't know whether visitors keep using the product, and with zero revenue, every dollar on ads or influencers is spend with no payback. Before picking a channel, I'd find out whether people come back.
 
 A 1.3% click-through rate tells you the ad caught attention. It doesn't tell you the product is useful. Time on site is also tricky for a summarizer: the whole promise is saving people time, so a long session could mean they read lots of summaries, or that they got lost.
@@ -720,9 +756,7 @@ Retention is where I'd look first. In an April 2024 interview I said Jenni's mon
 
 Here's the order I'd follow over the next few weeks. It's my proposal for your app, not a sequence I've run on a news product.
 
-```sauce-visual
-{"type":"flow","title":"Prove repeat use before buying reach","steps":[{"label":"Measure return use","detail":"7-day return rate, summaries read per visit, digest signups.","icon":"target"},{"label":"Talk to returners","detail":"Ask 10 repeat users what they use it for and what they would miss.","icon":"message"},{"label":"Post your own summaries","detail":"Turn daily summaries into a free, repeatable content series.","icon":"spark"},{"label":"Small creator tests","detail":"Several small partners in the returners' niche, judged on returning users.","icon":"cursor"},{"label":"Paid ads last","detail":"Only once you know what a retained user is worth.","icon":"flag"}]}
-```
+**[Diagram: Prove repeat use before buying reach]** Measure return use → Talk to returners → Post your own summaries → Small creator tests → Paid ads last
 
 ### Measure return use
 
@@ -748,7 +782,8 @@ Both of those sources are from 2024, so platform specifics may be dated, but the
 
 What would change my answer: if a solid share of visitors already return several times a week, you've got something real. Then the question shifts to which model you'll use (your competitors chose ads or subscriptions), because that's what tells you how much a retained user is worth paying to acquire.
 
------ ANSWER Y -----
+### Answer Y
+
 Short answer: **neither, for now.** Since the app makes no money, every dollar on paid ads or influencers is spent with no way to earn it back. The thing to optimize isn't awareness, it's **whether people come back**. Get retention right, then grow through cheap organic channels. Pay for reach only once you have a monetization path or a clear cost per retained user.
 
 ## What your 1.3% CTR does and doesn't tell you
@@ -789,11 +824,15 @@ You don't have to show ads tomorrow, but pick a direction. Options include a pre
 
 **Bottom line:** don't pivot to influencers, and don't scale paid ads. Put the next 1–2 months into retention (digest, shareable pages, a niche) and free organic distribution. Spend money once you can show what a returning user costs and what they're worth.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e09 ===============
-QUESTION: I'm marketing my website with Google Ads right now and the conversion is just okay; I'm not satisfied with it at all. I've also started creating content on my personal account (only 2 reels so far, each with 3,000+ views) because I think I should market myself first. Which platform should I focus on, and what type of content should I make?
 
------ ANSWER X -----
+## e09
+
+**Question:** I'm marketing my website with Google Ads right now and the conversion is just okay; I'm not satisfied with it at all. I've also started creating content on my personal account (only 2 reels so far, each with 3,000+ views) because I think I should market myself first. Which platform should I focus on, and what type of content should I make?
+
+### Answer X
+
 You're on the right track: founder-led content is one of the few channels that gets cheaper over time. But don't drop Google Ads yet, and don't judge a platform on two posts. My recommendation is below. I'm making some assumptions since I don't know what the website sells, so tell me and I'll tighten it.
 
 ## 1. Fix Google Ads before deciding it's "just okay"
@@ -858,16 +897,15 @@ The real advantage comes from combining them:
 
 What does your website sell, and who's the typical customer? That determines the platform choice and content angles much more than anything else, and I can give you specific post ideas once I know.
 
------ ANSWER Y -----
+### Answer Y
+
 I'd keep Instagram as your main surface for now, because that's where you've already started and where people already know you. Two reels at 3,000+ views each is a decent first signal, but it's far too early to judge a platform on two posts. Switching now would just reset the learning.
 
 The setup I'd use is one surface for discovery and one for daily contact. Reels are how new people find you; stories are how the people who already follow you keep seeing you and start to trust you. That's how I described my own early Instagram routine, and starting from the account where people already know you was the first step ([Jack's early Instagram routine for a personal brand, 2023](https://www.youtube.com/watch?v=3tr9h8QLkAg)). Once there's an audience coming back, YouTube is where you go deeper and build real trust ([Jack and Max on starting and monetizing a personal brand, 2026](https://www.youtube.com/watch?v=hN4bZQuB0Kc)).
 
 One caveat: it depends on who buys from your website. If it's a B2B product, the daily surface might be LinkedIn or X instead of Instagram, because that's where those buyers already spend time. Keep the principle (one discovery channel, one daily touch point) and put it where your buyer is.
 
-```sauce-visual
-{"type":"flow","title":"Personal brand path to your website","steps":[{"label":"Reels","detail":"Discovery: one short opinion or build clip.","icon":"spark"},{"label":"Stories","detail":"Daily contact: five to ten stories on your 90-day project.","icon":"message"},{"label":"YouTube later","detail":"Deeper explanations once people keep coming back.","icon":"browser"},{"label":"Simple offer","detail":"A plain link to your site from the content.","icon":"target"}]}
-```
+**[Diagram: Personal brand path to your website]** Reels → Stories → YouTube later → Simple offer
 
 For the content itself, I'd document rather than create. Say who you are and the one goal you're chasing over the next 90 days (for example, getting your website's conversion where you want it), then show the work toward it. That gives people a story to follow instead of an ad to skip.
 
@@ -885,11 +923,15 @@ Don't drop Google Ads while you build this. The personal account is a slow trust
 
 What could you film this week? Even one clip saying what you're building and the 90-day goal is a solid start.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e10 ===============
-QUESTION: I'm the founder of a devtools startup and I've gone semi-viral twice on Reddit (about 2k-10k upvotes) by making funny content around our product in programmer-humor subreddits, with the goal of driving website traffic. But we saw almost no traffic spike around either post. Which content strategies have been shown to convert well on Reddit?
 
------ ANSWER X -----
+## e10
+
+**Question:** I'm the founder of a devtools startup and I've gone semi-viral twice on Reddit (about 2k-10k upvotes) by making funny content around our product in programmer-humor subreddits, with the goal of driving website traffic. But we saw almost no traffic spike around either post. Which content strategies have been shown to convert well on Reddit?
+
+### Answer X
+
 What happened to you is very common, and it's mostly not your execution. Programmer-humor posts are built to be enjoyed **in the feed**. People laugh, upvote and scroll. Nothing in a meme gives them a reason to leave Reddit, and the audience in those subs skews toward people browsing for fun rather than people with a problem your tool solves. A 2k–10k upvote meme buys you impressions, not visits.
 
 So the fix isn't "funnier memes". It's matching each format to the job you want it to do.
@@ -934,7 +976,8 @@ Your memes have proven creative-market fit, so recycle them as **Reddit ads** ta
 
 The short version: humor gets you awareness, while usefulness and genuine "I built this" posts get you clicks. Run both, but don't expect the meme to do the second job.
 
------ ANSWER Y -----
+### Answer Y
+
 Honest answer first: I don't have controlled data showing which Reddit format converts best for devtools. What I can tell you is why your two hits probably didn't move traffic, and what has worked as a distribution loop for me with Postiz.
 
 Your posts reached people in a "scroll and laugh" mode. Programmer-humor subs are full of developers, but almost nobody there has your product's problem at that moment, and the joke was the payoff. Once they got the laugh, there was no reason to click. That's my read of the situation, not something I can measure from here, but 2k-10k upvotes with no spike is pretty consistent with it.
@@ -958,11 +1001,15 @@ For measurement, I'd put a separate UTM link on each post and track visits, sign
 
 A cheap first test: take one real feature, post a short outcome demo plus repo link in one problem-focused subreddit, and compare signups from that single post against your two viral ones. If a 200-upvote post brings more signups than a 10k joke, you have your answer.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e11 ===============
-QUESTION: I'm trying to decide between X and LinkedIn for promoting my work. On X it seems easy to go viral and get engagement if you're consistent (and pay for the plan and do hot takes), while on LinkedIn people often don't engage but then reach out when they have a problem. Which is working better for founders, and how should I approach each?
 
------ ANSWER X -----
+## e11
+
+**Question:** I'm trying to decide between X and LinkedIn for promoting my work. On X it seems easy to go viral and get engagement if you're consistent (and pay for the plan and do hot takes), while on LinkedIn people often don't engage but then reach out when they have a problem. Which is working better for founders, and how should I approach each?
+
+### Answer X
+
 Pick the platform where your buyers already are, not the one that gives you bigger numbers. X is better for fast reach and building a public story. LinkedIn is quieter, but it often sits closer to people with budgets and work problems.
 
 The LinkedIn pattern you described (people read silently, then reach out when they have a problem) isn't a weakness. That's the outcome that actually matters. It just doesn't show up as likes.
@@ -1006,7 +1053,8 @@ For LinkedIn hooks specifically, [Shamus Madan](/chat/shamus-madan) is a better 
 
 Pick one primary platform based on your buyer and repost adapted versions of your best ideas on the other. For every lead that reaches you, ask "where did you first see me?" and keep a simple tally. After a couple of months (my suggested window, not a rule), that tally will answer "which is working better" for you more honestly than any general founder trend.
 
------ ANSWER Y -----
+### Answer Y
+
 Short answer: for most founders it's not either/or, and the deciding factor is **who buys your product**, not which platform is "working better" in general. Your read on the dynamics is accurate. X is better for reach and talking to builders and founders, while LinkedIn is quieter but closer to buyers who reach out when they have a problem.
 
 ## What the evidence says
@@ -1051,11 +1099,15 @@ The "people don't engage but then reach out" pattern you describe on LinkedIn is
 
 If you tell me what you sell and to whom, I can give you a more specific call and some post ideas for each platform.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e12 ===============
-QUESTION: I'm an independent developer about to launch a project I'm excited about. I'll post it as a Show HN and maybe in a few subreddits, but I haven't had Facebook or any other social media for years and I don't maintain a blog. How should I use social media as an indie dev to reach more people, and should I start a blog?
 
------ ANSWER X -----
+## e12
+
+**Question:** I'm an independent developer about to launch a project I'm excited about. I'll post it as a Show HN and maybe in a few subreddits, but I haven't had Facebook or any other social media for years and I don't maintain a blog. How should I use social media as an indie dev to reach more people, and should I start a blog?
+
+### Answer X
+
 yes to social media, probably no to a blog for now. Show HN and a few subreddits will give you a spike, but a spike fades. what keeps a project alive is showing up somewhere every day where your future users already scroll.
 
 i've seen that fade happen to my own stuff. Curiosity Quench got to about $10K a month and 100K+ downloads, then faded once i stopped marketing it ([my public ledger of wins and failures](https://www.jackfriks.com/howmanytimeshaveifailedsofar)). launch day isn't the distribution plan, it's just day one.
@@ -1079,9 +1131,7 @@ this is my advice from my own playbook, not a promise of results:
 3. when something clearly beats your average, make more like it. after launching Lovelee, my plan was daily TikTok and Instagram format tests, doubling down on anything past 10,000 views ([week four update](https://www.youtube.com/watch?v=eeYjrgQX83Y)).
 4. expect a lot of misses first. on Curiosity Quench i went through a bunch of failed attempts before a recognizable format worked ([finding a repeatable format](https://www.youtube.com/watch?v=9tOmppsiO2w)).
 
-```sauce-visual
-{"type":"flow","title":"from launch spike to steady distribution","steps":[{"label":"launch","detail":"Show HN and a few relevant subreddits","icon":"flag"},{"label":"warm up","detail":"2 to 3 days scrolling and engaging in your niche","icon":"browser"},{"label":"post daily","detail":"one short post based on a format already working","icon":"message"},{"label":"double down","detail":"repeat whatever clearly beats your average","icon":"spark"}]}
-```
+**[Diagram: from launch spike to steady distribution]** launch → warm up → post daily → double down
 
 it doesn't need to eat your life. i've talked about running marketing as roughly an hour a day ([my one-hour daily routine](https://www.youtube.com/watch?v=qeY283nBhIA)).
 
@@ -1097,7 +1147,8 @@ views are nice but they aren't the test. i check ideas with a landing page or Ti
 
 tell me what the project is and who it's for and i'll get specific on the platform and the first few posts. keep going :)
 
------ ANSWER Y -----
+### Answer Y
+
 Congrats on the launch. Good news: you don't need to become a "social media person" to do this well. For an indie dev, a few high-leverage channels plus one place you own beats being active everywhere. Here's how I'd approach it.
 
 ## 1. Nail the Show HN first
@@ -1145,11 +1196,15 @@ A blog (or even a `/blog` or `/changelog` on your project site) is the best long
 
 If you share what the project is and who it's for, I can suggest specific subreddits, a Show HN title and a first-comment draft.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e13 ===============
-QUESTION: I launched an anime database website a few months ago with many wiki pages for series and movies. At first we got around 20k impressions in under 2 weeks and most pages were indexed, but after a month Google started deindexing almost the whole site; we fixed the mistake and removed every wiki and thin page, leaving a few hundred pages. More than a month later Search Console still shows about 24,000 discovered pages and lists URLs that no longer exist as indexed, 'Validate fix' isn't helping, and there's no manual penalty. What is happening and how do we recover from it properly?
 
------ ANSWER X -----
+## e13
+
+**Question:** I launched an anime database website a few months ago with many wiki pages for series and movies. At first we got around 20k impressions in under 2 weeks and most pages were indexed, but after a month Google started deindexing almost the whole site; we fixed the mistake and removed every wiki and thin page, leaving a few hundred pages. More than a month later Search Console still shows about 24,000 discovered pages and lists URLs that no longer exist as indexed, 'Validate fix' isn't helping, and there's no manual penalty. What is happening and how do we recover from it properly?
+
+### Answer X
+
 Short version: you're looking at two separate things that Search Console mashes together. One is a quality reassessment of the site (that's what caused the deindexing), and the other is Google's very long memory of URLs (that's the 24,000 "discovered" number). Neither is a penalty, and "Validate fix" doesn't really apply to either.
 
 I can't see your Search Console or crawl the site from here, so treat the diagnosis below as a provisional read until you send me the Page indexing breakdown and a couple of URL Inspection results.
@@ -1198,7 +1253,8 @@ In the Page indexing report, filter by your new sitemap and track "indexed" for 
 
 If you send me the Page indexing reasons with counts, a URL Inspection screenshot for one deleted URL and one kept page, and what "the mistake" was exactly (noindex, canonicals, AI-generated wiki text, something else), I can tell you which of these is the real bottleneck.
 
------ ANSWER Y -----
+### Answer Y
+
 Short version: you're looking at two separate things that are easy to confuse.
 
 1. **The Search Console numbers are mostly stale bookkeeping.** They're not a live picture of your site, and they'll take months to shrink.
@@ -1263,11 +1319,15 @@ New database sites rarely recover on content alone. Get real users and mentions 
 
 If you share a few example URLs (one you kept, one you deleted) and how the wiki pages were built (scraped or API vs written), I can be more specific about which of these is your biggest lever.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e14 ===============
-QUESTION: I just launched a web app that turns user photos into Ghibli-style art, with some free credits to try it. I've started building backlinks, used Ahrefs to pick medium-difficulty keywords with 10K+ monthly searches, optimized the landing page title, meta description, header tags and keyword density, and published about six AI-assisted blog posts targeting long-tail keywords. It's been about a week since launch and traffic is still very low. What could I be doing better, and which other avenues should I explore?
 
------ ANSWER X -----
+## e14
+
+**Question:** I just launched a web app that turns user photos into Ghibli-style art, with some free credits to try it. I've started building backlinks, used Ahrefs to pick medium-difficulty keywords with 10K+ monthly searches, optimized the landing page title, meta description, header tags and keyword density, and published about six AI-assisted blog posts targeting long-tail keywords. It's been about a week since launch and traffic is still very low. What could I be doing better, and which other avenues should I explore?
+
+### Answer X
+
 Honest take first: after one week, low traffic from SEO is completely normal. It isn't a sign you did something wrong. The bigger issue is strategic: you're relying on the slowest channel, in one of the most crowded niches in AI right now. Here's what I'd change.
 
 ## Why SEO isn't going to carry you yet
@@ -1316,7 +1376,8 @@ Put a gallery of strong before/after results above the fold. Let people try with
 
 **If you only do three things this month:** post short before/after videos daily, launch on Product Hunt and the AI directories, and turn your blog effort into 5–10 use-case landing pages with real example galleries. Then revisit SEO results in 2–3 months, not next week.
 
------ ANSWER Y -----
+### Answer Y
+
 One week is too early to judge SEO at all. A brand-new domain usually needs weeks just to get pages crawled and indexed, and months before it ranks for anything competitive. So low traffic right now isn't a sign you did something wrong. But a few of your choices will make that wait longer than it needs to be.
 
 **Where I'd push back on the current plan**
@@ -1343,9 +1404,7 @@ Traffic is the wrong scoreboard on its own. Track visit to upload, upload to fir
 
 Friction before the first result matters a lot here. For GenPPT, I compared our standard trial flow with a Google sign-in button in the hero plus a scroll-triggered modal, and reached-the-app starts went from [7.48% to 15.50%](https://il.ly/blog/google-signin). That changed two things at once and measured trial starts, not paid conversions, so treat it as a hypothesis for you: let people upload and see a preview with the least possible signup friction, then ask for an account to download or use more credits.
 
-```sauce-visual
-{"type":"flow","title":"Where each visitor can drop off","steps":[{"label":"Lands on a use-case page","detail":"Search, social post or a shared image","icon":"browser"},{"label":"Uploads a photo","detail":"Upload box above the fold, real examples beside it","icon":"cursor"},{"label":"Sees the first result","detail":"Free credit, minimal signup friction","icon":"spark"},{"label":"Shares or downloads","detail":"A share link that brings friends back to the tool","icon":"message"},{"label":"Buys more credits","detail":"The number that actually matters","icon":"flag"}]}
-```
+**[Diagram: Where each visitor can drop off]** Lands on a use-case page → Uploads a photo → Sees the first result → Shares or downloads → Buys more credits
 
 **Other avenues worth more than SEO right now**
 
@@ -1361,11 +1420,15 @@ Building the whole brand and keyword strategy around "Ghibli" ties you to a tren
 
 If you share your landing page text, the six post titles and your Search Console indexing status, I can tell you which of these to fix first.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e15 ===============
-QUESTION: I run a small business in Canada, and when you search my brand name my own site doesn't show up on the first page; Facebook, Instagram and random sites that link to me outrank me. I've submitted my sitemap to Google Search Console, checked indexing, and built branded backlinks, but Google still ignores my homepage, so people looking for me end up on other platforms. Is Google punishing small or new sites, or do I need to approach brand SEO differently?
 
------ ANSWER X -----
+## e15
+
+**Question:** I run a small business in Canada, and when you search my brand name my own site doesn't show up on the first page; Facebook, Instagram and random sites that link to me outrank me. I've submitted my sitemap to Google Search Console, checked indexing, and built branded backlinks, but Google still ignores my homepage, so people looking for me end up on other platforms. Is Google punishing small or new sites, or do I need to approach brand SEO differently?
+
+### Answer X
+
 Google isn't punishing you for being small. There's no "small business penalty." But Google also doesn't rank you first for your own name just because it *is* your name. Google's John Mueller put it bluntly: "just because you call your company something doesn't mean it'll show up on top in search like that." That's especially true when the name is generic or shared with other things ([Search Engine Roundtable, Dec 2024](https://www.seroundtable.com/google-generic-name-ranking-38504.html)). Your Facebook and Instagram pages outrank you because those domains are enormously authoritative, and their pages clearly say "this is [Brand]." Your site may not yet send Google strong enough signals that *it* is the official home of the entity.
 
 Here's how I'd work through it, from quick diagnosis to the fixes that usually solve it.
@@ -1423,7 +1486,8 @@ For branded searches, ranking #1 while your own Instagram and Facebook take #2�
 
 If you tell me the brand name (or whether it's a common word) and your domain, I can help pinpoint whether this is a canonical issue, a name-ambiguity issue, or just a new site that hasn't built enough entity signals yet.
 
------ ANSWER Y -----
+### Answer Y
+
 Nothing you've described points to Google punishing you for being small or new. For a brand query, Google is choosing whichever page it's most confident *is* that brand. Right now your Facebook and Instagram profiles send clearer signals than your homepage does. So yes, approach it differently: stop treating it as a link problem and start treating it as an "is the homepage eligible, and does Google know it's the official you?" problem.
 
 I can't see your site, Search Console or the live results from here, so treat what follows as a provisional diagnosis until you send me a few things.
@@ -1467,11 +1531,15 @@ To narrow this down, send me:
 
 A generic or shared name changes the plan a lot, so that one matters most.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e16 ===============
-QUESTION: I'm a lifelong entrepreneur, but this is my first time going the indie hacker route, and the project is ready. I don't want to do PPC because I don't have the budget. I've been told to use Product Hunt and other directories, but every other directory looks scammy and Product Hunt seems intimidating. How should I approach this launch, what are the best practices for Product Hunt now, and are there any non-scammy directories?
 
------ ANSWER X -----
+## e16
+
+**Question:** I'm a lifelong entrepreneur, but this is my first time going the indie hacker route, and the project is ready. I don't want to do PPC because I don't have the budget. I've been told to use Product Hunt and other directories, but every other directory looks scammy and Product Hunt seems intimidating. How should I approach this launch, what are the best practices for Product Hunt now, and are there any non-scammy directories?
+
+### Answer X
+
 Treat Product Hunt as one day inside a launch week, not the launch itself. The thing that actually moves people is a clear demo of your product doing something your buyer cares about, pushed to places where those buyers already are. Directories are a minor supporting act at best.
 
 Two of my views shape how I'd approach this with no ad budget.
@@ -1532,15 +1600,14 @@ You've built businesses before, so you likely have past customers, peers and con
 
 In my piece on [tech copying ecommerce's distribution playbook](https://x.com/mattepstein/status/2060819727237402731), I pointed to teams treating launches as a system: one big moment, then small feature launches every week. For you, that's a post on each meaningful update, each one reusing the same demo-first structure.
 
-```sauce-visual
-{"type":"flow","title":"Proposed no-ad-budget launch week","steps":[{"label":"Demo asset","detail":"One 30 to 60 second video showing the main outcome.","icon":"spark"},{"label":"Warm list","detail":"Personal messages to past customers and peers a few days before.","icon":"message"},{"label":"Product Hunt day","detail":"Gallery, maker comment, replies all day, no upvote asks.","icon":"flag"},{"label":"Communities","detail":"Show HN, Indie Hackers, buyer-specific groups over the following days.","icon":"browser"},{"label":"Weekly mini-launches","detail":"Ship and post one improvement each week.","icon":"target"}]}
-```
+**[Diagram: Proposed no-ad-budget launch week]** Demo asset → Warm list → Product Hunt day → Communities → Weekly mini-launches
 
 Measure signups and activated users by source, not upvotes or views. Use a UTM or a "how did you hear about us" field on every link so that a week later you know which channel was worth repeating.
 
 What's the product and who's the buyer? That decides whether Product Hunt is the main event or a side quest, and I can draft the demo script once I know.
 
------ ANSWER Y -----
+### Answer Y
+
 Congrats on getting it ready. Your instinct is mostly right. Product Hunt is worth doing but not worth being scared of, and most "submit to 300 directories" offers are not worth your time. Here's how I'd approach it.
 
 ## 1. Treat the launch as a two-to-three-week sequence, not one day
@@ -1605,11 +1672,15 @@ Without PPC, the channels that compound for bootstrapped products are:
 
 If you tell me what the product is and who it's for (B2B or consumer, technical or not), I can narrow this to the 3–4 specific launch venues and a day-by-day plan for your PH week.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e17 ===============
-QUESTION: I'm a solo indie dev and I launched my open-source project on Product Hunt today, and it's basically invisible. The top products are all VC-funded or backed by big teams with built-in audiences, and mine is stuck at the bottom with almost no traffic. Is this just how Product Hunt works now, and does an indie project have any realistic chance there without an existing following?
 
------ ANSWER X -----
+## e17
+
+**Question:** I'm a solo indie dev and I launched my open-source project on Product Hunt today, and it's basically invisible. The top products are all VC-funded or backed by big teams with built-in audiences, and mine is stuck at the bottom with almost no traffic. Is this just how Product Hunt works now, and does an indie project have any realistic chance there without an existing following?
+
+### Answer X
+
 Partly, yes. A Product Hunt launch mostly measures the attention you bring with you on the day. Teams with an audience, a customer list or a launch crew start with momentum, and a solo dev with no following usually doesn't. So sitting near the bottom today tells you very little about whether your project is any good.
 
 What it doesn't mean is that an indie open-source project has no path. It means Product Hunt is a weak place to put your main bet if you don't have an audience yet.
@@ -1629,13 +1700,12 @@ What I'd do with the rest of today:
 
 After today, treat every meaningful release as a small launch. Ship something people asked for, write up what changed, post it where those users hang out, collect the feedback and repeat. Product Hunt is one shot. That loop you can run every month, and it gets stronger as the community grows.
 
-```sauce-visual
-{"type":"flow","title":"Open-source distribution loop","steps":[{"label":"Ship a release","detail":"Something users or issues actually asked for.","icon":"flag"},{"label":"Post where devs are","detail":"Communities around the problem, following their rules.","icon":"message"},{"label":"Runnable in minutes","detail":"Clear README, one-command setup, quick demo.","icon":"browser"},{"label":"Collect feedback","detail":"Issues, comments and real usage, not just stars.","icon":"target"}]}
-```
+**[Diagram: Open-source distribution loop]** Ship a release → Post where devs are → Runnable in minutes → Collect feedback
 
 One thing would change my advice: who is this actually for? If it's developers, GitHub and dev communities are your main channel and Product Hunt is a side quest. If it's for non-technical people, the open-source repo won't reach them on its own, and you'll need a hosted version and a different place to find them.
 
------ ANSWER Y -----
+### Answer Y
+
 That feeling is very common, and it's mostly structural, not a verdict on your project. Here's what's probably going on, what you can still do today, and where an open-source project tends to get better traction.
 
 ## First, check whether you were featured
@@ -1685,11 +1755,15 @@ This launch isn't wasted, and it isn't your last shot. PH lets you relaunch afte
 
 If you share the repo or what the project does, I can help draft the Show HN title and first comment, or pick the right subreddits.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e18 ===============
-QUESTION: We're 10 months into our first startup and launched our product last week; we've had 15+ sign-ups so far, and one user ran into bugs but is enjoying the product. My co-founder has been without a corporate job for a little over a year and is burning through savings. Assuming a 30% profit margin and a $15 subscription, we'd need over 4k paying customers to come close to a corporate salary. What growth should we expect after launch, and should we consider fundraising?
 
------ ANSWER X -----
+## e18
+
+**Question:** We're 10 months into our first startup and launched our product last week; we've had 15+ sign-ups so far, and one user ran into bugs but is enjoying the product. My co-founder has been without a corporate job for a little over a year and is burning through savings. Assuming a 30% profit margin and a $15 subscription, we'd need over 4k paying customers to come close to a corporate salary. What growth should we expect after launch, and should we consider fundraising?
+
+### Answer X
+
 Honestly, nobody can tell you what growth to expect after launch, and I'd be suspicious of anyone who gives you a number. One week and 15 sign-ups tells you people were curious. It doesn't yet tell you whether they'll come back or pay, and those are the two things your co-founder's savings actually depend on.
 
 So before growth or fundraising, I'd change what you're counting. Sign-ups are easy to get and easy to buy, and they can rise while the product leaks. Back in 2013 I wrote about picking one compass metric that reflects recurring value instead of acquisition, reviewing it in a weekly report, and spending the meeting on what changed and what to do next ([pick your compass metric](https://tobi.lutke.com/blogs/news/11280913-pick-your-compass-metric)). For Shopify that was committed recurring revenue at the time. That's a historical choice for a different stage, so don't copy the metric, copy the habit.
@@ -1722,7 +1796,8 @@ And fix that user's bugs first, then talk to them. Someone who enjoys the produc
 
 If you want to go deeper on the $15 price, trials or churn, you could invite the [Adapty Subscriptions Expert](/chat/adapty-subscriptions), who focuses on subscription pricing and payback.
 
------ ANSWER Y -----
+### Answer Y
+
 Congrats on shipping. Getting a product out after 10 months is a real milestone. Here's an honest take on growth expectations, your math, and fundraising.
 
 ## 1. Re-check your math. The price matters more than the margin
@@ -1774,11 +1849,15 @@ Start with Paul Graham's question, **"default alive or default dead?"**: at your
 
 If you share what the product does, who pays for it, and your current costs, I can help you build a simple runway and growth model, and look at whether $15 is the right price.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e19 ===============
-QUESTION: A few months ago I launched a simple API that converts websites or raw HTML into high-quality PDFs using headless Chrome. I've written blog posts and docs, made a YouTube intro video, answered questions on Reddit and Quora, run Google Ads, built backlinks and directory listings, and posted from Facebook and X accounts, but the results are underwhelming: a few signups and free trials, very few conversions, and low traffic. How do I find my first 50-100 paying customers when organic and content marketing aren't taking off?
 
------ ANSWER X -----
+## e19
+
+**Question:** A few months ago I launched a simple API that converts websites or raw HTML into high-quality PDFs using headless Chrome. I've written blog posts and docs, made a YouTube intro video, answered questions on Reddit and Quora, run Google Ads, built backlinks and directory listings, and posted from Facebook and X accounts, but the results are underwhelming: a few signups and free trials, very few conversions, and low traffic. How do I find my first 50-100 paying customers when organic and content marketing aren't taking off?
+
+### Answer X
+
 I'd stop adding channels for a while. Your list is wide but thin, and for a developer API the first 50 to 100 customers usually come from finding the specific people who repeat the job and showing them their own output, one conversation at a time.
 
 That's roughly how my own early days looked. For Bannerbear's first 25 paying customers, I talked directly to early users, kept improving the product and wrote tutorials. A referral credit did nothing noticeable, an affiliate program helped a little, and I honestly couldn't point to one repeatable channel that got me there ([the experiments behind the first 25 paying customers](https://www.bannerbear.com/blog/how-to-get-your-first-25-saas-customers/)). So "nothing is taking off" at this stage is normal. The fix is focus, not more surface area.
@@ -1815,9 +1894,7 @@ Then send a short, personal note with a rendered PDF of their actual page or a d
 
 Bannerbear visitors could generate an image before creating an account and see example API requests next to the demo. I also wrote about technical problems I'd personally debugged. I didn't have the tracking to rank those activities by revenue impact ([how the live demo fit into developer marketing](https://www.bannerbear.com/blog/one-year-of-marketing-a-saas-from-10k-to-20k-mrr/)), so treat it as what I did, not a measured lift. For you: paste a URL or an invoice template, get the PDF, and see the curl request underneath.
 
-```sauce-visual
-{"type":"flow","title":"One marketing week for the PDF API","steps":[{"label":"Audit signups","detail":"Real renders vs junk vs payers.","icon":"target"},{"label":"Talk to payers and leavers","detail":"What document, how often, what before.","icon":"message"},{"label":"Pick one repeated document","detail":"Invoices, reports or statements for one buyer type.","icon":"flag"},{"label":"Send their own output","detail":"Rendered PDF plus the exact API request.","icon":"browser"},{"label":"Track to payment","detail":"Reply, first real render, paid.","icon":"cursor"}]}
-```
+**[Diagram: One marketing week for the PDF API]** Audit signups → Talk to payers and leavers → Pick one repeated document → Send their own output → Track to payment
 
 **On free tools and ads**
 
@@ -1825,7 +1902,8 @@ If you build a free tool (say, an invoice PDF generator), decide what it's for. 
 
 Finally, protect the time. I alternate coding weeks and marketing weeks because, as a solo founder, it's too easy to keep polishing one more feature ([why I do 50% coding and 50% marketing](https://www.bannerbear.com/blog/why-you-should-do-50-coding-and-50-marketing-as-a-solo-tech-founder/)). I'd put a date on your next marketing week and spend it entirely on steps 1 to 5 for one buyer. That schedule worked for me, but it can't predict the growth you'll get.
 
------ ANSWER Y -----
+### Answer Y
+
 You've already tried most of the broad channels, and that tells you something. You don't need more channels. In a crowded developer-tool category, the first 50–100 customers almost never come from general awareness. They come from finding people who already have a PDF-generation problem, ideally at the moment it hurts, and getting them to a working PDF quickly. Below is how I'd change course.
 
 ## 1. Why the current approach isn't working
@@ -1886,16 +1964,18 @@ People pay for a PDF API when doing it themselves becomes painful. Choose one or
 
 **Reality check:** at roughly $20–50/month per customer, 100 customers is about $2–5k MRR. That's very achievable with manual, targeted work. Count paying customers per channel, not traffic. If 300 targeted emails and talks with your activated users still produce no buyers, that points to positioning or product, not marketing. The calls in step A will tell you which.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e20 ===============
-QUESTION: I've built a habit-tracking app for 3 years: 35,238 installs, $86 MRR from 20 subscribers, 0.8% free-to-paid conversion, and retention of D1 4.2%, D7 1.1%, D30 0.9%. I've rebuilt onboarding 4 times and added AI coaching, gamification, a WearOS app, daily notifications and early wins in the first session, but D1 never moved; 9 power users love it (one said they'd cry if it disappeared), yet none of them pay, 30% of subscribers have zero activity, and cancellations are 43% 'don't use it enough' and 30% cost. I've tested $1-6/month with PPP. Is this a pricing, positioning or feature problem, or is the category unfixable? What am I blind to?
 
------ ANSWER X -----
+## e20
+
+**Question:** I've built a habit-tracking app for 3 years: 35,238 installs, $86 MRR from 20 subscribers, 0.8% free-to-paid conversion, and retention of D1 4.2%, D7 1.1%, D30 0.9%. I've rebuilt onboarding 4 times and added AI coaching, gamification, a WearOS app, daily notifications and early wins in the first session, but D1 never moved; 9 power users love it (one said they'd cry if it disappeared), yet none of them pay, 30% of subscribers have zero activity, and cancellations are 43% 'don't use it enough' and 30% cost. I've tested $1-6/month with PPP. Is this a pricing, positioning or feature problem, or is the category unfixable? What am I blind to?
+
+### Answer X
+
 I don't think this is mainly a pricing problem, and I don't think the category is unfixable. Your numbers point to two other things: most people who install don't get a reason to come back tomorrow, and your paid plan isn't attached to what your best users actually value.
 
-```sauce-visual
-{"type":"bars","title":"Your reported retention","unit":"% of installs","basis":"user","items":[{"label":"D1","value":4.2},{"label":"D7","value":1.1},{"label":"D30","value":0.9}],"caption":"User-reported figures. Almost all of the loss happens before day 1; the curve nearly flattens after day 7."}
-```
+**[Diagram: Your reported retention]** D1 → D7 → D30
 
 **What the numbers are telling you**
 
@@ -1933,7 +2013,8 @@ Early on at Duolingo, we focused on retention and kept experimenting with the pr
 
 When you get to repackaging the paid tier, [Adapty Subscriptions Expert](/chat/adapty-subscriptions) can help think through plans, trials and churn.
 
------ ANSWER Y -----
+### Answer Y
+
 This is a hard question to ask after three years of work. Here's my honest read: **it's mainly an audience and positioning problem, with a monetization-design problem on top. It's not a feature problem.** The category isn't unfixable, but a generic habit tracker is close to it for a solo developer. The clue that I think you've missed is in your D1 number.
 
 ## 1. Your D1 doesn't look like an onboarding problem
@@ -1977,11 +2058,15 @@ Three years for $86 MRR is a lot. Decide your thresholds now, for example: "If a
 
 **Summary:** it's not pricing, and not features. It's who you're attracting, and a paywall that doesn't line up with what your real users value. The generic category is close to unfixable. A specific niche inside it may well not be.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e21 ===============
-QUESTION: We're getting ready to launch our first self-serve onboarding flow for our B2B SaaS, so customers can get started without booking a demo. Should I put a Stripe credit-card wall with a 30-day trial up front, or let users try the product without a credit card and show warnings as day 30 approaches? My goal is to speed up how fast good-fit customers try the product and start paying for it.
 
------ ANSWER X -----
+## e21
+
+**Question:** We're getting ready to launch our first self-serve onboarding flow for our B2B SaaS, so customers can get started without booking a demo. Should I put a Stripe credit-card wall with a 30-day trial up front, or let users try the product without a credit card and show warnings as day 30 approaches? My goal is to speed up how fast good-fit customers try the product and start paying for it.
+
+### Answer X
+
 I'd launch without a credit card. But I wouldn't rely on a 30-day clock and day-30 warnings to get people to pay.
 
 For your goal (good-fit customers trying the product and paying sooner), the card wall mostly solves a different problem. It filters out tire-kickers and turns forgetfulness into charges. It doesn't help anyone reach value faster, and it removes people before they've seen anything.
@@ -1996,9 +2081,7 @@ Here's what I'd change in your plan:
 2. **Size the trial to your real time-to-value.** If a good-fit team can see the result in two days, a 30-day trial puts off their decision for weeks. I'd start around 14 days if setup takes a few days, shorter if it's instant. That's my suggestion for you to test, not a rule I've proven.
 3. **Cut onboarding down to the steps that deliver the promise.** For DataFast, I deferred team invitations and custom goals, kept setup to installing tracking and connecting payments, and showed a short video of a populated dashboard while new accounts waited for their own data ([onboarding is killing your SaaS](https://newsletter.marclou.com/p/onboarding-is-killing-your-saas)). Revenue per visitor went from $0.04 at launch to $0.30 in the 30 days before that post, but lots changed between those periods, so I can't credit onboarding alone.
 
-```sauce-visual
-{"type":"flow","title":"Proposed no-card trial path","steps":[{"label":"Sign up, no card","detail":"Work email plus the one question that tells you if they fit.","icon":"browser"},{"label":"Core setup only","detail":"Only the steps needed for the first result. Invites and settings come later.","icon":"cursor"},{"label":"First useful result","detail":"Your activation event. Track how long it takes.","icon":"target"},{"label":"Upgrade prompt at value","detail":"Ask for the card right after the result, with clear pricing.","icon":"spark"},{"label":"Date reminder as backup","detail":"Only for accounts that haven't hit the result yet.","icon":"message"}]}
-```
+**[Diagram: Proposed no-card trial path]** Sign up, no card → Core setup only → First useful result → Upgrade prompt at value → Date reminder as backup
 
 I'd flip to card-up-front in a few cases. Each free signup might cost you real money (heavy compute, manual setup, sales follow-up). Good-fit buyers might be a small slice of signups, with your team losing time on the rest. Or your buyers might be used to entering a card for this kind of tool. In those cases the card works as a qualification filter, and that's a fair trade.
 
@@ -2008,7 +2091,8 @@ One caveat: early B2B self-serve volume is often too low for a clean split test.
 
 If you want to dig into trial length and payback math, you can invite the [Adapty Subscriptions Expert](/chat/adapty-subscriptions) into this chat.
 
------ ANSWER Y -----
+### Answer Y
+
 **My recommendation: launch with no credit card, use a 14-day trial rather than 30, add in-product prompts tied to activation and a sales-assist path for good-fit accounts.** A card wall with a 30-day trial is the weakest combination for what you want, which is getting good-fit customers trying and paying *fast*.
 
 ## What the data says
@@ -2060,11 +2144,15 @@ Don't judge the result by trial-to-paid alone. Track:
 
 If you have enough traffic, A/B test card vs no card for 4–6 weeks. Compare **paid customers per visitor and 90-day retention**, and let every cohort finish its trial before you read the results. Otherwise, start with no card, since it's easier to add a card requirement later than to win back people who never tried the product.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e22 ===============
-QUESTION: A couple of days ago I discovered that one of our big clients left 3 months ago, and when I asked why, he said a competitor offered half the price. I found out far too late. How should we handle this, and what should we do differently to catch at-risk customers before they churn?
 
------ ANSWER X -----
+## e22
+
+**Question:** A couple of days ago I discovered that one of our big clients left 3 months ago, and when I asked why, he said a competitor offered half the price. I found out far too late. How should we handle this, and what should we do differently to catch at-risk customers before they churn?
+
+### Answer X
+
 You've got two separate problems here. One is this client, which you may or may not win back. The bigger one is that a large account walked out the door and nobody inside your company noticed for three months. I'd spend most of my energy on the second one.
 
 **First, the lost client.**
@@ -2105,7 +2193,8 @@ When people do cancel, capture the reason every time. Mimo sent a survey after t
 
 If you want help on the subscription side of churn and win-back offers, you can invite the [Adapty Subscriptions Expert](/chat/adapty-subscriptions) into this chat.
 
------ ANSWER Y -----
+### Answer Y
+
 Finding out three months late is painful, but it tells you something useful. The problem isn't only price. Nobody on your side noticed that a big account had gone quiet, started evaluating alternatives and left. There are two jobs: try to win this client back or learn from them, and build a system so the next one doesn't surprise you.
 
 ## Part 1: Handling this client now
@@ -2180,11 +2269,15 @@ The often-quoted Bain/Reichheld finding is that a 5% increase in customer retent
 
 If you tell me roughly what you sell, your contract terms (monthly or annual), and how many accounts you have, I can help you design the specific health score and alert thresholds.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e23 ===============
-QUESTION: My first App Store submission was rejected as 'Spam' under the guideline about reusing source code or assets, repackaged templates, or similar apps across accounts. I built the app 100% from scratch, including all code, media assets, design and copywriting, and it's my only submission on my only account; the one dependency is AI model weights that run locally on device, which I suspect were flagged. Apple didn't reference any similar apps. How can I handle this so the app eventually gets approved?
 
------ ANSWER X -----
+## e23
+
+**Question:** My first App Store submission was rejected as 'Spam' under the guideline about reusing source code or assets, repackaged templates, or similar apps across accounts. I built the app 100% from scratch, including all code, media assets, design and copywriting, and it's my only submission on my only account; the one dependency is AI model weights that run locally on device, which I suspect were flagged. Apple didn't reference any similar apps. How can I handle this so the app eventually gets approved?
+
+### Answer X
+
 This is an app rejection under the spam guideline, not an action against your developer account. The way through is to find out exactly what the reviewer matched, answer it with facts, and only then resubmit or appeal.
 
 Start by checking the wording. I'm working from Apple's guidelines as fetched for this reply (the page shows an October 16, 2026 update). The published [4.3 Spam](https://developer.apple.com/app-store/review/guidelines/#spam) has two parts: 4.3(a) covers multiple Bundle IDs of the same app, and 4.3(b) covers apps that are indistinguishable from what's already widely available, including crowded categories. The phrasing you quoted about reused code, repackaged templates and similar apps across accounts isn't in that published text word for word. Templates are handled separately in [4.2.6](https://developer.apple.com/app-store/review/guidelines/#4.2.6). So the exact notice, and whether it says 4.3(a) or 4.3(b), tells you which problem Apple thinks it saw.
@@ -2207,7 +2300,8 @@ To help you draft the reply, it would be useful to know:
 - What the app does and which category it's in.
 - Which model you use, its license, and whether it ships in the bundle or downloads on first launch.
 
------ ANSWER Y -----
+### Answer Y
+
 A 4.3 "Spam" rejection on a first, original app is frustrating, but it's common and often fixable. The rejection text is generic boilerplate. As quoted on Apple's forums, it says the app "shares a similar binary, metadata, and/or concept" with other apps. It then lists possible causes: submitting an app with "the same source code or assets as other apps," using "a repackaged app template," buying "an app template with problematic code from a third party," or "submitting several similar apps across multiple accounts" ([Apple Developer Forums](https://developer.apple.com/forums/thread/822686)). Reviewers often won't say which part matched. Your job is to give App Review enough specific evidence that a human looks again, and to remove anything that could be producing a false match.
 
 ## 1. Understand what 4.3 is actually catching
@@ -2254,11 +2348,15 @@ Attach evidence if you can: a screen recording, design files, or a short note on
 ## Realistic expectations
 Most people who get through a false 4.3 do it with a combination of (a) a clear, specific explanation, (b) a visible change to the binary or listing, and (c) persistence through an appointment or the Review Board. It can take a few rounds, so start with the reply plus the model-download change. If you tell me what the app does and which model you use, I can help you draft the exact Resolution Center message and differentiation points.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e24 ===============
-QUESTION: I'm a solo developer with a React Native app on Google Play and the App Store. The app is free, with premium features unlocked by a monthly subscription: the user taps 'subscribe', a Stripe payment link opens in the browser, and our backend registers the upgrade. Apple rejected it under guideline 3.1.1 and asked me to add In-App Purchase. Do I have to use Apple's In-App Purchase no matter what, or can I use a direct link to a Stripe checkout page, an in-app WebView, or some other approach?
 
------ ANSWER X -----
+## e24
+
+**Question:** I'm a solo developer with a React Native app on Google Play and the App Store. The app is free, with premium features unlocked by a monthly subscription: the user taps 'subscribe', a Stripe payment link opens in the browser, and our backend registers the upgrade. Apple rejected it under guideline 3.1.1 and asked me to add In-App Purchase. Do I have to use Apple's In-App Purchase no matter what, or can I use a direct link to a Stripe checkout page, an in-app WebView, or some other approach?
+
+### Answer X
+
 Short answer: **it depends on the storefront.** In the **US App Store** you're currently allowed to have a button or link to your own Stripe checkout without using IAP. In **every other country** (except under specific regional entitlements), a subscription that unlocks premium features must use In-App Purchase, and you can't show a button that sends people to Stripe. If your app is live worldwide, a Stripe-only flow will keep getting rejected under 3.1.1. That's very likely what happened here.
 
 ## What the rules say right now
@@ -2301,7 +2399,8 @@ The same flow is risky on Android. Google Play's Payments policy requires Play B
 
 **Bottom line:** you don't have to use IAP *exclusively*, but you do need IAP for every non-US user, and that's the fastest way through review. Add IAP everywhere, show the Stripe link only on the US storefront and open it in the browser rather than a WebView, then measure which converts better.
 
------ ANSWER Y -----
+### Answer Y
+
 For a subscription that unlocks premium features, yes: on iOS you'll need to offer Apple's In-App Purchase. Whether you can also keep a Stripe link depends mainly on which App Store storefronts you distribute in. A WebView doesn't change the answer.
 
 This is based on Apple's guidelines as fetched for this reply (the page shows an October 16, 2026 update), and it applies to your iOS app only. Google Play has its own billing rules, which I'm not covering here.
@@ -2333,11 +2432,15 @@ A few answers would sharpen this:
 - What do the premium features actually provide, in case one of the exceptions applies?
 - Do you already have Stripe subscribers who use the iOS app?
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e25 ===============
-QUESTION: We have 10 learning apps that have been on the mobile stores for over 12 years, all on the same code base, making 7-figure revenue yearly. Google Play failed one app's update because we hadn't filled out the reasoning for READ_MEDIA_IMAGES and READ_MEDIA_VIDEO permissions, but we don't use or request those permissions, and all the other apps passed. We resubmitted stating we don't use them and were rejected again immediately; we force-removed a related permission, the permission reappeared, and we failed again, and we can't reach anyone at Google. How do we get out of this loop?
 
------ ANSWER X -----
+## e25
+
+**Question:** We have 10 learning apps that have been on the mobile stores for over 12 years, all on the same code base, making 7-figure revenue yearly. Google Play failed one app's update because we hadn't filled out the reasoning for READ_MEDIA_IMAGES and READ_MEDIA_VIDEO permissions, but we don't use or request those permissions, and all the other apps passed. We resubmitted stating we don't use them and were rejected again immediately; we force-removed a related permission, the permission reappeared, and we failed again, and we can't reach anyone at Google. How do we get out of this loop?
+
+### Answer X
+
 This loop is common, and reviewers almost never resolve it by reading your "we don't use them" note. Google's check is driven by the **manifest of every active bundle in the submission**, not by what your code calls at runtime. If any active version code on any track declares `READ_MEDIA_IMAGES` or `READ_MEDIA_VIDEO`, the automated check asks for the declaration, and a text reply can't override that. Google's own instruction for apps without a core photo/video use case is to remove the permissions ([policy details](https://support.google.com/googleplay/android-developer/answer/14115180)), and community threads quote rejection guidance that says to remove them **"from all version codes within the submission"** ([AppMySite community](https://community.appmysite.com/t/google-play-console-read-media-images-permission-warning-not-getting-resolved/2485)).
 
 So you need to prove, with artifacts, that no active bundle declares these permissions. Here's the order I'd work in.
@@ -2396,7 +2499,8 @@ Then rebuild and **re-run `bundletool dump manifest` on the final AAB**. Don't u
 
 **Most likely root cause, given that 9 of 10 apps pass:** this app has either a still-active older build on a testing track, or one dependency/flavor that differs from the others. Comparing `bundletool dump manifest` output with a passing sibling, plus checking App bundle explorer on every track, should pinpoint it within an hour.
 
------ ANSWER Y -----
+### Answer Y
+
 This loop almost always means the file Google is checking still declares those permissions, even though your code never requests them. Play judges the merged manifest of the bundles you've uploaded, not your intent, so "we don't use them" in a declaration can't beat an artifact that says otherwise. I'd stop resubmitting until you can prove, from the exact bundle you upload, that both permissions are gone.
 
 To be clear, this is my general Android advice, not something I've documented doing at Vercel.
@@ -2431,11 +2535,15 @@ The underlying lesson is one I keep coming back to: test the thing you actually 
 
 With ten apps on one codebase, I'd turn that into a CI gate: dump each release bundle's permissions and fail the build on anything outside an allowlist. Then the next SDK update can't quietly put one of your seven-figure apps back into review limbo.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e26 ===============
-QUESTION: I built a website that analyzes a business's website for just $1, believing many business owners would use it at that price. I'm struggling to get visibility on Google, so I started paying for Google Ads with what I believe is a solid, optimized campaign, but a month has passed and it hasn't generated a single paying customer. Would you keep the site alive and keep improving and marketing it, or kill it, accept the idea isn't gaining traction, and move on?
 
------ ANSWER X -----
+## e26
+
+**Question:** I built a website that analyzes a business's website for just $1, believing many business owners would use it at that price. I'm struggling to get visibility on Google, so I started paying for Google Ads with what I believe is a solid, optimized campaign, but a month has passed and it hasn't generated a single paying customer. Would you keep the site alive and keep improving and marketing it, or kill it, accept the idea isn't gaining traction, and move on?
+
+### Answer X
+
 My honest take: **don't kill the idea yet, but do kill the current model, a $1 one-off report sold through Google Ads.** That combination is close to mathematically impossible to make work, so a month of zero sales mostly tells you about the model, not the idea.
 
 ## Why $1 + Google Ads can't work
@@ -2482,14 +2590,13 @@ Give the revised version **30–45 days**. If, after talking to 20+ business own
 
 If you do have to kill it, you've still built a working analysis engine. That engine can serve as a lead magnet for a service business (website fixes, SEO), which is how most audit tools actually make money.
 
------ ANSWER Y -----
+### Answer Y
+
 I wouldn't do either yet. I'd kill the Google Ads campaign today, but not the site, because a month of paid search on a $1 product mostly tested whether ads can pay for a $1 sale. They basically can't.
 
 Run the math on your own numbers. With an illustrative $2 per click and 2% of clicks buying, one customer takes 50 clicks, so $100 of ads to earn $1 gross, and payment fees take a big bite out of a $1 charge too. No amount of campaign optimization fixes that.
 
-```sauce-visual
-{"type":"bars","title":"One $1 sale through Google Ads","unit":"USD","basis":"illustrative","items":[{"label":"Revenue per sale","value":1},{"label":"Ad cost per sale","value":100}],"caption":"Illustrative: $2 per click and 2% purchase rate are assumptions, not your measured results."}
-```
+**[Diagram: One $1 sale through Google Ads]** Revenue per sale → Ad cost per sale
 
 The bigger issue is the offer. I think $1 tells a business owner it's a toy, and nobody running a business wakes up wanting "an analysis of my website." They want more bookings, more calls, fewer people leaving the page. A generic analyzer also competes with free tools and with pasting a URL into ChatGPT.
 
@@ -2508,11 +2615,15 @@ Payment is the signal I trust. In my Lex Fridman interview I talked about buildi
 
 Killing things is normal. I did [12 startups in 12 months](https://levels.io/12-startups-12-months/) in 2014 to get small products in front of real users, learn and move on, and my [projects page](https://levels.io/projects) is full of abandoned experiments. Moving on after a fair test isn't failure, it just frees your time for the next idea.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e27 ===============
-QUESTION: For 8 years I've built dozens of apps and kept abandoning them; one local app for my country reached 3K users a week from organic and social marketing, until copycats with big marketing campaigns and famous promoters took my users down to almost zero. I've now launched a new app where creators can earn from every remix of their prompts, but it has API costs and I'm afraid of going live without a large marketing budget, so I'm considering an investment program for the first time. Is this just the same story repeating, and should I keep fighting for this app or give up?
 
------ ANSWER X -----
+## e27
+
+**Question:** For 8 years I've built dozens of apps and kept abandoning them; one local app for my country reached 3K users a week from organic and social marketing, until copycats with big marketing campaigns and famous promoters took my users down to almost zero. I've now launched a new app where creators can earn from every remix of their prompts, but it has API costs and I'm afraid of going live without a large marketing budget, so I'm considering an investment program for the first time. Is this just the same story repeating, and should I keep fighting for this app or give up?
+
+### Answer X
+
 It's only the same story if you repeat the same sequence: build first, hope distribution shows up, then lose to whoever owns the audience. Your track record actually says something good. Getting a local app to 3K users a week from organic and social is a real skill, and losing that to well-funded copycats was a distribution and defensibility problem, not proof you can't build.
 
 So I wouldn't frame this as "fight or give up." I'd frame it as: what would you need to see in the next few weeks to justify more time and money, and what result means you stop?
@@ -2533,9 +2644,7 @@ This is the part that's different from your local app. If creators earn from eve
 
 That's my read, not a proven result, and it only works if the earning is real and visible. So the first thing to test is whether creators actually promote their prompts once they can earn from them.
 
-```sauce-visual
-{"type":"flow","title":"Prove the loop before raising money","steps":[{"label":"Recruit 20 to 30 prompt creators","detail":"People already posting prompts or AI outputs on TikTok, X or Instagram.","icon":"target"},{"label":"Cap API cost per user","detail":"Free remixes limited per day, so a spike can't sink you.","icon":"flag"},{"label":"Track creator-driven remixes","detail":"How many remixes come from each creator's shared link.","icon":"cursor"},{"label":"Post your own content daily","detail":"Slideshows and screen recordings showing a remix and the creator's earnings.","icon":"message"},{"label":"Decide with numbers","detail":"Revenue per remix vs API cost, and whether creators keep sharing.","icon":"spark"}]}
-```
+**[Diagram: Prove the loop before raising money]** Recruit 20 to 30 prompt creators → Cap API cost per user → Track creator-driven remixes → Post your own content daily → Decide with numbers
 
 **On the API cost fear**
 
@@ -2551,7 +2660,8 @@ One question that changes my answer: by "investment program," do you mean raisin
 
 Two platform notes if this ships on iOS. Paying creators for remixes means users are buying digital content, so that purchase goes through in-app purchase under [Guideline 3.1.1](https://developer.apple.com/app-store/review/guidelines/#in-app-purchase), and Apple's cut belongs in your margin math. And a creator prompt marketplace is user-generated content, so you need filtering, reporting, blocking and published contact info per [Guideline 1.2](https://developer.apple.com/app-store/review/guidelines/#user-generated-content).
 
------ ANSWER Y -----
+### Answer Y
+
 I don't think it's the same story, at least not yet. The part that *could* repeat is the decision to quit before the evidence is in.
 
 ## What your past actually tells you
@@ -2604,11 +2714,15 @@ Your 8-year pattern is abandoning things, so decide the rules *before* emotion k
 
 So: **don't give up before you've launched, and don't commit to fighting forever either.** Launch with costs capped, test whether the creator loop really markets the app, and let those 10 weeks of data decide, not the fear left over from the last app.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e28 ===============
-QUESTION: I've spent 2.5 years on a side project: a text-based todo app with local sync and minute-level time analytics that I use every day. It's complete but hasn't been publicly launched, and I never considered monetization; the field is very competitive and I might remain its only user. I know I've already ignored 'build and validate early', so how should I decide what to do next with it?
 
------ ANSWER X -----
+## e28
+
+**Question:** I've spent 2.5 years on a side project: a text-based todo app with local sync and minute-level time analytics that I use every day. It's complete but hasn't been publicly launched, and I never considered monetization; the field is very competitive and I might remain its only user. I know I've already ignored 'build and validate early', so how should I decide what to do next with it?
+
+### Answer X
+
 Launch it. Not because I know it'll make money, but because the app is already built, so the expensive part is done. Putting it in the store is now the cheapest way to get the validation you skipped. Right now you're trying to decide with zero data, and no amount of thinking will tell you whether anyone else wants it.
 
 The 2.5 years are sunk either way. Don't let them push you into either extreme: "I've invested too much to stop" or "I messed up the process, so it's pointless." The only question that matters now is what a small, bounded launch tells you.
@@ -2642,7 +2756,8 @@ And if the result is that you stay the only user, that's a fine outcome too. You
 
 One thing that would sharpen this: is it iOS, Mac, or something else? That changes which store and search tactics apply.
 
------ ANSWER Y -----
+### Answer Y
+
 First, a reframe: you haven't wasted 2.5 years. You built a tool you actually use every day, and that's the outcome most side projects never reach. "Build and validate early" is advice for people trying to start a business. You weren't. So the real question isn't "did I mess up?" It's "what do I want this to become, and what's the cheapest way to find out whether that's realistic?"
 
 ## Step 1: Decide what "success" means to you
@@ -2697,11 +2812,15 @@ You skipped validation before building. You can still do it before *launching*, 
 - [AlternativeTo – TaskPaper](https://alternativeto.net/software/taskpaper/about)
 - [Makerstack – Tasks.txt review (plain-text todo pricing)](https://makerstack.co/reviews/tasks-txt-review/)
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e29 ===============
-QUESTION: I'm a solo founder building an internal knowledge and HR automation engine (multi-connector document ingestion, vector search, workflow automation, policy generation). It's a complex B2B tool, so launching on Product Hunt doesn't apply, cold outreach to founders is mostly ignored, and most companies want something already proven before they try it. How do I get my first pilot users: long free trials, custom work, discounts, or just persistence?
 
------ ANSWER X -----
+## e29
+
+**Question:** I'm a solo founder building an internal knowledge and HR automation engine (multi-connector document ingestion, vector search, workflow automation, policy generation). It's a complex B2B tool, so launching on Product Hunt doesn't apply, cold outreach to founders is mostly ignored, and most companies want something already proven before they try it. How do I get my first pilot users: long free trials, custom work, discounts, or just persistence?
+
+### Answer X
+
 Short answer: **none of those four, at least not as the main lever.** What usually works for a complex B2B tool with no track record is a **small number of paid, time-boxed design-partner pilots in one narrow use case**, found through people who already have your buyers' trust. Here's how I'd approach it.
 
 ## 1. Narrow the wedge until it sounds boring
@@ -2766,7 +2885,8 @@ Run it as a pipeline. Following Sierra's ratio, aim for 30–50 targeted convers
 - [Macha – Moveworks vs Glean (Vendr pricing data)](https://www.getmacha.com/blog/moveworks-vs-glean)
 - [Capterra – Leena AI](https://www.capterra.co.uk/software/187829/leena-ai)
 
------ ANSWER Y -----
+### Answer Y
+
 I'd skip all four as the main answer. Long free trials, discounts and custom work are all ways of lowering the price, and price usually isn't what stops a company from trying an HR knowledge tool. They're weighing risk: connecting sensitive HR documents to an unknown product, losing their team's time to setup, and not knowing whether it will work on their messy files.
 
 So the job is to make the first pilot feel small, safe and obviously useful. Persistence matters, but only once you're persistent with the right person about the right problem.
@@ -2803,11 +2923,15 @@ Education works too. A short practical session for HR teams on that one problem 
 
 Next step: write down the one problem, the one buyer and the one pilot success metric, then contact a batch of HR leads (say 20, as an illustrative starting number) at companies of that size with that exact offer. If nobody accepts a free, scoped, done-for-you pilot for a problem you've named precisely, that's a signal the problem or the buyer is wrong, rather than a sign you weren't persistent enough.
 
+**Your verdict:** X / Y / tie — clear / slight — why:
 
-=============== e30 ===============
-QUESTION: I built an ERP/CRM for small manufacturers: financial reporting, lot tracking, production planning, shipping carrier integrations and the usual workflows, with zero AI. Customers really like it, but I have almost no sales experience, and every SaaS seems to market 'AI-powered insights'. Is 'no AI' actually a disadvantage when selling to manufacturers, how do I communicate the value of 'simple, fast, and your data is accessible', and should I add AI features just to check a marketing box?
 
------ ANSWER X -----
+## e30
+
+**Question:** I built an ERP/CRM for small manufacturers: financial reporting, lot tracking, production planning, shipping carrier integrations and the usual workflows, with zero AI. Customers really like it, but I have almost no sales experience, and every SaaS seems to market 'AI-powered insights'. Is 'no AI' actually a disadvantage when selling to manufacturers, how do I communicate the value of 'simple, fast, and your data is accessible', and should I add AI features just to check a marketing box?
+
+### Answer X
+
 Short version: **"no AI" is not much of a disadvantage with small manufacturers, but leading with "no AI" is a weak pitch.** Lead with outcomes, use simplicity and data access as the reasons to believe them, and add AI only where it removes real work your customers do today.
 
 ## Is "no AI" a disadvantage?
@@ -2860,7 +2984,8 @@ And here's a neat answer to "is it AI-ready?": **your accessible data is the AI 
 - [ScienceDaily – Using "artificial intelligence" in product descriptions reduces purchase intentions](https://sciencedaily.com/releases/2024/07/240730134844.htm)
 - [TechTarget – Top ERP systems need ability to deliver as well as tech (Panorama)](https://www.techtarget.com/enterprise-software/feature/Top-ERP-systems-need-ability-to-deliver-as-well-as-tech?amp=1)
 
------ ANSWER Y -----
+### Answer Y
+
 No, I don't think "no AI" is a real disadvantage with small manufacturers, and I wouldn't bolt on AI just to tick a box. A plant manager deciding whether to switch systems cares whether lot tracking holds up in a recall, whether production planning matches the floor, and whether shipping labels print without a fight. "AI-powered insights" is a vague promise, and you can show concrete ones.
 
 The bigger risk is making "no AI" your identity. That frames you by what you lack, and it can age badly the day a customer asks for something AI genuinely helps with. Lead with the job and the speed instead.
@@ -2895,3 +3020,5 @@ I'd collect those answers on purpose. When I publicly asked which Higgsfield fea
 A bounded way to run it (my proposal, illustrative numbers): ask your current customers and your next 10 prospects which single task they'd most want automated. If the same task keeps coming up and at least a couple of customers say they'd pay more or switch for it, build that one narrow feature and check whether people use it weekly. If the answers are scattered or vague, stop there and keep selling the core product.
 
 The thing that would change my answer is lost deals. If several prospects tell you they chose another system specifically for an AI capability, that's real evidence worth acting on. Until then, I'd sell what your customers already like.
+
+**Your verdict:** X / Y / tie — clear / slight — why:

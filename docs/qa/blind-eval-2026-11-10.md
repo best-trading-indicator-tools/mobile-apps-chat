@@ -41,6 +41,7 @@ Per-question votes: `blind-eval-2026-11-10/scores.txt`. Judge reasons: `blind-ev
 - **Web lookup was off for Sauce.** Production Sauce can add a shared web brief when the user connects a Claude, OpenAI or Grok search key. DeepSeek-only and free chats have no web lookup. This test therefore measures *corpus alone vs web*, not *Sauce with lookup vs web*.
 - **Retrieval and review differences from production.** Keyword retrieval was used, as in free chats; hybrid semantic retrieval needs a provider key. The production draft-and-review pass was not run.
 - **Question mix favours the web arm.** All questions come from HN, so they skew to SaaS and web. Few touch Sauce's strongest material: iOS subscription paywalls, Meta/TikTok app ads and UGC. Even so, the mobile and App Store questions (e04, e20, e23, e24) were also lost.
+- **Unrendered diagrams.** 13 Sauce diagrams (`sauce-visual` blocks), which the app shows as images, reached the judges as raw JSON. The founder packet converts them to readable text.
 - **Length difference.** Sauce answers were shorter, averaging 766 words against 986.
 
 ## Suggested next tests
