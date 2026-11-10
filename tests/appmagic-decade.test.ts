@@ -13,7 +13,7 @@ import { buildChatPrompt } from '../src/lib/chat-prompt';
 const notes = (sources as MarketingKnowledgeDocument[]).filter(note => note.id.startsWith('appmagic-decade-2026-'));
 const query = (focus: string) => ({ focus, previous: '', app: '' });
 
-test('AppMagic decade notes keep report attribution, estimate limits and the preserved ad-claim conflict', () => {
+test('AppMagic decade notes keep report attribution and estimate limits and exclude the conflicting ad claim', () => {
   assert.equal(notes.length, 7);
   for (const note of notes) {
     assert.equal(note.author, provenance.author);
@@ -22,13 +22,12 @@ test('AppMagic decade notes keep report attribution, estimate limits and the pre
     assert.match(note.limits, /AppMagic estimates/);
     assert.match(note.application, /^Sauce synthesis/);
   }
-  const ads = notes.find(note => note.id === 'appmagic-decade-2026-game-ads-and-genre-entry')!;
-  assert.match(ads.summary, /misleading ads with characters in distress/);
-  assert.match(ads.limits, /conflicts with this library’s guidance against deceptive marketing/);
+  assert.ok(!JSON.stringify(notes).match(/misleading|Homescapes/i));
+  assert.match(provenance.excluded, /Homescapes’ misleading distress ads/);
 });
 
 test('saved report pages and quiz charts remain unedited assets with source attribution', async () => {
-  assert.equal(provenance.assets.length, 10);
+  assert.equal(provenance.assets.length, 9);
   const html = readFileSync(new URL('../public/research/founder-visuals/index.html', import.meta.url), 'utf8');
   for (const asset of provenance.assets) {
     const bytes = readFileSync(new URL('../' + asset.path, import.meta.url));
@@ -43,9 +42,10 @@ test('saved report pages and quiz charts remain unedited assets with source attr
     assert.equal(visual.sourceUrl, asset.sourceUrl);
     assert.equal(visual.publisher, 'AppMagic');
     assert.match(visual.credit!, /^AppMagic 10-Years Anniversary Report · /);
-    if ('sourcePage' in asset) {
-      assert.equal(visual.sourceSlide, asset.sourcePage);
-      assert.ok(note.sourceSlides?.includes(asset.sourcePage));
+    if ('sourcePage' in asset && asset.sourcePage !== undefined) {
+      const page = asset.sourcePage;
+      assert.equal(visual.sourceSlide, page);
+      assert.ok(note.sourceSlides?.includes(page));
     }
     assert.ok(html.includes(`id="${asset.visualId}"`));
   }
@@ -57,7 +57,7 @@ test('realistic market questions retrieve the right note and chart in chat, voic
     ['Is it still worth building an AI assistant app when ChatGPT and Gemini dominate downloads?', 'ai-assistant-apps', 'appmagic-decade-top-apps-2025'],
     ['Is the dating app market declining? Tinder revenue trend', 'subscription-categories', 'appmagic-decade-top-apps-2024'],
     ['How did App Tracking Transparency change user acquisition costs?', 'platform-shifts', null],
-    ['Do misleading ads still work for mobile game marketing?', 'game-ads-and-genre-entry', 'appmagic-decade-homescapes-free-fire'],
+    ['How can a new mobile game break into a crowded genre dominated by one leader?', 'game-ads-and-genre-entry', 'appmagic-decade-monopoly-go-coin-looter'],
     ['How do hybridcasual puzzle games monetize with IAP?', 'game-monetization-comebacks', 'appmagic-decade-hybridcasual-puzzles'],
     ['How did small indie teams go viral on Steam with co-op friendslop games?', 'steam-friendslop', 'appmagic-decade-steam-friendslop'],
   ];

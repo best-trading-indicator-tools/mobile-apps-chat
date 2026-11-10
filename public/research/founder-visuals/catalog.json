@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-10",
-  "count": 163,
+  "count": 162,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -7620,22 +7620,19 @@
       "publishedAt": "2026-11-02",
       "checkedAt": "2026-11-10",
       "id": "appmagic-decade-2026-game-ads-and-genre-entry",
-      "title": "AppMagic decade report: mobile game UA ad styles, IP and portfolio bets for entering crowded genres",
-      "url": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=13",
+      "title": "AppMagic decade report: entering crowded mobile game genres with tycoon-style ads, IP and portfolio bets",
+      "url": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=49",
       "topics": [
         "mobile games",
         "game marketing",
         "user acquisition",
         "UA creatives",
-        "misleading ads",
-        "fake ads",
         "tycoon ads",
         "IP licensing",
         "genre entry",
         "saturated genre",
         "Royal Match",
         "MONOPOLY GO!",
-        "Homescapes",
         "Kingshot",
         "merge games",
         "portfolio strategy",
@@ -7647,64 +7644,30 @@
         "games",
         "gaming",
         "merge",
-        "homescapes",
         "monopoly",
-        "playrix",
         "kingshot",
-        "match3"
+        "match3",
+        "tycoon"
       ],
       "activationPhrases": [
         "mobile game",
         "mobile games",
         "game marketing",
         "game ads",
-        "fake ads",
-        "misleading ads",
         "saturated genre",
         "crowded genre"
       ],
       "sourceSlides": [
-        13,
         37,
         49,
         51,
         61
       ],
-      "coverage": "All text of the 78-page PDF read and every page inspected; the anniversary quiz answer screens read on November 10, 2026. See appmagic-decade-2026-provenance.json. Uses pages 13, 37, 49, 51 and 61 and the 2017, 2018, 2023 and 2026 quiz answers.",
-      "summary": "Ad styles, as characterized by AppMagic: Homescapes (2017; $3.2B lifetime revenue, 651M downloads) used “misleading ads with characters in distress” that “powered a UA playbook that still works well today.” Kingshot (2025) used the 4X genre’s tycoon-style ads and gameplay and reached the top 10 grossing games within a year ($576M, +122% in 2026). The idle-tycoon core influenced UA and gameplay from 4X to Merge. Crowded genres: Royal Match (2021) overtook Candy Crush Saga in July 2023 ($87M versus $78M that month) and now splits about half of Match-3 revenue with it. MONOPOLY GO! launched globally in April 2023 and led coin looters by July; AppMagic credits the IP, Scopely’s expertise and genre fit, and says the board-game theme broadened the slot-machine core’s audience. Portfolios: after Tasty Travels reached No. 2 in Merge, Century Games released five more Merge-2 games in 2026, a playbook AppMagic links to Microfun (Gossip Harbor $692M, +95%).",
-      "application": "Sauce synthesis: study a genre’s dominant ad conventions, then test truthful versions that show real gameplay or a real in-product challenge. Consider a broader theme or licensed IP for a proven core only when the license economics fit. Proposed test: a real fail-state challenge versus an otherwise similar creative; decide on day-7 ROAS per install, with refunds, uninstalls and rating changes as guardrails.",
-      "limits": "AppMagic estimates of App Store and Google Play purchases (Steam separately), current as of October 2026 and subject to revision; ad revenue and web payments excluded. Top-10 leaders are not typical outcomes; 2026 means January–October year to date. No methodology, error margins or causes are given. That misleading ads “still work” is AppMagic’s assertion without CPI, ROAS or retention data. It conflicts with this library’s guidance against deceptive marketing; Apple’s Developer Program License Agreement prohibits misleading practices. Treat it as an observation, not a recommendation. Large publishers’ budgets and IP licenses are not comparable to an indie studio’s.",
+      "coverage": "All text of the 78-page PDF read and every page inspected; the anniversary quiz answer screens read on November 10, 2026. See appmagic-decade-2026-provenance.json. Uses pages 37, 49, 51 and 61 and the 2018, 2023 and 2026 quiz answers.",
+      "summary": "Crowded genres: Royal Match (2021) overtook Candy Crush Saga in July 2023 ($87M versus $78M that month) and now splits about half of Match-3 revenue with it. MONOPOLY GO! launched globally in April 2023 and led coin looters by July; AppMagic credits the IP, Scopely’s expertise and genre fit, and says the board-game theme broadened the slot-machine core’s audience. Ad styles: Kingshot (2025) used the 4X genre’s tycoon-style ads and gameplay and reached the top 10 grossing games within a year ($576M, +122% in 2026). The idle-tycoon core influenced UA and gameplay from 4X to Merge. Portfolios: after Tasty Travels reached No. 2 in Merge, Century Games released five more Merge-2 games in 2026, a playbook AppMagic links to Microfun (Gossip Harbor $692M, +95%).",
+      "application": "Sauce synthesis: before entering a crowded genre, identify what would widen its audience (theme, IP or simpler onboarding) rather than copying the leader. Study the genre’s ad conventions and show real gameplay. Consider licensed IP only when the license economics fit.",
+      "limits": "AppMagic estimates of App Store and Google Play purchases (Steam separately), current as of October 2026 and subject to revision; ad revenue and web payments excluded. Top-10 leaders are not typical outcomes; 2026 means January–October year to date. No methodology, error margins or causes are given. AppMagic credits outcomes to IP, expertise and design without isolating causes. Large publishers’ budgets and IP licenses are not comparable to an indie studio’s.",
       "visuals": [
-        {
-          "id": "appmagic-decade-homescapes-free-fire",
-          "title": "Homescapes and Free Fire: 2017 releases with $3B+ lifetime revenue",
-          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/homescapes-free-fire.webp",
-          "sourceUrl": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=13",
-          "sourceSlide": 13,
-          "basis": "observed",
-          "topics": [
-            "Homescapes",
-            "Free Fire",
-            "misleading ads",
-            "UA creatives",
-            "user acquisition",
-            "mobile games",
-            "Playrix",
-            "2017",
-            "game marketing"
-          ],
-          "caption": "AppMagic 10-Years Anniversary Report, page 13. Release-year and lifetime revenue and downloads; AppMagic describes Homescapes’ misleading distress ads as a lasting UA playbook. No ad performance data is supplied, and deceptive ads carry platform and store risk.",
-          "publisher": "AppMagic",
-          "speaker": "AppMagic Team",
-          "stage": "acquisition",
-          "kind": "example",
-          "metrics": [
-            "revenue",
-            "downloads"
-          ],
-          "decision": "Treat the genre’s ad conventions as observations and test truthful alternatives.",
-          "credit": "AppMagic 10-Years Anniversary Report · 2016–2026 · page 13"
-        },
         {
           "id": "appmagic-decade-monopoly-go-coin-looter",
           "title": "MONOPOLY GO! became No. 1 coin looter four months after launch",

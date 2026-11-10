@@ -11,31 +11,18 @@
   "pageSize": "1920 × 1080 pt",
   "sourceSha256": "2e879c2c557fef2ea5a2d99f446c7ef407850087a5dfa4cbc842ae24698c4642",
   "access": "The report is unlocked by an 11-question quiz (one question per year, 2016–2026). The quiz was completed with arbitrary answers, as Dave suggested; every answer screen and its explanation was read. The unlock step then asked for first name, last name, company, job title and email. No personal or invented details were submitted. The PDF was downloaded from the public file URL referenced by the quiz page script.",
-  "reviewScope": "All extracted PDF text read; every page inspected at reduced size; the ten selected visuals inspected at full size. The eleven quiz answer explanations were read. Content was paraphrased into seven topic notes in shared marketing knowledge with page citations.",
-  "excluded": "Meme-based “vibe of the year” slides, title and deal-logo slides, and AppMagic company history were not saved as images. Their factual statements are paraphrased where relevant.",
-  "limits": "AppMagic proprietary estimates as of October 2026, subject to recalculation, with no published methodology or error margins; Sensor Tower disclaims accuracy. App store IAP revenue and downloads only, unless Steam is stated. Narrative interpretations (for example that misleading ads still work) are AppMagic’s, unsupported by performance data in the report. No generated-answer evaluation was run.",
+  "reviewScope": "All extracted PDF text read; every page inspected at reduced size; the nine selected visuals inspected at full size. The eleven quiz answer explanations were read. Only material that adds to the library without conflicting with it was paraphrased into seven topic notes in shared marketing knowledge, with page citations.",
+  "excluded": "Meme-based “vibe of the year” slides, title and deal-logo slides and AppMagic company history were not saved as images; their relevant factual statements are paraphrased. Per Dave’s November 10 instruction to add only non-conflicting knowledge, AppMagic’s claim (page 13) that Homescapes’ misleading distress ads still work was not filed, because it conflicts with the library’s guidance against deceptive marketing.",
+  "limits": "AppMagic proprietary estimates as of October 2026, subject to recalculation, with no published methodology or error margins; Sensor Tower disclaims accuracy. App store IAP revenue and downloads only, unless Steam is stated. No generated-answer evaluation was run.",
   "comparison": {
     "checkedAgainst": [
       "shared marketing knowledge",
       "product cases",
       "mentor libraries (keyword search for market, ATT, web checkout/D2C, dating, Duolingo, AI apps, misleading ads, games and Steam)"
     ],
-    "verdict": "No earlier source in the library provides decade-level store revenue rankings, apps-versus-games data, AI-assistant chart positions or game-genre data. The ATT, store-fee and Duolingo material is complementary to existing product-level notes. The Homescapes misleading-ads claim directly conflicts with the library’s guidance against deceptive marketing; both positions are preserved and a test is proposed."
+    "verdict": "No earlier source in the library provides decade-level store revenue rankings, apps-versus-games data, AI-assistant chart positions or game-genre data. The ATT, store-fee and Duolingo material complements existing product-level notes. One direct conflict (the Homescapes misleading-ads claim versus the library’s deceptive-marketing guidance) was excluded rather than filed."
   },
   "assets": [
-    {
-      "visualId": "appmagic-decade-homescapes-free-fire",
-      "sourceId": "appmagic-decade-2026-game-ads-and-genre-entry",
-      "sourcePage": 13,
-      "sourceUrl": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=13",
-      "path": "public/research/appmagic-decade-2026/homescapes-free-fire.webp",
-      "width": 1920,
-      "height": 1080,
-      "savedSha256": "12bad1e64cbc723d2c13ddfd8289dcbea946df9f5fca83c1bdc0eb857f3d0fca",
-      "decodedPixelsSha256": "03a736ff758b6ff94133cffb29e47fd7fb7c42f51072c880241ef8a274c76e78",
-      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (native 1920 × 1080), losslessly encoded to WebP. Decoded pixels verified identical to the pdftocairo PNG. No crop, content edits or AI cleanup.",
-      "review": "Complete saved WebP visually inspected, including headings, values, rank changes, period footnote, page number and AppMagic credit. No presenter panel; no clipped or overlapping content."
-    },
     {
       "visualId": "appmagic-decade-top-apps-2024",
       "sourceId": "appmagic-decade-2026-subscription-categories",
