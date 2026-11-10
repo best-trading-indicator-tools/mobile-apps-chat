@@ -16,6 +16,7 @@ import juliaScenarios from '../content/research/julia-pintar-ugc-101-scenarios.j
 import juliaProvenance from '../content/research/julia-pintar-ugc-101-provenance.json';
 import marcusProvenance from '../content/research/marcus-meta-workflows-provenance.json';
 import gessicaVisualProvenance from '../content/research/gessica-meta-visual-provenance.json';
+import appMagicDecadeProvenance from '../content/research/appmagic-decade-2026-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -548,7 +549,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {

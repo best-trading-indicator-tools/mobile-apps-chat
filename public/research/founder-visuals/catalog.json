@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-07",
-  "count": 153,
+  "reviewedAt": "2026-11-10",
+  "count": 163,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -7270,6 +7270,675 @@
           "decision": "Hold on the chat long enough to see the chess reference, then show how the suggested reply carries that detail forward. A viewer can imagine trying it with their own conversation.",
           "caption": "A conversation about chess appears above two possible replies in RizzGPT, listed on the App Store as Plug AI: Texting Assistant.",
           "credit": "Vert Media Partners LLC · Plug AI App Store listing"
+        }
+      ]
+    },
+    {
+      "author": "AppMagic Team (AppMagic, a Sensor Tower company)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-02",
+      "checkedAt": "2026-11-10",
+      "id": "appmagic-decade-2026-apps-overtake-games",
+      "title": "AppMagic decade report: non-game apps overtook mobile games in app store revenue (2016–2026)",
+      "url": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=66",
+      "topics": [
+        "app market trends",
+        "mobile market history",
+        "non-game apps",
+        "apps versus games",
+        "non-game apps versus mobile games",
+        "app store spending",
+        "money in the app stores",
+        "top grossing apps",
+        "in-app purchase revenue",
+        "consumer spending",
+        "pandemic boom",
+        "market decline",
+        "AppMagic",
+        "Sensor Tower",
+        "market sizing",
+        "category choice"
+      ],
+      "activationTopics": [
+        "appmagic",
+        "sensortower",
+        "grossing",
+        "nongaming",
+        "pandemic",
+        "decade"
+      ],
+      "activationPhrases": [
+        "non game apps",
+        "non gaming apps",
+        "than mobile games",
+        "than games",
+        "apps overtook games",
+        "apps overtake games",
+        "money in the app stores",
+        "app market",
+        "mobile market",
+        "apps vs games",
+        "apps versus games",
+        "top grossing",
+        "market trends",
+        "app store revenue",
+        "consumer spending",
+        "state of the app market"
+      ],
+      "sourceSlides": [
+        9,
+        33,
+        45,
+        66,
+        67
+      ],
+      "coverage": "All text of the 78-page PDF read and every page inspected; the anniversary quiz answer screens read on November 10, 2026. See appmagic-decade-2026-provenance.json. This note uses pages 2, 9, 10, 33, 45, 66 and 67 and the 2016 and 2020 quiz answers.",
+      "summary": "Measured (AppMagic estimates): 2016 was the last year in which games held every place in the global top 15 grossing apps; the top app that year was the game Monster Strike at about $807M, while the top non-game app, LINE, earned about $200M. Netflix broke the all-games chart in 2017. Measured: by 2025 non-game apps held the top four grossing places: TikTok about $3.99B, Google One $2.43B, ChatGPT $1.90B and YouTube $1.84B, ahead of the top game, Last War: Survival, at $1.41B. Reported in the 2025 summary slide: total in-app purchase revenue of non-game apps overtook that of all games for the first time. Market cycle: player spending on games in the App Store and Google Play reached $45.1B in 2020, up 24% during the lockdowns; in Q1 2022 it fell 6% year on year, which AppMagic calls the first decline on record. In January to October 2026, most top-10 grossing games declined year on year (MONOPOLY GO! −26%, Royal Match −22%, Last War −42%), while Google One (+34%), ChatGPT (+53%), CapCut (+42%) and Snapchat (+50%) grew among the top apps.",
+      "application": "Sauce synthesis: Treat this as market context, not a forecast. App store buyers now spend heavily on subscriptions and tools outside games, so a non-game app is not entering a minor side of the store. Leader revenue is concentrated in very large platforms, so benchmark an indie app against data for its own category, price point and stage rather than top-chart totals. When sizing a category, compare like periods and note whether figures include web purchases.",
+      "limits": "AppMagic estimates of App Store and Google Play purchases (Steam separately), current as of October 2026 and subject to revision; ad revenue and web payments excluded. Top-10 leaders are not typical outcomes; 2026 means January–October year to date. No methodology, error margins or causes are given. The “apps overtook games” statement depends on AppMagic’s categorization; no total-revenue series for either side is shown in the report. Chart positions do not establish profitability or causes.",
+      "visuals": [
+        {
+          "id": "appmagic-decade-grossing-2016-vs-2025",
+          "title": "Top-grossing apps: all games in 2016, non-game apps on top in 2025",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/grossing-2016-vs-2025.webp",
+          "sourceUrl": "https://appmagic.rocks/anniversary",
+          "basis": "observed",
+          "topics": [
+            "apps versus games",
+            "top grossing apps",
+            "2016",
+            "2025",
+            "ChatGPT",
+            "TikTok",
+            "Google One",
+            "market shift",
+            "AppMagic"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, 2016 quiz answer chart from AppMagic dashboards. Estimated worldwide App Store and Google Play revenue for the top 10 grossing apps in 2016 and 2025; the highlighted 2025 top four are non-game apps. Leader estimates, not typical outcomes.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "strategy",
+          "kind": "comparison",
+          "metrics": [
+            "revenue"
+          ],
+          "decision": "Judge category opportunity from category data, using leaders only as market context.",
+          "credit": "AppMagic 10-Years Anniversary Report · 10th anniversary quiz · 2016 answer"
+        },
+        {
+          "id": "appmagic-decade-games-revenue-2020",
+          "title": "Pandemic lockdown spending jump of 2020",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/games-revenue-2020.webp",
+          "sourceUrl": "https://appmagic.rocks/anniversary",
+          "basis": "observed",
+          "topics": [
+            "pandemic boom",
+            "lockdown spending",
+            "2020",
+            "covid",
+            "one-off demand shock",
+            "AppMagic"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, 2020 quiz answer chart from AppMagic dashboards. Monthly estimated worldwide mobile game revenue; 2020 total about $45.1B, up 24%. A one-time lockdown effect, followed by the first recorded decline in Q1 2022.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "strategy",
+          "kind": "chart",
+          "metrics": [
+            "revenue",
+            "downloads"
+          ],
+          "decision": "Separate one-off demand shocks from durable growth when reading year-over-year results.",
+          "credit": "AppMagic 10-Years Anniversary Report · 10th anniversary quiz · 2020 answer"
+        }
+      ]
+    },
+    {
+      "author": "AppMagic Team (AppMagic, a Sensor Tower company)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-02",
+      "checkedAt": "2026-11-10",
+      "id": "appmagic-decade-2026-ai-assistant-apps",
+      "title": "AppMagic decade report: ChatGPT and Gemini in the top app charts, 2024–2026",
+      "url": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=67",
+      "topics": [
+        "AI apps",
+        "AI assistant apps",
+        "generative AI",
+        "ChatGPT",
+        "Google Gemini",
+        "AI subscriptions",
+        "top grossing apps",
+        "downloads",
+        "CapCut",
+        "Google One",
+        "AI wrapper competition",
+        "AppMagic",
+        "app market trends"
+      ],
+      "activationTopics": [
+        "appmagic",
+        "chatgpt",
+        "gemini",
+        "openai",
+        "capcut",
+        "genai",
+        "grossing"
+      ],
+      "activationPhrases": [
+        "ai app market",
+        "ai apps market",
+        "ai assistant apps",
+        "ai wrapper",
+        "compete with chatgpt",
+        "competing with chatgpt",
+        "top grossing",
+        "generative ai apps"
+      ],
+      "sourceSlides": [
+        58,
+        66,
+        67,
+        76
+      ],
+      "coverage": "All text of the 78-page PDF read and every page inspected; the anniversary quiz answer screens read on November 10, 2026. See appmagic-decade-2026-provenance.json. This note uses pages 58, 66, 67 and 76.",
+      "summary": "Measured (AppMagic estimates, App Store and Google Play): ChatGPT entered the top-10 download chart in 2024 at 336M downloads (+157%). In 2025 it became the most downloaded app worldwide with 990M (+195%) and rose nine places to third in revenue at $1.9B (+351%). Google Gemini climbed 43 places to fifth in 2025 downloads with 456M (+365%). January to October 2026 versus the same 2025 period: ChatGPT revenue $2.3B (+53%) while its downloads, still first, fell 6% to 786M; Gemini downloads were 403M (+22%). Google One, which the report does not split between storage and AI plans, rose from $224M in 2019 to $2.4B in 2025 and $2.7B in 2026 year to date (+34%). CapCut revenue grew from $670M (+84%) in 2025 to $755M (+42%) in 2026 year to date while its downloads fell 42% and then 2%. AppMagic’s 2025 summary: generative AI “took over the app stores,” with ChatGPT first by downloads and AI assistants booming.",
+      "application": "Sauce synthesis: General AI assistants now dominate downloads and are among the top earners, so a narrow AI app should compete on one specific job, input or outcome that a general assistant does not complete as well, and show that result in its marketing. ChatGPT and CapCut show revenue rising while downloads flatten or fall; track revenue per install and paid conversion alongside installs. These are proposed decisions, not AppMagic findings.",
+      "limits": "AppMagic estimates of App Store and Google Play purchases (Steam separately), current as of October 2026 and subject to revision; ad revenue and web payments excluded. Top-10 leaders are not typical outcomes; 2026 means January–October year to date. No methodology, error margins or causes are given. ChatGPT and Gemini web subscriptions and bundled Google plans are not separated or included. The charts cover the largest assistants only and give no information about smaller AI apps, churn or margins.",
+      "visuals": [
+        {
+          "id": "appmagic-decade-top-apps-2025",
+          "title": "Top apps of 2025: ChatGPT reaches No. 1 in downloads",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/top-apps-2025.webp",
+          "sourceUrl": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=67",
+          "sourceSlide": 67,
+          "basis": "observed",
+          "topics": [
+            "ChatGPT",
+            "Google Gemini",
+            "AI apps",
+            "top grossing apps",
+            "top free apps",
+            "2025",
+            "downloads",
+            "CapCut",
+            "Tinder"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, page 67. Top 10 non-game apps by estimated 2025 revenue and downloads with year-over-year change and rank movement.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "strategy",
+          "kind": "chart",
+          "metrics": [
+            "revenue",
+            "downloads",
+            "YoY"
+          ],
+          "decision": "Read where demand and spending moved before positioning an AI or utility app.",
+          "credit": "AppMagic 10-Years Anniversary Report · 2016–2026 · page 67"
+        },
+        {
+          "id": "appmagic-decade-top-apps-2026-ytd",
+          "title": "Top apps, January–October 2026",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/top-apps-2026-ytd.webp",
+          "sourceUrl": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=76",
+          "sourceSlide": 76,
+          "basis": "observed",
+          "topics": [
+            "ChatGPT",
+            "Google One",
+            "CapCut",
+            "Snapchat",
+            "Tinder",
+            "dating apps",
+            "streaming apps",
+            "2026",
+            "top grossing apps",
+            "AI apps"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, page 76. Year-to-date January–October 2026 versus the same 2025 period: ChatGPT revenue +53%, Google One +34%, Snapchat +50%, Tinder −27%, Disney+ −24%.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "strategy",
+          "kind": "chart",
+          "metrics": [
+            "revenue",
+            "downloads",
+            "YoY"
+          ],
+          "decision": "Compare current category direction using like-for-like year-to-date periods.",
+          "credit": "AppMagic 10-Years Anniversary Report · 2016–2026 · page 76"
+        }
+      ]
+    },
+    {
+      "author": "AppMagic Team (AppMagic, a Sensor Tower company)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-02",
+      "checkedAt": "2026-11-10",
+      "id": "appmagic-decade-2026-subscription-categories",
+      "title": "AppMagic decade report: dating, streaming, learning and social apps in the top-grossing charts, 2016–2026",
+      "url": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=58",
+      "topics": [
+        "dating apps",
+        "Tinder",
+        "Bumble",
+        "streaming apps",
+        "Disney+",
+        "Netflix",
+        "education apps",
+        "language learning",
+        "Duolingo",
+        "LinkedIn",
+        "Snapchat",
+        "subscription categories",
+        "category trends",
+        "top grossing apps",
+        "AppMagic"
+      ],
+      "activationTopics": [
+        "appmagic",
+        "tinder",
+        "bumble",
+        "dating",
+        "duolingo",
+        "streaming",
+        "netflix",
+        "disney",
+        "linkedin",
+        "snapchat",
+        "grossing"
+      ],
+      "activationPhrases": [
+        "dating app market",
+        "dating apps declining",
+        "is dating saturated",
+        "category trends",
+        "top grossing",
+        "subscription categories",
+        "which category"
+      ],
+      "sourceSlides": [
+        10,
+        16,
+        22,
+        28,
+        34,
+        40,
+        46,
+        52,
+        58,
+        67,
+        76
+      ],
+      "coverage": "All text of the 78-page PDF read and every page inspected; the anniversary quiz answer screens read on November 10, 2026. See appmagic-decade-2026-provenance.json. This note uses the eleven yearly top-apps charts on pages 10–76.",
+      "summary": "Measured (AppMagic estimates). Dating: Tinder grew from $102M in 2016 to first place at $607M in 2019, then $777M in 2021, $853M in 2023 and $988M in 2024. It was nearly flat in 2025 at $981M (−1%) and fell 27% to $625M in January–October 2026. Bumble peaked in the top 10 at $493M in 2024 and was absent from the 2025 top 10. Streaming: Netflix led in 2017–2018 ($317M, then $617M), fell 32% to $339M in 2020 and then left the top 10; the report gives no reason. Disney+ entered at $451M in 2020, reached $1.2B in 2024, then fell to $987M in 2025 (−19%) and $640M in 2026 year to date (−24%). Peacock TV entered in 2026 year to date at $563M (+23%). Learning: Duolingo entered the 2024 top 10 at $522M (+63%), the only learning app in the decade’s top-10 grossing app lists. Social and professional: TikTok has led revenue since 2020, peaking at $4.0B in 2025 before $3.1B (−4%) in 2026 year to date. LinkedIn rose to $592M (+44%) in 2024. Snapchat returned to the top 10 in 2026 year to date at $576M (+50%).",
+      "application": "Sauce synthesis: Use leaders’ direction as a prompt for questions, not a verdict on a niche. Before entering a category, check whether its leaders are growing or declining in the same period and whether a sub-niche with a different job is growing. For dating in particular, ask what a new product does that the declining leaders do not before relying on category demand.",
+      "limits": "AppMagic estimates of App Store and Google Play purchases (Steam separately), current as of October 2026 and subject to revision; ad revenue and web payments excluded. Top-10 leaders are not typical outcomes; 2026 means January–October year to date. No methodology, error margins or causes are given. App store purchases only: a fall can reflect pricing, web billing or bundling changes as well as demand, and the report does not distinguish them. Leader charts say nothing about indie-sized apps in the same category.",
+      "visuals": [
+        {
+          "id": "appmagic-decade-top-apps-2024",
+          "title": "Top apps of 2024: Duolingo enters the top-grossing 10",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/top-apps-2024.webp",
+          "sourceUrl": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=58",
+          "sourceSlide": 58,
+          "basis": "observed",
+          "topics": [
+            "Duolingo",
+            "education apps",
+            "language learning",
+            "Tinder",
+            "Bumble",
+            "dating apps",
+            "LinkedIn",
+            "streaming apps",
+            "2024",
+            "top grossing apps"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, page 58. Top 10 non-game apps by estimated 2024 revenue and downloads: Duolingo $522M (+63%), Tinder $988M (+16%), Bumble $493M; ChatGPT first enters the download top 10.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "strategy",
+          "kind": "chart",
+          "metrics": [
+            "revenue",
+            "downloads",
+            "YoY"
+          ],
+          "decision": "Check a category leader’s trend in the same period before relying on category demand.",
+          "credit": "AppMagic 10-Years Anniversary Report · 2016–2026 · page 58"
+        }
+      ]
+    },
+    {
+      "author": "AppMagic Team (AppMagic, a Sensor Tower company)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-02",
+      "checkedAt": "2026-11-10",
+      "id": "appmagic-decade-2026-game-ads-and-genre-entry",
+      "title": "AppMagic decade report: mobile game UA ad styles, IP and portfolio bets for entering crowded genres",
+      "url": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=13",
+      "topics": [
+        "mobile games",
+        "game marketing",
+        "user acquisition",
+        "UA creatives",
+        "misleading ads",
+        "fake ads",
+        "tycoon ads",
+        "IP licensing",
+        "genre entry",
+        "saturated genre",
+        "Royal Match",
+        "MONOPOLY GO!",
+        "Homescapes",
+        "Kingshot",
+        "merge games",
+        "portfolio strategy",
+        "AppMagic"
+      ],
+      "activationTopics": [
+        "appmagic",
+        "game",
+        "games",
+        "gaming",
+        "merge",
+        "homescapes",
+        "monopoly",
+        "playrix",
+        "kingshot",
+        "match3"
+      ],
+      "activationPhrases": [
+        "mobile game",
+        "mobile games",
+        "game marketing",
+        "game ads",
+        "fake ads",
+        "misleading ads",
+        "saturated genre",
+        "crowded genre"
+      ],
+      "sourceSlides": [
+        13,
+        37,
+        49,
+        51,
+        61
+      ],
+      "coverage": "All text of the 78-page PDF read and every page inspected; the anniversary quiz answer screens read on November 10, 2026. See appmagic-decade-2026-provenance.json. Uses pages 13, 37, 49, 51 and 61 and the 2017, 2018, 2023 and 2026 quiz answers.",
+      "summary": "Ad styles, as characterized by AppMagic: Homescapes (2017; $3.2B lifetime revenue, 651M downloads) used “misleading ads with characters in distress” that “powered a UA playbook that still works well today.” Kingshot (2025) used the 4X genre’s tycoon-style ads and gameplay and reached the top 10 grossing games within a year ($576M, +122% in 2026). The idle-tycoon core influenced UA and gameplay from 4X to Merge. Crowded genres: Royal Match (2021) overtook Candy Crush Saga in July 2023 ($87M versus $78M that month) and now splits about half of Match-3 revenue with it. MONOPOLY GO! launched globally in April 2023 and led coin looters by July; AppMagic credits the IP, Scopely’s expertise and genre fit, and says the board-game theme broadened the slot-machine core’s audience. Portfolios: after Tasty Travels reached No. 2 in Merge, Century Games released five more Merge-2 games in 2026, a playbook AppMagic links to Microfun (Gossip Harbor $692M, +95%).",
+      "application": "Sauce synthesis: study a genre’s dominant ad conventions, then test truthful versions that show real gameplay or a real in-product challenge. Consider a broader theme or licensed IP for a proven core only when the license economics fit. Proposed test: a real fail-state challenge versus an otherwise similar creative; decide on day-7 ROAS per install, with refunds, uninstalls and rating changes as guardrails.",
+      "limits": "AppMagic estimates of App Store and Google Play purchases (Steam separately), current as of October 2026 and subject to revision; ad revenue and web payments excluded. Top-10 leaders are not typical outcomes; 2026 means January–October year to date. No methodology, error margins or causes are given. That misleading ads “still work” is AppMagic’s assertion without CPI, ROAS or retention data. It conflicts with this library’s guidance against deceptive marketing; Apple’s Developer Program License Agreement prohibits misleading practices. Treat it as an observation, not a recommendation. Large publishers’ budgets and IP licenses are not comparable to an indie studio’s.",
+      "visuals": [
+        {
+          "id": "appmagic-decade-homescapes-free-fire",
+          "title": "Homescapes and Free Fire: 2017 releases with $3B+ lifetime revenue",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/homescapes-free-fire.webp",
+          "sourceUrl": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=13",
+          "sourceSlide": 13,
+          "basis": "observed",
+          "topics": [
+            "Homescapes",
+            "Free Fire",
+            "misleading ads",
+            "UA creatives",
+            "user acquisition",
+            "mobile games",
+            "Playrix",
+            "2017",
+            "game marketing"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, page 13. Release-year and lifetime revenue and downloads; AppMagic describes Homescapes’ misleading distress ads as a lasting UA playbook. No ad performance data is supplied, and deceptive ads carry platform and store risk.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": [
+            "revenue",
+            "downloads"
+          ],
+          "decision": "Treat the genre’s ad conventions as observations and test truthful alternatives.",
+          "credit": "AppMagic 10-Years Anniversary Report · 2016–2026 · page 13"
+        },
+        {
+          "id": "appmagic-decade-monopoly-go-coin-looter",
+          "title": "MONOPOLY GO! became No. 1 coin looter four months after launch",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/monopoly-go-coin-looter.webp",
+          "sourceUrl": "https://appmagic.rocks/anniversary",
+          "basis": "observed",
+          "topics": [
+            "MONOPOLY GO!",
+            "coin looter",
+            "IP",
+            "launch",
+            "Coin Master",
+            "mobile games",
+            "genre entry",
+            "Scopely"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, 2023 quiz answer chart from AppMagic dashboards. Monthly estimated revenue for MONOPOLY GO!, Coin Master and Dice Dreams; global launch April 2023 and first place in July 2023.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "strategy",
+          "kind": "chart",
+          "metrics": [
+            "revenue",
+            "downloads",
+            "RPD"
+          ],
+          "decision": "Enter a crowded genre with a broader theme or IP only when execution and economics fit.",
+          "credit": "AppMagic 10-Years Anniversary Report · 10th anniversary quiz · 2023 answer"
+        }
+      ]
+    },
+    {
+      "author": "AppMagic Team (AppMagic, a Sensor Tower company)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-02",
+      "checkedAt": "2026-11-10",
+      "id": "appmagic-decade-2026-game-monetization-comebacks",
+      "title": "AppMagic decade report: hybridcasual monetization, game comebacks and borrowed attention on TikTok",
+      "url": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=55",
+      "topics": [
+        "mobile games",
+        "hybridcasual",
+        "hypercasual",
+        "sort puzzle",
+        "block puzzle",
+        "screw puzzle",
+        "IAP monetization",
+        "LiveOps",
+        "game comeback",
+        "reactivation",
+        "Brawl Stars",
+        "Clash Royale",
+        "Subway Surfers",
+        "TikTok gameplay footage",
+        "AppMagic"
+      ],
+      "activationTopics": [
+        "appmagic",
+        "game",
+        "games",
+        "gaming",
+        "hybridcasual",
+        "hypercasual",
+        "puzzle",
+        "liveops",
+        "supercell",
+        "comeback"
+      ],
+      "activationPhrases": [
+        "mobile game",
+        "mobile games",
+        "puzzle game",
+        "casual game",
+        "game monetization",
+        "old game",
+        "revive a game"
+      ],
+      "sourceSlides": [
+        21,
+        51,
+        55,
+        57,
+        61,
+        69
+      ],
+      "coverage": "All text of the 78-page PDF read and every page inspected; the anniversary quiz answer screens read on November 10, 2026. See appmagic-decade-2026-provenance.json. Uses pages 21, 51, 55, 57, 61 and 69 and the 2024 and 2025 quiz answers.",
+      "summary": "Hybridcasual (measured): sort puzzles passed $1B in lifetime IAP revenue, block about $550M and screw about $440M; by 2026 their mechanics appeared in UA and LiveOps across casual and midcore games. Magic Sort added IAP-first monetization to the water-sort core and still earns over $6M a month; Pixel Flow! started a wave of conveyor “flow” games. Comebacks: Brawl Stars reached a record $68.1M of monthly revenue in May 2024, 15 times its 2023 low; Clash Royale set a $6.2M daily record in September 2025, nine years after launch. Attention: by 2023 creators paired Subway Surfers gameplay footage with their TikTok clips, which AppMagic says gave the decade-old game new life beyond mobile gaming. In January–October 2026 most top-10 games declined, while Gossip Harbor (+95%) and Kingshot (+122%) grew.",
+      "application": "Sauce synthesis: a simple, viral core can support deeper progression and purchases; measure revenue per download and retention before investing in content. A long-running product may still have a comeback through product changes; AppMagic does not state the causes of these comebacks, so verify them before copying.",
+      "limits": "AppMagic estimates of App Store and Google Play purchases (Steam separately), current as of October 2026 and subject to revision; ad revenue and web payments excluded. Top-10 leaders are not typical outcomes; 2026 means January–October year to date. No methodology, error margins or causes are given. Peak figures are selected highs. The report does not attribute the Brawl Stars or Clash Royale peaks to specific updates, nor measure installs from Subway Surfers clips.",
+      "visuals": [
+        {
+          "id": "appmagic-decade-hybridcasual-puzzles",
+          "title": "Sort, block and screw puzzles: hybridcasual revenue growth",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/hybridcasual-puzzles.webp",
+          "sourceUrl": "https://appmagic.rocks/anniversary",
+          "basis": "observed",
+          "topics": [
+            "hybridcasual",
+            "sort puzzle",
+            "block puzzle",
+            "screw puzzle",
+            "IAP",
+            "puzzle games",
+            "monetization",
+            "2024"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, 2024 quiz answer chart from AppMagic dashboards. Monthly estimated IAP revenue by subgenre since mid-2023, with totals: sort about $1.05B, block $559M and screw $442M, plus downloads and revenue per download.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "monetization",
+          "kind": "chart",
+          "metrics": [
+            "revenue",
+            "downloads",
+            "RPD"
+          ],
+          "decision": "Add deeper progression and purchases to a simple core when revenue per download supports it.",
+          "credit": "AppMagic 10-Years Anniversary Report · 10th anniversary quiz · 2024 answer"
+        },
+        {
+          "id": "appmagic-decade-top-games-2026-ytd",
+          "title": "Top mobile games, January–October 2026",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/top-games-2026-ytd.webp",
+          "sourceUrl": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=69",
+          "sourceSlide": 69,
+          "basis": "observed",
+          "topics": [
+            "top grossing games",
+            "mobile games",
+            "2026",
+            "Gossip Harbor",
+            "Kingshot",
+            "merge games",
+            "Royal Match",
+            "MONOPOLY GO!"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, page 69. Year-to-date January–October 2026 versus 2025: most top games declined while Gossip Harbor (+95%) and Kingshot (+122%) grew.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "strategy",
+          "kind": "chart",
+          "metrics": [
+            "revenue",
+            "downloads",
+            "YoY"
+          ],
+          "decision": "Compare genre momentum with like-for-like periods before choosing a game concept.",
+          "credit": "AppMagic 10-Years Anniversary Report · 2016–2026 · page 69"
+        }
+      ]
+    },
+    {
+      "author": "AppMagic Team (AppMagic, a Sensor Tower company)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-02",
+      "checkedAt": "2026-11-10",
+      "id": "appmagic-decade-2026-steam-friendslop",
+      "title": "AppMagic decade report: Steam “friendslop” — small teams going viral with streamable co-op games (2025–2026)",
+      "url": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=64",
+      "topics": [
+        "Steam",
+        "PC games",
+        "indie games",
+        "friendslop",
+        "co-op games",
+        "streamable gameplay",
+        "social virality",
+        "streamers",
+        "R.E.P.O.",
+        "PEAK",
+        "Schedule I",
+        "AppMagic"
+      ],
+      "activationTopics": [
+        "appmagic",
+        "steam",
+        "friendslop",
+        "indie",
+        "coop",
+        "streamable",
+        "streamer",
+        "streamers",
+        "pc"
+      ],
+      "activationPhrases": [
+        "indie game",
+        "steam game",
+        "co-op game",
+        "coop game",
+        "game go viral",
+        "streamable"
+      ],
+      "sourceSlides": [
+        64,
+        65,
+        74,
+        75
+      ],
+      "coverage": "All text of the 78-page PDF read and every page inspected; the anniversary quiz answer screens read on November 10, 2026. See appmagic-decade-2026-provenance.json. This note uses pages 64, 65, 74 and 75.",
+      "summary": "Measured (AppMagic Steam estimates): in 2025 R.E.P.O. earned about $145M from 18M copies (lifetime $171M, 22M) and PEAK $91M from 16M copies (lifetime $118M, 21M); both led 2025 Steam copies sold. Schedule I earned $172M (eighth by revenue) from 9M copies. AppMagic’s interpretation: these titles helped tiny indie teams go viral with streamable, deeply social gameplay loops built around friends screaming at each other. In January–October 2026, MECCHA CHAMELEON led copies sold with 14M, followed by How to Fish (8M) and Gamble With Your Friends (5M) in the top 10. AppMagic says “friendslop” became a recognized genre name in 2026.",
+      "application": "Sauce synthesis: For a social or consumer product, design a moment that is fun to watch and share — a visible, surprising reaction between friends — and check whether people record it without being asked. Measure shares or invites per active user alongside reach; this complements format-focused virality advice in the library.",
+      "limits": "AppMagic estimates of App Store and Google Play purchases (Steam separately), current as of October 2026 and subject to revision; ad revenue and web payments excluded. Top-10 leaders are not typical outcomes; 2026 means January–October year to date. No methodology, error margins or causes are given. Steam figures are estimated gross sales. The report gives no marketing spend, streamer deals or team sizes, so the role of streaming is AppMagic’s interpretation, not a measured cause.",
+      "visuals": [
+        {
+          "id": "appmagic-decade-steam-friendslop",
+          "title": "R.E.P.O. and PEAK: chaotic co-op hits from small teams",
+          "url": "https://gimmethesauce.com/research/appmagic-decade-2026/steam-friendslop.webp",
+          "sourceUrl": "https://appmagic.rocks/files/view/upload/Reports/AppMagic_10_Years_Anniversary_Report.pdf#page=64",
+          "sourceSlide": 64,
+          "basis": "observed",
+          "topics": [
+            "Steam",
+            "friendslop",
+            "co-op games",
+            "indie games",
+            "streamable gameplay",
+            "R.E.P.O.",
+            "PEAK",
+            "viral games",
+            "2025"
+          ],
+          "caption": "AppMagic 10-Years Anniversary Report, page 64. Estimated 2025 and lifetime Steam revenue and copies sold for R.E.P.O. and PEAK, with AppMagic’s description of their streamable social loops.",
+          "publisher": "AppMagic",
+          "speaker": "AppMagic Team",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": [
+            "revenue",
+            "copies sold"
+          ],
+          "decision": "Design shareable social moments and measure shares per active user, not only reach.",
+          "credit": "AppMagic 10-Years Anniversary Report · 2016–2026 · page 64"
         }
       ]
     },
