@@ -4639,9 +4639,9 @@
     {
       "slug": "appsflyer",
       "reviewedAt": "2026-11-10",
-      "reviewBasis": "Complete article text read on November 10, 2026, including all four ranking tables, takeaways and FAQ; the four inline ranking images were visually inspected and saved. The full Performance Index report was not reviewed. No raw-data audit, causal validation or generated-answer evaluation. Second pass November 10, 2026: full text and all six tables of the Q3 2026 gaming benchmarks post read; 44 per-genre Infogram charts rendered and inspected; benchmarks FAQ and metric definitions read; landing pages of the Performance Index, State of Gaming and State of Subscriptions reports read. The full reports and interactive benchmarks tool require a contact form and were not used. Third pass November 10, 2026: AppsFlyer newsroom releases for State of Subscriptions (March 31) and State of Gaming (January 14), the India subscriptions release (MediaBrief), the German gaming release PDF, GameDev Reports' report summary and PPC Land's Performance Index analysis were read in full. No forms were submitted.",
+      "reviewBasis": "Complete article text read on November 10, 2026, including all four ranking tables, takeaways and FAQ; the four inline ranking images were visually inspected and saved. The full Performance Index report was not reviewed. No raw-data audit, causal validation or generated-answer evaluation. Second pass November 10, 2026: full text and all six tables of the Q3 2026 gaming benchmarks post read; 44 per-genre Infogram charts rendered and inspected; benchmarks FAQ and metric definitions read; landing pages of the Performance Index, State of Gaming and State of Subscriptions reports read. The full reports and interactive benchmarks tool require a contact form and were not used. Third pass November 10, 2026: the AppsFlyer newsroom release for State of Gaming (January 14), the German gaming release PDF, GameDev Reports' report summary and PPC Land's Performance Index analysis were read in full. No forms were submitted.",
       "gaps": [
-        "Gated and unread: the full Performance Index, State of Gaming and State of Subscriptions reports and all non-gaming benchmark data. Figures come from AppsFlyer press releases and labeled secondary summaries; no per-category install-to-paid tables, remarketing or Creative Index ranks are available.",
+        "Gated and unread: the full Performance Index and State of Gaming reports and all non-gaming benchmark data; figures come from AppsFlyer's press release and labeled secondary summaries. AppsFlyer's State of Subscriptions report is deliberately excluded in favour of Adapty's subscription benchmarks.",
         "The 2026 power rank uses quarter-over-quarter ad-spend change as its quality signal, an advertiser-behaviour proxy that is not comparable with earlier retention-based editions or with measured return.",
         "Q3 2026 gaming benchmarks are descriptive Q3 values for nine genres in selected countries; the published payer table includes Hypercasual rows that the text says are excluded, and per-app versus aggregated weighting for this post is not stated."
       ],
@@ -4711,12 +4711,12 @@
           "answerBoundary": "Emerging-market Android installs are the cheapest in the dataset, but those markets also show some of the steepest D1-to-D7 drops and the lowest payer shares."
         },
         {
-          "sourceId": "appsflyer-state-of-subscriptions-2026",
-          "sourceUrl": "https://www.appsflyer.com/company/newsroom/pr/subscription-trends-report/",
-          "sourceTitle": "State of Subscriptions for Marketers 2026 press release",
-          "question": "AppsFlyer's State of Subscriptions report says Education converts over 40% of free trials. Is our 25% trial to paid rate bad?",
-          "guidance": "Use AppsFlyer's trial figures only at the category level its press release states, compare them with the user's own trial start and trial-to-paid rates, and keep Adapty's separately measured benchmarks beside them rather than averaging the two.",
-          "answerBoundary": "AppsFlyer published headline category figures, not per-category install-to-paid tables, and its dataset differs from Adapty's."
+          "sourceId": "appsflyer-state-of-gaming-2026",
+          "sourceUrl": "https://www.appsflyer.com/company/newsroom/pr/gaming-marketing/",
+          "sourceTitle": "State of Gaming for Marketers 2026 press release",
+          "question": "Top gaming advertisers make thousands of AI creatives per quarter. Should our small studio match that creative volume?",
+          "guidance": "Treat the 2,400-2,600 creative variants per quarter as the output of the largest gaming spenders, not a target; size creative testing to the budget, test fewer distinct concepts and judge them on payer cost.",
+          "answerBoundary": "AppsFlyer reports rising creative volume alongside AI use, not that more variants caused better returns."
         }
       ]
     },

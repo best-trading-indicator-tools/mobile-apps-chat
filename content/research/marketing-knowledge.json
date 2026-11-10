@@ -14976,54 +14976,6 @@
     "activationScope": "mobile-games"
   },
   {
-    "author": "AppsFlyer (press release; Shani Rosenfelder quoted)",
-    "type": "article",
-    "evidence": "verified",
-    "publishedAt": "2026-03-31",
-    "checkedAt": "2026-11-10",
-    "id": "appsflyer-subscriptions-2026-trends",
-    "title": "AppsFlyer State of Subscriptions 2026: trials by category, Android and emerging-market growth",
-    "url": "https://www.appsflyer.com/company/newsroom/pr/subscription-trends-report/",
-    "topics": [
-      "subscription apps",
-      "free trial",
-      "trial to paid",
-      "trial conversion by category",
-      "Short Drama",
-      "OTT",
-      "Android growth",
-      "India",
-      "LATAM",
-      "emerging markets",
-      "Health & Fitness",
-      "Education",
-      "Lifestyle",
-      "AppsFlyer"
-    ],
-    "activationTopics": [
-      "appsflyer",
-      "shortdrama"
-    ],
-    "activationPhrases": [
-      "short drama",
-      "trial to paid by category",
-      "trial conversion by category",
-      "trialists",
-      "pay upfront",
-      "subscription app market",
-      "emerging markets",
-      "indian subcontinent",
-      "subscription trends",
-      "android paid installs",
-      "latam subscribers"
-    ],
-    "coverage": "AppsFlyer newsroom press release read in full on November 10, 2026, plus AppsFlyer's India release as published by MediaBrief. The gated report itself was not read; no form was submitted.",
-    "summary": "AppsFlyer press release, March 31, 2026 (quote from Shani Rosenfelder). Data: 2,900 subscription apps in 13 categories, 1.7 billion paid installs and $2.1 billion UA spend, October 2024-February 2026. Findings as AppsFlyer states them: free trials differ by category: Gaming pulls the most installs into trials (12.2%) but only 19% of trialists pay; Education and Lifestyle convert over 40% of trialists; Health & Fitness users are the most decisive, with many paying upfront without a trial, especially in Western Europe. Subscription UA spend grew 24% year over year, Android four times faster than iOS; Android paid installs now exceed half of all Android installs; the Indian Subcontinent supplied 49% and LATAM 18% of net Android paid-install growth while North America was flat. Short Drama paid installs rose 155% (downloads +210% Germany, +171% Turkey, +170% Mexico, +109% UAE, +87% France, +36% UK; US iOS paid installs +90%; North America spend -40%); over 60% of Short Drama installs are paid (+25%). Short Drama and OTT drove 73% of net Android paid-install growth, and each category's top five apps control over 90% of spend. Monetization: OTT subscription-only share rose from 53% to 62%; Short Drama ad-supported revenue grew from near zero to 7.4%; Gaming's in-app-purchase share rose 25% as category spend fell.",
-    "application": "Sauce synthesis: Treat AppsFlyer's category trial figures as directional context. Compare your own trial start and trial-to-paid rates with Adapty's separately measured benchmarks too, and test a trial versus a direct paywall on revenue per install, not on trial starts.",
-    "limits": "Press-release headline figures from AppsFlyer-measured subscription apps, October 2024-February 2026; not independently audited; no per-category tables or denominators beyond those stated. Differs in population from Adapty's State of In-App Subscriptions; do not average the two.",
-    "visuals": []
-  },
-  {
     "author": "AppsFlyer (press release; Adam Smart quoted)",
     "type": "article",
     "evidence": "verified",

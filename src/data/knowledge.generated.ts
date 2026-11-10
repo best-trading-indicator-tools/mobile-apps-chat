@@ -26160,56 +26160,6 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "AppsFlyer press release, January 14, 2026 (quote from Adam Smart, Director of Product, Gaming). Data: 9,600 games, 24.8 billion installs including 14.1 billion paid, 2025. Global gaming UA spend reached about $25 billion (+3.8%), nearly half in the US even though US budgets fell 5%; Turkey +29%, India +19%. Top gaming advertisers produced 2,400-2,600 creative variations per quarter (+25-30%), which AppsFlyer links to AI; paid-install share rose 10% and ad impressions 20%, so more ads compete for the same players. China-headquartered publishers took 35% of gaming UA spend outside China (share +22%), growing most on Android and in the US, UK, Germany and France; the German release adds +31% in Germany and a 7% fall in casual Android UA spend there. 46% of AppsFlyer AI-assistant queries were about reporting and performance breakdowns. iOS gaming advertisers used up to 15% more media sources. AppsFlyer press-release figures from its gated report, which was not read directly. Not independently audited."
     },
     {
-      "id": "appsflyer-state-of-subscriptions-2026",
-      "title": "AppsFlyer State of Subscriptions for Marketers 2026: press-release findings",
-      "url": "https://www.appsflyer.com/company/newsroom/pr/subscription-trends-report/",
-      "type": "article",
-      "evidence": "verified",
-      "checkedAt": "2026-11-10",
-      "publishedAt": "2026-03-31",
-      "topics": [
-        "subscriptions",
-        "subscription apps",
-        "free trial",
-        "trial conversion",
-        "trial to paid",
-        "install to trial",
-        "Short Drama",
-        "OTT",
-        "Android",
-        "India",
-        "LATAM",
-        "Health & Fitness",
-        "Education",
-        "Lifestyle",
-        "Gaming",
-        "UA spend",
-        "monetization model"
-      ],
-      "summary": "AppsFlyer press release, March 31, 2026 (quote from Shani Rosenfelder). Data: 2,900 subscription apps in 13 categories, 1.7 billion paid installs and $2.1 billion UA spend, October 2024-February 2026. Findings as AppsFlyer states them: free trials differ by category: Gaming pulls the most installs into trials (12.2%) but only 19% of trialists pay; Education and Lifestyle convert over 40% of trialists; Health & Fitness users are the most decisive, with many paying upfront without a trial, especially in Western Europe. Subscription UA spend grew 24% year over year, Android four times faster than iOS; Android paid installs now exceed half of all Android installs; the Indian Subcontinent supplied 49% and LATAM 18% of net Android paid-install growth while North America was flat. Short Drama paid installs rose 155% (downloads +210% Germany, +171% Turkey, +170% Mexico, +109% UAE, +87% France, +36% UK; US iOS paid installs +90%; North America spend -40%); over 60% of Short Drama installs are paid (+25%). Short Drama and OTT drove 73% of net Android paid-install growth, and each category's top five apps control over 90% of spend. Monetization: OTT subscription-only share rose from 53% to 62%; Short Drama ad-supported revenue grew from near zero to 7.4%; Gaming's in-app-purchase share rose 25% as category spend fell. AppsFlyer's own press-release figures from its gated report; the report itself was not read. Category trial and conversion figures are headline values without per-category install-to-paid tables, platform splits or denominators beyond what is stated. Not independently audited; dataset is AppsFlyer-measured subscription apps, which differs from Adapty's."
-    },
-    {
-      "id": "appsflyer-state-of-subscriptions-2026-india",
-      "title": "AppsFlyer State of Subscriptions 2026: Indian Subcontinent findings",
-      "url": "https://mediabrief.com/appsflyers-state-of-subscriptions-for-marketers-2026/",
-      "type": "article",
-      "evidence": "verified",
-      "checkedAt": "2026-11-10",
-      "publishedAt": "2026-06-17",
-      "topics": [
-        "subscriptions",
-        "India",
-        "Indian Subcontinent",
-        "Short Drama",
-        "Education",
-        "Android",
-        "emerging markets",
-        "UA spend",
-        "hybrid monetization"
-      ],
-      "summary": "AppsFlyer's India release on the same report, as published by MediaBrief on June 17, 2026, quoting Sanjay Trisal (AppsFlyer GM INSEA & ANZ). Android UA spend for Short Drama subscription apps rose 423% in the Indian Subcontinent while Short Drama budgets fell 40% in North America and 39% in Southeast Asia. The Indian Subcontinent grew subscription paid installs 95%, 49% of global net paid-install growth. Education Android UA spend in the region grew 184%, with Education paid installs +66%. Short Drama publishers are testing subscriptions plus in-app ads in India. Dataset: 1.7 billion paid installs, $2.1 billion UA spend, October 2024-February 2026. AppsFlyer's own press-release figures from its gated report; the report itself was not read. Category trial and conversion figures are headline values without per-category install-to-paid tables, platform splits or denominators beyond what is stated. Not independently audited; dataset is AppsFlyer-measured subscription apps, which differs from Adapty's."
-    },
-    {
       "id": "appsflyer-state-of-gaming-2026-gdr",
       "title": "GameDev Reports summary of AppsFlyer State of Gaming 2026",
       "url": "https://gamedevreports.substack.com/p/appsflyer-the-state-of-the-mobile",

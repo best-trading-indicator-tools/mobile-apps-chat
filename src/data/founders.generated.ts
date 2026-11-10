@@ -32971,56 +32971,6 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
-        "id": "appsflyer-state-of-subscriptions-2026",
-        "title": "AppsFlyer State of Subscriptions for Marketers 2026: press-release findings",
-        "url": "https://www.appsflyer.com/company/newsroom/pr/subscription-trends-report/",
-        "type": "article",
-        "evidence": "verified",
-        "checkedAt": "2026-11-10",
-        "publishedAt": "2026-03-31",
-        "topics": [
-          "subscriptions",
-          "subscription apps",
-          "free trial",
-          "trial conversion",
-          "trial to paid",
-          "install to trial",
-          "Short Drama",
-          "OTT",
-          "Android",
-          "India",
-          "LATAM",
-          "Health & Fitness",
-          "Education",
-          "Lifestyle",
-          "Gaming",
-          "UA spend",
-          "monetization model",
-          "revenue"
-        ]
-      },
-      {
-        "id": "appsflyer-state-of-subscriptions-2026-india",
-        "title": "AppsFlyer State of Subscriptions 2026: Indian Subcontinent findings",
-        "url": "https://mediabrief.com/appsflyers-state-of-subscriptions-for-marketers-2026/",
-        "type": "article",
-        "evidence": "verified",
-        "checkedAt": "2026-11-10",
-        "publishedAt": "2026-06-17",
-        "topics": [
-          "subscriptions",
-          "India",
-          "Indian Subcontinent",
-          "Short Drama",
-          "Education",
-          "Android",
-          "emerging markets",
-          "UA spend",
-          "hybrid monetization",
-          "ads"
-        ]
-      },
-      {
         "id": "appsflyer-state-of-gaming-2026-gdr",
         "title": "GameDev Reports summary of AppsFlyer State of Gaming 2026",
         "url": "https://gamedevreports.substack.com/p/appsflyer-the-state-of-the-mobile",
