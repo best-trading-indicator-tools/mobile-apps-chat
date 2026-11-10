@@ -1,48 +1,73 @@
 name: Check integrations, replies, voice calls and key security
 on:
-  push:
-    branches: [main]
-    # Documentation-only pushes run none of these checks' inputs.
-    paths-ignore:
-      - 'docs/**'
-      - 'README.md'
-      - 'AGENTS.md'
-      - 'CLAUDE.md'
+  # Four fixed checks a day instead of one per push. 12:07, 15:07, 18:07 and
+  # 21:07 UTC are 13:07, 16:07, 19:07 and 22:07 in Paris in winter (an hour
+  # later in summer). Nothing deploys through this check; it only reports.
+  schedule:
+    - cron: '7 12,15,18,21 * * *'
   workflow_dispatch:
 permissions:
   contents: read
-# A newer push to main supersedes an older check; only the latest revision matters.
+  actions: read
 concurrency:
   group: integration-check-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   integration:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # A scheduled slot with no new commit since the last completed check has nothing to test.
+      - name: Skip when main has not changed since the last check
+        id: changed
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          read -r sha conclusion < <(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/integration-check.yml/runs?branch=main&status=completed&per_page=20" \
+            --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }} and (.conclusion == "success" or .conclusion == "failure"))][0] | "\(.head_sha // "") \(.conclusion // "")"') || true
+          if [[ "${sha:-}" == "$GITHUB_SHA" ]]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            # Keep the latest run red while the unchanged revision is still failing.
+            if [[ "$conclusion" == failure ]]; then echo "::error::main ($GITHUB_SHA) failed its last check and has not changed."; exit 1; fi
+            echo "::notice::main ($GITHUB_SHA) was already checked; nothing new to test."
+          fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        if: steps.changed.outputs.skip != 'true'
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        if: steps.changed.outputs.skip != 'true'
         with:
           node-version: '24'
-      # Restoring the installed tree is faster than reinstalling it on every push.
+      # Restoring the installed tree is faster than reinstalling it on every run.
       - name: Restore installed dependencies
+        if: steps.changed.outputs.skip != 'true'
         id: modules
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: node_modules
           key: integration-node-modules-v1-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
-      - if: steps.modules.outputs.cache-hit != 'true'
+      - if: steps.changed.outputs.skip != 'true' && steps.modules.outputs.cache-hit != 'true'
         run: npm ci --no-audit --no-fund
         env:
           # Browser speech assets are bundled; these checks do not use CUDA.
           ONNXRUNTIME_NODE_INSTALL: skip
       - run: npm run founders
+        if: steps.changed.outputs.skip != 'true'
       - run: npm run blog:links
+        if: steps.changed.outputs.skip != 'true'
       - run: node --conditions=react-server --import tsx --test tests/blog-navigation.test.ts tests/datafast-crawlers.test.ts
+        if: steps.changed.outputs.skip != 'true'
       - name: Check publishing supersession and failure handling
+        if: steps.changed.outputs.skip != 'true'
         run: node --import tsx --test tests/publishing.test.ts
       - run: npm run integrations:check
+        if: steps.changed.outputs.skip != 'true'
       - run: npm run security:check
+        if: steps.changed.outputs.skip != 'true'
       - run: npm run replies:check
+        if: steps.changed.outputs.skip != 'true'
       - run: npm run answers:check
+        if: steps.changed.outputs.skip != 'true'
       - run: npm run voice:check
+        if: steps.changed.outputs.skip != 'true'
