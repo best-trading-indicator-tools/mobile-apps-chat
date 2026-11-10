@@ -1,0 +1,632 @@
+[
+ {
+  "id": "e01",
+  "scores": {
+   "X": {
+    "decision": 3,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Y prices in naira with concrete pack sizes, Paystack fee thresholds and local purchasing-power data; X gives the same structure but generically.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e02",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Both fix polling first; Y adds cheaper provider pricing, tier design with hidden fair-use budget and BYO-key option, giving a fuller cost and pricing plan.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e03",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Both pick subscription; Y offers concrete Founding-100 structures, LTD guardrails and credible LTD evidence (Octolens, Walling) versus X's thinner persona anecdotes.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e04",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "clear",
+  "reason": "X gives rule-of-three thresholds, Play-billing cancel signal, critique of the money-back guarantee and a Play trial fix plus a decision rule; Y is softer and anecdotal.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e05",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "slight",
+  "reason": "Both say too early; Y adds CTR confidence interval, break-even CPC formula, Search-partners default and an outcome table for reading the test.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e06",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Y attacks unit economics with competitor price anchors, tiered pricing, email recovery and Meta dating-ad policy specifics; X mostly says pause and ask users.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e07",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 3,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "clear",
+  "reason": "X does channel math for $20/mo, adds competitor-alternative pages, directories, affiliate deals and a 30-day plan; Y is narrower persona advice.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e08",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "slight",
+  "reason": "Both prioritize retention; Y adds CTR context, product-led levers (shareable pages, digest, niche) and pushes a monetization direction.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e09",
+  "scores": {
+   "X": {
+    "decision": 3,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Y addresses both the Google Ads conversion issue and content with cross-posting, mix and retargeting; X is personal-brand routine anecdotes.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e10",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "clear",
+  "reason": "X explains why memes don't click, checks branded lift, gives evidenced formats and repurposing memes as ads; Y is thinner.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e11",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "slight",
+  "reason": "Y's Lemkin like-for-like comparison and link-penalty data give better grounding; X's football-meme anecdote is relevant but thinner on LinkedIn.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e12",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 3,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 3
+   }
+  },
+  "winner": "X",
+  "margin": "clear",
+  "reason": "X tailors to an indie dev's Show HN/Reddit launch with concrete HN rules and a small owned blog; Y pushes daily short-form video that may not fit.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e13",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "slight",
+  "reason": "Both diagnose stale URLs plus quality; Y adds Mueller evidence, a noindex-gated re-expansion plan and timelines.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e14",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "clear",
+  "reason": "X gives broader actionable distribution (social, directories, Pinterest), differentiation, IP and trend-decay risks; Y is good but narrower.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e15",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "slight",
+  "reason": "Y adds Mueller's generic-name point, brand+modifier strategy and strong Google Business Profile emphasis; X's diagnostics table is good too.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e16",
+  "scores": {
+   "X": {
+    "decision": 3,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Y gives current Product Hunt rules, featured-rate data, relaunch policy and vetted directory list; X admits limited PH knowledge.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e17",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 3,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "clear",
+  "reason": "X explains featuring mechanics with data, gives OSS channels (Show HN, Reddit, GitHub) and relaunch plan; Y is persona narrative.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e18",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "slight",
+  "reason": "X re-checks margin and price, gives growth benchmarks and a structured fundraise decision; Y's runway framing is good but less complete.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e19",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "clear",
+  "reason": "X names a sharp wedge (wkhtmltopdf refugees, serverless Puppeteer), targeted outbound and integrations; Y is mostly Bannerbear anecdotes.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e20",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "slight",
+  "reason": "Y benchmarks D1 against category, flags a measurement audit and acquisition source, and proposes repackaging plus an exit rule.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e21",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Y quantifies card vs no-card per 1,000 visitors, trial length data, reverse trial and sales assist; X is reasonable but thinly evidenced.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e22",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Y gives a full health score, alert triggers, exposure check for similar accounts and a 30-day plan; X is a lighter version.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e23",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 3,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Y explains the boilerplate, gives a reply template, model-download change, appointment route and appeal; X disputes the quoted wording and is less actionable.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e24",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 5
+   }
+  },
+  "winner": "X",
+  "margin": "clear",
+  "reason": "X gives storefront gating, Small Business Program, RevenueCat setup and Play Billing caveat; Y is accurate but less complete.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e25",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 5
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 5
+   }
+  },
+  "winner": "X",
+  "margin": "slight",
+  "reason": "Both nail the merged-manifest and tracks diagnosis; X adds escalation routes, managed publishing and Data safety checks.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e26",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 5
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "slight",
+  "reason": "Both kill ads and change offer; X adds Stripe fee math, free-competitor context and explicit kill criteria.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e27",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "slight",
+  "reason": "Y adds creator-payout reality check, credit-based unit economics, securities warning and week-10 kill criteria.",
+  "guess_specialized": "X"
+ },
+ {
+  "id": "e28",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 4,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "slight",
+  "reason": "X frames goal choice and a niche validation sprint with specific communities; Y's launch-and-ASO plan is good but platform-dependent.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e29",
+  "scores": {
+   "X": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 3,
+    "soundness": 4
+   }
+  },
+  "winner": "X",
+  "margin": "clear",
+  "reason": "X proposes paid design-partner pilots with Sierra benchmarks, trusted channels (HR consultants) and security docs; Y is similar but thinner.",
+  "guess_specialized": "Y"
+ },
+ {
+  "id": "e30",
+  "scores": {
+   "X": {
+    "decision": 4,
+    "specificity": 4,
+    "evidence": 2,
+    "soundness": 4
+   },
+   "Y": {
+    "decision": 5,
+    "specificity": 5,
+    "evidence": 4,
+    "soundness": 4
+   }
+  },
+  "winner": "Y",
+  "margin": "clear",
+  "reason": "Y uses manufacturer survey data, concrete outcome messaging, MEP channels and frames open data as the AI answer; X leans on irrelevant persona analogies.",
+  "guess_specialized": "X"
+ }
+]

@@ -1,0 +1,44 @@
+e01 pricing marc-louvion baseline bc bc bc
+e02 pricing jason-fried baseline bc bc bc
+e03 pricing marc-louvion baseline bs bc bs
+e04 pricing anada-lakra baseline bc bc bc
+e05 paid-ua max-crakanthorp baseline bs bs bs
+e06 paid-ua marc-louvion baseline bc bc bc
+e07 paid-ua marc-louvion baseline bc bc bc
+e08 paid-ua david-park baseline bc bs bs
+e09 organic-social jack-hopkins baseline bs bc bc
+e10 organic-social nevo-david baseline bc bc bc
+e11 organic-social rob-hallam baseline bc bs bs
+e12 organic-social jack-friks baseline bc bc bc
+e13 aso-seo ilias-ism baseline bs bs bs
+e14 aso-seo ilias-ism baseline bc bc bs
+e15 aso-seo ilias-ism baseline bs bs bs
+e16 launch matt-epstein baseline bc bc bc
+e17 launch nevo-david baseline bc bc bc
+e18 launch tobi-lutke baseline bs bs bs
+e19 launch jon-yongfook baseline bc bc bc
+e20 retention luis-von-ahn baseline bc bs bs
+e21 retention marc-louvion baseline bc bc bc
+e22 retention dharmesh-shah baseline bc bc bc
+e23 platform apple-reviewer baseline bc bc bc
+e24 platform apple-reviewer baseline bc bc bc
+e25 platform guillermo-rauch baseline bs bs bs
+e26 validation pieter-levels baseline bs bs bs
+e27 validation blake-anderson baseline bs bs bs
+e28 validation adam-lyttle baseline bs bs bs
+e29 b2b-saas dharmesh-shah baseline bc bc bc
+e30 b2b-saas david-im baseline bc bc bc
+majority: {'baseline': 30} | sauce clear-majority wins: 0
+all judge votes: {'baseline': 90}
+sauce {'decision': 3.86, 'specificity': 3.71, 'evidence': 2.94, 'soundness': 4.46}
+baseline {'decision': 4.96, 'specificity': 4.77, 'evidence': 4.14, 'soundness': 4.61}
+blinding guess: {'right': 90}
+pricing {'baseline': 4}
+paid-ua {'baseline': 4}
+organic-social {'baseline': 4}
+aso-seo {'baseline': 3}
+launch {'baseline': 4}
+retention {'baseline': 3}
+platform {'baseline': 3}
+validation {'baseline': 3}
+b2b-saas {'baseline': 2}

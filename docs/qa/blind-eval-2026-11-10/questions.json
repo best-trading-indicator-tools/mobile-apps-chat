@@ -1,0 +1,272 @@
+[
+ {
+  "id": "e01",
+  "bucket": "pricing",
+  "source_url": "https://news.ycombinator.com/item?id=43894184",
+  "date": "2025-05",
+  "question": "I'm launching my first SaaS: an AI-powered web app that helps job seekers craft responses to application questions by analyzing their resume and the job description, targeting the Nigerian market, which is price-sensitive. I'm torn between a $5/month subscription with a set number of generated answers and pay-as-you-go bundles ($3 for X answers, no expiration). Job hunting is sporadic, Nigerian users may hesitate to commit to recurring payments, and local purchasing power matters. What pricing approach would you recommend, and are there creative alternatives I should consider?",
+  "source_id": "q02",
+  "mentor": "marc-louvion"
+ },
+ {
+  "id": "e02",
+  "bucket": "pricing",
+  "source_url": "https://news.ycombinator.com/item?id=47797882",
+  "date": "2026-04",
+  "question": "I'm building a side-project app: a dashboard and taskbar widget for commute times. Live traffic data costs me about $2.50 per 1k calls, so one round-trip route updated hourly costs about $4/month in raw costs, and a user with 5 routes updating every 15 minutes could cost $80, before my cut. I thought about charging for usage so users tune down their usage (e.g., an active-hours setting), but all pricing advice says not to taxi-meter users. What pricing model works for a high-COGS consumer side project like this?",
+  "source_id": "q03",
+  "mentor": "jason-fried"
+ },
+ {
+  "id": "e03",
+  "bucket": "pricing",
+  "source_url": "https://news.ycombinator.com/item?id=44232217",
+  "date": "2025-06",
+  "question": "I ship my SaaS tomorrow and I'm stuck on pricing. It helps create and publish UGC 'hook + demo' videos promoting your product. Option 1 is a subscription with $19/mo to $99/mo tiers and credits that reset monthly; option 2 is a $99 one-time lifetime deal for early adopters with the same quota as the $19/mo plan. I worry an LTD attracts deal-hunters and kills future MRR, but subscription-only may slow early traction and feedback, and rendering and storage costs are low but not zero. Should I launch with a lifetime deal or a subscription?",
+  "source_id": "q04",
+  "mentor": "marc-louvion"
+ },
+ {
+  "id": "e04",
+  "bucket": "pricing",
+  "source_url": "https://news.ycombinator.com/item?id=44815918",
+  "date": "2025-08",
+  "question": "I built and released an Android app. People are downloading but not subscribing; there's no free trial, but there is a 30-day money-back guarantee. I have very little data because it's new and I can't market it efficiently yet. How do I know if it's too expensive, i.e., how many downloads without subscriptions is enough to conclude the price is the problem?",
+  "source_id": "q06",
+  "mentor": "anada-lakra"
+ },
+ {
+  "id": "e05",
+  "bucket": "paid-ua",
+  "source_url": "https://news.ycombinator.com/item?id=48681029",
+  "date": "2026-06",
+  "question": "I launched a B2C SaaS 8 days ago and I'm testing Google Search Ads on a $60 total budget; it's my first time using Google Ads. So far: 223 impressions, 9 clicks, 4% CTR, $1.93 CPC, $17.35 spent. The B2C SaaS averages I found are 2.09-3.49% CTR and $1.70-$3.80 CPC. What does this mean for my campaign, or is it still too early to conclude?",
+  "source_id": "q08",
+  "mentor": "max-crakanthorp"
+ },
+ {
+  "id": "e06",
+  "bucket": "paid-ua",
+  "source_url": "https://news.ycombinator.com/item?id=49013715",
+  "date": "2026-07",
+  "question": "I built a website in 20 hours that turns a user's selfie into AI photos for dating apps: 3 watermarked photos for free, then a pack of 25 photos for $9.99. I spent $202 on Google Ads: 123 clicks at 8.0% CTR and $1.64 per click, 37 people made free photos, and 2 purchased. Next I want to try Meta Ads and copy competitors' long-running creatives from the Meta Ads Library. Is that a good plan, and how do I achieve a good conversion rate on the website?",
+  "source_id": "q10",
+  "mentor": "marc-louvion"
+ },
+ {
+  "id": "e07",
+  "bucket": "paid-ua",
+  "source_url": "https://news.ycombinator.com/item?id=44529977",
+  "date": "2025-07",
+  "question": "We built a $20/month SaaS in a vertical where competitors make millions; we confirmed demand and made about $500, but that came from a single platform that has since shut down, so our website and app now get almost no traffic. I'm posting on LinkedIn and started a blog, but that could take 6-12 months. I can spend about $300/month on Google Ads, but it brings low-intent traffic and has never produced a subscriber for us, and creators on X quoted $3k-$10k per post while small YouTubers ask $200-$500 per mention. How do founders without a network or VC funding get traffic and distribution that leads to purchases?",
+  "source_id": "q12",
+  "mentor": "marc-louvion"
+ },
+ {
+  "id": "e08",
+  "bucket": "paid-ua",
+  "source_url": "https://news.ycombinator.com/item?id=43549082",
+  "date": "2025-04",
+  "question": "I run a free news summarization web app with no ads or other monetization, so I can't spend much on marketing. My small online ad placement got a 1.3% click-through rate and reasonable engagement based on time spent on the site, and people say they like the concept; competing services monetize with ads or subscriptions. Should I keep focusing on paid online ads or pivot to social media marketing using influencers to increase awareness?",
+  "source_id": "q13",
+  "mentor": "david-park"
+ },
+ {
+  "id": "e09",
+  "bucket": "organic-social",
+  "source_url": "https://news.ycombinator.com/item?id=50375196",
+  "date": "2026-11",
+  "question": "I'm marketing my website with Google Ads right now and the conversion is just okay; I'm not satisfied with it at all. I've also started creating content on my personal account (only 2 reels so far, each with 3,000+ views) because I think I should market myself first. Which platform should I focus on, and what type of content should I make?",
+  "source_id": "q15",
+  "mentor": "jack-hopkins"
+ },
+ {
+  "id": "e10",
+  "bucket": "organic-social",
+  "source_url": "https://news.ycombinator.com/item?id=44562247",
+  "date": "2025-07",
+  "question": "I'm the founder of a devtools startup and I've gone semi-viral twice on Reddit (about 2k-10k upvotes) by making funny content around our product in programmer-humor subreddits, with the goal of driving website traffic. But we saw almost no traffic spike around either post. Which content strategies have been shown to convert well on Reddit?",
+  "source_id": "q16",
+  "mentor": "nevo-david"
+ },
+ {
+  "id": "e11",
+  "bucket": "organic-social",
+  "source_url": "https://news.ycombinator.com/item?id=48906155",
+  "date": "2026-07",
+  "question": "I'm trying to decide between X and LinkedIn for promoting my work. On X it seems easy to go viral and get engagement if you're consistent (and pay for the plan and do hot takes), while on LinkedIn people often don't engage but then reach out when they have a problem. Which is working better for founders, and how should I approach each?",
+  "source_id": "q17",
+  "mentor": "rob-hallam"
+ },
+ {
+  "id": "e12",
+  "bucket": "organic-social",
+  "source_url": "https://news.ycombinator.com/item?id=43374619",
+  "date": "2025-03",
+  "question": "I'm an independent developer about to launch a project I'm excited about. I'll post it as a Show HN and maybe in a few subreddits, but I haven't had Facebook or any other social media for years and I don't maintain a blog. How should I use social media as an indie dev to reach more people, and should I start a blog?",
+  "source_id": "q18",
+  "mentor": "jack-friks"
+ },
+ {
+  "id": "e13",
+  "bucket": "aso-seo",
+  "source_url": "https://news.ycombinator.com/item?id=48840515",
+  "date": "2026-07",
+  "question": "I launched an anime database website a few months ago with many wiki pages for series and movies. At first we got around 20k impressions in under 2 weeks and most pages were indexed, but after a month Google started deindexing almost the whole site; we fixed the mistake and removed every wiki and thin page, leaving a few hundred pages. More than a month later Search Console still shows about 24,000 discovered pages and lists URLs that no longer exist as indexed, 'Validate fix' isn't helping, and there's no manual penalty. What is happening and how do we recover from it properly?",
+  "source_id": "q22",
+  "mentor": "ilias-ism"
+ },
+ {
+  "id": "e14",
+  "bucket": "aso-seo",
+  "source_url": "https://news.ycombinator.com/item?id=44132034",
+  "date": "2025-05",
+  "question": "I just launched a web app that turns user photos into Ghibli-style art, with some free credits to try it. I've started building backlinks, used Ahrefs to pick medium-difficulty keywords with 10K+ monthly searches, optimized the landing page title, meta description, header tags and keyword density, and published about six AI-assisted blog posts targeting long-tail keywords. It's been about a week since launch and traffic is still very low. What could I be doing better, and which other avenues should I explore?",
+  "source_id": "q23",
+  "mentor": "ilias-ism"
+ },
+ {
+  "id": "e15",
+  "bucket": "aso-seo",
+  "source_url": "https://news.ycombinator.com/item?id=45201637",
+  "date": "2025-09",
+  "question": "I run a small business in Canada, and when you search my brand name my own site doesn't show up on the first page; Facebook, Instagram and random sites that link to me outrank me. I've submitted my sitemap to Google Search Console, checked indexing, and built branded backlinks, but Google still ignores my homepage, so people looking for me end up on other platforms. Is Google punishing small or new sites, or do I need to approach brand SEO differently?",
+  "source_id": "q24",
+  "mentor": "ilias-ism"
+ },
+ {
+  "id": "e16",
+  "bucket": "launch",
+  "source_url": "https://news.ycombinator.com/item?id=45796954",
+  "date": "2025-11",
+  "question": "I'm a lifelong entrepreneur, but this is my first time going the indie hacker route, and the project is ready. I don't want to do PPC because I don't have the budget. I've been told to use Product Hunt and other directories, but every other directory looks scammy and Product Hunt seems intimidating. How should I approach this launch, what are the best practices for Product Hunt now, and are there any non-scammy directories?",
+  "source_id": "q26",
+  "mentor": "matt-epstein"
+ },
+ {
+  "id": "e17",
+  "bucket": "launch",
+  "source_url": "https://news.ycombinator.com/item?id=48329160",
+  "date": "2026-05",
+  "question": "I'm a solo indie dev and I launched my open-source project on Product Hunt today, and it's basically invisible. The top products are all VC-funded or backed by big teams with built-in audiences, and mine is stuck at the bottom with almost no traffic. Is this just how Product Hunt works now, and does an indie project have any realistic chance there without an existing following?",
+  "source_id": "q27",
+  "mentor": "nevo-david"
+ },
+ {
+  "id": "e18",
+  "bucket": "launch",
+  "source_url": "https://news.ycombinator.com/item?id=43716846",
+  "date": "2025-04",
+  "question": "We're 10 months into our first startup and launched our product last week; we've had 15+ sign-ups so far, and one user ran into bugs but is enjoying the product. My co-founder has been without a corporate job for a little over a year and is burning through savings. Assuming a 30% profit margin and a $15 subscription, we'd need over 4k paying customers to come close to a corporate salary. What growth should we expect after launch, and should we consider fundraising?",
+  "source_id": "q28",
+  "mentor": "tobi-lutke"
+ },
+ {
+  "id": "e19",
+  "bucket": "launch",
+  "source_url": "https://news.ycombinator.com/item?id=43704846",
+  "date": "2025-04",
+  "question": "A few months ago I launched a simple API that converts websites or raw HTML into high-quality PDFs using headless Chrome. I've written blog posts and docs, made a YouTube intro video, answered questions on Reddit and Quora, run Google Ads, built backlinks and directory listings, and posted from Facebook and X accounts, but the results are underwhelming: a few signups and free trials, very few conversions, and low traffic. How do I find my first 50-100 paying customers when organic and content marketing aren't taking off?",
+  "source_id": "q29",
+  "mentor": "jon-yongfook"
+ },
+ {
+  "id": "e20",
+  "bucket": "retention",
+  "source_url": "https://news.ycombinator.com/item?id=45733935",
+  "date": "2025-10",
+  "question": "I've built a habit-tracking app for 3 years: 35,238 installs, $86 MRR from 20 subscribers, 0.8% free-to-paid conversion, and retention of D1 4.2%, D7 1.1%, D30 0.9%. I've rebuilt onboarding 4 times and added AI coaching, gamification, a WearOS app, daily notifications and early wins in the first session, but D1 never moved; 9 power users love it (one said they'd cry if it disappeared), yet none of them pay, 30% of subscribers have zero activity, and cancellations are 43% 'don't use it enough' and 30% cost. I've tested $1-6/month with PPP. Is this a pricing, positioning or feature problem, or is the category unfixable? What am I blind to?",
+  "source_id": "q31",
+  "mentor": "luis-von-ahn"
+ },
+ {
+  "id": "e21",
+  "bucket": "retention",
+  "source_url": "https://news.ycombinator.com/item?id=42964862",
+  "date": "2025-02",
+  "question": "We're getting ready to launch our first self-serve onboarding flow for our B2B SaaS, so customers can get started without booking a demo. Should I put a Stripe credit-card wall with a 30-day trial up front, or let users try the product without a credit card and show warnings as day 30 approaches? My goal is to speed up how fast good-fit customers try the product and start paying for it.",
+  "source_id": "q33",
+  "mentor": "marc-louvion"
+ },
+ {
+  "id": "e22",
+  "bucket": "retention",
+  "source_url": "https://news.ycombinator.com/item?id=44932862",
+  "date": "2025-08",
+  "question": "A couple of days ago I discovered that one of our big clients left 3 months ago, and when I asked why, he said a competitor offered half the price. I found out far too late. How should we handle this, and what should we do differently to catch at-risk customers before they churn?",
+  "source_id": "q34",
+  "mentor": "dharmesh-shah"
+ },
+ {
+  "id": "e23",
+  "bucket": "platform",
+  "source_url": "https://news.ycombinator.com/item?id=48515589",
+  "date": "2026-06",
+  "question": "My first App Store submission was rejected as 'Spam' under the guideline about reusing source code or assets, repackaged templates, or similar apps across accounts. I built the app 100% from scratch, including all code, media assets, design and copywriting, and it's my only submission on my only account; the one dependency is AI model weights that run locally on device, which I suspect were flagged. Apple didn't reference any similar apps. How can I handle this so the app eventually gets approved?",
+  "source_id": "q36",
+  "mentor": "apple-reviewer"
+ },
+ {
+  "id": "e24",
+  "bucket": "platform",
+  "source_url": "https://news.ycombinator.com/item?id=47640956",
+  "date": "2026-04",
+  "question": "I'm a solo developer with a React Native app on Google Play and the App Store. The app is free, with premium features unlocked by a monthly subscription: the user taps 'subscribe', a Stripe payment link opens in the browser, and our backend registers the upgrade. Apple rejected it under guideline 3.1.1 and asked me to add In-App Purchase. Do I have to use Apple's In-App Purchase no matter what, or can I use a direct link to a Stripe checkout page, an in-app WebView, or some other approach?",
+  "source_id": "q37",
+  "mentor": "apple-reviewer"
+ },
+ {
+  "id": "e25",
+  "bucket": "platform",
+  "source_url": "https://news.ycombinator.com/item?id=42973924",
+  "date": "2025-02",
+  "question": "We have 10 learning apps that have been on the mobile stores for over 12 years, all on the same code base, making 7-figure revenue yearly. Google Play failed one app's update because we hadn't filled out the reasoning for READ_MEDIA_IMAGES and READ_MEDIA_VIDEO permissions, but we don't use or request those permissions, and all the other apps passed. We resubmitted stating we don't use them and were rejected again immediately; we force-removed a related permission, the permission reappeared, and we failed again, and we can't reach anyone at Google. How do we get out of this loop?",
+  "source_id": "q38",
+  "mentor": "guillermo-rauch"
+ },
+ {
+  "id": "e26",
+  "bucket": "validation",
+  "source_url": "https://news.ycombinator.com/item?id=49687256",
+  "date": "2026-09",
+  "question": "I built a website that analyzes a business's website for just $1, believing many business owners would use it at that price. I'm struggling to get visibility on Google, so I started paying for Google Ads with what I believe is a solid, optimized campaign, but a month has passed and it hasn't generated a single paying customer. Would you keep the site alive and keep improving and marketing it, or kill it, accept the idea isn't gaining traction, and move on?",
+  "source_id": "q39",
+  "mentor": "pieter-levels"
+ },
+ {
+  "id": "e27",
+  "bucket": "validation",
+  "source_url": "https://news.ycombinator.com/item?id=49118082",
+  "date": "2026-07",
+  "question": "For 8 years I've built dozens of apps and kept abandoning them; one local app for my country reached 3K users a week from organic and social marketing, until copycats with big marketing campaigns and famous promoters took my users down to almost zero. I've now launched a new app where creators can earn from every remix of their prompts, but it has API costs and I'm afraid of going live without a large marketing budget, so I'm considering an investment program for the first time. Is this just the same story repeating, and should I keep fighting for this app or give up?",
+  "source_id": "q40",
+  "mentor": "blake-anderson"
+ },
+ {
+  "id": "e28",
+  "bucket": "validation",
+  "source_url": "https://news.ycombinator.com/item?id=45891082",
+  "date": "2025-11",
+  "question": "I've spent 2.5 years on a side project: a text-based todo app with local sync and minute-level time analytics that I use every day. It's complete but hasn't been publicly launched, and I never considered monetization; the field is very competitive and I might remain its only user. I know I've already ignored 'build and validate early', so how should I decide what to do next with it?",
+  "source_id": "q43",
+  "mentor": "adam-lyttle"
+ },
+ {
+  "id": "e29",
+  "bucket": "b2b-saas",
+  "source_url": "https://news.ycombinator.com/item?id=46209487",
+  "date": "2025-12",
+  "question": "I'm a solo founder building an internal knowledge and HR automation engine (multi-connector document ingestion, vector search, workflow automation, policy generation). It's a complex B2B tool, so launching on Product Hunt doesn't apply, cold outreach to founders is mostly ignored, and most companies want something already proven before they try it. How do I get my first pilot users: long free trials, custom work, discounts, or just persistence?",
+  "source_id": "q45",
+  "mentor": "dharmesh-shah"
+ },
+ {
+  "id": "e30",
+  "bucket": "b2b-saas",
+  "source_url": "https://news.ycombinator.com/item?id=47023609",
+  "date": "2026-02",
+  "question": "I built an ERP/CRM for small manufacturers: financial reporting, lot tracking, production planning, shipping carrier integrations and the usual workflows, with zero AI. Customers really like it, but I have almost no sales experience, and every SaaS seems to market 'AI-powered insights'. Is 'no AI' actually a disadvantage when selling to manufacturers, how do I communicate the value of 'simple, fast, and your data is accessible', and should I add AI features just to check a marketing box?",
+  "source_id": "q48",
+  "mentor": "david-im"
+ }
+]
