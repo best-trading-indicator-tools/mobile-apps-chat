@@ -24,7 +24,20 @@ export default async function Blog() {
     <p className="text-sm font-semibold text-sauce">GimmeTheSauce / Blog</p>
     <h1 className="mt-4 max-w-3xl text-5xl font-semibold tracking-tight sm:text-7xl">Field notes for <span className="font-serif font-normal italic">makers.</span></h1>
     <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">Practical guides to finding customers, measuring what they do, and deciding what to build next.</p>
-    {topics.length > 0 && <nav aria-labelledby="problems-heading" className="mt-12 sm:mt-14">
+    <div className="mt-8 sm:mt-10">{months.map(month => <section key={month} aria-label={month} className="mb-12 border-t border-line">
+    <h2 className="py-4 text-sm font-semibold text-muted">{new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(month + '-01T00:00:00Z'))}</h2>
+    <div className="grid gap-x-7 gap-y-10 sm:grid-cols-2">
+      {posts.filter(post => post.date.startsWith(month)).map(post => <article key={post.slug} className="min-w-0">
+        <Link href={'/blog/' + post.slug} aria-labelledby={'title-' + post.slug} className="group block rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">
+          <BlogCover image={post.image} alt={post.imageAlt} card eager={post.slug === posts[0].slug} />
+          <div className="mt-4 flex flex-wrap items-center gap-x-3 text-xs leading-6"><span className="font-semibold text-sauce">{post.topic}</span><time className="text-muted" dateTime={post.date}>{displayArticleDate(post.date)}</time></div>
+          <h3 id={'title-' + post.slug} className="mt-1 text-2xl font-semibold leading-tight tracking-tight group-hover:underline sm:text-[1.75rem]">{post.title}</h3>
+        </Link>
+        <p className="mt-3 leading-7 text-muted">{post.summary}</p>
+      </article>)}
+    </div>
+  </section>)}</div>
+    {topics.length > 0 && <nav aria-labelledby="problems-heading" className="border-t border-line pt-10">
       <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
         <h2 id="problems-heading" className="text-2xl font-semibold tracking-tight">Start with a problem</h2>
         <p className="text-sm text-muted">{posts.length} worked guides, grouped by the decision you face</p>
@@ -45,18 +58,5 @@ export default async function Blog() {
         </Link>
       </li>)}</ul>
     </nav>}
-    <div className="mt-12 sm:mt-14">{months.map(month => <section key={month} aria-label={month} className="mb-12 border-t border-line">
-    <h2 className="py-4 text-sm font-semibold text-muted">{new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(month + '-01T00:00:00Z'))}</h2>
-    <div className="grid gap-x-7 gap-y-10 sm:grid-cols-2">
-      {posts.filter(post => post.date.startsWith(month)).map(post => <article key={post.slug} className="min-w-0">
-        <Link href={'/blog/' + post.slug} aria-labelledby={'title-' + post.slug} className="group block rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">
-          <BlogCover image={post.image} alt={post.imageAlt} card eager={post.slug === posts[0].slug} />
-          <div className="mt-4 flex flex-wrap items-center gap-x-3 text-xs leading-6"><span className="font-semibold text-sauce">{post.topic}</span><time className="text-muted" dateTime={post.date}>{displayArticleDate(post.date)}</time></div>
-          <h3 id={'title-' + post.slug} className="mt-1 text-2xl font-semibold leading-tight tracking-tight group-hover:underline sm:text-[1.75rem]">{post.title}</h3>
-        </Link>
-        <p className="mt-3 leading-7 text-muted">{post.summary}</p>
-      </article>)}
-    </div>
-  </section>)}</div>
   </main>;
 }
