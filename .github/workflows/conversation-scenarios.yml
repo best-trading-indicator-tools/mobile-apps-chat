@@ -6,10 +6,9 @@ on:
         description: Optional browser scenario name or substring (blank runs the full batch)
         type: string
         required: false
-  workflow_run:
-    workflows: ["Publish reviewed blog edition"]
-    types: [completed]
-    branches: [main]
+  # Once a day against production; a blog edition does not change chat behaviour.
+  schedule:
+    - cron: '29 4 * * *'
 permissions:
   contents: read
 concurrency:
@@ -17,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   offline:
-    if: (github.event_name != 'workflow_dispatch' || inputs.scenario == '') && github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    if: (github.event_name != 'workflow_dispatch' || inputs.scenario == '') && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -33,7 +32,7 @@ jobs:
       - name: Run the full offline suites
         run: npm run scenarios:check
   browsers:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     container: mcr.microsoft.com/playwright:v1.60.0-noble
     timeout-minutes: 12

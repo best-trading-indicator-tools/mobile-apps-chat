@@ -26,7 +26,7 @@ No query text, chat messages, user identifiers, keys, hashes, retrieval tokens, 
 
 Open **Actions → Knowledge health** in the private repository. Each run has a table in its **Summary** and a downloadable **knowledge-health** artifact containing `report.md` and `report.json`. Do not publish these artifacts or the repository link in the public app or skill.
 
-- Runs daily at **06:43 UTC** (07:43 Paris in winter, 08:43 in summer), after completed main-branch knowledge-index runs, and on manual dispatch. GitHub may delay scheduled jobs.
+- Runs daily at **06:43 UTC** (07:43 Paris in winter, 08:43 in summer) and on manual dispatch. It no longer runs after every knowledge-index update, to save Actions minutes; the daily run measures the day's changes. GitHub may delay scheduled jobs.
 - Measures index bytes, generated knowledge/persona source bytes, public catalog source bytes, passage/vector/mentor counts, index loading, fresh-process module loading, passage preparation, memory and search timings across the whole roster.
 - Exercises hybrid ranking, keyword selection, website context and both integration retrieval functions. Each mentor has three warmups and 20 measured iterations over up to three existing public benchmark scenarios. Integration timing includes both context and source lookup.
 - Uses stored vectors as synthetic queries. No embeddings, answer-model calls, source refreshes or network requests are made by the benchmark child. No AI credentials are provided. Normal GitHub Actions usage/storage may still count against the repository's existing allowance.

@@ -2,9 +2,19 @@ name: Check integrations, replies, voice calls and key security
 on:
   push:
     branches: [main]
+    # Documentation-only pushes run none of these checks' inputs.
+    paths-ignore:
+      - 'docs/**'
+      - 'README.md'
+      - 'AGENTS.md'
+      - 'CLAUDE.md'
   workflow_dispatch:
 permissions:
   contents: read
+# A newer push to main supersedes an older check; only the latest revision matters.
+concurrency:
+  group: integration-check-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   integration:
     runs-on: ubuntu-latest
@@ -14,18 +24,40 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '24'
-          cache: npm
-      - run: npm ci
+      # Restoring the installed tree is faster than reinstalling it on every push.
+      - name: Restore installed dependencies
+        id: modules
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: node_modules
+          key: integration-node-modules-v1-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
+      - if: steps.modules.outputs.cache-hit != 'true'
+        run: npm ci --no-audit --no-fund
         env:
           # Browser speech assets are bundled; these checks do not use CUDA.
           ONNXRUNTIME_NODE_INSTALL: skip
       - run: npm run founders
       - run: npm run blog:links
-      - run: node --conditions=react-server --import tsx --test tests/blog-navigation.test.ts tests/datafast-crawlers.test.ts
-      - name: Check publishing supersession and failure handling
-        run: node --import tsx --test tests/publishing.test.ts
-      - run: npm run integrations:check
-      - run: npm run security:check
-      - run: npm run replies:check
-      - run: npm run answers:check
-      - run: npm run voice:check
+      # Independent suites share the runner's cores instead of waiting on each other.
+      - name: Check integrations, security, replies, answers, voice, blog navigation and publishing
+        shell: bash
+        run: |
+          set -u
+          logs="$RUNNER_TEMP/checks"
+          mkdir -p "$logs"
+          declare -A pids
+          start() { local name=$1; shift; "$@" > "$logs/$name.log" 2>&1 & pids[$name]=$!; }
+          start blog-navigation node --conditions=react-server --import tsx --test tests/blog-navigation.test.ts tests/datafast-crawlers.test.ts
+          start publishing node --import tsx --test tests/publishing.test.ts
+          for check in integrations:check security:check replies:check answers:check voice:check; do
+            start "$check" npm run --silent "$check"
+          done
+          failed=()
+          for name in blog-navigation publishing integrations:check security:check replies:check answers:check voice:check; do
+            if wait "${pids[$name]}"; then result=passed; else result=failed; failed+=("$name"); fi
+            echo "::group::$name ($result)"
+            cat "$logs/$name.log"
+            echo "::endgroup::"
+          done
+          for name in "${failed[@]}"; do echo "::error::$name failed. Expand its log group above."; done
+          (( ${#failed[@]} == 0 ))
