@@ -23,6 +23,12 @@ function ToolIcon({ slug }: { slug: string }) {
       <rect x="8" y="8" width="24" height="24" rx="6" fill="#243d35" stroke="#77bda5" strokeWidth="1.5" />
       <path d="M14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5m24-12h5m-5 6h5m-5 6h5" stroke="#77bda5" strokeWidth="1.5" />
       <path d="m23 12-9 10h6l-3 6 10-11h-7l3-5Z" fill="#b2e9d5" />
+    </> : slug === 'influencer-profit' ? <>
+      <rect x="5" y="4" width="20" height="31" rx="5" fill="#243d35" stroke="#77bda5" strokeWidth="1.5" />
+      <circle cx="15" cy="14" r="4" fill="#b2e9d5" />
+      <path d="M8.5 27c.8-4.2 3.2-6.5 6.5-6.5s5.7 2.3 6.5 6.5" stroke="#b2e9d5" strokeWidth="1.5" strokeLinecap="round" />
+      <circle cx="28" cy="27" r="9" fill="#b2e9d5" stroke="#16231e" strokeWidth="2" />
+      <path d="M28 21.5v11m3-8.5c-.4-1.2-1.6-1.8-3-1.8-1.7 0-2.9.9-2.9 2.1 0 2.9 6 1.6 6 4.6 0 1.2-1.3 2.1-3.1 2.1-1.5 0-2.7-.7-3.1-1.9" stroke="#173c2f" strokeWidth="1.6" strokeLinecap="round" />
     </> : slug === 'subscription-pricing' ? <>
       <rect x="4" y="8" width="23" height="24" rx="4" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
       <path d="M4 15h23M11 5v6M21 5v6" stroke="#ffc09b" strokeWidth="1.5" strokeLinecap="round" />
