@@ -38,26 +38,11 @@ jobs:
           ONNXRUNTIME_NODE_INSTALL: skip
       - run: npm run founders
       - run: npm run blog:links
-      # Independent suites share the runner's cores instead of waiting on each other.
-      - name: Check integrations, security, replies, answers, voice, blog navigation and publishing
-        shell: bash
-        run: |
-          set -u
-          logs="$RUNNER_TEMP/checks"
-          mkdir -p "$logs"
-          declare -A pids
-          start() { local name=$1; shift; "$@" > "$logs/$name.log" 2>&1 & pids[$name]=$!; }
-          start blog-navigation node --conditions=react-server --import tsx --test tests/blog-navigation.test.ts tests/datafast-crawlers.test.ts
-          start publishing node --import tsx --test tests/publishing.test.ts
-          for check in integrations:check security:check replies:check answers:check voice:check; do
-            start "$check" npm run --silent "$check"
-          done
-          failed=()
-          for name in blog-navigation publishing integrations:check security:check replies:check answers:check voice:check; do
-            if wait "${pids[$name]}"; then result=passed; else result=failed; failed+=("$name"); fi
-            echo "::group::$name ($result)"
-            cat "$logs/$name.log"
-            echo "::endgroup::"
-          done
-          for name in "${failed[@]}"; do echo "::error::$name failed. Expand its log group above."; done
-          (( ${#failed[@]} == 0 ))
+      - run: node --conditions=react-server --import tsx --test tests/blog-navigation.test.ts tests/datafast-crawlers.test.ts
+      - name: Check publishing supersession and failure handling
+        run: node --import tsx --test tests/publishing.test.ts
+      - run: npm run integrations:check
+      - run: npm run security:check
+      - run: npm run replies:check
+      - run: npm run answers:check
+      - run: npm run voice:check
