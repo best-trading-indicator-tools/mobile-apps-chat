@@ -23,7 +23,7 @@ const HOME_FAQ = [
   },
   {
     question: "Can I use my existing AI subscription without an API key?",
-    answer: "Yes, if your plan includes a supported assistant. For ChatGPT, sign in to Codex on your computer. For Claude, sign in to Claude Code. Open Sauce Connect on your Mac, choose the assistant, click Connect and approve the pairing. Then open a mentor chat. Your plan’s usage limits apply.",
+    answer: "Yes, if your plan includes a supported assistant. Sign in to Codex for ChatGPT, or Claude Code for Claude, on your computer. Open gimmethesauce.com/connect, choose “Use your own AI” and pick your assistant. Run the command shown in Terminal and leave it open, then click Pair and approve the request in Terminal. Your plan’s usage limits apply.",
     link: { href: "/connect#computer", label: "Connect your assistant" },
   },
   {
@@ -57,8 +57,8 @@ const HOME_FAQ = [
     answer: "Choose “Share chat” to create a read-only link to the conversation through the last completed reply. Uploads and later messages stay private. You can revoke the link whenever you want.",
   },
   {
-    question: "Do I need the Mac app to use Sauce?",
-    answer: "No. You can chat in your browser. The Mac app pairs Sauce with an assistant running on your computer. If you prefer working inside your own AI app, you can also bring Sauce’s mentor research into it with the MCP connector or the Agent Skill.",
+    question: "Do I need to install anything to use Sauce?",
+    answer: "No. You can chat in your browser. To use the assistant on your computer instead, run the one-line connector command from the connection page. It needs Node.js 22 or later. If you prefer working inside your own AI app, you can also bring Sauce’s mentor research into it with the MCP connector or the Agent Skill.",
     link: { href: "/connect", label: "See the connection options" },
   },
 ];

@@ -85,7 +85,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
   }
   return <section className="rounded-2xl border border-line-strong bg-panel p-4 sm:p-5" aria-label="Computer connection">
     <h3 className="text-lg font-semibold text-text">Pair your computer</h3>
-    {working && device && <p role="status" className="mt-2 text-xs text-muted">Connecting your Mac app…</p>}
+    {working && device && <p role="status" className="mt-2 text-xs text-muted">Connecting your computer…</p>}
     {settings.pendingDisconnect && <div className="mt-3 text-sm">
       <p role="status">Disconnect pending. This browser has stopped using that pairing.</p>
       <button type="button" disabled={revoking} onClick={() => void disconnect()} className="mt-2 text-sauce underline">{revoking ? 'Disconnecting…' : 'Retry disconnect'}</button>
