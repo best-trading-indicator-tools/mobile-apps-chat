@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/",
+  "sourceTitle": "Best mobile ad networks in 2026: The AppsFlyer Performance Index",
+  "author": "Shani Rosenfelder (AppsFlyer)",
+  "authorNote": "Visible byline and the primary schema.org Article block name Shani Rosenfelder. A secondary BlogPosting metadata block names Nimfa Vivas; the visible byline is used.",
+  "publicationDate": "2026-11-09",
+  "checkedAt": "2026-11-10",
+  "dataPeriod": "2025-04-01 to 2026-06-30",
+  "reviewScope": "Complete article text read, including methodology, four ranking tables, takeaways and five FAQ answers. The four inline ranking images were downloaded at their 1200 px originals and visually inspected. The linked full Performance Index report, related AppsFlyer posts and the page's promotional blocks were not reviewed as evidence.",
+  "excluded": "Hero/feature image, Open Graph thumbnails, related-post thumbnails, author photo, logos and the demo/sign-up banner: decorative or promotional, no decision evidence.",
+  "discovery": "Grok in Chrome was not reachable from this cloud session; further AppsFlyer leads came from web search and the article's own links and remain unreviewed.",
+  "limits": "Global ranks for AppsFlyer-measured apps, not all advertisers; not independently audited. The 2026 power rank combines install volume with quarter-over-quarter ad-spend change and is not comparable with earlier retention-based editions. No ROAS, payer cost, retention, genre, category or country values are shown. Causal explanations in the article are AppsFlyer's or AppLovin's interpretations.",
+  "comparison": {
+    "verdict": "No direct conflict found in the material checked.",
+    "complementary": [
+      "Wave product case (Josh Mohrer): after Meta deteriorated, Wave relied on Apple Search Ads on iOS and Google Ads on Android (content/research/product-cases.json, wave-channel-decay, https://mixergy.com/interviews/the-7-million-vibe-coded-app/), consistent with AppsFlyer's #1 non-gaming ranks.",
+      "App Mafia lesson 4.3.7 Apple Search Ads (marketing-knowledge appmafia-4-3-7-apple-search-ads) explains the search-intent mechanism AppsFlyer cites."
+    ],
+    "contextDependent": [
+      "Adapty State of Meta Ads 2026 (adapty-meta-ads persona) measures payer cost and D7 ROAS for Meta in subscription apps; AppsFlyer ranks networks by install volume and ad-spend change. A high AppsFlyer rank for Meta is not a payer-economics benchmark, and Adapty's figures do not rank other networks."
+    ],
+    "nextStep": "Before moving budget to a higher-ranked network, run a bounded test for one platform-and-genre slice: fixed budget and period, primary metric cost per payer or cohort revenue at a matched maturity, guardrails refunds, retention and fraud, plus a geo or holdout incrementality check. A network that ranks well but loses on matched payer cost should not be scaled on rank alone."
+  },
+  "assets": [
+    {
+      "visualId": "appsflyer-pi-2026-ios-gaming",
+      "sourceId": "appsflyer-pi-2026-ios-gaming",
+      "sourceImageUrl": "https://www.appsflyer.com/wp-content/uploads/2026/11/55729.-Blog_inline-3.jpg",
+      "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-ios-gaming-applovin-leads-by-a-wide-margin",
+      "path": "public/research/appsflyer-performance-index-2026/ios-gaming.webp",
+      "width": 1200,
+      "height": 920,
+      "originalSha256": "bac3b96b131d5827eb73ca17e51356790735974ddfe3b603f5b9d262e1beccba",
+      "savedSha256": "b6f67d46a4dc9ecc40ce22cf30e14bf12d660015c3789b0fe4f7bb74fcabc958",
+      "decodedPixelsSha256": "edc10a4cf4301ece5d79f5dc35abadb879a9981d68c9d8704f13231f86353204",
+      "transformation": "Publisher's full-size 1200 px JPEG losslessly encoded to WebP with sharp. Decoded pixels verified identical to the decoded JPEG. No crop, content edit, resize or AI cleanup. No presenter panel present.",
+      "review": "Saved image visually inspected: rank numbers, network logos and names complete and legible. All 13 cards read: ranks 1-13 match the article's iOS gaming power-rank table."
+    },
+    {
+      "visualId": "appsflyer-pi-2026-android-gaming",
+      "sourceId": "appsflyer-pi-2026-android-gaming",
+      "sourceImageUrl": "https://www.appsflyer.com/wp-content/uploads/2026/11/55729.-Blog_inline-1.jpg",
+      "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-gaming-google-ads-holds-the-top-spot-as-xiaomi-climbs",
+      "path": "public/research/appsflyer-performance-index-2026/android-gaming.webp",
+      "width": 1200,
+      "height": 920,
+      "originalSha256": "40834fd956b206a2a27b1a4133d537a18a24dad38db6e48277f1e2612f916c1b",
+      "savedSha256": "13825cd7d24693e4f2db7fdbcb6e2e949c12a0e57850180d36953bfdcc814f93",
+      "decodedPixelsSha256": "df0aec2ebbf4d277871cd591e33e5042e97a7ada0c23dac4effd7303effd73a8",
+      "transformation": "Publisher's full-size 1200 px JPEG losslessly encoded to WebP with sharp. Decoded pixels verified identical to the decoded JPEG. No crop, content edit, resize or AI cleanup. No presenter panel present.",
+      "review": "Saved image visually inspected: rank numbers, network logos and names complete and legible. 16 cards read: ranks 1-16 match the article table, which also lists ranks 17-20 (Mistplay, InboxDollars, YSO Network, Tapjoy) not shown in the image."
+    },
+    {
+      "visualId": "appsflyer-pi-2026-ios-non-gaming",
+      "sourceId": "appsflyer-pi-2026-ios-non-gaming",
+      "sourceImageUrl": "https://www.appsflyer.com/wp-content/uploads/2026/11/55729.-Blog_inline-4.jpg",
+      "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-ios-non-gaming-apple-ads-leads-meta-follows",
+      "path": "public/research/appsflyer-performance-index-2026/ios-non-gaming.webp",
+      "width": 1200,
+      "height": 690,
+      "originalSha256": "77e72b6117d9a660d79617e057e3f8d6e0803c2ef19402ec998c426b88f45a62",
+      "savedSha256": "934d052c893a0a195da8ff17af831dd7cfb91011cf414fd490a0e7d248d37a80",
+      "decodedPixelsSha256": "12913c4f10ba3e4fa56898ee6f9df3ca394bd9b200185c384d2333e66dd17045",
+      "transformation": "Publisher's full-size 1200 px JPEG losslessly encoded to WebP with sharp. Decoded pixels verified identical to the decoded JPEG. No crop, content edit, resize or AI cleanup. No presenter panel present.",
+      "review": "Saved image visually inspected: rank numbers, network logos and names complete and legible. All 11 cards read: ranks 1-11 match the article's iOS non-gaming power-rank table."
+    },
+    {
+      "visualId": "appsflyer-pi-2026-android-non-gaming",
+      "sourceId": "appsflyer-pi-2026-android-non-gaming",
+      "sourceImageUrl": "https://www.appsflyer.com/wp-content/uploads/2026/11/55729.-Blog_inline-2.jpg",
+      "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-non-gaming-google-and-meta-lead-with-dt-and-vivo-in-the-top-5",
+      "path": "public/research/appsflyer-performance-index-2026/android-non-gaming.webp",
+      "width": 1200,
+      "height": 945,
+      "originalSha256": "c8921758ee0a63df5f1b7dc0eff5da8516199419c8541ad397ab62cc106dd1a3",
+      "savedSha256": "7085e9a71403d6d8f0a5876e64f2a60b932412233fab379b03f20892763787dc",
+      "decodedPixelsSha256": "f813da0506b306867574d77714a9cad7a29c1998f411af7184b7bdd6e2fb9c17",
+      "transformation": "Publisher's full-size 1200 px JPEG losslessly encoded to WebP with sharp. Decoded pixels verified identical to the decoded JPEG. No crop, content edit, resize or AI cleanup. No presenter panel present.",
+      "review": "Saved image visually inspected: rank numbers, network logos and names complete and legible. All 16 cards read: ranks 1-16 match the article's Android non-gaming power-rank table."
+    }
+  ]
+}

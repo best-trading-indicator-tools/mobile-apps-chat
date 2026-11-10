@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-10",
-  "count": 162,
+  "count": 166,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -7902,6 +7902,300 @@
           ],
           "decision": "Design shareable social moments and measure shares per active user, not only reach.",
           "credit": "AppMagic 10-Years Anniversary Report · 2016–2026 · page 64"
+        }
+      ]
+    },
+    {
+      "author": "Shani Rosenfelder (AppsFlyer)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-09",
+      "checkedAt": "2026-11-10",
+      "id": "appsflyer-pi-2026-ios-gaming",
+      "title": "AppsFlyer Performance Index 2026: global iOS gaming ad network power ranks",
+      "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-ios-gaming-applovin-leads-by-a-wide-margin",
+      "topics": [
+        "ad networks",
+        "mobile ad networks",
+        "media sources",
+        "user acquisition",
+        "paid acquisition",
+        "AppsFlyer",
+        "Performance Index",
+        "iOS gaming",
+        "power rank",
+        "volume rank"
+      ],
+      "activationTopics": [
+        "appsflyer",
+        "applovin",
+        "mintegral"
+      ],
+      "activationPhrases": [
+        "ad network",
+        "ad networks",
+        "best ad network",
+        "which ad network",
+        "media sources",
+        "performance index",
+        "mobile ad networks",
+        "ios game",
+        "ios games",
+        "ios gaming",
+        "mobile game ads",
+        "game ad network"
+      ],
+      "coverage": "Complete article text read and the inline ranking image visually inspected on November 10, 2026. The 1200 px publisher image was saved as lossless WebP, decoded pixel-identical; no crop, edit or AI cleanup. The full Performance Index report was not reviewed. See appsflyer-performance-index-2026-provenance.json.",
+      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global iOS gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| AppLovin | 1 | 1 |\n| Unity Ads | 2 | 5 |\n| Mintegral | 3 | 2 |\n| Apple Ads | 4 | 4 |\n| Meta Ads | 5 | 3 |\n| Moloco | 6 | 8 |\n| TikTok for Business | 7 | 6 |\n| Google Ads | 8 | 7 |\n| Almedia | 9 | 10 |\n| Tapjoy | 10 | 12 |\n| Adjoe | 11 | 11 |\n| Liftoff | 12 | 9 |\n| Snapchat | 13 | 13 |\n\nAppLovin's power score is 82% above #2 Unity Ads and its volume score 70% above #2 Mintegral; it overtook Apple Ads in volume. The article cites AppLovin's Q1 2026 earnings call crediting AXON 2.0, which uses contextual signals instead of IDFA (AppLovin's own claim). AppsFlyer calls ironSource demand consolidation the likely factor in Unity's rise (interpretation). Apple Ads fell three volume places. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited.",
+      "application": "Sauce synthesis: Use the matching platform-and-genre rank to shortlist one or two networks to test, then decide on your own cohort payer cost, revenue at a matched maturity and an incrementality or holdout check. Do not move budget on rank alone.",
+      "limits": "Global AppsFlyer Performance Index 2026 ranks for AppsFlyer-measured apps, April 2025-June 2026 (57 media sources, 27.2 billion installs, nearly 25,000 apps); not independently audited. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. The 2026 power rank combines install volume with quarter-over-quarter ad-spend change, an advertiser-behaviour proxy, and is not comparable with earlier retention-based editions. No genre, country or category slice is shown. 13 ranked sources; AppLovin's power score is 82% above #2.",
+      "visuals": [
+        {
+          "id": "appsflyer-pi-2026-ios-gaming",
+          "title": "AppsFlyer Performance Index 2026: global iOS gaming ad network power ranks",
+          "url": "https://gimmethesauce.com/research/appsflyer-performance-index-2026/ios-gaming.webp",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-ios-gaming-applovin-leads-by-a-wide-margin",
+          "basis": "observed",
+          "topics": [
+            "AppsFlyer",
+            "Performance Index 2026",
+            "ad networks",
+            "media sources",
+            "iOS gaming",
+            "power rank",
+            "user acquisition"
+          ],
+          "caption": "AppsFlyer Performance Index 2026, global iOS gaming power ranks: AppLovin first, Unity Ads second, Mintegral third. 13 ranked sources; AppLovin's power score is 82% above #2. Ranks, not ROAS or payer cost; the 2026 quality signal is quarter-over-quarter ad-spend change.",
+          "credit": "AppsFlyer Performance Index 2026 · April 2025–June 2026 · global iOS gaming",
+          "publisher": "AppsFlyer",
+          "stage": "acquisition",
+          "kind": "comparison",
+          "metrics": [
+            "installs",
+            "ad spend"
+          ],
+          "decision": "Shortlist which ad networks to test for this platform and genre, then judge them on your own payer economics."
+        }
+      ]
+    },
+    {
+      "author": "Shani Rosenfelder (AppsFlyer)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-09",
+      "checkedAt": "2026-11-10",
+      "id": "appsflyer-pi-2026-android-gaming",
+      "title": "AppsFlyer Performance Index 2026: global Android gaming ad network power ranks",
+      "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-gaming-google-ads-holds-the-top-spot-as-xiaomi-climbs",
+      "topics": [
+        "ad networks",
+        "mobile ad networks",
+        "media sources",
+        "user acquisition",
+        "paid acquisition",
+        "AppsFlyer",
+        "Performance Index",
+        "Android gaming",
+        "power rank",
+        "volume rank"
+      ],
+      "activationTopics": [
+        "appsflyer",
+        "xiaomi",
+        "oem",
+        "vivo",
+        "oppo",
+        "transsion",
+        "bigo"
+      ],
+      "activationPhrases": [
+        "ad network",
+        "ad networks",
+        "best ad network",
+        "which ad network",
+        "media sources",
+        "performance index",
+        "mobile ad networks",
+        "android game",
+        "android games",
+        "android gaming",
+        "oem ad network",
+        "oem ad networks"
+      ],
+      "coverage": "Complete article text read and the inline ranking image visually inspected on November 10, 2026. The 1200 px publisher image was saved as lossless WebP, decoded pixel-identical; no crop, edit or AI cleanup. The full Performance Index report was not reviewed. See appsflyer-performance-index-2026-provenance.json.",
+      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global Android gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| Google Ads | 1 | 1 |\n| AppLovin | 2 | 3 |\n| Meta Ads | 3 | 5 |\n| Mintegral | 4 | 2 |\n| Xiaomi | 5 | 8 |\n| Unity Ads | 6 | 4 |\n| BIGO Ads | 7 | 15 |\n| Vivo | 8 | 14 |\n| TikTok for Business | 9 | 6 |\n| Transsion | 10 | 13 |\n| OPPO | 11 | 9 |\n| Moloco | 12 | 10 |\n| Liftoff | 13 | 19 |\n| Almedia | 14 | 20 |\n| DT | 15 | 7 |\n| Adjoe | 16 | 12 |\n| Mistplay | 17 | 18 |\n| InboxDollars | 18 | 23 |\n| YSO Network | 19 | 17 |\n| Tapjoy | 20 | 16 |\n\nGoogle Ads' power score is more than double the #2 network's. Xiaomi rose six volume places, the largest gain in the top tier; OPPO and Vivo also rose in volume. AppsFlyer reads this as OEM ad networks gaining traction among games (interpretation, not a measured return). Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited.",
+      "application": "Sauce synthesis: Use the matching platform-and-genre rank to shortlist one or two networks to test, then decide on your own cohort payer cost, revenue at a matched maturity and an incrementality or holdout check. Do not move budget on rank alone.",
+      "limits": "Global AppsFlyer Performance Index 2026 ranks for AppsFlyer-measured apps, April 2025-June 2026 (57 media sources, 27.2 billion installs, nearly 25,000 apps); not independently audited. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. The 2026 power rank combines install volume with quarter-over-quarter ad-spend change, an advertiser-behaviour proxy, and is not comparable with earlier retention-based editions. No genre, country or category slice is shown. The image shows the top 16 power ranks of the 20 in the article table; Google Ads' power score is more than double #2.",
+      "visuals": [
+        {
+          "id": "appsflyer-pi-2026-android-gaming",
+          "title": "AppsFlyer Performance Index 2026: global Android gaming ad network power ranks",
+          "url": "https://gimmethesauce.com/research/appsflyer-performance-index-2026/android-gaming.webp",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-gaming-google-ads-holds-the-top-spot-as-xiaomi-climbs",
+          "basis": "observed",
+          "topics": [
+            "AppsFlyer",
+            "Performance Index 2026",
+            "ad networks",
+            "media sources",
+            "Android gaming",
+            "power rank",
+            "user acquisition"
+          ],
+          "caption": "AppsFlyer Performance Index 2026, global Android gaming power ranks: Google Ads first, AppLovin second, Meta Ads third; Xiaomi fifth. The image shows the top 16 power ranks of the 20 in the article table; Google Ads' power score is more than double #2. Ranks, not ROAS or payer cost; the 2026 quality signal is quarter-over-quarter ad-spend change.",
+          "credit": "AppsFlyer Performance Index 2026 · April 2025–June 2026 · global Android gaming",
+          "publisher": "AppsFlyer",
+          "stage": "acquisition",
+          "kind": "comparison",
+          "metrics": [
+            "installs",
+            "ad spend"
+          ],
+          "decision": "Shortlist which ad networks to test for this platform and genre, then judge them on your own payer economics."
+        }
+      ]
+    },
+    {
+      "author": "Shani Rosenfelder (AppsFlyer)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-09",
+      "checkedAt": "2026-11-10",
+      "id": "appsflyer-pi-2026-ios-non-gaming",
+      "title": "AppsFlyer Performance Index 2026: global iOS non-gaming ad network power ranks",
+      "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-ios-non-gaming-apple-ads-leads-meta-follows",
+      "topics": [
+        "ad networks",
+        "mobile ad networks",
+        "media sources",
+        "user acquisition",
+        "paid acquisition",
+        "AppsFlyer",
+        "Performance Index",
+        "iOS non-gaming",
+        "power rank",
+        "volume rank"
+      ],
+      "activationTopics": [
+        "appsflyer",
+        "applovin"
+      ],
+      "activationPhrases": [
+        "ad network",
+        "ad networks",
+        "best ad network",
+        "which ad network",
+        "media sources",
+        "performance index",
+        "mobile ad networks",
+        "ios non gaming",
+        "ios app ad network",
+        "after meta ads",
+        "besides meta",
+        "apple search ads"
+      ],
+      "coverage": "Complete article text read and the inline ranking image visually inspected on November 10, 2026. The 1200 px publisher image was saved as lossless WebP, decoded pixel-identical; no crop, edit or AI cleanup. The full Performance Index report was not reviewed. See appsflyer-performance-index-2026-provenance.json.",
+      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global iOS non-gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| Apple Ads | 1 | 1 |\n| Meta Ads | 2 | 2 |\n| Google Ads | 3 | 4 |\n| TikTok for Business | 4 | 3 |\n| Snapchat | 5 | 6 |\n| AppLovin | 6 | 5 |\n| Unity Ads | 7 | 10 |\n| Moloco | 8 | 7 |\n| Mintegral | 9 | 8 |\n| Yandex Direct | 10 | 11 |\n| Liftoff | 11 | 9 |\n\nAppsFlyer attributes Apple Ads' lead to search intent and high advertiser LTV in Finance, Shopping and Software (interpretation). Google Ads ranks far lower on iOS than on Android. AppLovin rose one volume place and now has a real non-gaming presence. No category, country or subscription-app slice is shown here. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited.",
+      "application": "Sauce synthesis: Use the matching platform-and-genre rank to shortlist one or two networks to test, then decide on your own cohort payer cost, revenue at a matched maturity and an incrementality or holdout check. Do not move budget on rank alone.",
+      "limits": "Global AppsFlyer Performance Index 2026 ranks for AppsFlyer-measured apps, April 2025-June 2026 (57 media sources, 27.2 billion installs, nearly 25,000 apps); not independently audited. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. The 2026 power rank combines install volume with quarter-over-quarter ad-spend change, an advertiser-behaviour proxy, and is not comparable with earlier retention-based editions. No genre, country or category slice is shown. 11 ranked sources; AppsFlyer attributes Apple Ads' lead to search intent (interpretation).",
+      "visuals": [
+        {
+          "id": "appsflyer-pi-2026-ios-non-gaming",
+          "title": "AppsFlyer Performance Index 2026: global iOS non-gaming ad network power ranks",
+          "url": "https://gimmethesauce.com/research/appsflyer-performance-index-2026/ios-non-gaming.webp",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-ios-non-gaming-apple-ads-leads-meta-follows",
+          "basis": "observed",
+          "topics": [
+            "AppsFlyer",
+            "Performance Index 2026",
+            "ad networks",
+            "media sources",
+            "iOS non-gaming",
+            "power rank",
+            "user acquisition"
+          ],
+          "caption": "AppsFlyer Performance Index 2026, global iOS non-gaming power ranks: Apple Ads first, Meta Ads second, Google Ads third. 11 ranked sources; AppsFlyer attributes Apple Ads' lead to search intent (interpretation). Ranks, not ROAS or payer cost; the 2026 quality signal is quarter-over-quarter ad-spend change.",
+          "credit": "AppsFlyer Performance Index 2026 · April 2025–June 2026 · global iOS non-gaming",
+          "publisher": "AppsFlyer",
+          "stage": "acquisition",
+          "kind": "comparison",
+          "metrics": [
+            "installs",
+            "ad spend"
+          ],
+          "decision": "Shortlist which ad networks to test for this platform and genre, then judge them on your own payer economics."
+        }
+      ]
+    },
+    {
+      "author": "Shani Rosenfelder (AppsFlyer)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-09",
+      "checkedAt": "2026-11-10",
+      "id": "appsflyer-pi-2026-android-non-gaming",
+      "title": "AppsFlyer Performance Index 2026: global Android non-gaming ad network power ranks",
+      "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-non-gaming-google-and-meta-lead-with-dt-and-vivo-in-the-top-5",
+      "topics": [
+        "ad networks",
+        "mobile ad networks",
+        "media sources",
+        "user acquisition",
+        "paid acquisition",
+        "AppsFlyer",
+        "Performance Index",
+        "Android non-gaming",
+        "power rank",
+        "volume rank"
+      ],
+      "activationTopics": [
+        "appsflyer",
+        "vivo",
+        "xiaomi"
+      ],
+      "activationPhrases": [
+        "ad network",
+        "ad networks",
+        "best ad network",
+        "which ad network",
+        "media sources",
+        "performance index",
+        "mobile ad networks",
+        "android non gaming",
+        "android app ad network",
+        "preload distribution",
+        "pre install"
+      ],
+      "coverage": "Complete article text read and the inline ranking image visually inspected on November 10, 2026. The 1200 px publisher image was saved as lossless WebP, decoded pixel-identical; no crop, edit or AI cleanup. The full Performance Index report was not reviewed. See appsflyer-performance-index-2026-provenance.json.",
+      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global Android non-gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| Google Ads | 1 | 1 |\n| Meta Ads | 2 | 2 |\n| TikTok for Business | 3 | 3 |\n| DT | 4 | 13 |\n| Vivo | 5 | 8 |\n| Google Marketing Platform (DV360 & CM360) | 6 | 14 |\n| AppLovin | 7 | 7 |\n| Xiaomi | 8 | 5 |\n| Mintegral | 9 | 4 |\n| Unity Ads | 10 | 15 |\n| OPPO | 11 | 6 |\n| Yandex Direct | 12 | 11 |\n| Liftoff | 13 | 10 |\n| Aura | 14 | 12 |\n| Moloco | 15 | 9 |\n| Snapchat | 16 | 16 |\n\nAppsFlyer explains DT's #4 power rank by carrier and OEM preloads rather than auction bidding, and says pre-install users tend to show solid retention, conversion and loyalty (no figures supplied). Vivo's #5 is driven largely by Finance in the Indian Subcontinent, so it may not transfer to other markets. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited.",
+      "application": "Sauce synthesis: Use the matching platform-and-genre rank to shortlist one or two networks to test, then decide on your own cohort payer cost, revenue at a matched maturity and an incrementality or holdout check. Do not move budget on rank alone.",
+      "limits": "Global AppsFlyer Performance Index 2026 ranks for AppsFlyer-measured apps, April 2025-June 2026 (57 media sources, 27.2 billion installs, nearly 25,000 apps); not independently audited. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. The 2026 power rank combines install volume with quarter-over-quarter ad-spend change, an advertiser-behaviour proxy, and is not comparable with earlier retention-based editions. No genre, country or category slice is shown. 16 ranked sources; DT's rank comes from carrier and OEM preloads, per AppsFlyer.",
+      "visuals": [
+        {
+          "id": "appsflyer-pi-2026-android-non-gaming",
+          "title": "AppsFlyer Performance Index 2026: global Android non-gaming ad network power ranks",
+          "url": "https://gimmethesauce.com/research/appsflyer-performance-index-2026/android-non-gaming.webp",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-non-gaming-google-and-meta-lead-with-dt-and-vivo-in-the-top-5",
+          "basis": "observed",
+          "topics": [
+            "AppsFlyer",
+            "Performance Index 2026",
+            "ad networks",
+            "media sources",
+            "Android non-gaming",
+            "power rank",
+            "user acquisition"
+          ],
+          "caption": "AppsFlyer Performance Index 2026, global Android non-gaming power ranks: Google Ads first, Meta Ads second, TikTok for Business third, DT fourth. 16 ranked sources; DT's rank comes from carrier and OEM preloads, per AppsFlyer. Ranks, not ROAS or payer cost; the 2026 quality signal is quarter-over-quarter ad-spend change.",
+          "credit": "AppsFlyer Performance Index 2026 · April 2025–June 2026 · global Android non-gaming",
+          "publisher": "AppsFlyer",
+          "stage": "acquisition",
+          "kind": "comparison",
+          "metrics": [
+            "installs",
+            "ad spend"
+          ],
+          "decision": "Shortlist which ad networks to test for this platform and genre, then judge them on your own payer economics."
         }
       ]
     },

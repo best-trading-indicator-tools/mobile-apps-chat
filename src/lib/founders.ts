@@ -8,7 +8,7 @@ export const REVENUE_PERIOD = "Revenue last 30 days";
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
-  specialty?: "paywalls" | "subscriptions" | "meta-ads" | "search" | "ugc" | "launch" | "youtube" | "app-review" | "x-growth";
+  specialty?: "paywalls" | "subscriptions" | "meta-ads" | "mobile-ua" | "search" | "ugc" | "launch" | "youtube" | "app-review" | "x-growth";
   name: string;
   handle?: string;
   profile?: { label: string; url: string };
@@ -37,11 +37,12 @@ export const RANKED: Founder[] = FOUNDERS.filter(f => f.kind !== "expert").sort(
 );
 
 // App Review first, then founders in recognition order. The SEO specialist and the
-// Adapty experts come last so Sauce does not read as an Adapty ad. Revenue rankings are separate.
+// company-report analysts come last so Sauce does not read as a vendor ad. Revenue rankings are separate.
 export const PERSONA_ROSTER: Founder[] = [
   ...FOUNDERS.filter(f => f.specialty === "app-review"),
-  ...FOUNDERS.filter(f => !["paywalls", "subscriptions", "meta-ads", "app-review", "search"].includes(f.specialty || "")).sort(compareRecognition),
+  ...FOUNDERS.filter(f => !["paywalls", "subscriptions", "meta-ads", "mobile-ua", "app-review", "search"].includes(f.specialty || "")).sort(compareRecognition),
   ...FOUNDERS.filter(f => f.specialty === "search"),
+  ...FOUNDERS.filter(f => f.specialty === "mobile-ua"),
   ...FOUNDERS.filter(f => isAdaptyExpert(f)),
 ];
 
@@ -51,6 +52,7 @@ export function personaExpertise(founder: Founder): string {
   if (founder.specialty === "paywalls") return "Paywalls · Pricing & A/B tests";
   if (founder.specialty === "subscriptions") return "Subscriptions · LTV & retention";
   if (founder.specialty === "meta-ads") return "Meta Ads · Creative, costs & ROAS";
+  if (founder.specialty === "mobile-ua") return "Mobile UA · Ad networks & rankings";
   if (founder.specialty === "ugc") return "UGC · Creator growth";
   if (founder.specialty === "youtube") return "YouTube · Channel strategy & community";
   if (founder.specialty === "launch") return "Launch videos · Storytelling";
@@ -70,11 +72,24 @@ export function isAdaptyExpert(founder: Founder): boolean {
   return isPaywallExpert(founder) || founder.specialty === "subscriptions" || founder.specialty === "meta-ads";
 }
 
+/** Analysts grounded in a company's published research, with no personal founder experience. */
+export function isReportAnalyst(founder: Founder): boolean {
+  return isAdaptyExpert(founder) || founder.specialty === "mobile-ua";
+}
+
+/** Disclaimer name for report analysts; null for founders and the App Review persona. */
+export function reportPublisher(founder: Founder): string | null {
+  if (isAdaptyExpert(founder)) return "Adapty";
+  if (founder.specialty === "mobile-ua") return "AppsFlyer";
+  return null;
+}
+
 export function personaSubtitle(founder: Founder): string {
   if (founder.specialty === "app-review") return "Independent AI reviewer · not affiliated with Apple";
   if (isPaywallExpert(founder)) return "AI analyst · State of Paywalls 2026";
   if (founder.specialty === "subscriptions") return "AI analyst · State of In-App Subscriptions 2026";
   if (founder.specialty === "meta-ads") return "AI analyst · Meta Ads benchmarks Q3 2026";
+  if (founder.specialty === "mobile-ua") return "AI analyst · AppsFlyer Performance Index 2026";
   if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
   if (founder.specialty === "ugc") return "AI persona · UGC & creator growth";
   if (founder.specialty === "youtube") return "AI persona · YouTube channel strategy";

@@ -20,7 +20,7 @@ import { useDossierPanel } from './use-dossier-panel';
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
-import { REVENUE_PERIOD, isAdaptyExpert, isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
+import { REVENUE_PERIOD, isAdaptyExpert, isPaywallExpert, isReportAnalyst, reportPublisher, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
 import { ReplyModePicker } from "./ReplyModePicker";
 import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { VideoPlayer } from './VideoPlayer';
@@ -841,7 +841,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
                     <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Connect your AI</button> ·{" "}
                   </>
                 )}
-                {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isAdaptyExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
+                {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : reportPublisher(founder) ? `Independent AI analyst · not affiliated with ${reportPublisher(founder)}` : `AI persona, not the real ${founder.name.split(" ")[0]}`}
               </p>
               {!callOpen && <SupportLink surface="chat" />}
             </div>
@@ -859,7 +859,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
 }
 
 function MentorRevenue({ founder }: { founder: Founder }) {
-  if (founder.specialty === "app-review" || isAdaptyExpert(founder)) return null;
+  if (founder.specialty === "app-review" || isReportAnalyst(founder)) return null;
   const revenue = founder.revenueLast30Days;
   const pill = "mt-3 inline-flex max-w-full flex-wrap items-center justify-center gap-x-2 rounded-full bg-panel hairline px-3 py-1 text-xs text-muted";
   if (!revenue) return <p className={pill}>{REVENUE_PERIOD} · Unavailable</p>;
@@ -1083,7 +1083,7 @@ function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void 
       )}
       <SourceLibrary key={founder.slug} founder={founder} />
       <p className="text-[11px] leading-relaxed text-dim">
-        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : isAdaptyExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
+        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : isAdaptyExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : founder.specialty === "mobile-ua" ? "Independent AI analyst based on AppsFlyer’s published research. Not an official AppsFlyer service or endorsement of any ad network." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
       </p>
     </div>
   );

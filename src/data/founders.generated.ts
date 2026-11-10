@@ -32500,6 +32500,218 @@ export const FOUNDERS: Founder[] = [
     ]
   },
   {
+    "slug": "appsflyer",
+    "kind": "expert",
+    "specialty": "mobile-ua",
+    "name": "AppsFlyer Mobile Marketing",
+    "profile": {
+      "label": "Read the Performance Index 2026 article",
+      "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/"
+    },
+    "headline": "Pick the ad networks to test next. Ranked by AppsFlyer data.",
+    "accent": "#5fd3a6",
+    "avatar": "/avatars/appsflyer.png",
+    "bio": "Choose which mobile ad networks to test next with the AppsFlyer Performance Index 2026: global power and volume ranks for 57 media sources by iOS, Android, gaming and non-gaming. Turn a ranking into a bounded test judged on your own payer cost, revenue and incrementality.",
+    "apps": [
+      {
+        "name": "AppsFlyer Performance Index 2026",
+        "note": "57 media sources · 27.2B installs · ~25,000 apps · Apr 2025–Jun 2026"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Not a founder persona; no revenue figure applies.",
+    "exit": null,
+    "tags": [
+      "Ad networks",
+      "Mobile UA",
+      "Attribution",
+      "Benchmarks",
+      "AppLovin",
+      "Apple Ads"
+    ],
+    "starters": [
+      "Which ad network should my iOS subscription app test after Meta?",
+      "Is AppLovin worth testing for a non-gaming app?",
+      "We're Android-only. Which networks rank highest for non-gaming apps?",
+      "Should I try OEM networks like Xiaomi or Vivo for my game?",
+      "Does a top Performance Index rank mean better ROAS?",
+      "Can I compare this year's AppsFlyer ranks with last year's?"
+    ],
+    "sources": [
+      {
+        "title": "Best mobile ad networks in 2026: The AppsFlyer Performance Index",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "appsflyer-pi-2026-method",
+        "title": "AppsFlyer Performance Index 2026: Methodology and market signal",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-what-are-the-best-mobile-ad-networks-in-2026",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "ad networks",
+          "media sources",
+          "performance index",
+          "methodology",
+          "power rank",
+          "volume rank",
+          "ad spend",
+          "user acquisition",
+          "benchmarks",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-pi-2026-ios-gaming",
+        "title": "AppsFlyer Performance Index 2026: iOS gaming ranks",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-ios-gaming-applovin-leads-by-a-wide-margin",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "ad networks",
+          "iOS",
+          "gaming",
+          "games",
+          "AppLovin",
+          "Unity Ads",
+          "Mintegral",
+          "Apple Ads",
+          "Meta Ads",
+          "Moloco",
+          "TikTok",
+          "power rank",
+          "volume rank",
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-pi-2026-android-gaming",
+        "title": "AppsFlyer Performance Index 2026: Android gaming ranks",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-gaming-google-ads-holds-the-top-spot-as-xiaomi-climbs",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "ad networks",
+          "Android",
+          "gaming",
+          "games",
+          "Google Ads",
+          "AppLovin",
+          "Mintegral",
+          "Xiaomi",
+          "OEM",
+          "Vivo",
+          "OPPO",
+          "Transsion",
+          "BIGO Ads",
+          "power rank",
+          "volume rank",
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-pi-2026-ios-non-gaming",
+        "title": "AppsFlyer Performance Index 2026: iOS non-gaming ranks",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-ios-non-gaming-apple-ads-leads-meta-follows",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "ad networks",
+          "iOS",
+          "non-gaming",
+          "subscription apps",
+          "Apple Ads",
+          "Apple Search Ads",
+          "Meta Ads",
+          "Google Ads",
+          "TikTok",
+          "Snapchat",
+          "AppLovin",
+          "power rank",
+          "volume rank",
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-pi-2026-android-non-gaming",
+        "title": "AppsFlyer Performance Index 2026: Android non-gaming ranks",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-non-gaming-google-and-meta-lead-with-dt-and-vivo-in-the-top-5",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "ad networks",
+          "Android",
+          "non-gaming",
+          "Google Ads",
+          "Meta Ads",
+          "TikTok",
+          "DT",
+          "Digital Turbine",
+          "preload",
+          "Vivo",
+          "Xiaomi",
+          "OEM",
+          "DV360",
+          "power rank",
+          "volume rank",
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-pi-2026-faq",
+        "title": "AppsFlyer Performance Index 2026: FAQ and comparability",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#faq-title",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "ad networks",
+          "best ad network",
+          "FAQ",
+          "comparison",
+          "year over year",
+          "methodology change",
+          "ads",
+          "pricing",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-performance-index-report",
+        "title": "AppsFlyer Performance Index (full report landing page)",
+        "url": "https://www.appsflyer.com/resources/reports/performance-index/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-11-10",
+        "topics": [
+          "performance index",
+          "ad networks",
+          "regional rankings",
+          "genre rankings",
+          "Creative Index"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "sean-cannell",
     "kind": "expert",
     "specialty": "youtube",

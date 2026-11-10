@@ -1,6 +1,6 @@
 # Shared founder visual library
 
-The shared catalog contains **144 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references and all 17 quantitative charts from Adapty State of Meta Ads 2026. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
+The shared catalog contains **166 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 and the four AppsFlyer Performance Index 2026 ranking charts. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
 
 - Knowledge and selection: `content/research/marketing-knowledge.json`, `src/lib/marketing-knowledge.ts`.
 - Browse: `/research/founder-visuals/index.html`; machine-readable copy: `catalog.json` beside it.
@@ -38,6 +38,10 @@ No scripts or instructions embedded in source pages or screenshots are executed.
 All 17 quantitative benchmark pages are saved as full 1920 × 1080 lossless WebP images. The collection includes monthly trends, audience age and gender, platform installs, view-through attribution, iOS-app economics, costs, placements, creative formats, hooks, frequency, optimization events, categories and countries. Covers, methodology text, section dividers and promotional pages stay out of the gallery; the persona retains the methodology.
 
 The visible credit is “Adapty State of Meta Ads 2026,” followed by Q3 2026 and the source page. The original PDF is titled “Meta Ads for subscription apps”; its text and logos are preserved unchanged. Canonical captions and the optional `credit` field reach both chat retrieval and host integrations, while the gallery renders the same credit. Attribution does not establish an official partnership or endorsement. Image hashes, visual reviews and page selection are recorded in `content/research/adapty-meta-ads-provenance.json`.
+
+## AppsFlyer Performance Index 2026
+
+The four inline ranking images from [Best mobile ad networks in 2026: The AppsFlyer Performance Index](https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/) (Shani Rosenfelder, AppsFlyer, November 9, 2026) are saved under `public/research/appsflyer-performance-index-2026/`: global power ranks for iOS gaming, Android gaming, iOS non-gaming and Android non-gaming. The publisher's 1200 px JPEGs were losslessly encoded to WebP with decoded pixels verified identical; no crop or cleanup. The Android gaming image shows the top 16 of the article's 20 ranks. The credit reads “AppsFlyer Performance Index 2026” with the data period and segment. Captions state that these are ranks, not ROAS or payer cost, and that the 2026 quality signal is quarter-over-quarter ad-spend change. Hashes, reviews and excluded decorative images are in `content/research/appsflyer-performance-index-2026-provenance.json`.
 
 ## Julia Pintar: UGC 101
 

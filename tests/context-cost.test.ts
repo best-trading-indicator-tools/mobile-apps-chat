@@ -46,7 +46,8 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   assert.ok(b.context.includes('2026-10-29T13:00:00Z'));
   // Includes the expanded canonical mentor directory; source-section budgets
   // are asserted separately above so roster growth cannot hide unbounded research.
-  assert.ok(a.persona.length < 40000);
+  // 41,000 leaves room for the November 10 AppsFlyer analyst directory line.
+  assert.ok(a.persona.length < 41000);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   assert.ok(a.persona.length + a.context.length + a.mode.length < 76000);

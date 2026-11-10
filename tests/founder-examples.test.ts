@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { PERSONA_ROSTER, getFounder, isAdaptyExpert } from '../src/lib/founders';
+import { PERSONA_ROSTER, getFounder, isReportAnalyst } from '../src/lib/founders';
 import { PERSONAS } from '../src/data/personas.generated';
 import { KNOWLEDGE } from '../src/data/knowledge.generated';
 import { personaPrompt, modePrompt } from '../src/lib/prompt';
@@ -13,7 +13,7 @@ const marker = 'RELEVANT EXPERIENCE FROM THIS PERSONA\'S OWN PRODUCTS';
 test('own-product guidance reaches every human persona but never invents founder experience for report or policy analysts', () => {
   for (const founder of PERSONA_ROSTER) {
     const prompt = personaPrompt(founder, PERSONAS[founder.slug]);
-    const independent = isAdaptyExpert(founder) || founder.specialty === 'app-review';
+    const independent = isReportAnalyst(founder) || founder.specialty === 'app-review';
     assert.equal(prompt.includes(marker), !independent, founder.slug);
     if (!independent) {
       const guidance = prompt.split(marker)[1];

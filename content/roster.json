@@ -544,6 +544,19 @@
     "avatar": "/avatars/adapty.svg"
   },
   {
+    "slug": "appsflyer",
+    "name": "AppsFlyer Mobile Marketing",
+    "kind": "expert",
+    "specialty": "mobile-ua",
+    "profile": {
+      "label": "Read the Performance Index 2026 article",
+      "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/"
+    },
+    "headline": "Pick the ad networks to test next. Ranked by AppsFlyer data.",
+    "accent": "#5fd3a6",
+    "avatar": "/avatars/appsflyer.png"
+  },
+  {
     "slug": "sean-cannell",
     "name": "Sean Cannell",
     "kind": "expert",

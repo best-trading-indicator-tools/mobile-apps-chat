@@ -4637,6 +4637,57 @@
       ]
     },
     {
+      "slug": "appsflyer",
+      "reviewedAt": "2026-11-10",
+      "reviewBasis": "Complete article text read on November 10, 2026, including all four ranking tables, takeaways and FAQ; the four inline ranking images were visually inspected and saved. The full Performance Index report was not reviewed. No raw-data audit, causal validation or generated-answer evaluation.",
+      "gaps": [
+        "Only one AppsFlyer source is reviewed: global ranks without genre, region, remarketing, Creative Index, payer cost, ROAS or retention values. The full Performance Index and AppsFlyer's 2026 State of Gaming, Subscriptions and App Monetization reports remain unreviewed.",
+        "The 2026 power rank uses quarter-over-quarter ad-spend change as its quality signal, an advertiser-behaviour proxy that is not comparable with earlier retention-based editions or with measured return."
+      ],
+      "decisions": [
+        {
+          "sourceId": "appsflyer-pi-2026-method",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-what-are-the-best-mobile-ad-networks-in-2026",
+          "sourceTitle": "Methodology and market signal",
+          "question": "AppLovin ranks #1 in the AppsFlyer Performance Index. Does a top power rank mean better ROAS for my app?",
+          "guidance": "Use a Performance Index rank to choose which networks to test, then judge each network on your own cohort payer cost, revenue and incrementality at comparable maturity.",
+          "answerBoundary": "The 2026 power rank combines install volume with quarter-over-quarter ad-spend change; it does not measure ROAS, retention or profit for any app."
+        },
+        {
+          "sourceId": "appsflyer-pi-2026-ios-non-gaming",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-ios-non-gaming-apple-ads-leads-meta-follows",
+          "sourceTitle": "iOS non-gaming ranks",
+          "question": "Our iOS non-gaming subscription app only runs Meta Ads. Which ad network should we test next: Apple Ads, Google Ads or TikTok?",
+          "guidance": "For an iOS non-gaming app already on Meta, test one higher-ranked alternative such as Apple Ads, Google Ads or TikTok for Business with a fixed budget, a payer-cost metric and a refund or retention guardrail.",
+          "answerBoundary": "These are global iOS non-gaming ranks with no category, country or subscription-app slice; they do not predict results for this app."
+        },
+        {
+          "sourceId": "appsflyer-pi-2026-android-gaming",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-gaming-google-ads-holds-the-top-spot-as-xiaomi-climbs",
+          "sourceTitle": "Android gaming ranks",
+          "question": "Should we test Xiaomi or other OEM ad networks like Vivo and OPPO for our Android game?",
+          "guidance": "Treat OEM networks such as Xiaomi, Vivo, OPPO and Transsion as candidates for an Android-only, market-specific test, checking where your players are and measuring retention and payer outcomes by source.",
+          "answerBoundary": "Xiaomi's six-place volume climb and AppsFlyer's OEM-traction reading describe install volume and spend movement, not player quality."
+        },
+        {
+          "sourceId": "appsflyer-pi-2026-faq",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#faq-title",
+          "sourceTitle": "FAQ and comparability",
+          "question": "Can I compare this year's AppsFlyer power rankings with last year's? One ad network dropped year over year and we're thinking of cutting it.",
+          "guidance": "Do not read a year-over-year power-rank change as a performance change; compare volume ranks across years and decide from your own source-level results.",
+          "answerBoundary": "AppsFlyer changed the 2026 quality signal from retention to ad-spend change, so 2026 power ranks are not comparable with earlier editions."
+        },
+        {
+          "sourceId": "appsflyer-pi-2026-android-non-gaming",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/#h-android-non-gaming-google-and-meta-lead-with-dt-and-vivo-in-the-top-5",
+          "sourceTitle": "Android non-gaming ranks",
+          "question": "DT ranks high for Android non-gaming apps. Should our finance app buy preload distribution through DT?",
+          "guidance": "Consider preload distribution such as DT only after checking device and carrier reach in your markets, then compare pre-install cohorts with auction-bought users on activation, retention and fraud checks.",
+          "answerBoundary": "AppsFlyer gives no figures for its claim that pre-install users retain and convert well, and Vivo's rank is driven largely by Finance in the Indian Subcontinent."
+        }
+      ]
+    },
+    {
       "slug": "sean-cannell",
       "reviewedAt": "2026-11-07",
       "reviewBasis": "Four solo YouTube sources. Selected original English captions from the community lesson, keynote and buyer-question lesson, plus the full goal-setting Short, its publisher attribution and sampled presenter frames.",
