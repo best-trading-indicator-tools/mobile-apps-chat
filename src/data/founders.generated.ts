@@ -32511,11 +32511,15 @@ export const FOUNDERS: Founder[] = [
     "headline": "Pick the ad networks to test next. Ranked by AppsFlyer data.",
     "accent": "#5fd3a6",
     "avatar": "/avatars/appsflyer.png",
-    "bio": "Choose which mobile ad networks to test next with the AppsFlyer Performance Index 2026: global power and volume ranks for 57 media sources by iOS, Android, gaming and non-gaming. Turn a ranking into a bounded test judged on your own payer cost, revenue and incrementality.",
+    "bio": "Choose which mobile ad networks to test and benchmark your game with AppsFlyer data: Performance Index 2026 ranks for 57 media sources, plus Q3 2026 gaming CPI, Day 1 and Day 7 retention and payer conversion by genre, country and platform. Turn a ranking or benchmark into a bounded test judged on your own payer cost and revenue.",
     "apps": [
       {
         "name": "AppsFlyer Performance Index 2026",
         "note": "57 media sources · 27.2B installs · ~25,000 apps · Apr 2025–Jun 2026"
+      },
+      {
+        "name": "AppsFlyer gaming benchmarks Q3 2026",
+        "note": "9 genres · CPI, D1/D7 retention, payers, UA spend by country"
       }
     ],
     "mrr": null,
@@ -32524,23 +32528,35 @@ export const FOUNDERS: Founder[] = [
     "tags": [
       "Ad networks",
       "Mobile UA",
+      "Game benchmarks",
+      "CPI",
+      "Retention",
       "Attribution",
-      "Benchmarks",
       "AppLovin",
       "Apple Ads"
     ],
     "starters": [
       "Which ad network should my iOS subscription app test after Meta?",
+      "What CPI should I expect for a Match game in the US on iOS?",
+      "Is 30% Day 1 retention good for a puzzle game's paid users?",
+      "Should we move budget to cheap Android installs in India?",
       "Is AppLovin worth testing for a non-gaming app?",
-      "We're Android-only. Which networks rank highest for non-gaming apps?",
-      "Should I try OEM networks like Xiaomi or Vivo for my game?",
-      "Does a top Performance Index rank mean better ROAS?",
-      "Can I compare this year's AppsFlyer ranks with last year's?"
+      "Does a top Performance Index rank mean better ROAS?"
     ],
     "sources": [
       {
         "title": "Best mobile ad networks in 2026: The AppsFlyer Performance Index",
         "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/",
+        "type": "article"
+      },
+      {
+        "title": "Gaming app market benchmarks for Q3 2026",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/",
+        "type": "article"
+      },
+      {
+        "title": "AppsFlyer Industry Benchmarks FAQ",
+        "url": "https://www.appsflyer.com/benchmarks/faq/",
         "type": "article"
       }
     ],
@@ -32695,18 +32711,285 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "appsflyer-gaming-q3-2026-overview",
+        "title": "AppsFlyer gaming benchmarks Q3 2026: scope and key findings",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "gaming",
+          "mobile games",
+          "benchmarks",
+          "Q3 2026",
+          "CPI",
+          "retention",
+          "payers",
+          "UA spend",
+          "genre",
+          "country"
+        ]
+      },
+      {
+        "id": "appsflyer-gaming-q3-2026-cpi",
+        "title": "AppsFlyer gaming benchmarks Q3 2026: CPI by genre, country and platform",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-cost-per-install-cpi",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "gaming",
+          "CPI",
+          "cost per install",
+          "iOS",
+          "Android",
+          "genre",
+          "country",
+          "Casino",
+          "Match",
+          "Puzzle",
+          "Hypercasual",
+          "RPG",
+          "Strategy",
+          "Simulation",
+          "Action",
+          "Sports",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-gaming-q3-2026-retention",
+        "title": "AppsFlyer gaming benchmarks Q3 2026: Day 1 and Day 7 retention of paid users",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-retention-rate-paid-media-cohort",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "gaming",
+          "retention",
+          "Day 1",
+          "Day 7",
+          "D1",
+          "D7",
+          "paid users",
+          "genre",
+          "country",
+          "iOS",
+          "Android",
+          "Japan",
+          "revenue"
+        ]
+      },
+      {
+        "id": "appsflyer-gaming-q3-2026-payers",
+        "title": "AppsFlyer gaming benchmarks Q3 2026: install-to-purchase conversion of paid users",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-install-to-purchase-conversion-rate-paid-media-cohort",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "gaming",
+          "payers",
+          "install to purchase",
+          "conversion rate",
+          "in-app purchase",
+          "IAP",
+          "monetization",
+          "genre",
+          "country",
+          "iOS",
+          "Android",
+          "Casino",
+          "RPG",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "appsflyer-gaming-q3-2026-spend-trend",
+        "title": "AppsFlyer gaming benchmarks Q3 2026: normalized UA spend trend by genre",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-ua-ad-spend-trend-by-platform",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "gaming",
+          "UA spend",
+          "ad spend trend",
+          "seasonality",
+          "quarterly",
+          "genre",
+          "Puzzle",
+          "Hypercasual",
+          "Action",
+          "Strategy",
+          "Simulation"
+        ]
+      },
+      {
+        "id": "appsflyer-gaming-q3-2026-country-share",
+        "title": "AppsFlyer gaming benchmarks Q3 2026: top countries by UA spend share per genre",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-top-countries-by-ua-ad-spend-share",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "gaming",
+          "UA spend",
+          "country",
+          "market",
+          "US",
+          "Japan",
+          "South Korea",
+          "geo",
+          "localization",
+          "genre"
+        ]
+      },
+      {
+        "id": "appsflyer-gaming-q3-2026-movers",
+        "title": "AppsFlyer gaming benchmarks Q3 2026: biggest country spend movers",
+        "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-market-shakers-amp-movers",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "gaming",
+          "UA spend",
+          "quarter over quarter",
+          "emerging markets",
+          "country",
+          "Morocco",
+          "India",
+          "Bangladesh",
+          "Pakistan",
+          "Vietnam",
+          "genre"
+        ]
+      },
+      {
+        "id": "appsflyer-benchmarks-methodology",
+        "title": "AppsFlyer benchmarks: methodology, outliers and media-type groups",
+        "url": "https://www.appsflyer.com/benchmarks/faq/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "topics": [
+          "benchmarks",
+          "methodology",
+          "outliers",
+          "cohort",
+          "media types",
+          "ad networks",
+          "DSPs",
+          "OEM",
+          "rewarded",
+          "Sensor Tower",
+          "sub-region",
+          "retention",
+          "ads"
+        ]
+      },
+      {
+        "id": "appsflyer-benchmarks-metric-definitions",
+        "title": "AppsFlyer benchmarks: metric definitions",
+        "url": "https://www.appsflyer.com/benchmarks/metric-definitions/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "topics": [
+          "metric definitions",
+          "CPI",
+          "IPM",
+          "retention",
+          "paying users",
+          "loyal paying users",
+          "DAU/MAU",
+          "fraud rate",
+          "SSOT",
+          "SKAN",
+          "remarketing",
+          "IAA revenue",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
         "id": "appsflyer-performance-index-report",
-        "title": "AppsFlyer Performance Index (full report landing page)",
+        "title": "AppsFlyer Performance Index 2026: report landing-page summary",
         "url": "https://www.appsflyer.com/resources/reports/performance-index/",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "verified",
         "checkedAt": "2026-11-10",
+        "publishedAt": "2026-10-28",
         "topics": [
           "performance index",
           "ad networks",
+          "remarketing",
+          "Meta Ads",
+          "Apple Ads",
+          "AppLovin",
+          "Google Ads",
+          "Creative Index",
           "regional rankings",
           "genre rankings",
-          "Creative Index"
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-state-of-gaming-2026",
+        "title": "AppsFlyer State of Gaming for Marketers 2026: report landing-page summary",
+        "url": "https://www.appsflyer.com/resources/reports/gaming-app-marketing/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-01-14",
+        "topics": [
+          "gaming",
+          "State of Gaming",
+          "UA budgets",
+          "AI",
+          "creative volume",
+          "Chinese games",
+          "hybrid monetization",
+          "IAP",
+          "IAA",
+          "2025",
+          "ai",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "appsflyer-state-of-subscriptions-2026",
+        "title": "AppsFlyer State of Subscriptions for Marketers 2026: report landing-page summary",
+        "url": "https://www.appsflyer.com/resources/reports/subscription-marketing/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-10",
+        "publishedAt": "2026-03-26",
+        "topics": [
+          "subscriptions",
+          "subscription apps",
+          "State of Subscriptions",
+          "Android",
+          "India",
+          "LATAM",
+          "Middle East",
+          "Short Drama",
+          "OTT",
+          "GenAI",
+          "trial",
+          "install to paid",
+          "UA spend",
+          "ai"
         ]
       }
     ]

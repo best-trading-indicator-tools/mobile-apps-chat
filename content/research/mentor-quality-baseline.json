@@ -4639,10 +4639,11 @@
     {
       "slug": "appsflyer",
       "reviewedAt": "2026-11-10",
-      "reviewBasis": "Complete article text read on November 10, 2026, including all four ranking tables, takeaways and FAQ; the four inline ranking images were visually inspected and saved. The full Performance Index report was not reviewed. No raw-data audit, causal validation or generated-answer evaluation.",
+      "reviewBasis": "Complete article text read on November 10, 2026, including all four ranking tables, takeaways and FAQ; the four inline ranking images were visually inspected and saved. The full Performance Index report was not reviewed. No raw-data audit, causal validation or generated-answer evaluation. Second pass November 10, 2026: full text and all six tables of the Q3 2026 gaming benchmarks post read; 44 per-genre Infogram charts rendered and inspected; benchmarks FAQ and metric definitions read; landing pages of the Performance Index, State of Gaming and State of Subscriptions reports read. The full reports and interactive benchmarks tool require a contact form and were not used.",
       "gaps": [
-        "Only one AppsFlyer source is reviewed: global ranks without genre, region, remarketing, Creative Index, payer cost, ROAS or retention values. The full Performance Index and AppsFlyer's 2026 State of Gaming, Subscriptions and App Monetization reports remain unreviewed.",
-        "The 2026 power rank uses quarter-over-quarter ad-spend change as its quality signal, an advertiser-behaviour proxy that is not comparable with earlier retention-based editions or with measured return."
+        "Gated and unread: the full Performance Index (genre, regional, remarketing, Creative Index), the full State of Gaming and State of Subscriptions reports and all non-gaming benchmark data; only landing-page summaries are filed. No payer cost, ROAS or subscription conversion figures are available from AppsFlyer here.",
+        "The 2026 power rank uses quarter-over-quarter ad-spend change as its quality signal, an advertiser-behaviour proxy that is not comparable with earlier retention-based editions or with measured return.",
+        "Q3 2026 gaming benchmarks are descriptive Q3 values for nine genres in selected countries; the published payer table includes Hypercasual rows that the text says are excluded, and per-app versus aggregated weighting for this post is not stated."
       ],
       "decisions": [
         {
@@ -4684,6 +4685,38 @@
           "question": "DT ranks high for Android non-gaming apps. Should our finance app buy preload distribution through DT?",
           "guidance": "Consider preload distribution such as DT only after checking device and carrier reach in your markets, then compare pre-install cohorts with auction-bought users on activation, retention and fraud checks.",
           "answerBoundary": "AppsFlyer gives no figures for its claim that pre-install users retain and convert well, and Vivo's rank is driven largely by Finance in the Indian Subcontinent."
+        },
+        {
+          "sourceId": "appsflyer-gaming-q3-2026-cpi",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-cost-per-install-cpi",
+          "sourceTitle": "CPI by genre, country and platform",
+          "question": "What CPI should we expect for our Match game in the US on iOS versus Android, by country?",
+          "guidance": "Quote the matching genre, country and platform CPI as a dated reference, then plan the budget on your own target cost per payer by combining CPI with that row's retention and 30-day payer share.",
+          "answerBoundary": "Q3 2026 CPIs are AppsFlyer descriptive values for apps meeting its thresholds, not a price you will pay or a forecast."
+        },
+        {
+          "sourceId": "appsflyer-gaming-q3-2026-retention",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-retention-rate-paid-media-cohort",
+          "sourceTitle": "Day 1 and Day 7 retention of paid users",
+          "question": "Our puzzle game's paid users have 30% Day 1 retention in the US on iOS. Is that good retention for the genre?",
+          "guidance": "Compare your Day 1 and Day 7 with the same genre, country and platform row, using paid-media cohorts and the same day definition, and check the D1-to-D7 drop as well as the level.",
+          "answerBoundary": "AppsFlyer retention counts app opens by paid users in Q3 2026; it is not revenue, and a gap from the benchmark does not by itself diagnose the cause."
+        },
+        {
+          "sourceId": "appsflyer-gaming-q3-2026-payers",
+          "sourceUrl": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-install-to-purchase-conversion-rate-paid-media-cohort",
+          "sourceTitle": "Install-to-purchase conversion of paid users",
+          "question": "Android installs in India are super cheap. Should we shift our game budget there if payers convert less?",
+          "guidance": "Judge a cheap market by retention and payer or ad revenue per install for the same genre and platform, then test it with a capped budget before shifting spend.",
+          "answerBoundary": "Emerging-market Android installs are the cheapest in the dataset, but those markets also show some of the steepest D1-to-D7 drops and the lowest payer shares."
+        },
+        {
+          "sourceId": "appsflyer-state-of-subscriptions-2026",
+          "sourceUrl": "https://www.appsflyer.com/resources/reports/subscription-marketing/",
+          "sourceTitle": "State of Subscriptions for Marketers 2026 landing page",
+          "question": "What install-to-paid rate does AppsFlyer's State of Subscriptions report give for subscription apps?",
+          "guidance": "Say that AppsFlyer's subscription benchmarks are not available in this pack, and use the user's own data or measured subscription benchmarks from another source instead.",
+          "answerBoundary": "Only the report's landing-page description was read; it gives sample size and themes, not trial, conversion or install-to-paid figures."
         }
       ]
     },

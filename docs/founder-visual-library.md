@@ -1,6 +1,6 @@
 # Shared founder visual library
 
-The shared catalog contains **166 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 and the four AppsFlyer Performance Index 2026 ranking charts. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
+The shared catalog contains **210 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 the four AppsFlyer Performance Index 2026 ranking charts and 44 AppsFlyer Q3 2026 gaming benchmark charts. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
 
 - Knowledge and selection: `content/research/marketing-knowledge.json`, `src/lib/marketing-knowledge.ts`.
 - Browse: `/research/founder-visuals/index.html`; machine-readable copy: `catalog.json` beside it.
@@ -42,6 +42,10 @@ The visible credit is “Adapty State of Meta Ads 2026,” followed by Q3 2026 a
 ## AppsFlyer Performance Index 2026
 
 The four inline ranking images from [Best mobile ad networks in 2026: The AppsFlyer Performance Index](https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/) (Shani Rosenfelder, AppsFlyer, November 9, 2026) are saved under `public/research/appsflyer-performance-index-2026/`: global power ranks for iOS gaming, Android gaming, iOS non-gaming and Android non-gaming. The publisher's 1200 px JPEGs were losslessly encoded to WebP with decoded pixels verified identical; no crop or cleanup. The Android gaming image shows the top 16 of the article's 20 ranks. The credit reads “AppsFlyer Performance Index 2026” with the data period and segment. Captions state that these are ranks, not ROAS or payer cost, and that the 2026 quality signal is quarter-over-quarter ad-spend change. Hashes, reviews and excluded decorative images are in `content/research/appsflyer-performance-index-2026-provenance.json`.
+
+## AppsFlyer gaming benchmarks Q3 2026
+
+44 per-genre charts from [Gaming app market benchmarks for Q3 2026](https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/) (Shani Rosenfelder, AppsFlyer, November 5, 2026) are saved under `public/research/appsflyer-gaming-q3-2026/`: CPI by country, iOS retention, Android retention and top-country UA spend share for nine genres, and install-to-purchase conversion for eight. The charts are the publisher's Infogram embeds, rendered headlessly at 1000 px CSS width and device scale 2 with each genre selected, then losslessly encoded to WebP (decoded pixels identical). No crop or cleanup; selectors, footnotes and the AppsFlyer credit stay in frame. The payer chart has no bar value labels, so exact values come from the article's table. Spend-trend and country-mover data are kept as tables only. These notes use `activationScope: 'mobile-games'`, so genre words such as Strategy, Action or Match do not pull them into non-game questions. Hashes, embed URLs and reviews are in `content/research/appsflyer-gaming-q3-2026-provenance.json`.
 
 ## Julia Pintar: UGC 101
 

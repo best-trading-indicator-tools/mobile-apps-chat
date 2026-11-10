@@ -9,6 +9,9 @@ import { personaContext } from '../src/lib/integrations/context';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { selectAnswerVisuals, searchVisualKnowledge, retrieveMarketingKnowledge } from '../src/lib/marketing-knowledge';
 import provenance from '../content/research/appsflyer-performance-index-2026-provenance.json';
+import gamingProvenance from '../content/research/appsflyer-gaming-q3-2026-provenance.json';
+import { KNOWLEDGE } from '../src/data/knowledge.generated';
+import { retrieveKnowledge } from '../src/lib/knowledge';
 
 const slug = 'appsflyer';
 const founder = getFounder(slug)!;
@@ -62,8 +65,37 @@ test('saved ranking charts are lossless publisher images with attribution and re
 });
 
 test('shared ranking notes stay out of unrelated questions', () => {
-  for (const question of ['How should I repair a broken streak in Duolingo?', 'Write a TikTok hook for my meditation app', 'How do I price my annual plan?']) {
+  for (const question of ['How should I repair a broken streak in Duolingo?', 'Write a TikTok hook for my meditation app', 'How do I price my annual plan?', 'What launch strategy should my SaaS use?', 'Which action should I take after a failed match on my dating app?']) {
     assert.ok(!retrieveMarketingKnowledge(question).some(n => n.id.startsWith('appsflyer-')), question);
     assert.ok(!selectAnswerVisuals({ focus: question, previous: '', app: '' }).some(v => v.id.startsWith('appsflyer-')), question);
   }
+});
+
+test('Q3 gaming benchmarks keep exact rows, the payer-table discrepancy and gated-report limits', () => {
+  const notes = KNOWLEDGE[slug];
+  const cpi = notes.find(n => n.id === 'appsflyer-gaming-q3-2026-cpi')!;
+  assert.match(cpi.summary, /\| Casino \| US \| \$24\.45 \| \$12\.68 \|/);
+  assert.match(notes.find(n => n.id === 'appsflyer-gaming-q3-2026-retention')!.summary, /\| RPG \| Japan \| 43\.92% \|/);
+  assert.match(notes.find(n => n.id === 'appsflyer-gaming-q3-2026-payers')!.summary, /Hypercasual is excluded.*treat Hypercasual payer values as unexplained/);
+  for (const id of ['appsflyer-state-of-gaming-2026', 'appsflyer-state-of-subscriptions-2026', 'appsflyer-performance-index-report'])
+    assert.match(notes.find(n => n.id === id)!.summary, /contact form and was not read|behind a contact form/);
+  const hits = retrieveKnowledge(notes, { focus: 'What CPI should we expect for our Match game in the US on iOS?', previous: '', app: '' });
+  assert.ok(hits.some(n => n.id === 'appsflyer-gaming-q3-2026-cpi'));
+  const prompt = buildChatPrompt(founder, [{ role: 'user', content: 'What install-to-paid rate does the AppsFlyer subscriptions report give?' }], 'normal', [slug], null);
+  assert.match(prompt.persona, /never invent their trial, conversion, install-to-paid or ranking figures/);
+});
+
+test('per-genre gaming charts are lossless renders that answer genre questions across mentors', async () => {
+  assert.equal(gamingProvenance.assets.length, 44);
+  for (const asset of gamingProvenance.assets) {
+    const bytes = readFileSync(new URL('../' + asset.path, import.meta.url));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const decoded = await sharp(bytes).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+    assert.equal(createHash('sha256').update(decoded.data).digest('hex'), asset.decodedPixelsSha256);
+  }
+  const visuals = selectAnswerVisuals({ focus: 'Show me CPI by country for a Casino mobile game on iOS and Android', previous: '', app: '' });
+  assert.ok(visuals.some(v => v.id === 'appsflyer-gaming-q3-cpi-casino'), JSON.stringify(visuals.map(v => v.id)));
+  const retention = searchVisualKnowledge({ query: 'Match game Day 1 Day 7 retention Android', publisher: 'AppsFlyer', limit: 10 });
+  assert.ok(retention.visuals.some(v => v.id === 'appsflyer-gaming-q3-retention-android-match'));
+  assert.ok(retrieveMarketingKnowledge('What is good Day 1 retention for a puzzle mobile game?').some(n => n.id === 'appsflyer-gaming-q3-2026-retention'));
 });

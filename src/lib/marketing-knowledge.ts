@@ -13,7 +13,7 @@ export type MarketingKnowledgeDocument = KnowledgeDocument & {
   activationTopics?: string[];
   activationPhrases?: string[];
   /** Restrict channel-specific research without assigning editorial priority. */
-  activationScope?: 'meta-ads';
+  activationScope?: 'meta-ads' | 'mobile-games';
   sourceSlides?: number[];
   /** Editorial preference within a channel, never a claim of stronger evidence. */
   recommendationPriority?: { scope: 'meta-ads'; level: 'high'; basis: string };
@@ -62,6 +62,16 @@ function isMetaAdsQuestion(question: string) {
 
 function hasMetaScope(document: MarketingKnowledgeDocument) {
   return (document.activationScope || document.recommendationPriority?.scope) === 'meta-ads';
+}
+
+// Genre names such as Strategy, Action or Match are ordinary words outside games.
+function isMobileGameQuestion(question: string) {
+  return /\b(?:games?|gaming|gamers?|players?|gameplay|hypercasual|hybrid ?casual|rpgs?|match[- ]?3|casino|slots?)\b/i.test(question);
+}
+
+function scopeAllows(document: MarketingKnowledgeDocument, question: string) {
+  if (hasMetaScope(document)) return isMetaAdsQuestion(question);
+  return document.activationScope !== 'mobile-games' || isMobileGameQuestion(question);
 }
 
 /** Browse the captured public history without a persona or a paid model call. */
@@ -128,7 +138,7 @@ function answerVisualScore(visual: MarketingVisual, question: string) {
 export function selectAnswerVisuals(query: KnowledgeQuery, usedUrls: string[] = []) {
   const question = resolvedKnowledgeQuery(query).focus;
   const metaAds = isMetaAdsQuestion(question);
-  return visualRows.filter(row => !hasMetaScope(row.document) || metaAds)
+  return visualRows.filter(row => hasMetaScope(row.document) ? metaAds : scopeAllows(row.document, question))
     .map(row => ({ ...row, score: answerVisualScore(row.visual, question) }))
     .filter(row => row.score > 0 && !usedUrls.includes(row.visual.url))
     .sort((a, b) => b.score - a.score || a.visual.id.localeCompare(b.visual.id)).slice(0, 2)
@@ -177,7 +187,7 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   // Narrow activation terms gate the source; full topic tags still rank it once relevant.
   const phraseText = ' ' + question.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + ' ';
   const eligible = documents.filter(document => hasMetaScope(document)
-    ? metaAds : matchesActiveTopic(document, active, phraseText) || (semanticScores.get(document.id) ?? 0) >= 0.38)
+    ? metaAds : scopeAllows(document, question) && (matchesActiveTopic(document, active, phraseText) || (semanticScores.get(document.id) ?? 0) >= 0.38))
     .filter(document => !searchMetadata || /\bseo\b|search engine|organic search|metadata/i.test(`${document.title} ${document.topics?.join(' ')}`))
     // Buying advertising is a different mechanism from serving ads in an app.
     .filter(document => !metaAds || /in[ -]app ads?|interstitial|rewarded ads?/i.test(question) || !/interstitial|hybrid monetization|ad revenue|rewarded ad/i.test(`${document.title} ${document.topics?.join(' ')}`))

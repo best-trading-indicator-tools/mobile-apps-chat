@@ -1,11 +1,15 @@
 {
   "name": "AppsFlyer Mobile Marketing",
   "headline": "Pick the ad networks to test next. Ranked by AppsFlyer data.",
-  "bio": "Choose which mobile ad networks to test next with the AppsFlyer Performance Index 2026: global power and volume ranks for 57 media sources by iOS, Android, gaming and non-gaming. Turn a ranking into a bounded test judged on your own payer cost, revenue and incrementality.",
+  "bio": "Choose which mobile ad networks to test and benchmark your game with AppsFlyer data: Performance Index 2026 ranks for 57 media sources, plus Q3 2026 gaming CPI, Day 1 and Day 7 retention and payer conversion by genre, country and platform. Turn a ranking or benchmark into a bounded test judged on your own payer cost and revenue.",
   "apps": [
     {
       "name": "AppsFlyer Performance Index 2026",
       "note": "57 media sources · 27.2B installs · ~25,000 apps · Apr 2025–Jun 2026"
+    },
+    {
+      "name": "AppsFlyer gaming benchmarks Q3 2026",
+      "note": "9 genres · CPI, D1/D7 retention, payers, UA spend by country"
     }
   ],
   "mrr": null,
@@ -14,23 +18,35 @@
   "tags": [
     "Ad networks",
     "Mobile UA",
+    "Game benchmarks",
+    "CPI",
+    "Retention",
     "Attribution",
-    "Benchmarks",
     "AppLovin",
     "Apple Ads"
   ],
   "starters": [
     "Which ad network should my iOS subscription app test after Meta?",
+    "What CPI should I expect for a Match game in the US on iOS?",
+    "Is 30% Day 1 retention good for a puzzle game's paid users?",
+    "Should we move budget to cheap Android installs in India?",
     "Is AppLovin worth testing for a non-gaming app?",
-    "We're Android-only. Which networks rank highest for non-gaming apps?",
-    "Should I try OEM networks like Xiaomi or Vivo for my game?",
-    "Does a top Performance Index rank mean better ROAS?",
-    "Can I compare this year's AppsFlyer ranks with last year's?"
+    "Does a top Performance Index rank mean better ROAS?"
   ],
   "sources": [
     {
       "title": "Best mobile ad networks in 2026: The AppsFlyer Performance Index",
       "url": "https://www.appsflyer.com/blog/measurement-analytics/best-mobile-ad-networks/",
+      "type": "article"
+    },
+    {
+      "title": "Gaming app market benchmarks for Q3 2026",
+      "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/",
+      "type": "article"
+    },
+    {
+      "title": "AppsFlyer Industry Benchmarks FAQ",
+      "url": "https://www.appsflyer.com/benchmarks/faq/",
       "type": "article"
     }
   ]
