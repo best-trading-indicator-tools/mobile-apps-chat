@@ -39,6 +39,8 @@ export function Workspace({
     apps = useAppProfiles(),
     params = useSearchParams(),
     router = useRouter();
+  // Returning from an email-change link: keep Account & sync open after AccountEmail clears the URL.
+  const [emailChangeReturn] = useState(() => params.has(EMAIL_CHANGE_PARAM));
   const slugs = useMemo(() => mentors.map(m => m.slug), [mentors]);
   const chatHistory = useChatHistory(slugs);
   const [productId, setProductId] = useState(params.get("product") || ""),
@@ -488,7 +490,7 @@ export function Workspace({
               <CheckInSettings key={"checkins-"+(account.user?.id || "guest")} account={account.user?.id || null} email={account.user?.email} product={product}/>
               <ReviewCalendarControls key={"cal-"+(account.user?.id || "guest")} account={account.user?.id || null} product={product}/>
               {account.user && <SyncedChats key={"chats-"+account.user.id} account={account.user.id} />}
-              <details className="ws-sync-panel" id="workspace-account" ref={accountPanel} open={params.has("signin") || params.has(EMAIL_CHANGE_PARAM) || (!account.user && (params.has("review") || params.has("discuss"))) || undefined}>
+              <details className="ws-sync-panel" id="workspace-account" ref={accountPanel} open={params.has("signin") || emailChangeReturn || (!account.user && (params.has("review") || params.has("discuss"))) || undefined}>
                 <summary><WorkspaceIcon name={account.user ? "cloud" : "device"} />{account.user ? "Account & sync" : "Saved on this device · Sign in to sync"}</summary>
                 {account.user ? <div><AccountEmail key={account.user.id} account={account.user.id} email={account.user.email} pendingEmail={account.user.pendingEmail}/><p role="status">{account.sync}</p><button className="ws-quiet" onClick={()=>void getProductSync()?.refresh()}>Refresh sync</button></div> : <div><AccountSignIn next={params.size ? "/workspace?"+params.toString() : "/workspace"}/>{apps.profiles.length>0 && <p className="ws-import-note">You choose which local products to import after signing in.</p>}</div>}
               </details>
