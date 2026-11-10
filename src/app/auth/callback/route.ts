@@ -32,14 +32,18 @@ export async function GET(request: Request) {
     exchanged,
     error: url.searchParams.has("error"),
     message: url.searchParams.has("message"),
+    expiredLink: url.searchParams.get("error_code") === "otp_expired",
   });
   if (emailChange) {
     // The first of the two links keeps the flow open for the second one.
     if (emailChange !== "confirmed") jar.delete(EMAIL_CHANGE_COOKIE);
     jar.delete("sauce-account-next");
-    const destination = new URL("/workspace", url.origin);
+    // A dead link may belong to a sign-in that should return to its own page (OAuth consent).
+    const destination = new URL(emailChange === "used" ? next : "/workspace", url.origin);
     destination.searchParams.set(EMAIL_CHANGE_PARAM, emailChange);
-    destination.hash = "workspace-account";
+    // Signed out, Account & sync shows the sign-in form instead of the account email.
+    if (emailChange === "used") destination.searchParams.set("signin", "link-expired");
+    if (destination.pathname === "/workspace") destination.hash = "workspace-account";
     return NextResponse.redirect(destination, { headers: workspaceHeaders });
   }
   jar.delete("sauce-account-next");

@@ -12,6 +12,8 @@ export function AccountSignIn({ next = "/workspace" }: { next?: string }) {
       "That sign-in attempt expired or was opened in another browser. Try Google again, or enter the code from your email.",
     failed:
       "We couldn’t finish signing you in. Try again or continue with email.",
+    "link-expired":
+      "That email link was already used or has expired. Request a new sign-in link or continue with Google.",
   };
   const [email, setEmail] = useState(""),
     [code, setCode] = useState(""),

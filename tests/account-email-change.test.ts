@@ -34,12 +34,12 @@ test("the first of the two links keeps the change waiting for the other inbox", 
 test("expired or reused links ask the user to start again", () => {
   assert.equal(emailChangeOutcome({ ...base, pending: true, error: true }), "failed");
   assert.equal(emailChangeOutcome({ ...base, pending: true, error: true, code: true }), "failed");
-  assert.match(emailChangeNotice.failed, /Start the change again/);
+  assert.match(emailChangeNotice.failed, /start the change again/i);
   assert.match(emailChangeNotice.confirmed, /both links/);
 });
 
 test("only known statuses from the address bar are shown", () => {
-  for (const value of ["changed", "confirmed", "failed"]) assert.equal(isEmailChangeStatus(value), true);
+  for (const value of ["changed", "confirmed", "failed", "used"]) assert.equal(isEmailChangeStatus(value), true);
   for (const value of [null, "", "<script>", "Changed"]) assert.equal(isEmailChangeStatus(value), false);
 });
 
@@ -52,4 +52,22 @@ test("the email change endpoint requires the signed-in account and redirects onl
   assert.match(route.slice(0, route.indexOf('if (action === "email")')), /sameOrigin\(request\)/);
   // A new sign-in clears a pending change so its callback is not mistaken for a confirmation link.
   assert.match(route, /action === "google" \|\| action === "login"\)\s*\(await cookies\(\)\)\.delete\(EMAIL_CHANGE_COOKIE\)/);
+});
+
+test("a reopened or expired email link is reported as such, never as a cancelled Google sign-in", () => {
+  // Opening the last confirmation link twice: the first visit finished the change and cleared the flow.
+  assert.equal(emailChangeOutcome({ ...base, error: true, expiredLink: true }), "used");
+  // Same for a sign-in link opened twice or prefetched by a mail scanner.
+  assert.equal(emailChangeOutcome({ ...base, error: true, message: true, expiredLink: true }), "used");
+  // A cancelled Google consent has no otp_expired code and stays with the sign-in flow.
+  assert.equal(emailChangeOutcome({ ...base, error: true }), null);
+  // During a change this browser started, a dead link asks the user to check the address first.
+  assert.equal(emailChangeOutcome({ ...base, pending: true, error: true, expiredLink: true }), "failed");
+  assert.match(emailChangeNotice.used, /already used or has expired/);
+  assert.match(emailChangeNotice.failed, /Check the address above/);
+  const callback = readFileSync(new URL("../src/app/auth/callback/route.ts", import.meta.url), "utf8");
+  assert.match(callback, /expiredLink: url\.searchParams\.get\("error_code"\) === "otp_expired"/);
+  assert.match(callback, /set\("signin", "link-expired"\)/);
+  const signIn = readFileSync(new URL("../src/components/AccountSignIn.tsx", import.meta.url), "utf8");
+  assert.match(signIn, /"link-expired":\s*"That email link was already used or has expired/);
 });
