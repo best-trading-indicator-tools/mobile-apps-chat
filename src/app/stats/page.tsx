@@ -60,7 +60,7 @@ function SignalPrint() {
 async function reportAtRequestTime() {
   await connection();
   const snapshot = await readSnapshot();
-  return { snapshot, delayed: Date.now() - Date.parse(snapshot.updatedAt) > 3 * 60 * 60 * 1000 };
+  return { snapshot, delayed: Date.now() - Date.parse(snapshot.updatedAt) > 27 * 60 * 60 * 1000 };
 }
 
 async function Report() {

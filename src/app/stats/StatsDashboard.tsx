@@ -113,7 +113,7 @@ export function StatsDashboard({ snapshot, roster, delayed }: { snapshot: StatsS
     <details className="index-notes"><summary>How we count <span aria-hidden="true">+</span></summary>
       <div><p><strong>Chat starts.</strong> A first submitted message opens a conversation. Free first chats appear from October 30, 2026. Tracking for chats started with a connected API key began November 3, 2026. Earlier totals cover free starts only.</p>
       <p><strong>Mentor usage.</strong> Each message counts once toward the host mentor, including follow-ups and group questions. Voice calls and conversations in external assistants are outside this report.</p>
-      <p><strong>Timing and privacy.</strong> Figures come from cookieless website analytics and refresh hourly. Days follow UTC and weeks start on Monday. The current period is partial. Only aggregate counts appear here.</p></div>
+      <p><strong>Timing and privacy.</strong> Figures come from cookieless website analytics and refresh once a day. Days follow UTC and weeks start on Monday. The current period is partial. Only aggregate counts appear here.</p></div>
     </details>
   </>;
 }
