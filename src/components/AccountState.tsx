@@ -8,7 +8,7 @@ import {
 import { getProductSync, resetAppProfiles } from "./app-profile-store";
 type State = {
   ready: boolean;
-  user: { id: string; email: string } | null;
+  user: { id: string; email: string; pendingEmail?: string } | null;
   sync: string;
 };
 const empty: State = { ready: false, user: null, sync: "" };

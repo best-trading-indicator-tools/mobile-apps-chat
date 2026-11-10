@@ -6,6 +6,8 @@ import { workspaceFetch } from "@/lib/workspace/client";
 import { useRouter, useSearchParams } from "next/navigation";
 import type { OAuthGrant } from "@supabase/supabase-js";
 import { useAccount, refreshAccount } from "./AccountState";
+import { AccountEmail } from "./AccountEmail";
+import { EMAIL_CHANGE_PARAM } from "@/lib/workspace/email-change";
 import { AccountSignIn } from "./AccountSignIn";
 import {
   getAppProfiles,
@@ -486,9 +488,9 @@ export function Workspace({
               <CheckInSettings key={"checkins-"+(account.user?.id || "guest")} account={account.user?.id || null} email={account.user?.email} product={product}/>
               <ReviewCalendarControls key={"cal-"+(account.user?.id || "guest")} account={account.user?.id || null} product={product}/>
               {account.user && <SyncedChats key={"chats-"+account.user.id} account={account.user.id} />}
-              <details className="ws-sync-panel" id="workspace-account" ref={accountPanel} open={params.has("signin") || (!account.user && (params.has("review") || params.has("discuss"))) || undefined}>
+              <details className="ws-sync-panel" id="workspace-account" ref={accountPanel} open={params.has("signin") || params.has(EMAIL_CHANGE_PARAM) || (!account.user && (params.has("review") || params.has("discuss"))) || undefined}>
                 <summary><WorkspaceIcon name={account.user ? "cloud" : "device"} />{account.user ? "Account & sync" : "Saved on this device · Sign in to sync"}</summary>
-                {account.user ? <div><p>{account.user.email}</p><p role="status">{account.sync}</p><button className="ws-quiet" onClick={()=>void getProductSync()?.refresh()}>Refresh sync</button></div> : <div><AccountSignIn next={params.size ? "/workspace?"+params.toString() : "/workspace"}/>{apps.profiles.length>0 && <p className="ws-import-note">You choose which local products to import after signing in.</p>}</div>}
+                {account.user ? <div><AccountEmail key={account.user.id} account={account.user.id} email={account.user.email} pendingEmail={account.user.pendingEmail}/><p role="status">{account.sync}</p><button className="ws-quiet" onClick={()=>void getProductSync()?.refresh()}>Refresh sync</button></div> : <div><AccountSignIn next={params.size ? "/workspace?"+params.toString() : "/workspace"}/>{apps.profiles.length>0 && <p className="ws-import-note">You choose which local products to import after signing in.</p>}</div>}
               </details>
               <WorkspaceConnections />
               {account.user && grants.length > 0 && (

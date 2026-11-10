@@ -2,10 +2,12 @@ import { checkBotId } from "botid/server";
 import { cookies } from "next/headers";
 import {
   accountClient,
+  accountSession,
   sameOrigin,
   safeNext,
   workspaceHeaders,
 } from "@/lib/workspace/server";
+import { EMAIL_CHANGE_COOKIE } from "@/lib/workspace/email-change";
 import { smallJson } from "@/lib/small-json";
 import { z } from "zod";
 export async function GET(
@@ -26,7 +28,18 @@ export async function GET(
     )
       throw error;
     return Response.json(
-      { user: data.user ? { id: data.user.id, email: data.user.email } : null },
+      {
+        user: data.user
+          ? {
+              id: data.user.id,
+              email: data.user.email,
+              // Set by Supabase while an email change waits for its confirmation links.
+              ...(data.user.new_email
+                ? { pendingEmail: data.user.new_email }
+                : {}),
+            }
+          : null,
+      },
       { headers: workspaceHeaders },
     );
   } catch {
@@ -50,6 +63,9 @@ export async function POST(
       return Response.json({ ok: true }, { headers: workspaceHeaders });
     }
     const body = await smallJson(request, 4096);
+    // A new sign-in replaces any email change this browser started.
+    if (action === "google" || action === "login")
+      (await cookies()).delete(EMAIL_CHANGE_COOKIE);
     if (action === "google") {
       const { data, error } = await client.auth.signInWithOAuth({
         provider: "google",
@@ -73,6 +89,38 @@ export async function POST(
       return Response.json({ url: data.url }, { headers: workspaceHeaders });
     }
     const email = z.email().max(254).parse(body.email).toLowerCase();
+    if (action === "email") {
+      // Secure email change: Supabase emails the current and the new address and switches after both links.
+      const session = await accountSession(request);
+      if (email === session.user.email?.toLowerCase())
+        throw new Error("That’s already your account email.");
+      const jar = await cookies();
+      const flow = {
+        httpOnly: true,
+        secure: process.env.NODE_ENV === "production",
+        sameSite: "lax" as const,
+        path: "/",
+        maxAge: 3600,
+      };
+      const { error } = await session.client.auth.updateUser(
+        { email },
+        { emailRedirectTo: `${new URL(request.url).origin}/auth/callback` },
+      );
+      if (error)
+        throw new Error(
+          error.code === "email_exists"
+            ? "Another account already uses that email."
+            : error.status === 429
+              ? "Too many emails were sent. Wait a few minutes and try again."
+              : "Could not start the email change. Try again.",
+        );
+      jar.set(EMAIL_CHANGE_COOKIE, "email", flow);
+      jar.set("sauce-account-next", "/workspace", flow);
+      return Response.json(
+        { ok: true, pendingEmail: email },
+        { headers: workspaceHeaders },
+      );
+    }
     if (action === "login") {
       if (process.env.NODE_ENV === "production") {
         const check = await checkBotId({

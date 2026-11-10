@@ -41,6 +41,7 @@ export function CheckInSettings({ account, email, product }: { account: string |
           onChange={e => void run(() => saveCheckinSettings(account, { emailEnabled: e.target.checked }), e.target.checked ? 'Email check-ins on.' : 'Email check-ins off.')} />
         <span>Email{email ? ' · ' + email : ''}<small>{!state.emailAvailable ? 'Not available yet.' : !state.emailVerified ? 'Verify your account email first.' : 'Every email has a one-click unsubscribe.'}</small></span>
       </label>
+      <p className="ws-checkin-email-link"><a href="#workspace-account" onClick={() => { const panel = document.getElementById('workspace-account') as HTMLDetailsElement | null; if (panel) panel.open = true; }}>Change the email address</a> in Account & sync.</p>
       <label className="ws-checkin-row">
         <input type="checkbox" disabled={busy || !state.pushKey || support !== 'supported'} checked={device && state.settings.pushEnabled}
           onChange={e => void run(async () => {
