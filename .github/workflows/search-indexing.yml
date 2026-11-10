@@ -1,8 +1,11 @@
 name: Submit public search updates
 on:
-  deployment_status:
+  # Articles go live at midnight Paris without a deploy, and the script compares
+  # live pages with its checkpoint, so a schedule catches every change. Run just
+  # after midnight Paris (both UTC offsets) and once at midday for same-day edits.
   schedule:
-    - cron: '37 */6 * * *'
+    - cron: '37 23 * * *'
+    - cron: '37 11 * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -11,9 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   notify-bing:
-    if: >-
-      (github.event_name == 'deployment_status' && github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
-      || (github.event_name != 'deployment_status' && github.ref == 'refs/heads/main')
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

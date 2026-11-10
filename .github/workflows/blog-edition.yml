@@ -3,7 +3,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  actions: write
 concurrency:
   group: blog-edition-main
   cancel-in-progress: false
@@ -29,8 +28,3 @@ jobs:
           VERCEL_TOKEN: ${{ secrets.SAUCE_VERCEL_DEPLOY_TOKEN }}
           VERCEL_PROJECT_ID: ${{ vars.SAUCE_VERCEL_PROJECT_ID }}
           VERCEL_ORG_ID: ${{ vars.SAUCE_VERCEL_ORG_ID }}
-      - name: Submit published URLs
-        if: steps.publish.outputs.published == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run search-indexing.yml --ref main

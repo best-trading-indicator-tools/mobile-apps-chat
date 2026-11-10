@@ -1,6 +1,6 @@
 # Daily Google Search Console submission (Dave's Mac)
 
-Bing is automatic. `search-indexing.yml` sends new and changed URLs to IndexNow every six hours. Google has no equivalent push from the cloud. This local task runs on Dave's Mac with Claude in Chrome, using his signed-in Search Console session. Each day it resubmits the sitemap and requests indexing for that day's released articles. It complements the cloud editorial task; it does not replace it.
+Bing is automatic. `search-indexing.yml` sends new and changed URLs to IndexNow twice a day, at 23:37 and 11:37 UTC (just after midnight Paris, and midday). Google has no equivalent push from the cloud. This local task runs on Dave's Mac with Claude in Chrome, using his signed-in Search Console session. Each day it resubmits the sitemap and requests indexing for that day's released articles. It complements the cloud editorial task; it does not replace it.
 
 ## One-time setup
 
