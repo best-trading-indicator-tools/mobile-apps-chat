@@ -2,6 +2,7 @@
 title: Someone clicked cancel. Which month actually lost the customer?
 summary: "Record the request date, the end of paid access and the loss of the account separately. Five sample accounts show how to reconcile a monthly churn report."
 date: '2026-11-06'
+updated: '2026-11-10'
 audience: SaaS makers
 topic: Subscription retention
 section: subscriptions
@@ -30,7 +31,7 @@ Stripe supports an immediate cancellation and cancellation at the end of the pai
 
 An account with two products can cancel one and keep paying for the other. That can reduce recurring revenue while your count of paying accounts stays unchanged. Specify whether the chart on the wall measures subscriptions, accounts or recurring revenue.
 
-If the account has never paid, start by [separating unfinished trials from first-payment outcomes](/blog/free-trials-no-paid-subscribers). That guide uses app-store examples; map the principle to your own billing provider before applying it.
+If the account has never paid, start by [separating unfinished trials from first-payment outcomes](/blog/free-trials-no-paid-subscribers). That guide uses app-store examples; map the principle to your own billing provider before applying it. If your Stripe trials start without a card, [decide what the subscription does when the trial ends](/blog/stripe-trial-without-card-end-behavior) before counting those accounts.
 
 ## Reconcile five rows before trusting a dashboard
 

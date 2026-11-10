@@ -2,7 +2,7 @@
 title: "350 users, seven free trials, zero revenue. What should you check first?"
 summary: "Work out how many trials reached their first billing date. Then separate the people who never saw the offer, the ones who declined renewal and any payments still in retry."
 date: '2026-11-04'
-updated: '2026-11-05'
+updated: '2026-11-10'
 audience: App makers
 topic: Trial conversion
 section: subscriptions
@@ -21,7 +21,7 @@ Seven trial starts out of 350 users is 2%. That calculation answers a narrow que
 
 Take the seven production trial starts from one store and one offer. For each, record the start, expected first charge, renewal setting and latest store-confirmed transaction or billing status. Use anonymous IDs internally. Keep test purchases separate. A free trial can grant paid-tier access before collecting any money. Apple charges at the end of the trial, and a failed renewal can enter billing retry. [Apple’s subscription billing guide](https://developer.apple.com/documentation/StoreKit/handling-subscriptions-billing)
 
-Consider this illustrative split. Five of the seven trials are still running. Of the two that reached their first billing date, one ended with renewal turned off and the other entered retry. Today’s ledger should show zero successful first payments. Five people have no payment outcome yet, and the retry could still recover. Calling this “0% conversion from seven completed trials” would put five unfinished observations in the denominator.
+Consider this illustrative split. Five of the seven trials are still running. Of the two that reached their first billing date, one ended with renewal turned off and the other entered retry. Today’s ledger should show zero successful first payments. Five people have no payment outcome yet, and the retry could still recover. Calling this “0% conversion from seven completed trials” would put five unfinished observations in the denominator. Whether the subscriber in retry keeps access meanwhile depends on your billing grace period. [Compare grace-period lengths against the days your recoveries actually take](/blog/app-store-billing-grace-period-length).
 
 A different finding calls for a different fix. If the store shows a successful first paid transaction and your dashboard says zero, reconcile that transaction’s product, date range, environment and reporting delay before editing a single screen. For cohort comparisons, give trial starts the same follow-up time. RevenueCat’s trial conversion reporting groups trials by start date. [RevenueCat’s chart definitions](https://www.revenuecat.com/docs/dashboard-and-metrics/charts)
 
