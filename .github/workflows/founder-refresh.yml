@@ -59,6 +59,7 @@ jobs:
       - name: Refresh with a shared durable spending cap
         id: research
         env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           SAUCE_RESEARCH_API_KEY: ${{ secrets.SAUCE_RESEARCH_API_KEY }}
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
           FOUNDER: ${{ inputs.founder }}

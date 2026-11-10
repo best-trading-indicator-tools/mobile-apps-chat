@@ -34,8 +34,9 @@ export function transcriptionCost(response: Response, seconds: number) {
 const cachedSchema = z.object({ text: z.string().max(70000), month: z.string(), cost: z.number().int().nonnegative(),
   source: z.string(), audioHash: z.string(), seconds: z.number() });
 export function createTranscriber(store: Store, send?: (file: string) => Promise<Response>) {
-  const client = send ? undefined : new OpenAI({ apiKey: process.env.SAUCE_RESEARCH_API_KEY, maxRetries: 0, timeout: 180000 });
-  const request = send || (async (file: string) => client!.audio.transcriptions.create({
+  // Only video transcription still uses OpenAI; create its client on first use.
+  let client: OpenAI | undefined;
+  const request = send || (async (file: string) => (client ??= new OpenAI({ apiKey: process.env.SAUCE_RESEARCH_API_KEY, maxRetries: 0, timeout: 180000 })).audio.transcriptions.create({
     file: createReadStream(file), model: TRANSCRIPTION_MODEL, response_format: 'json',
   }));
   return async (source: string, file: string, audioHash: string, seconds: number) => {

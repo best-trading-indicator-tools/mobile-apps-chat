@@ -120,7 +120,8 @@ export async function main() {
   if (inboxOnly && !only) throw new Error('Inbox-only requires a named founder');
   if (args.includes('--plan')) { console.log(JSON.stringify({ mode, people: roster.map(p => p.slug), monthlyCapUSD: 10, paidCalls: 0 }, null, 2)); return; }
   if (process.env.GITHUB_ACTIONS !== 'true' || process.env.GITHUB_REF !== 'refs/heads/main') throw new Error('Paid research runs only in GitHub Actions on main');
-  for (const name of ['SAUCE_RESEARCH_API_KEY', 'BLOB_READ_WRITE_TOKEN']) if (!process.env[name]) throw new Error(`Missing ${name}`);
+  // DeepSeek runs research; the OpenAI key is only needed for video transcription.
+  for (const name of ['DEEPSEEK_API_KEY', 'BLOB_READ_WRITE_TOKEN', ...(mode === 'knowledge' ? ['SAUCE_RESEARCH_API_KEY'] : [])]) if (!process.env[name]) throw new Error(`Missing ${name}`);
   await mkdir(resolve(root, 'output/founder-refresh'), { recursive: true });
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
   const cycle = mode === 'smoke' ? `smoke-${process.env.GITHUB_RUN_ID}` : cycleAt(mode);
