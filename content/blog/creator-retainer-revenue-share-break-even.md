@@ -2,6 +2,7 @@
 title: "Is $600 plus 20% cheaper than a $1,000 creator fee?"
 summary: "With $36.72 of net receipts per payer, a $600 retainer plus 20% costs less below 55 payers. But the hybrid still needs 26 payers to cover its own costs. Work out both thresholds before choosing the deal."
 date: '2026-11-05'
+updated: '2026-11-11'
 audience: App and SaaS makers
 topic: Creator deal economics
 section: acquisition
@@ -30,7 +31,7 @@ The arithmetic is:
 
 Choose a revenue window your data can support. Do not compare a creator whose customers have paid for three months with another whose customers arrived last week. RevenueCat distinguishes revenue per customer from revenue per **paying** customer and marks incomplete cohort periods. Map the denominator to the input before copying a dashboard value. [RevenueCat’s cohort definitions](https://www.revenuecat.com/docs/dashboard-and-metrics/charts/realized-ltv-per-customer-chart)
 
-If your recent customers are mostly still trying the app, [account for trial maturity first](/blog/free-trials-no-paid-subscribers). A signup or trial start is not the paying customer used in this example.
+If your recent customers are mostly still trying the app, [account for trial maturity first](/blog/free-trials-no-paid-subscribers). A signup or trial start is not the paying customer used in this example. The same rule applies to a referral offer: [earn the referrer’s credit on a paid invoice, not a signup](/blog/saas-referral-credit-trigger).
 
 ## Calculate the two thresholds separately
 

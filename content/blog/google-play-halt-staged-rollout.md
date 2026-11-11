@@ -2,6 +2,7 @@
 title: "If I halt a Google Play rollout, what happens to people who updated?"
 summary: "Halting limits further distribution. People who already received the faulty build keep it. Use the installed version and a reproduction of the failure to decide whether to resume or ship a corrected update."
 date: '2026-11-10'
+updated: '2026-11-11'
 audience: App makers
 topic: Android release recovery
 section: app-review
@@ -14,7 +15,7 @@ cta: Rehearse recovery from the installed build
 prompt: "An Android update is rolling out and an existing customer task is failing. I’ll describe the affected build, comparable user counts, a reproduction and whether saved data survives. Help me choose what to halt, how to test an upgrade from the faulty version and what evidence I need before widening distribution."
 ---
 
-Halting a Google Play staged rollout stops additional users receiving that version through the rollout. Users who already received it stay on it. If the binary contains the defect, plan a corrected release and verify the upgrade from the faulty build. Staged rollouts apply to updates. For a first production release on a qualifying personal account, [check closed-test eligibility instead](/blog/google-play-closed-test-tester-left). [Google Play’s staged rollout instructions](https://support.google.com/googleplay/android-developer/answer/6346149?hl=en)
+Halting a Google Play staged rollout stops additional users receiving that version through the rollout. Users who already received it stay on it. If the binary contains the defect, plan a corrected release and verify the upgrade from the faulty build. Staged rollouts apply to updates. An App Store phased release behaves differently: [pausing it holds back only automatic updates](/blog/app-store-phased-release-pause). For a first production release on a qualifying personal account, [check closed-test eligibility instead](/blog/google-play-closed-test-tester-left). [Google Play’s staged rollout instructions](https://support.google.com/googleplay/android-developer/answer/6346149?hl=en)
 
 ## Decide what the percentage actually tells you
 
