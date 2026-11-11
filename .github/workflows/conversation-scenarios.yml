@@ -6,17 +6,53 @@ on:
         description: Optional browser scenario name or substring (blank runs the full batch)
         type: string
         required: false
-  # Once a day against production; a blog edition does not change chat behaviour.
+  # Once a day against production. A scheduled run skips the suites when only
+  # blog articles, blog covers or docs changed since the last checked revision,
+  # except on Mondays, when the full batch always runs to catch provider drift.
   schedule:
     - cron: '29 4 * * *'
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: conversation-scenarios-production
   cancel-in-progress: false
 jobs:
+  changes:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      run: ${{ steps.decide.outputs.run }}
+    steps:
+      - name: Skip when chat behaviour cannot have changed since the last check
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          run=true
+          if [[ "$EVENT" == schedule && "$(date -u +%u)" != 1 ]]; then
+            read -r sha conclusion < <(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/conversation-scenarios.yml/runs?branch=main&status=completed&per_page=20" \
+              --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }} and (.conclusion == "success" or .conclusion == "failure"))][0] | "\(.head_sha // "") \(.conclusion // "")"') || true
+            relevant=unknown
+            if [[ "${sha:-}" == "$GITHUB_SHA" ]]; then
+              relevant=0
+            elif [[ -n "${sha:-}" ]] && gh api "repos/$GITHUB_REPOSITORY/compare/$sha...$GITHUB_SHA" > compare.json \
+              && jq -e '.status == "ahead" and (.files | length) < 300' compare.json > /dev/null; then
+              relevant=$(jq -r '.files[].filename' compare.json | grep -cvE '^(content/blog/|public/blog-art/|docs/)' || true)
+            fi
+            if [[ "$relevant" == 0 ]]; then
+              run=false
+              # Keep the latest run red while the last real check failed and nothing relevant changed.
+              if [[ "$conclusion" == failure ]]; then echo "::error::The last scenario run on ${sha} failed and no chat code has changed since."; exit 1; fi
+              echo "::notice::Only blog articles, covers or docs changed since ${sha}; scenarios skipped."
+            fi
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
   offline:
-    if: (github.event_name != 'workflow_dispatch' || inputs.scenario == '') && github.ref == 'refs/heads/main'
+    needs: changes
+    if: needs.changes.outputs.run == 'true' && (github.event_name != 'workflow_dispatch' || inputs.scenario == '') && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -32,7 +68,8 @@ jobs:
       - name: Run the full offline suites
         run: npm run scenarios:check
   browsers:
-    if: github.ref == 'refs/heads/main'
+    needs: changes
+    if: needs.changes.outputs.run == 'true' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     container: mcr.microsoft.com/playwright:v1.60.0-noble
     timeout-minutes: 12
