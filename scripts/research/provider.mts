@@ -32,6 +32,14 @@ export function jsonText(text: string) {
   const fenced = /^```(?:json)?\s*([\s\S]*?)\s*```$/i.exec(trimmed);
   return fenced ? fenced[1] : trimmed;
 }
+// DeepSeek accepts a json_schema response format but does not enforce it: answers
+// came back with missing or renamed fields. The schema is therefore spelled out in
+// the prompt as well; the schema check after the answer stays the real gate.
+export function schemaInstruction(schema: Record<string, unknown>) {
+  const shape = { ...schema };
+  delete shape.$schema;
+  return `Return only one JSON object, with no code fence or other text. It must match this JSON Schema exactly: use these property names, include every required property (null where the schema allows it and evidence is missing), add no other properties, and respect every maxLength and maxItems.\n${JSON.stringify(shape)}`;
+}
 // Counts only, never content: response text may echo request data. The first
 // character tells a fence or prose apart from JSON without revealing anything.
 function shape(r: { status?: string; incomplete_details?: { reason?: string } | null; usage?: { output_tokens?: number; output_tokens_details?: { reasoning_tokens?: number } } | null; output_text?: string }) {
@@ -50,7 +58,8 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     // Thinking is off: DeepSeek counts chain-of-thought tokens against max_output_tokens,
     // so thinking left too little room and answers came back truncated or invalid.
     // Revision 6: fenced JSON is accepted, so answers rejected for that may be bought once more.
-    const id = digest({ revision: 6, provider: 'deepseek', instructions: researchInstructions, cycle, kind, step, input, format, model: MODEL, effort: EFFORT, web, images: images.map(digest) }), month = monthAt();
+    // Revision 7: the schema is spelled out in the prompt (see schemaInstruction).
+    const id = digest({ revision: 7, provider: 'deepseek', instructions: researchInstructions, cycle, kind, step, input, format, model: MODEL, effort: EFFORT, web, images: images.map(digest) }), month = monthAt();
     const path = `research-results/v1/${id}.json`;
     const saved = await store.read(path);
     if (saved) {
@@ -63,7 +72,8 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     await reserve(store, id, kind, reservation(web), month);
     const passes: { id: string; status?: string; usage: Parameters<typeof measuredCost>[0][number] }[] = [];
     let searches = 0;
-    async function pass(text: string, f: ReturnType<typeof json>) {
+    async function pass(question: string, f: ReturnType<typeof json>) {
+      const text = `${question}\n\n${schemaInstruction(f.schema)}`;
       let response;
       try {
         response = await responses().create({ model: MODEL, instructions: researchInstructions,

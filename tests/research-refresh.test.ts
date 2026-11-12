@@ -180,6 +180,8 @@ test('DeepSeek thinking is off so the whole output budget goes to the JSON answe
   const seen: Record<string, unknown>[] = [], schema = z.object({ ok: z.boolean() }).strict();
   await createResearchClient(memoryStore(), 'c', 'knowledge', { responses: fakeResponses([{ ok: true }], seen) })('extract', 'text', schema);
   assert.deepEqual(seen[0].reasoning, { effort: 'none' });
+  // DeepSeek does not enforce the response format, so the prompt spells out the schema.
+  assert.match(String(seen[0].input), /match this JSON Schema exactly[\s\S]*"required":\["ok"\]/);
   assert.equal(seen[0].max_output_tokens, MAX_OUTPUT);
 });
 test('failed research answers report their shape without echoing content', async () => {
