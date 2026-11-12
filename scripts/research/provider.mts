@@ -100,7 +100,7 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     const checked = schema.safeParse(parsed);
     if (!checked.success) {
       await settle(store, id, cost, month);
-      const paths = [...new Set(checked.error.issues.map(i => i.path.join('.') || '(root)'))].slice(0, 8).join(', ');
+      const paths = [...new Set(checked.error.issues.map(i => `${i.path.join('.') || '(root)'} (${i.code})`))].slice(0, 8).join(', ');
       throw new Error(`Research JSON failed validation: schema mismatch at ${paths} (${shape(response)}); no automatic paid retry`);
     }
     const result = { data: checked.data as z.infer<T>, sources: [...new Set(sources)] };

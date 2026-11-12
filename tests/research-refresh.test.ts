@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { BlobError } from '@vercel/blob';
 import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
 import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap } from '../scripts/research/sources.mjs';
-import { claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
+import { verificationSchema, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
 import { writeState } from '../scripts/research/state.mjs';
 import { createResearchClient } from '../scripts/research/provider.mjs';
@@ -187,9 +187,13 @@ test('failed research answers report their shape without echoing content', async
   const reply = (extra: Record<string, unknown>) => ({ create: async () => ({ id: 'r', status: 'completed', output_text: '{"ok":"secret"}', usage: { input_tokens: 10, output_tokens: 6000, output_tokens_details: { reasoning_tokens: 5900 } }, ...extra }) }) as never;
   const run = (extra: Record<string, unknown>) => createResearchClient(memoryStore(), 'c', 'knowledge', { responses: reply(extra) })('extract', 'text', schema);
   await assert.rejects(run({ status: 'incomplete', incomplete_details: { reason: 'max_output_tokens' } }), /incomplete \(status incomplete\/max_output_tokens, 6000 output tokens \(5900 reasoning\)/);
-  await assert.rejects(run({}), /schema mismatch at ok/);
+  await assert.rejects(run({}), /schema mismatch at ok \(invalid_type\)/);
   await assert.rejects(run({ output_text: '   ' }), /not JSON/);
   await assert.rejects(run({}), error => !String(error).includes('secret'));
+});
+test('a long verifier explanation does not void the verification', () => {
+  const v = verificationSchema.parse({ faithful: true, correctPerson: true, originalSource: true, publicationDateSupported: true, revenueSupported: false, comparableToPrior: false, decisionSupported: true, reason: 'x'.repeat(950) });
+  assert.equal(v.reason.slice(0, REASON_LIMIT).length, 800);
 });
 test('Paris month and weekly cycle handle UTC boundaries and DST', () => {
   assert.equal(monthAt(new Date('2026-10-31T23:30:00Z')), '2026-11');

@@ -15,7 +15,10 @@ export const extractionSchema = z.object({ relevant: z.boolean(), original: z.bo
 export type Extraction = z.infer<typeof extractionSchema>;
 export const verificationSchema = z.object({ faithful: z.boolean(), correctPerson: z.boolean(), originalSource: z.boolean(),
   publicationDateSupported: z.boolean(), revenueSupported: z.boolean(), comparableToPrior: z.boolean(),
-  decisionSupported: z.boolean(), reason: z.string().max(800) });
+  // DeepSeek does not enforce string length limits in the response format, so a long
+  // explanation must not void a whole verification: it is shortened where it is stored.
+  decisionSupported: z.boolean(), reason: z.string().describe('Brief explanation, at most 800 characters.') });
+export const REASON_LIMIT = 800;
 export type Verification = z.infer<typeof verificationSchema>;
 export type Meta = { name?: string; apps: { name: string }[]; mrr: null | { monthly: number; monthlyUpper?: number; label: string; asOf: string; source: string }; revenueNote: string;
   sources: { title: string; url: string; type: string }[]; [key: string]: unknown };

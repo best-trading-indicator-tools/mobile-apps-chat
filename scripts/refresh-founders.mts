@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { blobStore, assertPrices, ledger, spent, CAP, digest, BudgetExhausted } from './research/budget.mjs';
 import { canonical, fetchPage, type Page } from './research/sources.mjs';
-import { discoverySchema, extractionSchema, verificationSchema, realPeople, checkedDocument, quotedSourceWords, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
+import { discoverySchema, extractionSchema, verificationSchema, REASON_LIMIT, realPeople, checkedDocument, quotedSourceWords, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
 import { createResearchClient } from './research/provider.mjs';
 import { cycleAt, readGrokWeek, earlierGrokWeeks, pendingGrokUrls } from './research/grok-news.mjs';
 import { createTranscriber, assertTranscriptionPrice } from './research/transcription.mjs';
@@ -231,7 +231,7 @@ Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best e
             const { extraction: e, verification: v, document: doc } = inspected;
             const revenue = mode === 'revenue' ? inspected.revenue : null;
             if (!doc || (page.media && (!e.decision || !v.decisionSupported)) || (priorNote && !page.media && (!doc.publishedAt || doc.publishedAt <= priorNote.checkedAt)) || (mode === 'revenue' && !revenue)) {
-              result.checks.push({ url, hash: page.hash, outcome: 'needs-review', reason: v.reason || 'Evidence did not pass automatic publication gates.', ...(mediaGap ? { mediaGap } : {}) }); continue;
+              result.checks.push({ url, hash: page.hash, outcome: 'needs-review', reason: v.reason.slice(0, REASON_LIMIT) || 'Evidence did not pass automatic publication gates.', ...(mediaGap ? { mediaGap } : {}) }); continue;
             }
             result.proposals.push({ document: doc, revenue, decision: v.decisionSupported ? e.decision : null, beforeMetaHash: digest(meta), ...(priorNote ? { newsPreviousHash: digest(priorNote.summary) } : {}), validationVersion: 2 });
             result.checks.push({ url, hash: page.hash, outcome: revenue ? 'newer-revenue-claim' : page.media ? 'video-evidence-checked' : 'original-text-checked', ...(mediaGap ? { mediaGap } : {}) });
