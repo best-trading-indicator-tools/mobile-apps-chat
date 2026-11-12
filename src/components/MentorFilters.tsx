@@ -7,7 +7,7 @@ import styles from "./MentorFilters.module.css";
 
 const groups = [
   { label: "Product & experience", topics: ["product-design", "build", "retention", "app-review", "paywalls"] },
-  { label: "Growth & distribution", topics: ["creators", "organic", "launch", "ads", "google-ads", "search", "youtube", "x-growth", "account-warming", "clipping", "copywriting", "campus", "personal-brand"] },
+  { label: "Growth & distribution", topics: ["creators", "organic", "launch", "ads", "apple-ads", "google-ads", "search", "youtube", "x-growth", "account-warming", "clipping", "copywriting", "campus", "personal-brand"] },
 ] as const;
 function groupFor(id: TopicId) {
   return groups.find(group => group.topics.some(topic => topic === id))?.label ?? "Business & operations";

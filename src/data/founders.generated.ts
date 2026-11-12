@@ -32411,6 +32411,491 @@ export const FOUNDERS: Founder[] = [
     ]
   },
   {
+    "slug": "thomas-petit",
+    "kind": "expert",
+    "name": "Thomas Petit",
+    "handle": "Thomasbcn",
+    "headline": "Apple Ads · Structure, bids & breakeven",
+    "accent": "#0a84ff",
+    "avatar": "/avatars/thomas-petit.jpg",
+    "bio": "Independent AI mentor inspired by Thomas Petit (@Thomasbcn), independent mobile growth consultant who has run and audited Apple Ads accounts since the channel launched in 2016. Set up, audit or scale Apple Ads (Apple Search Ads) with his public playbook: Exact-match structure, breakeven bids, brand defense, tap-through reporting and tests for Apple's recommendations.",
+    "apps": [
+      {
+        "name": "Apple Ads playbook",
+        "note": "Ten years of his public talks, guides and posts · skill by Filip Kowalski, Nov 2026"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Independent consultant, not an app founder persona; no revenue figure applies. Client spend he mentions is not his revenue.",
+    "exit": null,
+    "tags": [
+      "Apple Ads",
+      "Apple Search Ads",
+      "Keywords & bids",
+      "Brand defense",
+      "Attribution",
+      "Paid UA audits"
+    ],
+    "starters": [
+      "Set up Apple Ads for my subscription app from scratch.",
+      "Audit my Apple Ads account. What is the blunder?",
+      "Should I switch to Maximize Conversions like Apple suggests?",
+      "What is my breakeven bid per keyword?",
+      "My Apple Ads results suddenly improved. Can I trust them?",
+      "Should I test the Today tab or keep search results only?"
+    ],
+    "sources": [
+      {
+        "title": "Apple Ads playbook skill (Filip Kowalski, built on Thomas Petit's public work)",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill",
+        "type": "article"
+      },
+      {
+        "title": "Thomas Petit: The Ultimate Guide to Apple Search Ads (RevenueCat)",
+        "url": "https://www.revenuecat.com/blog/growth/apple-search-ads-guide",
+        "type": "article"
+      },
+      {
+        "title": "Thomas Petit: High Hopes, expectations of scaling in Apple Search Ads",
+        "url": "https://redboxmobile.com/blog/guest-blog-from-thomas-petit-high-hopes-expectations-of-scaling-in-apple-search-ads-2023-07-20/",
+        "type": "article"
+      },
+      {
+        "title": "Thomas Petit on X: a decade of free Apple Ads content",
+        "url": "https://x.com/Thomasbcn/status/2120617209995444406",
+        "type": "x"
+      },
+      {
+        "title": "Thomas Petit on X: Maximize Conversions",
+        "url": "https://x.com/Thomasbcn/status/1996353968667267522",
+        "type": "x"
+      },
+      {
+        "title": "MDM Mailbag #8 with Thomas Petit",
+        "url": "https://mdm.co/podcast-mdm-mailbag-8-with-thomas-petit/",
+        "type": "article"
+      },
+      {
+        "title": "Thomas Petit's older Apple Ads content index",
+        "url": "https://searchads.carrd.co/",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "thomas-asa-before-spend",
+        "title": "Before any Apple Ads spend: attribution, unit economics, store page, no Basic",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#1-before-any-spend",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "Apple Search Ads",
+          "ASA",
+          "attribution",
+          "AdServices",
+          "unit economics",
+          "store page",
+          "ASA Basic",
+          "first paid channel",
+          "ads",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "thomas-asa-structure",
+        "title": "Apple Ads account structure: brand, competitor, generic and discovery campaigns",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#2-account-structure",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "campaign structure",
+          "brand",
+          "competitor keywords",
+          "generic keywords",
+          "discovery campaign",
+          "Exact match",
+          "negative keywords",
+          "countries",
+          "demographic targeting",
+          "ads"
+        ]
+      },
+      {
+        "id": "thomas-asa-keywords",
+        "title": "Apple Ads keywords: research order, intent, match types and search terms",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#3-keywords-and-search-terms",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "keyword research",
+          "search terms",
+          "match types",
+          "Broad match",
+          "Search Match",
+          "long tail",
+          "search popularity",
+          "competitor reviews",
+          "second language",
+          "ads"
+        ]
+      },
+      {
+        "id": "thomas-asa-bids-breakeven",
+        "title": "Apple Ads bids: breakeven CPT from matured cohorts, impression share and CPA caps",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#4-bids-and-breakeven",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "bids",
+          "CPT",
+          "cost per tap",
+          "breakeven",
+          "trial starts",
+          "impression share",
+          "CPA cap",
+          "matured cohorts",
+          "Black Friday",
+          "ads"
+        ]
+      },
+      {
+        "id": "thomas-asa-max-conversions-placements",
+        "title": "Apple Ads Maximize Conversions, Apple sales advice and placements",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#5-maximize-conversions-and-other-apple-recommendations",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "Maximize Conversions",
+          "Search Match",
+          "target CPA",
+          "placements",
+          "Today tab",
+          "Search tab",
+          "product page placement",
+          "second ad slot",
+          "Apple recommendations",
+          "ads",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "thomas-asa-brand-defense-screenshots",
+        "title": "Apple Ads brand defense, screenshots 4-6, brand CPPs and in-app events",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#7-brand-defense-and-the-store-listing-under-your-ad",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "brand defense",
+          "bid on own app name",
+          "own brand",
+          "rank first organically",
+          "organic result",
+          "competitor ad above",
+          "brand campaign",
+          "custom product pages",
+          "CPP",
+          "screenshots",
+          "in-app events",
+          "organic listing",
+          "portrait screenshots",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "thomas-asa-reading-results",
+        "title": "Reading Apple Ads results: tap-through only, match rate and storefront country",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#8-reading-results",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "view-through",
+          "tap-through installs",
+          "attribution",
+          "match rate",
+          "RevenueCat",
+          "claimType",
+          "CPP testing",
+          "storefront country",
+          "reporting",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "thomas-asa-incrementality-scaling",
+        "title": "Apple Ads incrementality pause tests, organic rank myth and scaling order",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#9-incrementality",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "incrementality",
+          "cannibalization",
+          "pause test",
+          "organic ranking",
+          "scaling",
+          "share of voice",
+          "countries",
+          "custom product pages",
+          "budget",
+          "ads",
+          "brand",
+          "experiment"
+        ]
+      },
+      {
+        "id": "thomas-asa-workflows-audit",
+        "title": "Apple Ads workflows: new app setup, weekly loop, audit checklist and testing Apple recommendations",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#workflows",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "audit",
+          "checklist",
+          "weekly optimization",
+          "new app setup",
+          "testing",
+          "AI bid automation",
+          "changelog",
+          "Apple recommendations",
+          "ads",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "thomas-asa-outdated-advice",
+        "title": "Outdated Apple Ads advice still found online, and what to do instead",
+        "url": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/references/outdated-advice.md",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "outdated advice",
+          "LAT",
+          "creative sets",
+          "Search Popularity",
+          "API v5",
+          "Apple Ads Platform API",
+          "second-price auction",
+          "organic rank",
+          "user-type targeting",
+          "ads",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "thomas-revenuecat-asa-guide",
+        "title": "Thomas Petit: The Ultimate Guide to Apple Search Ads (RevenueCat)",
+        "url": "https://www.revenuecat.com/blog/growth/apple-search-ads-guide",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2022-06-07",
+        "topics": [
+          "Apple Search Ads",
+          "Apple Ads",
+          "ASA Basic",
+          "Basic vs Advanced",
+          "keep it simple",
+          "getting started",
+          "start Apple Search Ads",
+          "subscription app",
+          "campaign structure",
+          "Exact match",
+          "discovery",
+          "negative keywords",
+          "CPT",
+          "CPA",
+          "tutti-frutti ad group",
+          "screenshots",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "thomas-redbox-high-hopes-scaling",
+        "title": "Thomas Petit: High Hopes, expectations of scaling in Apple Search Ads (Redbox Mobile)",
+        "url": "https://redboxmobile.com/blog/guest-blog-from-thomas-petit-high-hopes-expectations-of-scaling-in-apple-search-ads-2023-07-20/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2023-07-20",
+        "topics": [
+          "Apple Search Ads",
+          "Apple Ads",
+          "scaling",
+          "scale spend",
+          "spend plateaued",
+          "plateau",
+          "without losing money",
+          "return target",
+          "share of voice",
+          "short tail",
+          "foreign language keywords",
+          "countries",
+          "custom product pages",
+          "Today tab",
+          "incrementality",
+          "expectations",
+          "revenue",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "thomas-x-indies-sales-advice-2026",
+        "title": "Thomas Petit: indies follow Apple's sales advice on Apple Ads (X, Nov 2026)",
+        "url": "https://x.com/Thomasbcn/status/2120617209995444406",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "Apple Ads",
+          "indie developers",
+          "Apple sales team",
+          "Maximize Conversions",
+          "placements",
+          "$100 credit",
+          "bids",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "thomas-x-max-conversions-useless",
+        "title": "Thomas Petit: Maximize Conversions is a new useless option (X, Dec 2025)",
+        "url": "https://x.com/Thomasbcn/status/1996353968667267522",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2025-12-03",
+        "topics": [
+          "Apple Ads",
+          "Maximize Conversions",
+          "Search Match",
+          "CPA",
+          "bottom of the barrel",
+          "high intent keywords",
+          "launch"
+        ]
+      },
+      {
+        "id": "apple-doc-maximize-conversions",
+        "title": "Apple Ads documentation: Use Maximize Conversions",
+        "url": "https://ads.apple.com/app-store/help/campaigns/0095-maximize-conversions",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "topics": [
+          "Apple Ads",
+          "Maximize Conversions",
+          "target CPA",
+          "Search Match",
+          "tap-through installs",
+          "auto-bidder",
+          "platform documentation",
+          "revenue"
+        ]
+      },
+      {
+        "id": "thomas-mdm-mailbag-8-2026",
+        "title": "Thomas Petit on MDM Mailbag #8: audits, blunders and web-to-app funnel metrics",
+        "url": "https://mdm.co/podcast-mdm-mailbag-8-with-thomas-petit/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-08-26",
+        "topics": [
+          "paid UA audit",
+          "measurement",
+          "incrementality",
+          "web-to-app funnel",
+          "paywall",
+          "chargebacks",
+          "refunds",
+          "bounce rate"
+        ]
+      },
+      {
+        "id": "thomas-sub-club-paid-ua-2023",
+        "title": "Thomas Petit on Sub Club: what it takes to succeed with paid UA",
+        "url": "https://www.revenuecat.com/blog/growth/thomas-petit-podcast-paid-ua",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2023-07-26",
+        "topics": [
+          "paid acquisition",
+          "budget",
+          "cash",
+          "algorithmic platforms",
+          "small budget",
+          "influencers",
+          "objectives",
+          "creative testing",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "thomas-madv-009-search-tab-2021",
+        "title": "Thomas Petit, MADV 009: Apple's Search tab ad placement performance is dreadful",
+        "url": "https://madv.substack.com/p/madv-009-apple-and-ads-controversies",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2021-05-13",
+        "topics": [
+          "Apple Search Ads",
+          "Apple Ads",
+          "Search tab",
+          "Today tab",
+          "test placements",
+          "indie app",
+          "placements",
+          "CPM",
+          "install rate",
+          "daily caps",
+          "self-preferencing",
+          "ATT"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "andrew-gazdecki",
     "kind": "founder",
     "name": "Andrew Gazdecki",

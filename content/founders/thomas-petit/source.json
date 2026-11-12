@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/filippkowalski/apple-ads-playbook-skill",
+  "author": "Filip Kowalski",
+  "license": "MIT",
+  "commit": "3d3f687406c0569e631e4eacf030b74c70e5c8a3",
+  "committedAt": "2026-11-12",
+  "retrieved": "2026-11-12",
+  "basis": "Unofficial synthesis of Thomas Petit's (@Thomasbcn) public Apple Ads work 2016-2026; not affiliated with or endorsed by Thomas Petit.",
+  "files": {
+    "apple-ads-playbook/SKILL.md": "3a56eec83e22b8cc71bcb95548e932426591bb7ccec4c8e6d679a09ffdcc4e00",
+    "apple-ads-playbook/references/sources.md": "f0042a49b67d27450c367da60eb070e3e8f4d010f6c1f5f8b458b09e536e6191",
+    "apple-ads-playbook/references/outdated-advice.md": "d077bec036ea502f04631c168fb22702b8c9dda450ed13c8ce755e666013b4a3"
+  },
+  "notes": "SKILL.md references an evolution.md timeline that is not in the repository at this commit."
+}

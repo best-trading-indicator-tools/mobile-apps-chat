@@ -1511,6 +1511,30 @@
           "pinned": false
         }
       ]
+    },
+    {
+      "slug": "thomas-petit",
+      "name": "Thomas Petit",
+      "handle": "Thomasbcn",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "primaryPostObservations": 2,
+      "sources": [
+        {
+          "url": "https://x.com/Thomasbcn/status/2120617209995444406",
+          "excerpt": "I'm seeing a lot of indies starting from scratch",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/Thomasbcn/status/1996353968667267522",
+          "excerpt": "ASA with a new useless option: Max Conversions",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        }
+      ],
+      "note": "Reviewed 2026-11-12: two original post texts plus his MADV newsletter and long-form guides. Sentence case, blunt verdicts, dry asides and practitioner shorthand (ASA, kwd, CPT). Small sample; preserve directness without copying profanity, sales plugs or insults."
     }
   ]
 }

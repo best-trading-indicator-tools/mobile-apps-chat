@@ -5158,6 +5158,83 @@
           "answerBoundary": "Connor has advocated both an equal split with a committed partner and performance-based partnerships. His public reply sets no vesting, legal terms or universal split."
         }
       ]
+    },
+    {
+      "slug": "thomas-petit",
+      "reviewedAt": "2026-11-12",
+      "reviewBasis": "On 2026-11-12 the full Apple Ads playbook skill by Filip Kowalski (commit 3d3f687, SKILL.md plus sources and outdated-advice references) was read and labeled curated: an unofficial synthesis of Thomas Petit's public work, not written or endorsed by him. Primary sources read directly: the full RevenueCat ASA guide, the full Redbox High Hopes article, the full MADV 009 issue, the MDM Mailbag #8 transcript (audit and web-funnel sections), two original X posts via a public mirror API and Apple's Maximize Conversions documentation. The Sub Club 2023 page was read as publisher notes only. No talk recordings (Phiture AMA, Sub Club Live, ASO Conference, Growth Phestival) were watched. Generated-answer quality is unaudited.",
+      "gaps": [
+        "Most operating rules come from a third-party synthesis; the 2026 talks and AMAs it cites (Phiture Phield Notes #2, Sub Club Live October 2026, Growth Phestival, RevenueCat App Growth Annual) were not watched or transcribed here.",
+        "No measured client outcomes: thresholds such as 80% share, a 20% bid step, 60-90% match rate and 5-20% of marketing spend are rules of thumb without audited data.",
+        "Platform facts are dated November 2026 (CPA cap to average CPA, iOS 27.2 ad background, API v5 retirement) and need rechecking as Apple changes Apple Ads.",
+        "No usable clean voice recording was prepared; calls use the labeled generic AI voice."
+      ],
+      "decisions": [
+        {
+          "question": "I'm about to start Apple Search Ads for my subscription app. Should I use Basic to keep it simple?",
+          "guidance": "Before any spend, confirm attribution works (the app sends the AdServices token and trials or revenue are visible per keyword), unit economics by country after Apple's fee and VAT, and a store page that converts. Use Advanced, never Basic, because Basic hides search terms.",
+          "answerBoundary": "His guide is 2022 practitioner advice re-dated in 2024; the under-$1-per-US-install floor is the playbook author's example, not a benchmark.",
+          "sourceId": "thomas-revenuecat-asa-guide",
+          "sourceUrl": "https://www.revenuecat.com/blog/growth/apple-search-ads-guide",
+          "sourceTitle": "Thomas Petit: The Ultimate Guide to Apple Search Ads (RevenueCat)"
+        },
+        {
+          "question": "How should I structure my Apple Ads campaigns and match types for one country?",
+          "guidance": "Run Brand, Competitor and Generic campaigns on Exact match plus one low-bid Discovery campaign with Broad and Search Match. Add every Exact keyword as an Exact negative in Discovery, brand first, and report brand and non-brand as separate channels.",
+          "answerBoundary": "This structure is the playbook's synthesis of his public work, not a guarantee of results; the roughly 22% personalized-ads reach figure is the playbook's, unaudited.",
+          "sourceId": "thomas-asa-structure",
+          "sourceUrl": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#2-account-structure",
+          "sourceTitle": "Apple Ads account structure: brand, competitor, generic and discovery campaigns"
+        },
+        {
+          "question": "How do I calculate my breakeven bid per keyword on Apple Ads and when should I lower bids?",
+          "guidance": "Compute breakeven per trial start from matured cohorts after Apple's fee and VAT, multiply by the keyword's trial starts per tap, and compare with its actual average CPT, not the bid. At 80% or more first-slot impression share, test a bid about 20% lower for a week.",
+          "answerBoundary": "The 80% share, 20% step and 2x-breakeven pause rule are operating rules of thumb, not audited benchmarks; young cohorts understate value.",
+          "sourceId": "thomas-asa-bids-breakeven",
+          "sourceUrl": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#4-bids-and-breakeven",
+          "sourceTitle": "Apple Ads bids: breakeven CPT from matured cohorts, impression share and CPA caps"
+        },
+        {
+          "question": "Apple's rep told me to switch my Apple Ads to Maximize Conversions. Should I?",
+          "guidance": "Treat Maximize Conversions as Search Match with an average target CPA that optimizes installs and cannot see trials or revenue. Test it only as a discovery source in its own campaign and budget, with brand and Exact keywords as negatives, and promote what it finds to Exact.",
+          "answerBoundary": "Thomas's 'useless' verdict is an opinion posted at launch, not a measured comparison; Apple's documentation describes the mechanics and may change.",
+          "sourceId": "thomas-x-max-conversions-useless",
+          "sourceUrl": "https://x.com/Thomasbcn/status/1996353968667267522",
+          "sourceTitle": "Thomas Petit: Maximize Conversions is a new useless option (X, Dec 2025)"
+        },
+        {
+          "question": "My Apple Ads installs and cost per install suddenly improved without any change. Can I trust it?",
+          "guidance": "Count tap-through installs only and check whether view-through installs are now included before believing the improvement. Exclude RevenueCat customers whose claim type is Impression, and watch the match rate between your attribution tool and Apple's tap-through installs.",
+          "answerBoundary": "View-through is used only when comparing brand custom product pages; the 60-90% match-rate range and the 2024/2026 reporting dates are the playbook's dated claims to recheck.",
+          "sourceId": "thomas-asa-reading-results",
+          "sourceUrl": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#8-reading-results",
+          "sourceTitle": "Reading Apple Ads results: tap-through only, match rate and storefront country"
+        },
+        {
+          "question": "Should I bid on my own app name in Apple Ads if I already rank first organically?",
+          "guidance": "Run a low-bid brand campaign in its own ad group so a competitor's ad does not sit above your organic result, design screenshots 4-6 to work alone because they show in the organic listing under your ad, and keep an in-app event live.",
+          "answerBoundary": "Brand installs are mostly not incremental, so never blend them into non-brand results; the brand CPP example is a single reported case.",
+          "sourceId": "thomas-asa-brand-defense-screenshots",
+          "sourceUrl": "https://github.com/filippkowalski/apple-ads-playbook-skill/blob/main/apple-ads-playbook/SKILL.md#7-brand-defense-and-the-store-listing-under-your-ad",
+          "sourceTitle": "Apple Ads brand defense, screenshots 4-6, brand CPPs and in-app events"
+        },
+        {
+          "question": "My Apple Ads spend has plateaued. How do I scale it without losing money?",
+          "guidance": "Scale in order: remove self-imposed limits, raise share of voice on short-tail terms still under breakeven, add long-tail and second-language keywords, add countries where organic users already pay, raise bids inside breakeven, then improve relevance with intent-matched custom product pages.",
+          "answerBoundary": "Search volume is finite and the usual limit is the advertiser's own return target; his 2023 article and the playbook's ordering are opinion, not measured lift.",
+          "sourceId": "thomas-redbox-high-hopes-scaling",
+          "sourceUrl": "https://redboxmobile.com/blog/guest-blog-from-thomas-petit-high-hopes-expectations-of-scaling-in-apple-search-ads-2023-07-20/",
+          "sourceTitle": "Thomas Petit: High Hopes, expectations of scaling in Apple Search Ads (Redbox Mobile)"
+        },
+        {
+          "question": "Should my indie app test Apple Ads on the Today tab or Search tab?",
+          "guidance": "Keep a performance budget on search results. Skip Today tab and Search tab unless a large app can fund a real test with meaningful spend, on/off periods and brand-search lift, never judged on last click.",
+          "answerBoundary": "His 2021 Search tab test was a small early sample on CPM pricing; placements are now cost per tap and Apple's inventory keeps changing.",
+          "sourceId": "thomas-madv-009-search-tab-2021",
+          "sourceUrl": "https://madv.substack.com/p/madv-009-apple-and-ads-controversies",
+          "sourceTitle": "Thomas Petit, MADV 009: Apple's Search tab ad placement performance is dreadful"
+        }
+      ]
     }
   ]
 }
