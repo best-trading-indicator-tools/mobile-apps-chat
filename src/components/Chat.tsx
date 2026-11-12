@@ -1035,6 +1035,19 @@ function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void 
           <a href={`mailto:${founder.mentoring.email}`} className="mt-2 inline-block font-medium text-text underline underline-offset-4">{founder.mentoring.email}</a>
         </div>
       )}
+      {founder.tools && (
+        <div className="rounded-2xl border border-sauce bg-sauce-soft p-4">
+          <p className="text-[11px] uppercase tracking-[0.16em] text-sauce">{founder.name.split(" ")[0]}&apos;s tools</p>
+          <ul className="mt-2 space-y-1.5">
+            {founder.tools.links.map(link => (
+              <li key={link.url} className="text-text">
+                <a href={link.url} target="_blank" rel="noreferrer" className="font-medium underline underline-offset-4">{link.label} ↗</a>
+                <span className="text-muted"> · {link.for}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       {founder.revenueLast30Days && (
         <div>
           <p className="text-[11px] uppercase tracking-[0.16em] text-dim">{REVENUE_PERIOD}</p>

@@ -28,6 +28,8 @@ export type Founder = {
   sources: { title: string; url: string; type: "youtube" | "x" | "article" }[];
   // Real paid mentoring the person asked us to mention, with the date they approved it.
   mentoring?: { email: string; note: string; approvedAt: string };
+  // The person's own tools they asked us to point to, each for a specific need, with the approval date.
+  tools?: { note: string; approvedAt: string; links: { label: string; url: string; for: string }[] };
 };
 
 // Ranked by claimed monthly revenue; founders known for exits rather than MRR go last.

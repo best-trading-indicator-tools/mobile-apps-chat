@@ -13669,6 +13669,22 @@ export const FOUNDERS: Founder[] = [
         "type": "article"
       }
     ],
+    "tools": {
+      "note": "Ilias asked that people who need backlinks or an SEO audit can try his tools.",
+      "approvedAt": "2026-11-12",
+      "links": [
+        {
+          "label": "LinkDR",
+          "url": "https://linkdr.com",
+          "for": "backlinks and link building"
+        },
+        {
+          "label": "SEO Roast",
+          "url": "https://seoroast.com",
+          "for": "SEO audits and site reviews"
+        }
+      ]
+    },
     "library": [
       {
         "id": "8475659b08e88d09",
