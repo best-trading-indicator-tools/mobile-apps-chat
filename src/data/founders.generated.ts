@@ -30151,6 +30151,9 @@ export const FOUNDERS: Founder[] = [
         "publishedAt": "2026-10-09",
         "topics": [
           "workshop",
+          "TikTok",
+          "account warm-up",
+          "new account",
           "warming",
           "FYP",
           "readiness",

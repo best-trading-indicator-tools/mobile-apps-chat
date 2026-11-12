@@ -118,7 +118,7 @@ export async function main() {
   const roster = only ? allPeople.filter(p => p.slug === only) : allPeople;
   const inboxOnly = args.includes('--inbox-only');
   if (inboxOnly && !only) throw new Error('Inbox-only requires a named founder');
-  if (args.includes('--plan')) { console.log(JSON.stringify({ mode, people: roster.map(p => p.slug), monthlyCapUSD: 10, paidCalls: 0 }, null, 2)); return; }
+  if (args.includes('--plan')) { console.log(JSON.stringify({ mode, people: roster.map(p => p.slug), monthlyCapUSD: CAP / 1e9, paidCalls: 0 }, null, 2)); return; }
   if (process.env.GITHUB_ACTIONS !== 'true' || process.env.GITHUB_REF !== 'refs/heads/main') throw new Error('Paid research runs only in GitHub Actions on main');
   // DeepSeek runs research; the OpenAI key is only needed for video transcription.
   for (const name of ['DEEPSEEK_API_KEY', 'BLOB_READ_WRITE_TOKEN', ...(mode === 'knowledge' ? ['SAUCE_RESEARCH_API_KEY'] : [])]) if (!process.env[name]) throw new Error(`Missing ${name}`);

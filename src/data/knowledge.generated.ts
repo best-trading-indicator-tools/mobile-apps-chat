@@ -24140,6 +24140,9 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "topics": [
         "workshop",
+        "TikTok",
+        "account warm-up",
+        "new account",
         "warming",
         "FYP",
         "readiness",
