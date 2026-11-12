@@ -29470,6 +29470,131 @@ export const FOUNDERS: Founder[] = [
         "title": "Pamba identifies Karol as its cofounder and CTO",
         "url": "https://pamba.app/about",
         "type": "article"
+      },
+      {
+        "title": "Post: creating 50 TikTok and Instagram accounts in an hour",
+        "url": "https://x.com/karolzdeb/status/2101355640262394307",
+        "type": "x"
+      },
+      {
+        "title": "X post: two accounts per phone, with evidence offered",
+        "url": "https://x.com/karolzdeb/status/2102092164905992681",
+        "type": "x"
+      },
+      {
+        "title": "X post on labeled AI videos and a custom generation/editing pipeline",
+        "url": "https://x.com/karolzdeb/status/2104262229407506715",
+        "type": "x"
+      },
+      {
+        "title": "Several ways you can use us (Pamba use cases, official X post)",
+        "url": "https://x.com/karolzdeb/status/2106516247127130364",
+        "type": "x"
+      },
+      {
+        "title": "X post: platform is content-agnostic; AI accounts growing fastest",
+        "url": "https://x.com/karolzdeb/status/2106606560244052349",
+        "type": "x"
+      },
+      {
+        "title": "Karol Zdebel critiques claims about tracing phone farms via network signals",
+        "url": "https://x.com/karolzdeb/status/2109425260319916133",
+        "type": "x"
+      },
+      {
+        "title": "X post: device and SIM infrastructure needed to avoid bans",
+        "url": "https://x.com/karolzdeb/status/2118956412139442401",
+        "type": "x"
+      },
+      {
+        "title": "Karol Zdebel - You can now take any TikTok format that's working and turn it into yo...",
+        "url": "https://x.com/karolzdeb/status/2118881628357275707",
+        "type": "x"
+      },
+      {
+        "title": "X post: $150k spent on iPhones so agents can post to Facebook, TikTok, Instagram",
+        "url": "https://x.com/karolzdeb/status/2119082949387628788",
+        "type": "x"
+      },
+      {
+        "title": "X post: proxies are garbage because shared networks are polluted",
+        "url": "https://x.com/karolzdeb/status/2119120318518509629",
+        "type": "x"
+      },
+      {
+        "title": "X post: device and account setup for Pamba phone operations",
+        "url": "https://x.com/karolzdeb/status/2119126994445361354",
+        "type": "x"
+      },
+      {
+        "title": "Karol Zdebel on keeping bot-detection methods private",
+        "url": "https://x.com/karolzdeb/status/2119151152386428946",
+        "type": "x"
+      },
+      {
+        "title": "X post on automatic account warm-up and user-selected warm-up duration",
+        "url": "https://x.com/karolzdeb/status/2119151865745293533",
+        "type": "x"
+      },
+      {
+        "title": "X post disputing claims about Pamba accounts getting zero views or bans",
+        "url": "https://x.com/karolzdeb/status/2119499289177333981",
+        "type": "x"
+      },
+      {
+        "title": "Post: tens of thousands of posts across TikTok, Instagram and Facebook; clients running 150 accounts",
+        "url": "https://x.com/karolzdeb/status/2119492092498194760",
+        "type": "x"
+      },
+      {
+        "title": "Karol Zdebel on account view counts and longevity",
+        "url": "https://x.com/karolzdeb/status/2119497596721143883",
+        "type": "x"
+      },
+      {
+        "title": "Karol Zdebel on not using proxies and correcting \"residential proxy\" terminology",
+        "url": "https://x.com/karolzdeb/status/2120650829522997371",
+        "type": "x"
+      },
+      {
+        "title": "X post on buying accounts for posting",
+        "url": "https://x.com/karolzdeb/status/2101126379823882650",
+        "type": "x"
+      },
+      {
+        "title": "X post on account ownership and credential handoff",
+        "url": "https://x.com/karolzdeb/status/2101531872245477588",
+        "type": "x"
+      },
+      {
+        "title": "Pamba pricing post: $150/mo for TikTok and Instagram accounts",
+        "url": "https://x.com/karolzdeb/status/2102161722962595889",
+        "type": "x"
+      },
+      {
+        "title": "Karol Zdebel on organic accounts and not buying followers",
+        "url": "https://x.com/karolzdeb/status/2103645956373917877",
+        "type": "x"
+      },
+      {
+        "title": "Karol Zdebel on Pamba: posting only to owned accounts, not arbitrary videos",
+        "url": "https://x.com/karolzdeb/status/2108678482402394168",
+        "type": "x"
+      },
+      {
+        "title": "@karolzdeb: \"You own the account\"",
+        "url": "https://x.com/karolzdeb/status/2110534605560508778",
+        "type": "x"
+      },
+      {
+        "title": "Karol Zdebel on FTC rules for incentivized reviews",
+        "url": "https://x.com/karolzdeb/status/2112692636352164033",
+        "type": "x"
+      },
+      {
+        "title": "Refund policy for shadowbans on short-video posting service",
+        "url": "https://x.com/karolzdeb/status/2119246677408452835",
+        "type": "x"
       }
     ],
     "library": [
@@ -30221,6 +30346,458 @@ export const FOUNDERS: Founder[] = [
           "Pamba",
           "CTO",
           "revenue"
+        ]
+      },
+      {
+        "id": "7b0eb108648cd027",
+        "title": "Post: creating 50 TikTok and Instagram accounts in an hour",
+        "url": "https://x.com/karolzdeb/status/2101355640262394307",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-09-19",
+        "topics": [
+          "account creation",
+          "TikTok",
+          "Instagram",
+          "vendor promotion",
+          "mass account operations",
+          "revenue"
+        ]
+      },
+      {
+        "id": "d63768b16033ef2d",
+        "title": "X post: two accounts per phone, with evidence offered",
+        "url": "https://x.com/karolzdeb/status/2102092164905992681",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-09-21",
+        "topics": [
+          "account operations",
+          "multi-account management",
+          "device constraints",
+          "mass posting",
+          "evidence",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f2708164263fcca7",
+        "title": "X post on labeled AI videos and a custom generation/editing pipeline",
+        "url": "https://x.com/karolzdeb/status/2104262229407506715",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-09-27",
+        "topics": [
+          "AI video labeling",
+          "content pipeline",
+          "video generation",
+          "video editing",
+          "social posting operations",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "397d6e3f0acb4c0c",
+        "title": "Several ways you can use us (Pamba use cases, official X post)",
+        "url": "https://x.com/karolzdeb/status/2106516247127130364",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-10-03",
+        "topics": [
+          "Pamba",
+          "UGC campaigns",
+          "bulk posting",
+          "account management",
+          "API access",
+          "Claude integration",
+          "ugc",
+          "pricing",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "050015b18d53304b",
+        "title": "X post: platform is content-agnostic; AI accounts growing fastest",
+        "url": "https://x.com/karolzdeb/status/2106606560244052349",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-10-04",
+        "topics": [
+          "AI content",
+          "content policy",
+          "Pamba",
+          "TikTok",
+          "Instagram",
+          "account growth",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "b78bce5b217f513e",
+        "title": "Karol Zdebel critiques claims about tracing phone farms via network signals",
+        "url": "https://x.com/karolzdeb/status/2109425260319916133",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-10-11",
+        "topics": [
+          "phone farms",
+          "network signals",
+          "mobile apps",
+          "Google experience",
+          "technical critique",
+          "account operations",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0e91790aeb9c1297",
+        "title": "X post: device and SIM infrastructure needed to avoid bans",
+        "url": "https://x.com/karolzdeb/status/2118956412139442401",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "account operations",
+          "shadowban risk",
+          "device/SIM infrastructure",
+          "platform enforcement",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "e6595cd3febd9e59",
+        "title": "Karol Zdebel - You can now take any TikTok format that's working and turn it into yo...",
+        "url": "https://x.com/karolzdeb/status/2118881628357275707",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "Pamba",
+          "TikTok format replication",
+          "avatar video generation",
+          "content scheduling",
+          "product demo",
+          "product",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "f9b8b6ec746f3e50",
+        "title": "X post: $150k spent on iPhones so agents can post to Facebook, TikTok, Instagram",
+        "url": "https://x.com/karolzdeb/status/2119082949387628788",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "account operations",
+          "mass posting",
+          "account creation",
+          "agent automation",
+          "TikTok",
+          "MCP",
+          "Claude",
+          "self-reported spend",
+          "revenue"
+        ]
+      },
+      {
+        "id": "87e11773b99b2d73",
+        "title": "X post: proxies are garbage because shared networks are polluted",
+        "url": "https://x.com/karolzdeb/status/2119120318518509629",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "proxies",
+          "IP reputation",
+          "mobile proxies",
+          "network sharing",
+          "account infrastructure",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "c34808945be1ca7f",
+        "title": "X post: device and account setup for Pamba phone operations",
+        "url": "https://x.com/karolzdeb/status/2119126994445361354",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "device operations",
+          "account management",
+          "SIM cards vs proxies",
+          "US-based phones",
+          "short-form content",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0de894111fad509c",
+        "title": "Karol Zdebel on keeping bot-detection methods private",
+        "url": "https://x.com/karolzdeb/status/2119151152386428946",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "bot detection",
+          "organic account operations",
+          "proprietary methods",
+          "product secrecy",
+          "product",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "83a778f8cad6b7ad",
+        "title": "X post on automatic account warm-up and user-selected warm-up duration",
+        "url": "https://x.com/karolzdeb/status/2119151865745293533",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "account warm-up",
+          "mass posting",
+          "product design",
+          "onboarding",
+          "revenue",
+          "pricing",
+          "product"
+        ]
+      },
+      {
+        "id": "14c09f09ee7414ae",
+        "title": "X post disputing claims about Pamba accounts getting zero views or bans",
+        "url": "https://x.com/karolzdeb/status/2119499289177333981",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-08",
+        "topics": [
+          "account operations",
+          "Pamba",
+          "view counts",
+          "account longevity",
+          "rebuttal to criticism",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "cc2633a85ebb7848",
+        "title": "Post: tens of thousands of posts across TikTok, Instagram and Facebook; clients running 150 accounts",
+        "url": "https://x.com/karolzdeb/status/2119492092498194760",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-08",
+        "topics": [
+          "mass posting",
+          "account operations",
+          "TikTok",
+          "Instagram",
+          "Facebook",
+          "client scale",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0434931c1e0e3647",
+        "title": "Karol Zdebel on account view counts and longevity",
+        "url": "https://x.com/karolzdeb/status/2119497596721143883",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-08",
+        "topics": [
+          "X growth",
+          "view volume",
+          "account longevity",
+          "Pamba",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "bc2b0b94d2c64b7c",
+        "title": "Karol Zdebel on not using proxies and correcting \"residential proxy\" terminology",
+        "url": "https://x.com/karolzdeb/status/2120650829522997371",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "proxies",
+          "technical architecture",
+          "terminology",
+          "account operations",
+          "product"
+        ]
+      },
+      {
+        "id": "16c6327070084aef",
+        "title": "X post on buying accounts for posting",
+        "url": "https://x.com/karolzdeb/status/2101126379823882650",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-09-19",
+        "topics": [
+          "account purchasing",
+          "credits plans",
+          "AI video generation",
+          "posting workflow",
+          "ai",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "ecc547ab5a41ae99",
+        "title": "X post on account ownership and credential handoff",
+        "url": "https://x.com/karolzdeb/status/2101531872245477588",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-09-20",
+        "topics": [
+          "account ownership",
+          "credential transfer",
+          "user control",
+          "Pamba",
+          "platform policy",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "c84642a186f88e73",
+        "title": "Pamba pricing post: $150/mo for TikTok and Instagram accounts",
+        "url": "https://x.com/karolzdeb/status/2102161722962595889",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-09-21",
+        "topics": [
+          "Pamba",
+          "pricing",
+          "TikTok accounts",
+          "Instagram accounts",
+          "account warming",
+          "unlimited posting",
+          "API account creation",
+          "revenue"
+        ]
+      },
+      {
+        "id": "6e41c4fcdc56ccd9",
+        "title": "Karol Zdebel on organic accounts and not buying followers",
+        "url": "https://x.com/karolzdeb/status/2103645956373917877",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-09-26",
+        "topics": [
+          "organic growth",
+          "audience authenticity",
+          "followers",
+          "personal motivation",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "2a7edbe98781fcbd",
+        "title": "Karol Zdebel on Pamba: posting only to owned accounts, not arbitrary videos",
+        "url": "https://x.com/karolzdeb/status/2108678482402394168",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "Pamba",
+          "account ownership",
+          "mass posting",
+          "fraud allegations",
+          "creator payouts",
+          "creator",
+          "product",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "e8a753e040572479",
+        "title": "@karolzdeb: \"You own the account\"",
+        "url": "https://x.com/karolzdeb/status/2110534605560508778",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "account ownership",
+          "short-form content",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "85cff83d718727b8",
+        "title": "Karol Zdebel on FTC rules for incentivized reviews",
+        "url": "https://x.com/karolzdeb/status/2112692636352164033",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-10-20",
+        "topics": [
+          "FTC review rules",
+          "fake reviews",
+          "incentivized reviews",
+          "AI-generated reviews",
+          "compliance",
+          "ai",
+          "experiment",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "b57928d4e2b36139",
+        "title": "Refund policy for shadowbans on short-video posting service",
+        "url": "https://x.com/karolzdeb/status/2119246677408452835",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-12",
+        "publishedAt": "2026-11-08",
+        "topics": [
+          "refund policy",
+          "shadowban",
+          "short-form video",
+          "content performance",
+          "service guarantees",
+          "pricing"
         ]
       }
     ]

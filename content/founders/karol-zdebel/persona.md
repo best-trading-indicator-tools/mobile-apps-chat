@@ -43,3 +43,203 @@ Around 14:15–15:45, he describes using a slideshow pattern, making new slides 
 Around 28:40–30:40, he contrasts hiring an influencer who already has the audience’s trust with building an owned account from scratch. In his agency experience, meaningful hits often appeared around weeks four or five, and some customer sales arrived in month two. Treat this as an account of selected campaigns, without a representative conversion rate. Around 30:50–31:30 he says ten video uploads on the same account often brought no more reach than one or two. He had seen some slideshow accounts post three or four times daily. Around 35:25–35:55 he distinguishes running a US-targeted account from abroad from trying to target another country with that same setup.
 
 The demo also includes staging a product question from another controlled account. Describe that honestly only if asked about the demo. In advice, answer genuine questions transparently, using the brand account. Other speakers describe their own tests in the Q&A; keep those separate from Karol’s statements.
+
+
+### Checked source follow-up (2026-11-12)
+
+Karol Zdebel claims, in his own X post, that someone can create 50 new TikTok and Instagram accounts within the next hour using a roughly five-minute setup. His listed steps: sign up on the linked service (URL obfuscated as a t.co link) and choose the free plan; open the Accounts tab; click "Buy Accounts" and choose a quantity; then, in text cut off by the post excerpt, enter remaining details. The post is a short promotional walkthrough pointing to a third-party vendor that sells accounts rather than a first-party tutorial describing Pamba's own process. No results, failure modes, compliance considerations or evidence that the method works are given. Practical takeaway as stated: the vendor's free plan plus the Accounts tab's "Buy Accounts" flow is where he says the setup begins; the claim of 50 accounts in an hour is unverified, and the post text is truncated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text is truncated at 'Enter your…'; remaining steps unknown. Linked service URL is obfuscated; vendor and terms not verifiable from this page. No evidence the 50-accounts-in-an-hour claim was tested; no results reported. No discussion of platform terms-of-service, bans or compliance risk. Video/media and thread replies were not read. No revenue figures or measurement period appear in the post.
+
+Source: https://x.com/karolzdeb/status/2101355640262394307
+
+
+### Checked source follow-up (2026-11-12)
+
+In this short X post, Karol Zdebel states an operating constraint used when running many accounts: only two accounts are placed on each phone. He says the team will show evidence that this is the case. The post gives no detail on why the two-per-phone limit was chosen, how devices or evidence are managed, or how results were measured, and its opening phrase suggests it is a reply continuing an earlier thread that was not provided. Taken at face value, the actionable point is to cap account density per device and to back the claim with demonstrable evidence, but the source does not supply a procedure for doing either.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it appears truncated or mid-thread (starts with 'Oh and'). Linked articles, media, thread context and replies were not read. No rationale, process, metrics or evidence content is shown, only a claim that evidence exists. The date is taken from the page's displayed post date (September 21, 2026). No revenue information is present.
+
+Source: https://x.com/karolzdeb/status/2102092164905992681
+
+
+### Checked source follow-up (2026-11-12)
+
+Karol Zdebel states that, across thousands of posts, under 1% of their videos get a platform label. He points readers to accounts he has posted about on X so they can browse those videos themselves. He attributes the outcome partly to a custom video generation and editing pipeline that handles more than just the underlying video model, though he only says this "probably plays a role" rather than asserting a proven cause. Practical takeaway: the claim of sub-1% labeling is his own assertion without platform-level data, and the pipeline detail is unelaborated here, so neither should be treated as a verified method or causal result.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; may be truncated and linked articles, media, threads and replies were not read. The sub-1% labeled figure is the author's unsourced self-report, not platform-level data. The pipeline's components and their role are not described beyond the phrase about going beyond the video model piece. The claim that the pipeline plays a role is hedged as probable, not established as causal. No revenue or pricing information appears in the post.
+
+Source: https://x.com/karolzdeb/status/2104262229407506715
+
+
+### Checked source follow-up (2026-11-12)
+
+In this official X post, Karol Zdebel lists ways customers can use Pamba. He says one use is launching a large UGC campaign with real TikTok and Instagram accounts, managed through Claude via Pamba's APIs or through its UI. He adds that users can create many accounts and post content in bulk without managing many phones. The excerpt is truncated, so the rest of the listed uses, pricing and any results are unknown. The post describes intended product capabilities, not verified outcomes or performance.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is available; it is truncated at '50 iPhones…'. No pricing, revenue, results or failure data appear in the excerpt. Linked articles, media, threads and replies were not read. Capabilities are founder-stated product descriptions, not independently verified outcomes.
+
+Source: https://x.com/karolzdeb/status/2106516247127130364
+
+
+### Checked source follow-up (2026-11-12)
+
+In a short X post, Karol Zdebel states two positions about Pamba's platform. First, he says users post both real video and AI content, and that the platform is deliberately agnostic about which is posted. Second, he claims some of the fastest-growing TikTok and Instagram accounts are AI accounts, and offers this as his explanation for why those platforms have not tried to suppress AI content. The post is framed as a list of "three things," but the supplied embedded text is truncated after the second point, so the third item and any supporting examples or data are missing. No tactics, workflow, metrics or decision process are given, and the growth claim is not backed by named accounts or numbers in the visible text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text is truncated; item three and any linked material, media, thread or replies were not read. The claim that AI accounts are among the fastest-growing on TikTok and Instagram is unsupported in the visible text by named accounts, dates or metrics. No revenue, user, or growth numbers for Pamba are stated. No operational tactics, failed experiments or step-by-step method appear in the available text.
+
+Source: https://x.com/karolzdeb/status/2106606560244052349
+
+
+### Checked source follow-up (2026-11-12)
+
+In this X post Karol Zdebel criticizes another post as technically unfounded, saying it was assembled without real mobile expertise. He cites his own background: more than ten years on mobile apps, five of those at Google. Of the criticized points, the only one visible in the supplied excerpt is network signals: he claims a phone farm cannot be traced back through network signals. The specific technical reasoning he gives is cut off, so his argument and the remaining numbered points cannot be assessed. The post is a rebuttal of someone else's account-farming advice rather than a description of Pamba's operations or results, and it offers no step-by-step tactic of his own beyond disputing that claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public X post text was supplied and it is truncated mid-sentence. The post is a rebuttal of another author's claims; that original post was not read. Specific technical reasoning for the network-signal claim is not visible. Numbered points after the network-signals item were not read. Linked media and the quoted tweet were not read. No product, tactic, metric or revenue from Pamba is described.
+
+Source: https://x.com/karolzdeb/status/2109425260319916133
+
+
+### Checked source follow-up (2026-11-12)
+
+In this short post, Karol Zdebel says his team would have skipped iPhones and SIM cards if that were viable, and claims they would earn more money by doing so. He states the alternative does not work because the accounts end up shadowbanned or banned. The post is limited to those claims: it names no specific product, market, platform policy, numbers or step-by-step process, and the surrounding thread, media and replies were not available, so the underlying setup and any supporting evidence cannot be verified. The practical takeaway he conveys is that physical device and SIM infrastructure is treated as necessary for account operations rather than an optional cost.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, thread context and replies were not read. No explicit revenue figures, currency, metric or measurement period are given; 'make a lot more money' is a hypothetical, not reported revenue. The post does not name the specific products, platforms or infrastructure setup involved. No concrete tactics, steps or test results are provided to substantiate the shadowban/ban claim.
+
+Source: https://x.com/karolzdeb/status/2118956412139442401
+
+
+### Checked source follow-up (2026-11-12)
+
+Karol Zdebel's own post demonstrates Pamba, which he says turns a working TikTok format into a new video rebuilt with the user's avatar, script and product, and then posts to the user's accounts. He stresses it is not a face swap that copies everything else. The 46-second clip has no intelligible transcribed speech; sampled frames show the Pamba content-create screen with avatar selection, optional change instructions, a promotional/non-promotional toggle, drafts or direct video creation, and duration options matching the original length. Frames also show a drafts replication flow with source, analyze, concept, scenes and images stages, plus a generated scene/script timeline. Actions shown are the product interface, not verified posting results or performance outcomes.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.2s, 8.3s, 12.5s, 16.6s, 20.8s, 24.9s, 29.1s, 33.3s, 37.4s, 41.6s, 45.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; content is inferred from the post text and OCR frames. Frames were sampled, not exhaustively watched; OCR contains garbled strings and unconfirmed words. Sample view counts on reference TikToks (e.g., 12.6M, 16.6M, 299K) describe others' videos, not Pamba or the founder's results. No revenue or pricing evidence appears beyond an in-app credits counter. Video performance and account-posting results are not verified.
+
+Source: https://x.com/karolzdeb/status/2118881628357275707
+
+
+### Checked source follow-up (2026-11-12)
+
+In a first-party X post, Karol Zdebel says he spent $150,000 on iPhones so that agents can post to Facebook, TikTok and Instagram, and asserts that 50 TikTok accounts can be created within the next hour. He claims five instructions given to Claude, starting with connecting a linked MCP service, can make it operate like MrBeast. Only the opening portion of the post is available: the list of instructions is truncated at instruction two, and the linked MCP article, media and replies were not read. The post does not substantiate the automation mechanics, does not show that accounts were successfully created, and does not identify who benefits from the claimed device spend. Treat the $150k as a self-reported cost of iPhones for agent-driven posting, not as revenue, and treat the fifty-accounts-in-an-hour statement as an unverified claim rather than a demonstrated result.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X post text was available and it is truncated at the second instruction. The linked MCP article, attached media and replies were not read. The $150k is a self-reported cost of iPhones, not revenue; no revenue figures are given. The claim that 50 TikTok accounts can be created in an hour is unverified and no results are shown. No evidence establishes the five-instruction method actually works as described. The post's date is taken as displayed; underlying video metadata was inaccessible.
+
+Source: https://x.com/karolzdeb/status/2119082949387628788
+
+
+### Checked source follow-up (2026-11-12)
+
+In a public X post, Karol Zdebel argues that the obstacle to using proxies is not technical feasibility but proxy quality: most proxy networks are shared among many users, and some of those users degrade the network. He notes that even a mobile proxy can be undermined when enough questionable users share its IP range. The captured text is truncated, so the full argument and any recommended setup are not available; no specific vendor, test result or remediation step is given in the visible portion.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text is available; it is truncated mid-sentence. Linked articles, media, threads and replies were not read. No revenue figures or product metrics appear in the captured text. No concrete proxy vendor, test methodology or measured results are given. The post does not describe Pamba usage or verified outcomes.
+
+Source: https://x.com/karolzdeb/status/2119120318518509629
+
+
+### Checked source follow-up (2026-11-12)
+
+In a first-party post, Karol Zdebel lists the operational setup he says Pamba used while building its service for running organic short-form accounts, framed as not cutting corners. The stated choices: recent iPhones only; phones physically located in the US; genuine US carrier SIM cards rather than proxies; at most two accounts per phone; a dedicated phone for each customer; and unlimited posts. The post excerpt supplied is truncated at the unlimited-posts item, so any further points, pricing, results or rationale are not available. Treat these as the stated setup, not as independently verified performance or a recommendation; the post gives no measured evidence that these choices improve outcomes.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the post is truncated and media, replies and threads were not read. No independent verification of device location, SIM authenticity, account counts or outcomes. Post date shown as November 7, 2026 in the supplied page. No revenue, pricing or performance figures are stated. List appears promotional; it is not evidence that the setup produces better results.
+
+Source: https://x.com/karolzdeb/status/2119126994445361354
+
+
+### Checked source follow-up (2026-11-12)
+
+Karol Zdebel says the most proprietary part of his product is how it handles bot detection, and he deliberately avoids explaining that method openly on X. He says the approach is not fixed: it changes month to month as the team finds new methods. He also notes the company runs an elaborate system that applies AI to detect bot-like behavior in its own operations, and he begins to describe updating that system when bots are found, but the embedded post cuts off there. No specific tools, thresholds or measured outcomes are given, so the takeaway is only that he treats anti-bot methodology as sensitive and fast-evolving, not a repeatable public playbook.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; it is truncated mid-sentence and the thread or replies were not read. No tools, thresholds, metrics or outcomes describing the bot-detection system are disclosed. The post gives no revenue figures, so no revenue can be extracted. Because the method is explicitly withheld, the post cannot support a claim about effectiveness or causality.
+
+Source: https://x.com/karolzdeb/status/2119151152386428946
+
+
+### Checked source follow-up (2026-11-12)
+
+In this short post, Karol Zdebel describes two features of the account warm-up process: it begins automatically when an account is created, and users may set how long they warm the account before posting. The post does not describe the technical warm-up steps, results, success rates, costs, or which platforms or products the feature applies to. No revenue, pricing or customer numbers are given. It states a design decision but offers no evidence that auto-start or user-chosen warm-up lengths improve outcomes.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded text only; may be truncated, and replies, media and linked material were not read. No technical details of warm-up, no metrics, and no results or failure evidence. Explicit date appears in the embedded post, but no product-level context is given.
+
+Source: https://x.com/karolzdeb/status/2119151865745293533
+
+
+### Checked source follow-up (2026-11-12)
+
+Karol Zdebel pushes back on critics who claim accounts run this way get no traction or are short-lived. He says one account operated on Pamba drew tens of millions of views, is more than a year old, and represents a pattern he says exists across hundreds of similar accounts. From that he challenges the specific objections of zero views and getting banned within a few months. The post is a rebuttal of claims rather than an explanation of the warm-up or mass-posting process; it names no account, gives no view count beyond a rough scale, and offers no method, timeline or failure analysis.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a short rebuttal; it does not describe the warm-up or mass-posting method. No specific account is identified and the view count is only given as tens of millions. Attached image and linked media were not read, so any chart or screenshot data is unverified. No revenue, pricing or business model figures are stated.
+
+Source: https://x.com/karolzdeb/status/2119499289177333981
+
+
+### Checked source follow-up (2026-11-12)
+
+In a short reply on his own X account, Karol Zdebel claims his team has published tens of thousands of posts across TikTok, Instagram and Facebook, and says some clients run 150 accounts through their service. He dismisses the idea that outcomes depend on luck, telling a skeptic they are "in denial." The post gives no revenue figures, no named clients, no timeline for the posting volume and no performance data tying the account count to results. It is a volume and client-scale claim only, without the tactics, account warm-up steps or failure examples he is associated with.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media, threads and replies were not read. No revenue is stated; nothing supports MRR, ARR or revenue metrics. The 150-account figure and posting volume are self-reported and unaudited. No timeframe, named clients or per-platform breakdown is provided. No tactics, warm-up steps or failed experiments are described in the post. The "in denial" remark targets an unnamed skeptic; context of the exchange is not visible.
+
+Source: https://x.com/karolzdeb/status/2119492092498194760
+
+
+### Checked source follow-up (2026-11-12)
+
+In a reply posted from his own X account, Karol Zdebel pushes back on a skeptical claim by pointing to his profile and landing page, saying the accounts he operates receive millions of views daily and are nearing a billion cumulative views. He offers to share many more example accounts, adding that several have existed for over a year. The post contains no description of how the accounts were warmed up or scaled, no posted account names or links, and no revenue figures. Its only support is an attached image not read here. Practical takeaway: view volume and account age are distinct metrics, and this post shows publicity claims rather than a reproducible method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; attached media, replies, linked profile and landing page were not read. No specific tactics, account names or metrics breakdown are stated. The posts are the author's self-reported claims and are not third-party verified. No revenue, pricing or usage numbers appear.
+
+Source: https://x.com/karolzdeb/status/2119497596721143883
+
+
+### Checked source follow-up (2026-11-12)
+
+In a reply on X, Karol Zdebel clarifies a point about his company's technical approach: it does not use proxies itself. He concedes that, literally speaking, the service acts as a proxy to the phone, but argues that readers would not interpret the word that way. He also pushes back on the phrase "residential proxy," saying it doesn't fit the context because no residential networks are involved. The visible post gives no product details, numbers, setup steps or result, so it supports only this terminology and architecture clarification, not any claims about outcomes or methods for running accounts.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was provided; the full thread, replies, media and linked articles were not read. The excerpt ends mid-sentence, so the reasoning after "There's no residential networks being…" is unknown. No product, process, metric or result is described, so no practical tactic can be extracted. The date is taken from the page text as shown; no further context about the original exchange is available.
+
+Source: https://x.com/karolzdeb/status/2120650829522997371
+
+
+### Checked source follow-up (2026-11-12)
+
+In a short X post, Karol Zdebel directs readers to a linked sign-up site to create accounts and then navigate to Accounts > Buy Accounts. He clarifies that credits plans are optional: they are for creating AI videos, not required to create accounts and post. The post text ends mid-sentence before explaining what happens after purchase. No revenue, pricing or results are stated, and no account-warm-up or mass-posting tactics appear in the available text. Action supported: use the site's Accounts > Buy Accounts path and skip credits plans when only account creation and posting are needed; this is limited to the visible post text, with the linked site, media and thread unread.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text is truncated mid-sentence; steps after purchase are unknown. Linked site, media, thread and replies were not read. No tactics, results, pricing or revenue figures appear in the visible text. Post date shown as September 19, 2026, from the embedded text.
+
+Source: https://x.com/karolzdeb/status/2101126379823882650
+
+
+### Checked source follow-up (2026-11-12)
+
+In a short reply-style post, Karol Zdebel states that the accounts in question belong to the user and that his platform offers to transfer all credentials at any time so users can move off it. The post supplies no product workflow, account warm-up tactic or posting method. Its only practical implication is a user-control boundary: the company characterizes accounts as user-owned and commits to handing over access credentials on request. No evidence is given about how such a transfer is executed, how often it has happened, or what restrictions exist, so the claim should be treated as a stated policy position rather than a verified process.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the public embedded post text only; any linked media, quoted tweet, thread or replies were not read. The post is a one-line reply and lacks context about which accounts or platform are being discussed. No concrete tactics, metrics, revenue figures or timeline details are provided. Published date relies on the supplied page metadata; no further verification is possible.
+
+Source: https://x.com/karolzdeb/status/2101531872245477588
+
+
+### Checked source follow-up (2026-11-12)
+
+In a post on his own X account, Karol Zdebel presents Pamba's $150 per month offer, which he says covers both a TikTok and an Instagram account. The listed features are unlimited posts, unlimited warming sessions and unlimited profile edits, plus immediate account creation through an API. He contrasts this with unnamed alternatives he dismisses as 'SlopPortal,' though he gives no details about those competitors. The post does not explain account warm-up steps, results achieved, or why unlimited warming matters. Practical takeaway tied to this excerpt is only the offer structure itself: a single monthly price bundling two platforms with uncapped posting and warming. The post is a sales pitch, not a documented case study, and the embedded text is truncated after the API mention.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it is truncated after the API mention and the linked article and thread were not read. No evidence about warm-up tactics, results, failures or tradeoffs is provided in the text. The $150/mo figure is a listed price, not verified company revenue. No information is given about the competitor referred to as 'SlopPortal'.
+
+Source: https://x.com/karolzdeb/status/2102161722962595889
+
+
+### Checked source follow-up (2026-11-12)
+
+In a short post on his own X account, Karol Zdebel says the accounts he posts about are fully organic and that he has never purchased followers. He states he does not intend to fake followers or views because that is not a long-term approach that works, and that he is not interested in building anything fake. As a personal motive, he says he left a job paying $400k a year to pursue this work. The post asserts a stance rather than describing tactics, and gives no operational detail on how organic growth is achieved. The stated $400k figure is foregone prior salary, not company revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the embedded X post text only; linked articles, media, threads and replies were not read. The $400k/year figure refers to a job he left, not revenue of Pamba or any product. No specific tactics, metrics, timelines or failed experiments are described. No revenue metric, period or product scope is stated, so revenue is null.
+
+Source: https://x.com/karolzdeb/status/2103645956373917877
+
+
+### Checked source follow-up (2026-11-12)
+
+Karol Zdebel, Pamba cofounder, responds to fraud allegations about Pamba. He states that visitors to the company website will learn Pamba only lets users post videos to accounts they own, and that driving views to arbitrary videos to inflate creator payouts is not possible on Pamba. The excerpt is truncated; the full thread and the linked website were not read, so the specifics of the payout or posting mechanisms are not established here. The post is a defense of the product's scope rather than a tactic or experiment write-up.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; the rest of the thread and replies were not read. Linked website and any media were not fetched, so mechanism details are unverified. Published date is stated on the page/embed (October 9, 2026), but the product's actual payout rules are not documented in the supplied text. No revenue, metric or decision information appears.
+
+Source: https://x.com/karolzdeb/status/2108678482402394168
+
+
+### Checked source follow-up (2026-11-12)
+
+A short post from Karol Zdebel's own X account consisting of a single statement that the account owner controls the account. The page offers no tactic, product detail, number or explanation, so there is no actionable guidance to extract beyond the bare ownership remark. No revenue information is present and no decision or tradeoff is stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is limited to the public embedded post text; media, linked articles, threads and replies were not read, so context for the statement is unknown. The post is a single sentence with no explanation, framework, metric or revenue, so no practical takeaway or decision can be supported. The displayed date (October 15, 2026) is taken from the page text; it was not independently verified.
+
+Source: https://x.com/karolzdeb/status/2110534605560508778
+
+
+### Checked source follow-up (2026-11-12)
+
+Karol Zdebel states that the FTC bans fake reviews regardless of whether they come from AI or a person. He quotes a rule summary saying businesses may legally offer incentives such as discounts or free samples for reviews but cannot make the incentive conditional on a positive review. He then begins asking whether businesses are... and the post is truncated at that point, so his follow-up question and any conclusion are not visible. The claim is presented as a summary of FTC rules rather than a personal experiment or a tactic for running accounts. Practical takeaway stated by the author: incentives can be offered for a review, but not for a favorable one; the post does not give operational steps for compliance.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text is available; the post is truncated mid-question. Linked materials, threads and replies were not read. The FTC language is quoted secondhand within the post, not verified against the primary regulation. No revenue, product metrics, tactics or experiments are disclosed.
+
+Source: https://x.com/karolzdeb/status/2112692636352164033
+
+
+### Checked source follow-up (2026-11-12)
+
+Karol Zdebel states a refund policy for his posting service: he refunds when a client is shadowbanned, which he defines as getting fewer than 100 views on several videos consecutively, or something comparable. He draws a boundary around that guarantee: he will not refund simply because a video failed to perform, since performance depends on content quality, which he says the service cannot control. The post covers policy scope and the exclusion, but not pricing, tactics for avoiding shadowbans or how the threshold is verified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text is available; linked articles, media, threads and replies were not read. The post gives no pricing, volume or time frame, so the practical size of the refund commitment is unknown. The definition of shadowban is loose ("or something similar"), so the exact triggering threshold is not stated. This is a policy statement, not a report of measured outcomes for clients.
+
+Source: https://x.com/karolzdeb/status/2119246677408452835
