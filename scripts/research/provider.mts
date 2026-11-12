@@ -49,7 +49,8 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     const format = json('research', schema);
     // Thinking is off: DeepSeek counts chain-of-thought tokens against max_output_tokens,
     // so thinking left too little room and answers came back truncated or invalid.
-    const id = digest({ revision: 5, provider: 'deepseek', instructions: researchInstructions, cycle, kind, step, input, format, model: MODEL, effort: EFFORT, web, images: images.map(digest) }), month = monthAt();
+    // Revision 6: fenced JSON is accepted, so answers rejected for that may be bought once more.
+    const id = digest({ revision: 6, provider: 'deepseek', instructions: researchInstructions, cycle, kind, step, input, format, model: MODEL, effort: EFFORT, web, images: images.map(digest) }), month = monthAt();
     const path = `research-results/v1/${id}.json`;
     const saved = await store.read(path);
     if (saved) {
