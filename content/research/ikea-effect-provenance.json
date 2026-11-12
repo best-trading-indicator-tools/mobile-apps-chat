@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-12",
+  "label": "shared general knowledge / product design / feature strategy (IKEA effect)",
+  "requestedBy": "Dave, from a screenshot of Greg Isenberg's November 12, 2026 X post: add to general knowledge for questions about which feature to add in an app or SaaS",
+  "notes": [
+    "ikea-effect-norton-labor-love",
+    "greg-isenberg-ikea-effect-app-features"
+  ],
+  "sources": [
+    {
+      "id": "ikea-effect-norton-labor-love",
+      "title": "The “IKEA Effect”: When Labor Leads to Love",
+      "authors": "Michael I. Norton, Daniel Mochon, Dan Ariely",
+      "url": "https://www.hbs.edu/ris/Publication%20Files/11-091.pdf",
+      "otherUrls": {
+        "ssrn": "https://papers.ssrn.com/abstract=1777100"
+      },
+      "published": "Harvard Business School Working Paper 11-091 (2011); published as Journal of Consumer Psychology 22(3), 2012, 453-460",
+      "publishedAtNote": "publishedAt 2011-03-04 is the SSRN posting date shown in search results; the PDF itself says only “Copyright © 2011”.",
+      "sha256": "8594826809e1768a8ddc95ba7bfacf07e6ea5cfc181baa9573a90ea23dfc142b",
+      "coverage": "All 34 pages of extracted text read, including method, results, general discussion, managerial implications, Figures 2-3 and Table 1. The journal version and SSRN page were not reached (HTTP 403).",
+      "evidence": "verified: original text read. Lab experiments; numbers are the authors' reported means."
+    },
+    {
+      "id": "pelled-2025-ikea-meta-analysis",
+      "title": "Labor Leads to Love, Right? A Meta-Analysis of the IKEA Effect",
+      "authors": "Pelled, Demetriades & Walter",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/mar.70064",
+      "published": "Psychology & Marketing, first published online October 14, 2025",
+      "coverage": "Abstract as indexed by search only (k = 55 studies, N = 5,454, d = 0.57, robust to customization and tangibility moderators). Full text not reviewed; Wiley returned HTTP 403. Cited only inside the Norton note's limits, not as its own note.",
+      "evidence": "unreviewed beyond the abstract"
+    },
+    {
+      "id": "greg-isenberg-ikea-effect-app-features",
+      "title": "Greg Isenberg X post on the IKEA effect",
+      "url": "https://x.com/gregisenberg",
+      "published": "2026-11-12 (screenshot showed the post as six hours old)",
+      "coverage": "Visible text in Dave's screenshot only: “The IKEA effect is one of the more useful ideas in startups. People value things up to 63% more when they helped build them (think Spotify playlists, Notion workspaces, Obsidian vaults).” The rest of the post, the attached image, replies and the exact status URL were not reviewed: fetching X was not permitted from this environment. Search found his earlier post https://x.com/gregisenberg/status/1955439410037821891 (August 13, 2025), not read.",
+      "evidence": "curated: two visible sentences; the 63% figure traced to Norton et al. Experiment 1A ($0.78 vs $0.48)."
+    }
+  ],
+  "assets": [
+    {
+      "visualId": "ikea-effect-completion-wtp",
+      "sourceId": "ikea-effect-norton-labor-love",
+      "sourceUrl": "https://www.hbs.edu/ris/Publication%20Files/11-091.pdf#page=33",
+      "path": "public/research/ikea-effect-norton-2011/completion-wtp-experiment-3.webp",
+      "width": 1370,
+      "height": 1310,
+      "originalSha256": "d699ee9c1d12f1ff9dbb127a41354e2bf00f7417265e8e7470af754e179c6abd",
+      "savedSha256": "404f7abd4b456e655f44336fecde7e101ea147ce37448e93b42e4a8a8f477010",
+      "transformation": "PDF page rendered with pdftoppm at 200 dpi (1700 x 2200, sha256 d699ee9c1d12f1ff9dbb127a41354e2bf00f7417265e8e7470af754e179c6abd), cropped to (160, 250, 1530, 1560) to drop only the running page header and blank margin, encoded as lossless WebP; decoded pixels identical to the crop.",
+      "review": "Inspected after saving: figure title, full caption, both axes ($0.00-$2.50, Low/High DIY) and legend complete. No AI cleanup.",
+      "basis": "observed (lab willingness to pay)"
+    },
+    {
+      "visualId": "ikea-effect-origami-expert-wtp",
+      "sourceId": "ikea-effect-norton-labor-love",
+      "sourceUrl": "https://www.hbs.edu/ris/Publication%20Files/11-091.pdf#page=32",
+      "path": "public/research/ikea-effect-norton-2011/origami-wtp-experiment-1b.webp",
+      "width": 1370,
+      "height": 1385,
+      "originalSha256": "a8fa82558cfe0423c24cb368482367852e20bdfe1e12842301c8398e3bdcc369",
+      "savedSha256": "00f4d6ddc7e533df6cc13f209fa1978f5bf4ed60bde4bce4a0d377f18d9aa71e",
+      "transformation": "PDF page rendered with pdftoppm at 200 dpi (1700 x 2200, sha256 a8fa82558cfe0423c24cb368482367852e20bdfe1e12842301c8398e3bdcc369), cropped to (160, 215, 1530, 1600) to drop only the running page header and blank margin, encoded as lossless WebP; decoded pixels identical to the crop.",
+      "review": "Inspected after saving: figure title, caption, $0.00-$0.40 axis and all three bar labels complete. No AI cleanup.",
+      "basis": "observed (lab willingness to pay)"
+    }
+  ],
+  "notSaved": "Figure 1 (origami folding instructions) and Table 1 (values are in the note text). Greg's attached image was not available.",
+  "comparison": {
+    "checkedAgainst": [
+      "shared marketing and product-design knowledge (searched: IKEA, effort, customization, personalization, ownership, stored value, switching costs, lock-in, templates, onboarding friction, time to value, aha moment, empty states, sunk cost)",
+      "product cases",
+      "all founder libraries (same terms)"
+    ],
+    "duplicate": "None. No earlier note covered the IKEA effect or Norton et al.",
+    "complementary": [
+      "Jesse Venticinque (https://www.youtube.com/watch?v=mejtFRg7I5k): Fitbod added profile steps so the first workout is personalized.",
+      "App Mafia 2.1.1 Onboarding and Paywalls: connect collected answers to a personalized result.",
+      "Wyatt Feaster (https://www.youtube.com/watch?v=SAxKK5fbjbc): an empty list that leads straight to creating the first invoice.",
+      "Tim Gabe (https://www.youtube.com/watch?v=Tpg0pxKHrCA): Spotify Wrapped turns the user's own history into personal cards.",
+      "Tibo (https://www.tmaker.io/blog/how-i-keep-my-customers-forever): useful customer configuration, without deceptive lock-in."
+    ],
+    "contextDependent": [
+      "Alex Vech (https://x.com/VechAlex/status/2039024591369130281): skip onboarding when the tool is the product; long onboarding fits apps where personalization is the product.",
+      "Marc Lou (https://marclou.com/p/onboarding-is-killing-your-saas): remove optional side tasks before the first useful result.",
+      "Gabriel A. (https://x.com/dimtri_G/status/2118345841572278303): three friction reductions were flat, so neither added nor removed effort is a safe default.",
+      "Norton et al. themselves: 92% of students prospectively preferred pre-assembled products, so the effect supports post-value building, not effort gates before value."
+    ],
+    "directConflict": "None found in the material checked.",
+    "proposedTest": "For an app whose core output can be personalized: randomize new users to the same strong default result, either as-is or with one optional personal edit or naming step that completes in under a minute. Decision metric: D30 retention and paid conversion per assigned user. Guardrails: first-session completion and time to first result. If the edit arm wins retention without hurting completion, add more build-and-own features; if completion drops, move the edit after first value."
+  }
+}

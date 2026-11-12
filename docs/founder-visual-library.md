@@ -1,6 +1,6 @@
 # Shared founder visual library
 
-The shared catalog contains **210 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 the four AppsFlyer Performance Index 2026 ranking charts and 44 AppsFlyer Q3 2026 gaming benchmark charts. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
+The shared catalog contains **212 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 the four AppsFlyer Performance Index 2026 ranking charts and 44 AppsFlyer Q3 2026 gaming benchmark charts, plus two IKEA-effect research figures. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
 
 - Knowledge and selection: `content/research/marketing-knowledge.json`, `src/lib/marketing-knowledge.ts`.
 - Browse: `/research/founder-visuals/index.html`; machine-readable copy: `catalog.json` beside it.
@@ -52,3 +52,7 @@ The four inline ranking images from [Best mobile ad networks in 2026: The AppsFl
 Twelve native slide crops from Julia’s [November 6 X upload](https://x.com/juliapintar/status/2118746247960084835) of Superwall’s October 20, 2026 Deadly Good Growth / NY App Week talk cover fit, sourcing, outreach, compensation, operations, audience research, iteration, briefs, a small pilot, test allocation and funnel diagnosis. Original 1920 × 1080 video frames yield complete 1232 × 692 slides without the separate stage panel; no generative cleanup or enlargement. Each saved crop was inspected and losslessly encoded. Captions credit Julia / Playkit and Superwall.
 
 The full automatic transcript was read and 77 storyboard frames were inspected, not continuous video playback. Source hashes, timestamps, exact crops and exclusions are in `content/research/julia-pintar-ugc-101-provenance.json`; retrieval scenarios are beside it. The unfinished content-research slide is explained using its narration. Rates, timelines, views and aggregate downloads retain their limitations. Account-warmup claims and undisclosed comment bounties are not adopted as guidance. The same canonical notes and visuals feed website, voice, MCP/HTTP and portable-skill retrieval.
+
+## IKEA effect research figures
+
+Figures 2 and 3 of [Norton, Mochon & Ariely’s working paper](https://www.hbs.edu/ris/Publication%20Files/11-091.pdf) are saved under `public/research/ikea-effect-norton-2011/`: origami bids by makers, strangers and for expert work (Experiment 1B), and bids by finished versus stopped builders (Experiment 3). Pages were rendered at 200 dpi and cropped only to remove the running header and blank margin, then losslessly encoded. Titles, captions, axes and legends are complete. They are lab willingness-to-pay figures, not app retention data. Hashes are in `content/research/ikea-effect-provenance.json`.
