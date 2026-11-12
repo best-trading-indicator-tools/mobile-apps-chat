@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { setTimeout as delay } from 'node:timers/promises';
 
 // This ledger is separate from the embedding ledger. Integer nanodollars.
-export const CAP = 10_000_000_000;
+export const CAP = 20_000_000_000;
 export class BudgetExhausted extends Error {}
 // DeepSeek Flash through its OpenAI-compatible Responses API, plus the standalone
 // DeepSeek Search API. Rates are the PEAK rates (off-peak is half), so every
@@ -86,7 +86,7 @@ export async function reserve(store: Store, id: string, kind: string, amount: nu
   for (let i = 0; i < 5; i++) {
     const { current, value } = await ledger(store, month);
     if (value.charges[id]) throw new Error('Request already reserved without a recoverable result; no automatic paid retry');
-    if (spent(value) + amount > CAP) throw new BudgetExhausted('Monthly $10 research cap reached; remaining work is deferred');
+    if (spent(value) + amount > CAP) throw new BudgetExhausted(`Monthly $${CAP / 1e9} research cap reached; remaining work is deferred`);
     value.charges[id] = { reserved: amount, status: 'reserved', kind };
     if (await store.write(`research-budget/v1/${month}.json`, value, current?.etag)) return;
   }

@@ -23,7 +23,7 @@ on:
         type: boolean
         default: false
 
-# Both jobs share the same durable $10 ledger. Serialize source publication too.
+# Both jobs share the same durable $20 ledger. Serialize source publication too.
 concurrency:
   group: founder-refresh-main
   cancel-in-progress: false

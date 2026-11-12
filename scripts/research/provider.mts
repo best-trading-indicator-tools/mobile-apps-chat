@@ -23,6 +23,13 @@ export async function deepseekSearch(query: string, request = fetch): Promise<Se
     .map(h => ({ url: h.url, title: (h.title || '').slice(0, 200), summary: (h.summary || '').slice(0, 400), date: (h.date || '').slice(0, 40) }));
 }
 
+// DeepSeek documents `none` as disabling thinking mode (thinking is on by default at `high`).
+export const EFFORT = 'none' as const;
+// Counts only, never content: response text may echo request data.
+function shape(r: { status?: string; incomplete_details?: { reason?: string } | null; usage?: { output_tokens?: number; output_tokens_details?: { reasoning_tokens?: number } } | null; output_text?: string }) {
+  return `status ${r.status}${r.incomplete_details?.reason ? `/${r.incomplete_details.reason}` : ''}, ${r.usage?.output_tokens ?? '?'} output tokens (${r.usage?.output_tokens_details?.reasoning_tokens ?? 0} reasoning), ${(r.output_text || '').trim().length} chars`;
+}
+
 export function createResearchClient(store: Store, cycle: string, kind: string, deps: { responses?: Responses; search?: typeof deepseekSearch } = {}) {
   let client: Responses | undefined = deps.responses;
   const responses = () => client ??= new OpenAI({ apiKey: process.env.DEEPSEEK_API_KEY, baseURL: DEEPSEEK_BASE_URL, maxRetries: 0, timeout: 180000 }).responses;
@@ -32,7 +39,9 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     if (input.length > 110000) throw new Error('Research input exceeds local limit');
     const json = (name: string, s: z.ZodType) => ({ type: 'json_schema' as const, name, strict: true, schema: z.toJSONSchema(s) as Record<string, unknown> });
     const format = json('research', schema);
-    const id = digest({ revision: 4, provider: 'deepseek', instructions: researchInstructions, cycle, kind, step, input, format, model: MODEL, web, images: images.map(digest) }), month = monthAt();
+    // Thinking is off: DeepSeek counts chain-of-thought tokens against max_output_tokens,
+    // so thinking left too little room and answers came back truncated or invalid.
+    const id = digest({ revision: 5, provider: 'deepseek', instructions: researchInstructions, cycle, kind, step, input, format, model: MODEL, effort: EFFORT, web, images: images.map(digest) }), month = monthAt();
     const path = `research-results/v1/${id}.json`;
     const saved = await store.read(path);
     if (saved) {
@@ -50,7 +59,7 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
       try {
         response = await responses().create({ model: MODEL, instructions: researchInstructions,
           input: images.length && f === format ? [{ role: 'user', content: [{ type: 'input_text', text }, ...images.map(image_url => ({ type: 'input_image' as const, image_url, detail: 'high' as const }))] }] : text,
-          reasoning: { effort: 'low' }, max_output_tokens: MAX_OUTPUT, text: { format: f } });
+          reasoning: { effort: EFFORT }, max_output_tokens: MAX_OUTPUT, text: { format: f } });
       } catch (e) {
         // Provider exceptions may contain request data. Never print bodies/keys.
         const status = e instanceof OpenAI.APIError ? e.status : undefined;
@@ -70,7 +79,7 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
       const plan = await pass(`${input}\n\nFirst plan the web research. Return JSON with up to ${MAX_SEARCHES} web search queries (1-128 characters each; operators such as site: and after:YYYY-MM-DD are allowed). Do not answer yet.`, json('queries', queryPlan));
       let queries: string[] = [];
       try { if (plan.status === 'completed') queries = z.object({ queries: z.array(z.string().trim().min(1).max(128)) }).parse(JSON.parse(plan.output_text)).queries; } catch { queries = []; }
-      if (!queries.length) { const cost = await receipt(); await settle(store, id, cost, month); throw new Error('Research query plan failed validation; no automatic paid retry'); }
+      if (!queries.length) { const cost = await receipt(); await settle(store, id, cost, month); throw new Error(`Research query plan failed validation (${shape(plan)}); no automatic paid retry`); }
       const hits: SearchHit[] = [];
       for (const query of [...new Set(queries)].slice(0, MAX_SEARCHES)) {
         searches++; // charged conservatively even if the request fails
@@ -84,11 +93,17 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     const cost = await receipt();
     // Complete usage may be settled even when content is refused/malformed.
     // Such requests remain non-repeatable in this cycle without manual review.
-    if (response.status !== 'completed') { await settle(store, id, cost, month); throw new Error('Research response incomplete; no automatic paid retry'); }
-    let data: z.infer<T>;
-    try { data = schema.parse(JSON.parse(response.output_text)); }
-    catch { await settle(store, id, cost, month); throw new Error('Research JSON failed validation; no automatic paid retry'); }
-    const result = { data, sources: [...new Set(sources)] };
+    if (response.status !== 'completed') { await settle(store, id, cost, month); throw new Error(`Research response incomplete (${shape(response)}); no automatic paid retry`); }
+    let parsed: unknown;
+    try { parsed = JSON.parse(response.output_text); }
+    catch { await settle(store, id, cost, month); throw new Error(`Research JSON failed validation: not JSON (${shape(response)}); no automatic paid retry`); }
+    const checked = schema.safeParse(parsed);
+    if (!checked.success) {
+      await settle(store, id, cost, month);
+      const paths = [...new Set(checked.error.issues.map(i => i.path.join('.') || '(root)'))].slice(0, 8).join(', ');
+      throw new Error(`Research JSON failed validation: schema mismatch at ${paths} (${shape(response)}); no automatic paid retry`);
+    }
+    const result = { data: checked.data as z.infer<T>, sources: [...new Set(sources)] };
     // Persist the result BEFORE releasing the reservation. A crash can then
     // recover both output and settlement without buying the same work twice.
     if (!await store.write(path, { ...result, month, cost, responseIds: passes.map(p => p.id), usage: passes.map(p => p.usage), searches })) throw new Error('Research result checkpoint collision');

@@ -1,6 +1,6 @@
 # Monthly founder revenue refresh
 
-The GitHub Actions **Refresh founder evidence** workflow runs revenue research on the first day of each month at 09:17 Europe/Paris. The separate weekly knowledge run is Monday at 10:17 Europe/Paris. Both run on GitHub-hosted runners and share a **$10/month AI/search cap**, independent of the existing $10 embedding cap. The monthly job needs no local computer. The weekly job also accepts public news leads from the owner’s scheduled Chrome Grok session. GitHub schedules can be delayed; the minute offset avoids the busiest start of the hour.
+The GitHub Actions **Refresh founder evidence** workflow runs revenue research on the first day of each month at 09:17 Europe/Paris. The separate weekly knowledge run is Monday at 10:17 Europe/Paris. Both run on GitHub-hosted runners and share a **$20/month AI/search cap**, independent of the existing $10 embedding cap. The monthly job needs no local computer. The weekly job also accepts public news leads from the owner’s scheduled Chrome Grok session. GitHub schedules can be delayed; the minute offset avoids the busiest start of the hour.
 
 See `docs/founder-refresh-actions.md` for credentials, budgeting, coverage boundaries, manual runs and recovery. Only the weekly Grok discovery collector runs locally. The monthly revenue schedule runs on GitHub.
 

@@ -176,6 +176,21 @@ test('DeepSeek provider failures retain the full reservation and never retry', a
   const images = createResearchClient(memoryStore(), 'c', 'knowledge', { responses: fakeResponses([{ ok: true }]) });
   assert.deepEqual((await images('frames', 'look', schema, false, ['data:image/jpeg;base64,AAAA'])).data, { ok: true });
 });
+test('DeepSeek thinking is off so the whole output budget goes to the JSON answer', async () => {
+  const seen: Record<string, unknown>[] = [], schema = z.object({ ok: z.boolean() }).strict();
+  await createResearchClient(memoryStore(), 'c', 'knowledge', { responses: fakeResponses([{ ok: true }], seen) })('extract', 'text', schema);
+  assert.deepEqual(seen[0].reasoning, { effort: 'none' });
+  assert.equal(seen[0].max_output_tokens, MAX_OUTPUT);
+});
+test('failed research answers report their shape without echoing content', async () => {
+  const schema = z.object({ ok: z.boolean() }).strict();
+  const reply = (extra: Record<string, unknown>) => ({ create: async () => ({ id: 'r', status: 'completed', output_text: '{"ok":"secret"}', usage: { input_tokens: 10, output_tokens: 6000, output_tokens_details: { reasoning_tokens: 5900 } }, ...extra }) }) as never;
+  const run = (extra: Record<string, unknown>) => createResearchClient(memoryStore(), 'c', 'knowledge', { responses: reply(extra) })('extract', 'text', schema);
+  await assert.rejects(run({ status: 'incomplete', incomplete_details: { reason: 'max_output_tokens' } }), /incomplete \(status incomplete\/max_output_tokens, 6000 output tokens \(5900 reasoning\)/);
+  await assert.rejects(run({}), /schema mismatch at ok/);
+  await assert.rejects(run({ output_text: '   ' }), /not JSON/);
+  await assert.rejects(run({}), error => !String(error).includes('secret'));
+});
 test('Paris month and weekly cycle handle UTC boundaries and DST', () => {
   assert.equal(monthAt(new Date('2026-10-31T23:30:00Z')), '2026-11');
   assert.equal(cycleAt('knowledge', new Date('2026-11-01T23:30:00Z')), '2026-11-02');

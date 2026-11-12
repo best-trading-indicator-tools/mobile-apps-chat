@@ -106,7 +106,7 @@ try {
   if (temporary) await rm(temporary, { recursive: true, force: true });
   try { report.monthlyConservativeUSD = spent((await ledger(blobStore)).value) / 1e9; } catch { /* failure is already visible */ }
   await writeFile(resolve(root, 'output/founder-refresh/revenue-integration.json'), JSON.stringify(report, null, 2) + '\n');
-  const summary = `## Live revenue integration test\n\n${report.passed ? 'PASS' : 'FAIL'}: search → original source → extraction → independent verification → revenue gates → disposable metadata → generated badge.\n\nHistorical test only; no production revenue changed. Shared monthly ledger: $${report.monthlyConservativeUSD ?? 'unknown'} / $10.\n${report.error ? `\n${report.error}\n` : ''}`;
+  const summary = `## Live revenue integration test\n\n${report.passed ? 'PASS' : 'FAIL'}: search → original source → extraction → independent verification → revenue gates → disposable metadata → generated badge.\n\nHistorical test only; no production revenue changed. Shared monthly ledger: $${report.monthlyConservativeUSD ?? 'unknown'} / $20.\n${report.error ? `\n${report.error}\n` : ''}`;
   console.log(summary);
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary);
 }
