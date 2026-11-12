@@ -2,6 +2,7 @@
 title: "Why were 45 workspace invitations delivered but only 12 teammates joined?"
 summary: "Follow one invitation from the mail server to an accepted workspace membership. A small event ledger shows which failures justify resending and which need a product fix."
 date: '2026-11-11'
+updated: '2026-11-12'
 audience: SaaS makers
 topic: Team activation
 section: activation
@@ -36,7 +37,7 @@ Suppose fifty invitations each had one delivery attempt, a seven-day validity wi
 
 ## Rehearse three recipient paths
 
-- **Bounced.** Ask the inviter to check the destination before sending again. Retrying the same invalid address cannot correct a typo.
+- **Bounced.** Ask the inviter to check the destination before sending again. Retrying the same invalid address cannot correct a typo. The same check applies to your own signup confirmation emails: [split the people who never confirm by cause](/blog/saas-email-confirmation-drop-off).
 - **Delivered, no signed-in attempt.** With a willing tester, try the invitation on a separate device with a fresh browser. Follow the link through sign-in. Does it return to the intended invitation and identify the workspace? Use a test mailbox and avoid pasting a live token into a support ticket.
 - **Signed in, no membership.** Reproduce an expired invitation and a sign-in under the wrong account. The app should explain the next action and avoid granting membership to the wrong identity. Verify that an authorized reissue produces one membership, even when the recipient taps twice.
 
