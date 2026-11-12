@@ -25,9 +25,17 @@ export async function deepseekSearch(query: string, request = fetch): Promise<Se
 
 // DeepSeek documents `none` as disabling thinking mode (thinking is on by default at `high`).
 export const EFFORT = 'none' as const;
-// Counts only, never content: response text may echo request data.
+// DeepSeek does not always hold to the JSON response format: it can wrap the JSON
+// in a markdown code fence. Strip the fence; the schema still validates the content.
+export function jsonText(text: string) {
+  const trimmed = (text || '').trim();
+  const fenced = /^```(?:json)?\s*([\s\S]*?)\s*```$/i.exec(trimmed);
+  return fenced ? fenced[1] : trimmed;
+}
+// Counts only, never content: response text may echo request data. The first
+// character tells a fence or prose apart from JSON without revealing anything.
 function shape(r: { status?: string; incomplete_details?: { reason?: string } | null; usage?: { output_tokens?: number; output_tokens_details?: { reasoning_tokens?: number } } | null; output_text?: string }) {
-  return `status ${r.status}${r.incomplete_details?.reason ? `/${r.incomplete_details.reason}` : ''}, ${r.usage?.output_tokens ?? '?'} output tokens (${r.usage?.output_tokens_details?.reasoning_tokens ?? 0} reasoning), ${(r.output_text || '').trim().length} chars`;
+  return `status ${r.status}${r.incomplete_details?.reason ? `/${r.incomplete_details.reason}` : ''}, ${r.usage?.output_tokens ?? '?'} output tokens (${r.usage?.output_tokens_details?.reasoning_tokens ?? 0} reasoning), ${(r.output_text || '').trim().length} chars starting ${JSON.stringify((r.output_text || '').trim().slice(0, 1))}`;
 }
 
 export function createResearchClient(store: Store, cycle: string, kind: string, deps: { responses?: Responses; search?: typeof deepseekSearch } = {}) {
@@ -78,8 +86,8 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     if (web) {
       const plan = await pass(`${input}\n\nFirst plan the web research. Return JSON with up to ${MAX_SEARCHES} web search queries (1-128 characters each; operators such as site: and after:YYYY-MM-DD are allowed). Do not answer yet.`, json('queries', queryPlan));
       let queries: string[] = [];
-      try { if (plan.status === 'completed') queries = z.object({ queries: z.array(z.string().trim().min(1).max(128)) }).parse(JSON.parse(plan.output_text)).queries; } catch { queries = []; }
-      if (!queries.length) { const cost = await receipt(); await settle(store, id, cost, month); throw new Error(`Research query plan failed validation (${shape(plan)}); no automatic paid retry`); }
+      try { if (plan.status === 'completed') queries = z.object({ queries: z.array(z.string().trim().min(1).max(128)) }).parse(JSON.parse(jsonText(plan.output_text))).queries; } catch { queries = []; }
+      if (!queries.length) { const cost = await receipt(); await settle(store, id, cost, month); throw new Error(`Research query plan failed validation in ${step} (${shape(plan)}); no automatic paid retry`); }
       const hits: SearchHit[] = [];
       for (const query of [...new Set(queries)].slice(0, MAX_SEARCHES)) {
         searches++; // charged conservatively even if the request fails
@@ -93,15 +101,15 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     const cost = await receipt();
     // Complete usage may be settled even when content is refused/malformed.
     // Such requests remain non-repeatable in this cycle without manual review.
-    if (response.status !== 'completed') { await settle(store, id, cost, month); throw new Error(`Research response incomplete (${shape(response)}); no automatic paid retry`); }
+    if (response.status !== 'completed') { await settle(store, id, cost, month); throw new Error(`Research response incomplete in ${step} (${shape(response)}); no automatic paid retry`); }
     let parsed: unknown;
-    try { parsed = JSON.parse(response.output_text); }
-    catch { await settle(store, id, cost, month); throw new Error(`Research JSON failed validation: not JSON (${shape(response)}); no automatic paid retry`); }
+    try { parsed = JSON.parse(jsonText(response.output_text)); }
+    catch { await settle(store, id, cost, month); throw new Error(`Research JSON failed validation in ${step}: not JSON (${shape(response)}); no automatic paid retry`); }
     const checked = schema.safeParse(parsed);
     if (!checked.success) {
       await settle(store, id, cost, month);
       const paths = [...new Set(checked.error.issues.map(i => `${i.path.join('.') || '(root)'} (${i.code})`))].slice(0, 8).join(', ');
-      throw new Error(`Research JSON failed validation: schema mismatch at ${paths} (${shape(response)}); no automatic paid retry`);
+      throw new Error(`Research JSON failed validation in ${step}: schema mismatch at ${paths} (${shape(response)}); no automatic paid retry`);
     }
     const result = { data: checked.data as z.infer<T>, sources: [...new Set(sources)] };
     // Persist the result BEFORE releasing the reservation. A crash can then

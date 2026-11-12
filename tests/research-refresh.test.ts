@@ -186,9 +186,12 @@ test('failed research answers report their shape without echoing content', async
   const schema = z.object({ ok: z.boolean() }).strict();
   const reply = (extra: Record<string, unknown>) => ({ create: async () => ({ id: 'r', status: 'completed', output_text: '{"ok":"secret"}', usage: { input_tokens: 10, output_tokens: 6000, output_tokens_details: { reasoning_tokens: 5900 } }, ...extra }) }) as never;
   const run = (extra: Record<string, unknown>) => createResearchClient(memoryStore(), 'c', 'knowledge', { responses: reply(extra) })('extract', 'text', schema);
-  await assert.rejects(run({ status: 'incomplete', incomplete_details: { reason: 'max_output_tokens' } }), /incomplete \(status incomplete\/max_output_tokens, 6000 output tokens \(5900 reasoning\)/);
+  await assert.rejects(run({ status: 'incomplete', incomplete_details: { reason: 'max_output_tokens' } }), /incomplete in extract \(status incomplete\/max_output_tokens, 6000 output tokens \(5900 reasoning\)/);
   await assert.rejects(run({}), /schema mismatch at ok \(invalid_type\)/);
-  await assert.rejects(run({ output_text: '   ' }), /not JSON/);
+  await assert.rejects(run({ output_text: '   ' }), /in extract: not JSON/);
+  await assert.rejects(run({ output_text: 'Here is the JSON' }), /chars starting "H"/);
+  const fenced = { create: async () => ({ id: 'r', status: 'completed', output_text: '```json\n{"ok":true}\n```', usage: { input_tokens: 10, output_tokens: 10 } }) } as never;
+  assert.deepEqual((await createResearchClient(memoryStore(), 'c', 'knowledge', { responses: fenced })('extract', 'text', schema)).data, { ok: true });
   await assert.rejects(run({}), error => !String(error).includes('secret'));
 });
 test('a long verifier explanation does not void the verification', () => {
