@@ -5,7 +5,8 @@
   "requestedBy": "Dave, from a screenshot of Greg Isenberg's November 12, 2026 X post: add to general knowledge for questions about which feature to add in an app or SaaS",
   "notes": [
     "ikea-effect-norton-labor-love",
-    "greg-isenberg-ikea-effect-app-features"
+    "greg-isenberg-ikea-effect-app-features",
+    "feature-choice-viral-aha-or-build-it-yourself"
   ],
   "sources": [
     {
@@ -91,5 +92,15 @@
     ],
     "directConflict": "None found in the material checked.",
     "proposedTest": "For an app whose core output can be personalized: randomize new users to the same strong default result, either as-is or with one optional personal edit or naming step that completes in under a minute. Decision metric: D30 retention and paid conversion per assigned user. Guardrails: first-session completion and time to first result. If the edit arm wins retention without hurting completion, add more build-and-own features; if completion drops, move the edit after first value."
+  },
+  "followUp": {
+    "date": "2026-11-12",
+    "request": "Dave asked that feature recommendations also offer David Attias’s viral aha feature, or a mix of viral and build-it-yourself (for example a custom world to build).",
+    "note": "feature-choice-viral-aha-or-build-it-yourself",
+    "sources": [
+      "https://x.com/david_attisaas/status/2116883958969651638 (reused from David’s library note x-2116883958969651638, read in Chrome earlier; not re-read)",
+      "Norton, Mochon & Ariely working paper (read in full November 12)"
+    ],
+    "comparison": "Complementary, different jobs: David’s feature targets acquisition (a payoff understood in two seconds on video), the IKEA effect targets attachment after a finished build. David’s November position that a streak is a weak cold opener is kept, so the mix shares the built thing, not a counter. The combination itself is unmeasured Sauce synthesis."
   }
 }

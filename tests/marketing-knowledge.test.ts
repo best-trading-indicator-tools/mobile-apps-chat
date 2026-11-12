@@ -663,4 +663,7 @@ test('IKEA-effect figures match provenance and reach feature questions with thei
   assert.match(research.limits, /not a ceiling/);
   assert.ok(retrieveMarketingKnowledge('What feature should I add next to my habit tracker app to improve retention?').some(n => n.id === 'greg-isenberg-ikea-effect-app-features'));
   assert.ok(!retrieveMarketingKnowledge('How do I write a TikTok hook for my app?').some(n => n.id.includes('ikea')));
+  const choice = retrieveMarketingKnowledge('What feature should I add to make my app go viral?');
+  assert.equal(choice[0]?.id, 'feature-choice-viral-aha-or-build-it-yourself');
+  assert.match(choice[0].limits, /No source measured the combination/);
 });
