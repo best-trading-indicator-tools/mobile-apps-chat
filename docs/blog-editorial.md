@@ -74,6 +74,8 @@ For a new article or substantive revision, prepare a concise distribution pack i
 
 ## Measure and improve existing answers
 
+Every daily run starts with `npm run blog:performance` and the latest Bing receipts, then adds a dated entry to [the editorial performance log](editorial-performance.md) and applies its decision rules before choosing topics. The log records search and AI-assistant entrances per page, goal counts and any adjustment made.
+
 The production site records `article_view` and `content_mentor_click`. A normal mentor-link click attaches the public content slug and placement to a new local conversation. `chat_started` means an actual first submission; `chat_first_reply` means a completed reply; `chat_continued` means a later submitted turn after success. Inspect event counts by `content_type`, `content_slug` and `placement`, not just total visits. No scenario numbers, app URLs, message text or conversation IDs belong in these events. A click is not a conversation or a sale. Modified/new-tab links, disabled scripts, blocked analytics and cookieless measurement limit coverage; completed-reply/continuation instrumentation covers text chats. Never claim a complete person-level conversion funnel from these aggregates.
 
 The daily editorial automation also performs these reviews when due, with an idempotency record in its local memory. This supplements the original-article queue, not a requirement to rewrite a page every week:

@@ -33,7 +33,8 @@
     "visuals:build": "node scripts/build-visual-library.mjs",
     "visuals:check": "node scripts/build-visual-library.mjs --check",
     "blog:queue": "node scripts/build-blog.mjs && node scripts/check-blog-queue.mjs",
-    "blog:links": "node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/audit-blog-links.mjs"
+    "blog:links": "node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/audit-blog-links.mjs",
+    "blog:performance": "node scripts/build-blog.mjs && node scripts/blog-performance.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.3.0",

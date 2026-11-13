@@ -29,3 +29,8 @@ jobs:
       - run: node scripts/submit-search-updates.mjs
         env:
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+      - name: Report Bing Webmaster search stats
+        continue-on-error: true
+        run: node scripts/bing-webmaster-stats.mjs
+        env:
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
