@@ -1,40 +1,27 @@
-# Daily Google Search Console submission (Dave's Mac)
+# Daily search-engine check (Dave's Mac, Claude in Chrome)
 
-Bing is automatic. `search-indexing.yml` sends new and changed URLs to IndexNow twice a day, at 23:37 and 11:37 UTC (just after midnight Paris, and midday). Google has no equivalent push from the cloud. This local task runs on Dave's Mac with Claude in Chrome, using his signed-in Search Console session. Each day it resubmits the sitemap and requests indexing for that day's released articles. It complements the cloud editorial task; it does not replace it.
+Bing IndexNow runs from the cloud (`search-indexing.yml`, 23:37 and 11:37 UTC), but neither Google Search Console nor Bing Webmaster Tools is reachable from there yet. This local scheduled task, `gimmethesauce-seo-daily` in the Claude desktop app, runs every day at 08:07 Paris on Dave's Mac using his signed-in Chrome. It submits today's articles, reads the Google and Bing numbers, and adds a dated "Search engines" entry to [the editorial performance log](editorial-performance.md). The daily editorial run reads that log before choosing topics, so this is how search data changes what gets written. It complements the cloud editorial task; it does not replace it.
 
-## One-time setup
+Chrome and the desktop app must be open. An expired Google or Microsoft session, a CAPTCHA or a modal dialog stops the run until Dave handles it. A missed run catches up once when the Mac wakes.
 
-1. Install the Claude in Chrome extension (1.0.36 or later) in Chrome and sign in with the same claude.ai account and organization as Claude Code. An API key or `setup-token` login disables the Chrome integration.
-2. In Chrome, open Search Console once and confirm the gimmethesauce.com property opens without a login page. In the extension's settings, allow `search.google.com` and `gimmethesauce.com`.
-3. In the Claude desktop app, open **Scheduled tasks**, then **New local task**. Name it `Google sitemap submit`, schedule it daily at 08:07 Paris time and use the prompt below. Choose a permission mode that does not stop on browser prompts. Turn on **Keep computer awake** if you want runs while the Mac is idle. A missed run catches up once when the Mac wakes.
-4. Click **Run now**, and check in the run's session that it reached Chrome. The documentation doesn't yet say whether local scheduled tasks can use Claude in Chrome. If the run can't reach Chrome, use the LaunchAgent fallback.
+## What the task does
 
-Chrome and the desktop app must be open. An expired Google session, a CAPTCHA or a modal dialog stops the run until Dave handles it.
+1. **Context.** Pull `main`, run `npm run blog:queue` (the edition calendar) and read the last entries of `docs/editorial-performance.md`. Note today's released articles (Paris date) from `src/data/blog.generated.json` and check they return HTTP 200 and appear in the live sitemap.
+2. **Google Search Console** (property `https://gimmethesauce.com/`; there is no domain property).
+   - Sitemaps: status, last read date, discovered pages. Resubmit `sitemap.xml` only if the last read is older than the newest article.
+   - URL Inspection for each of today's articles. Request indexing only if it is not already on Google.
+   - Page indexing: indexed and not-indexed counts by reason, and the not-indexed `/blog/` URLs. Request indexing for at most 3 not-indexed released articles a day, oldest first, skipping any requested in the last 7 days (see the log).
+   - Performance, last 28 days: totals, top 10 queries, top 10 pages, and the same with a `/blog/` page filter.
+   - On Mondays, also compare the last 28 days with the previous 28.
+3. **Bing Webmaster Tools.**
+   - Search Performance totals and top pages/queries; Sitemaps last crawl; IndexNow receipts.
+   - URL Inspection of the homepage and one or two recent articles. Until Bing reports the homepage indexed, request indexing of the homepage and submit today's articles plus any released URL not yet submitted through URL Submission (100 a day quota; never resubmit the same URL within 7 days).
+4. **Log and adjust.** Add a short dated "Search engines" entry to `docs/editorial-performance.md` with numbers only (no exports), what was submitted, and an adjustment line that applies the decision rules in that file. Commit only that file with a clear message and push to `main` (docs-only changes do not trigger a deploy). If an adjustment needs an article change, write it as a concrete instruction in the entry for the editorial run; do not edit articles from this task.
+5. **Report.** Google and Bing numbers versus the previous entry, what was submitted, the adjustment, and anything that failed.
 
-## Task prompt
-
-```text
-Submit today's GimmeTheSauce updates to Google Search Console, using Claude in Chrome in my signed-in Chrome. Work in a new tab and close it at the end. Change nothing else in Search Console.
-
-1. Open https://gimmethesauce.com/blog. Note the articles whose displayed date is today in Europe/Paris time (normally two). If none are dated today, skip step 3.
-2. Open https://search.google.com/search-console/sitemaps?resource_id=sc-domain:gimmethesauce.com. If that property doesn't exist, use resource_id=https://gimmethesauce.com/. In "Add a new sitemap", enter sitemap.xml and click Submit. Confirm the "Sitemap submitted successfully" message. Note the sitemap's status, last read date and discovered pages.
-3. For each article from step 1, paste its full URL into the URL Inspection bar at the top. Wait for the result, then click "Request indexing" and wait for "Indexing requested". If Google reports the daily quota is exceeded, stop requesting and say so.
-4. If you hit a Google login page, a CAPTCHA or an error, stop and tell me what you saw. Don't retry more than twice.
-5. Report: the sitemap status, last read date and discovered pages, each article URL with its indexing-request result, and anything that failed.
-```
-
-A Search Console receipt means Google received the request. It doesn't guarantee indexing or ranking.
-
-## LaunchAgent fallback (only if the desktop task can't reach Chrome)
-
-The docs don't cover running `claude -p --chrome` unattended. Test it by hand before scheduling it:
-
-```bash
-claude -p "$(sed -n '/^```text$/,/^```$/p' docs/google-search-console-daily.md | sed '1d;$d')" --chrome --permission-mode auto
-```
-
-If it works, schedule that command with a user LaunchAgent (in `~/Library/LaunchAgents`, not a LaunchDaemon) so it runs in the logged-in session where Chrome is open.
+Never change Search Console or Bing settings, users, or verification. Search-engine receipt does not guarantee indexing or ranking.
 
 ## Fully unattended alternative
 
-A Search Console API service account added to the property can submit the sitemap from GitHub Actions with no browser. It cannot request indexing for individual articles. Set it up only if Dave adds the key as a GitHub secret.
+- **Bing:** add a `BING_WEBMASTER_API_KEY` repository secret (Bing Webmaster Tools → Settings → API access). `search-indexing.yml` then prints Bing stats in the cloud. The Mac task still handles URL Inspection and URL Submission.
+- **Google:** a Search Console API service account added to the property can read performance data and submit the sitemap from GitHub Actions. It cannot request indexing for individual articles. Set it up only if Dave adds the key as a GitHub secret.

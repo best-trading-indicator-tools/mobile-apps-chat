@@ -8,8 +8,8 @@ Private. The daily editorial run reads this before choosing topics, adds one dat
 | --- | --- | --- |
 | DataFast | Which blog and tool pages get visitors, from which source (Google, Bing, AI assistants, X), and the `article_view`, `content_mentor_click` and `tool_interacted` goals | `npm run blog:performance` (in the cloud session, prefix `NODE_USE_ENV_PROXY=1` so the proxy injects the token) |
 | Bing IndexNow | Whether Bing received new and changed URLs | `search-indexing.yml` job log, twice a day |
-| Bing Webmaster Tools | Impressions, clicks, queries, pages and indexed count on Bing | `search-indexing.yml` job log, once the `BING_WEBMASTER_API_KEY` secret exists |
-| Google Search Console | Impressions, clicks, queries and indexing on Google | Dave's local Chrome task only (`docs/google-search-console-daily.md`); the cloud has no access |
+| Bing Webmaster Tools | Impressions, clicks, queries, pages and indexed count on Bing | `search-indexing.yml` job log, once the `BING_WEBMASTER_API_KEY` secret exists. Until then, and for URL inspection, the daily Mac Chrome task |
+| Google Search Console | Impressions, clicks, queries and indexing on Google | Dave's daily Mac Chrome task (`docs/google-search-console-daily.md`), which adds a "Search engines" entry below; the cloud has no access |
 
 ## Decision rules
 
@@ -21,6 +21,8 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - **Many impressions, few clicks (Bing or Google):** rewrite the title and summary of that page for the query. Keep its URL and date and set `updated`.
 - **Visitors but no `content_mentor_click` or `tool_interacted`:** check that the inline mentor link sits at the decision point and that the tool link is visible early.
 - **AI-assistant referrals (ChatGPT, Perplexity, Claude):** record which page was cited and what kind of answer it gives. Favor that format.
+- **A released article stays "Discovered – currently not indexed" or Search Console shows "Referring page: none detected":** give it a genuine contextual link from an indexed article on the next edition (the normal backlink review, not a forced link). The Mac task requests indexing once.
+- **Bing shows "Discovered but not crawled" while IndexNow returns 200:** IndexNow receipt is not a crawl. The Mac task submits new articles through Bing URL Submission (100 URLs a day) until Bing reports indexed pages.
 
 ## Log
 
@@ -32,3 +34,11 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - Goals, 28 days: `article_view` 22 (7 visitors), `content_mentor_click` 12 (6 visitors), `tool_interacted` 1.
 - Bing IndexNow: HTTP 200 every night since November 10 (10, 6 and 10 URLs).
 - Adjustment: none yet; too early. Next checks: Bing Webmaster indexed count once the key is added, and Search Console coverage from the Mac task.
+
+### 2026-11-13: search engines (Mac Chrome task, first run)
+
+- Google Search Console (`https://gimmethesauce.com/` URL-prefix property; there is no domain property), last 28 days: 8 clicks, 366 impressions, CTR 2.2%, average position 12. Impressions come almost entirely from founder-name searches landing on `/chat/<slug>` (top: Henry Langmack 15, Dharmesh Shah 10, Matt Moss 8, Ilias Ism 8).
+- Blog pages on Google: 12 impressions, 0 clicks, average position 37 (`app-store-conversion-traffic-mix` 5, `google-play-closed-test-tester-left` 4).
+- Google indexing: 78 indexed, 25 not indexed (23 "Discovered – currently not indexed", 2 "Crawled – currently not indexed"). Sitemap read Nov 13, 120 URLs. Today's two articles were already indexed the same day. `creator-retainer-revenue-share-break-even` (Google saw no referring page) and `scheduled-cancellations-vs-churn` were not indexed: indexing requested for both.
+- Bing: 0 impressions, 0 clicks. Sitemap last read Nov 3 (69 of 120 URLs): resubmitted. IndexNow receipts are fine (276 URLs since Nov 4), but every inspected blog URL is "Discovered but not crawled". The homepage still carries Bing's record of the domain's previous owner: last crawl Nov 8 2024, NOINDEX. The domain was registered on Oct 29 2026; the live site has no noindex. Homepage recrawl requested, and 99 URLs sent through URL Submission (all released articles, topic hubs, `/blog`, `/advertise`, mentor chats A–T). The remaining 20 sitemap URLs go tomorrow.
+- Adjustment: none to the topic mix yet. Blog articles are not being found yet; mentor pages are, on founder names. For the next editions, add a contextual link to the two unindexed articles where a reader's next question genuinely leads there.
