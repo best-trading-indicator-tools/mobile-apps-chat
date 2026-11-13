@@ -2,7 +2,7 @@
 title: Someone clicked cancel. Which month actually lost the customer?
 summary: "Record the request date, the end of paid access and the loss of the account separately. Five sample accounts show how to reconcile a monthly churn report."
 date: '2026-11-06'
-updated: '2026-11-10'
+updated: '2026-11-13'
 audience: SaaS makers
 topic: Subscription retention
 section: subscriptions
@@ -35,7 +35,7 @@ If the account has never paid, start by [separating unfinished trials from first
 
 ## Reconcile five rows before trusting a dashboard
 
-Take five anonymized accounts: one immediate cancellation, one scheduled cancellation, one reversal, one customer with two subscriptions, and one whose renewal payment failed. For each, reconstruct the state from the billing records and your entitlement history. Mark what happened at the end of the month. Apply your actual retry and grace-period policy to the failed payment.
+Take five anonymized accounts: one immediate cancellation, one scheduled cancellation, one reversal, one customer with two subscriptions, and one whose renewal payment failed. For each, reconstruct the state from the billing records and your entitlement history. Mark what happened at the end of the month. Apply your actual retry and grace-period policy to the failed payment. If you haven’t chosen that policy yet, [decide what Stripe does after the last retry](/blog/saas-failed-payment-after-last-retry).
 
 A worked example: 100 accounts were paying at the start of January. Ten clicked cancel. Four reversed before their terms ended, three have access through February, and three lost their last paid subscription in January. With no other losses, that cohort’s January paid-account churn is **3/100**. The ten requests still belong in a separate measure of cancellation intent. For the three with February end dates, wait to see what happens.
 

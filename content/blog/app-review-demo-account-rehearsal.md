@@ -2,7 +2,7 @@
 title: Rehearse the App Review login on a phone nobody on your team uses
 summary: "Give a teammate a clean install and your review notes. Ask them to complete the core paid task twice, using only what a reviewer will receive."
 date: '2026-11-07'
-updated: '2026-11-08'
+updated: '2026-11-13'
 audience: App makers
 topic: Release operations
 section: app-review
@@ -41,6 +41,6 @@ Once the feature is reachable, [check that the submitted screenshots show the ap
 
 Repeat the instructions with the same review account after the first successful run. Did exporting consume the only sample, mark a one-time tutorial complete, exhaust a trial credit or invalidate a link? A path that works once can fail when another reviewer or a later submission uses it. Prefer a repeatable operation or provide a clear reset inside the sample workspace.
 
-Keep the account and required services available through review. When the build changes, rerun the path against that build and update any renamed buttons. The acceptance check is modest and concrete: someone outside the feature team can reach the promised result twice without contacting its author.
+Keep the account and required services available through review. The same account is useful earlier: external TestFlight testers need beta review information too, and [only the first build sent to them waits for review](/blog/testflight-external-beta-review). When the build changes, rerun the path against that build and update any renamed buttons. The acceptance check is modest and concrete: someone outside the feature team can reach the promised result twice without contacting its author.
 
 If the same app is launching on Android, give the Google Play test its own schedule. A working demo login proves someone can reach a feature. To plan when a qualifying personal account can apply for production access, [count the testers who have stayed opted in for the full interval](/blog/google-play-closed-test-tester-left).
