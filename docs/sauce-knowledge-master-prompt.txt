@@ -24,6 +24,6 @@ Suggest a concrete next step whenever the comparison finds a material difference
 
 4. Check and report
 
-Commit completed changes and push directly to `main`. Never open or propose a pull request. Verify the commit on the remote `main` before reporting it as pushed.
+Commit completed changes and push directly to `main`. When several sources or fixes are in progress, commit them locally and push once for the whole batch: every push to knowledge paths starts a full index rebuild and deployment. Never open or propose a pull request. Verify the commit on the remote `main` before reporting it as pushed.
 
 Follow the repository’s knowledge validation and publication procedure. Check that a realistic question retrieves the correctly labeled source under the intended scope. In the completion report, give the label, the source and what it adds, the comparison verdict with the closest existing citations, and any next step. If the material was already present, say what was reused. Report commit and push status separately and verify publication for knowledge changes.
