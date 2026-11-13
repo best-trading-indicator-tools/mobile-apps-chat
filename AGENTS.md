@@ -3,7 +3,7 @@
 - Canonical repository: https://github.com/best-trading-indicator-tools/mobile-apps-chat
 - Keep this repository private. Do not link to it from public-facing pages or downloadable assets.
 - After completing each new feature, run the relevant checks, commit the completed changes and push directly to `main`.
-- The **integration check** workflow no longer runs on push, to save Actions minutes. It runs at 13:07, 16:07, 19:07 and 22:07 Paris (winter time) and skips when `main` has not changed. So run the relevant checks locally before pushing, and dispatch it (`gh workflow run integration-check.yml --ref main`) only when a result is needed straight away.
+- The **integration check** workflow no longer runs on push, to save Actions minutes. It runs at 13:07 and 22:07 Paris (winter time) and skips when `main` has not changed. So run the relevant checks locally before pushing, and dispatch it (`gh workflow run integration-check.yml --ref main`) only when a result is needed straight away.
 - Deploy code-only changes with `blog-edition.yml`. Batch the work: commit locally, push once and dispatch once for the latest `main`, not after every commit. Queued articles go live at midnight Paris without a deploy, so the daily edition needs one dispatch. Skip it when the knowledge index is already deploying the same revision. Batch knowledge changes into one push too, since each push to its paths runs a full index and deploy.
 - **Sauce conversation scenarios** runs daily at 04:29 UTC. A scheduled run skips both suites when only `content/blog/`, `public/blog-art/` or `docs/` changed since the last checked revision, and always runs in full on Mondays.
 - Never create, open or propose a pull request. Do not force-push or overwrite unrelated work.
