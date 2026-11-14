@@ -2,6 +2,7 @@
   max-width: 640px;
   margin: 36px auto 0;
 }
+.row { position: relative; }
 .field {
   display: flex;
   align-items: flex-end;
@@ -53,16 +54,29 @@
 .go:disabled { opacity: .8; }
 .go:focus-visible, .example:focus-visible { outline: 2px solid var(--sauce); outline-offset: 3px; }
 .arrow { flex: none; }
-.hint, .example {
-  display: block;
+.hint {
   margin: 10px auto 0;
+  color: #ffb08a;
   font-size: 13px;
 }
-.hint { color: #ffb08a; }
 .example {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 18px);
+  min-height: 44px;
+  padding: 0 2px;
+  transform: translateY(-50%);
   color: #b7b5b0;
+  font-size: 14px;
+  white-space: nowrap;
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+.hidden { visibility: hidden; }
+/* No room beside the box: right-aligned just under it. */
+@media (max-width: 959px) {
+  .example { position: static; display: block; min-height: 36px; margin: 6px 4px 0 auto; transform: none; }
+  .hidden { display: none; }
 }
 .team {
   display: flex;

@@ -1,6 +1,16 @@
 name: Publish reviewed blog edition
 on:
   workflow_dispatch:
+  # Every push to main deploys the site, so nobody has to dispatch by hand. Docs-only and
+  # test-only pushes are skipped, and so are pushes that knowledge-index.yml deploys itself
+  # (see the guard step). GitHub-token pushes from other workflows never trigger this.
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - 'tests/**'
+      - 'README.md'
+      - 'AGENTS.md'
 permissions:
   contents: read
 concurrency:
@@ -19,10 +29,22 @@ jobs:
         with:
           node-version: '24'
           cache: npm
-      - run: npm ci --ignore-scripts --no-audit --no-fund
-      - run: node scripts/build-blog.mjs
+      - name: Leave knowledge pushes to the knowledge index deploy
+        id: guard
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RANGE: ${{ github.event.before }}...${{ github.event.after }}
+        run: |
+          gh api "repos/${{ github.repository }}/compare/$RANGE" --jq '.files[].filename' > "$RUNNER_TEMP/changed.txt" || : > "$RUNNER_TEMP/changed.txt"
+          node scripts/deploy-guard.mjs "$RUNNER_TEMP/changed.txt" >> "$GITHUB_OUTPUT"
+      - if: steps.guard.outputs.skip != 'true'
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - if: steps.guard.outputs.skip != 'true'
+        run: node scripts/build-blog.mjs
       - name: Deploy this revision and verify its promotion
         id: publish
+        if: steps.guard.outputs.skip != 'true'
         run: node scripts/publish-knowledge.mjs --site-only
         env:
           VERCEL_TOKEN: ${{ secrets.SAUCE_VERCEL_DEPLOY_TOKEN }}
