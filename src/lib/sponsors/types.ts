@@ -21,6 +21,8 @@ export type SponsorQuote = {
   paidAdvertisers: number | null;
   message?: string;
   portalUrl?: string;
+  /** True when Stripe Tax adds VAT on top of the monthly rate. */
+  taxExclusive?: boolean;
 };
 
 export function publicHttpsUrl(value: unknown): string {

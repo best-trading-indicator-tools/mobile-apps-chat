@@ -52,6 +52,7 @@ Set these only on the server, never as NEXT_PUBLIC variables or in Git:
 - SPONSOR_SITE_ORIGIN: https://gimmethesauce.com (localhost allowed only in test)
 - STRIPE_SPONSOR_PORTAL_URL: matching live/test Stripe email-login portal link
 - STRIPE_SPONSOR_WEBHOOK_SECRET: signing secret for the advertiser-access event destination
+- STRIPE_SPONSOR_AUTOMATIC_TAX: `on` turns on Stripe Tax for new checkouts (see below); anything else leaves it off
 
 Restricted permissions: Accounts, Charges and Refunds, Invoices, Payment Intents,
 Subscriptions: read. Checkout Sessions, Customers, Products, Prices: write.
@@ -62,8 +63,31 @@ available but disables checkout. Test campaigns never enter the public rotation.
 
 The portal allows invoice history, billing details/payment methods and cancellation
 at the end of the billing period. Plan switching and quantity changes are disabled.
-Stripe Tax is not configured by this integration; tax treatment must be reviewed
-against the business's registrations before issuing a taxable sponsorship offer.
+
+## VAT (Stripe Tax)
+
+The seller is based in France. With `STRIPE_SPONSOR_AUTOMATIC_TAX=on`, both checkout
+flows enable `automatic_tax`, require a billing address and offer a VAT ID field. The
+monthly rate is tax-exclusive: Stripe adds VAT on top wherever the account has a tax
+registration, and applies reverse charge to EU businesses that enter a valid VAT ID.
+The rate ladder, entitlement checks and the advertiser count ignore tax. The `/advertise`
+page shows "Plus VAT where applicable" only while the switch is on. Advertiser
+reporting spend uses the net invoice payment, so it includes any VAT collected.
+
+Turn it on in this order, or new checkouts will fail:
+
+1. In the same Stripe account, open Settings → Tax: set the head office address,
+   the default tax behavior (exclusive) and the default product tax code, then add the
+   France registration that matches the business's VAT status. A business under the
+   VAT franchise (art. 293 B du CGI) adds no registration; Stripe then charges no VAT and
+   only monitors thresholds.
+2. Under Settings → Invoices, add the French legal mentions to the default footer
+   (SIREN, address, VAT number or "TVA non applicable, art. 293 B du CGI", payment terms).
+3. Open one sandbox checkout with the switch on to confirm the restricted key is accepted,
+   then set `STRIPE_SPONSOR_AUTOMATIC_TAX=on` in Vercel production and redeploy.
+
+Existing subscriptions are not changed; only checkouts opened after the switch carry tax.
+Turning the switch off again stops new checkouts from adding tax.
 
 ## Approve a campaign (owner only)
 

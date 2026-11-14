@@ -12,6 +12,8 @@ export type SponsorRate = {
   /** Distinct advertisers whose first payment succeeded. Base rate assumes none until the quote loads. */
   paidAdvertisers: number;
   portalUrl?: string;
+  /** VAT is added on top where applicable (Stripe Tax on). */
+  taxExclusive?: boolean;
 };
 
 const fallback: SponsorRate = { live: false, price: SPONSOR_PRICE, next: SPONSOR_PRICE + SPONSOR_PRICE_STEP, paidAdvertisers: 0 };
@@ -30,7 +32,7 @@ export function SponsorQuoteProvider({ children }: { children: ReactNode }) {
   const live = Boolean(quote?.available && quote.live && quote.monthlyPrice !== null);
   const price = live ? quote!.monthlyPrice! : SPONSOR_PRICE;
   const paidAdvertisers = live ? quote!.paidAdvertisers ?? Math.round((price - SPONSOR_PRICE) / SPONSOR_PRICE_STEP) : 0;
-  const rate: SponsorRate = { live, price, next: price + SPONSOR_PRICE_STEP, paidAdvertisers, portalUrl: live ? quote!.portalUrl : undefined };
+  const rate: SponsorRate = { live, price, next: price + SPONSOR_PRICE_STEP, paidAdvertisers, portalUrl: live ? quote!.portalUrl : undefined, taxExclusive: live && quote!.taxExclusive === true };
   return <SponsorRateContext.Provider value={rate}>{children}</SponsorRateContext.Provider>;
 }
 

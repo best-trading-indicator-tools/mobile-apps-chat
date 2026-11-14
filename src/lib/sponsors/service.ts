@@ -63,6 +63,20 @@ function attributionMetadata(input: SponsorAttribution): Record<string, string> 
   return metadata;
 }
 
+/**
+ * Stripe Tax: VAT goes on top of the sponsor rate wherever the account has a tax registration.
+ * Businesses can enter a VAT ID, so EU B2B buyers get reverse charge. Renewals keep automatic tax.
+ * An existing customer must accept the address and name entered at checkout for the calculation.
+ */
+function taxFields(config: BillingConfig, existingCustomer: boolean): Record<string, string> {
+  if (!config.automaticTax) return {};
+  return {
+    'automatic_tax[enabled]': 'true', 'tax_id_collection[enabled]': 'true', billing_address_collection: 'required',
+    'line_items[0][price_data][tax_behavior]': 'exclusive',
+    ...(existingCustomer ? { 'customer_update[address]': 'auto', 'customer_update[name]': 'auto' } : {}),
+  };
+}
+
 /** Public CTA opens Stripe directly; ad approval happens after the purchase. */
 export async function createPublicSponsorCheckout(api: StripeRequest, config: BillingConfig, input: { requestId: string; monthlyPrice?: number } & SponsorAttribution, now = Date.now()) {
   if (!/^[a-f0-9-]{36}$/i.test(input.requestId)) throw new Error('Refresh the page and try again.');
@@ -71,7 +85,7 @@ export async function createPublicSponsorCheckout(api: StripeRequest, config: Bi
   const bucket = Math.floor(now / 900_000), expiresAt = (bucket + 4) * 900;
   const fields: Record<string, string> = {
     mode: 'subscription', 'payment_method_types[0]': 'card',
-    ...attributionMetadata(input),
+    ...attributionMetadata(input), ...taxFields(config, false),
     'line_items[0][price_data][currency]': 'usd', 'line_items[0][price_data][product]': DIRECT_SPONSOR_PRODUCT,
     'line_items[0][price_data][unit_amount]': String(quote.monthlyPrice * 100),
     'line_items[0][price_data][recurring][interval]': 'month', 'line_items[0][quantity]': '1',
@@ -93,7 +107,7 @@ export async function createPublicSponsorCheckout(api: StripeRequest, config: Bi
 export async function currentQuote(api: StripeRequest, config: BillingConfig) {
   await assertBillingReady(api, config);
   const paid = await paidAdvertisers(api, config.live);
-  return { available: true, live: config.live, paidAdvertisers: paid.size, monthlyPrice: sponsorMonthlyPrice(paid.size), portalUrl: config.portalUrl };
+  return { available: true, live: config.live, paidAdvertisers: paid.size, monthlyPrice: sponsorMonthlyPrice(paid.size), portalUrl: config.portalUrl, taxExclusive: !!config.automaticTax };
 }
 
 export function approvalToken(campaign: string, expires: number, secret: string): string {
@@ -134,7 +148,7 @@ export async function createSponsorCheckout(api: StripeRequest, config: BillingC
   const expiresAt = (bucket + 4) * 900;
   const fields: Record<string, string> = {
     mode: 'subscription', customer, 'payment_method_types[0]': 'card',
-    ...attributionMetadata(input),
+    ...attributionMetadata(input), ...taxFields(config, true),
     'line_items[0][price_data][currency]': 'usd', 'line_items[0][price_data][product]': product.id,
     'line_items[0][price_data][unit_amount]': String(quote.monthlyPrice * 100),
     'line_items[0][price_data][recurring][interval]': 'month', 'line_items[0][quantity]': '1',

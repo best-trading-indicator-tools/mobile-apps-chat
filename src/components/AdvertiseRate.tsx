@@ -16,11 +16,12 @@ export function RateStatus() {
 }
 
 export function HeroRate() {
-  const { live, price, next } = useSponsorRate();
+  const { live, price, next, taxExclusive } = useSponsorRate();
   return <div className="mt-8 flex flex-wrap items-end gap-x-8 gap-y-3">
     <p>
       <span className="block text-xs text-muted">{live ? 'Your rate today' : 'Starting rate'}</span>
       <span className="mt-1 block font-serif text-6xl leading-none tracking-tight sm:text-7xl">{usd(price)}<span className="ml-1 font-sans text-base text-muted">/month</span></span>
+      {taxExclusive && <span className="mt-2 block text-xs text-muted">Plus VAT where applicable</span>}
     </p>
     <p className="pb-1 text-sm leading-snug text-muted"><span className="block text-text">Next sponsor pays {usd(next)}.</span>Yours stays locked while you’re subscribed.</p>
   </div>;
@@ -32,8 +33,8 @@ export function RateButton({ className = '' }: { className?: string }) {
 }
 
 export function CheckoutNote({ className = '' }: { className?: string }) {
-  const { live } = useSponsorRate();
-  return <p className={`text-xs leading-relaxed text-dim ${className}`}>{live ? 'Opens secure Stripe checkout. Billing starts when you pay. Cancel future renewals anytime.' : 'We’ll confirm availability and your current rate before payment. Checkout opens only when Stripe’s live-payment connection is ready.'}</p>;
+  const { live, taxExclusive } = useSponsorRate();
+  return <p className={`text-xs leading-relaxed text-dim ${className}`}>{live ? `Opens secure Stripe checkout.${taxExclusive ? ' VAT is added where applicable; businesses can enter a VAT ID.' : ''} Billing starts when you pay. Cancel future renewals anytime.` : 'We’ll confirm availability and your current rate before payment. Checkout opens only when Stripe’s live-payment connection is ready.'}</p>;
 }
 
 /** Six steps of the public ladder: the last taken rate (if any), the open one, then what later sponsors pay. */

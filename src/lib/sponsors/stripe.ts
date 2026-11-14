@@ -3,7 +3,8 @@ import 'server-only';
 export type StripeObject = Record<string, unknown> & { id: string };
 export type StripeList<T> = { data: T[]; has_more: boolean };
 export type StripeRequest = <T>(path: string, fields?: Record<string, string>, idempotencyKey?: string) => Promise<T>;
-export type BillingConfig = { key: string; account: string; live: boolean; approvalSecret: string; origin: string; portalUrl: string };
+/** automaticTax: Stripe Tax adds VAT on top of the rate. Turn it on only after Tax is active in the same Stripe account. */
+export type BillingConfig = { key: string; account: string; live: boolean; approvalSecret: string; origin: string; portalUrl: string; automaticTax?: boolean };
 
 export function billingConfig(): BillingConfig | null {
   const key = process.env.STRIPE_SPONSOR_SECRET_KEY || '';
@@ -17,7 +18,8 @@ export function billingConfig(): BillingConfig | null {
   if (live && origin !== 'https://gimmethesauce.com') throw new Error('Live billing requires the production domain.');
   const portalUrl = process.env.STRIPE_SPONSOR_PORTAL_URL || '';
   if (!/^https:\/\/billing\.stripe\.com\/p\/login\/[A-Za-z0-9_]+$/.test(portalUrl) || (live && portalUrl.includes('/test_'))) throw new Error('Sponsor billing portal is not configured.');
-  return { key, account, live, approvalSecret, origin, portalUrl };
+  const automaticTax = process.env.STRIPE_SPONSOR_AUTOMATIC_TAX === 'on';
+  return { key, account, live, approvalSecret, origin, portalUrl, automaticTax };
 }
 
 /** Fixed Stripe API version; credentials and upstream error payloads never reach the browser. */

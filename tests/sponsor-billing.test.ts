@@ -165,3 +165,32 @@ test('direct paid sponsors are counted before creative approval, with domain and
   assert.equal((await activeSponsorAds(fixture({ subscriptions: [directSub], products: paidProduct }).api, config, now)).length, 1);
   assert.deepEqual(await activeSponsorAds(fixture({ subscriptions: [directSub], products: paidProduct, refund: true }).api, config, now), []);
 });
+
+test('Stripe Tax adds VAT on top, collects VAT IDs and stays off until enabled', async () => {
+  const off = fixture();
+  await createPublicSponsorCheckout(off.api, config, { requestId: '22222222-2222-4222-8222-222222222222', monthlyPrice: 399 }, now);
+  const plain = off.calls.find(c => c.path === '/checkout/sessions')!.fields!;
+  for (const key of ['automatic_tax[enabled]', 'tax_id_collection[enabled]', 'billing_address_collection', 'line_items[0][price_data][tax_behavior]']) assert.equal(plain[key], undefined);
+  assert.equal((await currentQuote(off.api, config)).taxExclusive, false);
+
+  const taxed = { ...config, automaticTax: true };
+  const publicFlow = fixture();
+  await createPublicSponsorCheckout(publicFlow.api, taxed, { requestId: '22222222-2222-4222-8222-222222222222', monthlyPrice: 399 }, now);
+  const pub = publicFlow.calls.find(c => c.path === '/checkout/sessions')!.fields!;
+  assert.equal(pub['automatic_tax[enabled]'], 'true');
+  assert.equal(pub['tax_id_collection[enabled]'], 'true');
+  assert.equal(pub.billing_address_collection, 'required');
+  assert.equal(pub['line_items[0][price_data][tax_behavior]'], 'exclusive');
+  assert.equal(pub['line_items[0][price_data][unit_amount]'], '39900');
+  assert.equal(pub['customer_update[address]'], undefined);
+  assert.equal((await currentQuote(publicFlow.api, taxed)).taxExclusive, true);
+
+  const privateFlow = fixture();
+  const expires = now / 1000 + 3600;
+  await createSponsorCheckout(privateFlow.api, taxed, { campaign: product.id, expires, token: approvalToken(product.id, expires, config.approvalSecret), monthlyPrice: 399 }, now);
+  const priv = privateFlow.calls.find(c => c.path === '/checkout/sessions')!.fields!;
+  assert.equal(priv.customer, 'cus_fixture');
+  assert.equal(priv['automatic_tax[enabled]'], 'true');
+  assert.equal(priv['customer_update[address]'], 'auto');
+  assert.equal(priv['customer_update[name]'], 'auto');
+});
