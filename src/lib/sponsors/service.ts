@@ -64,17 +64,20 @@ function attributionMetadata(input: SponsorAttribution): Record<string, string> 
 }
 
 /**
- * Stripe Tax: VAT goes on top of the sponsor rate wherever the account has a tax registration.
- * Businesses can enter a VAT ID, so EU B2B buyers get reverse charge. Renewals keep automatic tax.
- * An existing customer must accept the address and name entered at checkout for the calculation.
+ * French B2B invoices need the buyer's name and address, and an EU buyer's VAT ID is needed for
+ * reverse charge and the DES filing, even under the VAT franchise. Collected on every checkout;
+ * an existing customer takes the details entered at checkout.
  */
-function taxFields(config: BillingConfig, existingCustomer: boolean): Record<string, string> {
-  if (!config.automaticTax) return {};
+function businessFields(existingCustomer: boolean): Record<string, string> {
   return {
-    'automatic_tax[enabled]': 'true', 'tax_id_collection[enabled]': 'true', billing_address_collection: 'required',
-    'line_items[0][price_data][tax_behavior]': 'exclusive',
+    'tax_id_collection[enabled]': 'true', billing_address_collection: 'required',
     ...(existingCustomer ? { 'customer_update[address]': 'auto', 'customer_update[name]': 'auto' } : {}),
   };
+}
+
+/** Stripe Tax switch: VAT goes on top of the rate wherever the account has a tax registration. Renewals keep it. */
+function taxFields(config: BillingConfig): Record<string, string> {
+  return config.automaticTax ? { 'automatic_tax[enabled]': 'true', 'line_items[0][price_data][tax_behavior]': 'exclusive' } : {};
 }
 
 /** Public CTA opens Stripe directly; ad approval happens after the purchase. */
@@ -85,7 +88,7 @@ export async function createPublicSponsorCheckout(api: StripeRequest, config: Bi
   const bucket = Math.floor(now / 900_000), expiresAt = (bucket + 4) * 900;
   const fields: Record<string, string> = {
     mode: 'subscription', 'payment_method_types[0]': 'card',
-    ...attributionMetadata(input), ...taxFields(config, false),
+    ...attributionMetadata(input), ...businessFields(false), ...taxFields(config),
     'line_items[0][price_data][currency]': 'usd', 'line_items[0][price_data][product]': DIRECT_SPONSOR_PRODUCT,
     'line_items[0][price_data][unit_amount]': String(quote.monthlyPrice * 100),
     'line_items[0][price_data][recurring][interval]': 'month', 'line_items[0][quantity]': '1',
@@ -148,7 +151,7 @@ export async function createSponsorCheckout(api: StripeRequest, config: BillingC
   const expiresAt = (bucket + 4) * 900;
   const fields: Record<string, string> = {
     mode: 'subscription', customer, 'payment_method_types[0]': 'card',
-    ...attributionMetadata(input), ...taxFields(config, true),
+    ...attributionMetadata(input), ...businessFields(true), ...taxFields(config),
     'line_items[0][price_data][currency]': 'usd', 'line_items[0][price_data][product]': product.id,
     'line_items[0][price_data][unit_amount]': String(quote.monthlyPrice * 100),
     'line_items[0][price_data][recurring][interval]': 'month', 'line_items[0][quantity]': '1',
