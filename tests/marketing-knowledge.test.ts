@@ -20,6 +20,7 @@ import appMagicDecadeProvenance from '../content/research/appmagic-decade-2026-p
 import appsFlyerProvenance from '../content/research/appsflyer-performance-index-2026-provenance.json';
 import ikeaEffectProvenance from '../content/research/ikea-effect-provenance.json';
 import appsFlyerGamingProvenance from '../content/research/appsflyer-gaming-q3-2026-provenance.json';
+import yanmeProvenance from '../content/research/yanme-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -552,7 +553,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -666,4 +667,43 @@ test('IKEA-effect figures match provenance and reach feature questions with thei
   const choice = retrieveMarketingKnowledge('What feature should I add to make my app go viral?');
   assert.equal(choice[0]?.id, 'feature-choice-viral-aha-or-build-it-yourself');
   assert.match(choice[0].limits, /No source measured the combination/);
+});
+
+test('yanme stays shared research: charts match provenance, notes retrieve with limits and no persona', async () => {
+  assert.equal(getFounder('yanme'), undefined);
+  assert.equal(getFounder('wbyanme'), undefined);
+  assert.ok(!Object.values(KNOWLEDGE).flat().some(note => note.id.startsWith('yanme-')));
+  const notes = sources.filter(n => n.id.startsWith('yanme-'));
+  assert.deepEqual(notes.map(n => n.id).sort(), [...yanmeProvenance.notes].sort());
+  for (const note of notes) {
+    assert.match(note.author, /@wbyanme/);
+    assert.match(note.limits, /not the selected mentor/);
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.match(note.url, /^https:\/\/x\.com\/wbyanme\/status\/\d{19}$/);
+  }
+  const allVisuals = sources.flatMap(n => n.visuals);
+  for (const asset of yanmeProvenance.assets) {
+    const visual = allVisuals.find(v => v.id === asset.visualId)!;
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    assert.equal(new URL(visual.url).pathname, '/' + asset.path.replace(/^public\//, ''));
+    assert.equal(visual.sourceUrl, asset.sourceUrl);
+    assert.equal(visual.basis, 'self-reported');
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
+  const volume = retrieveMarketingKnowledge('My TikTok slideshows bring lots of installs but very few paying subscribers. Should I just post more?');
+  assert.equal(volume[0]?.id, 'yanme-slideshow-volume-new-users-vs-payers');
+  assert.match(volume[0].limits, /not paying subscribers/);
+  assert.ok(JSON.stringify(volume).length <= 8000);
+  const trial = retrieveMarketingKnowledge('Should I A/B test a free trial against no trial for my app?');
+  const trialNote = trial.find(n => n.id === 'yanme-free-trial-vs-no-trial-90-day-ltv')!;
+  assert.match(trialNote.limits, /Direct conflict: Max Hirsch/);
+  const detection = retrieveMarketingKnowledge('Can TikTok detect if I use a VPN or automate posting on my phone?');
+  const risk = detection.find(n => n.id === 'yanme-tiktok-automation-detection-risks')!;
+  assert.match(risk.limits, /does not advise restriction evasion or removing AI labels/);
+  assert.ok(!JSON.stringify(risk).includes('Shadowrocket'));
+  assert.ok(!retrieveMarketingKnowledge('How do I improve onboarding retention for my SaaS?').some(n => n.id.startsWith('yanme-')));
 });

@@ -1,6 +1,6 @@
 # Shared founder visual library
 
-The shared catalog contains **212 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 the four AppsFlyer Performance Index 2026 ranking charts and 44 AppsFlyer Q3 2026 gaming benchmark charts, plus two IKEA-effect research figures. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
+The shared catalog contains **214 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 the four AppsFlyer Performance Index 2026 ranking charts and 44 AppsFlyer Q3 2026 gaming benchmark charts, plus two IKEA-effect research figures and two RevenueCat screenshots from yanme (@wbyanme). They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
 
 - Knowledge and selection: `content/research/marketing-knowledge.json`, `src/lib/marketing-knowledge.ts`.
 - Browse: `/research/founder-visuals/index.html`; machine-readable copy: `catalog.json` beside it.

@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-12",
-  "count": 212,
+  "reviewedAt": "2026-11-14",
+  "count": 214,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -9866,6 +9866,111 @@
         }
       ],
       "activationScope": "mobile-games"
+    },
+    {
+      "id": "yanme-slideshow-volume-new-users-vs-payers",
+      "title": "yanme (@wbyanme): slideshow volume took an app from 40 to 2,500 new users a day while paid conversion stayed weak",
+      "author": "yanme (@wbyanme), solo iOS app developer and founder of Ghostfarm, an iPhone posting-automation tool",
+      "url": "https://x.com/wbyanme/status/2109527648053432429",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-12",
+      "checkedAt": "2026-11-14",
+      "topics": [
+        "posting volume",
+        "slideshow volume",
+        "new users",
+        "installs",
+        "paid conversion",
+        "download to trial to paid",
+        "MRR",
+        "RevenueCat",
+        "organic TikTok",
+        "AI UGC slideshows",
+        "funnel",
+        "growth case",
+        "yanme",
+        "wbyanme"
+      ],
+      "activationTopics": [
+        "yanme",
+        "wbyanme",
+        "volume",
+        "slideshow",
+        "slideshows",
+        "conversion",
+        "installs",
+        "organic",
+        "tiktok",
+        "revenuecat"
+      ],
+      "activationPhrases": [
+        "post more",
+        "posting more",
+        "posting volume",
+        "more volume",
+        "low conversion",
+        "conversion is bad",
+        "installs but no",
+        "downloads but no",
+        "volume covers"
+      ],
+      "coverage": "Original X posts and replies read in Chrome on November 14, 2026 from the @wbyanme posts and replies tabs (July to November 2026), with each cited thread opened. Grok (Auto) was used only to discover posts; every claim here was checked against the original post. Posts of September 17 and 29, October 12 (with its reply on daily output) and October 15, 2026, and the December 13, 2025 MRR post were read; both attached RevenueCat screenshots were inspected at original resolution.",
+      "summary": "September 17 and 29, 2026: yanme says five old iPhones posting AI UGC slideshows took his app from 40 to 2,500 “customers” a day in four months, and that “nothing about the app changed. only how many times it got posted”. The RevenueCat chart he attached is New Customers by first-seen date, September 1, 2025 to January 31, 2026: near zero in early September, mostly 500 to 1,500 a day from mid-October, and 1,087 to 2,614 a day over January 22–31 (row average 651). On October 12 he called his conversion “terrible” and added the matching revenue chart: $130 to $465 a day from 9 to 22 transactions a day over January 22–31 (row average $237), with zero ad impressions. He says volume still got him to $10K MRR in late 2025 and $34K MRR by October 2026, that he was at 80 slideshows a day, limited by content and ideas, while aiming for 1,000. October 15: “posting volume covers a lot of sins”, “not a recommendation btw!”",
+      "application": "Sauce synthesis: Treat volume as a way to buy more tests, not a fix for the funnel. Track new users, trial starts, payers and revenue per day side by side. If users grow much faster than payers, the next gain may come from the paywall or onboarding rather than more posts. Set in advance the payer-conversion floor below which you stop adding volume.",
+      "limits": "“Customers” in the chart are new RevenueCat customers first seen, not paying subscribers. Read together, the screenshots suggest roughly one transaction per 100 new users in late January 2026; that is Sauce’s reading, not his figure. MRR is self-reported and unaudited, the app is unnamed, and seasonality, content and account count were not controlled. He sells the automation used. Context-dependent: Julia Pintar reports lower reach with clearer product-led creative can convert better; Lucas Carry said phone-farm volume without a working format failed him. Shared third-party research, not the selected mentor’s experience or endorsement.",
+      "visuals": [
+        {
+          "id": "wbyanme-revenuecat-new-customers",
+          "title": "New customers per day from organic slideshows, Sep 2025 to Jan 2026 (yanme’s app, RevenueCat)",
+          "url": "https://gimmethesauce.com/research/wbyanme-slideshow-volume/revenuecat-new-customers.webp",
+          "sourceUrl": "https://x.com/wbyanme/status/2100608304703762495",
+          "basis": "self-reported",
+          "topics": [
+            "new customers",
+            "new users",
+            "installs",
+            "slideshow volume",
+            "organic TikTok",
+            "growth",
+            "posting volume"
+          ],
+          "caption": "yanme (@wbyanme), RevenueCat screenshot posted September 17, 2026: new customers by first-seen date, not paying subscribers. Self-reported and unaudited; the app is unnamed.",
+          "publisher": "yanme (@wbyanme)",
+          "speaker": "yanme (@wbyanme)",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "Whether more organic posting volume grows an app",
+          "metrics": [
+            "new customers"
+          ]
+        },
+        {
+          "id": "wbyanme-revenuecat-revenue",
+          "title": "Daily revenue and transactions over the same window (yanme’s app, RevenueCat)",
+          "url": "https://gimmethesauce.com/research/wbyanme-slideshow-volume/revenuecat-revenue.webp",
+          "sourceUrl": "https://x.com/wbyanme/status/2109527648053432429",
+          "basis": "self-reported",
+          "topics": [
+            "revenue",
+            "transactions",
+            "paid conversion",
+            "monetization",
+            "slideshow volume",
+            "conversion"
+          ],
+          "caption": "yanme (@wbyanme), RevenueCat screenshot posted October 12, 2026: daily revenue and transactions for September 1, 2025 to January 2026, with zero ad impressions. Self-reported and unaudited.",
+          "publisher": "yanme (@wbyanme)",
+          "speaker": "yanme (@wbyanme)",
+          "stage": "monetization",
+          "kind": "chart",
+          "decision": "Whether installs from volume turn into paying users",
+          "metrics": [
+            "revenue",
+            "transactions"
+          ]
+        }
+      ]
     },
     {
       "id": "tim-gabe-product-design-trust",

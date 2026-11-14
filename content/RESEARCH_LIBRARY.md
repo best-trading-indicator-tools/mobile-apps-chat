@@ -29,6 +29,35 @@ No direct conflict was found. On pay, recruiting, creator fit and the drawbacks 
 
 The [AppMagic 10-Years Anniversary Report](https://appmagic.rocks/research/10years-industry-report) (published November 2, 2026) is filed as shared general knowledge for app market context, under IDs beginning with `appmagic-decade-2026-`. The report unlocks after a short quiz; the quiz was completed with arbitrary answers and its eleven answer explanations were read. The unlock form then asked for contact details. Nothing was submitted, and the same PDF was taken from the public file URL that the quiz page references. All 78 pages were read and inspected. Seven notes cover non-game apps overtaking games, AI assistants (ChatGPT, Gemini) in the charts, and dating, streaming, learning and social leaders. The remaining notes cover platform shifts (ATT, Google Play third-party stores and D2C), entering crowded game genres, hybridcasual and comebacks, and Steam friendslop. Nine charts are stored under `public/research/appmagic-decade-2026/`: five complete pages and four original quiz images, all uncropped. Hashes and the comparison verdict are recorded in `content/research/appmagic-decade-2026-provenance.json`. All figures are AppMagic estimates of app store purchases as of October 2026. Before this report, the library held no decade-level store data. As Dave requested, only additions that do not conflict with the library were filed. AppMagic’s claim that Homescapes’ misleading distress ads still work was excluded because it conflicts with the library’s guidance against deceptive marketing.
 
+## yanme (@wbyanme): organic TikTok slideshow volume
+
+Filed November 14, 2026 as “shared general knowledge / organic marketing / TikTok slideshow volume, cadence and account operations” in `content/research/marketing-knowledge.json`, under IDs beginning `yanme-`. At Dave’s request yanme is not a persona: there is no roster entry, mentor library, voice or product case. He is a solo iOS developer who sells Ghostfarm, a $99/month iPhone posting-automation tool, and every note flags that interest.
+
+Grok (Auto, in Chrome) was used only to find posts. The posts and replies tabs from July to November 2026 were then read on X, 36 threads were opened, and his [September 15 X Article](https://x.com/wbyanme/status/2099853586167673222) on phone-farm economics was read in full. Nine notes cover:
+
+- CPM math for self-posted AI UGC against paid creators.
+- 40 to 2,500 new users a day from slideshow volume while paid conversion stayed weak.
+- TikTok cold-start views as a reason to post more distinct tests.
+- A $300, two-week format test, run by hand first.
+- His posts-per-day, accounts-per-phone and warm-up numbers.
+- A reach-drop checklist and his claim that schedulers cut reach.
+- A $0.12 four-slide slideshow built on a staged chat.
+- Free trial against no trial on 90-day LTV.
+- What the TikTok app can detect.
+
+His two RevenueCat screenshots are saved under `public/research/wbyanme-slideshow-volume/` (lossless WebP, pixels identical). Their “customers” are new users first seen, not payers: late-January 2026 shows 1,087–2,614 new users against 9–22 transactions a day. The warm-up videos were not watched.
+
+Evasion steps were excluded under the Sauce rule against restriction evasion. That covers replacing image metadata, removing AI watermarks or labels, proxy and location masking, and undetectable automation.
+
+The rest is mostly complementary or context-dependent. Lucas Carry also learned to find a format before scaling phones. Karol Zdebel, Lucas and David Attias differ on cadence and warm-up. Julia Pintar and Hector Serrano favour stronger creators over raw volume.
+
+Two direct conflicts are preserved, each with a proposed test:
+
+- Free trial: yanme against Max Hirsch’s [“never offer a free trial”](https://x.com/MaxHirsch13/status/2108767715632820379). Test: randomized revenue per assigned user at 90 days.
+- Schedulers: yanme against the Post Bridge and Postiz workflows. Test: native versus scheduled posting on matched accounts, compared on median views and installs per 1,000 views.
+
+Source list, hashes, exclusions and the full comparison are in `content/research/yanme-provenance.json`. Nine shared quality scenarios check retrieval.
+
 ## IKEA effect: features users build themselves
 
 Filed November 12, 2026 as “shared general knowledge / product design / feature strategy” in `content/research/product-design-knowledge.json`, for questions about which feature to add to an app or SaaS. Two background notes:
