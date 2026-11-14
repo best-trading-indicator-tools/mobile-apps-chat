@@ -6,7 +6,7 @@ On viewports below 640px, the homepage gives the existing free first roast one p
 
 ## Event definitions
 
-DataFast events use fixed labels only: public host `persona`, `channel`, `entry` (`standard` or `mobile_roast_v1`) and, for the new goals, `access` (`free` or `connected`). Entry describes the route, not a detected device; use DataFast's device dimension separately. No prompts, raw errors, keys, uploads, product names or conversation IDs are sent.
+DataFast events use fixed labels only: public host `persona`, `channel`, `entry` (`standard`, `mobile_roast_v1`, or `home_team_roast_v1` for the homepage team roast from November 14, 2026) and, for the new goals, `access` (`free` or `connected`). Entry describes the route, not a detected device; use DataFast's device dimension separately. No prompts, raw errors, keys, uploads, product names or conversation IDs are sent.
 
 | Goal | Meaning | Counting |
 | --- | --- | --- |

@@ -697,3 +697,4 @@
 .footer .primary{background:transparent;border-color:transparent;color:#d8d5d3;font-size:13px}
 .footer .primary:hover{background:#252628}
 @media(max-width:639px){.tour{width:calc(100% - 16px);max-width:calc(100% - 16px);max-height:calc(100dvh - 16px)}.header{padding:14px 18px 0}.progress{margin-top:8px}.content{padding:18px}.tour .footer{padding:6px 16px}.reviewForm{padding:12px 12px 0}.reviewFoot{align-items:start}.mentorLine{gap:6px}.mentorLine .primary{gap:5px;padding:8px 10px}}
+.teamFaces{display:flex;flex:none}.teamFaces>*+*{margin-left:-10px}

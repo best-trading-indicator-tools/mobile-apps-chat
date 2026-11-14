@@ -7,16 +7,18 @@ import { openSettings } from "./settings-store";
 import { dismissWelcome, needsWelcome, openWelcome } from "./onboarding-store";
 import { trapDialogFocus } from "./dialog-focus";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
-import { getAppProfiles, openAppProfiles } from "./app-profile-store";
+import { openAppProfiles } from "./app-profile-store";
 import { SauceLogo } from "./SauceLogo";
 import { Avatar } from "./Avatar";
 import { useAccount } from "./AccountState";
 import { getChatHistory } from "./chat-history-store";
-import { ROAST_ENTRY, ROAST_ENTRY_URL } from "@/lib/roast-entry";
+import { ROAST_ENTRY, stashTeamRoast, TEAM_ROAST_GUESTS, TEAM_ROAST_HOST, TEAM_ROAST_MAX_LENGTH, TEAM_ROAST_URL } from "@/lib/roast-entry";
 import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import styles from "./WelcomeTour.module.css";
 
 const STEPS = ["Ask", "Context", "Test", "Workspace"];
+// All three portraits are JPEGs in /public/avatars; the roster file carries names only.
+const ROAST_TEAM = [TEAM_ROAST_HOST, ...TEAM_ROAST_GUESTS].map(slug => ({ slug, name: roster.find(persona => persona.slug === slug)?.name || slug, avatar: `/avatars/${slug}.jpg` }));
 const QUESTIONS = [
   { label: "App idea", question: "What is the weakest assumption in my app idea?" },
   { label: "Paywall", question: "What would you change first on my paywall, and why?" },
@@ -225,18 +227,11 @@ export function WelcomeTour() {
     router.push(url);
   }
 
+  // Same team roast as the homepage box: the question opens a team chat that sends it once.
   function startReview() {
-    if (!question.trim()) { go(ROAST_ENTRY_URL); return; }
-    try {
-      const history = getChatHistory(roster.map(mentor => mentor.slug));
-      const chat = history.create("marc-louvion", "roast", getAppProfiles().getSnapshot().defaultId, {
-        entry: ROAST_ENTRY, draft: question.trim(),
-      });
-      setQuestion("");
-      go("/chat/marc-louvion?chat=" + encodeURIComponent(chat.id));
-    } catch {
-      setStarterError("Couldn't open the draft. Your question is still here.");
-    }
+    if (question.trim() && !stashTeamRoast(question)) { setStarterError("Couldn't open the chat. Your question is still here."); return; }
+    setQuestion("");
+    go(TEAM_ROAST_URL);
   }
 
   return (
@@ -298,13 +293,14 @@ export function WelcomeTour() {
           <>
             <form className={styles.reviewForm} onSubmit={event => { event.preventDefault(); startReview(); }}>
               <label htmlFor="welcome-question">Your question</label>
-              <textarea id="welcome-question" rows={2} value={question} maxLength={12000} placeholder="What are you working on?" onChange={event => setQuestion(event.target.value)} />
+              <textarea id="welcome-question" rows={2} value={question} maxLength={TEAM_ROAST_MAX_LENGTH} placeholder="What are you working on?" onChange={event => setQuestion(event.target.value)} />
               <div className={styles.topics} role="group" aria-label="Example questions">
                 {QUESTIONS.map(item => <button key={item.label} type="button" aria-pressed={question === item.question} onClick={() => { setQuestion(item.question); document.getElementById("welcome-question")?.focus(); }}>{item.label}</button>)}
               </div>
-              <div className={styles.mentorLine}><Avatar src="/avatars/marc-louvion.jpg" name="Marc Louvion" size={32} eager />
-                <div><strong>Marc Louvion</strong><small>AI mentor · App roast</small></div>
-                <button className={styles.primary} disabled={!account.ready} type="submit">Open in chat <span aria-hidden="true">→</span></button>
+              <div className={styles.mentorLine}>
+                <span className={styles.teamFaces} aria-hidden="true">{ROAST_TEAM.map(persona => <Avatar key={persona.slug} src={persona.avatar} name={persona.name} size={32} eager />)}</span>
+                <div><strong>{ROAST_TEAM.map(persona => persona.name.split(" ")[0]).join(", ").replace(/, ([^,]*)$/, " & $1")}</strong><small>AI mentors · Team roast</small></div>
+                <button className={styles.primary} disabled={!account.ready} type="submit">Roast it <span aria-hidden="true">→</span></button>
               </div>
               {starterError && <p role="alert">{starterError}</p>}
             </form>

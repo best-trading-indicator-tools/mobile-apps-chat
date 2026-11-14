@@ -1,7 +1,7 @@
 "use client";
 import { backupConnections } from "./settings-store";
 import { AssistantHandoff } from './AssistantHandoff';
-import { FREE_REPLIES_PER_DAY, freeAllowanceDay, readFreeAllowance } from '@/lib/free-allowance';
+import { FREE_REPLIES_PER_DAY, FREE_TEAM_SIZE, freeAllowanceDay, readFreeAllowance } from '@/lib/free-allowance';
 
 
 import { useRouter, useSearchParams } from "next/navigation";
@@ -50,7 +50,7 @@ import { mentorRetryContext, runMentorRound } from "@/lib/mentor-round";
 import { recordConversationUsage } from "@/lib/conversation-usage";
 import { releasedContentAttribution } from '@/lib/content-attribution';
 import { recordChatEngagement } from '@/lib/chat-engagement';
-import { openRoastStarter, roastOpeningMessage, ROAST_ENTRY } from '@/lib/roast-entry';
+import { claimTeamRoastAutosend, openRoastStarter, openTeamRoast, roastOpeningMessage, ROAST_ENTRY, TEAM_ROAST_ENTRY, TEAM_ROAST_HOST } from '@/lib/roast-entry';
 import { openTeamStarter, type TeamStarter } from '@/lib/team-starters';
 import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles } from "./app-profile-store";
@@ -112,6 +112,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
   const startCall = searchParams.get("call") === "1";
   const urlMode = searchParams.get("mode");
   const roastStarter = searchParams.get('starter') === 'free-roast' && founder.slug === 'marc-louvion';
+  const teamRoastStarter = searchParams.get('starter') === 'team-roast' && founder.slug === TEAM_ROAST_HOST;
   const teamStarter = teamStarters.find(example => example.id === searchParams.get('team') && example.mentors[0] === founder.slug);
   const defaultMode: ModeId = MODES.some(mode => mode.id === urlMode) ? urlMode as ModeId : isPaywallExpert(founder) ? "roast" : "normal";
   const chats = personaConversations(snapshot, founder.slug);
@@ -125,6 +126,11 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
       router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
       return;
     }
+    if (teamRoastStarter) {
+      const chat = openTeamRoast(repository);
+      router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
+      return;
+    }
     if (roastStarter) {
       const chat = openRoastStarter(repository);
       router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
@@ -135,7 +141,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
     const chat = existing ?? repository.create(founder.slug, defaultMode, apps.defaultId);
     if (urlMode && existing) repository.update(chat.slug, chat.id, { messages: chat.messages, draft: chat.draft, mode: defaultMode });
     router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
-  }, [account.ready, snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamStarter, slugs, router, requestedId, linkedReply]);
+  }, [account.ready, snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamRoastStarter, teamStarter, slugs, router, requestedId, linkedReply]);
 
   // Drop the one-shot call flag so a reload does not reopen the call.
   useEffect(() => {
@@ -442,8 +448,11 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
       if (appProfileId && !appProfile) { setError("This product profile was removed. Choose another product or No product context before sending."); return; }
       // A keyless visitor's first message in a new chat is the free roast.
       const invited = conversationMentors(content, roster, founder.slug, mentorSlugs);
-      const freeRoast = !conn && !invited.length && messages.filter(m => m.role === "user").length < FREE_REPLIES_PER_DAY && !video && !(appProfile && wanted.preview) && !freeRoastUsed();
-      let freeAnswered = false;
+      // A team's opening round can also be free: one reply per mentor, from the same daily allowance.
+      const userTurns = messages.filter(m => m.role === "user").length, freeLeft = FREE_REPLIES_PER_DAY - freeRepliesUsed();
+      const freeTeam = invited.length > 0 && !userTurns && invited.length < FREE_TEAM_SIZE && freeLeft > 0;
+      const freeRoast = !conn && !video && !(appProfile && wanted.preview) && (invited.length ? freeTeam : userTurns < FREE_REPLIES_PER_DAY && !freeRoastUsed());
+      let freeAnswered = false, freeAnsweredReplies = 0;
       const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
       if (!connection) {
         recordChatEngagement(thread.id, founder.slug, 'connection_needed', thread.entry || 'standard', 'connected', contentSource);
@@ -458,7 +467,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
       const team = [founder, ...invited];
       const participants = team.map(person => person.slug);
       const lastSpeaker = messages.findLast(m => m.role === 'assistant' && m.content.trim() && (!m.replyStatus || m.replyStatus === 'complete'))?.personaSlug;
-      const respondents = chatRespondents(content, team, lastSpeaker);
+      // A free team round answers with as many mentors as the visitor has free replies left today.
+      const respondents = chatRespondents(content, team, lastSpeaker).slice(0, freeRoast && invited.length ? freeLeft : undefined);
       if (!respondents.length) { setError('Choose at least one mentor to answer.'); return; }
       if (messages.length + 1 + respondents.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
       if (recognitionRef.current) {
@@ -496,7 +506,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
           },
           onReply: (slug, reply) => {
             if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) {
-              freeAnswered = true;
+              freeAnswered = true; freeAnsweredReplies++;
               recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
             }
             if (reply.replyStatus === 'error') recordChatEngagement(thread.id, founder.slug, 'reply_failed', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
@@ -509,7 +519,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
         });
         // The server enforces the limit; locally, only an answered free roast shows the "that was it" note.
         if (freeRoast) {
-          markFreeRoastUsed(); setFreeRoastDone(freeAnswered);
+          // The server enforces the real count; locally, count answered mentors (at least one, as before).
+          markFreeRoastUsed(Math.max(1, freeAnsweredReplies)); setFreeRoastDone(freeAnswered);
           countUsage({ name: 'Free Roast', props: { persona: founder.slug, answered: freeAnswered } });
         }
       } catch (e) {
@@ -523,6 +534,14 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
     },
     [thread.id, thread.entry, contentSource, conn, founder, roster, mentorSlugs, messages, mode, images, video, mediaChoices, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo, setError],
   );
+
+  // The homepage roast box already asked: send its question once, as soon as the team chat opens.
+  useEffect(() => {
+    if (thread.entry !== TEAM_ROAST_ENTRY || messages.length || !input.trim()) return;
+    // Claimed when the timer fires, so an effect replay that clears it cannot lose the send.
+    const timer = setTimeout(() => { if (claimTeamRoastAutosend(thread.id)) void send(input); }, 0);
+    return () => clearTimeout(timer);
+  }, [thread.entry, thread.id, messages.length, input, send]);
 
   async function retryReply(index: number) {
     if (sendingRef.current || preparingRef.current || transcribing) return;
@@ -845,7 +864,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
                   </>
                 ) : (
                   <>
-                    <span title="Included replies are for a single mentor, while Sauce’s shared daily allowance is available.">Up to {FREE_REPLIES_PER_DAY} replies/day included</span> ·{" "}
+                    <span title="Included replies: one mentor and two follow-ups, or one opening round with up to three mentors, while Sauce’s shared daily allowance is available.">Up to {FREE_REPLIES_PER_DAY} replies/day included</span> ·{" "}
                     <a href="/workspace" className="text-muted underline underline-offset-4 hover:text-text">Workspace</a> ·{" "}
                     <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Connect your AI</button> ·{" "}
                   </>
@@ -925,7 +944,7 @@ const FREE_ROAST_FLAG = "sauce-free-replies-v2";
 const FREE_CONNECTION = { provider: "openai" as const, model: "gpt-6.1-sol", apiKey: "", free: true };
 function freeRepliesUsed() { try { return readFreeAllowance(localStorage.getItem(FREE_ROAST_FLAG)); } catch { return 0; } }
 function freeRoastUsed() { return freeRepliesUsed() >= FREE_REPLIES_PER_DAY; }
-function markFreeRoastUsed() { try { localStorage.setItem(FREE_ROAST_FLAG, JSON.stringify({ day: freeAllowanceDay(), count: freeRepliesUsed() + 1 })); } catch { /* still limited server-side */ } }
+function markFreeRoastUsed(replies = 1) { try { localStorage.setItem(FREE_ROAST_FLAG, JSON.stringify({ day: freeAllowanceDay(), count: Math.min(FREE_REPLIES_PER_DAY, freeRepliesUsed() + replies) })); } catch { /* still limited server-side */ } }
 
 function ThinkingTime({ since }: { since: number }) {
   const [now, setNow] = useState(since);

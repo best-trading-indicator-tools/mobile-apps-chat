@@ -70,3 +70,7 @@
 @media (prefers-reduced-motion: reduce) {
   .roast, .demo { transition: none; }
 }
+/* The demo sits under the homepage roast box. */
+.after { margin-top: 18px; }
+.after .demo { min-height: 40px; background: transparent; color: #c9c7c2; }
+@media (hover: hover) { .after .demo:hover { background-color: #222224; color: #f4f2ed; } }

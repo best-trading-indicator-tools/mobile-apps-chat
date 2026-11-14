@@ -1,0 +1,96 @@
+.form {
+  max-width: 640px;
+  margin: 36px auto 0;
+}
+.field {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid #3a3b42;
+  border-radius: 16px;
+  background: #141416;
+  box-shadow: 0 18px 50px -24px rgba(243, 90, 32, .45);
+  text-align: left;
+  transition: border-color 140ms ease;
+}
+.field:focus-within { border-color: #f35a20; }
+.input {
+  flex: 1;
+  min-width: 0;
+  min-height: 52px;
+  max-height: 160px;
+  padding: 8px 10px;
+  border: 0;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: #f4f2ed;
+  font-size: 16px;
+  line-height: 1.45;
+}
+.input::placeholder { color: #8b8a90; }
+.go {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  min-height: 52px;
+  padding: 0 20px;
+  border-radius: 12px;
+  background: #f35a20;
+  color: #fff9ef;
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.015em;
+  white-space: nowrap;
+  transition: background-color 140ms ease;
+}
+.go em { font-style: italic; }
+.go:disabled { opacity: .8; }
+.go:focus-visible, .example:focus-visible { outline: 2px solid var(--sauce); outline-offset: 3px; }
+.arrow { flex: none; }
+.hint, .example {
+  display: block;
+  margin: 10px auto 0;
+  font-size: 13px;
+}
+.hint { color: #ffb08a; }
+.example {
+  color: #b7b5b0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.team {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+  color: #c9c7c2;
+  font-size: 14px;
+}
+.faces { display: flex; }
+.faces > * + * { margin-left: -9px; }
+@media (hover: hover) {
+  .go:hover { background-color: #bc390e; }
+  .example:hover { color: #f4f2ed; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .arrow { transition: transform 180ms ease-out; }
+  .go:hover .arrow { transform: translate(2px, -2px); }
+}
+.go:active { background-color: #a7310b; }
+@media (max-width: 639px) {
+  .form { max-width: 420px; margin-top: 28px; }
+  .field { flex-direction: column; align-items: stretch; }
+  .input { min-height: 72px; }
+  .go { font-size: 24px; }
+  .team { flex-direction: column; gap: 6px; font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .field, .go { transition: none; }
+}

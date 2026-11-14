@@ -49,3 +49,21 @@ test('free history permits two follow-ups but rejects videos, mixed personas and
   const response=await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({free:true,slug:'tibo-maker',mode:'roast',messages:[{role:'user',content:'x'},{role:'assistant',content:'x'},{role:'user',content:'x'},{role:'assistant',content:'x'},{role:'user',content:'x'},{role:'assistant',content:'x'},{role:'user',content:'x'}]})}));
   assert.equal(response.status,402);
 });
+
+test('a free team round covers one question for up to three mentors, never a follow-up or a fourth mentor', async () => {
+  const { freeConversationAllowed } = await import('../src/lib/free-allowance');
+  const team = ['marc-louvion', 'pieter-levels', 'nikita-bier'];
+  const ask = { role: 'user' };
+  assert.equal(freeConversationAllowed([ask], team), true);
+  assert.equal(freeConversationAllowed([ask, { role: 'assistant', personaSlug: 'marc-louvion' }], team), true);
+  assert.equal(freeConversationAllowed([ask, { role: 'assistant', personaSlug: 'marc-louvion' }, { role: 'assistant', personaSlug: 'pieter-levels' }], team), true);
+  // Every mentor has answered: no further free reply in this round.
+  assert.equal(freeConversationAllowed([ask, ...team.map(personaSlug => ({ role: 'assistant', personaSlug }))], team), false);
+  // A follow-up question after the team round is not free.
+  assert.equal(freeConversationAllowed([ask, { role: 'assistant', personaSlug: 'marc-louvion' }, { role: 'user' }], team), false);
+  // Repeated or outside speakers, video and teams above three are rejected.
+  assert.equal(freeConversationAllowed([ask, { role: 'assistant', personaSlug: 'marc-louvion' }, { role: 'assistant', personaSlug: 'marc-louvion' }], team), false);
+  assert.equal(freeConversationAllowed([ask, { role: 'assistant', personaSlug: 'tibo-maker' }], team), false);
+  assert.equal(freeConversationAllowed([{ role: 'user', video: {} }], team), false);
+  assert.equal(freeConversationAllowed([ask], [...team, 'tibo-maker']), false);
+});

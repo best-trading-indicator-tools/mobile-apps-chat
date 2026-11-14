@@ -46,7 +46,7 @@ export type Conversation = {
   mode: ModeId;
   messages: HistoryMessage[];
   draft: string;
-  entry?: 'mobile_roast_v1';
+  entry?: 'mobile_roast_v1' | 'home_team_roast_v1';
   promptExampleId?: string;
   contentSource?: ContentAttribution;
   appProfileId?: string | null;
@@ -127,7 +127,7 @@ export function parseConversation(raw: string | null, slugs: Set<string>): Conve
   return {
     id: value.id, slug: value.slug, messages, draft,
     ...(cleanContentAttribution(value.contentSource) ? { contentSource: cleanContentAttribution(value.contentSource) } : {}),
-    ...(value.entry === 'mobile_roast_v1' ? { entry: value.entry } : {}),
+    ...(value.entry === 'mobile_roast_v1' || value.entry === 'home_team_roast_v1' ? { entry: value.entry } : {}),
     ...(cleanCheckInLink(value.checkIn) ? { checkIn: cleanCheckInLink(value.checkIn) } : {}),
     ...(typeof value.promptExampleId === 'string' && /^[a-z0-9-]{1,80}$/.test(value.promptExampleId) ? { promptExampleId: value.promptExampleId } : {}),
     ...(Array.isArray(value.mentorSlugs) ? { mentorSlugs: savedMentors(value.mentorSlugs, value.slug, slugs) } : {}),
@@ -223,7 +223,7 @@ export class ChatHistory {
     return chat;
   }
 
-  create(slug: string, mode: ModeId, appProfileId?: string | null, starter?: { entry?: 'mobile_roast_v1'; draft: string; promptExampleId?: string; contentSource?: ContentAttribution; checkIn?: CheckInLink }) {
+  create(slug: string, mode: ModeId, appProfileId?: string | null, starter?: { entry?: 'mobile_roast_v1' | 'home_team_roast_v1'; draft: string; promptExampleId?: string; contentSource?: ContentAttribution; checkIn?: CheckInLink }) {
     if (!this.slugs.has(slug)) throw new Error("Unknown persona");
     const time = this.now();
     const chat: Conversation = { id: this.makeId(), slug, appProfileId: appProfileId || null, title: "New chat", renamed: false, createdAt: time, updatedAt: time, mode, messages: [], draft: starter?.draft || "", ...(starter?.entry ? { entry: starter.entry } : {}), ...(cleanCheckInLink(starter?.checkIn) ? { checkIn: cleanCheckInLink(starter?.checkIn) } : {}), ...(starter?.promptExampleId && /^[a-z0-9-]{1,80}$/.test(starter.promptExampleId) ? { promptExampleId: starter.promptExampleId } : {}), ...(cleanContentAttribution(starter?.contentSource) ? { contentSource: cleanContentAttribution(starter?.contentSource) } : {}) };

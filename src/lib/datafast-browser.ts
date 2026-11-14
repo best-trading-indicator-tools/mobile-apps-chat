@@ -18,7 +18,7 @@ export function getBrowserDataFast() {
   });
 }
 
-export type ChatEntry = 'standard' | 'mobile_roast_v1';
+export type ChatEntry = 'standard' | 'mobile_roast_v1' | 'home_team_roast_v1';
 export type EngagementGoal = 'chat_first_reply' | 'chat_continued' | 'chat_reply_failed' | 'chat_connection_needed';
 
 export function trackChatStarted(persona: string, channel = 'text', entry: ChatEntry = 'standard', source?: ContentAttribution) {

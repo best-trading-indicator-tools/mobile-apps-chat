@@ -4,17 +4,24 @@ import { SauceLogo } from "@/components/SauceLogo";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
-import { formatMonthlyRevenue, personaExpertise, RANKED, PERSONA_ROSTER, type Founder } from "@/lib/founders";
+import { formatMonthlyRevenue, getFounder, personaExpertise, RANKED, PERSONA_ROSTER, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { UploadShowcase } from "@/components/UploadShowcase";
 import { WhySauce } from "@/components/WhySauce";
 import { DemoVideo } from "@/components/DemoVideo";
 import { VoiceModeSection } from '@/components/VoiceModeSection';
-import { ROAST_ENTRY_URL } from '@/lib/roast-entry';
+import { TEAM_ROAST_GUESTS, TEAM_ROAST_HOST } from '@/lib/roast-entry';
+import { HomeRoastBox } from '@/components/HomeRoastBox';
 import { ToolsMenu } from '@/components/ToolsMenu';
 import { MentorTeamPrompts } from '@/components/MentorTeamPrompts';
 import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
+
+const TEAM_ROAST_MENTORS = [TEAM_ROAST_HOST, ...TEAM_ROAST_GUESTS].map(slug => {
+  const founder = getFounder(slug);
+  if (!founder) throw new Error(`Unknown roast mentor: ${slug}`);
+  return { slug, name: founder.name, avatar: founder.avatar, accent: founder.accent };
+});
 
 const HOME_FAQ = [
   {
@@ -118,13 +125,10 @@ export default function Home() {
           Build your mobile app or SaaS with AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
           Upload screenshots or videos for advice, feedback or a roast.
         </p>
-        <div className={`rise ${actions.row}`}>
-          <Link href={ROAST_ENTRY_URL} className={actions.roast}>
-            <span>Roast my <em>product</em></span>
-            <svg className={actions.arrow} width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M5 15 15 5M6 5h9v9" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </Link>
+        <div className="rise">
+          <HomeRoastBox mentors={TEAM_ROAST_MENTORS} />
+        </div>
+        <div className={`rise ${actions.row} ${actions.after}`}>
           <a href="#demo" className={actions.demo}>
             <span className={actions.play} aria-hidden="true">
               <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M3 2.3a.7.7 0 0 1 1.05-.6l6 3.7a.7.7 0 0 1 0 1.2l-6 3.7A.7.7 0 0 1 3 9.7Z" /></svg>
@@ -355,7 +359,7 @@ export default function Home() {
             <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted">YOUR PRODUCT, MOVING FORWARD</p>
             <h2 className="mt-3 text-3xl font-medium tracking-tight sm:text-4xl">From advice to progress.</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted">Get a mentor review here on Sauce. Turn one recommendation into a test, keep it in Workspace, and come back with what you learned.</p>
-            <p className="mt-3 text-sm leading-relaxed text-muted">A review and two follow-ups are included: {FREE_REPLIES_PER_DAY} replies per day with one mentor, while the shared daily allowance is available. No account or API key needed to start.</p>
+            <p className="mt-3 text-sm leading-relaxed text-muted">{FREE_REPLIES_PER_DAY} free replies per day: a review and two follow-ups with one mentor, or one roast from a team of three, while the shared daily allowance is available. No account or API key needed to start.</p>
             <Link href="/start" className="mt-6 inline-flex min-h-11 items-center gap-4 rounded-lg bg-[#eff0f2] px-5 py-3 text-sm font-semibold text-[#17191c] hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">Find my mentors <span aria-hidden="true">↗</span></Link>
             <Link href="/workspace" className="ml-5 inline-flex min-h-11 items-center gap-2 py-3 text-sm text-text hover:underline">Open workspace <span aria-hidden="true">↗</span></Link>
           </div>
