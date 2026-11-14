@@ -16,9 +16,14 @@
   transition: border-color 140ms ease;
 }
 .field:focus-within { border-color: #f35a20; }
-.input {
+.inputWrap {
+  position: relative;
   flex: 1;
   min-width: 0;
+}
+.input {
+  display: block;
+  width: 100%;
   min-height: 52px;
   max-height: 160px;
   padding: 8px 10px;
@@ -31,6 +36,26 @@
   line-height: 1.45;
 }
 .input::placeholder { color: #8b8a90; }
+/* The typed example sits exactly where the visitor's text will start. */
+.typed {
+  position: absolute;
+  inset: 8px 10px auto;
+  color: #8b8a90;
+  font-size: 16px;
+  line-height: 1.45;
+  text-align: left;
+  pointer-events: none;
+}
+.caret {
+  display: inline-block;
+  width: 1px;
+  height: 1.1em;
+  margin-left: 2px;
+  vertical-align: -.15em;
+  background: var(--sauce);
+  animation: caret 1s steps(1) infinite;
+}
+@keyframes caret { 50% { opacity: 0; } }
 .go {
   display: inline-flex;
   flex: none;
@@ -107,4 +132,5 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .field, .go { transition: none; }
+  .caret { animation: none; }
 }
