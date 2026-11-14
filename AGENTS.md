@@ -68,6 +68,7 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 
 - Use only public products or fictional examples in launch materials. Keep David’s stealth projects, including their names, visuals and saved chat context, out of every frame and post. Feature AI mentors the X audience recognizes, such as Marc Louvion (ShipFast), Pieter Levels (Photo AI) or Blake Anderson (Cal AI). Avoid Rahul Vohra and Jesse Venticinque as launch examples.
 - Describe chat sharing as sending a link to colleagues or friends, like sharing a ChatGPT, Grok or Claude conversation.
+- For short-form video ideas, hooks, scripts, edit reviews and "why did this go viral" breakdowns, apply `.agents/skills/viral-video/SKILL.md`. Claude Code loads an identical copy from `.claude/skills/viral-video/`; update both copies together and refresh its format numbers and platform rules when they are more than a quarter old.
 - Keep X launch copy lowercase, concise and easy to scan. Use the approved closing line: “Distilled sauce that is actually working to revenuemaxx”.
 
 ## Interface styling
