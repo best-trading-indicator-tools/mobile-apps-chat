@@ -61,6 +61,14 @@ export function HomeRoastBox({ mentors }: { mentors: Mentor[] }) {
   const [onIndex] = useState(() => (index: number) => { exampleIndex.current = index; });
   const typing = !text && !focused;
   const typed = useTypedExample(typing, onIndex);
+  const filledOnFocus = useRef(false);
+  // The box grows with its text (up to the CSS max-height), so a filled example is fully visible.
+  useEffect(() => {
+    const box = field.current;
+    if (!box) return;
+    box.style.height = 'auto';
+    box.style.height = `${box.scrollHeight}px`;
+  }, [text]);
   const names = mentors.map(mentor => mentor.name);
   const team = `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`;
 
@@ -81,7 +89,23 @@ export function HomeRoastBox({ mentors }: { mentors: Mentor[] }) {
         <div className={styles.inputWrap}>
           <textarea id="home-roast" ref={field} className={styles.input} rows={2} maxLength={TEAM_ROAST_MAX_LENGTH} value={text}
             placeholder={typing ? '' : 'Describe your app: what it does and who it’s for'}
-            onFocus={() => setFocused(true)} onBlur={() => setFocused(false)}
+            // Clicking in while an example is typing keeps that whole example, ready to send or edit.
+            onFocus={event => {
+              setFocused(true);
+              if (text) return;
+              const example = EXAMPLES[exampleIndex.current], box = event.currentTarget;
+              setText(example);
+              filledOnFocus.current = true;
+              requestAnimationFrame(() => box.setSelectionRange(example.length, example.length));
+            }}
+            // A mouse click places the caret after focus; keep it at the end of the filled example.
+            onClick={event => {
+              if (!filledOnFocus.current) return;
+              filledOnFocus.current = false;
+              const end = event.currentTarget.value.length;
+              event.currentTarget.setSelectionRange(end, end);
+            }}
+            onBlur={() => { setFocused(false); filledOnFocus.current = false; }}
             onChange={event => { setText(event.target.value); if (hint) setHint(''); }}
             onKeyDown={event => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) submit(event); }} />
           {typing && <span className={styles.typed} aria-hidden="true">{typed}<span className={styles.caret} /></span>}
