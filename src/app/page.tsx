@@ -137,7 +137,6 @@ export default function Home() {
           </a>
         </div>
         <p className="rise mt-4 text-sm text-text">Free forever. No sign-up needed.</p>
-        <p className="rise mt-2 text-xs leading-relaxed text-muted"><Link href="/workspace" className="underline underline-offset-4 hover:text-text">Save your next experiment in Workspace</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">Your data, explained</Link></p>
         <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
           {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">
             {row.map((f) => <Link key={f.slug} href={`/chat/${f.slug}`} aria-label={`Chat with ${f.name}`} title={f.name} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">
