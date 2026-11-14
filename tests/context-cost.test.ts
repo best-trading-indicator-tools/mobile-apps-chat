@@ -50,7 +50,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   assert.ok(a.persona.length < 41000);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 76000);
+  // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the
+  // unchanged 8,000-character shared-knowledge budget (November 14, 2026).
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 78000);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });

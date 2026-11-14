@@ -1,0 +1,47 @@
+name: Ingest The Mobile Takeaway
+
+# The newsletter publishes every weekday. Two checks a day (10:23 and 18:23 Paris,
+# winter time) catch each issue; any issue missed earlier is picked up on the next run.
+# Public pages only: no model, search or paid call. New notes go through the existing
+# knowledge index workflow, which embeds them and deploys.
+on:
+  schedule:
+    - cron: '23 9,17 * * 1-5'
+  workflow_dispatch:
+
+concurrency:
+  group: mobile-takeaway-main
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  ingest:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+        env:
+          ONNXRUNTIME_NODE_INSTALL: skip
+      - name: Add new issues from the public archive
+        id: ingest
+        run: node --import tsx scripts/ingest-mobile-takeaway.mts
+      - name: Check parsing and shared-knowledge retrieval before publishing
+        if: steps.ingest.outputs.changed == 'true'
+        run: |
+          npm run founders
+          node --conditions=react-server --import tsx --test tests/mobile-takeaway-daily.test.ts tests/marketing-knowledge.test.ts tests/podcast-visuals.test.ts tests/app-case-visuals.test.ts tests/mentor-quality.test.ts
+      - name: Commit and dispatch indexing
+        if: steps.ingest.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/publish-mobile-takeaway.mjs

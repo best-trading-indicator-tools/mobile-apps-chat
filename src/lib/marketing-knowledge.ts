@@ -3,6 +3,7 @@ import sources from '../../content/research/marketing-knowledge.json';
 import designKnowledge from '../../content/research/product-design-knowledge.json';
 import epKnowledge from '../../content/research/ep-marketing-knowledge.json';
 import shortFormArchive from '../../content/research/shortformsavage-archive.json';
+import mobileTakeaway from '../../content/research/mobile-takeaway-daily.json';
 import { knowledgeTokens, rankKnowledge, recencyWeight, retrieveKnowledge, type KnowledgeDocument, type KnowledgeQuery } from './knowledge';
 import { resolvedKnowledgeQuery } from './knowledge-intent';
 
@@ -13,7 +14,7 @@ export type MarketingKnowledgeDocument = KnowledgeDocument & {
   activationTopics?: string[];
   activationPhrases?: string[];
   /** Restrict channel-specific research without assigning editorial priority. */
-  activationScope?: 'meta-ads' | 'mobile-games';
+  activationScope?: 'meta-ads' | 'mobile-games' | 'app-platform-news';
   sourceSlides?: number[];
   /** Editorial preference within a channel, never a claim of stronger evidence. */
   recommendationPriority?: { scope: 'meta-ads'; level: 'high'; basis: string };
@@ -35,7 +36,46 @@ const archivedDocuments: MarketingKnowledgeDocument[] = shortFormArchive.posts.f
   application: 'Sauce synthesis: use this excerpt as a discovery lead; inspect the original source and relevant media before turning it into a creator brief.',
   limits: 'Partial public archive; no claim of all tweets. A short reply may lack context. Claims and metrics are unaudited; the post’s X engagement is not the referenced creator’s reach. Do not infer account handles, platform rules or video content from an excerpt.', visuals: [],
 }));
-const documents = [...sources as MarketingKnowledgeDocument[], ...designKnowledge as MarketingKnowledgeDocument[], ...epKnowledge.documents as MarketingKnowledgeDocument[], ...archivedDocuments];
+export const MOBILE_TAKEAWAY_COVERAGE = mobileTakeaway.coverage;
+// Daily newsletter summaries (scripts/ingest-mobile-takeaway.mts): curated, attributed, dated.
+const dailyDocuments = mobileTakeaway.documents as MarketingKnowledgeDocument[];
+const dailyIds = new Set(dailyDocuments.map(note => note.id));
+const isDailyNote = (note: MarketingKnowledgeDocument) => dailyIds.has(note.id);
+// Platform names and broad business words appear in most newsletter items; alone they
+// do not make a daily summary relevant enough to join the reviewed research.
+const broadDailyTerms = new Set('apple google ios android iphone ipad play pixel ai llm agent agents revenue mrr arr game games gaming downloads installs charts hiring hire team distribution'.split(' '));
+function strongDailyMatch(document: MarketingKnowledgeDocument, active: Set<string>) {
+  const matches = [...new Set(knowledgeTokens((document.activationTopics || []).join(' ')).filter(term => active.has(term)))];
+  return matches.length >= 2 || matches.some(term => !broadDailyTerms.has(term));
+}
+const DAILY_SLOT_CHARS = 2400;
+/** Drop trailing summary bullets until the note fits; the key takeaway always stays. */
+function fitDailyNote(note: MarketingKnowledgeDocument, maxChars: number): MarketingKnowledgeDocument | undefined {
+  const lines = note.summary.split('\n');
+  for (let keep = lines.length; keep >= 2; keep--) {
+    const summary = keep === lines.length ? note.summary : [...lines.slice(0, keep), '(Further bullets omitted; see the original.)'].join('\n');
+    const candidate = { ...note, summary };
+    if (JSON.stringify(candidate).length <= maxChars) return candidate;
+  }
+  return undefined;
+}
+/** "What's new" questions: among clearly relevant news (≥85% of the best keyword score), newest first. */
+const newsIntentWords = /\b(?:news|latest|newest|new|recent(?:ly)?|lately|this|last|week|month|today|yesterday|any|update[sd]?|announc\w*|changes?|changed|happen\w*|what'?s)\b/gi;
+function freshNews(notes: MarketingKnowledgeDocument[], query: KnowledgeQuery, maxChars: number) {
+  // Every news note is tagged "news"; rank on the subject words, not the request for news.
+  const rows = rankKnowledge(notes, { ...query, focus: query.focus.replace(newsIntentWords, ' ') });
+  const best = Math.max(0, ...rows.map(row => row.score));
+  const ranked = rows.filter(row => row.score >= best * 0.85).map(row => ({ document: row.document as MarketingKnowledgeDocument, score: row.score }))
+    .sort((a, b) => (b.document.publishedAt || '').localeCompare(a.document.publishedAt || '') || b.score - a.score);
+  const selected: MarketingKnowledgeDocument[] = [];
+  for (const { document } of ranked) {
+    if (selected.length >= 2) break;
+    if (selected.some(note => note.url === document.url) || JSON.stringify([...selected, document]).length > maxChars) continue;
+    selected.push(document);
+  }
+  return selected;
+}
+const documents = [...sources as MarketingKnowledgeDocument[], ...designKnowledge as MarketingKnowledgeDocument[], ...epKnowledge.documents as MarketingKnowledgeDocument[], ...archivedDocuments, ...dailyDocuments];
 /** Reviewed shared research is indexed separately, never impersonating a mentor. */
 export const sharedMarketingDocuments = () => documents.filter(note => note.evidence === 'verified' || note.evidence === 'curated');
 // A broad background library must not fill the prompt on one incidental word.
@@ -69,8 +109,15 @@ function isMobileGameQuestion(question: string) {
   return /\b(?:games?|gaming|gamers?|players?|gameplay|hypercasual|hybrid ?casual|rpgs?|match[- ]?3|casino|slots?)\b/i.test(question);
 }
 
+// Dated one-line news items help "what changed / what's new" questions. They must not
+// crowd evergreen research out of how-to answers that merely mention Apple or Google.
+export function isPlatformNewsQuestion(question: string) {
+  return /\b(?:news|latest|newest|recent(?:ly)?|lately|this (?:week|month)|last (?:week|month)|today|yesterday|announc\w*|rolled? out|rolling out|what'?s new|what(?:'?s| has| have)? changed|any (?:new|updates?)|new (?:rules?|polic(?:y|ies)|features?|apis?|guidelines?|requirements?|fees?)|(?:did|has|is) (?:apple|google) (?:just|recently|now)|wwdc|google i\/o|keynote)\b/i.test(question);
+}
+
 function scopeAllows(document: MarketingKnowledgeDocument, question: string) {
   if (hasMetaScope(document)) return isMetaAdsQuestion(question);
+  if (document.activationScope === 'app-platform-news') return isPlatformNewsQuestion(question);
   return document.activationScope !== 'mobile-games' || isMobileGameQuestion(question);
 }
 
@@ -187,7 +234,8 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   // Narrow activation terms gate the source; full topic tags still rank it once relevant.
   const phraseText = ' ' + question.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + ' ';
   const eligible = documents.filter(document => hasMetaScope(document)
-    ? metaAds : scopeAllows(document, question) && (matchesActiveTopic(document, active, phraseText) || (semanticScores.get(document.id) ?? 0) >= 0.38))
+    ? metaAds : scopeAllows(document, question) && (matchesActiveTopic(document, active, phraseText) || (semanticScores.get(document.id) ?? 0) >= 0.38)
+      && (!isDailyNote(document) || document.activationScope === 'app-platform-news' || strongDailyMatch(document, active) || (semanticScores.get(document.id) ?? 0) >= 0.45))
     .filter(document => !searchMetadata || /\bseo\b|search engine|organic search|metadata/i.test(`${document.title} ${document.topics?.join(' ')}`))
     // Buying advertising is a different mechanism from serving ads in an app.
     .filter(document => !metaAds || /in[ -]app ads?|interstitial|rewarded ads?/i.test(question) || !/interstitial|hybrid monetization|ad revenue|rewarded ad/i.test(`${document.title} ${document.topics?.join(' ')}`))
@@ -224,10 +272,23 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   const preferred = retrieve(requestedReport.length ? requestedReport : eligible.filter(note => note.recommendationPriority?.level === 'high'), Math.max(0, budget - 2)).slice(0, 1);
   const exampleBudget = Math.max(0, budget - JSON.stringify(preferred).length - 1);
   const examples = retrieve(fitted.filter(note => !preferred.some(p => p.url === note.url)), exampleBudget).slice(0, 2 - preferred.length);
-  const leading = [...preferred, ...examples];
+  // A "what's new" question wants the newest relevant items, not the best keyword match from August.
+  const news = isPlatformNewsQuestion(question)
+    ? freshNews(eligible.filter(note => note.activationScope === 'app-platform-news'), input, Math.max(0, exampleBudget - JSON.stringify(examples).length - 1))
+      .slice(0, Math.max(0, 2 - preferred.length))
+    : [];
+  const leading = [...preferred, ...news, ...examples.filter(note => !news.some(item => item.url === note.url))];
   const remaining = Math.max(0, budget - JSON.stringify(leading).length - 1);
-  const selected = [...leading, ...retrieve(eligible.filter(note => !leading.some(example => example.url === note.url)), remaining)].slice(0, 3);
-  return selected.map(note => eligible.find(document => document.id === note.id)!);
+  const pool = eligible.filter(note => !leading.some(example => example.url === note.url));
+  const selected = [...leading, ...retrieve(pool.filter(note => !isDailyNote(note) || note.activationScope === 'app-platform-news'), remaining)].slice(0, 3);
+  // Newsletter condensations are secondary and numerous: the best one joins as an
+  // extra fourth note, capped in size, never displacing the reviewed research above.
+  const slot = Math.min(DAILY_SLOT_CHARS, budget - JSON.stringify(selected).length - 1);
+  const daily: MarketingKnowledgeDocument | undefined = slot > 600 ? retrieve(pool.filter(note => isDailyNote(note) && note.activationScope !== 'app-platform-news'
+    && !selected.some(item => item.url === note.url)), budget)[0] as MarketingKnowledgeDocument | undefined : undefined;
+  const dailyNote = daily ? fitDailyNote(daily, slot) : undefined;
+  if (dailyNote) selected.push(dailyNote);
+  return selected.map(note => note === dailyNote ? dailyNote : eligible.find(document => document.id === note.id)!);
 }
 
 export function marketingKnowledgeContext(query: KnowledgeQuery, selected?: MarketingKnowledgeDocument[]): string {

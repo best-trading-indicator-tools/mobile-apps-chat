@@ -87,7 +87,18 @@ Tibo’s $1M portfolio MRR badge is a self-report from his website checked Octob
 
 Use https://themobiletakeaway.com/ and its public archive as an additional discovery source when enriching app-growth research. Follow its original video, post or article links where possible. A newsletter summary is secondary evidence, not an independently verified quotation, revenue claim or current platform rule.
 
-The 28 October 2026 snapshot scanned 55 public issues and added nine selected notes to eight existing personas: Max Hirsch, George Lampropoulos, Jay Raavi, Adam Lyttle, Jake Mor, Nicole, Zach Yadegari and Ilias Ism. `content/research/mobile-takeaway.json` records the issue dates, original links, evidence status and attribution caveats. The corresponding `persona.md` supplements feed chat context; `meta.json` exposes source links in the persona sidebar. This is a manual curated update, not a live feed or scheduled import. Revenue badges are unchanged. Cal AI team comments remain attributed to Jake Castillo, and the search-industry example remains attributed to App Growth Summit/Shoham Lachkar.
+The 28 October 2026 snapshot scanned 55 public issues and added nine selected notes to eight existing personas: Max Hirsch, George Lampropoulos, Jay Raavi, Adam Lyttle, Jake Mor, Nicole, Zach Yadegari and Ilias Ism. `content/research/mobile-takeaway.json` records the issue dates, original links, evidence status and attribution caveats. The corresponding `persona.md` supplements feed chat context; `meta.json` exposes source links in the persona sidebar. That snapshot was a manual curated update. Revenue badges are unchanged. Cal AI team comments remain attributed to Jake Castillo, and the search-industry example remains attributed to App Growth Summit/Shoham Lachkar.
+
+Since 14 November 2026 every issue is also ingested automatically into shared knowledge (see below).
+
+### The Mobile Takeaway daily ingestion, 14 November 2026
+
+The **Ingest The Mobile Takeaway** workflow (`.github/workflows/mobile-takeaway-daily.yml`) checks the public archive at 10:23 and 18:23 Paris time, Monday to Friday, and adds every issue not yet stored. The first run backfilled the whole archive: 67 issues from 13 August to 13 November 2026, 557 notes (198 video/podcast summaries, 359 news items). `scripts/research/mobile-takeaway.mts` parses the three layouts the newsletter has used; there is no model, search or paid call. Notes live in `content/research/mobile-takeaway-daily.json` and join the shared marketing knowledge, so the knowledge index embeds them like any other shared note.
+
+- **Podcast and video summaries:** one note per item, linked to the original video or episode, attributed to the channel and labeled `curated`, because Sauce did not watch it. Each answer can add at most one, as an extra note after the reviewed research, never in its place.
+- **News:** one dated note per item, linked to the original article. Short items are only offered for “what’s new / latest / recent” questions, newest relevant first. Longer write-ups (App Review advice, featuring case studies, fee explainers) are treated as evergreen tips.
+
+A layout change makes the run fail instead of storing an empty issue. Fix the parser, add the case to `tests/mobile-takeaway-daily.test.ts` and dispatch the workflow; it catches up on every missing issue.
 
 ### Jack Hopkins, 7 November 2026
 
