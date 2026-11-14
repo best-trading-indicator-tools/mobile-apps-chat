@@ -2,6 +2,7 @@
 title: "Your SaaS trial asks for no card. Should Stripe cancel, pause or invoice when it ends?"
 summary: "Pick the end behavior before the first trial expires. In a hypothetical cohort of 120, 111 trials end without a card: cancel leaves 111 closed subscriptions, pause leaves 111 waiting to resume, and invoice leaves $3,219 in open invoices that are not revenue."
 date: '2026-11-14'
+updated: '2026-11-14'
 audience: SaaS makers
 topic: Card-free trials
 section: subscriptions
@@ -46,7 +47,7 @@ Grant paid access for `trialing` and `active`. Show a paused account an add-paym
 
 On the trial’s last day, 9 of 120 trials converted: **7.5%**. Within 30 days after the end, 13 of 120 converted: **10.83%**. Report both, along with the window. Count a late payer once, against the cohort whose trial they started. With cancel, link the new subscription back by customer; with pause, the resumed subscription already carries the history.
 
-Keep paused accounts out of paying customers and out of churn. They never paid, so they were not lost revenue. When you reconcile monthly churn, [separate requests from the end of paid access](/blog/scheduled-cancellations-vs-churn), and keep ended trials out of both. If late payers start a fresh Checkout instead of resuming, protect that purchase against a lost response too. [Reuse the stored request key for a retried session](/blog/stripe-checkout-session-timeout-retry).
+Keep paused accounts out of paying customers and out of churn. They never paid, so they were not lost revenue. A paying customer who chooses to pause is a different case: [count those pauses in their own column](/blog/saas-pause-instead-of-cancel). When you reconcile monthly churn, [separate requests from the end of paid access](/blog/scheduled-cancellations-vs-churn), and keep ended trials out of both. If late payers start a fresh Checkout instead of resuming, protect that purchase against a lost response too. [Reuse the stored request key for a retried session](/blog/stripe-checkout-session-timeout-retry).
 
 ## Time the reminder for the trial you actually offer
 

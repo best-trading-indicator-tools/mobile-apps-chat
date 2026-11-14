@@ -2,6 +2,7 @@
 title: "A tester left my Google Play closed test. Do the 14 days start over?"
 summary: "Count the testers who are still opted in and have each completed 14 continuous days. A replacement starts their own clock. Two calendars show when losing one person changes the application date."
 date: '2026-11-08'
+updated: '2026-11-14'
 audience: App makers
 topic: Google Play closed testing
 section: app-review
@@ -40,6 +41,6 @@ If recruiting is the bottleneck, [find people with an upcoming task your app can
 
 For a workout logger, give testers one specific job. Save a workout offline, reopen the app, reconnect and check whether the workout appears once. Record the build, device, attempted task, observed result and what happened on retest. If a workout duplicates, preserve a reproducible sequence with invented data. Ask someone who encountered it to try the corrected build.
 
-Google asks about engagement, feedback and readiness when you apply. A list of dates can explain eligibility. A reproducible bug, a fix and a successful retest explain what you learned. Bring that task and one anonymized observation to [Jesse Venticinque’s AI mentor to plan the next test session](/chat/jesse-venticinque). Use the Play Console dashboard for the application decision.
+Google asks about engagement, feedback and readiness when you apply. A list of dates can explain eligibility. A reproducible bug, a fix and a successful retest explain what you learned. If Google still asks for more testing, [rebuild the test around the tasks testers never reached](/blog/google-play-production-access-more-testing). Bring that task and one anonymized observation to [Jesse Venticinque’s AI mentor to plan the next test session](/chat/jesse-venticinque). Use the Play Console dashboard for the application decision.
 
 Once the app is public, a different release decision arises. If an update breaks the task you rehearsed, [check what halting a staged rollout does for customers who already installed it](/blog/google-play-halt-staged-rollout).
