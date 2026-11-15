@@ -38,6 +38,7 @@ export const RECOGNITION_ORDER = [
   "karol-zdebel",
   "tim-gabe",
   "jack-hopkins",
+  "mubbu",
   "mauro-botanes",
   "jacob-rodri",
   "david-attias",

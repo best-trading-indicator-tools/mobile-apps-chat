@@ -607,5 +607,14 @@
     "handle": "BusDownBonnor",
     "headline": "Payout co-founder · Creator partnerships & paid growth",
     "accent": "#e1a34c"
+  },
+  {
+    "slug": "mubbu",
+    "kind": "expert",
+    "name": "Mubbu",
+    "handle": "wizofecom",
+    "headline": "Founder-led content on X & LinkedIn · Mogul Media",
+    "accent": "#22c55e",
+    "avatar": "/avatars/mubbu.svg"
   }
 ]

@@ -5380,6 +5380,59 @@
           "sourceTitle": "Thomas Petit, MADV 009: Apple's Search tab ad placement performance is dreadful"
         }
       ]
+    },
+    {
+      "slug": "mubbu",
+      "reviewedAt": "2026-11-15",
+      "reviewBasis": "Read the YouTube automatic captions of two Mubbu videos (March 2024 content-system breakdown and September 2025 client case study) and two of his X posts (July and September 2026). Podcast pages supplied show notes only. Promotional segments for his agency and programs and Mogul Media testimonials were not used as evidence.",
+      "gaps": [
+        "Revenue, follower, lead and client figures come from his own videos, posts and agency pages; no independent financial or analytics records were checked.",
+        "Only two long-form videos and two X posts were read; his newer August 2026 videos, LinkedIn posts, podcast audio and paid program material were not reviewed.",
+        "Automatic captions can mishear names and numbers, so notes paraphrase rather than quote.",
+        "His method was built for high-ticket B2B services; transfer to consumer app installs or low-priced SaaS is untested."
+      ],
+      "decisions": [
+        {
+          "sourceId": "mubbu-150k-tiny-brand-2024",
+          "question": "I’m a B2B SaaS founder with 400 followers on X. What should I post each week?",
+          "guidance": "Plan each week as a third authority posts (a specific result or proof that earns trust fast), a third technical posts (step-by-step value) and a third story posts (decisions, failures and life behind the product). Under about 500 followers, favor story and authority long-forms, one visual breakdown of a process and a short recorded walkthrough, and spend daily time replying to and messaging people in your niche.",
+          "answerBoundary": "Mubbu’s own volume of 7 long-forms, 21 single tweets, 12 promotions and 2 videos a week used a content assistant, and his deal and lead counts are self-reported. Treat the volume as a ceiling, not a starting requirement.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Q4PqbEVGoAw",
+          "sourceTitle": "Mubbu’s content system for a small personal brand that closes deals (2024)"
+        },
+        {
+          "sourceId": "mubbu-reach-trust-book-2026",
+          "question": "How do I get my posts in front of buyers instead of other founders, and make them trust me?",
+          "guidance": "Pick four or five content pillars around the buyer’s problems and stay in them. Write in the words buyers use, not your industry’s jargon, use formats that are working in your niche now and join conversations already moving there. To earn trust, share the exact numbers behind a result, a story about something you got wrong and a strong opinion about what your industry gets wrong.",
+          "answerBoundary": "This is Mubbu’s opinion list from one X post, not a measured study of reach.",
+          "sourceUrl": "https://x.com/wizofecom/status/2096662788840050731",
+          "sourceTitle": "Mubbu on getting buyers to see, trust and book from founder posts (X post, 2026)"
+        },
+        {
+          "sourceId": "mubbu-most-quoted-founder-2026",
+          "question": "I want to be the founder people think of first in my niche. What should I do every week?",
+          "guidance": "Choose eight to ten core ideas and repeat them until people associate them with you. Open each post with the payoff, write it as a message to one person and reply where your buyers already spend their attention. Each week, plan the next week from the posts people bookmarked and review hooks, structure and retention.",
+          "answerBoundary": "Using bookmarks as the signal is Mubbu’s heuristic; it is not a documented ranking rule of X.",
+          "sourceUrl": "https://x.com/wizofecom/status/2075645308306882947",
+          "sourceTitle": "Mubbu’s six habits to become the most quoted founder in a niche (X post, 2026)"
+        },
+        {
+          "sourceId": "mubbu-150k-tiny-brand-2024",
+          "question": "My posts get likes but nobody books a call or starts a trial. What am I missing?",
+          "guidance": "Answer your buyers’ frequent questions in single short posts, and promote in every week’s plan: some posts that only show a customer result and some that add a clear call to action. Before messaging a prospect, reply usefully to two or three of their posts, then send a direct message, follow up once and offer a call. Send everyone to one page with a short explanation, one action and real reviews.",
+          "answerBoundary": "Mubbu built this for high-ticket services; for an app or SaaS the action is usually a trial, demo or waitlist, and his close counts are self-reported.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Q4PqbEVGoAw",
+          "sourceTitle": "Mubbu’s content system for a small personal brand that closes deals (2024)"
+        },
+        {
+          "sourceId": "mubbu-fraser-case-study-2025",
+          "question": "Should I hand my X and LinkedIn to a ghostwriter, and how involved do I need to stay?",
+          "guidance": "If someone else writes your posts, keep a weekly call where they extract your answers, supply the real stats, screenshots and clips yourself, and review and schedule every post so you can reply to comments on it. Add unplanned personal posts, and build one recurring series people come back for. When leads drop, change the strategy within weeks rather than waiting a quarter.",
+          "answerBoundary": "This comes from a client interview on Mubbu’s own agency channel; the client’s revenue growth is self-reported and the video is promotional.",
+          "sourceUrl": "https://www.youtube.com/watch?v=khSRu-6NWRI",
+          "sourceTitle": "Mubbu’s case study with agency founder Fraser Cottrell on a done-for-you founder brand (2025)"
+        }
+      ]
     }
   ]
 }

@@ -151,3 +151,16 @@ test('creator equity questions reach Connor Burd, while his X handle invites onl
   assert.equal(matches[0].slug, 'connor-burd');
   assert.deepEqual(conversationMentors('@BusDownBonnor weigh in?', PERSONA_ROSTER, 'connor-mclaren').map(person => person.slug), ['connor-burd']);
 });
+
+test('X and LinkedIn personal brand questions route to Mubbu', () => {
+  for (const problem of ['How do I build a personal brand on X that brings B2B leads?', 'I want a founder personal brand on LinkedIn that books calls with buyers.', 'Should I hire a ghostwriter for my personal brand on X?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'personal-brand', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'mubbu', problem);
+    }
+  }
+  const youtube = recommendMentors({ problem: 'How do I build a personal brand as a solo founder?', topicId: 'personal-brand', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+  assert.deepEqual(youtube.map(m => m.slug), ['jack-hopkins', 'mubbu', 'rob-hallam']);
+});

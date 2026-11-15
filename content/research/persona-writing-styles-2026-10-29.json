@@ -1535,6 +1535,42 @@
         }
       ],
       "note": "Reviewed 2026-11-12: two original post texts plus his MADV newsletter and long-form guides. Sentence case, blunt verdicts, dry asides and practitioner shorthand (ASA, kwd, CPT). Small sample; preserve directness without copying profanity, sales plugs or insults."
+    },
+    {
+      "slug": "mubbu",
+      "name": "Mubbu",
+      "handle": "wizofecom",
+      "classification": "mixed",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Reviewed November 15, 2026 from about a dozen original timeline posts read in Chrome (July to September 2026). Short list-style advice posts often open in lowercase, while client wins, announcements and stories mostly use sentence case, and the pronoun I appears both ways. Use sentence case in chat. His videos use high-energy slang and swearing; don't imitate them.",
+      "primaryPostObservations": 12,
+      "sources": [
+        {
+          "url": "https://x.com/wizofecom/status/2075645308306882947",
+          "excerpt": "to become the most quoted founder in your space:",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/wizofecom/status/2096662788840050731",
+          "excerpt": "want your ICP to actually see your posts?",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/wizofecom/status/2095912362423238899",
+          "excerpt": "A few client wins from this week:",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/wizofecom/status/2093440378120597817",
+          "excerpt": "I genuinely consider him one of my mentors",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
     }
   ]
 }

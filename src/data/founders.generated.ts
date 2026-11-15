@@ -36442,5 +36442,220 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "mubbu",
+    "kind": "expert",
+    "name": "Mubbu",
+    "handle": "wizofecom",
+    "headline": "Founder-led content on X & LinkedIn · Mogul Media",
+    "accent": "#22c55e",
+    "avatar": "/avatars/mubbu.svg",
+    "bio": "Independent AI mentor based on Mubbu (@wizofecom, “Wiz of Ecom”), co-founder of the Mogul Media personal branding agency. Turn what you know into an X and LinkedIn presence your buyers recognize, and turn that attention into qualified conversations.",
+    "apps": [
+      {
+        "name": "Mogul Media",
+        "note": "Founder-led content agency for X and LinkedIn"
+      },
+      {
+        "name": "Utopia",
+        "note": "Paid personal-brand community"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Revenue, follower and client-result figures come from his own videos, posts and agency pages. None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Personal brand",
+      "Founder-led content",
+      "X",
+      "LinkedIn",
+      "Content pillars",
+      "Inbound leads",
+      "Ghostwriting"
+    ],
+    "starters": [
+      "I’m a B2B SaaS founder with 400 followers on X. What should I post this week?",
+      "How do I get my posts in front of buyers instead of other founders?",
+      "My posts get likes but nobody books a call. What am I missing?",
+      "I want to be the name people think of in my niche. Where do I start?",
+      "Should I hand my X and LinkedIn to a ghostwriter, and how involved do I need to stay?",
+      "How do I reuse my X posts on LinkedIn, YouTube and email without doubling my work?"
+    ],
+    "sources": [
+      {
+        "title": "Mubbu’s content system for a small personal brand that closes deals (2024)",
+        "url": "https://www.youtube.com/watch?v=Q4PqbEVGoAw",
+        "type": "youtube"
+      },
+      {
+        "title": "Mubbu’s case study with agency founder Fraser Cottrell (2025)",
+        "url": "https://www.youtube.com/watch?v=khSRu-6NWRI",
+        "type": "youtube"
+      },
+      {
+        "title": "Six habits to become the most quoted founder in a niche (2026)",
+        "url": "https://x.com/wizofecom/status/2075645308306882947",
+        "type": "x"
+      },
+      {
+        "title": "Getting buyers to see, trust and book from founder posts (2026)",
+        "url": "https://x.com/wizofecom/status/2096662788840050731",
+        "type": "x"
+      },
+      {
+        "title": "Masters of Lead Generation: from nobody to $6M (2025)",
+        "url": "https://www.buzzsprout.com/2467142/episodes/17473166-from-nobody-to-6m-copy-this-3-step-brand-blueprint-w-mubbu-wiz-of-ecom",
+        "type": "article"
+      },
+      {
+        "title": "Chew on This: Wiz of Ecom’s journey (2024)",
+        "url": "https://www.everand.com/podcast/700117191/The-Evolution-of-Success-Wiz-of-Ecom-s-Inspiring-Journey-from-Young-Entrepreneur-to-Online-Triumph",
+        "type": "article"
+      },
+      {
+        "title": "Mubbu on X (@wizofecom)",
+        "url": "https://x.com/wizofecom",
+        "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "mubbu-150k-tiny-brand-2024",
+        "title": "Mubbu’s content system for a small personal brand that closes deals (2024)",
+        "url": "https://www.youtube.com/watch?v=Q4PqbEVGoAw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2024-03-12",
+        "topics": [
+          "personal brand",
+          "founder-led content",
+          "X",
+          "LinkedIn",
+          "content mix",
+          "posting schedule",
+          "follower stages",
+          "promotions",
+          "DMs",
+          "funnels",
+          "email",
+          "YouTube",
+          "revenue"
+        ]
+      },
+      {
+        "id": "mubbu-fraser-case-study-2025",
+        "title": "Mubbu’s case study with agency founder Fraser Cottrell on a done-for-you founder brand (2025)",
+        "url": "https://www.youtube.com/watch?v=khSRu-6NWRI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2025-09-20",
+        "topics": [
+          "ghostwriting",
+          "founder involvement",
+          "content series",
+          "memorability",
+          "personality",
+          "lead flow",
+          "platform changes",
+          "agency",
+          "ads"
+        ]
+      },
+      {
+        "id": "mubbu-most-quoted-founder-2026",
+        "title": "Mubbu’s six habits to become the most quoted founder in a niche (X post, 2026)",
+        "url": "https://x.com/wizofecom/status/2075645308306882947",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-07-10",
+        "topics": [
+          "authority",
+          "core ideas",
+          "hooks",
+          "replies",
+          "bookmarks",
+          "weekly review",
+          "retention"
+        ]
+      },
+      {
+        "id": "mubbu-reach-trust-book-2026",
+        "title": "Mubbu on getting buyers to see, trust and book from founder posts (X post, 2026)",
+        "url": "https://x.com/wizofecom/status/2096662788840050731",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-09-06",
+        "topics": [
+          "content pillars",
+          "buyer language",
+          "trust",
+          "case studies",
+          "lead magnets",
+          "comment keyword",
+          "pinned post"
+        ]
+      },
+      {
+        "id": "mubbu-masters-lead-gen-2025",
+        "title": "Masters of Lead Generation episode with Mubbu: from nobody to $6M (2025)",
+        "url": "https://www.buzzsprout.com/2467142/episodes/17473166-from-nobody-to-6m-copy-this-3-step-brand-blueprint-w-mubbu-wiz-of-ecom",
+        "type": "article",
+        "evidence": "secondary",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2025-07-11",
+        "topics": [
+          "background",
+          "organic growth",
+          "X",
+          "LinkedIn",
+          "email",
+          "brand",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
+        "id": "mubbu-chew-on-this-2024",
+        "title": "Chew on This episode on Wiz of Ecom’s journey and personal branding (2024)",
+        "url": "https://www.everand.com/podcast/700117191/The-Evolution-of-Success-Wiz-of-Ecom-s-Inspiring-Journey-from-Young-Entrepreneur-to-Online-Triumph",
+        "type": "article",
+        "evidence": "secondary",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2024-01-18",
+        "topics": [
+          "background",
+          "anonymity",
+          "niche",
+          "customer research",
+          "platform-specific content",
+          "engagement"
+        ]
+      },
+      {
+        "id": "mubbu-ai-playbook-2026",
+        "title": "We Grew To 250K Followers Using This AI Playbook (2026)",
+        "url": "https://www.youtube.com/watch?v=rlcazgQETL8",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-08-13",
+        "topics": []
+      },
+      {
+        "id": "mubbu-0-to-10k-x-2026",
+        "title": "How To Grow From 0 to 10,000 Followers on X/Twitter in 90 days (2026)",
+        "url": "https://www.youtube.com/watch?v=vwZsptcPqiI",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-08-07",
+        "topics": []
+      }
+    ]
   }
 ];
