@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ProviderConnectionSetup } from '@/components/ProviderConnectionSetup';
 import { SauceLogo } from '@/components/SauceLogo';
 import { CopyConnection } from '@/components/CopyConnection';
+import { AssistantSetup } from '@/components/AssistantSetup';
 import { ConnectionPromptLibrary, DataPromptList } from '@/components/ConnectionPromptLibrary';
 import { APP_CONTEXT_TEMPLATE, DATA_SOURCES, PROMPT_CATEGORIES, PROMPT_EXAMPLES } from '@/lib/integrations/prompt-examples';
 import { getFounder } from '@/lib/founders';
@@ -42,6 +43,7 @@ export default function ConnectPage() {
             <code className="block break-all text-sm text-text">{SAUCE_MCP_URL}</code>
             <div className="mt-4"><CopyConnection text={SAUCE_MCP_URL} label="Copy MCP URL" /></div>
           </div>
+          <AssistantSetup />
           <dl className="mt-5 space-y-2 text-xs"><div className="flex justify-between gap-3"><dt className="text-dim">Transport</dt><dd>Streamable HTTP</dd></div><div className="flex justify-between gap-3"><dt className="text-dim">Authentication</dt><dd>None</dd></div></dl>
           <p className="mt-5 text-xs leading-relaxed text-muted">Save the connection, enable its tools, then ask your assistant to use Sauce. Availability depends on your AI app’s connector support.</p>
         </section>

@@ -5,20 +5,11 @@ import { useRef, useState } from 'react';
 import { ChoicePicker } from './ChoicePicker';
 import { CopyConnection } from './CopyConnection';
 import styles from './WorkspaceConnections.module.css';
+import { SAUCE_WORKSPACE_MCP_URL, WORKSPACE_CLIENTS, type AssistantClient } from '@/lib/integrations/clients';
 
-const workspaceUrl = 'https://gimmethesauce.com/mcp/workspace';
-
-type Client = { id: string; label: string; instruction: string; command?: string };
-const clients: Client[] = [
-  { id: 'claude', label: 'Claude', instruction: 'Paste the URL into a custom connector in Claude’s connector settings.' },
-  { id: 'chatgpt', label: 'ChatGPT', instruction: 'In developer mode, create an app with this URL and choose OAuth. Your plan or administrator must allow custom apps.' },
-  { id: 'codex', label: 'Codex', instruction: 'Run this command, then run codex mcp login sauce to authorize access.', command: `codex mcp add sauce --url ${workspaceUrl}` },
-  { id: 'claude-code', label: 'Claude Code', instruction: 'Run this command, then open /mcp in Claude Code to authorize access.', command: `claude mcp add --transport http sauce ${workspaceUrl}` },
-  { id: 'gemini-cli', label: 'Gemini CLI', instruction: 'Run this command, then use /mcp auth sauce in Gemini CLI to authorize access.', command: `gemini mcp add --transport http sauce ${workspaceUrl}` },
-  { id: 'cursor', label: 'Cursor', instruction: 'Add a remote MCP server in Cursor and paste the workspace URL.' },
-  { id: 'vscode', label: 'VS Code', instruction: 'Run “MCP: Add Server” in VS Code, choose HTTP, then paste the workspace URL.' },
-  { id: 'other', label: 'Other MCP app', instruction: 'Add the URL as a remote server in a client that supports Streamable HTTP and OAuth.' },
-];
+const workspaceUrl = SAUCE_WORKSPACE_MCP_URL;
+const clients = WORKSPACE_CLIENTS;
+type Client = AssistantClient;
 
 function Setup({ client }: { client: Client }) {
   const details = useRef<HTMLDetailsElement>(null);
