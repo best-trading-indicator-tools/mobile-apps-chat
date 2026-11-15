@@ -7,7 +7,8 @@ on:
         type: string
         required: false
   # Once a day against production. A scheduled run skips the suites when only
-  # blog articles, blog covers or docs changed since the last checked revision,
+  # content (knowledge, founders, blog), generated knowledge modules, blog covers,
+  # docs or other workflows changed since the last checked revision,
   # except on Mondays, when the full batch always runs to catch provider drift.
   schedule:
     - cron: '29 4 * * *'
@@ -40,13 +41,15 @@ jobs:
               relevant=0
             elif [[ -n "${sha:-}" ]] && gh api "repos/$GITHUB_REPOSITORY/compare/$sha...$GITHUB_SHA" > compare.json \
               && jq -e '.status == "ahead" and (.files | length) < 300' compare.json > /dev/null; then
-              relevant=$(jq -r '.files[].filename' compare.json | grep -cvE '^(content/blog/|public/blog-art/|docs/)' || true)
+              relevant=$(jq -r '.files[].filename' compare.json | grep -vE '^(content/|public/(blog-art|research|avatars)/|docs/|src/data/(founders|personas|knowledge)\.generated\.ts$|README\.md$|AGENTS\.md$|\.github/workflows/)' | grep -cv '^$' || true)
+              # A change to this workflow itself always counts.
+              if jq -e '[.files[].filename] | index(".github/workflows/conversation-scenarios.yml")' compare.json > /dev/null; then relevant=1; fi
             fi
             if [[ "$relevant" == 0 ]]; then
               run=false
               # Keep the latest run red while the last real check failed and nothing relevant changed.
               if [[ "$conclusion" == failure ]]; then echo "::error::The last scenario run on ${sha} failed and no chat code has changed since."; exit 1; fi
-              echo "::notice::Only blog articles, covers or docs changed since ${sha}; scenarios skipped."
+              echo "::notice::Only content, generated knowledge, docs or other workflows changed since ${sha}; scenarios skipped."
             fi
           fi
           echo "run=$run" >> "$GITHUB_OUTPUT"
