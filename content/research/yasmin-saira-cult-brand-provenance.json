@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-15",
+  "label": "shared general knowledge / brand strategy / cult brand building",
+  "requestedBy": "Dave: “for gimmethesauce, good general knowledge for building a ‘cult brand’” (YouTube link)",
+  "notes": [
+    "yasmin-saira-cult-brand-psychology-layers",
+    "yasmin-saira-cult-brand-message-purpose-enemy-leader",
+    "yasmin-saira-cult-brand-anti-boring-personality-aesthetic-signalling",
+    "yasmin-saira-cult-brand-world-content-campaigns-experiences"
+  ],
+  "sources": [
+    {
+      "id": "yasmin-saira-cult-brand-2026",
+      "title": "How to a build cult brand in 2026",
+      "authors": "Yasmin Saira (@TheoryofKhaos), Theory of Khaos",
+      "url": "https://www.youtube.com/watch?v=3Hm8A7gHQqw",
+      "published": "2026-02-06",
+      "durationSeconds": 872,
+      "coverage": "YouTube English captions read in full (all 19 chapters, 00:00–14:32). The 1920 x 1080 video was sampled every 8 seconds, and every second from 13:46 to 14:10 was inspected. Linked resources (Cult Brand Audit form, Enemy Effect workbook) were not opened. None of the brand examples was checked against other sources.",
+      "evidence": "verified: narration and slides reviewed. A practitioner's framework with no data. Brand examples are her descriptions; she sells branding services, an audit and a workbook."
+    }
+  ],
+  "assets": [
+    {
+      "visualId": "yasmin-saira-cult-brand-formula",
+      "sourceId": "yasmin-saira-cult-brand-2026",
+      "sourceUrl": "https://www.youtube.com/watch?v=3Hm8A7gHQqw&t=845",
+      "path": "public/research/yasmin-saira-cult-brand/cult-brand-formula.webp",
+      "width": 1920,
+      "height": 1080,
+      "originalSha256": "947a39e23833a69ff775f31332b9c4718a675f1ac862b5d43ca3aa56ac5609de",
+      "savedSha256": "7641272ccac341d198ae99b86c1b4e1331922e95b350115379d04d4467fb6a0b",
+      "decodedPixelsSha256": "c8430e0b4533346ae0140da459d32fe34e805e3f664084a4ecb1119cd217ec1b",
+      "transformation": "yt-dlp 1080p video stream; ffmpeg frame at 845.4 s saved as PNG (sha256 947a39e2…), encoded with sharp as lossless WebP. Decoded pixels identical to the PNG. No crop and no AI cleanup.",
+      "review": "Inspected after saving: full-screen slide with no presenter or webcam. The title, all four step headings and all twelve element labels are complete and readable. Earlier frames of the same slide hide the step 4 labels behind scribbles; this frame is the first where all twelve show.",
+      "basis": "conceptual"
+    }
+  ],
+  "notSaved": "Presenter talking-head frames; third-party brand photos and product shots (Liquid Death cans, Rhode, Labubu, KFC, Corteiz, Jacquemus, Gymshark, Good Girl Snacks), which show branding only and are not this publisher's data; the in-group/out-group slide, which is built from cartoon stills; and the per-step slides, whose labels the full recap slide repeats.",
+  "comparison": {
+    "checkedAgainst": [
+      "shared marketing and product-design knowledge (searched: cult, brand, branding, brand identity, positioning, enemy, villain, identity, status symbol, Duolingo/mascot, founder-led, face of the brand, community, meetup, in-person, talkability, stunt)",
+      "product cases",
+      "all founder libraries (same terms)"
+    ],
+    "duplicate": "None. No earlier note covered cult-brand building, a brand enemy, status signalling or brand world-building. The source URL was not in the library.",
+    "complementary": [
+      "App Mafia 1.0.2 Human Psychology: benefits customers grasp quickly, with belonging as a motive. Its limit against exploiting insecurity is carried into the step 1 note.",
+      "App Mafia 2.2.0 Brand Aesthetics: an identity that suits the audience, stays consistent and changes only for a clear reason.",
+      "Tim Gabe (https://www.youtube.com/watch?v=pqWPKgfBDiw): one distinctive visual element; design that builds trust.",
+      "Short Form Savages (https://x.com/shortformsavage/status/2117562177846419786): a recurring character as brand content, like Yasmin's mascot-as-leader.",
+      "Ernesto Lopez viral-video skills: story structure with an opposing obstacle, like the brand enemy.",
+      "Pieter Levels (https://lexfridman.com/pieter-levels-transcript/): automated, member-run Nomad List meetups as a cheap form of brand experiences."
+    ],
+    "contextDependent": [
+      "Max Hirsch (https://x.com/MaxHirsch13/status/2115201520304046529) says founder-led UGC is required for apps; Yasmin says the leader can be the founder, creators, employees or a mascot. Max is talking about app acquisition creative, Yasmin about long-term brand identity.",
+      "Yasmin says campaigns should optimize for talkability, not conversions. Victor Guo's format playbook and yanme's installs-versus-payers notes judge app content on qualified installs, activation and payers. Her examples are large consumer brands; small apps usually need spend to pay back."
+    ],
+    "directConflict": "None found in the material checked.",
+    "proposedTest": "For an app with a steady organic baseline: run one talkability moment (a limited drop, public stance or absurd stunt) against an equal-cost month of conversion-focused content. Decision metric: branded search volume plus unattributed organic installs or signups over 4 weeks against the prior 4 weeks. Guardrails: cost per payer and paid conversion rate. If the moment lifts branded and organic demand without hurting payback, add one moment per quarter. If only views rise, go back to conversion content."
+  }
+}

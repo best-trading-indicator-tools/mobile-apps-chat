@@ -64,6 +64,24 @@ Two direct conflicts are preserved, each with a proposed test:
 
 Source list, hashes, exclusions and the full comparison are in `content/research/yanme-provenance.json`. Nine shared quality scenarios check retrieval.
 
+## Yasmin Saira: how to build a cult brand
+
+Filed November 15, 2026 as “shared general knowledge / brand strategy / cult brand building” in `content/research/marketing-knowledge.json`, under IDs beginning `yasmin-saira-cult-brand-`. Source: [How to a build cult brand in 2026](https://www.youtube.com/watch?v=3Hm8A7gHQqw) by Yasmin Saira (@TheoryofKhaos), published February 6, 2026. The 14:32 captions were read in full, the slides inspected, and brand names misheard by the captions corrected from the visuals. Notes use background attribution. Four notes, one per step of her formula:
+
+- `…-psychology-layers` (the overview): what customers say, feel and want to become (self-congruity). Carries App Mafia's guardrail against exploiting insecurity.
+- `…-message-purpose-enemy-leader`: a purpose, an enemy users already resent, and a founder, creator or mascot as leader. Used as a yes/no filter for ideas.
+- `…-anti-boring-personality-aesthetic-signalling`: break category conventions in tone and look, and make the product a visible status signal (white iPod earbuds, Rhode phone case, Labubu keychain).
+- `…-world-content-campaigns-experiences`: a signature content format, talkable “moments” and real-life rituals such as run clubs and pop-ups.
+
+Her recap slide (all four steps and twelve elements) is saved as a lossless, uncropped WebP under `public/research/yasmin-saira-cult-brand/`, labeled conceptual. Presenter frames and third-party brand photos were not saved. The source is her practitioner opinion: there is no data, the brand cases were not verified, and she sells branding services, an audit and a workbook. App steps are Sauce synthesis.
+
+Comparison: no direct conflict found in the material checked, and no duplicate. Complementary: App Mafia 1.0.2 and 2.2.0, Tim Gabe on one distinctive element, the Short Form Savages recurring character, Ernesto Lopez's opposing obstacle and Pieter Levels's member-run meetups. Two context-dependent differences:
+
+- Leader: [Max Hirsch](https://x.com/MaxHirsch13/status/2115201520304046529) says founder-led UGC is required; Yasmin accepts creators or a mascot.
+- Talkability: her talkability-over-conversion campaigns sit against the library's conversion-first app guidance (Victor Guo, yanme). Proposed test: one talkability moment against an equal-cost month of conversion content. Metric: branded search plus unattributed organic installs over 4 weeks. Guardrail: cost per payer.
+
+Details are in `content/research/yasmin-saira-cult-brand-provenance.json`; four shared quality scenarios check retrieval.
+
 ## IKEA effect: features users build themselves
 
 Filed November 12, 2026 as “shared general knowledge / product design / feature strategy” in `content/research/product-design-knowledge.json`, for questions about which feature to add to an app or SaaS. Two background notes:

@@ -1874,6 +1874,38 @@
         "question": "Can TikTok detect if I use a VPN or automate posting on my phone?",
         "guidance": "yanme reports the TikTok app can see VPN interfaces, test-automation tools, screen mirroring and AI-image metadata; treat growth that depends on staying undetected as fragile and post originals from accounts you openly run.",
         "answerBoundary": "His reverse-engineering is unreproduced and commercially motivated; give no instructions for evading detection, masking location or removing AI labels."
+      },
+      {
+        "sourceId": "yasmin-saira-cult-brand-psychology-layers",
+        "sourceUrl": "https://www.youtube.com/watch?v=3Hm8A7gHQqw",
+        "sourceTitle": "How to build a cult brand: Yasmin Saira’s four-step formula, starting with what customers say, feel and want to become",
+        "question": "How do I build a cult brand with obsessed fans for my app?",
+        "guidance": "Walk through the four steps (customer psychology, message, anti-boring, brand world), starting with what users say, feel and want to become, and turn each into a concrete app asset and a measurable test.",
+        "answerBoundary": "It is a practitioner framework with no data; brand examples are big consumer brands and say nothing about conversion. Aim at the user's goal, not their insecurity."
+      },
+      {
+        "sourceId": "yasmin-saira-cult-brand-message-purpose-enemy-leader",
+        "sourceUrl": "https://www.youtube.com/watch?v=3Hm8A7gHQqw",
+        "sourceTitle": "Yasmin Saira’s cult-brand formula, step 2: a message built from purpose, an enemy and a leader",
+        "question": "Should my brand have an enemy, and who should be the face of the brand?",
+        "guidance": "Name an enemy users already resent (a problem, habit or status quo, not a competitor or group of people), tie it to a purpose, and pick a leader you can produce consistently: founder, creators or mascot. Contrast Max Hirsch's founder-led UGC view.",
+        "answerBoundary": "In-group/out-group psychology is Yasmin's explanation, not a test; there is no evidence one leader type converts better."
+      },
+      {
+        "sourceId": "yasmin-saira-cult-brand-anti-boring-personality-aesthetic-signalling",
+        "sourceUrl": "https://www.youtube.com/watch?v=3Hm8A7gHQqw",
+        "sourceTitle": "Yasmin Saira’s cult-brand formula, step 3: be anti-boring through personality, aesthetic and status signalling",
+        "question": "How can I make my app brand stand out and feel like a status symbol?",
+        "guidance": "Break one or two category conventions in tone or look while keeping usability familiar, and build a visible signal users choose to show, such as share cards, recaps or badges. Measure shares and installs from shared links.",
+        "answerBoundary": "Examples like Apple's white earbuds and Liquid Death are her descriptions of large consumer brands; standing out must not cost trust in high-stakes flows."
+      },
+      {
+        "sourceId": "yasmin-saira-cult-brand-world-content-campaigns-experiences",
+        "sourceUrl": "https://www.youtube.com/watch?v=3Hm8A7gHQqw",
+        "sourceTitle": "Yasmin Saira’s cult-brand formula, step 4: a brand world of signature content, talkable campaigns and real-life experiences",
+        "question": "Should I spend on a viral brand stunt or keep making content that converts?",
+        "guidance": "Give Yasmin's talkability view and the library's conversion-first app guidance, then propose an equal-cost test measured on branded search plus organic installs, with cost per payer as the guardrail.",
+        "answerBoundary": "Yasmin offers no ROI data for campaigns; her cases rely on retail, celebrity or large budgets."
       }
     ]
   },

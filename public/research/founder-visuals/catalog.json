@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-14",
-  "count": 214,
+  "reviewedAt": "2026-11-15",
+  "count": 215,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -9969,6 +9969,95 @@
             "revenue",
             "transactions"
           ]
+        }
+      ]
+    },
+    {
+      "id": "yasmin-saira-cult-brand-psychology-layers",
+      "title": "How to build a cult brand: Yasmin Saira’s four-step formula, starting with what customers say, feel and want to become",
+      "author": "Yasmin Saira (@TheoryofKhaos), founder of the branding studio Theory of Khaos",
+      "url": "https://www.youtube.com/watch?v=3Hm8A7gHQqw",
+      "type": "youtube",
+      "evidence": "verified",
+      "publishedAt": "2026-02-06",
+      "checkedAt": "2026-11-15",
+      "topics": [
+        "branding",
+        "brand",
+        "cult brand",
+        "brand building",
+        "brand strategy",
+        "positioning",
+        "differentiation",
+        "loyalty",
+        "fans",
+        "community",
+        "word of mouth",
+        "consumer brand",
+        "dtc",
+        "customer psychology",
+        "customer research",
+        "identity",
+        "aspiration",
+        "emotional benefit",
+        "self-congruity",
+        "jobs to be done",
+        "pain points",
+        "customer language",
+        "messaging",
+        "cult following",
+        "superfans",
+        "obsessed fans",
+        "brand loyalty",
+        "framework",
+        "overview"
+      ],
+      "activationTopics": [
+        "cult brand",
+        "brand",
+        "branding",
+        "brand identity",
+        "brand strategy",
+        "identity",
+        "aspiration",
+        "customer psychology",
+        "customer research",
+        "self-congruity",
+        "loyal fans",
+        "superfans",
+        "obsessed customers",
+        "community"
+      ],
+      "attribution": "background",
+      "coverage": "Complete 14:32 video: YouTube English captions read in full with timestamps; frames sampled every 8 seconds and each second of the 13:46–14:10 recap inspected. Narration-and-slide review only. None of the brand examples was independently checked. Brand names misheard by the automatic captions (Rhode, Labubu, Corteiz, MSCHF, Jacquemus, Surreal) were corrected from on-screen visuals and context.",
+      "summary": "00:00–00:50: Yasmin defines a cult brand as one whose fans defend it in comments, recommend it and buy every launch. She argues this follows a repeatable pattern, not luck or budget, and gives a four-step formula: decode customer psychology, define the message, become anti-boring, build a world. The recap slide at 14:05 lists all four steps.\n\n00:50–02:30: Step 1 has three layers, read in order. Surface: what customers say they want, in their own words, such as new shoes because the old ones are worn. Reusing their words builds trust. Emotional: what they feel but may not admit, such as embarrassment at worn shoes. Identity: who they want to become, such as the on-trend person who has her life together. She cites self-congruity theory: people prefer brands that reflect the identity they want, because buying a product is easier than changing yourself.\n\n02:30–03:40: Her Apple example: surface, a fast, good-looking device; emotional, frustration with clunky, confusing tech; identity, being seen as creative and unique. Her exercise: what does your audience say it wants versus what it needs, what frustration is it escaping, and who is it trying to become? She says understanding is not enough; it has to be expressed in the message (step 2).",
+      "application": "Sauce synthesis for apps and SaaS: collect the exact words from reviews, support tickets, onboarding answers and competitor reviews (surface). Find the frustration behind them (emotional) and the user's hoped-for result or self-image (identity). Use their words in the store listing, landing page and hooks. Use the identity in the visuals and the leader or creator you show. Present the identity as something the product helps the user reach, not as shame about who they are now. Then test whether identity-led creative or listings beat feature-led versions on install or trial conversion and on refunds or churn. These steps are proposals, not results Yasmin reports.",
+      "limits": "Yasmin's framework is her opinion, based on her own review of over 100 brands and her client work. She shows no data, sample, method or results. Psychology terms (self-congruity, in-group/out-group, Von Restorff) are her explanations, not tests she ran. Brand examples are her descriptions of mostly large consumer, fashion and food brands with retail, celebrity or big budgets. They were not checked and say nothing about conversion, revenue or cause. She sells a branding studio, a paid audit and a workbook linked from the video. Shared third-party research is not the selected mentor’s personal experience or endorsement. Her emotional-layer example is embarrassment. Complements App Mafia 1.0.2, which warns against exploiting insecurity: aim at the user's goal, not their shame. Complementary: App Mafia 1.0.2 human psychology (benefit customers grasp quickly; belonging as a motive) and App Mafia 2.1.1 (onboarding answers lead to a personal result).",
+      "visuals": [
+        {
+          "id": "yasmin-saira-cult-brand-formula",
+          "title": "The Cult Brand Formula: four steps and twelve elements",
+          "url": "https://gimmethesauce.com/research/yasmin-saira-cult-brand/cult-brand-formula.webp",
+          "timestampSeconds": 845,
+          "sourceUrl": "https://www.youtube.com/watch?v=3Hm8A7gHQqw&t=845",
+          "basis": "conceptual",
+          "topics": [
+            "cult brand",
+            "branding",
+            "brand strategy",
+            "positioning",
+            "brand identity",
+            "community",
+            "framework"
+          ],
+          "caption": "Yasmin Saira's recap slide: decode psychology (surface, emotional, identity), define your message (purpose, enemy, leader), become anti-boring (personality, aesthetic, signalling), build a world (content, campaigns, experiences). A conceptual checklist, not a measured model.",
+          "credit": "Yasmin Saira / Theory of Khaos, “How to a build cult brand in 2026”, YouTube, February 6, 2026, 14:05",
+          "publisher": "Theory of Khaos",
+          "speaker": "Yasmin Saira",
+          "stage": "strategy",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "Check whether a brand plan covers customer identity, a clear stance, a distinctive look and a reason for fans to gather."
         }
       ]
     },

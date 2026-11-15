@@ -21,6 +21,7 @@ import appsFlyerProvenance from '../content/research/appsflyer-performance-index
 import ikeaEffectProvenance from '../content/research/ikea-effect-provenance.json';
 import appsFlyerGamingProvenance from '../content/research/appsflyer-gaming-q3-2026-provenance.json';
 import yanmeProvenance from '../content/research/yanme-provenance.json';
+import yasminCultBrandProvenance from '../content/research/yasmin-saira-cult-brand-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -553,7 +554,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -706,4 +707,38 @@ test('yanme stays shared research: charts match provenance, notes retrieve with 
   assert.match(risk.limits, /does not advise restriction evasion or removing AI labels/);
   assert.ok(!JSON.stringify(risk).includes('Shadowrocket'));
   assert.ok(!retrieveMarketingKnowledge('How do I improve onboarding retention for my SaaS?').some(n => n.id.startsWith('yanme-')));
+});
+
+test('Yasmin Saira cult-brand formula stays shared research with its framework slide and limits', async () => {
+  const notes = sources.filter(n => n.id.startsWith('yasmin-saira-cult-brand-'));
+  assert.deepEqual(notes.map(n => n.id).sort(), [...yasminCultBrandProvenance.notes].sort());
+  for (const note of notes) {
+    assert.equal(note.url, 'https://www.youtube.com/watch?v=3Hm8A7gHQqw');
+    assert.equal(note.attribution, 'background');
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.match(note.limits, /no data/);
+    assert.match(note.limits, /not the selected mentor/);
+  }
+  const allVisuals = sources.flatMap(n => n.visuals);
+  for (const asset of yasminCultBrandProvenance.assets) {
+    const visual = allVisuals.find(v => v.id === asset.visualId)!;
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    assert.equal(new URL(visual.url).pathname, '/' + asset.path.replace(/^public\//, ''));
+    assert.equal(visual.sourceUrl, asset.sourceUrl);
+    assert.equal(visual.basis, 'conceptual');
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
+  assert.equal(retrieveMarketingKnowledge('How do I build a cult brand?')[0]?.id, 'yasmin-saira-cult-brand-psychology-layers');
+  assert.equal(retrieveMarketingKnowledge('Should my brand have an enemy, and who should be the face of the brand?')[0]?.id, 'yasmin-saira-cult-brand-message-purpose-enemy-leader');
+  const stunt = retrieveMarketingKnowledge('Should I spend on a viral brand stunt or keep making content that converts?');
+  assert.equal(stunt[0]?.id, 'yasmin-saira-cult-brand-world-content-campaigns-experiences');
+  assert.match(stunt[0].limits, /Context-dependent difference/);
+  assert.ok(JSON.stringify(stunt).length <= 8000);
+  assert.ok(selectAnswerVisuals(query('How do I build a cult brand? Show me the framework')).some(v => v.id === 'yasmin-saira-cult-brand-formula'));
+  assert.ok(!retrieveMarketingKnowledge('How do I write a TikTok hook for my app?').some(n => n.id.startsWith('yasmin-saira-')));
+  assert.ok(!retrieveMarketingKnowledge('Should I A/B test a free trial against no trial for my app?').some(n => n.id.startsWith('yasmin-saira-')));
 });
