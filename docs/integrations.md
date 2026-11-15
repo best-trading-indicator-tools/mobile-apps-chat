@@ -13,10 +13,10 @@ Add a remote **Streamable HTTP** MCP connection:
 Per-app setup commands live in `src/lib/integrations/clients.ts` and appear on the connect page and in the workspace connections panel. Link straight to one app with `/connect?app=opencode#ai-app`. For OpenCode:
 
 ```sh
-opencode mcp add sauce --global --url https://gimmethesauce.com/mcp
+opencode mcp add sauce --url https://gimmethesauce.com/mcp
 ```
 
-That writes a remote Streamable HTTP server to `~/.config/opencode/opencode.json`. For the signed-in workspace server, add `https://gimmethesauce.com/mcp/workspace` the same way, then run `opencode mcp auth sauce`. OpenCode loads Agent Skills from `~/.config/opencode/skills` (and `~/.claude/skills`, `~/.agents/skills`), so the connect page also offers a one-line install that extracts the skill ZIP there.
+That writes a remote Streamable HTTP server to the global `~/.config/opencode/opencode.jsonc` (checked with OpenCode 1.19.5; that release has no `--global` flag, and the docs for the next version describe one). For the signed-in workspace server, add `https://gimmethesauce.com/mcp/workspace` the same way, then run `opencode mcp auth sauce`. OpenCode loads Agent Skills from `~/.config/opencode/skills` (and `~/.claude/skills`, `~/.agents/skills`), so the connect page also offers a one-line install that extracts the skill ZIP there.
 
 The server uses the official [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk), supporting the current per-request protocol and older initialize-based Streamable HTTP clients. An SSE-only client is not compatible directly. MCP support depends on the host application, not the underlying model.
 

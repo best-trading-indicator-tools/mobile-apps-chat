@@ -17,7 +17,7 @@ const openCodeSkill = {
 export const RESEARCH_CLIENTS: AssistantClient[] = [
   { id: 'claude-code', label: 'Claude Code', instruction: 'Run this in your terminal, then start a new Claude Code session.', command: `claude mcp add --transport http --scope user sauce ${SAUCE_MCP_URL}` },
   { id: 'codex', label: 'Codex', instruction: 'Run this in your terminal, then start a new Codex session.', command: `codex mcp add sauce --url ${SAUCE_MCP_URL}` },
-  { id: 'opencode', label: 'OpenCode', instruction: 'Run this in your terminal. Restart OpenCode, then ask it to use Sauce.', command: `opencode mcp add sauce --global --url ${SAUCE_MCP_URL}`, skill: openCodeSkill },
+  { id: 'opencode', label: 'OpenCode', instruction: 'Run this in your terminal. Restart OpenCode, then ask it to use Sauce.', command: `opencode mcp add sauce --url ${SAUCE_MCP_URL}`, skill: openCodeSkill },
   { id: 'gemini-cli', label: 'Gemini CLI', instruction: 'Run this in your project folder, then start a new Gemini CLI session there.', command: `gemini mcp add --transport http sauce ${SAUCE_MCP_URL}` },
   { id: 'claude', label: 'Claude', instruction: 'Add a custom connector in Claude’s connector settings and paste the URL.' },
   { id: 'cursor', label: 'Cursor', instruction: 'Add a remote MCP server in Cursor’s settings and paste the URL.' },
@@ -30,7 +30,7 @@ export const WORKSPACE_CLIENTS: AssistantClient[] = [
   { id: 'chatgpt', label: 'ChatGPT', instruction: 'In developer mode, create an app with this URL and choose OAuth. Your plan or administrator must allow custom apps.' },
   { id: 'codex', label: 'Codex', instruction: 'Run this command, then run codex mcp login sauce to authorize access.', command: `codex mcp add sauce --url ${SAUCE_WORKSPACE_MCP_URL}` },
   { id: 'claude-code', label: 'Claude Code', instruction: 'Run this command, then open /mcp in Claude Code to authorize access.', command: `claude mcp add --transport http sauce ${SAUCE_WORKSPACE_MCP_URL}` },
-  { id: 'opencode', label: 'OpenCode', instruction: 'Run this command, then run opencode mcp auth sauce to authorize access.', command: `opencode mcp add sauce --global --url ${SAUCE_WORKSPACE_MCP_URL}` },
+  { id: 'opencode', label: 'OpenCode', instruction: 'Run this command, then run opencode mcp auth sauce to authorize access.', command: `opencode mcp add sauce --url ${SAUCE_WORKSPACE_MCP_URL}` },
   { id: 'gemini-cli', label: 'Gemini CLI', instruction: 'Run this command, then use /mcp auth sauce in Gemini CLI to authorize access.', command: `gemini mcp add --transport http sauce ${SAUCE_WORKSPACE_MCP_URL}` },
   { id: 'cursor', label: 'Cursor', instruction: 'Add a remote MCP server in Cursor and paste the workspace URL.' },
   { id: 'vscode', label: 'VS Code', instruction: 'Run “MCP: Add Server” in VS Code, choose HTTP, then paste the workspace URL.' },
