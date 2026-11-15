@@ -36450,7 +36450,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "wizofecom",
     "headline": "Founder-led content on X & LinkedIn · Mogul Media",
     "accent": "#22c55e",
-    "avatar": "/avatars/mubbu.svg",
+    "avatar": "/avatars/mubbu.jpg",
     "bio": "Independent AI mentor based on Mubbu (@wizofecom, “Wiz of Ecom”), co-founder of the Mogul Media personal branding agency. Turn what you know into an X and LinkedIn presence your buyers recognize, and turn that attention into qualified conversations.",
     "apps": [
       {

@@ -1,0 +1,38 @@
+{
+  "checkedOn": "2026-11-15",
+  "slug": "mubbu",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=Q4PqbEVGoAw&t=338",
+    "title": "How I make $150,000/mo with a tiny personal brand (45 minutes a day)",
+    "channel": "Mubbu | Wiz Of Ecom",
+    "publishedAt": "2024-03-12",
+    "track": "Original English audio of a solo screen-share video on his own channel; no other speaker in the video.",
+    "startSeconds": 338.58,
+    "endSeconds": 351.83
+  },
+  "reference": {
+    "sha256": "0fd6d1b158719305369e5d00f86fbef1bf1e40716f1e6603d36b5079b1e51d47",
+    "sampleRate": 16000,
+    "durationSeconds": 13.2490625,
+    "clippedSamples": 0,
+    "peak": 0.627,
+    "musicScores": [0.0049, 0.0038],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows; top labels Speech, Narration/monologue, Male speech.",
+    "cleanup": "HTDemucs vocals via npm run voice:prepare; no DNS64",
+    "transcribedText": "So I produce content based off of three objectives. This is very important. Every piece of content you can ever produce online is always going to come back to one of these three main objectives. There's authoritative content, there's technical content, and then there's story content.",
+    "transcriber": "faster-whisper large-v3, local",
+    "ending": {
+      "lastWord": "content.",
+      "medianHz": 146.7,
+      "last400msEndSemitones": -3.5,
+      "limit": "Automated Praat estimate; no listening approval."
+    }
+  },
+  "selection": "A first cut ending on 'to get people to trust you' ended about 1.5 semitones above his median, so the reference was trimmed to the earlier falling sentence end. The start was moved 0.28 s later to drop the tail of the previous word.",
+  "generatedPreview": {
+    "status": "not_run",
+    "reason": "No Fish Audio credential is available in this local session; the app uses the user's saved connection."
+  },
+  "limits": "Automated local transcription, pitch, clipping and sound-event checks only. No generated reply, subjective listening or likeness rating.",
+  "cost": { "provider": "none", "requests": 0, "estimatedUsd": 0 }
+}

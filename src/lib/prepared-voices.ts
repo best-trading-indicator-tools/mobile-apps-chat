@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "mubbu": {
+    "audio": "/voices/mubbu.wav",
+    "source": "https://www.youtube.com/watch?v=Q4PqbEVGoAw&t=338",
+    "title": "Mubbu \u00b7 content system for a small personal brand",
+    "interval": "5:38.58\u20135:51.83",
+    "transcript": "So I produce content based off of three objectives. This is very important. Every piece of content you can ever produce online is always going to come back to one of these three main objectives. There's authoritative content, there's technical content, and then there's story content.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-15",
+      "audioSha256": "0fd6d1b158719305369e5d00f86fbef1bf1e40716f1e6603d36b5079b1e51d47"
+    }
+  },
   "connor-burd": {
     "audio": "/voices/connor-burd.wav",
     "source": "https://www.youtube.com/watch?v=zpTXi8WxeM0&t=1702",
