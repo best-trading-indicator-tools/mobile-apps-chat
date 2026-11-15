@@ -1,8 +1,8 @@
 ---
 title: "Why did your App Store conversion rate drop?"
-summary: "Recalculate downloads using last week’s rate for each source. The worked example explains how overall conversion falls from 10.4% to 7.2% while both channels hold steady."
+summary: "App Store conversion rate is total downloads divided by unique-device impressions. It can fall while every traffic source converts as before. The worked example shows the overall rate dropping from 10.4% to 7.2% with both channels steady."
 date: '2026-11-03'
-updated: '2026-11-12'
+updated: '2026-11-15'
 audience: App makers
 topic: Store conversion
 section: acquisition
@@ -14,6 +14,8 @@ mentors: [alex-vech]
 cta: Find the source of your missing downloads
 prompt: "Help me decide whether to test new store screenshots. I’ll paste unique impressions and downloads by source for two periods, plus any changes to my release, campaigns or store page. Walk me through the mix calculation and suggest one next test."
 ---
+
+In App Store Connect, **conversion rate** is total downloads and pre-orders divided by unique-device impressions: devices that saw your app for more than a second on the Today, Games, Apps or Search tabs, including product page views. That overall rate can drop while every traffic source converts exactly as before, because more of your impressions now come from a source that converts less. [Apple’s metric definitions](https://developer.apple.com/help/app-store-connect-analytics/reference/metrics-definitions)
 
 Imagine opening App Store Connect on Monday. Downloads are down by 320. You remember changing screenshot two on Wednesday. Before you spend the afternoon reverting it, answer a cheaper question. What would last week’s visitors have done if each source had converted exactly as it did the week before?
 
@@ -42,7 +44,7 @@ Once the rows reconcile, [review the source mix with Alex Vech’s AI mentor](/c
 
 ## Make the next decision in downloads
 
-Suppose search delivered **360** downloads from those 4,000 impressions instead of 480. That leaves 120 fewer search downloads than the old rate predicts. Now there’s a specific audience to investigate. Look at what search visitors actually see, which terms or markets changed where that information is available, and whether the release changed the promise on the page.
+Suppose search delivered **360** downloads from those 4,000 impressions instead of 480. That leaves 120 fewer search downloads than the old rate predicts. Now there’s a specific audience to investigate. Look at what search visitors actually see, which terms or markets changed where that information is available, and whether the release changed the promise on the page. To tell whether they stop at the search result or on your page, [compare how many impressions open the product page](/blog/app-store-impressions-vs-product-page-views).
 
 If downloads recover but revenue does not, [check when your trials reach their first billing date](/blog/free-trials-no-paid-subscribers). Store conversion and first payment need separate denominators.
 

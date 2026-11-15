@@ -47,7 +47,7 @@ Your email provider’s logs show 20 of the 48 addresses bounced: typos such as 
 
 ## Decide whether to keep the step
 
-In Supabase, turning Confirm Email off lets people sign in without verifying and implicitly marks their email as confirmed in the database. [Supabase’s general auth configuration](https://supabase.com/docs/guides/auth/general-configuration) Keep confirmation if your product sends invitations, receipts or alerts to that address. A provider sign-in such as Google is an additional path. When the provider has already verified the address, it usually needs no confirmation email; test your own configuration to be sure.
+In Supabase, turning Confirm Email off lets people sign in without verifying and implicitly marks their email as confirmed in the database. [Supabase’s general auth configuration](https://supabase.com/docs/guides/auth/general-configuration) Keep confirmation if your product sends invitations, receipts or alerts to that address. A provider sign-in such as Google is an additional path. When the provider has already verified the address, it usually needs no confirmation email; test your own configuration to be sure. Before adding one, [compare completion and first use by sign-in method](/blog/saas-sign-in-with-google-signup).
 
 Once people are in, measure the next step too. A confirmed account is not activation. [Count the people who reach a useful result and come back for another](/blog/api-demo-to-second-real-job).
 
