@@ -3751,6 +3751,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Brett Malinowski: The 19-year-old Making Millions with His Ai Mobile App (joint interview)",
         "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM",
         "type": "youtube"
+      },
+      {
+        "title": "no one teaches this, so I’m leaking my $7.5M app blueprint (6+ hours)",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -4579,6 +4584,554 @@ export const FOUNDERS: Founder[] = [
           "paid ads",
           "usage rights",
           "contract",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-overview",
+        "title": "Alex Slater’s 6-hour app blueprint: scope, headline claims and conflicts of interest",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "app blueprint",
+          "QUITTR",
+          "Rift",
+          "revenue claims",
+          "mentorship",
+          "course",
+          "ai",
+          "mvp",
+          "onboarding",
+          "pricing",
+          "retention",
+          "ugc",
+          "ads",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-idea-validation",
+        "title": "Alex Slater: pick a taboo, high-pain problem and check the money on Sensor Tower",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=1364s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "app idea",
+          "validation",
+          "taboo apps",
+          "Sensor Tower",
+          "competitors",
+          "market research",
+          "niche",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "slater-blueprint-mvp-scope",
+        "title": "Alex Slater: ship a minimal working app in days, then improve with demand",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=1059s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "MVP",
+          "launch",
+          "perfectionism",
+          "AI coding",
+          "Codex",
+          "SwiftUI",
+          "Superwall",
+          "build",
+          "onboarding",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-design-positioning",
+        "title": "Alex Slater: premium design and positioning against a therapy-looking incumbent",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=2252s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "design",
+          "positioning",
+          "branding",
+          "Gen Z",
+          "premium",
+          "app icon",
+          "fonts",
+          "product",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "slater-blueprint-onboarding-sunk-cost",
+        "title": "Alex Slater: QUITTR’s long onboarding, sunk cost and the reported one-in-four payer rate",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=7686s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "onboarding",
+          "quiz",
+          "sunk cost",
+          "paywall",
+          "conversion",
+          "questionnaire",
+          "personalized plan",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "slater-blueprint-onboarding-legitimacy",
+        "title": "Alex Slater: onboarding legitimacy tactics he now questions",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=7809s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "onboarding",
+          "trust",
+          "dark patterns",
+          "survey design",
+          "ethics",
+          "analysis screen",
+          "pricing"
+        ]
+      },
+      {
+        "id": "slater-blueprint-plan-price-anchor",
+        "title": "Alex Slater: anchoring a 90-day plan against monthly and yearly prices",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=8443s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "pricing",
+          "price anchoring",
+          "yearly plan",
+          "monthly plan",
+          "paywall",
+          "personalized plan",
+          "launch",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "slater-blueprint-pricing-tests",
+        "title": "Alex Slater: test plans and prices on ARPU, wait for significance, skip trials when results lag",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=9812s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "pricing",
+          "price testing",
+          "A/B test",
+          "ARPU",
+          "free trial",
+          "hard paywall",
+          "Superwall",
+          "statistical significance",
+          "paywall",
+          "product",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-exit-discount",
+        "title": "Alex Slater: an abandoned-checkout discount paywall reportedly drove most QUITTR revenue",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=10270s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "exit discount",
+          "abandoned checkout",
+          "transaction abandon",
+          "discount paywall",
+          "Superwall",
+          "paywall",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-web-checkout",
+        "title": "Alex Slater: Reset’s web-checkout test nearly doubled ARPU despite lower conversion",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=10396s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "web checkout",
+          "Stripe",
+          "Apple fees",
+          "ARPU",
+          "external payments",
+          "Small Business Program",
+          "pricing"
+        ]
+      },
+      {
+        "id": "slater-blueprint-retention",
+        "title": "Alex Slater: QUITTR’s retention, community lock-in and the success paradox",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=11360s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "retention",
+          "churn",
+          "renewals",
+          "community",
+          "cancellations",
+          "subscription",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "slater-blueprint-reddit-launch",
+        "title": "Alex Slater: early QUITTR sales from r/NoFap and why the comment tactics are off-limits",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=11814s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "Reddit",
+          "community marketing",
+          "early traction",
+          "organic",
+          "self-promotion",
+          "validation"
+        ]
+      },
+      {
+        "id": "slater-blueprint-aso-keywords",
+        "title": "Alex Slater: ASO keywords and why competitor names in the keyword field are risky",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=12186s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "ASO",
+          "App Store keywords",
+          "app store optimization",
+          "organic search",
+          "metadata"
+        ]
+      },
+      {
+        "id": "slater-blueprint-founder-ugc",
+        "title": "Alex Slater: post your own short-form videos by copying proven niche formats",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=12312s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "founder content",
+          "UGC",
+          "TikTok",
+          "short-form video",
+          "organic",
+          "formats",
+          "onboarding",
+          "pricing"
+        ]
+      },
+      {
+        "id": "slater-blueprint-creator-arbitrage",
+        "title": "Alex Slater: why micro-creators were QUITTR’s breakout and how to judge a deal’s return",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=12612s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "influencer",
+          "creator marketing",
+          "micro-influencers",
+          "tap-through marketing",
+          "ROI",
+          "viral",
+          "ai",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-creator-deal-terms",
+        "title": "Alex Slater: creator deals at about $2 CPM, view floors, 20% upfront and view bonuses",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=13072s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "influencer",
+          "creator deal",
+          "CPM",
+          "view guarantee",
+          "upfront payment",
+          "usage rights",
+          "bonuses",
+          "retainer",
+          "creator",
+          "revenue",
+          "ugc"
+        ]
+      },
+      {
+        "id": "slater-blueprint-creator-outreach-integration",
+        "title": "Alex Slater: “Paid promo?” outreach, showing the app in 10–15 seconds and checking audience age",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=13735s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "influencer outreach",
+          "DM",
+          "app placement",
+          "integration",
+          "audience age",
+          "niche expansion",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-ugc-program-ops",
+        "title": "Alex Slater: running Rift’s Sideshift UGC program — recruiting, onboarding calls and Discord",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=14340s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "UGC program",
+          "Sideshift",
+          "creator recruiting",
+          "onboarding call",
+          "Discord",
+          "creator management",
+          "clipping",
+          "ugc",
+          "product",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "slater-blueprint-ugc-pay-economics",
+        "title": "Alex Slater: Rift’s UGC pay ($35 per video, 1K-view minimum, $1 CPM) and what 35M views produced",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=14540s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "UGC program",
+          "creator pay",
+          "CPM",
+          "per-video fee",
+          "view minimum",
+          "signups",
+          "ARPU",
+          "unit economics",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-ugc-scaling",
+        "title": "Alex Slater: scaling UGC with more creators, a Spanish campaign and views-to-signups tracking",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=16217s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "UGC program",
+          "scaling",
+          "localization",
+          "Spanish",
+          "PostHog",
+          "attribution",
+          "cohorts",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-meta-ads",
+        "title": "Alex Slater: Meta ads — optimize for subscription starts, recycle creator winners, keep raising budget",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=16545s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "paid ads",
+          "Meta ads",
+          "ROAS",
+          "creative fatigue",
+          "scaling budget",
+          "subscription event",
+          "creator",
+          "ugc",
+          "ads"
+        ]
+      },
+      {
+        "id": "slater-blueprint-memes",
+        "title": "Alex Slater: paid meme posts — the $100 OnlyFans headline, an Instagram follow-up and a flop",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=16925s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "memes",
+          "meme pages",
+          "viral marketing",
+          "stunts",
+          "X",
+          "Instagram",
+          "news headline",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-ops-finance",
+        "title": "Alex Slater: lightweight finance tracking and cohort revenue checks",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=18415s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "finance",
+          "bookkeeping",
+          "cash flow",
+          "PostHog",
+          "cohorts",
+          "AI agent",
+          "Small Business Program",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "slater-blueprint-hire-after-learning",
+        "title": "Alex Slater: never hire for a role until you have cracked it yourself",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=18830s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "hiring",
+          "first hire",
+          "delegation",
+          "team building",
+          "marketing hire",
+          "recruiting",
+          "ugc"
+        ]
+      },
+      {
+        "id": "slater-blueprint-equity-salary",
+        "title": "Alex Slater: equity with a one-year cliff, then about $5K a month salaries",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=20325s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "compensation",
+          "equity",
+          "vesting cliff",
+          "salary",
+          "cofounder",
+          "team"
+        ]
+      },
+      {
+        "id": "slater-blueprint-family-a-players",
+        "title": "Alex Slater: why he would not start a company with family or friends again",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=20714s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "cofounder",
+          "family business",
+          "friends",
+          "equity split",
+          "A players",
+          "performance",
+          "team"
+        ]
+      },
+      {
+        "id": "slater-blueprint-agencies-team-burn",
+        "title": "Alex Slater: agency incentives and the quiet cost of a small team",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=21345s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "agencies",
+          "ad agency",
+          "incentives",
+          "team costs",
+          "burn rate",
+          "salaries",
+          "profitability",
+          "ai",
+          "hiring"
+        ]
+      },
+      {
+        "id": "slater-blueprint-personal-brand",
+        "title": "Alex Slater: build in public before you are successful",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=22185s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-15",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "personal brand",
+          "build in public",
+          "X",
+          "followers",
+          "recruiting",
+          "audience",
           "revenue"
         ]
       }

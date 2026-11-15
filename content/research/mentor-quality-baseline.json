@@ -2069,7 +2069,8 @@
     {
       "slug": "alex-slater",
       "gaps": [
-        "The original written interview has no visible publication date; present its pricing and channel results as historical."
+        "The original written interview has no visible publication date; present its pricing and channel results as historical.",
+        "The 14 November 2026 blueprint is a self-promotional solo video read from automatic captions; its figures are unaudited and its Rift revenue statements conflict."
       ],
       "decisions": [
         {
@@ -2119,10 +2120,50 @@
           "question": "Did QUITTR give influencers revenue sharing, and what paid-ad usage rights did it get?",
           "guidance": "Separate sales attribution, organic posting and paid-ad usage rights. The interview says affiliate attribution was still being developed and discusses paid usage during the contract.",
           "answerBoundary": "No established revenue-share percentage, perpetual license or influencer-only revenue attribution is supported by this interview."
+        },
+        {
+          "sourceId": "slater-blueprint-idea-validation",
+          "sourceUrl": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=1364s",
+          "sourceTitle": "Alex Slater: pick a taboo, high-pain problem and check the money on Sensor Tower",
+          "question": "How do I check on Sensor Tower whether a niche app idea has money in it before I build?",
+          "guidance": "Search the problem keyword and look for an incumbent that earns but does not dominate attention. Avoid niches where every app earns almost nothing or one heavily advertised leader owns the high-intent users.",
+          "answerBoundary": "Sensor Tower revenue is a third-party estimate and his student results are self-reported; a money check does not prove a new app will win."
+        },
+        {
+          "sourceId": "slater-blueprint-pricing-tests",
+          "sourceUrl": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=9812s",
+          "sourceTitle": "Alex Slater: test plans and prices on ARPU, wait for significance, skip trials when results lag",
+          "question": "Should I add a free trial or test yearly prices on my hard paywall?",
+          "guidance": "Compare variants on proceeds per download, change one variable, split traffic evenly and wait weeks. A trial can raise conversion yet lose revenue when the product's result takes weeks.",
+          "answerBoundary": "His Reset 37% vs 8.7% and roughly 20x proceeds figures, and the RevenueCat percentages he cites, are unaudited; the user's own test decides."
+        },
+        {
+          "sourceId": "slater-blueprint-exit-discount",
+          "sourceUrl": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=10270s",
+          "sourceTitle": "Alex Slater: an abandoned-checkout discount paywall reportedly drove most QUITTR revenue",
+          "question": "Is an abandoned checkout discount paywall worth adding when people close the Apple purchase sheet?",
+          "guidance": "A genuine discount shown after a dismissed purchase can recover high-intent buyers; set it up as a separate placement and measure proceeds.",
+          "answerBoundary": "Do not call a repeatable offer one-time. His 40% conversion and doubled revenue are guesses, and review risk and renewal transparency should be checked."
+        },
+        {
+          "sourceId": "slater-blueprint-ugc-pay-economics",
+          "sourceUrl": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=14540s",
+          "sourceTitle": "Alex Slater: Rift’s UGC pay ($35 per video, 1K-view minimum, $1 CPM) and what 35M views produced",
+          "question": "How should I pay UGC creators in a Sideshift style program: per video, CPM or a cap?",
+          "guidance": "A small per-video fee above a view minimum plus a CPM keeps creators motivated; a one-off bonus for the first million-view video shows what views are worth before setting long-term rates.",
+          "answerBoundary": "Rift's 35M views and about 50K signups do not establish profit; his $2 ARPU example is hypothetical and one cohort returned about $120 from 2.7K signups."
+        },
+        {
+          "sourceId": "slater-blueprint-hire-after-learning",
+          "sourceUrl": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=18830s",
+          "sourceTitle": "Alex Slater: never hire for a role until you have cracked it yourself",
+          "question": "Should I hire someone to run influencers or UGC before I've made it work myself?",
+          "guidance": "Do the work alongside them until it produces results, then hand off gradually; choose the first hire by the current bottleneck.",
+          "answerBoundary": "One founder's anecdote; the duration of his failed QUITTR hire differs between his accounts, and it is not a rule that every hire fails."
         }
       ],
-      "reviewedAt": "2026-11-06",
-      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario. Added the February 10, 2025 Brett Malinowski joint interview: YouTube English transcript inspected at 00:00–01:48, 25:49–36:19 and 40:43–43:57, including the retainer, delivery, attribution and usage-rights discussion. Transcript review, not complete video viewing or independent results verification."
+      "reviewedAt": "2026-11-15",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario. Added the February 10, 2025 Brett Malinowski joint interview: YouTube English transcript inspected at 00:00–01:48, 25:49–36:19 and 40:43–43:57, including the retainer, delivery, attribution and usage-rights discussion. Transcript review, not complete video viewing or independent results verification. November 15 update: read the complete automatic English captions of Alex's November 14, 2026 solo video (FvY8RZHTwTU, 6h22m) and added five scenarios; on-screen charts were not inspected."
     },
     {
       "slug": "connor-mclaren",

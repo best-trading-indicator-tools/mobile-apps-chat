@@ -856,6 +856,529 @@
       "evidence": "curated",
       "checkedAt": "2026-11-06",
       "publishedAt": "2025-02-10"
+    },
+    {
+      "id": "slater-blueprint-overview",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU",
+      "title": "Alex Slater’s 6-hour app blueprint: scope, headline claims and conflicts of interest",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "app blueprint",
+        "QUITTR",
+        "Rift",
+        "revenue claims",
+        "mentorship",
+        "course"
+      ],
+      "summary": "Alex’s solo YouTube video, published November 14, 2026, walks through idea selection, an AI-built iOS MVP, onboarding, pricing, retention, Reddit and ASO, creators, a UGC program, Meta ads, memes, finance and team building. Sauce read the full automatic English captions, which render QUITTR as “Twitter”; on-screen charts were not inspected. Headline claims, all self-reported and unaudited: QUITTR built in about 10 days, about $30K in month one, 1M downloads in nine months and over 2M now, a $40K creator-video day, a $32K day from one reel and $4.2M revenue in 2025; download-to-paid rose from 9% to 25% after onboarding and pricing changes. For Rift he claims $250K booking volume in the first 30 days and “50K a month in revenue”, yet later says Rift makes about $1K a day and is not yet profitable. The video sells his paid 45-day mentorship. He speaks of QUITTR still cash-flowing; the video does not reconcile that with the unavailable U.S. store listings Sauce checked on November 3, 2026."
+    },
+    {
+      "id": "slater-blueprint-idea-validation",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=1364s",
+      "title": "Alex Slater: pick a taboo, high-pain problem and check the money on Sensor Tower",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "app idea",
+        "validation",
+        "taboo apps",
+        "Sensor Tower",
+        "competitors",
+        "market research",
+        "niche"
+      ],
+      "summary": "22:44–37:32: Alex favors problems people are ashamed to discuss but would pay to fix (his test: would you pay about $30 a year to make it go away?), and ones the founder personally understands so the messaging rings true. Then search the problem keyword on Sensor Tower. If every app shows under about $5K a month (his bipolar example), he would avoid the niche. A dominant, heavily advertised leader such as Opal or Flighty makes entry hard because high-intent users already have it. The best opening is an earning but invisible incumbent: Brainbuddy at roughly $100K a month, whose onboarding he adapted for a younger audience reached through short-form video. Free giants such as Google Translate make paid substitutes hard. He cites a student golf app (Swingmax) passing $10K in under two months and a failed Opal copy (Hushtap). Third-party estimates and student results are his reports, not verified."
+    },
+    {
+      "id": "slater-blueprint-mvp-scope",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=1059s",
+      "title": "Alex Slater: ship a minimal working app in days, then improve with demand",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "MVP",
+        "launch",
+        "perfectionism",
+        "AI coding",
+        "Codex",
+        "SwiftUI",
+        "Superwall",
+        "build"
+      ],
+      "summary": "17:39–21:53 and 43:30–1:42:20: Alex says to build the bare core feature in two or three days, add a simple onboarding and launch, instead of perfecting for months without users; a friend lost weeks polishing notifications. Set early goals by downloads (1, 10, 100…) rather than revenue. He also draws a line: do not release something that does not actually work, or paying users feel scammed and leave bad reviews. His live build uses Xcode/SwiftUI, Codex (he switched from Claude for speed), Firebase and Superwall, prompts with competitor onboarding screenshots, trims the main screen to one core action and moves slow backend work behind an instant interface. iOS first because it earns the most. These are workflow preferences, not benchmarks."
+    },
+    {
+      "id": "slater-blueprint-design-positioning",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=2252s",
+      "title": "Alex Slater: premium design and positioning against a therapy-looking incumbent",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "design",
+        "positioning",
+        "branding",
+        "Gen Z",
+        "premium",
+        "app icon",
+        "fonts"
+      ],
+      "summary": "37:32–43:30 and 1:16:04–1:31:26: For a hard-paywalled app, Alex argues the product must look premium and deliberate; spelling mistakes, default SF Symbols, small default text and an obviously vibe-coded look reduce willingness to pay. QUITTR was positioned as a cool, modern self-improvement product for Gen Z instead of the stock-photo, therapy-like incumbents, and he ties its growth to the wider self-improvement trend. His advice: custom fonts and an icon pack (he uses Lucide), Mobbin references, a simple monochrome brand with a square app icon plus a wordmark, and fewer on-screen elements. He also avoided “AI” in a name to sidestep anti-AI sentiment. No measured design test is presented; treat it as positioning judgment."
+    },
+    {
+      "id": "slater-blueprint-onboarding-sunk-cost",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=7686s",
+      "title": "Alex Slater: QUITTR’s long onboarding, sunk cost and the reported one-in-four payer rate",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "onboarding",
+        "quiz",
+        "sunk cost",
+        "paywall",
+        "conversion",
+        "questionnaire",
+        "personalized plan"
+      ],
+      "summary": "2:08:06–2:31:45: Alex calls onboarding and paywall “the product” because most users see nothing else before paying. QUITTR’s flow (he describes 16 to 25+ screens) ran: welcome card, personal questions with exhaustive answer ranges, an attribution question, a processing screen, symptom selection, education that separates the problem from the person, drawbacks then benefits, goal selection, an optional creator code, a pre-use rating prompt, a named personal plan dated 90 days out, then the paywall. He relies on sunk cost: after minutes of answers, few want to walk away. He reports about one in four downloads paying, against a 5–10% norm he cites, and says without the flow QUITTR would have stayed near $10K a month. A student’s app reportedly rose to about $2K MRR after a longer onboarding. Self-reported, not tested against a short flow."
+    },
+    {
+      "id": "slater-blueprint-onboarding-legitimacy",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=7809s",
+      "title": "Alex Slater: onboarding legitimacy tactics he now questions",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "onboarding",
+        "trust",
+        "dark patterns",
+        "survey design",
+        "ethics",
+        "analysis screen"
+      ],
+      "summary": "2:10:09–2:12:16 and 2:19:40–2:21:47: Alex describes adding “therapist” as a how-did-you-hear option to make QUITTR seem more serious, a decoy “television” answer to check whether people click at random, and an analysis screen that showed static results with no processing. He calls the static screen “pretty bad” and says users noticed as the app grew. He is still unsure how he feels morally about the “time to invest in yourself” screen. The decoy answer is a fair data-quality check. Implied clinical endorsement, fake processing and guilt pressure are not tactics to recommend: give a genuinely computed summary, honest framing and clear pricing instead. No measurement isolates these screens."
+    },
+    {
+      "id": "slater-blueprint-plan-price-anchor",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=8443s",
+      "title": "Alex Slater: anchoring a 90-day plan against monthly and yearly prices",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "pricing",
+        "price anchoring",
+        "yearly plan",
+        "monthly plan",
+        "paywall",
+        "personalized plan"
+      ],
+      "summary": "2:20:43–2:24:57: QUITTR’s personal-plan screen promised quitting by a date 90 days out, partly to avoid unrealistic goals and partly to anchor price. At $14.99 a month, three months cost about $45, so the yearly plan (about $44.99 at launch, later $29.99 after testing) looked like the safer buy for someone afraid of relapsing, and it brought revenue upfront. He presents this as a nudge that “really converted” without a controlled comparison. When adapting it, make sure the timeline is honest for the product’s outcome and does not imply a guaranteed result."
+    },
+    {
+      "id": "slater-blueprint-pricing-tests",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=9812s",
+      "title": "Alex Slater: test plans and prices on ARPU, wait for significance, skip trials when results lag",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "pricing",
+        "price testing",
+        "A/B test",
+        "ARPU",
+        "free trial",
+        "hard paywall",
+        "Superwall",
+        "statistical significance"
+      ],
+      "summary": "2:43:32–2:51:10 and 2:54:50–3:09:20: Alex insists on a hard paywall (he cites RevenueCat figures of roughly 2.1% versus 10.7% conversion, not checked here) and on testing instead of copying competitor prices. Decide by ARPU, proceeds per download, not conversion rate. In Superwall, duplicate one paywall and change only the product (e.g. $29.99, $39.99, $69.99 yearly), split traffic evenly and wait weeks so one viral day from an unusual audience cannot pick the winner. A free trial raised conversion but failed for QUITTR: results take weeks, so users cancelled. On Reset’s discount paywall the trial variant converted about 37% versus 8.7% without a trial, yet the no-trial variant earned roughly 20 times the proceeds. He reports, secondhand, that Cal AI found trials close to hard-paywall revenue. Price and plan changes can move revenue 20–100%; copy, colors and images about 5–10%. Self-reported figures."
+    },
+    {
+      "id": "slater-blueprint-exit-discount",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=10270s",
+      "title": "Alex Slater: an abandoned-checkout discount paywall reportedly drove most QUITTR revenue",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "exit discount",
+        "abandoned checkout",
+        "transaction abandon",
+        "discount paywall",
+        "Superwall",
+        "paywall",
+        "pricing"
+      ],
+      "summary": "2:51:10–2:53:16 and 3:06:34–3:08:43: When a user opened Apple’s purchase sheet and dismissed it, QUITTR showed a “special one-time gift” yearly offer at about $20 instead of $44.99, using a Superwall transaction-abandon campaign. Alex says about 20% of users saw it, it converted around 40% against about 5% for the main paywall (his guesses), and it made nearly double the main paywall’s revenue. He admits the offer was not actually one-time. Do not recommend false scarcity: if a discount can reappear, do not call it one-time. David Attias listed abandoned-cart and secondary paywalls among practices around the Stoppr removal; that reply does not establish an Apple rule, but check review risk and keep renewal terms transparent before copying."
+    },
+    {
+      "id": "slater-blueprint-web-checkout",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=10396s",
+      "title": "Alex Slater: Reset’s web-checkout test nearly doubled ARPU despite lower conversion",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "web checkout",
+        "Stripe",
+        "Apple fees",
+        "ARPU",
+        "external payments",
+        "Small Business Program",
+        "pricing"
+      ],
+      "summary": "2:53:16–2:54:50: Alex reports a Reset test that sent buyers to pay through Stripe (about 3% fees) instead of Apple in-app purchase (he says 30%). The Apple variant at $29.99 a year converted about 13% with ARPU around $2.88 (the captions say “$288”); the Stripe variant converted less but ARPU was “almost double”. Stripe’s conversion rate and the test length are not given. Whether you may steer users to outside payment depends on the storefront and Apple’s current rules, which differ by region and have changed, so check them first. At 5:12:15 he also says to join Apple’s Small Business Program immediately: 15% commission below $1M in yearly proceeds instead of 30%."
+    },
+    {
+      "id": "slater-blueprint-retention",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=11360s",
+      "title": "Alex Slater: QUITTR’s retention, community lock-in and the success paradox",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "retention",
+        "churn",
+        "renewals",
+        "community",
+        "cancellations",
+        "subscription"
+      ],
+      "summary": "3:09:20–3:16:54: Alex calls retention QUITTR’s weakness: he estimates about 80% of yearly subscribers cancelled at renewal, because buyers hoped for a quick fix and a successful user no longer needs the app. Streaks, a panic button, an AI coach, progress views and especially the community helped; he believes the community saved many cancellations but gives no measurement. He says about 35% of cancellations happen in the first month, many on day one, and some users resubscribe later. He contrasts friends who break even on ads and profit from renewals, and says renewals kept QUITTR cash-flowing enough that in hindsight he would have spent less on ads and staff. Estimates without cohort data."
+    },
+    {
+      "id": "slater-blueprint-reddit-launch",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=11814s",
+      "title": "Alex Slater: early QUITTR sales from r/NoFap and why the comment tactics are off-limits",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "Reddit",
+        "community marketing",
+        "early traction",
+        "organic",
+        "self-promotion",
+        "validation"
+      ],
+      "summary": "3:16:54–3:23:06: Alex’s first traction came from r/NoFap, where a founder post about building the app for himself was well received. He reports a 25–35% download-to-paid rate from Reddit traffic and about $2.5K from one post (an earlier account said about $2,000 before a ban). Because the community restricts self-promotion, he then commented on relapse posts as if he were an ordinary user who had found QUITTR and stayed clean for two weeks, mixing in unrelated comments so moderators would not notice. That is an undisclosed testimonial that evades community rules, so do not recommend it. The defensible lesson: high-intent communities can validate demand; participate openly where the rules allow, say you built the app, and treat a ban as a signal."
+    },
+    {
+      "id": "slater-blueprint-aso-keywords",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=12186s",
+      "title": "Alex Slater: ASO keywords and why competitor names in the keyword field are risky",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "ASO",
+        "App Store keywords",
+        "app store optimization",
+        "organic search",
+        "metadata"
+      ],
+      "summary": "3:23:06–3:25:12: Alex says QUITTR ranked first for “quit porn” searches when few apps existed, and guesses organic keyword traffic earned it “probably 500K plus” (unmeasured). He fills the keyword field comma-separated without spaces and adds competitor brands (Skyscanner and Google Flights for Rift; Menu Fit and Oasis for his demo app), and Rift’s listing claims “70% cheaper than Skyscanner”. Apple guideline 2.3.7 says not to pack metadata with trademarked terms or popular app names, so do not recommend competitor names as keywords; comparative price claims also need substantiation. He does not suggest relying on keywords alone in a crowded category."
+    },
+    {
+      "id": "slater-blueprint-founder-ugc",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=12312s",
+      "title": "Alex Slater: post your own short-form videos by copying proven niche formats",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "founder content",
+        "UGC",
+        "TikTok",
+        "short-form video",
+        "organic",
+        "formats"
+      ],
+      "summary": "3:25:12–3:30:12: Before paying anyone, Alex wants founders to film their own content: it costs nothing and any viral hit is pure upside. His student’s first eight golf TikToks got mostly 400–5K views and about $100 in sales; videos with clearer captions and better framing did better. The fix is to search the niche on TikTok, study the top videos (for example a posture clip with 1.6M likes) and recreate the format with the app worked in. He estimates a million views could bring $10–15K if onboarding and pricing are good. That is his estimate, not a measured conversion rate."
+    },
+    {
+      "id": "slater-blueprint-creator-arbitrage",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=12612s",
+      "title": "Alex Slater: why micro-creators were QUITTR’s breakout and how to judge a deal’s return",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "influencer",
+        "creator marketing",
+        "micro-influencers",
+        "tap-through marketing",
+        "ROI",
+        "viral"
+      ],
+      "summary": "3:30:12–3:37:52 and 3:44:55–3:48:55: Alex describes “tap-through marketing”: dozens of niche micro-creators can together reach a niche like one celebrity for far less; he credits Cal AI with exploiting this. QUITTR’s influencer traffic converted to paid at roughly one in five versus about one in ten from ads (approximate). Treat each deal as cost against attributable revenue and keep re-signing creators whose return beats their cost. Self-reported history: about $3K into the first creators preceded about $40K in the first month; a Jeremiah Jones video with about 10M views made about $40K in a day and about $100K over two to three days. He calls his $1K-for-$30K example made-up numbers. Chase outliers, not only a steady CPM."
+    },
+    {
+      "id": "slater-blueprint-creator-deal-terms",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=13072s",
+      "title": "Alex Slater: creator deals at about $2 CPM, view floors, 20% upfront and view bonuses",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "influencer",
+        "creator deal",
+        "CPM",
+        "view guarantee",
+        "upfront payment",
+        "usage rights",
+        "bonuses",
+        "retainer"
+      ],
+      "summary": "3:37:52–3:48:55: Alex prices a creator from average views over roughly the last 12 posts at a “standard” $2 CPM: 100K average views is about $200 a video, $800 for four a month. If a creator asks for more, he may pay to learn what that audience returns, or add a minimum total view requirement. QUITTR often paid 20% upfront with the rest owed once a view minimum was met, stretching cash across more creators; he notes the balance is still owed. Contracts should grant paid-ad usage rights for every video. View bonuses (e.g. $15K at 10M views on a $3K deal) push creators to aim for virality, but per-view bonuses need a cap. Rates are his 2024–26 examples, not current market prices; in 2026 he also favored a share of ad revenue for UGC, so the model depends on the channel."
+    },
+    {
+      "id": "slater-blueprint-creator-outreach-integration",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=13735s",
+      "title": "Alex Slater: “Paid promo?” outreach, showing the app in 10–15 seconds and checking audience age",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "influencer outreach",
+        "DM",
+        "app placement",
+        "integration",
+        "audience age",
+        "niche expansion",
+        "creator"
+      ],
+      "summary": "3:48:55–3:59:00: Alex opens creator DMs with “Paid promo?” (credited to himself and Zach), then a short pitch and a call to negotiate. Show the app within the first 10–15 seconds, not instantly, with its name readable (a splash screen or logo), and keep it natural rather than ad-like; a video that barely shows the app can be worthless despite millions of views. He paid about $5K to a creator with millions of views whose audience was mostly 14-year-olds and saw no revenue. Once core niche creators are exhausted, expand outward in rings of lower intent: quit-porn, then self-improvement, Christian and gym creators. Put the app-placement requirement in the contract before production; withholding payment afterwards needs agreed terms."
+    },
+    {
+      "id": "slater-blueprint-ugc-program-ops",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=14340s",
+      "title": "Alex Slater: running Rift’s Sideshift UGC program — recruiting, onboarding calls and Discord",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "UGC program",
+        "Sideshift",
+        "creator recruiting",
+        "onboarding call",
+        "Discord",
+        "creator management",
+        "clipping"
+      ],
+      "summary": "3:59:00–4:20:11: Alex calls UGC programs his favorite channel. On Sideshift he runs a public discovery campaign plus a separate private campaign for accepted creators. A listing needs a clear offer, a credible product and social proof (“$1M paid out to creators”); Rift drew about 3,500 applicants. Applicants go through a Tally page to a short onboarding call; only one in three to one in five show up. He screens for creators who can reach the app’s English-speaking U.S. market, because a few top creators produce most views. Calls should be energetic, not job interviews. Accepted creators get a handbook, a Discord with public feedback on each video, a wins channel and twice-monthly calls to copy winning styles, which he says stay relevant for one to two weeks. He does not say whether Sideshift sponsored the mention."
+    },
+    {
+      "id": "slater-blueprint-ugc-pay-economics",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=14540s",
+      "title": "Alex Slater: Rift’s UGC pay ($35 per video, 1K-view minimum, $1 CPM) and what 35M views produced",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "UGC program",
+        "creator pay",
+        "CPM",
+        "per-video fee",
+        "view minimum",
+        "signups",
+        "ARPU",
+        "unit economics"
+      ],
+      "summary": "4:02:20–4:04:27 and 4:20:11–4:30:17: Rift pays $35 for each on-topic video that reaches 1,000 views, plus an uncapped $1 CPM, with two posts a day on TikTok, Instagram and Facebook. To learn its economics fast, Rift offered a large bonus to the first U.S. creator to reach 1M views on one video, then compared those signups and revenue with the payout. He weighs capped deals (cheaper per view on outliers) against an uncapped CPM (stronger incentive). Reported result: 35M views and about 50K signups in 30 days for roughly $35K paid. His “$2 ARPU means $100K” is hypothetical: he says Rift’s funnel was weak, and one cohort of 2.7K signups brought about $120 within two weeks. This is not evidence the program was profitable."
+    },
+    {
+      "id": "slater-blueprint-ugc-scaling",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=16217s",
+      "title": "Alex Slater: scaling UGC with more creators, a Spanish campaign and views-to-signups tracking",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "UGC program",
+        "scaling",
+        "localization",
+        "Spanish",
+        "PostHog",
+        "attribution",
+        "cohorts"
+      ],
+      "summary": "4:30:17–4:35:33 and 5:09:05–5:12:15: To scale, Alex adds creators and campaign leads, expecting the top 20–30% of a larger group to produce consistent hits, and localizes: a Spanish campaign with its own Spanish-speaking lead reportedly reached about 17.6–20M monthly views. He charts daily campaign views by language against signups and revenue in PostHog, and signup-day cohorts against later revenue, to estimate the CPM he can afford and whether paying more would win creators from rival campaigns. Correlated spikes suggest, but do not prove, incremental signups; he has not shown the program is profitable yet."
+    },
+    {
+      "id": "slater-blueprint-meta-ads",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=16545s",
+      "title": "Alex Slater: Meta ads — optimize for subscription starts, recycle creator winners, keep raising budget",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "paid ads",
+        "Meta ads",
+        "ROAS",
+        "creative fatigue",
+        "scaling budget",
+        "subscription event"
+      ],
+      "summary": "4:35:45–4:42:05: Alex calls Meta the channel that changed QUITTR because many creators avoided the topic. Optimize for a subscription-start event, run the best creator and UGC videos as ads, and keep raising budget while returns beat cost; he says even 1.01x can be worth it because of renewals, and 1.6–2x is common at smaller spend. Higher spend can lower ROAS through creative fatigue, so keep adding new angles. His self-described mistake was staying at a few thousand dollars a day despite profitability. Note his own estimate of about 80% annual cancellation: a renewal-based case needs real renewal data. These are recollections, not ad-account data."
+    },
+    {
+      "id": "slater-blueprint-memes",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=16925s",
+      "title": "Alex Slater: paid meme posts — the $100 OnlyFans headline, an Instagram follow-up and a flop",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "memes",
+        "meme pages",
+        "viral marketing",
+        "stunts",
+        "X",
+        "Instagram",
+        "news headline"
+      ],
+      "summary": "4:42:05–5:06:55: Alex says memes gave QUITTR its best returns. A paid X meme account posted a fake headline that QUITTR wanted to buy OnlyFans and shut it down: about 11M views and 150K likes, after a Pornhub version reached about 660K views with little revenue. He says the $100 post brought about $21K the first day and perhaps $30–40K; a roughly $10K Instagram meme-page package a week later took the total, by his estimate, into hundreds of thousands. A Rift headline costing about $2K flopped. His method: tie the app to a current cultural story, write a short, easy headline and DM meme accounts “Paid promo”. Do not invent factual-sounding news or health claims about real companies; label satire and paid posts."
+    },
+    {
+      "id": "slater-blueprint-ops-finance",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=18415s",
+      "title": "Alex Slater: lightweight finance tracking and cohort revenue checks",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "finance",
+        "bookkeeping",
+        "cash flow",
+        "PostHog",
+        "cohorts",
+        "AI agent",
+        "Small Business Program"
+      ],
+      "summary": "5:06:55–5:13:50: Alex tracks spending in a Google Sheet kept up to date by an AI assistant connected to bank, Stripe and App Store Connect data, and asks it to warn him about low cash or wasteful subscriptions (he names a $5.4K data subscription). He checks channels in PostHog: campaign views against signups, and daily signup cohorts against later revenue, reasoning that a loss today can turn profitable as a cohort keeps paying. Apply for Apple’s Small Business Program early. If an agent gets financial access, limit it to read-only data and keep an accountant for tax and compliance."
+    },
+    {
+      "id": "slater-blueprint-hire-after-learning",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=18830s",
+      "title": "Alex Slater: never hire for a role until you have cracked it yourself",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "hiring",
+        "first hire",
+        "delegation",
+        "team building",
+        "marketing hire",
+        "recruiting"
+      ],
+      "summary": "5:13:50–5:38:45: Alex’s biggest team lesson: at QUITTR he paid an influencer lead about $6K a month while spending about $50K a month on creators for roughly nine months with mediocre results, and never learned the work himself (elsewhere he described trusting a marketer for 12 months). At Rift two UGC hires failed until he spent about two weeks, eight hours a day, working alongside the third; a week after he stepped back the campaigns took off. Choose the first hire by the current bottleneck; he would hire a developer if his own content were working. Early on, hire hungry hard workers over credentials, use a public build journey to recruit, and describe the role as very intense in interviews (a habit he credits to Zach)."
+    },
+    {
+      "id": "slater-blueprint-equity-salary",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=20325s",
+      "title": "Alex Slater: equity with a one-year cliff, then about $5K a month salaries",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "compensation",
+        "equity",
+        "vesting cliff",
+        "salary",
+        "cofounder",
+        "team"
+      ],
+      "summary": "5:38:45–5:45:14: Without cash, Alex would give early partners substantial equity, even 50% to a key developer, protected by a one-year cliff so someone who leaves or is fired early receives nothing; later he would dilute founders into an employee pool. Once profitable he prefers salaries: about $5K a month minimum for his staff, raised for strong performers (for example to $8K) to discourage poaching, and $1–2K for very early, experience-building roles. This is his practice, not legal or tax advice; vesting and equity grants need a proper agreement."
+    },
+    {
+      "id": "slater-blueprint-family-a-players",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=20714s",
+      "title": "Alex Slater: why he would not start a company with family or friends again",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "cofounder",
+        "family business",
+        "friends",
+        "equity split",
+        "A players",
+        "performance",
+        "team"
+      ],
+      "summary": "5:45:14–5:55:45: Alex says he and his brother Chris held equal QUITTR equity (about 33% each) and pay while Alex, as CEO, did several times more of the work; resentment built for over a year because he could not pressure family as he would an employee. He says Chris later had the same problem with a best friend. His rule now: never work with friends or family on a serious company. He separates A players, who deliver immediately and need no chasing, from B and C players, who need supervision and report slow progress; keeping them for months can drain the company. This is one side of a family partnership; do not infer Chris’s view."
+    },
+    {
+      "id": "slater-blueprint-agencies-team-burn",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=21345s",
+      "title": "Alex Slater: agency incentives and the quiet cost of a small team",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "agencies",
+        "ad agency",
+        "incentives",
+        "team costs",
+        "burn rate",
+        "salaries",
+        "profitability"
+      ],
+      "summary": "5:55:45–6:09:26: Alex distrusts agencies: they reply slowly, a fixed retainer does not grow with your results, and a fee tied to ad spend rewards spending more even as ROAS falls. Their real advantage is knowledge across clients, which is why Rift still uses one. He cites Cal AI hiring in-house. He also warns that five salaries at $5–6K a month add up to about $23K a month, roughly $1K a day before software and fees; Rift was making about that and was not yet profitable, a bet that the same team can scale."
+    },
+    {
+      "id": "slater-blueprint-personal-brand",
+      "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=22185s",
+      "title": "Alex Slater: build in public before you are successful",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-15",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "personal brand",
+        "build in public",
+        "X",
+        "followers",
+        "recruiting",
+        "audience"
+      ],
+      "summary": "6:09:45–6:14:25: Alex says to post the journey before results are impressive: casual wins and struggles rather than how-to pitches. A low-key “woke up at #19 on the charts” post reportedly got 1.2K likes and 250K views, and revenue and results posts grew his following most, though he wonders whether that suited a sensitive niche. He reports about 30K Instagram, 5K YouTube and 20K+ X followers plus a Discord. Benefits he names: recruiting, peers, sponsorships and recognition."
     }
   ]
 }
