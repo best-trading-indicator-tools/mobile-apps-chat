@@ -5,7 +5,7 @@ import { z } from 'zod';
 import { blobStore, assertPrices, ledger, spent, CAP, digest, BudgetExhausted } from './research/budget.mjs';
 import { canonical, fetchPage, type Page } from './research/sources.mjs';
 import { discoverySchema, extractionSchema, verificationSchema, REASON_LIMIT, LIMITS, realPeople, checkedDocument, quotedSourceWords, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
-import { createResearchClient } from './research/provider.mjs';
+import { createResearchClient, ResearchReplyRejected } from './research/provider.mjs';
 import { cycleAt, readGrokWeek, earlierGrokWeeks, pendingGrokUrls } from './research/grok-news.mjs';
 import { createTranscriber, assertTranscriptionPrice } from './research/transcription.mjs';
 import { readVideo, MediaUnavailable, mediaPlatform } from './research/media.mjs';
@@ -198,8 +198,10 @@ Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best e
           // An answered Grok query can legitimately return no news. Retain deeper
           // discovery for thin profiles and the public-web fallback for missing asks.
           const search = !inboxOnly && !result && (!grokAnswer || (priority.has(person.slug) && !newGrokUrls.length));
-          const found = search ? await call(`${person.slug}:discover`, researchPrompt, discoverySchema, true)
-            : { data: { urls: [], gaps: [] }, sources: [] };
+          let found: { data: { urls: string[]; gaps: string[] }; sources: string[] } = { data: { urls: [], gaps: [] }, sources: [] };
+          // One unusable reply holds that step for review; it never stops the whole roster.
+          if (search) try { found = await call(`${person.slug}:discover`, researchPrompt, discoverySchema, true); }
+          catch (e) { if (!(e instanceof ResearchReplyRejected)) throw e; found.data.gaps.push(`Discovery reply unusable: ${e.message}`.slice(0, REASON_LIMIT)); }
           const provenance = new Set(found.sources.map(safeUrl).filter(Boolean));
           const proposed = found.data.urls.slice(0, LIMITS.urls);
           const discovered = proposed.map(safeUrl).filter((u): u is string => !!u && provenance.has(u));
@@ -228,7 +230,12 @@ Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best e
             if (priorNote && history[person.slug]?.sources.some(c => c.url === url && c.hash === page.hash)) {
               result.checks.push({ url, hash: page.hash, outcome: 'already-in-library', ...(mediaGap ? { mediaGap } : {}) }); continue;
             }
-            const inspected = await inspectSource(person, meta, page, today, call, priorNote);
+            let inspected: Awaited<ReturnType<typeof inspectSource>>;
+            try { inspected = await inspectSource(person, meta, page, today, call, priorNote); }
+            catch (e) {
+              if (!(e instanceof ResearchReplyRejected)) throw e;
+              result.checks.push({ url, hash: page.hash, outcome: 'needs-review', reason: `Research reply unusable: ${e.message}`.slice(0, REASON_LIMIT), ...(mediaGap ? { mediaGap } : {}) }); continue;
+            }
             const { extraction: e, verification: v, document: doc } = inspected;
             const revenue = mode === 'revenue' ? inspected.revenue : null;
             if (!doc || (page.media && (!e.decision || !v.decisionSupported)) || (priorNote && !page.media && (!doc.publishedAt || doc.publishedAt <= priorNote.checkedAt)) || (mode === 'revenue' && !revenue)) {

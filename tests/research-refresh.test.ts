@@ -9,7 +9,7 @@ import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap
 import { verificationSchema, extractionSchema, discoverySchema, LIMITS, SCOPE_LIMIT, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
 import { writeState } from '../scripts/research/state.mjs';
-import { createResearchClient, parseJson } from '../scripts/research/provider.mjs';
+import { createResearchClient, parseJson, ResearchReplyRejected } from '../scripts/research/provider.mjs';
 import { z } from 'zod';
 
 function memoryStore(): Store {
@@ -230,6 +230,25 @@ test('results bought under the previous request revision are reused instead of b
   assert.equal(asked.length, 2);
   assert.notEqual(asked[0], asked[1]);
   assert.equal(spent((await ledger(inner)).value), 400);
+});
+test('a verifier answering null or prose for a check that does not apply holds the gate instead of voiding the reply', () => {
+  const base = { faithful: true, correctPerson: 'true', originalSource: true, publicationDateSupported: true, revenueSupported: false, decisionSupported: 'yes', reason: 'ok' };
+  const v = verificationSchema.parse({ ...base, comparableToPrior: null });
+  assert.equal(v.comparableToPrior, false);
+  assert.equal(v.correctPerson, true);
+  assert.equal(v.decisionSupported, false);
+  assert.equal(verificationSchema.parse({ ...base }).comparableToPrior, false);
+  // The format sent to DeepSeek still asks for booleans.
+  const json = z.toJSONSchema(verificationSchema) as { properties: Record<string, { type?: string }> };
+  assert.equal(json.properties.comparableToPrior.type, 'boolean');
+});
+test('an unusable reply is a ResearchReplyRejected the refresh can hold for review; provider failures are not', async () => {
+  const schema = z.object({ ok: z.boolean() }).strict();
+  const reply = (output_text: string) => ({ create: async () => ({ id: 'r', status: 'completed', output_text, usage: { input_tokens: 10, output_tokens: 10 } }) }) as never;
+  await assert.rejects(createResearchClient(memoryStore(), 'c', 'knowledge', { responses: reply('{"ok":"no"}') })('extract', 'text', schema), ResearchReplyRejected);
+  await assert.rejects(createResearchClient(memoryStore(), 'c', 'knowledge', { responses: reply('nope') })('extract', 'text', schema), ResearchReplyRejected);
+  await assert.rejects(createResearchClient(memoryStore(), 'c', 'knowledge', { responses: fakeResponses([new Error('boom')]) })('extract', 'text', schema),
+    (e: unknown) => !(e instanceof ResearchReplyRejected) && /reservation retained/.test(String(e)));
 });
 test('a long verifier explanation does not void the verification', () => {
   const v = verificationSchema.parse({ faithful: true, correctPerson: true, originalSource: true, publicationDateSupported: true, revenueSupported: false, comparableToPrior: false, decisionSupported: true, reason: 'x'.repeat(950) });

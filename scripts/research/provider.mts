@@ -82,6 +82,9 @@ export function schemaInstruction(schema: Record<string, unknown>) {
   delete shape.$schema;
   return `Return only one JSON object, with no code fence or other text. It must match this JSON Schema exactly: use these property names, include every required property (null where the schema allows it and evidence is missing), add no other properties, and respect every maxLength and maxItems.\n${JSON.stringify(shape)}`;
 }
+// A completed, settled reply that could not be used. The cost is recorded, so the caller
+// may hold that one source for review and continue; nothing is bought again automatically.
+export class ResearchReplyRejected extends Error {}
 // Counts only, never content: response text may echo request data. The first
 // character tells a fence or prose apart from JSON without revealing anything.
 function shape(r: { status?: string; incomplete_details?: { reason?: string } | null; usage?: { output_tokens?: number; output_tokens_details?: { reasoning_tokens?: number } } | null; output_text?: string }) {
@@ -101,7 +104,7 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     // so thinking left too little room and answers came back truncated or invalid.
     // Revision 6: fenced JSON is accepted, so answers rejected for that may be bought once more.
     // Revision 7: the schema is spelled out in the prompt (see schemaInstruction).
-    // Revision 8: prose around the JSON and raw line breaks in strings are accepted, so answers
+    // Revision 8 (also: verification flags other than true read as false): prose around the JSON and raw line breaks in strings are accepted, so answers
     // rejected for that may be bought once more. Results saved under revision 7 are still reused.
     const key = (revision: number) => digest({ revision, provider: 'deepseek', instructions: researchInstructions, cycle, kind, step, input, format, model: MODEL, effort: EFFORT, web, images: images.map(digest) });
     const id = key(8), month = monthAt();
@@ -144,7 +147,7 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
       const plan = await pass(`${input}\n\nFirst plan the web research. Return JSON with up to ${MAX_SEARCHES} web search queries (1-128 characters each; operators such as site: and after:YYYY-MM-DD are allowed). Do not answer yet.`, json('queries', queryPlan));
       let queries: string[] = [];
       try { const planned = parseJson(plan.output_text); if (plan.status === 'completed' && planned.ok) queries = z.object({ queries: z.array(z.string().trim().min(1).max(128)) }).parse(planned.value).queries; } catch { queries = []; }
-      if (!queries.length) { const cost = await receipt(); await settle(store, id, cost, month); throw new Error(`Research query plan failed validation in ${step} (${shape(plan)}); no automatic paid retry`); }
+      if (!queries.length) { const cost = await receipt(); await settle(store, id, cost, month); throw new ResearchReplyRejected(`Research query plan failed validation in ${step} (${shape(plan)}); no automatic paid retry`); }
       const hits: SearchHit[] = [];
       for (const query of [...new Set(queries)].slice(0, MAX_SEARCHES)) {
         searches++; // charged conservatively even if the request fails
@@ -158,14 +161,14 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     const cost = await receipt();
     // Complete usage may be settled even when content is refused/malformed.
     // Such requests remain non-repeatable in this cycle without manual review.
-    if (response.status !== 'completed') { await settle(store, id, cost, month); throw new Error(`Research response incomplete in ${step} (${shape(response)}); no automatic paid retry`); }
+    if (response.status !== 'completed') { await settle(store, id, cost, month); throw new ResearchReplyRejected(`Research response incomplete in ${step} (${shape(response)}); no automatic paid retry`); }
     const parsed = parseJson(response.output_text);
-    if (!parsed.ok) { await settle(store, id, cost, month); throw new Error(`Research JSON failed validation in ${step}: not JSON (${parsed.reason}; ${shape(response)}); no automatic paid retry`); }
+    if (!parsed.ok) { await settle(store, id, cost, month); throw new ResearchReplyRejected(`Research JSON failed validation in ${step}: not JSON (${parsed.reason}; ${shape(response)}); no automatic paid retry`); }
     const checked = schema.safeParse(parsed.value);
     if (!checked.success) {
       await settle(store, id, cost, month);
       const paths = [...new Set(checked.error.issues.map(i => `${i.path.join('.') || '(root)'} (${i.code})`))].slice(0, 8).join(', ');
-      throw new Error(`Research JSON failed validation in ${step}: schema mismatch at ${paths} (${shape(response)}); no automatic paid retry`);
+      throw new ResearchReplyRejected(`Research JSON failed validation in ${step}: schema mismatch at ${paths} (${shape(response)}); no automatic paid retry`);
     }
     const result = { data: checked.data as z.infer<T>, sources: [...new Set(sources)] };
     // Persist the result BEFORE releasing the reservation. A crash can then
