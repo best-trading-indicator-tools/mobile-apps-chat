@@ -47,7 +47,7 @@ export function sameOrigin(request: Request) {
 }
 export function safeNext(value: unknown) {
   return typeof value === "string" &&
-    /^\/(workspace|oauth\/consent)(?:[?#]|$)/.test(value) &&
+    /^\/(workspace|oauth\/consent|growth-iq(?:\/[a-z]+)?)(?:[?#]|$)/.test(value) &&
     !/[\\\r\n]/.test(value)
     ? value
     : "/workspace";

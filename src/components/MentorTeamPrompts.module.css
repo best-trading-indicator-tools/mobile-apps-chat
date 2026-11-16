@@ -37,6 +37,11 @@
 .people p { margin-top: 4px; font-size: 14px; line-height: 1.5; color: #a6abb3; }
 .outcome { display: flex; gap: 14px; margin-top: 22px; font-size: 14px; line-height: 1.7; color: #c1c6cd; animation: takeSeat .45s .18s cubic-bezier(.22,1,.36,1) both; }
 .outcome > span { padding-top: 4px; color: #ff8854; }
+.deeper { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 18px; animation: takeSeat .45s .26s cubic-bezier(.22,1,.36,1) both; }
+.deeper > span { margin-right: 4px; color: #8d939c; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.deeper a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 1px solid #363a40; border-radius: 8px; background: #17191c; color: #d0d5dc; font-size: 14px; transition: border-color .18s, color .18s, background-color .18s; }
+.deeper a:hover { border-color: #5a6068; background: #1f2226; color: #f1f3f5; }
+.deeper a:focus-visible { outline: 2px solid #ff8854; outline-offset: 2px; }
 .prompt { margin-top: 16px; }
 .prompt summary { display: flex; align-items: center; justify-content: space-between; min-height: 44px; cursor: pointer; color: #a6abb3; font-size: 13px; list-style: none; transition: color .18s; }
 .prompt summary::-webkit-details-marker { display: none; }
@@ -90,7 +95,8 @@
   .footnote a { display: block; margin: 8px 0 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .people li, .outcome { animation: none; }
+  .people li, .outcome, .deeper { animation: none; }
+  .deeper a { transition: none; }
   .choice, .choice::before, .choiceArrow, .start, .start svg, .prompt summary, .prompt summary svg { transition: none; }
   .start:hover svg { transform: none; }
 }

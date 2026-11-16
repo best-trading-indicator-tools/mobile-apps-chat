@@ -58,6 +58,7 @@ export default function BenchmarksHub() {
         <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">Subscription app numbers, <span className="font-serif font-normal italic sauce-text">with the source</span> on every one.</h1>
         <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">Paywall conversion, trials, prices, plan mix, LTV and Meta ads costs, by category and region. Each figure is read from a dated public report and links back to it.</p>
         <p className="mt-4 text-sm leading-6 text-muted">Medians across apps, not targets. Use them to spot where your funnel is unusual, then test.</p>
+        <Link href="/benchmarks/check" className="mt-6 inline-flex min-h-11 items-center rounded-full bg-sauce px-5 text-sm font-semibold text-bg hover:bg-[#ff824d]">Check your own number ↗</Link>
       </header>
       <BenchmarkFunnel regions={funnel()} source={{ label: REPORTS.adapty.short, href: REPORTS.adapty.url }} />
     </div>

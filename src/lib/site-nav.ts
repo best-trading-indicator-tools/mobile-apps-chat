@@ -18,6 +18,8 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: '/questions', label: 'Questions', note: 'Short sourced answers to maker questions' },
       { href: '/templates', label: 'Templates', note: 'Paywall, onboarding, ads and UGC briefs' },
       { href: '/paywalls', label: 'Paywall examples', note: 'Real paywalls from top-earning apps' },
+      { href: '/trends', label: 'Trends', note: 'What app builders are watching this week' },
+      { href: '/growth-iq', label: 'Growth IQ', note: 'Test yourself against real benchmarks' },
       { href: '/playbooks', label: 'Playbooks', note: 'Paywalls, UGC, paid ads, SEO and more' },
       { href: '/blog', label: 'Field notes', note: 'Worked answers to maker decisions' },
       { href: '/glossary', label: 'Glossary', note: 'MRR, LTV, CAC, churn, explained' },
@@ -27,6 +29,7 @@ export const NAV_GROUPS: NavGroup[] = [
   {
     id: 'data', label: 'Trust & data', links: [
       { href: '/benchmarks', label: 'Benchmarks', note: 'Conversion, prices, LTV and Meta ads' },
+      { href: '/benchmarks/check', label: 'Benchmark checker', note: 'Is your conversion rate good?' },
       { href: '/revenue-index', label: 'Revenue Index', note: 'What founders publicly report' },
       { href: '/apps', label: 'Apps behind the mentors', note: 'How Cal AI, Quittr, Locket grew' },
       { href: '/security', label: 'Security & privacy', note: 'Free to use, your key stays yours' },

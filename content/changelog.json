@@ -1,4 +1,6 @@
 [
+  { "date": "2026-11-16", "kind": "Pages", "title": "Growth IQ, a benchmark checker and weekly trends", "body": "Test yourself on paywalls, trials and paid acquisition and post your score, check where your own conversion rate or Meta costs sit, and see what app builders read about this week.", "href": "/growth-iq" },
+  { "date": "2026-11-16", "kind": "Pages", "title": "Sauce vs Grok, Claude and Gemini", "body": "Three new comparisons, plus an Antigravity CLI setup page for Gemini users on free and Google AI plans.", "href": "/vs" },
   { "date": "2026-11-16", "kind": "Pages", "title": "Benchmarks, questions, templates and MCP install guides", "body": "Subscription app benchmarks by category, 260+ sourced questions with short answers, niche-aware templates for paywalls, onboarding and ads, and one-click MCP install pages.", "href": "/benchmarks" },
   { "date": "2026-11-16", "kind": "Trust", "title": "Security & privacy page", "body": "What happens to your API key, what Sauce stores and doesn’t, and what we can’t promise.", "href": "/security" },
   { "date": "2026-11-16", "kind": "Pages", "title": "Playbooks, glossary, app pages and comparisons", "body": "Ten sourced playbooks, a growth glossary, pages for the apps behind the mentors and honest comparisons with other tools.", "href": "/playbooks" },

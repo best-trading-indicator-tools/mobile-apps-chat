@@ -15,6 +15,7 @@ import { TEMPLATES } from '@/lib/seo/templates';
 import { DEBATES } from '@/lib/seo/debates';
 import { MCP_CLIENTS } from '@/lib/seo/mcp-clients';
 import { GALLERY_NICHES } from '@/lib/seo/paywall-library';
+import { TRACK_IDS } from '@/lib/growth-iq/tracks';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const origin = 'https://gimmethesauce.com';
@@ -39,5 +40,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...DEBATES.map(d => ({ url: `${origin}/debates/${d.slug}` })),
     ...MCP_CLIENTS.map(c => ({ url: `${origin}/connect/${c.id}` })),
     ...GALLERY_NICHES.map(n => ({ url: `${origin}/paywalls/${n.id}`, lastModified: '2026-11-16' })),
+    ...TRACK_IDS.map(t => ({ url: `${origin}/growth-iq/${t}`, lastModified: '2026-11-16' })),
   ];
 }

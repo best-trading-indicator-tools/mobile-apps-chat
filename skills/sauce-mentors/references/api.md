@@ -436,6 +436,34 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `get_benchmark_quartiles`
+
+Return the 25th percentile, median, 75th and (when published) 90th percentile for paywall view → paid, view → trial start, trial → paid, or Meta ads costs and ROAS, by App Store category and region, from dated Adapty reports. Compare the user’s number in the host; do not send it to Sauce. Omit metric to list metrics, segments and regions.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "metric": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "segment": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "region": {
+      "type": "string",
+      "maxLength": 20
+    }
+  },
+  "additionalProperties": false
+}
+```
+
 ### `get_apple_section`
 
 Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.

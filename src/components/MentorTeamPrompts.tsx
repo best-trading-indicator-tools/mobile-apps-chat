@@ -49,6 +49,10 @@ export function MentorTeamPrompts({ teams }: { teams: Team[] }) {
             </li>)}
           </ul>
           <div className={styles.outcome}><span><TeamArrow /></span><p>{team.outcome}</p></div>
+          {team.deeper.length > 0 && <nav aria-label={`Go deeper: ${team.label}`} className={styles.deeper}>
+            <span>Go deeper</span>
+            {team.deeper.map(link => <Link key={link.href} href={link.href} prefetch={false}>{link.label}</Link>)}
+          </nav>}
           <details className={styles.prompt}>
             <summary>Read the chat prompt <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round"><path d="M3 7h8M7 3v8" /></svg></span></summary>
             <p>{team.draft}</p>

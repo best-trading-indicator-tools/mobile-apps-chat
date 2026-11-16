@@ -36,7 +36,7 @@ for (const mode of ['legacy', 'auto'] as const) {
     try {
       await client.connect(new StreamableHTTPClientTransport(new URL(url), { fetch: mcpFetch }));
       const tools = await client.listTools();
-      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['connect_workspace', 'get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'get_sponsored_footer', 'list_personas', 'list_prompt_examples', 'search_marketing_knowledge', 'search_marketing_posts', 'search_product_cases', 'search_sources', 'search_visual_knowledge']);
+      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['connect_workspace', 'get_apple_section', 'get_benchmark_quartiles', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'get_sponsored_footer', 'list_personas', 'list_prompt_examples', 'search_marketing_knowledge', 'search_marketing_posts', 'search_product_cases', 'search_sources', 'search_visual_knowledge']);
       assert.ok(tools.tools.every(t => t.annotations?.readOnlyHint && !t.annotations?.destructiveHint));
       const archive = await client.callTool({ name: 'search_marketing_posts', arguments: { query: 'byebossofficial', limit: 1 } });
       assert.ok(!archive.isError);
@@ -271,4 +271,16 @@ test('downloaded skill is complete and matches its maintained source files', asy
   for (const [path, bytes] of Object.entries(archive)) assert.equal(strFromU8(bytes), await readFile(`skills/${path}`, 'utf8'));
   const markdown = await skillGet(new Request('http://localhost/api/integrations/skill?format=markdown'));
   assert.equal(await markdown.text(), strFromU8(archive['sauce-mentors/SKILL.md']));
+});
+
+test('benchmark quartiles tool lists metrics and returns one segment without taking the user’s number', async () => {
+  const { INTEGRATION_TOOLS } = await import('../src/lib/integrations/tools');
+  const tool = INTEGRATION_TOOLS.get_benchmark_quartiles;
+  const menu = await tool.run({}) as { metrics: { id: string }[] };
+  assert.ok(menu.metrics.some(m => m.id === 'view-to-paid'));
+  const one = await tool.run({ metric: 'trial-to-paid', segment: 'Education', region: 'US' }) as { segment: string; region: string; quartiles: { median: number } };
+  assert.equal(one.segment, 'Education');
+  assert.equal(one.region, 'US');
+  assert.ok(one.quartiles.median > 0);
+  assert.throws(() => tool.run({ value: 3 }));
 });

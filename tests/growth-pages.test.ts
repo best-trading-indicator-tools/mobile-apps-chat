@@ -123,3 +123,56 @@ test('every question page has its own title', async () => {
   assert.deepEqual(dupes, []);
   assert.ok(titles.every(t => t.length <= 70));
 });
+
+test('benchmark checker quartiles are ordered and positions read the right way round', async () => {
+  const { checkerMetrics, positionOf } = await import('../src/lib/seo/benchmark-checker');
+  const metrics = checkerMetrics();
+  assert.ok(metrics.length >= 10);
+  for (const m of metrics) for (const regions of Object.values(m.segments)) for (const q of Object.values(regions)) {
+    assert.ok(q.p25 <= q.median && q.median <= q.p75, `${m.id} quartiles out of order`);
+    if (q.p90 !== undefined) assert.ok(q.p75 <= q.p90, `${m.id} p90 below p75`);
+  }
+  const q = { p25: 1, median: 2, p75: 3, p90: 4 };
+  assert.equal(positionOf({ better: 'higher', unit: '%' }, q, 5).band, 'top10');
+  assert.equal(positionOf({ better: 'higher', unit: '%' }, q, 0.5).band, 'bottom');
+  assert.equal(positionOf({ better: 'lower', unit: '$' }, { p25: 1, median: 2, p75: 3 }, 0.5).band, 'top');
+  assert.equal(positionOf({ better: 'lower', unit: '$' }, { p25: 1, median: 2, p75: 3 }, 2.5).band, 'below');
+});
+
+test('trends count a real week and link themes to existing playbooks', async () => {
+  const { trends } = await import('../src/lib/seo/trends');
+  const { getPlaybook } = await import('../src/lib/seo/playbooks');
+  const t = trends();
+  assert.ok(t.from < t.to && t.notesThisWeek > 0 && t.top.length > 0 && t.issues.length > 0);
+  for (const x of t.top) if (x.playbook) assert.ok(getPlaybook(x.playbook), x.playbook);
+});
+
+test('Growth IQ questions are answerable, distinct and graded on the server', async () => {
+  const { trackQuestions, publicQuestions, grade } = await import('../src/lib/growth-iq/questions');
+  const { TRACK_IDS, handleProblem } = await import('../src/lib/growth-iq/tracks');
+  for (const track of TRACK_IDS) {
+    const qs = trackQuestions(track);
+    assert.equal(qs.length, 10);
+    assert.equal(new Set(qs.map(q => q.id)).size, 10);
+    for (const q of qs) {
+      assert.ok(q.options.length >= 3 && q.options.length <= 4, q.id);
+      assert.equal(new Set(q.options).size, q.options.length, q.id);
+      assert.ok(q.answer >= 0 && q.answer < q.options.length, q.id);
+      assert.ok(!q.options.some(o => /undefined|NaN/.test(o)), q.id);
+    }
+    assert.ok(publicQuestions(track).every(q => !('answer' in q)));
+    const perfect = grade(track, qs.map(q => q.answer));
+    assert.equal(perfect.score, 10);
+    assert.ok(perfect.passed);
+  }
+  assert.equal(handleProblem('maker_42'), null);
+  assert.ok(handleProblem('sauce_admin'));
+  assert.ok(handleProblem('Bad Handle'));
+});
+
+test('sign-in can return to Growth IQ but nowhere unexpected', async () => {
+  const { safeNext } = await import('../src/lib/workspace/server');
+  assert.equal(safeNext('/growth-iq/paywalls'), '/growth-iq/paywalls');
+  assert.equal(safeNext('/growth-iqevil'), '/workspace');
+  assert.equal(safeNext('/growth-iq/../advertise'), '/workspace');
+});
