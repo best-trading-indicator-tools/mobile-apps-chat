@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import changelog from '../content/changelog.json';
 import { getFounder } from '../src/lib/founders';
-import { NICHES, TEMPLATES, templateSources, templateVariants } from '../src/lib/seo/templates';
+import { NICHES, TEMPLATES, modelsFor, templateSources, templateVariants } from '../src/lib/seo/templates';
+import { practicesFor, templatePractices } from '../src/lib/seo/practices';
 import { DEBATES } from '../src/lib/seo/debates';
 import { MCP_CLIENTS, MCP_URL } from '../src/lib/seo/mcp-clients';
 import { NAV_GROUPS, FOOTER_EXTRA } from '../src/lib/site-nav';
@@ -10,13 +11,16 @@ import { NAV_GROUPS, FOOTER_EXTRA } from '../src/lib/site-nav';
 test('templates fill every niche without leaking undefined values', () => {
   for (const t of TEMPLATES) {
     const variants = templateVariants(t);
-    assert.equal(variants.length, NICHES.length);
+    assert.equal(variants.length, t.byModel ? NICHES.reduce((n, x) => n + modelsFor(x).length, 0) : NICHES.length);
     for (const v of variants) for (const b of v.blocks) assert.ok(!/undefined|NaN/.test(b.body), `${t.slug}/${v.id}/${b.title}`);
     assert.ok(templateSources(t).length > 0, t.slug + ' has no sourced decisions');
   }
-  const fitness = templateVariants(TEMPLATES[0]).find(v => v.id === 'health-fitness')!;
+  const fitness = templateVariants(TEMPLATES[0]).find(v => v.id === 'health-fitness|trial')!;
   assert.ok(fitness.blocks.some(b => b.body.includes('28.1%')), 'category trial-to-paid appears in the paywall template');
-  const saas = templateVariants(TEMPLATES[0]).find(v => v.id === 'saas')!;
+  const saas = templateVariants(TEMPLATES[0]).find(v => v.id === 'saas|saas')!;
+  const freemium = templateVariants(TEMPLATES[0]).find(v => v.id === 'utilities|freemium')!;
+  assert.ok(freemium.blocks.some(b => b.body.includes('Keep using the free plan')));
+  assert.ok(!freemium.blocks.some(b => /Start my free trial/.test(b.body)), 'freemium paywall has no trial button');
   assert.ok(!saas.blocks.some(b => /Restore purchases|in Settings/.test(b.body)), 'SaaS paywall avoids App Store wording');
 });
 
@@ -46,4 +50,22 @@ test('changelog links resolve to existing mentors', () => {
 test('new hubs are in the navigation', () => {
   const hrefs = [...NAV_GROUPS, ...FOOTER_EXTRA].flatMap(g => g.links.map(l => l.href));
   for (const path of ['/benchmarks', '/questions', '/templates', '/debates', '/about', '/changelog', '/connect/tools']) assert.ok(hrefs.includes(path), path);
+});
+
+test('best practices resolve to reviewed, sourced records for every template', () => {
+  for (const t of TEMPLATES) {
+    const p = templatePractices(t.slug);
+    assert.ok(p, t.slug);
+    assert.ok(p.general.length >= 5, t.slug + ' general');
+    for (const item of Object.values(p.byId)) {
+      assert.ok(item.source.startsWith('http'), item.id);
+      assert.ok(item.text.length > 10 && !/undefined/.test(item.text), item.id);
+      assert.ok(!/jake-castillo|david-attias/.test(item.id + item.source), item.id);
+    }
+    for (const n of NICHES) {
+      const r = practicesFor(p, n.id, t.byModel ? modelsFor(n)[0] : undefined);
+      const ids = [...r.niche, ...r.model, ...r.general].map(x => x.id);
+      assert.equal(new Set(ids).size, ids.length, 'no repeats ' + t.slug + '/' + n.id);
+    }
+  }
 });

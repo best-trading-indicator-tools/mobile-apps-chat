@@ -1,0 +1,90 @@
+{
+  "reviewedAt": "2026-11-16",
+  "note": "Curated references into the existing Sauce research (mentor decisions q:, shared decisions s:, product cases c:). Text, limits and sources are read from those records at build time; nothing here is new evidence. A niche list stays short or empty when the library has no evidence from builders in that niche.",
+  "templates": {
+    "paywall": {
+      "general": ["q:adapty/Can I compare my install-to-paid", "q:connor-burd/Only 40% of installs", "q:luis-von-ahn/How should I judge a paywall experiment", "q:adapty/This layout appears on many top paywalls", "s:app-case-visual-mojo-annual-plan-default", "q:alex-slater/Is an abandoned checkout discount"],
+      "models": {
+        "trial": ["q:jesse-venticinque/Should our fitness trial expire", "s:app-case-visual-cal-ai-trial-reminder-sequence", "s:app-case-visual-rizz-explicit-trial-choice", "c:mimo-trial-explainer", "s:app-case-visual-unscripted-returning-user-trial"],
+        "hard": ["q:alex-slater/Should I add a free trial", "q:anada-lakra/A harder paywall increased", "s:yanme-free-trial-vs-no-trial-90-day-ltv", "q:hunter-isaacson/More users reach our paywall"],
+        "freemium": ["q:mauro-botanes/People skip our paywall", "q:guillem-ros/Should we put sharing", "s:podcast-visual-loseit-platform-warning", "s:podcast-visual-duolingo-growth-loop", "q:max-hirsch/Should I monetize my small utility"],
+        "onetime": ["q:josh-mohrer/API usage costs are high", "s:app-case-visual-mojo-credit-cannibalization"],
+        "saas": ["q:jason-fried/Should my collaboration SaaS", "q:tibo-maker/Will raising our SaaS price", "q:marc-louvion/People paid once but never use", "q:jack-friks/Should my SaaS use the same trial", "q:dharmesh-shah/How do I reduce cancellations"]
+      },
+      "niches": {
+        "health-fitness": ["q:jesse-venticinque/Should our fitness trial expire", "q:guillem-ros/Should we put sharing", "q:mauro-botanes/People skip our paywall", "q:guillem-ros/Our subscription is inexpensive", "s:app-case-visual-cal-ai-trial-reminder-sequence", "s:podcast-visual-andy-daily-yoga-personalization"],
+        "education": ["q:luis-von-ahn/How should I judge a paywall experiment", "q:anada-lakra/A harder paywall increased", "c:mimo-trial-explainer", "c:mimo-cancellation-survey", "s:podcast-visual-duolingo-growth-loop"],
+        "productivity": ["q:josh-mohrer/API usage costs are high", "q:jason-fried/Should my collaboration SaaS"],
+        "photo-video": ["s:app-case-visual-mojo-annual-plan-default", "s:app-case-visual-mojo-annual-price-framing", "s:app-case-visual-mojo-credit-cannibalization", "s:app-case-visual-mojo-seven-day-ltv", "q:aaron-paul/Moving payment later"],
+        "lifestyle": ["q:alex-slater/Is an abandoned checkout discount", "q:alex-slater/Should I add a free trial", "s:app-case-visual-rizz-explicit-trial-choice", "q:hunter-isaacson/More users reach our paywall", "q:ernesto-lopez/What should I validate before building"],
+        "utilities": ["q:adam-lyttle/Downloads and usage are growing", "q:connor-burd/Only 40% of installs", "q:patrick-stuart-constant/Should we permanently discard"],
+        "graphics-design": ["q:alex-vech/Should we add a novelty commitment"],
+        "entertainment": [],
+        "saas": ["q:marc-louvion/People paid once but never use", "q:tibo-maker/Will raising our SaaS price", "q:jason-fried/Should my collaboration SaaS", "q:jack-friks/Should my SaaS use the same trial"]
+      }
+    },
+    "onboarding": {
+      "general": ["q:tim-gabe/Should I cut the onboarding questionnaire", "q:nikita-bier/People understand our concept but leave", "q:connor-burd/Only 40% of installs", "q:hunter-isaacson/More users reach our paywall", "s:podcast-visual-joseph-promise-continuity", "s:podcast-visual-hannah-permission-timing"],
+      "models": {
+        "trial": ["s:app-case-visual-cal-ai-trial-reminder-sequence", "c:mimo-trial-explainer", "q:jake-mor/People start a trial then cancel"],
+        "hard": ["q:connor-burd/Only 40% of installs", "c:prayer-lock-onboarding"],
+        "freemium": ["s:app-case-visual-photoroom-value-before-account", "q:mauro-botanes/People skip our paywall"],
+        "onetime": ["s:app-case-visual-photoroom-value-before-account"],
+        "saas": ["c:datafast-first-insight", "s:app-case-visual-photoroom-team-invite", "q:jon-yongfook/Only 1% of signups pay", "q:dharmesh-shah/How do I reduce cancellations", "c:bannerbear-interactive-demo"]
+      },
+      "niches": {
+        "health-fitness": ["q:jesse-venticinque/How much information should users enter", "q:mauro-botanes/New users finish onboarding", "q:mauro-botanes/Should our onboarding send new gym users", "s:podcast-visual-ladder-onboarding-map", "s:app-case-visual-calm-intent-segmentation", "s:app-case-visual-calm-web-quiz-map"],
+        "education": ["s:podcast-visual-joseph-study-onboarding", "s:app-case-visual-quizlet-streak-messages", "s:app-case-visual-blinkist-daily-pick", "c:mimo-trial-explainer"],
+        "productivity": ["q:roy-lee/Our launch went viral", "s:app-case-visual-ynab-first-value-stages", "s:app-case-visual-ynab-welcome-next-step", "s:app-case-visual-ynab-workshop-acquisition"],
+        "photo-video": ["s:app-case-visual-photoroom-value-before-account", "s:app-case-visual-photoroom-use-case-segments", "s:app-case-visual-photoroom-searchable-tools"],
+        "lifestyle": ["q:nikita-bier/People understand our concept but leave", "c:prayer-lock-onboarding", "c:stoppr-quittr-niche-adaptation", "s:app-case-visual-hugosave-quest-rewards", "s:app-case-visual-hugosave-progress-checklist"],
+        "utilities": ["q:connor-burd/Only 40% of installs", "s:app-case-visual-plantin-landing-value"],
+        "graphics-design": ["q:tim-gabe/Should I cut the onboarding questionnaire", "q:alex-vech/Should we add a novelty commitment", "s:app-case-visual-photoroom-value-before-account", "c:bannerbear-interactive-demo"],
+        "entertainment": [],
+        "saas": ["c:datafast-first-insight", "q:jon-yongfook/Only 1% of signups pay", "q:dharmesh-shah/How do I reduce cancellations", "c:bannerbear-interactive-demo", "s:app-case-visual-photoroom-team-invite"]
+      }
+    },
+    "static-ads": {
+      "general": ["q:adapty-meta-ads/Instagram Reels has low CTR", "q:adapty-meta-ads/Our Start Trial campaign", "q:connor-burd/My Meta ad gets cheap impressions", "q:patrick-stuart-constant/We can generate unlimited creatives", "q:appsflyer/Top gaming advertisers", "s:gessica-meta-2026-creative-testing"],
+      "niches": {
+        "health-fitness": ["c:cal-ai-creative-format", "c:runna-beginner-positioning", "q:zach-yadegari/Can I run a subtle organic", "q:guillem-ros/Our subscription is inexpensive", "q:luke-martin-fuller/Should a hardware subscription"],
+        "education": ["s:app-case-visual-blinkist-advertorial-bridge"],
+        "productivity": ["c:wispr-workflow-demos", "c:wave-channel-decay"],
+        "photo-video": [],
+        "lifestyle": ["q:alex-slater/Our ads get attention but nobody subscribes", "q:ernesto-lopez/Should organic creators, influencers"],
+        "utilities": ["q:connor-burd/My Meta ad gets cheap impressions", "s:app-case-visual-plantin-device-routing"],
+        "graphics-design": ["q:alex-vech/Ads work but depend"],
+        "entertainment": ["q:george-lampropoulos/We want to start paid ads"],
+        "saas": ["q:tibo-maker/Two ad platforms both claim", "q:tibo-maker/AI keeps producing generic creative", "q:robby-frank/My Stripe sales and analytics"]
+      }
+    },
+    "video-ads": {
+      "general": ["s:ernesto-viral-video-skills-hooks", "s:ernesto-viral-video-skills-retention", "q:dawson-gibbs/My creators’ videos keep stalling", "q:matt-gittleson/Our video is entertaining but the product", "s:matt-epstein-video-hook-visuals", "q:zach-yadegari/Can I run a subtle organic"],
+      "niches": {
+        "health-fitness": ["c:cal-ai-creative-format", "q:dawson-gibbs/Our cheap text post took off", "q:mauro-botanes/Our gym creators got a spike", "s:podcast-visual-ladder-growth-metrics"],
+        "education": ["q:matt-gittleson/Our video is entertaining but the product", "c:parrot-interface-led-ugc", "s:app-case-visual-blinkist-advertorial-bridge"],
+        "productivity": ["c:wispr-workflow-demos", "q:roy-lee/Should I spend on podcast clippers"],
+        "photo-video": ["s:visual-example-touchretouch-photo-removal", "q:aaron-paul/One of our UGC videos hit 50K", "q:nicole/Should I recruit twenty creators"],
+        "lifestyle": ["q:ernesto-lopez/How can I make the opening hook", "q:ernesto-lopez/Where should I add re-hooks", "q:mau-baron/Our clips have millions of views", "q:jack-friks/My first ten organic videos failed"],
+        "utilities": ["s:visual-example-brickit-bricks-to-build", "s:visual-example-peakfinder-mountain-names", "s:visual-example-google-translate-camera-sign", "q:connor-burd/My Meta ad gets cheap impressions"],
+        "graphics-design": ["q:alex-vech/Ads work but depend"],
+        "entertainment": ["q:george-lampropoulos/Our videos get views but the app"],
+        "saas": ["q:jack-friks/My first ten organic videos failed", "q:tibo-maker/AI keeps producing generic creative"]
+      }
+    },
+    "ugc-creator-brief": {
+      "general": ["q:julia-pintar/Our creators publish constantly", "q:julia-pintar/What should a creator hiring trial", "q:connor-mclaren/How do I find creators whose followers", "q:dawson-gibbs/One creator brought sales", "q:alex-slater/For a creator contract", "s:hector-serrano-open-briefs-creative-diversity"],
+      "niches": {
+        "health-fitness": ["q:zach-yadegari/Our fitness influencers keep reaching", "q:dawson-gibbs/How would you recruit and audition", "q:mauro-botanes/Our gym creators got a spike", "q:alex-slater/How should I pay UGC creators", "c:cal-ai-creative-format"],
+        "education": ["q:david-park/Should we spend our influencer budget", "q:matt-gittleson/Should I fire a creator", "s:julia-pintar-quizlet-case-visual", "c:parrot-interface-led-ugc"],
+        "productivity": ["c:wispr-organic-cpm-ugc", "c:wispr-paid-ugc-roster", "q:roy-lee/Should I spend on podcast clippers"],
+        "photo-video": ["q:aaron-paul/How do I recruit my first UGC creators", "q:aaron-paul/What base pay and bonus", "q:nicole/Should an influencer placement and a UGC asset", "q:aaron-paul/After three months of UGC"],
+        "lifestyle": ["q:alex-slater/How did QUITTR price", "q:alex-slater/Did QUITTR give influencers revenue sharing", "q:alex-slater/Should I hire someone to run influencers", "q:matt-moss/A brand wants to sponsor"],
+        "utilities": ["q:connor-burd/How did you pitch Casper Capital", "q:connor-burd/An influencer’s last video hit", "q:connor-burd/A creator wants 50% equity"],
+        "graphics-design": [],
+        "entertainment": [],
+        "saas": []
+      }
+    }
+  }
+}

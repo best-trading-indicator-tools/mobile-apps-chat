@@ -1,0 +1,65 @@
+import baseline from '../../../content/research/mentor-quality-baseline.json';
+import cases from '../../../content/research/product-cases.json';
+import curated from '../../../content/template-practices.json';
+import { QUESTIONS } from './questions';
+
+// Best practices by template, niche and business model, resolved from records that are
+// already reviewed in the Sauce library. The curated file only chooses which records apply.
+
+export type Practice = {
+  id: string; text: string; context: string; who: string; limit?: string;
+  href?: string; source: string; sourceTitle: string;
+};
+
+type Shared = { sourceId: string; sourceUrl: string; sourceTitle: string; question: string; guidance: string; answerBoundary?: string };
+type Case = { id: string; source: string; attribution: string; action: string; outcome: string; date?: string };
+type Product = { name: string; niche: string; cases: Case[] };
+
+const SHARED = (baseline.sharedMarketing.decisions as Shared[]);
+const CASES = (cases as Product[]).flatMap(p => p.cases.map(c => ({ ...c, product: p.name, niche: p.niche })));
+
+function resolve(ref: string): Practice {
+  const [kind, rest] = [ref.slice(0, 1), ref.slice(2)];
+  if (kind === 'q') {
+    const slash = rest.indexOf('/');
+    const mentor = rest.slice(0, slash), prefix = rest.slice(slash + 1);
+    const q = QUESTIONS.find(x => x.founder.slug === mentor && x.question.startsWith(prefix));
+    if (!q) throw new Error('Practice reference not found: ' + ref);
+    return { id: ref, text: q.guidance, context: q.question, who: q.founder.name, limit: q.answerBoundary, href: '/questions/' + q.slug, source: q.sourceUrl, sourceTitle: q.sourceTitle };
+  }
+  if (kind === 's') {
+    const d = SHARED.find(x => x.sourceId === rest);
+    if (!d) throw new Error('Practice reference not found: ' + ref);
+    // Visual examples carry their lesson in the title; their guidance is a generic retrieval note.
+    const generic = /^Sauce synthesis:/.test(d.guidance);
+    const title = d.sourceTitle;
+    const colon = title.indexOf(':');
+    const text = generic ? (colon > 0 ? title.slice(colon + 1).trim() : title) : d.guidance;
+    return { id: ref, text: text.charAt(0).toUpperCase() + text.slice(1).replace(/([^.])$/, '$1.'), context: d.question,
+      who: colon > 0 ? title.slice(0, colon) : new URL(d.sourceUrl).hostname.replace(/^www\./, ''), limit: d.answerBoundary, source: d.sourceUrl, sourceTitle: title };
+  }
+  const c = CASES.find(x => x.id === rest);
+  if (!c) throw new Error('Practice reference not found: ' + ref);
+  return { id: ref, text: c.action, context: `${c.product} · ${c.niche}`, who: c.attribution, limit: c.outcome, source: c.source, sourceTitle: c.product };
+}
+
+type Lists = { general: string[]; models?: Record<string, string[]>; niches: Record<string, string[]> };
+const TEMPLATES = curated.templates as Record<string, Lists>;
+
+export function templatePractices(template: string) {
+  const lists = TEMPLATES[template];
+  if (!lists) return undefined;
+  const ids = new Set([...lists.general, ...Object.values(lists.models ?? {}).flat(), ...Object.values(lists.niches).flat()]);
+  const byId = Object.fromEntries([...ids].map(id => [id, resolve(id)]));
+  return { byId, general: lists.general, models: lists.models ?? {}, niches: lists.niches };
+}
+export type TemplatePractices = NonNullable<ReturnType<typeof templatePractices>>;
+
+/** Niche first, then business model, then general, without repeats. */
+export function practicesFor(t: TemplatePractices, niche: string, model?: string, max = { niche: 6, model: 4, general: 5 }) {
+  const seen = new Set<string>();
+  const take = (list: string[] = [], n: number) => list.filter(id => !seen.has(id) && seen.add(id)).slice(0, n).map(id => t.byId[id]);
+  return { niche: take(t.niches[niche], max.niche), model: take(model ? t.models[model] : [], max.model), general: take(t.general, max.general) };
+}
+
+export const PRACTICE_REVIEWED_AT = curated.reviewedAt;

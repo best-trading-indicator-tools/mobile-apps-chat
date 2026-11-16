@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { connection } from 'next/server';
-import { TEMPLATES, getTemplate, templateSources, templateVariants } from '@/lib/seo/templates';
+import { MODELS, NICHES, TEMPLATES, getTemplate, modelsFor, templateSources, templateVariants } from '@/lib/seo/templates';
+import { templatePractices } from '@/lib/seo/practices';
 import { getBenchmark } from '@/lib/seo/benchmarks';
 import { releasedLinks } from '@/lib/seo/links';
 import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';
@@ -34,6 +35,7 @@ export default async function TemplatePage({ params }: PageProps<'/templates/[sl
   const url = `${ORIGIN}/templates/${t.slug}`;
   const faq = [{ question: t.question, answer: t.answer },
     { question: 'Where do the numbers come from?', answer: 'App niches use dated Adapty benchmark tables for that App Store category; ad numbers use Adapty’s Q3 2026 Meta ads medians. A web SaaS gets no app benchmark, so measure your own baseline first.' },
+    { question: 'Where do the best practices come from?', answer: 'From the Sauce research library: reviewed summaries of founders’, specialists’ and companies’ public interviews, posts and case studies. Niche practices come from people who built in that niche. Each one shows its source and its evidence limit.' },
     { question: 'Is this template proven to convert?', answer: 'No template is. It turns the linked mentor decisions and benchmarks into a starting point. Treat each part as a hypothesis and test one change at a time.' }];
   return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
@@ -47,21 +49,13 @@ export default async function TemplatePage({ params }: PageProps<'/templates/[sl
       <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">{t.answer}</p>
     </header>
 
-    <TemplateBuilder variants={templateVariants(t)} />
+    <TemplateBuilder variants={templateVariants(t)} niches={NICHES.map(n => ({ id: n.id, label: n.label }))}
+      models={t.byModel ? MODELS : undefined} nicheModels={t.byModel ? Object.fromEntries(NICHES.map(n => [n.id, modelsFor(n)])) : undefined}
+      practices={templatePractices(t.slug)} />
 
     <MentorAction mentors={mentors} heading="Have it reviewed for your product" body="Paste your filled template into the draft. The mentors review it from their documented experience and say what they’d test first."
       label="Review my filled template" title={`My ${t.name.toLowerCase()} draft`}
       prompt={`Here is my ${t.name.toLowerCase()} draft for [product, niche, audience]:\n\n[paste your filled template]\n\nWhat would you change first, and what should I measure?`} />
-
-    {sources.length > 0 && <>
-      <SectionTitle>Why it’s built this way</SectionTitle>
-      <p className="mt-2 text-sm leading-6 text-muted">The structure is Sauce’s synthesis of these sourced mentor decisions. Each links to the question page and its original source.</p>
-      <ul className="mt-4 space-y-3">{sources.map(q => <li key={q.slug} className="rounded-2xl border border-line p-4">
-        <Link href={'/questions/' + q.slug} className="font-medium leading-snug hover:text-sauce">{q.question}</Link>
-        <p className="mt-1.5 text-sm leading-6 text-muted">{q.guidance}</p>
-        <p className="mt-2 text-xs text-dim">{q.founder.name} · <a href={q.sourceUrl} target="_blank" rel="nofollow noopener" className="underline underline-offset-4 hover:text-text">source ↗</a></p>
-      </li>)}</ul>
-    </>}
 
     {benchmarks.length > 0 && <>
       <SectionTitle>Benchmarks used</SectionTitle>

@@ -24,10 +24,23 @@ export const NICHES: Niche[] = [
 ];
 
 export type Block = { title: string; body: string };
+export type ModelId = 'trial' | 'hard' | 'freemium' | 'onetime' | 'saas';
+export const MODELS: { id: ModelId; label: string; note: string }[] = [
+  { id: 'trial', label: 'Subscription with a free trial', note: 'Users try first, then pay' },
+  { id: 'hard', label: 'Hard paywall, no trial', note: 'Pay before using the core feature' },
+  { id: 'freemium', label: 'Freemium', note: 'A useful free tier, paid upgrade at a limit' },
+  { id: 'onetime', label: 'One-time purchase or credits', note: 'Pay once, lifetime unlock or credit packs' },
+  { id: 'saas', label: 'SaaS subscription', note: 'Web product, monthly or annual plans' },
+];
+/** Which business models make sense for a niche; the first is the default. */
+export const modelsFor = (n: Niche): ModelId[] => n.kind === 'saas' ? ['saas', 'freemium'] : ['trial', 'hard', 'freemium', 'onetime'];
+
 export type Template = {
   slug: string; name: string; short: string; title: string; description: string; question: string; answer: string;
   playbooks: string[]; decisionFilter: RegExp; tools: string[]; benchmarks: string[];
-  blocks: (niche: Niche, p?: CategoryProfile) => Block[];
+  /** Templates whose content depends on how the product charges. */
+  byModel?: boolean;
+  blocks: (niche: Niche, p?: CategoryProfile, model?: ModelId) => Block[];
 };
 
 const metaCell = (row: string, column: string) => {
@@ -50,16 +63,27 @@ export const TEMPLATES: Template[] = [
     question: 'What should a subscription paywall say?',
     answer: 'Lead with the result the user just saw, show the price and billing interval next to the button, state exactly when a trial converts and how to cancel, and test one change at a time against 30-day paid conversion.',
     playbooks: ['paywalls'], decisionFilter: /paywall|trial|price|pricing|annual|plan|refund/i, tools: ['subscription-pricing', 'trial-to-paid'], benchmarks: ['paywall-conversion-rate', 'subscription-prices', 'subscription-plan-mix', 'trial-length'],
-    blocks: (n, p) => [
-      { title: 'Headline and subhead', body: `Headline: ${cap(n.outcome)}.\nSubhead: Without ${n.alternative}. [One proof point you can verify: a real rating, user count or result.]\n\nRule: repeat the promise of the ad and the onboarding screen the user just finished. Don’t introduce a new benefit here.` },
-      { title: 'Plans', body: n.kind === 'saas'
+    byModel: true,
+    blocks: (n, p, model = modelsFor(n)[0]) => [
+      { title: model === 'freemium' ? 'Headline at the free limit' : 'Headline and subhead', body: model === 'freemium'
+        ? `Headline: You’ve used your [3] free [actions] this [week].\nSubhead: Pro: ${cap(n.outcome)}, without limits. [One proof point you can verify.]\n\nRule: show this when the user hits a real limit while doing the job, not on first launch.`
+        : `Headline: ${cap(n.outcome)}.\nSubhead: Without ${n.alternative}. [One proof point you can verify: a real rating, user count or result.]\n\nRule: repeat the promise of the ad and the onboarding screen the user just finished. Don’t introduce a new benefit here.` },
+      { title: model === 'onetime' ? 'What they buy' : 'Plans', body: model === 'saas'
         ? `Plan 1 (highlighted): [Team], [$X]/month billed annually ([$Y]/year)\nPlan 2: [Starter], [$X]/month billed monthly\nUnder each plan: the one job it unlocks, not a feature list.\nKeep the monthly option visible next to the annual one.`
-        : `Pre-selected: Annual, [${p?.annual ?? '$39.99'}]/year (show the yearly price first; a per-week equivalent may sit underneath, smaller)\nAlternative: ${p?.revenueWeekly && Number.parseFloat(p.revenueWeekly) > 40 ? `Weekly, [${p?.weekly ?? '$6.99'}]/week` : `Monthly, [${p?.monthly ?? '$9.99'}]/month`}\nShow two plans at most to start. Keep the non-default plan one tap away.\nBracketed prices are your category’s medians, not a recommendation: set your own.` },
-      { title: 'Trial disclosure and button', body: n.kind === 'saas'
-        ? `Button: Start my free trial\nUnder the button, same size as body text:\n“Free for [14] days, then [price]/[interval]. Cancel anytime from your account before the trial ends.”\n[Only add “We’ll email you before you’re charged” if you really send that email.]\nLinks: Terms · Privacy`
-        : `Button: Start my free trial\nUnder the button, same size as body text:\n“Free for [3] days, then [price]/[interval]. Cancel anytime in Settings at least 24 hours before the trial ends.”\n[Only add “We’ll remind you a day before” if you really send that reminder.]\nLinks: Restore purchases · Terms · Privacy` },
-      { title: 'Your niche’s numbers', body: benchmarkLine(n, p, [['View → paid in 30 days', p?.viewToPaid], ['Trial → paid', p?.trialToPaid], ['Trials cancelled in 24h', p?.cancel24h], ['Weekly', p?.weekly], ['Monthly', p?.monthly], ['Annual', p?.annual], ['Revenue from annual plans', p?.revenueAnnual], ['Paywalls pre-selecting annual', p?.preselectedAnnual]]) },
-      { title: 'First test', body: `Hypothesis: If the headline repeats “${n.outcome}”, more paywall viewers will pay, because it matches the promise that brought them in.\nChange: headline only. Everything else stays identical.\nPrimary metric: paywall viewers who pay within 30 days.\nGuardrails: trials cancelled within 24 hours, refunds, 7-day activity of new payers.\nStop rule: [N] paywall viewers per variant or [X] weeks, decided before launch.` },
+        : model === 'onetime'
+          ? `Option 1: Lifetime unlock, [${p?.lifetime ?? 'price'}] once\nOption 2: [N] credits for [$X] (only if usage has a real per-use cost)\nSay what “lifetime” covers and what still costs extra.\nBracketed prices are your category’s medians, not a recommendation: set your own.`
+          : model === 'freemium'
+            ? `Free: [what stays free, stated plainly]\nPro: [${p?.annual ?? 'price'}]/year or [${p?.monthly ?? 'price'}]/month\nList the two or three limits Pro removes, in the user’s words.\nBracketed prices are your category’s medians, not a recommendation: set your own.`
+            : `Pre-selected: Annual, [${p?.annual ?? 'price'}]/year (show the yearly price first; a per-week equivalent may sit underneath, smaller)\nAlternative: ${p?.revenueWeekly && Number.parseFloat(p.revenueWeekly) > 40 ? `Weekly, [${p?.weekly ?? 'price'}]/week` : `Monthly, [${p?.monthly ?? 'price'}]/month`}\nShow two plans at most to start. Keep the non-default plan one tap away.\nBracketed prices are your category’s medians, not a recommendation: set your own.` },
+      { title: 'Button and billing terms', body: {
+        trial: `Button: Start my free trial\nUnder the button, same size as body text:\n“Free for [3] days, then [price]/[interval]. Cancel anytime in Settings at least 24 hours before the trial ends.”\n[Only add “We’ll remind you a day before” if you really send that reminder.]\nLinks: Restore purchases · Terms · Privacy`,
+        hard: `Button: Continue, [price]/[interval]\nUnder the button, same size as body text:\n“Renews automatically at [price]/[interval]. Cancel anytime in Settings at least 24 hours before renewal.”\nShow it after the user has seen their first result, not before.\nLinks: Restore purchases · Terms · Privacy`,
+        freemium: `Primary button: Upgrade to Pro\nSecondary, equally visible: Keep using the free plan\nUnder the button: “[price]/[interval], renews automatically. Cancel anytime in Settings at least 24 hours before renewal.”\nLinks: Restore purchases · Terms · Privacy`,
+        onetime: `Button: Unlock forever, [price]\nUnder the button: “One payment. No subscription.”\nFor credits: show the balance before and after purchase.\nLinks: Restore purchases · Terms · Privacy`,
+        saas: `Button: Start my free trial\nUnder the button, same size as body text:\n“Free for [14] days, then [price]/[interval]. Cancel anytime from your account before the trial ends.”\n[Only add “We’ll email you before you’re charged” if you really send that email.]\nLinks: Terms · Privacy`,
+      }[model] },
+      { title: 'Your niche’s numbers', body: benchmarkLine(n, p, [['View → paid in 30 days', p?.viewToPaid], ['Trial → paid', model === 'trial' ? p?.trialToPaid : undefined], ['Trials cancelled in 24h', model === 'trial' ? p?.cancel24h : undefined], ['Weekly', p?.weekly], ['Monthly', p?.monthly], ['Annual', p?.annual], ['Lifetime', model === 'onetime' ? p?.lifetime : undefined], ['Revenue from annual plans', p?.revenueAnnual], ['Paywalls pre-selecting annual', p?.preselectedAnnual]]) },
+      { title: 'First test', body: `Hypothesis: If the headline repeats “${n.outcome}”, more ${model === 'freemium' ? 'free users will upgrade' : 'paywall viewers will pay'}, because it matches the promise that brought them in.\nChange: headline only. Everything else stays identical.\nPrimary metric: ${{ trial: 'paywall viewers who pay within 30 days', hard: 'paywall viewers who pay, and proceeds per download', freemium: 'free users who upgrade within 30 days', onetime: 'purchases per paywall viewer, net of refunds', saas: 'trials that convert to paid, and revenue per signup' }[model]}.\nGuardrails: ${model === 'trial' ? 'trials cancelled within 24 hours, ' : ''}refunds, 7-day activity of new payers.\nStop rule: [N] ${model === 'freemium' ? 'users reaching the limit' : 'paywall viewers'} per variant or [X] weeks, decided before launch.` },
     ],
   },
   {
@@ -69,16 +93,21 @@ export const TEMPLATES: Template[] = [
     question: 'What screens should a good app onboarding have?',
     answer: 'Repeat the promise that brought the user in, ask only questions that change their first result, show that result before asking for permissions or payment, and measure the step from onboarding to the first real action.',
     playbooks: ['onboarding', 'paywalls'], decisionFilter: /onboarding|activation|first|setup|paywall reach|demo|journey/i, tools: ['trial-to-paid'], benchmarks: ['trial-cancellation-rate', 'trial-length'],
-    blocks: (n, p) => [
+    byModel: true,
+    blocks: (n, p, model = modelsFor(n)[0]) => [
       { title: 'Screen 1: the promise', body: `Title: ${cap(n.outcome)}.\nBody: Built for ${n.user}. [One verifiable proof point.]\nButton: Get started\n\nUse the same words as the ad or store page that brought them here.` },
       { title: 'Screen 2: one goal question', body: `${n.goal.question}\n${n.goal.options.map(o => '○ ' + o).join('\n')}\n\nKeep a question only if the answer changes what the user sees next. Delete the rest.` },
       { title: 'Screen 3: their first result', body: `Show ${n.moment}, built from their answer.\nTitle: Here’s your [plan / result] for “[their answer]”.\nButton: ${n.kind === 'saas' ? 'Try it on my data' : 'Continue'}\n\nThis is the moment the paywall and every ad should point to.` },
       { title: 'Screen 4: permission at the moment of use', body: `Ask for ${n.permission}.\nPre-prompt: “Allow [permission] so [specific benefit they just saw].”\nIf they decline, keep going and offer it again when the feature is used.` },
-      { title: n.kind === 'saas' ? 'Screen 5: account and plan' : 'Screen 5: paywall', body: n.kind === 'saas'
-        ? 'Ask for an account only to save what they just made: “Save your report”. Offer the team invite after the first success, not before.'
-        : 'Use the paywall template. Remind them what they just got: “Unlock your [plan] and keep going.” State the trial terms and the reminder clearly.' },
+      { title: { trial: 'Screen 5: trial offer', hard: 'Screen 5: paywall', freemium: 'Screen 5: account, no paywall yet', onetime: 'Screen 5: unlock offer', saas: 'Screen 5: account and plan' }[model], body: {
+        trial: 'Use the paywall template. Remind them what they just got: “Unlock your [plan] and keep going.” State when the trial converts and how to cancel.',
+        hard: 'Use the paywall template right after the first result: “Your [plan] is ready.” Show the price and renewal terms next to the button.',
+        freemium: 'Let them keep using the free tier. Ask for an account only to save what they made, and show the paywall later, at the first real limit.',
+        onetime: 'Offer the one-time unlock right after the first result: “Keep your [plan] forever for [price].” Keep a way to continue without paying if one exists.',
+        saas: 'Ask for an account only to save what they just made: “Save your report”. Offer the team invite after the first success, not before.',
+      }[model] },
       { title: 'Screen 6: first success', body: `Take them straight to ${n.moment}.\nCelebrate the result, then show the one next action for tomorrow.` },
-      { title: 'What to measure', body: `Count unique users reaching each screen. The biggest drop is your first test.\n${benchmarkLine(n, p, [['Trials cancelled in 24h', p?.cancel24h], ['Trial starts on 1–3-day trials', p?.shortTrials], ['Trial → paid', p?.trialToPaid]])}` },
+      { title: 'What to measure', body: `Count unique users reaching each screen. The biggest drop is your first test.\n${model === 'trial' ? benchmarkLine(n, p, [['Trials cancelled in 24h', p?.cancel24h], ['Trial starts on 1–3-day trials', p?.shortTrials], ['Trial → paid', p?.trialToPaid]]) : benchmarkLine(n, p, [['Paywall view → paid in 30 days', p?.viewToPaid]])}` },
     ],
   },
   {
@@ -134,8 +163,13 @@ export function getTemplate(slug: string) {
   return TEMPLATES.find(t => t.slug === slug);
 }
 
+/** Every niche, and for model-dependent templates every sensible business model of that niche. */
 export function templateVariants(template: Template) {
-  return NICHES.map(niche => ({ id: niche.id, label: niche.label, blocks: template.blocks(niche, niche.category ? categoryProfile(niche.category) : undefined) }));
+  return NICHES.flatMap(niche => {
+    const profile = niche.category ? categoryProfile(niche.category) : undefined;
+    const models: (ModelId | undefined)[] = template.byModel ? modelsFor(niche) : [undefined];
+    return models.map(model => ({ id: niche.id + (model ? '|' + model : ''), niche: niche.id, model, label: niche.label, blocks: template.blocks(niche, profile, model) }));
+  });
 }
 
 /** The sourced mentor decisions this template is built from, each with its question page. */
