@@ -7,6 +7,8 @@ import { getPlaybook, playbookMentors } from '@/lib/seo/playbooks';
 import { releasedLinks } from '@/lib/seo/links';
 import { breadcrumbs, faqPage, ORIGIN, organization, truncate } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { TermVisual } from '@/components/seo/TermVisual';
+import { ToolArtCards } from '@/components/seo/PageVisuals';
 import { Breadcrumb, FaqList, MentorAction, SectionTitle } from '@/components/seo/PageParts';
 
 export function generateStaticParams() {
@@ -55,6 +57,7 @@ export default async function GlossaryTerm({ params }: PageProps<'/glossary/[slu
       </header>
       {term.formula && <><SectionTitle>Formula</SectionTitle><p className="mt-4 rounded-xl bg-panel px-4 py-3 font-mono text-[0.95rem] leading-7 text-text">{term.formula}</p></>}
       <SectionTitle>Worked example</SectionTitle>
+      <TermVisual slug={term.slug} label={termLabel(term)} />
       <p className="mt-4 leading-8 text-[#d8d7d5]">{term.example}</p>
       <SectionTitle>Why it matters</SectionTitle>
       <p className="mt-4 leading-8 text-[#d8d7d5]">{term.why}</p>
@@ -64,8 +67,8 @@ export default async function GlossaryTerm({ params }: PageProps<'/glossary/[slu
 
       {(tools.length > 0 || guides.length > 0) && <>
         <SectionTitle>Put it to work</SectionTitle>
+        <ToolArtCards tools={tools} />
         <ul className="mt-4 space-y-3">
-          {tools.map(tool => <li key={tool.slug}><Link href={'/tools/' + tool.slug} className="text-sauce underline underline-offset-4">{tool.name} calculator</Link><span className="text-sm text-muted"> · {tool.short}</span></li>)}
           {guides.map(guide => <li key={guide.slug}><Link href={'/blog/' + guide.slug} className="text-sauce underline underline-offset-4">{guide.title}</Link></li>)}
         </ul>
       </>}

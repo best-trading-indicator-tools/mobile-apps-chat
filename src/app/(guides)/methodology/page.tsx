@@ -5,6 +5,7 @@ import { PERSONA_ROSTER } from '@/lib/founders';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, PageHeader, SectionTitle } from '@/components/seo/PageParts';
+import { EvidencePipeline } from '@/components/seo/PageVisuals';
 
 const title = 'How GimmeTheSauce Builds and Checks Its AI Mentors';
 const description = 'The sourcing, evidence labels, revenue rules, refresh schedule and limits behind every GimmeTheSauce AI mentor.';
@@ -24,6 +25,7 @@ export default function Methodology() {
       { '@type': 'WebPage', '@id': ORIGIN + '/methodology', name: title, description, url: ORIGIN + '/methodology' }]} />
     <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Methodology' }]} />
     <PageHeader eyebrow="Methodology" title="How we build and check our AI mentors" lede={<p>Each of our {PERSONA_ROSTER.length} AI mentors is built from public material, labeled by how far it was checked, and limited to what that material supports. This page explains the rules.</p>} />
+    <EvidencePipeline />
 
     <SectionTitle>1. Public sources only</SectionTitle>
     <p className="mt-4 leading-8 text-[#d8d7d5]">A mentor is built from what a founder or specialist published: posts, interviews, talks, articles and reports. We don’t use private messages, leaked data or paid courses. Every mentor page lists its sources with dates, so you can open them yourself.</p>

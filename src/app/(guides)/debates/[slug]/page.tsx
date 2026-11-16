@@ -6,6 +6,7 @@ import { DEBATES, getDebate } from '@/lib/seo/debates';
 import type { Question } from '@/lib/seo/questions';
 import { breadcrumbs, faqPage, ORIGIN, organization, truncate } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { FaceOff } from '@/components/seo/PageVisuals';
 import { Breadcrumb, MentorAction, SectionTitle } from '@/components/seo/PageParts';
 
 export function generateStaticParams() {
@@ -52,6 +53,7 @@ export default async function DebatePage({ params }: PageProps<'/debates/[slug]'
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">{d.left.founder.name} vs {d.right.founder.name}</p>
       <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">{d.title}</h1>
     </header>
+    <FaceOff left={d.left.founder} right={d.right.founder} question={d.question} />
     <div className="relative mt-8 grid gap-4 md:grid-cols-2">
       <Side q={d.left} />
       <span aria-hidden="true" className="absolute left-1/2 top-1/2 z-10 hidden h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-line-strong bg-bg text-xs font-semibold text-muted md:flex">vs</span>

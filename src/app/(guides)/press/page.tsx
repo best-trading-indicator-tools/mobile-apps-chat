@@ -8,6 +8,8 @@ import { SPONSOR_EMAIL } from '@/lib/sponsorship';
 import { breadcrumbs, ORIGIN, organization, X_PROFILE } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, PageHeader, SectionTitle } from '@/components/seo/PageParts';
+import { AssetPreviews } from '@/components/seo/PageVisuals';
+import { DemoVideo } from '@/components/DemoVideo';
 
 const title = 'GimmeTheSauce Press Kit: Facts, Logos & Boilerplate';
 const description = 'Facts, boilerplate copy, logos and contact details for writing about GimmeTheSauce, the AI mentor directory for app and SaaS makers.';
@@ -18,10 +20,10 @@ export const instant = false;
 const BOILERPLATE = 'GimmeTheSauce is a free directory of AI mentors for app and SaaS makers. Each mentor is grounded in a founder’s or specialist’s public posts, interviews and research, with its sources listed, so makers can test a plan against several documented playbooks at once. It also publishes free growth calculators, daily field notes and a public Revenue Index, and its research is available in other AI assistants through an MCP connector and an Agent Skill. GimmeTheSauce is independent and not affiliated with the founders featured.';
 
 const ASSETS = [
-  { href: '/brand/gimmethesauce-logo.png', label: 'Logo, PNG (2172 × 724)' },
-  { href: '/brand/gimmethesauce-logo.webp', label: 'Logo, WebP' },
-  { href: '/brand/gimmethesauce-icon.png', label: 'App icon, PNG (512 × 512)' },
-  { href: '/opengraph-image.png', label: 'Social preview image' },
+  { href: '/brand/gimmethesauce-logo.png', label: 'Logo, PNG (2172 × 724)', kind: 'logo' as const },
+  { href: '/brand/gimmethesauce-icon.png', label: 'App icon, PNG (512 × 512)', kind: 'icon' as const },
+  { href: '/opengraph-image.png', label: 'Social preview image (1200 × 630)', kind: 'social' as const },
+  { href: '/brand/gimmethesauce-logo.webp', label: 'Logo, WebP', kind: 'alt' as const },
 ];
 
 export default async function Press() {
@@ -47,7 +49,10 @@ export default async function Press() {
     <SectionTitle>Boilerplate</SectionTitle>
     <p className="mt-4 rounded-2xl border border-line bg-panel p-5 leading-8 text-[#d8d7d5]">{BOILERPLATE}</p>
     <SectionTitle>Logos and images</SectionTitle>
-    <ul className="mt-4 space-y-2">{ASSETS.map(asset => <li key={asset.href}><a href={asset.href} download className="text-sauce underline underline-offset-4">{asset.label}</a></li>)}</ul>
+    <AssetPreviews assets={ASSETS} />
+    <SectionTitle>Product demo</SectionTitle>
+    <p className="mt-3 text-sm leading-6 text-muted">A 48-second scripted walkthrough of the site: a mentor cohort chat and voice calls.</p>
+    <div className="mt-4"><DemoVideo describedBy={null} /></div>
     <SectionTitle>Useful links</SectionTitle>
     <ul className="mt-4 space-y-2 text-sm">
       <li><Link href="/directory" className="underline underline-offset-4 hover:text-sauce">Mentor directory</Link></li>

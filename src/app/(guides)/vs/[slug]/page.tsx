@@ -5,6 +5,7 @@ import { COMPARISONS, getComparison } from '@/lib/seo/comparisons';
 import { getMcpClient } from '@/lib/seo/mcp-clients';
 import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { DemoVideo } from '@/components/DemoVideo';
 import { Breadcrumb, FaqList, PageHeader, SectionTitle, displayDay } from '@/components/seo/PageParts';
 
 export function generateStaticParams() {
@@ -45,6 +46,9 @@ export default async function ComparisonPage({ params }: PageProps<'/vs/[slug]'>
         </tr>)}</tbody>
       </table>
     </div>
+    <SectionTitle>GimmeTheSauce in 48 seconds</SectionTitle>
+    <p className="mt-2 text-sm leading-6 text-muted">A scripted walkthrough: a chat with several AI mentors at once, then voice calls with one mentor and the whole group.</p>
+    <div className="mt-4"><DemoVideo describedBy={null} /></div>
     <div className="mt-10 grid gap-4 sm:grid-cols-2">
       <section className="rounded-2xl border border-line p-5"><h2 className="font-semibold">Choose {c.name} if…</h2><ul className="mt-3 list-disc space-y-2 ps-5 text-sm leading-6 text-muted">{c.chooseThem.map(item => <li key={item}>{item}</li>)}</ul></section>
       <section className="rounded-2xl border border-line-strong bg-panel p-5"><h2 className="font-semibold">Choose GimmeTheSauce if…</h2><ul className="mt-3 list-disc space-y-2 ps-5 text-sm leading-6 text-muted">{c.chooseSauce.map(item => <li key={item}>{item}</li>)}</ul></section>

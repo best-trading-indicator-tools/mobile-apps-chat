@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { SiteHeader } from '@/components/site/SiteHeader';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import Link from 'next/link';
+import { KeyJourney } from '@/components/seo/SecurityDiagrams';
 
 export const metadata: Metadata = {
   title: 'Your API key: the route, controls and checks',
@@ -60,6 +61,7 @@ export default function TrustPage() {
       <section aria-labelledby="flow" className="mt-8 rounded-3xl border border-line bg-panel p-6 sm:p-8">
         <h2 id="flow" className="text-2xl font-semibold tracking-tight">If you connect a key on the website</h2>
         <p className="mt-3 text-sm leading-relaxed text-muted">This is a server-proxied connection. Sauce’s server can access the key while handling a request. HTTPS protects transport; it does not hide the key from Sauce.</p>
+        <div className="-mx-3 sm:-mx-5"><KeyJourney /></div>
         <ol className="mt-6 grid gap-3 md:grid-cols-3">
           {flow.map(([label, detail], i) => <li key={label} className="rounded-2xl border border-line-strong bg-bg p-5">
             <p className="font-mono text-[11px] text-dim">0{i + 1}{i < flow.length - 1 ? ' →' : ''}</p>

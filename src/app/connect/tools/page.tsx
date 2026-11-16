@@ -5,6 +5,7 @@ import { SiteHeader } from '@/components/site/SiteHeader';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, SectionTitle } from '@/components/seo/PageParts';
+import { McpFlow } from '@/components/seo/PageVisuals';
 import { DIRECTORY_TOOLS, integrationToolCatalog } from '@/lib/integrations/tools';
 import { SAUCE_MCP_URL } from '@/lib/integrations/catalog';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
@@ -59,6 +60,7 @@ export default function ToolsReference() {
         <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">The server at <code className="text-base text-text">{SAUCE_MCP_URL}</code> exposes {catalog.length + directory.length} tools. Your assistant calls them; its own model writes the answer.</p>
         <p className="mt-3 text-sm text-muted">Machine-readable: <a href="/.well-known/mcp/server-card.json" className="underline underline-offset-4 hover:text-text">server card</a> · <a href="/api/integrations/skill?format=markdown" className="underline underline-offset-4 hover:text-text">Agent Skill</a> · <a href="/llms.txt" className="underline underline-offset-4 hover:text-text">llms.txt</a></p>
       </header>
+      <McpFlow client="Your assistant" example="Use Sauce: what trial length should my paywall test?" tools={['list_personas', 'get_persona_context', 'search_sources']} />
       <nav aria-label="Install guides" className="mt-6 flex flex-wrap gap-2">{MCP_CLIENTS.map(c => <Link key={c.id} href={'/connect/' + c.id} className="inline-flex min-h-10 items-center rounded-full border border-line px-3.5 text-sm text-muted hover:text-text">Install in {c.name}</Link>)}</nav>
       {groups.map(g => <section key={g.id} aria-labelledby={g.id}>
         <SectionTitle id={g.id}>{g.name}</SectionTitle>

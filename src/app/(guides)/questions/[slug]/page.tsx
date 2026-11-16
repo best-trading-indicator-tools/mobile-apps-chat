@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Avatar } from '@/components/Avatar';
 import { QUESTIONS, benchmarksFor, getQuestion, questionTitle, relatedQuestions } from '@/lib/seo/questions';
 import { getTerm, termLabel } from '@/lib/seo/glossary';
 import { isPersonProfile } from '@/lib/seo/founder-profile';
 import { breadcrumbs, ORIGIN, organization, truncate } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, MentorAction, SectionTitle } from '@/components/seo/PageParts';
+import { PortraitAnswer, SourceMedia } from '@/components/seo/PageVisuals';
 
 export function generateStaticParams() {
   return QUESTIONS.map(q => ({ slug: q.slug }));
@@ -41,17 +41,18 @@ export default async function QuestionPage({ params }: PageProps<'/questions/[sl
     <h1 className="mt-6 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">{q.question}</h1>
 
     <section aria-label="Short answer" className="mt-7 rounded-2xl border border-line-strong bg-panel p-5 sm:p-6">
-      <Link href={'/chat/' + q.founder.slug} className="flex items-center gap-3 hover:text-sauce">
-        <Avatar src={q.founder.avatar} name={q.founder.name} size={40} accent={q.founder.accent} />
-        <span className="min-w-0"><span className="block font-medium">{q.founder.name}</span><span className="block truncate text-sm text-dim">{q.founder.headline}</span></span>
-      </Link>
-      <p className="mt-4 text-lg leading-8 text-text">{q.guidance}</p>
+      <PortraitAnswer founder={q.founder}>
+        <Link href={'/chat/' + q.founder.slug} className="hover:text-sauce"><span className="block font-medium">{q.founder.name}</span><span className="block text-sm text-dim">{q.founder.headline}</span></Link>
+        <p className="mt-3 text-lg leading-8 text-text">{q.guidance}</p>
+      </PortraitAnswer>
       {q.answerBoundary && <p className="mt-4 border-t border-line pt-4 text-sm leading-6 text-muted"><span className="font-medium text-[#ffc3a5]">Where this stops: </span>{q.answerBoundary}</p>}
       <a href={q.sourceUrl} target="_blank" rel="nofollow noopener" className="mt-4 inline-flex min-h-10 items-center text-sm text-sauce underline underline-offset-4">Source: {q.sourceTitle} ↗</a>
     </section>
     <p className="mt-3 text-sm leading-6 text-dim">{isPersonProfile(q.founder)
       ? <>An editorial summary of {q.founder.name}’s public material, not a quote. {q.founder.name} appears on Sauce as an AI mentor and hasn’t reviewed this page.</>
       : <>An editorial summary of the published source, not a quote or an official statement from its publisher.</>}</p>
+
+    <SourceMedia url={q.sourceUrl} title={q.sourceTitle} />
 
     <MentorAction mentors={[q.founder]} heading="Ask about your own situation" body="The draft keeps this question. Add your product and numbers; the mentor answers from the same research and says where it doesn’t fit."
       label={`Ask ${q.founder.name}`} title={truncate(q.question, 60)}

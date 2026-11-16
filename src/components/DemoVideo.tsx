@@ -4,7 +4,8 @@ import { useRef, useState } from "react";
 
 const DEMO_SRC = "/demo/gimme-the-sauce-demo-v10.mp4";
 
-export function DemoVideo() {
+/** describedBy names a visible description on the page; pass null where the page has none. */
+export function DemoVideo({ describedBy = "demo-description" }: { describedBy?: string | null } = {}) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [started, setStarted] = useState(false);
   const [playbackError, setPlaybackError] = useState(false);
@@ -33,7 +34,7 @@ export function DemoVideo() {
           preload="none"
           poster="/demo/gimme-the-sauce-demo-v8.webp"
           aria-label="GimmeTheSauce scripted demo: chat with a cohort of AI mentors, call Marc Lou one-to-one, invite Zach Yadegari and Matt Epstein from a mentor recommendation, and call the whole cohort"
-          aria-describedby="demo-description"
+          aria-describedby={describedBy ?? undefined}
           tabIndex={started ? 0 : -1}
           className="block aspect-video w-full bg-bg focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-sauce"
           onPlay={() => setStarted(true)}

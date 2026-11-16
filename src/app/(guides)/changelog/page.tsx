@@ -7,6 +7,7 @@ import { TOOL_RELEASES } from '@/lib/tool-calendar';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, displayDay } from '@/components/seo/PageParts';
+import { ReleaseChart } from '@/components/seo/PageVisuals';
 
 const title = 'GimmeTheSauce Changelog: New Mentors, Tools and Features';
 const description = 'Everything new on GimmeTheSauce, newest first: mentors, calculators, research pages, integrations and product features.';
@@ -33,6 +34,7 @@ export default async function Changelog() {
       <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">What’s new</h1>
       <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">New mentors, tools and features, newest first. Research updates land in the mentors every week and aren’t listed one by one.</p>
     </header>
+    <ReleaseChart entries={all} />
     {months.map(month => <section key={month} aria-labelledby={'m' + month}>
       <h2 id={'m' + month} className="mt-12 text-sm font-semibold uppercase tracking-[0.16em] text-dim">{new Date(month + '-15T12:00:00Z').toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</h2>
       <ol className="mt-4 border-l border-line">{all.filter(e => e.date.startsWith(month)).map(e => <li key={e.date + e.title} className="relative pb-7 pl-6 last:pb-0">

@@ -6,6 +6,7 @@ import { SiteFooter } from '@/components/site/SiteFooter';
 import { CopyConnection } from '@/components/CopyConnection';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, FaqList, SectionTitle } from '@/components/seo/PageParts';
+import { McpFlow } from '@/components/seo/PageVisuals';
 import { PROMPT_EXAMPLES } from '@/lib/integrations/prompt-examples';
 import { DIRECTORY_TOOLS, INTEGRATION_TOOLS } from '@/lib/integrations/tools';
 import { MCP_CLIENTS, MCP_URL, getMcpClient } from '@/lib/seo/mcp-clients';
@@ -58,6 +59,8 @@ export default async function ClientPage({ params }: PageProps<'/connect/[client
         <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">{c.description}</p>
         {c.note && <p className="mt-4 rounded-2xl border border-line-strong bg-panel p-4 text-sm leading-6 text-[#d8d7d5]">{c.note}{c.id === 'gemini-cli' && <> <Link href="/connect/antigravity" className="text-sauce underline underline-offset-4">Antigravity CLI setup ↗</Link></>}</p>}
       </header>
+
+      <McpFlow client={c.name} example="Use Sauce: what trial length should my paywall test?" tools={['list_personas', 'get_persona_context', 'search_sources']} />
 
       <section aria-labelledby="install" className="mt-8 rounded-3xl border border-line-strong bg-panel p-5 sm:p-7">
         <h2 id="install" className="text-xl font-semibold">Install</h2>
