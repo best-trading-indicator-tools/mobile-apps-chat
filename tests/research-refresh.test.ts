@@ -129,12 +129,13 @@ const deepseekPricing = `| VERSION | DeepSeek-V4.1-Flash-1017 |
 | PRICING(2) | 1M INPUT TOKENS / (CACHE MISS) | PEAK | $0.3 | $1.32 |
 | PRICING(2) | 1M OUTPUT TOKENS | OFF-PEAK | $0.6 | $1.98 |
 | PRICING(2) | 1M OUTPUT TOKENS | PEAK | $1.2 | $3.96 |
-| Search | Per 1,000 successful requests | $0.75 |`;
+| Search (text, image) | Per 1,000 searches | $0.75 |
+| Web fetch            | Per 1,000 fetches  | $0.75 |`;
 test('official DeepSeek pricing verification requires the pinned model, peak rates, context and search price', async () => {
   assert.equal(MODEL, 'deepseek-flash');
   await assertPrices(async () => new Response(deepseekPricing));
   for (const changed of [deepseekPricing.replace('| PEAK | $0.3 |', '| PEAK | $0.4 |'), deepseekPricing.replace('| PEAK | $1.2 |', '| PEAK | $2.4 |'),
-    deepseekPricing.replace('V4.1-Flash-1017', 'V4.2-Flash-0101'), deepseekPricing.replace('$0.75', '$1.50'), deepseekPricing.replace('| 1M | 1M |', '| 128K | 1M |')]) {
+    deepseekPricing.replace('V4.1-Flash-1017', 'V4.2-Flash-0101'), deepseekPricing.replace('searches | $0.75', 'searches | $1.50'), deepseekPricing.replace('| 1M | 1M |', '| 128K | 1M |')]) {
     await assert.rejects(assertPrices(async () => new Response(changed)), /pricing changed/);
   }
   await assert.rejects(assertPrices(async () => new Response('down', { status: 503 })), /unavailable/);
