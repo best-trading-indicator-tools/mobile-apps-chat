@@ -12,6 +12,7 @@ import { BENCHMARKS, CATEGORIES, REPORTS, categorySlug, getTable } from './bench
 import { QUESTIONS, questionsByTopic } from './questions';
 import { NICHES, TEMPLATES, templateVariants } from './templates';
 import { templatePractices } from './practices';
+import { PAYWALL_LIBRARY, paywallFacts, paywallSummary, paywallsForNiche } from './paywall-library';
 import { DEBATES } from './debates';
 import { MCP_CLIENTS } from './mcp-clients';
 
@@ -149,9 +150,10 @@ export async function llmsFullTxt(): Promise<string> {
     const best = pr ? `\n\n#### Best practices for every product\n\n${pr.general.map(id => practiceLine(pr.byId[id])).join('\n')}${NICHES.filter(n => pr.niches[n.id]?.length).map(n => `\n\n#### Best practices: ${n.label}\n\n${pr.niches[n.id].map(id => practiceLine(pr.byId[id])).join('\n')}`).join('')}` : '';
     return `### ${t.title}\n\nURL: ${ORIGIN}/templates/${t.slug} (example filled for: ${v.label}; other niches${t.byModel ? ' and business models' : ''} on the page)\n\n${v.blocks.map(b => `#### ${b.title}\n\n${b.body}`).join('\n\n')}${best}`;
   }).join('\n\n');
+  const paywallGallery = NICHES.filter(n => paywallsForNiche(n.id).length).map(n => `### ${n.label}: paywalls of top-earning apps\n\n${paywallSummary(n.id).map(x => `- ${x.count} of ${x.total} ${x.label}`).join('\n')}\n\n${paywallsForNiche(n.id).map(a => `- ${a.app} (≈ ${a.revenueEstimate} revenue, Adapty estimate): ${paywallFacts(a).join(', ')}. Screenshot: ${ORIGIN}${a.image} · source ${a.sourcePage}`).join('\n')}`).join('\n\n');
   const debates = DEBATES.map(d => `### ${d.title}\n\nURL: ${ORIGIN}/debates/${d.slug}\n\n- ${d.left.founder.name}: ${d.left.guidance} (source: ${d.left.sourceUrl})\n- ${d.right.founder.name}: ${d.right.guidance} (source: ${d.right.sourceUrl})\n\nAgree: ${d.agree}\nDiffer: ${d.differ}\nTest: ${d.test}`).join('\n\n');
   const profiles = PERSONA_ROSTER.map(founderMarkdown).join('\n\n---\n\n');
-  return `${index}\n\n---\n\n# Full text\n\nGenerated from the same data as the website. Benchmarks are short attributed excerpts; read each report for its full method.\n\n## Benchmark tables\n\n${benchmarks}\n\n## Questions and sourced answers\n\n${questions}\n\n## Templates\n\n${templates}\n\n## Debates\n\n${debates}\n\n## Mentor profiles\n\n${profiles}\n`;
+  return `${index}\n\n---\n\n# Full text\n\nGenerated from the same data as the website. Benchmarks are short attributed excerpts; read each report for its full method.\n\n## Benchmark tables\n\n${benchmarks}\n\n## Questions and sourced answers\n\n${questions}\n\n## Templates\n\n${templates}\n\n## Paywalls of top-earning apps by niche\n\nFrom the ${PAYWALL_LIBRARY.publisher} Paywall Library (${PAYWALL_LIBRARY.url}), checked ${PAYWALL_LIBRARY.checkedAt}. ${PAYWALL_LIBRARY.limits}\n\n${paywallGallery}\n\n## Debates\n\n${debates}\n\n## Mentor profiles\n\n${profiles}\n`;
 }
 
 export function agentInstructions(): string {

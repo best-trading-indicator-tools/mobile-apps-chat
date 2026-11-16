@@ -12,6 +12,9 @@ import { getFounder, type Founder } from '@/lib/founders';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, FaqList, MentorAction, SectionTitle } from '@/components/seo/PageParts';
 import { BenchmarkTable } from '@/components/seo/BenchmarkTable';
+import { PaywallGallery } from '@/components/seo/PaywallGallery';
+import { PAYWALL_LIBRARY, paywallGalleryData, paywallSummary } from '@/lib/seo/paywall-library';
+import { NICHES } from '@/lib/seo/templates';
 
 export function generateStaticParams() {
   return [...BENCHMARKS.map(b => ({ slug: b.slug })), ...CATEGORIES.map(c => ({ slug: categorySlug(c) }))];
@@ -172,6 +175,12 @@ function CategoryPage({ category }: { category: Category }) {
       <dd className="shrink-0 text-xl font-semibold tabular-nums">{r.value}</dd>
     </div>)}</dl>
     <p className="mt-3 text-sm leading-6 text-dim">“≈” marks a value the source gives as approximate. Missing metrics aren’t reported for this category. Each line opens the full table with regions and percentiles.</p>
+
+    {(() => { const n = NICHES.find(x => x.category === category); return n ? <>
+      <SectionTitle>Paywalls of top-earning {category} apps</SectionTitle>
+      <PaywallGallery niche={category} cards={paywallGalleryData(n.id)} summary={paywallSummary(n.id)} source={{ url: PAYWALL_LIBRARY.url, checkedAt: PAYWALL_LIBRARY.checkedAt, limits: PAYWALL_LIBRARY.limits }} />
+      <p className="mt-3 text-sm"><Link href="/templates/paywall" className="text-sauce underline underline-offset-4">Paywall template for {category} apps ↗</Link></p>
+    </> : null; })()}
 
     <MentorAction mentors={mentors} heading={`Compare your ${category} app`} body="Paste your numbers into the draft. The mentors answer from these reports and say where they don’t fit your app."
       label="Compare my numbers" title={`My ${category} app vs benchmarks`}

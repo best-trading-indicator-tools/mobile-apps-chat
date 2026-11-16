@@ -78,3 +78,22 @@ test('every template variant has a visual preview', () => {
     assert.ok(!/undefined|NaN/.test(JSON.stringify(v.preview)), t.slug + '/' + v.id);
   }
 });
+
+test('top-app paywall gallery: real files, matching hashes, counted summaries', async () => {
+  const { createHash } = await import('node:crypto');
+  const { readFileSync } = await import('node:fs');
+  const lib = (await import('../content/research/adapty-paywall-library.json')).default;
+  const { paywallSummary, paywallFacts, paywallsForNiche } = await import('../src/lib/seo/paywall-library');
+  assert.equal(lib.apps.length, 32);
+  for (const a of lib.apps) {
+    const buf = readFileSync('public' + a.image);
+    assert.equal(createHash('sha256').update(buf).digest('hex'), a.sha256, a.id);
+    assert.ok(a.sourceImage.startsWith('https://media.adapty.io/'), a.id);
+  }
+  for (const n of NICHES.filter(x => x.kind === 'app')) {
+    assert.equal(paywallsForNiche(n.id).length, 4, n.id);
+    for (const s of paywallSummary(n.id)) assert.ok(s.count >= 1 && s.count <= s.total, n.id + s.label);
+    for (const a of paywallsForNiche(n.id)) assert.ok(paywallFacts(a).length >= 1, a.id);
+  }
+  assert.equal(paywallsForNiche('saas').length, 0);
+});
