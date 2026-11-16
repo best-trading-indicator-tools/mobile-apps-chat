@@ -1,13 +1,13 @@
 name: Ingest The Mobile Takeaway
 
-# The newsletter publishes every weekday morning (no hour given). One weekly check on
-# Friday at 18:23 Paris (winter time) adds the week's issues from the archive in a single
-# commit, so the knowledge index rebuilds once a week instead of every weekday.
+# The newsletter publishes every weekday morning (no hour given). A check every weekday
+# at 18:23 Paris (winter time) adds that day's issue from the archive the same evening.
+# David wants it daily (Nov 16 2026): do not move it back to weekly to save Actions minutes.
 # Public pages only: no model, search or paid call. New notes go through the existing
 # knowledge index workflow, which embeds them and deploys.
 on:
   schedule:
-    - cron: '23 17 * * 5'
+    - cron: '23 17 * * 1-5'
   workflow_dispatch:
 
 concurrency:
