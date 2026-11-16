@@ -46,6 +46,7 @@ test('prepared voices are automatic, generic fallback is labeled and explicit ch
   assert.deepEqual(mentorVoiceFor('connor-burd'), { id: 'connor-burd', kind: 'prepared', title: PREPARED_VOICES['connor-burd'].title });
   assert.deepEqual(mentorVoiceFor('jack-hopkins'), { id: 'jack-hopkins', kind: 'prepared', title: PREPARED_VOICES['jack-hopkins'].title });
   assert.deepEqual(mentorVoiceFor('mubbu'), { id: 'mubbu', kind: 'prepared', title: PREPARED_VOICES['mubbu'].title });
+  assert.deepEqual(mentorVoiceFor('antoine-bouganne'), { id: 'antoine-bouganne', kind: 'prepared', title: PREPARED_VOICES['antoine-bouganne'].title });
   assert.equal(mentorVoiceFor('apple-reviewer')?.kind, 'generic');
   assert.equal(mentorVoiceFor('jacob-rodri')?.kind, 'generic');
   const chosen = { id: 'custom', title: 'My chosen voice' };

@@ -1,0 +1,61 @@
+{
+  "checkedOn": "2026-11-16",
+  "slug": "antoine-bouganne",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=tkXY7ViENBc&t=244",
+    "title": "Claude + TikTok : je n’ai jamais été autant payé pour mes vues",
+    "channel": "Antoine Bouganne",
+    "publishedAt": "2026-11-15",
+    "track": "Original French audio of a solo face-to-camera video on his own channel; no other speaker in the selected interval.",
+    "startSeconds": 244.41,
+    "endSeconds": 263.10
+  },
+  "reference": {
+    "language": "fr",
+    "sha256": "e005297fc29fe32d8bbeb140ff283b3d7879073f6818282fb8aa61bc0b0023e4",
+    "sourceSha256": "2a12ccb7e2eba33035154766f87f8db923ca87a51545c7f23fd9fd2487e6ce1a",
+    "sampleRate": 16000,
+    "durationSeconds": 18.6890625,
+    "clippedSamples": 0,
+    "peak": 0.787,
+    "musicScores": [0.0028, 0.0036],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows. Whole-video 10-second windows were screened first; 229 of 230 scored below 0.05.",
+    "cleanup": "HTDemucs vocals via npm run voice:prepare; no DNS64",
+    "transcribedText": "Moi, je l'ai depuis peu, depuis que j'ai rajouté de lumière sur mon plan de travail. Et où il y a une qualité, vraiment, je filme à l'iPhone avec de la 4K et deux gros spots pour avoir une qualité au top du top. Mais à chaque fois que je fais des vidéos où je suis face caméra et où j'ai la bonne lumière, je dépasse les 1€, 1,50€ de RPM.",
+    "storedTranscriptNote": "The stored transcript follows the source-context transcription (“deux lumières”) and spells the amounts as spoken (“un euro, un euro cinquante”).",
+    "transcriber": "faster-whisper large-v3, local, language fr",
+    "boundaries": "Starts 0.15 s before “Moi” after a 0.57 s pause following the previous sentence; ends 0.2 s after “RPM.”, 0.76 s before he resumes with “Vous avez vu”.",
+    "ending": {
+      "lastWord": "RPM.",
+      "medianHz": 154.3,
+      "last400msEndSemitones": -4.28,
+      "limit": "Automated Praat estimate; no listening approval."
+    }
+  },
+  "generated": [
+    {
+      "language": "fr",
+      "model": "s2.1-pro-free",
+      "textBytes": 218,
+      "sha256": "c7a906292dcd0f3d7aa56793b619f2b56eec8b3c73d9c4304340a5ee69b1ffd9",
+      "durationSeconds": 9.38,
+      "clippedSamples": 0,
+      "musicScore": 0.0026,
+      "retranscription": "Ton hook doit poser le problème dès la première seconde. Ensuite, tu montres le résultat avant d'expliquer la méthode. Poste une vidéo par jour pendant 30 jours et regarde ton RPM avant de changer de format.",
+      "match": "Exact after normalizing “trente”/“30” and punctuation."
+    },
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "textBytes": 190,
+      "sha256": "00dd3889b93921e56b0b5bc1f22dc1b95c839f5bf869c6bfa7a9efdb4bd16faa",
+      "durationSeconds": 9.05,
+      "clippedSamples": 0,
+      "musicScore": 0.0029,
+      "retranscription": "Your hook has to state the problem in the first second, then show the result before you explain the method. Post one video a day for 30 days and check your RPM before you change format.",
+      "match": "Exact after normalizing “thirty”/“30” and punctuation."
+    }
+  ],
+  "limits": "Automated local transcription, pitch, clipping and sound-event checks, plus two generated replies. No subjective listening approval or likeness rating is recorded. Both call languages use this French reference, so English replies carry his French accent.",
+  "cost": { "provider": "Fish Audio", "model": "s2.1-pro-free", "requests": 2, "textBytes": 408, "estimatedUsd": 0, "note": "Explicitly free model; one earlier attempt was rejected with HTTP 401 before synthesis (wrong credential source) and generated nothing. No paid fallback; no request-level invoice available." }
+}

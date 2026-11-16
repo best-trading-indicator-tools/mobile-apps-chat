@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "antoine-bouganne": {
+    "audio": "/voices/antoine-bouganne.wav",
+    "source": "https://www.youtube.com/watch?v=tkXY7ViENBc&t=244",
+    "title": "Antoine Bouganne \u00b7 filming setup and RPM (fran\u00e7ais)",
+    "interval": "4:04.41\u20134:23.10",
+    "transcript": "Moi, je l'ai depuis peu, depuis que j'ai rajouté deux lumières sur mon plan de travail. Et où il y a une qualité, vraiment, je filme à l'iPhone avec de la 4K et deux gros spots pour avoir une qualité au top du top. Mais à chaque fois que je fais des vidéos où je suis face caméra et où j'ai la bonne lumière, je dépasse un euro, un euro cinquante de RPM.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-16",
+      "audioSha256": "e005297fc29fe32d8bbeb140ff283b3d7879073f6818282fb8aa61bc0b0023e4"
+    }
+  },
   "mubbu": {
     "audio": "/voices/mubbu.wav",
     "source": "https://www.youtube.com/watch?v=Q4PqbEVGoAw&t=338",
