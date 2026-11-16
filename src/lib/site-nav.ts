@@ -22,7 +22,8 @@ export const NAV_GROUPS: NavGroup[] = [
     ],
   },
   {
-    id: 'data', label: 'Data', links: [
+    id: 'data', label: 'Trust & data', links: [
+      { href: '/security', label: 'Security & privacy', note: 'Free to use, your key stays yours' },
       { href: '/revenue-index', label: 'Revenue Index', note: 'What founders publicly report' },
       { href: '/stats', label: 'Public stats', note: 'Chats and the most-asked mentors' },
       { href: '/methodology', label: 'Methodology', note: 'How sources are checked' },
@@ -37,7 +38,7 @@ export const FOOTER_EXTRA: NavGroup[] = [
     id: 'company', label: 'Company', links: [
       { href: '/press', label: 'Press kit' },
       { href: '/advertise', label: 'Advertise' },
-      { href: '/trust', label: 'API key safety' },
+      { href: '/trust', label: 'API key details' },
       { href: '/directory/support', label: 'Support' },
       { href: '/directory/privacy', label: 'Privacy' },
       { href: '/directory/terms', label: 'Terms' },

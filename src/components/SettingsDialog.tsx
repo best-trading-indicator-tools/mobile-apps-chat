@@ -225,7 +225,7 @@ export function SettingsDialog() {
             </>
           ) : (
             <>
-              <p id="key-handling" className="text-xs leading-relaxed text-muted">For website chats, Sauce receives this key over HTTPS and forwards requests to {info.label}. The key is saved in this browser until you remove it. <a href="/trust" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">How to check ↗</a></p>
+              <p id="key-handling" className="text-xs leading-relaxed text-muted">For website chats, Sauce receives this key over HTTPS and forwards requests to {info.label}. The key is saved in this browser until you remove it and is never stored by Sauce. <a href="/security" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Is my key safe? ↗</a></p>
               <div className="flex gap-2">
                 <div className="relative min-w-0 flex-1">
                   <input

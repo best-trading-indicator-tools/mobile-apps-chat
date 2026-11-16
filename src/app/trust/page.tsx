@@ -39,7 +39,8 @@ const storage = [
 export default function TrustPage() {
   return <><SiteHeader /><div className="mx-auto w-full max-w-4xl px-5 pb-16 sm:px-8">
     <main>
-      <div className="max-w-2xl pb-9 pt-9 sm:pt-14">
+      <Link href="/security" className="mt-6 inline-flex rounded-full border border-line bg-panel px-3 py-2 text-xs text-muted hover:text-text">Short version: Security & privacy ↗</Link>
+      <div className="max-w-2xl pb-9 pt-6 sm:pt-10">
         <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">A clear choice, before you connect</p>
         <h1 className="text-[38px] font-semibold leading-[1.08] tracking-tight sm:text-6xl">Try the sauce.<br /><span className="font-serif font-normal italic sauce-text">Keep control of your key.</span></h1>
         <p className="mt-6 text-base leading-relaxed text-muted sm:text-lg">You don’t need to hand over a provider key to try Sauce. If you choose website chats with your own key, you should know where it goes and what you’re trusting.</p>

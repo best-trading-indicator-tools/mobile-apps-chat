@@ -48,6 +48,11 @@ const HOME_FAQ = [
     answer: "Sauce brings a mentor’s research and your product brief into the conversation. Ask where your onboarding loses people, for example. A mentor can pull up a relevant app flow, chart or slide, explain what’s worth keeping, and challenge a change that doesn’t fit your app.",
   },
   {
+    question: "Is my API key safe?",
+    answer: "You don’t need one to start. If you add your own key, it is saved only in your browser, used only to call your AI provider, and never written to Sauce’s database, cookies or logs.",
+    link: { href: "/security", label: "How we protect your key" },
+  },
+  {
     question: "Who’s answering my questions?",
     answer: "You’re chatting with an AI persona based on a founder’s public posts, interviews and product examples. Open the mentor’s source library to see what informed its replies.",
   },

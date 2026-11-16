@@ -46,6 +46,7 @@ ${WHEN_TO_USE}
 - [Find your mentors](${ORIGIN}/start): Describe a product problem and get matched
 - [Mentor directory](${ORIGIN}/directory): Every AI mentor, by founder, product or specialty
 - [Use Sauce in your AI](${ORIGIN}/connect): MCP connector and Agent Skill
+- [Security & privacy](${ORIGIN}/security): Free to use; API keys stay in the browser and are never stored by Sauce
 - [Methodology](${ORIGIN}/methodology): Sources, evidence labels and limits
 - [Revenue Index](${ORIGIN}/revenue-index): Self-reported founder revenue with sources
 - [Press kit](${ORIGIN}/press): Facts, boilerplate and logos
