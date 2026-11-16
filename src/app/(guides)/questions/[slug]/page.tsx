@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Avatar } from '@/components/Avatar';
-import { QUESTIONS, benchmarksFor, getQuestion, relatedQuestions } from '@/lib/seo/questions';
+import { QUESTIONS, benchmarksFor, getQuestion, questionTitle, relatedQuestions } from '@/lib/seo/questions';
 import { getTerm, termLabel } from '@/lib/seo/glossary';
 import { isPersonProfile } from '@/lib/seo/founder-profile';
 import { breadcrumbs, ORIGIN, organization, truncate } from '@/lib/seo/site';
@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<'/questions/[slug]'>): Promise<Metadata> {
   const q = getQuestion((await params).slug);
   if (!q) return {};
-  const title = truncate(q.question, 70);
+  const title = questionTitle(q);
   const description = truncate(`${q.founder.name}’s answer: ${q.guidance}`, 158);
   return { title, description, alternates: { canonical: '/questions/' + q.slug }, openGraph: { title, description, url: '/questions/' + q.slug, type: 'article' } };
 }

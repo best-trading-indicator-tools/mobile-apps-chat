@@ -1,6 +1,6 @@
 import { SPONSOR_EMAIL } from '@/lib/sponsorship';
 
-export const metadata = { title: 'Founder research connector support' };
+export const metadata = { title: 'Founder research connector support', description: 'Help connecting the GimmeTheSauce directory MCP server over Streamable HTTP, reporting a missing source, or requesting a research correction.', alternates: { canonical: '/directory/support' } };
 
 export default function DirectorySupport() {
   return <>

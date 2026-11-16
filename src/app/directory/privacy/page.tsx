@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-export const metadata = { title: 'Founder research connector privacy policy' };
+export const metadata = { title: 'Founder research connector privacy policy', description: 'What the GimmeTheSauce directory MCP connector receives from your assistant, how requests are processed in memory, and how to ask for deletion.', alternates: { canonical: '/directory/privacy' } };
 
 export default function DirectoryPrivacy() {
   return <>

@@ -4,6 +4,7 @@ import type { Founder } from '@/lib/founders';
 import type { MentorDecision } from './founder-profile';
 import { PLAYBOOKS, type Playbook } from './playbooks';
 import { BENCHMARKS, type Benchmark } from './benchmarks';
+import { truncate } from './site';
 
 // One public page per sourced mentor decision: the question a maker types into a search box
 // or an answer engine, a short attributed answer, its limit and the original source.
@@ -49,6 +50,12 @@ function build(): Question[] {
 }
 
 export const QUESTIONS: Question[] = build();
+
+/** Page title. Two mentors can answer the same question, so a shared question names its mentor. */
+export function questionTitle(q: Question) {
+  const shared = QUESTIONS.some(o => o.slug !== q.slug && o.question === q.question);
+  return truncate(shared ? `${q.founder.name}: ${q.question}` : q.question, 70);
+}
 
 export function getQuestion(slug: string) {
   return QUESTIONS.find(q => q.slug === slug);

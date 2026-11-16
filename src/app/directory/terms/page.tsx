@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-export const metadata = { title: 'Founder research connector terms of use' };
+export const metadata = { title: 'Founder research connector terms of use', description: 'Terms for the GimmeTheSauce directory MCP connector: public research queries, source rights, and checking dates and evidence before relying on a result.', alternates: { canonical: '/directory/terms' } };
 
 export default function DirectoryTerms() {
   return <>

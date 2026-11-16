@@ -16,8 +16,27 @@ Chrome and the desktop app must be open. An expired Google or Microsoft session,
 3. **Bing Webmaster Tools.**
    - Search Performance totals and top pages/queries; Sitemaps last crawl; IndexNow receipts.
    - URL Inspection of the homepage and one or two recent articles. Until Bing reports the homepage indexed, request indexing of the homepage and submit today's articles plus any released URL not yet submitted through URL Submission (100 a day quota; never resubmit the same URL within 7 days).
-4. **Log and adjust.** Add a short dated "Search engines" entry to `docs/editorial-performance.md` with numbers only (no exports), what was submitted, and an adjustment line that applies the decision rules in that file. Commit only that file with a clear message and push to `main` (docs-only changes do not trigger a deploy). If an adjustment needs an article change, write it as a concrete instruction in the entry for the editorial run; do not edit articles from this task.
-5. **Report.** Google and Bing numbers versus the previous entry, what was submitted, the adjustment, and anything that failed.
+4. **Errors and fixes.** Run `npm run seo:health`, a free crawl of every live sitemap URL. It checks status codes, redirects, noindex, canonical, robots.txt, duplicate titles and descriptions, and broken internal links. Then read what the engines report:
+   - Google: the Pages report (each error reason and its example URLs), sitemap errors, and the Enhancements and structured-data errors.
+   - Bing: sitemap errors, Site Explorer errors, and Recommendations.
+
+   Sort each issue into one of three groups.
+   - **Fix in code:** a sitemap URL that returns 404, redirects or carries noindex; a broken internal link; a moved page that needs a permanent redirect; a wrong or duplicate canonical; a duplicate or missing title or description; a structured-data error. Fix at the source (the page, its metadata, `src/app/sitemap.ts`, `scripts/build-search-sitemap.mjs`, or `redirects()` in `next.config.ts`), never in generated files.
+   - **Expected:** private pages with noindex. Old 2024 URLs from the domain's previous owner returning 404, unless a current page matches and the URL still has links. A "Page with redirect" that is intentional.
+   - **Editorial:** "Discovered" or "Crawled – currently not indexed" articles. Handle them through the indexing requests above and the adjustment line.
+
+   Fix at most 5 issues a run. Add a regression test where one fits, then run:
+   - `npx tsc --noEmit`
+   - `npm test`
+   - `npm run integrations:check`
+   - eslint on the changed files
+   - `npm run blog:links` if a blog source changed
+
+   Push the fixes together with the log entry, in one push to `main`, which deploys. Wait for that commit's deploy, then rerun `npm run seo:health`. Click "Validate fix" in Google for each fixed reason, and submit the fixed URLs in Bing URL Submission.
+
+   If a check fails or the fix is unclear, discard that change and log it as "Needs Dave". Never delete or unpublish a page, add noindex to silence an error, rewrite article text, or touch knowledge files from this task.
+5. **Log and adjust.** Add a short dated "Search engines" entry to `docs/editorial-performance.md` with numbers only (no exports), what was submitted, and an adjustment line that applies the decision rules in that file. Commit it with any fixes from step 4 and push once to `main` (a docs-only push does not deploy). If an adjustment needs an article change, write it as a concrete instruction in the entry for the editorial run; do not edit articles from this task.
+6. **Report.** Google and Bing numbers versus the previous entry, what was submitted, errors found and fixed, the adjustment, and anything that failed.
 
 Never change Search Console or Bing settings, users, or verification. Search-engine receipt does not guarantee indexing or ranking.
 

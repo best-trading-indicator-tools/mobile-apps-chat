@@ -115,3 +115,11 @@ test('paywall gallery pages: every niche has cards, tags and a counted sentence'
     assert.ok(!/undefined|NaN/.test(gallerySentence(n.id)), n.id);
   }
 });
+
+test('every question page has its own title', async () => {
+  const { QUESTIONS, questionTitle } = await import('../src/lib/seo/questions');
+  const titles = QUESTIONS.map(questionTitle);
+  const dupes = titles.filter((t, i) => titles.indexOf(t) !== i);
+  assert.deepEqual(dupes, []);
+  assert.ok(titles.every(t => t.length <= 70));
+});
