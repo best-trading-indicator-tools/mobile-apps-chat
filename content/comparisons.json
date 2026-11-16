@@ -76,7 +76,7 @@
       { "aspect": "Point of view", "sauce": "Pick a founder (or a team of several) and get their documented approach, including where they disagree", "them": "One assistant voice; Gems save custom expert versions of Gemini" },
       { "aspect": "Product context", "sauce": "Save your app’s store listing or a product brief and reuse it in every mentor chat", "them": "Personal context that remembers key details and past chats (not on Workspace or Education accounts)" },
       { "aspect": "Growth calculators", "sauce": "Free calculators for content revenue, ad payback, creator deals and subscription pricing", "them": "Can do math and write code on request; no dedicated growth tools" },
-      { "aspect": "Bring Sauce in", "sauce": "A free MCP connector and Agent Skill for any compatible assistant, no sign-in", "them": "The Gemini app lists Google extensions, not custom connectors; Gemini CLI supports MCP servers for Code Assist licenses" },
+      { "aspect": "Bring Sauce in", "sauce": "A free MCP connector and Agent Skill for any compatible assistant, no sign-in", "them": "The Gemini app lists Google extensions, not custom connectors; Google’s Antigravity CLI supports remote MCP servers" },
       { "aspect": "Price", "sauce": "Free, supported by sponsors; you can also use your own AI subscription or API key", "them": "Free with a Google account, plus Google AI Plus, Pro and Ultra" }
     ],
     "chooseThem": ["You want research that spans the web and your own Gmail, Drive and Docs", "You need a general assistant inside Google’s apps"],

@@ -11,6 +11,8 @@ export type McpClientPage = {
   title: string; description: string;
   steps: string[]; command?: string; oneClick?: { label: string; href: string };
   config?: { file: string; json: string };
+  /** Who the page is for, when the assistant's own access rules changed. */
+  note?: string;
 };
 
 const command = (id: string) => RESEARCH_CLIENTS.find(c => c.id === id)?.command;
@@ -47,7 +49,13 @@ export const MCP_CLIENTS: McpClientPage[] = [
   { id: 'gemini-cli', name: 'Gemini CLI', kind: 'terminal',
     title: 'Sauce MCP Server for Gemini CLI',
     description: 'Add Sauce’s founder mentors and sourced growth research to Gemini CLI with one command. Free, no account.',
-    steps: ['Run the command in your project folder.', 'Start a new Gemini CLI session there.', 'Ask Gemini to use Sauce.'], command: command('gemini-cli') },
+    steps: ['Run the command in your project folder.', 'Start a new Gemini CLI session there.', 'Ask Gemini to use Sauce.'], command: command('gemini-cli'),
+    note: 'Google moved free and Google AI Pro/Ultra access from Gemini CLI to Antigravity CLI on June 18, 2026. Gemini CLI remains for Gemini Code Assist Standard and Enterprise licenses and paid API keys. On a free or Google AI plan, use the Antigravity CLI setup instead.' },
+  { id: 'antigravity', name: 'Antigravity CLI', kind: 'terminal',
+    title: 'Sauce MCP Server for Google Antigravity CLI (agy)',
+    description: 'Add Sauce’s founder mentors and sourced growth research to Google’s Antigravity CLI as a remote MCP server. Free, no account.',
+    steps: ['Type /mcp in agy to open the MCP manager and add a remote server with the URL.', 'Or paste the config into ~/.gemini/config/mcp_config.json (or .agents/mcp_config.json in a project).', 'Start a new agy session and ask it to use Sauce.'],
+    config: { file: '~/.gemini/config/mcp_config.json', json: JSON.stringify({ mcpServers: { [MCP_NAME]: { serverUrl: MCP_URL } } }, null, 2) } },
   { id: 'opencode', name: 'OpenCode', kind: 'terminal',
     title: 'Sauce MCP Server for OpenCode',
     description: 'Add Sauce’s founder mentors and sourced growth research to OpenCode with one command. Free, no account.',

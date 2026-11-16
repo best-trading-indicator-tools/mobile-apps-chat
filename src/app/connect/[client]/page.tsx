@@ -56,6 +56,7 @@ export default async function ClientPage({ params }: PageProps<'/connect/[client
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">MCP · {c.name}</p>
         <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">Founder mentors, <span className="font-serif font-normal italic sauce-text">inside {c.name}.</span></h1>
         <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">{c.description}</p>
+        {c.note && <p className="mt-4 rounded-2xl border border-line-strong bg-panel p-4 text-sm leading-6 text-[#d8d7d5]">{c.note}{c.id === 'gemini-cli' && <> <Link href="/connect/antigravity" className="text-sauce underline underline-offset-4">Antigravity CLI setup ↗</Link></>}</p>}
       </header>
 
       <section aria-labelledby="install" className="mt-8 rounded-3xl border border-line-strong bg-panel p-5 sm:p-7">
