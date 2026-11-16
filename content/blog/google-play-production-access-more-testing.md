@@ -46,6 +46,6 @@ Fix what the ledger shows. If testers stop after importing, the shopping list ma
 
 ## Write the application from the ledger
 
-Answer with numbers you can stand behind: how many testers tried each task, what they reported, and which build fixed it. In production readiness, describe the change and how you checked it. For example, after moving the shopping list to the plan screen, 10 of 12 testers built one in the second test. Don’t claim usage you didn’t observe.
+Answer with numbers you can stand behind: how many testers tried each task, what they reported, and which build fixed it. In production readiness, describe the change and how you checked it. For example, after moving the shopping list to the plan screen, 10 of 12 testers built one in the second test. Don’t claim usage you didn’t observe. Once you’re approved, ship updates in stages, and know [what halting a staged rollout does for people who already updated](/blog/google-play-halt-staged-rollout).
 
 Bring your ledger and draft answers to [Jack Friks’s AI mentor to tighten the next test plan](/chat/jack-friks). Use tester counts, not names or emails.

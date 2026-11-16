@@ -2,7 +2,7 @@
 title: Does that search query deserve its own landing page?
 summary: "Compare the task behind the query with what your current page actually delivers. Use that comparison to choose between editing the page, creating a new one and passing on the query."
 date: '2026-11-04'
-updated: '2026-11-08'
+updated: '2026-11-16'
 audience: SaaS makers
 topic: Search intent
 section: acquisition
@@ -21,7 +21,7 @@ Imagine you sell a PDF invoicing tool. Search Console shows impressions for “e
 
 In Search Console’s Performance report, select the query, then look at the Pages dimension. Keep the same dates, device and country while comparing URLs. Record the page, clicks, impressions and the task its headline promises. Then open the page as a new visitor and try to finish that task. [Google’s Performance report guide](https://support.google.com/webmasters/answer/7576553)
 
-Here’s a hypothetical example. Your pricing page appears for the query 400 times and gets eight clicks. Your template gallery appears 60 times and gets six clicks. Writing “10% beats 2%” in the planning document makes the gallery look like a winner. Those pages could have appeared at different positions, on different devices or alongside different search features. The figures tell you which two pages to read. They cannot choose the page for you.
+Here’s a hypothetical example. Your pricing page appears for the query 400 times and gets eight clicks. Your template gallery appears 60 times and gets six clicks. Writing “10% beats 2%” in the planning document makes the gallery look like a winner. Those pages could have appeared at different positions, on different devices or alongside different search features. The figures tell you which two pages to read. They cannot choose the page for you. When a page has impressions but no clicks at all, [work out how many impressions you need before that means anything](/blog/search-console-top-position-no-clicks).
 
 ## Run the deliverable test
 

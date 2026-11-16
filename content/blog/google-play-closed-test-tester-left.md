@@ -2,7 +2,7 @@
 title: "A tester left my Google Play closed test. Do the 14 days start over?"
 summary: "Count the testers who are still opted in and have each completed 14 continuous days. A replacement starts their own clock. Two calendars show when losing one person changes the application date."
 date: '2026-11-08'
-updated: '2026-11-14'
+updated: '2026-11-16'
 audience: App makers
 topic: Google Play closed testing
 section: app-review
@@ -33,7 +33,7 @@ Change one assumption. Suppose **thirteen** people joined on June 1 and one left
 
 ## Check who really joined
 
-An email address on the tester list is an invitation. Have the tester open the opt-in link using the intended Google account and check that they can install the closed-track build. Someone already enrolled in the app’s internal test must leave that track before opting into the closed test. Allow for the test link to become available after publication. Use Play Console for the actual eligibility status. [Google’s instructions for testing tracks and opt-in links](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en)
+An email address on the tester list is an invitation. Have the tester open the opt-in link using the intended Google account and check that they can install the closed-track build. Someone already enrolled in the app’s internal test must leave that track before opting into the closed test. [Compare what the internal, closed and open tracks are each for](/blog/google-play-testing-tracks-internal-closed-open) before you invite anyone. Allow for the test link to become available after publication. Use Play Console for the actual eligibility status. [Google’s instructions for testing tracks and opt-in links](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en)
 
 If recruiting is the bottleneck, [find people with an upcoming task your app can help them finish](/blog/first-ten-users-no-marketing-budget). That guide uses a SaaS example. For the Android test, also explain the opt-in period, the build they should receive and where to send feedback.
 
