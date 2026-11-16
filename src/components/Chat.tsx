@@ -633,10 +633,13 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
           role="region"
           aria-label="Conversation messages"
           tabIndex={0}
-          className="relative min-h-0 flex-1 overflow-y-auto [overflow-anchor:none] outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-sauce"
+          className="relative min-h-0 flex-1 overflow-y-auto overscroll-y-contain [overflow-anchor:none] outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-sauce"
         >
           <div ref={contentRef} className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-16 pt-8">
-            <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text hover:bg-panel-strong bg-panel">Find the right mentors for a problem ↗</Link>
+            <div className="mb-5 flex flex-wrap gap-2">
+              <Link href="/start" className="inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text hover:bg-panel-strong bg-panel">Find the right mentors for a problem ↗</Link>
+              <a href="#about" className="inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text hover:bg-panel-strong bg-panel">About {founder.name} & sources ↓</a>
+            </div>
             {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-[#5d492f] bg-[#322819] px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
             {thread.checkIn && <CheckInCard link={thread.checkIn} />}
             {messages.length === 0 && thread.entry === ROAST_ENTRY ? (

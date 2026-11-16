@@ -1,5 +1,28 @@
+# GimmeTheSauce: AI mentors, growth calculators and field notes for app and SaaS makers.
+# Machine-readable site index: https://gimmethesauce.com/llms.txt
+# Agent guidance: https://gimmethesauce.com/agent-instructions.txt
+
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /mcp$
+Disallow: /mcp/
+
+# AI search and assistant crawlers are welcome on public pages.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+Allow: /llms.txt
+Allow: /agent-instructions.txt
 Disallow: /api/
 Disallow: /mcp$
 Disallow: /mcp/

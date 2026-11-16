@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com/",
+    "checked": "2026-11-16",
+    "category": "General AI assistant",
+    "title": "GimmeTheSauce vs ChatGPT for App & SaaS Growth Advice",
+    "description": "When to ask a general assistant like ChatGPT and when to ask AI mentors grounded in specific founders’ public playbooks, with sources you can open.",
+    "summary": "ChatGPT is a general-purpose AI assistant. GimmeTheSauce gives you AI mentors grounded in named founders’ and specialists’ public material, with the sources behind each mentor listed, and you can bring that research into ChatGPT itself through the MCP connector or Agent Skill.",
+    "rows": [
+      { "aspect": "What it is", "sauce": "AI mentors for app and SaaS makers, each grounded in one founder’s or specialist’s public posts, interviews and research", "them": "A general-purpose AI assistant for any topic" },
+      { "aspect": "Where advice comes from", "sauce": "A per-mentor research library with links, dates and evidence labels you can open", "them": "The model’s general training and, when enabled, web search" },
+      { "aspect": "Point of view", "sauce": "Pick a founder (or a team of several) and get their documented approach, including where they disagree", "them": "One assistant voice unless you prompt for a persona" },
+      { "aspect": "Product context", "sauce": "Save your app’s store listing or a product brief and reuse it in every mentor chat", "them": "Projects and memory, depending on your plan" },
+      { "aspect": "Growth calculators", "sauce": "Free calculators for content revenue, ad payback, creator deals and subscription pricing", "them": "Can do math on request; no dedicated growth tools" },
+      { "aspect": "Price", "sauce": "Free, supported by sponsors; you can also use your own AI subscription or API key", "them": "Free and paid plans; see OpenAI’s current pricing" }
+    ],
+    "chooseThem": ["You need a general assistant for writing, coding or research beyond growth decisions", "You don’t need to know which founder or source an idea comes from"],
+    "chooseSauce": ["You want advice tied to a named founder’s documented playbook, with sources", "You want several founders to challenge the same plan", "You want to keep using ChatGPT but add Sauce’s mentor research through the MCP connector or Agent Skill"]
+  },
+  {
+    "slug": "delphi",
+    "name": "Delphi",
+    "url": "https://www.delphi.ai/",
+    "checked": "2026-11-16",
+    "category": "Digital minds of experts",
+    "title": "GimmeTheSauce vs Delphi: AI Mentors Compared",
+    "description": "Delphi describes digital minds built from a real person’s knowledge. GimmeTheSauce builds AI mentors for app and SaaS makers from public founder material. How they differ.",
+    "summary": "Delphi describes itself as digital minds built from a real person’s knowledge and experience, across many fields. GimmeTheSauce focuses on app and SaaS growth: independent AI mentors built from founders’ public posts and interviews, with the source library and evidence limits shown for each one.",
+    "rows": [
+      { "aspect": "Focus", "sauce": "App and SaaS growth: acquisition, onboarding, pricing, paywalls, UGC, App Review", "them": "Experts across many fields, per Delphi’s homepage" },
+      { "aspect": "How mentors are made", "sauce": "Independent personas built from public material; not affiliated with the founders unless stated", "them": "Delphi describes each Delphi as built from a real person’s knowledge and experience" },
+      { "aspect": "Sources", "sauce": "Each mentor lists its public sources with dates and evidence labels", "them": "See Delphi’s product pages" },
+      { "aspect": "Several experts at once", "sauce": "Invite several mentors into one chat or voice call", "them": "See Delphi’s product pages" },
+      { "aspect": "Growth tools", "sauce": "Free calculators and field notes for app and SaaS decisions", "them": "Not the focus of the product" }
+    ],
+    "chooseThem": ["You want to talk with a digital mind the expert created and endorses", "Your question is outside app and SaaS growth"],
+    "chooseSauce": ["You build an app or SaaS and want founders’ documented growth playbooks", "You want to see the public sources behind every answer", "You want to compare several founders’ views in one conversation"]
+  },
+  {
+    "slug": "growthmentor",
+    "name": "GrowthMentor",
+    "url": "https://www.growthmentor.com/",
+    "checked": "2026-11-16",
+    "category": "Human startup mentors",
+    "title": "GimmeTheSauce vs GrowthMentor: AI Mentors or Human Mentor Calls?",
+    "description": "GrowthMentor offers 1:1 calls with vetted human growth mentors for a membership. GimmeTheSauce offers free AI mentors grounded in founders’ public playbooks. When to use each.",
+    "summary": "GrowthMentor says it offers unlimited 1:1 calls with 750+ vetted human growth mentors for one flat membership. GimmeTheSauce is free and instant: AI mentors grounded in founders’ public material. Many makers use AI mentors to prepare and a human mentor for judgment calls.",
+    "rows": [
+      { "aspect": "Who answers", "sauce": "AI personas grounded in public material from founders and specialists", "them": "Vetted human mentors on scheduled 1:1 calls, per GrowthMentor’s homepage" },
+      { "aspect": "Availability", "sauce": "Instant, any time, in text or voice", "them": "Booked calls with a mentor" },
+      { "aspect": "Price", "sauce": "Free, supported by sponsors", "them": "A flat membership; see GrowthMentor’s pricing" },
+      { "aspect": "Accountability", "sauce": "Track tests from a reply in your workspace", "them": "An ongoing human relationship" },
+      { "aspect": "Accuracy", "sauce": "AI-generated answers can be wrong; sources are shown so you can check", "them": "A person’s experience and judgment" }
+    ],
+    "chooseThem": ["You want a human who can know your business over time", "You need judgment on a high-stakes decision"],
+    "chooseSauce": ["You want an answer now, for free", "You want to compare several founders’ approaches before a human call", "You want to run the numbers with a calculator first"]
+  },
+  {
+    "slug": "starter-story",
+    "name": "Starter Story",
+    "url": "https://www.starterstory.com/",
+    "checked": "2026-11-16",
+    "category": "Founder case-study database",
+    "title": "GimmeTheSauce vs Starter Story: Founder Research Compared",
+    "description": "Starter Story is a researched database of profitable businesses and founder interviews. GimmeTheSauce turns founders’ public playbooks into AI mentors you can question. How they differ.",
+    "summary": "Starter Story describes itself as a researched database of real, profitable businesses with source-checked revenue figures and founder interviews. GimmeTheSauce lets you question founders’ documented playbooks about your own product, through AI mentors that cite their sources.",
+    "rows": [
+      { "aspect": "Format", "sauce": "Conversations with AI mentors about your product", "them": "A searchable database of businesses and long-form founder interviews" },
+      { "aspect": "Best for", "sauce": "Applying a founder’s playbook to your specific decision", "them": "Finding business ideas and reading how others built theirs" },
+      { "aspect": "Revenue data", "sauce": "A Revenue Index of founders’ self-reported public figures, each linked to its source", "them": "Revenue figures it says are researched and source-checked" },
+      { "aspect": "Price", "sauce": "Free, supported by sponsors", "them": "Free to explore, per its homepage; see Starter Story for paid plans" }
+    ],
+    "chooseThem": ["You are still choosing what business to start", "You want to read complete founder stories"],
+    "chooseSauce": ["You already have a product and a specific decision to make", "You want advice applied to your own numbers and screenshots"]
+  }
+]

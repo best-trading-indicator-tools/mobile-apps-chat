@@ -4,6 +4,9 @@ import { PERSONA_ROSTER } from "@/lib/founders";
 import { discoveryPersona } from "@/lib/persona-discovery";
 import { MentorDirectory } from "./MentorDirectory";
 import styles from "./directory.module.css";
+import { AskAiLinks } from "@/components/seo/AskAiLinks";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbs, ORIGIN, organization } from "@/lib/seo/site";
 
 export const metadata = {
   title: "Mentor directory and research connector",
@@ -32,7 +35,11 @@ export default function DirectoryGuide() {
         })}
       </div>
     </section>
+    <JsonLd nodes={[organization, breadcrumbs([{ name: "Home", path: "/" }, { name: "Mentors", path: "/directory" }]),
+      { "@type": "CollectionPage", "@id": ORIGIN + "/directory", name: "GimmeTheSauce mentor directory", url: ORIGIN + "/directory",
+        hasPart: PERSONA_ROSTER.map(person => ({ "@type": "ProfilePage", name: person.name, url: `${ORIGIN}/chat/${person.slug}` })) }]} />
     <MentorDirectory mentors={roster} />
+    <AskAiLinks className="mx-auto w-full max-w-5xl px-1 py-12" />
     <section id="connector" className={styles.connector} aria-labelledby="connector-title">
       <div>
         <p className={styles.eyebrow}>Research connector</p>

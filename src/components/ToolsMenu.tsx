@@ -29,6 +29,11 @@ function ToolIcon({ slug }: { slug: string }) {
       <path d="M8.5 27c.8-4.2 3.2-6.5 6.5-6.5s5.7 2.3 6.5 6.5" stroke="#b2e9d5" strokeWidth="1.5" strokeLinecap="round" />
       <circle cx="28" cy="27" r="9" fill="#b2e9d5" stroke="#16231e" strokeWidth="2" />
       <path d="M28 21.5v11m3-8.5c-.4-1.2-1.6-1.8-3-1.8-1.7 0-2.9.9-2.9 2.1 0 2.9 6 1.6 6 4.6 0 1.2-1.3 2.1-3.1 2.1-1.5 0-2.7-.7-3.1-1.9" stroke="#173c2f" strokeWidth="1.6" strokeLinecap="round" />
+    </> : ['ltv', 'app-store-fees', 'trial-to-paid', 'churn-to-lifetime'].includes(slug) ? <>
+      <rect x="6" y="4" width="22" height="31" rx="5" fill={slug === 'app-store-fees' || slug === 'churn-to-lifetime' ? '#243d35' : '#34231c'} stroke={slug === 'app-store-fees' || slug === 'churn-to-lifetime' ? '#77bda5' : '#d78357'} strokeWidth="1.5" />
+      <rect x="10" y="8" width="14" height="7" rx="2" fill={slug === 'app-store-fees' || slug === 'churn-to-lifetime' ? '#b2e9d5' : '#ffc09b'} />
+      <path d="M11 20h2m4 0h2m4 0h0M11 25h2m4 0h2M11 30h2m4 0h2" stroke={slug === 'app-store-fees' || slug === 'churn-to-lifetime' ? '#b2e9d5' : '#ffc09b'} strokeWidth="2" strokeLinecap="round" />
+      {slug === 'churn-to-lifetime' || slug === 'ltv' ? <path d="M24 34c3-9 7-13 12-14" stroke="#ffd3b5" strokeWidth="2.5" strokeLinecap="round" fill="none" /> : <circle cx="30" cy="29" r="7" fill="#ffd3b5" stroke="#221b17" strokeWidth="2" />}
     </> : slug === 'subscription-pricing' ? <>
       <rect x="4" y="8" width="23" height="24" rx="4" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
       <path d="M4 15h23M11 5v6M21 5v6" stroke="#ffc09b" strokeWidth="1.5" strokeLinecap="round" />

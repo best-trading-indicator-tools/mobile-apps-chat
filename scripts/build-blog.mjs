@@ -26,6 +26,8 @@ const schema = z.object({
   mentors: z.array(z.string().refine(slug => mentors.has(slug), 'Unknown mentor')).min(1).max(2),
   cta: z.string().trim().min(8),
   prompt: z.string().trim().min(40),
+  // Optional reader questions answered in the article; rendered as a visible FAQ and FAQPage data.
+  faq: z.array(z.object({ question: z.string().trim().min(8).max(160), answer: z.string().trim().min(20).max(600) }).strict()).max(6).optional(),
 }).strict();
 const posts = [];
 const dates = new Map();

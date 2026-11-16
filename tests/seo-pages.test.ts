@@ -1,0 +1,79 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import catalog from '../src/data/blog.generated.json';
+import { GROWTH_TOOLS } from '../src/lib/growth-tools';
+import { TOOL_RELEASES } from '../src/lib/tool-calendar';
+import { PERSONA_ROSTER } from '../src/lib/founders';
+import { GLOSSARY, getTerm } from '../src/lib/seo/glossary';
+import { PLAYBOOKS, playbookDecisions, playbookMentors } from '../src/lib/seo/playbooks';
+import { APP_ENTITIES } from '../src/lib/seo/apps';
+import { COMPARISONS } from '../src/lib/seo/comparisons';
+import { REVENUE_ROWS, revenueStats } from '../src/lib/seo/revenue-index';
+import { isPersonProfile, profileDescription, profileFaq, profileTitle } from '../src/lib/seo/founder-profile';
+import { agentInstructions, founderMarkdown } from '../src/lib/seo/agent-index';
+
+const TOOLS = new Set([...GROWTH_TOOLS.map(t => t.slug), ...Object.keys(TOOL_RELEASES)]);
+const POSTS = new Set(catalog.map(p => p.slug));
+const unique = (values: string[]) => assert.equal(new Set(values).size, values.length, 'duplicate slug');
+
+test('glossary terms link only to things that exist', () => {
+  unique(GLOSSARY.map(t => t.slug));
+  for (const term of GLOSSARY) {
+    assert.match(term.slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+    for (const r of term.related) assert.ok(getTerm(r), `${term.slug} → unknown term ${r}`);
+    for (const tool of term.tools) assert.ok(TOOLS.has(tool), `${term.slug} → unknown tool ${tool}`);
+    for (const p of term.playbooks) assert.ok(PLAYBOOKS.some(x => x.slug === p), `${term.slug} → unknown playbook ${p}`);
+    for (const g of term.guides) assert.ok(POSTS.has(g), `${term.slug} → unknown guide ${g}`);
+    if (term.source) assert.match(term.source.url, /^https:\/\//);
+    assert.ok(term.short.length <= 240, `${term.slug} short answer too long`);
+  }
+});
+
+test('playbooks have mentors, decisions and valid references', () => {
+  unique(PLAYBOOKS.map(p => p.slug));
+  for (const p of PLAYBOOKS) {
+    assert.ok(playbookMentors(p).length >= (p.slug === 'app-review' ? 1 : 3), `${p.slug} needs mentors`);
+    assert.ok(playbookDecisions(p).length >= 1, `${p.slug} needs sourced decisions`);
+    for (const t of p.terms) assert.ok(getTerm(t), `${p.slug} → unknown term ${t}`);
+    for (const t of p.tools) assert.ok(TOOLS.has(t), `${p.slug} → unknown tool ${t}`);
+    assert.ok(p.description.length <= 200);
+  }
+});
+
+test('app pages need evidence and exclude the site owner', () => {
+  unique(APP_ENTITIES.map(a => a.slug));
+  assert.ok(APP_ENTITIES.length >= 10);
+  for (const app of APP_ENTITIES) {
+    assert.ok(app.sources.length + app.decisions.length >= 1, `${app.slug} has no evidence`);
+    assert.ok(!app.founders.some(f => f.founder.slug === 'david-attias'));
+  }
+});
+
+test('comparisons are dated and balanced', () => {
+  unique(COMPARISONS.map(c => c.slug));
+  for (const c of COMPARISONS) {
+    assert.match(c.checked, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(c.chooseThem.length >= 1 && c.chooseSauce.length >= 1, `${c.slug} must say when the other product is better`);
+  }
+});
+
+test('revenue index rows are linked, self-reported founder figures', () => {
+  assert.ok(REVENUE_ROWS.length >= 10);
+  for (const row of REVENUE_ROWS) { assert.ok(isPersonProfile(row.founder)); assert.ok(row.monthly > 0); }
+  const sorted = REVENUE_ROWS.map(r => r.monthly);
+  assert.deepEqual(sorted, [...sorted].sort((a, b) => b - a));
+  assert.equal(revenueStats().count, REVENUE_ROWS.length);
+});
+
+test('every mentor page gets a search title, a short description and an honest FAQ', () => {
+  for (const f of PERSONA_ROSTER) {
+    assert.ok(profileTitle(f).startsWith(f.name), f.slug);
+    assert.ok(profileDescription(f).length <= 300, f.slug);
+    const faq = profileFaq(f);
+    assert.ok(faq.length >= 2, f.slug);
+    if (isPersonProfile(f)) assert.ok(faq.some(q => /not affiliated/.test(q.answer)), `${f.slug} FAQ must disclaim affiliation`);
+    const md = founderMarkdown(f);
+    assert.ok(md.startsWith('# ' + f.name) && md.includes(`/chat/${f.slug}`));
+  }
+  assert.match(agentInstructions(), /llms\.txt/);
+});

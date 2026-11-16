@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750"><rect width="1200" height="750" fill="#17171d"/><path d="M0 610H1200M0 670H1200" stroke="#2a2a33"/><g font-family="Arial,sans-serif"><text x="70" y="78" fill="#8fd6bd" font-size="18" letter-spacing="3">STORE ECONOMICS</text><text x="70" y="145" fill="#f4f4f7" font-size="46" font-weight="bold">What you keep from $9.99.</text>
+    <rect x="120" y="260" width="960" height="120" rx="18" fill="#3a2a22"/>
+    <rect x="120" y="260" width="816" height="120" rx="18" fill="#1f3a31"/><rect x="900" y="260" width="36" height="120" fill="#1f3a31"/>
+    <text x="150" y="335" fill="#d6f5ea" font-size="34" font-weight="bold">You keep $8.49</text><text x="950" y="315" fill="#ffd3b5" font-size="22">Store</text><text x="950" y="350" fill="#ffd3b5" font-size="26" font-weight="bold">$1.50</text>
+    <text x="120" y="460" fill="#bcbcc7" font-size="26">15% rate: $8.49 per sale · 30% rate: $6.99 per sale</text>
+    <text x="120" y="510" fill="#8d8d99" font-size="22">VAT comes out first where prices include it.</text></g></svg>

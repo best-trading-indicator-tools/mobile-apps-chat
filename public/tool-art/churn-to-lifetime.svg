@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750"><rect width="1200" height="750" fill="#17171d"/><path d="M0 610H1200M0 670H1200" stroke="#2a2a33"/><g font-family="Arial,sans-serif"><text x="70" y="78" fill="#8fd6bd" font-size="18" letter-spacing="3">RETENTION</text><text x="70" y="145" fill="#f4f4f7" font-size="46" font-weight="bold">Churn, in months and dollars.</text>
+    <path d="M120 560 H1080" stroke="#494953" stroke-width="2"/><path d="M120 560 V220" stroke="#494953" stroke-width="2"/>
+    <path d="M120 230 C 360 330, 560 420, 760 470 S 1000 520, 1080 530" fill="none" stroke="#8fd6bd" stroke-width="7" stroke-linecap="round"/>
+    <path d="M120 395 H518" stroke="#bcbcc7" stroke-width="2" stroke-dasharray="12 10"/><path d="M518 395 V560" stroke="#bcbcc7" stroke-width="2" stroke-dasharray="12 10"/>
+    <circle cx="518" cy="395" r="12" fill="#d6f5ea" stroke="#17171d" stroke-width="4"/><text x="496" y="440" text-anchor="end" fill="#d6f5ea" font-size="24">Half gone: month 8.3</text>
+    <text x="760" y="300" fill="#d6f5ea" font-size="30" font-weight="bold">8% churn → 12.5 months</text></g></svg>

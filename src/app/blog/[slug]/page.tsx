@@ -11,6 +11,7 @@ import { BlogMentorLink } from '@/components/BlogMentorLink';
 import { BlogCover } from '@/components/BlogCover';
 import { Avatar } from '@/components/Avatar';
 import { articleTopics, isReleasedBlogLink } from '@/lib/blog-navigation';
+import { breadcrumbs, faqPage, organization } from '@/lib/seo/site';
 
 const articleFor = cache(async (slug: string) => {
   const published = await publishedArticles();
@@ -46,7 +47,11 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
     image: { '@type': 'ImageObject', url: origin + post.image.src, width: post.image.width, height: post.image.height, caption: post.imageCaption },
   };
   return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8 sm:pt-14">
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData).replace(/</g, '\\u003c') }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': [
+      { ...articleData, '@context': undefined, publisher: { '@id': origin + '/#organization' } }, organization,
+      breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Field notes', path: '/blog' }, ...(topic ? [{ name: topic.title, path: '/blog/topics/' + topic.slug }] : []), { name: post.title, path: '/blog/' + post.slug }]),
+      ...(post.faq?.length ? [faqPage(post.faq)] : []),
+    ] }).replace(/</g, '\\u003c') }} />
     <Link href="/blog" className="text-sm text-muted hover:text-text">← All field notes</Link>
     {topic && <span className="text-sm text-muted"> / <Link href={'/blog/topics/' + topic.slug} className="hover:text-text">{topic.title}</Link></span>}
     <ArticleAnalytics slug={post.slug} />
@@ -54,8 +59,8 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
       <header className="mt-8">
         <p className="text-sm font-semibold text-sauce">{post.audience} · {post.topic}</p>
         <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-[3.5rem]">{post.title}</h1>
-        <p className="mt-5 text-lg leading-8 text-muted">{post.summary}</p>
-        <p className="mt-5 text-sm text-dim">GimmeTheSauce editorial · <time dateTime={post.date}>{displayArticleDate(post.date)}</time></p>
+        <div className="mt-6 rounded-2xl border border-line-strong bg-panel p-5"><p className="text-xs font-semibold uppercase tracking-[0.16em] text-dim">Short answer</p><p className="mt-2 text-lg leading-8 text-text">{post.summary}</p></div>
+        <p className="mt-5 text-sm text-dim">GimmeTheSauce editorial · <time dateTime={post.date}>{displayArticleDate(post.date)}</time>{post.updated && post.updated !== post.date && <> · Updated <time dateTime={post.updated}>{displayArticleDate(post.updated)}</time></>}</p>
       </header>
       <figure className="mt-7">
         <BlogCover image={post.image} alt={post.imageAlt} eager />
@@ -72,6 +77,13 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
           },
         }}>{post.body}</Markdown>
       </div>
+      {post.faq && post.faq.length > 0 && <section aria-labelledby="article-faq" className="mt-10 border-t border-line pt-6">
+        <h2 id="article-faq" className="text-2xl font-semibold tracking-tight">Frequently asked questions</h2>
+        <div className="mt-4 divide-y divide-line border-y border-line">{post.faq.map(item => <details key={item.question} className="group">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium [&::-webkit-details-marker]:hidden">{item.question}<span aria-hidden="true" className="shrink-0 text-xl text-muted group-open:rotate-45">+</span></summary>
+          <p className="pb-5 pr-6 text-[0.975rem] leading-7 text-muted">{item.answer}</p>
+        </details>)}</div>
+      </section>}
       {related.length > 0 && <nav aria-label="Related articles" className="mt-10 border-t border-line pt-5">
         <h2 className="text-sm font-semibold text-muted">Related field notes</h2>
         <ul className="mt-2 space-y-2">{related.map(item => <li key={item.slug}><Link className="text-sauce underline underline-offset-4" href={'/blog/' + item.slug}>{item.title}</Link></li>)}</ul>

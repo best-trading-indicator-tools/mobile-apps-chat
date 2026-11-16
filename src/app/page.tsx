@@ -16,6 +16,9 @@ import { ToolsMenu } from '@/components/ToolsMenu';
 import { MentorTeamPrompts } from '@/components/MentorTeamPrompts';
 import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
+import { AskAiLinks } from '@/components/seo/AskAiLinks';
+import { JsonLd } from '@/components/seo/JsonLd';
+import { faqPage, ORIGIN, organization, SITE_SUMMARY } from '@/lib/seo/site';
 
 const TEAM_ROAST_MENTORS = [TEAM_ROAST_HOST, ...TEAM_ROAST_GUESTS].map(slug => {
   const founder = getFounder(slug);
@@ -88,6 +91,14 @@ export default function Home() {
   const founderRows = [featuredFounders.slice(0, 12), featuredFounders.slice(12)];
   return (
     <div className="relative overflow-x-clip">
+      <JsonLd nodes={[
+        organization,
+        { '@type': 'WebSite', '@id': ORIGIN + '/#website', url: ORIGIN, name: 'GimmeTheSauce', description: SITE_SUMMARY, publisher: { '@id': ORIGIN + '/#organization' }, inLanguage: 'en' },
+        { '@type': 'WebApplication', '@id': ORIGIN + '/#app', name: 'GimmeTheSauce', url: ORIGIN, description: SITE_SUMMARY,
+          applicationCategory: 'BusinessApplication', operatingSystem: 'Web browser', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+          publisher: { '@id': ORIGIN + '/#organization' } },
+        faqPage(HOME_FAQ.map(({ question, answer }) => ({ question, answer }))),
+      ]} />
       <header className="relative z-30 mx-auto max-w-6xl px-4 sm:px-6 py-5">
         <nav aria-label="Main navigation" className="flex w-full flex-wrap items-center justify-between gap-y-3">
         <Link href="/" aria-label="Sauce home" className="shrink-0">
@@ -384,6 +395,8 @@ export default function Home() {
 
       <VoiceModeSection />
 
+      <AskAiLinks className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-16 sm:px-6" />
+
       <section id="faq" aria-labelledby="faq-title" className="relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-16 sm:px-6">
         <div className="grid gap-6 border-t border-line pt-10 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)] lg:gap-16">
           <h2 id="faq-title" className="text-3xl font-semibold tracking-tight text-text sm:text-4xl">Frequently asked questions</h2>
@@ -416,6 +429,13 @@ export default function Home() {
             <Link href="/advertise" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Advertise on GimmeTheSauce ↗</Link>
             <Link href="/stats" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Public usage dashboard ↗</Link>
             <Link href="/trust" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">How we handle your API key ↗</Link>
+            <Link href="/playbooks" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Growth playbooks</Link>
+            <Link href="/glossary" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Growth glossary</Link>
+            <Link href="/revenue-index" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Revenue Index</Link>
+            <Link href="/apps" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Apps behind the mentors</Link>
+            <Link href="/vs" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Comparisons</Link>
+            <Link href="/methodology" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Methodology</Link>
+            <Link href="/press" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Press kit</Link>
           </p>
           <p className="max-w-xl sm:text-right">
             Independent project, not affiliated with or endorsed by the founders featured. Revenue figures are

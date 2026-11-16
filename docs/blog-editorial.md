@@ -12,6 +12,12 @@ Apply [Tibo Maker’s buyer-question method](https://www.tmaker.io/blog/how-to-g
 
 Create one original, topic-specific cover per article. Commission or generate an editorial still life in the existing visual style, or use an accurate original diagram when the mechanics matter more. Review the actual image. Describe the visible subject in `imageAlt` and explain its connection to the article in `imageCaption`. Save the final 16:9 WebP in `public/blog-art/<article-slug>.webp`, at least 1200 pixels wide and under 400 KB. The build generates the smaller thumbnail. The article template uses the same cover for the page, social cards, structured data and sitemap. Check the archive card and article on mobile at normal size. [Google Image SEO](https://developers.google.com/search/docs/appearance/google-images)
 
+## Answer engines and the short answer
+
+The article page shows `summary` in a **Short answer** box under the title, so write it as the direct answer to the buyer question in one or two sentences, with the key number. Search engines and AI assistants quote this box most often.
+
+Add an optional `faq` list (up to six `question`/`answer` pairs) when readers would phrase follow-up questions differently from the headings, for example “How long should a Google Play closed test run?”. Each answer must stand alone in two or three sentences and repeat only what the article supports. The page renders the questions as a visible FAQ and as `FAQPage` structured data. Don't add a FAQ to pad an article.
+
 ## Add an edition
 
 Create one Markdown file per article in `content/blog/`. Use an existing article as the format reference. Its filename is the permanent public slug. Give it a unique title, summary, Paris publication date, audience, topic, `section` from `content/blog-topics.json`, a `guideNote` explaining which decision it helps make, one or two current mentor slugs, a task-specific CTA heading and an editable first-person discussion prompt. Link original sources next to claims. Match each mentor's actual expertise and tell readers what to bring into the conversation. The website renders the mentor invitation at the end.

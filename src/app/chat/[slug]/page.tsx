@@ -6,6 +6,8 @@ import { Chat } from "@/components/Chat";
 import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
 import { publishedArticles } from '@/lib/blog';
 import { teamStartersFor } from '@/lib/team-prompt-catalog';
+import { FounderProfile } from "@/components/seo/FounderProfile";
+import { profileDescription, profileTitle } from "@/lib/seo/founder-profile";
 
 export function generateStaticParams() {
   return PERSONA_ROSTER.map((f) => ({ slug: f.slug }));
@@ -15,18 +17,19 @@ export async function generateMetadata(props: PageProps<"/chat/[slug]">): Promis
   const { slug } = await props.params;
   const founder = getFounder(slug);
   if (!founder) return {};
-  const title = `Chat with ${founder.name}`;
-  const description = `Chat with an AI version of ${founder.name}. ${founder.bio}`;
+  // Search intent on a founder's name is "who is this and what did they build", not "chat".
+  const title = profileTitle(founder);
+  const description = profileDescription(founder);
   return {
     title,
     description,
-    alternates: { canonical: `/chat/${slug}` },
+    alternates: { canonical: `/chat/${slug}`, types: { "text/markdown": `/chat/${slug}/profile.md` } },
     openGraph: {
       title: `${title} · GimmeTheSauce`,
       description,
       url: `/chat/${slug}`,
       siteName: "GimmeTheSauce",
-      type: "website",
+      type: "profile",
     },
     twitter: {
       card: "summary_large_image",
@@ -51,5 +54,8 @@ async function FounderChat({ params }: { params: Promise<{ slug: string }> }) {
   const founder = getFounder(slug);
   if (!founder) notFound();
   const [articles, revenueLast30Days] = await Promise.all([publishedArticles(), mentorRevenue(slug)]);
-  return <Chat key={slug} founder={{ ...founder, revenueLast30Days }} roster={PERSONA_ROSTER} attributionArticles={articles.map(article => article.slug)} teamStarters={teamStartersFor(slug)} />;
+  return <>
+    <Chat key={slug} founder={{ ...founder, revenueLast30Days }} roster={PERSONA_ROSTER} attributionArticles={articles.map(article => article.slug)} teamStarters={teamStartersFor(slug)} />
+    <FounderProfile founder={founder} articles={articles} />
+  </>;
 }

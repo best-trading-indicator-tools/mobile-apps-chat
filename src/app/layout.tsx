@@ -60,6 +60,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-bg text-text">
+        {/* React hoists these into <head>: discovery files for AI agents on every page. */}
+        <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM-friendly site index (llms.txt)" />
+        <link rel="alternate" type="text/markdown" href="/agent-instructions.txt" title="GimmeTheSauce agent instructions" />
         <AccountBootstrap />
         {children}
         <SettingsDialog />
