@@ -2,10 +2,13 @@ import { z } from 'zod';
 import { canonical, type Page } from './sources.mjs';
 import { digest } from './budget.mjs';
 
+// DeepSeek does not enforce string length limits in the response format, so an over-long
+// revenue scope must not void a whole extraction: revenueUpdate holds that figure for review.
+export const SCOPE_LIMIT = 100;
 export const discoverySchema = z.object({ urls: z.array(z.string()).max(4), gaps: z.array(z.string()).max(8) });
 const revenueSchema = z.object({ amount: z.number().positive(), currency: z.enum(['USD', 'other']),
   amountUpper: z.number().positive().nullable(), precision: z.enum(['exact', 'approximate', 'lower_bound', 'range']),
-  metric: z.enum(['MRR', 'ARR', 'monthly_revenue', 'annual_revenue', 'annualized_revenue', 'other']), scope: z.string().min(2).max(100),
+  metric: z.enum(['MRR', 'ARR', 'monthly_revenue', 'annual_revenue', 'annualized_revenue', 'other']), scope: z.string().min(2).describe(`Company or product the figure covers, at most ${SCOPE_LIMIT} characters.`),
   period: z.string(), publishedAt: z.string(), evidenceQuote: z.string().min(10).max(350), caveat: z.string().min(20).max(700) });
 export const extractionSchema = z.object({ relevant: z.boolean(), original: z.boolean(), speaker: z.string(),
   title: z.string().max(200), publishedAt: z.string().nullable(), summary: z.string().max(1800),
@@ -64,7 +67,7 @@ export function revenueUpdate(meta: Meta, e: Extraction, v: Verification, page: 
   if (!r || !v.faithful || !v.correctPerson || !v.originalSource || !v.publicationDateSupported || !v.revenueSupported
     || !e.original || !e.relevant || !containedQuote(page.text, r.evidenceQuote) || !quotedAmount(r.evidenceQuote, r.amount) || r.currency !== 'USD'
     || !/\bUSD\b|\bU\.?S\.?\s*dollars?\b|\bUS\$/i.test(page.text) || r.metric === 'other'
-    || !/^20\d{2}-(?:0[1-9]|1[0-2])$/.test(r.period) || r.period > today.slice(0, 7)
+    || r.scope.trim().length < 2 || r.scope.length > SCOPE_LIMIT || !/^20\d{2}-(?:0[1-9]|1[0-2])$/.test(r.period) || r.period > today.slice(0, 7)
     || !publishedAt || publishedAt.slice(0, 7) < r.period || r.amount > 1_000_000_000_000) return null;
   if (r.precision === 'range' ? !r.amountUpper || r.amountUpper <= r.amount || r.amountUpper > 1e12 || !quotedAmount(r.evidenceQuote, r.amountUpper) : r.amountUpper !== null) return null;
   if (meta.mrr) {

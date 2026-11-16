@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { BlobError } from '@vercel/blob';
 import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
 import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap } from '../scripts/research/sources.mjs';
-import { verificationSchema, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
+import { verificationSchema, extractionSchema, SCOPE_LIMIT, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
 import { writeState } from '../scripts/research/state.mjs';
 import { createResearchClient } from '../scripts/research/provider.mjs';
@@ -261,6 +261,15 @@ test('ranges and approximations retain their meaning in both badges and monthly 
   assert.equal(update.mrr.monthlyUpper, 15000); assert.equal(update.mrr.monthly, 10000); assert.match(update.mrr.label, /120,000–\$180,000 ARR/);
   assert.equal(revenueUpdate(meta, { ...ranged, revenue: { ...ranged.revenue, amountUpper: 200000 } }, verification, { ...page, text: quote }, '2026-11-01'), null);
   assert.match(revenueUpdate(meta, { ...evidence, revenue: { ...evidence.revenue!, precision: 'approximate' } }, verification, page, '2026-11-01')!.mrr.label, /^≈/);
+});
+test('an over-long revenue scope keeps the extraction but holds the revenue figure for review', () => {
+  // 2026-11-16 knowledge run: DeepSeek ignored maxLength and a valid extraction failed at revenue.scope (too_big).
+  const longScope = { ...evidence, revenue: { ...evidence.revenue!, scope: 'Widget, its companion apps and the related consulting work, combined across every storefront and region'.padEnd(SCOPE_LIMIT + 40, ' and more') } };
+  const parsed = extractionSchema.parse(longScope);
+  assert.ok(parsed.revenue!.scope.length > SCOPE_LIMIT);
+  assert.equal(revenueUpdate(meta, parsed, verification, page, '2026-11-01'), null);
+  assert.ok(checkedDocument(parsed, verification, page, '2026-11-01'));
+  assert.ok(revenueUpdate(meta, { ...evidence, revenue: { ...evidence.revenue!, scope: 'W'.repeat(SCOPE_LIMIT) } }, verification, page, '2026-11-01'));
 });
 test('verified knowledge needs original text and attribution; preserves existing curated history', () => {
   assert.equal(page.text.includes('untrusted script'), false);
