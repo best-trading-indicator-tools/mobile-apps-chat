@@ -65,6 +65,7 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 
 ## Public launch announcements
 
+- Build every launch or promo video and its post, for any product, with Matt Epstein's earned-attention framework in mind (https://x.com/mattepstein/status/2066664675542999369): a bold claim bigger than the product, the strongest moment in the first seconds, no context gaps (the problem in plain English before the product) and the strongest outcome rather than features. Plan quote-tweet angles and the first hour before posting. Keep claims true and open on the strongest real beat, not a teaser lifted from later. The working checklist is `~/.claude/skills/x-launch-copy/references/earned-attention-launch-framework.md`; the reusable video master prompt is `~/.codex/prompts/product-update-video-master-prompt.txt`.
 - Lead with the most important user workflow and show it from setup through the result. Keep calculator inputs and outputs large enough to read in the video.
 - Leave blog posts, articles and internal test results out of public launch copy and videos unless David specifically asks to include them.
 
