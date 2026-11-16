@@ -20,6 +20,69 @@
     "chooseSauce": ["You want advice tied to a named founder’s documented playbook, with sources", "You want several founders to challenge the same plan", "You want to keep using ChatGPT but add Sauce’s mentor research through the MCP connector or Agent Skill"]
   },
   {
+    "slug": "grok",
+    "name": "Grok",
+    "url": "https://x.ai/grok",
+    "checked": "2026-11-16",
+    "category": "General AI assistant with live X search",
+    "title": "GimmeTheSauce vs Grok for App & SaaS Growth Advice",
+    "description": "Grok searches the web and X live. GimmeTheSauce answers as named founders from their public playbooks, with sources. When to use each, or both.",
+    "summary": "Grok is xAI’s general assistant. It searches the web and X live, which makes it good at what founders are posting today. GimmeTheSauce gives you AI mentors grounded in named founders’ and specialists’ public material, with the sources behind each mentor listed. Use Grok to follow today’s conversation and Sauce to test a decision against a founder’s documented playbook.",
+    "rows": [
+      { "aspect": "What it is", "sauce": "AI mentors for app and SaaS makers, each grounded in one founder’s or specialist’s public posts, interviews and research", "them": "A general AI assistant for chat, search, reasoning, images, video and voice" },
+      { "aspect": "Where advice comes from", "sauce": "A per-mentor research library with links, dates and evidence labels you can open", "them": "The model plus live web and X search, with citations" },
+      { "aspect": "Point of view", "sauce": "Pick a founder (or a team of several) and get their documented approach, including where they disagree", "them": "One assistant voice; multi-agent mode splits hard questions across parallel agents" },
+      { "aspect": "Product context", "sauce": "Save your app’s store listing or a product brief and reuse it in every mentor chat", "them": "Memory across chats and custom instructions" },
+      { "aspect": "Growth calculators", "sauce": "Free calculators for content revenue, ad payback, creator deals and subscription pricing", "them": "Can do math and write code on request; no dedicated growth tools" },
+      { "aspect": "Bring Sauce in", "sauce": "A free MCP connector and Agent Skill for any compatible assistant, no sign-in", "them": "Grok’s product page lists no custom connectors; developers can use the xAI API" },
+      { "aspect": "Price", "sauce": "Free, supported by sponsors; you can also use your own AI subscription or API key", "them": "Free to try; SuperGrok adds higher limits and multi-agent mode" }
+    ],
+    "chooseThem": ["You want what founders and the market are saying on X right now", "You need image or video generation, voice, or an assistant for more than growth decisions"],
+    "chooseSauce": ["You want advice tied to a named founder’s documented playbook, with sources you can open", "You want several founders to challenge the same plan", "You want benchmarks and calculators built for app and SaaS growth decisions"]
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "url": "https://claude.com/",
+    "checked": "2026-11-16",
+    "category": "General AI assistant with custom connectors",
+    "title": "GimmeTheSauce vs Claude for App & SaaS Growth Advice",
+    "description": "When to ask Claude and when to ask AI mentors grounded in specific founders’ playbooks, and how to add Sauce to Claude with a custom connector.",
+    "summary": "Claude is Anthropic’s general AI assistant. GimmeTheSauce gives you AI mentors grounded in named founders’ and specialists’ public material, with the sources behind each mentor listed. The two work together: Claude supports custom connectors and Skills on every plan, so you can bring Sauce’s mentor research into Claude.",
+    "rows": [
+      { "aspect": "What it is", "sauce": "AI mentors for app and SaaS makers, each grounded in one founder’s or specialist’s public posts, interviews and research", "them": "Anthropic’s general AI assistant for writing, analysis, coding and research" },
+      { "aspect": "Where advice comes from", "sauce": "A per-mentor research library with links, dates and evidence labels you can open", "them": "The model’s training plus web search, on every plan" },
+      { "aspect": "Point of view", "sauce": "Pick a founder (or a team of several) and get their documented approach, including where they disagree", "them": "One assistant voice, shaped by your Projects and preferences" },
+      { "aspect": "Product context", "sauce": "Save your app’s store listing or a product brief and reuse it in every mentor chat", "them": "Projects (up to 5 on Free), memory and user preferences" },
+      { "aspect": "Growth calculators", "sauce": "Free calculators for content revenue, ad payback, creator deals and subscription pricing", "them": "Can run code and create files on request; no dedicated growth tools" },
+      { "aspect": "Bring Sauce in", "sauce": "A free MCP connector and Agent Skill for any compatible assistant, no sign-in", "them": "Custom connectors on every plan (one on Free) and Skills" },
+      { "aspect": "Price", "sauce": "Free, supported by sponsors; you can also use your own AI subscription or API key", "them": "Free, Pro, Max, Ultra, Team and Enterprise plans; see Anthropic’s current pricing" }
+    ],
+    "chooseThem": ["You need a general assistant for writing, analysis or coding beyond growth decisions", "You want one place for all your work: add Sauce to Claude as a custom connector"],
+    "chooseSauce": ["You want advice tied to a named founder’s documented playbook, with sources you can open", "You want several founders to challenge the same plan", "You want to keep using Claude but add Sauce’s mentor research through a custom connector or the Agent Skill"]
+  },
+  {
+    "slug": "gemini",
+    "name": "Gemini",
+    "url": "https://gemini.google/",
+    "checked": "2026-11-16",
+    "category": "General AI assistant inside Google’s apps",
+    "title": "GimmeTheSauce vs Gemini for App & SaaS Growth Advice",
+    "description": "Gemini researches across the web and your Google apps. GimmeTheSauce answers as named founders from their public playbooks, with sources.",
+    "summary": "Gemini is Google’s AI assistant. Its Deep Research reads hundreds of sites and can use your Gmail and Drive. GimmeTheSauce gives you AI mentors grounded in named founders’ and specialists’ public material, with the sources behind each mentor listed. Use Gemini for broad research across the web and your own files, and Sauce to apply a founder’s documented playbook to your decision.",
+    "rows": [
+      { "aspect": "What it is", "sauce": "AI mentors for app and SaaS makers, each grounded in one founder’s or specialist’s public posts, interviews and research", "them": "Google’s general AI assistant, connected to Google apps through extensions" },
+      { "aspect": "Where advice comes from", "sauce": "A per-mentor research library with links, dates and evidence labels you can open", "them": "The model plus Google Search; Deep Research browses hundreds of sites and can read your Gmail and Drive" },
+      { "aspect": "Point of view", "sauce": "Pick a founder (or a team of several) and get their documented approach, including where they disagree", "them": "One assistant voice; Gems save custom expert versions of Gemini" },
+      { "aspect": "Product context", "sauce": "Save your app’s store listing or a product brief and reuse it in every mentor chat", "them": "Personal context that remembers key details and past chats (not on Workspace or Education accounts)" },
+      { "aspect": "Growth calculators", "sauce": "Free calculators for content revenue, ad payback, creator deals and subscription pricing", "them": "Can do math and write code on request; no dedicated growth tools" },
+      { "aspect": "Bring Sauce in", "sauce": "A free MCP connector and Agent Skill for any compatible assistant, no sign-in", "them": "The Gemini app lists Google extensions, not custom connectors; Gemini CLI supports MCP servers for Code Assist licenses" },
+      { "aspect": "Price", "sauce": "Free, supported by sponsors; you can also use your own AI subscription or API key", "them": "Free with a Google account, plus Google AI Plus, Pro and Ultra" }
+    ],
+    "chooseThem": ["You want research that spans the web and your own Gmail, Drive and Docs", "You need a general assistant inside Google’s apps"],
+    "chooseSauce": ["You want advice tied to a named founder’s documented playbook, with sources you can open", "You want several founders to challenge the same plan", "You want benchmarks and calculators built for app and SaaS growth decisions"]
+  },
+  {
     "slug": "delphi",
     "name": "Delphi",
     "url": "https://www.delphi.ai/",

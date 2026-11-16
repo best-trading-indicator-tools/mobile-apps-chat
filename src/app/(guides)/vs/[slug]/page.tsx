@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { COMPARISONS, getComparison } from '@/lib/seo/comparisons';
+import { getMcpClient } from '@/lib/seo/mcp-clients';
 import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, FaqList, PageHeader, SectionTitle, displayDay } from '@/components/seo/PageParts';
@@ -19,6 +20,7 @@ export async function generateMetadata({ params }: PageProps<'/vs/[slug]'>): Pro
 export default async function ComparisonPage({ params }: PageProps<'/vs/[slug]'>) {
   const c = getComparison((await params).slug);
   if (!c) notFound();
+  const client = getMcpClient(c.slug);
   const faq = [
     { question: `What is the difference between GimmeTheSauce and ${c.name}?`, answer: c.summary },
     { question: `When should I choose ${c.name}?`, answer: c.chooseThem.join('. ') + '.' },
@@ -50,6 +52,9 @@ export default async function ComparisonPage({ params }: PageProps<'/vs/[slug]'>
     <SectionTitle>FAQ</SectionTitle>
     <FaqList items={faq} />
     <p className="mt-8 text-xs leading-6 text-dim">Information about {c.name} comes from <a href={c.url} rel="nofollow noopener" target="_blank" className="underline underline-offset-4">its website</a>, checked {displayDay(c.checked)}. Products change; check their current pages before deciding. GimmeTheSauce is not affiliated with {c.name}.</p>
-    <Link href="/start" className="mt-8 inline-flex rounded-full bg-sauce px-4 py-2 text-sm font-medium text-bg">Describe my problem and get matched ↗</Link>
+    <div className="mt-8 flex flex-wrap gap-2">
+      <Link href="/start" className="inline-flex min-h-11 items-center rounded-full bg-sauce px-5 text-sm font-medium text-bg hover:bg-[#ff824d]">Describe my problem and get matched ↗</Link>
+      {client && <Link href={'/connect/' + client.id} className="inline-flex min-h-11 items-center rounded-full border border-line-strong px-5 text-sm font-medium hover:bg-panel-strong">Add Sauce to {client.name} ↗</Link>}
+    </div>
   </main>;
 }

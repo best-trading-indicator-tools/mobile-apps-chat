@@ -6,7 +6,8 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, PageHeader } from '@/components/seo/PageParts';
 
 const title = 'GimmeTheSauce Alternatives & Comparisons';
-const description = 'How GimmeTheSauce compares with ChatGPT, Delphi, GrowthMentor and Starter Story, and when each one is the better choice.';
+const names = COMPARISONS.map(c => c.name);
+const description = `How GimmeTheSauce compares with ${names.slice(0, -1).join(', ')} and ${names.at(-1)}, and when each one is the better choice.`;
 export const metadata: Metadata = { title, description, alternates: { canonical: '/vs' }, openGraph: { title, description, url: '/vs' } };
 
 export default function ComparisonsIndex() {
