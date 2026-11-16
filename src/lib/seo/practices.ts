@@ -12,7 +12,20 @@ export type Practice = {
   href?: string; source: string; sourceTitle: string;
   /** A reviewed source image from the library (screenshot, slide or chart), served from /research. */
   image?: { src: string; alt: string };
+  /** The mentor's portrait, for decisions attributed to a person. */
+  avatar?: { src: string; accent?: string };
+  /** First sentence: the recommendation itself. The rest stays behind a disclosure. */
+  takeaway: string; detail?: string;
 };
+
+// A real paywall from the top-app gallery for mentors who built that app.
+const MENTOR_PAYWALL: Record<string, string> = { 'guillem-ros': 'hevy', 'jesse-venticinque': 'fitbod', 'luis-von-ahn': 'duolingo' };
+const CASE_PAYWALL: Record<string, string> = {};
+
+function split(text: string) {
+  const m = text.match(/^([^]+?[.!?])\s+([^]+)$/);
+  return m ? { takeaway: m[1], detail: m[2] } : { takeaway: text };
+}
 
 type Visual = { title: string; url: string };
 const NOTE_IMAGE = new Map((notes as { id: string; visuals?: Visual[] }[]).flatMap(n => {
@@ -34,7 +47,10 @@ function resolve(ref: string): Practice {
     const mentor = rest.slice(0, slash), prefix = rest.slice(slash + 1);
     const q = QUESTIONS.find(x => x.founder.slug === mentor && x.question.startsWith(prefix));
     if (!q) throw new Error('Practice reference not found: ' + ref);
-    return { id: ref, text: q.guidance, context: q.question, who: q.founder.name, limit: q.answerBoundary, href: '/questions/' + q.slug, source: q.sourceUrl, sourceTitle: q.sourceTitle };
+    const pw = MENTOR_PAYWALL[q.founder.slug];
+    return { id: ref, text: q.guidance, ...split(q.guidance), context: q.question, who: q.founder.name, limit: q.answerBoundary, href: '/questions/' + q.slug, source: q.sourceUrl, sourceTitle: q.sourceTitle,
+      avatar: { src: q.founder.avatar, accent: q.founder.accent },
+      ...(pw ? { image: { src: `/research/adapty-paywall-library/${pw}.webp`, alt: `${q.founder.name}’s app paywall (Adapty Paywall Library)` } } : {}) };
   }
   if (kind === 's') {
     const d = SHARED.find(x => x.sourceId === rest);
@@ -44,13 +60,16 @@ function resolve(ref: string): Practice {
     const title = d.sourceTitle;
     const colon = title.indexOf(':');
     const text = generic ? (colon > 0 ? title.slice(colon + 1).trim() : title) : d.guidance;
-    return { id: ref, text: text.charAt(0).toUpperCase() + text.slice(1).replace(/([^.])$/, '$1.'), context: d.question,
+    const clean = text.charAt(0).toUpperCase() + text.slice(1).replace(/([^.])$/, '$1.');
+    return { id: ref, text: clean, ...split(clean), context: d.question,
       who: colon > 0 ? title.slice(0, colon) : new URL(d.sourceUrl).hostname.replace(/^www\./, ''), limit: d.answerBoundary, source: d.sourceUrl, sourceTitle: title,
       ...(NOTE_IMAGE.get(rest) ? { image: NOTE_IMAGE.get(rest) } : {}) };
   }
   const c = CASES.find(x => x.id === rest);
   if (!c) throw new Error('Practice reference not found: ' + ref);
-  return { id: ref, text: c.action, context: `${c.product} · ${c.niche}`, who: c.attribution, limit: c.outcome, source: c.source, sourceTitle: c.product };
+  const pw = CASE_PAYWALL[c.id];
+  return { id: ref, text: c.action, ...split(c.action), context: `${c.product} · ${c.niche}`, who: c.attribution, limit: c.outcome, source: c.source, sourceTitle: c.product,
+    ...(pw ? { image: { src: `/research/adapty-paywall-library/${pw}.webp`, alt: `${c.product} paywall` } } : {}) };
 }
 
 type Lists = { general: string[]; models?: Record<string, string[]>; niches: Record<string, string[]> };

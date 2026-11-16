@@ -2,13 +2,14 @@
 import Link from 'next/link';
 import { useId, useState } from 'react';
 import { CopyConnection } from '@/components/CopyConnection';
+import { Avatar } from '@/components/Avatar';
 import { TemplatePreview } from '@/components/seo/TemplatePreview';
 import type { Preview } from '@/lib/seo/templates';
 import { PaywallGallery } from '@/components/seo/PaywallGallery';
 import type { PaywallCard, PaywallSummary } from '@/lib/seo/paywall-library';
 
 export type TemplateVariant = { id: string; niche: string; model?: string; label: string; blocks: { title: string; body: string }[]; preview: Preview };
-export type PracticeItem = { id: string; text: string; context: string; who: string; limit?: string; href?: string; source: string; sourceTitle: string; image?: { src: string; alt: string } };
+export type PracticeItem = { id: string; text: string; takeaway: string; detail?: string; context: string; who: string; limit?: string; href?: string; source: string; sourceTitle: string; image?: { src: string; alt: string }; avatar?: { src: string; accent?: string } };
 export type PracticeData = { byId: Record<string, PracticeItem>; general: string[]; models: Record<string, string[]>; niches: Record<string, string[]> };
 type Option = { id: string; label: string; note?: string };
 
@@ -32,17 +33,39 @@ function Select({ id, label, value, options, onChange }: { id: string; label: st
   </div>;
 }
 
+function PracticeVisual({ p }: { p: PracticeItem }) {
+  if (p.image) return <a href={p.image.src} target="_blank" rel="noopener" className="block h-40 overflow-hidden border-b border-line bg-[#0b0b0d]" aria-label={`Open image: ${p.image.alt}`}>
+    {/* eslint-disable-next-line @next/next/no-img-element -- reviewed library images keep their own aspect ratio */}
+    <img src={p.image.src} alt={p.image.alt} loading="lazy" decoding="async" className="h-full w-full object-cover object-top" />
+  </a>;
+  if (p.avatar) return <div className="flex h-40 flex-col items-center justify-center gap-2 border-b border-line bg-[#141418] px-4 text-center">
+    <Avatar src={p.avatar.src} name={p.who} size={72} accent={p.avatar.accent} />
+    <span className="font-semibold text-text">{p.who}</span>
+  </div>;
+  const initials = p.sourceTitle.split(/\s+/).slice(0, 2).map(w => w[0]).join('').toUpperCase();
+  return <div className="flex h-40 flex-col items-center justify-center gap-2 border-b border-line bg-[#141418] px-4 text-center">
+    <span aria-hidden="true" className="flex h-[72px] w-[72px] items-center justify-center rounded-3xl bg-[#232329] text-2xl font-semibold text-[#ffc3a5]">{initials}</span>
+    <span className="font-semibold text-text">{p.sourceTitle}</span>
+  </div>;
+}
+
 function PracticeCard({ p }: { p: PracticeItem }) {
-  return <li className={`rounded-2xl border border-line p-4 sm:p-5 ${p.image ? 'grid gap-4 sm:grid-cols-[minmax(0,1fr)_14rem]' : ''}`}>
-    {p.image && <a href={p.image.src} target="_blank" rel="noopener" className="order-first block overflow-hidden rounded-xl border border-line bg-[#0f0f12] sm:order-last">
-      {/* eslint-disable-next-line @next/next/no-img-element -- reviewed library images keep their own aspect ratio */}
-      <img src={p.image.src} alt={p.image.alt} loading="lazy" decoding="async" className="h-44 w-full object-contain sm:h-full sm:max-h-56" />
-    </a>}
-    <div className="min-w-0">
-    <p className="text-sm text-dim">{p.href ? <Link href={p.href} className="hover:text-text">{p.context}</Link> : p.context}</p>
-    <p className="mt-1.5 leading-7 text-text">{p.text}</p>
-    {p.limit && <p className="mt-2 text-sm leading-6 text-muted"><span className="font-medium text-[#ffc3a5]">Evidence limit: </span>{p.limit}</p>}
-    <p className="mt-2.5 text-sm text-muted">{p.who} · <a href={p.source} target="_blank" rel="nofollow noopener" className="underline underline-offset-4 hover:text-text">{p.sourceTitle} ↗</a></p>
+  return <li className="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-line bg-bg">
+    <PracticeVisual p={p} />
+    <div className="flex flex-1 flex-col p-4">
+      <p className="line-clamp-2 text-sm leading-5 text-dim">{p.context}</p>
+      <p className="mt-2 text-[1.05rem] font-medium leading-snug text-text">{p.takeaway}</p>
+      {(p.image || !p.avatar) && <p className="mt-2 text-xs text-muted">{p.who}</p>}
+      <details className="group mt-auto pt-3">
+        <summary className="flex cursor-pointer list-none items-center gap-1.5 text-sm text-muted hover:text-text [&::-webkit-details-marker]:hidden">
+          <span aria-hidden="true" className="text-base leading-none group-open:rotate-45">+</span> Why, limit and source
+        </summary>
+        <div className="mt-2 space-y-2 text-sm leading-6">
+          {p.detail && <p className="text-[#d8d7d5]">{p.detail}</p>}
+          {p.limit && <p className="text-muted"><span className="font-medium text-[#ffc3a5]">Evidence limit: </span>{p.limit}</p>}
+          <p className="text-muted"><a href={p.source} target="_blank" rel="nofollow noopener" className="underline underline-offset-4 hover:text-text">{p.sourceTitle} ↗</a>{p.href && <> · <Link href={p.href} className="underline underline-offset-4 hover:text-text">Full answer</Link></>}</p>
+        </div>
+      </details>
     </div>
   </li>;
 }
@@ -51,7 +74,7 @@ function Group({ title, note, items }: { title: string; note?: string; items: Pr
   return <section className="mt-7">
     <h3 className="text-sm font-semibold uppercase tracking-[0.14em] text-dim">{title}</h3>
     {note && <p className="mt-2 text-sm leading-6 text-muted">{note}</p>}
-    {items.length > 0 && <ul className="mt-3 space-y-3">{items.map(p => <PracticeCard key={p.id} p={p} />)}</ul>}
+    {items.length > 0 && <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{items.map(p => <PracticeCard key={p.id} p={p} />)}</ul>}
   </section>;
 }
 
@@ -72,7 +95,15 @@ export function TemplateBuilder({ variants, niches, models, nicheModels, practic
 
   // Niche evidence first, then the business model, then what applies everywhere, without repeats.
   const seen = new Set<string>();
-  const take = (ids: string[] = [], n: number) => ids.filter(x => !seen.has(x) && seen.add(x)).slice(0, n).map(x => practices!.byId[x]);
+  const shown = new Set<string>();
+  // Each source image appears once; a repeat falls back to the mentor's portrait.
+  const take = (ids: string[] = [], n: number) => ids.filter(x => !seen.has(x) && seen.add(x)).slice(0, n).map(x => {
+    const p = practices!.byId[x];
+    if (!p.image) return p;
+    if (shown.has(p.image.src)) return { ...p, image: undefined };
+    shown.add(p.image.src);
+    return p;
+  });
   const nicheItems = practices ? take(practices.niches[nicheId], 6) : [];
   const modelItems = practices && modelId ? take(practices.models[modelId], 4) : [];
   const generalItems = practices ? take(practices.general, 5) : [];
@@ -114,9 +145,9 @@ export function TemplateBuilder({ variants, niches, models, nicheModels, practic
       <div key={nicheId} className="preview-swap"><PaywallGallery niche={niche.label} cards={paywalls.byNiche[nicheId]?.cards ?? []} summary={paywalls.byNiche[nicheId]?.summary ?? []} source={paywalls.source} /></div>
     </section>}
 
-    {practices && <section aria-labelledby={id + '-bp'} className="mt-14 max-w-4xl">
+    {practices && <section aria-labelledby={id + '-bp'} className="mt-14">
       <h2 id={id + '-bp'} className="text-2xl font-semibold tracking-tight">Best practices for {niche.label.replace(/ app$/, ' apps')}</h2>
-      <p className="mt-2 text-sm leading-6 text-muted">From the Sauce library: each point is a reviewed summary of a founder’s, specialist’s or company’s public material, with its evidence limit and source. They are hypotheses to test, not guaranteed results.</p>
+      <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">One line each, from founders and companies who built in this space. Open a card for the reasoning, the evidence limit and the source. Hypotheses to test, not guarantees.</p>
       <Group title={`From builders in ${niche.label.replace(/ app$/, '')}`} items={nicheItems}
         note={nicheItems.length ? undefined : 'The library has no evidence yet from builders in this niche for this template. The practices below apply across categories.'} />
       {model && modelItems.length > 0 && <Group title={model.label} items={modelItems} />}
