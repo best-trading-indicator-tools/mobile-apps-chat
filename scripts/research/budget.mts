@@ -5,6 +5,8 @@ import { setTimeout as delay } from 'node:timers/promises';
 // This ledger is separate from the embedding ledger. Integer nanodollars.
 export const CAP = 20_000_000_000;
 export class BudgetExhausted extends Error {}
+// The request was answered and settled earlier, but its reply was rejected, so no result was saved.
+export class SettledWithoutResult extends Error {}
 // DeepSeek Flash through its OpenAI-compatible Responses API, plus the standalone
 // DeepSeek Search API. Rates are the PEAK rates (off-peak is half), so every
 // estimate overcounts. Integer nanodollars per token / per search request.
@@ -85,6 +87,7 @@ export async function reserve(store: Store, id: string, kind: string, amount: nu
   if (!/^[a-f0-9]{64}$/.test(id) || !Number.isSafeInteger(amount) || amount <= 0 || amount > CAP) throw new Error('Invalid reservation');
   for (let i = 0; i < 5; i++) {
     const { current, value } = await ledger(store, month);
+    if (value.charges[id]?.status === 'settled') throw new SettledWithoutResult('Reply was rejected earlier this cycle; no automatic paid retry');
     if (value.charges[id]) throw new Error('Request already reserved without a recoverable result; no automatic paid retry');
     if (spent(value) + amount > CAP) throw new BudgetExhausted(`Monthly $${CAP / 1e9} research cap reached; remaining work is deferred`);
     value.charges[id] = { reserved: amount, status: 'reserved', kind };

@@ -247,6 +247,13 @@ test('an unusable reply is a ResearchReplyRejected the refresh can hold for revi
   const reply = (output_text: string) => ({ create: async () => ({ id: 'r', status: 'completed', output_text, usage: { input_tokens: 10, output_tokens: 10 } }) }) as never;
   await assert.rejects(createResearchClient(memoryStore(), 'c', 'knowledge', { responses: reply('{"ok":"no"}') })('extract', 'text', schema), ResearchReplyRejected);
   await assert.rejects(createResearchClient(memoryStore(), 'c', 'knowledge', { responses: reply('nope') })('extract', 'text', schema), ResearchReplyRejected);
+  // Asking again in the same cycle holds the source too, without buying it again or stopping the run.
+  const store = memoryStore();
+  await assert.rejects(createResearchClient(store, 'c', 'knowledge', { responses: reply('{"ok":"no"}') })('extract', 'text', schema), ResearchReplyRejected);
+  const before = spent((await ledger(store)).value);
+  await assert.rejects(createResearchClient(store, 'c', 'knowledge', { responses: fakeResponses([]) })('extract', 'text', schema),
+    (e: unknown) => e instanceof ResearchReplyRejected && /rejected earlier this cycle/.test(String(e)));
+  assert.equal(spent((await ledger(store)).value), before);
   await assert.rejects(createResearchClient(memoryStore(), 'c', 'knowledge', { responses: fakeResponses([new Error('boom')]) })('extract', 'text', schema),
     (e: unknown) => !(e instanceof ResearchReplyRejected) && /reservation retained/.test(String(e)));
 });
