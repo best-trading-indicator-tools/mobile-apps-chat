@@ -5,6 +5,7 @@ import { SPONSOR_EMAIL } from '@/lib/sponsorship';
 import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, FaqList, SectionTitle } from '@/components/seo/PageParts';
+import { DataMap, KeyJourney } from '@/components/seo/SecurityDiagrams';
 
 const title = 'Security & Privacy: Free to Use, Your API Key Stays Yours';
 const description = 'GimmeTheSauce is free. Your API key is saved only in your browser, used only to call your AI provider and never written to our database, cookies or logs. What we store, what we don’t, and how to check.';
@@ -17,18 +18,10 @@ const PROMISES = [
   { title: 'Or use no key at all', body: 'Use the free replies, your existing ChatGPT or Claude subscription through the connector, or the MCP research connector inside your own assistant.' },
 ];
 
-const FLOW = [
-  { step: '1', where: 'Your browser', what: 'Keeps your key in its own storage entry, apart from your settings and chat history, until you remove it.' },
-  { step: '2', where: 'Sauce’s server', what: 'Receives the key over HTTPS in the request header, uses it to call your provider, and keeps it only in memory while the request runs. It is never saved.' },
-  { step: '3', where: 'Your AI provider', what: 'OpenAI, Anthropic or another provider you chose answers and bills your account. Their own retention and spending policies apply.' },
-];
-
-const STORAGE = [
-  { label: 'Never stored by Sauce', tone: 'text-[#9fe0c7]', items: ['Your API keys', 'Card details: users never pay, and advertiser payments go through Stripe', 'Call audio: voice replies are streamed, not saved as files', 'Your original videos: processed on your device'] },
-  { label: 'Only in your browser', tone: 'text-text', items: ['Your API key', 'Chat history and drafts', 'Settings and preferences'] },
-  { label: 'On our servers, only if you choose', tone: 'text-[#ffc3a5]', items: ['Your account, if you sign in with Google or an email link', 'Chats you choose to sync', 'Product profiles and test records you save', 'Test pictures you explicitly save'] },
-  { label: 'Counted anonymously', tone: 'text-muted', items: ['Page visits and chat starts, with cookieless analytics', 'Never your message text, chat IDs or keys'] },
-];
+const DEVICE = ['Your API key', 'Chat history and drafts', 'Settings and preferences'];
+const SERVER = ['Your account (Google or email link)', 'Chats you choose to sync', 'Product profiles and test records', 'Test pictures you save'];
+const NEVER = ['API keys', 'Card details (advertisers pay through Stripe)', 'Call audio files', 'Your original videos'];
+const COUNTED = 'Counted anonymously: page visits and chat starts, with cookieless analytics. Never message text, chat IDs or keys.';
 
 const PROTECTIONS = [
   ['Locked destinations', 'Requests can only go to the official HTTPS address of your provider. Other addresses and redirects are refused, so a key cannot be rerouted.'],
@@ -66,25 +59,19 @@ export default function Security() {
       <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">Sauce is a free tool. You can use it without any key. If you add your own, it is saved in your browser, used only to reach your AI provider, and never written to our database or logs.</p>
     </header>
 
-    <ul className="mt-10 grid gap-4 sm:grid-cols-2">{PROMISES.map(p => <li key={p.title} className="rounded-2xl border border-line-strong bg-panel p-6">
+    <section aria-labelledby="key-path" className="mt-10">
+      <h2 id="key-path" className="text-sm font-semibold uppercase tracking-[0.14em] text-muted">What happens to your key</h2>
+      <KeyJourney />
+    </section>
+
+    <ul className="mt-12 grid gap-4 sm:grid-cols-2">{PROMISES.map(p => <li key={p.title} className="rounded-2xl border border-line-strong bg-panel p-6">
       <span aria-hidden="true" className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#1f3a31] text-[#9fe0c7]"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
       <h2 className="mt-4 text-lg font-semibold">{p.title}</h2>
       <p className="mt-2 text-sm leading-6 text-muted">{p.body}</p>
     </li>)}</ul>
 
-    <SectionTitle>What happens to your key</SectionTitle>
-    <ol className="mt-6 grid gap-3 md:grid-cols-3">{FLOW.map((f, i) => <li key={f.step} className="relative rounded-2xl border border-line p-5">
-      <span className="text-xs font-semibold uppercase tracking-[0.16em] text-dim">Step {f.step}</span>
-      <h3 className="mt-2 font-semibold">{f.where}</h3>
-      <p className="mt-2 text-sm leading-6 text-muted">{f.what}</p>
-      {i < FLOW.length - 1 && <span aria-hidden="true" className="absolute -right-3 top-1/2 z-10 hidden h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-bg text-xs text-muted md:flex">→</span>}
-    </li>)}</ol>
-
-    <SectionTitle>What we store, and what we don’t</SectionTitle>
-    <div className="mt-6 grid gap-4 sm:grid-cols-2">{STORAGE.map(group => <section key={group.label} className="rounded-2xl border border-line p-5">
-      <h3 className={`text-sm font-semibold ${group.tone}`}>{group.label}</h3>
-      <ul className="mt-3 space-y-2 text-sm leading-6 text-[#d8d7d5]">{group.items.map(item => <li key={item} className="flex gap-2"><span aria-hidden="true" className="text-dim">·</span>{item}</li>)}</ul>
-    </section>)}</div>
+    <SectionTitle>Where your data lives</SectionTitle>
+    <DataMap device={DEVICE} server={SERVER} never={NEVER} counted={COUNTED} />
 
     <SectionTitle>Protections built in</SectionTitle>
     <dl className="mt-6 divide-y divide-line border-y border-line">{PROTECTIONS.map(([k, v]) => <div key={k} className="grid gap-1 py-4 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt className="font-medium">{k}</dt><dd className="text-sm leading-6 text-muted">{v}</dd></div>)}</dl>

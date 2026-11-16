@@ -13,11 +13,12 @@ Read the screenshot, flow, brief or relevant components the user supplied. Ident
 
 Pick the relevant passage in [Tim’s walkthroughs](references/tim-gabe.md). One directly applicable example is usually enough. For forms, navigation, empty states, permissions, cancellation or prototyping, also consult [Wyatt’s compatible examples](references/wyatt-feaster.md). Borrow an implementation only when its effect supports Tim’s goal in this flow. If the two point toward different actions, use Tim’s and leave the conflicting suggestion out of the design.
 
-## Make three passes
+## Make four passes
 
 1. **Point of view.** What should this person feel at the difficult moment, and what visible choice earns that feeling? Choose one reference and name the detail you are borrowing. Put character into a meaningful interaction. For a product website, show a real control, artifact or result the visitor will recognize after entering the product.
 2. **Consistency.** Place this screen beside the one immediately before or after it. Compare the same action’s label, emphasis, type, spacing and feedback. Check whether the primary action reads first, secondary actions remain findable, and a field can be recognized before anyone taps it.
-3. **Execution.** Walk through the action, the result, and one likely interruption. What does the user see while waiting? What was saved if it fails? How can they recover? Choose the relevant states for this task. Keep earned confirmations readable and repeated actions quick.
+3. **Show, don't list.** Give the screen at least one real visual that carries its main idea: a product capture, an image, a short video, a diagram, a flow or a chart of real data. Text with icons doesn't count, and a page of headings, paragraphs and icon cards reads as cheap however clean it is. Pick the visual from the page's job: a data-path diagram for security, a pipeline for a method, a timeline for history, a chart for numbers, real screenshots for examples. Keep it accurate to how the product works and readable on a phone.
+4. **Execution.** Walk through the action, the result, and one likely interruption. What does the user see while waiting? What was saved if it fails? How can they recover? Choose the relevant states for this task. Keep earned confirmations readable and repeated actions quick.
 
 ## Choose the right intervention
 

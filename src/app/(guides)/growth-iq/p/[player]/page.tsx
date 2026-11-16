@@ -23,8 +23,8 @@ export async function generateMetadata({ params }: PageProps<'/growth-iq/p/[play
   return { title, description, robots: { index: false, follow: true }, openGraph: { title, description, url: '/growth-iq/p/' + p.player } };
 }
 
-async function Card({ id }: { id: string }) {
-  const p = await player(id);
+async function Card({ params }: { params: PageProps<'/growth-iq/p/[player]'>['params'] }) {
+  const p = await player((await params).player);
   if (!p) notFound();
   return <>
     <section className="mt-6 overflow-hidden rounded-3xl border border-line-strong bg-panel">
@@ -48,10 +48,12 @@ async function Card({ id }: { id: string }) {
   </>;
 }
 
-export default async function PlayerPage({ params }: PageProps<'/growth-iq/p/[player]'>) {
-  const id = (await params).player;
+export const instant = false;
+
+// The player id is only known at request time, so read it inside the Suspense boundary.
+export default function PlayerPage({ params }: PageProps<'/growth-iq/p/[player]'>) {
   return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8">
     <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Growth IQ', href: '/growth-iq' }, { name: 'Score card' }]} />
-    <Suspense fallback={<p role="status" className="mt-6 text-muted">Loading the score card…</p>}><Card id={id} /></Suspense>
+    <Suspense fallback={<p role="status" className="mt-6 text-muted">Loading the score card…</p>}><Card params={params} /></Suspense>
   </main>;
 }
