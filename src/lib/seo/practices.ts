@@ -1,6 +1,7 @@
 import baseline from '../../../content/research/mentor-quality-baseline.json';
 import cases from '../../../content/research/product-cases.json';
 import curated from '../../../content/template-practices.json';
+import notes from '../../../content/research/marketing-knowledge.json';
 import { QUESTIONS } from './questions';
 
 // Best practices by template, niche and business model, resolved from records that are
@@ -9,7 +10,15 @@ import { QUESTIONS } from './questions';
 export type Practice = {
   id: string; text: string; context: string; who: string; limit?: string;
   href?: string; source: string; sourceTitle: string;
+  /** A reviewed source image from the library (screenshot, slide or chart), served from /research. */
+  image?: { src: string; alt: string };
 };
+
+type Visual = { title: string; url: string };
+const NOTE_IMAGE = new Map((notes as { id: string; visuals?: Visual[] }[]).flatMap(n => {
+  const v = n.visuals?.find(x => x.url?.startsWith('https://gimmethesauce.com/research/'));
+  return v ? [[n.id, { src: new URL(v.url).pathname, alt: v.title }] as const] : [];
+}));
 
 type Shared = { sourceId: string; sourceUrl: string; sourceTitle: string; question: string; guidance: string; answerBoundary?: string };
 type Case = { id: string; source: string; attribution: string; action: string; outcome: string; date?: string };
@@ -36,7 +45,8 @@ function resolve(ref: string): Practice {
     const colon = title.indexOf(':');
     const text = generic ? (colon > 0 ? title.slice(colon + 1).trim() : title) : d.guidance;
     return { id: ref, text: text.charAt(0).toUpperCase() + text.slice(1).replace(/([^.])$/, '$1.'), context: d.question,
-      who: colon > 0 ? title.slice(0, colon) : new URL(d.sourceUrl).hostname.replace(/^www\./, ''), limit: d.answerBoundary, source: d.sourceUrl, sourceTitle: title };
+      who: colon > 0 ? title.slice(0, colon) : new URL(d.sourceUrl).hostname.replace(/^www\./, ''), limit: d.answerBoundary, source: d.sourceUrl, sourceTitle: title,
+      ...(NOTE_IMAGE.get(rest) ? { image: NOTE_IMAGE.get(rest) } : {}) };
   }
   const c = CASES.find(x => x.id === rest);
   if (!c) throw new Error('Practice reference not found: ' + ref);

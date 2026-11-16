@@ -168,7 +168,7 @@ export function templateVariants(template: Template) {
   return NICHES.flatMap(niche => {
     const profile = niche.category ? categoryProfile(niche.category) : undefined;
     const models: (ModelId | undefined)[] = template.byModel ? modelsFor(niche) : [undefined];
-    return models.map(model => ({ id: niche.id + (model ? '|' + model : ''), niche: niche.id, model, label: niche.label, blocks: template.blocks(niche, profile, model) }));
+    return models.map(model => ({ id: niche.id + (model ? '|' + model : ''), niche: niche.id, model, label: niche.label, blocks: template.blocks(niche, profile, model), preview: templatePreview(template.slug, niche, profile, model) }));
   });
 }
 
@@ -189,3 +189,56 @@ export function templateSources(template: Template, max = 6): (Question)[] {
 }
 
 export const TEMPLATE_CATEGORIES = CATEGORIES;
+
+// Visual previews: the same niche and model data drawn as the artifact the visitor will build.
+export type Preview =
+  | { kind: 'paywall'; headline: string; sub: string; plans: { label: string; price: string; note?: string; selected?: boolean }[]; button: string; terms: string; secondary?: string }
+  | { kind: 'onboarding'; screens: { step: string; title: string; body?: string; options?: string[]; button: string }[] }
+  | { kind: 'static'; ads: { tag: string; headline: string; screen: string; cta: string; left?: string }[] }
+  | { kind: 'video'; frames: { time: string; overlay: string; shot: string }[] }
+  | { kind: 'ugc'; handle: string; message: string; brief: [string, string][] };
+
+const priceOr = (v: string | undefined, fallback: string) => v ?? fallback;
+
+export function templatePreview(slug: string, n: Niche, p?: CategoryProfile, model: ModelId = modelsFor(n)[0]): Preview {
+  const outcome = cap(n.outcome);
+  if (slug === 'paywall') {
+    const annual = priceOr(p?.annual, '[price]'), monthly = priceOr(p?.monthly, '[price]'), weekly = priceOr(p?.weekly, '[price]');
+    const plans = model === 'saas'
+      ? [{ label: 'Team', price: '[$X]/mo', note: 'Billed annually', selected: true }, { label: 'Starter', price: '[$X]/mo', note: 'Billed monthly' }]
+      : model === 'onetime'
+        ? [{ label: 'Lifetime', price: priceOr(p?.lifetime, '[price]'), note: 'One payment', selected: true }, { label: '[N] credits', price: '[$X]' }]
+        : model === 'freemium'
+          ? [{ label: 'Pro yearly', price: annual + '/yr', selected: true }, { label: 'Pro monthly', price: monthly + '/mo' }]
+          : [{ label: 'Annual', price: annual + '/yr', note: model === 'trial' ? '[3]-day free trial' : undefined, selected: true },
+             p?.revenueWeekly && Number.parseFloat(p.revenueWeekly) > 40 ? { label: 'Weekly', price: weekly + '/wk' } : { label: 'Monthly', price: monthly + '/mo' }];
+    return { kind: 'paywall', plans,
+      headline: model === 'freemium' ? 'You’ve used your [3] free [actions]' : outcome,
+      sub: model === 'freemium' ? `Pro: ${outcome.toLowerCase()}, without limits` : `Without ${n.alternative}`,
+      button: { trial: 'Start my free trial', hard: 'Continue', freemium: 'Upgrade to Pro', onetime: 'Unlock forever', saas: 'Start my free trial' }[model],
+      terms: { trial: 'Free for [3] days, then [price]/[interval]. Cancel anytime in Settings.', hard: 'Renews at [price]/[interval]. Cancel anytime in Settings.', freemium: 'Renews automatically. Cancel anytime in Settings.', onetime: 'One payment. No subscription.', saas: 'Free for [14] days. Cancel anytime from your account.' }[model],
+      secondary: model === 'freemium' ? 'Keep using the free plan' : n.kind === 'app' ? 'Restore purchases' : undefined };
+  }
+  if (slug === 'onboarding') return { kind: 'onboarding', screens: [
+    { step: '1', title: outcome, body: `Built for ${n.user}`, button: 'Get started' },
+    { step: '2', title: n.goal.question, options: n.goal.options, button: 'Continue' },
+    { step: '3', title: 'Your first result', body: cap(n.moment), button: n.kind === 'saas' ? 'Try it on my data' : 'Continue' },
+    { step: '4', title: `Allow ${n.permission.split(',')[0]}?`, body: 'So it can [the benefit they just saw]', button: 'Allow' },
+    { step: '5', title: { trial: 'Try Pro free', hard: 'Your plan is ready', freemium: 'Save your progress', onetime: 'Keep it forever', saas: 'Save your report' }[model], body: { trial: '[3] days free, then [price]', hard: '[price]/[interval]', freemium: 'Free account, no card', onetime: 'One payment of [price]', saas: 'Create your account' }[model], button: { trial: 'Start free trial', hard: 'Continue', freemium: 'Create account', onetime: 'Unlock', saas: 'Save' }[model] },
+    { step: '6', title: 'Day 1 done', body: 'Your next step for tomorrow', button: 'Go' },
+  ] };
+  if (slug === 'static-ads') return { kind: 'static', ads: [
+    { tag: 'Result', headline: outcome, screen: cap(n.moment), cta: n.kind === 'saas' ? 'Sign up' : 'Install now' },
+    { tag: 'Before / after', headline: 'From [before] to [after]', screen: cap(n.moment), left: cap(n.alternative), cta: n.kind === 'saas' ? 'Sign up' : 'Install now' },
+    { tag: 'Real review', headline: '“[A real review, word for word]”', screen: '[The screen the review mentions]', cta: n.kind === 'saas' ? 'Learn more' : 'Install now' },
+  ] };
+  if (slug === 'video-ads') return { kind: 'video', frames: [
+    { time: '0–2s', overlay: `Still ${n.alternative}?`, shot: 'Face to camera, phone in hand' },
+    { time: '2–6s', overlay: 'Why it doesn’t work', shot: 'The old way, on screen' },
+    { time: '6–14s', overlay: outcome, shot: 'Screen recording of the app' },
+    { time: '14–18s', overlay: '[Real proof]', shot: 'Close-up of the result' },
+    { time: '18–20s', overlay: n.kind === 'saas' ? 'Try it free' : 'Download free', shot: 'End card' },
+  ] };
+  return { kind: 'ugc', handle: '@[creator]', message: `Hi [name], loved your video on [topic]. I’m building an app that helps ${n.user} ${n.outcome}. Would you try it and make one video? Paying [$fee].`,
+    brief: [['Audience', cap(n.user)], ['Problem', cap(n.alternative)], ['Must show', cap(n.moment)], ['Deliverables', '1 video · 9:16 · 3 hook takes'], ['Disclosure', 'Paid partnership label + #ad'], ['Tracking', 'Your link and code']] };
+}

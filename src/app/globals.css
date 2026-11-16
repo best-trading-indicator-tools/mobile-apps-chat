@@ -333,3 +333,23 @@ select:not([multiple]):not([size]) {
   .reply-visual { padding: 18px; }
   .reply-visual-title { font-size: 21px; }
 }
+
+/* Template previews: a short settle when the niche or business model changes. */
+@keyframes preview-swap {
+  from {
+    opacity: 0.4;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.preview-swap {
+  animation: preview-swap 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .preview-swap {
+    animation: none;
+  }
+}

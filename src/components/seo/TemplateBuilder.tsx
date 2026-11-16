@@ -2,9 +2,11 @@
 import Link from 'next/link';
 import { useId, useState } from 'react';
 import { CopyConnection } from '@/components/CopyConnection';
+import { TemplatePreview } from '@/components/seo/TemplatePreview';
+import type { Preview } from '@/lib/seo/templates';
 
-export type TemplateVariant = { id: string; niche: string; model?: string; label: string; blocks: { title: string; body: string }[] };
-export type PracticeItem = { id: string; text: string; context: string; who: string; limit?: string; href?: string; source: string; sourceTitle: string };
+export type TemplateVariant = { id: string; niche: string; model?: string; label: string; blocks: { title: string; body: string }[]; preview: Preview };
+export type PracticeItem = { id: string; text: string; context: string; who: string; limit?: string; href?: string; source: string; sourceTitle: string; image?: { src: string; alt: string } };
 export type PracticeData = { byId: Record<string, PracticeItem>; general: string[]; models: Record<string, string[]>; niches: Record<string, string[]> };
 type Option = { id: string; label: string; note?: string };
 
@@ -29,11 +31,17 @@ function Select({ id, label, value, options, onChange }: { id: string; label: st
 }
 
 function PracticeCard({ p }: { p: PracticeItem }) {
-  return <li className="rounded-2xl border border-line p-4 sm:p-5">
+  return <li className={`rounded-2xl border border-line p-4 sm:p-5 ${p.image ? 'grid gap-4 sm:grid-cols-[minmax(0,1fr)_14rem]' : ''}`}>
+    {p.image && <a href={p.image.src} target="_blank" rel="noopener" className="order-first block overflow-hidden rounded-xl border border-line bg-[#0f0f12] sm:order-last">
+      {/* eslint-disable-next-line @next/next/no-img-element -- reviewed library images keep their own aspect ratio */}
+      <img src={p.image.src} alt={p.image.alt} loading="lazy" decoding="async" className="h-44 w-full object-contain sm:h-full sm:max-h-56" />
+    </a>}
+    <div className="min-w-0">
     <p className="text-sm text-dim">{p.href ? <Link href={p.href} className="hover:text-text">{p.context}</Link> : p.context}</p>
     <p className="mt-1.5 leading-7 text-text">{p.text}</p>
     {p.limit && <p className="mt-2 text-sm leading-6 text-muted"><span className="font-medium text-[#ffc3a5]">Evidence limit: </span>{p.limit}</p>}
     <p className="mt-2.5 text-sm text-muted">{p.who} · <a href={p.source} target="_blank" rel="nofollow noopener" className="underline underline-offset-4 hover:text-text">{p.sourceTitle} ↗</a></p>
+    </div>
   </li>;
 }
 
@@ -78,17 +86,25 @@ export function TemplateBuilder({ variants, niches, models, nicheModels, practic
         </div>
       </div>
       <h2 id={id + '-t'} className="sr-only">Template for {niche.label}{model ? `, ${model.label}` : ''}</h2>
-      <p className="mt-3 text-sm text-dim" aria-live="polite">Filled in for {niche.label}{model ? ` · ${model.label.toLowerCase()}` : ''}. <mark className="rounded bg-[#2a2420] px-1 text-[#ffc3a5]">[Highlighted]</mark> parts are yours to replace.</p>
-      <ol className="mt-5 space-y-4">{current.blocks.map((b, i) => <li key={current.id + b.title} className="rounded-2xl border border-line p-5">
-        <div className="flex items-start justify-between gap-4">
-          <h3 className="font-semibold"><span className="me-2 font-mono text-sm text-dim">{String(i + 1).padStart(2, '0')}</span>{b.title}</h3>
-          <CopyConnection text={b.body} label="Copy" />
+      <div className={current.preview.kind === 'paywall' ? 'mt-8 grid gap-8 lg:grid-cols-[272px_minmax(0,1fr)] lg:items-start' : 'mt-8'}>
+        <figure className={current.preview.kind === 'paywall' ? 'flex flex-col items-center lg:sticky lg:top-6' : ''}>
+          <div key={current.id} className="preview-swap"><TemplatePreview preview={current.preview} /></div>
+          <figcaption className={`mt-3 text-xs text-dim ${current.preview.kind === 'paywall' ? 'text-center' : ''}`}>Preview for {niche.label}{model ? ` · ${model.label.toLowerCase()}` : ''}. Drawn from the template, not a real app.</figcaption>
+        </figure>
+        <div className={current.preview.kind === 'paywall' ? '' : 'mt-8'}>
+          <p className="text-sm text-dim" aria-live="polite">The template, ready to copy. <mark className="rounded bg-[#2a2420] px-1 text-[#ffc3a5]">[Highlighted]</mark> parts are yours to replace.</p>
+          <ol className="mt-4 space-y-4">{current.blocks.map((b, i) => <li key={current.id + b.title} className="rounded-2xl border border-line p-5">
+            <div className="flex items-start justify-between gap-4">
+              <h3 className="font-semibold"><span className="me-2 font-mono text-sm text-dim">{String(i + 1).padStart(2, '0')}</span>{b.title}</h3>
+              <CopyConnection text={b.body} label="Copy" />
+            </div>
+            <p className="mt-3 whitespace-pre-line text-[0.975rem] leading-7 text-[#d8d7d5]"><Filled text={b.body} /></p>
+          </li>)}</ol>
         </div>
-        <p className="mt-3 whitespace-pre-line text-[0.975rem] leading-7 text-[#d8d7d5]"><Filled text={b.body} /></p>
-      </li>)}</ol>
+      </div>
     </section>
 
-    {practices && <section aria-labelledby={id + '-bp'} className="mt-14">
+    {practices && <section aria-labelledby={id + '-bp'} className="mt-14 max-w-4xl">
       <h2 id={id + '-bp'} className="text-2xl font-semibold tracking-tight">Best practices for {niche.label.replace(/ app$/, ' apps')}</h2>
       <p className="mt-2 text-sm leading-6 text-muted">From the Sauce library: each point is a reviewed summary of a founder’s, specialist’s or company’s public material, with its evidence limit and source. They are hypotheses to test, not guaranteed results.</p>
       <Group title={`From builders in ${niche.label.replace(/ app$/, '')}`} items={nicheItems}

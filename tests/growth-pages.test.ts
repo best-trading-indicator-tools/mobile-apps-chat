@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import changelog from '../content/changelog.json';
+import { existsSync } from 'node:fs';
 import { getFounder } from '../src/lib/founders';
 import { NICHES, TEMPLATES, modelsFor, templateSources, templateVariants } from '../src/lib/seo/templates';
 import { practicesFor, templatePractices } from '../src/lib/seo/practices';
@@ -61,11 +62,19 @@ test('best practices resolve to reviewed, sourced records for every template', (
       assert.ok(item.source.startsWith('http'), item.id);
       assert.ok(item.text.length > 10 && !/undefined/.test(item.text), item.id);
       assert.ok(!/jake-castillo|david-attias/.test(item.id + item.source), item.id);
+      if (item.image) assert.ok(existsSync('public' + item.image.src), 'missing image ' + item.image.src);
     }
     for (const n of NICHES) {
       const r = practicesFor(p, n.id, t.byModel ? modelsFor(n)[0] : undefined);
       const ids = [...r.niche, ...r.model, ...r.general].map(x => x.id);
       assert.equal(new Set(ids).size, ids.length, 'no repeats ' + t.slug + '/' + n.id);
     }
+  }
+});
+
+test('every template variant has a visual preview', () => {
+  for (const t of TEMPLATES) for (const v of templateVariants(t)) {
+    assert.ok(v.preview, t.slug + '/' + v.id);
+    assert.ok(!/undefined|NaN/.test(JSON.stringify(v.preview)), t.slug + '/' + v.id);
   }
 });

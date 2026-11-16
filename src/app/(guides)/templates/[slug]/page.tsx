@@ -37,13 +37,13 @@ export default async function TemplatePage({ params }: PageProps<'/templates/[sl
     { question: 'Where do the numbers come from?', answer: 'App niches use dated Adapty benchmark tables for that App Store category; ad numbers use Adapty’s Q3 2026 Meta ads medians. A web SaaS gets no app benchmark, so measure your own baseline first.' },
     { question: 'Where do the best practices come from?', answer: 'From the Sauce research library: reviewed summaries of founders’, specialists’ and companies’ public interviews, posts and case studies. Niche practices come from people who built in that niche. Each one shows its source and its evidence limit.' },
     { question: 'Is this template proven to convert?', answer: 'No template is. It turns the linked mentor decisions and benchmarks into a starting point. Treat each part as a hypothesis and test one change at a time.' }];
-  return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8">
+  return <main className="mx-auto max-w-5xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Templates', path: '/templates' }, { name: t.name, path: '/templates/' + t.slug }]),
       { '@type': 'HowTo', '@id': url, name: t.title, description: t.description, url, step: templateVariants(t)[0].blocks.map((b, i) => ({ '@type': 'HowToStep', position: i + 1, name: b.title, text: b.body.replace(/\n+/g, ' ') })) },
       faqPage(faq)]} />
     <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Templates', href: '/templates' }, { name: t.name }]} />
-    <header className="mt-6">
+    <header className="mt-6 max-w-3xl">
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Template</p>
       <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">{t.name} template</h1>
       <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">{t.answer}</p>
@@ -53,6 +53,7 @@ export default async function TemplatePage({ params }: PageProps<'/templates/[sl
       models={t.byModel ? MODELS : undefined} nicheModels={t.byModel ? Object.fromEntries(NICHES.map(n => [n.id, modelsFor(n)])) : undefined}
       practices={templatePractices(t.slug)} />
 
+    <div className="max-w-3xl">
     <MentorAction mentors={mentors} heading="Have it reviewed for your product" body="Paste your filled template into the draft. The mentors review it from their documented experience and say what they’d test first."
       label="Review my filled template" title={`My ${t.name.toLowerCase()} draft`}
       prompt={`Here is my ${t.name.toLowerCase()} draft for [product, niche, audience]:\n\n[paste your filled template]\n\nWhat would you change first, and what should I measure?`} />
@@ -77,5 +78,6 @@ export default async function TemplatePage({ params }: PageProps<'/templates/[sl
 
     <SectionTitle>Other templates</SectionTitle>
     <ul className="mt-4 flex flex-wrap gap-2">{others.map(o => <li key={o.slug}><Link href={'/templates/' + o.slug} className="inline-block rounded-full border border-line px-3 py-1.5 text-sm text-muted hover:text-text">{o.name}</Link></li>)}</ul>
+    </div>
   </main>;
 }
