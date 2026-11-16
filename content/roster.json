@@ -616,5 +616,17 @@
     "headline": "Founder-led content on X & LinkedIn · Mogul Media",
     "accent": "#22c55e",
     "avatar": "/avatars/mubbu.jpg"
+  },
+  {
+    "slug": "antoine-bouganne",
+    "kind": "expert",
+    "name": "Antoine Bouganne",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@AntoineBouganne"
+    },
+    "headline": "Creator monetisation · TikTok, YouTube & brand deals",
+    "accent": "#38bdf8",
+    "avatar": "/avatars/antoine-bouganne.jpg"
   }
 ]

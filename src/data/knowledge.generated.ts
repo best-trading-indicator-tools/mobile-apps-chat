@@ -28968,5 +28968,484 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "publishedAt": "2026-08-07",
       "checkedAt": "2026-11-15"
     }
+  ],
+  "antoine-bouganne": [
+    {
+      "id": "antoine-claude-tiktok-rewards-2026",
+      "title": "Antoine Bouganne on what still earns TikTok Creator Rewards in November 2026, including Claude-edited videos (2026)",
+      "url": "https://www.youtube.com/watch?v=tkXY7ViENBc",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "TikTok Creator Rewards",
+        "RPM",
+        "additional reward",
+        "niche consistency",
+        "original content",
+        "video quality",
+        "AI editing",
+        "Claude",
+        "intentions",
+        "brand partnerships"
+      ],
+      "summary": "French video, read through automatic captions. Antoine reports November 2026 RPMs of about €1.50–1.87 per 1,000 eligible views on his badminton TikTok: 9,500 eligible views paid €17.80 and 163,000 paid €259. Videos he filmed himself but edited with Claude (subtitles, inserted images, small drawn highlights) still received the additional reward; fully AI-generated content is not rewarded. Specialised content pays the highest RPM: a broad 2.6M-view video earned over €800 at only €0.73 RPM. Mixing themes (gym moves plus recipes) or reusing others' clips lowered or removed the reward, and his broad 'business' account earns nothing. A student only got the additional reward after adding two lights and filming in 4K. He tells creators to choose the intention of each video (followers, sales or view pay), put the demonstration in the first seconds, and post up to twice a day now that editing can be delegated. All amounts are his own dashboard screenshots; he also promotes his paid Short program in the video.",
+      "publishedAt": "2026-11-15",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-claude-effort-levels-2026",
+      "title": "Antoine Bouganne tests Claude's medium, high, extra and max effort for editing a short (2026)",
+      "url": "https://www.youtube.com/watch?v=XpvgnYLWbcU",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "AI video editing",
+        "Claude",
+        "Premiere Pro",
+        "editing brief",
+        "subtitles",
+        "long-form YouTube",
+        "RPM",
+        "workflow"
+      ],
+      "summary": "Antoine delegates edits to Claude working in Premiere Pro. A 1h27 vlog he barely touched earned €156 on 28,000 views (RPM €11.33); he says YouTube videos over an hour pay well and steadily when watch time holds. He gave four Claude conversations the same voice brief for a 9-minute vertical take (Switzer bold subtitles, no cuts during the story). Medium took about 29 minutes and clipped word endings, high about 46, extra about 54 and left a breath gap, max about 1h26 with the fewest fixes. His advice: train a new setup at max effort with weeks of feedback, then drop to a cheaper level. He stresses his Claude already knew his preferences, and that the topic and story, picked from competitor research, matter more than AI effects. Single informal test, his own judgement of quality.",
+      "publishedAt": "2026-11-09",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-youtube-rpm-video-2026",
+      "title": "Antoine Bouganne builds a profitable YouTube video: RPM, topic choice and thumbnails (2026)",
+      "url": "https://www.youtube.com/watch?v=cGM2B986HdU",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "YouTube RPM",
+        "video length",
+        "topic choice",
+        "identification",
+        "title testing",
+        "thumbnail",
+        "AI thumbnails",
+        "scripting",
+        "brand placements"
+      ],
+      "summary": "Antoine compares two badminton YouTube videos: 32,000 views earned €192 at a €10.49 RPM while 65,000 views earned €160 at about €6; the longer video (1h25) paid the higher rate, and good videos have earned €2,300–3,500. He dismisses 'comment HOOK for my script' lead magnets as what raises RPM. His first channel sat at 200–800 views for years because ideas came from his head; on the badminton channel he started at 8,000–32,000 by choosing topics everyone in the niche lives but nobody discusses (what badminton really costs, players forfeiting to protect ranking points). He prepares three titles and three thumbnails for YouTube's test, makes thumbnails from a self-timer photo refined with ChatGPT through repeated, precise briefs, and lists examples instead of writing a script, opening on problems and closing on solutions. Only the first half of the video was reviewed.",
+      "publishedAt": "2026-10-18",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-gear-setup-2026",
+      "title": "Antoine Bouganne's content gear: what earns money and what is comfort (2026)",
+      "url": "https://www.youtube.com/watch?v=LqxO-7iCRBM",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "filming gear",
+        "lavalier microphone",
+        "phone",
+        "lighting",
+        "video quality",
+        "RPM",
+        "starting",
+        "brand partnerships"
+      ],
+      "summary": "Antoine shows his setup (Sony FX3, Shure microphone, lights, two Macs) and separates it from what matters. Minimum: a good phone (refurbished is fine), a wireless lav mic around €100 and a computer with enough memory. Poor image or echoing sound makes people scroll and, in his experience, lowers TikTok RPM; film at an angle into a corner for depth, never against a flat white wall. Everything else is comfort. The trap he sees when coaching is people waiting a year for the right light or mic: 'start bad', because a bad video just gets few views and nobody sees it. He cites phone-only creators with strong substance alongside heavily produced ones.",
+      "publishedAt": "2026-10-15",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-crp-double-rewards-2026",
+      "title": "Antoine Bouganne on TikTok's themed 'double your creator rewards' incentive and his monthly payouts (2026)",
+      "url": "https://www.youtube.com/watch?v=MYhmEQ7YfV8",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "TikTok Creator Rewards",
+        "activity incentive",
+        "themed campaigns",
+        "monthly income",
+        "identification",
+        "Instagram leads",
+        "qualification form"
+      ],
+      "summary": "Antoine shows his badminton TikTok payouts: June €598, July €2,000, August €1,400 with half the videos, September €1,094 from three new videos, because older videos keep earning. The additional reward made up €1,026 of September against €68 standard. A client showed TikTok's in-app incentive that doubles rewards on themed videos (film, TV, series, anime in that window), at least one minute long, judged on originality, care, engagement and relevance, capped at about €680 extra per month. His own attempt stacked too many threads and was flagged low quality, so he advises fitting the theme tightly and expecting 5–10 tries. He also shows Instagram paying nothing per view but bringing about ten qualified coaching applicants from one 40,000-view reel through a form that states the price. Program terms change; figures are his.",
+      "publishedAt": "2026-10-04",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-thirty-days-daily-2026",
+      "title": "Antoine Bouganne posts one TikTok a day for a month and coaches a friend to 10,000 followers (2026)",
+      "url": "https://www.youtube.com/watch?v=2jZBhsLpe1o",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "daily posting",
+        "TikTok Creator Rewards",
+        "iteration",
+        "role-play format",
+        "10,000 followers",
+        "follow intention",
+        "Instagram brand deals",
+        "YouTube Shorts"
+      ],
+      "summary": "Over July 2026 Antoine posted about one badminton TikTok a day, filmed in a 30-minute daily slot, and reports €2,034 that month, €1,400 in August from about ten videos and €337 from two in September. He improved by changing three things on a concept that did a little better (two shirts and a cap to play tennis vs badminton players, closer zooms), lifting RPM to €1.64. An Asian 'shuttle into a box' trend became an educational 'most powerful shots' video; moving the box closer and raising the impact sound took it to 2 million views and about €850 at a low €0.77 RPM because the audience was broad. For his friend Mathieu the goal was followers per view: 'yesterday X of you followed, so today I must do X rallies or take this blurred punishment', with the punishment moved into the hook, reached 234,000 views and roughly 500–600 follows per 10,000 views. His broad marketing account earns €0 from view pay.",
+      "publishedAt": "2026-09-27",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-subscriber-techniques-2026",
+      "title": "Antoine Bouganne's five habits for gaining followers on TikTok, Instagram and YouTube Shorts (2026)",
+      "url": "https://www.youtube.com/watch?v=P9ijElVXwjE",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "followers",
+        "account warm-up",
+        "educational content",
+        "video length",
+        "niche",
+        "TikTok lives",
+        "follow intention",
+        "brand credibility"
+      ],
+      "summary": "Antoine argues views matter most for selling, but follower milestones (10K, 50K, 100K) earn credibility with friends, clients and especially brands. His habits: ignore warm-up rituals (his new badminton account posted twice on day two without following or liking anyone and broke through), make videos of one to two minutes that teach something, stay in one theme, go live often (card readers with 300-view videos have 10,000+ followers from daily lives), and design a reason to follow into the video. He posts the same video on TikTok, Instagram and YouTube Shorts. His warning: most creators consume far more advice than they practise, so stop watching and post daily for weeks. Single-account experience from a French creator.",
+      "publishedAt": "2026-09-13",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-daily-income-breakdown-2026",
+      "title": "Antoine Bouganne adds up a creator's daily income: platform pay, community, brand deals and services (2026)",
+      "url": "https://www.youtube.com/watch?v=cAS4c0Mzg5A",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "creator income",
+        "YouTube AdSense",
+        "TikTok Creator Rewards",
+        "eligibility",
+        "Skool community",
+        "brand partnerships",
+        "coaching",
+        "organic audience vs ads"
+      ],
+      "summary": "Antoine estimates his own daily averages: about €130 a day of 'automatic' platform pay (two YouTube channels around €25 each, TikTok around €80), €0 per view from Instagram, a monthly community at €69 selling one or two a day, brand deals of €3,000–6,000 roughly every two to four weeks (he turns down €2,000 offers), and coaching that varies from zero to €15,000 a day. Eligibility then: TikTok 10,000 followers and 100,000 recent views; YouTube 1,000 subscribers and 4,000 watch hours, which one short and one 85-minute video nearly covered. A 2022 YouTube video still brings views every two days, while TikTok videos fade. His rule is organic audience first and offers second; paid ads bring cold, short-lived traffic. All figures are rough self-reported averages.",
+      "publishedAt": "2026-09-01",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-money-machine-final-2026",
+      "title": "Antoine Bouganne's two-year plan from a list of interests to a sponsored badminton channel (2026)",
+      "url": "https://www.youtube.com/watch?v=JH4Qj5oyE1o",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "niche choice",
+        "TikTok first",
+        "educational vs entertainment",
+        "10,000 followers",
+        "platform roles",
+        "brand partnerships",
+        "negotiation",
+        "YouTube competitor research"
+      ],
+      "summary": "Antoine picked badminton from a document listing his interests because it was a rising sport he loved. He started on TikTok to build confidence, chose entertaining formats (string cutting, smash sounds) that reached millions of views and passed 10,000 followers, and estimates €40,000–60,000 of TikTok rewards over two years, very irregular month to month. He describes educational content as fewer views but more follows per view, and says mixing the two lowers the follow rate. Roles: TikTok for cash flow from views, Instagram for audience relationship and brand deals (brands prefer it), YouTube for depth after studying which racket-sport topics already work. Yonex approached him; he pitched a robot brand himself by Instagram message, showing his growth and using competitor offers as leverage, and also applied through brands' creator forms paid per view. Self-reported earnings and deal terms.",
+      "publishedAt": "2026-06-30",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-max-pay-tiktok-live-2026",
+      "title": "Antoine Bouganne films and edits a TikTok aimed at the maximum payout, step by step (2026)",
+      "url": "https://www.youtube.com/watch?v=pMNlsCo9uDo",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "TikTok Creator Rewards",
+        "additional reward",
+        "filming",
+        "1x lens",
+        "hook",
+        "identification",
+        "provocation",
+        "subtitles",
+        "editing workflow",
+        "original content"
+      ],
+      "summary": "Antoine films one short live: phone on a tripod at 1x rather than the 0.5x wide lens (he lost the additional reward several times with wide angle), lav mic, a topic chosen from competitor research ('badminton is the sport with the most stuff in the bag'). The first 15 seconds combine identification ('I thought a racket was enough, like running needs only shoes') and gentle provocation. He retakes only the hook, notes which illustrations to add while filming, edits straight away (subtitles of about three words, cut silences) and posts the same cut to TikTok, Instagram and YouTube Shorts. Too many inserted images can make a video count as unoriginal, so demonstrate on camera. Posting time barely matters in his experience. The result paid €10 on 6,000 eligible views; he calls view pay a random bonus, not a salary. His RPM figures are 2026 France-specific.",
+      "publishedAt": "2026-06-24",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-trend-method-2026",
+      "title": "Antoine Bouganne on the trends he started and why today's videos need an educational ending (2026)",
+      "url": "https://www.youtube.com/watch?v=uABlj704lXw",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "trends",
+        "ASMR",
+        "practitioner insight",
+        "second-degree humour",
+        "educational ending",
+        "TikTok policy",
+        "copying formats"
+      ],
+      "summary": "Antoine describes formats he started: whispered string cutting on badminton rackets (videos of 3.5–4.9 million views that earned about €3,000 for two clips filmed in nine minutes when RPM was €0.60–0.70), fake cheating tricks and surf-wax ASMR, all later copied widely. He spotted them because he plays the sport, which he says an AI tool can't do. TikTok no longer pays these second-degree, low-value clips at the top rate, so he keeps the visual action as the hook and ends with a real explanation (take a broken string to a stringer; breaking feathers really slows a shuttle). He warns against copying his concept outside a passion you know, and says someone who posts 200 videos in three months will find their format. Earnings are his own estimates.",
+      "publishedAt": "2026-06-12",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-account-ideas-tierlist-2026",
+      "title": "Antoine Bouganne ranks TikTok account ideas for view pay by difficulty and potential (2026)",
+      "url": "https://www.youtube.com/watch?v=JLIWbdgpRlg",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "niche ideas",
+        "cooking",
+        "shock content",
+        "passion accounts",
+        "lives and gifts",
+        "trap niches",
+        "format codes",
+        "video length"
+      ],
+      "summary": "A tier list of niches with Antoine's guessed monthly potential for experienced creators, not beginners. Cooking (hard, about €10,000): constant shot changes, audible cutting sounds, bright colours, a result to wait for, videos cut to just over one minute for pay. Shock content (easy, up to €25,000): anything that makes people question their habits, such as a calorie comparison or deconstructing a sandwich, and the same concept can be repeated with new examples. Passion accounts show what nobody has at home. Beautiful, high-production craft content and clothing brands are traps for view pay but can suit brand deals. Lives with gifts grow followers fast. He advises testing something different every week. Contains a sponsored segment for Multilogin, not used as evidence.",
+      "publishedAt": "2026-06-01",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-six-tiktok-revenues-2026",
+      "title": "Antoine Bouganne lists six ways TikTok pays creators, and which ones can be combined (2026)",
+      "url": "https://www.youtube.com/watch?v=1RuOpXm50xo",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "TikTok monetisation",
+        "live gifts",
+        "TikTok Shop affiliate",
+        "subscriptions",
+        "series",
+        "music campaigns",
+        "brand partnerships",
+        "commercial content rule"
+      ],
+      "summary": "Antoine lists live gifts (his rough ranges: €50–200 a month for small lives, €500–2,000 around 100 viewers), TikTok Shop affiliate commissions (one creator earned €271 on €2,200 of sales in 30 days; a 10-million-view video sold 1,500 units), subscriptions (least effective), selling your own catalogue, paid series (not developed in France) and sound campaigns paying the top posts €5–500. Key rule he states: a video with a shop link is treated as commercial and loses view pay, so choose per video which pays more. A disclosed paddle-station sponsorship of his still earned over €400 of view pay on 200,000 eligible views plus a €1,000–3,000 fee. His right-hand Baptiste handles inbound deals on commission. Amounts are his or second-hand.",
+      "publishedAt": "2026-04-27",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-ten-thousand-followers-2026",
+      "title": "Antoine Bouganne on reaching 10,000 TikTok followers quickly (2026)",
+      "url": "https://www.youtube.com/watch?v=QhL6b0Phw0g",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "10,000 followers",
+        "TikTok eligibility",
+        "follower ratio",
+        "educational content",
+        "lives",
+        "emotion",
+        "format variety",
+        "no bought followers"
+      ],
+      "summary": "Antoine explains why followers matter: below 10,000 his duplicate account earned nothing on a 742,000-view video, and brands offer free product rather than fees to small accounts. From his analytics, teaching videos earn more follows per view than pranks (a 33,000-view tutorial brought 131 follows; a 252,000-view challenge brought 79). His method: teach, post one or two shorts a day, stay in one niche, go live often and ask viewers to follow, and design emotion toward following, such as an arrogant-coach role-play that made viewers root for his friend, or promising a wanted payoff at the milestone. Vary formats rather than repeating the same plate and light for months. Never buy followers or follow-for-follow. View pay is a volatile bonus.",
+      "publishedAt": "2026-03-06",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-youtube-a-to-z-2026",
+      "title": "Antoine Bouganne makes a YouTube video from topic to upload in one day (2026)",
+      "url": "https://www.youtube.com/watch?v=TTJFK5AjdsM",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "YouTube",
+        "competitor research",
+        "outlier videos",
+        "thumbnail brief",
+        "title testing",
+        "hook retention",
+        "editing",
+        "video length",
+        "brand partnerships"
+      ],
+      "summary": "Antoine films the whole process for a badminton video. Topic first: search niche keywords, sort competitors by popular videos and look for outliers (a cheap shuttle robot at 142,000 views against a usual 20,000), plus cross-niche concepts such as 'I tested the cheapest one'. Brief the thumbnail before filming so the hook matches; he delegates it to a designer with a recorded brief. He lists bullet points instead of a script, tests three titles (ChatGPT predicted his winning title), checks 30-second retention, edits in about 35 minutes for a demo video, and argues longer videos win because YouTube counts minutes watched. He expects about €250 of revenue on a good video and says brands often pay €2,000–3,000 per 100,000 views; his small marketing channel already gets four-figure sponsorships. His averages, not benchmarks.",
+      "publishedAt": "2026-03-04",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-hook-phrases-2026",
+      "title": "Antoine Bouganne ranks the hook phrases that earn the most on TikTok (2026)",
+      "url": "https://www.youtube.com/watch?v=YGa6FpTak40",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "hooks",
+        "identification",
+        "contrast",
+        "provocation",
+        "deliberate mistake",
+        "first seconds",
+        "banalities",
+        "views"
+      ],
+      "summary": "Antoine ranks hook families by what a video typically earned him. Banal openings ('hi, welcome, today we'll make crêpes') kill views. A deliberate small mistake that invites corrections, provocation, a loud voice and insolent wording each earned around €750 a video but need humour or proof, and constant provocation can bring hateful comments. Contrasts ('cheapest vs most expensive', 'day 1 vs day 100', one did 5 million views) and borrowing a strong line from someone else's clip to react to earned around €1,500. Identification, saying out loud what everyone lives (a familiar Apple repair quote, a running-app trend), is the strongest at €2,000 and up. Videos stuck at 10,000–100,000 views usually missed the hook words, illustration or ending and deserve a redo. His own earnings bands.",
+      "publishedAt": "2026-03-03",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-objects-for-views-2026",
+      "title": "Antoine Bouganne turns everyday objects into recurring short-video concepts (2026)",
+      "url": "https://www.youtube.com/watch?v=l0rb8cQct88",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "objects",
+        "concept building",
+        "red thread",
+        "challenge",
+        "retention",
+        "subtitles",
+        "cross-niche ideas",
+        "brand negotiation"
+      ],
+      "summary": "Antoine builds a short live: a €90 second-hand shuttle robot (which he says has earned €2,000–4,000 across videos), empty tubes to knock down and a forfeit (drinking dehumidifier water) that had already got views. His recipe is a strong hook, a 'carrot' that keeps people to the end, and combining elements that already worked. The stake must be precise in the first words. Subtitles of three to four words, synced lav audio, zooms on key moments; if a format shows promise, improve it all week (second camera, on-screen counter). He suggests borrowing satisfying codes from other niches, such as bike-chain cleaning, and trying 10 to 30 shorts with objects around you. Earnings are self-reported.",
+      "publishedAt": "2026-03-02",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-youtube-ad-test-2026",
+      "title": "Antoine Bouganne spends €1,000 on YouTube ads to sell coaching, and explains how he prices it (2026)",
+      "url": "https://www.youtube.com/watch?v=7bEUSFvnzKk",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "YouTube ads",
+        "Google Ads",
+        "cold traffic",
+        "application form",
+        "pricing",
+        "coaching offer",
+        "personal brand",
+        "revenue share"
+      ],
+      "summary": "Antoine notes creators receive 55% of YouTube ad revenue; his one-hour TikTok guide earned €2,000 on 200,000 views. He spent €993 in a day on skippable in-stream ads pointing to a coaching application form: keyword targeting spent fast but one keyword wasted €245, channel placements barely spent. Result: 65 form starts, 9 completions and 2 coaching sales at €3,900 each by his account. Cold traffic converted far worse than his audience, so he paused ads and advises €5–10 tests per keyword. His pricing test has two questions: will I be fully motivated to deliver at this price, and will the client get their money's worth? He lists coaching at €7,800, takes €3,900 upfront and the rest only after the client's business has earned that back. Self-reported results.",
+      "publishedAt": "2026-02-12",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-rich-but-depressed-2026",
+      "title": "Antoine Bouganne's history of TikTok pay and the cost of endless scrolling (2026)",
+      "url": "https://www.youtube.com/watch?v=sxjaYt_Pvug",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "TikTok history",
+        "Creator Fund",
+        "Creator Rewards rules",
+        "original content",
+        "AI content",
+        "live gifts ethics",
+        "screen time",
+        "creator vs consumer"
+      ],
+      "summary": "Antoine recounts the early Creator Fund (about €20 per million views) and the switch to roughly €1 per 1,000 for videos over a minute, when he posted on several accounts daily. After a period of low-value, view-chasing content, TikTok added conditions: original content, a consistent niche, real value and good image quality. A split-screen video commenting on an old clip was disqualified; a version where he filled the frame qualified. AI-generated content is not paid. He calls gift-begging on lives a dark side that pushes young people to spend, and says the consumer side made him miserable: hours lost scrolling 'for work'. His advice is to note the time before and after scrolling and be more creator than consumer.",
+      "publishedAt": "2026-01-26",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-storytelling-2025",
+      "title": "Antoine Bouganne on storytelling for shorts and long videos (2025)",
+      "url": "https://www.youtube.com/watch?v=nw3xMXhwhiU",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "storytelling",
+        "watch time",
+        "hooks",
+        "proof",
+        "disclosure",
+        "MrBeast",
+        "delivery",
+        "face-cam"
+      ],
+      "summary": "Antoine says telling a lived story first and giving the advice at the end took his face-cam shorts from 1,000–1,600 views to 700,000–2 million, and one 750,000-view story paid about €700 because of very high watch time. On YouTube, story videos reach about 38% average viewed against 28% without. He cites MrBeast's character stakes and month-long daily vlogs. Real footage makes a story credible, a small odd line invites comments, and pauses with facial expression beat a rushed monologue. He openly mixes invented scenes into some stories and says he signals fiction (POV, 'imaginary friend'); Sauce does not recommend presenting invented events as true.",
+      "publishedAt": "2025-12-21",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-hourly-posting-test-2025",
+      "title": "Antoine Bouganne posts a TikTok every hour for 24 hours to test pay, timing and frequency (2025)",
+      "url": "https://www.youtube.com/watch?v=Muw_HT1WcPM",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "posting frequency",
+        "posting time",
+        "additional reward",
+        "multiple posts per day",
+        "workflow",
+        "flops",
+        "TikTok as springboard"
+      ],
+      "summary": "Antoine tried to post hourly across two accounts and managed about 13 videos. His marketing account flopped (under 4,000 views, €0.99) because rushed face-cam stories weren't relevant. His badminton account, filmed on a phone, earned €738 in four days (€674 additional reward); every video kept the additional reward, including several posted the same day and at night, so he concludes timing and multiple daily posts didn't cost the reward. He held back his last drafts because posting more seemed to slow a video that was climbing, which he calls a hunch. He notes creators who grew on TikTok often start strong on YouTube. Single informal test.",
+      "publishedAt": "2025-12-05",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-course-selling-2025",
+      "title": "Antoine Bouganne on selling an online course from a niche audience (2025)",
+      "url": "https://www.youtube.com/watch?v=jWuvLtJXQ9I",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "online courses",
+        "offer placement",
+        "niche theme",
+        "lead magnet",
+        "email",
+        "legitimacy",
+        "expert partnership",
+        "revenue split"
+      ],
+      "summary": "Antoine says his early e-commerce videos stalled at a few hundred views because he played the teacher and kept teasing his course. Realising his audience cared about making money, he posted a proof video ('€1,000 a day on a new shop') and a how-to; pitching the course where views peaked brought €14,000 from one 6,000-view video in 2018, and later about €200,000 from a 200,000-view video promoting his TikTok course (self-reported). He calls courses a low-risk first business with almost no product cost and recommends capturing emails with a free lead magnet. Where you lack expertise, partner with a recognised expert who teaches while you bring the audience, splitting revenue (he prefers 50/50 with friends over a flat fee). Sponsored by a course platform; that segment is not evidence.",
+      "publishedAt": "2025-10-16",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-satisfying-niches-2026",
+      "title": "Antoine Bouganne on satisfying and ASMR niches and turning them into a business (2026)",
+      "url": "https://www.youtube.com/watch?v=6O5ujvNEavg",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "satisfying content",
+        "ASMR",
+        "marble races",
+        "cross-posting",
+        "international views",
+        "pivot to business",
+        "empty content debate"
+      ],
+      "summary": "Antoine describes a coaching client who quit his job to film marble races labelled with football teams, posted on TikTok, Instagram, Facebook and YouTube Shorts, with videos of tens of millions of views. Satisfying content (walls built and knocked down, plaster taping, roof work, cleaning) stops the scroll without talking skills but international views pay less on TikTok. He argues the healthier path is to prove you can get views, then pivot to a real business: a roofer gets local clients, a doll-cleaning creator could sell sneaker cleaning, a marble-run creator sells tracks, a sand-writing creator sells custom names. He does not like the 'empty content' label but admits it can be toxic when people scroll for hours.",
+      "publishedAt": "2026-02-01",
+      "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "antoine-channel",
+      "title": "Antoine Bouganne on YouTube (@AntoineBouganne)",
+      "url": "https://www.youtube.com/@AntoineBouganne",
+      "type": "youtube",
+      "evidence": "curated",
+      "topics": [
+        "creator monetisation",
+        "TikTok",
+        "YouTube",
+        "personal brand"
+      ],
+      "summary": "French creator channel with about 105,000 subscribers and 667 long-form videos at review time. Since 2017 he has documented e-commerce, course selling, TikTok Creator Rewards experiments, a badminton creator business and AI-assisted editing. Only the 23 videos in this library were read, all French automatic captions.",
+      "checkedAt": "2026-11-16"
+    }
   ]
 };

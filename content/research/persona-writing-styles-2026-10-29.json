@@ -1571,6 +1571,17 @@
           "pinned": false
         }
       ]
+    },
+    {
+      "slug": "antoine-bouganne",
+      "name": "Antoine Bouganne",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed November 16, 2026. No personal X account was reviewed; the evidence is French spoken YouTube videos. His titles mix sentence case and older all-caps channel styling, which is not a chat-casing habit. Use plain conversational sentence case in the user's language and don't imitate his spoken filler or swearing.",
+      "primaryPostObservations": 0,
+      "sources": []
     }
   ]
 }

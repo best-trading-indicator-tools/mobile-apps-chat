@@ -5433,6 +5433,68 @@
           "sourceTitle": "Mubbu’s case study with agency founder Fraser Cottrell on a done-for-you founder brand (2025)"
         }
       ]
+    },
+    {
+      "slug": "antoine-bouganne",
+      "reviewedAt": "2026-11-16",
+      "reviewBasis": "Read the French YouTube automatic captions of 23 Antoine Bouganne videos (October 2025 to November 2026) about TikTok Creator Rewards, followers, hooks, YouTube production, AI editing, brand deals, ads and course sales. His Short program, Skool community and coaching pitches and the sponsored segments were not used as evidence.",
+      "gaps": [
+        "RPM, revenue, follower and client figures come from his own dashboards and estimates; no platform or financial records were checked.",
+        "His numbers are French TikTok and YouTube results from 2025–2026; program terms, eligible countries and rates change and were not checked against official documentation.",
+        "Most experiments are single informal tests on his own badminton and marketing accounts; there are no control groups.",
+        "Automatic captions can mishear names and numbers, so notes paraphrase rather than quote; one video was reviewed only in part.",
+        "Transfer from creator view pay to app installs or SaaS trials is untested."
+      ],
+      "decisions": [
+        {
+          "sourceId": "antoine-claude-tiktok-rewards-2026",
+          "question": "My TikTok videos get views but Creator Rewards pays me almost nothing. What should I change?",
+          "guidance": "Keep the whole account in one specialised theme, film your own original footage in good light and sharp quality, teach something real and show the demonstration in the first seconds. Cut reused clips, split screens and fully AI-generated footage; editing your own footage with AI kept the reward in Antoine's tests. Expect a broad viral video to pay a lower rate per 1,000 views than a niche one, and judge the reward over several videos and months.",
+          "answerBoundary": "The RPMs of about €1.50–2.30 come from Antoine's own French dashboards in 2026. TikTok's eligibility rules, countries and rates change and were not checked against official documentation.",
+          "sourceUrl": "https://www.youtube.com/watch?v=tkXY7ViENBc",
+          "sourceTitle": "Antoine Bouganne on what still earns TikTok Creator Rewards in November 2026, including Claude-edited videos (2026)"
+        },
+        {
+          "sourceId": "antoine-ten-thousand-followers-2026",
+          "question": "I'm stuck at 3,000 TikTok followers. How do I reach 10,000 so my videos get paid?",
+          "guidance": "Post one or two shorts a day in one niche that teach something, go live often and ask viewers to follow, and design a reason to follow into the video itself, such as a daily challenge whose difficulty rises with yesterday's new followers or a payoff promised at the milestone. Track follows per 1,000 views rather than views alone, and change the format every week instead of repeating the same setup.",
+          "answerBoundary": "The follow-per-view numbers come from Antoine's and a friend's French badminton accounts. Never buy followers or use follow-for-follow; eligibility thresholds differ by country and change.",
+          "sourceUrl": "https://www.youtube.com/watch?v=QhL6b0Phw0g",
+          "sourceTitle": "Antoine Bouganne on reaching 10,000 TikTok followers quickly (2026)"
+        },
+        {
+          "sourceId": "antoine-hook-phrases-2026",
+          "question": "My shorts stall at a few hundred views. How should I open them?",
+          "guidance": "Drop greetings and introductions and open with words that make viewers recognise their own life, a clear contrast such as cheapest versus most expensive or day one versus day 100, or a claim you prove straight away. Use provocation and deliberate mistakes sparingly, with humour or evidence. When a video stalls between 10,000 and 100,000 views, redo the concept with sharper first words, better illustration and a stronger ending.",
+          "answerBoundary": "The ranking reflects what Antoine's own videos earned; it is not a controlled test, and constant provocation can attract hostile comments.",
+          "sourceUrl": "https://www.youtube.com/watch?v=YGa6FpTak40",
+          "sourceTitle": "Antoine Bouganne ranks the hook phrases that earn the most on TikTok (2026)"
+        },
+        {
+          "sourceId": "antoine-daily-income-breakdown-2026",
+          "question": "I have a small audience. Should I chase view pay, brand deals or my own offer first?",
+          "guidance": "Build an organic audience in one niche first, take platform pay as a bonus while you learn, add brand deals once follower milestones and steady views give you leverage, then sell your own offer where your videos get the most views. Send viewers to a short application or order form that states the price so the people who arrive are qualified, and don't put a shop link on a video you want TikTok to pay for views.",
+          "answerBoundary": "Antoine's daily averages for platform pay, brand deals and coaching are rough self-reported estimates. The shop-link rule is his reading of TikTok's commercial-content policy and was not checked against the current terms.",
+          "sourceUrl": "https://www.youtube.com/watch?v=cAS4c0Mzg5A",
+          "sourceTitle": "Antoine Bouganne adds up a creator's daily income: platform pay, community, brand deals and services (2026)"
+        },
+        {
+          "sourceId": "antoine-youtube-a-to-z-2026",
+          "question": "How do I make my first YouTube video that actually earns money?",
+          "guidance": "Choose the topic from competitor research: search your niche, sort channels by their popular videos and pick outliers that beat that channel's usual views. Brief the thumbnail before filming so the hook matches it, prepare three titles to test, list the key points instead of writing a full script, and check how many viewers remain after 30 seconds. Favour longer videos when the material holds attention, because YouTube rewards total minutes watched.",
+          "answerBoundary": "His RPMs of €6–11 and brand rates of €2,000–3,000 per 100,000 views are his own averages on French badminton and marketing channels, not benchmarks.",
+          "sourceUrl": "https://www.youtube.com/watch?v=TTJFK5AjdsM",
+          "sourceTitle": "Antoine Bouganne makes a YouTube video from topic to upload in one day (2026)"
+        },
+        {
+          "sourceId": "antoine-claude-effort-levels-2026",
+          "question": "Can I hand my video editing to Claude or another AI without losing monetisation?",
+          "guidance": "Yes, as long as the footage is your own: Antoine's Claude-edited shorts kept TikTok's additional reward and a Claude-edited 87-minute YouTube vlog earned an RPM above €11. Give the AI a precise brief with your subtitle style and where not to cut, start at the highest effort until it learns your preferences, then try a cheaper setting and check for clipped words and gaps. Spend the saved time on choosing the topic, which matters more than edit effects.",
+          "answerBoundary": "These are informal tests on one creator's already-trained setup, judged by his own eye; fully AI-generated footage is not rewarded.",
+          "sourceUrl": "https://www.youtube.com/watch?v=XpvgnYLWbcU",
+          "sourceTitle": "Antoine Bouganne tests Claude's medium, high, extra and max effort for editing a short (2026)"
+        }
+      ]
     }
   ]
 }

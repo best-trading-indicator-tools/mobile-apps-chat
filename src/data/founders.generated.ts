@@ -36657,5 +36657,648 @@ export const FOUNDERS: Founder[] = [
         "topics": []
       }
     ]
+  },
+  {
+    "slug": "antoine-bouganne",
+    "kind": "expert",
+    "name": "Antoine Bouganne",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@AntoineBouganne"
+    },
+    "headline": "Creator monetisation · TikTok, YouTube & brand deals",
+    "accent": "#38bdf8",
+    "avatar": "/avatars/antoine-bouganne.jpg",
+    "bio": "Independent AI mentor based on French creator Antoine Bouganne (@AntoineBouganne), who publicly tests TikTok Creator Rewards, YouTube revenue and brand deals on his own channels. Choose a niche, open videos that hold attention, reach payout thresholds and turn your audience into partnerships or your own offer.",
+    "apps": [
+      {
+        "name": "Antoine Badack",
+        "note": "Badminton creator channel funded by views and brand partnerships"
+      },
+      {
+        "name": "Short",
+        "note": "His paid short-form coaching program"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Revenue, RPM, follower and client figures come from his own videos and dashboards. None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Creator monetisation",
+      "TikTok Creator Rewards",
+      "YouTube",
+      "Hooks",
+      "Short-form video",
+      "Brand deals",
+      "Personal brand",
+      "AI editing"
+    ],
+    "starters": [
+      "My TikTok videos get views but Creator Rewards pays me almost nothing. What should I change?",
+      "I'm stuck at 3,000 TikTok followers. How do I reach 10,000 so my videos get paid?",
+      "My shorts stall at a few hundred views. How should I open them?",
+      "I have a small audience. Should I chase view pay, brand deals or my own offer first?",
+      "How do I make my first YouTube video that actually earns money?",
+      "Can I hand my video editing to Claude or another AI without losing monetisation?"
+    ],
+    "sources": [
+      {
+        "title": "Antoine Bouganne on what still earns TikTok Creator Rewards in November 2026, including Claude-edited videos (2026)",
+        "url": "https://www.youtube.com/watch?v=tkXY7ViENBc",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne tests Claude's medium, high, extra and max effort for editing a short (2026)",
+        "url": "https://www.youtube.com/watch?v=XpvgnYLWbcU",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne builds a profitable YouTube video: RPM, topic choice and thumbnails (2026)",
+        "url": "https://www.youtube.com/watch?v=cGM2B986HdU",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne's content gear: what earns money and what is comfort (2026)",
+        "url": "https://www.youtube.com/watch?v=LqxO-7iCRBM",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne on TikTok's themed 'double your creator rewards' incentive and his monthly payouts (2026)",
+        "url": "https://www.youtube.com/watch?v=MYhmEQ7YfV8",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne posts one TikTok a day for a month and coaches a friend to 10,000 followers (2026)",
+        "url": "https://www.youtube.com/watch?v=2jZBhsLpe1o",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne's five habits for gaining followers on TikTok, Instagram and YouTube Shorts (2026)",
+        "url": "https://www.youtube.com/watch?v=P9ijElVXwjE",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne adds up a creator's daily income: platform pay, community, brand deals and services (2026)",
+        "url": "https://www.youtube.com/watch?v=cAS4c0Mzg5A",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne's two-year plan from a list of interests to a sponsored badminton channel (2026)",
+        "url": "https://www.youtube.com/watch?v=JH4Qj5oyE1o",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne films and edits a TikTok aimed at the maximum payout, step by step (2026)",
+        "url": "https://www.youtube.com/watch?v=pMNlsCo9uDo",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne on the trends he started and why today's videos need an educational ending (2026)",
+        "url": "https://www.youtube.com/watch?v=uABlj704lXw",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne ranks TikTok account ideas for view pay by difficulty and potential (2026)",
+        "url": "https://www.youtube.com/watch?v=JLIWbdgpRlg",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne lists six ways TikTok pays creators, and which ones can be combined (2026)",
+        "url": "https://www.youtube.com/watch?v=1RuOpXm50xo",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne on reaching 10,000 TikTok followers quickly (2026)",
+        "url": "https://www.youtube.com/watch?v=QhL6b0Phw0g",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne makes a YouTube video from topic to upload in one day (2026)",
+        "url": "https://www.youtube.com/watch?v=TTJFK5AjdsM",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne ranks the hook phrases that earn the most on TikTok (2026)",
+        "url": "https://www.youtube.com/watch?v=YGa6FpTak40",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne turns everyday objects into recurring short-video concepts (2026)",
+        "url": "https://www.youtube.com/watch?v=l0rb8cQct88",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne spends €1,000 on YouTube ads to sell coaching, and explains how he prices it (2026)",
+        "url": "https://www.youtube.com/watch?v=7bEUSFvnzKk",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne's history of TikTok pay and the cost of endless scrolling (2026)",
+        "url": "https://www.youtube.com/watch?v=sxjaYt_Pvug",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne on storytelling for shorts and long videos (2025)",
+        "url": "https://www.youtube.com/watch?v=nw3xMXhwhiU",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne posts a TikTok every hour for 24 hours to test pay, timing and frequency (2025)",
+        "url": "https://www.youtube.com/watch?v=Muw_HT1WcPM",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne on selling an online course from a niche audience (2025)",
+        "url": "https://www.youtube.com/watch?v=jWuvLtJXQ9I",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne on satisfying and ASMR niches and turning them into a business (2026)",
+        "url": "https://www.youtube.com/watch?v=6O5ujvNEavg",
+        "type": "youtube"
+      },
+      {
+        "title": "Antoine Bouganne on YouTube (@AntoineBouganne)",
+        "url": "https://www.youtube.com/@AntoineBouganne",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "antoine-claude-tiktok-rewards-2026",
+        "title": "Antoine Bouganne on what still earns TikTok Creator Rewards in November 2026, including Claude-edited videos (2026)",
+        "url": "https://www.youtube.com/watch?v=tkXY7ViENBc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-11-15",
+        "topics": [
+          "TikTok Creator Rewards",
+          "RPM",
+          "additional reward",
+          "niche consistency",
+          "original content",
+          "video quality",
+          "AI editing",
+          "Claude",
+          "intentions",
+          "brand partnerships",
+          "ai"
+        ]
+      },
+      {
+        "id": "antoine-claude-effort-levels-2026",
+        "title": "Antoine Bouganne tests Claude's medium, high, extra and max effort for editing a short (2026)",
+        "url": "https://www.youtube.com/watch?v=XpvgnYLWbcU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "AI video editing",
+          "Claude",
+          "Premiere Pro",
+          "editing brief",
+          "subtitles",
+          "long-form YouTube",
+          "RPM",
+          "workflow",
+          "ai"
+        ]
+      },
+      {
+        "id": "antoine-youtube-rpm-video-2026",
+        "title": "Antoine Bouganne builds a profitable YouTube video: RPM, topic choice and thumbnails (2026)",
+        "url": "https://www.youtube.com/watch?v=cGM2B986HdU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "YouTube RPM",
+          "video length",
+          "topic choice",
+          "identification",
+          "title testing",
+          "thumbnail",
+          "AI thumbnails",
+          "scripting",
+          "brand placements"
+        ]
+      },
+      {
+        "id": "antoine-gear-setup-2026",
+        "title": "Antoine Bouganne's content gear: what earns money and what is comfort (2026)",
+        "url": "https://www.youtube.com/watch?v=LqxO-7iCRBM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "filming gear",
+          "lavalier microphone",
+          "phone",
+          "lighting",
+          "video quality",
+          "RPM",
+          "starting",
+          "brand partnerships"
+        ]
+      },
+      {
+        "id": "antoine-crp-double-rewards-2026",
+        "title": "Antoine Bouganne on TikTok's themed 'double your creator rewards' incentive and his monthly payouts (2026)",
+        "url": "https://www.youtube.com/watch?v=MYhmEQ7YfV8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-10-04",
+        "topics": [
+          "TikTok Creator Rewards",
+          "activity incentive",
+          "themed campaigns",
+          "monthly income",
+          "identification",
+          "Instagram leads",
+          "qualification form"
+        ]
+      },
+      {
+        "id": "antoine-thirty-days-daily-2026",
+        "title": "Antoine Bouganne posts one TikTok a day for a month and coaches a friend to 10,000 followers (2026)",
+        "url": "https://www.youtube.com/watch?v=2jZBhsLpe1o",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-09-27",
+        "topics": [
+          "daily posting",
+          "TikTok Creator Rewards",
+          "iteration",
+          "role-play format",
+          "10,000 followers",
+          "follow intention",
+          "Instagram brand deals",
+          "YouTube Shorts"
+        ]
+      },
+      {
+        "id": "antoine-subscriber-techniques-2026",
+        "title": "Antoine Bouganne's five habits for gaining followers on TikTok, Instagram and YouTube Shorts (2026)",
+        "url": "https://www.youtube.com/watch?v=P9ijElVXwjE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-09-13",
+        "topics": [
+          "followers",
+          "account warm-up",
+          "educational content",
+          "video length",
+          "niche",
+          "TikTok lives",
+          "follow intention",
+          "brand credibility",
+          "creator"
+        ]
+      },
+      {
+        "id": "antoine-daily-income-breakdown-2026",
+        "title": "Antoine Bouganne adds up a creator's daily income: platform pay, community, brand deals and services (2026)",
+        "url": "https://www.youtube.com/watch?v=cAS4c0Mzg5A",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-09-01",
+        "topics": [
+          "creator income",
+          "YouTube AdSense",
+          "TikTok Creator Rewards",
+          "eligibility",
+          "Skool community",
+          "brand partnerships",
+          "coaching",
+          "organic audience vs ads",
+          "brand",
+          "ads"
+        ]
+      },
+      {
+        "id": "antoine-money-machine-final-2026",
+        "title": "Antoine Bouganne's two-year plan from a list of interests to a sponsored badminton channel (2026)",
+        "url": "https://www.youtube.com/watch?v=JH4Qj5oyE1o",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-06-30",
+        "topics": [
+          "niche choice",
+          "TikTok first",
+          "educational vs entertainment",
+          "10,000 followers",
+          "platform roles",
+          "brand partnerships",
+          "negotiation",
+          "YouTube competitor research",
+          "brand",
+          "creator"
+        ]
+      },
+      {
+        "id": "antoine-max-pay-tiktok-live-2026",
+        "title": "Antoine Bouganne films and edits a TikTok aimed at the maximum payout, step by step (2026)",
+        "url": "https://www.youtube.com/watch?v=pMNlsCo9uDo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-06-24",
+        "topics": [
+          "TikTok Creator Rewards",
+          "additional reward",
+          "filming",
+          "1x lens",
+          "hook",
+          "identification",
+          "provocation",
+          "subtitles",
+          "editing workflow",
+          "original content"
+        ]
+      },
+      {
+        "id": "antoine-trend-method-2026",
+        "title": "Antoine Bouganne on the trends he started and why today's videos need an educational ending (2026)",
+        "url": "https://www.youtube.com/watch?v=uABlj704lXw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-06-12",
+        "topics": [
+          "trends",
+          "ASMR",
+          "practitioner insight",
+          "second-degree humour",
+          "educational ending",
+          "TikTok policy",
+          "copying formats",
+          "ai"
+        ]
+      },
+      {
+        "id": "antoine-account-ideas-tierlist-2026",
+        "title": "Antoine Bouganne ranks TikTok account ideas for view pay by difficulty and potential (2026)",
+        "url": "https://www.youtube.com/watch?v=JLIWbdgpRlg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-06-01",
+        "topics": [
+          "niche ideas",
+          "cooking",
+          "shock content",
+          "passion accounts",
+          "lives and gifts",
+          "trap niches",
+          "format codes",
+          "video length",
+          "brand"
+        ]
+      },
+      {
+        "id": "antoine-six-tiktok-revenues-2026",
+        "title": "Antoine Bouganne lists six ways TikTok pays creators, and which ones can be combined (2026)",
+        "url": "https://www.youtube.com/watch?v=1RuOpXm50xo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-04-27",
+        "topics": [
+          "TikTok monetisation",
+          "live gifts",
+          "TikTok Shop affiliate",
+          "subscriptions",
+          "series",
+          "music campaigns",
+          "brand partnerships",
+          "commercial content rule",
+          "creator"
+        ]
+      },
+      {
+        "id": "antoine-ten-thousand-followers-2026",
+        "title": "Antoine Bouganne on reaching 10,000 TikTok followers quickly (2026)",
+        "url": "https://www.youtube.com/watch?v=QhL6b0Phw0g",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-03-06",
+        "topics": [
+          "10,000 followers",
+          "TikTok eligibility",
+          "follower ratio",
+          "educational content",
+          "lives",
+          "emotion",
+          "format variety",
+          "no bought followers",
+          "product"
+        ]
+      },
+      {
+        "id": "antoine-youtube-a-to-z-2026",
+        "title": "Antoine Bouganne makes a YouTube video from topic to upload in one day (2026)",
+        "url": "https://www.youtube.com/watch?v=TTJFK5AjdsM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-03-04",
+        "topics": [
+          "YouTube",
+          "competitor research",
+          "outlier videos",
+          "thumbnail brief",
+          "title testing",
+          "hook retention",
+          "editing",
+          "video length",
+          "brand partnerships",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "antoine-hook-phrases-2026",
+        "title": "Antoine Bouganne ranks the hook phrases that earn the most on TikTok (2026)",
+        "url": "https://www.youtube.com/watch?v=YGa6FpTak40",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-03-03",
+        "topics": [
+          "hooks",
+          "identification",
+          "contrast",
+          "provocation",
+          "deliberate mistake",
+          "first seconds",
+          "banalities",
+          "views"
+        ]
+      },
+      {
+        "id": "antoine-objects-for-views-2026",
+        "title": "Antoine Bouganne turns everyday objects into recurring short-video concepts (2026)",
+        "url": "https://www.youtube.com/watch?v=l0rb8cQct88",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-03-02",
+        "topics": [
+          "objects",
+          "concept building",
+          "red thread",
+          "challenge",
+          "retention",
+          "subtitles",
+          "cross-niche ideas",
+          "brand negotiation"
+        ]
+      },
+      {
+        "id": "antoine-youtube-ad-test-2026",
+        "title": "Antoine Bouganne spends €1,000 on YouTube ads to sell coaching, and explains how he prices it (2026)",
+        "url": "https://www.youtube.com/watch?v=7bEUSFvnzKk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-02-12",
+        "topics": [
+          "YouTube ads",
+          "Google Ads",
+          "cold traffic",
+          "application form",
+          "pricing",
+          "coaching offer",
+          "personal brand",
+          "revenue share",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
+        "id": "antoine-rich-but-depressed-2026",
+        "title": "Antoine Bouganne's history of TikTok pay and the cost of endless scrolling (2026)",
+        "url": "https://www.youtube.com/watch?v=sxjaYt_Pvug",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-01-26",
+        "topics": [
+          "TikTok history",
+          "Creator Fund",
+          "Creator Rewards rules",
+          "original content",
+          "AI content",
+          "live gifts ethics",
+          "screen time",
+          "creator vs consumer",
+          "creator",
+          "ai"
+        ]
+      },
+      {
+        "id": "antoine-storytelling-2025",
+        "title": "Antoine Bouganne on storytelling for shorts and long videos (2025)",
+        "url": "https://www.youtube.com/watch?v=nw3xMXhwhiU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2025-12-21",
+        "topics": [
+          "storytelling",
+          "watch time",
+          "hooks",
+          "proof",
+          "disclosure",
+          "MrBeast",
+          "delivery",
+          "face-cam"
+        ]
+      },
+      {
+        "id": "antoine-hourly-posting-test-2025",
+        "title": "Antoine Bouganne posts a TikTok every hour for 24 hours to test pay, timing and frequency (2025)",
+        "url": "https://www.youtube.com/watch?v=Muw_HT1WcPM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2025-12-05",
+        "topics": [
+          "posting frequency",
+          "posting time",
+          "additional reward",
+          "multiple posts per day",
+          "workflow",
+          "flops",
+          "TikTok as springboard"
+        ]
+      },
+      {
+        "id": "antoine-course-selling-2025",
+        "title": "Antoine Bouganne on selling an online course from a niche audience (2025)",
+        "url": "https://www.youtube.com/watch?v=jWuvLtJXQ9I",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2025-10-16",
+        "topics": [
+          "online courses",
+          "offer placement",
+          "niche theme",
+          "lead magnet",
+          "email",
+          "legitimacy",
+          "expert partnership",
+          "revenue split",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "antoine-satisfying-niches-2026",
+        "title": "Antoine Bouganne on satisfying and ASMR niches and turning them into a business (2026)",
+        "url": "https://www.youtube.com/watch?v=6O5ujvNEavg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-16",
+        "publishedAt": "2026-02-01",
+        "topics": [
+          "satisfying content",
+          "ASMR",
+          "marble races",
+          "cross-posting",
+          "international views",
+          "pivot to business",
+          "empty content debate",
+          "creator"
+        ]
+      },
+      {
+        "id": "antoine-channel",
+        "title": "Antoine Bouganne on YouTube (@AntoineBouganne)",
+        "url": "https://www.youtube.com/@AntoineBouganne",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-16",
+        "topics": [
+          "creator monetisation",
+          "TikTok",
+          "YouTube",
+          "personal brand",
+          "creator",
+          "ai"
+        ]
+      }
+    ]
   }
 ];

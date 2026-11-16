@@ -164,3 +164,15 @@ test('X and LinkedIn personal brand questions route to Mubbu', () => {
   const youtube = recommendMentors({ problem: 'How do I build a personal brand as a solo founder?', topicId: 'personal-brand', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
   assert.deepEqual(youtube.map(m => m.slug), ['jack-hopkins', 'mubbu', 'rob-hallam']);
 });
+
+test('creator monetisation questions route to Antoine Bouganne', () => {
+  for (const problem of ['How do I get paid for my TikTok views? My RPM is tiny.', 'Comment toucher la rémunération TikTok et passer à 10 000 abonnés ?', 'I have 20k followers. How do I land brand deals and monetize my audience?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'creator-monetization', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'antoine-bouganne', problem);
+    }
+  }
+  assert.notEqual(detectProblemTopics('How much should I pay TikTok creators for UGC videos?')[0]?.id, 'creator-monetization');
+});
