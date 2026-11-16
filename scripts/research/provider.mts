@@ -32,6 +32,48 @@ export function jsonText(text: string) {
   const fenced = /^```(?:json)?\s*([\s\S]*?)\s*```$/i.exec(trimmed);
   return fenced ? fenced[1] : trimmed;
 }
+// Length of the first complete JSON object or array in text (strings respected), or -1.
+function valueEnd(text: string) {
+  let depth = 0, inString = false, escaped = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (inString) { if (escaped) escaped = false; else if (c === '\\') escaped = true; else if (c === '"') inString = false; continue; }
+    if (c === '"') inString = true;
+    else if (c === '{' || c === '[') depth++;
+    else if ((c === '}' || c === ']') && --depth <= 0) return depth === 0 ? i + 1 : -1;
+  }
+  return -1;
+}
+// Raw line breaks, tabs and other control characters inside strings are invalid JSON.
+function escapeControls(text: string) {
+  let out = '', inString = false, escaped = false;
+  for (const c of text) {
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (c === '\\') escaped = true;
+      else if (c === '"') inString = false;
+      else if (c < ' ') { out += c === '\n' ? '\\n' : c === '\r' ? '\\r' : c === '\t' ? '\\t' : `\\u${c.charCodeAt(0).toString(16).padStart(4, '0')}`; continue; }
+    } else if (c === '"') inString = true;
+    out += c;
+  }
+  return out;
+}
+// DeepSeek also adds prose before or after the JSON, or puts raw line breaks in strings.
+// Take the first complete object and escape those characters; the schema check stays the
+// real gate. A failure reports positions and character classes only, never content.
+export function parseJson(raw: string): { ok: true; value: unknown } | { ok: false; reason: string } {
+  const text = jsonText(raw), start = text.indexOf('{');
+  const length = start < 0 ? -1 : valueEnd(text.slice(start));
+  const body = length > 0 ? text.slice(start, start + length) : start < 0 ? text : text.slice(start);
+  let message = '';
+  for (const candidate of [body, escapeControls(body)]) {
+    try { return { ok: true, value: JSON.parse(candidate) }; } catch (e) { message = String((e as Error).message); }
+  }
+  const at = Number(/position (\d+)/.exec(message)?.[1] ?? -1), ch = at >= 0 ? escapeControls(body)[at] : undefined;
+  const kind = ch === undefined ? 'unknown' : /\s/.test(ch) ? 'whitespace' : ch === '"' ? 'quote' : /[\p{L}]/u.test(ch) ? 'letter' : /\d/.test(ch) ? 'digit' : `"${/[{}[\]:,]/.test(ch) ? ch : 'symbol'}"`;
+  const where = start < 0 ? 'no object' : length < 0 ? `object from char ${start} never closes` : `object at chars ${start}-${start + length}, ${text.length - start - length} chars after it`;
+  return { ok: false, reason: `${where}; parse fails at char ${at} (${kind})` };
+}
 // DeepSeek accepts a json_schema response format but does not enforce it: answers
 // came back with missing or renamed fields. The schema is therefore spelled out in
 // the prompt as well; the schema check after the answer stays the real gate.
@@ -59,14 +101,18 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     // so thinking left too little room and answers came back truncated or invalid.
     // Revision 6: fenced JSON is accepted, so answers rejected for that may be bought once more.
     // Revision 7: the schema is spelled out in the prompt (see schemaInstruction).
-    const id = digest({ revision: 7, provider: 'deepseek', instructions: researchInstructions, cycle, kind, step, input, format, model: MODEL, effort: EFFORT, web, images: images.map(digest) }), month = monthAt();
+    // Revision 8: prose around the JSON and raw line breaks in strings are accepted, so answers
+    // rejected for that may be bought once more. Results saved under revision 7 are still reused.
+    const key = (revision: number) => digest({ revision, provider: 'deepseek', instructions: researchInstructions, cycle, kind, step, input, format, model: MODEL, effort: EFFORT, web, images: images.map(digest) });
+    const id = key(8), month = monthAt();
     const path = `research-results/v1/${id}.json`;
-    const saved = await store.read(path);
-    if (saved) {
-      const cached = saved.value as { month: string; cost: number; data: unknown; sources: string[] };
+    for (const saved of [id, key(7)]) {
+      const checkpoint = await store.read(`research-results/v1/${saved}.json`);
+      if (!checkpoint) continue;
+      const cached = checkpoint.value as { month: string; cost: number; data: unknown; sources: string[] };
       const data = schema.parse(cached.data);
       if (!Array.isArray(cached.sources) || cached.sources.some(s => typeof s !== 'string')) throw new Error('Invalid research checkpoint');
-      await settle(store, id, cached.cost, cached.month);
+      await settle(store, saved, cached.cost, cached.month);
       return { data, sources: cached.sources };
     }
     await reserve(store, id, kind, reservation(web), month);
@@ -97,7 +143,7 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     if (web) {
       const plan = await pass(`${input}\n\nFirst plan the web research. Return JSON with up to ${MAX_SEARCHES} web search queries (1-128 characters each; operators such as site: and after:YYYY-MM-DD are allowed). Do not answer yet.`, json('queries', queryPlan));
       let queries: string[] = [];
-      try { if (plan.status === 'completed') queries = z.object({ queries: z.array(z.string().trim().min(1).max(128)) }).parse(JSON.parse(jsonText(plan.output_text))).queries; } catch { queries = []; }
+      try { const planned = parseJson(plan.output_text); if (plan.status === 'completed' && planned.ok) queries = z.object({ queries: z.array(z.string().trim().min(1).max(128)) }).parse(planned.value).queries; } catch { queries = []; }
       if (!queries.length) { const cost = await receipt(); await settle(store, id, cost, month); throw new Error(`Research query plan failed validation in ${step} (${shape(plan)}); no automatic paid retry`); }
       const hits: SearchHit[] = [];
       for (const query of [...new Set(queries)].slice(0, MAX_SEARCHES)) {
@@ -113,10 +159,9 @@ export function createResearchClient(store: Store, cycle: string, kind: string, 
     // Complete usage may be settled even when content is refused/malformed.
     // Such requests remain non-repeatable in this cycle without manual review.
     if (response.status !== 'completed') { await settle(store, id, cost, month); throw new Error(`Research response incomplete in ${step} (${shape(response)}); no automatic paid retry`); }
-    let parsed: unknown;
-    try { parsed = JSON.parse(jsonText(response.output_text)); }
-    catch { await settle(store, id, cost, month); throw new Error(`Research JSON failed validation in ${step}: not JSON (${shape(response)}); no automatic paid retry`); }
-    const checked = schema.safeParse(parsed);
+    const parsed = parseJson(response.output_text);
+    if (!parsed.ok) { await settle(store, id, cost, month); throw new Error(`Research JSON failed validation in ${step}: not JSON (${parsed.reason}; ${shape(response)}); no automatic paid retry`); }
+    const checked = schema.safeParse(parsed.value);
     if (!checked.success) {
       await settle(store, id, cost, month);
       const paths = [...new Set(checked.error.issues.map(i => `${i.path.join('.') || '(root)'} (${i.code})`))].slice(0, 8).join(', ');

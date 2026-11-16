@@ -9,7 +9,7 @@ import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap
 import { verificationSchema, extractionSchema, discoverySchema, LIMITS, SCOPE_LIMIT, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
 import { writeState } from '../scripts/research/state.mjs';
-import { createResearchClient } from '../scripts/research/provider.mjs';
+import { createResearchClient, parseJson } from '../scripts/research/provider.mjs';
 import { z } from 'zod';
 
 function memoryStore(): Store {
@@ -196,6 +196,40 @@ test('failed research answers report their shape without echoing content', async
   const fenced = { create: async () => ({ id: 'r', status: 'completed', output_text: '```json\n{"ok":true}\n```', usage: { input_tokens: 10, output_tokens: 10 } }) } as never;
   assert.deepEqual((await createResearchClient(memoryStore(), 'c', 'knowledge', { responses: fenced })('extract', 'text', schema)).data, { ok: true });
   await assert.rejects(run({}), error => !String(error).includes('secret'));
+});
+test('JSON wrapped in prose or with raw line breaks in strings is accepted; broken JSON reports positions only', async () => {
+  assert.deepEqual(parseJson('{"ok":true}\n\nNote: these are the extracted fields.'), { ok: true, value: { ok: true } });
+  assert.deepEqual(parseJson('Here is the JSON:\n```json\n{"a":"x } y","b":[1,{"c":"\\"}"}]}\n```\nDone.'), { ok: true, value: { a: 'x } y', b: [1, { c: '"}' }] } });
+  assert.deepEqual(parseJson('{"quote":"line one\nline two\ttab"}'), { ok: true, value: { quote: 'line one\nline two\ttab' } });
+  assert.deepEqual(parseJson('{"a":1}{"b":2}'), { ok: true, value: { a: 1 } });
+  const truncated = parseJson('{"summary":"secret text');
+  assert.equal(truncated.ok, false);
+  assert.match(!truncated.ok ? truncated.reason : '', /object from char 0 never closes; parse fails at char \d+/);
+  const comma = parseJson('{"summary":"secret",}');
+  assert.match(!comma.ok ? comma.reason : '', /object at chars 0-21, 0 chars after it; parse fails at char 20 \("}"\)/);
+  for (const r of [truncated, comma]) assert.ok(!JSON.stringify(r).includes('secret'));
+  const schema = z.object({ ok: z.boolean() }).strict();
+  const reply = (output_text: string) => ({ create: async () => ({ id: 'r', status: 'completed', output_text, usage: { input_tokens: 10, output_tokens: 10 } }) }) as never;
+  assert.deepEqual((await createResearchClient(memoryStore(), 'c', 'knowledge', { responses: reply('{"ok":true}\nI kept every field.') })('extract', 'text', schema)).data, { ok: true });
+  await assert.rejects(createResearchClient(memoryStore(), 'c', 'knowledge', { responses: reply('{"ok":true,}') })('extract', 'text', schema), /not JSON \(object at chars 0-12, 0 chars after it; parse fails at char 11/);
+});
+test('results bought under the previous request revision are reused instead of bought again', async () => {
+  const inner = memoryStore(), schema = z.object({ ok: z.boolean() }).strict(), month = monthAt();
+  const asked: string[] = [];
+  // The first checkpoint looked up is the current revision (absent); the second is revision 7.
+  const store: Store = { ...inner, async read(p) {
+    if (!p.startsWith('research-results/')) return inner.read(p);
+    asked.push(p);
+    if (asked.length !== 2) return null;
+    const legacy = p.slice('research-results/v1/'.length, -'.json'.length);
+    await reserve(inner, legacy, 'knowledge', 1000, month);
+    return { value: { month, cost: 400, data: { ok: true }, sources: ['https://x.com/a/status/1'] }, etag: '"1"' };
+  } };
+  const result = await createResearchClient(store, 'c', 'knowledge', { responses: fakeResponses([]) })('extract', 'text', schema);
+  assert.deepEqual(result, { data: { ok: true }, sources: ['https://x.com/a/status/1'] });
+  assert.equal(asked.length, 2);
+  assert.notEqual(asked[0], asked[1]);
+  assert.equal(spent((await ledger(inner)).value), 400);
 });
 test('a long verifier explanation does not void the verification', () => {
   const v = verificationSchema.parse({ faithful: true, correctPerson: true, originalSource: true, publicationDateSupported: true, revenueSupported: false, comparableToPrior: false, decisionSupported: true, reason: 'x'.repeat(950) });
