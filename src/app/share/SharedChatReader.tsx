@@ -1,11 +1,12 @@
 'use client';
 
 import Link from 'next/link';
+import { SiteHeader } from '@/components/site/SiteHeader';
+import { SiteFooter } from '@/components/site/SiteFooter';
 import { useEffect, useState } from 'react';
 import { Avatar } from '@/components/Avatar';
 import { ChatImageViewer } from '@/components/ChatImageViewer';
 import { ReplyContent } from '@/components/ReplyContent';
-import { SauceLogo } from '@/components/SauceLogo';
 import { SHARE_ID, type PublishedChat } from '@/lib/shared-chat';
 
 type ReadableChat = PublishedChat & { mentors: { slug: string; name: string; avatar?: string }[] };
@@ -39,11 +40,7 @@ export function SharedChatReader() {
   const chat = state.status === 'ready' ? state.chat : null;
   const host = chat?.mentors.find(person => person.slug === chat.host);
   const otherMentors = chat ? chat.mentors.filter(person => person.slug !== chat.host).length : 0;
-  return <main className="min-h-dvh bg-bg">
-    <header className="border-b border-line"><div className="mx-auto flex max-w-4xl items-center justify-between gap-4 px-5 py-3 sm:px-9">
-      <Link href="/" aria-label="GimmeTheSauce home"><SauceLogo compact /></Link>
-      <span className="text-xs text-muted">Shared chat</span>
-    </div></header>
+  return <div className="min-h-dvh bg-bg"><SiteHeader /><main>
     <div className="mx-auto max-w-3xl px-5 pb-16 pt-10 sm:px-8 sm:pt-16">
       {chat ? <>
         <div className="mb-8 flex items-center gap-3.5 border-b border-line pb-7">
@@ -74,5 +71,5 @@ export function SharedChatReader() {
         {state.status === 'failed' && <button className="mt-4 rounded-lg border border-line-strong bg-panel px-3 py-2 text-sm" onClick={() => setAttempt(value => value + 1)}>Try again</button>}
       </section>}
     </div>
-  </main>;
+  </main><SiteFooter /></div>;
 }

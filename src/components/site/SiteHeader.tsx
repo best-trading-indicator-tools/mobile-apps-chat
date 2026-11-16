@@ -7,8 +7,9 @@ import { GROWTH_TOOLS, type GrowthTool } from '@/lib/growth-tools';
 import { NAV_GROUPS, TOOLS_GROUP_LABEL, type NavGroup, type NavLink } from '@/lib/site-nav';
 
 type Props = {
-  /** Same-page anchors shown first in the Mentors menu, e.g. the homepage sections. */
+  /** Same-page anchors: shown first in the Mentors menu, or as their own menu when pageLabel is set. */
   pageLinks?: NavLink[];
+  pageLabel?: string;
   /** Extra controls shown before the main action on wide screens and in the mobile menu. */
   actions?: ReactNode;
   width?: string;
@@ -58,16 +59,19 @@ function DesktopMenu({ group, pathname, openId, setOpenId }: { group: NavGroup; 
   </div>;
 }
 
-export function SiteHeader({ pageLinks = [], actions, width = 'max-w-6xl' }: Props) {
+export function SiteHeader({ pageLinks = [], pageLabel, actions, width = 'max-w-6xl' }: Props) {
   const pathname = usePathname() ?? '/';
+  const onStart = pathname === '/start';
   const [openId, setOpenId] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const panelId = useId();
   const burger = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
   const tools = useReleasedTools(openId === 'tools' || mobileOpen);
+  const ownMenu = pageLabel && pageLinks.length > 0;
   const groups: NavGroup[] = [
-    { ...NAV_GROUPS[0], links: [...pageLinks, ...NAV_GROUPS[0].links] },
+    ...(ownMenu ? [{ id: 'page', label: pageLabel, links: pageLinks }] : []),
+    { ...NAV_GROUPS[0], links: [...(ownMenu ? [] : pageLinks), ...NAV_GROUPS[0].links] },
     { id: 'tools', label: TOOLS_GROUP_LABEL, links: [...tools.map(t => ({ href: '/tools/' + t.slug, label: t.name, note: t.short })), { href: '/tools', label: 'All tools', note: 'Free calculators for makers' }] },
     ...NAV_GROUPS.slice(1),
   ];
@@ -107,9 +111,9 @@ export function SiteHeader({ pageLinks = [], actions, width = 'max-w-6xl' }: Pro
       </div>
       <div className="flex items-center gap-2">
         {actions && <div className="hidden items-center gap-2 lg:flex">{actions}</div>}
-        <Link href="/start" className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-sauce px-3.5 py-2 text-sm font-semibold text-bg hover:bg-[#ff824d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text sm:px-4">
+        {!onStart && <Link href="/start" className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-sauce px-3.5 py-2 text-sm font-semibold text-bg hover:bg-[#ff824d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text sm:px-4">
           <span className="sm:hidden">Find a mentor</span><span className="hidden sm:inline">Find your mentor</span><span aria-hidden="true" className="ms-1">↗</span>
-        </Link>
+        </Link>}
         <button ref={burger} type="button" aria-expanded={mobileOpen} aria-controls={panelId} aria-label="Open menu" onClick={() => setMobileOpen(true)}
           className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-text hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-sauce lg:hidden">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>
@@ -126,7 +130,7 @@ export function SiteHeader({ pageLinks = [], actions, width = 'max-w-6xl' }: Pro
         </button>
       </div>
       <div className="mx-auto max-w-2xl px-4 pb-10 pt-4 sm:px-6">
-        <Link href="/start" onClick={() => setMobileOpen(false)} className="flex min-h-12 items-center justify-center rounded-full bg-sauce px-5 font-semibold text-bg">Find your mentor ↗</Link>
+        {!onStart && <Link href="/start" onClick={() => setMobileOpen(false)} className="flex min-h-12 items-center justify-center rounded-full bg-sauce px-5 font-semibold text-bg">Find your mentor ↗</Link>}
         {actions && <div className="mt-3 flex flex-wrap items-center gap-2" onClick={() => setMobileOpen(false)}>{actions}</div>}
         <div className="mt-6 grid gap-6 sm:grid-cols-2">
           {groups.map(group => <section key={group.id} aria-labelledby={panelId + group.id}>

@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import { SiteHeader } from '@/components/site/SiteHeader';
+import { SiteFooter } from '@/components/site/SiteFooter';
 import { cacheLife } from 'next/cache';
 import { connection } from 'next/server';
 import { Suspense } from 'react';
 import { get } from '@vercel/blob';
 import { z } from 'zod';
-import { SauceLogo } from '@/components/SauceLogo';
 import { PERSONA_ROSTER } from '@/lib/founders';
 import { STATS_BLOB, type StatsSnapshot } from '@/lib/public-stats';
 import baseline from '@/data/public-stats-baseline.json';
@@ -71,10 +71,7 @@ async function Report() {
 
 export default function StatsPage() {
   return <div className="index-page">
-    <header className="index-top"><div className="index-wrap index-nav">
-      <Link aria-label="GimmeTheSauce home" href="/"><SauceLogo compact /></Link>
-      <nav aria-label="Stats navigation"><span className="index-nav-current">Public stats</span><Link href="/start">Find a mentor <span aria-hidden="true">↗</span></Link></nav>
-    </div></header>
+    <SiteHeader />
     <main className="index-wrap">
       <section className="index-masthead" aria-labelledby="index-title">
         <div><div className="index-kicker"><i /> Open dashboard</div>
@@ -85,6 +82,6 @@ export default function StatsPage() {
       </section>
       <Suspense fallback={<p role="status" className="index-loading">Loading the latest activity…</p>}><Report /></Suspense>
     </main>
-    <footer className="index-wrap index-footer"><span>GimmeTheSauce <b>/</b> Public stats</span><Link href="/">Back to Sauce ↗</Link></footer>
+    <SiteFooter />
   </div>;
 }

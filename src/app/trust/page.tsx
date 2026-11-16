@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
+import { SiteHeader } from '@/components/site/SiteHeader';
+import { SiteFooter } from '@/components/site/SiteFooter';
 import Link from 'next/link';
-import { SauceLogo } from '@/components/SauceLogo';
 
 export const metadata: Metadata = {
   title: 'Your API key: the route, controls and checks',
@@ -36,11 +37,7 @@ const storage = [
 ];
 
 export default function TrustPage() {
-  return <div className="mx-auto w-full max-w-4xl px-5 pb-16 sm:px-8">
-    <header className="flex items-center justify-between py-7">
-      <Link href="/" aria-label="GimmeTheSauce home" className="shrink-0"><SauceLogo /></Link>
-      <Link href="/start" className="text-sm text-muted hover:text-text">Find your mentors ↗</Link>
-    </header>
+  return <><SiteHeader /><div className="mx-auto w-full max-w-4xl px-5 pb-16 sm:px-8">
     <main>
       <div className="max-w-2xl pb-9 pt-9 sm:pt-14">
         <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">A clear choice, before you connect</p>
@@ -122,5 +119,5 @@ export default function TrustPage() {
         <p className="mt-3 text-sm leading-relaxed text-muted">Questions about a request or something that looks wrong? Contact <a href="https://x.com/david_attisaas" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">@david_attisaas ↗</a>. Send the request path and time, with credentials and private content removed.</p>
       </section>
     </main>
-  </div>;
+  </div><SiteFooter /></>;
 }

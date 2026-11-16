@@ -1,6 +1,5 @@
 'use client';
-import Link from 'next/link';
-import { SauceLogo } from './SauceLogo';
+import { SiteHeader } from './site/SiteHeader';
 import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
@@ -92,7 +91,7 @@ export function ProblemBrief({ roster }: { roster: Founder[] }) {
     } catch (e) { setError((e as Error).message); }
   }
   return <div className="min-h-dvh">
-    <header className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4"><Link href="/" aria-label="Sauce home" className="shrink-0"><SauceLogo /></Link><Link href="/#founders" className="text-xs text-muted hover:text-text sm:text-sm">Browse mentors ↗</Link></header>
+    <SiteHeader />
     <main className="mx-auto max-w-2xl px-5 pb-6 pt-3 sm:pt-6">
       {showingMatch ? <>
         <h1 ref={resultHeading} tabIndex={-1} className="text-3xl font-semibold tracking-tight outline-none sm:text-4xl">Choose your mentors</h1>

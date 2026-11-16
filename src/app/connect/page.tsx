@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import { SiteHeader } from '@/components/site/SiteHeader';
+import { SiteFooter } from '@/components/site/SiteFooter';
 import Link from 'next/link';
 import { ProviderConnectionSetup } from '@/components/ProviderConnectionSetup';
-import { SauceLogo } from '@/components/SauceLogo';
 import { CopyConnection } from '@/components/CopyConnection';
 import { AssistantSetup } from '@/components/AssistantSetup';
 import { ConnectionPromptLibrary, DataPromptList } from '@/components/ConnectionPromptLibrary';
@@ -19,11 +20,7 @@ export default function ConnectPage() {
   const dataExamples = examples.filter(example => example.category === 'data');
   const libraryExamples = examples.filter(example => example.category !== 'data');
   const libraryCategories = PROMPT_CATEGORIES.filter(category => category.id !== 'data');
-  return <div className="mx-auto w-full max-w-5xl px-5 pb-16 sm:px-8">
-    <header className="flex items-center justify-between py-7">
-      <Link href="/" aria-label="Sauce home" className="shrink-0"><SauceLogo /></Link>
-      <Link href="/start" className="text-sm text-muted hover:text-text">Open Sauce ↗</Link>
-    </header>
+  return <><SiteHeader /><div className="mx-auto w-full max-w-5xl px-5 pb-16 sm:px-8">
     <main>
       <div className="max-w-2xl pb-10 pt-10 sm:pb-14 sm:pt-16">
         <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">Bring your own assistant</p>
@@ -107,6 +104,6 @@ export default function ConnectPage() {
       <p className="mt-8 text-xs leading-relaxed text-dim">Sauce’s connection is free and makes no paid model calls. Your AI provider’s charges still apply. The MCP and skill return public research, not messages from the actual founders. Hosting providers may retain request metadata.</p>
       <p className="mt-3 text-xs leading-relaxed text-dim">Your assistant may show one small, clearly labeled sponsored footer per conversation, separate from mentor advice. The host controls display and frequency. Sponsor messages never imply a founder endorsement. <Link href="/advertise" className="underline underline-offset-4 hover:text-muted">About sponsorships ↗</Link></p>
     </main>
-    <footer className="mt-12 border-t border-line pt-6 text-xs text-dim">Built for MCP and <a href="https://agentskills.io/specification" className="underline underline-offset-4 hover:text-muted">Agent Skills</a>. <a href="/directory#mentors" className="ml-3 underline underline-offset-4 hover:text-muted">Mentor directory ↗</a></footer>
-  </div>;
+    <p className="mt-12 border-t border-line pt-6 text-xs text-dim">Built for MCP and <a href="https://agentskills.io/specification" className="underline underline-offset-4 hover:text-muted">Agent Skills</a>. <a href="/directory#mentors" className="ml-3 underline underline-offset-4 hover:text-muted">Mentor directory ↗</a></p>
+  </div><SiteFooter /></>;
 }

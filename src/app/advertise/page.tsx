@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
+import { SiteHeader } from '@/components/site/SiteHeader';
+import { SiteFooter } from '@/components/site/SiteFooter';
 import Image from 'next/image';
-import Link from 'next/link';
-import { SauceLogo } from '@/components/SauceLogo';
 import { Avatar } from '@/components/Avatar';
 import { SponsorCard } from '@/components/SponsorCard';
 import { SponsorQuoteProvider } from '@/components/SponsorQuote';
@@ -121,18 +121,16 @@ function CardAnatomy() {
   </div>;
 }
 
+const ADVERTISE_SECTIONS = [
+  { href: '#ad-formats', label: 'Formats', note: 'Where sponsors appear' },
+  { href: '#rate', label: 'Pricing', note: 'Current rate and availability' },
+  { href: '/advertise/dashboard', label: 'Advertiser login', note: 'Manage your campaign' },
+];
+
 export default function AdvertisePage() {
   return <SponsorQuoteProvider>
     <div className="min-h-dvh overflow-x-clip bg-bg text-text">
-      <header className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-5 sm:px-6">
-        <Link href="/" aria-label="GimmeTheSauce home"><SauceLogo /></Link>
-        <nav aria-label="Advertise" className="flex items-center gap-1 text-sm text-muted">
-          <Link href="/advertise/dashboard" className="rounded-lg px-3 py-2 hover:bg-panel">Advertiser login</Link>
-          <a href="#ad-formats" className="hidden rounded-full px-3 py-2 hover:text-text sm:inline">Formats</a>
-          <a href="#rate" className="hidden rounded-full px-3 py-2 hover:text-text sm:inline">Pricing</a>
-          <Link href="/start" className="rounded-full border border-line bg-panel px-3 py-2 text-text hover:bg-panel-strong">Try the product</Link>
-        </nav>
-      </header>
+      <SiteHeader pageLabel="Advertise" pageLinks={ADVERTISE_SECTIONS} />
 
       <main>
         <section aria-labelledby="advertise-heading" className="mx-auto grid max-w-6xl items-center gap-12 px-4 pb-20 pt-10 sm:px-6 sm:pt-16 lg:grid-cols-[1fr_0.95fr] lg:gap-16">
@@ -242,7 +240,7 @@ export default function AdvertisePage() {
         </section>
       </main>
 
-      <footer className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 border-t border-line px-4 py-6 text-xs text-dim sm:px-6"><Link href="/" className="hover:text-text">Back to GimmeTheSauce</Link><span>Independent AI personas. Independent advice.</span></footer>
+      <SiteFooter />
     </div>
   </SponsorQuoteProvider>;
 }

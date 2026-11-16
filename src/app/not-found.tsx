@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SiteHeader } from "@/components/site/SiteHeader";
+import { SiteFooter } from "@/components/site/SiteFooter";
 
 export const metadata: Metadata = {
   title: "Page not found",
@@ -9,12 +11,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <div className="not-found-page">
-      <header className="not-found-header">
-        <Link href="/" aria-label="Sauce home" className="not-found-logo sauce-text">
-          sauce
-        </Link>
-        <span className="not-found-status">404 / Page not found</span>
-      </header>
+      <SiteHeader />
 
       <main className="not-found-main">
         <div className="not-found-artwork" aria-hidden="true">
@@ -66,7 +63,7 @@ export default function NotFound() {
         </nav>
       </main>
 
-      <footer className="not-found-footer">Wrong page. Still good company.</footer>
+      <SiteFooter />
     </div>
   );
 }

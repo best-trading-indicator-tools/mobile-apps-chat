@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
+import { SiteHeader } from '@/components/site/SiteHeader';
+import { SiteFooter } from '@/components/site/SiteFooter';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import { SauceLogo } from '@/components/SauceLogo';
 import { Avatar } from '@/components/Avatar';
 import { CallIcon } from '@/components/CallIcon';
 import { FeaturedVoiceClip, VoiceWall, type VoiceClip } from '@/components/VoiceClips';
@@ -79,6 +80,12 @@ async function voiceClip(founder: Founder, bars: number): Promise<VoiceClip> {
 const sectionHeading = 'font-serif text-[40px] font-normal leading-[1.02] tracking-[-0.02em] sm:text-[56px]';
 const card = 'rounded-3xl border border-[#1f1f24] bg-[#0f0f12]';
 
+const VOICE_SECTIONS = [
+  { href: '#voices', label: 'Voices', note: 'Hear each mentor before you call' },
+  { href: '#setup', label: 'Setup', note: 'Fish Audio key and microphone' },
+  { href: '#costs', label: 'Costs', note: 'What a call costs you' },
+];
+
 export default async function VoicePage() {
   const marc = getFounder('marc-louvion')!, julia = getFounder('julia-pintar')!, nikita = getFounder('nikita-bier')!;
   const reference = PREPARED_VOICES[marc.slug];
@@ -88,13 +95,7 @@ export default async function VoicePage() {
     { ask: 'Julia, what about creators?', who: [julia], answer: 'Julia answers and takes the follow-ups.' },
     { ask: 'Everyone, review my plan.', who: [marc, julia, nikita], answer: 'Each mentor takes a short turn. Interrupting cancels the remaining replies.' },
   ];
-  return <div className="mx-auto w-full max-w-6xl px-5 pb-12 sm:px-8">
-    <header className="flex flex-wrap items-center justify-between gap-4 py-7">
-      <Link href="/" aria-label="Sauce home"><SauceLogo /></Link>
-      <nav aria-label="Voice guide navigation" className="flex items-center gap-5 text-xs text-zinc-400 sm:text-sm">
-        <a href="#voices" className="hover:text-white">Voices</a><a href="#setup" className="hover:text-white">Setup</a><a href="#costs" className="hover:text-white">Costs</a><Link href="/start" className="hidden hover:text-white sm:inline">Find a mentor</Link>
-      </nav>
-    </header>
+  return <><SiteHeader pageLabel="Voice guide" pageLinks={VOICE_SECTIONS} /><div className="mx-auto w-full max-w-6xl px-5 pb-12 sm:px-8">
 
     <main>
       <section className="grid items-center gap-14 pb-24 pt-10 sm:pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:pb-32" aria-labelledby="voice-heading">
@@ -227,6 +228,5 @@ export default async function VoicePage() {
       </section>
     </main>
 
-    <footer className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[#18181c] pt-6 text-xs text-zinc-500"><Link href="/" className="hover:text-white">← Back to Sauce</Link><Link href="/trust" className="hover:text-white">Data and keys</Link></footer>
-  </div>;
+  </div><SiteFooter /></>;
 }
