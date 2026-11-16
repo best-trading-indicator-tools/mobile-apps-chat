@@ -84,14 +84,15 @@ test('top-app paywall gallery: real files, matching hashes, counted summaries', 
   const { readFileSync } = await import('node:fs');
   const lib = (await import('../content/research/adapty-paywall-library.json')).default;
   const { paywallSummary, paywallFacts, paywallsForNiche } = await import('../src/lib/seo/paywall-library');
-  assert.equal(lib.apps.length, 32);
+  assert.equal(lib.apps.length, 64);
   for (const a of lib.apps) {
     const buf = readFileSync('public' + a.image);
     assert.equal(createHash('sha256').update(buf).digest('hex'), a.sha256, a.id);
     assert.ok(a.sourceImage.startsWith('https://media.adapty.io/'), a.id);
+    assert.equal(a.identity.verdict, 'confirmed', a.id);
   }
   for (const n of NICHES.filter(x => x.kind === 'app')) {
-    assert.equal(paywallsForNiche(n.id).length, 4, n.id);
+    assert.equal(paywallsForNiche(n.id).length, 8, n.id);
     for (const s of paywallSummary(n.id)) assert.ok(s.count >= 1 && s.count <= s.total, n.id + s.label);
     for (const a of paywallsForNiche(n.id)) assert.ok(paywallFacts(a).length >= 1, a.id);
   }

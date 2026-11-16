@@ -12,8 +12,11 @@ const APPS = library.apps as PaywallApp[];
 
 const PERIOD: Record<string, string> = { week: 'Weekly', month: 'Monthly', year: 'Yearly', lifetime: 'Lifetime', other: 'Other plan', unknown: 'Plan' };
 
+const revenue = (a: PaywallApp) => { const m = a.revenueEstimate.match(/\$([\d.]+)([KMB]?)/); return m ? Number(m[1]) * ({ K: 1e3, M: 1e6, B: 1e9 }[m[2]] ?? 1) : 0; };
+
+/** The niche's paywalls, highest estimated revenue first. */
 export function paywallsForNiche(niche: string): PaywallApp[] {
-  return APPS.filter(a => a.niche === niche);
+  return APPS.filter(a => a.niche === niche).sort((a, b) => revenue(b) - revenue(a));
 }
 
 /** Short facts for one screenshot: what is preselected, how many plans, trial, proof. */
