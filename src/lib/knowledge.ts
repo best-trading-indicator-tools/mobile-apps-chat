@@ -25,7 +25,7 @@ export const EVIDENCE_LABEL: Record<Evidence, string> = {
 export function hasKnowledge(source: { evidence: Evidence }): boolean {
   return source.evidence === "verified" || source.evidence === "captured" || source.evidence === "curated";
 }
-const STOP = new Set("a an the and or but to of for in on with is it i me my we our you your how what why when do does should can would could about this that have has from into at as are be get more help please app apps advice think tell situation problem main focus happening outcome desired current stage context confirmed supplied first relevant perspective evidence assumptions question questions useful recommendation give explain change changes actually particular based same also mine next".split(" "));
+const STOP = new Set("a an the and or but to of for in on with is it i me my we our you your how what why when do does should can would could about this that have has from into at as are be get more help please app apps advice think tell situation problem main focus happening outcome desired current stage context confirmed supplied first relevant perspective evidence assumptions question questions useful recommendation give explain change changes actually particular based same also mine next which step steps".split(" "));
 function tokens(text: string): string[] {
   return [...new Set((text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || [])
     .filter(t => !STOP.has(t)).map(t => t.length > 4 && /s$/.test(t) && !/(ss|us|is)$/.test(t) ? t.slice(0, -1) : t))];

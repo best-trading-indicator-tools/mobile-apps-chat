@@ -43,3 +43,10 @@ test('notes cited by reviewed decision principles lead newer notes on the same t
   const [flagged] = personaPassages('ana', '# Ana', [anchor]), [plain] = personaPassages('ana', '# Ana', [{ ...anchor, principle: undefined }]);
   assert.equal(flagged.id, plain.id);
 });
+
+test('a vague follow-up ("which step…") ranks by the earlier topic, not by notes that list steps', () => {
+  const listicle = note('7', 'How to land in spam in 6 easy steps', 'Six steps that send email to spam.');
+  const onTopic = note('8', 'DataFast: focus, feedback and activation', 'Marc narrowed onboarding to one activation moment.');
+  const query = { focus: 'Which step would you change first for my app?', previous: 'How should I improve onboarding activation?', app: '' };
+  assert.deepEqual(rankKnowledge([listicle, onTopic], query).map(r => r.document.id), ['8']);
+});

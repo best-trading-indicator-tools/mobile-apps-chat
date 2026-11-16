@@ -64,9 +64,11 @@ test('named comparisons carry attributed evidence through chat, review and conne
     if (peers[0] === 'Aaron Paul') {
       const [aaron, julia] = review.comparisonSources;
       assert.match(aaron.summary, /\$30–40 per approved post/);
-      assert.match(julia.summary, /guaranteed flat amount plus bonuses/);
-      assert.equal(julia.author, 'Julia Pintar / Playkit');
-      assert.ok(julia.limits);
+      // November 16, 2026: her own checked pay-structure note now leads; same claim (flat pay plus a bonus).
+      assert.match(julia.summary, /guaranteed flat amount plus bonuses|flat weekly rate[^.]*CPM bonus/);
+      // Either her own library note (her post, limits in the summary) or the attributed Playkit research record.
+      if (julia.collection === 'shared research') { assert.equal(julia.author, 'Julia Pintar / Playkit'); assert.ok(julia.limits); }
+      else { assert.equal(julia.collection, 'mentor library'); assert.match(julia.summary, /Limits:/); assert.match(julia.url, /x\.com\/juliapintar\//); }
     }
     const host = await executeIntegrationTool('get_persona_context', { slug: founder.slug, question }) as { comparisonSources: typeof review.comparisonSources };
     assert.deepEqual(host.comparisonSources, review.comparisonSources);

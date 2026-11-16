@@ -2645,7 +2645,7 @@
         },
         {
           "sourceId": "depth-a3a18d56a8f1",
-          "question": "Our videos get views but the app is only useful once. How do we improve growth?",
+          "question": "Our TikToks rarely go viral and users don't come back after the first analysis. Is it creator fit or retention?",
           "guidance": "Check audience fit and the product’s reason to return. George’s wrestling example connects a clear visual demonstration with a separate retention problem after the first analysis.",
           "answerBoundary": "Nutrition-related utility is his product account, not evidence of health benefits or an isolated retention lift.",
           "sourceUrl": "https://www.buzzsprout.com/2595683/episodes/19607589-george-lampropoulos-on-building-wrestleai-without-knowing-how-to-code",
@@ -3105,7 +3105,7 @@
         },
         {
           "sourceId": "7f7bb3635c782e03",
-          "question": "What should a creator hiring trial actually assess?",
+          "question": "What should a paid creator trial assess: natural delivery, responsiveness to feedback and product integration?",
           "guidance": "Assess natural delivery, response to feedback and product integration through a paid trial. Use clear references and improve repeatable executions rather than choosing on one viral outlier.",
           "answerBoundary": "Do not invent exact scorecard thresholds or predict campaign reach.",
           "sourceUrl": "https://x.com/juliapintar/status/2113018530626986300",
@@ -3129,7 +3129,7 @@
         },
         {
           "sourceId": "julia-pintar-superwall-ugc-101",
-          "question": "How should we test a product screenshot overlay without choosing only the highest-view video?",
+          "question": "How many variations should we make when testing a product screenshot overlay, and how much should change between them?",
           "guidance": "Compare product intent and attributable downloads as well as views. Test three variations with one major change per version, such as the hook, wording or product overlay, and keep a record of the learning.",
           "answerBoundary": "Organic variants are not randomized A/B tests; her rounded million-view versus 10k-view example is illustrative, and 5k views is not statistical significance.",
           "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
