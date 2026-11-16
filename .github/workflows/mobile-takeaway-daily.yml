@@ -40,6 +40,7 @@ jobs:
         if: steps.ingest.outputs.changed == 'true'
         run: |
           npm run founders
+          node scripts/build-blog.mjs
           node --conditions=react-server --import tsx --test tests/mobile-takeaway-daily.test.ts tests/marketing-knowledge.test.ts tests/podcast-visuals.test.ts tests/app-case-visuals.test.ts tests/mentor-quality.test.ts
       - name: Commit and dispatch indexing
         if: steps.ingest.outputs.changed == 'true'
