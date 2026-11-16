@@ -64,6 +64,55 @@
         "founder story",
         "Airbnb.org"
       ]
+    },
+    {
+      "id": "63e63411914e8ee6",
+      "url": "https://x.com/bchesky/status/2119930778243260424",
+      "title": "Brian Chesky on Airbnb's origin: three airbeds in his San Francisco apartment",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post thanking Daniel Lurie, Brian Chesky restates Airbnb's origin: the company began with three airbeds on the floor of his San Francisco apartment. He frames the city as having given him a great deal and says he is grateful to give something back. The post is a gratitude and civic-connection statement rather than a tactical breakdown; it contains no product framework, growth tactic, failed experiment, pricing decision, revenue figure or recommendation. Its only concrete factual claim is the founding anecdote of three airbeds in his apartment, offered as origin context. No practical action can be derived beyond noting that Chesky publicly attributes Airbnb's start to that humble, city-rooted setup, and that the post explicitly ties the company's origins to San Francisco.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the linked article, media, thread and replies were not read. The post is short and contains no tactics, metrics or product philosophy beyond the founding anecdote. Date shown is November 9, 2026 as displayed on the page; it was not independently verified. No revenue, funding or business performance figures appear in the text.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-09",
+      "topics": [
+        "Airbnb origin",
+        "Brian Chesky",
+        "San Francisco",
+        "founder story"
+      ]
+    },
+    {
+      "id": "2c83819c3d5d8bbb",
+      "url": "https://news.airbnb.com/airbnb-q3-2026-financial-results",
+      "title": "Airbnb Q3 2026 financial results",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Airbnb's own Q3 2026 results post, written in the first person as a founder/company update, describes revenue up 19% year over year to $4.9 billion on gross booking value of $27.7 billion. It attributes the acceleration to many incremental product improvements rather than a single feature, noting more than 50 products and features shipped in the quarter. It outlines three stated advantages for a specialized travel agent: nearly 20 years of marketplace learning, being inside the reservation itself, and a custom AI-native interface composed from travel-specific elements like maps, photos and comparisons rather than a chatbot. The agent rollout is planned for the first half of 2027. It also reports AI support resolving roughly 40% of issues without a human agent.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date appears in the supplied text; date left null. Founder authorship inferred from the first-person company voice; no byline shown in the extracted text. Only extracted page text was reviewed; no linked financial details page or data tables were read. Revenue is a quarterly figure forced into the available metric options, which have no quarterly category. Forward-looking guidance (Q4 and full-year 2026) is an expectation, not actual results. Third-party figures such as GBV, EBITDA and net income are company-reported and not independently verified here.",
+      "checkedAt": "2026-11-16",
+      "topics": [
+        "AI-native products",
+        "AI customer support",
+        "Airbnb product strategy",
+        "Marketplace growth",
+        "Travel AI agent",
+        "Host tools"
+      ]
+    },
+    {
+      "id": "2cc03186998642e6",
+      "url": "https://news.airbnb.com/co-founder-and-ceo-brian-chesky-donates-historic-100m-gift-to-sf-parks",
+      "title": "Co-Founder and CEO Brian Chesky donates historic $100M gift to SF Parks",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "An Airbnb newsroom post announces that co-founder and CEO Brian Chesky is personally donating $100 million to San Francisco parks, described as the largest single-donor gift to the city. Chesky is quoted saying San Francisco parks help make the city special and that he and Mayor Daniel Lurie discussed making a meaningful local difference; he frames parks as places where a city comes together. The post says $39 million immediately accelerates five named projects and $61 million goes to additional projects the Recreation and Park Department will identify within a year, covering capital costs plus five years of maintenance and programming so the city can find ongoing funding. Stated outcomes include faster timelines and improved parks near more residents. No date is visible in the supplied text.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date appears in the supplied page text. The page is an Airbnb newsroom announcement; Chesky's quoted remarks are limited to the highlighted statement. No audio or video was watched and no independent verification of the donation or project outcomes is provided. The $100 million and project figures are a personal charitable gift, not company revenue or financial performance.",
+      "checkedAt": "2026-11-16",
+      "topics": [
+        "philanthropy",
+        "San Francisco parks",
+        "civic investment",
+        "Airbnb",
+        "Brian Chesky"
+      ]
     }
   ]
 }

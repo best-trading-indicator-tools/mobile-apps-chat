@@ -99,6 +99,106 @@
       "title": "Photoai.com is a 40,870 line index.php making 105,000/mo revenue and 80,000/mo profit",
       "url": "https://levels.io/2026",
       "type": "article"
+    },
+    {
+      "title": "Post: Interior AI was limited to image-model input/output for four years; a new dimension is coming",
+      "url": "https://x.com/levelsio/status/2120639603539374309",
+      "type": "x"
+    },
+    {
+      "title": "Pieter Levels describes an image/video editing feature for altering rooms and furniture",
+      "url": "https://x.com/levelsio/status/2120648647150874762",
+      "type": "x"
+    },
+    {
+      "title": "Interior AI adds video-to-3D walkthrough feature built with headless Blender on a VPS",
+      "url": "https://x.com/levelsio/status/2120691736657735765",
+      "type": "x"
+    },
+    {
+      "title": "Levelsio on video-to-3D viewer/editor updates: furniture movement, interior styles, floor plan mode",
+      "url": "https://x.com/levelsio/status/2120877776081154422",
+      "type": "x"
+    },
+    {
+      "title": "@levelsio: Interior AI 3D redesign render button demo",
+      "url": "https://x.com/levelsio/status/2120879519779135835",
+      "type": "x"
+    },
+    {
+      "title": "X post on a 3D style-preview hover menu and next plan for 3D walkthroughs fed into a video model",
+      "url": "https://x.com/levelsio/status/2120926464677720233",
+      "type": "x"
+    },
+    {
+      "title": "Interior AI: wallpaper upload feature becomes easier with a 3D model",
+      "url": "https://x.com/levelsio/status/2120978774732759163",
+      "type": "x"
+    },
+    {
+      "title": "@levelsio on Interior AI 3D generating from a floor plan alone, with noted visual defects",
+      "url": "https://x.com/levelsio/status/2121291126803980696",
+      "type": "x"
+    },
+    {
+      "title": "Post describing an AI reconstruction of a walkthrough video, generated in 5 minutes on a VPS with lighting probes",
+      "url": "https://x.com/levelsio/status/2121263608310948173",
+      "type": "x"
+    },
+    {
+      "title": "Pieter Levels: importing IKEA's full 3D catalogue into Interior AI",
+      "url": "https://x.com/levelsio/status/2121661063007773081",
+      "type": "x"
+    },
+    {
+      "title": "Moving from expensive PaaS platforms to your own VPS is usually 100x to 1,000x cheaper",
+      "url": "https://levels.io/cheap-vps-instead-of-paas",
+      "type": "article"
+    },
+    {
+      "title": "X post: hotel product works as an MCP connector for finding, booking and reviewing hotels via AI agents",
+      "url": "https://x.com/levelsio/status/2115796587351810138",
+      "type": "x"
+    },
+    {
+      "title": "@levelsio on localizing Hotelist with AI instead of manual i18n wrappers",
+      "url": "https://x.com/levelsio/status/2119516562147426782",
+      "type": "x"
+    },
+    {
+      "title": "Levelsio built a widgets.js embed showing a travel globe plus current and next trip",
+      "url": "https://x.com/levelsio/status/2115949469229281714",
+      "type": "x"
+    },
+    {
+      "title": "X post: total business expenses down to ~$300/mo, plus ~$7,000/mo GPU bill",
+      "url": "https://x.com/levelsio/status/2117694259558293692",
+      "type": "x"
+    },
+    {
+      "title": "@levelsio: shut down 13-year-old Linode VPS 'Tommy' that hosted all 100+ sites",
+      "url": "https://x.com/levelsio/status/2118656759564824818",
+      "type": "x"
+    },
+    {
+      "title": "@levelsio asks what remains for humans to do when AI can build everything, answering that many things remain",
+      "url": "https://x.com/levelsio/status/2116843791214629021",
+      "type": "x"
+    },
+    {
+      "title": "RIP Infinite Slop TV: shutdown notice for a live AI-generated video stream project",
+      "url": "https://x.com/levelsio/status/2119564112208257515",
+      "type": "x"
+    },
+    {
+      "title": "@levelsio — Claude Code can design furniture part by part and give a bill of materials",
+      "url": "https://x.com/levelsio/status/2119132202952798369",
+      "type": "x"
+    },
+    {
+      "title": "@levelsio demos an SSH terminal for pieter.com, inspired by Terminal Shop",
+      "url": "https://x.com/levelsio/status/2119410219436642480",
+      "type": "x"
     }
   ]
 }

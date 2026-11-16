@@ -51,6 +51,36 @@
       "title": "Tobi Lütke – Building Shopify and the Future of AI",
       "url": "https://shopify.com/investors/podcasts",
       "type": "article"
+    },
+    {
+      "title": "tobi lutke - A lot happening with Shop Pay. It works in personal agents and you ca...",
+      "url": "https://x.com/tobi/status/2115476232750145697",
+      "type": "x"
+    },
+    {
+      "title": "tobi lutke - We keep giving Sidekick more to do. It can stage multistep changes an...",
+      "url": "https://x.com/tobi/status/2115476308998459656",
+      "type": "x"
+    },
+    {
+      "title": "tobi lutke - Canvas is one of the best things we've built this year. People are la...",
+      "url": "https://x.com/tobi/status/2115476340921311279",
+      "type": "x"
+    },
+    {
+      "title": "Fun update in the Shop app: check out from multiple brands at once",
+      "url": "https://x.com/tobi/status/2115476454180003961",
+      "type": "x"
+    },
+    {
+      "title": "Look for Expo Mode — built with Google's HTML-in-Canvas API",
+      "url": "https://x.com/tobi/status/2115476533007802567",
+      "type": "x"
+    },
+    {
+      "title": "wrapvm: a desktop VM for agents (README on tobi/wrapvm)",
+      "url": "https://github.com/tobi/wrapvm",
+      "type": "article"
     }
   ]
 }

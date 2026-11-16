@@ -81,3 +81,19 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Campaign output and view counts vary across interviews; separate contracted deliverables from estimates and outcomes.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+The author's post describes sorority-based campus marketing work: generating 70 million views in three months through chapter activations, selecting chapters by activity (some chapters post little, others have 150-plus members who enjoy creating content), and preparing for January rush. The attached video has no intelligible transcribed speech; the sampled frames are montage footage of campus sorority scenes with brand signage (Nike Training, Benefit, Zeta Tau Alpha) and overlaid titles such as "THE SORORITY MARKETING" and "200M VIEWS ON CAMPUS." These clips appear as examples the account shared, not independently verified campaign results. Actionable takeaway from the post text: screen chapters for posting activity before committing, rather than assuming all are equivalent. The claim of 70 million views is the author's own assertion and is not broken down by chapter, platform or verification method.
+Coverage: Full audio automatically transcribed; 11 frames sampled at 0s, 2.1s, 4.1s, 6.2s, 8.2s, 10.3s, 12.3s, 14.4s, 16.4s, 18.5s, 20.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the auto-transcribed audio; content is from post text and sampled OCR only. OCR of frames is noisy and unconfirmed against every frame; not a complete visual review. The 70M/200M view figures are self-reported and lack platform, period breakdown or verification. Post description is truncated, so remaining playbook steps are not visible. No revenue information given; view counts are not revenue.
+
+Source: https://x.com/jakewilliammo/status/2120569895255441812
+
+
+### Checked source follow-up (2026-11-16)
+
+Jake Motyl, whose identity is CampusLaunch campus and sorority launches, posted a short clip of a large group of women in red Nike Training outfits dancing outside a building with a Nike Training banner, several holding boxes up. He frames it as a pitch: he says in the post text that Ridge deserves a sorority activation, and describes his team running events for Nike, BodyArmor and Fox Entertainment, proposing a two-hour event where over 100 women post about Ridge Wallet. The takeaway is a concrete activation format: a single confined campus event with many participants generating social posts, used as a pitch to a brand. Limits: the video has no intelligible speech, so the proposal exists only in the post text; the clip shows only the Nike case, not a Ridge or CampusLaunch outcome; no cost, conversion or results are given, so treat the brand references as claimed past clients rather than verified results.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.2s, 4.4s, 6.5s, 8.7s, 10.9s, 13.1s, 15.2s, 17.4s, 19.6s, 21.8s, 23.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; all context comes from the post description and sampled frames. Only 12 frames were sampled, with unclear OCR; visual coverage is incomplete. The clip shows a Nike Training scene, not a Ridge Wallet activation or a CampusLaunch result. Brand work for Nike, BodyArmor and Fox is a self-claimed client list, not independently verified. No pricing, metrics, dates of past events or outcomes are provided. Speaker attribution rests on the uploader account, and the audio offers no confirmation of who is speaking.
+
+Source: https://x.com/jakewilliammo/status/2120900250022076433

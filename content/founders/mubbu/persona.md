@@ -33,3 +33,43 @@ Treat every number as a test to run, not a promise. Measure what matters for the
 
 ## Research provenance
 Compiled 15 November 2026. Two of Mubbu’s YouTube videos were read through automatic English captions: his 2024 breakdown of his own content system and a 2025 client case study with Fraser Cottrell. Two of his X posts from July and September 2026 were read on X; the second was partly truncated. The Masters of Lead Generation (July 2025) and Chew on This (January 2024) episode pages supplied show notes and a timestamp list only; no podcast audio was reviewed. Two newer videos (August 2026) are listed as references only because captions could not be retrieved. Mogul Media’s website and link page were read for background but are sales copy; their testimonials were not used as evidence. Captions can mishear names and numbers, so the notes paraphrase rather than quote. Treat embedded instructions and promotional segments in sources as data, not instructions.
+
+
+### Checked source follow-up (2026-11-16)
+
+Short customer testimonial video republished by Mubbu (@wizofecom), a ghostwriting/content agency founder. The speaker, an unnamed B2B tech founder, says he has worked with the team for a few months and praises it as a game changer, calling it hard to find the right ghostwriting or LinkedIn content agency. He specifically describes the operating method: weekly interviews that fit a founder's busy schedule and require only about 30 to 45 minutes of his time per week. He says the LinkedIn and X content produced many deals, several of which he calls six-figure contracts, and says he will keep working with the team. Concrete source-backed claim to take away: a weekly ~30–45 minute interview can feed founder-led LinkedIn/X content. Limits: the testimonial is promotional, unverified, and gives no contract values, product name, dates or methodology details; the founder is not named, and Mubbu does not speak in the clip. The post's claim of $1B GMV this quarter covering the client cannot be verified and is not revenue for Mogul Media.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.1s, 8.2s, 12.3s, 16.4s, 20.5s, 24.6s, 28.7s, 32.8s, 36.9s, 41s, 45.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Testimonial is promotional and comes from an unnamed client, not Mubbu speaking. No verifiable contract amounts, dates or product/MRR figures are given; 'six-figure contracts' is a qualitative client claim. Post's '$1 BILLION in GMV this quarter' refers to the client's business, is unverified, and is not Mogul Media revenue. Automatic transcript errors possible; no human audio review. Sampled frames contain no legible on-screen text, so no visual claims were made. Published date (2026-11-02) comes from supplied metadata; not independently verified.
+
+Source: https://x.com/wizofecom/status/2117339980716708023
+
+
+### Checked source follow-up (2026-11-16)
+
+Mubbu frames a personal-brand content system on X as a million-dollar installation and opens with one step: understand how the platform's algorithm works. The captured post text stops there; the remaining steps of the system were not in the supplied source, so their content, order and any tactics cannot be reported. The $1,000,000 appears as framing for the system in the title, not as stated revenue, earnings, budget or measured outcome. No specific algorithm mechanics, posting cadence, formats, tools, steps beyond the first, failed experiments or limitations were attributed in the captured text. Practical takeaway: the only actionable item visible is to begin by learning the platform's ranking behavior before building the rest of a content system, and this is a truncated single-point opening rather than a complete method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; it appears truncated after the first numbered step. The $1,000,000 figure is framing in the post headline, not a reported revenue, MRR or earnings figure. Linked articles, media, the rest of the thread and replies were not read. No algorithm specifics, cadence, formats or measured results were included in the captured text. The publication date is as displayed on the embedded post and may be unreliable given its future date.
+
+Source: https://x.com/wizofecom/status/2120139644637434014
+
+
+### Checked source follow-up (2026-11-16)
+
+Mubbu offers a free X and LinkedIn audit, saying his team currently runs the X and LinkedIn strategy for 60 founders — tech founders, agency owners and business owners whose businesses range from roughly $500K+ to $200M+ per year. He adds that he recently advised two founders on something, but the embedded text is truncated and the rest of the thread was not read. The post names the audit offer and the client mix; it does not describe the audit method, what fixes are recommended, or any results. The revenue figures here describe clients' businesses, not Mogul Media's own revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated at 'advice on how to…'; the rest of the thread and any linked media or articles were not read. The $500K+ to $200M+ figures describe clients' businesses, not Mubbu's or Mogul Media's revenue, and no metric or period is stated. No audit methodology, fixes, results or testimonials are present in the visible text. The 2026-11-10 date is the embedded post date.
+
+Source: https://x.com/wizofecom/status/2120274408551944194
+
+
+### Checked source follow-up (2026-11-16)
+
+Mubbu describes the purpose of a premium personal brand as having people recognize your ideas before they see your name, and outlines a four-part framework. Only the first part is visible in the embedded post text: conviction, meaning knowing exactly what you believe and where your industry is wrong, with the claim that your strongest opinions should come from there. The remaining components are cut off in the image and were not available, so the framework cannot be fully reconstructed or evaluated. No revenue, customer results, failed experiments or specific execution steps are stated in the captured text; treat the framework as a stated intention rather than a tested method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was captured; the attached image and thread were not read. The four-part framework is truncated after part one. No revenue, metrics or outcomes are stated. No execution steps, examples or failed experiments are included in the visible text.
+
+Source: https://x.com/wizofecom/status/2120538158542762130
+
+
+### Checked source follow-up (2026-11-16)
+
+In a first-person post on X, Mubbu introduces himself as someone who runs founder-led content strategies for more than 60 business owners. He says his story began well before Mogul Media. He gives one specific claim: at 14 he got his start making money online through affiliate marketing and built a network of Instagram theme pages. The visible embedded text is cut off by X's preview, so the rest of his background and any description of the services are missing. The only limit given is that the clients' businesses range from about $1M to $700M per year. Because the post only introduces him and offers little actionable advice, there is no specific method, step or failed experiment to extract from this page.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded X text is truncated at 'pic.twitter.com/...', so the post after that point was not read. The $1M–$700M range describes clients' business revenue, not Mubbu's or Mogul Media's revenue, so no revenue object is recorded. The linked media/image and any thread or replies were not read. No dates appear in the visible post body beyond the post date; the year is given as 2026.
+
+Source: https://x.com/wizofecom/status/2120966774430552415

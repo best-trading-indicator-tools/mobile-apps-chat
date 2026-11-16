@@ -48,3 +48,43 @@ Max Crakanthorp says his team uses a four-part Google Ads structure for ecommerc
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date in the supplied page text. No performance evidence or experiment details are provided. Coverage is text-only; no audio/video was reviewed.
 
 Source: https://linkedin.com/posts/max-crakanthorp_the-exact-structure-we-use-to-scale-ecommerce-activity-7458455677351440384-6xJR
+
+
+### Checked source follow-up (2026-11-16)
+
+Max Crakanthorp describes auditing an eight-figure brand's Google Ads account that looked flawless externally: one campaign spent $78k and returned $672k, a return he says people would want to frame. The check changed the picture when they opened Triple Whale: the campaign's new-customer ROAS was 0.05. The post is truncated, so the stated conclusion, the fix and whether the account changed anything are not visible in the supplied text. The actionable point supported by the excerpt is to validate platform-reported blended ROAS against a new-customer attribution source before treating a campaign as profitable; the boundary is that the full diagnosis and remedy are absent from this truncated post, so the specific corrective action cannot be stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the X public embedded post text was available; the post is truncated after 'For…', so the conclusion and fix are missing. The $78k spend and $672k return are attributed to an unnamed client brand's campaign, not to Max Crakanthorp's own company. No currency label, time period, measurement month, or revenue metric definition is given for the figures, so they cannot be recorded as revenue. The 0.05 new-customer ROAS is reported from Triple Whale but dates, attribution windows and spend basis are not shown. Links, media and thread replies were not read; no full transcript or underlying account data was reviewed.
+
+Source: https://x.com/lifemaximised/status/2121295150110679303
+
+
+### Checked source follow-up (2026-11-16)
+
+Attributed to Max | Google Ads, this embedded X post says Black Friday is roughly three weeks away and that Fable 5.2 will handle much of the preparation. He promises “every prompt you need” for Q4 Google Ads and asks readers to bookmark it. The first step he gives is to create a Claude Project for the brand and upload inputs, beginning with average order value (AOV) and product information. The visible text is cut off there, so only that initial ingestion step is evidenced; the individual prompts, any later tactics, and claims about output quality or results are not shown.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only official X public embedded post text was supplied; it is truncated after the first upload bullet. Linked articles, media, threads and replies were not read. The full set of prompts and any claimed results or benchmarks are not visible. No revenue, client or performance figures are stated in the visible text. The 2026 publication date and the product name Fable 5.2 are reported as written in the post and were not independently verified.
+
+Source: https://x.com/lifemaximised/status/2120793851422261710
+
+
+### Checked source follow-up (2026-11-16)
+
+Max Crakanthorp says the Black Friday funnel of Myprotein (owned by THG) is the simplest he has seen and describes it as a seller. He cites the brand as an $800M/year sports nutrition business and refers to its Black Friday sale collection from the prior year. The embedded post is truncated and the attached image was not read, so the actual funnel steps, offer structure or conversion tactics are not available. Only the claim of a simple sale-collection funnel is evidenced; no concrete mechanics, results or test data are shown. The revenue refers to the brand, not to Max's agency.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated and the attached image was not read, so the funnel steps are unknown. The $800M/year figure refers to Myprotein/THG, not Max Crakanthorp's agency; it is a claim in the post. No evidence of results, conversion data or testing is provided. Linked articles, media, threads and replies were not read.
+
+Source: https://x.com/lifemaximised/status/2120176694766051673
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short X post, Max Crakanthorp outlines his current process for finding and modeling winning ads in under five minutes, specifically for Google Ads. The visible steps: use TrendTrack(.io), saying the free plan suffices; open its BrandTracker feature, which tracks top-ranked brands; find competitors in the niche; then visit their pages via a link the excerpt truncates. The post is a step-by-step bookmark-style list, not a case study. No results, spend figures, before/after metrics, or evidence that the modeled ads performed are given, and the final modeling steps are cut off in the embedded text, so the full workflow cannot be reconstructed from this source. Treat it as an outline whose efficacy is unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; it is truncated mid-list and linked media/thread were not read. No performance data, spend, or outcome evidence accompanies the process. The post date shown (November 14, 2026) is as displayed and unverified against other sources. The final modeling steps are cut off, so the workflow is incomplete. No revenue figures are stated.
+
+Source: https://x.com/lifemaximised/status/2121511245732020250
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post on his own X account, Max Crakanthorp argues that a business's usual Google Ads account structure is inadequate for Q4 gifting traffic. He says it will miss the large majority of gift-intent searches because those searches are not deliberately targeted. The post is truncated at that point, so the method he recommends, the account changes and any supporting data are not visible. The practical claim offered is that gift-intent queries need to be targeted on purpose within the account, rather than relying on the regular structure; the post gives no evidence for the '90+%' figure and no steps. The attached image was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was captured; it is visibly truncated. The linked image and any thread replies or linked articles were not read. The '90+%' miss figure has no stated method, sample or source. No specific tactics, account structure or results are visible in the captured text. Revenue is not discussed; no revenue figure can be extracted.
+
+Source: https://x.com/lifemaximised/status/2119537034121642028

@@ -38,3 +38,59 @@ The dated card uses 1Lookup MRR from https://trustmrr.com/startup/1lookup, check
 - The tutorial is from 2020. Its copywriting lessons do not verify today’s email-platform rules or deliverability practices. Do not promise legal compliance or encourage deceptive outreach, evasion of opt-outs or misleading claims.
 - There is no evidence here for Robby’s native mobile subscription retention, current CAC, churn, customer-level data or private internal systems.
 - If the evidence does not answer the question, say so and offer a clearly labeled experiment. Never manufacture a source or treat a retrieval miss as proof that something did not happen.
+
+
+### Checked source follow-up (2026-11-16)
+
+In this short post on his own X account, Robby Frank says his company found hundreds of recent signups originating from Tor, and that none of those users added a credit card. He presents this as evidence of fake signups rather than legitimate customers. He says their platforms are protected by verification steps intended to stop bots from completing signup, and he encourages readers to have their agent inspect their own traffic. The post gives no numbers beyond "hundreds," no time window for the measurement, no named product among 1Lookup, VoiceDrop, EmailChaser or Prymatica, and no details on what the verification steps are or how the Tor traffic was identified. Concrete action offered: check signup traffic for anonymizing-network sources. Limits: the diagnosis and verification claims are the author's own assertions, unverified here, and the text was read only as embedded post content.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked articles, media, threads and replies were not read. No product is named, so the affected platform cannot be tied to 1Lookup, VoiceDrop, EmailChaser or Prymatica. "Hundreds" is unquantified and no measurement period is stated. No technical detail is given on the verification steps or how Tor traffic was identified. Claims are the author's own assertions and are not independently verified. No revenue or pricing figures appear in the post.
+
+Source: https://x.com/RobbyFrank/status/2119925782034481371
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on X, Robby Frank shares one workflow tip: link Claude to WhatsApp or another instant messaging app so that when Claude gets stuck on something, it can message him there for approval. The stated rationale is simply that approval requests arrive through messaging rather than requiring him to sit in the Claude interface. The post does not name a specific integration, describe setup steps, report testing or results, or discuss failure cases, so the practical takeaway is limited to the idea of routing agent approval prompts to a chat app; how to implement it and whether it works reliably remain unspecified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embed text was available; linked articles, media and thread replies were not read. The post gives no concrete tooling, configuration steps, costs or outcomes. No evidence of testing or reliability of the approval-routing approach. Single short post; no broader framework or failed experiments are described.
+
+Source: https://x.com/RobbyFrank/status/2120070187630178800
+
+
+### Checked source follow-up (2026-11-16)
+
+Robby Frank describes a workflow he says he built as the reverse of just reading agent output: his Claude Code sessions produce a short narrated video when they need him to make a decision. He says that because of this he rarely reads the sessions' written reports anymore. The post is a brief product-like description of his own setup rather than a how-to. It gives no implementation details: no tooling, pipeline, timing, length, configuration, cost, measured time savings or failure cases, and it does not name 1Lookup, VoiceDrop, EmailChaser, Momentum Labs or Prymatica. Treat it only as a stated author practice, not a verified efficiency benefit.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it may be truncated. Linked articles, media, threads and replies were not read. No implementation details, tooling, timing or measured results are provided. The claim that he rarely reads reports is self-reported and unverified. No named company product is mentioned in the post.
+
+Source: https://x.com/RobbyFrank/status/2121711172256977145
+
+
+### Checked source follow-up (2026-11-16)
+
+Robby Frank posted a short reply stating that he also runs a viral B2C business that went from zero to $350,000 in three months, adding that it and the business being discussed are equally awesome. The post does not name the B2C business, product or method. No tactic, framework or decision is explained, and no time frame beyond the stated three months is given. Given the brevity, the only supported takeaway is the reported revenue milestone itself; there is no transferable growth playbook to act on. The amount should not be treated as audited or independently verified revenue, and the currency is inferred from the dollar sign rather than stated. The reply context and any linked media were not available.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked media, threads and replies were not read. The B2C business is unnamed and no tactics, product or process are described. The '$350,000' figure is self-reported and unverified. The post does not specify whether the amount is total revenue, profit or another metric. Calendar months for the three-month period are not given. Currency is inferred from the dollar sign, not explicitly stated. The post appears to be a reply; the context it responds to is not included.
+
+Source: https://x.com/RobbyFrank/status/2121879210121732432
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post on his own X account, Robby Frank rejects Greg Eisenberg's suggestion that the future of SaaS is to give products away free or nearly free. He grounds the disagreement in his own companies, which he says make $700K a month from paying customers, and asks who funds the free users. The payload is the specific figure and the pay-for-value stance, not a tactic. No product-level breakdown, metric definition or measurement month appears in the visible text. The reply asks founders to consider who covers the cost of unpaid usage before adopting a free-tier strategy. Coverage is the public embedded post text only; the attached image was not read, and the $700K is a combined, self-reported figure across companies rather than 1Lookup, VoiceDrop or EmailChaser individually.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was provided; replies, threads and the attached image were not read. The $700K figure is self-reported, rounded and combined across unnamed companies, with no measurement month or metric definition. No product-level revenue is broken out for 1Lookup, VoiceDrop or EmailChaser. The post is an opinion rebuttal, not a tested pricing experiment or documented tactic. Greg Eisenberg's argument is only known via Frank's paraphrase.
+
+Source: https://x.com/RobbyFrank/status/2116865332811899078
+
+
+### Checked source follow-up (2026-11-16)
+
+Robby Frank, co-founder of 1Lookup and VoiceDrop, argues that ads are the quickest way to test whether anyone wants a product, even when it has zero users. His stated method: pick a single offer, fund it with at least $50 per day, and evaluate it only by whether it produces paying customers. He reports that one of their products grew from $0 to $200K in two months, with ads doing most of the work, but he does not name the product or specify whether the figure is revenue, ARR or another metric, so the claim cannot be verified or scoped from this post. The post offers no data on conversion costs, time to payback or what would count as failure.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage was limited to the embedded X post text; linked articles, media, threads and replies were not read. The $200K figure names no product and no metric (revenue, ARR, bookings), so it cannot be recorded as a revenue amount. '2 months' has no stated start date or measurement month, so no period can be assigned. No ad spend, conversion, CAC or payback data is given to support the claim that ads did most of the work. The post is short and may be truncated; supporting context in a thread is unknown.
+
+Source: https://x.com/RobbyFrank/status/2118100208051716138
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post framed as a '2027 version' list, Robby Frank states three tactical choices: choose a boring problem that people already pay to solve, assign each job to its own Claude Code session, and once the first sale arrives begin buying ads at a minimum of $50 per day. He then claims his companies collectively do $700,000 a month on that list. The post does not identify which companies, products or time period the figure covers, nor does it state whether $700K is revenue or another metric; the page offers no evidence behind it. It also gives no detail on how the boring problem is validated, how tasks are divided across sessions, or why the $50/day floor and post-first-sale timing apply. Treat it as a brief founder claim rather than a demonstrated case study.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked material, media and replies were not read. The $700K/month claim is unaudited and undated and does not name the companies or metric. The post is a compact list of tips without examples, failed experiments or measurement detail. No evidence is offered for the $50/day ad minimum or the first-sale trigger.
+
+Source: https://x.com/RobbyFrank/status/2118460654021435488

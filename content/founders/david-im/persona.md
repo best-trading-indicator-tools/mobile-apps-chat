@@ -74,3 +74,35 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Technical claims were not reproduced and video examples were not visually verified; joint interview attribution remains limited.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short X post, David Im promotes his AI video platform as one of the first to offer Fastlane through an API, an integration with the team behind UseFastlane, whom he says his company met while both were early-stage. He states that both companies are now "doing 7 figures" and credits that team's influence on indie hackers and repeatable growth strategies on X. The post names no specific amount, currency, revenue metric, period or product-level attribution, and the only substantiated element is the claimed API integration and the author's characterization of both firms' scale. Treated as a first-party announcement, it offers little tactical detail: no steps, pricing, adoption numbers or described failures. Any growth guidance would be inferred, not stated. The embedded image and linked media were not read, so visual claims remain unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was available; the image and linked article were not read. "7 figures" covers both companies jointly and specifies no currency, metric, period or per-product figure. No decision framework, tactics or failed experiments are described; the post is promotional. The date shown (November 4, 2026) is taken from the page text and is not independently verified. The video/media attachment description was inaccessible, so its contents cannot be confirmed.
+
+Source: https://x.com/davidim/status/2117981637220934082
+
+
+### Checked source follow-up (2026-11-16)
+
+David Im wrote on his own X account that Sume has crossed an annualized run rate above $3M within two weeks. He also said the company is growing faster than Cursor, Lovable and Higgsfield, without giving metrics or comparisons behind that claim. The post contains no stated revenue measurement month, no explanation of the metric, no customer or pricing details and no growth tactics. The embedded image and any thread or replies were not read, so the figure cannot be verified or tied to a period beyond the post date.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the attached image, thread and replies were not read. No measurement month or methodology for the annualized run rate is stated, so the period field is not a calendar month. USD is not printed in the post; currency is inferred from context. The comparison to Cursor, Lovable and Higgsfield is an unauthored claim with no supporting metrics. No tactics, failed experiments or decision framework appear in the post text.
+
+Source: https://x.com/davidim/status/2118714750083457512
+
+
+### Checked source follow-up (2026-11-16)
+
+A short first-party post by David Im on X stating that "levels" is powered by Sume. The post names two products and asserts a usage relationship between them, but the embedded text provides no explanation of what levels is, how Sume is used inside it, what the integration does, or what results followed. No revenue, pricing, customer, experiment or outcome details appear in the available text. It functions as a brief product mention rather than an actionable account, so there is no tactic, failed experiment or decision to extract beyond the stated product association. The linked article and any media or thread were not read, and the text may be truncated by the embed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; linked articles, media, threads and replies were not read. The post does not explain what 'levels' is or how Sume powers it. No revenue, customer, pricing, experiment or outcome figures are stated. The embed may be truncated.
+
+Source: https://x.com/davidim/status/2118531826956575065
+
+
+### Checked source follow-up (2026-11-16)
+
+David Im apologizes for a frustrating customer experience and responds to an accusation of false advertising. He states that the company never false advertised and characterizes its approach as "zero-markup," intended to pass through costs rather than add a markup. He asks customers to report any item that was not set as zero markup, committing that it will be fixed. The post is a truncated X embed: the explanation of how the zero-markup approach works, the specifics of the customer's complaint, and any resolution details were cut off and not read. No pricing figures, revenue, or product performance results are given. Practical takeaway: the stated remedy is a customer-driven audit — flag any non-zero-markup item and the company will correct the setting — but the post does not say how markups are verified or what compensation applies.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; it is truncated. Linked articles, media, thread replies and the rest of the thread were not read. No revenue, pricing amounts or customer counts appear in the available text. The customer complaint that prompted the response is not visible. The verifiability of the zero-markup claim and any compensation terms are not stated in the visible excerpt. Sume and Clawra are not named in the visible post text.
+
+Source: https://x.com/davidim/status/2118973753971691773

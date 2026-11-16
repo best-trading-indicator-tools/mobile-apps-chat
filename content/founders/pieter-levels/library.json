@@ -183,6 +183,356 @@
         "profit",
         "bootstrapped software"
       ]
+    },
+    {
+      "id": "16d5a341268310d2",
+      "url": "https://x.com/levelsio/status/2120639603539374309",
+      "title": "Post: Interior AI was limited to image-model input/output for four years; a new dimension is coming",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Pieter Levels says Interior AI had little new technology to work with over the previous 12 months. He describes the product's four-year architecture as simple image models: a photo of a user's interior goes in, and a redesign comes out. He states there is now a completely new dimension to it, but the embedded text does not say what that dimension is; the post appears truncated and points to a linked item that was not read. No revenue figure, methodology, pricing or outcome is stated, and no concrete tactic or result is provided in the visible text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Page coverage was limited to official X public embedded post text, which may be truncated. Linked articles, media, threads and replies were not read. The video could not be accessed; only post text was reviewed. The post announces a new dimension but does not describe it. No technical details, pricing, usage numbers or outcomes are given. The dated post year (2026) is taken as displayed and was not independently verified.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-11",
+      "topics": [
+        "Interior AI",
+        "AI product architecture",
+        "image models",
+        "iterative product development"
+      ]
+    },
+    {
+      "id": "447dab6ff14f3bde",
+      "url": "https://x.com/levelsio/status/2120648647150874762",
+      "title": "Pieter Levels describes an image/video editing feature for altering rooms and furniture",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post from his own X account, Pieter Levels says a tool now works for uploading video, photos, or just a floor plan of a living room, then emptying the room fully, moving or removing furniture, and repainting walls, floor, ceiling and objects in any color. He lists next steps as a top-down floor-plan view and changing to any additional setting that the post text truncates. He does not name the product, explain how the feature works, or give any results, costs or timelines. The post is working notes on a feature's current capabilities and planned additions rather than a decision framework or measured experiment; follow-up details and any linked media were not readable.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; the X page, linked content, media and replies were not viewed. The post is truncated with an ellipsis, so the full list of planned features is unknown. The product or app the feature belongs to is not named. No screenshots or images were inspected, so on-screen examples are unverified. No dates beyond the displayed post date, metrics or technical implementation details are given.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-11",
+      "topics": [
+        "room redecoration",
+        "image and video uploads",
+        "floor plan view",
+        "planned feature additions",
+        "AI editing prototype"
+      ]
+    },
+    {
+      "id": "2fa356571fdbab13",
+      "url": "https://x.com/levelsio/status/2120691736657735765",
+      "title": "Interior AI adds video-to-3D walkthrough feature built with headless Blender on a VPS",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Levels states that about three hours later he had a new feature working: real video-to-3D using headless Blender he built on a VPS. Per the post, users upload a walkthrough video of a living room or whole floor, and Interior AI converts it into a walkable 3D space where walls can be painted and objects moved. The post is a brief product announcement; it does not describe technical process, costs, quality limits or how the Blender pipeline scales, and the attached video and link were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the X post text was available; the linked media and video were not read or watched. No revenue, pricing or usage figures appear in the post. The post does not detail the Blender pipeline, hosting architecture or performance. Output quality for walkthrough videos is claimed but not evidenced in the supplied text. Truncated post text ending in an ellipsis may omit further content.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-12",
+      "topics": [
+        "Interior AI",
+        "video-to-3D",
+        "Blender",
+        "VPS",
+        "fast shipping",
+        "product feature"
+      ]
+    },
+    {
+      "id": "3889988a2ffd4e27",
+      "url": "https://x.com/levelsio/status/2120877776081154422",
+      "title": "Levelsio on video-to-3D viewer/editor updates: furniture movement, interior styles, floor plan mode",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short product update, Pieter Levels describes improvements to a video-to-3D viewer and editor: it is now easier to move around or remove furniture. He adds that many interior design styles were added so a user can tap to change all the colors in a room. He also mentions adding a floor plan mode, with a question about whether a real official version is needed. Beyond these stated features, the post gives no method, numbers, timeframe or results; the text is truncated and no linked article, media or thread was read, so the floor plan remark cannot be fully resolved. Practical action: users can try tapping interior style options to recolor a whole room and reposition or delete furniture, but no performance or accuracy claims are supported here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X post text was read; it may be truncated. Linked article, media, thread and replies were not read. Original video metadata was inaccessible or unsupported, so no video content was watched. No revenue, pricing, usage or outcome figures are stated. The product name is not explicit in the post; the update is described generically. The floor plan mode sentence ends mid-thought, so its intent is unclear.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-12",
+      "topics": [
+        "video-to-3D",
+        "interior design",
+        "floor plan mode",
+        "product update",
+        "3D editor"
+      ]
+    },
+    {
+      "id": "52db7227b9275144",
+      "url": "https://x.com/levelsio/status/2120879519779135835",
+      "title": "@levelsio: Interior AI 3D redesign render button demo",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Pieter Levels (@levelsio) posted a demonstration of Interior AI's 3D interior redesign tool. His post text says a new Render button turns a 3D perspective of an interior redesign into a photorealistic render, acknowledging the process takes about 20 seconds. The sampled original frames show the web editor interface: a View/Move/Turn/Remove/Paint/Styles/Flor plan toolbar, a style menu with presets such as Modern, Minimalist, Scandinavian, Industrial, Midcentury modern, Art deco, Hot pink, Tropical and Cyberpunk, an Empty room and Reset layout control, an undo control, and a drag-back list of removed items. The practical takeaway is editing a room in a quick 3D blockout, then rendering it photorealistically once the layout is set. There is no audio track and no intelligible speech, so the post text is the only quoted source and the frames show only sampled moments, not the full workflow.\nCoverage: No audio track available; 12 frames sampled at 0s, 8.9s, 17.9s, 26.8s, 35.8s, 44.7s, 53.7s, 62.6s, 71.6s, 80.5s, 89.5s, 98.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No audio track and no intelligible speech; all spoken content is unavailable. Only 12 frames sampled, so the full workflow and render result were not observed. OCR of interface labels is fragmentary and noisy; some labels were only partly legible. Post description is text, not proven spoken audio. No pricing, revenue or performance metrics are given. Nothing indicates how the Render button output looks or how accurate it is.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-12",
+      "topics": [
+        "Interior AI",
+        "3D interior design",
+        "product feature",
+        "Rendering",
+        "Style presets",
+        "Web editor"
+      ]
+    },
+    {
+      "id": "07ddd295dd444c8f",
+      "url": "https://x.com/levelsio/status/2120926464677720233",
+      "title": "X post on a 3D style-preview hover menu and next plan for 3D walkthroughs fed into a video model",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post Pieter Levels says he added a hover style menu that lets users preview styles quickly in 3D, and that pressing Render converts a liked style into a photorealistic version. He states as a future intention, not a completed result, that he wants to test whether the product can produce a 3D walkthrough and then feed that into a video model such as Seedance. The post names no product, so the app is unidentified; the linked article, attached image and follow-up thread were not read, so the interface, completeness of the feature and any results are unverified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; linked article, image and thread were not read. The product the feature belongs to is not named in the post. The 3D walkthrough and video-model integration is a stated intention, not a completed or tested result. No metrics, timelines or outcomes are reported. Content is limited to a short, possibly truncated post.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-12",
+      "topics": [
+        "3D previews",
+        "style hover menu",
+        "photorealistic rendering",
+        "video models",
+        "Seedance",
+        "product iteration"
+      ]
+    },
+    {
+      "id": "35b9071f573d8e61",
+      "url": "https://x.com/levelsio/status/2120978774732759163",
+      "title": "Interior AI: wallpaper upload feature becomes easier with a 3D model",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Pieter Levels posts that a feature he had wanted for Interior AI is now possible: letting users upload their own wallpaper and apply it to a room. He says getting an image model to place uploaded wallpaper correctly was difficult, but that using a 3D model made the task much easier, allowing users to walk around their room and upload an image. The post is truncated and only the embedded text was read, so the linked media and any follow-up details were not verified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was read; media, links, thread and replies were not. The post is truncated. No revenue, metrics or dates beyond the post date are stated. No evidence of how well the feature performs.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-12",
+      "topics": [
+        "Interior AI",
+        "3D models",
+        "image models",
+        "product features",
+        "wallpaper"
+      ]
+    },
+    {
+      "id": "516b9fd3c62f4a18",
+      "url": "https://x.com/levelsio/status/2121291126803980696",
+      "title": "@levelsio on Interior AI 3D generating from a floor plan alone, with noted visual defects",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Pieter Levels posted that Interior AI 3D can now work from just a floor plan, describing the limited input and the system's need to imagine furniture. He listed defects he observed: large sliding windows to an outdoor garden were missing, and a bathtub rendered as a plain box. The post text is truncated mid-sentence, so further caveats were not read, and linked media and replies were not accessed. No revenue, pricing or adoption figures appear. The practical takeaway is that he framed floor-plan-only 3D generation as functional progress while openly flagging missing architectural features and crude object geometry as current limits.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text is truncated and ends mid-sentence. Linked media, thread replies and any video were not read or watched. No quantitative metrics, dates of development, or error rates are given. Defects described are the author's visual observations, not verified test results. No revenue, pricing or usage figures appear, so revenue is null.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "Interior AI",
+        "3D interior generation",
+        "floor plans",
+        "product progress",
+        "known defects"
+      ]
+    },
+    {
+      "id": "9d3052aebdb001fc",
+      "url": "https://x.com/levelsio/status/2121263608310948173",
+      "title": "Post describing an AI reconstruction of a walkthrough video, generated in 5 minutes on a VPS with lighting probes",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post Pieter Levels says he generated an AI reconstruction of a walkthrough video in about five minutes on a VPS, and credits lighting probes suggested by the three.js team (tagging @mrdoob). He calls the result pretty good and says he plans to make a demo video showing how the whole thing works for another project. The post conveys only his own assessment of speed and quality; it gives no technical method details beyond the lighting probes and VPS, no failure details, and the embedded media and linked article were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; linked article, thread and media were not. The five-minute figure is the author's own approximate claim and is not independently verified. No technical steps or failed experiments are detailed in the supplied text. The referenced project link target is a t.co redirect and its content was not read.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "AI video reconstruction",
+        "three.js lighting probes",
+        "VPS rendering",
+        "fast prototyping"
+      ]
+    },
+    {
+      "id": "a0771b33955c1b3f",
+      "url": "https://x.com/levelsio/status/2121661063007773081",
+      "title": "Pieter Levels: importing IKEA's full 3D catalogue into Interior AI",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this public X post, Pieter Levels says he imported IKEA's entire 3D catalogue into Interior AI after seeing someone else do the same the previous day, and plans to add more furniture brands for variety. He also says users can now import their home's blueprint or submit a walkthrough video. The post is truncated, so the full workflow, results and any limits on brand imports are not visible. No prices, revenue, conversion figures or outcome metrics are given, so there is no evidence here on whether the catalogue import improved output quality or usage.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Official X post text is truncated; linked media, thread replies and images were not read. No revenue, pricing or usage numbers are stated. No evidence that the catalogue import succeeded or improved product quality. Video/media content was not accessible or watched. Date is as displayed on the post; not independently verified.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "Interior AI",
+        "IKEA 3D catalogue",
+        "feature shipping",
+        "competitive imitation",
+        "product update"
+      ]
+    },
+    {
+      "id": "0314d5bf0d00e796",
+      "url": "https://levels.io/cheap-vps-instead-of-paas",
+      "title": "Moving from expensive PaaS platforms to your own VPS is usually 100x to 1,000x cheaper",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pieter Levels argues that businesses should run as lean as possible and that hosting on a personal VPS instead of a PaaS is typically 100x to 1,000x cheaper. He lists entry VPS prices: Vultr at $2.50/month, AWS Lightsail at $3.50/month, DigitalOcean starting at $4/month, Linode starting at $5/month and Hetzner starting at $7/month, noting each is a full server able to host sites. For security he suggests adding free Tailscale and Cloudflare Tunnel while closing all firewall ports. The post states no measured PaaS bills or comparison math and gives no benchmarks on scaling or maintenance, so the multiple is his estimate rather than a verified figure. Practical action: price a small VPS plus tunneling before paying for a managed platform, and treat his savings claim as approximate until checked against actual bills.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page lists monthly VPS prices, not revenue; revenue is null. The 100x to 1,000x savings claim is unmeasured on the page; no PaaS billing figures or calculations are shown. No information on scaling limits, maintenance burden or failed migrations is given. Coverage is extracted page text only; no video or audio was reviewed. The published date (10 November 2026) appears future-dated relative to typical crawl dates and is taken as stated on the page.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-10",
+      "topics": [
+        "VPS hosting",
+        "PaaS costs",
+        "bootstrapping",
+        "cost reduction",
+        "Cloudflare Tunnel",
+        "Tailscale",
+        "server security"
+      ]
+    },
+    {
+      "id": "89827d431989b6dd",
+      "url": "https://x.com/levelsio/status/2115796587351810138",
+      "title": "X post: hotel product works as an MCP connector for finding, booking and reviewing hotels via AI agents",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Pieter Levels states that his hotel-related product also functions as an MCP connector, letting users find, book and review hotels through their preferred AI agent. The post links to an external URL and includes an image, but the page text neither names the product explicitly nor describes pricing, revenue, technical implementation details or how the connector was built or tested. No measured results, adoption numbers or user outcomes are given, and the statement is a capability claim rather than a verified demonstration. The only actionable detail is the integration concept: exposing hotel search, booking and review functions to AI agents through the Model Context Protocol; the post offers no guidance on when this approach is preferable to a normal app or website, and no limits or failures are discussed. Treat the claim as the founder's own description, not independently confirmed functionality.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text is very short and may be truncated; linked article, media, thread replies and video were not read. The product is not explicitly named in the captured text; it appears hotel-related but cannot be confirmed from this page alone. No revenue, usage, booking volume or performance figures are stated. The MCP connector claim is not independently verified by documentation or demonstration. No date beyond the post's stated October 29, 2026 timestamp is available for the underlying work.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-29",
+      "topics": [
+        "MCP connector",
+        "AI agents",
+        "hotel booking",
+        "product integration",
+        "travel tech"
+      ]
+    },
+    {
+      "id": "06562310775047b4",
+      "url": "https://x.com/levelsio/status/2119516562147426782",
+      "title": "@levelsio on localizing Hotelist with AI instead of manual i18n wrappers",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Pieter Levels posted a short clip of his Hotelist hotel-rating site, showing its interface localized in Portuguese, German, Spanish, Italian and French across the sampled frames. In the accompanying post text he says he long avoided internationalizing his websites because it required hacky workarounds, made the codebase unreadable, and meant wrapping every string in a translation call, so he simply never did it. He frames AI as the change that made i18n practical for him, citing no specific method or result beyond that. The sampled screens show localized navigation and filters (city, country, region, chain, amenities, sort order), AI-derived photo and review scores, and an OpenStreetMap-based map. No audio was transcribed, so the clip's spoken content could not be verified; all claims here come from the post description and visible UI text, not a review of watched video.\nCoverage: No audio track available; 10 frames sampled at 0s, 2s, 4.1s, 6.1s, 8.2s, 10.2s, 12.3s, 14.3s, 16.4s, 18.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; claims rely on the post description and sampled frames. OCR text is noisy and multilingual; exact UI strings are uncertain. No implementation specifics, cost, or accuracy of AI localization were provided. Screenshots cannot establish whether the localization was AI-generated or how it was done. Only 10 frames were sampled; the video was not fully viewed or human-reviewed.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-08",
+      "topics": [
+        "i18n",
+        "localization",
+        "AI-assisted development",
+        "Hotelist",
+        "code maintainability"
+      ]
+    },
+    {
+      "id": "8795c2baae2e6979",
+      "url": "https://x.com/levelsio/status/2115949469229281714",
+      "title": "Levelsio built a widgets.js embed showing a travel globe plus current and next trip",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Pieter Levels says he built a small widgets.js script that bloggers or homepage owners can drop into their site with a single script tag. The widget renders a globe of places the user has traveled; when the user's privacy setting is off, it also shows the current trip and the next trip. The practical takeaway is that a personal travel visualization can be shipped as a one-line embed, with the current/next trip display gated behind a privacy toggle. The post gives no adoption numbers, no technical details beyond the tag's async loading and data-user attribute, and no claims about who uses it or how it performs.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked scripts, media and images were not accessed. Only the post text was read; no video or full transcript was available. No numerical, revenue, adoption or performance data appears in the post. The widget's actual behavior and privacy handling could not be verified from the source.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-29",
+      "topics": [
+        "travel visualization",
+        "embeddable widget",
+        "privacy toggle",
+        "shipping small tools",
+        "Nomads.com"
+      ]
+    },
+    {
+      "id": "0d7fe626cdd1541a",
+      "url": "https://x.com/levelsio/status/2117694259558293692",
+      "title": "X post: total business expenses down to ~$300/mo, plus ~$7,000/mo GPU bill",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Pieter Levels reports that his total business expenses have fallen to roughly $300 per month. He says that figure covers running all of his websites and apps, which he describes as serving 20,000 paying customers, 252 million visitors, 2.4 billion requests and 2.4 petabytes of bandwidth per year. He adds that the total becomes about $8,000 per month once a $7,000 monthly GPU bill is included. The visible post does not name the hosting providers, explain how the cost was cut, or specify the measurement period beyond 'per year' for the workload figures; the quoted expenses could be a multi-month average. The text is truncated at a link and image, so any further detail was not available. This is an expense claim, not revenue, and it does not identify individual product economics.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The page is an embedded X post and may be truncated; linked articles, media, threads and replies were not read. The ~$300/mo figure is an expense claim, not revenue, and has no explicit measurement month. The workload figures (customers, visitors, requests, bandwidth) are described per year but are self-reported and unverified. No explanation of how expenses were reduced or which providers are used. The GPU bill is stated separately and may change the total figure; the combined ~$8,000/mo is approximate.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-03",
+      "topics": [
+        "business expenses",
+        "bootstrapping",
+        "infrastructure costs",
+        "GPU costs",
+        "scale metrics",
+        "solo founder"
+      ]
+    },
+    {
+      "id": "60bbe2e3b5554f29",
+      "url": "https://x.com/levelsio/status/2118656759564824818",
+      "title": "@levelsio: shut down 13-year-old Linode VPS 'Tommy' that hosted all 100+ sites",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Pieter Levels posted that he shut down a 13-year-old Linode VPS costing about $300/mo that had hosted all his 100+ sites for over a decade; he names the server Tommy and says it was where he started, creating a server and SSH-ing in to begin building startups. The 12.5-second clip contains no intelligible transcribed speech; the sampled frames show a browser page at tommyisretired.com titled 'Tommy is retired', headed 'born 2013 · retired 2026 · one Linode VPS · 13 years of service'. That page commemorates the server for hosting Nomads.com, Remote OK, Hoodmaps and friends, credits @daniellockyer with maintaining it, and states it at peak served 300 million users per year and 115,000 customers over its lifetime, never crashed on launch day including a Reddit front-page hit, and was never hacked. It also shows a load figure and a day-84 retirement counter. Practical takeaway: a single low-cost VPS can sustain many projects for years, but the page's traffic and reliability figures are unverified site copy and the transcription is empty, so treat them as claimed rather than independently measured.\nCoverage: Full audio automatically transcribed; 7 frames sampled at 0s, 2s, 4s, 6s, 8s, 10s, 12s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed; all content comes from the post description and sampled on-screen text. Only 7 frames were sampled at 0–12 seconds; frames largely repeat the same page layout and show no migration screenshots. The 300M users/year and 115,000 customers figures appear as text on tommyisretired.com, not independently verified. The $300/mo figure is a hosting cost in the post description, not company revenue. OCR of the page text was inconsistent across frames and was reconciled against the clearer frames but not human-verified. The post does not state why the VPS was shut down or what replaced it.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "bootstrapping",
+        "server infrastructure",
+        "Linode VPS",
+        "Nomads.com",
+        "Remote OK",
+        "cost reduction",
+        "multi-product solo operation"
+      ]
+    },
+    {
+      "id": "017dd25de99896ea",
+      "url": "https://x.com/levelsio/status/2116843791214629021",
+      "title": "@levelsio asks what remains for humans to do when AI can build everything, answering that many things remain",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On his own X account, Pieter Levels poses a question about what is left to do when AI can build everything, then answers his own question by saying many things actually remain. The post text supplies no specific task, method, product or example; the only pointer to further detail is a link and an attached image that were not read. No decision, framework, failed experiment or revenue figure is stated in the available text, so nothing practical or financial can be extracted beyond the stated opinion that meaningful work remains. Treat the claim as an asserted opinion rather than a substantiated tactic, and do not infer which activities he has in mind.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the embedded post text was available; the linked article, attached image, thread and replies were not read. The post names no specific remaining tasks, products or methods, so no tactic can be extracted. No revenue, metric, date range or product figures appear in the text. Publication date is as displayed on the post (November 1, 2026). The post is an asserted opinion without supporting evidence in the available text.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-01",
+      "topics": [
+        "AI and human work",
+        "AI building software",
+        "bootstrapping",
+        "shipping fast"
+      ]
+    },
+    {
+      "id": "ebe38449b462fcaf",
+      "url": "https://x.com/levelsio/status/2119564112208257515",
+      "title": "RIP Infinite Slop TV: shutdown notice for a live AI-generated video stream project",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Pieter Levels announced the end of a project he called Infinite Slop TV, dating its life from August 2026 to October 2026. He describes the concept as letting anyone on the internet write into a chat that fed a perpetual stream of live AI-generated video, which he labels slop. He attributes the feasibility of the idea to earlier limits: at the time it launched, AI video models could not yet generate faster than the post's truncated threshold, so the piece ends mid-sentence and the rest of the reasoning is unreadable in this embedded text. The post is a shutdown/failure announcement rather than a revenue or metrics report; no numbers, costs, or lesson beyond the timing constraint is given. The linked media and any thread replies were not read, and the truncated sentence means his claimed bottleneck should not be paraphrased beyond what appears.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X embedded post text was available; it is truncated mid-sentence. Linked article, media and thread replies were not read. Original video metadata was inaccessible or unsupported, so no video content was reviewed. No revenue, user or cost figures appear, so no revenue extraction is possible. The 'faster than…' threshold is cut off and cannot be paraphrased.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-08",
+      "topics": [
+        "AI video",
+        "project shutdown",
+        "failed experiments",
+        "real-time generation",
+        "Infinite Slop TV",
+        "authentication/chat input"
+      ]
+    },
+    {
+      "id": "c2533c732dc83a0f",
+      "url": "https://x.com/levelsio/status/2119132202952798369",
+      "title": "@levelsio — Claude Code can design furniture part by part and give a bill of materials",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a roughly 90-second clip, Pieter Levels describes a woman (named as Nikita) who designed her own dining table from scratch using Claude Code in the terminal rather than the Claude app, and says she cannot code. He points to the resulting bill of materials as the practical mechanism: each part can be ordered from a supplier, and the table assembled yourself, letting buyers bypass high interior-design store prices. He frames the large markups and five-figure sofa and table prices he saw while furnishing his house as the motivation. A 3D model of a long table with chairs appears on a laptop screen. He concedes there will be some bottlenecks, so the approach is presented as easy but not frictionless; the actual cost outcome and building process are not demonstrated.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8.2s, 16.3s, 24.5s, 32.6s, 40.8s, 49s, 57.1s, 65.3s, 73.4s, 81.6s, 89.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Secondhand account: the founder narrates another person's project rather than his own build. No bill of materials, pricing, or supplier details are shown; OCR of on-screen text is mostly illegible. Furniture prices mentioned are anecdotal retail observations, not product revenue. Automatic transcript has errors (\"cloud code\", \"musharabi\") and speakers are not diarized. No confirmation the full video was watched; only 12 sampled frames and automatic audio were supplied. Post description and spoken audio differ slightly in claims.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-07",
+      "topics": [
+        "Claude Code",
+        "bill of materials",
+        "furniture design",
+        "DIY ordering",
+        "interior design costs",
+        "prompting in terminal"
+      ]
+    },
+    {
+      "id": "7d25edf9365a477e",
+      "url": "https://x.com/levelsio/status/2119410219436642480",
+      "title": "@levelsio demos an SSH terminal for pieter.com, inspired by Terminal Shop",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Pieter Levels posted a 66-second silent screen video demoing an SSH-accessible terminal for pieter.com. The post credits ThePrimeagen's Terminal Shop as inspiration and lists SSH into the site, walking his 2005 teenage bedroom in 3D, IRC chat, blog reading and a guestbook. The About screen states the SSH version is read-only and anonymous, with no shell, no login and typed input leaving the app, and says it was built with Charm's Wish and Bubble Tea. A blog tab lists his posts with dates; the IRC tab shows a bot greeting and a !news command returning headlines. Practical takeaway: a terminal front-end can package browsing, chat and 3D content behind a single SSH command, but the read-only design is a stated security boundary rather than an interactive shell.\nCoverage: No audio track available; 12 frames sampled at 0s, 6s, 12s, 17.9s, 23.9s, 29.9s, 35.9s, 41.9s, 47.8s, 53.8s, 59.8s, 65.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed; all content comes from post description and OCR, which may err. Only 12 frames were sampled at fixed intervals; this is not a complete visual review. Speaker identity rests on the @levelsio uploader and post text, not on diarized audio. No revenue figures appear anywhere in the supplied evidence. The About-screen claims are self-reported and unverified beyond the visible text.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-08",
+      "topics": [
+        "SSH terminal",
+        "pieter.com",
+        "Terminal Shop inspiration",
+        "Charm Wish + Bubble Tea",
+        "read-only security boundary",
+        "IRC chat",
+        "3D teenage bedroom",
+        "blog feed"
+      ]
     }
   ]
 }

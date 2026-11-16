@@ -94,3 +94,123 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Product and distribution accounts contain historical self-reports and a chronology inconsistency; current cohort retention is unavailable. Nevo's Brain authenticated corpus was not queried or imported; public documentation does not establish live Sauce access.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Nevo David, posting from his own X account, states that Postiz passed $400k MRR. He frames the milestone against a graphic with a segmented progress bar that starts at $0K and is labeled "Dead Internet," and follows that with a remark that Postiz "will kill the internet." No technical details, revenue history, customer counts, time period or explanation are given in the post text. The milestone is conveyed only as a threshold; no exact figure, chart data or month-by-month breakdown is visible. The post includes links and an image that were not read, so the bar's actual scale and any underlying numbers remain unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; linked articles, media, threads and replies were not examined. The chart image's underlying numbers and scale are not visible in the supplied text. No exact MRR figure or measurement methodology is provided; only the $400k threshold. No customer counts, revenue history or time series are included. The post is brief and does not explain what drove the milestone.
+
+Source: https://x.com/wickedguro/status/2119878268224414131
+
+
+### Checked source follow-up (2026-11-16)
+
+Uploaded by Nevo David, this short AI-avatar reel retells a claim about another builder rather than describing Nevo's own products. The avatar says an agent named Joe, built with an "OpenAI Dot" for Pedro Pérez's app, found viral slideshows and rebuilt them for that app; Pedro reportedly reviewed and posted them across accounts, with three posts at 2.3M, 2M and 1.1M views. The reel also shows a post screenshot claiming 5.4M+ views and 73K views in one day, and a scheduling UI labeled "Your Content, Fully Scheduled." Much of the content is promotion: viewers are told the playbook is in Pedro's article and asked to comment "agent" to receive it. No cost, failure, tool detail beyond that label, or verification of view counts appears, and the metrics are unlabeled guest claims presented by the avatar, not Nevo's owned results. Actionable content is thin: researching high-performing slideshows and adapting them, with human review of each output, is what the reel attributes to Pedro.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.8s, 5.6s, 8.4s, 11.2s, 14s, 16.8s, 19.6s, 22.4s, 25.2s, 28.1s, 30.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The reel covers Pedro Pérez's app, not Nevo's products; relevance to Nevo is as presenter only. View counts (2.3M, 2M, 1.1M, 5.4M+, 73K in a day) are unlabeled guest claims in an AI-avatar retelling, not audited metrics. Automatic transcript and OCR may contain errors; only 12 frames were sampled and not all were human-reviewed. Frames show a screenshot of an article and a scheduling UI, but the article was not opened and no full transcript was read. The post description says the reel is AI-generated but does not give the content mechanism, which is promised for a possible future video. No costs, failures, or boundary conditions for the described workflow are stated. No revenue figure, pricing, or monetization evidence appears; view counts are not revenue. The scheduling UI may be Pedro's product, not Postiz; this is not stated.
+
+Source: https://x.com/wickedguro/status/2120561208243691692
+
+
+### Checked source follow-up (2026-11-16)
+
+Nevo David posted a 28.5-second promotional clip in which he describes (read from his own script) a setup attributed to Jake Castillo, co-founder of Cal AI, for turning a Grok bot into an app's social media manager. As David presents it, the bot each morning scans what is trending on X, TikTok and Instagram and drafts posts about the user's app; Postiz then schedules them to more than 30 platforms and places the link in the first comment. The only human step he mentions is clicking approve, and he says Castillo shared seven prompts, offering the article to commenters. This is a pitch, not a tested case study: no performance numbers, costs, failure modes or evidence that the workflow ran are given, and the underlying build comes from Castillo, not David. The sampled frames only show stylized captions consistent with the narration. Treat the claimed automation benefits as promotional, and review auto-drafted posts before approval.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.5s, 5.1s, 7.6s, 10.2s, 12.7s, 15.3s, 17.8s, 20.4s, 22.9s, 25.5s, 28s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The speaker is a founder narrating a script; only the uploader identity links the voice to Nevo David and audio is not diarized. The setup is attributed on-screen and in speech to Jake Castillo/Cal AI, not to an original experiment by David. No revenue, cost or performance figures are given. OCR of sampled frames was noisy; captions were read approximately and only 12 frames were sampled, not a full visual review. The seven prompts, article and any measured outcomes are not contained in the supplied material. Claims such as 'social media managers are done' are promotional rhetoric, not supported results.
+
+Source: https://x.com/wickedguro/status/2120933516187754714
+
+
+### Checked source follow-up (2026-11-16)
+
+Nevo David posted that he had added WAF (web application firewall) and KMS (key management service) protections to Postiz access tokens, and said he would keep looking daily for further ways to secure Postiz. He described the work as difficult and admitted to being afraid, but committed to doing what he can for the team and its users. He also pointed readers to a new self-hosted Postiz release with hardened security, though the embedded post text is truncated at that point. No revenue, customer counts, technical implementation details or measured security outcomes are stated, so the post documents an intended ongoing security effort and a self-hosted release rather than verified results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was supplied; the post is truncated mid-sentence. Linked articles, media, threads and replies were not read. No technical detail, measured outcome or verification of the security additions is provided. No revenue or business metrics are stated.
+
+Source: https://x.com/wickedguro/status/2121308522260636068
+
+
+### Checked source follow-up (2026-11-16)
+
+Nevo David posted that Claude released a social media scheduler supporting more than 30 platforms, framing it as bad news for indie hackers with the jokey line that $400k MRR is over. He says the Claude agent can schedule a full calendar of posts, analyze them and grow a profile quickly, and links to a URL that was not followed. No product, currency, measurement month or basis for the $400k figure is stated, so it is treated here as an unsupported rhetorical claim rather than documented revenue. The post also does not say which company or product the scheduler belongs to beyond naming Claude, and no worked steps, limits or results are included. Only the embedded post text was read; the linked page, media, thread and replies were not.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official embedded post text was supplied; the linked URL, image, thread and replies were not read. The $400k MRR line is a rhetorical jab with no stated company, currency, measurement month or basis, so no revenue figure is extracted. No scheduling steps, workflow details, limits or measured results are described in the post text. The post does not identify a specific Claude product or confirm what the linked scheduler does beyond the author's description.
+
+Source: https://x.com/wickedguro/status/2121231990783369608
+
+
+### Checked source follow-up (2026-11-16)
+
+Nevo David, founder of the open-source social media scheduling product Postiz, posted on X that the product has 12,533 subscribers, framed with a remark that the figure is funny to think about. The post states only this subscriber count; it gives no revenue, pricing, time period definition or explanation of what counts as a subscriber, and includes an attached image that was not read. Neither a monthly nor annual revenue can be derived from the post, and no tactic, decision or experiment is described.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was provided; the attached image, linked content, thread and replies were not read. The post gives a subscriber count, not revenue, pricing or a time period, so no revenue figure can be extracted. What qualifies as a subscriber, and whether new or cumulative, is not defined. No tactics, decisions or experiments are stated.
+
+Source: https://x.com/wickedguro/status/2121632065460301994
+
+
+### Checked source follow-up (2026-11-16)
+
+Nevo David argues that Postiz has no code-level moat because an indie developer can quickly vibe-code their own alternative, which would be tailored to their specific needs. He frames this as a position he has stated repeatedly. The embedded post truncates mid-sentence at 'This is why…', so the conclusion he draws from that premise is not visible. The post contains no technical details, no steps, no figures and no evidence that a fast customized clone has been built or tested; it is an opinion, not a documented experiment. Practical takeaway suggested by the text: if your needs are narrow and you can code, a personalized build may satisfy you better than a general product—but the post supplies no method or validation for that idea.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post ends mid-sentence at 'This is why…' and its conclusion is unknown. Linked article, media, thread replies and other posts were not read. The author is the founder of Postiz, so the claim about competitors and moats is self-interested commentary. No concrete experiment, timeline, cost or tooling is described to support the 'vibecode fast' claim. No revenue or business metrics appear in the captured text.
+
+Source: https://x.com/wickedguro/status/2122030710517088411
+
+
+### Checked source follow-up (2026-11-16)
+
+Nevo David, founder of Postiz, announced that Postiz is now fully deployed on AWS. He stated that some downtime is expected over the weekend while all users are migrated from Railway to the AWS deployment. The post is a short operational notice and gives no revenue figures, pricing, timelines, causes for the move, or technical implementation details. The only concrete facts stated are the completed AWS deployment, an upcoming weekend migration, and expected downtime. No outcome, cost comparison, or performance benefit is claimed in the available text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked threads, media, and articles were not read. The post is a brief notice with no technical, cost, or outcome details. No revenue, pricing, or financial figures appear in the text. Migration completion and actual downtime duration are not documented.
+
+Source: https://x.com/wickedguro/status/2116159226712080779
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Nevo David said Postiz was beginning a migration to AWS in two hours and warned the product would go down, with his stated hope that the outage would last less than 20 minutes. The post gives no migration steps, no reason for choosing AWS, and no reported results; it is only an advance notice of planned downtime. The stated 20-minute figure is an aspiration, not a verified outcome. No revenue or pricing information appears. A practical takeaway is limited to announcing a maintenance window with an expected duration before infrastructure work starts; the post does not show whether that window held.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Text is a single short X post; only the public embedded post text was available and may be truncated. No results, causes or migration steps are given. The under-20-minute downtime is an expectation, not a verified outcome. Linked articles, media, threads and replies were not read. No revenue, pricing or user numbers are stated.
+
+Source: https://x.com/wickedguro/status/2116635125568197087
+
+
+### Checked source follow-up (2026-11-16)
+
+In this post attributed to Nevo David, he says a migration of the company’s infrastructure from Railway to AWS tripled its monthly cost. He also describes the writing of the post with self-critical phrasing. The excerpt does not name the product affected, give a baseline or resulting dollar amount, or explain what drove the cost increase. The post is a short statement rather than a detailed cost breakdown. Any use of it as evidence should therefore be limited to the claim that a Railway-to-AWS move was associated with a tripled monthly cost; no savings, benchmark, or recommended migration method can be drawn from this page.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; linked article and media were not read. No explicit dollar amount, baseline cost, or currency is given. The affected company or product is not named. No explanation is provided for why the cost tripled. The post contains no actionable framework beyond the cost outcome.
+
+Source: https://x.com/wickedguro/status/2119717211820724239
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post attributed to Nevo David's X account, he states he made $348,430 in October 2026, itemizing the same figure for Postiz. The post's "What's happening this month" list includes moving everything to AWS, attempting to make the system as resistant as possible to cyberattacks, and improving reliability under Product, with a truncated Marketing item about a personalized influencer effort. No methodology, currency symbol, units, net/gross basis or prior-month comparison is given, and the marketing item is cut off. The only concrete operational facts stated are the AWS migration intent and reliability work; the post supplies no tactics, steps or results for those efforts. The evidence is limited to the public embedded post text, which may be truncated; linked articles, media, threads and replies were not read, and the revenue figure cannot be independently verified from this page.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded X post text only; the post is truncated mid-sentence and may omit content. Linked t.co article, media, thread and replies were not read. No revenue methodology, currency symbol, units or net/gross basis is stated. No prior-period comparison or independent verification of the revenue figure. AWS migration and reliability items are stated intentions without tactics or outcomes. The marketing item about a personalized influencer effort is cut off.
+
+Source: https://x.com/wickedguro/status/2116533335086281002
+
+
+### Checked source follow-up (2026-11-16)
+
+In this satirical 133-second video, Nevo David announces that Postiz reached $4 million ARR while he is at the Uneed residency, where he says he paid 5,000 euros for sponsorship. He then interviews guests who deliver scripted insults about the product: complaints about the UI, onboarding, docs, self-hosting cost, and hosting on Railway, plus jabs at the founder. The final frame reads "9 out of 9 guests hate Postiz. Still $4M ARR." The joke is that harsh feedback is staged while the revenue figure is presented as the payoff. The video supplies only the rounded $4M ARR headline; it offers no audited accounts, profit, or breakdown, so treat it as a self-reported metric with no independent verification.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 12.1s, 24.2s, 36.2s, 48.3s, 60.4s, 72.5s, 84.6s, 96.6s, 108.7s, 120.8s, 132.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Revenue is founder-reported; no audited accounts or breakdown given. Automatic transcript consistently garbles "Postiz" as "Hosteez." Video is a staged satire; guest criticisms are performance, not real feedback data. Only 12 frames sampled; full visual review not performed. Sponsorship amount (5,000 euros) is not a revenue figure.
+
+Source: https://x.com/wickedguro/status/2117140985809383847
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Nevo David says he does not believe in 'AI CMO' startups that run agents nonstop in the background doing marketing for you without your control. He gives two stated reasons: a human needs to be in the loop because, as he puts it, LLMs so far cannot replicate human creativity, and their output tends to converge toward the 'average.' The post begins an alternative setup with 'But if you…' before it is cut off in the embedded text, so his proposed method and any product link are not available here. This is an opinion, not a documented experiment or measured result; no revenue, pricing or tactical playbook appears. Practical takeaway: treat fully autonomous marketing agents as requiring human review rather than unattended operation, and seek his full thread before adopting any specific workflow.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post is truncated after 'But if you…'; the proposed method and any linked content were not read. Thread, replies, media and linked article unavailable. No experiments, metrics or examples back the claim; it is an opinion. No revenue, pricing or business figures stated. Post date November 4, 2026 is taken from the embedded page text.
+
+Source: https://x.com/wickedguro/status/2117917501577196022
+
+
+### Checked source follow-up (2026-11-16)
+
+Nevo David posted a short note pointing readers to a link he labels "Nevo's brain" as an example. He says a process was fully automated, and that by using references plus creativity he reduced a lot of "slop" in the output. The post does not name the workflow, the model or tooling, the references used, or any measured quality or revenue result. Only the author's own post text was read; the linked page, media, thread and replies were not available, so the example's content and any claimed results cannot be verified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked articles and the referenced Nevo's Brain page were not accessed. The post is truncated/incomplete, so full context of the automated workflow is unknown. No tools, model, references, metrics or outcomes are specified. Media, thread replies and video were not available.
+
+Source: https://x.com/wickedguro/status/2117917876568916056
+
+
+### Checked source follow-up (2026-11-16)
+
+Attributed to Nevo David on his own X account: a short post stating that he paid $10,000 for a creator to produce a full two-minute AI video, describing it as "something insane," and saying it would be released the next day. The post gives no detail on the creator, tools, workflow, budget breakdown or quality of the result, and the embedded page was the only content available. No evidence of the finished video, how it performed, or whether the spend paid off is present, and any practical takeaway about hiring creators for AI video cannot be drawn from this text alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embed text was available; linked media, the teased video and replies were not read. No specifics on the creator, tools, process or outcome. No performance, ROI or reception data; the promised release is unverified. Single short promotional post; no actionable method or framework. The date shown on the post is in the future relative to typical crawl windows and was taken only as stated on the page.
+
+Source: https://x.com/wickedguro/status/2119413408982298971

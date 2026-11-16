@@ -279,3 +279,43 @@ Source: [Adapty Q3 2026, page 27](https://adapty.io/meta-ads-benchmarks/assets/m
 | Expensive and slow | Above $7.10 / below 83% | Germany, UAE, United Kingdom, United States, Australia |
 
 The $7.10 and 83% cuts are medians across 27 eligible countries, not the overall app medians of $8.87 and 39%. Above 83% is not necessarily above 100% or profitable. Quadrants are candidates for localized tests, not instructions to move all budget. The page does not give exact CPM/ROAS values for every listed country.
+
+
+### Checked source follow-up (2026-11-16)
+
+In this X post, Burak says Adapty Attribution requires no additional setup: you connect your Meta account and it is done. The excerpt is a short promotional statement explaining the connection step for Meta-based attribution; it does not describe implementation details, limitations, pricing, results or benchmarks. No revenue or measured performance data is given.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; linked articles, media, threads and replies were not read. No setup details, limits, results or benchmarks are provided. No revenue, pricing or performance figures are stated. The post does not identify a founder's company role beyond the X handle attribution.
+
+Source: https://x.com/xburak/status/2122102479563153740
+
+
+### Checked source follow-up (2026-11-16)
+
+Adapty republished a short clip in which two guests identified in the post as @evodawson and @EvoBradley discuss AI-generated UGC for app marketing. They argue AI UGC is not yet a substitute for human UGC, that it may need a couple more years to become serious, and that creators should genuinely use the product so claims stay FTC-compliant. They warn that AI personas pretending to be real human users are deceptive and could trigger platform enforcement, including account removal, because platforms favor genuine creation and engagement over bot-like accounts. Their practical takeaway: keep the human element and only use AI in limited content roles, not to impersonate a person endorsing the product. The clip is a podcast excerpt reshared by Adapty, not Adapty's own ad benchmark findings; speakers are not diarized and attribution relies on the post description and auto-transcript.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 10.6s, 21.1s, 31.7s, 42.2s, 52.8s, 63.4s, 73.9s, 84.5s, 95s, 105.6s, 116.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Speakers are not diarized; individual quotes cannot be reliably attributed to Dawson or Bradley beyond the post's mentions. Automatic transcript may contain errors; only sampled frames were reviewed. The clip is an excerpt of a longer conversation; context before and after is missing. No Adapty benchmark or Meta Ads performance data appears in the clip. The ban/FTC claims are guest opinions, not documented platform policy or legal findings.
+
+Source: https://x.com/adapty/status/2121290769994801217
+
+
+### Checked source follow-up (2026-11-16)
+
+Burak describes a testing problem he attributes to Meta Ads: when a founder builds one ad set with five ads, Meta tends to put the whole budget behind a single ad, so the other four creatives go largely untested even if the favored ad performs well. He frames this as a common frustration among founders running Meta Ads and says a solution is finally available. The embedded post text was truncated after an embedded media link, so the proposed fix and any specifics about how it works were not visible. No numbers, test results or implementation steps appear in the available text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; it was truncated after an embedded media link. Linked articles, media, threads and replies were not read, so the announced solution is unknown. No data, numbers, test results or implementation steps appear in the visible text. The post is by an individual founder commenting on Meta Ads generally, not evidence from the Adapty Meta Ads report.
+
+Source: https://x.com/xburak/status/2120192350202806499
+
+
+### Checked source follow-up (2026-11-16)
+
+Burak shares a data point on Meta ad formats: image ads have cheaper CPMs, but video reportedly delivers a much higher D7 ROAS, cited as 43% versus 31%. His practical takeaway is that advertisers who are not already spending heavily on video could treat image ads as a cheaper CPM alternative, while those already investing enough in video may consider images. The post is truncated and the underlying report or data source was not read, so the sample, metric definitions and period behind the ROAS figures are unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; it is truncated and the linked report, media and thread were not read. No dataset size, date range, spend level or ROAS definition is given for the 43% vs. 31% comparison. The figures are attributed to Burak's data point, not independently verified. No revenue figure is present, so revenue is null.
+
+Source: https://x.com/xburak/status/2116934020327936231
+
+
+### Checked source follow-up (2026-11-16)
+
+Burak, an X user, claims that on Meta, targeting people aged 55+ costs about four times more, and targeting women costs nearly twice as much as targeting men. He attributes this to budget concentration: advertisers bid for the same audiences, the ones he says have more money to spend. He concludes all spend flows to 55+ "trust fund ppl" and women. The post points to an image (not read here) as supporting data. These are the author's assertions, not a controlled benchmark, and the post supplies no method, sample size, date range, market or ad-objective context. It comes from a personal account, not an Adapty or Meta publication, and does not establish original-source evidence for Adapty's Q3 2026 report. Practical takeaway: treat the 4x/2x cost claims as a hypothesis to test in your own account rather than as planning constants, and check whether targeting narrower or older/female-skewed segments changes CPM and CPA in your data before shifting budget.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; linked image and any article were not read, so no supporting data was verified. Cost multipliers (4x, 2x) are unsourced assertions with no sample, time period, market or objective. Author is an individual X user, not a representative of Adapty or Meta. Post is unrelated to Adapty's Q3 2026 report; cannot serve as evidence for Adapty. No revenue figures present.
+
+Source: https://x.com/xburak/status/2116599854386360580

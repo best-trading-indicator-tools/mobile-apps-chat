@@ -234,6 +234,143 @@
         "paying audiences"
       ],
       "publishedAt": "2026-10-29"
+    },
+    {
+      "id": "4675ba1fb34a7706",
+      "url": "https://x.com/VechAlex/status/2119835007497699642",
+      "title": "Alex Vech: Stompers' estimated monthly revenue rose from $15K to $210K, one of 20 fast-growing apps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an authored X post, Alex Vech asks which apps are growing fastest and says some categories may surprise readers. He gives one example from his library: Stompers, which he describes as making walking a competition with friends, whose estimated monthly revenue went from $15K to $210K. He says it is one of 20 fast-growing apps in the library, spanning categories from AI stories to document scanners. The visible text does not state the measurement month for the figures, whether the $210K is current or peak, or how the estimates were derived. It also does not explain a tactic, framework or decision, and the thread, linked articles and media were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; it may be truncated, and the thread, linked articles and media were not read. No measurement month is stated for the $15K or $210K figures, and it is unclear whether the starting figure is complete. The figures are described as estimates, and no methodology is given, so they cannot establish verified revenue. Stompers is a third-party app in the author's library, not one of the submitter's named products; its figure is not attributed to Alex Vech's own products. No tactic, framework, failed experiment or decision is explained in the visible text. The post date (November 9, 2026) is explicit, but any relationship to the revenue period is unstated.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-09",
+      "topics": [
+        "fast-growing apps",
+        "app revenue estimates",
+        "Stompers",
+        "app library",
+        "consumer apps"
+      ]
+    },
+    {
+      "id": "ac0b9f350a800e4c",
+      "url": "https://x.com/VechAlex/status/2121325129452093739",
+      "title": "Alex Vech post sharing app tactic examples (FocusFriend, Ladder)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex Vech shares a short post pointing to examples of app growth or monetization tactics, saying “there’s a familiar app behind a lot of these tactics.” He describes FocusFriend turning socks and scarves into currency, and Ladder letting users try before entering card details. He frames both as illustrations of what each tactic looks like, not as his own products or verified results. The post is embedded X text only and appears truncated; the linked image and any attached thread or article were not read, so the specific tactics, outcomes and any numbers are unavailable. No revenue, ARR, user metrics, dates of experiments or decision framework are stated here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X text may be truncated; linked image and thread not read. Tactics are only named via examples; no steps, results or numbers provided. FocusFriend and Ladder are examples, not confirmed Vech products or his results. No revenue figure, currency, metric period or measurement month stated. No decision or framework explicitly articulated in the available text.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "app growth tactics",
+        "monetization examples",
+        "try-before-card",
+        "in-app currency",
+        "X post"
+      ]
+    },
+    {
+      "id": "1e7fcafbbaa6a759",
+      "url": "https://x.com/VechAlex/status/2121333175502983402",
+      "title": "Alex Vech shares app screen examples and points to a library of full app flows",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex Vech posted that he was sharing app screens and said that anyone wanting to explore full app flows could find these apps in a library. The visible text is essentially a pointer to attached screenshots and an external or in-profile library, without naming the apps, describing product flows, or giving results. No rollout decision, tactic, failed experiment or revenue figure appears in the visible content. Practical takeaway is limited: the post describes a set of app screens plus a place to browse complete flows, so the screenshots and library would need to be reviewed before drawing any product conclusions. The supplied material was only the embedded public post text; the images, link card and any thread replies were not examined, so what the screens actually show and whether the apps correspond to Boost App Social or ScreensDesign are unverified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; images, link card, thread and replies were not read. Visible text does not name the apps or identify whether they are Boost App Social or ScreensDesign. No decisions, tactics, experiments, outcomes or revenue figures are stated. The post date is taken as given in the page text and could not be independently verified. The referenced library and its app flows were not accessed, so their contents are unknown.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "app screens",
+        "app flows",
+        "product library",
+        "Alex Vech",
+        "X post"
+      ]
+    },
+    {
+      "id": "031e1a34ff40921c",
+      "url": "https://x.com/VechAlex/status/2118954058367091014",
+      "title": "Alex Vech - 3 apps that let you put something at stake!! - Alarmy: choose a cash...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex Vech shares a 7-second screensdesign slide listing three apps built around staking money or an agreed consequence on a habit. He describes Alarmy as charging a cash penalty for cheating (a screen shows a $1.00-per-cheat penalty), Steppa as taking a user's own deposit against a daily step goal (screens offer step counts like 6,000–15,000 and missed-day costs from $0.99), and Sweatmates as a partner wager where the consequence is chosen upfront (options include dinner, coffee, $10 or a massage). The post is a three-app roundup with on-screen mechanics rather than a step-by-step method. The stated practical pattern is making the consequence explicit before the behaviour, e.g. pick a step target and a per-missed-day cost or a partner-defined penalty, and the limit is that this is a short visual showcase, not tested guidance from the founder.\nCoverage: No audio track available; 4 frames sampled at 0s, 2.2s, 4.3s, 6.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed; the post description and OCR text are the main evidence. Only 4 frames were sampled from a 7-second video; not a complete visual viewing. The $600K, $210K and $50K on-screen figures are unlabeled per-month figures for the three showcased apps, not Alex Vech's products; no metric or measurement month is given, so revenue is null. No decision framework or failed experiment is stated; the summary reflects the app screens only. OCR text is noisy and some labels could not be confirmed.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-07",
+      "topics": [
+        "commitment devices",
+        "accountability apps",
+        "Alarmy",
+        "Steppa",
+        "Sweatmates",
+        "habit stakes",
+        "screensdesign"
+      ]
+    },
+    {
+      "id": "c4cee796f17dd6d7",
+      "url": "https://x.com/VechAlex/status/2118741360211595452",
+      "title": "X post on Apple's subscription cancellation counteroffer feature",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this own-account X post, Alex Vech notes that Apple now permits subscription apps to present one final message within the App Store cancellation flow before a subscriber cancels. He says developers can show a message with an image, or an eligible discount offer. His stated position is that this is worth testing rather than simply letting the subscriber go. The post is a short observation about a platform feature, not a report of his own test results or conversion data, and the text is cut off mid-sentence in the supplied coverage.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated mid-sentence in the supplied coverage. Linked articles, media, threads and replies were not read. No test results, conversion numbers or pricing details are given. Post date appears as November 6, 2026, which is unusual; taken as shown.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "Apple App Store",
+        "subscription cancellations",
+        "churn",
+        "discount offers",
+        "paywall messaging"
+      ]
+    },
+    {
+      "id": "753ac366e64dce48",
+      "url": "https://x.com/VechAlex/status/2118423623597756800",
+      "title": "X post listing apps that reward invite links, including $5 cash from RIZZ for a paying referral",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In his own X post, Alex Vech lists ten apps that give users a reason to send an invite link, citing examples such as free Premium, extra credits, workout points, and $5 cash from RIZZ when a referred friend pays. He frames the RIZZ case as being paid to recommend an AI flirting assistant to single friends. The post names incentive types some apps use for referrals, but it doesn't explain his own referral setup, results, or how the listed apps were selected. It also does not discuss Boost App Social or ScreensDesign. The supplied text is the embedded post only; linked media and the full list of ten apps were not read, so the complete set and any terms or conditions behind the rewards are unverified. Do not treat the referral examples as Alex's own revenue figures or as proof of how his products' referral programs work.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; linked media, the full thread and replies were not read. The post does not show all ten apps or their referral terms. No metrics, conversion results or referral performance are stated. The $5 RIZZ figure is a third-party app's referral reward example, not Alex Vech's or his products' revenue. The post conveys no explicit decision, framework, or failed experiment beyond listing incentives. Date is taken from the post text; no separate timestamp or timezone was supplied.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "referral incentives",
+        "invite links",
+        "app growth",
+        "RIZZ cash referral",
+        "listed apps"
+      ]
+    },
+    {
+      "id": "8827c89110f529a3",
+      "url": "https://x.com/VechAlex/status/2118036541909897645",
+      "title": "Alex Vech: hobby-app niches, citing crochet, stargazing and reading-tracker apps with estimated monthly figures",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post Alex Vech argues that hobby niches can be a productive place to look when researching an app idea, saying he would examine hobby apps for a niche. He illustrates with a list of 20 apps, naming a crochet app, a stargazing app and a reading tracker as three examples, with figures he labels as estimates: roughly $550K/month for crochet, $300K for stargazing and $70K for the reading tracker. The practical takeaway is to include hobby communities in niche research; the limits are that the figures are his own third-party-style estimates with no stated source, currency is not explicitly labeled USD, the stargazing and reading figures carry no stated period, and he gives no method, validation steps or proof of any app's results.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is available; the attached list/image, thread, replies and any linked sources were not read. The $550K/month crochet figure is explicitly an estimate with no stated source, and currency is not stated as USD. Stargazing ($300K) and reading-tracker ($70K) figures have no stated period or source. Figures are third-party app estimates cited by Vech, not his own product revenue. No method for finding or evaluating hobby niches is given beyond the suggestion itself. Post date is taken from the supplied page text.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-04",
+      "topics": [
+        "niche research",
+        "hobby apps",
+        "app ideas",
+        "revenue estimates",
+        "indie apps"
+      ]
+    },
+    {
+      "id": "6bcf45abebd47444",
+      "url": "https://x.com/VechAlex/status/2116477037288505609",
+      "title": "Alex Vech: post pointing to collected app-to-web onboarding examples",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short post, Alex Vech responds to discussion of a possible move to \"app2web\" and offers a link to a collection of web onboarding examples for anyone considering that route. The post itself supplies only this pointer: no specific onboarding tactic, test result, failed experiment, metric or product outcome is described in the available text. It is therefore useful only as a lead to an external example library that was not read here; any practical guidance would have to come from that linked material, not from the post.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was available; linked pages and the example collection were not read. Attached image and card content were not accessible, so its examples cannot be verified. The post contains no concrete tactics, numbers or outcomes attributable to the author. The phrase \"app2web\" appears as a hearsay suggestion, not a stated company decision.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-31",
+      "topics": [
+        "web onboarding",
+        "app-to-web",
+        "example collection",
+        "growth"
+      ]
     }
   ]
 }

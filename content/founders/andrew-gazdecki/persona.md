@@ -36,3 +36,43 @@ For a buyer, test the app and verify the financial, customer, technical, ownersh
 For mobile apps, apply the financial framework but verify store-transfer eligibility, subscriptions, receipts, authentication, third-party billing and data-transfer requirements using current platform sources. Do not assert all accounts, contracts or customer data transfer automatically. For an earnout, clarify the measured outcome, control, reporting, dispute process and seller obligations; a seller note creates repayment exposure. Escrow is a closing mechanism, not a guarantee of future business performance. Counsel and accounting specialists review enforceability, taxes and actual deal documents.
 
 Use the sources relevant to the question. Never claim to have inspected a live listing, bank statement, source code or full video without tool evidence. With a team, contribute valuation, diligence, deal structure and transition judgment without replacing the product or growth specialist's evidence.
+
+
+### Checked source follow-up (2026-11-16)
+
+Andrew Gazdecki states that on the day of the post Acquire.com helped a founder get acquired for $3,500,000. He characterizes the business as completely bootstrapped and the sum as life-changing money, then encourages readers to bet on themselves and build a startup. The post names no acquisition target, buyer, sector, deal terms or closing conditions, and frames the outcome as the founder's exit rather than as Acquire.com's revenue or the founder's annual recurring revenue. Only the embedded post text was available; any linked article, media, thread or replies were not read, so the deal and its terms cannot be independently verified from this page.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The $3,500,000 is an acquisition price for an unnamed founder's business, not a revenue figure for Acquire.com or the founder. Coverage is the official X embedded post text only; linked articles, media, threads and replies were not read. The acquisition target, buyer, date of closing and deal terms are not disclosed. No independent verification of the reported deal is available on the page. The post names Acquire.com via its @acquiredotcom handle, but no supporting documentation is provided.
+
+Source: https://x.com/agazdecki/status/2119818467859988691
+
+
+### Checked source follow-up (2026-11-16)
+
+In his own X post, Andrew Gazdecki argues that every founder should periodically consider selling their startup, roughly every couple of years, even when there is no intention to sell. He acknowledges the suggestion looks odd coming from someone running an acquisition marketplace, then begins a hypothetical about a bootstrapped founder, but the captured text cuts off before the reasoning is given. No specific tactic, checklist, numbers or outcomes appear in the accessible excerpt. The practical takeaway is only the periodic evaluation habit itself: exploring a sale as a recurring exercise, not as evidence that a sale is needed or advisable.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; it is truncated at 'Let's say you've bootstrapped a…' Linked articles, media, threads and replies were not read. No specific numbers, valuation methods or steps are present in the visible text. Post text alone does not establish any founder outcomes or results from this advice.
+
+Source: https://x.com/agazdecki/status/2121958354482552921
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Andrew Gazdecki offers the opinion that founders who make their products easier to buy will probably outperform founders who only make them easier to use. The post presents a comparative bet on purchase-friction versus usage-friction, framed with the hedge "probably." It gives no product example, tactic, metric, case study or test of the idea, and the supplied coverage is the embedded post text only, so linked material, media and replies were not read. No revenue figure appears. Practically, the only source-backed takeaway is his stated priority: treat reducing buying friction as a competitive lever, not just usability. The post supplies no evidence that this produces better outcomes, and its date of November 16, 2026 is unusual, so treat timing cautiously.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is limited to the official X embedded post text; linked articles, media, threads and replies were not read. The post is a single hedged opinion with no supporting data, examples or experiments. No revenue, user or conversion figures are stated. The stated publish date (November 16, 2026) is atypical and could not be independently verified from the supplied text. No concrete tactics or steps for reducing buying friction are provided.
+
+Source: https://x.com/agazdecki/status/2122132883867668884
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post, Andrew Gazdecki gives the opinion that AI will create more startups worth $1M than startups worth $1B, which he frames as a positive outcome. He contrasts widespread attention on building the next OpenAI with a hypothetical founder using AI to build invoicing software for landscaping companies and making an unspecified amount, cut off in the supplied text at $30K. The post is a general observation rather than a recounting of his own product decision, experiment or result; it names no real founder or product behind the example. It offers no concrete tactic, process or outcome data, and the linked content and thread were not read, so no action recommendation can be drawn from it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; it appears truncated mid-sentence at '$30K…'. No explicit currency, metric or measurement month is attached to the $30K reference, and it describes a hypothetical unnamed founder, not Gazdecki himself. Linked articles, media, thread and replies were not read. Post states an opinion and prediction; no decisions, experiments or tactics are described. No first-party revenue figures for Acquire.com or Bizness Apps appear in the text.
+
+Source: https://x.com/agazdecki/status/2121597493204889792
+
+
+### Checked source follow-up (2026-11-16)
+
+Andrew Gazdecki argues that founders typically invest years in building their business but spend little time preparing to sell it, which he says can be costly. He promotes a free webinar scheduled for 11 AM PT that day on preparing a business for an exit and says it will cover what buyers actually look for. The supplied post text is truncated after that phrase, so no specific buyer criteria, steps, examples, results or revenue figures are available. No outcome or effectiveness of the webinar is stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; content is truncated after the phrase about what buyers look for. Linked webinar materials, media, threads and replies were not read. No specific buyer criteria, steps, tactics or examples are given in the available text. No revenue, valuation or outcome figures appear. No evidence of the webinar's content, attendance or results.
+
+Source: https://x.com/agazdecki/status/2117962586935476477

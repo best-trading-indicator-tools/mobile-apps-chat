@@ -80,3 +80,19 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Historical acquisition and product changes lack complete cohorts; announcements do not disclose acquisition proceeds.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+In a first-person post on his own X account, David Park says his parents declared bankruptcy when he was a child, which he frames as a reason they might have pushed him toward a more stable career. He states they instead stayed patient with him while he failed at startup after startup over several years. He describes telling his mother that things turned out okay as a meaningful moment. The post contains no product, revenue, growth or operational detail, and the attached media was not readable, so it documents personal background and family support rather than a tactical lesson.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text only; linked article, media, thread and replies were not read. No revenue, product, metric or operational details are stated. The post is primarily personal reflection, not a framework or tactic.
+
+Source: https://x.com/Davidjpark96/status/2119613878380396757
+
+
+### Checked source follow-up (2026-11-16)
+
+In a humorous numbered X post, David Park frames a 16-year path from zero to selling a company as 47 steps. The visible excerpt only covers the first few: watching The Social Network on his 14th birthday and finding startups interesting, working at Chipotle because he knew nothing about building, and finishing high school early. The post is truncated, so most of the steps, any tactics, and the sale details are not visible. No revenue figures, product decisions, frameworks or failed experiments are stated in the available text; treat it as autobiographical narrative rather than actionable guidance unless the full thread is read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated after step 3; remaining 44 steps and any sale details were not read. No revenue, MRR/ARR or valuation figures appear in the visible text. Humor/irony in the framing should not be read as a literal timeline claim. Linked media, threads and replies were not read.
+
+Source: https://x.com/Davidjpark96/status/2119207592383877256

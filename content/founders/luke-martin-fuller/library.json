@@ -71,6 +71,43 @@
         "early access"
       ],
       "publishedAt": "2026-09-17"
+    },
+    {
+      "id": "7723213d6259bdb6",
+      "url": "https://makevisible.com/blog/new-research-the-impact-of-reinfections",
+      "title": "Reinfection in Long Covid and ME/CFS: new findings",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "First-party Visible blog post by Oonagh Cousins describing a study that used anonymized health data shared by Visible members with Long Covid and/or ME/CFS, published in Scientific Reports with the Patient-Led Research Collaborative, University of Bern and UCSF. The article reports that repeat Covid infections were associated with gradually worse post-infection symptom severity, higher resting heart rate and a small drop in heart rate variability during the acute infection. It also states that higher pre-infection functional capacity was linked to milder later symptoms, while a recent symptom crash was linked to worse outcomes. The authors note the causal-AI analysis can suggest plausible pathways but cannot prove causation, and that not every reinfection will make someone worse. Practical point: continuous daily symptom, heart rate and functional-capacity tracking gave before/during/after infection context that appointment records miss; members contribute through Community to Research in the app. This is scientific communication, not founder advice on building or monetizing a business.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Written by Oonagh Cousins, Visible's Brand Lead, not founder Luke Martin-Fuller; no founder-authored decisions, tactics or revenue figures appear. Only extracted page text was reviewed; the linked Scientific Reports paper, methods and effect sizes were not read. Page is dated November 9, 2026, which is later than the apparent coverage context; date taken as stated on page. Observational, patient-shared data analyzed with causal AI; the post itself cautions it cannot prove causation. No revenue, pricing or business metrics are stated.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-09",
+      "topics": [
+        "Long Covid",
+        "ME/CFS",
+        "reinfection",
+        "patient-generated data",
+        "causal AI",
+        "research partnerships",
+        "Visible app"
+      ]
+    },
+    {
+      "id": "ac7cfe1a3b233ae6",
+      "url": "https://makevisible.com/blog/daily-budgets-pacing-that-adapts-to-your-day",
+      "title": "Daily Budgets: pacing that adapts to your day | Visible",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Visible's company blog post, credited to The Visible Team rather than to Luke Martin-Fuller, introduces Daily Budgets, a feature that suggests a daily PacePoint budget from the member's Stability Score after the Morning Check-in. Suggested budgets usually match the baseline on average days, can be lowered on low-Stability days to allow rest, and can rise slightly on higher-Stability days, with the post stressing that a higher suggestion is not a target. One stated exception: on low-Stability days with elevated heart rate, the suggestion may stay at baseline because the same activities already cost more PacePoints. Members can accept the suggestion without changing their baseline. The Stability page also gains a short summary of factors behind the score. The rollout is staged, requiring app version 26.10.2, appearing over the following weeks. No founder decisions, failed experiments or revenue figures appear.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No founder authorship: the post is credited to The Visible Team, not Luke Martin-Fuller, so it is not confirmed as his first-person writing. Only extracted page text was supplied; no audio, video, app screenshots or feature behavior were verified. No revenue, funding or financial metrics are stated. Feature described as a staged release; actual availability timeline is unverified beyond the post's statement. No failed experiments or tradeoffs beyond the stated baseline floor exception are described.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-11",
+      "topics": [
+        "product feature",
+        "health pacing",
+        "Stability Score",
+        "PacePoint budgets",
+        "staged rollout",
+        "built in public"
+      ]
     }
   ]
 }

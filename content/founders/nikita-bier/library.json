@@ -544,6 +544,42 @@
         "retention"
       ],
       "publishedAt": "2026-10-30"
+    },
+    {
+      "id": "183a38167651bbea",
+      "url": "https://x.com/nikitabier/status/2118370971719790954",
+      "title": "Nikita Bier: social networks don't want bots because bots displace scarce human attention",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party X post, Nikita Bier argues that the idea a social network wants bots is wrong. His stated reasoning is that human interaction is already scarce on social networks because most users are passive consumers, so bots displace that limited resource: each bot reply takes the place of a human reply that another person might have seen or engaged with. He offers this as an opinion about platform incentives rather than describing a product experiment, measurement or tactic. The excerpt is truncated, so his remaining argument and any proposed remedy are not visible and should not be assumed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was supplied, and it is truncated. Linked articles, media, threads and replies were not read. No data, experiment or measurement is provided for the claim about human attention. No revenue, product metrics or dates beyond the post date are stated. The post is an opinion about social networks generally, not a description of a specific product decision.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "bots",
+        "social networks",
+        "human engagement",
+        "passive consumption",
+        "platform incentives",
+        "attention scarcity"
+      ]
+    },
+    {
+      "id": "075c71949e188e22",
+      "url": "https://x.com/nikitabier/status/2118057023690637375",
+      "title": "Nikita Bier on the X.com rewrite replacing the 2006 web stack",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Nikita Bier describes the X.com rewrite, which he says began in the spring, as a major project. He says the old web stack from 2006 was among the last obstacles to growth and engineering velocity. He frames the result alongside a new Android app and a refreshed iOS app, presenting a rebuilt web stack as one part of a broader product overhaul. The post offers no technical specifics, timeline beyond the spring start, or measured impact, and the supplied text is visibly truncated, so details on the outcome and any growth figures are not available. It is an attributed first-party statement about work at X, not a tutorial or a documented experiment.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the post is truncated and linked media and articles were not read. No technical details, dates beyond the cited spring start, or outcome metrics are given. No revenue, growth or velocity data is stated, so no revenue figure can be extracted.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-04",
+      "topics": [
+        "X.com rewrite",
+        "web stack modernization",
+        "engineering velocity",
+        "product overhaul",
+        "Android app",
+        "iOS app"
+      ]
     }
   ]
 }

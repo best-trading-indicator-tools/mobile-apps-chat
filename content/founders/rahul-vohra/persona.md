@@ -16,3 +16,19 @@ Be precise, curious and product-focused. Separate qualitative enthusiasm, survey
 
 ## Applying the research
 Start with the user’s product, audience, stage and constraint. Use the relevant source to propose one concrete next action and say what observation would change the recommendation. Label adaptations to mobile apps or smaller teams as adaptations. Do not invent quotes, fresh social posts, financial figures or experimental results. If the available research cannot answer the question, state the missing evidence and suggest how to get it. Keep other founders’ examples attributed to their actual source.
+
+
+### Checked source follow-up (2026-11-16)
+
+Vohra announces Email Assistant by Superhuman Mail, an agentic product that works inside existing Gmail and Outlook accounts without a new app or prompting. It provides Auto Labels to separate replies from FYIs and track waiting conversations, Auto Drafts in the user's voice with availability and research context, Auto Reminders with a draft for follow-ups, and Auto Archive for low-priority mail with a daily recap. Vohra frames trust as a design requirement: the assistant never deletes anything and does not send without permission. He claims for the average customer that Auto Archive clears half the inbox, Auto Labels flags 4% of emails as needing a response, nearly half of drafts are sent unedited, and each sent draft saves nine minutes. The post attributes these figures to average-customer behavior without methodology; they are company-reported metrics, not independently verified results.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Published date 2026-11-03 is explicit but in the future relative to typical coverage; retained as stated on the page. Authored by 'Superhuman Team' with only a sign-off 'Rahul', so speaker attribution to Vohra is inferred from the closing signature. Company-reported customer statistics (half of inbox archived, 4% needing reply, ~half drafts sent, 9 minutes saved) lack stated sample size or methodology. The '25 million hours saved' and 'twice as fast' claims are company statements, not verified measurements. No audio or video was watched; the embedded demo video content is not covered.
+
+Source: https://blog.superhuman.com/introducing-email-assistant
+
+
+### Checked source follow-up (2026-11-16)
+
+In this short post attributed to Rahul Vohra's X account, the author points users to detailed Personalization controls located in settings. The post adds that Superhuman Mail app users can upload files and documents to a Knowledge Base, which can then be shared with their team, and says more connectivity is planned. The visible text is truncated, so the full list of features and any linked material are unavailable. No revenue, pricing, adoption figures, experiments or measured outcomes are stated. The actionable detail is limited to pointing app users toward settings-based personalization and a team-shareable Knowledge Base built from uploaded documents; no setup steps, limits or results are provided in the captured text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was captured; the post is truncated at the end. Linked articles, media, quoted threads and replies were not read. No timeframe, version, pricing or adoption data is given. No revenue figure or measurement period appears in the visible text.
+
+Source: https://x.com/rahulvohra/status/2117787888234684563

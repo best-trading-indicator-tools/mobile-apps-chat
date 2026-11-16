@@ -183,3 +183,11 @@ Nicole Cheung says she is the co-founder and CMO of two AI consumer apps: Glam U
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page shows a $400K revenue/mo claim, but no explicit measurement month is stated, so revenue is null. This is a Starter Story interview page; the evidence is attributed to Nicole Cheung on the page text. No audio/video was watched; only the supplied page text was used.
 
 Source: https://starterstory.com/stories/notion-fe7a6b35-c4fa-48f3-a3ef-d76f1623e1e3
+
+
+### Checked source follow-up (2026-11-16)
+
+Rork announced a new podcast, saying it flies founders out to discuss what they built, how they grew, and scaling mobile apps to millions of users. The first guest is identified as Nicole (@madebycol) with four apps and 4M+ users, joined by host @alfiearnaud_. The post says several topics are covered but the excerpt is truncated, so the actual discussion, tactics, failed experiments and tradeoffs were not read. The only concrete figures are the announcement's claims of four apps and 4M+ users; no revenue, pricing or growth method is stated in the visible text. The user-count claim is Rork's framing of the guest, not a verified metric, and no evidence establishes how those users were acquired or retained.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was available; the linked episode, article, media and replies were not read. The topic list in the post is truncated after a dash, so covered tactics and lessons are unknown. No revenue, pricing, monetization or growth-method details appear in the visible text. The 4M+ users figure is the promoter's description of the guest, not an independently verified metric. No video metadata or transcript was accessible, so any spoken claims could not be checked.
+
+Source: https://x.com/rork/status/2118101294292369771

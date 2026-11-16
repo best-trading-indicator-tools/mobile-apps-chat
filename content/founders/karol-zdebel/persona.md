@@ -243,3 +243,59 @@ Karol Zdebel states a refund policy for his posting service: he refunds when a c
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text is available; linked articles, media, threads and replies were not read. The post gives no pricing, volume or time frame, so the practical size of the refund commitment is unknown. The definition of shadowban is loose ("or something similar"), so the exact triggering threshold is not stated. This is a policy statement, not a report of measured outcomes for clients.
 
 Source: https://x.com/karolzdeb/status/2119246677408452835
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on X, Karol Zdebel describes Pamba's pricing as $100 per month per account for unlimited posting, commenting and account warming, with no additional fees. He says users can post their own content as well as content generated inside Pamba, and that connecting Claude or ChatGPT lets the model help figure out how to proceed (the quoted text cuts off mid-sentence). The post frames the charge as a flat per-account subscription rather than usage-based add-ons; it gives no technical details, results, timelines or evidence of outcomes. Treat it as the cofounder's own description of list pricing for a specific tool, not as verified customer spend or revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embed text only; post appears truncated mid-sentence and no linked articles, threads or replies were read. The $100/mo is a listed price per account, not company revenue or verified customer spend. No technical details, outcomes or user numbers are provided. The Claude/ChatGPT integration claim is cut off and cannot be evaluated.
+
+Source: https://x.com/karolzdeb/status/2120060565062287387
+
+
+### Checked source follow-up (2026-11-16)
+
+Karol Zdebel argues that giving an automated system full control of a phone would inevitably reproduce hundreds of problems his team already solved and get the account banned, so access is deliberately restricted: users get a set of tools through an MCP rather than the whole device. He adds that services offering full access will find it does not work at scale. The visible excerpt is truncated mid-explanation of the tool set, so the concrete scope of the MCP tools and the ban mechanisms are not described.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text only; the post is visibly truncated at 'via the MCP that…'. Linked article, media, thread and replies were not read. No specific tools, steps or metrics are given. Claims about services failing at scale and bans are assertions without supporting data in the excerpt.
+
+Source: https://x.com/karolzdeb/status/2120050340804571648
+
+
+### Checked source follow-up (2026-11-16)
+
+In a single short post on his own X account, Karol Zdebel asserts that every device has a unique IP. The post offers no explanation, reasoning, product context or discussion of Pamba, account warm-up or mass posting. It therefore contains no stated decision, strategy, experiment, tactic or limitation beyond that bare claim. The coverage is the public embedded post text only; replies, threads, media and linked material were not read, so any broader argument the author may have made elsewhere cannot be assessed. The tweet's assertion is presented without support and should be treated as an unsupported claim rather than a verified technical fact; it should also not be read as guidance for operating or warming up accounts.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Single short post with no explanation, examples or context. Only the public embedded post text was available; replies, threads, media and linked content were not read. The statement that every device has a unique IP is unsupported on the page and not verified here. No connection to Pamba, account warm-up or mass posting is made in the post. Publication date is as displayed in the embedded post; not independently verified.
+
+Source: https://x.com/karolzdeb/status/2120218322344313189
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short X post attributed to Karol Zdebel, he says a method is particularly useful for people outside the US because it lets them reach a US audience through "our phones." He separately answers that if the question is about reaching a non-US audience, the answer is currently no. The post does not name the product, describe the method, or give steps, numbers or results; it appears to be an excerpt from a longer thread that was not read, so the surrounding question and any caveats are unknown. Practically, the stated boundary is audience direction: the approach is framed as inbound toward a US audience only, not as a way to reach audiences outside the US, and no evidence is given for how well either works.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; likely part of a thread whose preceding question and context were not read. The method and product are unnamed, so the mechanism cannot be verified. No data or outcomes are given for reach or effectiveness. Post date appears as November 10, 2026; treated as stated on the page.
+
+Source: https://x.com/karolzdeb/status/2120002219756188131
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Karol Zdebel stated that his product does not work with X and has no plans to support it, adding that it supports video platforms only. The post gives no product name, no explanation of the technical or strategic reasoning, and no details on which video platforms are covered or when the policy was decided. It reads as a public scoping statement from a cofounder rather than a description of a tested experiment or a tradeoff analysis. The only action a reader can take from it is to treat X as explicitly out of scope for this offering; anything about why, or about how support for the listed video platforms works, is not stated here. The evidence is the embedded post text alone; linked material, media and replies were not read, so the scope of "video platforms" and any future reversal remain unknown.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; no linked articles, media, threads or replies were read. The post does not name the product or specify which video platforms are supported. No reasoning, failed experiment or tradeoff is stated, so causal claims cannot be supported. Published date appears in the supplied page as November 11, 2026; it was not independently verified. The text may be truncated by the embed, so further context may be missing.
+
+Source: https://x.com/karolzdeb/status/2120619114247135679
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Karol Zdebel announced that, starting on the post's date, an "agent" can operate a user's TikTok and Instagram accounts every day. Per his description, the agent writes content, publishes posts and sends replies, with the activity running on physical iPhones rather than emulators or a hosted backend. He directs people to a shortened link to sign up, which was not followed or verified. The post does not name the product, describe how posting or replies are triggered, explain how account safety or warm-up is handled, or report any results, customer counts or revenue. It offers no tactics beyond choosing to sign up; treat it as a product announcement rather than demonstrated practice.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the shortened link, media, thread and replies were not accessed. No product name, pricing, metrics or revenue figures appear in the post. Claims about posting and replying from real iPhones are the author's announcement, not independently verified results. Any linked video or demo was inaccessible, so no demonstration was watched.
+
+Source: https://x.com/karolzdeb/status/2118481910720585806
+
+
+### Checked source follow-up (2026-11-16)
+
+Karol Zdebel posts a satirical first-person video in the voice of an AI-generated persona (@ANNETTE.IRL, labeled 'AI-generated') addressing accusations of being a 'clanker.' The persona jokes about posting 90 videos overnight, lacking a manager or rate card, fixing an extra finger, and posting at 6 a.m. It ends with a fake discount code that the narrator admits doesn't exist, followed by Pamba branding. The written post description, separate from the spoken audio, gives the actual product pitch: manage up to 50 TikTok and Instagram accounts from one place, set up in about five minutes via four steps — sign up, connect accounts in the Accounts tab, tell the agent what to post and when, and the agent posts and warms every account on real iPhones. The video itself is a self-aware parody, not a demonstration of results; the 90-videos and speed claims are persona jokes. No revenue or metric figures are stated.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.2s, 8.3s, 12.5s, 16.6s, 20.8s, 25s, 29.1s, 33.3s, 37.4s, 41.6s, 45.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Video is a satirical AI-persona piece; spoken claims (90 videos, 'three seconds', discount code) are jokes, not facts. Product claims come from the post description, not spoken audio or visible product demo. No revenue, user or performance figures are stated. Speaker is not diarized; attribution rests on the X uploader account and Pamba branding at the end. Only 12 frames sampled and automatic transcript/OCR may err; full visual content not reviewed.
+
+Source: https://x.com/karolzdeb/status/2118486979432026533

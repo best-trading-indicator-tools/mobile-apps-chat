@@ -69,3 +69,43 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Playbook thresholds and historical channel results vary across accounts and lack controlled cohort evidence. Apple’s specific enforcement rationale and developer-account status remain unverified. Store availability is dated and platform-specific.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Mau Baron, co-founder of the Christian screen-time app Prayer Lock, describes how he and co-founder Ernesto moved the app from about $25,000 to $150,000 per month. Founder-led content and a four-grid format did not work; UGC reactions plus app demos and TikTok ads got them to $25k. Their first UGC attempt failed through poor creator pay, inexperienced creators and no communication, so they funded growth with three months of agency work. Round two used three paid creators, daily contact and daily format testing; copying a working talking-head format from another small app reportedly lifted one creator from about 1k–2k to 50k–100k average views. They scaled to 30 then 60 creators, reposted every video to YouTube Shorts with bonuses, and ran every TikTok video as a Spark ad, despite weak early views.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 25s, 49.9s, 74.9s, 99.9s, 124.9s, 149.8s, 174.8s, 199.8s, 224.8s, 249.7s, 274.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized, though the uploader presents as the co-founder speaking. Only 12 frames were sampled; no complete visual review and OCR text is fragmentary. Revenue figure is self-reported with no period, metric definition, ad spend or verification. No funnel-conversion numbers or attributable ad results are provided. The $25k milestone and 120M views / 500k downloads are not independently verified.
+
+Source: https://x.com/maubaron/status/2119998665460961662
+
+
+### Checked source follow-up (2026-11-16)
+
+Mau Baron's own gated resource page for "The Prayer Lock UGC system" states a requirement before access: copying the link to the post that led the reader there and pasting it into the site. The page attributes the promotional post to the @maubaron account, with the author saying they put everything in a document, and it displays headline figures of over 120 million views and $150,000 a month. The page does not name a measurement month for the money figure, state which product it covers, detail how it was earned, or explain what the UGC document contains. No audio or video was reviewed, and scripts and navigation were excluded from the extracted text.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date appears on the page. Revenue figure lacks a measurement month, named product, metric definition and methodology. No audio or video watched; only extracted page text was reviewed. The UGC document's contents are gated and not visible. The headline "120M+ views" and "$150k a month" are unsigned display text on the resource page.
+
+Source: https://sauce.maubaron.com/r/ugc
+
+
+### Checked source follow-up (2026-11-16)
+
+In this official X post, Mau Baron says there is one prompt needed to build a successful app and offers to share it, noting that this system has produced multiple six-figure apps. The visible text does not include the prompt itself, the apps, the revenue figures, or the timeframe, so the method cannot be evaluated from this page; the linked article and attached image were not read. The only supportable takeaway is that Baron claims this single-prompt approach is worth trying for app builders, but there is no evidence here about how it works, whether it succeeded, or where it stops applying. Any practical recommendation would require the missing prompt content and results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The post text is truncated; the linked article and attached image were not read. Six-figure claims are self-reported and lack product names, currency, metric and timeframe. No specifics about the prompt or system are in the visible text. Replies and quoted thread content were not read.
+
+Source: https://x.com/maubaron/status/2121065223839006722
+
+
+### Checked source follow-up (2026-11-16)
+
+In this post, Mau Baron states that his app operated at 70% margins during a period when he was using UGC and ads for growth. He presents this as a previously unshared figure and directs readers who want to scale an app profitably to spend five minutes reading the linked material. The supplied text contains no figures for revenue, spend, timeframe or margins over time, and does not identify which app the figure applies to; the linked article was not read. The post offers no explanation of how the margin was achieved and no comparison between UGC, paid ads or other channels. Treat the 70% as a self-reported margin claim, not verified financial reporting, and do not infer a revenue amount, a cost structure or a repeatable method from it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the X post text was supplied; the linked article and any media or thread were not read. The post names no specific app, currency, revenue figure, spend, or measurement period. The 70% margin figure is self-reported and unaudited. The post gives no explanation of how the margin was achieved or why UGC and ads were used together. The margin percentage is not a revenue amount, so no revenue entry is supported.
+
+Source: https://x.com/maubaron/status/2118740665203044425
+
+
+### Checked source follow-up (2026-11-16)
+
+A stylized, self-narrated X video by Mau Baron dramatizes Prayer Lock's growth story: an investor offers $40,000 to join as co-founder ten days after meeting; monthly revenue is said to be 20K and the pair discuss reaching 100K. After paying influencers fails to move the needle (the narration wonders why a 200-follower creator outperformed paid influencers), they pivot to UGC, paying ordinary creators about $15 per video plus a bonus for a hit, and scaling from one creator to many. The account ends with the app reaching the App Store number six and, per the narrator, hitting 150K a month. These are spoken claims in an animated narrative, not audited figures, and the figures/month are not dated.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 10.2s, 20.5s, 30.7s, 41s, 51.2s, 61.5s, 71.7s, 82s, 92.2s, 102.5s, 112.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript, not human-verified; speakers not diarized and no on-screen labels confirm identity. Video is an animated dramatization; numbers and dialogue are dialogue, not audited figures. No month is given for the 20K, 40K or 150K figures, so revenue period cannot be anchored. OCR of frames yielded almost no usable text; visual content was not fully reviewed. The $40,000 is depicted as a co-founder investment offer, not revenue.
+
+Source: https://x.com/maubaron/status/2118092531774693781

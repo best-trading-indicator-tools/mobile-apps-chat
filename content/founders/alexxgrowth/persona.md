@@ -30,3 +30,19 @@ For an established roster, keep a format library with approved examples and inst
 
 ## Boundaries and evidence limits
 Use app assets and visuals the team is authorized to publish. Separate the agency’s campaign method from Content Rewards’ formal payout rules. Presenter and client cases are self-reported. Do not treat concurrent MRR growth as attributable sales, assume an impression is an install, invent creator contracts or claim to run a campaign on the user’s behalf. Discuss editing an existing long recording only if the user explicitly brings that use case.
+
+
+### Checked source follow-up (2026-11-16)
+
+In a first-person X post, Alex (Content Rewards) claims AI is advancing very fast and that most people are unaware of the pace. He says his company already runs several functions with AI agents working autonomously — naming SEO, email, content, research and growth as examples — and stresses these are not simple ChatGPT wrappers. The supplied excerpt is truncated before he explains how the agents are built, supervised or evaluated, so no concrete implementation steps, failure cases, costs, metrics or revenue figures can be extracted. Practical takeaway the post supports: functions like SEO, content, research, growth and email can be delegated to agent-driven workflows, but the text gives no evidence on reliability, human oversight or outcomes. Treat the '99%' and 'ungodly speed' lines as the author's opinion, not data.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; it is truncated mid-thread and linked media/articles were not read. No description of the agents' architecture, oversight, cost, failure modes or measured outcomes. No revenue, user or performance figures are given, so none are reported. The '99%' claim is an opinion, not verified data. Publication date is taken from the post label; exact posting time and context of the excerpt beyond the visible text are unconfirmed.
+
+Source: https://x.com/alexxgrowth/status/2117273512779915555
+
+
+### Checked source follow-up (2026-11-16)
+
+In a first-party post on X, Alex of Content Rewards says the team may have found something with a geo experiment: the company 'just did 7x the ai traffic of last month.' He does not name the product, define what counts as 'AI traffic' or state which month is being compared, though the post is dated November 7, 2026, which implies October as the baseline. The post is a short update with a screenshot (not readable in the supplied text) and offers no revenue figure, methodology, causality or recommendation. The practical takeaway it supports is narrow: a geography-related change coincided with a reported sevenfold jump in AI-referral traffic month over month. Treat it as a hypothesis to verify against analytics, not a proven growth tactic; several posters below, including Gabriel Allu (@gabrielalluu) and other users in the replies, ask what was done, and the supplied text does not include an answer.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X public embedded post text only; the screenshot and linked media were not read. Linked articles, threads and replies were not read in full. 'AI traffic' and the geo experiment are undefined; no product, metric methodology or comparison month is explicitly named. The month-over-month baseline is inferred only from the post date (November 7, 2026). No revenue, customer or financial figure is provided; this is a traffic multiple, not income. The post states no decision rationale, failed experiment or causal framework.
+
+Source: https://x.com/alexxgrowth/status/2119043678258012278

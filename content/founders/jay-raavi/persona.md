@@ -177,3 +177,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Several interviews are only partially transcribed; historical validation and meetup counts remain self-reported.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+The uploader, jay (@jayvraavi) of NomadTable, posted a short clip with no intelligible speech; the substance is a set of screenshots of nomadtable.app pages headlined "join activities happening today" and "real plans made by real travelers," inviting viewers to download the app. Each frame pairs two event cards with city and country labels and attendee counts: Paris 235 and Shinjuku, Japan 197; Madrid 137 and Berlin 132; Amsterdam 121 and Mexico City 119; East Perth, Australia 107 and London 103; Rio de Janeiro 93 and an ambiguously labeled Taiwan event at 92; Georgia 91 and Singapore 83. The cards lean on a localized Halloween theme to show a range of destinations where the founder's product had listed plans. The takeaway is an example the founder shared: surface event listings across many cities and dates with visible attendance to demonstrate density to prospective downloaders. The clip shows no mechanism, growth method or revenue, and the counts are page figures, not verified attendance.
+Coverage: Full audio automatically transcribed; 6 frames sampled at 0s, 2.1s, 4.2s, 6.3s, 8.4s, 10.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; the video cannot establish any spoken claim. Only 6 frames were sampled; many visual details and any full viewing were not covered. Speaker identity is inferred from the uploader handle and account context, not diarization or explicit on-screen attribution. OCRed counts, city labels and event titles may contain errors; some text in frames is garbled. The Taiwan label on one card is ambiguous and does not clearly name a city. No revenue, growth result, or causal mechanism is stated anywhere in the post. Attendee counts are page displays, not evidence of confirmed attendance.
+
+Source: https://x.com/jayvraavi/status/2116340727441760451

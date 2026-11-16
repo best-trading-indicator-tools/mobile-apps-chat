@@ -107,3 +107,43 @@ Source: https://robhallam.beehiiv.com/p/i-made-250000-dollars-and-kept-less-than
 ## The Attention Playbook rollout
 
 Hallam told buyers that more than half of the modules were live on October 31 and that the rest were scheduled for rollout that week. He directed purchasers who missed the email to contact him. This supports the initial release status and leaves the later completion date open. [The Attention Playbook’s staged rollout](https://x.com/robj3d3/status/2116669334244475074)
+
+
+### Checked source follow-up (2026-11-16)
+
+Rob Hallam posted a short progress update on day 516 of a stated goal to reach $100k MRR, reporting $35k MRR, which he visualizes as 35% of the target with a ten-cell progress bar. He also links to a post or asset describing "the setup behind $250k in revenue," but the linked content was not read, so what that setup is, what revenue type it refers to, and over what period remain unknown. The update contains no tactics, experiments or tradeoffs; it is a milestone report, not guidance. The only actionable reading is that he tracks an explicit MRR goal against measured MRR and percentage progress, with no evidence here about how the growth was achieved.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X post text was read; the linked article, images and thread were not accessed. The product generating the $35k MRR is not identified in the post text. The linked '$250k in revenue' claim has no stated metric, period or scope and was not verified. No tactics, experiments or decisions are described; the post is purely an MRR progress update. Revenue is self-reported and rounded ('$35k'), not independently confirmed.
+
+Source: https://x.com/robj3d3/status/2119871771793076532
+
+
+### Checked source follow-up (2026-11-16)
+
+Rob Hallam states that 21 hours of filming are complete and that what he knows about gaining attention on X now amounts to 8 hours of video. He says the remainder is released this week and calls it the largest project he has worked on. The post is an announcement only: it gives no tactics, no growth results, no view or revenue figures, and no explanation of the video's contents. It also does not link to or describe the products in scope. Treat it as evidence of a creator's stated project scope and release timing, not as evidence of attention or growth methods.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded post text only; linked media, threads and replies were not read. No tactics, frameworks, results or recommendations appear in the post. No revenue, growth or view metrics are stated. Release date beyond "this week" is not specified.
+
+Source: https://x.com/robj3d3/status/2120094872095043604
+
+
+### Checked source follow-up (2026-11-16)
+
+Rob Hallam posts the launch of his Attention Playbook course with a 30-second clip from a lesson on storytelling on X. In the clip he argues that anyone building something to attract customers or attention already has the material: the daily, still-unfolding story of the build, plus skills, life events and even a nine-to-five job, which he says most people on X share. The lesson page lists four story types he apparently draws on: a post about something going wrong, a publicly stated bet, a number-based journey, and a before/after transformation; it cites his own public bet to build a SaaS to $10k/month while travelling, completed in 10 months per the page, and it frames the takeaway as sharing, since an unposted story does not work. He also says the course includes an AI version of him answering questions from the material.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.7s, 5.4s, 8.1s, 10.8s, 13.5s, 16.2s, 18.9s, 21.6s, 24.3s, 27s, 29.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript covers 30 seconds and is not diarized; the speaker is inferred from the upload/account context, though frames show Hallam on camera. Frames sampled at 12 timestamps only; not a full visual review and on-screen lesson text was read from OCR that may contain errors. The four story formats and the $10k/10-month bet outcome come from on-screen course text, not from the spoken audio, and were not independently verified. The revenue figure lacks a stated measurement month and metric definition, so it is recorded as an example rather than confirmed current revenue. Only the first portion of the post's thread and none of the linked external page content are available here.
+
+Source: https://x.com/robj3d3/status/2116668983768387758
+
+
+### Checked source follow-up (2026-11-16)
+
+In an X post dated October 31, 2026, Rob Hallam states he made $42,121.50 in October 2026 and itemizes it: SuperX $20,079.51, CanIVibecodeIt $9,600.00, TAP $9,502.23, X $2,909.34 and YouTube $30.42. He also says he quit his job two years earlier. The post gives no definition of the revenue metric, no net-versus-gross or refund treatment, and no methodology, so the breakdown should be treated as self-reported figures for a single month. The embedded text appears truncated; linked articles and media were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded X post text only; may be truncated and linked media/articles were not read. No revenue methodology, gross/net definition or refund treatment stated. No explanation of how each product's figure was earned or measured.
+
+Source: https://x.com/robj3d3/status/2116575410687476103
+
+
+### Checked source follow-up (2026-11-16)
+
+Rob Hallam posts a milestone update on day 509 of a stated journey toward $100k MRR. He reports progress of $35k MRR, shown as 35% of the goal on a ten-block progress bar with three filled. He also says he quit his job two years ago and that he made $42k last month. The post links to an external URL that was not read. The headline figure is the $35k MRR progress number; the separate $42k last-month figure is not labeled with a metric or period beyond 'last month,' so no product, scope or measurement month is identified for it. The post contains no tactics, framework, failed experiment or recommendation, so it offers no actionable growth method beyond the milestone itself.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only official X embedded post text was available; linked article, media, thread and replies were not read. The post does not identify which product or products generate the $35k MRR. The $42k 'last month' figure is not labeled as MRR or tied to an explicit measurement month, so it was not recorded as revenue. No tactics, frameworks, failed experiments or recommendations appear in the post text. Video/media content was inaccessible, so any accompanying visual detail is unavailable.
+
+Source: https://x.com/robj3d3/status/2117333735406514612

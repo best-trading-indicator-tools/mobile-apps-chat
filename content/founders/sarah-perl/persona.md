@@ -309,3 +309,11 @@ On her About page, Sarah Perl identifies herself as the person behind @hothighpr
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is shown on the page. The page does not mention Stella. The biographical claims are self-reported on Sarah Perl's own site.
 
 Source: https://hothighpriestess.com/about
+
+
+### Checked source follow-up (2026-11-16)
+
+In this Starter Story interview the host attributes the app and figures to Sarah Perl, describing Stella as a manifestation app and reporting over $300K MRR within two months of launch. Perl describes the product as taking a user's desires and generating custom visualizations plus daily custom affirmations. She credits tools such as Claude/Claude Code and Google AI Studio, says an MVP came together in about two days and the full app took two to three months, and says speed and testing are important. She shares examples from her own content: an affirmation video followed by a Stella app mention, asking viewers to repeat affirmations for a set number of days to encourage saves, and using ManyChat comment triggers to deliver custom affirmations. She says videos that mention Stella without showing the use case convert worse than demo videos, and advises building content and distribution first, then the product. Figures are self-reported and appear in a stitched automatic transcript; no video or audio was watched.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page is Starter Story's episode page with an automatic transcript; no audio or video was watched. Transcript wording is fragmented and some words (e.g., tool names, 'cost over 300,000') appear garbled by speech recognition. Revenue figures are self-reported in the interview and no measurement month or verified payment screenshots were available. Host narration and guest speech are interleaved in the transcript; quotes attributed to Perl rely on context markers. Exact build timeline, MVP duration, and tool usage rest on imperfect transcript text. No source from Sarah Perl's own site or primary writing was provided.
+
+Source: https://starterstory.com/stories/she-built-this-300k-month-app-in-60-days

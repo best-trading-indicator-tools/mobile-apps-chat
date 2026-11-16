@@ -364,3 +364,91 @@ Jake Mor says Superwall hosted its first all-day event at NY App Week and that h
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date was visible in the supplied text. The page gives company revenue generated in the last 12 months, but not an explicit measurement month, so revenue could not be encoded. The source is a first-party company blog post; no audio/video was watched.
 
 Source: https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization
+
+
+### Checked source follow-up (2026-11-16)
+
+Superwall's company account announced that Superwall is available inside ChatGPT and Codex via a plugin in the plugin directory. Installing it reportedly sets up two things at once: the Superwall MCP connected to the user's Superwall account, and Superwall's skills. The post suggests prompt examples such as asking which Superwall projects are accessible, or requesting a summary, but the embedded text is truncated at that point. No founder commentary, adoption numbers, revenue or measured outcomes appear in the captured text. The concrete action is to install the Superwall plugin and then query projects through the connected MCP; the post does not explain how skill behavior differs from the MCP or what the summaries contain.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was captured; the post is truncated at 'Summarize…' and the attached image was not read. The post is from Superwall's company account, not an attributed statement from Jake Mor. Linked articles, threads and replies were not read. No revenue, pricing or adoption figures are stated. The distinction between the MCP capabilities and the bundled skills is not explained.
+
+Source: https://x.com/Superwall/status/2120969385770951053
+
+
+### Checked source follow-up (2026-11-16)
+
+Jake Mor, posting from his own X account, says he attended BOA Berlin and needed a way to share his company's meeting link from their booth. He reports that he "vibe coded" an app that displays QR codes as live activities on the lockscreen, shared a link and photo with the post, and invited people to come say hi at the booth. The post is a short anecdote establishing a concrete tactic: instead of handing out links at an event booth, the founder built a small QR-on-lockscreen tool. No details are given about how it was built, which tools were used, whether it worked, how many people used it, or any measured outcome, so the tactic remains unverified and cannot be treated as a proven conversion or speed benefit. Nothing in the post concerns pricing, revenue, FitnessAI, Superwall's product, or a general app-building philosophy; the coverage is the public post text only, with linked media unread.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was read; linked article, media, thread and replies were not read. The attached photo and link target were not accessible, so the app and QR codes could not be verified. No build method, tooling, time spent, usage count or outcome is stated. No revenue, pricing or business metric appears in the post. A video gap was noted: original video metadata was inaccessible or unsupported, so no video content was reviewed.
+
+Source: https://x.com/jakemor/status/2120845194291499329
+
+
+### Checked source follow-up (2026-11-16)
+
+Short Superwall-posted clip from an EVO NY App Week 2026 talk titled 'How to Grow Your App with UGC and Paid Ads.' The unidentified speaker argues that when hiring influencers, the first figure pitched is usually follower count, which is a common metric but does not capture whether an audience is relevant to your product; they offer a camping-gear brand on Kylie Jenner's page as a mismatch example. A slide the founder account shared compares an app-specific UGC account (224,000 followers, 100% relevant, 12% relevant engagement, ~26,880 engaged/relevant) with a travel influencer's borrowed audience (910,000 followers, 25% relevant, 3% engagement, ~6,825). The practical takeaway: weigh follower count against relevance and engagement depth when choosing creator partners, since reach alone can miss the target buyer. Frames label presenters Dawson Gibbs and Hunter Jeffcott of EVO; the clip is a republished conference segment, not Jake Mor explaining Superwall metrics.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.8s, 5.5s, 8.3s, 11.1s, 13.8s, 16.6s, 19.4s, 22.1s, 24.9s, 27.7s, 30.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Speaker is not diarized or confirmed; on-screen labels name Dawson Gibbs and Hunter Jeffcott (EVO), and the uploader is the Superwall account, so this cannot be attributed to Jake Mor. Only a ~31-second excerpt and 12 sampled frames were available; no full talk transcript or complete visual review. Slide figures (224K/910K followers, 12%/3% engagement, 26,880/6,825) are OCR from frames and may contain recognition errors; no underlying data provided. No revenue figures given; no ARR or other metric evidence to extract. Frames are a republished conference segment with a Superwall brand overlay, not new first-party explanation.
+
+Source: https://x.com/Superwall/status/2120542338007326839
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Jake Mor says one can copy a project's name or a session ID and ask a different agent to read the session files, and that this approach works well in his experience. The post gives no procedure, file format, tooling detail, measured result, or condition under which the method fails. The takeaway he shares is a handoff tactic: reuse an existing session record by pointing another agent at its identifier rather than restarting the work, though the claim is a brief personal endorsement without supporting detail.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; any linked articles, media, threads and replies were not read. The post gives no specifics on which agent tools, file formats or session directories are involved. No measurable outcome, comparison or failure condition is reported. The claim is framed as personal experience and cannot be independently verified from this source.
+
+Source: https://x.com/jakemor/status/2122176010854539722
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short clip from Superwall's 2026 keynote (billed on-screen as the Deadly Good Growth Session, NY App Week, Oct 20 2026), Jake Mor recounts an agent-assisted analysis of his own app Magic Edit. Claude was pointed at every event for every user who cancelled a trial, with no preset hypothesis; per the post description it read the data through Superwall's SQL API. The agent found that many cancellers had encountered errors in image editing, and Mor frames this as evidence that agents with access to raw event data can surface patterns without a human directing where to look. The practical takeaway: give an analysis agent the full raw event history of a cohort (here, trial cancellers) and let it find patterns, rather than asking it to confirm a guess. Limits: the clip is 25 seconds, speakers are not diarized, the trial cohort size and any fix or conversion change after the finding are not stated, and on-screen claims are the presenter's own account, not independently verified.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.3s, 4.5s, 6.8s, 9s, 11.3s, 13.6s, 15.8s, 18.1s, 20.3s, 22.6s, 24.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Transcript is automatic, speakers are not diarized, and identity rests on the uploader (Superwall) plus on-screen 'Jake Mor' label. Clip is ~25 seconds; no details on cohort size, specific errors, or remediation. On-screen 'Deadly Good Growth Session · NY App Week · Oct 20, 2026' date differs from the post date 2026-10-29. No revenue figures appear; revenue is null. Only 12 frames sampled; not a complete visual viewing or human review. Post description is not spoken audio and is treated as context only. Whether the agent ran via Superwall's SQL API is stated in the description, not clearly in the audio. No quantified outcome (conversion or cancellation change) is given.
+
+Source: https://x.com/Superwall/status/2115827521807942083
+
+
+### Checked source follow-up (2026-11-16)
+
+Jake Mor posts about forthcoming Superwall paywall support for native components with web fallbacks, so builders' agents can compose paywalls. The post credits @chroxify for figuring out the approach. Most of the claim sits in the post text, not the audio: the automatic transcript has no intelligible speech, so nothing is attributed to Mor as spoken. Sampled frames show a demo paywall rendered as "Native islands": each control is described as a normal web component, with the iOS SDK drawing a native control in place where available (including Liquid Glass) and falling back to web when native could not follow. A `?native=simulate` browser mode is shown to mark where native views would sit with a magenta outline. Demo sections demonstrate toggles, segmented controls, and native forms whose values flow back to React state.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.1s, 10.1s, 15.2s, 20.2s, 25.3s, 30.3s, 35.4s, 40.5s, 45.5s, 50.6s, 55.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; all substance comes from post text and sampled OCR frames, not verified spoken content. Only 12 frames were sampled (~5s apart); the full video was not watched and no human review of OCR was performed. Demo screen labels may be illustrative examples rather than shipped behavior; no rollout date beyond "soon" and no performance data are given. No revenue figures appear in the page; the app note's $9M ARR is not stated here and was not used. Speaker attribution to Mor rests on uploader identity and post authorship, not diarization.
+
+Source: https://x.com/jakemor/status/2116514633817436212
+
+
+### Checked source follow-up (2026-11-16)
+
+In a Superwall-hosted keynote clip, Jake Mor presents Superwall's pricing and a new import tool. He says tracking features are free regardless of revenue: unlimited manual paywall overrides (MTR), integrations, charts, webhooks, cross-platform subscription status, revenue tracking and an in-app purchase SDK. Customers pay only on revenue generated through Superwall paywalls; he illustrates with a hypothetical app at $50k monthly subscription revenue, half through Superwall paywalls, yielding a $250 monthly bill. He also announces a one-click import tool to bring products, entitlements and purchase history from major competitors, with a RevenueCat import screen shown. The clip is a launch announcement, not a report of measured switching outcomes or competitive benchmarks; the $50k example is illustrative and unrelated to Superwall's own revenue.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.4s, 6.8s, 10.2s, 13.6s, 17s, 20.4s, 23.8s, 27.2s, 30.6s, 34s, 37.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Uploader is Superwall's account; speaker identity (Jake Mor) rests on the on-screen name label, not diarized audio. Automatic transcript and sampled OCR may contain errors; 12 frames were sampled, not a full video review. The $50k/$25k/$250 figures are an illustrative billing example, not Superwall revenue or a customer case. No independent verification of import-tool coverage, reliability or 'one-click' performance. Published date is the post date; the keynote's actual recording date is not established (slides reference Oct 20, 2026). No evidence on churn, failed migrations or limitations of the import tool is given.
+
+Source: https://x.com/Superwall/status/2117391827804491959
+
+
+### Checked source follow-up (2026-11-16)
+
+On his own X account, Superwall CEO Jake Mor announced that organization overviews are being added to Superwall, crediting @dcrawbuck for the work. The post is a brief product announcement and gives no release date, no description of how the feature works, and no metrics or revenue figures. It supports only that this feature was in development as of the post date; the source coverage is the embedded post text alone, so linked media and any thread replies were not reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is limited to the public embedded post text; linked media, articles, threads and replies were not read. No release date, pricing or feature mechanics are stated. No revenue or ARR figures appear in this post; the $9M ARR note comes from outside this source. The @dcrawbuck credit does not establish who built or designed the feature beyond Mor's thank-you.
+
+Source: https://x.com/jakemor/status/2118420849250447460
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post on his own X account, Superwall CEO Jake Mor states that shipping velocity at Superwall, measured in pull requests, is up fivefold compared with a year earlier. He adds that by early November the company had already shipped more that month than in all of November of the prior year, and says the pace is still accelerating. The post gives no absolute PR counts, no baseline numbers behind the 5x figure, and no revenue or pricing details. It describes a measurement choice—counting PRs as the proxy for shipping velocity—and a month-over-month comparison, without explaining what drove the increase or what tooling or process changes were involved. Only the public post text was available; replies, threads and any linked material were not read, so the underlying data and methodology cannot be verified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; replies, threads, linked articles and media were not read. No absolute PR counts, baseline numbers or measurement window beyond the stated comparisons are given. The 5x figure and month-to-date comparison cannot be independently verified from the post. The post gives no explanation of what caused the velocity increase. The post contains no revenue or pricing information, so no revenue figure can be extracted. Date is taken from the post's visible timestamp (November 6, 2026).
+
+Source: https://x.com/jakemor/status/2118853329124291023
+
+
+### Checked source follow-up (2026-11-16)
+
+Jake Mor announces that he and another account are adding an SOS button to any Superwall dashboard whose customer pays more than $1k per month. Pressing it opens an iMessage to the two of them; users can also press it just to say hi. The post is a brief product announcement with an embedded image that was not read, and it does not describe success, adoption, or results. The only concrete revenue-adjacent detail is the $1k/month customer threshold for feature access, which is a gating criterion rather than Superwall revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was read; the linked image, thread and replies were not. The $1k/month figure is a customer eligibility threshold, not Superwall's revenue. No results, adoption data or outcomes are reported. The second collaborator's handle is stated but identity and role beyond the post are unverified.
+
+Source: https://x.com/jakemor/status/2118873231482601801
+
+
+### Checked source follow-up (2026-11-16)
+
+Official Superwall account post announcing MCP v2 and CLI 2.0. The company says an agent can now operate much of a Superwall account: the MCP exposes more than 200 tools spanning apps, products, campaigns, paywalls, analytics, App Store Connect and Apple Search Ads, and its actions are limited by the user's dashboard role. The visible embed truncates after a partial line about preferring something (likely the CLI), so the rest of the announcement is unread. Practical takeaway for a company using Superwall: a role-scoped agent interface exists for automating paywall and analytics account operations, but the post gives no setup steps, results, costs or limitations beyond permission scoping. No decision, tactic, failed experiment or revenue figure is stated here, and nothing is attributed to CEO Jake Mor.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is from the Superwall company account, not identified as written by Jake Mor; relevant only to his company. Coverage is the public embedded post text only; the text is truncated mid-sentence about the CLI. Linked articles, media, threads and replies were not read. No revenue, pricing, adoption, outcome or performance claims are present. No setup instructions, limits or caveats beyond dashboard-role scoping are given.
+
+Source: https://x.com/Superwall/status/2119927262799958065

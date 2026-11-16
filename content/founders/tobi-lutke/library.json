@@ -81,6 +81,110 @@
         "AI",
         "founder interview"
       ]
+    },
+    {
+      "id": "ce4b6f11f6a65e4d",
+      "url": "https://x.com/tobi/status/2115476232750145697",
+      "title": "tobi lutke - A lot happening with Shop Pay. It works in personal agents and you ca...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tobi Lütke's post is a short product announcement, not a lesson in product judgment. He says Shop Pay now works inside personal agents and can be used to check out at stores that aren't on Shopify, and he writes that 400 million people use Shop Pay and that it is now available to developers. The 16-second clip has no intelligible transcribed speech, so nothing can be attributed to Lütke as spoken commentary. Sampled frames show a Shop Pay x Muse pairing and a phone chat in which a user asks Muse for a green espresso machine using Shop Pay; a connect screen lists permissions such as viewing contact information, preparing checkouts, using the wallet for payment, approving payment requests and getting order information; an order summary shows Total $523.95 with Deny/Allow buttons; a final screen says the order is complete with a Cocotte confirmation email. These images illustrate the flow he shared, not verified product performance. No revenue, pricing or business figure is stated beyond the $523.95 example order total.\nCoverage: Full audio automatically transcribed; 9 frames sampled at 0s, 1.9s, 3.9s, 5.8s, 7.8s, 9.7s, 11.7s, 13.6s, 15.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed; the post description is not spoken audio. The 400 million user figure is a speaker count, not revenue, MRR or ARR. The $523.95 total is a demo order amount, not company revenue. Only 9 frames were sampled; not every frame was watched. The demo flow's commercial results are unverified. The post date is taken from the supplied page metadata.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "Shop Pay",
+        "agentic commerce",
+        "Shopify",
+        "agent checkout",
+        "developer access",
+        "product announcement"
+      ]
+    },
+    {
+      "id": "536f790ac2b4c34a",
+      "url": "https://x.com/tobi/status/2115476308998459656",
+      "title": "tobi lutke - We keep giving Sidekick more to do. It can stage multistep changes an...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tobi Lütke's post (published Oct 28, 2026) shares a ~21-second demonstration of Shopify Sidekick handling a multi-step store task. The prompt asks Sidekick to research holiday gift trends, build a collection, feature it on the homepage, and add a 20% off code GIFT20. Sampled frames show the assistant working through a staged checklist: research trends, match products across the catalog, stage a trending \"Holiday Gifts\" collection, build a 20% off collection discount, and stage a homepage feature section. An \"Approve all\" panel shows collections and discounts as \"Ready\" with one change each, and the demo ends on a Draft storefront showing the staged gifting section with the GIFT20 code. Lütke says Sidekick \"can stage multistep changes\" and \"got better at coding.\" Limits: no audio was transcribed, so no spoken explanation was captured; only 11 sampled frames were reviewed, not a full viewing.\nCoverage: No audio track available; 11 frames sampled at 0s, 2s, 4s, 6.1s, 8.1s, 10.1s, 12.1s, 14.1s, 16.1s, 18.2s, 20.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic 20.7-second transcript, so the post description is the only explicit founder text. Only 11 frames sampled; not a complete visual review of the video. OCR of on-screen text is imperfect and was only partially confirmable against frames. No revenue, growth, or performance metrics stated. Demo outcome reflects a sample store scenario, not verified results.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "Shopify Sidekick",
+        "multi-step AI agents",
+        "staged changes and approval",
+        "commerce automation",
+        "holiday merchandising"
+      ]
+    },
+    {
+      "id": "dd8b5ffdd6d39e74",
+      "url": "https://x.com/tobi/status/2115476340921311279",
+      "title": "tobi lutke - Canvas is one of the best things we've built this year. People are la...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tobi Lütke's 15.8-second post from the @tobi account announces Shopify's Canvas editor and claims users launch stores 20% faster with more customized designs, inviting people to try it. The visible frames show a demo store, \"Cocotte Kitchen,\" being edited: a homepage prompt asks for full-bleed campaign imagery with people, a hero for a small-appliance collection, collection feature sections and prominent branding. Progress labels such as pulling in context, making an edit and making progress appear as the page renders, ending on a finished storefront with a product page beside it. There is no speech, so no spoken explanation of the workflow or its limits is available. The 20% claim is the author's assertion, not independently verified here, and the demo should be read as an example he shared, not proof of a user's results.\nCoverage: No audio track available; 8 frames sampled at 0s, 2.2s, 4.4s, 6.6s, 8.8s, 11s, 13.1s, 15.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No audio track was available; the automatic transcript contained no intelligible speech, so nothing can be attributed as spoken by Lütke. Only 8 frames were sampled, so the full video was not visually reviewed and mid-edit states may be missing. The 20% faster launch figure is a claim in the post text, not a verified measurement; no baseline or methodology is given. The demo store \"Cocotte Kitchen\" is an illustrative example, not a reported user result. OCR of on-screen UI labels may contain errors and was not fully confirmed against every frame.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "Shopify Canvas",
+        "store building",
+        "AI website editing",
+        "product demos",
+        "Shopify"
+      ]
+    },
+    {
+      "id": "781b2d6fb824f00e",
+      "url": "https://x.com/tobi/status/2115476454180003961",
+      "title": "Fun update in the Shop app: check out from multiple brands at once",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tobi Lütke announced an update to the Shop app letting shoppers check out from multiple brands in a single order, and said the Shop web experience had been redesigned to be more personalized. The sampled frames show the proposed flow: items grouped by store (Pitch, Cocotte, Vesna, Fifi) with per-store subtotals and a \"Checkout all\" button, a Review & Pay screen totaling $360.20 for 6 items across 4 stores with a Shop cash balance, then a confirmation screen listing one order number and amount for each store. No speech was transcribed, so the walkthrough is conveyed by on-screen UI only.\nCoverage: No audio track available; 7 frames sampled at 0s, 2s, 4s, 6.1s, 8.1s, 10.1s, 12.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed; the post description is text, not audio. Only 7 frames were sampled from a 12.6-second video; this is not a complete visual review. OCR text may contain errors; brand names, order numbers and amounts should be confirmed against frames. Cart totals ($360.20, $63.00, $123.00) are in-app demo values, not company revenue. No date other than the stated publish date is present in the provided content.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "Shop app",
+        "multi-store checkout",
+        "Shop Pay",
+        "personalization",
+        "product launch"
+      ]
+    },
+    {
+      "id": "e62cb4b49b9ed9ec",
+      "url": "https://x.com/tobi/status/2115476533007802567",
+      "title": "Look for Expo Mode — built with Google's HTML-in-Canvas API",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tobi Lütke's own post shares a 27-second video tour of a Shopify feature presentation and points viewers to look for an \"Expo Mode\" interface built with Google's new HTML-in-Canvas API; he says he believes Shopify is among the first to use it. No audio was transcribed, so the video carries no attributed spoken argument. Sampled frames show product-area screens (Agentic, Merchandising, Payments, Shop, Fulfillment, Developer, Storefronts) with cards such as one MCP adding shopping to agents or apps, Headless commerce primitives ready for agents, and a New theme architecture, plus a cursor-control bar showing scroll speed. These are on-screen product-marketing labels in the founder's shared demo, not proof of measured results or customer outcomes, and only 12 frames were sampled.\nCoverage: No audio track available; 12 frames sampled at 0s, 2.4s, 4.8s, 7.2s, 9.7s, 12.1s, 14.5s, 16.9s, 19.3s, 21.7s, 24.2s, 26.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; all content is post text or sampled OCR. Only 12 frames sampled from a 27-second video; not a complete viewing. OCR labels are noisy; product-area names and feature card titles are partial or garbled. On-screen labels are presentation copy, not verified product behavior or customer outcomes. No revenue or usage figures are attributed to Lütke in the supplied text; dashboard dollar amounts in frames are unnamed UI screenshots.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "Shopify",
+        "HTML-in-Canvas",
+        "Expo Mode",
+        "agentic commerce",
+        "MCP",
+        "developer platform"
+      ]
+    },
+    {
+      "id": "ac1b5b6cdcc9dd44",
+      "url": "https://github.com/tobi/wrapvm",
+      "title": "wrapvm: a desktop VM for agents (README on tobi/wrapvm)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In the README of his own repository tobi/wrapvm, Tobi Lütke describes a desktop container for agents built on wrap's desktop image. It combines Xvfb with XFCE, a browser viewer on port 6080, one persistent Chrome instance exposed via CDP on 9222, and two CLIs: agent-browser for browser use and agent-desktop for computer use over AT-SPI, with skills installed under ~/.agents/skills. A Smolfile boots the image as a smolvm machine with a per-directory wrapper command, workspace mount and network policy. Audio uses PulseAudio with a null sink. Actionable specifics: when agent-browser.json is absent, startup and login shells write headed/autoConnect defaults but never overwrite an existing file; AGENT_BROWSER_CONFIG is set globally. Limits: a technical README, not a metrics or strategy discussion; no publish date appears and no performance claims are made.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Public GitHub README only; no audio, video or CI run was observed. No explicit publish date is shown on the page. The page is technical docs; it states no outcomes, revenue or measured results for the workflow. Claims about defaults and behavior are the author's documented description, not independently verified.",
+      "checkedAt": "2026-11-16",
+      "topics": [
+        "AI agents",
+        "browser automation",
+        "computer use",
+        "container images",
+        "developer tooling",
+        "Shopify founder projects"
+      ]
     }
   ]
 }

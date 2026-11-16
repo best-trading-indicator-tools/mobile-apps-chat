@@ -368,3 +368,19 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Current retention, incremental conversion by channel and delivered integrations are not established by the historical interview.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+In a first-party X post, Roy Lee states that Cluely is not an app studio. He says the company recently built several apps in order to validate a particular thesis, and that as of roughly four months before the post the thesis had been validated. He declines to say more, calling the finding zero-sum, and expresses strong optimism about what follows, though the embedded text is truncated. The post gives no app names, no revenue figures, and no description of the thesis, so the specific tactics, products and evidence behind the validation are not available here. The only actionable content is a stated sequencing practice: treat app launches as tests of a hypothesis rather than as an app-studio business, and judge them by whether the hypothesis held; the boundary is that Lee does not disclose the hypothesis, the test design or results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post appears truncated and threads, replies, media and linked material were not read. No app names, thesis details, test methodology or results are disclosed. No revenue, user or financial figures are stated; the post itself calls the finding zero-sum and declines to elaborate. The four-month validation timing is stated only relative to the post, with no exact validation date.
+
+Source: https://x.com/im_roy_lee/status/2118132045583114643
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Roy Lee contrasts mass-producing and spamming what he calls low-quality apps with an alternative he does not spell out: being able to do what he can do, which he says offers ways to make substantially more money. The post contains no product detail, no tactic, no numbers and no explanation of the capability he refers to. It is best treated as an opinion about app-spam business models rather than a how-to; the practical takeaway, if any, is his skepticism that flooding app stores with quick apps is the higher-earning path, but the source gives no method for what to do instead and no evidence of results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Single short X post; only the public embedded text was available, not replies, threads or linked material. No concrete tactic, product, number, timeframe or result is stated. The capability behind 'what i can do' is undefined, so no method can be extracted. Opinion about spamming low-quality apps; not evidence that any alternative earned more.
+
+Source: https://x.com/im_roy_lee/status/2118190878133231704

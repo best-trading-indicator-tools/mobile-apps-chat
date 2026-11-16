@@ -55,3 +55,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Some case-study product decisions belong to a product lead or reporter; portfolio results do not isolate AI effects.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Superwall Podcast episode page (show notes only, no audio watched) featuring Patrick Stuart-Constant and Pablo Sánchez, described as running Sociaaal. The notes state a portfolio of 22 apps, 40M+ downloads, $16M annualized revenue and a $1M raise, with a claimed $1M revenue per employee at some point. Listed discussion topics, attributed to the guests collectively rather than clearly to Patrick, include acquiring post-viral apps cheaply and scaling them, removing the onboarding paywall on Celebs reportedly increasing revenue, running ~4,000 AI-generated video ads monthly for over two years, AI ads coinciding with team growth, testing creative through an 'infinite search space', tagging A/B test reasoning for AI agents, and doubling portfolio ARPU over 12 months. These are promotional summaries without detail, speaker-level split or methodology; no tactics, steps, numbers or limitations are substantiated in the page text.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only public show-note text was supplied; no audio, video or full transcript was watched or read. Published date in the future (2026-07-30); schedule or crawl inconsistency cannot be verified. Revenue is promotional and lacks a measurement month and methodology. Show notes attribute topics to both guests jointly; individual contributions by Patrick are not established. Claims like removing the Celebs paywall increasing revenue and doubling ARPU are unelaborated assertions. No actionable tactics, steps, numbers or failed experiments are detailed in the page text. Headline '$1.3M/Month' and '$1M revenue per employee' are promotional and not verifiable as metrics.
+
+Source: https://buzzsprout.com/2522779/episodes/19576707-patrick-stuart-constant-pablo-sanchez-16m-ai-ceos-how-to-make-1-3m-month-with-ai-apps

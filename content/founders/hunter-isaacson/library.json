@@ -121,6 +121,42 @@
         "exit"
       ],
       "publishedAt": "2025-12-19"
+    },
+    {
+      "id": "8c1f6a16deb93ff8",
+      "url": "https://x.com/hunterjisaacson/status/2118876080572608612",
+      "title": "Hunter Isaacson on why NGL's socially-safe framing drove downloads",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Hunter Isaacson argues that consumer products win when they let users appear socially accepted rather than odd. He states that people avoid sharing apps that make them look weird, and treats this as the explanation for NGL's download count, which he puts at over 300 million. The post offers a positioning heuristic rather than a tested framework: frame a shareable product around how it makes the sharer look to peers. It supplies no funnel data, retention figures, campaign examples or failure cases, so the causal link between that framing and NGL's downloads is his assertion, not something the post demonstrates. The download figure is a cumulative adoption number, not revenue, and no monthly revenue, MRR or ARR is stated.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media and replies were not read. The 300,000,000+ downloads figure is cumulative downloads, not revenue, and cannot support a revenue estimate. No timeframe, source or methodology is given for the download count. The claim that social-safety framing caused NGL's downloads is the author's assertion, unsupported within the post.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-07",
+      "topics": [
+        "consumer apps",
+        "positioning",
+        "shareability",
+        "social perception",
+        "user acquisition",
+        "NGL"
+      ]
+    },
+    {
+      "id": "c4f3b21a6d577547",
+      "url": "https://x.com/hunterjisaacson/status/2115806565093757360",
+      "title": "X post: eight months into building NGL, $200k earned in a day while still at a design job",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this first-party X post, Hunter Isaacson says that four years earlier he was earning $100k a year designing apps at a desk job. He says that eight months into building NGL, the product made $200k in a single day while he was still at that job. He adds that his boss was the first to congratulate him and calls it a good way to quit. The post is a personal recollection, not a breakdown of the product, its pricing, or the mechanics behind the single-day figure; no build tactic or framework is given. The post is truncated embedded text, so surrounding context and any thread were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only embedded public post text was available; it appears truncated and any thread, replies or linked material were not read. No month is specified for the $200k day, so it cannot be recorded as a monthly revenue metric. No explanation of NGL's mechanics, pricing or the cause of the single-day figure is provided. The $100k figure is described as a prior annual salary for design work, not product revenue. The post is a retrospective recollection with no supporting documentation.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-29",
+      "topics": [
+        "NGL",
+        "consumer apps",
+        "founder earnings",
+        "side project to full-time",
+        "quitting a job",
+        "single-day revenue"
+      ]
     }
   ]
 }

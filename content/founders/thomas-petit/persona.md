@@ -41,3 +41,35 @@ Do not invent account data, search volumes, CPTs or client results. Thomas's cli
 - Return window: Josh Mohrer (bootstrapped, cash-constrained) required positive daily return on ad spend; the playbook sets breakeven from matured cohorts that have renewed at least once. Use daily return when cash cannot float a payback period; use matured cohorts when it can. Propose a test only when the user's cash position allows it.
 - Custom product pages: Vahe writes that keyword-themed CPPs "all but guarantee" higher conversion and lower CPI; the playbook warns that a CPP compared with the default page serves a different audience, so compare CPPs with each other or before/after on tap-through only. Treat the CPP lift as a hypothesis to test.
 - Competitor keywords: Vahe (citing Zach Yadegari) reads poor competitor-keyword performance as a sign the rival product is better. The playbook treats competitor terms as the highest-priced inventory and judges each by breakeven; weak results can also reflect price, intent or store-page fit. Check those before concluding the product is worse.
+
+
+### Checked source follow-up (2026-11-16)
+
+In a first-party X post attributed to Thomas Petit, he outlines a keyword-testing approach for paid search: narrow to a very small set (roughly 3–10) of exact keywords that are highly relevant and likely low-to-medium volume. Isolate those keywords, test bid levels, and collect enough data to estimate revenue per click; then bid slightly above that level. The post is the opening step only, and its word count limits detail on how much data is 'enough', how revenue per click is measured, or whether the tactic was tested.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; linked articles, media, threads and replies were not read. The post may be truncated and appears to be only a first step. No data threshold, CPA/revenue measurement method or results are given. No revenue figures are provided; quote is limited to a short keyword excerpt, not the bid guidance.
+
+Source: https://x.com/Thomasbcn/status/2120625086034255927
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short X post, Thomas Petit answers a budget question by saying the amount depends on what you can afford. At very low scale he recommends prioritising two things, the first of which is cut off in the available text. The second is broad, low-intent 'discovery' campaigns (with or without Max Conversions) kept at a very low bid, with all brand variants excluded; he says the brand exclusion step is critical and feasible at any budget. The post is an embedded excerpt; the full thread context and the first recommended item were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the thread, replies and linked media were not read. The post appears truncated, cutting off the first recommendation and the exact context of the question. No performance data, spend figures or outcomes are given, so the tactic is untested here. Date is taken from the post's displayed timestamp (November 11, 2026).
+
+Source: https://x.com/Thomasbcn/status/2120624608214995082
+
+
+### Checked source follow-up (2026-11-16)
+
+In this post on X, Thomas Petit argues that using Apple Ads with a CPP (custom product page) may actually save money, because the fourth screenshot shown to users becomes the first organic screenshot after the ad creative. He supports the point with an extreme visual example in the attached images, which were not available for review. The post offers a specific creative-placement tactic rather than a general cost framework and gives no performance data, spend figures, or test results that would validate the savings claim. The text is short; the operational guidance is limited to mapping CPP screenshot order so the intended creative lands in the first organic slot behind the ad.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; the attached screenshot images were not read. No spend, savings, conversion, or test data were provided to support the money-saving claim. No linked thread, replies, or articles were reviewed. The post is truncated/short, so context for the 'Extreme example' is missing. No product philosophy or framework beyond the screenshot-order tip is stated.
+
+Source: https://x.com/Thomasbcn/status/2120648965414638074
+
+
+### Checked source follow-up (2026-11-16)
+
+Thomas Petit argues that attribution for Apple Ads (ASA) should credit only users who actually tap the ad, rather than everyone who saw it, did not interact, and installed later organically or via another source. He adds that view-through attribution is legitimate on social and feed placements but, in his view, unreasonable on search. The post gives a position on attribution scope rather than a step-by-step measurement procedure, so any practical action—restricting credit to tappers and being skeptical of search view-through—rests on this argument alone. The embedded text is short and may be truncated, and linked articles, media, threads and replies were not read, so no fuller framework or supporting data is established.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; it may be truncated. Linked articles, media, threads and replies were not read. The post states a position but no data, test results or measurement procedure. View-through reasoning is asserted, not demonstrated with figures.
+
+Source: https://x.com/Thomasbcn/status/2120877096256065688

@@ -283,3 +283,19 @@ Evidence limits: The original written interview has no visible publication date;
 
 Evidence limits: The 14 November 2026 blueprint is a self-promotional solo video read from automatic captions; its revenue, conversion and view figures are unaudited, and its Rift revenue statements conflict with each other.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+An official X post by Alex Slater, co-founder of Quittr and Rift, consisting only of the words “Yes coming soon.” The post is clearly attributed to Slater's account, but the embedded text gives no indication of what is coming soon, which product or feature it refers to, or what prompted the reply. There are no stated tactics, decisions, frameworks, experiments, metrics or revenue details to extract, and no usable practical takeaway can be supported from this text alone. The conversation context, any linked articles, media, threads and replies were not read because only the public embedded post text was available, so the remark cannot be tied to Quittr, Rift or any launch commitment.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked content, media, threads and replies were not read. The post does not identify which product or feature is “coming soon.” No dates beyond the post date, metrics, tactics or revenue figures are present. The reply's context is unknown, so the promise cannot be attributed to a specific product plan.
+
+Source: https://x.com/aslater/status/2122046790589366783
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post on his own X account, Alex Slater says his new project Rift reached 100,000 users and that the team raised $1M a few months earlier. He describes the funding as initially positive because the money bought speed and allowed the team to pay for strong talent, then signals a turn with 'But…' before the text is truncated. No product decisions, tactics, failed experiments or revenue figures are stated in the visible text; the post promotes a fuller story about lessons rather than delivering it here. The visible excerpt is an announcement plus a hiring/capital-speed observation, so any practical takeaway about spending the raise remains unsupported until the full thread or attached media is read. Treat the 100k users as a user count, not revenue or traction quality, and the $1M as a raise, not revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; the post is truncated at 'But…'. Attached image/media, replies, thread and linked articles were not read. The $1M figure is a fundraising amount, not revenue, and is excluded from the revenue field. No MRR/ARR or other revenue metric with a measurement month is stated. 100k refers to users, not paying customers or revenue. No specific tactics, failed experiments or frameworks are described in the visible text.
+
+Source: https://x.com/aslater/status/2119289069087973508

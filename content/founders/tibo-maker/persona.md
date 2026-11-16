@@ -97,3 +97,83 @@ Tibo Maker’s page summarizes 129 Starter Story founder interviews into 19 verd
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date on the page text. This is an aggregation of third-party founder interview advice, not a single firsthand founder case study. No audio/video or transcript beyond the page text was reviewed. The page does not provide a direct, attributed statement from Tibo Maker about his own business results.
 
 Source: https://tmaker.io/advisor
+
+
+### Checked source follow-up (2026-11-16)
+
+Tibo Maker says paid ads are working less for him and he is doubling down on organic growth, starting with Reddit. He argues Reddit works twice because threads rank on Google and are read by AI, compounds over time, and costs time rather than ad budget. His stated method: search phrases like 'best [tool] for X' and target fresh, already-ranking threads; give a specific answer and mention the product once where it fits; reply early; post daily; turn recurring questions into content; and monthly ask ChatGPT, Claude, Gemini and Perplexity buyer questions to see which threads get cited. He notes this demands expertise and substantial time. He also says he closed Bazzly signups after six weeks with 800+ waitlisted, and describes Bazzly as monitoring Reddit threads, drafting replies and posting via its own accounts or a Chrome extension. Suggested action: find five relevant threads, answer each substantively, mention the product once. No dates are given.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is visible on the page, so publishedAt is null. No revenue figures are stated; the 800+ waitlist and closed-signups claim is demand information, not revenue. The page states Bazzly grew from AI mentions but gives no traffic, conversion or revenue metrics. Results of the Reddit method are asserted rather than measured in the text. No audio or video was watched; only the extracted page text was reviewed. The post mentions an 11-point version shared on X, which was not reviewed here.
+
+Source: https://tmaker.io/blog/this-can-2x-your-business
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post on his own X account, Tibo Maker says he is for the first time sharing his full set of SEO and AEO practices for ranking on Google and getting mentioned by AI. The only tactic visible in the supplied excerpt is that his SaaS Bazzly identifies Reddit threads where the products can appear, because he argues AI draws many answers from Reddit. The post is truncated mid-sentence, so the remaining lessons are unknown. No metrics, timelines, outcomes or failures are stated. Actionable, conditional takeaway: find relevant Reddit discussions and participate there, framed by the author as an AI-visibility channel; the excerpt provides no evidence that this produced ranking or mentions.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Excerpt is truncated mid-sentence; most of the numbered lessons are not visible. No metrics, timeframes or measured outcomes for the Reddit tactic. Linked article, media, thread and replies were not read. Claim that AI draws answers from Reddit is the author's assertion, not verified data. The date shown is published on the post but appears to be in the future relative to typical crawl dates; treated as stated. No revenue, pricing or scale figures are present.
+
+Source: https://x.com/tibo_maker/status/2119780865131548954
+
+
+### Checked source follow-up (2026-11-16)
+
+Tibo Maker, writing on his own X account, describes Bazzly's growth as unlike anything he has seen before, saying it is fully organic and driven by AI mentions, in a way his team does not truly control. He argues the growth is attributable more to product quality than to deliberate distribution effort, and adds a parenthetical—cut off in the embedded text—that this is only partially true because they also use Bazzly for some purpose. The post contains no revenue figures, metrics, tactics, timeframes or steps. His stated takeaway is that discoverability through AI mentions can arrive without being directly managed, though he notes the team cannot fully control that channel. No practical distribution method is described, and the truncated parenthetical may qualify the product-quality explanation further; the post is clearly labeled as partially speculative with 'imo'.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official embedded X text only; it is truncated mid-parenthetical and the linked article, image and replies were not read. No revenue, user or growth figures are stated anywhere in the post. The product-quality explanation is explicitly hedged as opinion and 'partially true'. Bazzly's use of other Tibo products is mentioned but cut off, so the full context is unknown. No concrete distribution tactic or measurement method is described.
+
+Source: https://x.com/tibo_maker/status/2119731493513658768
+
+
+### Checked source follow-up (2026-11-16)
+
+Original Revid promo video uploaded by Tibo. He narrates a three-step UGC workflow: choose a reaction hook from Revid's library (labeled groups visible include side-eye, disbelief and trying not to laugh), paste the product website so Revid drafts on-screen lines (or write your own), then append a phone or laptop screen recording of the app immediately after the hook. The claimed reuse lever is swapping hooks while keeping the same demo, producing many videos from one recording; he also describes creating a reusable custom AI character or cloning your own face to appear in the reactions. On-screen examples Tibo shared include a hook/demo editor and a calendar mockup labeled with many videos in November. No pricing, revenue, results or failure data is given; claims of virality and 'minutes' speed are promotional and untested here.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 6s, 11.9s, 17.9s, 23.9s, 29.9s, 35.8s, 41.8s, 47.8s, 53.8s, 59.7s, 65.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Promotional product video with no independent performance data. Automatic transcript may contain wording errors; speakers are not diarized. On-screen editor screens and calendar are illustrative examples, not documented customer results. Only 12 sampled frames were reviewed; not a full visual viewing. No pricing, revenue or conversion metrics stated. Virality and speed claims are unverified marketing assertions. No failed experiments or limitations of the method are discussed.
+
+Source: https://x.com/tibo_maker/status/2120519530489282683
+
+
+### Checked source follow-up (2026-11-16)
+
+Revid's official account posted a 27-second product clip for a feature called Point at the video in Revid. The pitch: describing edits in words is clumsy (the example is telling an AI which logo, where, and at what second). The shown workflow is to pause on a frame, drag a box over the region you mean, type the change, stack several such notes, and send them as a batch; the clip says the AI editor receives the frame plus the bounding box and then applies the changes. On-screen examples include a box around a logo with a note '0:12 · Make this bigger'. Limit: this is promotional product marketing; no measured quality results, failure modes or pricing are given, and speaker identity is the brand account rather than a confirmed individual.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.4s, 4.8s, 7.3s, 9.7s, 12.1s, 14.5s, 16.9s, 19.4s, 21.8s, 24.2s, 26.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Speaker is the Revid brand account; not confirmed to be Tibo Maker's own voice. Only a 27-second promotional clip; no real editing session or outcome shown. Automatic transcript and sampled OCR may contain errors; not every frame was human-reviewed. No quantitative results, failure cases, pricing or revenue disclosed. On-screen examples are marketing illustrations, not proven product output.
+
+Source: https://x.com/revid_ai/status/2120068759519973684
+
+
+### Checked source follow-up (2026-11-16)
+
+In this first-party X post, Tibo describes himself as the demanding customer for his own products: he says he complains daily about issues in his apps, either to Claude (an AI assistant) or to his cofounders, and that this feedback cycle leads to the apps improving constantly. He then lists examples of how his tools support his other SaaS: Bazzly and Outrank promote his SaaS products, PostSyncer lets him post across channels, and the post trails off naming Revid before truncation. The practical takeaway is using oneself as a high-frequency feedback source, routed through AI or cofounders, as a lightweight iteration loop. The post makes no specific claims about tactics, measured results, revenue, or which fixes were implemented, and the Revid point is cut off, so the claimed daily improvements are self-reported and unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only and may be truncated. The post ends mid-list at 'Revid…', so that example is incomplete. No specific fixes, metrics, revenue or timelines are provided. Claim of daily improvements is self-reported and unverified. Threads, replies and linked media were not read.
+
+Source: https://x.com/tibo_maker/status/2121173741681987868
+
+
+### Checked source follow-up (2026-11-16)
+
+Tibo presents a short Reddit-to-growth workflow in a video he uploaded to his own account. His premise: buyers pose real questions on Reddit, those threads surface in Google and get read by AI assistants, so a good reply can attract visitors for months at a cost of time rather than ad spend. The steps he lays out: search for phrases like best tool for, alternative to, and how do I, favoring fresh threads that already rank; answer concretely, mentioning your product only once where it fits; reply early because late replies get buried; participate daily rather than weekly; convert recurring Reddit questions into your next content topics; and monthly query ChatGPT, Claude, Gemini and Perplexity with buyer questions to see which threads are cited, then reply there. He frames a concrete assignment: find five threads asking for a tool like yours, write a real answer to each, mention the product once, and repeat tomorrow. These are his stated recommendations, not documented results.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8s, 16s, 24s, 32s, 39.9s, 47.9s, 55.9s, 63.9s, 71.9s, 79.9s, 87.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Transcript is automatic and undiarized; only the uploader's account context supports Tibo as speaker. Only 12 frames were sampled at listed timestamps; not a full visual review. No revenue, conversion or traffic numbers are stated, so no revenue figure can be extracted. On-screen example replies and cited-thread cards are illustrative, not verified results. Claims about AI assistants reading Reddit and threads' longevity are assertions without cited data.
+
+Source: https://x.com/tibo_maker/status/2121188913255415933
+
+
+### Checked source follow-up (2026-11-16)
+
+In this own-account X post, Tibo says people are earning money through the Outrank marketplace. He gives a concrete entry action: link your blog to the marketplace, or create one on Outrank's new free blog platform. He claims participants can earn in under 30 days. The post supplies no revenue figures, payout amounts, pricing, eligibility rules or payout mechanics, so the earning claim is presented only as the author's assertion.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked content, media, threads and replies were not read. The post contains no specific revenue, payout or earnings amounts. The under-30-day earning claim is the author's assertion without supporting data. The post does not explain eligibility, pricing, commission structure or how marketplace earnings are calculated.
+
+Source: https://x.com/tibo_maker/status/2117961017481195686
+
+
+### Checked source follow-up (2026-11-16)
+
+In a first-party X post dated November 4, 2026, Tibo states that he sent $10,030 to Outrank blog owners and that this figure was up 220% versus the previous month. The post does not name the prior month's dollar figure, the measurement period start or end, whether the $10,030 is a total payout, what the 220% comparison is based on, or any methodology for calculating blog-owner earnings. Only the embedded public post text is available; the linked article, image, replies and surrounding thread were not read, so the cited comparison and payout figure cannot be independently verified from this page. The post does not describe a decision, framework, failed experiment or tradeoff, and no product advice should be inferred from it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The $10,030 is a payout to blog owners, not Outrank company revenue or MRR, so it is excluded from the revenue field. Only the public embedded post text was supplied; the linked article, image, replies and thread were not read. The prior month's dollar amount is not stated, so the 220% comparison cannot be checked numerically. The measurement month for the payout is not explicit; 'last month' is only relative to the November 4, 2026 post date. No methodology is given for how blog-owner payouts are calculated or verified. The post is brief and promotional; it offers no decision, framework, failed experiment or tradeoff.
+
+Source: https://x.com/tibo_maker/status/2117988400708137370
+
+
+### Checked source follow-up (2026-11-16)
+
+In a self-introduction post on his own X account, Tibo recaps his founder history. In 2015 he and co-founder Tom built a kids app that reached 500,000 downloads but earned no revenue; they sold it and moved on. In 2017 he raised €500K for a coding platform, but a Ubisoft deal fell through and the company went bankrupt. The supplied text is truncated at "€250K…", so the remaining timeline and any later figures are unknown. The only concrete metrics given are download count and zero revenue for the first startup, plus a €500K raise for the second; no current product revenue is stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the post is truncated mid-sentence at "€250K…", so later timeline entries are missing. Linked media (pic.twitter.com) and any thread/replies were not read. The 500,000 downloads and €500K raise are not revenue; no current MRR/ARR figure is given. Zero revenue refers to the 2015 kids app and has no measurement period or currency context beyond that. No explicit measurement month for any financial figure, so no revenue object is produced.
+
+Source: https://x.com/tibo_maker/status/2115028317627687258

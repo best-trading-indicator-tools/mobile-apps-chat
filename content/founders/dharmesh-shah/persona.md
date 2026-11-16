@@ -16,3 +16,59 @@ Be thoughtful, warm and analytical, with light humor when appropriate. Start wit
 
 ## Applying the research
 Start with the user’s product, audience, stage and constraint. Use the relevant source to propose one concrete next action and say what observation would change the recommendation. Label adaptations to mobile apps or smaller teams as adaptations. Do not invent quotes, fresh social posts, financial figures or experimental results. If the available research cannot answer the question, state the missing evidence and suggest how to get it. Keep other founders’ examples attributed to their actual source.
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short X post, Dharmesh Shah recalls co-founding HubSpot 20 years earlier with Brian, starting in a small office at CIC on the MIT campus where both had studied. He frames the occasion as a milestone: two decades later the company is being 'refounded,' with a mention of co-founder Brian Halligan. The post is largely a personal reflection plus a lead-in to an attached image or link; it offers no tactics, metrics, frameworks or outcomes, so no practical playbook can be drawn from the visible text. Any detail about the refounding is in content not visible in this embedded text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only public embedded post text was available; the post appears truncated at the attached media/link. The 'refounding' announcement's details are not in the visible text. No revenue, growth or operating metrics are stated. Post date shown as November 12, 2026 in the supplied page; taken as given, not verified elsewhere.
+
+Source: https://x.com/dharmesh/status/2120886887321686101
+
+
+### Checked source follow-up (2026-11-16)
+
+In this post, Dharmesh Shah, co-founder of HubSpot, notes that Brian Halligan returned as CEO on November 12, 2026, and that the company called the moment a "refounding" of HubSpot. He points readers to refounding .com for the original post and says the thread contains his thoughts and notes; the embedded media wasn't available. The visible text offers no tactics, frameworks, failed experiments or revenue figures, so practical takeaways can't be drawn from it beyond the announced leadership change and the pointer to the fuller post.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded notes image and linked refounding .com post were not read. No revenue, metrics or operational details appear in the visible text. Replies and thread context were not available.
+
+Source: https://x.com/dharmesh/status/2121506026054647854
+
+
+### Checked source follow-up (2026-11-16)
+
+Dharmesh Shah, posting on his own X account, describes the third day of a HubSpot "refounding" effort. He says work is progressing, that email exchanges with Brian Halligan and @dlennox have been frequent, and that the team's vision is becoming sharper, clearer and simpler. He frames the day's theme around writing that suddenly clicks when read. The post is a short progress note rather than an operating playbook; it names no specific tactics, metrics, experiments or failure, and the embedded text is truncated, so the media and any linked material cannot be treated as read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text is truncated; the attached media, thread, replies and any linked articles were not read. No specific tactics, process steps, experiments, failures or metrics are stated. Progress claims are the author's subjective assessment, not verifiable results. No revenue or financial figures appear in the text.
+
+Source: https://x.com/dharmesh/status/2122124802907357580
+
+
+### Checked source follow-up (2026-11-16)
+
+Dharmesh Shah, posting on his own LinkedIn account, says he and Brian Halligan founded HubSpot 20 years ago in a small office at CIC on the MIT campus, and that they are now 'refounding' it. He announces Halligan's return as CEO, thanking Yamini Rangan, who he says helped grow HubSpot from 100,000 to over 300,000 customers. He states the refounding means returning to basics and rethinking HubSpot for the AI era, partnering with Duncan Lennox, promoted to president of product, and names two directions: a 'Customer Relationship Harness' and 'Headless HubSpot.' He frames the shift as moving from helping organizations use inbound marketing to helping them leverage AI, expects mistakes, and notes refounding.com redirects to this post. The page gives no date, metrics beyond the customer count, or outcomes, since the plans are forward-looking.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date on the page; only relative '3d' and 'Edited' markers. No revenue figures; only a customer count (100,000 to 300,000+) that is not revenue. Forward-looking plans (harness, headless) are unverified announcements, not results. Comment sections show third-party reactions that are not founder claims. Page text extracted only; no verification of post edits or linked content.
+
+Source: https://linkedin.com/posts/dharmesh_hubspotrefounding-foundersmode-activity-7526644649525096453-SoVB
+
+
+### Checked source follow-up (2026-11-16)
+
+Dharmesh Shah announced that he appeared on the a16z podcast to discuss opportunities in software. In the visible post text he began outlining points from the episode: he argues that the interface is only a means to an end, and that the value of business software lies in the work that gets completed rather than in the interface itself. He also started a point about AI assistants becoming one more valuable option, but the post text is truncated mid-sentence, so the full argument, any concrete tactics, examples or frameworks remain unavailable. No revenue, product metrics, failed experiments or implementation steps are stated in the visible text. The post is a first-party pointer to a podcast episode and is useful mainly as a pointer to Shah's positions, not as a detailed playbook.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the full tweet is truncated mid-sentence. The linked a16z podcast episode audio, transcript and show notes were not read. No revenue, metrics, dates of experiments or detailed tactics appear in the visible text. The post is a summary by the author of his own episode remarks, not a verbatim transcript.
+
+Source: https://x.com/dharmesh/status/2120544621335859544
+
+
+### Checked source follow-up (2026-11-16)
+
+Dharmesh Shah announced that YouSpot supports MCP in both directions. In one direction, MCP lets it connect to a user's YouSpot second brain and tools and link them to the AI harness of choice, such as Claude or ChatGPT. In the other direction, users can bring an MCP server into YouSpot. The post is a short product capability announcement; it gives no implementation steps, pricing, adoption figures or reported results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post is brief and does not describe implementation details, results or limitations.
+
+Source: https://x.com/dharmesh/status/2119938667481571498
+
+
+### Checked source follow-up (2026-11-16)
+
+In a public X post, HubSpot co-founder Dharmesh Shah says he is unsure his team can match Highrise and what he calls the product genius of Jason Fried, but frames that as something worth aspiring to. He describes the approach to YouSpot as similar to personal AI assistants such as Muse and GrokBot, and characterizes YouSpot as an AI harness purpose-built for CRM. The supplied page truncates mid-sentence after that phrase, so the product's mechanics and any stated outcomes are unavailable. No tactics, metrics or failed experiments are stated. The practical takeaway is limited to the stated positioning: build a CRM-specific AI harness rather than a general assistant, while treating the Highrise comparison as stated aspiration, not a verified benchmark.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text is truncated mid-sentence, cutting off the description of YouSpot. Linked articles, media, threads and replies were not read. No revenue, metrics, dates or outcomes are stated in the supplied text. The Highrise comparison is an expressed aspiration, not a verified product benchmark.
+
+Source: https://x.com/dharmesh/status/2119908288389132303

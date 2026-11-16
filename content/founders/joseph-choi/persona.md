@@ -83,3 +83,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Many examples are other founders’ products; preserve the distinction between his teaching and their operating results.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Joseph Choi says he is running a small cohort that helps app founders build organic growth systems to scale their apps. He states the cohort is currently closed and that another may open in the future. The post gives no curriculum, price, dates, cohort size or results, so it establishes only that such an offering exists and is closed at the time of posting. The practical takeaway is to watch for a future opening rather than apply now; no growth tactics are described, and nothing indicates how founders are selected or what the program covers.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; no linked pages, media, threads or replies were read. The post is truncated/limited to a single short statement. No curriculum, pricing, dates, cohort size or outcomes are disclosed. No revenue or growth figures are given. Published date derives solely from the page's stated timestamp.
+
+Source: https://x.com/JosephKChoi/status/2116289116925280396

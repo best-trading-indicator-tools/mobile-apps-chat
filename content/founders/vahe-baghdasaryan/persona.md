@@ -75,3 +75,19 @@ Evidence limits: Pricing and lifecycle results are historical; native subscripti
 ## Tangent joining Superwall
 
 Baghdasaryan announced in July that Tangent was joining Superwall. He described starting with paid one-off paywall designs and growing a team that ran monetization experiments. He framed the combination as pairing Tangent’s services with Superwall’s tools. The announcement supplies no deal price. [Why Tangent joined Superwall](https://x.com/vahebagdasar/status/2077112692612145405)
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Vahe Baghdasaryan says that in addition to something described earlier in the thread (not visible here), ARPU rose 1.9x. He attributes the gain to strategy and execution rather than dark patterns or misleading mechanisms. The supplied text contains no product name, revenue figure, period or methodology, and the preceding post that would explain what the 1.9x applies to was not read. The only concrete claim is the 1.9x ARPU multiple; the causal attribution is the author's own opinion, not independently verified data.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is available; the preceding post in the thread ('on top of this') was not read, so the baseline for the 1.9x ARPU increase is unknown. No product, app, period, currency or dollar amount is stated, so no revenue figure can be extracted. The 'no dark patterns' and 'good strategy and execution' claims are unauthored-test-free assertions by the author. Linked media (image) and replies were not read.
+
+Source: https://x.com/vahebagdasar/status/2115177386685948017
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Tangent founder Vahe Baghdasaryan states that the kind of results shown in an attached image can be achieved without a hard paywall. The post itself gives no figures, no product name, no dates for the results and no description of the paywall or monetization setup used. The substance he points to is contained in an image and a link preview that were not read, so the metrics and the method behind them are unverified here. The practical takeaway he asserts is that hard paywalls are not a prerequisite for strong monetization outcomes, but the post alone does not show what alternative flow was used or in which situations it worked.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the attached image and any link preview were not read. No revenue figures, product name, metric or measurement period appear in the text. The post is a single sentence and does not explain the paywall alternative or its tradeoffs. Thread replies and linked material were not reviewed, so context may be missing. Whether the results in the image are his own product's or an example from elsewhere is not stated.
+
+Source: https://x.com/vahebagdasar/status/2118468975516594316

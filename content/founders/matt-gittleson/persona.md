@@ -74,3 +74,27 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Creator anecdotes and agency claims lack controlled conversion attribution.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Matt Gittleson authored this LinkedIn post describing a UGC playbook: find a format already working, brief creators on it, post frequently, then concentrate on what performs. He says keeping that loop running weekly—sourcing formats, writing briefs, managing 10+ creators, reading numbers—typically needs a full-time team. His stated action was rebuilding the workflow as seven Grok Bot roles: Format Scout (winning short-form videos and how small the originating accounts are), Teardown Bot (shot-by-shot hook, product reveal, payoff), Hook Miner (hooks from own/competitor comments and reviews), Brief Writer (brief requiring the product on screen in each video), Creator Scout (shortlist of small niche creators), Launch Planner (warm-ups, posting schedule, which creator tests which variation), and Numbers Bot (weekly view review to cut, keep or scale, then plan next month). He says humans still review and approve outputs. The post is largely promotional—he offers the setup free—and gives no named examples of the bots' results.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publish date in the supplied page text; '1w' is relative, so publishedAt is null. The 2.5B views is a vanity reach figure for a prior UGC system, not revenue or a bot result; no currency or revenue is stated. Commenters ask whether the 2.5B was cumulative and from Grok Bot; the author's replies are not included, so the claim's basis is unverified. Only page text was extracted; linked resources and any free setup materials were not reviewed. No named apps, accounts, creator counts achieved or bot output examples beyond the listed roles.
+
+Source: https://linkedin.com/posts/matthew-gittleson_our-ugc-system-did-25b-views-in-6-months-activity-7525500946089705472-k-TZ
+
+
+### Checked source follow-up (2026-11-16)
+
+Matt Gittleson posted a hiring notice for a founding creative strategist focused on paid-ads UGC, saying the team had done 2.5 billion views in six months with canvas UGC. He names three requirements — extremely high agency, ownership and ambition — and asks candidates to DM them their best work. The post frames the role as the team's first creative strategist dedicated to paid-ads UGC, distinct from the canvas UGC work already done. No detail is given on how the role operates, compensation, location or what counts as strong work, and no revenue or paid-ads results are stated; the 2.5B views figure is self-reported reach, not verified. Viewed total is also absent.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was provided; linked media, thread replies and the linked resource were not read. The 2.5B views figure is a self-reported reach metric, not revenue, and is unverified. No period beyond 'in 6 months', no role details, and no compensation are stated. Post date (November 13, 2026) appears in the supplied embed; no other datestamp was verified.
+
+Source: https://x.com/mattgittleson/status/2121274267837124633
+
+
+### Checked source follow-up (2026-11-16)
+
+Matt Gittleson writes that he spent a long time debating whether to post, because he has generally found long, emotional public posts cringe-inducing. He says he decided to share anyway because of what David and Jenni have accomplished, and because he thinks people should know more about David. The embedded post text is truncated mid-sentence and includes an image and a link that were not read, so the substance of what he discloses about David, and any tactics, numbers or outcomes behind Jenni AI, are unsupported by the supplied text. The practical takeaway supported here is narrow: a public founder story can be worth posting despite personal discomfort, but only if the underlying achievement is the reason — and the available text does not show what that achievement was or how it was reached.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text is available; it is truncated mid-sentence and the linked image, thread and article were not read. No Jenni AI metrics, revenue figures, product details or tactics appear in the supplied text. The post is a personal reflection; no framework or repeatable process is stated beyond the decision to post. No dates beyond the post's stated publication date are confirmed, and no claim is made that the linked content was viewed.
+
+Source: https://x.com/mattgittleson/status/2115794434126467325

@@ -84,3 +84,99 @@ Oliver Brocato says he noticed a problem while Tabs was doing $11M per year and 
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit calendar date is shown in the supplied page text, only relative timing ('1mo'). The $11M/yr figure lacks a month and explicit measurement period, so revenue is not reported. Coverage is text-only; no audio or video was watched.
 
 Source: https://linkedin.com/posts/oliver-brocato-3015b7225_i-have-a-dangerous-addiction-that-most-entrepreneurs-activity-7506386516206731264-HO59
+
+
+### Checked source follow-up (2026-11-16)
+
+In this short post, Bustem's founder says he is hiring two founding engineers in New York and offers a $10k referral bounty or a $10k signing bonus, directing candidates to a Bustem email address. As context for the hiring push, he writes that Bustem went from $0 to $8M ARR, fully bootstrapped, in under two years. Beyond that trajectory and its timeframe, the post gives no breakdown of the revenue, no customers, pricing, product mechanics, failed experiments or operating tactics. Readers can take away the stated bootstrapped growth and the specific referral and signing-bonus amounts as an example of founder-led recruiting, but the numbers are self-reported, undated within the period, and not independently verified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X post text was available; linked media and the attached image were not read. Threads and replies were not read. Revenue figure is self-reported and lacks a measurement month or breakdown. No product, pricing or tactical details accompany the revenue claim. Date is taken as labeled on the post; the underlying period for the ARR claim is not precisely defined.
+
+Source: https://x.com/oliverbrocato/status/2121255771392573693
+
+
+### Checked source follow-up (2026-11-16)
+
+In a first-person post attributed to @oliverbrocato, the author describes incubating a media company within an $8M ARR B2B SaaS business. Two core jobs are stated: building Bustem across Instagram, TikTok, YouTube, X, LinkedIn and a newsletter, and building the founder's personal brand across social platforms. Sequencing is given concretely—a content creator was hired first, with a top editor next—and the post asks for input from people who have scaled a 3-to-5-person media team. The post names no product philosophy, tactics for audience growth, or measured outcomes; the only explicit facts are the revenue context, the channel list and the hiring order. It also gives no timeframe or measurement month for the ARR figure and no detail on how it was calculated, so the number cannot be independently verified from this text alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the post appears truncated and linked content, media, threads and replies were not read. The $8M ARR figure has no stated measurement month or method, so period is left as not stated. No audience growth tactics, outcomes, failed experiments or metrics are described beyond hiring order and channel list. The SaaS company behind the $8M ARR is not named in the visible text. November 9, 2026 date is taken from the supplied page text and cannot be further corroborated.
+
+Source: https://x.com/oliverbrocato/status/2119595325283602921
+
+
+### Checked source follow-up (2026-11-16)
+
+Oliver Brocato, founder of Bustem, posted that he spent 90 minutes with a mentor he calls Aidan, described as a bootstrapped SaaS founder who exited for $100m. He says they covered three topics: the org-chart changes needed to triple Bustem, how to handle an inbound acquisition offer, and collecting $1.5m from counterparties he says were stalling and renegotiating. The post is framed as a teaser for further material. No tactic, structure, process or outcome for any of the three topics is described, so the post supports only that these were the discussion subjects. The $1.5m is a collection figure tied to unnamed counterparties, not a stated revenue metric for Bustem, so it is not treated as revenue evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; it is truncated with 'these are not…' so the rest of the post is missing. The $1.5m figure concerns collecting from counterparties, not stated revenue, MRR or ARR for Bustem; no period or measurement month is given. The mentor's $100m exit is a third-party secondhand claim relayed by the founder, with no company or terms named. No tactics, frameworks or outcomes for the three topics were described in the visible text. Linked articles, media, replies and thread continuation were not read, so any actionable detail may exist elsewhere.
+
+Source: https://x.com/oliverbrocato/status/2121619165119480013
+
+
+### Checked source follow-up (2026-11-16)
+
+Oliver Brocato argues that people should "engineer flow" by building systems so good that execution becomes effortless, and lists three systems running his life. The first two are visible: because tracking macros is impossible with ADHD, he orders meal prep from Matter and keeps a mini fridge in his office for lunch and dinner ("zero thinking"); the second concerns lifting with "zero routine" but is truncated. The post is an opinionated personal-routine claim, not a product or revenue statement, and no outcome, cost, or failure is reported. Only the first system's concrete action — pre-ordered meals plus office fridge to remove daily food decisions — is fully supported; the text cuts off before the second and third systems and any stated limits.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; only the first system is fully readable and the third is missing. No product, revenue, or company data appears in the visible text. The macro/ADHD and lifting claims are personal assertions without cited evidence. No outcome, cost, or failure details for the described systems are given. Linked media and the rest of the thread were not read.
+
+Source: https://x.com/oliverbrocato/status/2119897315607794009
+
+
+### Checked source follow-up (2026-11-16)
+
+Oliver Brocato shares how he time-blocks his daily calendar to the minute. He lists 30-minute blocks for recruiting, enterprise sales reviews, short-form writing with one LinkedIn post, and short-form video, plus a 60-minute admin triage block with his executive assistant intended to clear every outstanding item. The post is an official, author-authored X post, but the captured text is truncated after the admin triage line, so the full schedule, any remaining blocks, and any stated rationale or results are not visible. No outcomes, revenue figures or evidence that the routine worked are provided; treat it as a personal scheduling template rather than a validated method. Practical takeaway: allocate fixed, single-focus blocks by function, with a recurring joint admin block for assistant-supported cleanup.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text only; the post is truncated mid-list, so later blocks and any replies or threads were not read. No linked media, articles or replies were reviewed. No revenue, metrics or outcomes are stated. The routine's effectiveness and any failed variants are not described. Date appears as November 12, 2026 per the supplied page; not independently verified.
+
+Source: https://x.com/oliverbrocato/status/2120985487246856602
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post on his own X account, Oliver Brocato described how he is building team culture at Bustem, the copycat-protection product. The three concrete practices he listed are: a video-game channel so teammates can play together after hours, bringing in a rabbi and a priest for weekly Torah and Bible study, and bringing in an outside domain expert every 14 days to mentor each department. The post frames these as investments in team members' personal lives as well as their professional development. The fetched text trails off after "investing in personal and…", so the list and any further reasoning are incomplete. No results, costs, adoption data or caveats were stated, so these are reported intentions rather than tested outcomes; no revenue figure appears.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the excerpt is truncated mid-sentence after "investing in personal and…". Linked articles, media, threads and replies were not read. No outcomes, metrics, costs, failures or tradeoffs are described in the available text. The listed practices are stated intentions; the post does not show they were implemented or how they worked. No revenue or financial data is present, so revenue is null.
+
+Source: https://x.com/oliverbrocato/status/2119806897863999525
+
+
+### Checked source follow-up (2026-11-16)
+
+Oliver Brocato (@oliverbrocato) reflects in a short X post on his business trajectory. He says that at 19 he launched a viral TikTok sex chocolate brand, which over two years generated more than one billion views and peaked at what he calls $1m months. At 24 he says he runs a b2b SaaS and agency hybrid, Bustem, protecting 200 brands, and calls it 10x less exhilarating than watching a TikTok reach 10 million views. The post is truncated at that point. It is a personal reflection rather than a decision framework or specific tactics. The July 2026 crawl date is not the post's period. The $1m figure appears to be the brand's best monthly period, so it supports only a loose peak monthly revenue marker, not current Bustem revenue or ARR. The source is an unverified public embedded post text; linked articles, media and threads were not read, and the listed 200 brands is not independently confirmed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded X post text only; the post is truncated and linked media, articles and threads were not read. No explicit calendar month/year for the $1m peak; treated as a loose peak monthly marker for the prior brand only. The 200 brands and one billion views are self-reported and not independently verified. No author-stated decision framework, tactic, failed experiment or tradeoff beyond the comparison with early TikTok growth. Not current Bustem revenue; no SaaS/agency revenue figures were disclosed.
+
+Source: https://x.com/oliverbrocato/status/2120622846049452177
+
+
+### Checked source follow-up (2026-11-16)
+
+Oliver Brocato states on his own X account that he previously sold a viral chocolate product through TikTok, scaling it from $0 to $11m in under 3 years. He now describes running Bustem, which he calls a 'boring b2b saas and agency hybrid' protecting 200 brands: it hunts counterfeiters, removes copycats and protects brands doing 7 to 9 figures. The post gives no tactics, timelines, failed experiments or method details, and the embedded text is truncated, so no counterfeit-detection process or service-led growth playbook can be extracted. The $11m figure has no stated metric type or month, though the period is framed as under three years.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text only; it is marked as possibly truncated and linked media, articles, threads and replies were not read. No explicit revenue metric, currency symbol or measurement month for the $11m figure, so revenue is left null. No tactics, steps, failed experiments or frameworks are described. No evidence for Bustem's revenue or for the 200-brand and 7-9 figure claims. TikTok product identity and prior brand names beyond 'viral chocolate' are not stated.
+
+Source: https://x.com/oliverbrocato/status/2121981297522540569
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short X post, Oliver Brocato summarizes 60 days of hiring at Bustem: a sales hire quit after two days, the head of growth left to pursue his own project, and he brought on a part-time creator, a full-time executive assistant, a founding engineer and two offshore customer success managers. He states the company is bootstrapped and went from $0 to $7m ARR in under two years, and that he is still hiring. The post lists these personnel events without explaining causes or lessons, so the practical takeaway is limited to a snapshot of a mixed small-team hiring attempt — including two rapid losses — during a claimed fast-growth bootstrapped period. It does not specify role terms, hiring methods or a repeatable playbook.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. Hiring events and ARR figure are self-reported by the founder with no supporting documentation. No measurement month or methodology is given for the $7m ARR claim, only 'under 2 years'. The post does not explain why hires left or what hiring practices were used. Characterizations are limited to what the short post states; no performance or attribution claims are inferred.
+
+Source: https://x.com/oliverbrocato/status/2117058610635452596
+
+
+### Checked source follow-up (2026-11-16)
+
+Oliver Brocato states that he spent $10,000 and 40 days redesigning the Bustem website, then publicly asks readers to critique it and identify what is broken or could be improved. The post gives no details on the design changes, process, outcomes or metrics. Its only concrete figures are the stated cost and time spent on the redesign; it does not report any revenue, conversion, traffic or performance result, and the linked site was not read. The actionable element is the tactic of inviting harsh public critique after a costly redesign, but the post provides no evidence about whether that feedback changed the product or improved results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public post text was read; the linked site and any media or replies were not reviewed. No revenue, conversion or other business metrics are reported in the post. The $10k figure is described as redesign spend, not revenue; no currency symbol other than '$' is given. No design details, process steps, or outcomes of the critique request are included. Date shown is the post's displayed date; no independent verification was performed.
+
+Source: https://x.com/oliverbrocato/status/2117456480714846691
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post from his own X account, Oliver Brocato says the company reached $7 million a year, leased an entire floor in New York City, and is hiring slowly enough that desks sit empty. He lists three open roles — founding engineer, customer success managers (CSMs), and BDRs/AEs — and invites interested people to DM him. The post does not name the product, define the revenue metric, or give a measurement period, and it does not specify whether the $7M refers to the current run rate. No explanation is offered for the hiring delay beyond empty desks. The snippet provided is an official X embed of the post text only; linked articles, media, replies and the full thread were not read, so it is unclear whether later posts clarify the revenue figure or hiring situation.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embed text was available; linked articles, media, replies and thread context were not read. The post does not name the product or company behind the $7M figure. The revenue metric is ambiguous ('a year') and no measurement period is stated. No explanation for slow hiring beyond empty desks is given. No technical facts, tactics or process details are provided.
+
+Source: https://x.com/oliverbrocato/status/2117422508307857749
+
+
+### Checked source follow-up (2026-11-16)
+
+In this X post, Oliver Brocato lays out Bustem's stated ARR trajectory: $7k ARR in January 2025, $3M ARR in January 2026, and a stated $10M ARR for January 2027, with a target of $20M ARR by January 1, 2028. Only the January 2026 figure is presented as achieved current ARR, and the post's own date is November 2026, before the January 2027 mark. The post frames the numbers against a personal transition from a "broke scrappy garage setup" to hiring people in New York and a 4k format, but that framing is narrative rather than a documented tactic. No method, product decision or failed experiment is described. Practical takeaway: treat these numbers as founder-stated claims and targets, not independently verified revenue, and note that the later figures are forward-looking. The post appears truncated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; linked articles, media and replies were not read, and the post appears truncated. The January 2027 figure ($10M ARR) is stated in a November 2026 post as forward-looking and was not yet achieved at publication. No methodology, customer counts or verification of the ARR figures is provided. The $20M figure is an explicit target, not reported revenue. Garage-to-NYC-hiring narrative is promotional framing without concrete actions.
+
+Source: https://x.com/oliverbrocato/status/2119173294301884808

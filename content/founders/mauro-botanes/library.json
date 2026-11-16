@@ -323,6 +323,92 @@
         "paywall conversion"
       ],
       "publishedAt": "2026-11-01"
+    },
+    {
+      "id": "aec42d2c39ab5e2e",
+      "url": "https://x.com/Mauro_Botanes/status/2119774790655652046",
+      "title": "Symmetry's 'meeting Monday' scheduling pattern: batch meetings to start the week, keep the rest of the week meeting-light",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mauro Botanes, co-founder of the fitness app Symmetry, posted about a scheduling pattern he uses in Symmetry: \"meeting Monday.\" Meetings are clustered on Monday so the week starts with them, leaving the rest of the week with \"(barely) no meetings\" for manager and deep-work days. The post attributes the pattern to his own practice rather than presenting measured outcomes. The practical takeaway is to consolidate recurring meetings into a single day to protect focus time on other days, though the post gives no evidence on whether this improved output or how it scales across a team. Evidence is limited to the public post text; the attached image and any replies or thread continuation were not read, so the exact cadence, participants and implementation details are unknown.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the attached image was not read. Post may be truncated; linked content, threads and replies were not read. No metrics or outcomes are provided to support the scheduling pattern. Speaker attribution rests on the post author label on his own X account.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-09",
+      "topics": [
+        "meeting scheduling",
+        "deep work",
+        "calendar batching",
+        "Symmetry",
+        "manager time",
+        "productivity"
+      ]
+    },
+    {
+      "id": "83a208fd940f23b2",
+      "url": "https://x.com/Mauro_Botanes/status/2120471076434284752",
+      "title": "Mauro Botanes on Symmetry UGC: 100,000+ videos and nearly a billion views in three months",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mauro Botanes, co-founder of the fitness app Symmetry, posted first-party figures for its user-generated content push. Over what he describes as the last three months, he says more than 100,000 videos were uploaded and those videos generated nearly a billion views. His stated conclusion is a volume-over-luck argument: \"volume negates luck,\" i.e. publishing at high volume rather than relying on a single post breaking out. The post does not describe the production process, creator incentives, platform distribution, spend, retention or revenue effects of the videos. Treat this as a founder-reported top-of-funnel content metric, not a growth method or proof of conversion.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; the attached image was not read. Numbers are founder-reported and not independently verified. The three-month period is not defined with explicit start/end dates. No explanation of how videos were produced, distributed or compensated. No cost, conversion, retention or revenue data tied to the views. The post is short and promotional in tone, leaving causality unsupported.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-11",
+      "topics": [
+        "UGC",
+        "content volume",
+        "Symmetry",
+        "fitness app growth",
+        "top-of-funnel metrics"
+      ]
+    },
+    {
+      "id": "76c68931bc45e612",
+      "url": "https://x.com/Mauro_Botanes/status/2121909094206545928",
+      "title": "Mauro Botanes on tackling the same problem with January renewals",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Mauro Botanes says he is tackling the same problem as someone else, with the same dates, and identifies it as January renewals. He frames the work as an upcoming challenge to pursue (\"let's go get it\"). The post gives no details on product, method, tactics, metrics or results, so it supports only that Botanes was working on January subscription renewals around that date and nothing about what approach he used or how it went.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked articles, media, threads and replies were not read. The post is a reply referencing another person's problem, which is not identified in the supplied text. No product, company, method, metric or outcome is stated. The post does not confirm results or that any renewal campaign succeeded. The quoted line was selected as the shortest descriptive excerpt; it does not cover all post text.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-15",
+      "topics": [
+        "subscription renewals",
+        "January renewals",
+        "fitness app growth",
+        "subscription retention"
+      ]
+    },
+    {
+      "id": "b86c23c83d29c2e7",
+      "url": "https://x.com/Mauro_Botanes/status/2116237803294228862",
+      "title": "Mauro Botanes on attending New York App Week and Symmetry winning a prize",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mauro Botanes, a co-founder of Symmetry, posted a brief first-person recap of attending New York App Week, an event hosted by RevenueCat. He notes it was his first helicopter flight and that Symmetry received a prize there, without naming the award. He says the highlight was the people he met, including founders, product managers, and user-acquisition managers. The visible text offers no product tactics, growth experiments, metrics, or framework, and the attached media and thread were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; links, media and replies were not read. No product tactics, metrics or revenue figures are stated. The prize is not named, and the account does not specify what it was awarded for.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-30",
+      "topics": [
+        "New York App Week",
+        "RevenueCat",
+        "Symmetry",
+        "award",
+        "networking",
+        "app founders"
+      ]
+    },
+    {
+      "id": "4089ed1d876f8dee",
+      "url": "https://x.com/Mauro_Botanes/status/2118464289887404499",
+      "title": "Mauro Botanes on moving his org to a shared cloud setup with T3 and unlimited Claude/Codex/Grok accounts",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mauro Botanes says he tried T3 for a few days and that his entire organization has switched to a cloud arrangement where anyone can reach everything from anywhere at any time, with effectively unlimited Claude, Codex and Grok accounts; he notes this is somewhat expensive. He calls the capability absurdly powerful but leaves the sentence unfinished, so the specific workflow benefits are not substantiated. The only concrete, attributable guidance is that this cloud-plus-multiple-AI-accounts setup is something his team adopted, aired with a cost caveat. The post does not explain the implementation, the actual costs, measured productivity outcomes, or any failed attempt, and the excerpt is truncated by X's embed. Treat it as an anecdote about tooling adoption, not a proven method or revenue claim.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X text was available; media, linked articles, threads and replies were not read. The post text is truncated mid-sentence, so the claimed benefits are incomplete. No specific costs, metrics or implementation steps are given. No revenue or business figures appear; nothing supports a revenue estimate. Publication date (November 5, 2026) is taken from the embed and not independently verified.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "T3",
+        "cloud development environment",
+        "AI coding accounts",
+        "team tooling adoption",
+        "cost tradeoff"
+      ]
     }
   ]
 }

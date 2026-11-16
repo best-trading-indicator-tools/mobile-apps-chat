@@ -814,6 +814,60 @@
         "sold"
       ],
       "publishedAt": "2026-03-02"
+    },
+    {
+      "id": "dee1dc4e26e7303a",
+      "url": "https://x.com/blakeandersonw/status/2122141288233595023",
+      "title": "Blake Anderson corrects benchmark claim: beat gpt0, not Pangram",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party X post, Blake Anderson issued a correction: he said he had misspoken and that his team beat gpt0, not Pangram yet, and that he deleted the earlier post. He stated he expects to beat Pangram within a few weeks, and that they had once had a version that beat Pangram but its output quality was low, so they rolled it back. The post gives no product name, benchmark scores, dates for the rollback, or evidence about the quality issue, and the scope of the benchmark comparison is not specified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; any linked media, earlier deleted post, and thread replies were not read. The post names no product, so the benchmark claim cannot be tied to Umax, RizzGPT, Cal AI, or 10x. No benchmark scores, dates for the rollback, or quality metrics are given. The year 2026 in the supplied date is taken as given and not independently verified.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-16",
+      "topics": [
+        "benchmark claims",
+        "correction",
+        "model quality tradeoff",
+        "Pangram",
+        "gpt0",
+        "rolled-back version"
+      ]
+    },
+    {
+      "id": "657751ade51e9d90",
+      "url": "https://starterstory.com/stories/i-spent-24-hours-with-ios-millionaires",
+      "title": "I Spent 24 Hours With iOS Millionaires (Starter Story)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Starter Story's page hosts the transcript of a New York visit with the Cal AI team, with Blake Anderson introduced as a 25-year-old co-founder/investor/advisor at Cal AI who began building apps at Tulane and whose early apps mostly failed before he moved into AI apps. In the transcript Blake says the team kept ownership when low-eight-figure acquisition offers arrived at the end of 2024, attributing that decision to open communication and trust between founders; he also argues copycats may reach $10k or $100k a month but says he values building something new, noting he would not have replied to Zach's DM had it pitched a copycat. He describes 10x app builder as Shopify for apps, offering ideation, backends and design help, and says iOS apps would be where he'd start today. These are transcript claims only; no audio or frames were watched.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only extracted page text was supplied; no audio, video frames, or full verified transcript were watched. Transcript has no per-utterance speaker labels, so some statements may belong to Zach or another co-founder rather than Blake. Revenue figures are spoken on-track forecasts, not audited financials. Transcript wording is imperfect; no video or frame verification was possible.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-08-16",
+      "topics": [
+        "Cal AI",
+        "co-founders and trust",
+        "acquisition offers",
+        "copycat apps",
+        "10x app builder",
+        "iOS app opportunity"
+      ]
+    },
+    {
+      "id": "53e73f584166b8ce",
+      "url": "https://revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+      "title": "Cal AI paid UFC creators thousands of dollars to post, and got no download spike at all",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "This RevenueCat blog post is mostly an interview with Cal AI co-founder and COO Jake Castillo; Blake Anderson appears only in one attributed line. Per the post, Castillo recalled that Cal AI signed a couple of UFC creators and saw no download spike despite spending thousands, which he linked to UFC viewers snacking rather than tracking. Castillo also described a 'magic moment' test (scan, analyze, results), reading creator comment sections for purchase intent, capping creator CPM below measured revenue per thousand views, and preferring flat-rate deals to capture viral upside. Anderson's only contribution explains Cal AI's roughly $30 annual price as optimizing for mindshare rather than profit, aimed at a young audience with a short history of the problem. The page gives no publication date and no Blake-specific tactics or revenue figures; the CPM/RPM and pricing claims are Castillo's or Anderson's quoted framing, not verified metrics.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Blake Anderson is quoted only once; nearly all tactics and figures are attributed to Jake Castillo. No publication date is explicitly stated on the page. No audio or video was watched; evidence is limited to extracted page text. No revenue or price figure is attributed to Anderson beyond the 'roughly $30 a year' framing, which is an approximate price, not revenue. The page is a blog write-up of a podcast episode, not an original publisher transcript with full speaker labeling. The text notes 'Carly' as the transcript's rendering of Cal AI, indicating some transcription errors.",
+      "checkedAt": "2026-11-16",
+      "topics": [
+        "Cal AI",
+        "creator marketing",
+        "UFC influencer deals",
+        "pricing strategy",
+        "influencer CPM vs RPM",
+        "flat-rate deals",
+        "virality"
+      ]
     }
   ]
 }

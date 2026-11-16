@@ -123,3 +123,51 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Individual post lessons and revenue spikes lack controlled conversion evidence.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Lucas describes his own setup of running Claude Code inside Cursor, sometimes in the terminal, sometimes via Astra with Codex, and coordinating agents through a multi-harness orchestrator. In this truncated post he says he was blindly accepting that he didn't need to look at the code and that the Claude desktop app would handle the job, and the text cuts off mid-sentence. Beyond that list of tools and the admission of skipping code review while relying on the desktop app, no specific tactic, outcome, correction or recommendation is visible. The post is truncated and no numbers, experiments or decisions are fully stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embed text is truncated; the sentence about blindly accepting unseen code cuts off mid-thought. Only tool names and a setup description are visible; no workflow, outcome or recommendation is established. No numbers, dates of experiments, products or revenue appear. Links, media, threads and replies were not read, so referenced context is unknown.
+
+Source: https://x.com/lukecarry_/status/2121959902520447066
+
+
+### Checked source follow-up (2026-11-16)
+
+Lucas describes suspecting that a content creator was artificially inflating engagement to farm view bonuses. In response, he says he built a "quarantine mode" that polls engagement metrics every five minutes so unusual spikes can be caught. According to the visible post text, when suspicious activity is detected on a post, the entire account is quarantined rather than only the individual post. The post is cut off after that point, so the remaining mechanics, the outcome of the case and any results are unavailable. Treat this as a described monitoring and account-level containment tactic for suspected engagement fraud; there is no visible evidence of measured detection accuracy, false-positive handling, or whether the suspicion was confirmed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded X post text is truncated after 'and…'; the rest of the described mechanism is unavailable. No thresholds, polling implementation details or outcomes are shown. No evidence confirms the suspected creator was actually botting. Linked media and replies were not read. The post is not about revenue, so no revenue figure can be extracted. The 'view bonuses' reference is a creator-incentive context, not a reported revenue amount for Lucas's product.
+
+Source: https://x.com/lukecarry_/status/2121567465948033512
+
+
+### Checked source follow-up (2026-11-16)
+
+In a public X post, Lucas gives a practical sourcing recommendation for anyone seeking followers, engagement, or purchased social media accounts. He explicitly tells readers not to spend money on SMM panels or, he adds, on BHW, which he calls worse. Instead, he recommends marketplaces such as g2g.com or z2u.com, where he says sellers compete on service quality and price. He also states that sellers' ratings matter a lot, implying buyers should weigh seller reputation when choosing. The advice is narrow: it concerns where to buy social growth or accounts, not a framework for product growth, and the post gives no examples, results, numbers, or evaluation steps beyond checking ratings. The supplied text appears truncated at an ellipsis, so any further reasoning in the post or its thread was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the post appears truncated at an ellipsis and linked content, media, threads, and replies were not read. No supporting evidence, examples, outcomes, or numbers are given for the marketplace recommendation. Seller-rating guidance is asserted without specific criteria or verification steps. No revenue, pricing, or financial figures are provided. The post date is taken as stated in the supplied text; no video or long-form transcript was available.
+
+Source: https://x.com/lukecarry_/status/2120423352083132630
+
+
+### Checked source follow-up (2026-11-16)
+
+Lucas uses a short public X post as a reminder that revenue estimates for apps can be extremely imprecise. The post provides no figure, named app, methodology, data source or example, and its attached link or media was not read, so the takeaway is only a caution: treat third-party app revenue estimates skeptically rather than as measured revenue. No decision, framework, tactic, failed experiment or tradeoff is stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is very short and likely truncated; no linked article or media was read. No named app, figure, methodology or supporting data is given. The post does not identify which revenue estimates, source, or timeframe are being discussed. No decision, tactic, or framework beyond the general caution is provided. Published date shown as November 10, 2026.
+
+Source: https://x.com/lukecarry_/status/2120242079007998268
+
+
+### Checked source follow-up (2026-11-16)
+
+In a reply-style post on X, Lucas asks a counterpart what their demographics look like and remarks that a 2% figure is very low for most hard-paywalled apps. The post is a short question and opinion rather than a documented experiment or result; it gives no product name, no revenue figure and no supporting data. The practical point is his stated benchmark intuition only: before accepting a low conversion-like share as normal, compare it against demographics and against hard-paywall norms. It is unclear what the 2% refers to, whose app it concerns, or whether any measurement backs the claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked media, threads and replies were not read. The post does not identify the app, the metric behind 2%, or whose data it is. It is a single-line opinion/question, not a documented experiment or measured result. No revenue, currency or measurement period appears in the text. The addressee and context of the '2%' are unknown, so the benchmark cannot be verified.
+
+Source: https://x.com/lukecarry_/status/2118795783705448797
+
+
+### Checked source follow-up (2026-11-16)
+
+Lucas posted a short reply stating that $1 trials usually solve the problem under discussion. The embedded post gives no context about what problem, product or conversion outcome he means, and no mechanism or supporting data. The only actionable suggestion supported by the text is to test a $1 trial price point when a similar issue arises; the claim is unverified and unquantified, so it should be treated as a hypothesis to test rather than a proven tactic.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text only; parent tweet, replies, media and threads were not read, so the referenced problem is unknown. No product, metric, timeframe or supporting data is given for the trial claim. Published date comes from the page's displayed date.
+
+Source: https://x.com/lukecarry_/status/2119810886701613543

@@ -26,3 +26,35 @@ Jon Yongfook published a Bannerbear article comparing Bannerbear with DynaPictur
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page is a publisher-owned comparison article, so its feature claims reflect the author’s researched comparison rather than independent testing. No audio or video was watched; only the supplied page text was used. The article does not report revenue for Jon Yongfook or Bannerbear.
 
 Source: https://bannerbear.com/blog/bannerbear-vs-dynapictures
+
+
+### Checked source follow-up (2026-11-16)
+
+Jon Yongfook says his Google traffic chart had declined all year. He reports starting to make small, incremental SEO changes in the prior week — described as a few tweaks per day — and says the line had begun trending upward again. The post gives no specific tactics, pages, metrics, timeframe data or product attribution, so it supports only the general practice of iterating on SEO in small daily changes and observing the trend; it does not establish which changes caused any improvement.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the attached chart image was not inspected. Linked articles, media, threads and replies were not read. The post truncates specifics: no named SEO changes, traffic figures or baseline period. The product affected is not stated, so the work cannot be firmly tied to Bannerbear. The date shown in the supplied page (November 14, 2026) is taken as given but could not be independently verified.
+
+Source: https://x.com/yongfook/status/2121514809057595791
+
+
+### Checked source follow-up (2026-11-16)
+
+Jon Yongfook argues against the idea that AI makes competition a "completely level playing field." He says he implemented a marketing loop the previous week and has used and tuned it daily, calling it a proprietary system that will diverge further; the post is truncated, so the remaining argument is unavailable. The practical takeaway is that a tuned, repeatedly adjusted workflow around AI is treated as an accumulating, non-replicable advantage rather than a generic tool anyone automatically matches. Limits: only the official embedded post text was available, with no linked article, media, thread or replies read, and no concrete steps, metrics or results for the loop were disclosed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was captured; the post is truncated after the visible portion. Linked articles, media, threads and replies were not read. No concrete steps, tools, metrics or results for the marketing loop are given. No revenue figures or dates beyond the post date are stated.
+
+Source: https://x.com/yongfook/status/2120812255969435889
+
+
+### Checked source follow-up (2026-11-16)
+
+Jon Yongfook responds to the "SaaS is dead" claim by pointing to a trend he sees on X: every product pitched as "<thing> for your agents" appears to be growing quickly. His interpretation is that people no longer buy software for their own use; they buy it on behalf of their AI agents. The post is a short opinion, not a documented experiment or a product announcement, and it gives no data, revenue figures or named examples. Its practical implication as stated is about positioning: if buyers are shopping for their agents, framing an offering as something an agent needs, not something the person will operate personally, is the angle he says is finding traction. Coverage was the embedded post text only, so the claim is unverified and cannot be tied to Bannerbear results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the X post may be truncated. Linked content, media, threads and replies were not read. The claim that agent-focused products are "exploding" is an impression with no data or named examples. No revenue, pricing or adoption figures were given. The November 2026 date appears on the page but was not independently verified.
+
+Source: https://x.com/yongfook/status/2120787906717700413
+
+
+### Checked source follow-up (2026-11-16)
+
+Jon Yongfook's first-party comparison, published on Bannerbear's own blog with a stated disclosure, distinguishes two uses of the word workflow. Bannerbear's chained workflow runs template renders plus media and AI steps in sequence, each consuming the previous output; CraftMyPDF's automations run in Zapier, Make, n8n and similar tools around its API. He documents a real render from a Bannerbear template requesting pdf and jpg in the formats array, and notes credits are per format so that request costs two. He states CraftMyPDF is cheaper up to about 12,000 PDFs monthly and Bannerbear from about 20,000, and lists CraftMyPDF PDF-document strengths (fillable fields, JavaScript expressions, PDF import). Limits he states explicitly: method is vendor-page and documentation review checked 14 November 2026, 'not listed' is not proof of absence, CraftMyPDF was not run, and speed, quality, reliability and support were not measured. The Bannerbear workflow example is the author's own product framing, not an independently measured result.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Vendor-authored comparison with a stated Bannerbear disclosure; not independent. Figures checked on 14 November 2026 only; plans and prices noted as subject to change. CraftMyPDF was not run; no CraftMyPDF output shown. No measurement of render speed, quality, reliability or support. 'Not listed' is explicitly not proof a feature is absent. Cost table uses plan prices only, monthly billing, one format per PDF, ignoring template limits and overage. Published month only (November 2026); no exact day given. No revenue, MRR or ARR figures; pricing is customer plan cost, not company revenue.
+
+Source: https://bannerbear.com/blog/bannerbear-vs-craftmypdf

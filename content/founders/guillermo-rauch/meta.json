@@ -41,6 +41,51 @@
       "title": "Guillermo on open source and developer adoption",
       "url": "https://news.theleanstartup.com/p/inside-vercel-the-3b-giant-that-s-changed-coding-forever",
       "type": "article"
+    },
+    {
+      "title": "Guillermo Rauch — UI SDK + Winamp demo post",
+      "url": "https://x.com/rauchg/status/2121804295381377342",
+      "type": "x"
+    },
+    {
+      "title": "Introducing xeet: a hermetic X post renderer in Rust/WASM",
+      "url": "https://x.com/rauchg/status/2122184794209714368",
+      "type": "x"
+    },
+    {
+      "title": "Post on agents that act over time and Vercel Schedules",
+      "url": "https://x.com/rauchg/status/2118440831355068671",
+      "type": "x"
+    },
+    {
+      "title": "Vercel post: one-click app deploys with Cursor AI",
+      "url": "https://x.com/vercel/status/2118464668444557411",
+      "type": "x"
+    },
+    {
+      "title": "Guillermo Rauch's five-step X build-and-deploy loop",
+      "url": "https://x.com/rauchg/status/2118474519925158186",
+      "type": "x"
+    },
+    {
+      "title": "Vercel CI accelerates any repo; Vercel Security Review protects them",
+      "url": "https://x.com/rauchg/status/2117765475010822497",
+      "type": "x"
+    },
+    {
+      "title": "Guillermo Rauch - So bullish on MCP. Its utility exceeds the \"M\" part",
+      "url": "https://x.com/rauchg/status/2119891138450755670",
+      "type": "x"
+    },
+    {
+      "title": "@rauchg on testing an unreleased model and parallel AI work",
+      "url": "https://x.com/rauchg/status/2119878364794372162",
+      "type": "x"
+    },
+    {
+      "title": "Guillermo Rauch — WebGL2/Web Audio record player simulation demo",
+      "url": "https://x.com/rauchg/status/2119536313712230802",
+      "type": "x"
     }
   ]
 }

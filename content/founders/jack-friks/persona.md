@@ -159,3 +159,91 @@ Jack Friks describes Wacko as a persistent AI agent running 24/7 on a mini PC at
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is shown on the page text provided. Coverage is limited to extracted public page text; no audio or video was watched. No independent results, performance metrics, or revenue are stated on the page.
 
 Source: https://jackfriks.com/wacko
+
+
+### Checked source follow-up (2026-11-16)
+
+Jack Friks announced that his app Lovelee was featured in AppRaven on the day of posting, urging followers not to miss it and linking to the feature plus an image. The post contains only this promotional announcement: it gives no revenue, downloads, conversion, feature mechanics, eligibility criteria or results, and no practical tactic beyond noticing that a third-party app-discovery feature existed. Nothing here supports claims about how the feature was obtained or what effect it had, so the only usable action is to treat this as a dated launch/visibility signal, not a growth method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post is a short promotional announcement with no tactics, metrics or outcomes. Only the embedded post text was read; linked article, media, thread and replies were not reviewed. No revenue, download or conversion figures are stated, so no revenue entry is possible. The AppRaven account handle appears as '@AppRavenas' in the supplied text; exact account name unverified. Publication date appears in the supplied page but may reflect platform display conventions.
+
+Source: https://x.com/jackfriks/status/2120946442093093050
+
+
+### Checked source follow-up (2026-11-16)
+
+Jack Friks says he built Lovelee, an app for sending doodles to a partner's home screen, initially for himself and his wife. He reports that it went viral and was downloaded more than 150,000 times but was iPhone-only, which he frames as a missed opportunity of roughly 100,000 free downloads. He announces that Lovelee is now available on Android. The post supplies no launch strategy, engagement numbers, retention data or measurement detail behind the viral claim, and the download figures are his own unverified statements in an embedded post that may be truncated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; media, links, threads and replies were not read. Download numbers are self-reported and not independently verified. The ~100k missed downloads is the author's rough estimate, not measured data. No revenue, retention or engagement figures are given. The post may be truncated.
+
+Source: https://x.com/jackfriks/status/2121622895650914407
+
+
+### Checked source follow-up (2026-11-16)
+
+First-party Google Play store listing for Lovelee, credited to developer jack friks, described as a cozy couples app built around a shared boat. Couples send love notes, doodles and photos (delivered by a seagull avatar), see the partner's latest letter on a home screen widget, and answer a daily question before comparing responses. It includes two-phone games (anagrams, tic tac toe, connect 4, laundry match, laundry rush, in sync) and a cooperative laundry mode. A shared pet lives in the cabin and must be fed, bathed and played with or it leaves. Hearts earned from daily to-dos buy furniture and clothes, with free placement of items. Onboarding is a three-step flow: create a character, name the boat, share an invite code so the partner joins on Android or iPhone. The download is free; Lovelee Pro is an optional subscription, one per couple. The page states 10+ downloads and lists support email support@lovelee-app.com. No revenue, pricing tiers, retention numbers or experiment results are given.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Store listing copy only; no audio, video or interview content. No revenue, MRR/ARR, pricing amounts or conversion figures stated. Download count shown only as a '10+' tier, not an exact figure. Updated date Nov 14, 2026 is a listing update date, not original publication. No experiments, failures or tradeoffs described beyond feature/onboarding design. Feature claims are the developer's own description and not independently verified.
+
+Source: https://play.google.com/store/apps/details?id=com.lovelee_app
+
+
+### Checked source follow-up (2026-11-16)
+
+In a first-party post on X, Jack Friks attributes growth in views for his couples app to using Claude together with Post Bridge, reporting millions of views over the last 30 days and an average of 60–100 downloads per day. He notes there is still a lot of work to do but calls it a good start, and clarifies that the view figure does not cover all accounts. The post makes no revenue claim, and no specific mechanics, tactics, cost or per-platform breakdown are stated. The only actionable, source-backed takeaway is the pairing of an AI writing assistant (Claude) with his posting tool (Post Bridge) as the described approach; the post gives no evidence about how it works, whether either tool alone would suffice, or how the downloads were measured, so treating the results as reproducible would go beyond the text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was provided; linked media, the attached image and threads/replies were not read. View totals are explicitly incomplete: not all accounts are tracked. No tactic, workflow detail or per-platform breakdown is given beyond naming Claude and Post Bridge. Downloads are stated only as an average daily range, with no measurement method or product-level attribution confirmed. No revenue, pricing or monetization figures appear in the post. The date (November 15, 2026) comes from the page text; the reliability of that timestamp cannot be independently verified.
+
+Source: https://x.com/jackfriks/status/2122086520270238066
+
+
+### Checked source follow-up (2026-11-16)
+
+Jack Friks posted that he instructed Claude to "make this better" and that the result worked, attaching an image. The post does not name the product, text, prompt output or measurable outcome the prompt applied to, so this is only a brief claim that a minimal re-prompt improved something; no specific tactic, before/after comparison or failed attempt is documented. Any takeaway beyond trying a generic improvement prompt on a draft is unsupported by the visible text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was available; the attached image and any linked content were not read. Video media metadata was inaccessible, so no frames or transcript were reviewed. No product, before/after output or measurable result is identified, so the claim cannot be verified. The date is taken from the post as shown and may reflect an unusual future timestamp. No revenue, pricing or business figures appear in the post.
+
+Source: https://x.com/jackfriks/status/2122014364274438565
+
+
+### Checked source follow-up (2026-11-16)
+
+Jack Friks announces a relaunched app, noting that a previous attempt to reach $5,000 a month within two months with a new app succeeded and brought over 150,000 downloads. He says he rebuilt the app and has bigger goals for it, and that he and his fiancée use it daily. The post gives no revenue-measurement month, product name, pricing, retention or acquisition tactics, so the $5k/month figure cannot be tied to a specific period or audited source. The stated goal-then-outcome is a historical claim, not evidence that rebuilding the app caused the downloads or revenue. Actionable takeaway is limited: he set a short revenue-and-download target for a new app and reported hitting it; the method, channel and timeline are unstated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked media, threads and replies were not read. No calendar month is given for the $5k/month revenue, so the period cannot be established. The app behind the revenue and downloads is unidentified. The relaunch and its goals are described without results. No tactics, channels or pricing are disclosed.
+
+Source: https://x.com/jackfriks/status/2116521286595985495
+
+
+### Checked source follow-up (2026-11-16)
+
+In an embedded X post, Jack Friks says he built or shipped something with the help of a designer he calls cracked, tagged @crunchy_angel. He links to an app, notes it is version 2, and says it is waiting in review to update to the showcased version. He invites readers to download it now and says a new icon will signal the update is live. The post does not name the app or product in the visible text, so it cannot be confirmed as Post Bridge, Lovelee or Curiosity Quench. The text also does not state what changed in v2, how long review takes, or any outcome. Actionable point: ship and submit updates in advance of publicizing them, and use a visible in-app change like a new icon to tell users when the update has gone live. This is one founder's account and not a metric-backed result.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X embedded post text was provided; it may be truncated. Linked articles, media, threads and replies were not read. Original video metadata was inaccessible, unsupported or over the 30-minute limit. The visible text does not identify which app is being updated. No revenue or user metrics appear in the supplied text. No specific changes in v2 or review timeline are stated.
+
+Source: https://x.com/jackfriks/status/2116197447617696112
+
+
+### Checked source follow-up (2026-11-16)
+
+Jack Friks posted a short video showcasing a cozy, illustrated relationship app: a boat-and-pig home screen with a heart-currency counter, a to-do/streak panel pairing two users (one identified as charlizard), a two-phone game console (anagrams, tic tac toe, laundry rush, connect 4), cosmetic face items purchasable with hearts, and unlockable ambient "Songs" tracks. In the post text (not spoken audio) he claims competitors could replicate features but not the app's "vibes," argues the bar for quality dropped as AI app creation spread, and says he wants to raise it with this version. The audio transcript contained no intelligible speech, and sampled frames only show the interface; they do not demonstrate revenue, downloads or user results.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.9s, 9.8s, 14.7s, 19.6s, 24.5s, 29.4s, 34.3s, 39.2s, 44.1s, 49s, 53.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; no spoken claims could be attributed. OCR of many frames was garbled; on-screen details confirmed only from clear frames (to-do, game console, face shop, songs). Frames were sampled at 12 timestamps; this is not a complete viewing of the video. No revenue, download, pricing or user metrics appear in the text or frames. Post date 2026-10-31 is from page metadata, not stated in the content. The quality-differentiation argument is promotional post text, not a verified result or experiment.
+
+Source: https://x.com/jackfriks/status/2116549590140735755
+
+
+### Checked source follow-up (2026-11-16)
+
+Jack Friks shares a 17-second clip of a couples app feature he says he built: a daily "question of the day" delivered as a message-in-a-bottle. His post description states each day carries a new question for him and his partner, and that neither can see the other's answer until they answer themselves; he says it arrives at 8pm. The sampled frames show the question screen with a daily prompt, a locked partner slot reading "waiting for charlizard...," a past-answers list with dated prompts and reactions, and typed answers. Audio had no intelligible speech, so the description is the only stated rationale; the "10x more fun" line is his framing, not a measured result. The described action: gate a shared answer behind the user's own submission to create daily anticipation, and schedule the prompt at a fixed time.
+Coverage: Full audio automatically transcribed; 9 frames sampled at 0s, 2.1s, 4.1s, 6.2s, 8.2s, 10.3s, 12.3s, 14.4s, 16.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contains no intelligible speech; all spoken content is unavailable. Feature rationale and details come from the post description, not spoken audio. OCR of frames may contain errors and only 9 frames were sampled; not a complete visual review. The '10x more fun' claim is the founder's subjective framing with no supporting metric. No revenue, pricing or user numbers are given. Partner name shown in frames ('charlizard') is a screen label, not verified as the founder's partner.
+
+Source: https://x.com/jackfriks/status/2116902012684038207
+
+
+### Checked source follow-up (2026-11-16)
+
+Jack Friks states that he recently shipped an update to his couples app, which he says has more than 1,000 monthly active users. He describes himself as highly enthusiastic about the release and believes it is far better than before, but notes that some reviews from active users have so far disagreed. The post points to an attached image that was not readable in the supplied coverage, so the specific review text and the update's features are unknown. This is a short anecdote about an update that did not land as expected with some existing users; it does not describe a concrete tactic, measured outcome, or response plan. No verification of the user count is provided.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the attached image with reviews was not readable. The post reports 1,000+ monthly active users, not revenue or verified metrics. No details of what changed in the update or how reviews were handled. Linked threads, replies and media were not read.
+
+Source: https://x.com/jackfriks/status/2117975538442846680
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Jack Friks says he realized he can let people keep using the old version of his app inside the same app, since he can build software features through commands from his phone. He plans to email all existing users on the next update to tell them they can stay on the old version for life if they choose. The post does not name the app, explain the technical mechanism, or report any outcome; at most it is a stated intention, not a completed migration or a verified result.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only public embedded post text was available; no thread, replies, media or linked article was read. The app in question is not named, so it cannot be tied to Post Bridge, Lovelee or Curiosity Quench. The lifetime old-version offer is described as a future action; no evidence it was executed. The technical claim is vague and unverified. Post date of November 6, 2026 comes from the embedded page; the year in the text does not corroborate mechanism.
+
+Source: https://x.com/jackfriks/status/2118682263709782079

@@ -213,6 +213,39 @@
         "exit"
       ],
       "publishedAt": "2026-10-29"
+    },
+    {
+      "id": "c7093a5e33de84ff",
+      "url": "https://x.com/Davidjpark96/status/2119613878380396757",
+      "title": "David Park on his parents' patience through years of failed startups",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-person post on his own X account, David Park says his parents declared bankruptcy when he was a child, which he frames as a reason they might have pushed him toward a more stable career. He states they instead stayed patient with him while he failed at startup after startup over several years. He describes telling his mother that things turned out okay as a meaningful moment. The post contains no product, revenue, growth or operational detail, and the attached media was not readable, so it documents personal background and family support rather than a tactical lesson.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text only; linked article, media, thread and replies were not read. No revenue, product, metric or operational details are stated. The post is primarily personal reflection, not a framework or tactic.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-09",
+      "topics": [
+        "personal background",
+        "family support",
+        "startup failure",
+        "founder resilience",
+        "career pressure"
+      ]
+    },
+    {
+      "id": "c53301cf8c38658d",
+      "url": "https://x.com/Davidjpark96/status/2119207592383877256",
+      "title": "47 Simple Steps to Go From $0 to Selling Your Company (only takes 16 years to complete!)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a humorous numbered X post, David Park frames a 16-year path from zero to selling a company as 47 steps. The visible excerpt only covers the first few: watching The Social Network on his 14th birthday and finding startups interesting, working at Chipotle because he knew nothing about building, and finishing high school early. The post is truncated, so most of the steps, any tactics, and the sale details are not visible. No revenue figures, product decisions, frameworks or failed experiments are stated in the available text; treat it as autobiographical narrative rather than actionable guidance unless the full thread is read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated after step 3; remaining 44 steps and any sale details were not read. No revenue, MRR/ARR or valuation figures appear in the visible text. Humor/irony in the framing should not be read as a literal timeline claim. Linked media, threads and replies were not read.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-07",
+      "topics": [
+        "founder journey",
+        "career path",
+        "company exit",
+        "humorous list"
+      ]
     }
   ]
 }

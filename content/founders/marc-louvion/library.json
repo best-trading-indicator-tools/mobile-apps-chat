@@ -337,6 +337,351 @@
         "MRR"
       ],
       "publishedAt": "2026-10-31"
+    },
+    {
+      "id": "ea67876f39f41c58",
+      "url": "https://x.com/marclou/status/2119757141787787609",
+      "title": "X post: first $1M acquisition on TrustMRR",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou announced on X that TrustMRR's first seven-figure acquisition was a $1,000,000 sale in October of a go-to-market startup a little over a year old. He said the founders listed it on TrustMRR nine months earlier, when he launched the marketplace, and received a dozen offers. The post does not say which buyer or offer was chosen, name the startup or buyer, give the sale terms, or provide revenue, profit or verification of the deal. This is Marc's own account from the public post; linked material, media, threads and replies were not read, and the post may be truncated.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is public-embedded and may be truncated; media, threads and replies were not read. No startup or buyer name, sale terms or verification details are given. No revenue, profit or ARR figures are provided; the $1,000,000 is an acquisition price, not revenue. No concrete playbook or repeatable decision is described beyond listing on TrustMRR and receiving offers.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-09",
+      "topics": [
+        "TrustMRR",
+        "acquisition",
+        "marketplace",
+        "exit",
+        "go-to-market startup"
+      ]
+    },
+    {
+      "id": "3d6fc2d409f968fc",
+      "url": "https://x.com/marclou/status/2120120546088349854",
+      "title": "Post: an app's iOS release, build and Apple review time",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou announced that an app (the linked product, unnamed in the post text) is now available on iOS. He attributes the build to his agent in 4 hours and a 336-hour Apple review period, and says users can chat with founders making the same revenue via a link. He ends with a joke that he regrets not naming the app iMRR. The post supplies no revenue figures, pricing, technical stack details, or explanation of the agent's workflow; the linked app page and media were not read, so product identity, review-time accuracy and any revenue-comparison feature remain unverified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was available; linked app page, media, replies and thread were not read. The app is not named in the post text, so the product cannot be confirmed from this source alone. The 4-hour build and 336-hour review figures are self-reported and unaudited. No revenue figures or measurement period are given despite the 'same revenue' phrasing. The video/image attachment referenced by the post was not viewed.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-10",
+      "topics": [
+        "iOS launch",
+        "AI agent build",
+        "App Store review time",
+        "founder community"
+      ]
+    },
+    {
+      "id": "d37e2b4bcdf67b46",
+      "url": "https://x.com/marclou/status/2120460096081715680",
+      "title": "Marc Lou - I made a mistake. When Jack and I decided to organize this $100K Hac...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Two sampled frames of Marc Lou's 2-second clip show a $100K Hackathon landing page he shared with co-organizer Jack Friks. On screen: entrants should start something new on November 16, build for 30 days, make the most profit, and compete for $100,000, an iPhone Duo or a MacBook Neo. A button reads \"JOIN EARLY\" with pricing $140 struck to $99. The post text says Lou's biggest worry, since everyone participates from home and the winner is decided by profit rather than revenue, was cheating. The frames do not show how that concern was resolved, and no spoken audio was transcribed.\nCoverage: No audio track available; 2 frames sampled at 0s, 1.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible audio was transcribed from the 2-second clip; only two frames were sampled. The post description is cut off mid-sentence; the full explanation of the cheating concern is unavailable. No winner, profit figures, participation numbers or anti-cheat measures are shown. OCR of the frames contains garbled text, so on-screen wording was confirmed only for the main headline and brief. The $100,000 is a prize amount, not company revenue. Speaker attribution relies on uploader identity and co-branding in the frame; no voices were heard.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-11",
+      "topics": [
+        "hackathon",
+        "profit-based ranking",
+        "cheating risk",
+        "launch pricing",
+        "community events"
+      ]
+    },
+    {
+      "id": "fe36c492b90d29b6",
+      "url": "https://x.com/marclou/status/2121592241248776615",
+      "title": "Hackathon announcement: 2,296 participants, starts in 24 hours",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou announced on his own X account that a hackathon he is promoting had reached 2,296 participants and was set to start in 24 hours, linking to a sign-up page. The post contains only this countdown and participation figure plus a link and image; it gives no product details, revenue, pricing, build tactics, judging criteria or results. The embedded post text is the sole evidence, and it may be truncated. No linked page, image, thread or reply was read, so neither the hackathon's host, purpose, prize nor whether the participant count is sign-ups versus completed registrations can be verified. Treat the figure as the author's own stated count, not an audited metric, and do not derive any business or revenue conclusion from it.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was read; the linked sign-up page and attached image were not accessed. The post does not name the hackathon, its organizer, prizes or deliverables. It is unclear whether 2,296 participants means registrations, sign-ups or active participants. The date shown (November 14, 2026) is taken from the post text as supplied. No revenue, pricing or product performance is disclosed, so none was extracted. The text may be truncated, and replies/thread context were not read.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "hackathon",
+        "community event",
+        "participation count",
+        "X post",
+        "product launch"
+      ]
+    },
+    {
+      "id": "e9a8cb129ffbeb96",
+      "url": "https://ship-or-die.com/100k-hackathon",
+      "title": "$100K Hackathon: build a business in 30 days",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "First-party Ship or Die page announcing a 30-day hackathon co-run by Higgsfield, Marc Lou and Jack Friks, starting November 16 and ending December 16. Entrants must launch a brand-new digital product business from zero; winners are ranked by profit, not revenue, verified via TrustMRR and manually reviewed, with domain history checked on the Wayback Machine. Prizes are $100,000 plus an iPhone Duo and MacBook Neo. Courses, info products, agencies, consulting, client services and physical goods are excluded. Participants must plan but not start the business before launch, may open or reuse a payment account with supported providers, install the traffic tracker before sending visitors, and connect revenue to TrustMRR. The page points to full rules covering eligibility, profit, ad spend, cheating and payouts.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only extracted page text was available; no audio, video or full rules document was reviewed. No explicit publication date appears on the page. The $100,000 is a prize, not revenue, so no revenue figure is extracted. Specific launch date month/year for November 16 is not stated (no year given).",
+      "checkedAt": "2026-11-16",
+      "topics": [
+        "hackathon",
+        "bootstrapped SaaS",
+        "profit vs revenue",
+        "TrustMRR",
+        "product launch",
+        "competition rules"
+      ]
+    },
+    {
+      "id": "4cff8306ebd98bae",
+      "url": "https://x.com/marclou/status/2121230359014879673",
+      "title": "MailCheap cost ~$4,000 to build with Opus 5.5 on Cursor",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou stated in a post on his own X account that building MailCheap cost him roughly $4,000, using Opus 5.5 on Cursor. He described the result as, ironically, his first unprofitable product. The post gives no breakdown of the cost, no timeline, and no revenue figures for MailCheap, so it supports only a build-cost estimate and the unprofitability claim, not any product philosophy or method.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media and threads were not read. The $4,000 figure is approximate build cost, not revenue, so no revenue metric is captured. No breakdown of the cost, timeline, or MailCheap revenue is given. The claim that MailCheap is his 'first unprofitable product' is unverified beyond the author's statement.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "MailCheap",
+        "build costs",
+        "Cursor",
+        "AI coding models",
+        "profitability",
+        "failed products"
+      ]
+    },
+    {
+      "id": "df793153e89ee55a",
+      "url": "https://x.com/marclou/status/2121241704657285188",
+      "title": "X post: Ultra plan maxed out, Opus 5.5 at API pricing, DataFast/TrustMRR shipping",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou states his Ultra plan was already maxed out and that he used Opus 5.5 Max at 2x speed at API pricing while running ten agents in parallel. He adds that he shipped a few features to DataFast and TrustMRR and that this probably pushes the figure to about $3.5K. The post does not name the product or metric the $3.5K refers to, nor the measurement period or currency, so no revenue can be recorded. The embedded text may be truncated and no threads, media or linked material were read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The $3.5K figure lacks a stated product, metric, currency and measurement month, so revenue is null. 'prob more' indicates an estimate, not a precise measured figure. The post does not specify which product or period the $3.5K covers. Only official embedded post text was available; for example the linked post could be truncated and may contain more text only visible elsewhere. Threads, replies, media and any linked articles were not read.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "Opus 5.5",
+        "parallel agents",
+        "API pricing",
+        "DataFast",
+        "TrustMRR",
+        "shipping features"
+      ]
+    },
+    {
+      "id": "a12a6c2d1e7c8790",
+      "url": "https://x.com/marclou/status/2121571094411067537",
+      "title": "X post on shipping AI-built features to production behind personal-only flags",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Marc Lou describes a shipping workflow he says he now uses instead of local development. He asks AI to make a new feature visible only to him in production, so he can assess and iterate on it. If the feature holds up, he releases it to users. He then asks the agent to set hourly or daily reminders to check logs and the database and fix any issues. He also references an AGENTS.md file, but the embedded text is truncated and does not show its contents or the full list of rules. The post gives a concrete tactic — gate a feature to the founder in production, validate, release, then schedule recurring monitoring — but supplies no measured results, no evidence about which agent or stack was used, and no failure cases.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it is truncated mid-sentence at the AGENTS.md reference. No linked articles, media, thread replies or full AGENTS.md contents were read. Publication date is taken as shown in the supplied page; the post's content was not independently verified. No revenue, user counts or measured results appear in the text. The specific AI agent, feature, stack and production environment are not identified.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "AI-assisted development",
+        "production feature flags",
+        "iterative shipping",
+        "scheduled monitoring",
+        "AGENTS.md",
+        "founder workflow"
+      ]
+    },
+    {
+      "id": "92366f60bc5b50cc",
+      "url": "https://x.com/marclou/status/2121582835932762113",
+      "title": "Marc Lou: \"I don't even know what language my app is built with\"",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou posted a short remark on X in which he says he does not know what programming language his app is built with, attaching an image link. The embedded text gives no product name, technical detail, workflow, or explanation of how the app was built, so the post cannot establish a development method or tool choice. It supports only the stated attitude toward hands-on technical oversight; the reasoning behind the claim is absent. No revenue, user, or performance figures appear. The page was limited to the public embedded post text, and the linked media was not viewed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the attached image was not viewed. The post does not name the app or any programming language, so no technical claim can be verified. No revenue, user numbers, metrics or dates beyond the displayed post date are given. The statement is a brief remark, not an explained framework or reproducible tactic.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "Marc Lou",
+        "software development",
+        "technical oversight"
+      ]
+    },
+    {
+      "id": "314519d3c6b211a2",
+      "url": "https://x.com/marclou/status/2121974507544183216",
+      "title": "Distribution of 30-day revenue across 10,646 TrustMRR startups",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou states he reviewed 10,646 startups listed on TrustMRR and sorted them into buckets by revenue over the prior 30 days. He reports 5,845 at $0, 3,744 under $1k, 816 between $1k and $10k, 217 between $10k and $100k, and 24 above $100k. The post only shares these aggregate counts; it does not name products, explain methodology, define what revenue counts, describe how data was collected, or say what share of the directory is represented. The actionable read is a distribution check: most listed startups cluster at zero or under $1k, while six-figure monthly revenue is rare in this sample. Treat the buckets as the author's stated categorization, not a verified or audited dataset.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; the linked image and any methodology were not read. Counts are a self-reported aggregation; no data source, currency definition or measurement method is given beyond $ signs. Revenue figures describe buckets of directory startups, not the revenue of TrustMRR, ShipFast or any single product. Buckets overlap conceptually at boundaries and are not a validated or audited dataset. The date shown is from the page; the crawl date was not independently confirmed.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-15",
+      "topics": [
+        "TrustMRR",
+        "startup revenue distribution",
+        "bootstrapped SaaS",
+        "micro-SaaS",
+        "revenue benchmarks"
+      ]
+    },
+    {
+      "id": "20d09079d1e505f3",
+      "url": "https://x.com/marclou/status/2115772388352930189",
+      "title": "Post quoting skeptics of MailCheap with the line 'Do what you can't'",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Short first-party X post from Marc Lou consisting almost entirely of quoted skeptic statements about his product MailCheap — that no serious person would use it, that a profitable SaaS can't be vibe coded, and that MailCheap would be dead next week — followed by the motto 'Do what you can't' and a link plus image. The post states no product philosophy, no execution steps, no results, and no revenue; it functions as a defiant framing of criticism rather than a documented decision or experiment. The linked article and the attached image were not read, so any context or outcome shown there is unknown.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was available; the linked article, image, thread and replies were not read. The post contains no stated technical facts, tactics, results or revenue figures. The quoted skeptic statements are not attributed to named speakers and their context is unknown. No decision framework or experiment is described, so no practical takeaway can be supported.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-29",
+      "topics": [
+        "MailCheap",
+        "skepticism",
+        "vibe coding",
+        "bootstrapped SaaS"
+      ]
+    },
+    {
+      "id": "c5fcc4dce9fe0df5",
+      "url": "https://x.com/marclou/status/2116537430325297614",
+      "title": "Post claiming $1K MRR in 10 days and $2K MRR six days later",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Marc Lou pushes back on the saying that \"you can't vibe-code a real business.\" He presents a bare timeline in place of an argument: 10 days to $1K MRR, then a further 6 days to $2K MRR. No product is named, no month is stated, and the post gives no pricing, customer counts, methodology or evidence behind the figures. The linked article and attached image were not read, so the numbers cannot be verified or traced to a specific app, and the post offers no tactic, framework or stated lesson to apply. Because no measurement month is stated, the amounts cannot be recorded as revenue evidence under the given standard.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked article, image and replies were not accessed. No product is named, so the $1K and $2K MRR figures cannot be attributed to ShipFast, DataFast or any other specific app. No measurement month is stated, so the figures cannot be dated to a period or verified as revenue. The claim is a self-reported assertion with no stated methodology, customer counts or pricing. The $1K and $2K MRR milestones are shown as a timeline, not as an audited or documented result.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-31",
+      "topics": [
+        "bootstrapped SaaS",
+        "vibe coding",
+        "MRR",
+        "early traction",
+        "Marc Lou"
+      ]
+    },
+    {
+      "id": "09fea9c55f81db35",
+      "url": "https://x.com/marclou/status/2117625393301844284",
+      "title": "Marc Lou - multiplayer newsletter editing demo for MailCheap",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou posted a short silent demo of what he describes as multiplayer editing for MailCheap: two browser windows show the same campaign draft for the same project, each with its own colored cursor visible as a user types in the subject line and body. The described promise is drafting a newsletter with a team while watching collaborators' cursors move in real time. The 8.9-second clip has no intelligible speech, and the sampled frames show a newsletter draft with a Tesla Roadster image, a 'What happened' bulleted section and a 'Three versions' section. Nothing on screen states a decision, a technical method or any measured result, so the post supports the existence of the collaborative-cursor demo but not how it works or whether it was independently verified.\nCoverage: No audio track available; 5 frames sampled at 0s, 2.1s, 4.2s, 6.3s, 8.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; post description is not spoken audio. Only 5 frames sampled; no complete visual review of the video. Frames show UI text but no revenue, metrics or stated technical mechanism. Product ownership beyond the stated MailCheap URL is inferred from the poster's description.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-03",
+      "topics": [
+        "multiplayer editing",
+        "collaborative cursors",
+        "newsletter drafting",
+        "product demo",
+        "MailCheap"
+      ]
+    },
+    {
+      "id": "4bf381a0de8cebd4",
+      "url": "https://x.com/marclou/status/2117969121174507934",
+      "title": "Week 3 building a new product; DataFast at $30K MRR via word of mouth",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou posted a short update on week three of building an unnamed new product (link unread), saying he is getting his first testimonials. He states that his other SaaS, DataFast, grew to $30K MRR mostly through word of mouth, and that he is deliberately copying that approach for the new product. The post gives no measurement month for the $30K MRR figure, no timeframe for the growth, and no specifics on how word of mouth was generated. The linked site, image and thread were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked site, image, replies and thread were not. No measurement month is stated for the $30K MRR figure. The new product being built is unnamed in the visible text and product philosophy is not elaborated. Word-of-mouth growth is asserted without supporting detail or timeframe.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-04",
+      "topics": [
+        "DataFast",
+        "word of mouth",
+        "MRR",
+        "testimonials",
+        "bootstrapped SaaS",
+        "product launch"
+      ]
+    },
+    {
+      "id": "6bb149cf96a80a83",
+      "url": "https://x.com/marclou/status/2118580362183938311",
+      "title": "How to land in spam in 6 easy steps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou posted a deliberately sarcastic six-step checklist for landing in spam, drawn from a customer sequence he says he saw: link to a domain on Spamhaus's blocklist, email an old list with an 8% bounce rate, and keep sending after he pauses the campaign to warn the sender. He reports Gmail opens declining 32% → 9% → 3% and a ban from MailCheap. The practical takeaway is to check the sending domain against Spamhaus and stop on high bounce rates rather than continuing a flagged campaign. The post is truncated at a sentence about customers who follow the advice, so its conclusion, timing and any broader guidance were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; it is truncated mid-thought and linked articles, media, threads and replies were not read. The 8% bounce rate and 32% → 9% → 3% opens describe customers' campaigns as reported by Louvion; no independent verification or baseline is given. No remediation advice, timeline or definition of the customer list is provided. Revenue fields inapplicable; the post contains no revenue figures.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "email deliverability",
+        "Spamhaus blocklist",
+        "bounce rate",
+        "Gmail open rates",
+        "MailCheap",
+        "cold email",
+        "customer warning"
+      ]
+    },
+    {
+      "id": "6d94a9eba50598ab",
+      "url": "https://x.com/marclou/status/2118581555874451716",
+      "title": "X post: how to land in spam in six steps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou wrote a sarcastic six-step list on his own X account titled 'how to land in spam.' The steps reportedly described in the post: linking to a domain on Spamhaus's blocklist; emailing an old list that produced an 8% bounce rate; him pausing the campaign and warning the customer; the customer repeating anyway; Gmail opens falling from 32% to 9% to 3%; and removal from MailCheap. He attributed these outcomes to customers who followed the listed path, making it an anti-pattern rather than a recommended tactic. The takeaway he implies is to clean bounces, avoid blocklisted link domains and honor deliverability warnings — a boundary he states by warning rather than an experiment he describes running on his own product. The embedded text is truncated and no linked content or replies were reviewed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; it is truncated after 'My customers who follow the…' and threads, media, replies and linked articles were not read. The post is a sarcastic anti-pattern list, not a described experiment; the open-rate figures and ban are reported as outcomes for unnamed customers, not verified by independent data. No explicit revenue, pricing or date beyond November 6, 2026 is present.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "email deliverability",
+        "anti-pattern",
+        "bounce rates",
+        "Spamhaus blocklist",
+        "MailCheap",
+        "customer warnings"
+      ]
+    },
+    {
+      "id": "3730ec93fe029a68",
+      "url": "https://x.com/marclou/status/2116518324687573484",
+      "title": "October 2026 revenue breakdown by product",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou states he made $107,142 in October 2026 and lists a per-product breakdown on his own X account. TrustMRR was the largest line at $42,531, followed by DataFast at $31,103 and 'Ship or Die' at $18,990, which is listed separately from ShipFast. Smaller lines include Twitter at $5,619, CodeFast at $4,134 and MailCheap at $2,050; ShipFast appears at $1,694. Further entries are Stalkr $290, Indie Page $205, ByeDispute $202, Zenvoice $118 and YouTube at $91 before the text is truncated. No tactics, decisions, failed experiments or methodology are given, so the post supports a revenue snapshot only, not explanations for any product's performance.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; it may be truncated and linked articles, media, threads and replies were not read. The list is cut off after YouTube's $91 figure, so remaining entries are unknown. Revenue figures are founder-reported without supporting data, definitions or measurement method. No decisions, tactics, failed experiments or reasoning are stated in the available text. 'Ship or Die' is listed as a separate line and should not be conflated with ShipFast.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-31",
+      "topics": [
+        "revenue breakdown",
+        "monthly revenue",
+        "ShipFast",
+        "DataFast",
+        "TrustMRR",
+        "CodeFast",
+        "MailCheap",
+        "bootstrapped SaaS"
+      ]
+    },
+    {
+      "id": "b78e95b38d9e4b2f",
+      "url": "https://x.com/marclou/status/2118694392664039734",
+      "title": "Marc Lou: TrustMRR bot traffic over 30 days (OpenAI, ChatGPT referral gap)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou reports TrustMRR traffic over the last 30 days, distinguishing verified bot requests from human visitors. He lists 1.23M verified bot requests, about 4.4 bot requests per visitor, and 606K requests from OpenAI alone, which he describes as about five times the human traffic of 278K. He also notes that ChatGPT produced 238K page fetches but only 2,591 tracked referral visitors. The post offers data points rather than a procedure; it illustrates that raw bot fetches and tracked referral clicks measure different things, so crawl volume should not be treated as demand. The embedded post appears truncated after that point, so the rest of his observations and any conclusions are not available here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post is truncated after the ChatGPT bullet, so remaining observations are unread. No methodology for classifying bot requests or tracked referrals is given. Figures are a single 30-day period and not independently verified. Media image and replies were not read.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "TrustMRR",
+        "AI bot traffic",
+        "ChatGPT referrals",
+        "analytics",
+        "bot vs human traffic"
+      ]
+    },
+    {
+      "id": "d2d8279f805e34be",
+      "url": "https://x.com/marclou/status/2119419423979458589",
+      "title": "All-time high traffic on TrustMRR",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou posted on his own X account that TrustMRR had reached an all-time high in traffic, dated November 8, 2026. The post gives no traffic figure, no definition of the metric, no timeframe beyond the phrase all-time high, and no explanation of cause or tactics. A linked image is referenced but its contents were not read. The only supported facts are the claimed traffic record, the product named as TrustMRR, and the posting date; nothing here establishes revenue, growth rate or method.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the linked image was not read. No traffic number, measurement period or definition of traffic is given. Traffic claim is self-reported and unverified. Thread replies and any linked content were not read.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-08",
+      "topics": [
+        "TrustMRR",
+        "traffic",
+        "X post",
+        "milestone"
+      ]
+    },
+    {
+      "id": "a5ba09b8698f4825",
+      "url": "https://x.com/marclou/status/2119757153603105175",
+      "title": "X post on keeping larger acquisition deals private and TrustMRR anonymity",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an official X post attributed to Marc Lou (@marclou), he says he wants to share more about an unspecified acquisition but has observed that people involved in larger deals, which he describes as six figures or more, generally prefer to keep them private. He adds that this might lead him to emphasize the anonymous feature of TrustMRR. The post names no acquisition target, buyer, price or timeline and gives no technical details, so the deal remains unidentified and no revenue is stated. The only concrete action indicated is a possible product decision to prioritize anonymity on TrustMRR, framed tentatively rather than as a committed change. The page is limited to the public embedded post text; linked articles, media, threads and replies were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The acquisition target, buyer, price, currency and date are not stated. 'Six figures' is a vague deal-size description, not revenue, ARR or a verified transaction amount. The TrustMRR anonymity change is phrased as a possibility, not a completed decision. Only the official embedded post text was available; linked articles, media, threads and replies were not read. The post date is taken from the supplied page (November 9, 2026).",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-09",
+      "topics": [
+        "acquisitions",
+        "TrustMRR",
+        "anonymity",
+        "product decisions",
+        "X posts"
+      ]
     }
   ]
 }

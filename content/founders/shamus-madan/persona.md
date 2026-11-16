@@ -72,3 +72,43 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Agency pipeline and revenue claims are self-reported; historical content advice does not guarantee distribution.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Shamus Madan states that he signed a $4k/month lease while holding $3k in his bank account, and that this decision later made him $1.1M. He was 19 and living in a college dorm at the time. His stated view is that comfort is dangerous for founders because a safety net removes the felt need to push limits. The post frames committing to the lease as a deliberate rejection of that comfort, with the implication that the financial pressure came before the earnings. No specifics are given on what business generated the money, over what period, or how the lease causally produced it, so the $1.1M should not be read as revenue, profit or a repeatable tactic. Takeaway as stated: Madan treats burning the safety net as his motivating choice, a high-risk stance rather than a validated method; the visible text is truncated, so his fuller reasoning was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the post is truncated mid-sentence and linked media, thread and replies were not read. The $1.1M is stated without scope, period, currency context or metric, so it is not treated as revenue. No evidence identifies which product or business generated the $1.1M. The causal claim linking the lease to the earnings is the author's assertion, not verified. Crawl date is not used to infer any revenue measurement month.
+
+Source: https://x.com/shamusmadan/status/2121295677808398463
+
+
+### Checked source follow-up (2026-11-16)
+
+Shamus Madan describes a simple Slack-based alert system he says took about 15 minutes to build and which he credits with $280k in revenue this year. In his stated flow, the Slack API feeds Viktor, which posts back to Slack: when a client message goes unanswered, Viktor nudges the team, and if there is still no response it escalates to an Account Manager. The publicly embedded post text is truncated, so the ending of the explanation and any screenshot detail are unverified. The revenue attribution is the author's own claim and is not broken down by metric or period beyond 'this year.'
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it is truncated and the linked media/screenshot was not read. The $280k figure has no stated metric (MRR/ARR), month, or independent verification. No implementation details beyond the Slack API → Viktor → Slack chain are given. Escalation timing and Account Manager workflow are not specified.
+
+Source: https://x.com/shamusmadan/status/2121803123660399078
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post on his own X account, Shamus Madan says he bootstrapped to $2M in ARR in 8 months and recommends not raising if possible. The post gives no company or product name, no breakdown of revenue by product, no measurement month, and no details on how the figure was calculated. The only stated position is a general preference for bootstrapping over fundraising. Beyond the revenue claim and that recommendation, the post offers no tactics, steps or examples, so it cannot support specific guidance on dealroom or outreach methods.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was read; linked articles, media, threads and replies were not. The company or product is unnamed, so the revenue figure cannot be tied to Dealroom Media or Clock Speed. The measurement month for the ARR figure is not stated. No methodology or definition of ARR is provided. No tactics, examples or failed experiments are included.
+
+Source: https://x.com/shamusmadan/status/2116032362438107565
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short X post, Shamus Madan separates two of the entries in a list into outbound approaches and says the remaining ones are inbound. The post does not name the list items, explain what was attempted or report any outcome. No revenue, customer results or product decisions are stated. The only usable takeaway is a categorization habit: label each outreach attempt as outbound or inbound rather than treating them alike. The post is too brief to support conclusions about which approach worked, and any linked thread or media was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; linked articles, media, threads and replies were not read. The post is highly truncated and does not identify the items being classified. No revenue, metrics, results or product details are stated. No criteria are given for the outbound versus inbound distinction. Date comes from the post's displayed date; no time zone is shown.
+
+Source: https://x.com/shamusmadan/status/2116201653615423511
+
+
+### Checked source follow-up (2026-11-16)
+
+Shamus Madan recounts that when he started Dealroom Media he flew to San Francisco to meet prospective clients and booked a first-class seat he says he could not afford, with about $4k remaining in savings. He describes the purchase as rewiring his mindset, saying he felt for the first time that he belonged in rooms with bigger players. The post is an anecdotal personal-spending story rather than a tactical playbook, and it offers no client outcomes, conversion data or cost-benefit analysis of the flight. The practical takeaway is only that he framed a discretionary travel expense as a confidence and positioning move; it is not evidence that first-class travel produces revenue, and the unauthored visible text is a single truncated post without linked content, replies or media reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; linked articles, media, threads and replies were not read. The post appears truncated by 'pic.twitter.com' embed text, so the full argument is unknown. No revenue figures are stated; the $4k refers to personal savings, not company revenue. The confidence/positioning benefit is a subjective personal account, not a measured result. The date is taken as shown on the post; crawl timing cannot confirm it.
+
+Source: https://x.com/shamusmadan/status/2118853331619549285

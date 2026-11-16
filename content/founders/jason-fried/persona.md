@@ -48,3 +48,27 @@ Jason Fried said 37signals usually chooses Tuesdays for launches, then keeps the
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Coverage is transcript text only; no audio or video was watched. The page includes a mixed-speaker interview, so only Jason Fried’s attributed statements were used. No revenue information was stated in the supplied text.
 
 Source: https://37signals.com/podcast/launch-day
+
+
+### Checked source follow-up (2026-11-16)
+
+Jason Fried lists examples of the kind of work that could populate a project gallery: opening a second location, preparing a grant application, producing a customer video series, and planning an annual fundraiser. He says the gallery is growing and links to it. The post itself does not state a product philosophy, a method, a measured result or a recommendation, and the linked gallery and media were not read in this pass. Read as a concrete prompt: register the diverse real-world projects a Basecamp-style gallery might display, rather than only software tasks. The limits are that this is a short promotional post whose examples were not verified as customer outcomes.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked gallery and attached media were not. No context on whether the listed projects are customer, company or hypothetical examples. No revenue, metrics or dates beyond the post timestamp are provided. Video metadata was inaccessible, so the attached media could not be checked.
+
+Source: https://x.com/jasonfried/status/2121369366919078184
+
+
+### Checked source follow-up (2026-11-16)
+
+Jason Fried says he has never favored default project templates because situations vary from one person to the next. In reply to an offer, he explains that Basecamp makes it easy to add only the tools a project needs as you go, and claims any one of those projects takes under 20 seconds to set up. He does not detail which tools, how setup is performed, or what happens on larger or recurring projects. The post is a brief reply, so this is his stated position and a setup-speed claim rather than a documented comparison of templated versus custom projects.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post may be truncated and the context of the original offer is not visible. The under-20-seconds setup claim is unverified and lacks detail on which tools are involved. No revenue, pricing or performance data is provided.
+
+Source: https://x.com/jasonfried/status/2121378432668021108
+
+
+### Checked source follow-up (2026-11-16)
+
+Jason Fried replies to a question about whether Basecamp attracts people, saying the company does not explicitly ask but that anecdotally it is a draw. He says such users then find what they had been missing, describing Basecamp as a substantial improvement and comparing it to a new power tool for anyone who has not used it in several years. The post is fragmentary: it does not specify the question it answers, any measurement, or how many users returned. It conveys his opinion of the product's current state rather than a tested onboarding or pricing tactic. Limited to the single visible post; no linked content, thread context or replies were read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded single-post text was available; the question being answered and thread context are missing. No metrics, dates of measurement or methodology support the 'anecdotally' claim. Linked articles and media were not read. The statement is an opinion about product quality, not a documented tactic or experiment.
+
+Source: https://x.com/jasonfried/status/2115267294981169178

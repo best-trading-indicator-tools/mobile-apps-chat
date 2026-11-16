@@ -92,3 +92,59 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: One detailed third-party transcript supports the main playbook; current cohorts and net economics are unknown.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Max Hirsch recounts that while in college he tried to raise money for Maxed AI by emailing hundreds of venture capitalists; he says he got only a few responses and no calls booked. From that experience he frames the problem he wanted to solve: an easier way to reach fundraising, one that does not require a Harvard degree or prior YC-founder status. The visible post is truncated after introducing that investors-related point, so his proposed mechanism, any product steps, and outcomes are not available. This is a personal anecdote and stated motivation, not a validated tactic; no fundraising numbers, conversion rates or results are given.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X post's visible text is supplied; it is truncated mid-sentence about investors. No linked articles, replies, media or full thread were read. No revenue or other business metric is stated. The post is an anecdote without dated outreach volume beyond '100s' or response rates.
+
+Source: https://x.com/MaxHirsch13/status/2119966943339790543
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Max Hirsch says he used a new live full-duplex model to build a workout coach and calls the result possibly the most natural AI interaction he has had. He states that the build was done without writing code and that he used Fish Audio to make it. The post includes a link and media, but neither the demo nor the linked material was read, so the claimed naturalness is his impression rather than an independently verified result. No concrete steps, configuration details or limitations of the method are given beyond the no-code approach and the service used, and no product details or business metrics are stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked article, media, thread and replies were not accessed. The video demo was not watched and could not be verified. The claim of the most natural AI interaction is the author's subjective impression, with no measurement. No build steps, technical configuration, cost or limitations are described beyond 'no-code' and Fish Audio. Post may be truncated by the platform.
+
+Source: https://x.com/MaxHirsch13/status/2120215764112118146
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post on his own X account, Max Hirsch announces that he is joining MetaDAO as an advisor. He says that after meeting two people associated with the project he concluded they were onto something special, and states the shared goal is to help app builders win. He adds that builders do not need elite computer-science credentials to participate, though the supplied text is truncated there. The post contains no product details, tactics, revenue figures, failed experiments or measurable outcomes, so the only supported takeaway is the advisory role and the stated aim of supporting app builders.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; the post is truncated after the credential remark. No linked article, thread, media or replies were read. No product details, tactics, metrics or revenue figures appear in the supplied text. Two individuals are named only by handles; their full identities were not verified.
+
+Source: https://x.com/MaxHirsch13/status/2118465151145791522
+
+
+### Checked source follow-up (2026-11-16)
+
+In a post from his own X account, Max Hirsch argues that building content creation and a social media presence is a better investment than any startup in San Francisco right now. His stated reasoning is that content creation cannot be produced in a single pass by Claude and will become a scarce and valuable asset. As a personal example he says his account had 13 followers five months earlier. The embedded post text is truncated, so whatever growth figures or tactics followed were not available; no specific method, steps or measured result beyond the follower starting point can be confirmed from this source.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; it is truncated with an ellipsis before any growth figures or tactics. Linked articles and media in the post were not read. This is an opinion post with no revenue, MRR or pricing information. The follower count is a starting point, not an outcome; no end figure is visible. Thread and replies were not read.
+
+Source: https://x.com/MaxHirsch13/status/2117992326236664092
+
+
+### Checked source follow-up (2026-11-16)
+
+In this official X post, Max Hirsch says he will invest in, mentor and monetize three apps, addressing founders who have built or plan to build an app with an audio component. He names Crowdplay, stating it works with large apps in the audio space to help them increase usage, though the embedded text is truncated and the promised details of the three-app offer are not shown. The only concrete tactic visible is targeting audio-app founders and offering hands-on investing, mentorship and monetization support; how selection works, what terms apply, or evidence that Crowdplay has actually doubled or tripled any partner's numbers is absent. Treat this as an offer announcement rather than proof of results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only and visibly truncated mid-thread. No linked article, media, replies or thread continuation was read. No numbers, terms, selection criteria or verified results for the three apps are shown. The claim about Crowdplay helping apps 'double/triple' their numbers is cut off and unverified.
+
+Source: https://x.com/MaxHirsch13/status/2115522583365878149
+
+
+### Checked source follow-up (2026-11-16)
+
+In this short post, Max Hirsch asks whether he has just created the most cracked paywall ever. The only substance is a rhetorical claim about a paywall, accompanied by an image that was not read, so the pricing structure, product and any test result are unverified. No revenue, customer numbers, tactics or implementation details are stated. Treat it as a teaser only: the practical takeaway is to wait for the linked or pictured details before drawing conclusions about the paywall design, and no action can be sourced from this text alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; the image and linked content were not seen. The post is a rhetorical question with no stated paywall mechanics, prices or results. No revenue, conversion or test data is given, so no performance claims can be made. The date is explicit on the page, but no product details are confirmed.
+
+Source: https://x.com/MaxHirsch13/status/2118828268749005165
+
+
+### Checked source follow-up (2026-11-16)
+
+Max Hirsch, founder and CEO of Maxed AI, describes a health and fitness app that combines sleep data, tailored workout programming, lift and nutrition tracking, and an in-app coach wired to every screen. He says his revenue dashboard showed nearly $14,000 over the prior 28 days, roughly $14,000–$15,000 per month, with over 1,000 active subscribers and more than 20,000 iOS downloads. He attributes low MRR to charging a $24.99 yearly fee rather than relying on forgotten subscriptions. He says hard-paywalling came first, then marketing: he filmed himself daily, studied hold and skip rates, and ran best-performing videos as paid ads now around $250/day. He advises against hiring UGC creators before a beginner understands which features and angles drive downloads, and says X drove about a third of revenue.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Evidence is auto-generated transcript text only; no audio, video frames or dashboard images were watched or verified. The 28-day window dates are not stated, so the measurement period is an approximation. The page title says $13K/month while the transcript says nearly $14,000 in 28 days and $14,000–$15,000/month. Subscriber, download and ad-spend figures are founder-reported and unverified. Transcript is unpunctuated and may contain speech-recognition errors.
+
+Source: https://starterstory.com/stories/i-make-13k-month-from-this-simple-app

@@ -60,3 +60,43 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Channel, segment and billing accounts are dated self-reports; no current segment conversion or ad payback is established.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Josh Mohrer posted a short promotional clip for a new app called Angles, described in the post text as his own new app. The post text credits the 2004 Beastie Boys film project, which gave 50 fans camcorders at a concert, as a long-standing inspiration, and observes that everyone now carries a camera. The frames show a mock interface capturing the same soccer scene from one camera, then six labeled camera angles, followed by a card reading that it edits itself. Final frames show the Angles logo with Free on iPhone and Android and the site shootangles.com. No intelligible speech was transcribed, so the claims are visual/on-screen only: the clip asserts self-editing and free availability but shows no workflow, pricing detail or evidence of results.
+Coverage: Full audio automatically transcribed; 10 frames sampled at 0s, 2.2s, 4.3s, 6.5s, 8.7s, 10.8s, 13s, 15.2s, 17.3s, 19.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; claims rest on on-screen text and the post description. Frames were sampled, not fully reviewed; OCR text may contain errors. The 2004 Beastie Boys film reference and 50-fan detail come from the post description, not spoken audio. No metrics, pricing, adoption or revenue figures are provided. Uploader identity indicates the account, not verified authorship of every visual element. Only 10 frames were sampled; intervening content is unseen.
+
+Source: https://x.com/joshmohrer/status/2121411769776079000
+
+
+### Checked source follow-up (2026-11-16)
+
+Josh Mohrer states that he moved his app Wave AI off React Native and relaunched it on iOS and Android using Swift and Kotlin. He describes Wave AI as an AI meeting recorder used by 80,000 people per month to record roughly 400,000 hours of meetings and lectures. He calls the shift "a huge breath a fresh air" and invites questions. The post gives usage scale, not revenue, and offers no benchmarks, migration steps or reasons for the move; it is a short announcement, not a technical writeup.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text only; linked articles, media, threads and replies were not read. No revenue or pricing figures are stated; the 80k monthly users and 400k hours are usage metrics only. No technical details, benchmarks or reasons for leaving React Native are provided. The post may be truncated in the embedded coverage.
+
+Source: https://x.com/joshmohrer/status/2118796026349846726
+
+
+### Checked source follow-up (2026-11-16)
+
+The supplied page contains only a short post by Josh Mohrer dated November 6, 2026, plus a shortened link described as further reading. No post body text about Wave AI, solo AI-assisted building, tactics, experiments, tradeoffs or results was included, so no concrete method or takeaway can be supported. The linked article, any attached media, thread and replies were not read. This record establishes only that Mohrer published a pointer to additional material; it supplies no product, revenue or decision evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; it contains no substantive body content beyond a link label. The linked article at the shortened URL was not read. Attached media, thread context and replies were not read. No revenue, product, metric or date-specific business claim appears in the available text. The November 6, 2026 date is taken from the supplied post attribution.
+
+Source: https://x.com/joshmohrer/status/2118796301693243678
+
+
+### Checked source follow-up (2026-11-16)
+
+Josh Mohrer, writing as Wave's lead (mostly solo) developer, explains why Wave rebuilt its mobile app from React Native into separate Swift (iPhone) and Kotlin (Android) codebases. He says React Native let one person ship a single app to both stores, a reason Wave grew quickly, but the translation layer cost performance on long recordings, large libraries and older phones, hurt native feel for scrolling, keyboards, sheets, gestures and animations, and was worst on Android, where users complained. Going native used to be out of reach for a solo builder because it means two apps built and tested twice and kept in sync; he credits modern AI coding tools with making that workload feasible. The rebuilt app, shipped as a normal over-the-air update preserving accounts and recordings, includes thousands of automated tests and the same feature set on both platforms. He cites Shopify's announced similar move as corroboration. The post is authored product-announcement writing; performance claims (faster open, smoother scrolling, responsive long transcripts) are the author's assertions, not independently measured.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only extracted page text was reviewed; no audio, video or linked material was watched. No revenue or pricing figures appear, so revenue is null. Performance claims (faster open, smoother scrolling, responsive transcripts) are author assertions without published measurements. The Shopify comparison is described by the author; no Shopify source was examined. The post does not quantify the team size, time taken, cost, or test coverage beyond 'thousands of automated tests'. Publication date 2026-11-06 is taken from the page and not independently verified.
+
+Source: https://wave.co/updates/wave-goes-native
+
+
+### Checked source follow-up (2026-11-16)
+
+In an official X post, Josh Mohrer says he is adding more data on the benefits of something and points to a before/after binary size image. The post text does not name the product or approach, does not give any size figures, and the linked image and thread were not read. The only supported takeaway is the stated intent to document a before/after binary-size comparison; no specific tactic, result, decision or recommendation can be attributed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked image, thread and replies were not read. No product name, method or numeric binary-size figures appear in the supplied text. The post appears to continue an earlier thread that was not provided, so context for 'the benefits' is unknown.
+
+Source: https://x.com/joshmohrer/status/2119136416248598961

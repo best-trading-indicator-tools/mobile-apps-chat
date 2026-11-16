@@ -8,7 +8,7 @@
     }
   ],
   "mrr": {
-    "monthly": 500000.0,
+    "monthly": 500000,
     "label": "$6–7M ARR · Wave AI",
     "asOf": "October 2026",
     "source": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
@@ -54,6 +54,31 @@
     {
       "title": "Josh Mohrer — public X profile",
       "url": "https://x.com/joshmohrer",
+      "type": "x"
+    },
+    {
+      "title": "Josh Mohrer promotes Angles, a multi-camera app that automatically edits footage",
+      "url": "https://x.com/joshmohrer/status/2121411769776079000",
+      "type": "x"
+    },
+    {
+      "title": "Josh Mohrer: relaunched Wave AI on Swift and Kotlin after leaving React Native",
+      "url": "https://x.com/joshmohrer/status/2118796026349846726",
+      "type": "x"
+    },
+    {
+      "title": "Josh Mohrer X post linking to further reading (November 6, 2026)",
+      "url": "https://x.com/joshmohrer/status/2118796301693243678",
+      "type": "x"
+    },
+    {
+      "title": "Wave Is Now Native on iPhone and Android | Wave AI",
+      "url": "https://wave.co/updates/wave-goes-native",
+      "type": "article"
+    },
+    {
+      "title": "Josh Mohrer: “Some more data on the benefits,” sharing a before/after binary size image",
+      "url": "https://x.com/joshmohrer/status/2119136416248598961",
       "type": "x"
     }
   ]

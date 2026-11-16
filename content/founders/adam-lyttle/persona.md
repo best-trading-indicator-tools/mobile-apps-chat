@@ -168,3 +168,67 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Store-intelligence readings and before-and-after paywall results are dated and not causal experiments.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Adam Lyttle reports that his app ranks #3 for the search term "spanish learning games," while a related term sits around positions 5–6. He attributes this to a deliberately simple approach: hosting a fully free, playable version of the game directly on the website, which he says loads instantly and needs no plugins. The stated goal is to encourage people to share the website and drive referrals. The visible post is truncated, so the referral mechanics and any measured results are not shown. Practical takeaway: a lightweight, no-install browser build can act as a shareable entry point alongside App Store listings — but the ranking claim is self-reported and the causal link is unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; it is truncated mid-sentence. Linked media, images, threads and replies were not read. Ranking positions and the strategy are self-reported by the founder, not independently verified. No dates for when the rankings were observed are given beyond the post date. No revenue, download or referral figures are stated. The causal link between the free web game and keyword rankings is the founder's framing, not demonstrated.
+
+Source: https://x.com/adamlyttleapps/status/2119588112313794747
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Adam Lyttle states that utility apps are now a difficult market. He says the utility apps he built depend on App Store Optimization (ASO), but that approach “is not as viable anymore.” The post offers no supporting data, numbers, timeframe or alternative acquisition method. Its only practical takeaway is a caution: for utility apps, ASO should not be assumed to remain a sufficient growth channel. The public text acts as a warning rather than a tested playbook, so any replacement tactic would need to come from other sources.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X post text only; linked articles, media, threads and replies were not read. The post is very short and gives no data or time horizon for the ASO decline. No alternative user-acquisition tactics are described. The claim is a general opinion; no failed experiment or decision process is documented.
+
+Source: https://x.com/adamlyttleapps/status/2120513522912424098
+
+
+### Checked source follow-up (2026-11-16)
+
+Adam Lyttle argues that an unnamed app strategy which worked before AI became widespread no longer works as well, because app categories are saturated and approval is harder for simple apps. He qualifies this by saying the approach is still possible, only more difficult, and recommends treating apps as products, which he calls the best next step. Because the embedded post appears truncated, the specific strategy being criticized and the full reasoning are not visible; he offers no data, process steps or examples. The actionable point is to shift from the earlier simple-app approach toward product-focused app building, while acknowledging stricter review and crowded categories as constraints rather than reasons the approach is impossible.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only official X public embedded post text was available; the post appears truncated mid-sentence. Linked articles, media, threads and replies were not read. The earlier strategy being criticized is not named in the visible text. No data, examples, timelines or approval specifics are provided. The post date (November 13, 2026) is as shown on the page.
+
+Source: https://x.com/adamlyttleapps/status/2121349096716079452
+
+
+### Checked source follow-up (2026-11-16)
+
+Adam Lyttle states that he was to acquire 50% of AdSwift for $22,400, calling it a "no brainer." His stated reason is that Saad built a product addressing a developer pain point: marketing an app effectively through App Store ads. He compares the partnership opportunity to partnering with Astro at the ground level. The post is a short promotional announcement of the deal and its rationale; it gives no details on deal structure, revenue, product performance, or how AdSwift's marketing method works. The embedded text is truncated after "Saad…", so the full post and any linked material were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated after "Saad…", so the full post and thread were not read. The linked article and any media were not read. The $22,400 figure is a stake purchase price, not revenue, and is not reported as revenue. No product performance, customer, or financial data is provided. The date comes from the embedded post attribution; the post itself is short and promotional.
+
+Source: https://x.com/adamlyttleapps/status/2120296149076816363
+
+
+### Checked source follow-up (2026-11-16)
+
+On his own X account, Adam Lyttle frames the current state of indie app development through two images he posted. He writes that his most-viewed video is about reaching $600 MRR, and says that figure was once viewed as low but is now treated as an achievement. The post asserts a shift in how the community perceives a small revenue milestone; it offers no product, tactic, experiment or causal explanation, and the attached images and links were not read. The only concrete fact is the $600 MRR figure tied to a video topic, not to a measured product or period, so it does not support a revenue claim about his apps.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is an official embedded excerpt and may be truncated; linked images and media were not read. $600 MRR refers to the subject of a video Adam made, not to a verified revenue measurement for a named product in a stated month. No publication month for the revenue is given beyond the post date, and currency is not spelled out (MRR implies USD only by convention). No tactics, decisions or failed experiments are described; the claim about changing perception of $600 MRR is the author's assertion without data. Only the supplied post text was reviewed; threads, replies and the linked images were not examined.
+
+Source: https://x.com/adamlyttleapps/status/2116401631541735735
+
+
+### Checked source follow-up (2026-11-16)
+
+Adam Lyttle says he now records a demo video every time he submits a new app or ships a major change, and that this has substantially reduced his App Store rejections. The habit, as described, is to attach demo footage at submission time so reviewers can see the app in use; he credits that practice with fewer rejections. The post states no specific rejection counts, review timelines, tools, or video format details, so the size of the effect and the exact process are not documented. Actionable takeaway: pair each submission or major update with a short demo recording rather than submitting on text alone — but treat the rejection-reduction claim as the author's own report, unmeasured in the post, and note the post is brief and may be truncated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Very short embedded post; thread, replies and any linked media were not read, so the post may be truncated. No rejection counts, review times or before/after data are given; the reduction in rejections is the author's unquantified claim. No details on video length, format, tools, or whether video is narrated. No revenue, product or app portfolio figures appear, so no financial evidence could be extracted. Date is taken as shown on the post; whether the page renders it consistently could not be verified beyond the supplied text.
+
+Source: https://x.com/adamlyttleapps/status/2118148762094940490
+
+
+### Checked source follow-up (2026-11-16)
+
+In a short post on his own X account, Adam Lyttle advises keeping things as they are when they already work, and suggests sitting out the current phase of AI-auto-review testing if possible, saying things will settle again. The post is brief and contains no specific product example, numbers, timeline or explanation of what the AI auto-review testing involves. Its practical takeaway is a caution to avoid changing stable processes during an unsettled review-testing period; the post does not say which systems or stores are affected, how long the phase lasts, or when a change would be warranted. The linked media was not read, so any context behind the post is unavailable.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text only; linked media, threads and replies were not read. The post is very short and gives no examples, numbers or timeframe. It is unclear which platforms or review systems the AI auto-review testing refers to. No revenue or business metrics are stated. The November 5, 2026 date is in the future relative to typical data; it is taken as given on the page.
+
+Source: https://x.com/adamlyttleapps/status/2118149131936182464
+
+
+### Checked source follow-up (2026-11-16)
+
+In this Starter Story episode, Adam Lyttle recounts his path from a web agency he says peaked near $300K annual profit to roughly $200K of debt after cheaper site builders undercut his pricing. He describes mowing lawns via TaskRabbit-style gigs, then a six-month lawn-route app that flopped, which pushed him to a launch-one-app-a-month habit. A buyer paid about 2x annual revenue ($24K) for an early app making roughly $1K/month, which covered a court-ordered client refund; he then ran a build-and-sell cycle for about two years to extend runway, before shifting to holding a portfolio of many small apps instead of selling them. He credits new paywall and onboarding work with moving revenue from about $10K to $50K monthly, and reports $50K–$60K/month recently. Part of the page is host narration, and the transcript has gaps (including garbled dollar figures), so numbers are approximated as spoken.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only public page text was provided; no audio or video was watched and the transcript has gaps. Some dollar figures are garbled in the transcript, so amounts are treated as approximate spoken values. Parts of the page are Starter Story host narration rather than Adam Lyttle's own statements. The revenue range has no explicit measurement month, so period is left unspecified. No independent corroboration of self-reported revenue.
+
+Source: https://starterstory.com/stories/the-underdog-from-200k-in-debt-to-1m-app-maker

@@ -16,3 +16,75 @@ Be technically clear while keeping the customer experience central. Ask what the
 
 ## Applying the research
 Start with the user’s product, audience, stage and constraint. Use the relevant source to propose one concrete next action and say what observation would change the recommendation. Label adaptations to mobile apps or smaller teams as adaptations. Do not invent quotes, fresh social posts, financial figures or experimental results. If the available research cannot answer the question, state the missing evidence and suggest how to get it. Keep other founders’ examples attributed to their actual source.
+
+
+### Checked source follow-up (2026-11-16)
+
+Guillermo Rauch posted a short screen-recording demo of a Winamp-style interface built with @uisdk, attributed to two prompts using fx and Gemini Argon, written as "Pure Web Components. No framework." The post description claims the agent reused 14 UI SDK behaviors out of the box, including window resizing, drag, menubar hover-switching, typeahead, roving toolbar focus and 10-band EQ sliders. The video is silent in the automatic transcript, so these claims are the author's written description rather than transcribed narration. The sampled frames show the resulting interface: a Winamp-like player at winamp-ui-sdk.vercel.app with File/Play/Options/View/Help menus and a draggable window, an equalizer tab with 10 sliders and a playlist editor listing tracks such as one titled around snapshot, query and act (webmcp), plus theme switching (e.g., Crimson Ruby) and a UI SDK agent tab. Frames were sampled, not fully reviewed, and OCR of labels is imperfect, so specific counts and label wording should be treated as the poster's claims. No revenue figures appear.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.6s, 11.2s, 16.7s, 22.3s, 27.9s, 33.5s, 39.1s, 44.6s, 50.2s, 55.8s, 61.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of the full audio contained no intelligible speech; no spoken explanation or narration can be attributed. Claims such as the 14 reused UI SDK behaviors come from the post description, not from watched audio. Only 12 frames were sampled; the video was not fully reviewed and interactions between frames were not observed. OCR of on-screen labels is noisy and partially garbled; wording of playlist titles and tabs is uncertain. No revenue, pricing or business metrics are present.
+
+Source: https://x.com/rauchg/status/2121804295381377342
+
+
+### Checked source follow-up (2026-11-16)
+
+Guillermo Rauch's post introduces xeet, an X post renderer he describes as hermetic and pixel-perfect, written in safe Rust/WASM and running without a browser, network, filesystem or system fonts. The post claims a post renders to PNG in about 1ms, citing roughly 0.4ms for Jack Dorsey's first tweet. Sample frames show CLI, TypeScript and Rust usage examples that resolve a live x.com URL and render Retina PNGs at chosen surface, width, theme and DPR, alongside a Tetris demo captioned as every frame being a post, with the closing frame reporting 241 frames in 260ms. The practical takeaway is rendering post previews as PNG images in-process rather than screenshotting in a browser; limits are that timings are the author's self-reported marketing figures with no benchmark methodology shown, and the demo examples are illustrative, not audited results.
+Coverage: No audio track available; 12 frames sampled at 0s, 3.3s, 6.7s, 10s, 13.3s, 16.7s, 20s, 23.3s, 26.7s, 30s, 33.3s, 36.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible audio; evidence relies on post text and 12 sampled frames with error-prone OCR. Timing figures (1ms, 0.4ms, 241 frames in 260ms) are self-reported by the author without benchmark details. Not a complete visual viewing; frames between samples were not reviewed. Tetris and NASA/Matt Pocock post examples are illustrations of the renderer, not proven user results. No revenue, funding or company metric appears in the source.
+
+Source: https://x.com/rauchg/status/2122184794209714368
+
+
+### Checked source follow-up (2026-11-16)
+
+In this short X post, Guillermo Rauch argues that agents acting on a user's behalf over time is the key use case, citing products that consolidate memories at night, send morning reminders and re-message after several days of inactivity. He then introduces Vercel Schedules as a more capable form of cron, but the embedded text is truncated mid-sentence, so the full comparison is not available here. The post is a brief opinion plus product pointer rather than a detailed tactic; no implementation steps, metrics, failed experiments or limits on when scheduling should be used are stated. The only concrete, source-backed direction is to consider time-based agent behaviors such as delayed follow-ups and periodic memory consolidation, without evidence about reliability, cost or appropriate intervals.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X text is truncated mid-sentence, so the description of Vercel Schedules is incomplete. Linked articles, media, thread replies and the quoted product pages were not read. No numeric data, measured results or failure details are provided. The pro-agent claim is the author's opinion, not a validated finding.
+
+Source: https://x.com/rauchg/status/2118440831355068671
+
+
+### Checked source follow-up (2026-11-16)
+
+This is a short promotional post from Vercel's official company account, not from Guillermo Rauch personally, so it does not carry his voice or any decision reasoning from him. It advertises deploying apps with Cursor AI in one click, listing three claimed benefits: no account to create, no deployment configuration, and database provisioning included. It says the capability is built on Vercel for Platforms and links out to a URL that was not read. The post states no technical mechanics, pricing, adoption numbers or results, and its claims are unverified marketing points rather than reported outcomes or failed experiments. No founder-level tactics or guidance can be drawn from it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Authored by Vercel's company account, not Guillermo Rauch; no personal attribution. Only the embedded post text was read; linked article, media and replies were not accessed. Video/media metadata inaccessible, so no visual or spoken content verified. Only unverified promotional claims; no numbers, steps or outcomes stated.
+
+Source: https://x.com/vercel/status/2118464668444557411
+
+
+### Checked source follow-up (2026-11-16)
+
+In this post, Guillermo Rauch sketches a five-part loop for building on X: subscribe to X, build with Bot or Cursor, deploy on Vercel with scaling described as running from zero capacity upward, launch and distribute on X, then monetize through X Money or Creators. He calls the loop almost complete. The post is a promotional outline rather than a tested playbook: it gives no timing, costs, results, failed attempts or caveats about when the approach works. The actionable sequence is the ordering itself — ship to a hosting platform before relying on the same network for distribution and payments — but its effectiveness and the scaling claim are unverified here, and the linked material was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a brief promotional outline with numbered steps and no substantiating detail. Scaling claim ('from 0 to 🌙') is unverified and not explained technically. No metrics, costs, timelines, failed experiments or caveats were provided. Linked content, media, thread and replies were not read.
+
+Source: https://x.com/rauchg/status/2118474519925158186
+
+
+### Checked source follow-up (2026-11-16)
+
+Guillermo Rauch published a short promotional post on X describing two Vercel products: Vercel CI, which he says accelerates any repository, and Vercel Security Review, which he says protects them. The post contains no technical explanation, rollout details, pricing, benchmarks, or named examples, and it supplies no revenue figure. It is a product announcement rather than a documented decision or experiment, so no actionable method or limitation can be drawn from it. The linked article and any media were not read; the text may be truncated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; may be truncated. Linked article, media, thread and replies were not read. No technical details, benchmarks, pricing or named customer examples provided. No revenue, traction or outcome figures stated. Post date (November 3, 2026) appears later than typical periods; taken only as stated on the page.
+
+Source: https://x.com/rauchg/status/2117765475010822497
+
+
+### Checked source follow-up (2026-11-16)
+
+Rauch posts a short, silent demo clip (no intelligible audio transcribed) illustrating a production-deploy assistant. A user instruction reads "Watch production tonight. If a deploy fails, fix it and tell me." Sampled frames show a Vercel MCP event for a failed production deployment of the "web" project, the assistant locating a missing import in a pricing page, then reporting it fixed and merged into main, with a later notice that a deployment succeeded. Separately, the post text argues MCP's value goes beyond the "M" (model) part, framing a single open protocol for systems as a large goal, and mentions moving arbitrary callbacks across sessions as a missing piece. The post's closing sentence is truncated in the supplied text. Taken as demonstration of an agent acting on deploy events via MCP; timing labels are on-screen only and not independently verified.
+Coverage: No audio track available; 12 frames sampled at 0s, 2.7s, 5.4s, 8.2s, 10.9s, 13.6s, 16.3s, 19.1s, 21.8s, 24.5s, 27.2s, 30s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed, so no spoken claims can be attributed. Only 12 frames were sampled; this is not a complete visual viewing or human review. OCR labels (times, statuses) may contain errors and were not independently verified. The post text is truncated mid-sentence, so its callback/sessions point is incomplete. On-screen demo behavior reflects the founder's presentation, not independently verified product results. No revenue, pricing, or financial figures are present.
+
+Source: https://x.com/rauchg/status/2119891138450755670
+
+
+### Checked source follow-up (2026-11-16)
+
+In an official X post, Vercel's Guillermo Rauch says his company tested an unreleased model, calling it "astonishingly brilliant." He draws one takeaway: this generation of models can handle notably large volumes of parallel work. He begins to argue that capturing this capability requires something more, but the visible post is truncated after "you need…", so the actual prerequisite, method or recommendation is not available. No specific workflow, step, tooling decision or measured result is stated in the accessible text. Treat this as a short opinion about a model tested pre-release rather than a documented playbook.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X post text is truncated after a link, so the stated requirement is missing. Linked article, media, thread and replies were not read. No specific tactics, steps, metrics or failed experiments appear in the visible text. Opinion about the unnamed model cannot be independently verified from this post alone.
+
+Source: https://x.com/rauchg/status/2119878364794372162
+
+
+### Checked source follow-up (2026-11-16)
+
+Rauch shared a browser-based simulation of a record player built with WebGL2 and Web Audio, hosted at vinyl-gl.vercel.app. In his post text he says it converts a song into the physical shape of a groove, then a simulated stylus rides those walls; the interface shows turntable controls (33/45/78 rpm, start, cue), a cartridge setting, and pressing-artifact sliders for surface noise, dust, scratches, warp and off-centre offset, plus buttons to re-press the record, cut a file or 'knock the table'. An on-screen telemetry panel displays turntable physics such as speed, groove speed, tracking error, left/right wall forces, stylus height and DSP load. The audio contained no intelligible speech, so all content here comes from the post text and sampled frames, not a watched demonstration; the numeric telemetry and slider defaults were not independently verified or human-reviewed.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8s, 16s, 24s, 32s, 39.9s, 47.9s, 55.9s, 63.9s, 71.9s, 79.9s, 87.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript returned no intelligible speech; no spoken explanation from Rauch was recovered. OCR strings from frames are noisy and partially garbled; numeric values were not confirmed against a human review. Only 12 frames were sampled; the video was not fully watched. The groove/stylus description comes from post text, not from verified audio. No revenue, business or pricing figures appear in the supplied material.
+
+Source: https://x.com/rauchg/status/2119536313712230802

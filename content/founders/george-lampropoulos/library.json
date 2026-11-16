@@ -469,6 +469,213 @@
         "creative testing"
       ],
       "publishedAt": "2026-10-31"
+    },
+    {
+      "id": "790dbf73671e6c97",
+      "url": "https://x.com/GeorgeLampro20/status/2121885758583713872",
+      "title": "Post: using Higgsfield to make a gender-swapped ad that produced 10 sales at $11 CAC",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos states that he used the tool Higgsfield to turn himself into a girl, and that the resulting ad produced 10 sales at an $11 customer acquisition cost. He offers no further detail on which of his apps the ad promoted, the spend, the timeframe, or the sales value, and he does not explain how the creative was built. The post is a brief anecdote rather than a documented experiment, so the only concrete facts are the reported 10 sales and $11 CAC for an ad he attributes to the gender-swap creative. The practical suggestion, if any, is limited to testing an unconventional AI-generated creative as an ad; the post does not establish that the format caused the result or that the approach generalizes.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked media, threads and replies were not read. No product or app is named for the ad. No spend, timeframe or revenue per sale is given, so CAC cannot be independently checked. The date shown in the post is 2026-11-15 as given in the supplied page; it was not independently verified. No evidence of the creative itself was available.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-15",
+      "topics": [
+        "AI ad creative",
+        "Higgsfield",
+        "customer acquisition cost",
+        "sales",
+        "social media marketing"
+      ]
+    },
+    {
+      "id": "f99860a9dc2dcda9",
+      "url": "https://x.com/GeorgeLampro20/status/2121860122070647205",
+      "title": "Post claiming +50k ARR in 5 days",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos posted a short claim that his business reached “+50k ARR in 5 days,” with a link and image that were not readable. The post does not name a product, month, measurement method, or starting point, so the figure cannot be tied to Wrestle AI, Brawler or Fight AI, and the 5-day window cannot be anchored to a calendar month. Treat it only as a stated ARR increase claim by the founder; no pricing, growth tactic, technical implementation, failed experiment or framework is described. Practical takeaway is limited to the claim itself: a very fast annualized-revenue jump is asserted, but verifying it or reusing a method would require the linked material, which is unread.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only public embedded post text was available; link and image were not read. The product or products behind the ARR claim are not identified. No calendar month for the 5-day period is stated, so timing is uncertain. No methodology, starting revenue or verified billing data supports the figure. The post appears dated November 15, 2026, which should be treated cautiously. No concrete tactics, technical details, failures or decisions are described.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-15",
+      "topics": [
+        "ARR claim",
+        "growth",
+        "combat sports AI apps",
+        "X post"
+      ]
+    },
+    {
+      "id": "094083e53898cbeb",
+      "url": "https://x.com/GeorgeLampro20/status/2119982034101686406",
+      "title": "Post reporting $750k ARR and $319k over the last 90 days",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post, George Lampropoulos contrasts an old screenshot of a college rejection with current revenue figures he attributes to his business: $750k ARR, $319k in the last 90 days, and a $1.38m run rate. The post is short and promotional, using the past rejection as a motivational device. It contains no product names, no start date, no technical or operational details, and no explanation of how the figures were measured or calculated. Because ARR, trailing-90-day revenue and run rate are distinct metrics, the post does not let a reader derive one from another; the $1.38m run rate is not the same as recorded annual revenue. Practical takeaway for readers evaluating the claim: treat these as self-reported headline metrics, and ask for the measurement method and period before relying on them.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only official X public embedded post text was available; thread, replies and linked media were not read. No product name, method or measurement period for the revenue figures. The post contains no technical details, tactics or decisions beyond the rejection anecdote. Revenue figures are self-reported and cannot be independently verified from this source.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-10",
+      "topics": [
+        "revenue disclosure",
+        "ARR",
+        "run rate",
+        "self-reported metrics",
+        "founder motivation"
+      ]
+    },
+    {
+      "id": "054b291219edb1ce",
+      "url": "https://x.com/GeorgeLampro20/status/2121328755121754593",
+      "title": "X post: ad test at $100/day kept running for two months after he thought he turned it off",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos writes that he tested ads for one of his unnamed apps at $100 per day during September, judged them unprofitable and turned them off. He then says the ads had not actually stopped and had kept spending at $100 per day for two months. He begins to give a cost-per-acquisition figure of $13 but the supplied excerpt is cut off before the CAC context is complete. The post identifies no app, ad platform, total spend or measurement window, so it is a cautionary anecdote about verifying that ad campaigns are truly paused rather than evidence of a validated channel. Practical takeaway as stated: after switching off an unprofitable campaign, confirm the spend actually stopped, since this author reports two months of continued billing after believing it had.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X text is truncated mid-sentence at the CAC figure; the full claim and any results are unavailable. The app is not named, so the anecdote cannot be tied to Wrestle AI, Brawler or Fight AI specifically. No ad platform, dates of spend, total amount spent or CAC denominator are given. The $100/day figure is ad spend, not revenue, so no revenue metric can be extracted. Only embedded post text was supplied; media, replies and linked threads were not read.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "paid ads",
+        "ad spend",
+        "CAC",
+        "failed experiment",
+        "Wrestle AI/Brawler/Fight AI (unspecified app)"
+      ]
+    },
+    {
+      "id": "e31aef8a7ee4306b",
+      "url": "https://x.com/GeorgeLampro20/status/2120774693573509536",
+      "title": "X post: $40k ad fatiguing, reworked with AI video tool to a $5 CPA",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos says he has an ad on which he has spent more than $40,000 and that the ad is beginning to fatigue. He writes that he ran the ad through an unnamed AI video company, which he jokingly says should sponsor him, and that it is now at a $5 CPA. He labels this a \"holy method\" but gives no detail on what the tool actually changed, the ad creative, the measurement window, the platform, or how the CPA was calculated. No product name is given, so this cannot be tied to Wrestle AI, Brawler or Fight AI from the post alone. The $5 CPA is a self-reported performance claim, not independently verified, and it is a cost metric rather than revenue.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: $5 CPA is a self-reported cost metric, not revenue, with no stated measurement period or platform. The AI video company is unnamed, so the workflow cannot be reproduced. No product (Wrestle AI, Brawler, Fight AI) is named in the post. The 'holy method' label is promotional; no steps or before/after figures are given. Only the public embedded post text was available; linked media and replies were not read. Date November 12, 2026 appears in the supplied post text but the crawl could truncate context.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-12",
+      "topics": [
+        "paid ads",
+        "ad creative fatigue",
+        "CPA",
+        "AI video tooling",
+        "self-reported metrics"
+      ]
+    },
+    {
+      "id": "93ba6ba7d3dacb79",
+      "url": "https://x.com/GeorgeLampro20/status/2121033609389756670",
+      "title": "Claim of scaling 3 apps to $10k/mo, plus a new app that spent $2,500 on ads for $40 in sales",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos claims he scaled three apps from zero to $10k per month in under 30 days. He then describes a newer app launched three weeks before the post: $2,500 spent on paid ads produced $40 in sales from two subscriptions, and influencer content generating 200,000 views produced no sales. He says he posted about this earlier, but the rest of that thread was not available. No product names, channels, creative formats, measurement windows beyond 'three weeks,' or corrective steps are stated in the visible text. The post reads as a partial account of a failed paid-acquisition and influencer test rather than a resolved method; the implied next step is to reassess spending before repeating either channel, but the author does not actually say that.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is available; the thread, linked media and replies were not read. The $10k/mo claim covers three unnamed apps with no month, currency confirmation or audited figures. The $40 from two subscriptions is sales attributable to the new app's ad spend, not monthly recurring revenue for the business. The 200,000 influencer views are a reach figure, not revenue, and no conversion data is given. No products, ad platforms, creatives or measurement method are identified. The date shown (November 13, 2026) is taken from the page; its accuracy is not independently verified.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "paid ads",
+        "influencer marketing",
+        "failed experiment",
+        "combat sports apps",
+        "App Store growth",
+        "customer acquisition"
+      ]
+    },
+    {
+      "id": "4fd6fdbe46d6b5c8",
+      "url": "https://x.com/GeorgeLampro20/status/2122107049278357807",
+      "title": "X post brokering sale of a third-party track and field sports app",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post George Lampropoulos says he is brokering a deal for a track and field sports app that is not his own. He states the app has done close to 200k in revenue at a 75% profit margin, described as including the Apple tax, and that he seeks 1.5x to 2x annual profit. He stresses the seller wants a fast exit and asks interested buyers to message him. The post gives no time period for the revenue, no currency, and no acquisition-multiple basis beyond annual profit. It concerns a third-party app in track and field, not his combat sports apps Wrestle AI, Brawler or Fight AI. No technical decisions, tactics or frameworks are stated.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Revenue figure has no stated currency or measurement period, so no revenue record is extracted. The app is explicitly not the author's, so the figure cannot be attributed to his products. Only public embedded post text was available; linked articles, media, threads and replies were not read. The approximately 200k revenue is paired with a 75% margin claim but no timeframe. No technical, product or failed-experiment details are provided. The 1.5x–2x multiple is a stated asking range, not a completed transaction.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-15",
+      "topics": [
+        "app acquisition brokerage",
+        "track and field app",
+        "revenue and margin claims",
+        "exit multiples"
+      ]
+    },
+    {
+      "id": "8a8d1a6010d45898",
+      "url": "https://x.com/GeorgeLampro20/status/2116672484514652672",
+      "title": "George Lampropoulos - Went on this podcast and laid out exactly what I was going to do to t...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an automatically transcribed podcast clip, the uploader is identified as George Lampropoulos and discusses building apps through vibe coding without coding experience. The transcript attributes to him a claim of about $225,000 over roughly nine months, a first week of about $8,000, and a stated goal of reaching $1 million in revenue before turning 20 next April. He says his initial dream was $10,000 a month and that he went all in after seeing a high-school acquaintance sell a nutrition app. He also mentions two recent apps each scaling to $10,000 in what the transcript renders as 45 days, and December at 30 followed by January at 40. The requested practical takeaway is not established: the clip is a short excerpt, speakers are not diarized, and no specific tactics, steps or failed experiments are spelled out beyond the decision to go all in. Treat figures as self-reported and the transcript as potentially inaccurate.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.9s, 11.9s, 17.8s, 23.7s, 29.6s, 35.6s, 41.5s, 47.4s, 53.4s, 59.3s, 65.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Speakers are not diarized; attribution of lines to the founder relies on uploader context and cannot be fully confirmed. Automatic transcript may contain errors and the clip is only 65.7 seconds, so the promised strategy breakdown is not included. No explicit measurement month for revenue figures; the post distinguishes filming-period and later periods but not calendar months. Apps are not named in the clip, so figures cannot be tied to Wrestle AI, Brawler or Fight AI. No specific tactics, failed experiments or detailed framework appear in the excerpt. Sampled frames were not fully reviewed and most OCR text is slogan overlays, not substantive evidence.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-10-31",
+      "topics": [
+        "vibe coding",
+        "app revenue",
+        "no-code founder",
+        "scaling apps",
+        "young founder",
+        "podcast clip"
+      ]
+    },
+    {
+      "id": "2a70d13a068fa5bb",
+      "url": "https://x.com/GeorgeLampro20/status/2120009557627859160",
+      "title": "X post: 20 ads made in 20 minutes reportedly brought 1,000 sales and roughly $30k this month",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short X post, George Lampropoulos says he personally avoids making content for his apps because he considers himself bad at it. When the apps' ads began to fatigue, he says he produced 20 ads in 20 minutes, and claims those ads generated 1,000 sales this month, roughly $30k in revenue. His stated takeaway is to drop ego and personally take on whatever role the moment requires. The post names no specific app, ad format, platform, creative method or measurement source, so the tactic is only described at a high level: rapid ad volume in response to creative fatigue. It offers no detail on how the ads were made, what changed versus the fatigued ones, or spend and profit. Figures are self-reported in a social post.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; linked media and threads were not read. No app or product is identified, so the revenue cannot be tied to Wrestle AI, Brawler or Fight AI specifically. Revenue and sales are self-reported with no supporting data, spend or profit figures. The post date (2026-11-10) is implausible relative to typical context and may reflect a wrong year; period assignment is uncertain. No details on how the 20 ads were produced, their format, or which advertising platform was used.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-10",
+      "topics": [
+        "ad creative",
+        "creative fatigue",
+        "rapid ad production",
+        "founder roles",
+        "mobile apps",
+        "self-reported revenue"
+      ]
+    },
+    {
+      "id": "478bae03f68617f3",
+      "url": "https://x.com/GeorgeLampro20/status/2119484452036575656",
+      "title": "X post: creative diversity beats repeating the same ad with different creators",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos argues against treating creative scaling as simply producing the same video a thousand times. He states that creative diversity matters greatly, and claims that two creators making an identical ad will not combat creative fatigue as effectively as two entirely different angles promoting the same product. The visible post is truncated mid-sentence and does not specify the product, platform, budget, testing process, or any measured results, so the claim is stated opinion rather than demonstrated evidence. Practical takeaway: when scaling ad creative, vary the angle or concept rather than only swapping the creator; no specific testing cadence or performance benchmark is given.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was supplied; the post is truncated mid-sentence and may continue. No linked article, thread, replies or media were read. No metrics, budget, platform, testing process or results are given to support the creative-fatigue claim. The post's publication date (November 8, 2026) appears after typical current dates; it is reported as written in the page metadata. No revenue information is present.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-08",
+      "topics": [
+        "creative diversity",
+        "ad creative fatigue",
+        "scaling ads",
+        "creative angles",
+        "short-form video ads"
+      ]
+    },
+    {
+      "id": "0900443275617c55",
+      "url": "https://x.com/GeorgeLampro20/status/2118749748358525023",
+      "title": "X post on paid-ad scaling outpacing creative production and resulting spend ceilings",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos argues that paid-ad spend is far easier to scale than creative production capacity, so advertisers run out of fresh creative before they run out of budget. He estimates that 3–4 strong ads can support roughly $25k per month in profitable spend, or about $50k per month if the ads are especially good. He describes this as capping out quickly because, in his view, creative supply becomes the binding constraint once spend scales. The quoted excerpt is truncated, so his proposed remedy for the production bottleneck is not visible and must not be inferred. The figures are illustrative monthly profit-capacity thresholds for an unspecified ad account, not revenue for any of his apps, and no measurement month is given. Practical implication supported by the post: budget for creative volume alongside media spend rather than assuming ads will keep scaling indefinitely; how to raise creative throughput is not stated here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the post is truncated mid-sentence, so the remainder and any linked material were not read. The $25k/$50k monthly figures are illustrative profitable-spend capacities for an unspecified advertiser, not verified revenue or benchmarks. No measurement month or period is stated, so the figures cannot be dated as a revenue metric. The post does not describe the apps Wrestle AI, Brawler or Fight AI. The proposed solution to the creative production bottleneck is cut off. Threads, replies and media in the post were not examined.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "paid advertising",
+        "creative production",
+        "ad scaling",
+        "spend ceilings",
+        "profitable ad spend",
+        "performance marketing"
+      ]
+    },
+    {
+      "id": "3d832937d2a08e64",
+      "url": "https://x.com/GeorgeLampro20/status/2118744044008603912",
+      "title": "George Lampropoulos - Meta is genuinely so fried, someone just dmed me saying my ads go to ...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos reports a suspected Meta ad-targeting bug: someone messaged him that his Brawler boxing ad, which invites people to spar robots and offers a boxing coach, was being delivered to Instagram's own App Store page (the Instagram listing with 'The latest version contains bug fixes'). He insists his code and setup are fine and that the ad still works for most users, framing it as an intermittent bug rather than a configuration error. He calls on Meta to fix it. The clip is a screen recording of the ad and landing page, not a technical walkthrough; no diagnosis, fix, spend, or user-count numbers are given, so the claimed bug cause is unverified.\nCoverage: Full audio automatically transcribed; 6 frames sampled at 0s, 2.1s, 4.2s, 6.2s, 8.3s, 10.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The 10.9-second audio is unrelated speech ('he drops his hands') and contains no product, revenue or technical detail; the substance comes from the post text and on-screen frames. The 'bug' claim is the author's assertion; no diagnostic evidence, error codes or user counts are shown. OCR of frames is partial and noisy; the ad copy and app-detail text were read from sampled stills only. No revenue, user, spend or download figures appear anywhere in the supplied material. Only 6 frames were sampled; the full video was not visually reviewed.",
+      "checkedAt": "2026-11-16",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "Brawler",
+        "Meta ads",
+        "ad targeting bug",
+        "Instagram",
+        "mobile app marketing",
+        "boxing AI app"
+      ]
     }
   ]
 }

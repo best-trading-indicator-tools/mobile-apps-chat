@@ -101,3 +101,35 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Launch frameworks mix platform hypotheses and self-reported client results; production budgets are not universal.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-16)
+
+Matt Epstein posted that over the previous 12 months every business in his friend group grew 5–10x, citing other people's monthly revenue changes: Oliver Brocato reportedly moved from $50k/mo to $600k/month, Josh Sugg and Luke Thorburg from $200k/mo to $1M/mo, and Shamus Madan from $50k/mo to $250k/mo. The figures concern his friends' businesses, not his own product, and the post gives no method, baseline details, time series, or verification; the embedded text is also truncated. It offers no repeatable tactic or stated decision, only an unsupported growth anecdote, so it should not be treated as evidence of how to achieve such growth.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Figures describe friends' businesses, not Matt Epstein's own products; no personal revenue is stated. Only official X embedded text was available; media, threads, replies and linked content were not read and the text is truncated. The post claims 5–10x growth without baselines, time series, or verification for each business. No tactic, decision, or causal explanation is provided, so the growth cannot be attributed to a method. Third-party revenue claims are unverified and should not be treated as established original-source evidence.
+
+Source: https://x.com/mattepstein/status/2120011754696544737
+
+
+### Checked source follow-up (2026-11-16)
+
+Matt Epstein claims that most launch videos on X underperform, and says his company Shown Media ran over 70 launches on X in the past 12 months that gathered 230 million views. He says the team quietly automated its scriptwriting workflow with AI and rates the output highly, and he offers early access to the tool, asking readers to reply "Script" for a direct message. The post gives no detail on the workflow, no comparison against the previous manual process, and no evidence for the view count, so the practical takeaway is limited to his reported launch volume and an invitation-based early access offer.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked media image and any thread replies were not read. No detail is given on how the 230M views or 70+ launches were counted. The scriptwriting workflow is asserted but not described or demonstrated; no failed experiments or tradeoffs are stated. The post is promotional and offers early access without pricing or terms. The date shown (November 11, 2026) is from the page metadata and may not reflect actual publication status.
+
+Source: https://x.com/mattepstein/status/2120604756075045321
+
+
+### Checked source follow-up (2026-11-16)
+
+Matt Epstein announces that Alix, founder account @Allips, has joined his company Shown Media as Head of Strategic Growth. He recounts meeting her a year earlier, when she persistently recruited him into a founders community she was running sales for: she sent nine messages, questioned why he was ignoring her, and cold-called him. The post is cut off mid-sentence, so the rest of the recruiting story and any lessons drawn from it are unavailable. The visible text describes persistence in outreach but states no explicit tactic, framework, outcome or revenue figure; no practical launch guidance can be extracted from this fragment alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text is truncated mid-sentence; the remainder of the story and any conclusions are unread No product launch tactics, metrics, timelines or revenue are stated Linked media and images were not read Episode date shown as November 5, 2026 per page metadata, not independently verified
+
+Source: https://x.com/mattepstein/status/2118427935086727380
+
+
+### Checked source follow-up (2026-11-16)
+
+In a public X post, Matt Epstein shares ten predictions for the tech ecosystem in 2027 rather than a personal launch retrospective. The supplied text shows only the opening items: he predicts traditional creative agencies will be wiped out or pivot, arguing that tools like TrybeUGC and sideshift_app make manual creative production look like wasted spend; he also predicts that launching on X will become a primary signal of product-market fit. The embedded post is truncated after the second item, so the remaining takes, any tactics, experiments or boundaries behind them are unavailable. No revenue or outcome claims are stated beyond the forward-looking prediction, so the practical takeaway is limited to those two stated views, not a verified method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; it is truncated after item 2 of 10. Linked articles, media, threads and replies were not read. No revenue, metrics or measured outcomes are stated. Predictions are forward-looking and unverified.
+
+Source: https://x.com/mattepstein/status/2119599046788587614
