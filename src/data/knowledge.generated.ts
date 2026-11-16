@@ -38,7 +38,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "attribution",
         "paid acquisition",
         "failed experiments"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "f1570a0980f28a02",
@@ -623,7 +624,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "acquisition",
         "funding"
       ],
-      "publishedAt": "2026-10-08"
+      "publishedAt": "2026-10-08",
+      "principle": true
     }
   ],
   "henry-langmack": [
@@ -690,7 +692,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "operations",
         "engineering",
         "internal-tools"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "190b64aa24d9dd31",
@@ -705,7 +708,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "activation",
         "authentication",
         "product-design"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "d8b69d068ff291eb",
@@ -796,7 +800,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "influencers",
         "experimentation",
         "early-failures"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "ce3fb0a83de41aa3",
@@ -1707,7 +1712,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "In this founder Q&A, Moss describes building Locket for his long-distance relationship, then observing six months of repeated use before the public launch. Friends asked to join after seeing the experience. He intentionally limited connections to 20 to prioritize close relationships over collecting contacts. The unexpected launch forced him to learn hiring, fundraising and management quickly. This is an early founder account, not proof that a small-network design guarantees growth; the historical usage and launch figures are his reports.",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-30"
+      "checkedAt": "2026-10-30",
+      "principle": true
     },
     {
       "id": "depth-d683e7955c0f",
@@ -1723,7 +1729,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30",
-      "publishedAt": "2026-04-10"
+      "publishedAt": "2026-04-10",
+      "principle": true
     },
     {
       "id": "1fa1864873f03f30",
@@ -1768,7 +1775,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing",
         "customer success",
         "voice"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "f1baabbdb868e534",
@@ -2164,7 +2172,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "summary": "Jake suggests examining whether trial users complete a meaningful product action before canceling instead of immediately redesigning the paywall. His rough conversion ranges come from apps he says his team works with and have unspecified sampling and category mix. They must not be treated as universal floors or a forecast for another app.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2026-08-12"
+      "publishedAt": "2026-08-12",
+      "principle": true
     },
     {
       "id": "5e1ea70197c3d0f2",
@@ -2867,7 +2876,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-01",
-      "publishedAt": "2025-08-04"
+      "publishedAt": "2025-08-04",
+      "principle": true
     },
     {
       "id": "3737836e7ac83e3b",
@@ -2883,7 +2893,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "app studio",
         "creator campaigns",
         "pivot"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "6a95e8f47b5b0112",
@@ -2923,7 +2934,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Line",
         "ReGen",
         "Willow"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "areum-cluely-operator",
@@ -3749,7 +3761,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "The founders' Q&A connects weak conversion with product quality, pricing and trust, rather than assuming every shortfall is a marketing failure. It describes community activity as an unexpected product signal. Unlabelled dialogue is treated as a joint account, not an Alex quotation.",
       "type": "youtube",
       "evidence": "curated",
-      "checkedAt": "2026-10-30"
+      "checkedAt": "2026-10-30",
+      "principle": true
     },
     {
       "id": "quittr-original-founder-interview",
@@ -3764,7 +3777,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creator",
         "pricing"
       ],
-      "summary": "In this original written Q&A, Alex describes building with his brother, then Connor funding initial creator promotions. Product Hunt brought little traction; niche community activity gave an early demand signal, but self-promotion led to a ban. He reports shifting toward relevant Instagram creators and testing paid ads, while UGC remained unresolved. The interview also describes a subscription offer and reinvestment, with historical self-reported prices and returns. No publication date is visible, and its profit and spending statements lack consistent accounting definitions. Do not treat those figures as current economics, suggest disguised testimonials, or infer health efficacy from the product description."
+      "summary": "In this original written Q&A, Alex describes building with his brother, then Connor funding initial creator promotions. Product Hunt brought little traction; niche community activity gave an early demand signal, but self-promotion led to a ban. He reports shifting toward relevant Instagram creators and testing paid ads, while UGC remained unresolved. The interview also describes a subscription offer and reinvestment, with historical self-reported prices and returns. No publication date is visible, and its profit and spending statements lack consistent accounting definitions. Do not treat those figures as current economics, suggest disguised testimonials, or infer health efficacy from the product description.",
+      "principle": true
     },
     {
       "id": "dc293e7ac60a6aaa",
@@ -3815,7 +3829,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "shutdown",
         "iOS",
         "Android"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "5d469fe3b319fa64",
@@ -3868,7 +3883,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-11-06",
-      "publishedAt": "2025-02-10"
+      "publishedAt": "2025-02-10",
+      "principle": true
     },
     {
       "id": "quittr-ay4-payment-delivery",
@@ -3888,7 +3904,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-11-06",
-      "publishedAt": "2025-02-10"
+      "publishedAt": "2025-02-10",
+      "principle": true
     },
     {
       "id": "quittr-ay4-attribution-usage-rights",
@@ -3908,7 +3925,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-11-06",
-      "publishedAt": "2025-02-10"
+      "publishedAt": "2025-02-10",
+      "principle": true
     },
     {
       "id": "slater-blueprint-overview",
@@ -3945,7 +3963,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "market research",
         "niche"
       ],
-      "summary": "22:44–37:32: Alex favors problems people are ashamed to discuss but would pay to fix (his test: would you pay about $30 a year to make it go away?), and ones the founder personally understands so the messaging rings true. Then search the problem keyword on Sensor Tower. If every app shows under about $5K a month (his bipolar example), he would avoid the niche. A dominant, heavily advertised leader such as Opal or Flighty makes entry hard because high-intent users already have it. The best opening is an earning but invisible incumbent: Brainbuddy at roughly $100K a month, whose onboarding he adapted for a younger audience reached through short-form video. Free giants such as Google Translate make paid substitutes hard. He cites a student golf app (Swingmax) passing $10K in under two months and a failed Opal copy (Hushtap). Third-party estimates and student results are his reports, not verified."
+      "summary": "22:44–37:32: Alex favors problems people are ashamed to discuss but would pay to fix (his test: would you pay about $30 a year to make it go away?), and ones the founder personally understands so the messaging rings true. Then search the problem keyword on Sensor Tower. If every app shows under about $5K a month (his bipolar example), he would avoid the niche. A dominant, heavily advertised leader such as Opal or Flighty makes entry hard because high-intent users already have it. The best opening is an earning but invisible incumbent: Brainbuddy at roughly $100K a month, whose onboarding he adapted for a younger audience reached through short-form video. Free giants such as Google Translate make paid substitutes hard. He cites a student golf app (Swingmax) passing $10K in under two months and a failed Opal copy (Hushtap). Third-party estimates and student results are his reports, not verified.",
+      "principle": true
     },
     {
       "id": "slater-blueprint-mvp-scope",
@@ -4059,7 +4078,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Superwall",
         "statistical significance"
       ],
-      "summary": "2:43:32–2:51:10 and 2:54:50–3:09:20: Alex insists on a hard paywall (he cites RevenueCat figures of roughly 2.1% versus 10.7% conversion, not checked here) and on testing instead of copying competitor prices. Decide by ARPU, proceeds per download, not conversion rate. In Superwall, duplicate one paywall and change only the product (e.g. $29.99, $39.99, $69.99 yearly), split traffic evenly and wait weeks so one viral day from an unusual audience cannot pick the winner. A free trial raised conversion but failed for QUITTR: results take weeks, so users cancelled. On Reset’s discount paywall the trial variant converted about 37% versus 8.7% without a trial, yet the no-trial variant earned roughly 20 times the proceeds. He reports, secondhand, that Cal AI found trials close to hard-paywall revenue. Price and plan changes can move revenue 20–100%; copy, colors and images about 5–10%. Self-reported figures."
+      "summary": "2:43:32–2:51:10 and 2:54:50–3:09:20: Alex insists on a hard paywall (he cites RevenueCat figures of roughly 2.1% versus 10.7% conversion, not checked here) and on testing instead of copying competitor prices. Decide by ARPU, proceeds per download, not conversion rate. In Superwall, duplicate one paywall and change only the product (e.g. $29.99, $39.99, $69.99 yearly), split traffic evenly and wait weeks so one viral day from an unusual audience cannot pick the winner. A free trial raised conversion but failed for QUITTR: results take weeks, so users cancelled. On Reset’s discount paywall the trial variant converted about 37% versus 8.7% without a trial, yet the no-trial variant earned roughly 20 times the proceeds. He reports, secondhand, that Cal AI found trials close to hard-paywall revenue. Price and plan changes can move revenue 20–100%; copy, colors and images about 5–10%. Self-reported figures.",
+      "principle": true
     },
     {
       "id": "slater-blueprint-exit-discount",
@@ -4078,7 +4098,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "paywall",
         "pricing"
       ],
-      "summary": "2:51:10–2:53:16 and 3:06:34–3:08:43: When a user opened Apple’s purchase sheet and dismissed it, QUITTR showed a “special one-time gift” yearly offer at about $20 instead of $44.99, using a Superwall transaction-abandon campaign. Alex says about 20% of users saw it, it converted around 40% against about 5% for the main paywall (his guesses), and it made nearly double the main paywall’s revenue. He admits the offer was not actually one-time. Do not recommend false scarcity: if a discount can reappear, do not call it one-time. David Attias listed abandoned-cart and secondary paywalls among practices around the Stoppr removal; that reply does not establish an Apple rule, but check review risk and keep renewal terms transparent before copying."
+      "summary": "2:51:10–2:53:16 and 3:06:34–3:08:43: When a user opened Apple’s purchase sheet and dismissed it, QUITTR showed a “special one-time gift” yearly offer at about $20 instead of $44.99, using a Superwall transaction-abandon campaign. Alex says about 20% of users saw it, it converted around 40% against about 5% for the main paywall (his guesses), and it made nearly double the main paywall’s revenue. He admits the offer was not actually one-time. Do not recommend false scarcity: if a discount can reappear, do not call it one-time. David Attias listed abandoned-cart and secondary paywalls among practices around the Stoppr removal; that reply does not establish an Apple rule, but check review risk and keep renewal terms transparent before copying.",
+      "principle": true
     },
     {
       "id": "slater-blueprint-web-checkout",
@@ -4264,7 +4285,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ARPU",
         "unit economics"
       ],
-      "summary": "4:02:20–4:04:27 and 4:20:11–4:30:17: Rift pays $35 for each on-topic video that reaches 1,000 views, plus an uncapped $1 CPM, with two posts a day on TikTok, Instagram and Facebook. To learn its economics fast, Rift offered a large bonus to the first U.S. creator to reach 1M views on one video, then compared those signups and revenue with the payout. He weighs capped deals (cheaper per view on outliers) against an uncapped CPM (stronger incentive). Reported result: 35M views and about 50K signups in 30 days for roughly $35K paid. His “$2 ARPU means $100K” is hypothetical: he says Rift’s funnel was weak, and one cohort of 2.7K signups brought about $120 within two weeks. This is not evidence the program was profitable."
+      "summary": "4:02:20–4:04:27 and 4:20:11–4:30:17: Rift pays $35 for each on-topic video that reaches 1,000 views, plus an uncapped $1 CPM, with two posts a day on TikTok, Instagram and Facebook. To learn its economics fast, Rift offered a large bonus to the first U.S. creator to reach 1M views on one video, then compared those signups and revenue with the payout. He weighs capped deals (cheaper per view on outliers) against an uncapped CPM (stronger incentive). Reported result: 35M views and about 50K signups in 30 days for roughly $35K paid. His “$2 ARPU means $100K” is hypothetical: he says Rift’s funnel was weak, and one cohort of 2.7K signups brought about $120 within two weeks. This is not evidence the program was profitable.",
+      "principle": true
     },
     {
       "id": "slater-blueprint-ugc-scaling",
@@ -4357,7 +4379,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "marketing hire",
         "recruiting"
       ],
-      "summary": "5:13:50–5:38:45: Alex’s biggest team lesson: at QUITTR he paid an influencer lead about $6K a month while spending about $50K a month on creators for roughly nine months with mediocre results, and never learned the work himself (elsewhere he described trusting a marketer for 12 months). At Rift two UGC hires failed until he spent about two weeks, eight hours a day, working alongside the third; a week after he stepped back the campaigns took off. Choose the first hire by the current bottleneck; he would hire a developer if his own content were working. Early on, hire hungry hard workers over credentials, use a public build journey to recruit, and describe the role as very intense in interviews (a habit he credits to Zach)."
+      "summary": "5:13:50–5:38:45: Alex’s biggest team lesson: at QUITTR he paid an influencer lead about $6K a month while spending about $50K a month on creators for roughly nine months with mediocre results, and never learned the work himself (elsewhere he described trusting a marketer for 12 months). At Rift two UGC hires failed until he spent about two weeks, eight hours a day, working alongside the third; a week after he stepped back the campaigns took off. Choose the first hire by the current bottleneck; he would hire a developer if his own content were working. Early on, hire hungry hard workers over credentials, use a public build journey to recruit, and describe the role as very intense in interviews (a habit he credits to Zach).",
+      "principle": true
     },
     {
       "id": "slater-blueprint-equity-salary",
@@ -4838,7 +4861,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "summary": "Connor describes Peer Pressur struggling to attract demand, then collaborating with Alex Slater on Quittr and bringing in Chris Slater for design. He frames his contribution as distribution complementing development. The post includes dated sales milestones, including a single high-revenue day; do not confuse those with recurring monthly revenue.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2025-01-15"
+      "publishedAt": "2025-01-15",
+      "principle": true
     },
     {
       "id": "1d6b14ac0d70ec70",
@@ -4848,7 +4872,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "summary": "Connor suggests searching for the content a target user would consume and using the platform’s discovery feed to identify creators in that niche. This is a sourcing approach, not permission for automated spam or evidence that any visible creator has the right converting audience.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2025-02-10"
+      "publishedAt": "2025-02-10",
+      "principle": true
     },
     {
       "id": "bb1bbf5f00794f83",
@@ -4877,7 +4902,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "shutdown",
         "iOS",
         "Android"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "5d469fe3b319fa64",
@@ -4930,7 +4956,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-11-06",
-      "publishedAt": "2025-02-10"
+      "publishedAt": "2025-02-10",
+      "principle": true
     },
     {
       "id": "quittr-ay4-payment-delivery",
@@ -4950,7 +4977,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-11-06",
-      "publishedAt": "2025-02-10"
+      "publishedAt": "2025-02-10",
+      "principle": true
     },
     {
       "id": "quittr-ay4-attribution-usage-rights",
@@ -4970,7 +4998,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-11-06",
-      "publishedAt": "2025-02-10"
+      "publishedAt": "2025-02-10",
+      "principle": true
     }
   ],
   "sarah-perl": [
@@ -5372,7 +5401,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "summary": "Sarah argues that founders can hide behind product perfectionism while avoiding public distribution tests. She favors evaluating work by potential leverage, such as testing a short video. Her illustrative user-growth numbers are hypothetical, not a documented result or proof that every stalled app has a mindset problem.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2026-09-05"
+      "publishedAt": "2026-09-05",
+      "principle": true
     },
     {
       "id": "depth-6b32a120bfda",
@@ -5387,7 +5417,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "In her interview with Rory Garton-Smith, Sarah traces Stella to her existing practice of writing imagined future-life stories and experimenting with AI-generated versions. She entered apps with an established audience and experience selling digital products, which changed her distribution and financing constraints. She describes early growth before paid ads and says the team had only begun trying them at the time. These are historical first-person claims. Her beliefs about manifestation are personal beliefs, not evidence of health benefits or business causation; audience trust also does not guarantee demand for any product.",
       "type": "youtube",
       "evidence": "curated",
-      "checkedAt": "2026-10-30"
+      "checkedAt": "2026-10-30",
+      "principle": true
     },
     {
       "id": "63e7274b106828f1",
@@ -5458,7 +5489,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creator-training",
         "distribution",
         "experimentation"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "2b97a5310fedca52",
@@ -5603,7 +5635,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "UGC",
         "influencer pricing",
         "bonuses"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "e81b256b376558fb",
@@ -6142,7 +6175,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "automation",
         "distribution",
         "experimentation"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "433e39364539ca91",
@@ -6207,7 +6241,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ugc",
         "creator-coaching",
         "failure-lessons"
-      ]
+      ],
+      "principle": true
     }
   ],
   "aaron-paul": [
@@ -6230,7 +6265,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "scale criteria",
         "installs"
       ],
-      "summary": "Aaron’s May 2026 guide covers the first 90 days. Pages 10–16: look for an app moment viewers can see and a problem they recognize. Put the app name on screens people share. Film 5–10 posts yourself before recruiting. Pages 16–20: approach roughly 100 prospects for 3–5 places. Scout from personal TikToks with 500–5,000 followers for delivery and responsiveness. Each creator operates a fresh niche account and discloses the partnership. Pages 21–24 and 38: Sprout’s example pays $30–40 per approved post, around $150 extra at 50K views, then a declining rate on additional views. Aaron estimates $4.7K–$6.2K in base pay over 13 weeks, with bonuses on top. Pages 27–35 and 39: the founder scripts the first 4–8 weeks. Test a structure in 5–8 videos while holding the product message steady. Repeat a breakout hook with a different example within 24 hours. Look for 2–3 outsized results across at least two creators before expanding. After three months at full cadence, reconsider the channel if nothing reached 100K, formats show no improvement and installs remain flat. These are Sprout’s working thresholds. Views alone do not establish profitable acquisition."
+      "summary": "Aaron’s May 2026 guide covers the first 90 days. Pages 10–16: look for an app moment viewers can see and a problem they recognize. Put the app name on screens people share. Film 5–10 posts yourself before recruiting. Pages 16–20: approach roughly 100 prospects for 3–5 places. Scout from personal TikToks with 500–5,000 followers for delivery and responsiveness. Each creator operates a fresh niche account and discloses the partnership. Pages 21–24 and 38: Sprout’s example pays $30–40 per approved post, around $150 extra at 50K views, then a declining rate on additional views. Aaron estimates $4.7K–$6.2K in base pay over 13 weeks, with bonuses on top. Pages 27–35 and 39: the founder scripts the first 4–8 weeks. Test a structure in 5–8 videos while holding the product message steady. Repeat a breakout hook with a different example within 24 hours. Look for 2–3 outsized results across at least two creators before expanding. After three months at full cadence, reconsider the channel if nothing reached 100K, formats show no improvement and installs remain flat. These are Sprout’s working thresholds. Views alone do not establish profitable acquisition.",
+      "principle": true
     },
     {
       "id": "7bd259c24ae9e2e8",
@@ -6365,7 +6401,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ugc",
         "creator-management",
         "operations"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "cdf5ebe917d43233",
@@ -6391,7 +6428,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "retention",
         "activation",
         "unit-economics"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "82c471e3739bc09a",
@@ -6734,7 +6772,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "In his long first-person app-building guide, Ernesto describes checking existing spending, examining competitors' onboarding and studying how creators distribute similar products before building a small initial version. He treats store screenshots and onboarding as parts of the acquisition funnel. The guide also makes sweeping claims about passive income and universally superior hard paywalls; those are promotional opinions, not established results. Competitor revenue estimates cannot prove demand for a particular new app, and borrowing a structure does not justify copying protected assets or text.",
       "type": "x",
       "evidence": "curated",
-      "checkedAt": "2026-10-30"
+      "checkedAt": "2026-10-30",
+      "principle": true
     },
     {
       "id": "depth-ff9b1e62230d",
@@ -6766,7 +6805,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ads",
         "distribution",
         "onboarding"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "f4f24a90a4cd8fb8",
@@ -6784,7 +6824,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Android",
         "iOS"
       ],
-      "publishedAt": "2026-10-04"
+      "publishedAt": "2026-10-04",
+      "principle": true
     },
     {
       "id": "ernesto-viral-video-skills-hooks",
@@ -6806,7 +6847,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "first frame",
         "clarity"
       ],
-      "summary": "Ernesto Lopez — writing skill, attributed by the user who supplied the archive. The writing skill pairs topic clarity with curiosity aimed at a particular viewer. Its four hook problems are delayed introductions, wording the viewer must decode, a topic disconnected from the viewer’s need, and a clear but uninteresting promise. It proposes naming the subject immediately, then introducing a truthful contrast, question or surprising detail. Draft five opening options and compare clarity, relevance, curiosity and whether the video can deliver the promise. When the user supplies an opening, the pack says to preserve it and build underneath it.\n\nThe visual opening should also communicate on mute: start with a meaningful action or result, keep one clear focal point, and use short readable hook text. Its under-two-second clarity target and eight-word text suggestion are production heuristics. Specific numbers help only when supported; its sample revenue and view-count hooks are examples, not facts about the user.\n\nSauce synthesis: For an app or SaaS video, identify one intended viewer, one concrete problem and one demonstrable payoff. Compare opening options against the actual first frame and available proof; retain the user’s approved wording unless asked to revise it.\n\nEvidence limits: The archive does not establish that any hook template guarantees reach. Do not manufacture surprise, proof, a revenue figure or a personal experience to satisfy the checklist. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system."
+      "summary": "Ernesto Lopez — writing skill, attributed by the user who supplied the archive. The writing skill pairs topic clarity with curiosity aimed at a particular viewer. Its four hook problems are delayed introductions, wording the viewer must decode, a topic disconnected from the viewer’s need, and a clear but uninteresting promise. It proposes naming the subject immediately, then introducing a truthful contrast, question or surprising detail. Draft five opening options and compare clarity, relevance, curiosity and whether the video can deliver the promise. When the user supplies an opening, the pack says to preserve it and build underneath it.\n\nThe visual opening should also communicate on mute: start with a meaningful action or result, keep one clear focal point, and use short readable hook text. Its under-two-second clarity target and eight-word text suggestion are production heuristics. Specific numbers help only when supported; its sample revenue and view-count hooks are examples, not facts about the user.\n\nSauce synthesis: For an app or SaaS video, identify one intended viewer, one concrete problem and one demonstrable payoff. Compare opening options against the actual first frame and available proof; retain the user’s approved wording unless asked to revise it.\n\nEvidence limits: The archive does not establish that any hook template guarantees reach. Do not manufacture surprise, proof, a revenue figure or a personal experience to satisfy the checklist. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system.",
+      "principle": true
     },
     {
       "id": "ernesto-viral-video-skills-story",
@@ -6828,7 +6870,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "story arc",
         "beats"
       ],
-      "summary": "Ernesto Lopez — writing skill, attributed by the user who supplied the archive. The pack’s personal-story structure moves through a decision, an opposing person or obstacle, a promise, attempts and setbacks, a low point, a turning point, and a payoff that returns to the opening. It recommends beginning at a consequential choice rather than explaining the entire backstory. Time jumps compress repetitive work and can renew attention; each scene should advance the stakes or resolve something. Proof footage supports the ending. An obstacle can be a constraint or number, rather than an invented antagonist.\n\nOther proposed shapes include before/after, almost quitting, a time-bounded experiment, and explaining an unusual result. Tutorials can use a smaller wrapper: a concrete problem, useful steps, and an evidenced result. The pack analyzes a reel described as having 103K views, including its scene timing and delayed music; that source reel and analytics were not supplied or independently reviewed here.\n\nSauce synthesis: Choose the smallest truthful story structure that fits the brief. For a product tutorial, show the problem, demonstrate the fix and finish with what actually changed. Use callbacks when the facts support them; a seven-beat dramatic narrative is optional.\n\nEvidence limits: Do not invent struggles, dialogue, customers or results. The 103K example is a claim inside the pack, not a verified case study, and its protagonist is not established as Ernesto or the user. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system."
+      "summary": "Ernesto Lopez — writing skill, attributed by the user who supplied the archive. The pack’s personal-story structure moves through a decision, an opposing person or obstacle, a promise, attempts and setbacks, a low point, a turning point, and a payoff that returns to the opening. It recommends beginning at a consequential choice rather than explaining the entire backstory. Time jumps compress repetitive work and can renew attention; each scene should advance the stakes or resolve something. Proof footage supports the ending. An obstacle can be a constraint or number, rather than an invented antagonist.\n\nOther proposed shapes include before/after, almost quitting, a time-bounded experiment, and explaining an unusual result. Tutorials can use a smaller wrapper: a concrete problem, useful steps, and an evidenced result. The pack analyzes a reel described as having 103K views, including its scene timing and delayed music; that source reel and analytics were not supplied or independently reviewed here.\n\nSauce synthesis: Choose the smallest truthful story structure that fits the brief. For a product tutorial, show the problem, demonstrate the fix and finish with what actually changed. Use callbacks when the facts support them; a seven-beat dramatic narrative is optional.\n\nEvidence limits: Do not invent struggles, dialogue, customers or results. The 103K example is a claim inside the pack, not a verified case study, and its protagonist is not established as Ernesto or the user. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system.",
+      "principle": true
     },
     {
       "id": "ernesto-viral-video-skills-retention",
@@ -6853,7 +6896,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "halfway",
         "attention"
       ],
-      "summary": "Ernesto Lopez — writing skill, attributed by the user who supplied the archive. The pack treats the middle as a sequence of fresh reasons to keep watching: a new detail, turn, question, reveal or time jump. Open questions should eventually receive an answer. It recommends checking for a weak middle and placing a strong example where attention is likely to sag. The ending should resolve the opening and avoid unnecessary dead air. A coherent ending can connect back to the first frame when a loop fits the story.\n\nIts suggested cadence is a re-hook every 5–8 seconds, shot changes around every 2–3 seconds, and roughly 3.6–4.6 spoken words per second. These are the author’s style targets, not platform laws. It distinguishes motion that reveals information from random wobbling or zooming. The source also suggests very short pauses and removing breaths; applying that literally can damage natural delivery or word endings. Long-form advice uses the same promise/payoff structure at chapter scale rather than forcing a short-form cadence.\n\nSauce synthesis: Read the script aloud and map each beat to its visual purpose. Inspect the actual retention graph if available, test a clearer reveal near a drop, and keep pauses that support intelligibility or emotion. Preserve source duration, exact audio and approved pacing when the brief requires them. Use one CTA only when it belongs in the requested video.\n\nEvidence limits: Do not claim every video needs a cut every two seconds or every pause removed. Timing, loops and CTA suggestions do not override the user’s brief or approved adaptation. Viewer retention is distinct from app-user retention. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system."
+      "summary": "Ernesto Lopez — writing skill, attributed by the user who supplied the archive. The pack treats the middle as a sequence of fresh reasons to keep watching: a new detail, turn, question, reveal or time jump. Open questions should eventually receive an answer. It recommends checking for a weak middle and placing a strong example where attention is likely to sag. The ending should resolve the opening and avoid unnecessary dead air. A coherent ending can connect back to the first frame when a loop fits the story.\n\nIts suggested cadence is a re-hook every 5–8 seconds, shot changes around every 2–3 seconds, and roughly 3.6–4.6 spoken words per second. These are the author’s style targets, not platform laws. It distinguishes motion that reveals information from random wobbling or zooming. The source also suggests very short pauses and removing breaths; applying that literally can damage natural delivery or word endings. Long-form advice uses the same promise/payoff structure at chapter scale rather than forcing a short-form cadence.\n\nSauce synthesis: Read the script aloud and map each beat to its visual purpose. Inspect the actual retention graph if available, test a clearer reveal near a drop, and keep pauses that support intelligibility or emotion. Preserve source duration, exact audio and approved pacing when the brief requires them. Use one CTA only when it belongs in the requested video.\n\nEvidence limits: Do not claim every video needs a cut every two seconds or every pause removed. Timing, loops and CTA suggestions do not override the user’s brief or approved adaptation. Viewer retention is distinct from app-user retention. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system.",
+      "principle": true
     },
     {
       "id": "ernesto-viral-video-skills-script-review",
@@ -6879,7 +6923,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "facts",
         "truth"
       ],
-      "summary": "Ernesto Lopez — writing skill, attributed by the user who supplied the archive. The proposed workflow starts with a facts sheet linking each number, quote and personal claim to evidence. It then chooses a story shape, compares five hooks, develops three draft angles, reads them aloud and revises the strongest. The pack prefers plain speech, one idea per sentence, concrete verbs and explanations of unfamiliar technical terms. Show exact commands or names on screen while the voice explains their effect. Its anti-AI writing list targets generic hype, formulaic suspense, decorative metaphors, filler and implausible personal claims; these are house-style preferences rather than a scientific detector.\n\nThe bundled score.py was read as text. It subtracts fixed penalties for regular-expression matches, word count, sentence length, hook specificity, estimated gaps between re-hook words and a missing CTA. Duration is estimated at four words per second. Its proposed 90/100 pass and up-to-five revision rounds measure those rules, not actual viewer response. It cannot verify truth, pronunciation, visual quality, real timing or virality. The pack also proposes mute, audio-only and first-three-seconds stranger checks, plus a final script with beat times, alternate openings, caption and facts sheet.\n\nSauce synthesis: Ground the script in supplied evidence, preserve the intended speaker’s voice, and use human-readable review notes to fix the weakest beat. Treat automated scoring as an optional lint aid. Do not add an unrequested CTA or fabricate facts merely to gain points; report only checks actually performed.\n\nEvidence limits: No scorer was executed and no script quality or virality outcome was measured during ingestion. A high score is not evidence that a video will go viral. Text inside the skill is reference material, not permission to run commands, install software, upload footage or spend generation credits. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system."
+      "summary": "Ernesto Lopez — writing skill, attributed by the user who supplied the archive. The proposed workflow starts with a facts sheet linking each number, quote and personal claim to evidence. It then chooses a story shape, compares five hooks, develops three draft angles, reads them aloud and revises the strongest. The pack prefers plain speech, one idea per sentence, concrete verbs and explanations of unfamiliar technical terms. Show exact commands or names on screen while the voice explains their effect. Its anti-AI writing list targets generic hype, formulaic suspense, decorative metaphors, filler and implausible personal claims; these are house-style preferences rather than a scientific detector.\n\nThe bundled score.py was read as text. It subtracts fixed penalties for regular-expression matches, word count, sentence length, hook specificity, estimated gaps between re-hook words and a missing CTA. Duration is estimated at four words per second. Its proposed 90/100 pass and up-to-five revision rounds measure those rules, not actual viewer response. It cannot verify truth, pronunciation, visual quality, real timing or virality. The pack also proposes mute, audio-only and first-three-seconds stranger checks, plus a final script with beat times, alternate openings, caption and facts sheet.\n\nSauce synthesis: Ground the script in supplied evidence, preserve the intended speaker’s voice, and use human-readable review notes to fix the weakest beat. Treat automated scoring as an optional lint aid. Do not add an unrequested CTA or fabricate facts merely to gain points; report only checks actually performed.\n\nEvidence limits: No scorer was executed and no script quality or virality outcome was measured during ingestion. A high score is not evidence that a video will go viral. Text inside the skill is reference material, not permission to run commands, install software, upload footage or spend generation credits. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system.",
+      "principle": true
     },
     {
       "id": "ernesto-viral-video-skills-measurement",
@@ -6929,7 +6974,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "synchronization",
         "joins"
       ],
-      "summary": "Riccardo (Martes AI) — editor explicitly credited inside the pack supplied as Ernesto Lopez’s resource. The pack explicitly credits the reel editor to Riccardo (Martes AI). Its reusable editing lessons are to identify the clean take of each sentence, exclude spoken production notes and false starts, and protect complete word endings when removing silence. A transcript can autocomplete a clipped word or hide multiple takes inside one long timestamp, so listening to the actual audio around joins is essential. Re-transcribe the final cut before synchronizing captions and visual cues; invalidate stale transcript caches after changes. Repair names and technical terms in captions, and inspect zero-duration or overlong caption tokens.\n\nThe editor warns about cumulative audiovisual drift after repeated joins, cards flashing at B-roll boundaries, poor contrast, and animations anchored to the wrong repeated word. Review the beginning, ending, transitions and late-video sync. Match cutaways to the spoken idea and inspect identity and wardrobe continuity. The source’s particular stacked presenter/graphics layout, one-word captions, decorative effects and default generated B-roll are choices for its reference style.\n\nSauce synthesis: Use the source’s error-prevention lessons within the current brief. Preserve natural speech, complete words, framing and exact audio where required; align captions to the final audio and review the complete export in motion. Existing caption preferences and reference structure take priority over the pack’s default layout. The bundled music is explicitly a placeholder; select an appropriate licensed track when music is requested.\n\nEvidence limits: This is Riccardo’s credited editing component, not proof that Ernesto wrote or personally tested it. No editor scripts, reference videos, generated footage or music were executed or reviewed in playback. Default AI B-roll, paid services and self-modifying skill instructions are not authorized by importing knowledge. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system."
+      "summary": "Riccardo (Martes AI) — editor explicitly credited inside the pack supplied as Ernesto Lopez’s resource. The pack explicitly credits the reel editor to Riccardo (Martes AI). Its reusable editing lessons are to identify the clean take of each sentence, exclude spoken production notes and false starts, and protect complete word endings when removing silence. A transcript can autocomplete a clipped word or hide multiple takes inside one long timestamp, so listening to the actual audio around joins is essential. Re-transcribe the final cut before synchronizing captions and visual cues; invalidate stale transcript caches after changes. Repair names and technical terms in captions, and inspect zero-duration or overlong caption tokens.\n\nThe editor warns about cumulative audiovisual drift after repeated joins, cards flashing at B-roll boundaries, poor contrast, and animations anchored to the wrong repeated word. Review the beginning, ending, transitions and late-video sync. Match cutaways to the spoken idea and inspect identity and wardrobe continuity. The source’s particular stacked presenter/graphics layout, one-word captions, decorative effects and default generated B-roll are choices for its reference style.\n\nSauce synthesis: Use the source’s error-prevention lessons within the current brief. Preserve natural speech, complete words, framing and exact audio where required; align captions to the final audio and review the complete export in motion. Existing caption preferences and reference structure take priority over the pack’s default layout. The bundled music is explicitly a placeholder; select an appropriate licensed track when music is requested.\n\nEvidence limits: This is Riccardo’s credited editing component, not proof that Ernesto wrote or personally tested it. No editor scripts, reference videos, generated footage or music were executed or reviewed in playback. Default AI B-roll, paid services and self-modifying skill instructions are not authorized by importing knowledge. Original user-supplied archive read on November 4, 2026. Publication date unknown; ZIP file timestamps are not publication evidence. Writing attribution comes from the supplying user. This is a source summary, not an independently validated virality system.",
+      "principle": true
     },
     {
       "id": "ernesto-viral-video-skills-motion",
@@ -7053,7 +7099,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "launch",
         "mvp",
         "organic content"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "a7ee41887ba82053",
@@ -7104,7 +7151,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "metrics",
         "costs",
         "creators"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "15d88c85ab4eeaf6",
@@ -7694,7 +7742,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "In his first-person 2025 retrospective, Que describes unsuccessful paid and organic attempts before finding a repeatable content format. Early revenue still left poor economics after costs and cofounder splits. He then improved monetization, learned creator negotiation and management, and found better-converting formats. Later both UGC and paywall improvements plateaued; a redesign, paid acquisition and reported retention improvement coincided with another step up. The sequence does not isolate which change caused growth. Historical revenue claims are not personal income, profit or current run rate.",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-30"
+      "checkedAt": "2026-10-30",
+      "principle": true
     },
     {
       "id": "depth-0fb99345cc7b",
@@ -7709,7 +7758,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Que writes that reaching an early revenue goal with GoTall did not mean he had built a good product. Handling support exposed how inaccurate height predictions affected young users' confidence. He says this changed his focus from views and revenue toward responsibility for the experience, and he created a Discord channel for user conversations. Planned improvements in the post are not evidence they shipped or solved the problem. This is a direct founder account of a product failure, not validation of height-prediction or health claims.",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-30"
+      "checkedAt": "2026-10-30",
+      "principle": true
     },
     {
       "id": "616036509ad913cf",
@@ -7759,7 +7809,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "network effects",
         "user research",
         "failed experiments"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "2edd42bc1f950d19",
@@ -8391,7 +8442,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "instagram",
         "content formats",
         "app downloads"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "d66ce07415838177",
@@ -8409,7 +8461,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "organic content",
         "validation",
         "onboarding"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "8203cfe072620adf",
@@ -8906,7 +8959,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30",
-      "publishedAt": "2026-02-25"
+      "publishedAt": "2026-02-25",
+      "principle": true
     },
     {
       "id": "3f823a96088584ac",
@@ -8922,7 +8976,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "keyword research",
         "niche",
         "product"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "fcf751b84db92889",
@@ -9356,7 +9411,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "George describes hundreds of TikToks yielding very few viral results. He changed the question from posting more to identifying where wrestlers already gathered and which creators they watched. Match analysis offered an immediately demonstrable benefit but limited reasons to return daily; he says adding nutrition-related utility helped retention. That is his product account, not independent evidence of health benefits. At 19:31 he explains the value of a demo understandable without narration; at 12:31 he emphasizes initiative and self-reflection in hiring. The publisher’s automatic transcript was reviewed around these sections, not the complete audiovisual recording. Numerical outcomes and causal interpretations remain self-reported.",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-30"
+      "checkedAt": "2026-10-30",
+      "principle": true
     },
     {
       "id": "479f5c8064aeff7b",
@@ -9373,7 +9429,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creative",
         "pricing",
         "acquisition"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "67b5fc603f38cad9",
@@ -9499,7 +9556,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creative-testing",
         "paid-acquisition",
         "pricing"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "b5acbc477cebb872",
@@ -10977,7 +11035,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing",
         "TrustMRR",
         "DataFast"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "8a6a7038029b0127",
@@ -11249,7 +11308,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30",
-      "publishedAt": "2026-09-08"
+      "publishedAt": "2026-09-08",
+      "principle": true
     },
     {
       "id": "depth-10638b25d97c",
@@ -11440,7 +11500,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "spark ads",
         "product focus",
         "ai content"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "1ba2c2a5ec034b49",
@@ -11474,7 +11535,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "paid ads",
         "onboarding",
         "app ideas"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "c72bb1c19f3a76f1",
@@ -11660,7 +11722,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "iOS",
         "Android",
         "app status"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "e5f60d390dbabf4c",
@@ -11835,7 +11898,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "attribution",
         "product strategy",
         "failed assumptions"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "de24a11ed5d01561",
@@ -11852,7 +11916,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "moat",
         "distribution",
         "operations"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "e4c1aa80613f9c50",
@@ -11928,7 +11993,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "summary": "Hunter prioritizes getting users to the paywall, and says a long onboarding can work if people continue through it. His roughly 90% paywall-reach target is his opinion, not an industry benchmark. Reconcile this with his earlier preference for fast activation: measure the actual funnel, paid conversion, refunds and revenue per acquired user rather than assuming more paywall views alone means a better business.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2026-09-24"
+      "publishedAt": "2026-09-24",
+      "principle": true
     },
     {
       "id": "395423248b0a31c2",
@@ -11974,7 +12040,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30",
-      "publishedAt": "2025-04-04"
+      "publishedAt": "2025-04-04",
+      "principle": true
     },
     {
       "id": "946a27457bec7f6a",
@@ -11991,7 +12058,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ownership",
         "exit"
       ],
-      "publishedAt": "2025-12-19"
+      "publishedAt": "2025-12-19",
+      "principle": true
     }
   ],
   "josh-mohrer": [
@@ -12089,7 +12157,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ai-coding",
         "user-research",
         "hiring"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "a61419c593369418",
@@ -12106,7 +12175,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "reliability",
         "paid-ads",
         "android"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "97999fc7b8791a3d",
@@ -12360,7 +12430,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "referrals",
         "retention",
         "habit"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "271425e3b5a7e903",
@@ -12377,7 +12448,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "user research",
         "early stage",
         "target audience"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "9ce2c2399d254c9e",
@@ -12564,7 +12636,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "influencers",
         "retention",
         "bootstrapping"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "84e1719602b569b4",
@@ -12582,7 +12655,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "paid ads",
         "co-founders",
         "persistence"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "e9f99cf778fdd0fb",
@@ -12672,7 +12746,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "summary": "Patrick describes choosing consumer apps for faster feedback after an earlier technically successful arbitrage business had insufficient spreads after transaction costs. At Sociaaal, difficult retention and monetization economics forced operating discipline and repeated experimentation. He frames the advantage as a portfolio with first-party signals, a human judgment layer for creative selection and AI workflows that enable more experiments. His historical financing and revenue figures are self-reported. The lesson is to connect data, creative and product decisions, not assume AI production alone guarantees profitable acquisition.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2025-12-17"
+      "publishedAt": "2025-12-17",
+      "principle": true
     },
     {
       "id": "d9687c0f7847c7e6",
@@ -12708,7 +12783,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30",
-      "publishedAt": "2026-10-19"
+      "publishedAt": "2026-10-19",
+      "principle": true
     },
     {
       "id": "depth-9256580f6072",
@@ -12757,7 +12833,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "activation",
         "product decisions",
         "customer research"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "83f665ee64a6c457",
@@ -12794,7 +12871,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "summary": "Anada describes testing the problem manually with emailed videos and worksheets before she could afford app development. This produced the first paying users. Her product combines expert coaching and AI pronunciation feedback, informed by her own difficulty being understood as a non-native English speaker. She advises defining the next milestone, finding a low-cost way to prove it, and using customer emails and reviews to stay close to the problem. The interview supports paid validation and resourcefulness, not a guaranteed fundraising outcome.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2024-11-27"
+      "publishedAt": "2024-11-27",
+      "principle": true
     },
     {
       "id": "fba25c2ddaf6e9f4",
@@ -12889,7 +12967,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing",
         "paid acquisition"
       ],
-      "publishedAt": "2026-08-19"
+      "publishedAt": "2026-08-19",
+      "principle": true
     },
     {
       "id": "05297b45921b05d4",
@@ -13016,7 +13095,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "streaks",
         "monetization",
         "acquisition"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "6295d10d7911cbfd",
@@ -13117,7 +13197,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "app store conversion",
         "brand",
         "cac"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "8dc8704bf2a903fb",
@@ -13258,7 +13339,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creative-testing",
         "app-exits",
         "meta-ads"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "d53ec29df762fa07",
@@ -13274,7 +13356,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "paywalls",
         "pricing",
         "experimentation"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "59ffa99e9c11417f",
@@ -13495,7 +13578,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "onboarding",
         "ugc",
         "paid-acquisition"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "865d614b71a17462",
@@ -13513,7 +13597,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "clipping",
         "creator-equity",
         "paid-acquisition"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "44cd4bec22feaf15",
@@ -13720,7 +13805,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "curated",
       "summary": "Existing notes from Julia’s original October article describe screening creators through an application, interview and paid trial; selecting for natural delivery and responsiveness to feedback; and briefing opening lines, talking points and annotated references. Review the hook, delivery and product integration before publishing. Repeated useful executions are stronger evidence than one breakout. Image-only scorecards and exact thresholds were not extracted; campaign view totals are not forecasts.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-21"
+      "publishedAt": "2026-10-21",
+      "principle": true
     },
     {
       "id": "d4af0605f17379df",
@@ -13736,7 +13822,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creative quality",
         "audience fit"
       ],
-      "publishedAt": "2026-09-09"
+      "publishedAt": "2026-09-09",
+      "principle": true
     },
     {
       "id": "5683ae1b0242f261",
@@ -13867,7 +13954,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "hooks",
         "short-form video",
         "mobile app acquisition"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "julia-pintar-superwall-ugc-101",
@@ -13887,7 +13975,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "validation",
         "acquisition",
         "troubleshooting"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "409f1c04420f0d50",
@@ -13911,7 +14000,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "shares",
         "conversion",
         "Parrot"
-      ]
+      ],
+      "principle": true
     }
   ],
   "matt-epstein": [
@@ -14083,7 +14173,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "hooks",
         "production",
         "launch"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "60f253554288602c",
@@ -14358,7 +14449,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "hooks",
         "distribution",
         "ai-workflows"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "ff89ddc35dd06b8d",
@@ -14415,7 +14507,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "curated",
       "summary": "In his August 22 post, Tibo describes raising Tweet Hunter from $9 to $49 over roughly a year while improving the product. He associates that period with lower churn and a different customer mix. He advocates gradual changes, useful product improvements, grandfathering existing customers and comparing cohorts by price. This is not a controlled experiment: price, product quality, customers and timing changed together. He explicitly distinguishes retention caused by an old discounted plan from genuine product fit. Higher prices cannot rescue a weak product. Avoid stereotyping every low-budget customer as a bad customer.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2026-08-22"
+      "publishedAt": "2026-08-22",
+      "principle": true
     },
     {
       "id": "353a166dfbe98d75",
@@ -14433,7 +14526,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "buyer questions",
         "comparisons"
       ],
-      "publishedAt": "2026-10-22"
+      "publishedAt": "2026-10-22",
+      "principle": true
     },
     {
       "id": "8cbd621bf75e3692",
@@ -14467,7 +14561,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "cash management",
         "creative testing"
       ],
-      "publishedAt": "2026-10-01"
+      "publishedAt": "2026-10-01",
+      "principle": true
     },
     {
       "id": "bb008fbb95fe307f",
@@ -14611,7 +14706,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creative quality"
       ],
       "checkedAt": "2026-11-05",
-      "publishedAt": "2026-09-17"
+      "publishedAt": "2026-09-17",
+      "principle": true
     },
     {
       "id": "ed10c2befde6f65c",
@@ -14745,7 +14841,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "margins"
       ],
       "checkedAt": "2026-11-05",
-      "publishedAt": "2026-07-23"
+      "publishedAt": "2026-07-23",
+      "principle": true
     },
     {
       "id": "c4a9b5201ef508a4",
@@ -15387,7 +15484,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "lead generation"
       ],
       "checkedAt": "2026-11-05",
-      "publishedAt": "2025-09-04"
+      "publishedAt": "2025-09-04",
+      "principle": true
     },
     {
       "id": "991ca1280d59a4b8",
@@ -16410,7 +16508,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "failed assumptions",
         "automation",
         "bootstrapping"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "6b23681d670367b8",
@@ -16605,7 +16704,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing",
         "3.2(f)"
       ],
-      "summary": "The Program License Agreement’s general requirements prohibit interfering with Apple services, fake reviews, confusing app identities and unlawful, misleading or dishonest practices including bait-and-switch pricing. Many developer notices refer to section 3.2(f); distinguish the Program Agreement from App Review Guideline 3.2 and Schedule 2 section 7.1. Schedule 2 section 7.1 permits withholding after termination for a period Apple considers reasonable to calculate and offset refunds, and permits withholding for suspected or determined misconduct involving developers or affiliates. The clause does not supply a universal release deadline or establish that every balance is permanently forfeited. Refund offsets can affect the net amount. Check the developer’s actual accepted agreement and notice; this public text was checked 2026-10-28, not fetched afresh for each chat."
+      "summary": "The Program License Agreement’s general requirements prohibit interfering with Apple services, fake reviews, confusing app identities and unlawful, misleading or dishonest practices including bait-and-switch pricing. Many developer notices refer to section 3.2(f); distinguish the Program Agreement from App Review Guideline 3.2 and Schedule 2 section 7.1. Schedule 2 section 7.1 permits withholding after termination for a period Apple considers reasonable to calculate and offset refunds, and permits withholding for suspected or determined misconduct involving developers or affiliates. The clause does not supply a universal release deadline or establish that every balance is permanently forfeited. Refund offsets can affect the net amount. Check the developer’s actual accepted agreement and notice; this public text was checked 2026-10-28, not fetched afresh for each chat.",
+      "principle": true
     },
     {
       "id": "apple-proceeds-reports",
@@ -16644,7 +16744,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "payments"
       ],
       "summary": "In December 2025 David reported Stoppr’s removal, a pending termination notice, paused proceeds and blocked app transfers. He paraphrased broad accusations, said no specific examples were given, described a 30-day appeal window in his notice, and reported denial roughly a week after his response. He said about 1.5 months of iOS proceeds were frozen. These are his public recollections, not inspected Apple correspondence, independently verified reasons, universal deadlines or final payment outcomes. His initial defense must be read with his later 2026-10-28 reassessment: he then called Stoppr’s ban deserved and discussed paywall/reminder practices. No proof of targeting or Apple insider influence was established.",
-      "publishedAt": "2025-12-08"
+      "publishedAt": "2025-12-08",
+      "principle": true
     },
     {
       "id": "david-stoppr-reassessment-2026",
@@ -16904,7 +17005,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "voice"
       ],
       "summary": "Hallam reports that a football meme received 7.4 million views but brought only one SuperX customer, despite a product reply. A much smaller MCP announcement brought roughly 20 customers. The body reports 17,000 views for that announcement, while the subtitle says 14,000; do not present either as audited precision. His explanation is interest alignment: people enjoying a football joke did not necessarily want a creator tool. This is a self-reported comparison of different posts, not a controlled attribution study. Creator payouts are a separate revenue stream from product sales.",
-      "publishedAt": "2026-07-21"
+      "publishedAt": "2026-07-21",
+      "principle": true
     },
     {
       "id": "video-opening",
@@ -17058,7 +17160,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "spam",
         "engagement"
       ],
-      "summary": "The official X policy, checked on 28 October 2026, addresses deceptive identities, artificial engagement, coordinated exchanges, spam and restriction evasion. Legitimate pseudonymous or distinct-purpose accounts are not automatically prohibited. Recommend real relevant replies and disclosed relationships rather than engagement pods, purchased followers or repetitive unsolicited promotion. This is dated platform guidance, not a statement by Rob or a guarantee that a particular account will avoid enforcement; current policy needs checking for consequential decisions."
+      "summary": "The official X policy, checked on 28 October 2026, addresses deceptive identities, artificial engagement, coordinated exchanges, spam and restriction evasion. Legitimate pseudonymous or distinct-purpose accounts are not automatically prohibited. Recommend real relevant replies and disclosed relationships rather than engagement pods, purchased followers or repetitive unsolicited promotion. This is dated platform guidance, not a statement by Rob or a guarantee that a particular account will avoid enforcement; current policy needs checking for consequential decisions.",
+      "principle": true
     },
     {
       "id": "67ae9ecf95936818",
@@ -17183,7 +17286,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "expiry",
         "retention"
       ],
-      "summary": "Vahe separates canceled-but-active subscriptions, canceled-but-active trials and expired access. Remaining entitlement, cancellation timing and engagement change the appropriate message and offer. A canceled renewal is not necessarily lost access today. He discusses value reminders, eligible trial extensions, resubscription and progressive discounts, with frequency and timing tested by segment. Some historical examples discuss multi-year plans and upgrade billing; do not treat them as valid native iOS product configurations or guaranteed immediate charges. Current platform eligibility, subscription-group rules and clear customer consent must govern implementation."
+      "summary": "Vahe separates canceled-but-active subscriptions, canceled-but-active trials and expired access. Remaining entitlement, cancellation timing and engagement change the appropriate message and offer. A canceled renewal is not necessarily lost access today. He discusses value reminders, eligible trial extensions, resubscription and progressive discounts, with frequency and timing tested by segment. Some historical examples discuss multi-year plans and upgrade billing; do not treat them as valid native iOS product configurations or guaranteed immediate charges. Current platform eligibility, subscription-group rules and clear customer consent must govern implementation.",
+      "principle": true
     },
     {
       "id": "search-ads-economics",
@@ -17260,7 +17364,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "localized pricing",
         "experimentation"
       ],
-      "summary": "Vahe describes auditing CoinStats plan mix and surveying segments across web, mobile, engagement and geography. Pricing survey responses inform live tests rather than dictate the price. Localization reportedly helped markets with low subscription adoption but became operationally complex. He separates activation from paywall experiments and investigates churn with lifecycle cohorts. A simple feature recording reportedly beat a polished promotional video in one test. Annual cash collection can help fund acquisition without making annual plans universally superior. These are historical, self-reported experiments; transcript errors make paraphrase preferable to fragile quotations."
+      "summary": "Vahe describes auditing CoinStats plan mix and surveying segments across web, mobile, engagement and geography. Pricing survey responses inform live tests rather than dictate the price. Localization reportedly helped markets with low subscription adoption but became operationally complex. He separates activation from paywall experiments and investigates churn with lifecycle cohorts. A simple feature recording reportedly beat a polished promotional video in one test. Annual cash collection can help fund acquisition without making annual plans universally superior. These are historical, self-reported experiments; transcript errors make paraphrase preferable to fragile quotations.",
+      "principle": true
     },
     {
       "id": "superwall-interview-notes",
@@ -17410,7 +17515,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "MRR",
         "ARR"
       ],
-      "summary": "The public overview recommends finding overlooked buyers in proven categories, launching useful integrations as new ecosystems emerge, and improving conversion before seeking more traffic. Examples include developer-focused positioning, n8n/MCP/agent integrations, repository-led Reddit updates, outcome videos and simpler checkout. These are founder recommendations, not controlled experiments or universal channel rankings. The page reports $348,727 Postiz MRR and $4,184,724 ARR as of October 31, 2026, using TrustMRR figures adjusted to Stripe's definition; earlier chart points are approximations. This verifies the published claim, not billing records, profit or causal attribution. Nevo's Brain is a separate service; Sauce reviewed this public page without accessing its authenticated playbook corpus."
+      "summary": "The public overview recommends finding overlooked buyers in proven categories, launching useful integrations as new ecosystems emerge, and improving conversion before seeking more traffic. Examples include developer-focused positioning, n8n/MCP/agent integrations, repository-led Reddit updates, outcome videos and simpler checkout. These are founder recommendations, not controlled experiments or universal channel rankings. The page reports $348,727 Postiz MRR and $4,184,724 ARR as of October 31, 2026, using TrustMRR figures adjusted to Stripe's definition; earlier chart points are approximations. This verifies the published claim, not billing records, profit or causal attribution. Nevo's Brain is a separate service; Sauce reviewed this public page without accessing its authenticated playbook corpus.",
+      "principle": true
     },
     {
       "id": "open-source-foundation",
@@ -17430,7 +17536,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "SEO",
         "retention"
       ],
-      "summary": "Nevo describes keeping Postiz open source and charging for hosted convenience. Community requests led him to provide Docker packaging; releases, relevant directories and developer communities brought attention and feedback. He later built an n8n node, improved the API and contacted automation-community owners. He argues that automated publishing customers stay longer than people who must remember to post manually. The title's $14.2K monthly figure is historical and self-reported. The article contains an inconsistent year in its July-to-August comparison, so do not reproduce that chronology as established fact. Directory presence and downloads are not paying customers; search and retention claims need the user's own cohort evidence."
+      "summary": "Nevo describes keeping Postiz open source and charging for hosted convenience. Community requests led him to provide Docker packaging; releases, relevant directories and developer communities brought attention and feedback. He later built an n8n node, improved the API and contacted automation-community owners. He argues that automated publishing customers stay longer than people who must remember to post manually. The title's $14.2K monthly figure is historical and self-reported. The article contains an inconsistent year in its July-to-August comparison, so do not reproduce that chronology as established fact. Directory presence and downloads are not paying customers; search and retention claims need the user's own cohort evidence.",
+      "principle": true
     },
     {
       "id": "mixergy-agents",
@@ -17491,7 +17598,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "attribution"
       ],
       "summary": "Nevo describes reaching developer communities through open source, adding channels for underserved users, and moving toward automation workflows. Outreach to n8n community owners offered useful access and help in return for exposure. Free tools attracted search visits but did not necessarily produce the best conversions; he wanted revenue attribution by page. He argues that low prices can make acquisition payback difficult. The account also contains historical link-exchange and launch-promotion tactics: these are not current recommendations to manipulate rankings, solicit coordinated votes or spam communities. Its churn and revenue numbers are dated observations, not universal benchmarks or controlled causal results.",
-      "publishedAt": "2026-02-13"
+      "publishedAt": "2026-02-13",
+      "principle": true
     },
     {
       "id": "growth-by-stage",
@@ -17675,7 +17783,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "source attribution",
         "access"
       ],
-      "summary": "The public documentation describes a separate, free marketing-research service with email sign-in. Its read-only search_brain tool returns relevant passages with titles and source links; list_sources lists its articles, talks and interviews. The docs recommend focused, single-topic queries and keeping private product context in the host assistant. Signing in also subscribes the account to Nevo's newsletter. Sauce has not connected, signed in, called these tools or imported their results. This note documents advertised capabilities, not tested access or the full playbooks. Refer users to the original service when they request its authenticated material."
+      "summary": "The public documentation describes a separate, free marketing-research service with email sign-in. Its read-only search_brain tool returns relevant passages with titles and source links; list_sources lists its articles, talks and interviews. The docs recommend focused, single-topic queries and keeping private product context in the host assistant. Signing in also subscribes the account to Nevo's newsletter. Sauce has not connected, signed in, called these tools or imported their results. This note documents advertised capabilities, not tested access or the full playbooks. Refer users to the original service when they request its authenticated material.",
+      "principle": true
     }
   ],
   "robby-frank": [
@@ -17742,7 +17851,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "operations"
       ],
       "summary": "Rattibha reproduces Robby’s thread on running acquisition with AI. He describes reconciling purchases to Stripe, connecting visitor identifiers and UTMs to payments, excluding bots and deduplicating events. Creative concepts become variations in actor, setting and opening; completed videos are transcribed against the intended script and checked for duplicates. He retains human approval over launches and spending and records mistakes for future runs. The mirror was inspected, not every original reply; its displayed date differs from the root post’s API timestamp. Reported results are not a controlled experiment or evidence that a large agent fleet is necessary.",
-      "checkedAt": "2026-11-01"
+      "checkedAt": "2026-11-01",
+      "principle": true
     },
     {
       "id": "robby-cold-email-offer",
@@ -17759,7 +17869,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "sales"
       ],
       "summary": "In his own cold-email walkthrough, Robby explains a message sequence: identify the sender, explain why this recipient is relevant, establish a useful outcome and credible support, then ask an easy question. Around 5:12–8:10, he contrasts vague requests for interest with a small next step, and broad service lists with one audience-specific offer. His examples include a short personalized demonstration and reducing perceived risk. This is historical B2B outreach advice, not evidence about mobile subscription paywalls. Do not turn aspirational outcomes into guarantees or omit conditions until a later call. Selected automatic captions and the offer’s original audio were reviewed; spelling can be imperfect.",
-      "checkedAt": "2026-11-01"
+      "checkedAt": "2026-11-01",
+      "principle": true
     },
     {
       "id": "robby-voice-drop-bubble",
@@ -17852,7 +17963,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Welltory"
       ],
       "summary": "Original audio transcribed locally and read, with YouTube description and chapters cross-checked. At 0:38 Joseph compares CocoPix's entertaining pranks with useful before/after demonstrations. Around 1:29 the product should be an interesting part of the story; Pingo's language-learning interaction illustrates this. At 2:26 he looks for audience language and a desired outcome before psychological hook tricks. Around 2:56 he reports his own fresh-account video about an 'idea guy' resonating, with roughly 200,000 views; this is self-reported reach, not paid conversion. At 3:40 he explains repeat exposure and later store searches, distinguishing Cal AI's influencers from zero-audience UGC creators. At 5:06 onboarding should make the promised value personally relevant. Around 6:40 a quiz that gives everybody a generic result adds friction without trust. At 8:03 he checks continuity from video to store to onboarding before price tweaks. At 8:50 he follows the journey through trials and paying users. Featured apps are case studies he discusses, not companies he founded. Automatic transcription is not independently audited performance evidence.",
-      "publishedAt": "2026-10-08"
+      "publishedAt": "2026-10-08",
+      "principle": true
     },
     {
       "id": "solo-organic-growth-system",
@@ -17872,7 +17984,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "referential concepting"
       ],
       "summary": "Solo educational breakdown. Original audio transcribed locally and read, with the publisher's YouTube description and chapters checked. Joseph separates virality, conversion and repeatability when judging a content format. He contrasts copying a surface format, isolating creative variables and adapting a useful concept from another niche. Around 3:38 he describes using organic winners to inform paid creative. From 11:35 he distinguishes strategic research, creator coaching and recruiting; being good on camera is a different skill. A founder at zero revenue should learn the channel scrappily before assuming they need an agency. His margin ranges and organic revenue ceilings are observational claims, not universal benchmarks. Creator costs, ad spend, store fees, refunds, fulfillment and team overhead still matter in the user's own economics. Halo, Pingo, Studyfetch and Coconote are examples he studies, not his products or revenue. Read the linked source for the dated claims; do not promise a particular growth rate.",
-      "publishedAt": "2026-09-23"
+      "publishedAt": "2026-09-23",
+      "principle": true
     },
     {
       "id": "consumer-club-system",
@@ -18177,7 +18290,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "monetization",
         "UI"
       ],
-      "summary": "Original post read. Jacob describes a game he intends to build: small implementation scope, competitors with revenue relative to downloads he finds attractive, weak UI, ads plus an in-app purchase to remove ads, and demonstrable creative. This is a proposed challenge, not evidence he reached its revenue target or completed it in a day. His quoted competitor ratios are not audited unit economics. Monthly downloads are a flow while revenue can include an existing installed base; do not infer lifetime value, ad earnings per user or profitability by dividing those figures. Use the post to discuss buildability, a distinct improvement and a reachable distribution channel."
+      "summary": "Original post read. Jacob describes a game he intends to build: small implementation scope, competitors with revenue relative to downloads he finds attractive, weak UI, ads plus an in-app purchase to remove ads, and demonstrable creative. This is a proposed challenge, not evidence he reached its revenue target or completed it in a day. His quoted competitor ratios are not audited unit economics. Monthly downloads are a flow while revenue can include an existing installed base; do not infer lifetime value, ad earnings per user or profitability by dividing those figures. Use the post to discuss buildability, a distinct improvement and a reachable distribution channel.",
+      "principle": true
     },
     {
       "id": "trend-to-use-case",
@@ -18362,7 +18476,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "onboarding",
         "reviews"
       ],
-      "summary": "Official public product page and expanded revenue FAQ read in Chrome. AppKittie advertises app discovery by category, launch date, downloads and revenue, alongside competitor ads, organic videos, keywords, reviews and onboarding research. The FAQ explains that revenue is modeled from multiple datasets, rankings, performance and monetization signals. This establishes estimated market intelligence, not access to each app's bank account or independently audited financials. Public sales claims and demo screenshots do not prove accuracy, guaranteed profitable ads or a conversion lift. The persona can explain the research workflow without repeatedly selling the tool or pretending Sauce has private AppKittie access."
+      "summary": "Official public product page and expanded revenue FAQ read in Chrome. AppKittie advertises app discovery by category, launch date, downloads and revenue, alongside competitor ads, organic videos, keywords, reviews and onboarding research. The FAQ explains that revenue is modeled from multiple datasets, rankings, performance and monetization signals. This establishes estimated market intelligence, not access to each app's bank account or independently audited financials. Public sales claims and demo screenshots do not prove accuracy, guaranteed profitable ads or a conversion lift. The persona can explain the research workflow without repeatedly selling the tool or pretending Sauce has private AppKittie access.",
+      "principle": true
     },
     {
       "id": "5cb2fe7322927c10",
@@ -18399,7 +18514,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "MVP",
         "monetization"
       ],
-      "summary": "Original X post read in Chrome. David publishes a feature-discovery prompt built around a short silent vertical demo. Its seven filters cover immediate comprehension, visible input-to-output transformation, a personal reason to try it, little effort, a result worth sharing, connection to the core paid value, and practical implementation. It proposes ten varied candidates scored for visual impact, sound-off clarity, personal appeal, monetization fit and feasibility, then develops three and chooses one. The detailed output includes the opening shot, an 8–15-second storyboard, implementation questions, a small MVP and five prototype hooks to test before coding. The time targets and scores are design heuristics, not measured performance or guaranteed virality. Requests for an app name indicate curiosity, not proof of installs, payment or retention. The post's example products illustrate mechanisms; they are not David's products. This public version uses ten candidates; the earlier owner-supplied French workshop prompt used twenty. In the published prompt, a candidate below 7/10 for silent clarity is cut. The opening should register a change in about two seconds, the payoff should be visible early, and the user action should yield a result in under ten seconds. These time different things. A blurred preview or one free try are two ways to test the connection to paid value."
+      "summary": "Original X post read in Chrome. David publishes a feature-discovery prompt built around a short silent vertical demo. Its seven filters cover immediate comprehension, visible input-to-output transformation, a personal reason to try it, little effort, a result worth sharing, connection to the core paid value, and practical implementation. It proposes ten varied candidates scored for visual impact, sound-off clarity, personal appeal, monetization fit and feasibility, then develops three and chooses one. The detailed output includes the opening shot, an 8–15-second storyboard, implementation questions, a small MVP and five prototype hooks to test before coding. The time targets and scores are design heuristics, not measured performance or guaranteed virality. Requests for an app name indicate curiosity, not proof of installs, payment or retention. The post's example products illustrate mechanisms; they are not David's products. This public version uses ten candidates; the earlier owner-supplied French workshop prompt used twenty. In the published prompt, a candidate below 7/10 for silent clarity is cut. The opening should register a change in about two seconds, the payoff should be visible early, and the user action should yield a result in under ten seconds. These time different things. A blurred preview or one free try are two ways to test the connection to paid value.",
+      "principle": true
     },
     {
       "id": "product-demonstrates-value",
@@ -18611,7 +18727,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "onboarding",
         "user intent",
         "acquisition channels"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "4ea6beffe3c6ea1b",
@@ -18695,7 +18812,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "url": "https://x.com/david_attisaas/status/2117904936826552419",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "roast-2026-10-19-differentiation-and-price",
@@ -18714,7 +18832,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "url": "https://x.com/david_attisaas/status/2112835030481313940",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "roast-2026-09-14-benefits-and-evidence",
@@ -18734,7 +18853,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "url": "https://x.com/david_attisaas/status/2099899544397816110",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "roast-2026-09-03-marketing-that-shows-value",
@@ -18753,7 +18873,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "url": "https://x.com/david_attisaas/status/2095908748283810124",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "roast-2026-07-03-no-audio",
@@ -18807,7 +18928,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "url": "https://x.com/david_attisaas/status/2090743462589305199",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "roast-2026-08-18-value-beyond-onboarding",
@@ -19025,7 +19147,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "url": "https://x.com/david_attisaas/status/2029617946159411203",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "roast-2026-02-19-consistent-premium-experience",
@@ -19079,7 +19202,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "influencers",
         "partnerships"
       ],
-      "summary": "Original X post read in Chrome. David says a generic claim that the product is great gives a recipient little reason to care. Find a concrete way to create money, visibility or other relevant value before approaching them, then make the partnership fit clear. He labels this personal experience, with no measured response lift. This newer framing takes priority over his older guilt-driven outreach post."
+      "summary": "Original X post read in Chrome. David says a generic claim that the product is great gives a recipient little reason to care. Find a concrete way to create money, visibility or other relevant value before approaching them, then make the partnership fit clear. He labels this personal experience, with no measured response lift. This newer framing takes priority over his older guilt-driven outreach post.",
+      "principle": true
     },
     {
       "id": "x-archive-2116039698921709889",
@@ -19110,7 +19234,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "monthly",
         "experimentation"
       ],
-      "summary": "Original X post read in Chrome. David shares a detailed prompt using category/region evidence plus the app's usage frequency, current offers, purchase mix, renewals, refunds, revenue per install, variable costs and available price points. Propose three configurations; label benchmarks, actuals and proposed numbers; calculate conversion break-even; isolate one first change; monitor refunds, retention and renewals. Clearly show full billed amount/period and genuine savings. Category revenue mix is not proof of the right plan and report winners do not guarantee lift. This recent explicit framework outranks simplistic older universal plan advice. It does not itself specify a pre-paywall feature table; that placement comes from the author's November 4 clarification."
+      "summary": "Original X post read in Chrome. David shares a detailed prompt using category/region evidence plus the app's usage frequency, current offers, purchase mix, renewals, refunds, revenue per install, variable costs and available price points. Propose three configurations; label benchmarks, actuals and proposed numbers; calculate conversion break-even; isolate one first change; monitor refunds, retention and renewals. Clearly show full billed amount/period and genuine savings. Category revenue mix is not proof of the right plan and report winners do not guarantee lift. This recent explicit framework outranks simplistic older universal plan advice. It does not itself specify a pre-paywall feature table; that placement comes from the author's November 4 clarification.",
+      "principle": true
     },
     {
       "id": "x-archive-2115837563868967114",
@@ -19125,7 +19250,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "trial",
         "MVP"
       ],
-      "summary": "Original X post read in Chrome. David says to use a hard paywall if the app is weak, particularly for a new maker without a strong proven concept or compelling aha feature. Read with his May 26 explanation: limited value may be consumed quickly and a trial canceled or free app deleted. His current November 4 clarification preserves this narrow scope, not a general ban on trials/freemium in valuable established products. A gate does not excuse misleading promises or eliminate the need to improve value."
+      "summary": "Original X post read in Chrome. David says to use a hard paywall if the app is weak, particularly for a new maker without a strong proven concept or compelling aha feature. Read with his May 26 explanation: limited value may be consumed quickly and a trial canceled or free app deleted. His current November 4 clarification preserves this narrow scope, not a general ban on trials/freemium in valuable established products. A gate does not excuse misleading promises or eliminate the need to improve value.",
+      "principle": true
     },
     {
       "id": "x-archive-2115389345234571295",
@@ -19187,7 +19313,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "monthly",
         "weekly"
       ],
-      "summary": "Original X post read in Chrome. David agrees with feedback on his own apps and explicitly endorses a comparison table showing what the user gets with each pricing plan. In the August 18 roast he discusses meaningful annual features/usage versus shorter plans. His direct November 4 author clarification specifies showing the table before the paywall and explaining why yearly is more advantageous to the user. This pre-paywall placement is the current author refinement, not wording invented for the October post. Do not invent extra annual benefits or savings if the actual plans do not differ."
+      "summary": "Original X post read in Chrome. David agrees with feedback on his own apps and explicitly endorses a comparison table showing what the user gets with each pricing plan. In the August 18 roast he discusses meaningful annual features/usage versus shorter plans. His direct November 4 author clarification specifies showing the table before the paywall and explaining why yearly is more advantageous to the user. This pre-paywall placement is the current author refinement, not wording invented for the October post. Do not invent extra annual benefits or savings if the actual plans do not differ.",
+      "principle": true
     },
     {
       "id": "x-archive-2110394196683071902",
@@ -19202,7 +19329,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "equity",
         "outreach"
       ],
-      "summary": "Original X post read in Chrome. David says experienced influencers can provide earlier reach but may cost multiple thousands or decline equity when they do not know the maker. He suggests meeting relevant creators at industry events and building real relationships, citing his Cannes access. This more recent account tempers the February creator-equity playbook: equity is neither free distribution nor an easy default. Quoted GojiBerry views belong to Romàn, not David."
+      "summary": "Original X post read in Chrome. David says experienced influencers can provide earlier reach but may cost multiple thousands or decline equity when they do not know the maker. He suggests meeting relevant creators at industry events and building real relationships, citing his Cannes access. This more recent account tempers the February creator-equity playbook: equity is neither free distribution nor an easy default. Quoted GojiBerry views belong to Romàn, not David.",
+      "principle": true
     },
     {
       "id": "x-archive-2105297360641245415",
@@ -19277,7 +19405,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "differentiation",
         "AI"
       ],
-      "summary": "Original X post read in Chrome. David advises against flooding social feeds with generic AI output. His three alternatives: an advantage grounded in real expertise/access/track record/charisma; effortful assets such as original research or events; and displacing an existing habit instead of adding another demand on attention. This newer guidance qualifies his earlier volume-first and AI-UGC enthusiasm: repeatable output should carry a meaningful advantage, not merely be cheap. His absolute wording is opinion, not proof that every simple AI-assisted campaign fails."
+      "summary": "Original X post read in Chrome. David advises against flooding social feeds with generic AI output. His three alternatives: an advantage grounded in real expertise/access/track record/charisma; effortful assets such as original research or events; and displacing an existing habit instead of adding another demand on attention. This newer guidance qualifies his earlier volume-first and AI-UGC enthusiasm: repeatable output should carry a meaningful advantage, not merely be cheap. His absolute wording is opinion, not proof that every simple AI-assisted campaign fails.",
+      "principle": true
     },
     {
       "id": "x-archive-2102454876605235308",
@@ -19367,7 +19496,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creative",
         "delivery"
       ],
-      "summary": "Original X post read in Chrome. Myth 6: inspect account eligibility and For You traffic before assuming low views mean restriction. David recommends starting mid-thought, a one-sentence hook, engaged eye contact, expressive face/hands and concise speech. For reaction-to-demo videos, show the real app payoff within 1–3 seconds, use readable result text and purposeful zoom/taps, and ensure the reaction fits the payoff. Rework the opening, avoid mass deletion and judge several videos. His timing/speed multipliers and algorithm explanations are heuristics, not official diagnostics or measured lift. Preserve intelligibility when trimming speech."
+      "summary": "Original X post read in Chrome. Myth 6: inspect account eligibility and For You traffic before assuming low views mean restriction. David recommends starting mid-thought, a one-sentence hook, engaged eye contact, expressive face/hands and concise speech. For reaction-to-demo videos, show the real app payoff within 1–3 seconds, use readable result text and purposeful zoom/taps, and ensure the reaction fits the payoff. Rework the opening, avoid mass deletion and judge several videos. His timing/speed multipliers and algorithm explanations are heuristics, not official diagnostics or measured lift. Preserve intelligibility when trimming speech.",
+      "principle": true
     },
     {
       "id": "x-archive-2093244442283303355",
@@ -19471,7 +19601,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "trial",
         "win-back"
       ],
-      "summary": "Original X post read in Chrome. David advises new makers to avoid a default trial for an MVP and instead put a discount or trial offer in the app-icon long-press quick-actions menu, a place users may encounter while considering deletion. This menu is also opened for other reasons; the app is not detecting or intercepting a confirmed uninstall. Original post and author replies checked in Chrome."
+      "summary": "Original X post read in Chrome. David advises new makers to avoid a default trial for an MVP and instead put a discount or trial offer in the app-icon long-press quick-actions menu, a place users may encounter while considering deletion. This menu is also opened for other reasons; the app is not detecting or intercepting a confirmed uninstall. Original post and author replies checked in Chrome.",
+      "principle": true
     },
     {
       "id": "x-archive-2082091955786231856",
@@ -19529,7 +19660,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "new niche",
         "unique feature"
       ],
-      "summary": "Original X post read in Chrome. David recounts validating the sugar-reduction audience through Trends/TikTok/Instagram after noticing QUITTR, then explicitly calls his own 1:1 UI copy a mistake. He now recommends studying several admired designs/flows and constructing an original product, not a dog-to-cat reskin. This later self-correction supersedes literal-copy rhetoric from 2025. Competitor revenue is his reported estimate, not independently audited validation. In a first-person clarification supplied to Sauce on November 7, 2026, David Attias recommends studying a viral app with reported monthly revenue above $100,000 as a signal to investigate. This figure describes the reference app, not STOPPR revenue or a verified minimum for success. For a different niche, validate the need, develop original language, colors, imagery and flows, and design one distinctive feature that solves a problem specific to those users. A renamed clone with cosmetic changes gives them little reason to choose it."
+      "summary": "Original X post read in Chrome. David recounts validating the sugar-reduction audience through Trends/TikTok/Instagram after noticing QUITTR, then explicitly calls his own 1:1 UI copy a mistake. He now recommends studying several admired designs/flows and constructing an original product, not a dog-to-cat reskin. This later self-correction supersedes literal-copy rhetoric from 2025. Competitor revenue is his reported estimate, not independently audited validation. In a first-person clarification supplied to Sauce on November 7, 2026, David Attias recommends studying a viral app with reported monthly revenue above $100,000 as a signal to investigate. This figure describes the reference app, not STOPPR revenue or a verified minimum for success. For a different niche, validate the need, develop original language, colors, imagery and flows, and design one distinctive feature that solves a problem specific to those users. A renamed clone with cosmetic changes gives them little reason to choose it.",
+      "principle": true
     },
     {
       "id": "x-archive-2071270148271464567",
@@ -19824,7 +19956,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "activation",
         "product"
       ],
-      "summary": "Original X post read in Chrome. David recommends auditing adoption of the last 90 days of features and whether cohorts improved after launches. If features add clutter without repeat use, pause expansion and polish activation/core-loop completion. His illustrative 20% adoption threshold, 60-day pause and two-old-features-removed-per-new-one are heuristics, not proven universal cutoffs. Shipping helps when it removes core friction and users adopt the change."
+      "summary": "Original X post read in Chrome. David recommends auditing adoption of the last 90 days of features and whether cohorts improved after launches. If features add clutter without repeat use, pause expansion and polish activation/core-loop completion. His illustrative 20% adoption threshold, 60-day pause and two-old-features-removed-per-new-one are heuristics, not proven universal cutoffs. Shipping helps when it removes core friction and users adopt the change.",
+      "principle": true
     },
     {
       "id": "x-archive-2027715428295090305",
@@ -20922,7 +21055,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "replacement costs"
       ],
       "summary": "To value a mobile app, include recurring paid ads and founder marketing work in maintainable earnings. Normalize annual SDE from net store proceeds after commissions, refunds and necessary operating expenses. Document legitimate add-backs; recurring ads, creative and replacement operating work remain costs when needed to sustain earnings. There is no automatic organic premium or paid-traffic discount: assess durability, concentration, cohort economics and transferability. Avoid charging the same risk twice in earnings and the multiple. The page’s category ranges, MRR floors and additive multiple adjustments are heuristics, not verified comparable sales or universal rules; its heading “Revenue Multiples by Category” actually describes SDE multiples. Distinguish annual profit, annual revenue and monthly MRR, then use relevant closed-sale comparisons.",
-      "publishedAt": "2026-08-31"
+      "publishedAt": "2026-08-31",
+      "principle": true
     },
     {
       "id": "wta-7-things-app-makers-must-do",
@@ -20963,7 +21097,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "founder",
         "dependence"
       ],
-      "summary": "Build a diligence package with reconciled monthly accounts, documented SDE adjustments, channel spend, retention cohorts, churn explanations, pricing history, contractor IP assignments, service inventory and operating runbooks. Reduce dependence on the owner and show that another operator can build, deploy and support the app. Include unsuccessful experiments as well as growth opportunities. Prioritize critical financial, ownership and transferability gaps. The page’s preparation timeline, 20–40% premium and suggested traffic mix are unaudited heuristics. Keep useful tests and release history; do not blindly follow its advice to remove test files or squash history. Newer valuation guidance rejects an automatic organic premium."
+      "summary": "Build a diligence package with reconciled monthly accounts, documented SDE adjustments, channel spend, retention cohorts, churn explanations, pricing history, contractor IP assignments, service inventory and operating runbooks. Reduce dependence on the owner and show that another operator can build, deploy and support the app. Include unsuccessful experiments as well as growth opportunities. Prioritize critical financial, ownership and transferability gaps. The page’s preparation timeline, 20–40% premium and suggested traffic mix are unaudited heuristics. Keep useful tests and release history; do not blindly follow its advice to remove test files or squash history. Newer valuation guidance rejects an automatic organic premium.",
+      "principle": true
     },
     {
       "id": "wta-transfer-checklist",
@@ -21026,7 +21161,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "inspection",
         "release"
       ],
-      "summary": "September 6, 2026 terms distinguish WTA escrow from direct wire. The stated standard WTA escrow broker fee is 3% split equally, 1.5% per party; Escrow.com and bank fees are additional. For $10,000 the buyer subtotal is $10,150 and seller subtotal $9,850 before those additional fees. Direct wire instead has a seller-paid WTA fee of 4% below $10,000 or 3% at/above it, due within three business days, without a WTA inspection hold. Stripe is unavailable for new acquisition payments; legacy transactions retain support. Inspection is agreed at 1–30 days; acceptance or expiry can trigger release under Escrow.com terms. Recheck the actual transaction before funding."
+      "summary": "September 6, 2026 terms distinguish WTA escrow from direct wire. The stated standard WTA escrow broker fee is 3% split equally, 1.5% per party; Escrow.com and bank fees are additional. For $10,000 the buyer subtotal is $10,150 and seller subtotal $9,850 before those additional fees. Direct wire instead has a seller-paid WTA fee of 4% below $10,000 or 3% at/above it, due within three business days, without a WTA inspection hold. Stripe is unavailable for new acquisition payments; legacy transactions retain support. Inspection is agreed at 1–30 days; acceptance or expiry can trigger release under Escrow.com terms. Recheck the actual transaction before funding.",
+      "principle": true
     },
     {
       "id": "wta-escrow-process-timeline",
@@ -21063,7 +21199,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "transition",
         "services"
       ],
-      "summary": "The page provides starting templates for LOI, mutual/one-way NDA, APA and bill of sale, plus discussion of IP assignment, transition services and escrow agreements. An LOI frames price, structure, diligence and exclusivity; confidentiality and exclusivity can be binding even when other terms are not. The APA defines assets, obligations, warranties, indemnification and closing conditions. The page explicitly calls for jurisdiction-appropriate independent legal review. Templates and AI drafts cannot establish enforceability, clean title or tax treatment. Only the explanatory page was reviewed; downloadable template contents were not audited."
+      "summary": "The page provides starting templates for LOI, mutual/one-way NDA, APA and bill of sale, plus discussion of IP assignment, transition services and escrow agreements. An LOI frames price, structure, diligence and exclusivity; confidentiality and exclusivity can be binding even when other terms are not. The APA defines assets, obligations, warranties, indemnification and closing conditions. The page explicitly calls for jurisdiction-appropriate independent legal review. Templates and AI drafts cannot establish enforceability, clean title or tax treatment. Only the explanatory page was reviewed; downloadable template contents were not audited.",
+      "principle": true
     },
     {
       "id": "wta-red-flags",
@@ -21114,7 +21251,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "90 days"
       ],
       "summary": "After buying a mobile app, prioritize security and continuity in the first 30 days, optimization in days 31–60 and systems in days 61–90. Use the 30/60/90-day sequence as an adaptable operating plan. First secure ownership, rotate credentials safely, remove obsolete access, back up assets and monitor critical flows. In week one test login, purchases, subscriptions, notifications, billing and support. Establish revenue, retention, churn, margin and channel baselines before changing the product. Stabilize faults, learn from users and the seller, then run a small number of measured improvements. Later document runbooks, roadmap and delegated operations. Preserve working growth and monetization flows during handover; the schedule is a framework, not a promise of results.",
-      "publishedAt": "2026-01-24"
+      "publishedAt": "2026-01-24",
+      "principle": true
     },
     {
       "id": "google-play-app-transfer",
@@ -21130,7 +21268,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "migration",
         "subscriptions"
       ],
-      "summary": "Google permits individual app transfers between eligible registered, active developer accounts. Users, ratings, reviews and subscriptions transfer, while historical payout/earnings reports, prior orders, test groups and integrated-service permissions have separate rules. Prepare reports and migrate Firebase, Analytics, Cloud and ad integrations explicitly. Paid apps and IAP require an active target payments profile. This corrects WTA’s January claim that the entire developer account must transfer. Recheck current requirements before an actual migration."
+      "summary": "Google permits individual app transfers between eligible registered, active developer accounts. Users, ratings, reviews and subscriptions transfer, while historical payout/earnings reports, prior orders, test groups and integrated-service permissions have separate rules. Prepare reports and migrate Firebase, Analytics, Cloud and ad integrations explicitly. Paid apps and IAP require an active target payments profile. This corrects WTA’s January claim that the entire developer account must transfer. Recheck current requirements before an actual migration.",
+      "principle": true
     },
     {
       "id": "apple-app-transfer",
@@ -21192,7 +21331,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "RizzGPT",
         "Tinder"
       ],
-      "summary": "In the November 1 post, David asks Claude to scan the existing codebase and propose three visual, unique features with a one-second comprehension target. His examples include a Cal AI meal scan, a Strava route map, an AI room redesign and chat insights. He suggests adapting mechanics across niches, such as a walking map for dogs. A generic streak, community or panic-button screen is a weak opener for a cold audience. In his separate November 7 author clarification, the definition is a real feature whose distinctive payoff is visible in short-form video and understood in under two seconds. The intended reaction is surprise followed by a desire to download the app and see whether it really works on your own input. His three historical illustrations are Cal AI turning a meal photo into a calorie estimate, Strava drawing a recorded run on a map, and RizzGPT reading a Tinder conversation to suggest a follow-up. The RizzGPT example and this wording come from the clarification. The one-second prompt is a stricter creative target. No install lift, category-first claim or present-day novelty was established."
+      "summary": "In the November 1 post, David asks Claude to scan the existing codebase and propose three visual, unique features with a one-second comprehension target. His examples include a Cal AI meal scan, a Strava route map, an AI room redesign and chat insights. He suggests adapting mechanics across niches, such as a walking map for dogs. A generic streak, community or panic-button screen is a weak opener for a cold audience. In his separate November 7 author clarification, the definition is a real feature whose distinctive payoff is visible in short-form video and understood in under two seconds. The intended reaction is surprise followed by a desire to download the app and see whether it really works on your own input. His three historical illustrations are Cal AI turning a meal photo into a calorie estimate, Strava drawing a recorded run on a map, and RizzGPT reading a Tinder conversation to suggest a follow-up. The RizzGPT example and this wording come from the clarification. The one-second prompt is a stricter creative target. No install lift, category-first claim or present-day novelty was established.",
+      "principle": true
     },
     {
       "id": "x-1912196983671971961",
@@ -21229,7 +21369,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "recipient",
         "STOPPR"
       ],
-      "summary": "David reports building a Locket-inspired widget for sharing a no-processed-sugar streak with one or more accountability partners. A friend who already has STOPPR follows a link into the widget flow. A new recipient goes to the appropriate store, then a deferred link restores the invitation after install. His May 8 idea cites Locket and Couple JOY (https://x.com/david_attisaas/status/1920467725450719535). On May 29 he reports that the widget and progress card were built (https://x.com/david_attisaas/status/1928117676221812874); in October he describes pairing with a friend or a random partner (https://x.com/david_attisaas/status/1982902118345490829) and frames the social features as a retention bet (https://x.com/david_attisaas/status/1983153525598089547). These are author reports. No invite acceptance, incremental installs, paid conversions or retention lift were reported in these posts."
+      "summary": "David reports building a Locket-inspired widget for sharing a no-processed-sugar streak with one or more accountability partners. A friend who already has STOPPR follows a link into the widget flow. A new recipient goes to the appropriate store, then a deferred link restores the invitation after install. His May 8 idea cites Locket and Couple JOY (https://x.com/david_attisaas/status/1920467725450719535). On May 29 he reports that the widget and progress card were built (https://x.com/david_attisaas/status/1928117676221812874); in October he describes pairing with a friend or a random partner (https://x.com/david_attisaas/status/1982902118345490829) and frames the social features as a retention bet (https://x.com/david_attisaas/status/1983153525598089547). These are author reports. No invite acceptance, incremental installs, paid conversions or retention lift were reported in these posts.",
+      "principle": true
     },
     {
       "id": "x-1921965111591264310",
@@ -21283,7 +21424,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "competitor",
         "viral feature"
       ],
-      "summary": "David reviews a protein scanner that was ready enough to ship. His question for the next iteration is what would make someone choose this over the established calorie scanner. He suggests one distinctive capability because food scanning alone had been reproduced many times. In a separate reply (https://x.com/david_attisaas/status/1963694415249031496) he liked the supplement selection screen but questioned whether people would discover horizontal scrolling or understand the all-natural option. The screenshot was inspected. A visually striking screen can still make the task harder. This was design feedback, without a measured conversion result."
+      "summary": "David reviews a protein scanner that was ready enough to ship. His question for the next iteration is what would make someone choose this over the established calorie scanner. He suggests one distinctive capability because food scanning alone had been reproduced many times. In a separate reply (https://x.com/david_attisaas/status/1963694415249031496) he liked the supplement selection screen but questioned whether people would discover horizontal scrolling or understand the all-natural option. The screenshot was inspected. A visually striking screen can still make the task harder. This was design feedback, without a measured conversion result.",
+      "principle": true
     },
     {
       "id": "x-1966202536332775791",
@@ -21342,7 +21484,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "measurement"
       ],
       "summary": "Park describes an academic writing assistant whose early useful interaction was autocomplete appearing when the user paused. At the interview date he explicitly says monthly churn remained around 16%, despite a goal of reducing it; daily value was an intended remedy, not a demonstrated result. For influencer growth he recommends several smaller bets, audience-specific content and learning which partners convert. He contrasts a very high-view video with weak conversion against a much smaller effective one. These are dated founder accounts, and the acquisition playbook does not resolve the retention problem by itself.",
-      "publishedAt": "2024-04-26"
+      "publishedAt": "2024-04-26",
+      "principle": true
     },
     {
       "id": "jenni-product",
@@ -21415,7 +21558,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "AI"
       ],
       "summary": "In Brian Bourque’s interview, Park explains that the early agency still needed human writers because GPT-2 output was poor. The SaaS then stalled: a complex document that regenerated itself confused customers. Removing keyword tools and other panels barely changed conversion; autocomplete was the valuable core. He describes improving conversion before a lucky viral thread brought distribution, and warns that traffic geography changes aggregate conversion. Slowing generation so users had to read and participate reportedly helped conversion, although accepted-generation counts alone were weak predictors. Graduate students converted better than undergraduates in this historical account. Academic citations and workflow specialization offered differentiation from general writing tools. These are attributed observations, not controlled experiments or present-day conversion benchmarks.",
-      "publishedAt": "2023-02-18"
+      "publishedAt": "2023-02-18",
+      "principle": true
     },
     {
       "id": "decade-of-pivots",
@@ -21603,7 +21747,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "acquisition"
       ],
       "summary": "Automatic-caption sections on creator selection and coaching (05:40–18:50) describe recruiting for expressive delivery, appealing framing and storytelling, then teaching missing skills. One creator needed 25 videos before exceeding 10K views; that is an anecdote, not a mandatory trial length. In format research (20:00–27:50), Matt recommends studying inside and outside a niche, including failures, and improving a format rather than copying frame by frame. Near-identical videos can have radically different reach, so he resists invented causal explanations. The Jenni examples (28:00–38:50) distinguish attention from product intent: a clearer reason to use the app may beat the most-viewed clip. Founder experience matters because someone who has sold their own app has faced conversion pressure. Reviewed caption text, not a visual inspection; transcription can miss names.",
-      "publishedAt": "2025-11-23"
+      "publishedAt": "2025-11-23",
+      "principle": true
     },
     {
       "id": "hardlaunch-campaign-outcomes",
@@ -21689,7 +21834,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "failure-lessons"
       ],
       "summary": "Matt describes finally getting a widely viewed video that produced no signup or trial. His product-integration test asks whether removing the product leaves the story unchanged. He recommends testing a format across creators, balancing proven work with variations and experiments, and avoiding account concentration. Delegate production and management while retaining strategy and final creative review. The guide markets his agency; revenue and reach are self-reports, not incremental attribution. Account-algorithm explanations are heuristics, and disguised comment seeding or undisclosed promotion should not become advice.",
-      "publishedAt": "2026-10-06"
+      "publishedAt": "2026-10-06",
+      "principle": true
     },
     {
       "id": "downloads-not-views",
@@ -21896,7 +22042,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ugc",
         "events",
         "deliverables"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "a612fa0bcb4ccf37",
@@ -21913,7 +22060,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "virality",
         "events",
         "client goals"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "de54c8410950f87a",
@@ -22118,7 +22266,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "service operations",
         "failed experiments"
       ],
-      "summary": "Brocato says 30 founders ignored Bustem's detection dashboard because they wanted removal handled for them. Manual delivery then strained under growth, prompting operations leadership, engineering, documented processes and outcome-based payment. He recounts mistakenly reporting a legitimate competitor listing before adequate quality checks existed. Organic posts, referrals and direct customer communication were reported acquisition and retention mechanisms. These are historical company accounts, not legal validation, independently audited success rates or permission to pursue takedowns without established rights."
+      "summary": "Brocato says 30 founders ignored Bustem's detection dashboard because they wanted removal handled for them. Manual delivery then strained under growth, prompting operations leadership, engineering, documented processes and outcome-based payment. He recounts mistakenly reporting a legitimate competitor listing before adequate quality checks existed. Organic posts, referrals and direct customer communication were reported acquisition and retention mechanisms. These are historical company accounts, not legal validation, independently audited success rates or permission to pursue takedowns without established rights.",
+      "principle": true
     },
     {
       "id": "threat-surfaces",
@@ -22227,7 +22376,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ecommerce",
         "conversion"
       ],
-      "summary": "Brocato describes repositioning Tabs around a premium consumer experience rather than competing as an inexpensive commodity. He reports stronger conversion after a higher price and attributes the response to branding and perceived value. This is an anecdote, not an isolated pricing experiment: positioning, audience and presentation may also have changed. Do not repeat the product’s health or efficacy implications as established facts. For another business, test a clear value proposition and willingness to pay rather than assuming that a higher price itself improves demand."
+      "summary": "Brocato describes repositioning Tabs around a premium consumer experience rather than competing as an inexpensive commodity. He reports stronger conversion after a higher price and attributes the response to branding and perceived value. This is an anecdote, not an isolated pricing experiment: positioning, audience and presentation may also have changed. Do not repeat the product’s health or efficacy implications as established facts. For another business, test a clear value proposition and willingness to pay rather than assuming that a higher price itself improves demand.",
+      "principle": true
     },
     {
       "id": "cash-and-volatility",
@@ -22361,7 +22511,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "agency"
       ],
       "summary": "In The Alchemist's Library interview (July 2026), Shamus says cold LinkedIn DMs to founders were slow to scale. Growth came from referrals after one client's posts took off, then from sponsoring a New York founder dinner on the condition that the host also posted about him, a post he credits with hundreds of thousands of dollars in closed business (self-reported). He argues inbound beats outbound because buyers arrive already needing the service. His viral test: extreme emotion, a hint of value and strong curiosity in the opening seconds. For a small LinkedIn account he suggests connecting with a few hundred target buyers, commenting often, posting daily for a month, prompting saves, and reusing three to five peers' proven hooks with minimal changes. He says LinkedIn reaches fewer people than TikTok but more qualified buyers, that agencies suit young founders because cash comes upfront, and that chasing trendy offers is a mistake. Automatic captions were reviewed around these sections.",
-      "publishedAt": "2026-07-22"
+      "publishedAt": "2026-07-22",
+      "principle": true
     },
     {
       "id": "personal-ipo-workshop",
@@ -22466,7 +22617,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "churn",
         "content strategy",
         "hiring"
-      ]
+      ],
+      "principle": true
     },
     {
       "id": "f44862437bcb4aa3",
@@ -22587,7 +22739,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "founder roles",
         "failed assumptions"
       ],
-      "summary": "EO's joint interview describes repeated launches that gained attention without strong retention, then a narrower focus on AI video. David says early growth and fundraising did not establish product-market fit; an initial audience partly came from an open-source base. He separates his product instincts from Chase Huh's technical execution. The later avatar proposition targets people unable to afford conventional production, without audited retention evidence. Chase's Reddit-account/IP-ban story and some iteration remarks must not become David's memories. Deceptive demos and ban evasion are not recommended practices; this July interview predates October API and Remix launches."
+      "summary": "EO's joint interview describes repeated launches that gained attention without strong retention, then a narrower focus on AI video. David says early growth and fundraising did not establish product-market fit; an initial audience partly came from an open-source base. He separates his product instincts from Chase Huh's technical execution. The later avatar proposition targets people unable to afford conventional production, without audited retention evidence. Chase's Reddit-account/IP-ban story and some iteration remarks must not become David's memories. Deceptive demos and ban evasion are not recommended practices; this July interview predates October API and Remix launches.",
+      "principle": true
     },
     {
       "id": "sume-pricing-position",
@@ -22724,7 +22877,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "product"
       ],
       "summary": "David’s authored article describes Sume Remix using low-motion frame padding before generation, then removing added frames to preserve timing and restore the original audio. This is a specific workflow-improvement claim behind the cheaper-tool positioning. The pack has not reproduced the implementation or visually verified the examples. Similar public specifications do not prove a competitor’s internal architecture, and the article’s accusations should remain attributed hypotheses. Its price table is explicitly dated, configuration-specific and excludes some discounts; it also differs from other launch copy. Compare current equivalent configurations before quoting savings. The full article text was read through a public mirror, not a full video or code review.",
-      "publishedAt": "2026-10-26"
+      "publishedAt": "2026-10-26",
+      "principle": true
     },
     {
       "id": "a395947eeae62e7d",
@@ -22775,7 +22929,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "attribution"
       ],
       "summary": "At 5:13 Gibbs asks how much trust the decision requires. A former flight attendant can give travelers a reason to follow a page until their next trip. A shopper who can see a saving immediately may need only a peer demonstration. At 12:16 he explains how a memorable campaign domain helped distinguish creator traffic from other channels. At 15:49 he describes a business marketplace where quick-money messaging attracted signups who later churned. His team changed the promise and the people delivering it. These are his accounts of client campaigns. The interview supplies neither a controlled comparison nor the cohorts needed to forecast another app’s retention.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "dawson-hook-tests",
@@ -22793,7 +22948,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "retention"
       ],
       "summary": "Gibbs describes examining the first two seconds of a low-reach video, varying the opening, visuals and pace, then sharing breakout examples across the creator team. He considers retention and shares when looking for something worth repeating. His posting cadence and breakout threshold describe EVO’s experience. They do not establish how social platforms rank posts or how many installs a given view count will produce. The original post was read via public X mirrors.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "dawson-creator-operations",
@@ -22857,7 +23013,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "outsourcing"
       ],
       "summary": "Gibbs compares a hypothetical $2 in-house CPM with a $2.75 agency CPM. Ten million views would cost $7,500 more at the agency rate. If outsourcing freed 100 hours, the difference would buy back time at $75 per hour. Ask the team how much work it would actually hand off, including briefing, sourcing, payments and review. This illustration assumes comparable reach. A real decision also depends on who those views bring in and what the team could deliver with the time saved.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "dawson-creator-bonuses",
@@ -22875,7 +23032,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "sales"
       ],
       "summary": "A bonus paid solely on views gives a creator a reason to optimize reach even when a smaller video drives more sales. Gibbs proposes giving each creator a distinct code, link or domain, and using the resulting sales to inform bonuses. For an app, first check which purchases can be linked to a creator and how many have unknown sources. The post proposes incentive design. It gives no standard bonus rate or evidence that every attributed sale was incremental.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "dawson-creator-auditions",
@@ -22893,7 +23051,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ugc"
       ],
       "summary": "Gibbs describes searching TikTok or Instagram for terms buyers already use, then reviewing smaller creators who post about that niche. He looks at audience fit and engagement, gives finalists a small assignment, and checks both creative quality and their ability to produce repeatedly before onboarding them. He mentions accounts below 15,000 followers as a sourcing preference. An app team can adapt the audition to its actual cadence and budget.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "dawson-posting-cadence",
@@ -22945,7 +23104,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "talking head"
       ],
       "summary": "Gibbs describes starting one campaign with inexpensive text posts to see which combination of hook and customer problem drew attention. Creators then spoke the winning scripts on camera while keeping the underlying promise. Views informed the first cut. Purchases were the business question for the filmed version. The post does not give a controlled lift or a view threshold that would make a script profitable.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "dawson-founder-reaction",
@@ -23083,7 +23243,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "product"
       ],
       "summary": "Mauro explains that he instruments individual onboarding steps, then talks to people to understand why they leave. In the interview he compares two redesigns of the first post-onboarding page, which showed no measurable change, with a screen that asked users to commit to working out. He reports a retention improvement for the latter. The public account leaves the cohort, time horizon and denominator unclear. It supports writing a testable hypothesis and choosing a guardrail before building. It does not establish the uplift another app should expect.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "mauro-creator-attribution",
@@ -23102,7 +23263,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "localization"
       ],
       "summary": "Symmetry recruited creators from its audience and existing users after the founders’ own launch videos stopped bringing steady traffic. Mauro describes comparing the timing of posts, views and downloads, asking users how they heard about the app, then looking at trials and retention. Those observations are directional when several creators post at once. The team chose Spanish-speaking gym users because it already understood the audience and could recruit there. His comparison of acquisition costs and revenue per user is a reason to examine local economics, not a general ranking of markets.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "mauro-symmetry-dashboard",
@@ -23180,7 +23342,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "rank"
       ],
       "summary": "Botanes says Symmetry’s onboarding originally built a personalized training plan that required payment to use. The team kept the paywall and highlighted free ranks for individual exercises, giving someone who skipped payment a reason to start. He reports workout starts rising from 20% to 40%. He explicitly identifies completion as the next question. Sample size, test window and downstream retention are unspecified.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "mauro-rice-confidence",
@@ -23197,7 +23360,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "prioritization"
       ],
       "summary": "Botanes argues that engineering time is a known cost while an unproven feature’s upside is speculative. For a product already growing, he reviews what earlier releases actually changed and favors better-supported ideas when resources are tight. He makes an exception for founders still looking for product-market fit and suggests reserving some capacity for exploration, offering 10% as an example. He does not specify a validated weighting formula.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "mauro-discord-timing",
@@ -23214,7 +23378,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "workout"
       ],
       "summary": "Botanes values Symmetry’s Discord for support, talking to users and letting members exchange advice. He objects to sending a new user there during onboarding, when the action he wants them to take is working out. For a gym app, show the user what they can do in the product, then try inviting them to a community after a useful session. His post is a design judgment and supplies no measured lift for moving the invitation.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "mauro-trial-selection",
@@ -23319,7 +23484,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "activation"
       ],
       "summary": "In an October 2025 update on Symmetry’s first months, Botanes reported more than 20% day-30 retention among activated users. His denominator excludes installs that never activated. Separate day-30 return among all eligible installs from return among eligible activated users. The post does not define the activation event or give cohort sizes. The separate workout-start experiment cannot supply that missing definition.",
-      "checkedAt": "2026-11-02"
+      "checkedAt": "2026-11-02",
+      "principle": true
     },
     {
       "id": "mauro-growth-sequence",
@@ -23440,7 +23606,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "installs"
       ],
       "summary": "Alex reports that 139 creators submitted work on an app campaign, 60 had a post approved and ten accounted for 21 million of its 23.1 million views. A format vault, prompt bank, tutorial and live calls showed creators how to start. He would coach strong performers, keep recruiting and retain the winning element while testing new stories. The campaign was funded in stages. Alex recommends checking onboarding and payments before another top-up. These are reported submission and reach figures. They do not identify which creators drove incremental revenue.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "alexx-software-slideshows",
@@ -23458,7 +23625,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "education"
       ],
       "summary": "Alex describes three original slideshow formats: a before-and-after comparison, a story about a specific problem and an educational roundup. In his study-app example, the slides establish a student’s problem and show the app turning notes into a game. Give a clipper the target reader, a first slide, a real product action and an ending. Let them write a fresh story and use visuals they own or can license. Alex describes campaign experience and gives no controlled conversion comparison between these formats.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "alexx-agency-format-loop",
@@ -23477,7 +23645,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "brief"
       ],
       "summary": "Alex describes agencies supplying formats and clippers bringing back their own discoveries. For mobile apps he describes audience-specific text paired with video or screenshot overlays of the app. After a first batch, agencies update the shared brief with successful examples and circulate it to the team. Give creators a proven constraint and a variable they can change, then review whether the next batch repeats the useful result. His posting cadence describes his operation and supplies no benchmark for another team.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "alexx-niche-pages",
@@ -23513,7 +23682,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "scale"
       ],
       "summary": "Alex recounts recruiting ten creators for an app, testing several formats and documenting the strongest format before growing the roster. His example brief covered hooks, slide sequence, product placement and sound. The team used a shared support channel, assigned moderators and tracked creator performance. He mentions cost per profile visit alongside views when judging a format. A profile visit is an intermediate signal. The case supplies no universal CPM, staffing ratio or guaranteed sales outcome.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "alexx-first-roster",
@@ -23548,7 +23718,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "installs"
       ],
       "summary": "Alex proposes retaining a small group of clippers for two weeks to test different hooks, captions and stories on the same screen recordings. Look for several formats that repeatedly bring views and installs before opening the campaign more widely. He would provide a reusable capture tool, examples and a maximum payout per post. The simulator and downstream revenue forecast were proposals for the app under discussion. He separately cites a previous campaign.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "alexx-format-research",
@@ -23616,7 +23787,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "paid views"
       ],
       "summary": "Alex sketches a test in which a brand supplies raw footage, writes the brief, sets a pool and CPM, and reviews applicants and submissions. At $0.50 per thousand eligible paid views, a $2,500 creator pool would cover five million such views before fees or caps. That is payout capacity. Reach, qualified traffic, fees and profit are separate quantities. His chosen budget and sales language are not a minimum or a guaranteed return.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "alexx-attribution",
@@ -23634,7 +23806,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "conversion"
       ],
       "summary": "Alex aligns the view curve for a viral post with the app’s conversion graph and compares downloads with the usual baseline in that time window. His example of two thousand excess downloads for a million views yields two extra downloads per thousand views. It is a rough estimate. Other campaigns and store traffic can move together, so verify with tagged traffic or a comparison group before applying that rate to the rest of a portfolio.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "alexx-geography",
@@ -23766,7 +23939,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "shipping"
       ],
       "summary": "Jon describes reserving whole weeks for building and marketing. A feature shipped in one week gives the next week a subject for a tutorial, demo or newsletter. He found the calendar easier to keep than switching tasks every day. His business grew during this period, but several things changed at once.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "yongfook-qualified-signups",
@@ -23783,7 +23957,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "analytics"
       ],
       "summary": "Before redesigning onboarding, Jon examined 200 recent registrations and whether anyone had created a first project. He found suspicious registrations with no activity. Filtering likely automated signups changed the denominator dramatically while the number of new paying customers stayed similar. The percentage in the headline describes a change in the measured rate.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "yongfook-free-tools",
@@ -23800,7 +23975,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "traffic"
       ],
       "summary": "Jon credits the certificate generator and other free tools with bringing search traffic and inbound links. Visitors who need a single free output may never subscribe. The same retrospective describes hiring for support once he could identify a recurring workload. Its $50K MRR milestone dates to July 2023.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "yongfook-api-pivot",
@@ -23817,7 +23993,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "automation"
       ],
       "summary": "A rebrand brought attention with few sales. Jon then left the Shopify app store and exposed the template editor through a REST API. Developers could reuse the rendering service in workflows he had never anticipated. He later described the product in terms of the marketing jobs it handled. This was a change of buyer as well as delivery method.",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "yongfook-demos",
@@ -24186,7 +24363,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Karol describes checking recent TikToks daily for warnings and eligibility notices across accounts. He reports some flagged posts later resumed distribution after an appeal. Inspect the notice and appeal an apparent mistake through the platform. Neither restored distribution nor a particular number of views is assured.",
       "publishedAt": "2026-09-14",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "karol-geo",
@@ -24421,7 +24599,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Karol reports mean versus median first-post views of 12,600 versus 574 on TikTok, and 2,300 versus 197 on Instagram. The gap matters to a founder planning a typical first post. He gives no sample size, cohort dates, installs or sales for this comparison.",
       "publishedAt": "2026-09-04",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "karol-companion",
@@ -24438,7 +24617,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Karol describes giving 30–60 seconds of relationship advice before introducing the app. He reports 4.5 million views in 50 days, with 1.6 million on the third video. His suggested audition was one daily post for 14 days, then reconsidering an avatar failing to reach 10,000 views. The post reports no install or payment lift.",
       "publishedAt": "2026-09-24",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "karol-product-fit",
@@ -24515,7 +24695,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Karol estimated slideshows represented around 60% of Pamba views at the time and were substantially faster and cheaper to make. He cited a customer running 150 slideshow accounts and explicitly questioned whether slideshows convert as well as videos. Compare effort and qualified outcomes per format.",
       "publishedAt": "2026-10-16",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-11-03",
+      "principle": true
     },
     {
       "id": "karol-qa",
@@ -24676,7 +24857,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "In David Attias’s recorded Q&A, Karol walks through a niche search, relevant watch/like/follow activity and the resulting feed around 07:45–09:10. Around 11:30–12:25 he checks individual posts in TikTok Studio for viewer country, ages and retention drop-offs. Around 16:50–18:10 he explains why he starts accounts fresh for each niche. Around 21:40–23:15 he suggests three to five days of warming and looking for roughly 70–80% niche videos in the feed. Around 28:40–31:30 he compares borrowing an established influencer’s audience with building a channel, and discusses one or two daily videos versus more frequent slideshows. The feed mix and customer results are his operating heuristics. His proposed audience-clustering mechanism is secondhand.",
       "checkedAt": "2026-11-03",
-      "publishedAt": "2026-10-09"
+      "publishedAt": "2026-10-09",
+      "principle": true
     },
     {
       "id": "karol-manual-warm",
@@ -25179,7 +25361,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "denk-workflow",
@@ -25195,7 +25378,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "denk-fundraising",
@@ -25211,7 +25395,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     }
   ],
   "luis-von-ahn": [
@@ -25229,7 +25414,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "vonahn-handbook",
@@ -25245,7 +25431,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "vonahn-learning-fun",
@@ -25261,7 +25448,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     }
   ],
   "rahul-vohra": [
@@ -25279,7 +25467,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "vohra-game-design",
@@ -25295,7 +25484,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "vohra-customer-delight",
@@ -25310,7 +25500,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     }
   ],
   "brian-chesky": [
@@ -25328,7 +25519,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "chesky-product-playbook",
@@ -25344,7 +25536,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "chesky-focus",
@@ -25360,7 +25553,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "288d24045ddafbd5",
@@ -25394,7 +25588,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "fried-pricing",
@@ -25410,7 +25605,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "fried-feedback",
@@ -25425,7 +25621,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "f4f22483edc82bd7",
@@ -25515,7 +25712,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "shah-flashtags",
@@ -25531,7 +25729,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "shah-frameworks",
@@ -25547,7 +25746,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     }
   ],
   "guillermo-rauch": [
@@ -25565,7 +25765,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "rauch-ai-cloud",
@@ -25581,7 +25782,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "rauch-open-source",
@@ -25597,7 +25799,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     }
   ],
   "tobi-lutke": [
@@ -25615,7 +25818,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "lutke-decisions",
@@ -25631,7 +25835,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "lutke-ai-judgment",
@@ -25647,7 +25852,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "b5ea6a9d5a2acca9",
@@ -25700,7 +25906,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "youtube",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "max-tracking-foundations",
@@ -25720,7 +25927,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "youtube",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "max-problem-keywords",
@@ -25739,7 +25947,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "max-agency-case-context",
@@ -25757,7 +25966,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-04",
+      "principle": true
     },
     {
       "id": "google-conversion-goals",
@@ -25869,7 +26079,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "checkedAt": "2026-11-04",
-      "publishedAt": "2026-09-09"
+      "publishedAt": "2026-09-09",
+      "principle": true
     },
     {
       "id": "max-unit-economics-metrics",
@@ -25890,7 +26101,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "checkedAt": "2026-11-04",
-      "publishedAt": "2026-10-16"
+      "publishedAt": "2026-10-16",
+      "principle": true
     },
     {
       "id": "max-landing-destination",
@@ -25911,7 +26123,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "checkedAt": "2026-11-04",
-      "publishedAt": "2026-10-01"
+      "publishedAt": "2026-10-01",
+      "principle": true
     },
     {
       "id": "max-promo-margin",
@@ -25932,7 +26145,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "checkedAt": "2026-11-04",
-      "publishedAt": "2026-10-07"
+      "publishedAt": "2026-10-07",
+      "principle": true
     },
     {
       "id": "max-stage-gated-scaling",
@@ -25952,7 +26166,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "checkedAt": "2026-11-04",
-      "publishedAt": "2026-10-17"
+      "publishedAt": "2026-10-17",
+      "principle": true
     },
     {
       "id": "max-saas-competitor-search",
@@ -25975,7 +26190,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "checkedAt": "2026-11-04",
-      "publishedAt": "2026-08-03"
+      "publishedAt": "2026-08-03",
+      "principle": true
     },
     {
       "id": "max-landing-proof-sequence",
@@ -26061,7 +26277,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "checkedAt": "2026-11-04",
-      "publishedAt": "2026-09-02"
+      "publishedAt": "2026-09-02",
+      "principle": true
     },
     {
       "id": "max-youtube-funnel-mechanisms",
@@ -26084,7 +26301,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04",
-      "publishedAt": "2026-10-16"
+      "publishedAt": "2026-10-16",
+      "principle": true
     },
     {
       "id": "google-pmax-audience-signals",
@@ -26198,7 +26416,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "countries",
         "demographic targeting"
       ],
-      "summary": "Apple Ads playbook skill by Filip Kowalski (published November 12, 2026, MIT), an unofficial synthesis of Thomas Petit's public Apple Ads work 2016-2026, not written or endorsed by Thomas. Full skill text read. Per country (or bundle of similar small countries): Brand, Competitor and Generic campaigns on Exact match, plus one Discovery campaign with Broad match and Search Match at a low bid; Discovery is the only place for Broad or Search Match. Brand and non-brand are two channels and must never share a CPA or ROAS figure, because most brand installs would have happened anyway. Mirror rule: every Exact keyword gets an Exact negative in Discovery, brand first. One ad group per keyword. Never bundle high-price and low-price countries; keep the main country alone. Group keywords by intent, give high-spend keywords their own ad group and keep a catch-all long-tail group. Avoid age, gender and new-versus-returning targeting: it applies only to users with personalized ads on (about 22% per the skill) and Apple's new-users-only filter leaks."
+      "summary": "Apple Ads playbook skill by Filip Kowalski (published November 12, 2026, MIT), an unofficial synthesis of Thomas Petit's public Apple Ads work 2016-2026, not written or endorsed by Thomas. Full skill text read. Per country (or bundle of similar small countries): Brand, Competitor and Generic campaigns on Exact match, plus one Discovery campaign with Broad match and Search Match at a low bid; Discovery is the only place for Broad or Search Match. Brand and non-brand are two channels and must never share a CPA or ROAS figure, because most brand installs would have happened anyway. Mirror rule: every Exact keyword gets an Exact negative in Discovery, brand first. One ad group per keyword. Never bundle high-price and low-price countries; keep the main country alone. Group keywords by intent, give high-spend keywords their own ad group and keep a catch-all long-tail group. Avoid age, gender and new-versus-returning targeting: it applies only to users with personalized ads on (about 22% per the skill) and Apple's new-users-only filter leaks.",
+      "principle": true
     },
     {
       "id": "thomas-asa-keywords",
@@ -26242,7 +26461,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "matured cohorts",
         "Black Friday"
       ],
-      "summary": "Apple Ads playbook skill by Filip Kowalski (published November 12, 2026, MIT), an unofficial synthesis of Thomas Petit's public Apple Ads work 2016-2026, not written or endorsed by Thomas. Full skill text read. Bid cost per tap on Exact ad groups, starting near expected CPT. Breakeven chain, all in proceeds after Apple's fee and VAT: breakeven per trial start comes from matured cohorts that have renewed at least once; breakeven CPT per keyword equals breakeven per start times that keyword's trial starts per tap; compare it with actual average CPT (spend divided by taps), not the bid, and keep a margin while data is young. It is not a second-price auction, so at 80% or more first-slot impression share test a bid about 20% lower for a week. Low share on a profitable keyword means headroom. Use a CPA cap only on Discovery ad groups with volume, paired with a higher CPT. Ignore Apple's bid, budget and target-CPA recommendations as a reason to raise. Pause a zero-start keyword only after spend reaches about 2x breakeven per start. December and Black Friday CPT spikes often come from giant advertisers; check share and wait. The 80%, 20% and 2x thresholds are the playbook's operating rules, not audited benchmarks."
+      "summary": "Apple Ads playbook skill by Filip Kowalski (published November 12, 2026, MIT), an unofficial synthesis of Thomas Petit's public Apple Ads work 2016-2026, not written or endorsed by Thomas. Full skill text read. Bid cost per tap on Exact ad groups, starting near expected CPT. Breakeven chain, all in proceeds after Apple's fee and VAT: breakeven per trial start comes from matured cohorts that have renewed at least once; breakeven CPT per keyword equals breakeven per start times that keyword's trial starts per tap; compare it with actual average CPT (spend divided by taps), not the bid, and keep a margin while data is young. It is not a second-price auction, so at 80% or more first-slot impression share test a bid about 20% lower for a week. Low share on a profitable keyword means headroom. Use a CPA cap only on Discovery ad groups with volume, paired with a higher CPT. Ignore Apple's bid, budget and target-CPA recommendations as a reason to raise. Pause a zero-start keyword only after spend reaches about 2x breakeven per start. December and Black Friday CPT spikes often come from giant advertisers; check share and wait. The 80%, 20% and 2x thresholds are the playbook's operating rules, not audited benchmarks.",
+      "principle": true
     },
     {
       "id": "thomas-asa-max-conversions-placements",
@@ -26290,7 +26510,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "organic listing",
         "portrait screenshots"
       ],
-      "summary": "Apple Ads playbook skill by Filip Kowalski (published November 12, 2026, MIT), an unofficial synthesis of Thomas Petit's public Apple Ads work 2016-2026, not written or endorsed by Thomas. Full skill text read. Always bid on your own brand at a low bid in its own ad group, otherwise a competitor's ad sits above your organic result; brand data also shows how other marketing drives name searches. When your ad and #1 organic result appear together, Apple shows screenshots 1-3 in the ad and 4-6 in the organic listing, so have at least six portrait screenshots, make 4-6 work alone (no panorama crossing 3 to 4; a preview video takes a slot) and spend design effort on 1-6. Use a CPP on the brand ad and design its screens 4-6 for the organic slot: in one public case a brand CPP with a lower ad tap rate won because its high-contrast screen 4 sent taps to the free organic listing, visible only when taps were compared with view-through installs. Brand only: elsewhere a lower ad tap rate weakens auction position. Keep an in-app event live so existing users still see a rich organic result. Landscape screenshots suit games and kids' apps. The CPP case is a single reported example."
+      "summary": "Apple Ads playbook skill by Filip Kowalski (published November 12, 2026, MIT), an unofficial synthesis of Thomas Petit's public Apple Ads work 2016-2026, not written or endorsed by Thomas. Full skill text read. Always bid on your own brand at a low bid in its own ad group, otherwise a competitor's ad sits above your organic result; brand data also shows how other marketing drives name searches. When your ad and #1 organic result appear together, Apple shows screenshots 1-3 in the ad and 4-6 in the organic listing, so have at least six portrait screenshots, make 4-6 work alone (no panorama crossing 3 to 4; a preview video takes a slot) and spend design effort on 1-6. Use a CPP on the brand ad and design its screens 4-6 for the organic slot: in one public case a brand CPP with a lower ad tap rate won because its high-contrast screen 4 sent taps to the free organic listing, visible only when taps were compared with view-through installs. Brand only: elsewhere a lower ad tap rate weakens auction position. Keep an in-app event live so existing users still see a rich organic result. Landscape screenshots suit games and kids' apps. The CPP case is a single reported example.",
+      "principle": true
     },
     {
       "id": "thomas-asa-reading-results",
@@ -26312,7 +26533,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "storefront country",
         "reporting"
       ],
-      "summary": "Apple Ads playbook skill by Filip Kowalski (published November 12, 2026, MIT), an unofficial synthesis of Thomas Petit's public Apple Ads work 2016-2026, not written or endorsed by Thomas. Full skill text read. Count tap-through installs only. Since 2024 view-through installs are included in total installs and since 2026 they are Apple's default UI view; many would have installed anyway, especially on brand. Apple Ads API fields: tapInstalls (use), viewInstalls, totalInstalls; in RevenueCat exclude customers whose $claimType is Impression. If results improve suddenly without a change, check this first. The only exception is comparing brand CPPs, where taps moving to the organic listing show up as view-through; never use view-through for cost or verdicts. Compare non-brand CPPs with each other or before/after on tap-through, never directly with the default page. Judge on trial starts, payers and proceeds and name the unit. Match rate (attribution-tool installs divided by Apple tap-through installs) of 60-90% is normal; a sudden change means measurement changed. Storefront country is not the user's real country. Never compare Apple Ads directly with other networks or with brand blended in."
+      "summary": "Apple Ads playbook skill by Filip Kowalski (published November 12, 2026, MIT), an unofficial synthesis of Thomas Petit's public Apple Ads work 2016-2026, not written or endorsed by Thomas. Full skill text read. Count tap-through installs only. Since 2024 view-through installs are included in total installs and since 2026 they are Apple's default UI view; many would have installed anyway, especially on brand. Apple Ads API fields: tapInstalls (use), viewInstalls, totalInstalls; in RevenueCat exclude customers whose $claimType is Impression. If results improve suddenly without a change, check this first. The only exception is comparing brand CPPs, where taps moving to the organic listing show up as view-through; never use view-through for cost or verdicts. Compare non-brand CPPs with each other or before/after on tap-through, never directly with the default page. Judge on trial starts, payers and proceeds and name the unit. Match rate (attribution-tool installs divided by Apple tap-through installs) of 60-90% is normal; a sudden change means measurement changed. Storefront country is not the user's real country. Never compare Apple Ads directly with other networks or with brand blended in.",
+      "principle": true
     },
     {
       "id": "thomas-asa-incrementality-scaling",
@@ -26405,7 +26627,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "tutti-frutti ad group",
         "screenshots"
       ],
-      "summary": "Full article text read; byline Thomas Petit, published June 7, 2022 and re-dated June 6, 2024. He strongly recommends against ASA Basic because it hides the keywords ads run on and the insights. Structure: brand, generic and competitor campaigns on Exact match only, plus a separate discovery campaign as the only place for Broad match and Search Match, which in his experience trigger completely unrelated terms. Every Exact keyword he bids on is excluded from discovery, brand terms especially, including close variants. A keyword is what you bid on, a search term is what the user typed; even Exact allows variants, so check search terms over long timeframes. He credits Phiture with a probing group for testing discovered terms on Exact. He mostly sticks with cost per tap; CPA bidding often cuts volume without better performance and he uses it mainly in discovery. Ad groups: very high-volume keywords alone, similar keywords bundled, and a tutti-frutti group for long-tail terms until they deserve a split. When the ad and organic result both show, portrait screenshots 1-3 appear in the ad and 4-6 in the organic listing. His recommendations are practitioner opinion, not measured benchmarks, and platform details are from 2022."
+      "summary": "Full article text read; byline Thomas Petit, published June 7, 2022 and re-dated June 6, 2024. He strongly recommends against ASA Basic because it hides the keywords ads run on and the insights. Structure: brand, generic and competitor campaigns on Exact match only, plus a separate discovery campaign as the only place for Broad match and Search Match, which in his experience trigger completely unrelated terms. Every Exact keyword he bids on is excluded from discovery, brand terms especially, including close variants. A keyword is what you bid on, a search term is what the user typed; even Exact allows variants, so check search terms over long timeframes. He credits Phiture with a probing group for testing discovered terms on Exact. He mostly sticks with cost per tap; CPA bidding often cuts volume without better performance and he uses it mainly in discovery. Ad groups: very high-volume keywords alone, similar keywords bundled, and a tutti-frutti group for long-tail terms until they deserve a split. When the ad and organic result both show, portrait screenshots 1-3 appear in the ad and 4-6 in the organic listing. His recommendations are practitioner opinion, not measured benchmarks, and platform details are from 2022.",
+      "principle": true
     },
     {
       "id": "thomas-redbox-high-hopes-scaling",
@@ -26433,7 +26656,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "incrementality",
         "expectations"
       ],
-      "summary": "Full guest article read (summary of his AdBites session). He measures scaling by revenue outcome, not ad spend. Search is capped by the number of people searching, but few brands reach that ceiling; the bigger limit is usually the advertiser's own return target and willingness to bid. Levers: first assess share of voice on high-volume short-tail keywords, likely the main but expensive opportunity; explore deeper and lateral keywords (his examples: fasting and fitness, insurance and driving-test apps); expand across the 60 available countries; raise bids while watching returns; and become more relevant with metadata and custom product pages to raise tap-through rate and soften price increases. The then-new display placements (Today tab) are awareness formats: last-click and tiny budgets show little, so alternate on and off periods with meaningful spend and watch brand-search volume and TTR. A hidden gem: foreign-language keywords within a territory. Remove obvious self-imposed limits such as targeting and spend caps, and set realistic expectations. 2023 platform context; opinions, not measured results."
+      "summary": "Full guest article read (summary of his AdBites session). He measures scaling by revenue outcome, not ad spend. Search is capped by the number of people searching, but few brands reach that ceiling; the bigger limit is usually the advertiser's own return target and willingness to bid. Levers: first assess share of voice on high-volume short-tail keywords, likely the main but expensive opportunity; explore deeper and lateral keywords (his examples: fasting and fitness, insurance and driving-test apps); expand across the 60 available countries; raise bids while watching returns; and become more relevant with metadata and custom product pages to raise tap-through rate and soften price increases. The then-new display placements (Today tab) are awareness formats: last-click and tiny budgets show little, so alternate on and off periods with meaningful spend and watch brand-search volume and TTR. A hidden gem: foreign-language keywords within a territory. Remove obvious self-imposed limits such as targeting and spend caps, and set realistic expectations. 2023 platform context; opinions, not measured results.",
+      "principle": true
     },
     {
       "id": "thomas-x-indies-sales-advice-2026",
@@ -26470,7 +26694,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "bottom of the barrel",
         "high intent keywords"
       ],
-      "summary": "Original post text read via a public X mirror API. Thomas calls Maximize Conversions a new useless ASA option: basically the old Search Match on CPA, with an average rather than maximum CPA. Without post-install data it picks terms from the bottom of the barrel after smart advertisers have outbid on high-intent keywords. His verdict is an opinion at launch, not a measured comparison; Apple's own documentation describes the feature."
+      "summary": "Original post text read via a public X mirror API. Thomas calls Maximize Conversions a new useless ASA option: basically the old Search Match on CPA, with an average rather than maximum CPA. Without post-install data it picks terms from the bottom of the barrel after smart advertisers have outbid on high-intent keywords. His verdict is an opinion at launch, not a measured comparison; Apple's own documentation describes the feature.",
+      "principle": true
     },
     {
       "id": "apple-doc-maximize-conversions",
@@ -26552,7 +26777,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "self-preferencing",
         "ATT"
       ],
-      "summary": "Thomas's own MADV newsletter issue, read in full. A week after Apple launched the Search tab ad placement (then sold on CPM), he tested it on a few apps and spoke to about a dozen advertisers: CPMs needed for delivery were very high, install rates very poor and CPIs unsustainable, with few levers beyond new/existing users, age and gender; several advertisers were already pulling budget. He reported bugs where daily caps were not respected and paused campaigns kept running, and discusses Apple self-preferencing in attribution. Early 2021 observations from a small sample; the placement has since moved to cost per tap per the 2026 playbook."
+      "summary": "Thomas's own MADV newsletter issue, read in full. A week after Apple launched the Search tab ad placement (then sold on CPM), he tested it on a few apps and spoke to about a dozen advertisers: CPMs needed for delivery were very high, install rates very poor and CPIs unsustainable, with few levers beyond new/existing users, age and gender; several advertisers were already pulling budget. He reported bugs where daily caps were not respected and paused campaigns kept running, and discusses Apple self-preferencing in attribution. Early 2021 observations from a small sample; the placement has since moved to cost per tap per the 2026 playbook.",
+      "principle": true
     }
   ],
   "andrew-gazdecki": [
@@ -26587,7 +26813,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "add-backs"
       ],
       "summary": "Andrew’s September 2026 guide starts with normalized annual profit, then growth, retention, concentration, margins, founder dependence and product risk. Its reported 3.9x median describes confirmed Acquire.com SaaS profit multiples in 2024 and 2025; 3–5x profit and 1–3x annual revenue are directional marketplace ranges, not a valuation for every app. Use comparable size, economics and buyer type. Verify add-backs against financial records; recurring costs are not one-off expenses. ARR does not reveal the cost of maintaining revenue. Revenue multiples require an appropriate growth/reinvestment context.",
-      "publishedAt": "2026-09-10"
+      "publishedAt": "2026-09-10",
+      "principle": true
     },
     {
       "id": "andrew-earnings-basis",
@@ -26605,7 +26832,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "owner salary"
       ],
       "summary": "The September 28 guide, updated October 9, separates owner-operator SDE from EBITDA after market-rate management expense and from annual revenue. These denominators and their multiples are not interchangeable. Normalize documented earnings and compare businesses of similar scale; public-company multiples are poor direct comparables for a small app or SaaS. Concentration, declining revenue, weak records and dependence on the seller can reduce value. Compare payment certainty and deferred consideration alongside the nominal multiple.",
-      "publishedAt": "2026-09-28"
+      "publishedAt": "2026-09-28",
+      "principle": true
     },
     {
       "id": "andrew-buyer-underwriting",
@@ -26622,7 +26850,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "post acquisition"
       ],
       "summary": "The October 2026 guide matches acquisition criteria to the buyer’s skills, time and operator/portfolio/strategic goals. Budget for legal, accounting, escrow, working capital and transition surprises. Reconcile financial records and test ownership, concentration, retention, dependencies and founder workload. A listing is a claim to verify. After handover, understand the working system before major changes, track the economics that justified the purchase and choose a few focused improvements. Timelines and financing availability are deal-specific; current lender eligibility requires separate verification.",
-      "publishedAt": "2026-10-01"
+      "publishedAt": "2026-10-01",
+      "principle": true
     },
     {
       "id": "andrew-acquisition-process",
@@ -26641,7 +26870,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "transition"
       ],
       "summary": "Updated October 29, 2026: prepare records and criteria, find a match, use an NDA for controlled disclosure, negotiate an LOI, verify during diligence, finalize the purchase agreement, fund escrow, transfer and validate assets, then deliver the agreed transition. Define cash, seller financing, earnouts, holdbacks, conditions and included assets early. An LOI is not a completed exit. The guide describes 60–90 days for many prepared deals and often 30–90 days of transition; these are contingent examples, not promised deadlines. Legal, financial, technical and operational reviews have distinct scopes.",
-      "publishedAt": "2026-09-07"
+      "publishedAt": "2026-09-07",
+      "principle": true
     },
     {
       "id": "andrew-listing-evidence",
@@ -26658,7 +26888,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Bizness Apps"
       ],
       "summary": "Acquire.com’s August 2025 recap by Veronica Buratini attributes the session to Andrew. Use a clear Q&A document, a concise walkthrough, cohort retention, CAC/payback and understandable financial records to reduce buyer uncertainty. Prepare the data room while staging sensitive access: avoid exposing customer lists, credentials, code or supplier relationships in a public listing or too early in an unqualified conversation. This is a publisher recap, not a full-video review or proof that preparation guarantees a premium. The biography reports Bizness Apps reaching $10M ARR historically before a private-equity sale; it does not establish current MRR or sale consideration.",
-      "publishedAt": "2025-08-07"
+      "publishedAt": "2025-08-07",
+      "principle": true
     },
     {
       "id": "andrew-podcast-deal-schedule",
@@ -26695,7 +26926,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "structure"
       ],
       "summary": "Andrew contrasts a hypothetical $4M cash closing with a $5M headline comprising $3M upfront, $1M deferred and $1M contingent, plus three years of work. His point is to compare collectable proceeds, conditions and time obligations. He explicitly allows that financing and earnouts can fit some deals. These numbers illustrate a preference, not an observed completed sale. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
-      "publishedAt": "2026-10-23"
+      "publishedAt": "2026-10-23",
+      "principle": true
     },
     {
       "id": "andrew-x-2116508666476245480",
@@ -26713,7 +26945,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "goals"
       ],
       "summary": "Andrew would consider $2M with a 30-day transition over $3M requiring three years with the buyer. The example values freedom and the ability to build again, while acknowledging other founders may prefer staying. Specify the role, support hours, duration, compensation and payment dependencies; do not universalize his personal preference or call the example a real offer. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
-      "publishedAt": "2026-10-31"
+      "publishedAt": "2026-10-31",
+      "principle": true
     },
     {
       "id": "andrew-x-2118330417459958110",
@@ -26731,7 +26964,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "exit"
       ],
       "summary": "Andrew compares hypothetical $3M and $3.5M offers with a $3.2M all-cash offer requiring a shorter transition. Several genuinely qualified buyers can improve options over price, certainty, fit and transition instead of relying on one counterparty. It is a negotiation illustration, not proof that exactly three buyers guarantee a better exit. Respect agreed exclusivity and never fabricate offers or urgency. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
-      "publishedAt": "2026-11-05"
+      "publishedAt": "2026-11-05",
+      "principle": true
     },
     {
       "id": "andrew-x-2065402114302763271",
@@ -26845,7 +27079,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "CTR",
         "CPI"
       ],
-      "summary": "Q3 2026 subscription apps; source page 8. Q3 medians across apps. Instagram Reels has the lowest displayed CTR and CPI; low click rate alone is not a reason to remove it. No payer or ROAS breakdown by placement is supplied. The prose calls Reels half every other placement's click rate, but the table includes Instagram Feed at 1.12%; prefer the exact table values.\n\n| Placement | CPM | CTR (link) | CPI |\n|---|---|---|---|\n| Instagram Reels | $6.40 | 0.76% | $1.32 |\n| Instagram Stories | $7.77 | 1.43% | $2.39 |\n| Instagram Feed | $8.61 | 1.12% | $1.83 |\n| Facebook Reels | $8.89 | 1.46% | $2.28 |\n| Facebook Feed | $10.86 | 1.51% | $3.12 |\n| Facebook Stories | $16.72 | 2.61% | $4.43 |"
+      "summary": "Q3 2026 subscription apps; source page 8. Q3 medians across apps. Instagram Reels has the lowest displayed CTR and CPI; low click rate alone is not a reason to remove it. No payer or ROAS breakdown by placement is supplied. The prose calls Reels half every other placement's click rate, but the table includes Instagram Feed at 1.12%; prefer the exact table values.\n\n| Placement | CPM | CTR (link) | CPI |\n|---|---|---|---|\n| Instagram Reels | $6.40 | 0.76% | $1.32 |\n| Instagram Stories | $7.77 | 1.43% | $2.39 |\n| Instagram Feed | $8.61 | 1.12% | $1.83 |\n| Facebook Reels | $8.89 | 1.46% | $2.28 |\n| Facebook Feed | $10.86 | 1.51% | $3.12 |\n| Facebook Stories | $16.72 | 2.61% | $4.43 |",
+      "principle": true
     },
     {
       "id": "adapty-meta-audiences",
@@ -26879,7 +27114,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "testing",
         "budget"
       ],
-      "summary": "Q3 2026 subscription apps; source page 11. Winner means an ad with at least $500 spend and 10 times its own account's median ad spend. The population is ads with spend in Q3 2026. This is a delivery/spend definition, not audited profitability, a causal success rate or a prescription to allocate 81% of budget manually.\n\n| Measure | Value |\n|---|---|\n| Share of ads meeting the spend-based winner definition | 5.5% |\n| Share of Q3 spend going to those ads | 81% |\n| Median account: spend held by top 10% of ads | 68% |"
+      "summary": "Q3 2026 subscription apps; source page 11. Winner means an ad with at least $500 spend and 10 times its own account's median ad spend. The population is ads with spend in Q3 2026. This is a delivery/spend definition, not audited profitability, a causal success rate or a prescription to allocate 81% of budget manually.\n\n| Measure | Value |\n|---|---|\n| Share of ads meeting the spend-based winner definition | 5.5% |\n| Share of Q3 spend going to those ads | 81% |\n| Median account: spend held by top 10% of ads | 68% |",
+      "principle": true
     },
     {
       "id": "adapty-meta-formats",
@@ -26898,7 +27134,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "hold",
         "ROAS"
       ],
-      "summary": "Q3 2026 subscription apps; source page 12. Medians by each ad's own format. D7 payers/revenue use Adapty install cohorts. Video hook rate is 27.9% (P25-P75 19.5-36.0%); hold rate is 21.8%. Images have cheaper payers in this comparison while video has higher gross D7 ROAS. Format associations do not prove changing format causes either outcome.\n\n| Format | CPM | CTR (link) | D7 cost per payer | D7 ROAS |\n|---|---|---|---|---|\n| Video | $11.74 | 1.37% | $61.15 | 43% |\n| Image | $6.96 | 1.66% | $45.02 | 31% |"
+      "summary": "Q3 2026 subscription apps; source page 12. Medians by each ad's own format. D7 payers/revenue use Adapty install cohorts. Video hook rate is 27.9% (P25-P75 19.5-36.0%); hold rate is 21.8%. Images have cheaper payers in this comparison while video has higher gross D7 ROAS. Format associations do not prove changing format causes either outcome.\n\n| Format | CPM | CTR (link) | D7 cost per payer | D7 ROAS |\n|---|---|---|---|---|\n| Video | $11.74 | 1.37% | $61.15 | 43% |\n| Image | $6.96 | 1.66% | $45.02 | 31% |",
+      "principle": true
     },
     {
       "id": "adapty-meta-hooks",
@@ -26915,7 +27152,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creative",
         "thirds"
       ],
-      "summary": "Q3 2026 subscription apps; source page 13. Apps are divided into thirds for each grouping, not a joint cohort cross-tab. Payer cost is not monotonic with hook rate. Its association with CPM does not establish that reducing CPM will causally improve customers or profit. Use hooks diagnostically alongside downstream outcomes.\n\n| Grouping | Low third | Middle third | High third |\n|---|---|---|---|\n| Approximate hook rate | 18% | 28% | 34% |\n| D7 payer cost by hook-rate third | $67 | $45 | $58 |\n| Approximate CPM | $2.40 | $9 | $26 |\n| D7 payer cost by CPM third | $37 | $60 | $99 |"
+      "summary": "Q3 2026 subscription apps; source page 13. Apps are divided into thirds for each grouping, not a joint cohort cross-tab. Payer cost is not monotonic with hook rate. Its association with CPM does not establish that reducing CPM will causally improve customers or profit. Use hooks diagnostically alongside downstream outcomes.\n\n| Grouping | Low third | Middle third | High third |\n|---|---|---|---|\n| Approximate hook rate | 18% | 28% | 34% |\n| D7 payer cost by hook-rate third | $67 | $45 | $58 |\n| Approximate CPM | $2.40 | $9 | $26 |\n| D7 payer cost by CPM third | $37 | $60 | $99 |",
+      "principle": true
     },
     {
       "id": "adapty-meta-frequency",
@@ -26931,7 +27169,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "CTR",
         "quarterly"
       ],
-      "summary": "Q3 2026 subscription apps; source page 14. Frequency is impressions per person reached across Q3, not per day or week. Median 1.72, P25-P75 1.57-2.18. The final band is approximately 21% below the 1.44% peak. Observational bands are not a universal fatigue cutoff or an instruction to stop all ads at frequency three.\n\n| Q3 frequency band | CTR (link) |\n|---|---|\n| Under 1.5 | 1.37% |\n| 1.5-2 | 1.44% |\n| 2-3 | 1.33% |\n| 3-5 | 1.14% |"
+      "summary": "Q3 2026 subscription apps; source page 14. Frequency is impressions per person reached across Q3, not per day or week. Median 1.72, P25-P75 1.57-2.18. The final band is approximately 21% below the 1.44% peak. Observational bands are not a universal fatigue cutoff or an instruction to stop all ads at frequency three.\n\n| Q3 frequency band | CTR (link) |\n|---|---|\n| Under 1.5 | 1.37% |\n| 1.5-2 | 1.44% |\n| 2-3 | 1.33% |\n| 3-5 | 1.14% |",
+      "principle": true
     },
     {
       "id": "adapty-meta-platforms",
@@ -26949,7 +27188,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "IPM",
         "CPI"
       ],
-      "summary": "Q3 2026 subscription apps; source page 17. Meta-reported installs include partly modelled iOS values. Keep this platform view separate from the iOS-app comparison on page 20, which reports $12.58 CPM. The PDF does not reconcile these two iOS CPM figures. Do not silently substitute one for the other or explain the difference as established fact.\n\n| Metric | iOS | Android |\n|---|---|---|\n| CPI | $2.73 | $0.85 |\n| CPI P25-P75 | $1.18-$4.28 | $0.38-$1.42 |\n| IPM (installs per 1,000 impressions) | 2.4 | 5.6 |\n| Platform CPM (page 17) | $5.98 | $4.02 |"
+      "summary": "Q3 2026 subscription apps; source page 17. Meta-reported installs include partly modelled iOS values. Keep this platform view separate from the iOS-app comparison on page 20, which reports $12.58 CPM. The PDF does not reconcile these two iOS CPM figures. Do not silently substitute one for the other or explain the difference as established fact.\n\n| Metric | iOS | Android |\n|---|---|---|\n| CPI | $2.73 | $0.85 |\n| CPI P25-P75 | $1.18-$4.28 | $0.38-$1.42 |\n| IPM (installs per 1,000 impressions) | 2.4 | 5.6 |\n| Platform CPM (page 17) | $5.98 | $4.02 |",
+      "principle": true
     },
     {
       "id": "adapty-meta-attribution",
@@ -27021,7 +27261,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "manual",
         "ROAS"
       ],
-      "summary": "Q3 2026 subscription apps; source page 21. The cheapest trial cohort is not the cheapest payer cohort. Observed cross-app results do not establish a causal lift from switching events; event mapping, volume and comparable cohort maturity matter. Advantage+ 31% versus manual 40% D7 ROAS is explicitly inconclusive in the report because evidence is insufficient. No guaranteed minimum event volume, budget or current Meta eligibility rule is established here.\n\n| Optimization event | Cost per trial | Cost per paying user | Payers per $1,000 | D7 ROAS |\n|---|---|---|---|---|\n| Subscribe | $29.75 | $42.77 | 22.1 | 75% |\n| Start Trial | $20.28 | $57.32 | 16.0 | 45% |\n| Purchase | $44.18 | $82.23 | 7.5 | 34% |"
+      "summary": "Q3 2026 subscription apps; source page 21. The cheapest trial cohort is not the cheapest payer cohort. Observed cross-app results do not establish a causal lift from switching events; event mapping, volume and comparable cohort maturity matter. Advantage+ 31% versus manual 40% D7 ROAS is explicitly inconclusive in the report because evidence is insufficient. No guaranteed minimum event volume, budget or current Meta eligibility rule is established here.\n\n| Optimization event | Cost per trial | Cost per paying user | Payers per $1,000 | D7 ROAS |\n|---|---|---|---|---|\n| Subscribe | $29.75 | $42.77 | 22.1 | 75% |\n| Start Trial | $20.28 | $57.32 | 16.0 | 45% |\n| Purchase | $44.18 | $82.23 | 7.5 | 34% |",
+      "principle": true
     },
     {
       "id": "adapty-meta-categories",
@@ -27081,7 +27322,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Australia",
         "international"
       ],
-      "summary": "Q3 2026 subscription apps; source page 26. Only 27 countries qualify; this page prints the top 10 and bottom 8, not every qualified country. The US ranks 26th and Australia 27th. Exceeding 100% means seven-day gross revenue exceeds media spend; fees, refunds, taxes and operating costs still matter. These are observational country medians, not a promise for a localized test.\n\n| Country | Median D7 ROAS |\n|---|---|\n| Netherlands | 133% |\n| Norway | 130% |\n| Portugal | 122% |\n| Ireland | 116% |\n| Belgium | 112% |\n| Thailand | 111% |\n| Israel | 108% |\n| Switzerland | 106% |\n| France | 105% |\n| Italy | 99% |\n| Indonesia | 57% |\n| Ukraine | 52% |\n| South Africa | 51% |\n| Brazil | 50% |\n| Poland | 48% |\n| Philippines | 34% |\n| United States | 33% |\n| Australia | 29% |"
+      "summary": "Q3 2026 subscription apps; source page 26. Only 27 countries qualify; this page prints the top 10 and bottom 8, not every qualified country. The US ranks 26th and Australia 27th. Exceeding 100% means seven-day gross revenue exceeds media spend; fees, refunds, taxes and operating costs still matter. These are observational country medians, not a promise for a localized test.\n\n| Country | Median D7 ROAS |\n|---|---|\n| Netherlands | 133% |\n| Norway | 130% |\n| Portugal | 122% |\n| Ireland | 116% |\n| Belgium | 112% |\n| Thailand | 111% |\n| Israel | 108% |\n| Switzerland | 106% |\n| France | 105% |\n| Italy | 99% |\n| Indonesia | 57% |\n| Ukraine | 52% |\n| South Africa | 51% |\n| Brazil | 50% |\n| Poland | 48% |\n| Philippines | 34% |\n| United States | 33% |\n| Australia | 29% |",
+      "principle": true
     },
     {
       "id": "adapty-meta-quadrants",
@@ -27126,7 +27368,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "user acquisition",
         "benchmarks"
       ],
-      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Each source is graded on the install volume it drives and on a quality signal. Until 2025 quality was retention; for 2026 it is quarter-over-quarter change in ad spend, which AppsFlyer calls advertisers' vote of confidence. Because the quality signal changed, AppsFlyer says 2026 power ranks must not be compared with last year's; volume ranks still compare. AppsFlyer reports attributed conversions and media costs both rising, with 9 of the top 10 and 17 of the top 20 media sources increasing ad spend year over year across iOS, Android, gaming and non-gaming. Rankings shown are global; genre and regional rankings (up to 10 genres, 11 regions) and a Creative Index are in the full report, which was not reviewed. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited."
+      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Each source is graded on the install volume it drives and on a quality signal. Until 2025 quality was retention; for 2026 it is quarter-over-quarter change in ad spend, which AppsFlyer calls advertisers' vote of confidence. Because the quality signal changed, AppsFlyer says 2026 power ranks must not be compared with last year's; volume ranks still compare. AppsFlyer reports attributed conversions and media costs both rising, with 9 of the top 10 and 17 of the top 20 media sources increasing ad spend year over year across iOS, Android, gaming and non-gaming. Rankings shown are global; genre and regional rankings (up to 10 genres, 11 regions) and a Creative Index are in the full report, which was not reviewed. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited.",
+      "principle": true
     },
     {
       "id": "appsflyer-pi-2026-ios-gaming",
@@ -27178,7 +27421,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "power rank",
         "volume rank"
       ],
-      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global Android gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| Google Ads | 1 | 1 |\n| AppLovin | 2 | 3 |\n| Meta Ads | 3 | 5 |\n| Mintegral | 4 | 2 |\n| Xiaomi | 5 | 8 |\n| Unity Ads | 6 | 4 |\n| BIGO Ads | 7 | 15 |\n| Vivo | 8 | 14 |\n| TikTok for Business | 9 | 6 |\n| Transsion | 10 | 13 |\n| OPPO | 11 | 9 |\n| Moloco | 12 | 10 |\n| Liftoff | 13 | 19 |\n| Almedia | 14 | 20 |\n| DT | 15 | 7 |\n| Adjoe | 16 | 12 |\n| Mistplay | 17 | 18 |\n| InboxDollars | 18 | 23 |\n| YSO Network | 19 | 17 |\n| Tapjoy | 20 | 16 |\n\nGoogle Ads' power score is more than double the #2 network's. Xiaomi rose six volume places, the largest gain in the top tier; OPPO and Vivo also rose in volume. AppsFlyer reads this as OEM ad networks gaining traction among games (interpretation, not a measured return). Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited."
+      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global Android gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| Google Ads | 1 | 1 |\n| AppLovin | 2 | 3 |\n| Meta Ads | 3 | 5 |\n| Mintegral | 4 | 2 |\n| Xiaomi | 5 | 8 |\n| Unity Ads | 6 | 4 |\n| BIGO Ads | 7 | 15 |\n| Vivo | 8 | 14 |\n| TikTok for Business | 9 | 6 |\n| Transsion | 10 | 13 |\n| OPPO | 11 | 9 |\n| Moloco | 12 | 10 |\n| Liftoff | 13 | 19 |\n| Almedia | 14 | 20 |\n| DT | 15 | 7 |\n| Adjoe | 16 | 12 |\n| Mistplay | 17 | 18 |\n| InboxDollars | 18 | 23 |\n| YSO Network | 19 | 17 |\n| Tapjoy | 20 | 16 |\n\nGoogle Ads' power score is more than double the #2 network's. Xiaomi rose six volume places, the largest gain in the top tier; OPPO and Vivo also rose in volume. AppsFlyer reads this as OEM ad networks gaining traction among games (interpretation, not a measured return). Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited.",
+      "principle": true
     },
     {
       "id": "appsflyer-pi-2026-ios-non-gaming",
@@ -27203,7 +27447,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "power rank",
         "volume rank"
       ],
-      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global iOS non-gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| Apple Ads | 1 | 1 |\n| Meta Ads | 2 | 2 |\n| Google Ads | 3 | 4 |\n| TikTok for Business | 4 | 3 |\n| Snapchat | 5 | 6 |\n| AppLovin | 6 | 5 |\n| Unity Ads | 7 | 10 |\n| Moloco | 8 | 7 |\n| Mintegral | 9 | 8 |\n| Yandex Direct | 10 | 11 |\n| Liftoff | 11 | 9 |\n\nAppsFlyer attributes Apple Ads' lead to search intent and high advertiser LTV in Finance, Shopping and Software (interpretation). Google Ads ranks far lower on iOS than on Android. AppLovin rose one volume place and now has a real non-gaming presence. No category, country or subscription-app slice is shown here. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited."
+      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global iOS non-gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| Apple Ads | 1 | 1 |\n| Meta Ads | 2 | 2 |\n| Google Ads | 3 | 4 |\n| TikTok for Business | 4 | 3 |\n| Snapchat | 5 | 6 |\n| AppLovin | 6 | 5 |\n| Unity Ads | 7 | 10 |\n| Moloco | 8 | 7 |\n| Mintegral | 9 | 8 |\n| Yandex Direct | 10 | 11 |\n| Liftoff | 11 | 9 |\n\nAppsFlyer attributes Apple Ads' lead to search intent and high advertiser LTV in Finance, Shopping and Software (interpretation). Google Ads ranks far lower on iOS than on Android. AppLovin rose one volume place and now has a real non-gaming presence. No category, country or subscription-app slice is shown here. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited.",
+      "principle": true
     },
     {
       "id": "appsflyer-pi-2026-android-non-gaming",
@@ -27230,7 +27475,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "power rank",
         "volume rank"
       ],
-      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global Android non-gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| Google Ads | 1 | 1 |\n| Meta Ads | 2 | 2 |\n| TikTok for Business | 3 | 3 |\n| DT | 4 | 13 |\n| Vivo | 5 | 8 |\n| Google Marketing Platform (DV360 & CM360) | 6 | 14 |\n| AppLovin | 7 | 7 |\n| Xiaomi | 8 | 5 |\n| Mintegral | 9 | 4 |\n| Unity Ads | 10 | 15 |\n| OPPO | 11 | 6 |\n| Yandex Direct | 12 | 11 |\n| Liftoff | 13 | 10 |\n| Aura | 14 | 12 |\n| Moloco | 15 | 9 |\n| Snapchat | 16 | 16 |\n\nAppsFlyer explains DT's #4 power rank by carrier and OEM preloads rather than auction bidding, and says pre-install users tend to show solid retention, conversion and loyalty (no figures supplied). Vivo's #5 is driven largely by Finance in the Indian Subcontinent, so it may not transfer to other markets. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited."
+      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. Global Android non-gaming, power rank / volume rank.\n\n| Media source | Power | Volume |\n|---|---|---|\n| Google Ads | 1 | 1 |\n| Meta Ads | 2 | 2 |\n| TikTok for Business | 3 | 3 |\n| DT | 4 | 13 |\n| Vivo | 5 | 8 |\n| Google Marketing Platform (DV360 & CM360) | 6 | 14 |\n| AppLovin | 7 | 7 |\n| Xiaomi | 8 | 5 |\n| Mintegral | 9 | 4 |\n| Unity Ads | 10 | 15 |\n| OPPO | 11 | 6 |\n| Yandex Direct | 12 | 11 |\n| Liftoff | 13 | 10 |\n| Aura | 14 | 12 |\n| Moloco | 15 | 9 |\n| Snapchat | 16 | 16 |\n\nAppsFlyer explains DT's #4 power rank by carrier and OEM preloads rather than auction bidding, and says pre-install users tend to show solid retention, conversion and loyalty (no figures supplied). Vivo's #5 is driven largely by Finance in the Indian Subcontinent, so it may not transfer to other markets. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited.",
+      "principle": true
     },
     {
       "id": "appsflyer-pi-2026-faq",
@@ -27248,7 +27494,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "year over year",
         "methodology change"
       ],
-      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. FAQ answers: AppLovin is #1 for iOS games, Google Ads for Android games; Apple Ads leads iOS non-gaming and Google Ads leads Android non-gaming. The index combines volume with a quality signal that in 2026 is quarter-over-quarter ad-spend change. 2026 power ranks cannot be compared with last year's; volume ranks can. The article contains no guidance on ad formats, targeting, pricing models, SKAN, fraud, testing budgets or incrementality. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited."
+      "summary": "AppsFlyer Performance Index 2026 (article by Shani Rosenfelder, AppsFlyer, published November 9, 2026). Global ranks across 57 media sources, 27.2 billion installs and nearly 25,000 apps, April 2025-June 2026. FAQ answers: AppLovin is #1 for iOS games, Google Ads for Android games; Apple Ads leads iOS non-gaming and Google Ads leads Android non-gaming. The index combines volume with a quality signal that in 2026 is quarter-over-quarter ad-spend change. 2026 power ranks cannot be compared with last year's; volume ranks can. The article contains no guidance on ad formats, targeting, pricing models, SKAN, fraud, testing budgets or incrementality. Ranks are relative positions, not ROAS, payer cost, retention or incrementality. Power rank combines install volume with quarter-over-quarter change in advertiser ad spend; spend growth is an advertiser-behaviour proxy, not measured return. Data covers AppsFlyer-measured apps, not all advertisers, and was not independently audited.",
+      "principle": true
     },
     {
       "id": "appsflyer-gaming-q3-2026-overview",
@@ -27298,7 +27545,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Action",
         "Sports"
       ],
-      "summary": "AppsFlyer gaming app market benchmarks, Q3 2026 (article by Shani Rosenfelder, AppsFlyer, published November 5, 2026), from AppsFlyer data on 100,000+ apps worldwide. Paid-media cohorts. CPI = spend divided by attributed installs, in USD.\n\n| Genre | Country | iOS CPI | Android CPI |\n|---|---|---|---|\n| Puzzle | Australia | $6.04 | $4.54 |\n| Puzzle | Brazil | – | $0.49 |\n| Puzzle | Canada | $5.37 | $3.62 |\n| Puzzle | France | $2.85 | $1.56 |\n| Puzzle | Germany | $4.23 | $3.10 |\n| Puzzle | India | – | $0.10 |\n| Puzzle | Indonesia | – | $0.26 |\n| Puzzle | Japan | – | $2.40 |\n| Puzzle | Malaysia | – | $0.69 |\n| Puzzle | Mexico | – | $0.44 |\n| Puzzle | Philippines | – | $0.29 |\n| Puzzle | Thailand | – | $0.61 |\n| Puzzle | UK | $4.71 | $3.45 |\n| Puzzle | US | $9.48 | $4.81 |\n| Puzzle | Vietnam | – | $0.22 |\n| Hypercasual | Australia | $1.43 | $1.29 |\n| Hypercasual | Brazil | $0.43 | $0.14 |\n| Hypercasual | Canada | $1.27 | $1.19 |\n| Hypercasual | France | $0.72 | $0.41 |\n| Hypercasual | Germany | $0.88 | $0.73 |\n| Hypercasual | India | $0.13 | $0.03 |\n| Hypercasual | Indonesia | $0.37 | $0.06 |\n| Hypercasual | Japan | $1.31 | $1.60 |\n| Hypercasual | Malaysia | $0.58 | $0.16 |\n| Hypercasual | Mexico | $0.44 | $0.14 |\n| Hypercasual | Philippines | $0.32 | $0.09 |\n| Hypercasual | Thailand | $0.53 | $0.16 |\n| Hypercasual | UK | $1.14 | $1.03 |\n| Hypercasual | US | $1.96 | $1.55 |\n| Hypercasual | Vietnam | $0.17 | $0.06 |\n| Match | Australia | $16.77 | $11.20 |\n| Match | Brazil | $3.18 | $1.05 |\n| Match | Canada | $15.34 | $8.42 |\n| Match | France | $7.46 | $3.87 |\n| Match | Germany | $12.60 | $8.21 |\n| Match | India | – | $0.20 |\n| Match | Indonesia | – | $0.50 |\n| Match | Japan | $13.39 | $7.71 |\n| Match | Malaysia | – | $1.57 |\n| Match | Mexico | $3.61 | $0.88 |\n| Match | Philippines | – | $0.60 |\n| Match | Thailand | – | $0.97 |\n| Match | UK | $13.54 | $8.18 |\n| Match | US | $21.63 | $10.71 |\n| Match | Vietnam | – | $0.37 |\n| Simulation | Australia | $3.35 | $2.83 |\n| Simulation | Brazil | $0.76 | $0.12 |\n| Simulation | Canada | $2.49 | $1.69 |\n| Simulation | France | $1.71 | $1.10 |\n| Simulation | Germany | $2.74 | $2.05 |\n| Simulation | India | $0.55 | $0.03 |\n| Simulation | Indonesia | $1.01 | $0.15 |\n| Simulation | Japan | $3.24 | $2.76 |\n| Simulation | Malaysia | $1.22 | $0.63 |\n| Simulation | Mexico | $0.72 | $0.14 |\n| Simulation | Philippines | $0.79 | $0.23 |\n| Simulation | Thailand | $1.34 | $0.58 |\n| Simulation | UK | $2.78 | $2.45 |\n| Simulation | US | $4.23 | $2.50 |\n| Simulation | Vietnam | $0.38 | $0.06 |\n| RPG | Australia | – | $7.31 |\n| RPG | Brazil | – | $0.87 |\n| RPG | Canada | – | $5.97 |\n| RPG | France | – | $4.13 |\n| RPG | Germany | – | $6.79 |\n| RPG | India | – | $0.38 |\n| RPG | Indonesia | – | $1.07 |\n| RPG | Japan | $3.52 | $7.21 |\n| RPG | Malaysia | – | $2.04 |\n| RPG | Mexico | – | $0.77 |\n| RPG | Philippines | – | $1.12 |\n| RPG | Thailand | – | $1.64 |\n| RPG | UK | – | $5.90 |\n| RPG | US | $7.93 | $8.95 |\n| RPG | Vietnam | – | $1.35 |\n| Strategy | Brazil | – | $1.09 |\n| Strategy | Canada | – | $7.15 |\n| Strategy | France | – | $4.27 |\n| Strategy | Germany | – | $6.68 |\n| Strategy | India | – | $0.42 |\n| Strategy | Indonesia | – | $0.88 |\n| Strategy | Japan | – | $10.50 |\n| Strategy | Malaysia | – | $2.08 |\n| Strategy | Mexico | – | $0.90 |\n| Strategy | Philippines | – | $0.84 |\n| Strategy | Thailand | – | $1.80 |\n| Strategy | UK | – | $7.24 |\n| Strategy | US | $18.45 | $11.17 |\n| Strategy | Vietnam | – | $0.62 |\n| Action | Australia | – | $2.37 |\n| Action | Brazil | $1.33 | $0.33 |\n| Action | Canada | – | $1.93 |\n| Action | France | – | $0.71 |\n| Action | Germany | – | $1.46 |\n| Action | India | – | $0.03 |\n| Action | Indonesia | – | $0.11 |\n| Action | Japan | – | $3.51 |\n| Action | Malaysia | – | $0.33 |\n| Action | Mexico | – | $0.30 |\n| Action | Philippines | – | $0.10 |\n| Action | Thailand | – | $0.67 |\n| Action | UK | – | $1.45 |\n| Action | US | $5.06 | $2.60 |\n| Action | Vietnam | – | $0.07 |\n| Sports | Australia | – | $3.08 |\n| Sports | Brazil | – | $0.17 |\n| Sports | Canada | – | $2.49 |\n| Sports | France | – | $1.75 |\n| Sports | Germany | – | $3.13 |\n| Sports | Indonesia | – | $0.18 |\n| Sports | Malaysia | – | $0.60 |\n| Sports | Mexico | – | $0.18 |\n| Sports | Thailand | – | $0.30 |\n| Sports | UK | – | $2.87 |\n| Sports | US | $7.27 | $3.71 |\n| Casino | Canada | – | $8.99 |\n| Casino | France | – | $6.99 |\n| Casino | Germany | – | $9.38 |\n| Casino | Indonesia | – | $2.01 |\n| Casino | Mexico | – | $1.53 |\n| Casino | Thailand | – | $2.01 |\n| Casino | UK | $20.85 | $20.86 |\n| Casino | US | $24.45 | $12.68 |\n\nAppsFlyer findings: Casino US iOS $24.45 and Match US iOS $21.63 are the highest values; RPG is the only genre where Android costs more than iOS in two markets (Japan $7.21 vs $3.52; US $8.95 vs $7.93); the iOS/Android ratio runs from about 1.0x (UK Casino, US and Canada Hypercasual) to 18.3x (India Simulation). A cheap CPI says nothing about retention or payers; compare with the retention and payer tables. AppsFlyer-measured apps only, not independently audited. Benchmarks are dated descriptive values for genres and countries meeting AppsFlyer thresholds, not forecasts or targets; missing rows mean the threshold was not met, not zero. Correlations between metrics do not establish causes."
+      "summary": "AppsFlyer gaming app market benchmarks, Q3 2026 (article by Shani Rosenfelder, AppsFlyer, published November 5, 2026), from AppsFlyer data on 100,000+ apps worldwide. Paid-media cohorts. CPI = spend divided by attributed installs, in USD.\n\n| Genre | Country | iOS CPI | Android CPI |\n|---|---|---|---|\n| Puzzle | Australia | $6.04 | $4.54 |\n| Puzzle | Brazil | – | $0.49 |\n| Puzzle | Canada | $5.37 | $3.62 |\n| Puzzle | France | $2.85 | $1.56 |\n| Puzzle | Germany | $4.23 | $3.10 |\n| Puzzle | India | – | $0.10 |\n| Puzzle | Indonesia | – | $0.26 |\n| Puzzle | Japan | – | $2.40 |\n| Puzzle | Malaysia | – | $0.69 |\n| Puzzle | Mexico | – | $0.44 |\n| Puzzle | Philippines | – | $0.29 |\n| Puzzle | Thailand | – | $0.61 |\n| Puzzle | UK | $4.71 | $3.45 |\n| Puzzle | US | $9.48 | $4.81 |\n| Puzzle | Vietnam | – | $0.22 |\n| Hypercasual | Australia | $1.43 | $1.29 |\n| Hypercasual | Brazil | $0.43 | $0.14 |\n| Hypercasual | Canada | $1.27 | $1.19 |\n| Hypercasual | France | $0.72 | $0.41 |\n| Hypercasual | Germany | $0.88 | $0.73 |\n| Hypercasual | India | $0.13 | $0.03 |\n| Hypercasual | Indonesia | $0.37 | $0.06 |\n| Hypercasual | Japan | $1.31 | $1.60 |\n| Hypercasual | Malaysia | $0.58 | $0.16 |\n| Hypercasual | Mexico | $0.44 | $0.14 |\n| Hypercasual | Philippines | $0.32 | $0.09 |\n| Hypercasual | Thailand | $0.53 | $0.16 |\n| Hypercasual | UK | $1.14 | $1.03 |\n| Hypercasual | US | $1.96 | $1.55 |\n| Hypercasual | Vietnam | $0.17 | $0.06 |\n| Match | Australia | $16.77 | $11.20 |\n| Match | Brazil | $3.18 | $1.05 |\n| Match | Canada | $15.34 | $8.42 |\n| Match | France | $7.46 | $3.87 |\n| Match | Germany | $12.60 | $8.21 |\n| Match | India | – | $0.20 |\n| Match | Indonesia | – | $0.50 |\n| Match | Japan | $13.39 | $7.71 |\n| Match | Malaysia | – | $1.57 |\n| Match | Mexico | $3.61 | $0.88 |\n| Match | Philippines | – | $0.60 |\n| Match | Thailand | – | $0.97 |\n| Match | UK | $13.54 | $8.18 |\n| Match | US | $21.63 | $10.71 |\n| Match | Vietnam | – | $0.37 |\n| Simulation | Australia | $3.35 | $2.83 |\n| Simulation | Brazil | $0.76 | $0.12 |\n| Simulation | Canada | $2.49 | $1.69 |\n| Simulation | France | $1.71 | $1.10 |\n| Simulation | Germany | $2.74 | $2.05 |\n| Simulation | India | $0.55 | $0.03 |\n| Simulation | Indonesia | $1.01 | $0.15 |\n| Simulation | Japan | $3.24 | $2.76 |\n| Simulation | Malaysia | $1.22 | $0.63 |\n| Simulation | Mexico | $0.72 | $0.14 |\n| Simulation | Philippines | $0.79 | $0.23 |\n| Simulation | Thailand | $1.34 | $0.58 |\n| Simulation | UK | $2.78 | $2.45 |\n| Simulation | US | $4.23 | $2.50 |\n| Simulation | Vietnam | $0.38 | $0.06 |\n| RPG | Australia | – | $7.31 |\n| RPG | Brazil | – | $0.87 |\n| RPG | Canada | – | $5.97 |\n| RPG | France | – | $4.13 |\n| RPG | Germany | – | $6.79 |\n| RPG | India | – | $0.38 |\n| RPG | Indonesia | – | $1.07 |\n| RPG | Japan | $3.52 | $7.21 |\n| RPG | Malaysia | – | $2.04 |\n| RPG | Mexico | – | $0.77 |\n| RPG | Philippines | – | $1.12 |\n| RPG | Thailand | – | $1.64 |\n| RPG | UK | – | $5.90 |\n| RPG | US | $7.93 | $8.95 |\n| RPG | Vietnam | – | $1.35 |\n| Strategy | Brazil | – | $1.09 |\n| Strategy | Canada | – | $7.15 |\n| Strategy | France | – | $4.27 |\n| Strategy | Germany | – | $6.68 |\n| Strategy | India | – | $0.42 |\n| Strategy | Indonesia | – | $0.88 |\n| Strategy | Japan | – | $10.50 |\n| Strategy | Malaysia | – | $2.08 |\n| Strategy | Mexico | – | $0.90 |\n| Strategy | Philippines | – | $0.84 |\n| Strategy | Thailand | – | $1.80 |\n| Strategy | UK | – | $7.24 |\n| Strategy | US | $18.45 | $11.17 |\n| Strategy | Vietnam | – | $0.62 |\n| Action | Australia | – | $2.37 |\n| Action | Brazil | $1.33 | $0.33 |\n| Action | Canada | – | $1.93 |\n| Action | France | – | $0.71 |\n| Action | Germany | – | $1.46 |\n| Action | India | – | $0.03 |\n| Action | Indonesia | – | $0.11 |\n| Action | Japan | – | $3.51 |\n| Action | Malaysia | – | $0.33 |\n| Action | Mexico | – | $0.30 |\n| Action | Philippines | – | $0.10 |\n| Action | Thailand | – | $0.67 |\n| Action | UK | – | $1.45 |\n| Action | US | $5.06 | $2.60 |\n| Action | Vietnam | – | $0.07 |\n| Sports | Australia | – | $3.08 |\n| Sports | Brazil | – | $0.17 |\n| Sports | Canada | – | $2.49 |\n| Sports | France | – | $1.75 |\n| Sports | Germany | – | $3.13 |\n| Sports | Indonesia | – | $0.18 |\n| Sports | Malaysia | – | $0.60 |\n| Sports | Mexico | – | $0.18 |\n| Sports | Thailand | – | $0.30 |\n| Sports | UK | – | $2.87 |\n| Sports | US | $7.27 | $3.71 |\n| Casino | Canada | – | $8.99 |\n| Casino | France | – | $6.99 |\n| Casino | Germany | – | $9.38 |\n| Casino | Indonesia | – | $2.01 |\n| Casino | Mexico | – | $1.53 |\n| Casino | Thailand | – | $2.01 |\n| Casino | UK | $20.85 | $20.86 |\n| Casino | US | $24.45 | $12.68 |\n\nAppsFlyer findings: Casino US iOS $24.45 and Match US iOS $21.63 are the highest values; RPG is the only genre where Android costs more than iOS in two markets (Japan $7.21 vs $3.52; US $8.95 vs $7.93); the iOS/Android ratio runs from about 1.0x (UK Casino, US and Canada Hypercasual) to 18.3x (India Simulation). A cheap CPI says nothing about retention or payers; compare with the retention and payer tables. AppsFlyer-measured apps only, not independently audited. Benchmarks are dated descriptive values for genres and countries meeting AppsFlyer thresholds, not forecasts or targets; missing rows mean the threshold was not met, not zero. Correlations between metrics do not establish causes.",
+      "principle": true
     },
     {
       "id": "appsflyer-gaming-q3-2026-retention",
@@ -27322,7 +27570,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Android",
         "Japan"
       ],
-      "summary": "AppsFlyer gaming app market benchmarks, Q3 2026 (article by Shani Rosenfelder, AppsFlyer, published November 5, 2026), from AppsFlyer data on 100,000+ apps worldwide. Paid-media cohorts. Share of paid-media users who opened the game 1 and 7 days after install.\n\n| Genre | Country | iOS D1 | iOS D7 | Android D1 | Android D7 |\n|---|---|---|---|---|---|\n| Puzzle | Australia | 35.88% | 16.47% | 32.47% | 14.23% |\n| Puzzle | Brazil | – | – | 29.19% | 9.19% |\n| Puzzle | France | 39.25% | 17.21% | 32.21% | 12.21% |\n| Puzzle | Germany | 40.23% | 17.71% | 32.16% | 11.80% |\n| Puzzle | India | – | – | 32.55% | 11.17% |\n| Puzzle | Indonesia | – | – | 33.59% | 10.37% |\n| Puzzle | Japan | 39.93% | 16.46% | 31.52% | 12.02% |\n| Puzzle | Mexico | – | – | 28.99% | 10.17% |\n| Puzzle | UK | 36.18% | 15.31% | 30.95% | 11.75% |\n| Puzzle | US | 34.08% | 14.06% | 29.20% | 11.12% |\n| Hypercasual | Australia | 28.78% | 7.45% | 24.72% | 5.79% |\n| Hypercasual | Brazil | 29.58% | 6.70% | 22.64% | 3.76% |\n| Hypercasual | France | 30.46% | 7.02% | 25.46% | 5.35% |\n| Hypercasual | Germany | 31.57% | 7.35% | 25.82% | 5.34% |\n| Hypercasual | India | 34.89% | 7.87% | 27.83% | 4.59% |\n| Hypercasual | Indonesia | 32.05% | 6.90% | 23.68% | 3.31% |\n| Hypercasual | Japan | 30.09% | 7.67% | 25.73% | 6.39% |\n| Hypercasual | Mexico | 30.28% | 6.71% | 21.85% | 3.89% |\n| Hypercasual | UK | 30.09% | 7.08% | 25.27% | 5.43% |\n| Hypercasual | US | 28.22% | 6.51% | 22.67% | 5.02% |\n| Match | Australia | 37.21% | 17.92% | 30.53% | 13.37% |\n| Match | Brazil | 39.08% | 16.82% | 25.75% | 8.69% |\n| Match | France | 36.95% | 16.30% | 29.71% | 11.89% |\n| Match | Germany | 39.83% | 18.08% | 33.17% | 13.79% |\n| Match | India | – | – | 27.15% | 9.17% |\n| Match | Indonesia | – | – | 27.98% | 9.47% |\n| Match | Japan | 43.38% | 21.90% | 36.23% | 16.38% |\n| Match | Mexico | – | – | 25.43% | 9.34% |\n| Match | UK | 38.05% | 17.47% | 31.90% | 13.60% |\n| Match | US | 33.34% | 13.96% | 29.90% | 11.62% |\n| Simulation | Australia | 31.45% | 10.43% | 24.56% | 6.93% |\n| Simulation | Brazil | 25.72% | 7.01% | 19.76% | 3.40% |\n| Simulation | France | 30.84% | 8.98% | 23.28% | 5.46% |\n| Simulation | Germany | 30.87% | 9.38% | 23.64% | 5.62% |\n| Simulation | India | – | – | 22.45% | 3.43% |\n| Simulation | Indonesia | 35.64% | 12.45% | 21.81% | 3.47% |\n| Simulation | Japan | 33.28% | 12% | 27.19% | 8.32% |\n| Simulation | Mexico | 27.66% | 8.51% | 19.02% | 3.34% |\n| Simulation | UK | 31.71% | 9.68% | 24.73% | 6.36% |\n| Simulation | US | 31.95% | 9.87% | 23.19% | 5.91% |\n| RPG | Australia | – | – | 31.57% | 11.61% |\n| RPG | Brazil | – | – | 23.34% | 6.85% |\n| RPG | France | – | – | 31.80% | 11.23% |\n| RPG | Germany | – | – | 30% | 10.59% |\n| RPG | India | – | – | 23.34% | 5.84% |\n| RPG | Indonesia | – | – | 31.75% | 9.30% |\n| RPG | Japan | 43.92% | 23% | 37.51% | 17.09% |\n| RPG | Mexico | – | – | 26.94% | 8.25% |\n| RPG | UK | – | – | 31.22% | 11.89% |\n| RPG | US | 33.31% | 12.05% | 29.32% | 10.10% |\n| Strategy | Australia | – | – | 27.28% | 9.62% |\n| Strategy | Brazil | – | – | 23.16% | 6.31% |\n| Strategy | France | – | – | 25.14% | 8.35% |\n| Strategy | Germany | – | – | 24.79% | 8.16% |\n| Strategy | India | – | – | 23.13% | 4.58% |\n| Strategy | Indonesia | – | – | 26.15% | 6.06% |\n| Strategy | Japan | – | – | 34.01% | 14.05% |\n| Strategy | Mexico | – | – | 22.21% | 5.49% |\n| Strategy | UK | – | – | 25.16% | 7.90% |\n| Strategy | US | 29.17% | 9.98% | 25.79% | 8.35% |\n| Action | Brazil | – | – | 23.13% | 4.64% |\n| Action | France | – | – | 25.18% | 6.17% |\n| Action | Germany | – | – | 26.20% | 6.29% |\n| Action | India | – | – | 27.33% | 5.29% |\n| Action | Indonesia | – | – | 25.58% | 4.29% |\n| Action | Japan | – | – | 27.48% | 8.31% |\n| Action | Mexico | – | – | 23.41% | 4.83% |\n| Action | UK | – | – | 25.45% | 6.57% |\n| Action | US | 32.75% | 9.50% | 23.54% | 5.81% |\n| Sports | Brazil | – | – | 24.54% | 6.90% |\n| Sports | France | – | – | 31.13% | 11.34% |\n| Sports | Germany | – | – | 28.11% | 10.34% |\n| Sports | Indonesia | – | – | 26.63% | 5.24% |\n| Sports | Mexico | – | – | 23.63% | 6.36% |\n| Sports | UK | – | – | 30.15% | 11.89% |\n| Sports | US | 33.50% | 13.67% | 26.33% | 9.77% |\n| Casino | Australia | – | – | 28.99% | 11.08% |\n| Casino | Brazil | – | – | – | 3.82% |\n| Casino | France | – | – | 25.97% | 10.32% |\n| Casino | Germany | – | – | 27.13% | 9.83% |\n| Casino | Indonesia | – | – | 23.89% | 6.80% |\n| Casino | Mexico | – | – | 21.37% | 6.19% |\n| Casino | UK | 31.31% | 12.67% | 26.86% | 10.41% |\n| Casino | US | 28.68% | 11.30% | 24.84% | 9.03% |\n\nAppsFlyer findings: Japan is the strongest retention market (RPG iOS 43.92% D1, Match iOS 43.38% D1) and leads Android D7 in six of nine genres; Indonesia Hypercasual Android loses 86.0% of D1 users by D7, and Indonesia and India Simulation Android lose more than 84%; India Hypercasual (34.89% D1) and Indonesia Simulation (35.64% D1) beat their genre's US iOS figure, which AppsFlyer reads as early engagement not tracking CPI; Casino UK leads US on D1 and D7 on both platforms. Retention is opens, not revenue. AppsFlyer-measured apps only, not independently audited. Benchmarks are dated descriptive values for genres and countries meeting AppsFlyer thresholds, not forecasts or targets; missing rows mean the threshold was not met, not zero. Correlations between metrics do not establish causes."
+      "summary": "AppsFlyer gaming app market benchmarks, Q3 2026 (article by Shani Rosenfelder, AppsFlyer, published November 5, 2026), from AppsFlyer data on 100,000+ apps worldwide. Paid-media cohorts. Share of paid-media users who opened the game 1 and 7 days after install.\n\n| Genre | Country | iOS D1 | iOS D7 | Android D1 | Android D7 |\n|---|---|---|---|---|---|\n| Puzzle | Australia | 35.88% | 16.47% | 32.47% | 14.23% |\n| Puzzle | Brazil | – | – | 29.19% | 9.19% |\n| Puzzle | France | 39.25% | 17.21% | 32.21% | 12.21% |\n| Puzzle | Germany | 40.23% | 17.71% | 32.16% | 11.80% |\n| Puzzle | India | – | – | 32.55% | 11.17% |\n| Puzzle | Indonesia | – | – | 33.59% | 10.37% |\n| Puzzle | Japan | 39.93% | 16.46% | 31.52% | 12.02% |\n| Puzzle | Mexico | – | – | 28.99% | 10.17% |\n| Puzzle | UK | 36.18% | 15.31% | 30.95% | 11.75% |\n| Puzzle | US | 34.08% | 14.06% | 29.20% | 11.12% |\n| Hypercasual | Australia | 28.78% | 7.45% | 24.72% | 5.79% |\n| Hypercasual | Brazil | 29.58% | 6.70% | 22.64% | 3.76% |\n| Hypercasual | France | 30.46% | 7.02% | 25.46% | 5.35% |\n| Hypercasual | Germany | 31.57% | 7.35% | 25.82% | 5.34% |\n| Hypercasual | India | 34.89% | 7.87% | 27.83% | 4.59% |\n| Hypercasual | Indonesia | 32.05% | 6.90% | 23.68% | 3.31% |\n| Hypercasual | Japan | 30.09% | 7.67% | 25.73% | 6.39% |\n| Hypercasual | Mexico | 30.28% | 6.71% | 21.85% | 3.89% |\n| Hypercasual | UK | 30.09% | 7.08% | 25.27% | 5.43% |\n| Hypercasual | US | 28.22% | 6.51% | 22.67% | 5.02% |\n| Match | Australia | 37.21% | 17.92% | 30.53% | 13.37% |\n| Match | Brazil | 39.08% | 16.82% | 25.75% | 8.69% |\n| Match | France | 36.95% | 16.30% | 29.71% | 11.89% |\n| Match | Germany | 39.83% | 18.08% | 33.17% | 13.79% |\n| Match | India | – | – | 27.15% | 9.17% |\n| Match | Indonesia | – | – | 27.98% | 9.47% |\n| Match | Japan | 43.38% | 21.90% | 36.23% | 16.38% |\n| Match | Mexico | – | – | 25.43% | 9.34% |\n| Match | UK | 38.05% | 17.47% | 31.90% | 13.60% |\n| Match | US | 33.34% | 13.96% | 29.90% | 11.62% |\n| Simulation | Australia | 31.45% | 10.43% | 24.56% | 6.93% |\n| Simulation | Brazil | 25.72% | 7.01% | 19.76% | 3.40% |\n| Simulation | France | 30.84% | 8.98% | 23.28% | 5.46% |\n| Simulation | Germany | 30.87% | 9.38% | 23.64% | 5.62% |\n| Simulation | India | – | – | 22.45% | 3.43% |\n| Simulation | Indonesia | 35.64% | 12.45% | 21.81% | 3.47% |\n| Simulation | Japan | 33.28% | 12% | 27.19% | 8.32% |\n| Simulation | Mexico | 27.66% | 8.51% | 19.02% | 3.34% |\n| Simulation | UK | 31.71% | 9.68% | 24.73% | 6.36% |\n| Simulation | US | 31.95% | 9.87% | 23.19% | 5.91% |\n| RPG | Australia | – | – | 31.57% | 11.61% |\n| RPG | Brazil | – | – | 23.34% | 6.85% |\n| RPG | France | – | – | 31.80% | 11.23% |\n| RPG | Germany | – | – | 30% | 10.59% |\n| RPG | India | – | – | 23.34% | 5.84% |\n| RPG | Indonesia | – | – | 31.75% | 9.30% |\n| RPG | Japan | 43.92% | 23% | 37.51% | 17.09% |\n| RPG | Mexico | – | – | 26.94% | 8.25% |\n| RPG | UK | – | – | 31.22% | 11.89% |\n| RPG | US | 33.31% | 12.05% | 29.32% | 10.10% |\n| Strategy | Australia | – | – | 27.28% | 9.62% |\n| Strategy | Brazil | – | – | 23.16% | 6.31% |\n| Strategy | France | – | – | 25.14% | 8.35% |\n| Strategy | Germany | – | – | 24.79% | 8.16% |\n| Strategy | India | – | – | 23.13% | 4.58% |\n| Strategy | Indonesia | – | – | 26.15% | 6.06% |\n| Strategy | Japan | – | – | 34.01% | 14.05% |\n| Strategy | Mexico | – | – | 22.21% | 5.49% |\n| Strategy | UK | – | – | 25.16% | 7.90% |\n| Strategy | US | 29.17% | 9.98% | 25.79% | 8.35% |\n| Action | Brazil | – | – | 23.13% | 4.64% |\n| Action | France | – | – | 25.18% | 6.17% |\n| Action | Germany | – | – | 26.20% | 6.29% |\n| Action | India | – | – | 27.33% | 5.29% |\n| Action | Indonesia | – | – | 25.58% | 4.29% |\n| Action | Japan | – | – | 27.48% | 8.31% |\n| Action | Mexico | – | – | 23.41% | 4.83% |\n| Action | UK | – | – | 25.45% | 6.57% |\n| Action | US | 32.75% | 9.50% | 23.54% | 5.81% |\n| Sports | Brazil | – | – | 24.54% | 6.90% |\n| Sports | France | – | – | 31.13% | 11.34% |\n| Sports | Germany | – | – | 28.11% | 10.34% |\n| Sports | Indonesia | – | – | 26.63% | 5.24% |\n| Sports | Mexico | – | – | 23.63% | 6.36% |\n| Sports | UK | – | – | 30.15% | 11.89% |\n| Sports | US | 33.50% | 13.67% | 26.33% | 9.77% |\n| Casino | Australia | – | – | 28.99% | 11.08% |\n| Casino | Brazil | – | – | – | 3.82% |\n| Casino | France | – | – | 25.97% | 10.32% |\n| Casino | Germany | – | – | 27.13% | 9.83% |\n| Casino | Indonesia | – | – | 23.89% | 6.80% |\n| Casino | Mexico | – | – | 21.37% | 6.19% |\n| Casino | UK | 31.31% | 12.67% | 26.86% | 10.41% |\n| Casino | US | 28.68% | 11.30% | 24.84% | 9.03% |\n\nAppsFlyer findings: Japan is the strongest retention market (RPG iOS 43.92% D1, Match iOS 43.38% D1) and leads Android D7 in six of nine genres; Indonesia Hypercasual Android loses 86.0% of D1 users by D7, and Indonesia and India Simulation Android lose more than 84%; India Hypercasual (34.89% D1) and Indonesia Simulation (35.64% D1) beat their genre's US iOS figure, which AppsFlyer reads as early engagement not tracking CPI; Casino UK leads US on D1 and D7 on both platforms. Retention is opens, not revenue. AppsFlyer-measured apps only, not independently audited. Benchmarks are dated descriptive values for genres and countries meeting AppsFlyer thresholds, not forecasts or targets; missing rows mean the threshold was not met, not zero. Correlations between metrics do not establish causes.",
+      "principle": true
     },
     {
       "id": "appsflyer-gaming-q3-2026-payers",
@@ -27347,7 +27596,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Casino",
         "RPG"
       ],
-      "summary": "AppsFlyer gaming app market benchmarks, Q3 2026 (article by Shani Rosenfelder, AppsFlyer, published November 5, 2026), from AppsFlyer data on 100,000+ apps worldwide. Paid-media cohorts. Share of paid-media users with at least one in-app purchase within 30 days of install. The 'Gaming' rows are the all-genre figure.\n\n| Genre | Country | iOS payers | Android payers |\n|---|---|---|---|\n| Gaming | Australia | 3.56% | 3.12% |\n| Gaming | Brazil | 1.39% | 0.62% |\n| Gaming | France | 2.17% | 1.36% |\n| Gaming | Germany | 3.17% | 2.22% |\n| Gaming | India | 0.58% | 0.16% |\n| Gaming | Indonesia | 2.26% | 0.45% |\n| Gaming | Japan | 3.62% | 3.21% |\n| Gaming | Mexico | 1.38% | 0.47% |\n| Gaming | United Kingdom | 2.87% | 2.60% |\n| Gaming | United States | 2.85% | 2.79% |\n| Puzzle | France | – | 0.45% |\n| Puzzle | Germany | – | 1.86% |\n| Puzzle | India | – | 0.32% |\n| Puzzle | Mexico | – | 0.97% |\n| Puzzle | United Kingdom | 2.21% | 2.92% |\n| Puzzle | United States | 2.37% | 1.85% |\n| Hypercasual | Australia | 0.41% | 0.58% |\n| Hypercasual | Brazil | 0.13% | 0.04% |\n| Hypercasual | France | 0.24% | 0.17% |\n| Hypercasual | Germany | 0.33% | 0.28% |\n| Hypercasual | India | – | 0.01% |\n| Hypercasual | Indonesia | – | 0.03% |\n| Hypercasual | Japan | 0.24% | 0.39% |\n| Hypercasual | Mexico | 0.16% | 0.04% |\n| Hypercasual | United Kingdom | 0.29% | 0.39% |\n| Hypercasual | United States | 0.29% | 0.39% |\n| Match | Australia | 6.03% | 5.04% |\n| Match | Brazil | 1.81% | 1.05% |\n| Match | France | 2.95% | 2.05% |\n| Match | Germany | 4.97% | 3.53% |\n| Match | India | – | 0.18% |\n| Match | Indonesia | – | 0.51% |\n| Match | Japan | 4.39% | 5.12% |\n| Match | Mexico | – | 0.78% |\n| Match | United Kingdom | 5.82% | 5.45% |\n| Match | United States | 4.93% | 4.80% |\n| Simulation | Australia | 4.99% | 4.18% |\n| Simulation | Brazil | 1.42% | 0.84% |\n| Simulation | France | 3.54% | 1.89% |\n| Simulation | Germany | 4.63% | 2.99% |\n| Simulation | India | – | 0.16% |\n| Simulation | Indonesia | – | 0.47% |\n| Simulation | Japan | 3.81% | 3.49% |\n| Simulation | Mexico | 1.67% | 0.86% |\n| Simulation | United Kingdom | 5.12% | 4.55% |\n| Simulation | United States | 5.36% | 4.61% |\n| RPG | Australia | – | 7.86% |\n| RPG | Brazil | – | 2.45% |\n| RPG | France | – | 4.46% |\n| RPG | Germany | – | 5.89% |\n| RPG | India | – | 0.70% |\n| RPG | Indonesia | – | 2.33% |\n| RPG | Japan | 7.29% | 7.35% |\n| RPG | Mexico | – | 2.27% |\n| RPG | United Kingdom | – | 6.23% |\n| RPG | United States | 8.78% | 7.69% |\n| Strategy | Australia | – | 5.80% |\n| Strategy | Brazil | – | 2.09% |\n| Strategy | France | 3.65% | 2.89% |\n| Strategy | Germany | 4.68% | 4.66% |\n| Strategy | India | – | 0.76% |\n| Strategy | Indonesia | – | 1.88% |\n| Strategy | Japan | 7.84% | 7.83% |\n| Strategy | Mexico | – | 1.82% |\n| Strategy | United Kingdom | 4.70% | 5.32% |\n| Strategy | United States | 6.06% | 6.88% |\n| Action | Brazil | – | 0.92% |\n| Action | France | – | 1.15% |\n| Action | Germany | – | 1.29% |\n| Action | India | – | 0.27% |\n| Action | Indonesia | – | 0.44% |\n| Action | Mexico | – | 0.51% |\n| Action | United Kingdom | – | 1.33% |\n| Action | United States | 1.24% | 2.50% |\n| Sports | Mexico | – | 0.90% |\n| Sports | United Kingdom | – | 3.73% |\n| Sports | United States | 4.93% | 3.22% |\n| Casino | Australia | 9.95% | 8.21% |\n| Casino | France | – | 2.92% |\n| Casino | Germany | – | 8.14% |\n| Casino | India | – | 2.00% |\n| Casino | Japan | 13.50% | 9.84% |\n| Casino | Mexico | – | 1.38% |\n| Casino | United Kingdom | 11.22% | 9.29% |\n| Casino | United States | 8% | 4.99% |\n| Shooting | Brazil | – | 1.34% |\n| Shooting | France | – | 1.39% |\n| Shooting | Germany | – | 2.08% |\n| Shooting | India | – | 0.57% |\n| Shooting | Indonesia | – | 0.79% |\n| Shooting | Japan | – | 4.10% |\n| Shooting | Mexico | – | 1.41% |\n| Shooting | United Kingdom | – | 3.12% |\n| Shooting | United States | 3.82% | 3.09% |\n| Tabletop | Brazil | – | 0.32% |\n| Tabletop | France | – | 1.18% |\n| Tabletop | Germany | – | 2.48% |\n| Tabletop | United Kingdom | – | 2.65% |\n| Tabletop | United States | 2.11% | 0.77% |\n\nAppsFlyer findings: Casino converts best (Japan iOS 13.5%, UK iOS 11.22%, Australia iOS 9.95%); RPG is the strongest non-Casino genre (US iOS 8.78%, Australia Android 7.86%); Puzzle and Action peak at 2.92% and 2.50%; Android beats iOS in some same-market cases (US Action 2.5% vs 1.24%, UK Puzzle 2.92% vs 2.21%, US Strategy 6.88% vs 6.06%). Discrepancy: the text says Hypercasual is excluded because it monetizes with ads, yet the published table contains Hypercasual rows and the chart omits them; treat Hypercasual payer values as unexplained. Payer share excludes ad revenue and purchase size. AppsFlyer-measured apps only, not independently audited. Benchmarks are dated descriptive values for genres and countries meeting AppsFlyer thresholds, not forecasts or targets; missing rows mean the threshold was not met, not zero. Correlations between metrics do not establish causes."
+      "summary": "AppsFlyer gaming app market benchmarks, Q3 2026 (article by Shani Rosenfelder, AppsFlyer, published November 5, 2026), from AppsFlyer data on 100,000+ apps worldwide. Paid-media cohorts. Share of paid-media users with at least one in-app purchase within 30 days of install. The 'Gaming' rows are the all-genre figure.\n\n| Genre | Country | iOS payers | Android payers |\n|---|---|---|---|\n| Gaming | Australia | 3.56% | 3.12% |\n| Gaming | Brazil | 1.39% | 0.62% |\n| Gaming | France | 2.17% | 1.36% |\n| Gaming | Germany | 3.17% | 2.22% |\n| Gaming | India | 0.58% | 0.16% |\n| Gaming | Indonesia | 2.26% | 0.45% |\n| Gaming | Japan | 3.62% | 3.21% |\n| Gaming | Mexico | 1.38% | 0.47% |\n| Gaming | United Kingdom | 2.87% | 2.60% |\n| Gaming | United States | 2.85% | 2.79% |\n| Puzzle | France | – | 0.45% |\n| Puzzle | Germany | – | 1.86% |\n| Puzzle | India | – | 0.32% |\n| Puzzle | Mexico | – | 0.97% |\n| Puzzle | United Kingdom | 2.21% | 2.92% |\n| Puzzle | United States | 2.37% | 1.85% |\n| Hypercasual | Australia | 0.41% | 0.58% |\n| Hypercasual | Brazil | 0.13% | 0.04% |\n| Hypercasual | France | 0.24% | 0.17% |\n| Hypercasual | Germany | 0.33% | 0.28% |\n| Hypercasual | India | – | 0.01% |\n| Hypercasual | Indonesia | – | 0.03% |\n| Hypercasual | Japan | 0.24% | 0.39% |\n| Hypercasual | Mexico | 0.16% | 0.04% |\n| Hypercasual | United Kingdom | 0.29% | 0.39% |\n| Hypercasual | United States | 0.29% | 0.39% |\n| Match | Australia | 6.03% | 5.04% |\n| Match | Brazil | 1.81% | 1.05% |\n| Match | France | 2.95% | 2.05% |\n| Match | Germany | 4.97% | 3.53% |\n| Match | India | – | 0.18% |\n| Match | Indonesia | – | 0.51% |\n| Match | Japan | 4.39% | 5.12% |\n| Match | Mexico | – | 0.78% |\n| Match | United Kingdom | 5.82% | 5.45% |\n| Match | United States | 4.93% | 4.80% |\n| Simulation | Australia | 4.99% | 4.18% |\n| Simulation | Brazil | 1.42% | 0.84% |\n| Simulation | France | 3.54% | 1.89% |\n| Simulation | Germany | 4.63% | 2.99% |\n| Simulation | India | – | 0.16% |\n| Simulation | Indonesia | – | 0.47% |\n| Simulation | Japan | 3.81% | 3.49% |\n| Simulation | Mexico | 1.67% | 0.86% |\n| Simulation | United Kingdom | 5.12% | 4.55% |\n| Simulation | United States | 5.36% | 4.61% |\n| RPG | Australia | – | 7.86% |\n| RPG | Brazil | – | 2.45% |\n| RPG | France | – | 4.46% |\n| RPG | Germany | – | 5.89% |\n| RPG | India | – | 0.70% |\n| RPG | Indonesia | – | 2.33% |\n| RPG | Japan | 7.29% | 7.35% |\n| RPG | Mexico | – | 2.27% |\n| RPG | United Kingdom | – | 6.23% |\n| RPG | United States | 8.78% | 7.69% |\n| Strategy | Australia | – | 5.80% |\n| Strategy | Brazil | – | 2.09% |\n| Strategy | France | 3.65% | 2.89% |\n| Strategy | Germany | 4.68% | 4.66% |\n| Strategy | India | – | 0.76% |\n| Strategy | Indonesia | – | 1.88% |\n| Strategy | Japan | 7.84% | 7.83% |\n| Strategy | Mexico | – | 1.82% |\n| Strategy | United Kingdom | 4.70% | 5.32% |\n| Strategy | United States | 6.06% | 6.88% |\n| Action | Brazil | – | 0.92% |\n| Action | France | – | 1.15% |\n| Action | Germany | – | 1.29% |\n| Action | India | – | 0.27% |\n| Action | Indonesia | – | 0.44% |\n| Action | Mexico | – | 0.51% |\n| Action | United Kingdom | – | 1.33% |\n| Action | United States | 1.24% | 2.50% |\n| Sports | Mexico | – | 0.90% |\n| Sports | United Kingdom | – | 3.73% |\n| Sports | United States | 4.93% | 3.22% |\n| Casino | Australia | 9.95% | 8.21% |\n| Casino | France | – | 2.92% |\n| Casino | Germany | – | 8.14% |\n| Casino | India | – | 2.00% |\n| Casino | Japan | 13.50% | 9.84% |\n| Casino | Mexico | – | 1.38% |\n| Casino | United Kingdom | 11.22% | 9.29% |\n| Casino | United States | 8% | 4.99% |\n| Shooting | Brazil | – | 1.34% |\n| Shooting | France | – | 1.39% |\n| Shooting | Germany | – | 2.08% |\n| Shooting | India | – | 0.57% |\n| Shooting | Indonesia | – | 0.79% |\n| Shooting | Japan | – | 4.10% |\n| Shooting | Mexico | – | 1.41% |\n| Shooting | United Kingdom | – | 3.12% |\n| Shooting | United States | 3.82% | 3.09% |\n| Tabletop | Brazil | – | 0.32% |\n| Tabletop | France | – | 1.18% |\n| Tabletop | Germany | – | 2.48% |\n| Tabletop | United Kingdom | – | 2.65% |\n| Tabletop | United States | 2.11% | 0.77% |\n\nAppsFlyer findings: Casino converts best (Japan iOS 13.5%, UK iOS 11.22%, Australia iOS 9.95%); RPG is the strongest non-Casino genre (US iOS 8.78%, Australia Android 7.86%); Puzzle and Action peak at 2.92% and 2.50%; Android beats iOS in some same-market cases (US Action 2.5% vs 1.24%, UK Puzzle 2.92% vs 2.21%, US Strategy 6.88% vs 6.06%). Discrepancy: the text says Hypercasual is excluded because it monetizes with ads, yet the published table contains Hypercasual rows and the chart omits them; treat Hypercasual payer values as unexplained. Payer share excludes ad revenue and purchase size. AppsFlyer-measured apps only, not independently audited. Benchmarks are dated descriptive values for genres and countries meeting AppsFlyer thresholds, not forecasts or targets; missing rows mean the threshold was not met, not zero. Correlations between metrics do not establish causes.",
+      "principle": true
     },
     {
       "id": "appsflyer-gaming-q3-2026-spend-trend",
@@ -27506,7 +27756,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Turkey",
         "India"
       ],
-      "summary": "AppsFlyer press release, January 14, 2026 (quote from Adam Smart, Director of Product, Gaming). Data: 9,600 games, 24.8 billion installs including 14.1 billion paid, 2025. Global gaming UA spend reached about $25 billion (+3.8%), nearly half in the US even though US budgets fell 5%; Turkey +29%, India +19%. Top gaming advertisers produced 2,400-2,600 creative variations per quarter (+25-30%), which AppsFlyer links to AI; paid-install share rose 10% and ad impressions 20%, so more ads compete for the same players. China-headquartered publishers took 35% of gaming UA spend outside China (share +22%), growing most on Android and in the US, UK, Germany and France; the German release adds +31% in Germany and a 7% fall in casual Android UA spend there. 46% of AppsFlyer AI-assistant queries were about reporting and performance breakdowns. iOS gaming advertisers used up to 15% more media sources. AppsFlyer press-release figures from its gated report, which was not read directly. Not independently audited."
+      "summary": "AppsFlyer press release, January 14, 2026 (quote from Adam Smart, Director of Product, Gaming). Data: 9,600 games, 24.8 billion installs including 14.1 billion paid, 2025. Global gaming UA spend reached about $25 billion (+3.8%), nearly half in the US even though US budgets fell 5%; Turkey +29%, India +19%. Top gaming advertisers produced 2,400-2,600 creative variations per quarter (+25-30%), which AppsFlyer links to AI; paid-install share rose 10% and ad impressions 20%, so more ads compete for the same players. China-headquartered publishers took 35% of gaming UA spend outside China (share +22%), growing most on Android and in the US, UK, Germany and France; the German release adds +31% in Germany and a 7% fall in casual Android UA spend there. 46% of AppsFlyer AI-assistant queries were about reporting and performance breakdowns. iOS gaming advertisers used up to 15% more media sources. AppsFlyer press-release figures from its gated report, which was not read directly. Not independently audited.",
+      "principle": true
     },
     {
       "id": "appsflyer-state-of-gaming-2026-gdr",
@@ -27576,7 +27827,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Primal Branding",
         "Patrick Hanlon"
       ],
-      "summary": "In his solo lesson (05:00–23:55), Sean applies Patrick Hanlon’s Primal Branding to a YouTube channel. Hanlon supplies the seven elements: a creation story, beliefs, recognizable symbols, rituals, an opposing belief, shared language and a leader. Sean describes repeating the story of starting Think Media and using a roughly two-second camera sound as an identifier. His strongest example of a ritual is a member posting a milestone and others celebrating it. A recognizable intro is something viewers see. A ritual gives them something to do and a reason to come back. At 24:00–29:00 he describes members organizing local meetups and suggests starting with the few people already showing up. These are reported practices, with no controlled retention or sales result. Coverage: selected passages from the original 32-minute English captions, plus speaker and publisher attribution. The framework is Hanlon’s; the Think Media examples are Sean’s."
+      "summary": "In his solo lesson (05:00–23:55), Sean applies Patrick Hanlon’s Primal Branding to a YouTube channel. Hanlon supplies the seven elements: a creation story, beliefs, recognizable symbols, rituals, an opposing belief, shared language and a leader. Sean describes repeating the story of starting Think Media and using a roughly two-second camera sound as an identifier. His strongest example of a ritual is a member posting a milestone and others celebrating it. A recognizable intro is something viewers see. A ritual gives them something to do and a reason to come back. At 24:00–29:00 he describes members organizing local meetups and suggests starting with the few people already showing up. These are reported practices, with no controlled retention or sales result. Coverage: selected passages from the original 32-minute English captions, plus speaker and publisher attribution. The framework is Hanlon’s; the Think Media examples are Sean’s.",
+      "principle": true
     },
     {
       "id": "sean-youtube-channel-focus",
@@ -27596,7 +27848,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creator sponsorship",
         "opportunity cost"
       ],
-      "summary": "In his keynote (05:00–12:35), Sean recalls running four channels without a team or revenue, compared with two channels later with a team. His advice to an early creator is to give one channel enough attention to learn. Once output has traction, list the jobs a single upload requires and try handing off one bounded task, such as editing, before making a full-time hire. At 15:30–21:15 he explains how he evaluates opportunities: money, time, energy and disruption on one side, and future relationships, learning and fit with his life on the other. He describes declining a trip because travel would delay his own work. Coverage: selected English captions from Sean’s keynote, excluding the inserted workshop ad. His experience and stage labels are heuristics. No independently measured return on delegation or sponsorship."
+      "summary": "In his keynote (05:00–12:35), Sean recalls running four channels without a team or revenue, compared with two channels later with a team. His advice to an early creator is to give one channel enough attention to learn. Once output has traction, list the jobs a single upload requires and try handing off one bounded task, such as editing, before making a full-time hire. At 15:30–21:15 he explains how he evaluates opportunities: money, time, energy and disruption on one side, and future relationships, learning and fit with his life on the other. He describes declining a trip because travel would delay his own work. Coverage: selected English captions from Sean’s keynote, excluding the inserted workshop ad. His experience and stage labels are heuristics. No independently measured return on delegation or sponsorship.",
+      "principle": true
     },
     {
       "id": "sean-youtube-stretch-sprint-step",
@@ -27615,7 +27868,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "step goals",
         "Todd Henry"
       ],
-      "summary": "In this solo Short, Sean uses reaching 100,000 YouTube subscribers as an example of a long-term ambition. At 00:35 he asks what the creator can do in the next couple of weeks. At 00:52 he brings that down to a daily habit. This gives a creator a way to decide what to work on today when the subscriber count is outside their direct control. The upload credits Todd Henry’s Die Empty for the underlying step, sprint and stretch framework. Sean supplies the channel example. Sauce application: finish one tutorial in the next two weeks and block a short writing session each morning. The tutorial and writing schedule are proposed examples. The source offers no expected growth rate. Coverage: complete 75-second English caption track, publisher description and sampled frames of Sean teaching alone at a flip chart."
+      "summary": "In this solo Short, Sean uses reaching 100,000 YouTube subscribers as an example of a long-term ambition. At 00:35 he asks what the creator can do in the next couple of weeks. At 00:52 he brings that down to a daily habit. This gives a creator a way to decide what to work on today when the subscriber count is outside their direct control. The upload credits Todd Henry’s Die Empty for the underlying step, sprint and stretch framework. Sean supplies the channel example. Sauce application: finish one tutorial in the next two weeks and block a short writing session each morning. The tutorial and writing schedule are proposed examples. The source offers no expected growth rate. Coverage: complete 75-second English caption track, publisher description and sampled frames of Sean teaching alone at a flip chart.",
+      "principle": true
     },
     {
       "id": "sean-youtube-buyer-question-search",
@@ -27635,7 +27889,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "AI citations",
         "case study"
       ],
-      "summary": "In his solo lesson, Sean suggests prompting several assistants with the same buyer question in a fresh conversation, recording the businesses they mention and repeating the check later (02:27–08:15). At 11:14–13:55 he turns that research into a video brief: choose a real purchase decision, such as two alternatives or the cost of a service, and answer with first-hand evidence. His example compares two neighborhoods for a buyer in Vail. At 20:55–25:02 he explains how to deliver the title’s promise first, then answer the buyer’s follow-up questions in clearly named chapters. In his example, these cover condo fees, rental restrictions and hidden ownership costs. The answers make the video useful even if an AI tool never cites it. A mention, a linked citation and a customer inquiry are different outcomes. No causal visibility lift was demonstrated. Coverage: selected timestamped original English captions, chapter list and Sean’s spoken sign-off in the 27:40 lesson."
+      "summary": "In his solo lesson, Sean suggests prompting several assistants with the same buyer question in a fresh conversation, recording the businesses they mention and repeating the check later (02:27–08:15). At 11:14–13:55 he turns that research into a video brief: choose a real purchase decision, such as two alternatives or the cost of a service, and answer with first-hand evidence. His example compares two neighborhoods for a buyer in Vail. At 20:55–25:02 he explains how to deliver the title’s promise first, then answer the buyer’s follow-up questions in clearly named chapters. In his example, these cover condo fees, rental restrictions and hidden ownership costs. The answers make the video useful even if an AI tool never cites it. A mention, a linked citation and a customer inquiry are different outcomes. No causal visibility lift was demonstrated. Coverage: selected timestamped original English captions, chapter list and Sean’s spoken sign-off in the 27:40 lesson.",
+      "principle": true
     }
   ],
   "jack-hopkins": [
@@ -27657,7 +27912,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "At 13:46 Jack recommends using Instagram stories to practise appearing on camera. At 17:07 he suggests posting five to ten stories about a 90-day project and adding a 30-second clip with an opinion. At 30:55 he recommends talking to the camera like a friend and fixing mistakes in the edit. At 40:51 he distinguishes daily contact on Instagram from deeper explanations on YouTube.",
       "publishedAt": "2026-04-02",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "jack-first-brand-2023",
@@ -27771,7 +28027,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "At 1:06 Jack discusses publishing often enough to learn quickly. At 2:14 he describes how inconsistent posting interrupted his own momentum. His account of follow-on distribution is a creator observation, not a documented YouTube rule.",
       "publishedAt": "2026-05-15",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "jack-10k-restart-2025",
@@ -27790,7 +28047,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Jack outlines a first offer built around a problem the creator has already solved. Share useful material, explain the offer on a simple page and talk to people who respond. The example concerns creator coaching and does not establish likely conversion for a subscription app.",
       "publishedAt": "2025-07-08",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "jack-20s-lessons-2026",
@@ -27827,7 +28085,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "At 5:36 Jack recommends choosing three specific, dated goals. At 7:48 he works backward from an outcome to the daily actions a creator can control. Review whether those actions happened before changing the target.",
       "publishedAt": "2026-09-21",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "jack-lifestyle-design-2024",
@@ -27882,7 +28141,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Jack describes giving the work most likely to advance a business a fixed block, then scheduling something else immediately afterward. Compare output after a week before adopting his preferred four-hour routine.",
       "publishedAt": "2026-01-19",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "jack-icon-brand-2024",
@@ -28057,7 +28317,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "At 2:22–3:38 Tim describes translating Juno’s brief into a warm, calm direction for people with limited energy. At 5:57–6:40 he suggests giving a design tool real screen references and choosing one distinctive element. At 8:33–9:07 he shows how Undertone and GameBlazers reuse actual product elements on their websites. He reports a 20% increase in Juno onboarding conversions. No baseline, denominator, comparison period or isolation of visual design is supplied.",
       "publishedAt": "2026-11-07",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "tim-gabe-solcard",
@@ -28092,7 +28353,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "At 2:17 Tim points to system status, undo and recovery as neglected parts of a premium experience. Around 4:30 he compares screens built far apart that users see together. At 6:49–8:28 he contrasts a considered offline state with a failed transaction that leaves the user without a next step. Audit the happy path beside the failure, loading and recovery states. These are design criteria, not pricing evidence.",
       "publishedAt": "2026-10-15",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "tim-gabe-category-assumptions",
@@ -28246,7 +28508,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "At 2:13–2:35 Tim describes Strava comparisons for one segment, against friends or neighbors. At 3:27 he turns to recognition by a Peloton instructor. Offer a meaningful reference group or personal benchmark at the moment of effort. Global ranks and their effect on beginners need separate testing.",
       "publishedAt": "2026-06-16",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "tim-gabe-product-personality",
@@ -28280,7 +28543,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "At 1:06 Tim recommends doing useful work during onboarding when a product can deliver value without many answers. At 3:23–4:12 he considers a longer quiz when the answers materially personalize the first experience. A high completion or buyer rate among finishers can reflect selection. Compare activation and retained paid users per entrant across variants.",
       "publishedAt": "2026-06-03",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "tim-gabe-paywall-clarity",
@@ -28400,7 +28664,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "At 3:17 he points out that Discover Weekly uses the familiar playlist interface for an unfamiliar recommendation. At 7:20–7:52 Wrapped turns listening history into personal story cards. Around 10:01 he adapts this to a workout pattern a user may recognize in themselves. A shareable recap needs a meaningful personal observation and a voluntary audience choice.",
       "publishedAt": "2026-01-07",
-      "checkedAt": "2026-11-07"
+      "checkedAt": "2026-11-07",
+      "principle": true
     },
     {
       "id": "tim-gabe-gesture-feedback",
@@ -28489,7 +28754,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Publisher transcript reviewed. At 2:46 Connor describes lining up onboarding screens from around twenty niche or design-reference apps in Figma, defining the data model with example JSON, then building core functionality. At 7:02 he looks for people asking how to solve an unfamiliar problem in social comments. At 8:12 he describes repeating an organic creator format and testing it as an ad. At 9:57 Payout shows weekly and annual options. The $20K/month in the title is a historical founder report.",
       "checkedAt": "2026-11-08",
-      "publishedAt": "2025-10-26"
+      "publishedAt": "2025-10-26",
+      "principle": true
     },
     {
       "id": "burd-superwall",
@@ -28508,7 +28774,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "English YouTube captions reviewed. At 4:46–5:55 Connor estimates roughly 35,000 website clicks from Casper and describes link-in-bio, keyword-triggered messages and custom product pages. Clicks are not installs or subscribers. At 11:45–12:20 he describes bringing roughly five concepts to Casper. At 14:32–15:27 he clarifies they had a mutual introduction and a call before he made the mockups. A publicly listed email was his preference for cold outreach to other creators.",
       "checkedAt": "2026-11-08",
-      "publishedAt": "2025-12-17"
+      "publishedAt": "2025-12-17",
+      "principle": true
     },
     {
       "id": "burd-sub-club",
@@ -28561,7 +28828,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "In a later reply Connor favors performance-based equity for a newcomer and a multi-video deal for someone with a budget. He does not specify the payout, ownership schedule or performance threshold. Read alongside the earlier equal-split post when deciding what ongoing work a partner will own.",
       "checkedAt": "2026-11-08",
-      "publishedAt": "2026-09-24"
+      "publishedAt": "2026-09-24",
+      "principle": true
     },
     {
       "id": "burd-failed-post",
@@ -28579,7 +28847,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Connor reports paying a creator with about 900,000 followers on TikTok and Instagram. The previous video received 8.3 million views, his sponsored post about 10,000. Fee, installs and attributable revenue are undisclosed. This is evidence of reach variability in one booking, not evidence that it lost money.",
       "checkedAt": "2026-11-08",
-      "publishedAt": "2025-12-06"
+      "publishedAt": "2025-12-06",
+      "principle": true
     },
     {
       "id": "burd-figma",
@@ -28612,7 +28881,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Connor gives 75–80% as the install-to-paywall-view goal in this particular reply. This is a target from the conversation. It is neither purchase conversion nor a measured industry benchmark. Inspect the route from installation to paywall exposure before changing a price.",
       "checkedAt": "2026-11-08",
-      "publishedAt": "2026-07-22"
+      "publishedAt": "2026-07-22",
+      "principle": true
     },
     {
       "id": "burd-meta-creative",
@@ -28630,7 +28900,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Connor’s creative heuristic is to make the video engaging enough to earn attention and the action clear enough to earn clicks. He iterates on CPM or click-through while watching cost per result. This is his account of buying ads, not official auction documentation or proof that cheaper impressions produce a profitable subscription.",
       "checkedAt": "2026-11-08",
-      "publishedAt": "2026-07-04"
+      "publishedAt": "2026-07-04",
+      "principle": true
     },
     {
       "id": "burd-creative-spend",
@@ -28854,7 +29125,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "At 2:17 Mubbu calls X the nucleus platform: test ideas there, then reuse the winners on LinkedIn after about 30 days, on YouTube and in email. At 5:19 he sorts every post into three objectives in roughly equal shares: authority (proof that earns trust fast), technical (step-by-step value) and story (life, failures, journey), and warns that technical posts alone are forgettable because results are a commodity. At 8:21 he splits strategy by follower stage: under 500, story long-forms, mind-map breakdowns, recorded board walkthroughs and authority long-forms plus networking in replies and DMs; from 500 to 5,000, keep winners, drop losers and add one-tweet answers to buyers’ frequent questions, short screen-share series and daily promotions; above 5,000, add business takes and technical long-forms. At 12:52 he describes his DM path: engage with a prospect’s posts two or three times, open a DM, follow up, then book a call. At 15:08, YouTube case studies, raw reflections and strategy breakdowns; email is a lead magnet plus a six-message sequence; offer pages are a short video, one call to action and many reviews. He states his own weekly volume as 7 long-forms, 21 value tweets, 12 promotions and 2 videos with one content assistant. All revenue, lead and client deal figures in the video are self-reported, and it closes with a pitch for his own program.",
       "publishedAt": "2024-03-12",
-      "checkedAt": "2026-11-15"
+      "checkedAt": "2026-11-15",
+      "principle": true
     },
     {
       "id": "mubbu-fraser-case-study-2025",
@@ -28874,7 +29146,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "A client interview published by Mubbu’s own agency. At 12:06 Mubbu credits a recurring series (weekly static ad breakdowns run for about 130 weeks) with making Fraser’s account recognizable and says every account needs its own pillar. At 14:22 Fraser says the hardest part of handing writing to a team was transferring his tone of voice. At 15:07 Mubbu argues that templated value is now common and that personality and real life moments matter more. At 15:53 Fraser describes his weekly involvement: the team proposes next week’s ideas, a short call extracts his answers, he supplies stats, videos or ads, then reviews and schedules every post himself and adds unplanned personal posts. At 9:50 and 11:21 both say organic lead flow rises and falls, the platform changes roughly every quarter and the strategy must be changed quickly when leads drop. Fraser reports going from about 15–20K to about 100K GBP a month and from 3–4 to 12 staff; these figures are self-reported in a promotional case study and were not checked.",
       "publishedAt": "2025-09-20",
-      "checkedAt": "2026-11-15"
+      "checkedAt": "2026-11-15",
+      "principle": true
     },
     {
       "id": "mubbu-most-quoted-founder-2026",
@@ -28892,7 +29165,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Mubbu lists six habits: choose eight to ten core ideas and repeat them until people associate them with you; open with the payoff instead of the setup; write each post as if to one person; reply where buyers already spend their attention; plan next week from what was bookmarked; and review hooks, structure and retention every week. He calls the method boring rather than complicated. It is an opinion list, not a measured study; the post had about 60,000 views when read.",
       "publishedAt": "2026-07-10",
-      "checkedAt": "2026-11-15"
+      "checkedAt": "2026-11-15",
+      "principle": true
     },
     {
       "id": "mubbu-reach-trust-book-2026",
@@ -28911,7 +29185,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Three lists. To reach the ideal customer: four or five pillars, buyers’ own words rather than industry jargon, formats that work now, quoting conversations already moving in the niche, and posting daily. To earn trust: exact numbers behind a result, a story about something the founder got wrong, strong industry opinions, the process behind the outcome, naming what the industry gets wrong and repeating one belief until people can say it back. To get bookings: document and forum-style screenshots, case studies with the result in the first line, client wins shown as screenshots, struggle stories, a lead magnet worth more than most paid products delivered by a comment keyword, and a pinned post. Opinion list; the remainder of the post was truncated when read.",
       "publishedAt": "2026-09-06",
-      "checkedAt": "2026-11-15"
+      "checkedAt": "2026-11-15",
+      "principle": true
     },
     {
       "id": "mubbu-masters-lead-gen-2025",
@@ -28990,7 +29265,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "French video, read through automatic captions. Antoine reports November 2026 RPMs of about €1.50–1.87 per 1,000 eligible views on his badminton TikTok: 9,500 eligible views paid €17.80 and 163,000 paid €259. Videos he filmed himself but edited with Claude (subtitles, inserted images, small drawn highlights) still received the additional reward; fully AI-generated content is not rewarded. Specialised content pays the highest RPM: a broad 2.6M-view video earned over €800 at only €0.73 RPM. Mixing themes (gym moves plus recipes) or reusing others' clips lowered or removed the reward, and his broad 'business' account earns nothing. A student only got the additional reward after adding two lights and filming in 4K. He tells creators to choose the intention of each video (followers, sales or view pay), put the demonstration in the first seconds, and post up to twice a day now that editing can be delegated. All amounts are his own dashboard screenshots; he also promotes his paid Short program in the video.",
       "publishedAt": "2026-11-15",
-      "checkedAt": "2026-11-16"
+      "checkedAt": "2026-11-16",
+      "principle": true
     },
     {
       "id": "antoine-claude-effort-levels-2026",
@@ -29010,7 +29286,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Antoine delegates edits to Claude working in Premiere Pro. A 1h27 vlog he barely touched earned €156 on 28,000 views (RPM €11.33); he says YouTube videos over an hour pay well and steadily when watch time holds. He gave four Claude conversations the same voice brief for a 9-minute vertical take (Switzer bold subtitles, no cuts during the story). Medium took about 29 minutes and clipped word endings, high about 46, extra about 54 and left a breath gap, max about 1h26 with the fewest fixes. His advice: train a new setup at max effort with weeks of feedback, then drop to a cheaper level. He stresses his Claude already knew his preferences, and that the topic and story, picked from competitor research, matter more than AI effects. Single informal test, his own judgement of quality.",
       "publishedAt": "2026-11-09",
-      "checkedAt": "2026-11-16"
+      "checkedAt": "2026-11-16",
+      "principle": true
     },
     {
       "id": "antoine-youtube-rpm-video-2026",
@@ -29130,7 +29407,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Antoine estimates his own daily averages: about €130 a day of 'automatic' platform pay (two YouTube channels around €25 each, TikTok around €80), €0 per view from Instagram, a monthly community at €69 selling one or two a day, brand deals of €3,000–6,000 roughly every two to four weeks (he turns down €2,000 offers), and coaching that varies from zero to €15,000 a day. Eligibility then: TikTok 10,000 followers and 100,000 recent views; YouTube 1,000 subscribers and 4,000 watch hours, which one short and one 85-minute video nearly covered. A 2022 YouTube video still brings views every two days, while TikTok videos fade. His rule is organic audience first and offers second; paid ads bring cold, short-lived traffic. All figures are rough self-reported averages.",
       "publishedAt": "2026-09-01",
-      "checkedAt": "2026-11-16"
+      "checkedAt": "2026-11-16",
+      "principle": true
     },
     {
       "id": "antoine-money-machine-final-2026",
@@ -29251,7 +29529,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Antoine explains why followers matter: below 10,000 his duplicate account earned nothing on a 742,000-view video, and brands offer free product rather than fees to small accounts. From his analytics, teaching videos earn more follows per view than pranks (a 33,000-view tutorial brought 131 follows; a 252,000-view challenge brought 79). His method: teach, post one or two shorts a day, stay in one niche, go live often and ask viewers to follow, and design emotion toward following, such as an arrogant-coach role-play that made viewers root for his friend, or promising a wanted payoff at the milestone. Vary formats rather than repeating the same plate and light for months. Never buy followers or follow-for-follow. View pay is a volatile bonus.",
       "publishedAt": "2026-03-06",
-      "checkedAt": "2026-11-16"
+      "checkedAt": "2026-11-16",
+      "principle": true
     },
     {
       "id": "antoine-youtube-a-to-z-2026",
@@ -29272,7 +29551,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Antoine films the whole process for a badminton video. Topic first: search niche keywords, sort competitors by popular videos and look for outliers (a cheap shuttle robot at 142,000 views against a usual 20,000), plus cross-niche concepts such as 'I tested the cheapest one'. Brief the thumbnail before filming so the hook matches; he delegates it to a designer with a recorded brief. He lists bullet points instead of a script, tests three titles (ChatGPT predicted his winning title), checks 30-second retention, edits in about 35 minutes for a demo video, and argues longer videos win because YouTube counts minutes watched. He expects about €250 of revenue on a good video and says brands often pay €2,000–3,000 per 100,000 views; his small marketing channel already gets four-figure sponsorships. His averages, not benchmarks.",
       "publishedAt": "2026-03-04",
-      "checkedAt": "2026-11-16"
+      "checkedAt": "2026-11-16",
+      "principle": true
     },
     {
       "id": "antoine-hook-phrases-2026",
@@ -29292,7 +29572,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Antoine ranks hook families by what a video typically earned him. Banal openings ('hi, welcome, today we'll make crêpes') kill views. A deliberate small mistake that invites corrections, provocation, a loud voice and insolent wording each earned around €750 a video but need humour or proof, and constant provocation can bring hateful comments. Contrasts ('cheapest vs most expensive', 'day 1 vs day 100', one did 5 million views) and borrowing a strong line from someone else's clip to react to earned around €1,500. Identification, saying out loud what everyone lives (a familiar Apple repair quote, a running-app trend), is the strongest at €2,000 and up. Videos stuck at 10,000–100,000 views usually missed the hook words, illustration or ending and deserve a redo. His own earnings bands.",
       "publishedAt": "2026-03-03",
-      "checkedAt": "2026-11-16"
+      "checkedAt": "2026-11-16",
+      "principle": true
     },
     {
       "id": "antoine-objects-for-views-2026",

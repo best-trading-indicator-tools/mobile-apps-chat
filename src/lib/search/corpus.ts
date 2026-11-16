@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { researchSections, isCore } from '../context-selection';
+import { researchSections, isCore, followUp } from '../context-selection';
 import { hasKnowledge, type KnowledgeDocument } from '../knowledge';
 
 export type Passage = { id: string; slug: string; kind: 'persona' | 'note'; heading: string; text: string; document?: KnowledgeDocument };
@@ -17,14 +17,16 @@ function split(text: string): string[] {
 }
 export function personaPassages(slug: string, persona: string, documents: KnowledgeDocument[]): Passage[] {
   const passages: Passage[] = [];
-  for (const section of researchSections(persona).filter(s => !isCore(s))) {
+  // Automated follow-ups are already passages as library notes below.
+  for (const section of researchSections(persona).filter(s => !isCore(s) && !followUp(s))) {
     for (const text of split(section.text)) passages.push({ slug, kind: 'persona', heading: section.heading, text,
       id: contentId(`${slug}\n${section.heading}\n${text}`) });
   }
   for (const document of documents.filter(hasKnowledge)) {
     const text = [document.summary, document.excerpt].filter(Boolean).join('\n');
     if (text) passages.push({ slug, kind: 'note', heading: document.title, text, document,
-      id: contentId(`${slug}\n${JSON.stringify(document)}`) });
+      // The principle flag is a ranking hint; leaving it out keeps existing vectors valid.
+      id: contentId(`${slug}\n${JSON.stringify({ ...document, principle: undefined })}`) });
   }
   const seen = new Set<string>();
   return passages.filter(p => { const key = `${p.kind}:${p.text.toLowerCase().replace(/\s+/g, ' ').trim()}`; if (seen.has(key)) return false; seen.add(key); return true; });

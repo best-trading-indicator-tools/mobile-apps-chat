@@ -43,7 +43,11 @@ for (const base of ROSTER) {
     if (doc.evidence === "captured" && (!doc.excerpt || doc.excerpt.trim().split(/\s+/).length > 25)) throw new Error(`Invalid archived excerpt: ${base.slug} ${doc.id}`);
     urls.add(doc.url); ids.add(doc.id);
   }
-  libraries[base.slug] = library.documents;
+  // Notes cited by the mentor's reviewed decision principles are their anchor evidence. Mark
+  // them so retrieval keeps them ahead of newer automated notes on the same broad theme.
+  const principles = /<!-- mentor-quality-baseline:start -->([\s\S]*?)<!-- mentor-quality-baseline:end -->/.exec(personas[base.slug])?.[1] || "";
+  const cited = new Set([...principles.matchAll(/\]\((https:\/\/[^\s)]+)\)/g)].map(m => m[1]));
+  libraries[base.slug] = library.documents.map(doc => cited.has(doc.url) ? { ...doc, principle: true } : doc);
   founders.push({
     slug: base.slug,
     kind: base.kind || "founder",

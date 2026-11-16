@@ -48,8 +48,16 @@ export function researchSections(markdown: string): ResearchSection[] {
   return sections;
 }
 const CORE = /identity|who (he|she|they) is|voice|style guide|boundaries|evidence limits|how to advise|methodology|how to (answer|respond)|paywall design audit|benchmarking\)/i;
+// Automated source notes are appended at the end of persona.md, which places them under the
+// last section (often "How to advise"). Each one is also a library document, retrieved as a
+// knowledge note with its own budget and provenance. Here they are neither core voice nor
+// persona research: duplicating them would crowd curated evidence out of the 12,000 budget.
+const FOLLOW_UP = /^Checked source follow-up\b/;
+export const followUp = (section: ResearchSection) => FOLLOW_UP.test(section.heading.split(' > ').at(-1) || '');
 export function isCore(section: ResearchSection) {
-  return section.index === 0 || section.heading.split(' > ').at(-1) === 'Data appendix' || (!/public.post research|research, frameworks/i.test(section.heading) && CORE.test(section.heading));
+  const title = section.heading.split(' > ').at(-1) || '';
+  if (followUp(section)) return false;
+  return section.index === 0 || title === 'Data appendix' || (!/public.post research|research, frameworks/i.test(section.heading) && CORE.test(section.heading));
 }
 export function personaCore(markdown: string): string {
   return researchSections(markdown).filter(isCore).map(s => s.text).join('\n\n');
@@ -64,7 +72,7 @@ export function relevantResearch(markdown: string, query: KnowledgeQuery, maxCha
     if (/trial.*(?:paid|convert|conversion)/i.test(query.focus) && /^C\. Trial/.test(title)) return 30;
     return 0;
   };
-  const ranked = researchSections(markdown).filter(s => !omitCore || !isCore(s))
+  const ranked = researchSections(markdown).filter(s => !followUp(s) && (!omitCore || !isCore(s)))
     .map(s => ({ ...s, score: metricMatch(s) + 5 * score(s, focus) + score(s, previous) + .5 * score(s, app) }))
     .filter(s => s.score > 0).sort((a, b) => b.score - a.score || a.index - b.index);
   const chosen: ResearchSection[] = []; let size = 0;

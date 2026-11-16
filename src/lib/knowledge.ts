@@ -13,7 +13,8 @@ export type KnowledgeSource = {
   checkedAt: string;
   topics?: string[];
 };
-export type KnowledgeDocument = KnowledgeSource & { summary: string; excerpt?: string };
+// principle: cited by the mentor's reviewed decision principles (set by build-founders).
+export type KnowledgeDocument = KnowledgeSource & { summary: string; excerpt?: string; principle?: true };
 export const EVIDENCE_LABEL: Record<Evidence, string> = {
   verified: "Original checked",
   captured: "Archived excerpt",
@@ -86,6 +87,7 @@ export function recencyWeight(publishedAt?: string, now = Date.now()): number {
 // Shared lexical ranking for web fallback, MCP/HTTP, and the hybrid note branch.
 // Direct question terms outweigh broad topic expansion. A tiny archived excerpt
 // can win an exact match, but generic tags must not crowd out substantive notes.
+const PRINCIPLE_WEIGHT = 2;
 export function rankKnowledge(documents: KnowledgeDocument[], query: string | KnowledgeQuery) {
   const input = typeof query === 'string' ? { focus: query, previous: '', app: '' } : query;
   const directTerms = tokens(input.focus).slice(0, 100);
@@ -97,7 +99,9 @@ export function rankKnowledge(documents: KnowledgeDocument[], query: string | Kn
     const title = new Set(tokens(d.title));
     const topics = new Set(tokens(d.topics?.join(" ") || ""));
     // Captured-note summaries describe archival limitations, not source content.
-    const body = new Set(tokens(d.evidence === 'captured' ? d.excerpt || '' : `${d.summary} ${d.excerpt || ''}`));
+    // Likewise the "Coverage: … Limits: …" block of a checked note lists what the source lacks
+    // ("no revenue figures", "video not watched"); those words must not match questions.
+    const body = new Set(tokens(d.evidence === 'captured' ? d.excerpt || '' : `${d.summary.split('\nCoverage: ')[0]} ${d.excerpt || ''}`));
     // Archived titles/topics are generated discovery labels. Rank the captured
     // words themselves; a broad tag is not evidence contained in the excerpt.
     const metadataWeight = d.evidence === 'captured' ? 0 : 1;
@@ -105,7 +109,8 @@ export function rankKnowledge(documents: KnowledgeDocument[], query: string | Kn
     const focus = match(directTerms) * 5 + match(expanded);
     // A concrete new question leads. App history helps rank relevant examples, not hijack the topic.
     const score = explicitTopic && !focus ? 0 : focus + match(previous) * 1.5 + match(app);
-    return { document: d, score: score * (d.evidence === 'captured' ? 0.45 : 1) };
+    // Reviewed anchor evidence leads newer notes on the same theme; it still needs a match.
+    return { document: d, score: score * (d.evidence === 'captured' ? 0.45 : 1) * (d.principle ? PRINCIPLE_WEIGHT : 1) };
   }).filter(d => d.score > 0);
 }
 
