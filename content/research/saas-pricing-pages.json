@@ -1,0 +1,416 @@
+{
+ "id": "saas-pricing-pages-2026-11-16",
+ "title": "Pricing pages of successful SaaS from Sauce founders",
+ "publisher": "Sauce (own captures)",
+ "checkedAt": "2026-11-16",
+ "evidence": "observed",
+ "coverage": "Eight public pricing pages of products built by founders in the Sauce roster whose revenue is in the Sauce Revenue Index (Basecamp has no figure there).",
+ "method": "Captured by Sauce in Chrome on 2026-11-16 from each company’s public pricing page while signed out, cropped to the pricing section and converted losslessly to WebP. Elements were read by eye.",
+ "limits": "Revenue is the founder’s self-reported figure, sometimes a portfolio total rather than this product. Pricing pages change often; one capture is one moment. A layout seen on a successful product is not evidence it caused that success.",
+ "apps": [
+  {
+   "id": "superwall",
+   "app": "Superwall",
+   "founder": "jake-mor",
+   "sourcePage": "https://superwall.com/pricing",
+   "observed": {
+    "headline": "Subscription infrastructure, free at any scale",
+    "plans": [
+     {
+      "label": "Indie",
+      "price": "$0/mo",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Startup",
+      "price": "$49/mo + 1% of MAR",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Scale",
+      "price": "$199/mo + 1% of MAR",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Enterprise",
+      "price": "Custom",
+      "period": "other",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": true,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Start for free",
+    "discountShown": false,
+    "layout": "Four colour-coded columns; the free Indie tier and usage pricing (1% of revenue) sit beside flat monthly fees."
+   },
+   "niche": "saas",
+   "image": "/research/saas-pricing-pages/superwall.webp",
+   "sha256": "68b983912604faaa963e1b874fbadb67e31a9777e950739917b93bf7eb47921f",
+   "width": 1568,
+   "height": 588
+  },
+  {
+   "id": "postiz",
+   "app": "Postiz",
+   "founder": "nevo-david",
+   "sourcePage": "https://postiz.com/pricing",
+   "observed": {
+    "headline": "Agentic Scheduling from $29/month",
+    "plans": [
+     {
+      "label": "Standard",
+      "price": "$29/mo",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Team",
+      "price": "$39/mo",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Pro",
+      "price": "$49/mo",
+      "period": "month",
+      "preselected": true,
+      "badge": "Popular"
+     },
+     {
+      "label": "Ultimate",
+      "price": "$99/mo",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Start for $0",
+    "discountShown": false,
+    "layout": "Four cards with a monthly/yearly switch; the Pro card is filled purple and marked Popular."
+   },
+   "niche": "saas",
+   "image": "/research/saas-pricing-pages/postiz.webp",
+   "sha256": "3f06779e8edcc864c1977853d6890031c107c36f130ac360e1f4b5fbe8c42306",
+   "width": 1568,
+   "height": 593
+  },
+  {
+   "id": "1lookup",
+   "app": "1Lookup",
+   "founder": "robby-frank",
+   "sourcePage": "https://www.1lookup.io/pricing",
+   "observed": {
+    "headline": "Flexible Data Verification Plans",
+    "plans": [
+     {
+      "label": "Starter",
+      "price": "$99/month",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Growth",
+      "price": "$299/month",
+      "period": "month",
+      "preselected": true,
+      "badge": "Most Popular"
+     },
+     {
+      "label": "Professional",
+      "price": "$799/month",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Enterprise",
+      "price": "$1,999/month",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Start Free Trial",
+    "discountShown": true,
+    "layout": "Four cards showing the price per lookup and credits included; an Annual switch is labelled 2 months free."
+   },
+   "niche": "saas",
+   "image": "/research/saas-pricing-pages/1lookup.webp",
+   "sha256": "a0a4b59b90fe280c1ec49c6cf4e9e6f9c74710a93c68efc35274397c59bb4868",
+   "width": 1400,
+   "height": 860
+  },
+  {
+   "id": "bannerbear",
+   "app": "Bannerbear",
+   "founder": "jon-yongfook",
+   "sourcePage": "https://www.bannerbear.com/pricing/",
+   "observed": {
+    "headline": "Start Automating Today",
+    "plans": [
+     {
+      "label": "Automate",
+      "price": "$49/mo",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Scale",
+      "price": "$149/mo",
+      "period": "month",
+      "preselected": true,
+      "badge": null
+     },
+     {
+      "label": "Enterprise",
+      "price": "$299/mo",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Start a Free Trial",
+    "discountShown": false,
+    "layout": "Three columns; only the middle plan has a filled button. The trial gives 30 API credits with no card."
+   },
+   "niche": "saas",
+   "image": "/research/saas-pricing-pages/bannerbear.webp",
+   "sha256": "84fd96aceba92f911581e2a722478e456b12d69ebc9b6cd76eb0b1fb992d7fab",
+   "width": 1419,
+   "height": 840
+  },
+  {
+   "id": "shipfast",
+   "app": "ShipFast",
+   "founder": "marc-louvion",
+   "sourcePage": "https://shipfa.st/#pricing",
+   "observed": {
+    "headline": "Save hours of repetitive code, ship fast, get profitable!",
+    "plans": [
+     {
+      "label": "Starter",
+      "price": "$199 (was $299)",
+      "period": "lifetime",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "All-in",
+      "price": "$249 (was $349)",
+      "period": "lifetime",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "ShipFast + CodeFast",
+      "price": "$299 (was $648)",
+      "period": "lifetime",
+      "preselected": true,
+      "badge": "Bundle"
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": true,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Get ShipFast",
+    "discountShown": true,
+    "layout": "Three one-time plans with crossed-out prices; the cheapest plan shows greyed-out missing features and the bundle has a highlighted border."
+   },
+   "niche": "saas",
+   "image": "/research/saas-pricing-pages/shipfast.webp",
+   "sha256": "061cab96475526b94f02ca5eba0f7bd4467e459628827c3113ab41afd91ea842",
+   "width": 1400,
+   "height": 842
+  },
+  {
+   "id": "outrank",
+   "app": "Outrank",
+   "founder": "tibo-maker",
+   "sourcePage": "https://www.outrank.so/#pricing",
+   "observed": {
+    "headline": "Grow Organic Traffic on Auto-Pilot",
+    "plans": [
+     {
+      "label": "Organic Growth",
+      "price": "$99/mo (was $199)",
+      "period": "month",
+      "preselected": true,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": true,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Get Started for Free",
+    "discountShown": true,
+    "layout": "A single plan with a crossed-out price, a feature list in two columns and the line Cancel anytime."
+   },
+   "niche": "saas",
+   "image": "/research/saas-pricing-pages/outrank.webp",
+   "sha256": "1d9e2b1fe74c930786ae4ee567572ab5f35da9f95318657f23ea3e9479bfcc9c",
+   "width": 1568,
+   "height": 497
+  },
+  {
+   "id": "photo-ai",
+   "app": "Photo AI",
+   "founder": "pieter-levels",
+   "sourcePage": "https://photoai.com/pricing",
+   "observed": {
+    "headline": "Get 6+ months free with yearly",
+    "plans": [
+     {
+      "label": "Starter",
+      "price": "$9/month, $99 billed yearly",
+      "period": "year",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Pro",
+      "price": "$29/month, $349 billed yearly",
+      "period": "year",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Max",
+      "price": "$49/month, $599 billed yearly",
+      "period": "year",
+      "preselected": true,
+      "badge": "Most popular"
+     },
+     {
+      "label": "Ultra",
+      "price": "$99/month, $1,199 billed yearly",
+      "period": "year",
+      "preselected": false,
+      "badge": "Best value"
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Get Max",
+    "discountShown": true,
+    "layout": "Yearly billing is switched on by default with Save up to 57%; four colourful cards show crossed-out monthly prices and credits."
+   },
+   "niche": "saas",
+   "image": "/research/saas-pricing-pages/photo-ai.webp",
+   "sha256": "34b3ffc68449deec5dd26c38f966a3dbe6a9c37cd83a70ed454c2e9032fb4e5f",
+   "width": 1568,
+   "height": 575
+  },
+  {
+   "id": "basecamp",
+   "app": "Basecamp",
+   "founder": "jason-fried",
+   "sourcePage": "https://basecamp.com/pricing",
+   "observed": {
+    "headline": "Trying is believing. Sign up free, today.",
+    "plans": [
+     {
+      "label": "Free",
+      "price": "$0",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Freelancer",
+      "price": null,
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Pro",
+      "price": "$79/mo",
+      "period": "month",
+      "preselected": true,
+      "badge": "Not sure? Start here"
+     },
+     {
+      "label": "Pro Plus",
+      "price": null,
+      "period": "month",
+      "preselected": false,
+      "badge": "The sweet spot"
+     },
+     {
+      "label": "Pro Unlimited",
+      "price": null,
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 30,
+    "trialToggle": false,
+    "socialProof": true,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Start a 30-day free trial",
+    "discountShown": false,
+    "layout": "A plan picker on the left with Pro preselected, details on the right, and a live count of people working in Basecamp."
+   },
+   "niche": "saas",
+   "image": "/research/saas-pricing-pages/basecamp.webp",
+   "sha256": "f2b479115d196dfd9840d8e10a6887ca20b9ef1bb4062ee770cb2304b2ca1788",
+   "width": 1316,
+   "height": 896
+  }
+ ]
+}

@@ -1,18 +1,35 @@
 import library from '../../../content/research/adapty-paywall-library.json';
+import saas from '../../../content/research/saas-pricing-pages.json';
+import { REVENUE_ROWS } from './revenue-index';
 
 // Paywalls of top-revenue apps per niche, from Adapty's public paywall library.
 // Every summary line is counted from the observed screen elements, never typed by hand.
 
 type Plan = { label: string | null; price: string | null; period: string; preselected: boolean; badge: string | null };
-export type PaywallApp = (typeof library.apps)[number] & { observed: { plans: Plan[] } };
+type Observed = { headline: string | null; plans: Plan[]; trialMentioned: boolean; trialDays: number | null; socialProof: boolean; discountShown: boolean; ctaText: string | null };
+export type PaywallApp = { id: string; app: string; niche: string; image: string; width: number; height: number; observed: Observed; revenueEstimate?: string; founder?: string; sourcePage: string };
 export type PaywallSummary = { label: string; count: number; total: number }[];
 
 export const PAYWALL_LIBRARY = { title: library.title, url: library.url, checkedAt: library.checkedAt, limits: library.limits, method: library.method, publisher: library.publisher };
-const APPS = library.apps as PaywallApp[];
+const SAAS = saas.apps as PaywallApp[];
+const APPS = [...(library.apps as PaywallApp[]), ...SAAS];
+
+/** Where a niche's examples come from, for the credit line under the gallery. */
+export function paywallSource(niche: string) {
+  return niche === 'saas'
+    ? { url: '/revenue-index', checkedAt: saas.checkedAt, limits: saas.limits, credit: 'Pricing pages captured by Sauce from each company’s public site. Revenue as reported by the founders in the Sauce Revenue Index.' }
+    : { url: library.url, checkedAt: library.checkedAt, limits: library.limits, credit: 'Screenshots from the Adapty Paywall Library.' };
+}
+
+function revenueLabel(a: PaywallApp): string {
+  if (a.revenueEstimate) return `≈ ${a.revenueEstimate} revenue, Adapty estimate`;
+  const row = REVENUE_ROWS.find(r => r.founder.slug === a.founder);
+  return row ? `${row.label}, founder-reported (${row.asOf})` : 'No revenue figure in the Sauce index';
+}
 
 const PERIOD: Record<string, string> = { week: 'Weekly', month: 'Monthly', year: 'Yearly', lifetime: 'Lifetime', other: 'Other plan', unknown: 'Plan' };
 
-const revenue = (a: PaywallApp) => { const m = a.revenueEstimate.match(/\$([\d.]+)([KMB]?)/); return m ? Number(m[1]) * ({ K: 1e3, M: 1e6, B: 1e9 }[m[2]] ?? 1) : 0; };
+const revenue = (a: PaywallApp) => { const m = (a.revenueEstimate ?? REVENUE_ROWS.find(r => r.founder.slug === a.founder)?.label ?? '').match(/\$([\d.]+)([KMB]?)/); return m ? Number(m[1]) * ({ K: 1e3, M: 1e6, B: 1e9 }[m[2]] ?? 1) : 0; };
 
 /** The niche's paywalls, highest estimated revenue first. */
 export function paywallsForNiche(niche: string): PaywallApp[] {
@@ -56,6 +73,6 @@ export function paywallSummary(niche: string): PaywallSummary {
 }
 
 export function paywallGalleryData(niche: string) {
-  return paywallsForNiche(niche).map(a => ({ id: a.id, app: a.app, image: a.image, width: a.width, height: a.height, revenue: a.revenueEstimate, headline: a.observed.headline, cta: a.observed.ctaText, facts: paywallFacts(a), sourcePage: a.sourcePage }));
+  return paywallsForNiche(niche).map(a => ({ id: a.id, app: a.app, image: a.image, width: a.width, height: a.height, revenue: revenueLabel(a), headline: a.observed.headline, cta: a.observed.ctaText, facts: paywallFacts(a), sourcePage: a.sourcePage }));
 }
 export type PaywallCard = ReturnType<typeof paywallGalleryData>[number];

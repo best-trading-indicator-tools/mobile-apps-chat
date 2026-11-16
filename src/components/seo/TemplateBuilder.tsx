@@ -78,7 +78,7 @@ function Group({ title, note, items }: { title: string; note?: string; items: Pr
   </section>;
 }
 
-export type PaywallExamples = { source: { url: string; checkedAt: string; limits: string }; byNiche: Record<string, { cards: PaywallCard[]; summary: PaywallSummary }> };
+export type PaywallExamples = { byNiche: Record<string, { cards: PaywallCard[]; summary: PaywallSummary; source: { url: string; checkedAt: string; limits: string; credit: string } }> };
 
 export function TemplateBuilder({ variants, niches, models, nicheModels, practices, paywalls }: {
   variants: TemplateVariant[]; niches: Option[]; models?: Option[]; nicheModels?: Record<string, string[]>; practices?: PracticeData; paywalls?: PaywallExamples;
@@ -140,9 +140,9 @@ export function TemplateBuilder({ variants, niches, models, nicheModels, practic
     </section>
 
     {paywalls && <section aria-labelledby={id + '-pw'} className="mt-14">
-      <h2 id={id + '-pw'} className="text-2xl font-semibold tracking-tight">What top-earning {niche.label.replace(/ app$/, '')} apps show</h2>
-      <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">Real paywalls of high-revenue apps in this category, and what they have in common. Counted from the screenshots, not a promise that copying them converts.</p>
-      <div key={nicheId} className="preview-swap"><PaywallGallery niche={niche.label} cards={paywalls.byNiche[nicheId]?.cards ?? []} summary={paywalls.byNiche[nicheId]?.summary ?? []} source={paywalls.source} /></div>
+      <h2 id={id + '-pw'} className="text-2xl font-semibold tracking-tight">{nicheId === 'saas' ? 'What successful SaaS pricing pages show' : `What top-earning ${niche.label.replace(/ app$/, '')} apps show`}</h2>
+      <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">{nicheId === 'saas' ? 'Public pricing pages of SaaS products whose founders report their revenue, and what they have in common.' : 'Real paywalls of high-revenue apps in this category, and what they have in common.'} Counted from the screenshots, not a promise that copying them converts.</p>
+      <div key={nicheId} className="preview-swap"><PaywallGallery niche={niche.label} cards={paywalls.byNiche[nicheId]?.cards ?? []} summary={paywalls.byNiche[nicheId]?.summary ?? []} source={paywalls.byNiche[nicheId].source} /></div>
     </section>}
 
     {practices && <section aria-labelledby={id + '-bp'} className="mt-14">

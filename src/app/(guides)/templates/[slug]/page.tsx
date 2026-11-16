@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { connection } from 'next/server';
 import { MODELS, NICHES, TEMPLATES, getTemplate, modelsFor, templateSources, templateVariants } from '@/lib/seo/templates';
 import { templatePractices } from '@/lib/seo/practices';
-import { PAYWALL_LIBRARY, paywallGalleryData, paywallSummary } from '@/lib/seo/paywall-library';
+import { paywallGalleryData, paywallSource, paywallSummary } from '@/lib/seo/paywall-library';
 import { getBenchmark } from '@/lib/seo/benchmarks';
 import { releasedLinks } from '@/lib/seo/links';
 import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';
@@ -53,7 +53,7 @@ export default async function TemplatePage({ params }: PageProps<'/templates/[sl
     <TemplateBuilder variants={templateVariants(t)} niches={NICHES.map(n => ({ id: n.id, label: n.label }))}
       models={t.byModel ? MODELS : undefined} nicheModels={t.byModel ? Object.fromEntries(NICHES.map(n => [n.id, modelsFor(n)])) : undefined}
       practices={templatePractices(t.slug)}
-      paywalls={t.slug === 'paywall' ? { source: { url: PAYWALL_LIBRARY.url, checkedAt: PAYWALL_LIBRARY.checkedAt, limits: PAYWALL_LIBRARY.limits }, byNiche: Object.fromEntries(NICHES.map(n => [n.id, { cards: paywallGalleryData(n.id), summary: paywallSummary(n.id) }])) } : undefined} />
+      paywalls={t.slug === 'paywall' ? { byNiche: Object.fromEntries(NICHES.map(n => [n.id, { cards: paywallGalleryData(n.id), summary: paywallSummary(n.id), source: paywallSource(n.id) }])) } : undefined} />
 
     <div className="max-w-3xl">
     <MentorAction mentors={mentors} heading="Have it reviewed for your product" body="Paste your filled template into the draft. The mentors review it from their documented experience and say what they’d test first."

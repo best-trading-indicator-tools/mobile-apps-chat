@@ -84,7 +84,8 @@ test('top-app paywall gallery: real files, matching hashes, counted summaries', 
   const { readFileSync } = await import('node:fs');
   const lib = (await import('../content/research/adapty-paywall-library.json')).default;
   const { paywallSummary, paywallFacts, paywallsForNiche } = await import('../src/lib/seo/paywall-library');
-  assert.equal(lib.apps.length, 64);
+  assert.equal(lib.apps.length, 96);
+  assert.equal(new Set(lib.apps.map(a => a.app)).size, lib.apps.length, 'an app appears once');
   for (const a of lib.apps) {
     const buf = readFileSync('public' + a.image);
     assert.equal(createHash('sha256').update(buf).digest('hex'), a.sha256, a.id);
@@ -92,9 +93,14 @@ test('top-app paywall gallery: real files, matching hashes, counted summaries', 
     assert.equal(a.identity.verdict, 'confirmed', a.id);
   }
   for (const n of NICHES.filter(x => x.kind === 'app')) {
-    assert.equal(paywallsForNiche(n.id).length, 8, n.id);
+    assert.equal(paywallsForNiche(n.id).length, 12, n.id);
     for (const s of paywallSummary(n.id)) assert.ok(s.count >= 1 && s.count <= s.total, n.id + s.label);
     for (const a of paywallsForNiche(n.id)) assert.ok(paywallFacts(a).length >= 1, a.id);
   }
-  assert.equal(paywallsForNiche('saas').length, 0);
+  const saas = (await import('../content/research/saas-pricing-pages.json')).default;
+  assert.equal(paywallsForNiche('saas').length, 8);
+  for (const a of saas.apps) {
+    assert.equal(createHash('sha256').update(readFileSync('public' + a.image)).digest('hex'), a.sha256, a.id);
+    assert.ok(a.sourcePage.startsWith('https://'), a.id);
+  }
 });

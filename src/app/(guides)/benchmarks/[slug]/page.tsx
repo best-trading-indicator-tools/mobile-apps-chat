@@ -13,7 +13,7 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, FaqList, MentorAction, SectionTitle } from '@/components/seo/PageParts';
 import { BenchmarkTable } from '@/components/seo/BenchmarkTable';
 import { PaywallGallery } from '@/components/seo/PaywallGallery';
-import { PAYWALL_LIBRARY, paywallGalleryData, paywallSummary } from '@/lib/seo/paywall-library';
+import { paywallGalleryData, paywallSource, paywallSummary } from '@/lib/seo/paywall-library';
 import { NICHES } from '@/lib/seo/templates';
 
 export function generateStaticParams() {
@@ -178,7 +178,7 @@ function CategoryPage({ category }: { category: Category }) {
 
     {(() => { const n = NICHES.find(x => x.category === category); return n ? <>
       <SectionTitle>Paywalls of top-earning {category} apps</SectionTitle>
-      <PaywallGallery niche={category} cards={paywallGalleryData(n.id)} summary={paywallSummary(n.id)} source={{ url: PAYWALL_LIBRARY.url, checkedAt: PAYWALL_LIBRARY.checkedAt, limits: PAYWALL_LIBRARY.limits }} />
+      <PaywallGallery niche={category} cards={paywallGalleryData(n.id)} summary={paywallSummary(n.id)} source={paywallSource(n.id)} />
       <p className="mt-3 text-sm"><Link href="/templates/paywall" className="text-sauce underline underline-offset-4">Paywall template for {category} apps ↗</Link></p>
     </> : null; })()}
 

@@ -5,8 +5,8 @@
  "url": "https://adapty.io/paywall-library/",
  "checkedAt": "2026-11-16",
  "evidence": "observed",
- "coverage": "Eight apps per App Store category, chosen from the 24 highest estimated-revenue apps Adapty lists in that category, preferring subscription apps comparable to indie products. Original WebP files kept unchanged.",
- "method": "Screen elements were read from each screenshot with DeepSeek-V4.1-Flash vision (structured output) and spot-checked by eye (Hevy, Hinge, Match). A second vision pass checked that each screenshot belongs to the labeled app; one library entry labeled Cleanup actually showed Grindr’s paywall and was excluded. Screens without a visible logo were kept when their features match the app. Only visible elements are recorded; prices are as displayed and may be regional or outdated.",
+ "coverage": "Twelve apps per App Store category, taken in order of estimated revenue from the first two pages Adapty lists for that category, skipping the largest platform brands (for example TikTok, Netflix, Google and Microsoft apps) and apps already shown in another category. Original WebP files kept unchanged.",
+ "method": "Screen elements were read from each screenshot with DeepSeek-V4.1-Flash vision (structured output) and spot-checked by eye (Hevy, Hinge, Match, Yubo). A second vision pass checked that each screenshot belongs to the labeled app; one library entry labeled Cleanup actually showed Grindr’s paywall and was excluded, and Photo Cleaner is listed under its on-screen name SwipeWipe. Screens without a visible logo were kept when their features match the app. Only visible elements are recorded; prices are as displayed and may be regional or outdated.",
  "limits": "Revenue and download figures are Adapty estimates for the whole app, not paywall results. One screenshot per app shows one paywall at one moment; apps test variants, so this is not their only or current paywall. Observed patterns are not evidence that a layout causes conversion.",
  "apps": [
   {
@@ -377,6 +377,191 @@
     "ctaText": "Start my 7-day free trial",
     "discountShown": false,
     "layout": "The screen features a headline, a bulleted list of features with checkmarks, two stacked plan cards with the annual option highlighted, and a large CTA button at the bottom."
+   }
+  },
+  {
+   "id": "lingokids",
+   "app": "Lingokids",
+   "niche": "education",
+   "adaptyCategory": "education",
+   "revenueEstimate": "$3M/month",
+   "downloadsEstimate": "500K+/month",
+   "image": "/research/adapty-paywall-library/lingokids.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/lingokids-screen-2f3e905d.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/education/",
+   "sha256": "2dc014162ffd4ffd8f8c52f291b8004d9be325a78015623bf1d1030ceced4255",
+   "width": 591,
+   "height": 1280,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Lingokids",
+    "evidence": "The top of the paywall displays the text 'Lingokids Unlimited'."
+   },
+   "observed": {
+    "headline": "Try it FREE for 1 week then pay $14.99 per month",
+    "plans": [
+     {
+      "label": "1 week free, $14.99/month after",
+      "price": "$14.99",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Start my free trial",
+    "discountShown": false,
+    "layout": "Single centered column layout with illustration on top, offer text, one blue CTA button, an Oxford University Press credit, and legal links at the bottom."
+   }
+  },
+  {
+   "id": "chegg-study",
+   "app": "Chegg Study",
+   "niche": "education",
+   "adaptyCategory": "education",
+   "revenueEstimate": "$2M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/chegg-study.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/chegg-study-screen-d1d40e3e.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/education/",
+   "sha256": "81a63af2b9d6b34f5de9502e31321b931ac70f0a305e5ae121acf170dfbb6b63",
+   "width": 720,
+   "height": 1280,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Chegg Study",
+    "evidence": "The fine print states \"The Chegg Study monthly subscription will auto-renew each month,\" and the page shows the Chegg-style C logo and homework-help paywall."
+   },
+   "observed": {
+    "headline": "Post your question",
+    "plans": [
+     {
+      "label": null,
+      "price": "$15.99",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Continue",
+    "discountShown": false,
+    "layout": "Single-plan layout with price at top, four checkmarked features in the middle, and an orange Continue button pinned at the bottom."
+   }
+  },
+  {
+   "id": "ultimate-guitar",
+   "app": "Ultimate Guitar",
+   "niche": "education",
+   "adaptyCategory": "education",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/ultimate-guitar.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/ultimate-guitar-screen-ba975188-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/education/",
+   "sha256": "15e94d3d3846cc9af23490c96a7aed3e32e89e8e0d6934904cf41b5857f7b9fd",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Ultimate Guitar",
+    "evidence": "The testimonial text reads \"Ultimate Guitar has transformed my playing experience,\" identifying the app's paywall."
+   },
+   "observed": {
+    "headline": "Choose your plan",
+    "plans": [
+     {
+      "label": "Yearly Plan",
+      "price": "12 months • $99.99 ($8.33 / mo)",
+      "period": "year",
+      "preselected": true,
+      "badge": "7-DAY FREE TRIAL"
+     },
+     {
+      "label": "Welcome offer",
+      "price": "First year • $79.99 ($6.67 / mo)",
+      "period": "year",
+      "preselected": false,
+      "badge": "SAVE 82%"
+     },
+     {
+      "label": "Monthly",
+      "price": "$36.99 / mo",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": true,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Start 7-Day Free Trial",
+    "discountShown": true,
+    "layout": "A close button and Restore link sit at top, followed by a five-star testimonial, three stacked plan cards, fine print, and a full-width yellow CTA at the bottom."
+   }
+  },
+  {
+   "id": "piccollage",
+   "app": "PicCollage",
+   "niche": "education",
+   "adaptyCategory": "education",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/piccollage.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/piccollage-screen-e994117b-720x1409.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/education/",
+   "sha256": "1012187af05b9248cb05d36bad51e583144e6918092443a8bd2027af2bb7dfd2",
+   "width": 720,
+   "height": 1409,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The screenshot shows generic collage templates and “Remove Watermark Unlock All Content” with pricing, but no visible PicCollage name or logo."
+   },
+   "observed": {
+    "headline": "Remove Watermark Unlock All Content",
+    "plans": [
+     {
+      "label": "Yearly",
+      "price": "$35.99 / year · $2.99 / month",
+      "period": "year",
+      "preselected": true,
+      "badge": "7-Day Free Trial"
+     },
+     {
+      "label": "Monthly",
+      "price": "$4.99 / month",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Continue with FREE Trial",
+    "discountShown": false,
+    "layout": "A collage banner with the headline sits above two stacked plan cards, a gold CTA button, renewal disclaimer, and legal links at the bottom."
    }
   },
   {
@@ -833,6 +1018,184 @@
    }
   },
   {
+   "id": "audible",
+   "app": "Audible",
+   "niche": "entertainment",
+   "adaptyCategory": "entertainment",
+   "revenueEstimate": "$10M/month",
+   "downloadsEstimate": "500K+/month",
+   "image": "/research/adapty-paywall-library/audible.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/audible-audio-entertainment-screen-4f0555a1-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/entertainment/",
+   "sha256": "d0b349c013d3b9fb02d7a0def56233d9fc1f97f32cb44a66324febde966caf35",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Audible",
+    "evidence": "The screen says “Join Audible, cancel anytime” and references signing up to Audible."
+   },
+   "observed": {
+    "headline": "LIMITED TIME OFFER: Get 3 months for $0.99 a month",
+    "plans": [
+     {
+      "label": "Standard membership",
+      "price": "$0.99",
+      "period": "month",
+      "preselected": true,
+      "badge": null
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Start Membership",
+    "discountShown": true,
+    "layout": "The close button is at top left, with offer text, payment fields, a CTA button, and an order summary below."
+   }
+  },
+  {
+   "id": "amazon-music",
+   "app": "Amazon Music",
+   "niche": "entertainment",
+   "adaptyCategory": "entertainment",
+   "revenueEstimate": "$10M/month",
+   "downloadsEstimate": "500K+/month",
+   "image": "/research/adapty-paywall-library/amazon-music.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/amazon-music-screen-c819f95b-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/entertainment/",
+   "sha256": "0307252623282add5fa1c6cfc4ff23b9d49d5920b604058a5ab4ca2cd92c641c",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Amazon Music",
+    "evidence": "The screenshot displays the \"amazon music UNLIMITED\" logo with a \"Special Offer $0.00 for 3 Months\" subscription prompt ending in \"Try it free.\""
+   },
+   "observed": {
+    "headline": "Special Offer $0.00 for 3 Months",
+    "plans": [
+     {
+      "label": "Special Offer",
+      "price": "$0.00 for 3 Months",
+      "period": "other",
+      "preselected": false,
+      "badge": "Special Offer"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 90,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Try it free",
+    "discountShown": true,
+    "layout": "Concert photo fills the top, followed by the logo, offer headline, three-item checklist, renewal terms, yellow CTA, 'No, thanks,' and a top-right X."
+   }
+  },
+  {
+   "id": "storyreel",
+   "app": "StoryReel",
+   "niche": "entertainment",
+   "adaptyCategory": "entertainment",
+   "revenueEstimate": "$7M/month",
+   "downloadsEstimate": "4M+/month",
+   "image": "/research/adapty-paywall-library/storyreel.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/storyreel-screen-0440b3d4-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/entertainment/",
+   "sha256": "3d023cb8dfb9a910ec9f159273932b469e6300f803d1dde476a698b825431e3b",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The screen shows only generic paywall text like \"Welcome back\" and \"Unlock all series for one week\" with no app name or logo identifying StoryReel."
+   },
+   "observed": {
+    "headline": "Subscribe",
+    "plans": [
+     {
+      "label": "Weekly Pass Pro",
+      "price": "$19.99",
+      "period": "week",
+      "preselected": true,
+      "badge": null
+     },
+     {
+      "label": "Annual Pass Pro",
+      "price": null,
+      "period": "year",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "$19.99/Week",
+    "discountShown": false,
+    "layout": "Layout has a back-arrow header, visitor banner, two plan tabs, one highlighted weekly plan card, a four-icon privileges grid, and a sticky price button at the bottom."
+   }
+  },
+  {
+   "id": "vibeshort",
+   "app": "VibeShort",
+   "niche": "entertainment",
+   "adaptyCategory": "entertainment",
+   "revenueEstimate": "$6M/month",
+   "downloadsEstimate": "3M+/month",
+   "image": "/research/adapty-paywall-library/vibeshort.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/vibeshort-screen-390a77a7-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/entertainment/",
+   "sha256": "3d0fe3ac0b1594555cda15405e53375259df5ba227a4d3f27fc2874db401beb0",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "V",
+    "evidence": "The screenshot shows only a \"V\" logo with generic \"Weekly Pass Pro\" and \"Must-See Dramas\" text, not the name \"VibeShort\"."
+   },
+   "observed": {
+    "headline": "Subscribe",
+    "plans": [
+     {
+      "label": "Weekly Pass Pro",
+      "price": "$15.99",
+      "period": "week",
+      "preselected": true,
+      "badge": "20% Off"
+     },
+     {
+      "label": "Annual Pass Pro",
+      "price": null,
+      "period": "year",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "$15.99/Week $19.99",
+    "discountShown": true,
+    "layout": "A back arrow sits top-left above a horizontally scrolling plan carousel, followed by an 'Exclusive privileges' feature list and a sticky purchase button at the bottom."
+   }
+  },
+  {
    "id": "cricut-design-space",
    "app": "Cricut Design Space",
    "niche": "graphics-design",
@@ -1214,6 +1577,191 @@
     "ctaText": "Continue",
     "discountShown": true,
     "layout": "The paywall has a close X top left, Restore Purchase top right, a centered rating badge, two plan cards, a feature list, and a Continue button."
+   }
+  },
+  {
+   "id": "picjointer",
+   "app": "PicJointer",
+   "niche": "graphics-design",
+   "adaptyCategory": "graphics-and-design",
+   "revenueEstimate": "$900K/month",
+   "downloadsEstimate": "300K+/month",
+   "image": "/research/adapty-paywall-library/picjointer.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/photo-collage-maker-picjointer-screen-e39ed9d7.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/graphics-and-design/",
+   "sha256": "792bf4cd721a1ec64c0275e22d629db3b21645c19f2f992681fa75cafeb63850",
+   "width": 591,
+   "height": 1280,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The screen only shows generic collage content and text like \"Create unique collages out of your memories\" and \"$2.99/week,\" with no visible brand name or logo identifying PicJointer."
+   },
+   "observed": {
+    "headline": "Create unique collages out of your memories",
+    "plans": [
+     {
+      "label": null,
+      "price": "$2.99",
+      "period": "week",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": null,
+    "trialToggle": true,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Continue",
+    "discountShown": false,
+    "layout": "A single-column layout with collage artwork at top, a trial checkbox above a pink Continue button, and the price shown beneath it."
+   }
+  },
+  {
+   "id": "esti",
+   "app": "Esti",
+   "niche": "graphics-design",
+   "adaptyCategory": "graphics-and-design",
+   "revenueEstimate": "$800K/month",
+   "downloadsEstimate": "200K+/month",
+   "image": "/research/adapty-paywall-library/esti.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/esti-screen-2afff8f5-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/graphics-and-design/",
+   "sha256": "aa78fda366d664b6086dbf26813ec0b3e99137ab661da2193dec7bd07a2eb880",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Esti",
+    "evidence": "The paywall headline reads \"Join Esti Pro\" and offers features like \"Film Effects\" and \"Batch Editing\"."
+   },
+   "observed": {
+    "headline": "Join Esti Pro",
+    "plans": [
+     {
+      "label": "3-day free trial",
+      "price": "then $6.99/week",
+      "period": "week",
+      "preselected": true,
+      "badge": null
+     },
+     {
+      "label": "Yearly",
+      "price": "just $39.99/year",
+      "period": "year",
+      "preselected": false,
+      "badge": "Save 90%"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 3,
+    "trialToggle": true,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "START FREE TRIAL",
+    "discountShown": true,
+    "layout": "A full-bleed photo with the headline sits above a four-image feature strip, a 'Free trial active' toggle row, two selectable plan cards and the CTA button, with 'Restore' and a close X at the top."
+   }
+  },
+  {
+   "id": "muse",
+   "app": "Muse",
+   "niche": "graphics-design",
+   "adaptyCategory": "graphics-and-design",
+   "revenueEstimate": "$800K/month",
+   "downloadsEstimate": "400K+/month",
+   "image": "/research/adapty-paywall-library/muse.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/muse-screen-83071ea3-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/graphics-and-design/",
+   "sha256": "d9242a24e7f5c9ee64b2007ff23fcddb825a7310276b79989a2d3ec57da98a25",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Muse",
+    "evidence": "The paywall text reads \"Get exclusive access to premium content with Muse Pro,\" identifying the app as Muse."
+   },
+   "observed": {
+    "headline": "Get exclusive access to premium content with Muse Pro",
+    "plans": [
+     {
+      "label": "Weekly",
+      "price": "$14.99 / week",
+      "period": "week",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Yearly",
+      "price": "$1.35 / week",
+      "period": "year",
+      "preselected": true,
+      "badge": "SAVE 61%"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": null,
+    "trialToggle": true,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Continue",
+    "discountShown": true,
+    "layout": "The screen displays a vertical layout with a background image, two plan cards, a free trial toggle, and a large continue button."
+   }
+  },
+  {
+   "id": "dance-ai",
+   "app": "Dance AI",
+   "niche": "graphics-design",
+   "adaptyCategory": "graphics-and-design",
+   "revenueEstimate": "$500K/month",
+   "downloadsEstimate": "300K+/month",
+   "image": "/research/adapty-paywall-library/dance-ai.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/dance-ai-screen-b7ede7fc-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/graphics-and-design/",
+   "sha256": "8df3c5a169ca9d846a129cd326e3d37b2b950a2abd88d4f6db4ff9f4a72695f1",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The screen only shows 'Unlock Full Access' and subscription prices, with no app name or logo visible."
+   },
+   "observed": {
+    "headline": "Unlock Full Access",
+    "plans": [
+     {
+      "label": null,
+      "price": "Just $7.99 / Week",
+      "period": "week",
+      "preselected": true,
+      "badge": "Popular"
+     },
+     {
+      "label": null,
+      "price": "$79.99 / Year",
+      "period": "year",
+      "preselected": false,
+      "badge": "Save 85%"
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Continue",
+    "discountShown": true,
+    "layout": "The screen features a photo collage background with two vertical pricing cards and a large CTA button below."
    }
   },
   {
@@ -1605,6 +2153,191 @@
     "ctaText": "Get started",
     "discountShown": true,
     "layout": "Dark paywall with two stacked plan cards, a bottom CTA, and an X close button."
+   }
+  },
+  {
+   "id": "komoot",
+   "app": "komoot",
+   "niche": "health-fitness",
+   "adaptyCategory": "health-and-fitness",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/komoot.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/komoot-screen-0e1205b2-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/health-and-fitness/",
+   "sha256": "d22d5daa67522d08f5734f607a368286ddb0c9973061b94739ecd67152863c67",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "komoot",
+    "evidence": "The paywall text reads \"Go further with komoot Premium,\" naming the app komoot directly."
+   },
+   "observed": {
+    "headline": "Make every journey unforgettable",
+    "plans": [
+     {
+      "label": "Weekly",
+      "price": "$4.99/week",
+      "period": "week",
+      "preselected": true,
+      "badge": "1 week free"
+     },
+     {
+      "label": "Yearly",
+      "price": "$59.99/year",
+      "period": "year",
+      "preselected": false,
+      "badge": "1 week free"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Try for free",
+    "discountShown": false,
+    "layout": "Full-bleed photo at top with headline, subtext, a 'Free trial enabled!' summary box, two stacked plan cards, and a full-width CTA button at the bottom."
+   }
+  },
+  {
+   "id": "stresswatch",
+   "app": "StressWatch",
+   "niche": "health-fitness",
+   "adaptyCategory": "health-and-fitness",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "400K+/month",
+   "image": "/research/adapty-paywall-library/stresswatch.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/stresswatch-screen-d6f99baf-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/health-and-fitness/",
+   "sha256": "29da0a88a918d0c918975e22b58214a498bc23e05801700489c4b5602e2a8eef",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "StressWatch",
+    "evidence": "The paywall text states \"StressWatch has been featured in the Apple App Stores of 171 countries and regions.\""
+   },
+   "observed": {
+    "headline": "Unlock Pro: More Control, Less Stress",
+    "plans": [
+     {
+      "label": "Yearly",
+      "price": "$39.99",
+      "period": "year",
+      "preselected": true,
+      "badge": "Most Popular"
+     },
+     {
+      "label": "Monthly",
+      "price": "$12.99",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": true,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Upgrade Now",
+    "discountShown": false,
+    "layout": "Two plan cards sit above trust text and a green Upgrade Now button."
+   }
+  },
+  {
+   "id": "peloton",
+   "app": "Peloton",
+   "niche": "health-fitness",
+   "adaptyCategory": "health-and-fitness",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "5K+/month",
+   "image": "/research/adapty-paywall-library/peloton.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/peloton-fitness-workouts-screen-1091747a-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/health-and-fitness/",
+   "sha256": "a823ef3babd6eae6c6594bd46efaa80daeaa8d3fa2133bc2e433c1265ad7a056",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Peloton",
+    "evidence": "The paywall tiers are labeled \"Peloton App One\" and \"Peloton App+\", and the footer references \"Own Peloton equipment?\""
+   },
+   "observed": {
+    "headline": "Unlock thousands of workouts",
+    "plans": [
+     {
+      "label": "Peloton App One",
+      "price": "$15.99/mo",
+      "period": "month",
+      "preselected": true,
+      "badge": null
+     },
+     {
+      "label": "Peloton App+",
+      "price": "$28.99/mo",
+      "period": "month",
+      "preselected": false,
+      "badge": "Full app access"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 30,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Start 1 month free trial",
+    "discountShown": true,
+    "layout": "A full-screen dark paywall shows a top-right close icon, headline over imagery, Monthly/Annual toggle, two plan cards, a free-trial CTA, and a 'Compare all features' link."
+   }
+  },
+  {
+   "id": "insight-timer",
+   "app": "Insight Timer",
+   "niche": "health-fitness",
+   "adaptyCategory": "health-and-fitness",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "50K+/month",
+   "image": "/research/adapty-paywall-library/insight-timer.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/insight-timer-screen-4fe22ddb-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/health-and-fitness/",
+   "sha256": "fb7948c0593a5abfec27f577e7a5d77b77cad037221702adb8cd42c801de18b1",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Insight Timer",
+    "evidence": "The page explicitly says \"Join Insight Timer\" and instructs to \"choose Insight Timer. Tap Cancel Subscription\", so the paywall belongs to Insight Timer."
+   },
+   "observed": {
+    "headline": "We'll remind you 2 days before your trial ends",
+    "plans": [
+     {
+      "label": "7-day free trial, then $59.99/year",
+      "price": "$59.99",
+      "period": "year",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Try it free",
+    "discountShown": false,
+    "layout": "A vertical four-step timeline sits above an expandable 'How can I cancel?' card, with the single price shown only in small print under the full-width orange CTA button and a 'Skip' link in the top-right corner."
    }
   },
   {
@@ -2034,6 +2767,226 @@
    }
   },
   {
+   "id": "livu",
+   "app": "LivU",
+   "niche": "lifestyle",
+   "adaptyCategory": "lifestyle",
+   "revenueEstimate": "$2M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/livu.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/livu-live-video-chat-screen-04f43d60-720x1434.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/lifestyle/",
+   "sha256": "fa24b4d9504f2cb72dfee32e3762680a0497ba4a2e975e89de99300034bcef91",
+   "width": 720,
+   "height": 1434,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The screenshot only shows generic text like “Buy Coins” and coin packages, with no LivU name or logo visible."
+   },
+   "observed": {
+    "headline": "Buy Coins",
+    "plans": [
+     {
+      "label": "500",
+      "price": "$0.99",
+      "period": "other",
+      "preselected": true,
+      "badge": "Limited-time special 80% OFF"
+     },
+     {
+      "label": "300",
+      "price": "$2.99",
+      "period": "other",
+      "preselected": false,
+      "badge": "Basic"
+     },
+     {
+      "label": "1200",
+      "price": "$9.99",
+      "period": "other",
+      "preselected": false,
+      "badge": "HOT 15% OFF"
+     },
+     {
+      "label": "2500",
+      "price": "$19.99",
+      "period": "other",
+      "preselected": false,
+      "badge": "20% OFF"
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "$0.99",
+    "discountShown": true,
+    "layout": "The screen displays a two-column grid of coin pack options with a limited-time offer highlighted in a purple card."
+   }
+  },
+  {
+   "id": "yubo",
+   "app": "Yubo",
+   "niche": "lifestyle",
+   "adaptyCategory": "lifestyle",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/yubo.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/yubo-make-friends-live-chat-screen-317b35cc-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/lifestyle/",
+   "sha256": "7b994bc2a30c234e7a018317f9841ef90ec42cf6b9d0805d9e7c858a5a0320ea",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Infinity Pack",
+    "evidence": "Checked by eye: Yubo’s Infinity Pack with Boost and Turbo powers and See who’s near you."
+   },
+   "observed": {
+    "headline": "See who's near you",
+    "plans": [
+     {
+      "label": "1 week",
+      "price": "$4.00/day",
+      "period": "week",
+      "preselected": true,
+      "badge": "POPULAR"
+     },
+     {
+      "label": "1 month",
+      "price": "$1.23/day",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "UNBLUR NOW🙌",
+    "discountShown": false,
+    "layout": "The layout stacks plan cards, an included-features checklist, billing terms, and a fixed CTA."
+   }
+  },
+  {
+   "id": "wizz",
+   "app": "Wizz",
+   "niche": "lifestyle",
+   "adaptyCategory": "lifestyle",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/wizz.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/wizz-app-chat-now-screen-8e0bb1f9-720x1409.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/lifestyle/",
+   "sha256": "53692b0fcef749fb38a2ba4a3fbbb58c8770dcde72c318cdbb4ed05c8d87a2ba",
+   "width": 720,
+   "height": 1409,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Wizz",
+    "evidence": "The screen displays the \"Wizz INFINITY™\" logo with the tagline \"No limits. All access.\" and Wizz-specific perks like WiCoins and Rewinds."
+   },
+   "observed": {
+    "headline": "No limits. All access.",
+    "plans": [
+     {
+      "label": "Lifetime",
+      "price": null,
+      "period": "lifetime",
+      "preselected": false,
+      "badge": "Best value"
+     },
+     {
+      "label": "1 week",
+      "price": "$14.99/wk",
+      "period": "week",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "1 month",
+      "price": "$7.50/wk",
+      "period": "month",
+      "preselected": true,
+      "badge": "Save 50%"
+     },
+     {
+      "label": "3 month",
+      "price": "$3.33/wk",
+      "period": "other",
+      "preselected": false,
+      "badge": "Save 78%"
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Get · 1 month for $29.99",
+    "discountShown": true,
+    "layout": "The layout includes a header with a close icon, a horizontal plan selector, a vertical list of features, and a sticky CTA at the bottom."
+   }
+  },
+  {
+   "id": "the-weather-channel",
+   "app": "The Weather Channel",
+   "niche": "lifestyle",
+   "adaptyCategory": "lifestyle",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/the-weather-channel.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/weather-the-weather-channel-screen-32dd5f0f-720x1409.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/lifestyle/",
+   "sha256": "f7e5bf4d25de5ebf8591dca366d0921d59313d24cb9a5fa41b02826c68a03e85",
+   "width": 720,
+   "height": 1409,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "The Weather Channel",
+    "evidence": "The blue logo tile reads \"The Weather Channel\" next to \"PREMIUM\", and the plan lists weather features like \"72-Hour Future Radar\" and \"48-Hour Future Snowfall\"."
+   },
+   "observed": {
+    "headline": "No ads. Our best features. Try free for 7 days.",
+    "plans": [
+     {
+      "label": "BASIC",
+      "price": null,
+      "period": "unknown",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "PREMIUM",
+      "price": null,
+      "period": "unknown",
+      "preselected": true,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": true,
+    "closeButtonVisible": true,
+    "ctaText": "Start 7-day free trial",
+    "discountShown": false,
+    "layout": "Headline and feature comparison table sit above a black trial CTA and a “No thanks” dismissal link."
+   }
+  },
+  {
    "id": "faceapp",
    "app": "FaceApp",
    "niche": "photo-video",
@@ -2404,6 +3357,198 @@
    }
   },
   {
+   "id": "wyze",
+   "app": "Wyze",
+   "niche": "photo-video",
+   "adaptyCategory": "photo-and-video",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/wyze.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/wyze-make-your-home-smarter-screen-b204f833-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/photo-and-video/",
+   "sha256": "2b3a25eb616e2766790ae7d16d010d7f569bd1ef56af52cefd29e4f5d36b1a64",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Cam Plus",
+    "evidence": "The paywall visibly offers 'Cam Plus' and 'Cam Unlimited' subscriptions, which are Wyze camera plan names."
+   },
+   "observed": {
+    "headline": "Get Cam Plus",
+    "plans": [
+     {
+      "label": "Monthly",
+      "price": "$2.99 USD",
+      "period": "month",
+      "preselected": true,
+      "badge": null
+     },
+     {
+      "label": "Annual",
+      "price": "$29.99 USD",
+      "period": "year",
+      "preselected": false,
+      "badge": "SAVE 16%"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 31,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Start My 31-Day Free Trial",
+    "discountShown": true,
+    "layout": "A centered headline sits above a split Basic vs Cam Plus feature graphic, a three-tab plan selector, two price cards with Monthly preselected, a trial disclaimer line, and a full-width purple CTA at the bottom."
+   }
+  },
+  {
+   "id": "vsco",
+   "app": "VSCO",
+   "niche": "photo-video",
+   "adaptyCategory": "photo-and-video",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/vsco.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/vsco-photo-video-editor-screen-c87810df-720x1409.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/photo-and-video/",
+   "sha256": "633f996dfb9d45608c5d383ac66e4892d0452b97eaca1ee75efc75291f71cd32",
+   "width": 720,
+   "height": 1409,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The paywall promotes “Pro presets and precision editing tools” and a “portfolio site,” with preset codes like G4, A1, B1, AL3, and IR2 that are characteristic of VSCO."
+   },
+   "observed": {
+    "headline": "Elevate your creative process",
+    "plans": [
+     {
+      "label": "YEARLY",
+      "price": "$59.99 / year",
+      "period": "year",
+      "preselected": true,
+      "badge": "FREE 7-DAY TRIAL"
+     },
+     {
+      "label": "MONTHLY",
+      "price": "$12.99 / month",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "START MY 7-DAY FREE TRIAL",
+    "discountShown": false,
+    "layout": "A full-width photo header with preset thumbnails sits above a black panel containing the headline, four checkmark benefits, two stacked plan cards, a reassurance line, the CTA button, and small legal links."
+   }
+  },
+  {
+   "id": "the-zeus-network",
+   "app": "The Zeus Network",
+   "niche": "photo-video",
+   "adaptyCategory": "photo-and-video",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "50K+/month",
+   "image": "/research/adapty-paywall-library/the-zeus-network.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/the-zeus-network-screen-8ac42c5f-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/photo-and-video/",
+   "sha256": "2f290a81dbae2649a89fdd8fd21b3cee62f257639a99cd2981bf7870fc3b4649",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Zeus",
+    "evidence": "The subscription terms state \"Zeus will charge the membership fee to your iTunes account,\" matching The Zeus Network."
+   },
+   "observed": {
+    "headline": "Choose your plan",
+    "plans": [
+     {
+      "label": "Pay annually",
+      "price": "$69.99 / year",
+      "period": "year",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Pay monthly",
+      "price": "$6.99 / month",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": null,
+    "discountShown": false,
+    "layout": "Two full-width red plan buttons appear under the headline, followed by legal and billing text; a close X is at top right."
+   }
+  },
+  {
+   "id": "tezza",
+   "app": "Tezza",
+   "niche": "photo-video",
+   "adaptyCategory": "photo-and-video",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/tezza.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/tezza-screen-00c053da-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/photo-and-video/",
+   "sha256": "38d10e58d721b76645750fce06c82519f30adb25a82259cb4f4e25915fb529ca",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Tezza",
+    "evidence": "The paywall headline reads \"TEZZA PRO\" with pricing for Tezza Pro yearly and weekly subscriptions."
+   },
+   "observed": {
+    "headline": "TEZZA PRO",
+    "plans": [
+     {
+      "label": "PRO YEARLY",
+      "price": "$0.77/week (billed as $39.99 / year)",
+      "period": "year",
+      "preselected": true,
+      "badge": "7 DAY FREE TRIAL"
+     },
+     {
+      "label": "PRO WEEKLY",
+      "price": "$4.99 / week",
+      "period": "week",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "START 7 DAY FREE TRIAL",
+    "discountShown": false,
+    "layout": "Portrait photo background with centered headline, two stacked plan cards, and a red full-width CTA above legal links."
+   }
+  },
+  {
    "id": "chatgpt",
    "app": "ChatGPT",
    "niche": "productivity",
@@ -2756,6 +3901,205 @@
     "ctaText": "Subscribe now",
     "discountShown": false,
     "layout": "A headline and three checkmarked features sit above an early-access pricing banner, two plan rows, a black CTA button, and legal links."
+   }
+  },
+  {
+   "id": "claude",
+   "app": "Claude",
+   "niche": "productivity",
+   "adaptyCategory": "productivity",
+   "revenueEstimate": "$68M/month",
+   "downloadsEstimate": "8M+/month",
+   "image": "/research/adapty-paywall-library/claude.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/claude-screen-fcdf1e26-720x1409.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/productivity/",
+   "sha256": "c2fa135c596294aa8f475290854822822475396554862e0e5bd2a6990e1f181d",
+   "width": 720,
+   "height": 1409,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "Claude",
+    "evidence": "The paywall headline reads \"Get more Claude\" and offers a \"Pro\" plan with \"Send more messages with Claude Pro\" and \"Access more Claude models\"."
+   },
+   "observed": {
+    "headline": "Get more Claude",
+    "plans": [
+     {
+      "label": "Pro",
+      "price": "$20.00",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Pro",
+      "price": "$214.99",
+      "period": "year",
+      "preselected": true,
+      "badge": "Save 10%"
+     }
+    ],
+    "trialMentioned": false,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Get Pro plan",
+    "discountShown": true,
+    "layout": "A single Pro plan card shows monthly and annual options above a feature checklist."
+   }
+  },
+  {
+   "id": "summary",
+   "app": "Summary",
+   "niche": "productivity",
+   "adaptyCategory": "productivity",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "300K+/month",
+   "image": "/research/adapty-paywall-library/summary.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/summary-screen-25f3db84-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/productivity/",
+   "sha256": "83c0b095f11e9219dc84b2a959e39e0c2ac582442341d969cec9831ee9600a14",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The screen shows generic features like \"Unlimited audio transcriptions\" but no visible app name or logo identifying \"Summary\"."
+   },
+   "observed": {
+    "headline": "GET PRO ACCESS GO UNLIMITED",
+    "plans": [
+     {
+      "label": "Unlimited Weekly",
+      "price": "$8.99",
+      "period": "week",
+      "preselected": true,
+      "badge": null
+     },
+     {
+      "label": "Unlimited Annually",
+      "price": "$79.99",
+      "period": "year",
+      "preselected": false,
+      "badge": "BEST OFFER"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": null,
+    "trialToggle": true,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Continue",
+    "discountShown": false,
+    "layout": "A close X and Restore link sit at top, with a four-item feature list above a free-trial toggle, two plan cards, and a full-width Continue button."
+   }
+  },
+  {
+   "id": "vpn-super-unlimited-proxy",
+   "app": "VPN Super Unlimited Proxy",
+   "niche": "productivity",
+   "adaptyCategory": "productivity",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "1M+/month",
+   "image": "/research/adapty-paywall-library/vpn-super-unlimited-proxy.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/vpn-super-unlimited-proxy-screen-9bdcf551-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/productivity/",
+   "sha256": "dfd3fd3e8b33d753404938e360972629799080cc4917066c6b8b7ba26b652523",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "No app name or logo is visible; the screen only shows generic features like “100+ server locations” and “Live sports streaming.”"
+   },
+   "observed": {
+    "headline": "Unlock all features",
+    "plans": [
+     {
+      "label": "ANNUAL",
+      "price": "$79.99/year",
+      "period": "year",
+      "preselected": false,
+      "badge": "Best value"
+     },
+     {
+      "label": "MONTHLY",
+      "price": "$12.99/month",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "WEEKLY",
+      "price": "$9.99/week",
+      "period": "week",
+      "preselected": true,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": null,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Continue",
+    "discountShown": false,
+    "layout": "A two-column feature icon grid sits above three plan cards, a Continue button, and restore/ads links."
+   }
+  },
+  {
+   "id": "translator-go",
+   "app": "Translator GO",
+   "niche": "productivity",
+   "adaptyCategory": "productivity",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/translator-go.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/translator-go-screen-d41f19b5-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/productivity/",
+   "sha256": "e8452b2ad767d000c222ff7be651f89336afcee90b8bd0edf1f347a4fae97ece",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The screen shows only generic paywall text like \"Unlimited Access\" and \"Camera Translation / Voice Conversations / Offline Mode\" with no app name or logo identifying \"Translator GO\"."
+   },
+   "observed": {
+    "headline": "Unlimited Access",
+    "plans": [
+     {
+      "label": "7-Day Full Access",
+      "price": "$0.49",
+      "period": "week",
+      "preselected": true,
+      "badge": "MOST POPULAR"
+     },
+     {
+      "label": "Monthly Access",
+      "price": "$3.74",
+      "period": "month",
+      "preselected": false,
+      "badge": "SAVE 92%"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": true,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Continue",
+    "discountShown": true,
+    "layout": "The page has a map graphic with three icon tiles at top, a social-proof banner above two stacked plan cards, a four-item feature list, and a full-width Continue button with fine print below."
    }
   },
   {
@@ -3119,6 +4463,205 @@
     "ctaText": "Start 7-day trial",
     "discountShown": false,
     "layout": "One preselected Yearly plan card sits above a primary trial button and a secondary no-trial purchase button."
+   }
+  },
+  {
+   "id": "expressvpn",
+   "app": "ExpressVPN",
+   "niche": "utilities",
+   "adaptyCategory": "utilities",
+   "revenueEstimate": "$2M/month",
+   "downloadsEstimate": "500K+/month",
+   "image": "/research/adapty-paywall-library/expressvpn.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/expressvpn-screen-20a5fd00.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/utilities/",
+   "sha256": "9133254121db79f9f3623b241df80e83bbe77f21614dde05ac86cc7be11fa539",
+   "width": 591,
+   "height": 1280,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The screen shows only generic VPN features like “A VPN protects your privacy” and no “ExpressVPN” name or identifiable branding."
+   },
+   "observed": {
+    "headline": "Try free for 7 days!",
+    "plans": [
+     {
+      "label": "1 month",
+      "price": "$12.99 ($12.99/month)",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "12 months",
+      "price": "$99.99 ($8.33/month)",
+      "period": "year",
+      "preselected": true,
+      "badge": "SAVE 35%"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 7,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Continue",
+    "discountShown": true,
+    "layout": "Headline and three feature lines sit above two plan cards, with a Continue button and subscription details below."
+   }
+  },
+  {
+   "id": "universal-tv-remote",
+   "app": "Universal TV Remote",
+   "niche": "utilities",
+   "adaptyCategory": "utilities",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "600K+/month",
+   "image": "/research/adapty-paywall-library/universal-tv-remote.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/universal-tv-remote-control-screen-b79752dd-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/utilities/",
+   "sha256": "4236de78dd974bfd43c2f9e8e98b8fe8275206434d71b067ef15414e12282608",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The screen shows only generic text like 'Simplify your TV time', 'Phone casting' and 'Compatibility with all major TV brands', with no app name or logo identifying it as Universal TV Remote or any other specific product."
+   },
+   "observed": {
+    "headline": "Simplify your TV time",
+    "plans": [
+     {
+      "label": "3-Day Full Access",
+      "price": "$0.00",
+      "period": "other",
+      "preselected": true,
+      "badge": "MOST POPULAR"
+     },
+     {
+      "label": "Monthly Access",
+      "price": "$2.99",
+      "period": "month",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 3,
+    "trialToggle": true,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": false,
+    "ctaText": "Continue for Free",
+    "discountShown": false,
+    "layout": "A full-bleed lifestyle photo sits behind the headline and four feature rows, with the trial toggle and two plan cards stacked in the lower half above a full-width CTA button; 'Restore purchase' appears top-left and fine print reads '$9.99/week, auto-renewable. Cancel anytime.'"
+   }
+  },
+  {
+   "id": "tv-remote",
+   "app": "TV Remote",
+   "niche": "utilities",
+   "adaptyCategory": "utilities",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "500K+/month",
+   "image": "/research/adapty-paywall-library/tv-remote.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/tv-remote-universal-control-screen-b1dcfd23-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/utilities/",
+   "sha256": "289cd1382837c48151c43a00116d194b1df8f9592c1cff592556a0327005d5ce",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": null,
+    "evidence": "The paywall lists features such as \"Unlock Remote Control,\" \"Unlock Channels Switching,\" and \"Cast All Media to TV,\" which match a TV remote app's functionality with no branding from another product."
+   },
+   "observed": {
+    "headline": "Unlock Full Access",
+    "plans": [
+     {
+      "label": "3-DAY FREE TRIAL",
+      "price": "$6.99/week",
+      "period": "week",
+      "preselected": true,
+      "badge": null
+     },
+     {
+      "label": "Yearly",
+      "price": "$19.99",
+      "period": "year",
+      "preselected": false,
+      "badge": null
+     },
+     {
+      "label": "Lifetime",
+      "price": "$44.99",
+      "period": "lifetime",
+      "preselected": false,
+      "badge": null
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 3,
+    "trialToggle": false,
+    "socialProof": false,
+    "featureList": true,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Start Free Trial",
+    "discountShown": false,
+    "layout": "Close icon sits top left above a headline, feature list, trial/price text, primary CTA, two plan cards, and legal links."
+   }
+  },
+  {
+   "id": "swipewipe",
+   "app": "SwipeWipe",
+   "niche": "utilities",
+   "adaptyCategory": "utilities",
+   "revenueEstimate": "$1M/month",
+   "downloadsEstimate": "100K+/month",
+   "image": "/research/adapty-paywall-library/swipewipe.webp",
+   "sourceImage": "https://media.adapty.io/paywall-library/paywalls/photo-cleaner-swipewipe-screen-7a81445b-720x1408.webp",
+   "sourcePage": "https://adapty.io/paywall-library/category/utilities/",
+   "sha256": "b9001779a096077a5c527bd54c89e584bfa5d270932dde121b927d783d13c0f8",
+   "width": 720,
+   "height": 1408,
+   "identity": {
+    "verdict": "confirmed",
+    "visibleBrand": "SwipeWipe",
+    "evidence": "The paywall text reads \"Unlock the full power of SwipeWipe the #1 Photo and Storage Cleaner,\" directly naming the app."
+   },
+   "observed": {
+    "headline": "Choose your plan",
+    "plans": [
+     {
+      "label": "Weekly",
+      "price": "$7.99/week",
+      "period": "week",
+      "preselected": true,
+      "badge": null
+     },
+     {
+      "label": "Yearly",
+      "price": "$79.99/year",
+      "period": "year",
+      "preselected": false,
+      "badge": "BEST VALUE"
+     }
+    ],
+    "trialMentioned": true,
+    "trialDays": 3,
+    "trialToggle": true,
+    "socialProof": false,
+    "featureList": false,
+    "comparisonTable": false,
+    "closeButtonVisible": true,
+    "ctaText": "Try For $0.00",
+    "discountShown": false,
+    "layout": "Layout stacks a photo, headline, a checked 'Free trial enabled' box with 'Due today - $0.00', two plan cards (Weekly outlined in black), and a full-width CTA button above Terms/Privacy/Restore links."
    }
   }
  ]
