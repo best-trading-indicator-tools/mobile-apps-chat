@@ -101,3 +101,4 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - Bing: sitemap resubmitted (processing). URL Submission: all 94 new URLs accepted; quota used 98/100 today.
 - IndexNow (`search-indexing.yml` dispatched): HTTP 200 for 206 changed URLs, checkpoint saved.
 - Next: from Nov 22, compare clicks and CTR on `/chat/*` pages against the Nov 16 baseline (Henry Langmack 24 impressions, David Im 23, 0 clicks). The four calculators release on Nov 17, 19, 21 and 23; submit each on its release day.
+- Later on Nov 16: shared site header/footer released on every public page, plus a new `/security` page (Security & privacy) and `/.well-known/security.txt`. Bing URL Submission: `/security` and `/trust` accepted (quota 100/100 used). IndexNow dispatched for all changed pages. Google's indexing quota was still exhausted, so **request indexing for `/security` and `/vs` on Nov 17** before any other URL.
