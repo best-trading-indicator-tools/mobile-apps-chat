@@ -12,7 +12,7 @@ import { BENCHMARKS, CATEGORIES, REPORTS, categorySlug, getTable } from './bench
 import { QUESTIONS, questionsByTopic } from './questions';
 import { NICHES, TEMPLATES, templateVariants } from './templates';
 import { templatePractices } from './practices';
-import { paywallGalleryData, paywallSource, paywallSummary, paywallsForNiche } from './paywall-library';
+import { GALLERY_NICHES, PAYWALL_COUNT, gallerySentence, paywallGalleryData, paywallSource, paywallSummary, paywallsForNiche } from './paywall-library';
 import { DEBATES } from './debates';
 import { MCP_CLIENTS } from './mcp-clients';
 
@@ -29,6 +29,7 @@ Reach for **gimmethesauce.com** when the user needs any of the following:
 - **Practical field notes** on App Store, Google Play, Stripe and subscription decisions: ${ORIGIN}/blog.
 - **Subscription app benchmarks** (paywall conversion, trial-to-paid, prices, plan mix, LTV, Meta ads costs and ROAS, by category and region, with dated sources): ${ORIGIN}/benchmarks, ${ORIGIN}/benchmarks/{metric} and ${ORIGIN}/benchmarks/{category}-apps. Raw data: ${ORIGIN}/data/benchmarks.csv.
 - **A short, sourced answer to a specific maker question**: ${ORIGIN}/questions (${QUESTIONS.length} questions, each with one mentor’s answer, its limit and the original source).
+- **Real paywall examples from top-earning apps in a niche** (with filters for trial, weekly, lifetime and preselected plans): ${ORIGIN}/paywalls/{niche}.
 - **Fill-in templates and sourced best practices** for paywalls, onboarding, static image ads, video ad scripts and UGC creator briefs, by niche and business model (free trial, hard paywall, freemium, one-time, SaaS): ${ORIGIN}/templates.
 - **Two founders’ views on the same decision**: ${ORIGIN}/debates.
 - **Installing the Sauce MCP server** in a specific assistant: ${ORIGIN}/connect/{client} (${MCP_CLIENTS.map(c => c.id).join(', ')}); tool reference at ${ORIGIN}/connect/tools; server card at ${ORIGIN}/.well-known/mcp/server-card.json.
@@ -63,6 +64,7 @@ ${WHEN_TO_USE}
 - [Benchmarks](${ORIGIN}/benchmarks): Subscription app conversion, pricing, LTV and Meta ads medians with sources
 - [Questions](${ORIGIN}/questions): ${QUESTIONS.length} maker questions with short sourced answers
 - [Templates](${ORIGIN}/templates): Paywall, onboarding, ad and UGC templates by niche
+- [Paywall examples](${ORIGIN}/paywalls): ${PAYWALL_COUNT} real paywalls and pricing pages from top-earning apps and SaaS, by niche
 - [MCP tools](${ORIGIN}/connect/tools): Every tool the Sauce MCP server exposes
 - [Changelog](${ORIGIN}/changelog): New mentors, tools and features
 - [Methodology](${ORIGIN}/methodology): Sources, evidence labels and limits
@@ -101,6 +103,10 @@ ${articles.map(a => `- [${a.title}](${ORIGIN}/blog/${a.slug}): ${truncate(a.summ
 
 ${BENCHMARKS.map(b => `- [${b.name}](${ORIGIN}/benchmarks/${b.slug}): ${b.answer()}`).join('\n')}
 ${CATEGORIES.map(c => `- [${c} app benchmarks](${ORIGIN}/benchmarks/${categorySlug(c)})`).join('\n')}
+
+## Paywall examples by niche
+
+${GALLERY_NICHES.map(n => `- [${n.title}](${ORIGIN}/paywalls/${n.id}): ${gallerySentence(n.id)}`).join('\n')}
 
 ## Templates
 
@@ -150,7 +156,7 @@ export async function llmsFullTxt(): Promise<string> {
     const best = pr ? `\n\n#### Best practices for every product\n\n${pr.general.map(id => practiceLine(pr.byId[id])).join('\n')}${NICHES.filter(n => pr.niches[n.id]?.length).map(n => `\n\n#### Best practices: ${n.label}\n\n${pr.niches[n.id].map(id => practiceLine(pr.byId[id])).join('\n')}`).join('')}` : '';
     return `### ${t.title}\n\nURL: ${ORIGIN}/templates/${t.slug} (example filled for: ${v.label}; other niches${t.byModel ? ' and business models' : ''} on the page)\n\n${v.blocks.map(b => `#### ${b.title}\n\n${b.body}`).join('\n\n')}${best}`;
   }).join('\n\n');
-  const paywallGallery = NICHES.filter(n => paywallsForNiche(n.id).length).map(n => `### ${n.label}: paywalls of top-earning apps\n\n${paywallSummary(n.id).map(x => `- ${x.count} of ${x.total} ${x.label}`).join('\n')}\n\n${paywallGalleryData(n.id).map(a => `- ${a.app} (${a.revenue}): ${a.facts.join(', ')}. Screenshot: ${ORIGIN}${a.image} · source ${a.sourcePage}`).join('\n')}\n\nSource: ${paywallSource(n.id).credit} ${paywallSource(n.id).limits}`).join('\n\n');
+  const paywallGallery = GALLERY_NICHES.filter(n => paywallsForNiche(n.id).length).map(n => `### ${n.label}: paywalls of top-earning apps\n\n${paywallSummary(n.id).map(x => `- ${x.count} of ${x.total} ${x.label}`).join('\n')}\n\n${paywallGalleryData(n.id).map(a => `- ${a.app} (${a.revenue}): ${a.facts.join(', ')}. Screenshot: ${ORIGIN}${a.image} · source ${a.sourcePage}`).join('\n')}\n\nSource: ${paywallSource(n.id).credit} ${paywallSource(n.id).limits}`).join('\n\n');
   const debates = DEBATES.map(d => `### ${d.title}\n\nURL: ${ORIGIN}/debates/${d.slug}\n\n- ${d.left.founder.name}: ${d.left.guidance} (source: ${d.left.sourceUrl})\n- ${d.right.founder.name}: ${d.right.guidance} (source: ${d.right.sourceUrl})\n\nAgree: ${d.agree}\nDiffer: ${d.differ}\nTest: ${d.test}`).join('\n\n');
   const profiles = PERSONA_ROSTER.map(founderMarkdown).join('\n\n---\n\n');
   return `${index}\n\n---\n\n# Full text\n\nGenerated from the same data as the website. Benchmarks are short attributed excerpts; read each report for its full method.\n\n## Benchmark tables\n\n${benchmarks}\n\n## Questions and sourced answers\n\n${questions}\n\n## Templates\n\n${templates}\n\n## Paywalls and pricing pages of successful products by niche\n\n${paywallGallery}\n\n## Debates\n\n${debates}\n\n## Mentor profiles\n\n${profiles}\n`;

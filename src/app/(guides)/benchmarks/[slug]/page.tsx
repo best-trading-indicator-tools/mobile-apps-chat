@@ -178,8 +178,8 @@ function CategoryPage({ category }: { category: Category }) {
 
     {(() => { const n = NICHES.find(x => x.category === category); return n ? <>
       <SectionTitle>Paywalls of top-earning {category} apps</SectionTitle>
-      <PaywallGallery niche={category} cards={paywallGalleryData(n.id)} summary={paywallSummary(n.id)} source={paywallSource(n.id)} />
-      <p className="mt-3 text-sm"><Link href="/templates/paywall" className="text-sauce underline underline-offset-4">Paywall template for {category} apps ↗</Link></p>
+      <PaywallGallery niche={category} cards={paywallGalleryData(n.id, 12)} summary={paywallSummary(n.id)} source={paywallSource(n.id)} />
+      <p className="mt-3 text-sm"><Link href={'/paywalls/' + n.id} className="text-sauce underline underline-offset-4">All {category} paywalls, with filters ↗</Link> · <Link href={'/templates/paywall#niche=' + n.id} className="text-sauce underline underline-offset-4">Paywall template for {category} apps ↗</Link></p>
     </> : null; })()}
 
     <MentorAction mentors={mentors} heading={`Compare your ${category} app`} body="Paste your numbers into the draft. The mentors answer from these reports and say where they don’t fit your app."

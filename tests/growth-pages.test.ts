@@ -50,7 +50,7 @@ test('changelog links resolve to existing mentors', () => {
 
 test('new hubs are in the navigation', () => {
   const hrefs = [...NAV_GROUPS, ...FOOTER_EXTRA].flatMap(g => g.links.map(l => l.href));
-  for (const path of ['/benchmarks', '/questions', '/templates', '/debates', '/about', '/changelog', '/connect/tools']) assert.ok(hrefs.includes(path), path);
+  for (const path of ['/benchmarks', '/questions', '/templates', '/paywalls', '/debates', '/about', '/changelog', '/connect/tools']) assert.ok(hrefs.includes(path), path);
 });
 
 test('best practices resolve to reviewed, sourced records for every template', () => {
@@ -84,7 +84,7 @@ test('top-app paywall gallery: real files, matching hashes, counted summaries', 
   const { readFileSync } = await import('node:fs');
   const lib = (await import('../content/research/adapty-paywall-library.json')).default;
   const { paywallSummary, paywallFacts, paywallsForNiche } = await import('../src/lib/seo/paywall-library');
-  assert.equal(lib.apps.length, 96);
+  assert.ok(lib.apps.length >= 320, String(lib.apps.length));
   assert.equal(new Set(lib.apps.map(a => a.app)).size, lib.apps.length, 'an app appears once');
   for (const a of lib.apps) {
     const buf = readFileSync('public' + a.image);
@@ -93,7 +93,7 @@ test('top-app paywall gallery: real files, matching hashes, counted summaries', 
     assert.equal(a.identity.verdict, 'confirmed', a.id);
   }
   for (const n of NICHES.filter(x => x.kind === 'app')) {
-    assert.equal(paywallsForNiche(n.id).length, 12, n.id);
+    assert.ok(paywallsForNiche(n.id).length >= 22, n.id);
     for (const s of paywallSummary(n.id)) assert.ok(s.count >= 1 && s.count <= s.total, n.id + s.label);
     for (const a of paywallsForNiche(n.id)) assert.ok(paywallFacts(a).length >= 1, a.id);
   }
@@ -102,5 +102,16 @@ test('top-app paywall gallery: real files, matching hashes, counted summaries', 
   for (const a of saas.apps) {
     assert.equal(createHash('sha256').update(readFileSync('public' + a.image)).digest('hex'), a.sha256, a.id);
     assert.ok(a.sourcePage.startsWith('https://'), a.id);
+  }
+});
+
+test('paywall gallery pages: every niche has cards, tags and a counted sentence', async () => {
+  const { GALLERY_NICHES, galleryCards, gallerySentence, PAYWALL_FILTERS } = await import('../src/lib/seo/paywall-library');
+  const ids = new Set(PAYWALL_FILTERS.map(f => f.id));
+  for (const n of GALLERY_NICHES) {
+    const cards = galleryCards(n.id);
+    assert.ok(cards.length >= 8, n.id);
+    for (const c of cards) for (const t of c.tags) assert.ok(ids.has(t), n.id + t);
+    assert.ok(!/undefined|NaN/.test(gallerySentence(n.id)), n.id);
   }
 });

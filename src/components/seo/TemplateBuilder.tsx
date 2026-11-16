@@ -1,6 +1,8 @@
 'use client';
 import Link from 'next/link';
-import { useId, useState } from 'react';
+import { useId, useState, useSyncExternalStore } from 'react';
+
+const onHashChange = (notify: () => void) => { window.addEventListener('hashchange', notify); return () => window.removeEventListener('hashchange', notify); };
 import { CopyConnection } from '@/components/CopyConnection';
 import { Avatar } from '@/components/Avatar';
 import { TemplatePreview } from '@/components/seo/TemplatePreview';
@@ -78,13 +80,16 @@ function Group({ title, note, items }: { title: string; note?: string; items: Pr
   </section>;
 }
 
-export type PaywallExamples = { byNiche: Record<string, { cards: PaywallCard[]; summary: PaywallSummary; source: { url: string; checkedAt: string; limits: string; credit: string } }> };
+export type PaywallExamples = { byNiche: Record<string, { cards: PaywallCard[]; summary: PaywallSummary; total: number; source: { url: string; checkedAt: string; limits: string; credit: string } }> };
 
 export function TemplateBuilder({ variants, niches, models, nicheModels, practices, paywalls }: {
   variants: TemplateVariant[]; niches: Option[]; models?: Option[]; nicheModels?: Record<string, string[]>; practices?: PracticeData; paywalls?: PaywallExamples;
 }) {
   const id = useId();
-  const [nicheId, setNicheId] = useState(variants[0].niche);
+  // /templates/paywall#niche=finance opens the template on that niche (links from the paywall galleries).
+  const requested = useSyncExternalStore(onHashChange, () => new URLSearchParams(window.location.hash.slice(1)).get('niche'), () => null);
+  const [picked, setNicheId] = useState<string | null>(null);
+  const nicheId = picked ?? (requested && niches.some(n => n.id === requested) ? requested : variants[0].niche);
   const allowed = nicheModels?.[nicheId] ?? [];
   const [modelPick, setModelPick] = useState<string | undefined>(variants[0].model);
   const modelId = modelPick && allowed.includes(modelPick) ? modelPick : allowed[0];
@@ -143,6 +148,8 @@ export function TemplateBuilder({ variants, niches, models, nicheModels, practic
       <h2 id={id + '-pw'} className="text-2xl font-semibold tracking-tight">{nicheId === 'saas' ? 'What successful SaaS pricing pages show' : `What top-earning ${niche.label.replace(/ app$/, '')} apps show`}</h2>
       <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">{nicheId === 'saas' ? 'Public pricing pages of SaaS products whose founders report their revenue, and what they have in common.' : 'Real paywalls of high-revenue apps in this category, and what they have in common.'} Counted from the screenshots, not a promise that copying them converts.</p>
       <div key={nicheId} className="preview-swap"><PaywallGallery niche={niche.label} cards={paywalls.byNiche[nicheId]?.cards ?? []} summary={paywalls.byNiche[nicheId]?.summary ?? []} source={paywalls.byNiche[nicheId].source} /></div>
+      {paywalls.byNiche[nicheId] && paywalls.byNiche[nicheId].total > paywalls.byNiche[nicheId].cards.length && <Link href={'/paywalls/' + nicheId} className="mt-4 inline-flex min-h-11 items-center rounded-full border border-line-strong px-5 text-sm font-medium hover:bg-panel-strong">See all {paywalls.byNiche[nicheId].total} {niche.label.replace(/ app$/, '')} paywalls, with filters →</Link>}
+      {nicheId === 'saas' && <Link href="/paywalls/saas" className="mt-4 inline-flex min-h-11 items-center rounded-full border border-line-strong px-5 text-sm font-medium hover:bg-panel-strong">All SaaS pricing pages →</Link>}
     </section>}
 
     {practices && <section aria-labelledby={id + '-bp'} className="mt-14">

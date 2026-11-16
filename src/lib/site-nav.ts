@@ -17,6 +17,7 @@ export const NAV_GROUPS: NavGroup[] = [
     id: 'learn', label: 'Learn', links: [
       { href: '/questions', label: 'Questions', note: 'Short sourced answers to maker questions' },
       { href: '/templates', label: 'Templates', note: 'Paywall, onboarding, ads and UGC briefs' },
+      { href: '/paywalls', label: 'Paywall examples', note: 'Real paywalls from top-earning apps' },
       { href: '/playbooks', label: 'Playbooks', note: 'Paywalls, UGC, paid ads, SEO and more' },
       { href: '/blog', label: 'Field notes', note: 'Worked answers to maker decisions' },
       { href: '/glossary', label: 'Glossary', note: 'MRR, LTV, CAC, churn, explained' },

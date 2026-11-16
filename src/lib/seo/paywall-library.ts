@@ -72,7 +72,73 @@ export function paywallSummary(niche: string): PaywallSummary {
   ].filter(s => s.count > 0);
 }
 
-export function paywallGalleryData(niche: string) {
-  return paywallsForNiche(niche).map(a => ({ id: a.id, app: a.app, image: a.image, width: a.width, height: a.height, revenue: revenueLabel(a), headline: a.observed.headline, cta: a.observed.ctaText, facts: paywallFacts(a), sourcePage: a.sourcePage }));
+export function paywallGalleryData(niche: string, limit?: number) {
+  return paywallsForNiche(niche).slice(0, limit).map(a => ({ id: a.id, app: a.app, image: a.image, width: a.width, height: a.height, revenue: revenueLabel(a), headline: a.observed.headline, cta: a.observed.ctaText, facts: paywallFacts(a), sourcePage: a.sourcePage }));
 }
 export type PaywallCard = ReturnType<typeof paywallGalleryData>[number];
+
+// Gallery pages: one per niche, with filters drawn from the observed screen elements.
+export type GalleryNiche = { id: string; label: string; title: string; templateNiche?: string; benchmark?: string };
+export const GALLERY_NICHES: GalleryNiche[] = [
+  { id: 'health-fitness', label: 'Health & Fitness', title: 'Health & Fitness App Paywall Examples', templateNiche: 'health-fitness', benchmark: 'health-and-fitness-apps' },
+  { id: 'education', label: 'Education', title: 'Education App Paywall Examples', templateNiche: 'education', benchmark: 'education-apps' },
+  { id: 'productivity', label: 'Productivity', title: 'Productivity App Paywall Examples', templateNiche: 'productivity', benchmark: 'productivity-apps' },
+  { id: 'photo-video', label: 'Photo & Video', title: 'Photo & Video App Paywall Examples', templateNiche: 'photo-video', benchmark: 'photo-and-video-apps' },
+  { id: 'lifestyle', label: 'Lifestyle & Dating', title: 'Lifestyle & Dating App Paywall Examples', templateNiche: 'lifestyle', benchmark: 'lifestyle-apps' },
+  { id: 'utilities', label: 'Utilities', title: 'Utility App Paywall Examples', templateNiche: 'utilities', benchmark: 'utilities-apps' },
+  { id: 'graphics-design', label: 'Graphics & Design', title: 'Graphics & Design App Paywall Examples', templateNiche: 'graphics-design', benchmark: 'graphics-and-design-apps' },
+  { id: 'entertainment', label: 'Entertainment', title: 'Entertainment & Streaming App Paywall Examples', templateNiche: 'entertainment', benchmark: 'entertainment-apps' },
+  { id: 'finance', label: 'Finance', title: 'Finance App Paywall Examples' },
+  { id: 'food-drink', label: 'Food & Drink', title: 'Food & Drink App Paywall Examples' },
+  { id: 'books', label: 'Books & Reading', title: 'Books & Reading App Paywall Examples' },
+  { id: 'social', label: 'Social', title: 'Social App Paywall Examples' },
+  { id: 'music', label: 'Music', title: 'Music App Paywall Examples' },
+  { id: 'business', label: 'Business', title: 'Business App Paywall Examples' },
+  { id: 'saas', label: 'SaaS pricing pages', title: 'SaaS Pricing Page Examples', templateNiche: 'saas' },
+];
+export const getGalleryNiche = (id: string) => GALLERY_NICHES.find(n => n.id === id);
+
+export const PAYWALL_FILTERS = [
+  { id: 'trial', label: 'Free trial' },
+  { id: 'no-trial', label: 'No trial' },
+  { id: 'annual-default', label: 'Yearly preselected' },
+  { id: 'weekly', label: 'Weekly plan' },
+  { id: 'lifetime', label: 'Lifetime or one-time' },
+  { id: 'single', label: 'Single plan' },
+  { id: 'discount', label: 'Discount badge' },
+  { id: 'proof', label: 'Reviews or user count' },
+] as const;
+export type PaywallFilter = (typeof PAYWALL_FILTERS)[number]['id'];
+
+export function paywallTags(a: PaywallApp): PaywallFilter[] {
+  const o = a.observed, tags: PaywallFilter[] = [];
+  tags.push(o.trialMentioned ? 'trial' : 'no-trial');
+  if (o.plans.some(p => p.preselected && p.period === 'year')) tags.push('annual-default');
+  if (o.plans.some(p => p.period === 'week')) tags.push('weekly');
+  if (o.plans.some(p => p.period === 'lifetime')) tags.push('lifetime');
+  if (o.plans.length === 1) tags.push('single');
+  if (o.discountShown) tags.push('discount');
+  if (o.socialProof) tags.push('proof');
+  return tags;
+}
+
+/** Every card of a niche with its filter tags, for the gallery page. */
+export function galleryCards(niche: string) {
+  const apps = paywallsForNiche(niche);
+  const data = paywallGalleryData(niche);
+  return data.map(c => ({ ...c, tags: paywallTags(apps.find(a => a.id === c.id)!) }));
+}
+export type GalleryCard = ReturnType<typeof galleryCards>[number];
+
+/** The headline sentence for a niche page, counted from its screenshots. */
+export function gallerySentence(niche: string) {
+  const g = getGalleryNiche(niche);
+  const s = paywallSummary(niche);
+  const n = paywallsForNiche(niche).length;
+  const top = s.slice(0, 3).map(x => `${x.count} ${x.label}`).join(', ');
+  return niche === 'saas'
+    ? `Of ${n} public pricing pages from SaaS founders who report their revenue, ${top}.`
+    : `Of the ${n} top-earning ${g?.label ?? niche} apps we collected from Adapty’s paywall library, ${top}.`;
+}
+
+export const PAYWALL_COUNT = APPS.length;
