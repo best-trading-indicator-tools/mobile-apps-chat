@@ -1,6 +1,5 @@
 import Link from "next/link";
 import actions from "./HeroActions.module.css";
-import { SauceLogo } from "@/components/SauceLogo";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
@@ -12,11 +11,12 @@ import { DemoVideo } from "@/components/DemoVideo";
 import { VoiceModeSection } from '@/components/VoiceModeSection';
 import { TEAM_ROAST_GUESTS, TEAM_ROAST_HOST } from '@/lib/roast-entry';
 import { HomeRoastBox } from '@/components/HomeRoastBox';
-import { ToolsMenu } from '@/components/ToolsMenu';
 import { MentorTeamPrompts } from '@/components/MentorTeamPrompts';
 import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
 import { AskAiLinks } from '@/components/seo/AskAiLinks';
+import { SiteHeader } from '@/components/site/SiteHeader';
+import { SiteFooter } from '@/components/site/SiteFooter';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { faqPage, ORIGIN, organization, SITE_SUMMARY } from '@/lib/seo/site';
 
@@ -25,6 +25,13 @@ const TEAM_ROAST_MENTORS = [TEAM_ROAST_HOST, ...TEAM_ROAST_GUESTS].map(slug => {
   if (!founder) throw new Error(`Unknown roast mentor: ${slug}`);
   return { slug, name: founder.name, avatar: founder.avatar, accent: founder.accent };
 });
+
+const HOME_SECTIONS = [
+  { href: '/#mentor-teams', label: 'Mentor teams', note: 'Several founders on one question' },
+  { href: '/#founders', label: 'Founders', note: 'Who you can ask, ranked by revenue' },
+  { href: '/#modes', label: 'Reply modes', note: 'Normal, roast, deep dive and more' },
+  { href: '/#byok', label: 'How it works', note: 'From advice to a tracked test' },
+];
 
 const HOME_FAQ = [
   {
@@ -99,32 +106,13 @@ export default function Home() {
           publisher: { '@id': ORIGIN + '/#organization' } },
         faqPage(HOME_FAQ.map(({ question, answer }) => ({ question, answer }))),
       ]} />
-      <header className="relative z-30 mx-auto max-w-6xl px-4 sm:px-6 py-5">
-        <nav aria-label="Main navigation" className="flex w-full flex-wrap items-center justify-between gap-y-3">
-        <Link href="/" aria-label="Sauce home" className="shrink-0">
-          <SauceLogo compact />
-        </Link>
-        <div className="order-2 flex w-full flex-wrap items-center justify-between gap-1 sm:gap-2 xl:order-1 xl:w-auto xl:justify-start text-sm text-muted">
-          <a href="#mentor-teams" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">Teams</a>
-          <a href="#founders" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
-            Founders
-          </a>
-          <a href="#modes" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
-            Modes
-          </a>
-          <a href="#byok" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
-            How it works
-          </a>
-          <ToolsMenu />
-          <Link href="/stats" className="rounded-full px-2 py-2 hover:text-text sm:px-3">Stats</Link>
-          <WelcomeButton />
-        </div>
-        <Link href="/workspace" className="order-1 inline-flex min-h-11 shrink-0 items-center gap-2 rounded-lg border border-[#41434b] bg-[#202226] px-3.5 py-2.5 text-sm font-medium text-text transition-colors hover:border-[#656973] hover:bg-[#2a2d32] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none xl:order-2">
+      <SiteHeader pageLinks={HOME_SECTIONS} actions={<>
+        <WelcomeButton />
+        <Link href="/workspace" className="inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border border-[#41434b] bg-[#202226] px-3.5 py-2 text-sm font-medium text-text transition-colors hover:border-[#656973] hover:bg-[#2a2d32] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">
           <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg>
           Workspace
         </Link>
-        </nav>
-      </header>
+      </>} />
 
       {/* Hero */}
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-14 pb-20 text-center sm:pt-24">
@@ -417,32 +405,7 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="relative z-10 border-t border-line">
-        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 sm:px-6 py-8 text-xs text-dim sm:flex-row sm:justify-between">
-          <p>
-            <span className="font-serif italic text-base sauce-text">sauce</span> · AI personas built from public posts
-            and interviews.
-            <a href="#faq" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">FAQ</a>
-            <Link href="/blog" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Blog</Link>
-            <Link href="/connect" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Use Sauce in your AI: MCP & skill ↗</Link>
-            <Link href="/voice" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Voice mode, Fish Audio & setup ↗</Link>
-            <Link href="/advertise" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Advertise on GimmeTheSauce ↗</Link>
-            <Link href="/stats" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Public usage dashboard ↗</Link>
-            <Link href="/trust" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">How we handle your API key ↗</Link>
-            <Link href="/playbooks" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Growth playbooks</Link>
-            <Link href="/glossary" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Growth glossary</Link>
-            <Link href="/revenue-index" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Revenue Index</Link>
-            <Link href="/apps" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Apps behind the mentors</Link>
-            <Link href="/vs" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Comparisons</Link>
-            <Link href="/methodology" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Methodology</Link>
-            <Link href="/press" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Press kit</Link>
-          </p>
-          <p className="max-w-xl sm:text-right">
-            Independent project, not affiliated with or endorsed by the founders featured. Revenue figures are
-            self-reported public claims. Answers are AI-generated and can be wrong.
-          </p>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

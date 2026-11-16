@@ -1,0 +1,140 @@
+'use client';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
+import { SauceLogo } from '@/components/SauceLogo';
+import { GROWTH_TOOLS, type GrowthTool } from '@/lib/growth-tools';
+import { NAV_GROUPS, TOOLS_GROUP_LABEL, type NavGroup, type NavLink } from '@/lib/site-nav';
+
+type Props = {
+  /** Same-page anchors shown first in the Mentors menu, e.g. the homepage sections. */
+  pageLinks?: NavLink[];
+  /** Extra controls shown before the main action on wide screens and in the mobile menu. */
+  actions?: ReactNode;
+  width?: string;
+};
+
+function useReleasedTools(open: boolean) {
+  const [tools, setTools] = useState<readonly GrowthTool[]>(GROWTH_TOOLS);
+  useEffect(() => {
+    if (!open) return;
+    const controller = new AbortController();
+    fetch('/api/growth-tools', { cache: 'no-store', signal: controller.signal })
+      .then(r => (r.ok ? r.json() : null)).then((items: GrowthTool[] | null) => { if (items) setTools(items); }).catch(() => {});
+    return () => controller.abort();
+  }, [open]);
+  return tools;
+}
+
+function isActive(pathname: string, href: string) {
+  const path = href.split('#')[0];
+  return path !== '/' && (pathname === path || pathname.startsWith(path + '/'));
+}
+
+function Chevron({ open }: { open: boolean }) {
+  return <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" className={`transition-transform motion-reduce:transition-none ${open ? 'rotate-180' : ''}`}><path d="m3 4.5 3 3 3-3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>;
+}
+
+function MenuLink({ link, active, onNavigate }: { link: NavLink; active: boolean; onNavigate: () => void }) {
+  return <Link href={link.href} onClick={onNavigate} aria-current={active ? 'page' : undefined}
+    className="block rounded-xl px-3 py-2.5 hover:bg-[#232329] focus-visible:outline-2 focus-visible:outline-sauce">
+    <span className={`block text-sm font-medium ${active ? 'text-sauce' : 'text-text'}`}>{link.label}</span>
+    {link.note && <span className="mt-0.5 block text-xs text-muted">{link.note}</span>}
+  </Link>;
+}
+
+function DesktopMenu({ group, pathname, openId, setOpenId }: { group: NavGroup; pathname: string; openId: string | null; setOpenId: (id: string | null) => void }) {
+  const id = useId();
+  const open = openId === group.id;
+  const active = group.links.some(link => isActive(pathname, link.href));
+  return <div className="relative" onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpenId(null); }}>
+    <button type="button" aria-expanded={open} aria-controls={id} onClick={() => setOpenId(open ? null : group.id)}
+      className={`inline-flex min-h-10 items-center gap-1.5 rounded-full px-3 py-2 text-sm hover:bg-panel-strong hover:text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce ${open || active ? 'text-text' : 'text-muted'}`}>
+      {group.label}<Chevron open={open} />
+    </button>
+    <div id={id} hidden={!open} className="absolute left-0 top-full z-50 mt-2 w-[300px] rounded-2xl border border-[#38383e] bg-[#141418] p-2 shadow-xl">
+      {group.links.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={() => setOpenId(null)} />)}
+    </div>
+  </div>;
+}
+
+export function SiteHeader({ pageLinks = [], actions, width = 'max-w-6xl' }: Props) {
+  const pathname = usePathname() ?? '/';
+  const [openId, setOpenId] = useState<string | null>(null);
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const panelId = useId();
+  const burger = useRef<HTMLButtonElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
+  const tools = useReleasedTools(openId === 'tools' || mobileOpen);
+  const groups: NavGroup[] = [
+    { ...NAV_GROUPS[0], links: [...pageLinks, ...NAV_GROUPS[0].links] },
+    { id: 'tools', label: TOOLS_GROUP_LABEL, links: [...tools.map(t => ({ href: '/tools/' + t.slug, label: t.name, note: t.short })), { href: '/tools', label: 'All tools', note: 'Free calculators for makers' }] },
+    ...NAV_GROUPS.slice(1),
+  ];
+
+  useEffect(() => {
+    if (!openId) return;
+    const close = (event: KeyboardEvent) => { if (event.key === 'Escape') setOpenId(null); };
+    window.addEventListener('keydown', close);
+    return () => window.removeEventListener('keydown', close);
+  }, [openId]);
+
+  // The mobile menu is a modal sheet: lock the page behind it, trap focus, restore focus on close.
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    panel.current?.querySelector<HTMLElement>('button, a')?.focus();
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') { setMobileOpen(false); return; }
+      if (event.key !== 'Tab' || !panel.current) return;
+      const items = [...panel.current.querySelectorAll<HTMLElement>('a[href], button:not(:disabled)')];
+      const first = items[0], last = items[items.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+    };
+    window.addEventListener('keydown', onKey);
+    const button = burger.current;
+    return () => { document.body.style.overflow = previous; window.removeEventListener('keydown', onKey); button?.focus(); };
+  }, [mobileOpen]);
+
+  // No backdrop-filter here: it would turn the header into the containing block of the fixed mobile sheet.
+  return <header className="relative z-40 border-b border-line bg-bg">
+    <nav aria-label="Main" className={`mx-auto flex ${width} items-center justify-between gap-3 px-4 py-3 sm:px-6`}>
+      <Link href="/" aria-label="GimmeTheSauce home" className="shrink-0"><SauceLogo compact eager /></Link>
+      <div className="hidden items-center gap-1 lg:flex">
+        {groups.map(group => <DesktopMenu key={group.id} group={group} pathname={pathname} openId={openId} setOpenId={setOpenId} />)}
+      </div>
+      <div className="flex items-center gap-2">
+        {actions && <div className="hidden items-center gap-2 lg:flex">{actions}</div>}
+        <Link href="/start" className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-sauce px-3.5 py-2 text-sm font-semibold text-bg hover:bg-[#ff824d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text sm:px-4">
+          <span className="sm:hidden">Find a mentor</span><span className="hidden sm:inline">Find your mentor</span><span aria-hidden="true" className="ms-1">↗</span>
+        </Link>
+        <button ref={burger} type="button" aria-expanded={mobileOpen} aria-controls={panelId} aria-label="Open menu" onClick={() => setMobileOpen(true)}
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-text hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-sauce lg:hidden">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>
+        </button>
+      </div>
+    </nav>
+
+    {mobileOpen && <div id={panelId} ref={panel} role="dialog" aria-modal="true" aria-label="Site menu" className="fixed inset-0 z-[70] overflow-y-auto bg-bg lg:hidden">
+      <div className="sticky top-0 flex items-center justify-between border-b border-line bg-bg px-4 py-3 sm:px-6">
+        <Link href="/" aria-label="GimmeTheSauce home" onClick={() => setMobileOpen(false)}><SauceLogo compact /></Link>
+        <button type="button" aria-label="Close menu" onClick={() => setMobileOpen(false)}
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-text hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-sauce">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>
+        </button>
+      </div>
+      <div className="mx-auto max-w-2xl px-4 pb-10 pt-4 sm:px-6">
+        <Link href="/start" onClick={() => setMobileOpen(false)} className="flex min-h-12 items-center justify-center rounded-full bg-sauce px-5 font-semibold text-bg">Find your mentor ↗</Link>
+        {actions && <div className="mt-3 flex flex-wrap items-center gap-2" onClick={() => setMobileOpen(false)}>{actions}</div>}
+        <div className="mt-6 grid gap-6 sm:grid-cols-2">
+          {groups.map(group => <section key={group.id} aria-labelledby={panelId + group.id}>
+            <h2 id={panelId + group.id} className="px-3 text-xs font-semibold uppercase tracking-[0.16em] text-dim">{group.label}</h2>
+            <div className="mt-2">{group.links.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={() => setMobileOpen(false)} />)}</div>
+          </section>)}
+        </div>
+      </div>
+    </div>}
+  </header>;
+}
