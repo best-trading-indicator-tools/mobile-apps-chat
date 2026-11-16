@@ -18,6 +18,13 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
     const crawl = new Request(origin + pathname, { method: request.method, headers });
     trackAICrawlerRequest(crawl, event, { ...datafastSite, authToken: process.env.DATAFAST_BOT_TOKEN });
   }
+  // Agents that ask for markdown get the page's markdown twin instead of the app shell.
+  const accept = request.headers.get('accept') ?? '';
+  if (/\btext\/markdown\b/.test(accept) && !/\btext\/html\b/.test(accept) && (request.method === 'GET' || request.method === 'HEAD')) {
+    const founder = /^\/chat\/([a-z0-9-]+)\/?$/.exec(pathname);
+    if (pathname === '/') return NextResponse.rewrite(new URL('/llms.txt', request.url));
+    if (founder) return NextResponse.rewrite(new URL(`/chat/${founder[1]}/profile.md`, request.url));
+  }
   // Return the status before Next streams a page shell. A scheduled 404 must never be cached past release.
   if (!isReleasedToolPath(pathname)) return new NextResponse(pathname.startsWith('/tool-art/')?null:'This tool is not available. Browse /tools for published calculators.',{status:404,headers:{'Cache-Control':'private, no-store','X-Robots-Tag':'noindex'}});
   const article = /^\/blog\/((?:topics\/)?[a-z0-9-]+)\/?$/.exec(pathname) ?? /^\/blog-art\/(?:small\/)?([a-z0-9-]+)\.webp$/.exec(pathname);
