@@ -34,7 +34,7 @@ export default function TrendsPage() {
     </section>}
 
     <SectionTitle id="themes">Themes this week</SectionTitle>
-    <ul className="mt-5 space-y-3">{t.top.map(x => { const pb = x.playbook ? getPlaybook(x.playbook) : undefined; const mentors = pb ? playbookMentors(pb).slice(0, 3) : []; return <li key={x.id} className="grid gap-2 sm:grid-cols-[11rem_1fr_auto] sm:items-center sm:gap-4">
+    <ul className="mt-5 space-y-3">{t.top.map(x => { const pb = x.playbook ? getPlaybook(x.playbook) : undefined; const mentors = pb ? playbookMentors(pb).slice(0, 3) : []; return <li key={x.id} className="grid gap-2 sm:grid-cols-[11rem_1fr_6rem] sm:items-center sm:gap-4">
       <span className="font-medium">{pb ? <Link href={'/playbooks/' + pb.slug} className="hover:text-sauce">{x.label}</Link> : x.label}</span>
       <span className="relative block h-7 rounded-lg bg-[#141418]" aria-label={`${x.now} notes this week, ${x.avg} in an average week`}>
         <span className="trend-bar absolute inset-y-0 left-0 rounded-lg bg-[#3b3b46]" style={{ width: x.now / max * 100 + '%' }} />
