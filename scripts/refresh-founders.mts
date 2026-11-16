@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { blobStore, assertPrices, ledger, spent, CAP, digest, BudgetExhausted } from './research/budget.mjs';
 import { canonical, fetchPage, type Page } from './research/sources.mjs';
-import { discoverySchema, extractionSchema, verificationSchema, REASON_LIMIT, realPeople, checkedDocument, quotedSourceWords, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
+import { discoverySchema, extractionSchema, verificationSchema, REASON_LIMIT, LIMITS, realPeople, checkedDocument, quotedSourceWords, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
 import { createResearchClient } from './research/provider.mjs';
 import { cycleAt, readGrokWeek, earlierGrokWeeks, pendingGrokUrls } from './research/grok-news.mjs';
 import { createTranscriber, assertTranscriptionPrice } from './research/transcription.mjs';
@@ -201,14 +201,15 @@ Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best e
           const found = search ? await call(`${person.slug}:discover`, researchPrompt, discoverySchema, true)
             : { data: { urls: [], gaps: [] }, sources: [] };
           const provenance = new Set(found.sources.map(safeUrl).filter(Boolean));
-          const discovered = found.data.urls.map(safeUrl).filter((u): u is string => !!u && provenance.has(u));
+          const proposed = found.data.urls.slice(0, LIMITS.urls);
+          const discovered = proposed.map(safeUrl).filter((u): u is string => !!u && provenance.has(u));
           const unresolved = (history[person.slug]?.sources || []).filter(c => (['unavailable', 'needs-review'].includes(c.outcome) || !!c.mediaGap)).map(c => c.url);
           const currentRevenueSource = mode === 'revenue' && meta.mrr ? safeUrl(meta.mrr.source) : null;
           const otherUrls = result ? [] : [...new Set([...discovered, ...(currentRevenueSource ? [currentRevenueSource] : []), ...unresolved])].slice(0, 6);
           const urls = [...new Set([...inboxUrls, ...(inboxOnly ? [] : [...blogUrls, ...newGrokUrls, ...otherUrls])])];
-          result ??= { slug: person.slug, checkedAt: today, priorClaim: meta.mrr, discovered: [], checks: [], gaps: [...found.data.gaps], proposals: [] };
+          result ??= { slug: person.slug, checkedAt: today, priorClaim: meta.mrr, discovered: [], checks: [], gaps: found.data.gaps.slice(0, LIMITS.gaps), proposals: [] };
           result.discovered = [...new Set([...result.discovered, ...urls])];
-          if (found.data.urls.length > discovered.length) result.gaps.push('Some proposed URLs were missing from search provenance and were discarded.');
+          if (proposed.length > discovered.length) result.gaps.push('Some proposed URLs were missing from search provenance and were discarded.');
           for (const url of urls) {
             const priorNote = mode === 'knowledge' ? library.documents.find(d => ['verified', 'curated'].includes(d.evidence) && safeUrl(d.url) === url) : undefined;
             if (priorNote && !newGrokUrls.includes(url) && !inboxUrls.includes(url) && !mediaPlatform(url)) { result.checks.push({ url, outcome: 'already-in-library' }); continue; }

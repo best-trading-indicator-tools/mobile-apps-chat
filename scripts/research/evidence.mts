@@ -2,19 +2,23 @@ import { z } from 'zod';
 import { canonical, type Page } from './sources.mjs';
 import { digest } from './budget.mjs';
 
-// DeepSeek does not enforce string length limits in the response format, so an over-long
-// revenue scope must not void a whole extraction: revenueUpdate holds that figure for review.
-export const SCOPE_LIMIT = 100;
-export const discoverySchema = z.object({ urls: z.array(z.string()).max(4), gaps: z.array(z.string()).max(8) });
+// DeepSeek does not enforce length or count limits in the response format (maxLength,
+// minLength and maxItems are ignored), so a limit there voids a whole paid reply. Limits are
+// described to the model and enforced where content is published: checkedDocument,
+// revenueUpdate and the discovery callers. Out-of-range content is held for review.
+export const LIMITS = { scope: 100, title: 200, summary: 1800, quoteMin: 10, quote: 350, caveatMin: 20, caveat: 700, topics: 8, limitations: 8, urls: 4, gaps: 8 } as const;
+export const SCOPE_LIMIT = LIMITS.scope;
+const chars = (max: number, min?: number) => min ? `${min}–${max} characters.` : `At most ${max} characters.`;
+export const discoverySchema = z.object({ urls: z.array(z.string()).describe(`At most ${LIMITS.urls} URLs.`), gaps: z.array(z.string()).describe(`At most ${LIMITS.gaps} gaps.`) });
 const revenueSchema = z.object({ amount: z.number().positive(), currency: z.enum(['USD', 'other']),
   amountUpper: z.number().positive().nullable(), precision: z.enum(['exact', 'approximate', 'lower_bound', 'range']),
-  metric: z.enum(['MRR', 'ARR', 'monthly_revenue', 'annual_revenue', 'annualized_revenue', 'other']), scope: z.string().min(2).describe(`Company or product the figure covers, at most ${SCOPE_LIMIT} characters.`),
-  period: z.string(), publishedAt: z.string(), evidenceQuote: z.string().min(10).max(350), caveat: z.string().min(20).max(700) });
+  metric: z.enum(['MRR', 'ARR', 'monthly_revenue', 'annual_revenue', 'annualized_revenue', 'other']), scope: z.string().describe(`Company or product the figure covers, ${chars(LIMITS.scope, 2)}`),
+  period: z.string(), publishedAt: z.string(), evidenceQuote: z.string().describe(chars(LIMITS.quote, LIMITS.quoteMin)), caveat: z.string().describe(chars(LIMITS.caveat, LIMITS.caveatMin)) });
 export const extractionSchema = z.object({ relevant: z.boolean(), original: z.boolean(), speaker: z.string(),
-  title: z.string().max(200), publishedAt: z.string().nullable(), summary: z.string().max(1800),
-  evidenceQuote: z.string().max(350), topics: z.array(z.string()).max(8),
+  title: z.string().describe(chars(LIMITS.title)), publishedAt: z.string().nullable(), summary: z.string().describe(chars(LIMITS.summary)),
+  evidenceQuote: z.string().describe(chars(LIMITS.quote)), topics: z.array(z.string()).describe(`At most ${LIMITS.topics} topics.`),
   decision: z.object({ question: z.string(), guidance: z.string(), answerBoundary: z.string() }).nullable(),
-  revenue: revenueSchema.nullable(), limitations: z.array(z.string()).max(8) });
+  revenue: revenueSchema.nullable(), limitations: z.array(z.string()).describe(`At most ${LIMITS.limitations} limitations.`) });
 export type Extraction = z.infer<typeof extractionSchema>;
 export const verificationSchema = z.object({ faithful: z.boolean(), correctPerson: z.boolean(), originalSource: z.boolean(),
   publicationDateSupported: z.boolean(), revenueSupported: z.boolean(), comparableToPrior: z.boolean(),
@@ -67,7 +71,8 @@ export function revenueUpdate(meta: Meta, e: Extraction, v: Verification, page: 
   if (!r || !v.faithful || !v.correctPerson || !v.originalSource || !v.publicationDateSupported || !v.revenueSupported
     || !e.original || !e.relevant || !containedQuote(page.text, r.evidenceQuote) || !quotedAmount(r.evidenceQuote, r.amount) || r.currency !== 'USD'
     || !/\bUSD\b|\bU\.?S\.?\s*dollars?\b|\bUS\$/i.test(page.text) || r.metric === 'other'
-    || r.scope.trim().length < 2 || r.scope.length > SCOPE_LIMIT || !/^20\d{2}-(?:0[1-9]|1[0-2])$/.test(r.period) || r.period > today.slice(0, 7)
+    || r.scope.trim().length < 2 || r.scope.length > LIMITS.scope || r.evidenceQuote.length < LIMITS.quoteMin || r.evidenceQuote.length > LIMITS.quote
+    || r.caveat.trim().length < LIMITS.caveatMin || r.caveat.length > LIMITS.caveat || !/^20\d{2}-(?:0[1-9]|1[0-2])$/.test(r.period) || r.period > today.slice(0, 7)
     || !publishedAt || publishedAt.slice(0, 7) < r.period || r.amount > 1_000_000_000_000) return null;
   if (r.precision === 'range' ? !r.amountUpper || r.amountUpper <= r.amount || r.amountUpper > 1e12 || !quotedAmount(r.evidenceQuote, r.amountUpper) : r.amountUpper !== null) return null;
   if (meta.mrr) {
@@ -84,11 +89,12 @@ export function revenueUpdate(meta: Meta, e: Extraction, v: Verification, page: 
 }
 export function checkedDocument(e: Extraction, v: Verification, page: Page, today: string): Document | null {
   if (!e.relevant || !e.original || !v.faithful || !v.correctPerson || !v.originalSource || !containedQuote(page.text, e.evidenceQuote)
-    || words(e.summary) < 35 || words(e.summary) > 180 || quotedSourceWords(e) > 25 || !e.title.trim()) return null;
+    || words(e.summary) < 35 || words(e.summary) > 180 || quotedSourceWords(e) > 25 || !e.title.trim()
+    || e.title.length > LIMITS.title || e.summary.length > LIMITS.summary || e.evidenceQuote.length > LIMITS.quote || e.limitations.length > LIMITS.limitations) return null;
   const type = new URL(page.url).hostname === 'x.com' ? 'x' : new URL(page.url).hostname === 'youtube.com' ? 'youtube' : 'article';
   const publishedAt = e.publishedAt && v.publicationDateSupported ? publicationDay(e.publishedAt, today) : null;
   return { id: digest(canonical(page.url)).slice(0, 16), url: page.url, title: e.title, type, evidence: 'verified',
     summary: `${e.summary}\nCoverage: ${page.coverage}${e.limitations.length ? ` Limits: ${e.limitations.join(' ')}` : ''}`,
-    checkedAt: today, ...(publishedAt ? { publishedAt } : {}), topics: e.topics };
+    checkedAt: today, ...(publishedAt ? { publishedAt } : {}), topics: e.topics.slice(0, LIMITS.topics) };
 }
 export function realPeople<T extends { slug: string }>(roster: T[]) { return roster.filter(p => !['adapty', 'adapty-subscriptions', 'apple-reviewer'].includes(p.slug)); }

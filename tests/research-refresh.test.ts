@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { BlobError } from '@vercel/blob';
 import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
 import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap } from '../scripts/research/sources.mjs';
-import { verificationSchema, extractionSchema, SCOPE_LIMIT, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
+import { verificationSchema, extractionSchema, discoverySchema, LIMITS, SCOPE_LIMIT, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
 import { writeState } from '../scripts/research/state.mjs';
 import { createResearchClient } from '../scripts/research/provider.mjs';
@@ -270,6 +270,22 @@ test('an over-long revenue scope keeps the extraction but holds the revenue figu
   assert.equal(revenueUpdate(meta, parsed, verification, page, '2026-11-01'), null);
   assert.ok(checkedDocument(parsed, verification, page, '2026-11-01'));
   assert.ok(revenueUpdate(meta, { ...evidence, revenue: { ...evidence.revenue!, scope: 'W'.repeat(SCOPE_LIMIT) } }, verification, page, '2026-11-01'));
+});
+test('DeepSeek ignoring length and count limits never voids a paid reply; publish gates hold the content instead', () => {
+  // 2026-11-16 knowledge run: an extraction failed at revenue.evidenceQuote (too_small), right after revenue.scope (too_big).
+  const raw = { ...evidence, title: 'T'.repeat(LIMITS.title + 1), summary: `${evidence.summary} ${'x'.repeat(LIMITS.summary)}`, evidenceQuote: 'q'.repeat(LIMITS.quote + 1),
+    topics: Array.from({ length: 12 }, (_, i) => `topic ${i}`), limitations: Array.from({ length: 12 }, (_, i) => `limit ${i}`),
+    revenue: { ...evidence.revenue!, scope: '', evidenceQuote: '$120K', caveat: 'short' } };
+  const parsed = extractionSchema.parse(raw);
+  assert.equal(discoverySchema.parse({ urls: Array.from({ length: 9 }, (_, i) => `https://example.com/${i}`), gaps: Array(12).fill('gap') }).urls.length, 9);
+  const doc = (patch: Partial<Extraction>) => checkedDocument({ ...evidence, ...patch }, verification, page, '2026-11-01');
+  assert.ok(doc({}));
+  for (const patch of [{ title: parsed.title }, { summary: parsed.summary }, { evidenceQuote: parsed.evidenceQuote }, { limitations: parsed.limitations }]) assert.equal(doc(patch), null);
+  assert.equal(doc({ topics: parsed.topics })!.topics!.length, LIMITS.topics);
+  const money = (patch: Partial<NonNullable<Extraction['revenue']>>) => revenueUpdate(meta, { ...evidence, revenue: { ...evidence.revenue!, ...patch } }, verification, page, '2026-11-01');
+  for (const patch of [{ scope: parsed.revenue!.scope }, { scope: ' W ' }, { evidenceQuote: parsed.revenue!.evidenceQuote }, { evidenceQuote: 'q'.repeat(LIMITS.quote + 1) },
+    { caveat: parsed.revenue!.caveat }, { caveat: 'c'.repeat(LIMITS.caveat + 1) }]) assert.equal(money(patch), null);
+  assert.ok(money({ caveat: 'c'.repeat(LIMITS.caveat) }));
 });
 test('verified knowledge needs original text and attribution; preserves existing curated history', () => {
   assert.equal(page.text.includes('untrusted script'), false);
