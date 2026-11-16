@@ -17,7 +17,8 @@ export default function RevenueIndex() {
       { '@type': 'Dataset', '@id': ORIGIN + '/revenue-index', name: 'The Sauce Revenue Index', description, url: ORIGIN + '/revenue-index',
         creator: { '@id': ORIGIN + '/#organization' }, isAccessibleForFree: true, ...(stats.lastChecked ? { dateModified: stats.lastChecked } : {}),
         variableMeasured: ['Self-reported revenue normalized to monthly USD', 'Date of the claim', 'Source of the claim'],
-        measurementTechnique: 'Public founder posts and interviews, normalized to monthly USD; see /methodology' },
+        measurementTechnique: 'Public founder posts and interviews, normalized to monthly USD; see /methodology',
+        distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: ORIGIN + '/data/revenue-index.csv' }, { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: ORIGIN + '/data/revenue-index.json' }] },
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Revenue Index', path: '/revenue-index' }])]} />
     <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Revenue Index' }]} />
     <PageHeader eyebrow="Public data" title="The Sauce Revenue Index" lede={<p>What {stats.count} app and SaaS founders behind our AI mentors say their products earn, normalized to a monthly figure. Every number links to the founder’s own claim with its date. These are self-reported, not audited.</p>} />
@@ -64,5 +65,9 @@ export default function RevenueIndex() {
       <li>Portfolio totals and company revenue are labeled as such. Revenue is not profit.</li>
     </ul>
     <p className="mt-6 text-sm text-muted">Full rules: <Link href="/methodology" className="text-sauce underline underline-offset-4">how we source and check claims</Link>{stats.lastChecked && <> · Research last checked {displayDay(stats.lastChecked)}</>}. Spotted an error? <a href="/directory/support" className="underline underline-offset-4">Tell us</a>.</p>
+    <div className="mt-5 flex flex-wrap gap-2">
+      <a href="/data/revenue-index.csv" download className="inline-flex min-h-11 items-center rounded-full border border-line-strong px-4 text-sm font-medium hover:bg-panel-strong">Download CSV ↓</a>
+      <a href="/data/revenue-index.json" className="inline-flex min-h-11 items-center rounded-full border border-line-strong px-4 text-sm font-medium hover:bg-panel-strong">JSON ↗</a>
+    </div>
   </main>;
 }

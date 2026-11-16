@@ -9,6 +9,11 @@ import { COMPARISONS } from '@/lib/seo/comparisons';
 import { GLOSSARY } from '@/lib/seo/glossary';
 import { PLAYBOOKS } from '@/lib/seo/playbooks';
 import { lastChecked } from '@/lib/seo/founder-profile';
+import { BENCHMARKS, CATEGORIES, categorySlug } from '@/lib/seo/benchmarks';
+import { QUESTIONS } from '@/lib/seo/questions';
+import { TEMPLATES } from '@/lib/seo/templates';
+import { DEBATES } from '@/lib/seo/debates';
+import { MCP_CLIENTS } from '@/lib/seo/mcp-clients';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const origin = 'https://gimmethesauce.com';
@@ -26,5 +31,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...PLAYBOOKS.map(playbook => ({ url: `${origin}/playbooks/${playbook.slug}` })),
     ...APP_ENTITIES.map(app => ({ url: `${origin}/apps/${app.slug}` })),
     ...COMPARISONS.map(comparison => ({ url: `${origin}/vs/${comparison.slug}`, lastModified: comparison.checked })),
+    ...BENCHMARKS.map(b => ({ url: `${origin}/benchmarks/${b.slug}` })),
+    ...CATEGORIES.map(c => ({ url: `${origin}/benchmarks/${categorySlug(c)}` })),
+    ...QUESTIONS.map(q => ({ url: `${origin}/questions/${q.slug}` })),
+    ...TEMPLATES.map(t => ({ url: `${origin}/templates/${t.slug}` })),
+    ...DEBATES.map(d => ({ url: `${origin}/debates/${d.slug}` })),
+    ...MCP_CLIENTS.map(c => ({ url: `${origin}/connect/${c.id}` })),
   ];
 }

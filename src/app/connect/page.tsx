@@ -9,6 +9,7 @@ import { ConnectionPromptLibrary, DataPromptList } from '@/components/Connection
 import { APP_CONTEXT_TEMPLATE, DATA_SOURCES, PROMPT_CATEGORIES, PROMPT_EXAMPLES } from '@/lib/integrations/prompt-examples';
 import { getFounder } from '@/lib/founders';
 import { SAUCE_MCP_URL } from '@/lib/integrations/catalog';
+import { MCP_CLIENTS } from '@/lib/seo/mcp-clients';
 
 export const metadata: Metadata = { title: 'Use Sauce in your AI', description: 'Connect Sauce founder mentors and sourced research to your AI assistant with MCP or an Agent Skill.' };
 export default function ConnectPage() {
@@ -55,6 +56,12 @@ export default function ConnectPage() {
           <div className="mt-5 text-xs text-muted"><a href="/api/integrations/skill?format=markdown" className="underline underline-offset-4 hover:text-text">Read the skill ↗</a></div>
         </section>
       </div>
+
+      <nav aria-label="Install guides" className="mt-6 flex flex-wrap items-center gap-2 text-sm">
+        <span className="me-1 text-dim">Step-by-step:</span>
+        {MCP_CLIENTS.map(c => <Link key={c.id} href={'/connect/' + c.id} className="inline-flex min-h-10 items-center rounded-full border border-line px-3.5 text-muted hover:border-line-strong hover:text-text">{c.name}</Link>)}
+        <Link href="/connect/tools" className="inline-flex min-h-10 items-center rounded-full border border-line px-3.5 text-muted hover:border-line-strong hover:text-text">All MCP tools</Link>
+      </nav>
 
       <section className="mt-8 rounded-3xl border border-line-strong bg-panel p-6 sm:p-7" aria-labelledby="save-heading">
         <p className="font-mono text-xs text-sauce">OPTIONAL / SAVE YOUR NEXT TEST</p>

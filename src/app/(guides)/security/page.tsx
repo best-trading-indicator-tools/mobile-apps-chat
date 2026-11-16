@@ -98,7 +98,7 @@ export default function Security() {
       <p className="mt-3">If you’d rather not share a key at all, use the free replies, your own ChatGPT or Claude subscription, or the MCP connector. <Link href="/trust" className="text-text underline underline-offset-4">Read the full technical details ↗</Link></p>
     </div>
 
-    <SectionTitle>Report a security issue</SectionTitle>
+    <SectionTitle id="report">Report a security issue</SectionTitle>
     <p className="mt-4 leading-7 text-[#d8d7d5]">Found something that looks wrong? Email <a href={`mailto:${SPONSOR_EMAIL}?subject=Security%20report`} className="text-sauce underline underline-offset-4">{SPONSOR_EMAIL}</a>. Please don’t include a real API key in your message.</p>
 
     <SectionTitle>FAQ</SectionTitle>

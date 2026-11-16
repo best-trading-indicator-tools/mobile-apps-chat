@@ -1,0 +1,157 @@
+import { CATEGORIES, categoryProfile, getTable, BENCHMARK_TABLES as T, type Category, type CategoryProfile } from './benchmarks';
+import { PLAYBOOKS, playbookDecisions } from './playbooks';
+import { QUESTIONS, type Question } from './questions';
+
+// Fill-in templates for paywalls, onboarding and ads. The structure is Sauce’s editorial synthesis of
+// the linked mentor decisions; the numbers come from the dated benchmark tables for the chosen niche.
+
+export type Niche = {
+  id: string; label: string; kind: 'app' | 'saas'; category?: Category;
+  user: string; outcome: string; alternative: string; moment: string;
+  goal: { question: string; options: string[] }; permission: string;
+};
+
+export const NICHES: Niche[] = [
+  { id: 'health-fitness', label: 'Health & Fitness app', kind: 'app', category: 'Health & Fitness', user: 'someone trying to lose weight', outcome: 'know what you eat from a single photo', alternative: 'logging every ingredient by hand', moment: 'the first meal scan showing calories and macros', goal: { question: 'What’s your main goal?', options: ['Lose weight', 'Build muscle', 'Eat healthier'] }, permission: 'camera, right before the first meal scan' },
+  { id: 'education', label: 'Education app', kind: 'app', category: 'Education', user: 'a student preparing for an exam', outcome: 'study 15 minutes a day and know what to review next', alternative: 'cramming the night before', moment: 'the first quiz result that shows what to study next', goal: { question: 'What are you studying for?', options: ['An exam', 'A new language', 'A skill for work'] }, permission: 'notifications, after the first study plan is ready' },
+  { id: 'productivity', label: 'Productivity app', kind: 'app', category: 'Productivity', user: 'a busy professional', outcome: 'plan your whole day in two minutes', alternative: 'juggling five apps and sticky notes', moment: 'the first planned day with every task in place', goal: { question: 'What slows you down most?', options: ['Too many tasks', 'Meetings everywhere', 'Forgetting things'] }, permission: 'calendar access, when the first plan is built' },
+  { id: 'photo-video', label: 'Photo & Video app', kind: 'app', category: 'Photo & Video', user: 'someone editing photos for social media', outcome: 'studio-quality photos straight from your phone', alternative: 'hours in a desktop editor', moment: 'the first before-and-after edit', goal: { question: 'What do you edit most?', options: ['Selfies and portraits', 'Product photos', 'Travel and food'] }, permission: 'photo library, when the user picks the first photo' },
+  { id: 'lifestyle', label: 'Lifestyle app', kind: 'app', category: 'Lifestyle', user: 'someone building a daily habit', outcome: 'stick to a habit for 30 days', alternative: 'relying on willpower alone', moment: 'the first completed day and its streak', goal: { question: 'Which habit matters most right now?', options: ['Sleep better', 'Quit a bad habit', 'Be more mindful'] }, permission: 'notifications, after the first day is completed' },
+  { id: 'utilities', label: 'Utilities app', kind: 'app', category: 'Utilities', user: 'someone whose phone storage is full', outcome: 'free up gigabytes in one tap', alternative: 'deleting photos one by one', moment: 'the first scan showing how much space can be freed', goal: { question: 'What fills your phone most?', options: ['Photos and videos', 'Duplicate files', 'Old apps'] }, permission: 'photo library, right before the first scan' },
+  { id: 'graphics-design', label: 'Graphics & Design app', kind: 'app', category: 'Graphics & Design', user: 'a creator who needs a design fast', outcome: 'a finished, on-brand design in minutes', alternative: 'hiring a designer or fighting a complex editor', moment: 'the first exported design', goal: { question: 'What do you need to make?', options: ['Social posts', 'A logo', 'Thumbnails'] }, permission: 'photo library, when the first design is saved' },
+  { id: 'entertainment', label: 'Entertainment app', kind: 'app', category: 'Entertainment', user: 'someone looking for something to enjoy tonight', outcome: 'a story you’ll want to finish tonight', alternative: 'scrolling for 20 minutes without choosing', moment: 'the first episode or story they finish', goal: { question: 'What are you in the mood for?', options: ['Romance', 'Mystery', 'Comedy'] }, permission: 'notifications, when the next episode is ready' },
+  { id: 'saas', label: 'B2B SaaS (web)', kind: 'saas', user: 'a small-team lead', outcome: 'the weekly report done without spreadsheets', alternative: 'copying numbers between spreadsheets', moment: 'the first report generated from their own data', goal: { question: 'What do you want to do first?', options: ['Connect my data', 'Invite my team', 'See an example'] }, permission: 'a data connection, once the example has shown the result' },
+];
+
+export type Block = { title: string; body: string };
+export type Template = {
+  slug: string; name: string; short: string; title: string; description: string; question: string; answer: string;
+  playbooks: string[]; decisionFilter: RegExp; tools: string[]; benchmarks: string[];
+  blocks: (niche: Niche, p?: CategoryProfile) => Block[];
+};
+
+const metaCell = (row: string, column: string) => {
+  const t = getTable(T.metaFormat);
+  return t.rows.find(r => r[0] === row)?.[t.header.indexOf(column)] ?? '';
+};
+const metaOverall = (row: string) => getTable(T.metaOverall).rows.find(r => r[0] === row)?.[1] ?? '';
+
+function benchmarkLine(n: Niche, p: CategoryProfile | undefined, parts: [string, string | undefined][]) {
+  if (n.kind === 'saas' || !p) return 'No App Store benchmark applies to a web SaaS. Measure your own baseline for two weeks before testing.';
+  const known = parts.filter(([, v]) => v).map(([label, v]) => `${label}: ${v}`);
+  return `${n.category} app medians (Adapty, App Store): ${known.join(' · ')}. Compare your own numbers over the same window before changing anything.`;
+}
+
+export const TEMPLATES: Template[] = [
+  {
+    slug: 'paywall', name: 'Paywall', short: 'Copy, plan layout and a first test, set for your niche',
+    title: 'Paywall Template for Apps & SaaS: Copy, Plans, Trial Disclosure and Test Plan',
+    description: 'A fill-in paywall template with headline, plan layout, honest trial disclosure and a first A/B test, filled with your category’s conversion and price benchmarks.',
+    question: 'What should a subscription paywall say?',
+    answer: 'Lead with the result the user just saw, show the price and billing interval next to the button, state exactly when a trial converts and how to cancel, and test one change at a time against 30-day paid conversion.',
+    playbooks: ['paywalls'], decisionFilter: /paywall|trial|price|pricing|annual|plan|refund/i, tools: ['subscription-pricing', 'trial-to-paid'], benchmarks: ['paywall-conversion-rate', 'subscription-prices', 'subscription-plan-mix', 'trial-length'],
+    blocks: (n, p) => [
+      { title: 'Headline and subhead', body: `Headline: ${cap(n.outcome)}.\nSubhead: Without ${n.alternative}. [One proof point you can verify: a real rating, user count or result.]\n\nRule: repeat the promise of the ad and the onboarding screen the user just finished. Don’t introduce a new benefit here.` },
+      { title: 'Plans', body: n.kind === 'saas'
+        ? `Plan 1 (highlighted): [Team], [$X]/month billed annually ([$Y]/year)\nPlan 2: [Starter], [$X]/month billed monthly\nUnder each plan: the one job it unlocks, not a feature list.\nKeep the monthly option visible next to the annual one.`
+        : `Pre-selected: Annual, [${p?.annual ?? '$39.99'}]/year (show the yearly price first; a per-week equivalent may sit underneath, smaller)\nAlternative: ${p?.revenueWeekly && Number.parseFloat(p.revenueWeekly) > 40 ? `Weekly, [${p?.weekly ?? '$6.99'}]/week` : `Monthly, [${p?.monthly ?? '$9.99'}]/month`}\nShow two plans at most to start. Keep the non-default plan one tap away.\nBracketed prices are your category’s medians, not a recommendation: set your own.` },
+      { title: 'Trial disclosure and button', body: n.kind === 'saas'
+        ? `Button: Start my free trial\nUnder the button, same size as body text:\n“Free for [14] days, then [price]/[interval]. Cancel anytime from your account before the trial ends.”\n[Only add “We’ll email you before you’re charged” if you really send that email.]\nLinks: Terms · Privacy`
+        : `Button: Start my free trial\nUnder the button, same size as body text:\n“Free for [3] days, then [price]/[interval]. Cancel anytime in Settings at least 24 hours before the trial ends.”\n[Only add “We’ll remind you a day before” if you really send that reminder.]\nLinks: Restore purchases · Terms · Privacy` },
+      { title: 'Your niche’s numbers', body: benchmarkLine(n, p, [['View → paid in 30 days', p?.viewToPaid], ['Trial → paid', p?.trialToPaid], ['Trials cancelled in 24h', p?.cancel24h], ['Weekly', p?.weekly], ['Monthly', p?.monthly], ['Annual', p?.annual], ['Revenue from annual plans', p?.revenueAnnual], ['Paywalls pre-selecting annual', p?.preselectedAnnual]]) },
+      { title: 'First test', body: `Hypothesis: If the headline repeats “${n.outcome}”, more paywall viewers will pay, because it matches the promise that brought them in.\nChange: headline only. Everything else stays identical.\nPrimary metric: paywall viewers who pay within 30 days.\nGuardrails: trials cancelled within 24 hours, refunds, 7-day activity of new payers.\nStop rule: [N] paywall viewers per variant or [X] weeks, decided before launch.` },
+    ],
+  },
+  {
+    slug: 'onboarding', name: 'Onboarding', short: 'A screen-by-screen flow from promise to first success',
+    title: 'Onboarding Flow Template for Apps & SaaS: Screens, Questions and First Success',
+    description: 'A screen-by-screen onboarding template: matching promise, goal question, personalized result, permission timing, trial disclosure and first success, adapted to your niche.',
+    question: 'What screens should a good app onboarding have?',
+    answer: 'Repeat the promise that brought the user in, ask only questions that change their first result, show that result before asking for permissions or payment, and measure the step from onboarding to the first real action.',
+    playbooks: ['onboarding', 'paywalls'], decisionFilter: /onboarding|activation|first|setup|paywall reach|demo|journey/i, tools: ['trial-to-paid'], benchmarks: ['trial-cancellation-rate', 'trial-length'],
+    blocks: (n, p) => [
+      { title: 'Screen 1: the promise', body: `Title: ${cap(n.outcome)}.\nBody: Built for ${n.user}. [One verifiable proof point.]\nButton: Get started\n\nUse the same words as the ad or store page that brought them here.` },
+      { title: 'Screen 2: one goal question', body: `${n.goal.question}\n${n.goal.options.map(o => '○ ' + o).join('\n')}\n\nKeep a question only if the answer changes what the user sees next. Delete the rest.` },
+      { title: 'Screen 3: their first result', body: `Show ${n.moment}, built from their answer.\nTitle: Here’s your [plan / result] for “[their answer]”.\nButton: ${n.kind === 'saas' ? 'Try it on my data' : 'Continue'}\n\nThis is the moment the paywall and every ad should point to.` },
+      { title: 'Screen 4: permission at the moment of use', body: `Ask for ${n.permission}.\nPre-prompt: “Allow [permission] so [specific benefit they just saw].”\nIf they decline, keep going and offer it again when the feature is used.` },
+      { title: n.kind === 'saas' ? 'Screen 5: account and plan' : 'Screen 5: paywall', body: n.kind === 'saas'
+        ? 'Ask for an account only to save what they just made: “Save your report”. Offer the team invite after the first success, not before.'
+        : 'Use the paywall template. Remind them what they just got: “Unlock your [plan] and keep going.” State the trial terms and the reminder clearly.' },
+      { title: 'Screen 6: first success', body: `Take them straight to ${n.moment}.\nCelebrate the result, then show the one next action for tomorrow.` },
+      { title: 'What to measure', body: `Count unique users reaching each screen. The biggest drop is your first test.\n${benchmarkLine(n, p, [['Trials cancelled in 24h', p?.cancel24h], ['Trial starts on 1–3-day trials', p?.shortTrials], ['Trial → paid', p?.trialToPaid]])}` },
+    ],
+  },
+  {
+    slug: 'static-ads', name: 'Static image ads', short: 'Concepts, copy and an image prompt for Meta',
+    title: 'Static Image Ad Template for Apps: Concepts, Copy and AI Image Prompt',
+    description: 'A fill-in template for static app ads on Meta: three concepts, headline and primary text, an AI image prompt and a test grid, with Q3 2026 image-ad benchmarks.',
+    question: 'How do I make static image ads for an app?',
+    answer: 'Write one clear promise per ad, show the product result on a real screen, test several distinct concepts rather than tiny variations, and judge them on cost per paying user, not clicks alone.',
+    playbooks: ['paid-acquisition'], decisionFilter: /creative|placement|meta|ad\b|ads\b|concept/i, tools: ['ads-to-payback'], benchmarks: ['meta-ads', 'meta-ads-roas'],
+    blocks: n => [
+      { title: 'Concept A: the result', body: `Headline on image: ${cap(n.outcome)}.\nVisual: a phone showing ${n.moment}, held in a real setting.\nPrimary text: Built for ${n.user}. Stop ${n.alternative}. [Proof you can verify.]\nCTA button: ${n.kind === 'saas' ? 'Sign up' : 'Install now'}` },
+      { title: 'Concept B: before and after', body: `Left: ${n.alternative} (the messy way).\nRight: ${n.moment} (your product).\nHeadline: From [before] to [after] in [time].\nOnly show results a real user can get.` },
+      { title: 'Concept C: real review', body: `Quote: “[An exact, real review from your store page or support inbox]”\n— [First name], [rating] ★\nVisual: the screen the review talks about.\nNever write a review yourself or imply an endorsement you don’t have.` },
+      { title: 'AI image prompt', body: `Vertical 4:5 photo-realistic ad image. A hand holding a modern smartphone in [a real setting where ${n.user} would be]. The screen shows [describe ${n.moment}, using your real app screenshot as the reference image]. Natural light, shallow depth of field, uncluttered background, space at the top for a short headline. No text, logos or watermarks in the generated image; add the headline and real UI in your editor.` },
+      { title: 'Test grid and numbers', body: `Test 3 concepts × 2 headlines = 6 ads in one ad set. Keep budget, audience and optimization event fixed.\nJudge on cost per paying user and D7 revenue, then on CTR.\nQ3 2026 Meta medians for subscription apps (Adapty): image ads CPM ${metaCell('Image', 'CPM')}, link CTR ${metaCell('Image', 'CTR (link)')}, D7 cost per payer ${metaCell('Image', 'D7 cost per payer')}, D7 ROAS ${metaCell('Image', 'D7 ROAS')}. These are observational medians, not a forecast.` },
+    ],
+  },
+  {
+    slug: 'video-ads', name: 'Video ads', short: 'A 20-second script, hooks and a video prompt',
+    title: 'Video Ad Script Template for Apps: Hooks, 20-Second Structure and AI Video Prompt',
+    description: 'A second-by-second video ad template for apps: five hook options, a 20-second script, shot list, AI video prompt and the metrics to judge it, with Meta hook-rate benchmarks.',
+    question: 'How should I structure a short video ad for my app?',
+    answer: 'Win the first two seconds with a problem or result the viewer recognizes, show the product doing the job by second eight, prove it once, and end on one action. Change only the hook when you iterate.',
+    playbooks: ['paid-acquisition', 'ugc'], decisionFilter: /hook|video|creative|opening|format|script/i, tools: ['ads-to-payback', 'views-to-mrr'], benchmarks: ['meta-ads'],
+    blocks: n => [
+      { title: 'Five hook options (0–2 s)', body: `1. Problem: “If you’re still ${n.alternative}, watch this.”\n2. Result first: open on ${n.moment}. On-screen text: “${cap(n.outcome)}.”\n3. Discovery: “I found an app that lets me ${n.outcome}.”\n4. Call-out: “${cap(n.user)}? This is for you.”\n5. Contrast: split screen, ${n.alternative} vs the app.` },
+      { title: '20-second script', body: `0–2 s  Hook (pick one above). Text on screen, face or product in the first frame.\n2–6 s  The problem in one line: why ${n.alternative} fails.\n6–14 s  Screen recording: the app doing it, ending on ${n.moment}.\n14–18 s  One proof: [a real number, review or before/after].\n18–20 s  CTA: “${n.kind === 'saas' ? 'Try it free, link below' : 'Download it free, link below'}.” End card with the app name.` },
+      { title: 'Shot list', body: 'A. Face to camera, natural light, phone visible\nB. Screen recording of the core action, cursor or finger visible\nC. Close-up of the result\nD. End card: app icon, name, one line\nCaptions on every line; most people watch without sound.' },
+      { title: 'AI video prompt', body: `9:16 vertical, 6 seconds. Handheld smartphone footage of ${n.user} in [real setting], looking frustrated with ${n.alternative}, then picking up their phone and smiling at the screen. Natural light, realistic skin texture, no text or logos. Composite your real app screen recording in your editor; never generate fake app UI.` },
+      { title: 'How to judge it', body: `Hook rate (3-second views ÷ impressions) tells you if the opening works; Adapty’s Q3 2026 median for subscription-app video ads is ${metaOverall('Video hook rate')}. Then judge cost per paying user and D7 revenue. Video ads: CPM ${metaCell('Video', 'CPM')}, D7 cost per payer ${metaCell('Video', 'D7 cost per payer')}, D7 ROAS ${metaCell('Video', 'D7 ROAS')} (medians, not targets).\nIterate one variable at a time: new hook, same body.` },
+    ],
+  },
+  {
+    slug: 'ugc-creator-brief', name: 'UGC & influencer videos', short: 'Creator brief, outreach message and script',
+    title: 'UGC Creator Brief & Influencer Video Template for Apps',
+    description: 'A UGC and influencer template for apps: creator outreach message, brief with must-show moment, hook options, script skeleton, disclosure, usage rights and payment terms.',
+    question: 'What should a UGC creator brief for an app include?',
+    answer: 'One audience, one problem and one must-show product moment; three hook options; clear deliverables, disclosure, usage rights and payment terms; and a tracked link or code so you can see what each creator brought in.',
+    playbooks: ['ugc'], decisionFilter: /creator|brief|influencer|retainer|ugc|hook/i, tools: ['creator-deal', 'influencer-profit'], benchmarks: ['meta-ads'],
+    blocks: n => [
+      { title: 'Outreach message', body: `Hi [name], I loved your video on [specific video] — the way you [specific detail].\nI’m building [app], which helps ${n.user} ${n.outcome}. Your audience asks about this a lot.\nWould you try it and make [1] video? I’m offering [$fee] [+ bonus/terms]. Happy to send concepts first.\n[Your name]` },
+      { title: 'Brief: audience and promise', body: `Who it’s for: ${n.user}.\nThe problem: ${n.alternative}.\nThe promise: ${n.outcome}.\nMust-show moment: ${n.moment}, filmed on your own phone.\nDon’t: claim results you didn’t get, show competitors’ logos, or read a script word for word.` },
+      { title: 'Hooks to try', body: `1. “I didn’t think I needed this until…”\n2. “POV: you’re ${n.user} and you just found…”\n3. “Stop ${n.alternative}. Here’s what I do instead.”\nFilm each hook as a separate take on the same body so we can test them.` },
+      { title: 'Script skeleton (20–40 s)', body: 'Hook (0–3 s) → your honest situation (3–10 s) → the app doing the job, real screen (10–25 s) → your genuine reaction or result (25–35 s) → “link in bio” or code (last 5 s).' },
+      { title: 'Deliverables and terms', body: `Deliverables: [1] video, [9:16], [20–40 s], raw files + [3] hook takes.\nPosting: [date], on [platforms]; keep it up for at least [30] days.\nDisclosure: use the platform’s paid-partnership label and #ad.\nUsage rights: we may run it as an ad for [90] days on [Meta/TikTok].\nTracking: your link [URL] and code [CODE].\nPayment: [$fee] on posting [+ bonus terms]. Model the deal with the Creator Deal calculator first.` },
+    ],
+  },
+];
+
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+export function getTemplate(slug: string) {
+  return TEMPLATES.find(t => t.slug === slug);
+}
+
+export function templateVariants(template: Template) {
+  return NICHES.map(niche => ({ id: niche.id, label: niche.label, blocks: template.blocks(niche, niche.category ? categoryProfile(niche.category) : undefined) }));
+}
+
+/** The sourced mentor decisions this template is built from, each with its question page. */
+export function templateSources(template: Template, max = 6): (Question)[] {
+  const picked: Question[] = [];
+  for (const slug of template.playbooks) {
+    const playbook = PLAYBOOKS.find(p => p.slug === slug);
+    if (!playbook) continue;
+    for (const d of playbookDecisions(playbook, 24)) {
+      if (!template.decisionFilter.test(d.question + ' ' + d.guidance)) continue;
+      const q = QUESTIONS.find(x => x.founder.slug === d.founder.slug && x.question === d.question);
+      if (q && !picked.some(x => x.slug === q.slug)) picked.push(q);
+      if (picked.length >= max) return picked;
+    }
+  }
+  return picked;
+}
+
+export const TEMPLATE_CATEGORIES = CATEGORIES;

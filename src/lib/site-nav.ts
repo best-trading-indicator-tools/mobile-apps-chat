@@ -8,23 +8,27 @@ export const NAV_GROUPS: NavGroup[] = [
     id: 'mentors', label: 'Mentors', links: [
       { href: '/start', label: 'Find my mentors', note: 'Describe a problem, get matched' },
       { href: '/directory', label: 'Mentor directory', note: 'Every founder and specialist' },
-      { href: '/connect', label: 'Use Sauce in your AI', note: 'MCP connector and Agent Skill' },
+      { href: '/debates', label: 'Mentor debates', note: 'Two founders, one decision' },
       { href: '/voice', label: 'Voice calls', note: 'Talk to one or several mentors' },
+      { href: '/connect', label: 'Use Sauce in your AI', note: 'MCP for Claude, ChatGPT, Cursor, Codex' },
     ],
   },
   {
     id: 'learn', label: 'Learn', links: [
-      { href: '/blog', label: 'Field notes', note: 'Worked answers to maker decisions' },
+      { href: '/questions', label: 'Questions', note: 'Short sourced answers to maker questions' },
+      { href: '/templates', label: 'Templates', note: 'Paywall, onboarding, ads and UGC briefs' },
       { href: '/playbooks', label: 'Playbooks', note: 'Paywalls, UGC, paid ads, SEO and more' },
+      { href: '/blog', label: 'Field notes', note: 'Worked answers to maker decisions' },
       { href: '/glossary', label: 'Glossary', note: 'MRR, LTV, CAC, churn, explained' },
-      { href: '/apps', label: 'Apps behind the mentors', note: 'How Cal AI, Quittr, Locket grew' },
       { href: '/vs', label: 'Comparisons', note: 'Sauce vs ChatGPT and others' },
     ],
   },
   {
     id: 'data', label: 'Trust & data', links: [
-      { href: '/security', label: 'Security & privacy', note: 'Free to use, your key stays yours' },
+      { href: '/benchmarks', label: 'Benchmarks', note: 'Conversion, prices, LTV and Meta ads' },
       { href: '/revenue-index', label: 'Revenue Index', note: 'What founders publicly report' },
+      { href: '/apps', label: 'Apps behind the mentors', note: 'How Cal AI, Quittr, Locket grew' },
+      { href: '/security', label: 'Security & privacy', note: 'Free to use, your key stays yours' },
       { href: '/stats', label: 'Public stats', note: 'Chats and the most-asked mentors' },
       { href: '/methodology', label: 'Methodology', note: 'How sources are checked' },
     ],
@@ -36,8 +40,11 @@ export const TOOLS_GROUP_LABEL = 'Tools';
 export const FOOTER_EXTRA: NavGroup[] = [
   {
     id: 'company', label: 'Company', links: [
+      { href: '/about', label: 'About' },
+      { href: '/changelog', label: 'Changelog' },
       { href: '/press', label: 'Press kit' },
       { href: '/advertise', label: 'Advertise' },
+      { href: '/connect/tools', label: 'MCP tools' },
       { href: '/trust', label: 'API key details' },
       { href: '/directory/support', label: 'Support' },
       { href: '/directory/privacy', label: 'Privacy' },
