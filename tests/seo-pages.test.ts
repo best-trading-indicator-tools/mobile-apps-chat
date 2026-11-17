@@ -9,7 +9,8 @@ import { PLAYBOOKS, playbookDecisions, playbookMentors } from '../src/lib/seo/pl
 import { APP_ENTITIES } from '../src/lib/seo/apps';
 import { COMPARISONS } from '../src/lib/seo/comparisons';
 import { REVENUE_ROWS, revenueStats } from '../src/lib/seo/revenue-index';
-import { isPersonProfile, profileDescription, profileFaq, profileTitle } from '../src/lib/seo/founder-profile';
+import { isPersonProfile, lastChecked, profileDescription, profileFaq, profileTitle } from '../src/lib/seo/founder-profile';
+import { isoDateTime } from '../src/lib/seo/site';
 import { agentInstructions, founderMarkdown } from '../src/lib/seo/agent-index';
 
 const TOOLS = new Set([...GROWTH_TOOLS.map(t => t.slug), ...Object.keys(TOOL_RELEASES)]);
@@ -76,4 +77,13 @@ test('every mentor page gets a search title, a short description and an honest F
     assert.ok(md.startsWith('# ' + f.name) && md.includes(`/chat/${f.slug}`));
   }
   assert.match(agentInstructions(), /llms\.txt/);
+});
+
+test('profile dateModified is a full ISO 8601 date-time for Google ProfilePage', () => {
+  assert.equal(isoDateTime('2026-11-16'), '2026-11-16T00:00:00Z');
+  assert.equal(isoDateTime('2026-11-16T09:30:00Z'), '2026-11-16T09:30:00Z');
+  for (const founder of PERSONA_ROSTER) {
+    const checked = lastChecked(founder);
+    if (checked) assert.ok(!Number.isNaN(Date.parse(isoDateTime(checked))) && /T\d{2}:\d{2}:\d{2}Z$/.test(isoDateTime(checked)), founder.slug + ' ' + checked);
+  }
 });

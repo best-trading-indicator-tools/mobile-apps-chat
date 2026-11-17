@@ -39,6 +39,12 @@ export function jsonLdGraph(nodes: object[]): string {
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes }).replace(/</g, '\\u003c');
 }
 
+// Google validates some date fields (ProfilePage dateModified) as full ISO 8601 date-times,
+// so a calendar date such as 2026-11-16 becomes 2026-11-16T00:00:00Z.
+export function isoDateTime(date: string): string {
+  return /^\d{4}-\d{2}-\d{2}$/.test(date) ? date + 'T00:00:00Z' : date;
+}
+
 export function truncate(text: string, max: number): string {
   const clean = text.replace(/\s+/g, ' ').trim();
   if (clean.length <= max) return clean;

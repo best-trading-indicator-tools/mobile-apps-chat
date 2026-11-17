@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Avatar } from '@/components/Avatar';
 import { formatMonthlyRevenue, personaProfile, personaSubtitle, type Founder } from '@/lib/founders';
-import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';
+import { breadcrumbs, faqPage, isoDateTime, ORIGIN, organization } from '@/lib/seo/site';
 import {
   evidenceLabel, isPersonProfile, lastChecked, mentorDecisions, mentorEvidenceGaps,
   profileDescription, profileFaq, profileSources, similarMentors,
@@ -51,7 +51,7 @@ export function FounderProfile({ founder, articles }: { founder: Founder; articl
       {
         '@type': person ? 'ProfilePage' : 'WebPage', '@id': url, url, name: `${founder.name} · GimmeTheSauce`,
         description: profileDescription(founder), isPartOf: { '@id': ORIGIN + '/#website' },
-        ...(checked ? { dateModified: checked } : {}),
+        ...(checked ? { dateModified: isoDateTime(checked) } : {}),
         [person ? 'mainEntity' : 'about']: subject,
       },
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Mentors', path: '/directory' }, { name: founder.name, path: `/chat/${founder.slug}` }]),
