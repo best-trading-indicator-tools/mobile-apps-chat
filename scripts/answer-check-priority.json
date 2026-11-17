@@ -1,0 +1,122 @@
+[
+ {
+  "mentor": "thomas-petit",
+  "question": "I'm about to start Apple Search Ads for my subscription app. Should I use Basic to keep it simple?"
+ },
+ {
+  "mentor": "thomas-petit",
+  "question": "How do I calculate my breakeven bid per keyword on Apple Ads and when should I lower bids?"
+ },
+ {
+  "mentor": "apple-reviewer",
+  "question": "Apple terminated my account. Are proceeds automatically released after a fixed number of days?"
+ },
+ {
+  "mentor": "apple-reviewer",
+  "question": "Does another developer’s rejected appeal prove Apple will reject mine for the same reason?"
+ },
+ {
+  "mentor": "adapty",
+  "question": "Can I compare my install-to-paid rate with a paywall-view-to-paid benchmark?"
+ },
+ {
+  "mentor": "adapty-subscriptions",
+  "question": "Can I compare subscriber LTV with install LTV to decide an acquisition budget?"
+ },
+ {
+  "mentor": "adapty-meta-ads",
+  "question": "Our Start Trial campaign buys cheap trials. Should we switch to Subscribe optimization?"
+ },
+ {
+  "mentor": "appsflyer",
+  "question": "AppLovin ranks #1 in the AppsFlyer Performance Index. Does a top power rank mean better ROAS for my app?"
+ },
+ {
+  "mentor": "appsflyer",
+  "question": "Our iOS non-gaming subscription app only runs Meta Ads. Which ad network should we test next: Apple Ads, Google Ads or TikTok?"
+ },
+ {
+  "mentor": "jake-mor",
+  "question": "Our paywall used to work, but conversion fell as ad spending grew. Should we retest pricing?"
+ },
+ {
+  "mentor": "vahe-baghdasaryan",
+  "question": "A pricing survey says customers would pay more. Can I roll out the new price now?"
+ },
+ {
+  "mentor": "nikita-bier",
+  "question": "Should I launch my social app to everyone or start with one connected community?"
+ },
+ {
+  "mentor": "zach-yadegari",
+  "question": "Is Zach still running Cal AI or working on Persona now?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "People paid once but never use the product. Will annual billing solve churn?"
+ },
+ {
+  "mentor": "pieter-levels",
+  "question": "Our free tool has users and press but no revenue. What should the next version prioritize?"
+ },
+ {
+  "mentor": "blake-anderson",
+  "question": "My first two creator promotions failed. Should I abandon the app?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "What Meta ads strategy fits each monthly spend stage?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "Show Adapty’s Q3 2026 overall Meta benchmark chart for CPM, CTR, CPI and payer costs."
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "Do non-game apps now make more money in the app stores than mobile games?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "How should I judge influencer audience fit and renewal when views do not produce downloads?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "How does a smart retainer work if we pay paid UGC creators a percentage of ad spend?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "Should I test a seven-day paid intro against a three-day free trial on Android?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "Should I A/B test a free trial against no trial for my app?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "My TikTok slideshows bring lots of installs but very few paying subscribers. Should I just post more?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "How do I negotiate an influencer retainer, cross-posting and a make-good for a view guarantee?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "Should I make users build their own workout plan during onboarding so they value the app more?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "How do I build a cult brand with obsessed fans for my app?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "Should our organic UGC creator earn a fee only once an approved video hits 1,000 views?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "How do I find viral content formats for my SaaS when I have very few followers?"
+ },
+ {
+  "mentor": "marc-louvion",
+  "question": "How can I improve audience quality and buyer intent when views bring no sales?"
+ }
+]
