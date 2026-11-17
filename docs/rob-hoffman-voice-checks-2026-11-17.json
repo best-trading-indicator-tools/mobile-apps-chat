@@ -1,0 +1,61 @@
+{
+  "checkedOn": "2026-11-17",
+  "slug": "rob-hoffman",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=5-gShkE0hlY&t=35",
+    "title": "How to Rank in AI Search in 2026 (ChatGPT, Claude, Gemini)",
+    "channel": "Rob Hoffman (@AISearchandInbound)",
+    "publishedAt": "2026-08-31",
+    "track": "Original English audio of a solo face-to-camera video on his own channel; no other speaker in the selected interval. The video has a music bed under his voice throughout.",
+    "startSeconds": 35.05,
+    "endSeconds": 62.40
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "d1e9f30cd61ef3158e95d0069196828a629a57899eb7650039a50f2307ff27f0",
+    "sourceSha256": "b44b13ab73e1db50738e5a54951d64bfc035312958c61addc1e11e3fd27ca96b",
+    "sampleRate": 16000,
+    "durationSeconds": 27.349,
+    "clippedSamples": 0,
+    "peak": 0.95,
+    "musicScores": [0.0046, 0.0039],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows. The raw source scored 0.15-0.42 across the whole video and the HTDemucs-only cut still scored 0.13-0.14, so DNS64 speech enhancement was added.",
+    "cleanup": "HTDemucs vocals plus DNS64 speech enhancement via npm run voice:prepare -- --speech-denoise",
+    "transcribedText": "Okay, before I show you how to rank, it's useful to know how do LLMs and AI search crawlers decide who they are going to rank and also why this is such a big opportunity right now. So first things first, if you do a search into an LLM like ChatGPT, what the LLM is going to do is it's going to go out and it's going to scrape relevant web pages and social pages. It's going to digest that information and summarize it to the end user.",
+    "transcriber": "faster-whisper large-v3, local, language en",
+    "boundaries": "Starts 0.13 s before “Okay”, after he finishes the intro sentence “…and win at AI search.”; ends 0.18 s after “user.”, before he continues with “Therefore”.",
+    "ending": {
+      "lastWord": "user.",
+      "medianHz": 115.8,
+      "last400msMeanSemitones": -2.57,
+      "last3FramesSemitones": -1.48,
+      "limit": "Automated Praat estimate; nearly flat over the last 400 ms but below his median. No listening approval."
+    }
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "textBytes": 194,
+      "sha256": "1dc52eb6fed9beb3ea35a58373552ba782cccaec5f9e93877ead1543783d0b78",
+      "durationSeconds": 11.05,
+      "clippedSamples": 0,
+      "musicScore": 0.0,
+      "retranscription": "Stop chasing informational keywords. Build an alternatives page and a comparison page for the searches where your buyer is ready to choose. Then check whether ChatGPT cites you within two weeks.",
+      "match": "Exact after normalizing punctuation."
+    },
+    {
+      "language": "fr",
+      "model": "s2.1-pro-free",
+      "textBytes": 217,
+      "sha256": "8588cb3fe9b61f8ba0d23de518020ee357f78cda87c53f9c5abe61883aafb5f7",
+      "durationSeconds": 12.26,
+      "clippedSamples": 0,
+      "musicScore": 0.0,
+      "retranscription": "Arrête de viser des mots-clés informationnels, crée une page d'alternative et une page de comparaison pour les recherches où ton acheteur est prêt à choisir, puis vérifie si ChatGPT te cite sous deux semaines.",
+      "match": "Matches except the ASR singular “alternative” for “alternatives” (homophone)."
+    }
+  ],
+  "limits": "Automated local transcription, pitch, clipping and sound-event checks plus two generated replies. No subjective listening approval or likeness rating is recorded. Both call languages use this English reference.",
+  "cost": { "provider": "Fish Audio", "model": "s2.1-pro-free", "requests": 2, "textBytes": 411, "estimatedUsd": 0, "note": "Explicitly free model, using the Fish key David supplied for this check (not stored in the repository). No paid fallback; no request-level invoice available." }
+}

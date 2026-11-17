@@ -176,3 +176,16 @@ test('creator monetisation questions route to Antoine Bouganne', () => {
   }
   assert.notEqual(detectProblemTopics('How much should I pay TikTok creators for UGC videos?')[0]?.id, 'creator-monetization');
 });
+
+test('AI search, GEO and comparison-page questions route to Rob Hoffman', () => {
+  for (const problem of ['How do I get my SaaS recommended by ChatGPT and showing up in AI Overviews?', 'Our competitor outranks us. Should we build alternatives pages for GEO and AEO?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'search', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'rob-hoffman', problem);
+    }
+  }
+  const general = recommendMentors({ problem: 'How do I fix SEO for my landing page on Google?', topicId: 'search', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+  assert.deepEqual(general.map(m => m.slug), ['ilias-ism', 'rob-hoffman', 'tibo-maker']);
+});

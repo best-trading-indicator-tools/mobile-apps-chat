@@ -23,7 +23,7 @@ test('discovery covers the roster without exposing full research or losing defau
 });
 test('expertise, product and type filters combine and never force an irrelevant pinned persona', () => {
   const seoExpert = filterPersonas(personas, { ...defaults, topic:'search', product:'saas', kind:'expert' });
-  assert.deepEqual(seoExpert.map(persona => persona.slug), ['ilias-ism']);
+  assert.deepEqual(seoExpert.map(persona => persona.slug), ['rob-hoffman', 'ilias-ism']);
   const creators = filterPersonas(personas, {...defaults, topic:'creators', kind:'expert', product:'mobile'});
   assert.deepEqual(creators.map(persona => persona.slug), ['joseph-choi', 'dawson-gibbs', 'alexxgrowth', 'karol-zdebel', 'antoine-bouganne', 'matt-gittleson', 'jake-motyl', 'julia-pintar', 'sean-cannell']);
   const paywalls = filterPersonas(personas, {...defaults, topic:'paywalls', product:'mobile'});

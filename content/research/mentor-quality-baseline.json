@@ -7915,6 +7915,68 @@
           "sourceTitle": "Antoine Bouganne tests Claude's medium, high, extra and max effort for editing a short (2026)"
         }
       ]
+    },
+    {
+      "slug": "rob-hoffman",
+      "reviewedAt": "2026-11-17",
+      "reviewBasis": "Read the English YouTube automatic captions of the 15 solo Rob Hoffman videos (@AISearchandInbound, August to November 2026) about SEO, AI search (GEO and AEO), comparison pages, information gain, LinkedIn and YouTube publishing and inbound funnels. His six guest interviews, agency pitches and download offers were not used as evidence.",
+      "gaps": [
+        "Client rankings, demos and revenue figures are self-reported by his agency; no Search Console, analytics or CRM data was checked.",
+        "Third-party figures he quotes (Ahrefs conversion and citation studies, B2B buyer surveys, a Google information-gain patent) were not checked against the original publications.",
+        "Fast-ranking timelines (24–48 hours, LinkedIn articles) are individual examples from 2026; he says the LinkedIn effect may not last, and no controlled tests separate which page element caused a citation.",
+        "His evidence is mostly B2B services and SaaS; transfer to consumer mobile apps and App Store search is untested.",
+        "Automatic captions can mishear client and product names, so notes paraphrase and flag uncertain spellings."
+      ],
+      "decisions": [
+        {
+          "sourceId": "rob-hoffman-seo-ai-search-course-2026",
+          "question": "We publish lots of SEO blog posts and get traffic but almost no signups. Which pages should we build instead?",
+          "guidance": "Stop adding informational “what is” and “how to” posts and work out first what a ranking page is worth: traffic × conversion rate × customer lifetime value. Then build the 5–20 bottom-of-funnel pages buyers read just before choosing: competitor alternatives, competitor vs competitor with you as a third option, competitor reviews, best + category or use case, how to switch from a competitor and software for a role. Judge each keyword by the Domain Rating of the pages that actually rank, not the difficulty score.",
+          "answerBoundary": "The conversion rates, ranking share and revenue figures are Rob’s planning assumptions and self-reported client results from his agency; his Ahrefs conversion numbers for AI search traffic are third-party claims that were not checked.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Z2aCQ5YKaTU",
+          "sourceTitle": "Rob Hoffman’s full SEO and AI search course: ROI model, buyer keywords, page checklist and LinkedIn/YouTube shortcuts (2026)"
+        },
+        {
+          "sourceId": "rob-hoffman-competitor-keywords-2026",
+          "question": "Our competitor has VC money and a much stronger domain. How do we take search buyers from them?",
+          "guidance": "Attach to their brand demand instead of fighting for broad terms: publish an alternatives page, an honest review of their product and “competitor vs competitor vs us” pages, interlinked with a you-vs-them page for people who already know you. Pick competitors whose customers are a poor fit or frustrated with something you solve (read Reddit complaints for angles), use their product to get real screenshots, compare price, limits and setup in a table, say where they are the better choice and disclose that it is your company.",
+          "answerBoundary": "The $1M page and roughly 10 demos a week are Rob’s self-reported client results. A new brand has no search volume for its own versus searches until it is known, and claims about a competitor must be accurate and current.",
+          "sourceUrl": "https://www.youtube.com/watch?v=mPeQxVCunPU",
+          "sourceTitle": "Rob Hoffman: win buyers from bigger competitors with alternatives, review and versus pages (2026)"
+        },
+        {
+          "sourceId": "rob-hoffman-best-of-page-checklist-2026",
+          "question": "What should a comparison or “best of” page include so ChatGPT and Google AI Overviews cite it?",
+          "guidance": "Open with key takeaways that answer the question, define the term, explain your ranking methodology in bullets and give each option a “best for” line with its specialty and price. Add an HTML comparison table with objective criteria, screenshots from actually using the competitors, an embedded original video, proof with specific numbers, an FAQ of short answers, a named author linked to LinkedIn, and published and updated dates. Use three to five calls to action that match the page’s intent.",
+          "answerBoundary": "This is Rob’s practitioner checklist from his own client pages; inclusion in AI answers is never guaranteed, and no controlled test separates which element causes a citation.",
+          "sourceUrl": "https://www.youtube.com/watch?v=6FSH-rUgVzM",
+          "sourceTitle": "Rob Hoffman’s checklist for a “best of” page that ranks in Google AI Overviews (2026)"
+        },
+        {
+          "sourceId": "rob-hoffman-chatgpt-24-hours-2026",
+          "question": "Our website has low domain authority. Is there a faster way to show up in ChatGPT or AI Overviews for a buyer search?",
+          "guidance": "Publish the same answer on platforms AI answers already trust while your site builds authority: a rewritten (not copied) LinkedIn article on the company page, titled as the buyer’s question, with key takeaways, a methodology, a comparison table and short FAQ answers, reposted by the founder and with the site link in the first comment; and a simple interview-style YouTube video with an exact-keyword title and uploaded captions. Track the prompt and keep the page on your own site too.",
+          "answerBoundary": "The 24–48-hour rankings are Rob’s self-reported examples, and he warns the LinkedIn effect may not last. The citation shares for LinkedIn and YouTube are third-party study figures he quotes that were not checked.",
+          "sourceUrl": "https://www.youtube.com/watch?v=JqulEy71Vhg",
+          "sourceTitle": "Rob Hoffman: how a client ranked #1 on ChatGPT and Google within 24 hours with a LinkedIn article (2026)"
+        },
+        {
+          "sourceId": "rob-hoffman-information-gain-guide-2026",
+          "question": "AI tools let anyone write SEO articles now. How do we make our pages worth ranking?",
+          "guidance": "Add information gain: something no ranking page has. Use anonymised first-party data, screenshots from actually using the products, quoted customer or Reddit reviews with links, a named expert interview, a firsthand teardown or a 30-minute study with a stated methodology, such as polling your email list. Read what ranks first, pick a gap you can genuinely fill, label the method under clear headings, and have a person edit AI drafts into specific, original copy.",
+          "answerBoundary": "Rob cites Google’s helpful-content questions and an information-gain patent as his rationale; a patent does not prove how ranking currently works, and his study examples are illustrations rather than measured ranking effects.",
+          "sourceUrl": "https://www.youtube.com/watch?v=D6f_1bk5Oc4",
+          "sourceTitle": "Rob Hoffman’s guide to information gain, LinkedIn and YouTube for AI search (2026)"
+        },
+        {
+          "sourceId": "rob-hoffman-meta-muse-agents-2026",
+          "question": "How do we make our website readable for AI agents that browse pages and recommend products for buyers?",
+          "guidance": "Keep pricing, proof and specs in the raw HTML rather than loaded by script, use semantic tags (article, nav, header, button), label form fields and describe images in alt text. Put the buyer’s main question as the first H2 with a roughly 50-word answer, say plainly what the product is and who it is for, give an “it depends” use case per option, date changing facts “as of” a month and refresh important pages every 30–90 days. Check robots.txt allows the AI crawlers you want.",
+          "answerBoundary": "Rob’s Beehiiv example in Meta’s Muse is his own observation; crawler names, and whether each step changes an agent’s recommendation, were not checked against Meta’s or other providers’ documentation.",
+          "sourceUrl": "https://www.youtube.com/watch?v=MeaBRXmfGw4",
+          "sourceTitle": "Rob Hoffman: make your site readable for AI shopping agents such as Meta’s Muse (2026)"
+        }
+      ]
     }
   ]
 }

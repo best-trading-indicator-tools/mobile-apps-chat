@@ -1582,6 +1582,17 @@
       "note": "Reviewed November 16, 2026. No personal X account was reviewed; the evidence is French spoken YouTube videos. His titles mix sentence case and older all-caps channel styling, which is not a chat-casing habit. Use plain conversational sentence case in the user's language and don't imitate his spoken filler or swearing.",
       "primaryPostObservations": 0,
       "sources": []
+    },
+    {
+      "slug": "rob-hoffman",
+      "name": "Rob Hoffman",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed November 17, 2026. No personal X account was reviewed; the evidence is English spoken YouTube videos. His video titles use title case, which is a channel-packaging habit, not a chat-casing habit. Use plain conversational sentence case and don’t imitate his spoken filler or sales lines.",
+      "primaryPostObservations": 0,
+      "sources": []
     }
   ]
 }

@@ -10,6 +10,19 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "rob-hoffman": {
+    "audio": "/voices/rob-hoffman.wav",
+    "source": "https://www.youtube.com/watch?v=5-gShkE0hlY&t=35",
+    "title": "Rob Hoffman \u00b7 how AI search decides who to rank",
+    "interval": "0:35.05\u20131:02.40",
+    "transcript": "Okay, before I show you how to rank, it's useful to know how do LLMs and AI search crawlers decide who they are going to rank, and also why this is such a big opportunity right now. So first things first, if you do a search into an LLM like ChatGPT, what the LLM is going to do is it's going to go out and it's going to scrape relevant web pages and social pages. It's going to digest that information and summarize it to the end user.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-17",
+      "audioSha256": "d1e9f30cd61ef3158e95d0069196828a629a57899eb7650039a50f2307ff27f0",
+      "speechDenoiser": "dns64"
+    }
+  },
   "antoine-bouganne": {
     "audio": "/voices/antoine-bouganne.wav",
     "source": "https://www.youtube.com/watch?v=tkXY7ViENBc&t=244",

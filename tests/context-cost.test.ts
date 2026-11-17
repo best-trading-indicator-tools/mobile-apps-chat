@@ -54,7 +54,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // unchanged 8,000-character shared-knowledge budget (November 14, 2026).
   // 79,500 (November 16, 2026): the weekly refresh fills the same note and research budgets
   // more fully (+1,264 characters of context); no section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 79500);
+  // 80,000 (November 17, 2026): Rob Hoffman's directory line adds 233 characters to the
+  // persona (still under its 41,000 cap); main was at 79,490. No section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 80000);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });

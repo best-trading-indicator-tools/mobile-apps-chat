@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "rob-hoffman-seo-ai-search-course-2026",
+      "title": "Rob Hoffman’s full SEO and AI search course: ROI model, buyer keywords, page checklist and LinkedIn/YouTube shortcuts (2026)",
+      "url": "https://www.youtube.com/watch?v=Z2aCQ5YKaTU",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "SEO",
+        "AI search",
+        "GEO",
+        "AEO",
+        "SEO ROI",
+        "bottom-of-funnel keywords",
+        "keyword cannibalization",
+        "site architecture",
+        "schema",
+        "information gain",
+        "comparison tables",
+        "backlinks",
+        "measurement"
+      ],
+      "summary": "English automatic captions of a 100-minute solo training. Rob says search for buyers has shifted to AI Overviews and LLMs, which send less traffic that converts better; he cites Ahrefs reporting that AI search was about 0.5% of its traffic but 12.1% of signups, and another Ahrefs figure of 23 times higher conversion (third-party claims, not checked here). His plan: work out the revenue a page could earn before keyword research (traffic × conversion rate × lifetime value, assuming top-3 rankings for about 30% of targets within six months, 5% site-to-demo and 15% lead-to-close in his example), then build the 5–20 bottom-of-funnel pages that drive most conversions. His six highest-converting keyword types: competitor alternatives, competitor vs competitor (add yourself as a third option), competitor review, best + category or use case, how to switch or export from a competitor, and software for a role or use case. Judge difficulty from the Domain Rating of the pages actually ranking, not the keyword-difficulty score. One page ranks for a parent keyword plus 12–20 secondary keywords; map them in a sheet so no two pages target the same term, and merge cannibalising pages with 301 redirects. Use /services/ or /product/ folders and schema so crawlers see what you are an authority in. His page checklist: named author linked to socials, published and updated dates, keyword in slug, title tag and H1, key takeaways, a definition, a methodology, “best for” lines, an embedded video, screenshots of competitors you actually used, an HTML comparison table, FAQ (H2 with H3 questions, two to three sentences each), proof with specific numbers and three to five congruent calls to action. He puts backlinks last, warns against private blog networks, and measures with Search Console, GA4 events and an AI-visibility tracker. Self-reported: seven years of SEO for clients including Beehiiv, Kajabi and Shopify, and about $20M a year of search revenue for clients. Contains pitches for his agency and downloads.",
+      "publishedAt": "2026-10-15",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-competitor-keywords-2026",
+      "title": "Rob Hoffman: win buyers from bigger competitors with alternatives, review and versus pages (2026)",
+      "url": "https://www.youtube.com/watch?v=mPeQxVCunPU",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "competitor alternatives",
+        "versus pages",
+        "review pages",
+        "bottom-of-funnel keywords",
+        "keyword research",
+        "Ahrefs",
+        "Reddit research",
+        "comparison clusters",
+        "bias disclosure",
+        "conversion benchmarks"
+      ],
+      "summary": "English automatic captions of a solo video. For a new or low-authority brand Rob starts with three keyword types in order: competitor + alternatives, competitor + review, and competitor vs competitor with your brand added at the end (in slug, title tag and H1), then best + category and best + category + for + use case. A new brand has no search volume for its own versus searches, so it attaches to a known competitor’s demand. Pick competitors whose customers are a poor fit or frustrated with something you solve (price, enterprise focus, missing AI or integrations), read Reddit complaints to find angles such as “Asana alternatives for non-profits”, and check the Domain Rating of the ranking pages against your own before committing. Build an interlinked cluster (alternatives, you vs competitor, competitor vs competitor, competitor review) with a comparisons hub; the alternatives page reaches people who don’t know you, the versus page people who do. He says the biggest mistake is a comparison that reads like an ad: show prices, setup time, plan limits and where a buyer might regret choosing you, use competitors’ free or cheapest plans for screenshots, add objective tables, an updated date, an author and an explicit disclosure that it is your company. Ask an AI assistant for a benchmark conversion rate for your page type and track demos or signups in GA4 or the CRM. Reported client results (self-reported, not audited): one page earned over $1M; a design-service client gets about 10 qualified demos a week from comparison pages; Beehiiv ranks first for “Kit alternatives”.",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-alternatives-page-teardown-2026",
+      "title": "Rob Hoffman tears down an alternatives page that ranks in Google and ChatGPT (2026)",
+      "url": "https://www.youtube.com/watch?v=OUEELIis-do",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "alternatives page",
+        "page structure",
+        "comparison table",
+        "bias disclosure",
+        "third-party reviews",
+        "calls to action",
+        "FAQ",
+        "freshness",
+        "versus pages",
+        "ChatGPT ranking"
+      ],
+      "summary": "English automatic captions of a solo page walkthrough of a client’s “Superside alternatives” page (captions name the client Team Town; spelling uncertain). Elements: keyword in title, slug, title tag (plus the current year) and H1; founder byline with photo, LinkedIn and X; published and last-updated dates; a short answer at the top instead of a long intro; four or five key takeaways; four calls to action in the top 30% (in-text, image, floating side and top). The page lists its own company first and says so, which Rob presents as a trust signal for readers and crawlers. It has an HTML comparison table (contract length, starting price, turnaround, best for) dated “as of” the month, “best for enterprise / bootstrapped startups / AI integrations” labels that mirror how AI answers summarise, screenshots and links to G2 and Trustpilot reviews, credit for the competitor where it fits better, a methodology, five bullets per competitor, a section for current users of the competitor on how to switch, a guarantee and five to eight FAQs phrased as people ask ChatGPT. Start with the alternatives page for unbranded demand and link to a versus page for people who know your brand. Self-reported: the client gets about 10 qualified demos a week from this and related pages; Beehiiv shows first in ChatGPT for bottom-funnel prompts.",
+      "publishedAt": "2026-11-12",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-hormozi-ai-search-2026",
+      "title": "Rob Hoffman on Alex Hormozi’s search advice and a 2027 AI search plan (2026)",
+      "url": "https://www.youtube.com/watch?v=02AKSmEvI1o",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "AI search strategy",
+        "SEO ROI",
+        "branded search",
+        "competitor conquesting",
+        "reviews",
+        "buyer research",
+        "LinkedIn articles",
+        "semantic HTML",
+        "B2B buyers"
+      ],
+      "summary": "English automatic captions of a solo commentary video built around clips of Alex Hormozi’s workshops (the clip owners’ numbers, such as a 13-to-1 SEO return, are theirs, not Rob’s). Rob treats search as a machine to fund while the return holds; his threshold is customer acquisition cost within a 1:3 ratio of lifetime gross profit. He argues search catches buyers who have already decided to buy and are choosing a vendor, and that buyers now ask AI assistants “is this company legit”, “is it any good” and “X vs Y”; publish a page that answers those questions or a competitor or Reddit thread will. Own your branded terms. Search cannot fix a weak product: AI assistants read reviews, so fix a 3–4-star reputation first. His 2027 plan: know the value of a page from lifetime gross profit and conversion rates, build the 20 most important best/versus/alternatives/review pages with a real author, comparison table, “best for” line and information gain, check what AI assistants say about you and competitors and publish pages to change it, set up semantic HTML and a navigation with product, service and feature pages, then add supporting pages that link internally to the bottom-funnel pages. Publish five pages this week rather than 50 next year. He quotes buyer-research survey figures (for example 51% of B2B software buyers starting in a chatbot) without naming the publisher, and client results (a $20K spend leading to a $100K contract in 60 days; $70K to $1.6M pipeline in six months) that are self-reported.",
+      "publishedAt": "2026-11-09",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-rank-48-hours-2026",
+      "title": "Rob Hoffman: what he would do to rank #1 on Google in 48 hours (2026)",
+      "url": "https://www.youtube.com/watch?v=bIFB538EiVk",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "keyword selection",
+        "Domain Rating",
+        "long-tail keywords",
+        "LinkedIn Pulse",
+        "YouTube SEO",
+        "calls to action",
+        "rank tracking",
+        "striking distance",
+        "publishing cadence"
+      ],
+      "summary": "English automatic captions of a solo video. Step 1: pick a keyword you can realistically win, a specific long-tail buyer search rather than “best CRM”; in Ahrefs, combine seed terms with modifiers (best, top, versus, alternatives) and then open the live results and compare the ranking pages’ Domain Rating with yours instead of trusting the keyword-difficulty score. Versus keywords only work once your brand is known. Step 2: choose where to publish: your own site if it has the authority, otherwise LinkedIn articles and YouTube, ideally all three (site page, embedded video, rewritten LinkedIn article on the company page reposted by the founder). If an AI answer cites an old, faceless, low-view YouTube video, make a better one with the exact title. Step 3: make it better than what ranks: key takeaways, comparison table, author with headshot, five to eight FAQs, information gain. Step 4: match the call to action to intent (book a call on alternatives pages; a downloadable lead magnet on how-to searches), about five CTAs, and social proof. Track with Search Console, daily manual searches in an incognito window or a VPN set to a US city, and on day three audit what ranking pages have that yours lacks. Publish five pieces and expect about three to rank; improve one live page rather than publishing 50 weak ones. Timelines (under 24–48 hours) are Rob’s own claims for specific pages.",
+      "publishedAt": "2026-11-04",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-best-of-page-checklist-2026",
+      "title": "Rob Hoffman’s checklist for a “best of” page that ranks in Google AI Overviews (2026)",
+      "url": "https://www.youtube.com/watch?v=6FSH-rUgVzM",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "best-of articles",
+        "page checklist",
+        "author authority",
+        "methodology",
+        "comparison table",
+        "YouTube embed",
+        "FAQ",
+        "calls to action",
+        "CTA congruency",
+        "freshness"
+      ],
+      "summary": "English automatic captions of a solo walkthrough of a client’s “best GTM agencies” page, which Rob says ranks first in Google and is cited in AI Overviews. Checklist: a real author linked to LinkedIn; publish and update dates and regular refreshes; read time; identical primary keyword in slug, title tag and H1; key takeaways; a definition of the term and what it is not; a bulleted methodology for how options were ranked; a “best suited to” line, specialisation, price and differentiator for each option so AI answers repeat your framing; an embedded original video (for example a recorded interview with the founder); screenshots from actually signing up to competitors; an objective comparison table, which he calls the top checklist item; a section on which option fits each industry; answers to common objections; proof with specific numbers linked to case studies; an FAQ (H2, with H3 questions, two to three sentences each) for long-tail questions people ask LLMs; author bio, internal links. Calls to action: at least three (top, middle, bottom), about three to five in total, plus a floating one, worded plainly and congruent with the page (a “30-minute GTM audit” on a GTM-agency page). Traffic without conversions is a vanity metric. Contains promotion of his free checklist.",
+      "publishedAt": "2026-10-29",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-meta-muse-agents-2026",
+      "title": "Rob Hoffman: make your site readable for AI shopping agents such as Meta’s Muse (2026)",
+      "url": "https://www.youtube.com/watch?v=MeaBRXmfGw4",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "AI agents",
+        "accessibility tree",
+        "technical SEO",
+        "semantic HTML",
+        "robots.txt",
+        "alt text",
+        "plain-text testimonials",
+        "freshness",
+        "clear positioning",
+        "broken links"
+      ],
+      "summary": "English automatic captions of a solo video. Rob says Meta’s Muse agent recommended his client Beehiiv over a competitor after reading product pages, and that agents open and read pages for the buyer. His 11 steps: check the page’s accessibility tree in browser dev tools; give every form field a readable label; describe images in alt text; keep pricing, proof and specs in the raw HTML rather than loaded by script (if you can’t highlight it, a crawler may not read it); put the reader’s main question as the first H2 under the H1 with an answer of about 50 words; give an “it depends” answer with a best-fit use case per product; replace slogans with what it is, who it is for and what it does (Linear’s positioning as his example); put testimonials, names and titles in plain text; date changing facts “as of” a month; allow Meta’s crawler in robots.txt; fix broken links (Screaming Frog); use semantic HTML (article, nav, header, button) instead of nested divs; refresh important pages every 30–90 days. Muse download figures are his reading of public reports. The crawler user-agent name and the effect of each step on agent recommendations were not checked against Meta’s documentation.",
+      "publishedAt": "2026-10-26",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-information-gain-guide-2026",
+      "title": "Rob Hoffman’s guide to information gain, LinkedIn and YouTube for AI search (2026)",
+      "url": "https://www.youtube.com/watch?v=D6f_1bk5Oc4",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "information gain",
+        "original research",
+        "mini studies",
+        "first-party data",
+        "Reddit reviews",
+        "LinkedIn Pulse",
+        "YouTube SEO",
+        "AI visibility tracking",
+        "backlinks",
+        "measurement"
+      ],
+      "summary": "English automatic captions of a 33-minute solo guide. Information gain means something on the page that exists nowhere else; Rob argues AI-spun pages that summarise what already ranks give Google no reason to rank them, and cites Google’s helpful-content questions (original, complete, insight beyond the obvious) and an information-gain patent. Sources: anonymised first-party usage data, screenshots of tools in use, testimonials and Reddit or Trustpilot comments quoted with links, named expert interviews, firsthand teardowns, evidence-backed contrarian positions, simple calculators, a named framework, and 30-minute studies with a stated methodology (his examples: scoring LLM short stories with a readability app; comparing Search Console traffic for 30–40 sites with Ahrefs estimates). Not information gain: paraphrasing, unsupported opinion, reordering existing points. His five steps: read what ranks, find a useful gap, check what data or experience you have to fill it, label the methodology under H2s, and make sure the page would still stand without it. He says LinkedIn is the second most cited site in AI answers and YouTube the most cited in Google AI Overviews (attributed to Ahrefs, not checked); publish rewritten articles on the company LinkedIn page, have the team repost and put the site link in the first comment; run a separate simple YouTube channel for search-targeted videos. YouTube checklist: keyword file name, title under 60 characters, tags, keyworded description with chapters, uploaded captions, cards and end screens. Backlinks last: earn them with original data, avoid private blog networks. Measure with Search Console, GA4 and an AI-visibility tracker.",
+      "publishedAt": "2026-10-22",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-chatgpt-24-hours-2026",
+      "title": "Rob Hoffman: how a client ranked #1 on ChatGPT and Google within 24 hours with a LinkedIn article (2026)",
+      "url": "https://www.youtube.com/watch?v=JqulEy71Vhg",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "LinkedIn Pulse",
+        "ChatGPT ranking",
+        "question titles",
+        "methodology",
+        "bias disclosure",
+        "extractable answers",
+        "Reddit quotes",
+        "FAQ",
+        "repurposing",
+        "CTA"
+      ],
+      "summary": "English automatic captions of a solo walkthrough of a LinkedIn article for “best Clay automation agencies”, which Rob says ranked first in ChatGPT, Google and AI Overviews within 24 hours. Steps: choose a buyer keyword with volume (he believes Ahrefs under-reports volume 2–4×); title the article as a question to catch long and short variants; publish on the company page, not a personal profile, to tie the company name to the keyword; open with the answer and the reader’s pain, no filler; key takeaways; short declarative sentences AI can lift as snippets; define the core term; a methodology listing the filters applied in order, applied to your own company too, with your bias disclosed and readers invited to be sceptical; a quantitative comparison table; “best for” trade-offs rather than one winner; specific results with links to case studies; first-party data; question subheadings with two- to three-sentence answers; exact quotes from the top Reddit thread with links; a “how to choose” framework; FAQs with related keywords; a topic-specific CTA. Put the website link in the first comment rather than the body, and write the site article first then rewrite it for LinkedIn. Results for the client and two followers (17 and 48 hours) are self-reported, and he warns the LinkedIn effect may not last.",
+      "publishedAt": "2026-09-29",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-chatgpt-ten-days-2026",
+      "title": "Rob Hoffman: getting a client into ChatGPT answers in under ten days (2026)",
+      "url": "https://www.youtube.com/watch?v=q6GOdRdIvjU",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "striking distance analysis",
+        "competitor page audit",
+        "schema",
+        "internal links",
+        "freshness",
+        "methodology",
+        "comparison table",
+        "AI-written content",
+        "ChatGPT tracking"
+      ],
+      "summary": "English automatic captions of a short solo video. A friend’s agency targeting “best Klaviyo email marketing agency” appeared in ChatGPT at position 5, then 3 and 2, within about ten days after changing the page in mid-July, then moved in and out (tracked in an AI-visibility tool; self-reported). Before AI-specific work Rob runs a striking-distance analysis on a page stuck on page two or three: compare word count, H2 subheadings, schema types and internal-link counts with the pages that rank, match them, then beat them. Then apply the AI checklist: refresh important pages every 30 days, key takeaways, author bio linked to LinkedIn, a methodology scoring yourself against competitors, a table with exact prices, screenshots of competitor sites, a full FAQ, extractable entity-rich passages. He tells viewers not to publish an article Claude wrote from the checklist unedited, claiming AI text can be detected; that detection claim was not verified, and the useful rule is that a human edits drafts into original, specific copy.",
+      "publishedAt": "2026-09-17",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-inbound-engineering-2026",
+      "title": "Rob Hoffman’s inbound engineering system: attention, lead capture, webinars, warm calls and AI search (2026)",
+      "url": "https://www.youtube.com/watch?v=FoFCv2NwH0Y",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "inbound engineering",
+        "hub and spoke content",
+        "lead magnets",
+        "webinars",
+        "email nurture",
+        "warm calling",
+        "AI search content",
+        "LinkedIn",
+        "X",
+        "funnel"
+      ],
+      "summary": "English automatic captions of a solo video. Rob calls his system inbound engineering: inbound content to get attention (LinkedIn, X and YouTube, cut from one long hub piece), lead-progression content to turn attention into calls or demos (lead magnets, a thank-you page that pushes to a newsletter, community, webinar, application or call, email and SMS flows), and AI search content that answers the research buyers do before deciding, including “you vs competitor” searches. Rename a webinar a “live insider session”, warm registrants with emails before and after; many sales come from the emails. Warm calling: a setter calls lead-magnet sign-ups within five minutes to offer the webinar or walk through the resource; he finds it works best for services and high-ticket software. Coining a term people argue about and ranking for it on LinkedIn legitimised his own offer. Self-reported, unaudited: an X post with about 130,000 views produced over $70K in eight days; two SaaS products he launched grew to $20K MRR in 30 days and $60K MRR in 53 days (captions spell their names uncertainly); about 50 webinar sign-ups from one post and about 500 attendees.",
+      "publishedAt": "2026-09-14",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-youtube-ai-citations-2026",
+      "title": "Rob Hoffman: get AI answers to recommend you with simple YouTube videos (2026)",
+      "url": "https://www.youtube.com/watch?v=S_5rx9H0elM",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "YouTube SEO",
+        "AI Overviews",
+        "AI citations",
+        "interview videos",
+        "transcripts",
+        "captions",
+        "video titles",
+        "chapters",
+        "human authority"
+      ],
+      "summary": "English automatic captions of a solo video. Rob cites a study he dates to early September 2026 that found YouTube the most cited source in Google AI Overviews (about 22% mention share, ahead of Reddit; publisher not named in the captions) and shows his tracked prompts where YouTube videos are cited for bottom-funnel B2B searches such as “outsourced SDR services”. Many cited videos are stock footage with an AI voice, so a slightly better human video can win. His method: record a call interviewing the founder or a client with questions from keyword research, ask them to repeat the question in the answer, have an editor cut the interviewer out; name the file with the keyword; title with the keyword (optionally the year) under 60 characters; a thumbnail that complements rather than repeats the title; tags and description with primary and secondary keywords; chapters; captions uploaded from an accurate transcript (he uses Gemini) because crawlers read transcripts. He expects AI-voice slop to stop working and human expertise to last. Ranking examples are his own observations.",
+      "publishedAt": "2026-09-08",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-inbound-engineer-role-2026",
+      "title": "Rob Hoffman on running founder content with an in-house inbound engineer instead of AI agents or a ghostwriter (2026)",
+      "url": "https://www.youtube.com/watch?v=gPne3wECNPU",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "founder-led content",
+        "AI writing",
+        "editing",
+        "hooks",
+        "hub and spoke",
+        "ghostwriting",
+        "live streams",
+        "content distribution",
+        "landing pages"
+      ],
+      "summary": "English automatic captions of a video where Rob answers an off-camera interviewer. He argues fully AI-written content fails because everyone using the same tools produces the same text, and that ghostwriting agencies with 5–10 clients and about 45 minutes a week per client can’t learn a founder’s expertise. His alternative is a full-time “inbound engineer” whose core skill is copywriting: start from original ideas (a daily hour-long live discussion, private founder interviews, sales calls, Slack wins, SOPs), use AI to turn transcripts into 20–30 drafts and a bank of 30–50 hooks, then edit hard (“good writing is good editing”), cut clips, push each post past its first 1,000 views with engagement, rank the material in AI search and build a simple landing page. Talk about one idea a thousand ways rather than a thousand ideas. This is also the service he sells, so treat it as a pitch for his model.",
+      "publishedAt": "2026-09-03",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-ai-search-2026-steps",
+      "title": "Rob Hoffman: four steps to rank in ChatGPT, Claude, Perplexity and AI Overviews (2026)",
+      "url": "https://www.youtube.com/watch?v=5-gShkE0hlY",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "AI search",
+        "GEO",
+        "website architecture",
+        "answer-first content",
+        "information gain",
+        "verifiable facts",
+        "LinkedIn",
+        "YouTube",
+        "AI visibility tracking",
+        "versus keywords"
+      ],
+      "summary": "English automatic captions of a solo video. Rob says AI assistants fetch and summarise web and social pages and favour sources that are authoritative, fresh, unbiased and easy to digest. Four steps: (1) architecture: product or service pages in the navigation with URLs like /services/ai-search, optimised first because they are most likely to rank; (2) structure: answer the target question within the first 40 words, use the questions people ask as H2s, add comparison tables, a facts section and reviews; (3) information gain: first-party data, an embedded video, testimonials, product screenshots, or a 10–30-minute study (for example polling followers or email subscribers); (4) copy: specific verifiable facts (“$50 vs $60 vs $70”) instead of “most affordable”. Also publish on LinkedIn and YouTube, which he says are among the most cited sites in AI answers. Check results with an AI-visibility tracker or by asking ChatGPT in a private window. Self-reported examples: a SaaS client got 1,200 demos in 30 days from AI search; a friend’s agency reached ChatGPT positions 5, 3 and 2 within weeks; a client is cited first in AI Overviews for its own “vs” search. He says many pages rank within 24–48 hours of publishing; treat that as his experience, not a forecast.",
+      "publishedAt": "2026-08-31",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-rank-google-buyers-2026",
+      "title": "Rob Hoffman: rank #1 on Google for the searches buyers make (2026)",
+      "url": "https://www.youtube.com/watch?v=wCUNpyl9WvY",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "buyer-intent keywords",
+        "informational keywords",
+        "long-tail keywords",
+        "authority",
+        "keyword mapping",
+        "internal links",
+        "lead magnets",
+        "freemium conversion",
+        "LinkedIn",
+        "information gain"
+      ],
+      "summary": "English automatic captions of a solo video. Rob says the biggest mistake is chasing informational keywords (who, what, when, where, why, how) that students and researchers search; target bottom-of-funnel and long-tail terms with alternatives, versus, best and review, such as “best Klaviyo email marketing agency for e-commerce companies”, each on a dedicated page. Show authority (author byline linked to socials, facts with real prices, Reddit screenshots, an embedded founder video), map primary and secondary keywords per page in a sheet to avoid cannibalisation, use secondary keywords as H2s and interlink the cluster. Convert with a topic-matched lead magnet, two or three in-text CTAs and a book-a-call or product button; for product-led SaaS he expects 2–5% of bottom-funnel visitors to start a free plan or trial, and says below that the offer or funnel is broken. Ranking time depends on your authority and the keyword: weeks or months for a low-authority site, 24–48 hours in easy cases; meanwhile publish on LinkedIn and YouTube. Self-reported: over $20M in revenue generated for companies through SEO, including one page that earned over $1M.",
+      "publishedAt": "2026-08-26",
+      "checkedAt": "2026-11-17"
+    },
+    {
+      "id": "rob-hoffman-channel",
+      "title": "Rob Hoffman on YouTube (@AISearchandInbound)",
+      "url": "https://www.youtube.com/@AISearchandInbound",
+      "type": "youtube",
+      "evidence": "curated",
+      "topics": [
+        "SEO",
+        "AI search",
+        "GEO",
+        "AEO",
+        "inbound engineering"
+      ],
+      "summary": "Channel of Rob Hoffman, CEO and founder of the SEO and AI search agency Contact.so and of Inboundengineer.io, with about 2,600 subscribers and 21 long-form videos at review time (August to November 2026). It mixes solo SEO and AI search tutorials with interviews of other marketers. Only the 15 solo videos in this library were read, through English automatic captions; the guest interviews were not used.",
+      "checkedAt": "2026-11-17"
+    }
+  ]
+}

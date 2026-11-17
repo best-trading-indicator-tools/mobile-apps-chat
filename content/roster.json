@@ -628,5 +628,17 @@
     "headline": "Creator monetisation · TikTok, YouTube & brand deals",
     "accent": "#38bdf8",
     "avatar": "/avatars/antoine-bouganne.jpg"
+  },
+  {
+    "slug": "rob-hoffman",
+    "kind": "expert",
+    "name": "Rob Hoffman",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@AISearchandInbound"
+    },
+    "headline": "SEO, GEO & AEO · get recommended by Google and AI search",
+    "accent": "#f97316",
+    "avatar": "/avatars/rob-hoffman.jpg"
   }
 ]

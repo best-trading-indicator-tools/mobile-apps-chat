@@ -41337,6 +41337,129 @@ export const FOUNDERS: Founder[] = [
           "product",
           "brand"
         ]
+      },
+      {
+        "id": "thomas-x-ad-tap-downloads-within-a-minute-2026",
+        "title": "X post: Apple says 95% of downloads after an ad tap happen within a minute",
+        "url": "https://x.com/Thomasbcn/status/2115363874572472716",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "Apple Ads",
+          "attribution",
+          "tap-through",
+          "attribution window",
+          "ads"
+        ]
+      },
+      {
+        "id": "thomas-x-queries-without-ads-2026",
+        "title": "X post: some App Store searches show no Apple Ads at all",
+        "url": "https://x.com/Thomasbcn/status/2119931715904750001",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "Apple Ads",
+          "search results",
+          "impression share",
+          "Search tab",
+          "placements",
+          "ads"
+        ]
+      },
+      {
+        "id": "thomas-x-ios-27-2-ad-highlighting-2026",
+        "title": "X post: since iOS 27.2, Apple Ads look like organic search results (ad highlighting removed)",
+        "url": "https://x.com/Thomasbcn/status/2102911567214051692",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "Apple Ads",
+          "iOS 27.2",
+          "iOS27",
+          "ad highlighting",
+          "ad background",
+          "how ads look",
+          "ad labeling",
+          "search results",
+          "organic results",
+          "ASO",
+          "ads"
+        ]
+      },
+      {
+        "id": "thomas-x-ios-27-adoption-curve-2026",
+        "title": "X post: how fast iOS 27 changes may reach users (adoption curve estimate)",
+        "url": "https://x.com/Thomasbcn/status/2108598533087486225",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "iOS adoption",
+          "iOS 27",
+          "Apple Ads",
+          "rollout timing",
+          "ads"
+        ]
+      },
+      {
+        "id": "thomas-x-meme-ads-approved-2026",
+        "title": "X post: a meme creative was approved in Apple Ads",
+        "url": "https://x.com/Thomasbcn/status/2108624692403651068",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "Apple Ads",
+          "custom product pages",
+          "creatives",
+          "memes",
+          "App Review",
+          "ads"
+        ]
+      },
+      {
+        "id": "thomas-x-meta-muse-brand-defense-2026",
+        "title": "X post: Meta runs Apple Ads on its own brand for its new app Muse",
+        "url": "https://x.com/Thomasbcn/status/2097614744542724500",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-09-09",
+        "topics": [
+          "Apple Ads",
+          "brand defense",
+          "brand campaign",
+          "branded search",
+          "app launch",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "thomas-x-removed-apps-keywords-2026",
+        "title": "X post: apps removed from the App Store as an Apple Ads keyword source",
+        "url": "https://x.com/Thomasbcn/status/2118390776107299222",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "Apple Ads",
+          "keywords",
+          "competitor keywords",
+          "removed apps",
+          "keyword research",
+          "ads"
+        ]
       }
     ]
   },
@@ -45628,6 +45751,492 @@ export const FOUNDERS: Founder[] = [
           "YouTube",
           "personal brand",
           "creator",
+          "ai"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rob-hoffman",
+    "kind": "expert",
+    "name": "Rob Hoffman",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@AISearchandInbound"
+    },
+    "headline": "SEO, GEO & AEO · get recommended by Google and AI search",
+    "accent": "#f97316",
+    "avatar": "/avatars/rob-hoffman.jpg",
+    "bio": "Independent AI mentor based on Rob Hoffman (@AISearchandInbound), CEO of the SEO and AI search agency Contact.so, who says his team has ranked Beehiiv, Kajabi, Shopify and bootstrapped startups in Google and AI answers. Build the buyer-intent pages ChatGPT, Claude, Perplexity and AI Overviews cite, add original information and turn search traffic into demos and signups.",
+    "apps": [
+      {
+        "name": "Contact.so",
+        "note": "His SEO and AI search agency"
+      },
+      {
+        "name": "Inbound Engineer",
+        "note": "His inbound content and lead-generation service"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Client rankings, demos, pipeline and revenue figures come from his own videos. None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "SEO",
+      "GEO",
+      "AEO",
+      "AI search",
+      "ChatGPT ranking",
+      "Comparison pages",
+      "Information gain",
+      "Inbound"
+    ],
+    "starters": [
+      "We publish lots of SEO blog posts and get traffic but almost no signups. Which pages should we build instead?",
+      "Our competitor has VC money and a much stronger domain. How do we take search buyers from them?",
+      "What should a comparison or “best of” page include so ChatGPT and Google AI Overviews cite it?",
+      "Our website has low domain authority. Is there a faster way to show up in ChatGPT or AI Overviews for a buyer search?",
+      "How do I check whether ChatGPT, Claude and Perplexity recommend my product?",
+      "Should I write about “what is” topics or competitor alternatives first?"
+    ],
+    "sources": [
+      {
+        "title": "Rob Hoffman’s full SEO and AI search course: ROI model, buyer keywords, page checklist and LinkedIn/YouTube shortcuts (2026)",
+        "url": "https://www.youtube.com/watch?v=Z2aCQ5YKaTU",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman: win buyers from bigger competitors with alternatives, review and versus pages (2026)",
+        "url": "https://www.youtube.com/watch?v=mPeQxVCunPU",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman tears down an alternatives page that ranks in Google and ChatGPT (2026)",
+        "url": "https://www.youtube.com/watch?v=OUEELIis-do",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman on Alex Hormozi’s search advice and a 2027 AI search plan (2026)",
+        "url": "https://www.youtube.com/watch?v=02AKSmEvI1o",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman: what he would do to rank #1 on Google in 48 hours (2026)",
+        "url": "https://www.youtube.com/watch?v=bIFB538EiVk",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman’s checklist for a “best of” page that ranks in Google AI Overviews (2026)",
+        "url": "https://www.youtube.com/watch?v=6FSH-rUgVzM",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman: make your site readable for AI shopping agents such as Meta’s Muse (2026)",
+        "url": "https://www.youtube.com/watch?v=MeaBRXmfGw4",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman’s guide to information gain, LinkedIn and YouTube for AI search (2026)",
+        "url": "https://www.youtube.com/watch?v=D6f_1bk5Oc4",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman: how a client ranked #1 on ChatGPT and Google within 24 hours with a LinkedIn article (2026)",
+        "url": "https://www.youtube.com/watch?v=JqulEy71Vhg",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman: getting a client into ChatGPT answers in under ten days (2026)",
+        "url": "https://www.youtube.com/watch?v=q6GOdRdIvjU",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman’s inbound engineering system: attention, lead capture, webinars, warm calls and AI search (2026)",
+        "url": "https://www.youtube.com/watch?v=FoFCv2NwH0Y",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman: get AI answers to recommend you with simple YouTube videos (2026)",
+        "url": "https://www.youtube.com/watch?v=S_5rx9H0elM",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman on running founder content with an in-house inbound engineer instead of AI agents or a ghostwriter (2026)",
+        "url": "https://www.youtube.com/watch?v=gPne3wECNPU",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman: four steps to rank in ChatGPT, Claude, Perplexity and AI Overviews (2026)",
+        "url": "https://www.youtube.com/watch?v=5-gShkE0hlY",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman: rank #1 on Google for the searches buyers make (2026)",
+        "url": "https://www.youtube.com/watch?v=wCUNpyl9WvY",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman on YouTube (@AISearchandInbound)",
+        "url": "https://www.youtube.com/@AISearchandInbound",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "rob-hoffman-seo-ai-search-course-2026",
+        "title": "Rob Hoffman’s full SEO and AI search course: ROI model, buyer keywords, page checklist and LinkedIn/YouTube shortcuts (2026)",
+        "url": "https://www.youtube.com/watch?v=Z2aCQ5YKaTU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "SEO",
+          "AI search",
+          "GEO",
+          "AEO",
+          "SEO ROI",
+          "bottom-of-funnel keywords",
+          "keyword cannibalization",
+          "site architecture",
+          "schema",
+          "information gain",
+          "comparison tables",
+          "backlinks",
+          "measurement",
+          "ai",
+          "revenue",
+          "product",
+          "seo"
+        ]
+      },
+      {
+        "id": "rob-hoffman-competitor-keywords-2026",
+        "title": "Rob Hoffman: win buyers from bigger competitors with alternatives, review and versus pages (2026)",
+        "url": "https://www.youtube.com/watch?v=mPeQxVCunPU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "competitor alternatives",
+          "versus pages",
+          "review pages",
+          "bottom-of-funnel keywords",
+          "keyword research",
+          "Ahrefs",
+          "Reddit research",
+          "comparison clusters",
+          "bias disclosure",
+          "conversion benchmarks",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "rob-hoffman-alternatives-page-teardown-2026",
+        "title": "Rob Hoffman tears down an alternatives page that ranks in Google and ChatGPT (2026)",
+        "url": "https://www.youtube.com/watch?v=OUEELIis-do",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "alternatives page",
+          "page structure",
+          "comparison table",
+          "bias disclosure",
+          "third-party reviews",
+          "calls to action",
+          "FAQ",
+          "freshness",
+          "versus pages",
+          "ChatGPT ranking",
+          "ai",
+          "brand"
+        ]
+      },
+      {
+        "id": "rob-hoffman-hormozi-ai-search-2026",
+        "title": "Rob Hoffman on Alex Hormozi’s search advice and a 2027 AI search plan (2026)",
+        "url": "https://www.youtube.com/watch?v=02AKSmEvI1o",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "AI search strategy",
+          "SEO ROI",
+          "branded search",
+          "competitor conquesting",
+          "reviews",
+          "buyer research",
+          "LinkedIn articles",
+          "semantic HTML",
+          "B2B buyers",
+          "seo",
+          "acquisition",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "rob-hoffman-rank-48-hours-2026",
+        "title": "Rob Hoffman: what he would do to rank #1 on Google in 48 hours (2026)",
+        "url": "https://www.youtube.com/watch?v=bIFB538EiVk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-11-04",
+        "topics": [
+          "keyword selection",
+          "Domain Rating",
+          "long-tail keywords",
+          "LinkedIn Pulse",
+          "YouTube SEO",
+          "calls to action",
+          "rank tracking",
+          "striking distance",
+          "publishing cadence",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "rob-hoffman-best-of-page-checklist-2026",
+        "title": "Rob Hoffman’s checklist for a “best of” page that ranks in Google AI Overviews (2026)",
+        "url": "https://www.youtube.com/watch?v=6FSH-rUgVzM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "best-of articles",
+          "page checklist",
+          "author authority",
+          "methodology",
+          "comparison table",
+          "YouTube embed",
+          "FAQ",
+          "calls to action",
+          "CTA congruency",
+          "freshness",
+          "ai"
+        ]
+      },
+      {
+        "id": "rob-hoffman-meta-muse-agents-2026",
+        "title": "Rob Hoffman: make your site readable for AI shopping agents such as Meta’s Muse (2026)",
+        "url": "https://www.youtube.com/watch?v=MeaBRXmfGw4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "AI agents",
+          "accessibility tree",
+          "technical SEO",
+          "semantic HTML",
+          "robots.txt",
+          "alt text",
+          "plain-text testimonials",
+          "freshness",
+          "clear positioning",
+          "broken links",
+          "product",
+          "pricing"
+        ]
+      },
+      {
+        "id": "rob-hoffman-information-gain-guide-2026",
+        "title": "Rob Hoffman’s guide to information gain, LinkedIn and YouTube for AI search (2026)",
+        "url": "https://www.youtube.com/watch?v=D6f_1bk5Oc4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "information gain",
+          "original research",
+          "mini studies",
+          "first-party data",
+          "Reddit reviews",
+          "LinkedIn Pulse",
+          "YouTube SEO",
+          "AI visibility tracking",
+          "backlinks",
+          "measurement",
+          "ai"
+        ]
+      },
+      {
+        "id": "rob-hoffman-chatgpt-24-hours-2026",
+        "title": "Rob Hoffman: how a client ranked #1 on ChatGPT and Google within 24 hours with a LinkedIn article (2026)",
+        "url": "https://www.youtube.com/watch?v=JqulEy71Vhg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-09-29",
+        "topics": [
+          "LinkedIn Pulse",
+          "ChatGPT ranking",
+          "question titles",
+          "methodology",
+          "bias disclosure",
+          "extractable answers",
+          "Reddit quotes",
+          "FAQ",
+          "repurposing",
+          "CTA",
+          "ai"
+        ]
+      },
+      {
+        "id": "rob-hoffman-chatgpt-ten-days-2026",
+        "title": "Rob Hoffman: getting a client into ChatGPT answers in under ten days (2026)",
+        "url": "https://www.youtube.com/watch?v=q6GOdRdIvjU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-09-17",
+        "topics": [
+          "striking distance analysis",
+          "competitor page audit",
+          "schema",
+          "internal links",
+          "freshness",
+          "methodology",
+          "comparison table",
+          "AI-written content",
+          "ChatGPT tracking",
+          "ai"
+        ]
+      },
+      {
+        "id": "rob-hoffman-inbound-engineering-2026",
+        "title": "Rob Hoffman’s inbound engineering system: attention, lead capture, webinars, warm calls and AI search (2026)",
+        "url": "https://www.youtube.com/watch?v=FoFCv2NwH0Y",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-09-14",
+        "topics": [
+          "inbound engineering",
+          "hub and spoke content",
+          "lead magnets",
+          "webinars",
+          "email nurture",
+          "warm calling",
+          "AI search content",
+          "LinkedIn",
+          "X",
+          "funnel",
+          "ai"
+        ]
+      },
+      {
+        "id": "rob-hoffman-youtube-ai-citations-2026",
+        "title": "Rob Hoffman: get AI answers to recommend you with simple YouTube videos (2026)",
+        "url": "https://www.youtube.com/watch?v=S_5rx9H0elM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "YouTube SEO",
+          "AI Overviews",
+          "AI citations",
+          "interview videos",
+          "transcripts",
+          "captions",
+          "video titles",
+          "chapters",
+          "human authority",
+          "ai"
+        ]
+      },
+      {
+        "id": "rob-hoffman-inbound-engineer-role-2026",
+        "title": "Rob Hoffman on running founder content with an in-house inbound engineer instead of AI agents or a ghostwriter (2026)",
+        "url": "https://www.youtube.com/watch?v=gPne3wECNPU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-09-03",
+        "topics": [
+          "founder-led content",
+          "AI writing",
+          "editing",
+          "hooks",
+          "hub and spoke",
+          "ghostwriting",
+          "live streams",
+          "content distribution",
+          "landing pages",
+          "ai"
+        ]
+      },
+      {
+        "id": "rob-hoffman-ai-search-2026-steps",
+        "title": "Rob Hoffman: four steps to rank in ChatGPT, Claude, Perplexity and AI Overviews (2026)",
+        "url": "https://www.youtube.com/watch?v=5-gShkE0hlY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-08-31",
+        "topics": [
+          "AI search",
+          "GEO",
+          "website architecture",
+          "answer-first content",
+          "information gain",
+          "verifiable facts",
+          "LinkedIn",
+          "YouTube",
+          "AI visibility tracking",
+          "versus keywords",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "rob-hoffman-rank-google-buyers-2026",
+        "title": "Rob Hoffman: rank #1 on Google for the searches buyers make (2026)",
+        "url": "https://www.youtube.com/watch?v=wCUNpyl9WvY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-08-26",
+        "topics": [
+          "buyer-intent keywords",
+          "informational keywords",
+          "long-tail keywords",
+          "authority",
+          "keyword mapping",
+          "internal links",
+          "lead magnets",
+          "freemium conversion",
+          "LinkedIn",
+          "information gain",
+          "product",
+          "revenue",
+          "seo"
+        ]
+      },
+      {
+        "id": "rob-hoffman-channel",
+        "title": "Rob Hoffman on YouTube (@AISearchandInbound)",
+        "url": "https://www.youtube.com/@AISearchandInbound",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-17",
+        "topics": [
+          "SEO",
+          "AI search",
+          "GEO",
+          "AEO",
+          "inbound engineering",
+          "seo",
           "ai"
         ]
       }
