@@ -7,7 +7,7 @@ import { QUESTIONS } from '@/lib/seo/questions';
 import { getPlaybook } from '@/lib/seo/playbooks';
 import { getTerm, termLabel } from '@/lib/seo/glossary';
 import { releasedLinks } from '@/lib/seo/links';
-import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';
+import { breadcrumbs, DATASET_LICENSE, faqPage, ORIGIN, organization } from '@/lib/seo/site';
 import { getFounder, type Founder } from '@/lib/founders';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, FaqList, MentorAction, SectionTitle } from '@/components/seo/PageParts';
@@ -63,7 +63,7 @@ async function MetricPage({ b }: { b: Benchmark }) {
   return <main className="mx-auto max-w-5xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Benchmarks', path: '/benchmarks' }, { name: b.name, path: '/benchmarks/' + b.slug }]),
-      { '@type': 'Dataset', '@id': url + '#dataset', name: b.title, description: b.description, url, creator: { '@id': ORIGIN + '/#organization' },
+      { '@type': 'Dataset', '@id': url + '#dataset', name: b.title, description: b.description, url, creator: { '@id': ORIGIN + '/#organization' }, license: DATASET_LICENSE,
         isBasedOn: b.reports.map(r => REPORTS[r].url), variableMeasured: stats.map(s => s.label),
         distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: ORIGIN + '/data/benchmarks.csv' }] },
       faqPage(faq)]} />
@@ -156,7 +156,7 @@ function CategoryPage({ category }: { category: Category }) {
   return <main className="mx-auto max-w-4xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Benchmarks', path: '/benchmarks' }, { name: category, path: '/benchmarks/' + p.slug }]),
-      { '@type': 'Dataset', '@id': url + '#dataset', name: `${category} app benchmarks 2026`, url, creator: { '@id': ORIGIN + '/#organization' }, isBasedOn: Object.values(REPORTS).map(r => r.url), variableMeasured: shown.map(r => r.label) },
+      { '@type': 'Dataset', '@id': url + '#dataset', name: `${category} app benchmarks 2026`, url, creator: { '@id': ORIGIN + '/#organization' }, license: DATASET_LICENSE, isBasedOn: Object.values(REPORTS).map(r => r.url), variableMeasured: shown.map(r => r.label) },
       faqPage([{ question, answer }])]} />
     <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Benchmarks', href: '/benchmarks' }, { name: category }]} />
     <header className="mt-6">

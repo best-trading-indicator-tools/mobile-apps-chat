@@ -2,10 +2,9 @@ import 'server-only';
 import { benchmarkDataset } from './benchmarks';
 import { REVENUE_ROWS } from './revenue-index';
 import { QUESTIONS } from './questions';
-import { ORIGIN } from './site';
+import { DATA_TERMS, DATASET_LICENSE, ORIGIN } from './site';
 
 // Downloadable copies of the public tables, with the source on every row.
-const LICENSE_NOTE = 'Excerpts compiled by GimmeTheSauce with attribution. Benchmark values belong to their publishers; cite the original report. Founder revenue is self-reported and unaudited.';
 
 export function revenueDataset() {
   return REVENUE_ROWS.map(r => ({ founder: r.founder.name, mentor: `${ORIGIN}/chat/${r.founder.slug}`, monthlyUsd: r.monthly, monthlyUsdUpper: r.monthlyUpper ?? null, reported: r.label, asOf: r.asOf, historical: r.historical, source: r.source ?? null }));
@@ -16,7 +15,7 @@ export function questionsDataset() {
 }
 
 export function jsonResponse(name: string, rows: object[]) {
-  return Response.json({ name, url: `${ORIGIN}/data/${name}.json`, note: LICENSE_NOTE, rows: rows.length, data: rows },
+  return Response.json({ name, url: `${ORIGIN}/data/${name}.json`, note: DATA_TERMS, license: DATASET_LICENSE, rows: rows.length, data: rows },
     { headers: { 'Cache-Control': 'public, max-age=3600', 'Access-Control-Allow-Origin': '*' } });
 }
 

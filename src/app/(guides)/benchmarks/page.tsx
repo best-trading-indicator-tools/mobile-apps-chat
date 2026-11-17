@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BENCHMARKS, BENCHMARK_TABLES as T, CATEGORIES, REPORTS, categoryProfile, categorySlug, getTable } from '@/lib/seo/benchmarks';
-import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
+import { breadcrumbs, DATASET_LICENSE, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, SectionTitle } from '@/components/seo/PageParts';
 import { BenchmarkFunnel, CategoryPicker, type CategoryCard, type FunnelRegion } from '@/components/seo/BenchmarkWidgets';
@@ -46,7 +46,7 @@ export default function BenchmarksHub() {
   return <main className="mx-auto max-w-5xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization, breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Benchmarks', path: '/benchmarks' }]),
       { '@type': 'Dataset', '@id': ORIGIN + '/benchmarks#dataset', name: 'Subscription app benchmarks 2026 (Sauce excerpt)', description, url: ORIGIN + '/benchmarks',
-        creator: { '@id': ORIGIN + '/#organization' }, temporalCoverage: '2025-01/2026-09', isBasedOn: Object.values(REPORTS).map(r => r.url),
+        creator: { '@id': ORIGIN + '/#organization' }, license: DATASET_LICENSE, temporalCoverage: '2025-01/2026-09', isBasedOn: Object.values(REPORTS).map(r => r.url),
         variableMeasured: BENCHMARKS.map(b => b.name),
         distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: ORIGIN + '/data/benchmarks.csv' }, { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: ORIGIN + '/data/benchmarks.json' }] },
       { '@type': 'CollectionPage', '@id': ORIGIN + '/benchmarks', name: title, description, hasPart: BENCHMARKS.map(b => ({ '@type': 'WebPage', name: b.title, url: `${ORIGIN}/benchmarks/${b.slug}` })) }]} />

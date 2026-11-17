@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { EVIDENCE_LABEL } from '@/lib/knowledge';
 import { PERSONA_ROSTER } from '@/lib/founders';
-import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
+import { breadcrumbs, DATA_TERMS, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, PageHeader, SectionTitle } from '@/components/seo/PageParts';
 import { EvidencePipeline } from '@/components/seo/PageVisuals';
@@ -52,6 +52,9 @@ export default function Methodology() {
 
     <SectionTitle>6. What our mentors are not</SectionTitle>
     <p className="mt-4 leading-8 text-[#d8d7d5]">They are AI personas, not the real people. GimmeTheSauce is independent and not affiliated with or endorsed by the founders featured, unless a mentor page says otherwise. Answers are AI-generated and can be wrong; check the sources before a decision that matters. People can ask us to remove their persona, and we honor that.</p>
+
+    <SectionTitle id="data-license">7. Using our data</SectionTitle>
+    <p className="mt-4 leading-8 text-[#d8d7d5]">The <Link href="/revenue-index" className="text-sauce underline underline-offset-4">Revenue Index</Link> and <Link href="/benchmarks" className="text-sauce underline underline-offset-4">benchmarks</Link> are free to read, download and reuse with attribution to GimmeTheSauce and a link to the page. {DATA_TERMS}</p>
 
     <SectionTitle>Corrections</SectionTitle>
     <p className="mt-4 leading-8 text-[#d8d7d5]">If you find an error or you are a featured founder, <a href="/directory/support" className="text-sauce underline underline-offset-4">contact us</a>. We fix sourcing errors and record the correction.</p>

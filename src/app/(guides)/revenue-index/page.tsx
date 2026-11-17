@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { formatMoney } from '@/lib/founders';
 import { CORRECTIONS, REVENUE_ROWS, revenueStats } from '@/lib/seo/revenue-index';
-import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
+import { breadcrumbs, DATASET_LICENSE, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, PageHeader, SectionTitle, displayDay } from '@/components/seo/PageParts';
 
@@ -15,7 +15,7 @@ export default function RevenueIndex() {
   return <main className="mx-auto max-w-5xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
       { '@type': 'Dataset', '@id': ORIGIN + '/revenue-index', name: 'The Sauce Revenue Index', description, url: ORIGIN + '/revenue-index',
-        creator: { '@id': ORIGIN + '/#organization' }, isAccessibleForFree: true, ...(stats.lastChecked ? { dateModified: stats.lastChecked } : {}),
+        creator: { '@id': ORIGIN + '/#organization' }, license: DATASET_LICENSE, isAccessibleForFree: true, ...(stats.lastChecked ? { dateModified: stats.lastChecked } : {}),
         variableMeasured: ['Self-reported revenue normalized to monthly USD', 'Date of the claim', 'Source of the claim'],
         measurementTechnique: 'Public founder posts and interviews, normalized to monthly USD; see /methodology',
         distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: ORIGIN + '/data/revenue-index.csv' }, { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: ORIGIN + '/data/revenue-index.json' }] },

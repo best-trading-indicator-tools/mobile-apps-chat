@@ -3,6 +3,9 @@ export const ORIGIN = 'https://gimmethesauce.com';
 export const SITE_NAME = 'GimmeTheSauce';
 export const SITE_SUMMARY = 'AI mentors for app and SaaS builders, grounded in founder interviews, public posts and specialist research, plus free growth calculators and field notes.';
 export const X_PROFILE = 'https://x.com/david_attisaas';
+// Reuse terms for the public datasets, shown on /methodology and linked as each Dataset's schema.org license.
+export const DATA_TERMS = 'Excerpts compiled by GimmeTheSauce with attribution. Benchmark values belong to their publishers; cite the original report. Founder revenue is self-reported and unaudited.';
+export const DATASET_LICENSE = ORIGIN + '/methodology#data-license';
 
 export type Crumb = { name: string; path: string };
 
