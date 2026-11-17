@@ -343,7 +343,7 @@ export function sharedCreditReminder(notes: MarketingKnowledgeDocument[]) {
       return org && !name.includes(org) ? `${name} (${org})` : name;
     })))].filter(Boolean).slice(0, 8);
   if (!labels.length) return '';
-  return `Last check: the shared research above is by ${labels.join('; ')}. Each idea, step or number you take from it names that author in the same sentence, lists and plans included; never voice it as your own.`;
+  return `Last check: shared research above is by ${labels.join('; ')}. Name its author in the same sentence for each idea, step or number you use, lists and plans included; never voice it as your own.`;
 }
 
 export function marketingKnowledgeContext(query: KnowledgeQuery, selected?: MarketingKnowledgeDocument[]): string {

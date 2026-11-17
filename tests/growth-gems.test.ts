@@ -79,7 +79,20 @@ test('a credit reminder naming the provided authors closes the chat context', as
   const { getFounder } = await import('../src/lib/founders');
   const founder = getFounder('marc-louvion')!;
   const prompt = buildChatPrompt(founder, [{ role: 'user', content: 'Should I launch my new subscription app with a hard paywall and a free trial?' }], 'normal', [founder.slug], null);
-  const reminder = prompt.context.lastIndexOf('names that author in the same sentence, lists and plans included');
+  const reminder = prompt.context.lastIndexOf('in the same sentence for each idea, step or number you use, lists and plans included');
   assert.ok(reminder > prompt.context.lastIndexOf('</marketing_knowledge>'));
   assert.match(prompt.context.slice(reminder - 400, reminder), /Vitaly \(Adapty\)/);
+});
+
+test('closing rules: no unsourced numbers always; show the supplied image when a visual is requested', async () => {
+  const { buildChatPrompt } = await import('../src/lib/chat-prompt');
+  const { getFounder } = await import('../src/lib/founders');
+  const founder = getFounder('marc-louvion')!;
+  const show = buildChatPrompt(founder, [{ role: 'user', content: 'Show Adapty’s Q3 2026 overall Meta benchmark chart for CPM, CTR, CPI and payer costs.' }], 'normal', [founder.slug], null);
+  assert.match(show.context, /<visual_evidence>/);
+  assert.match(show.context, /The user asked to see a visual: embed the matching MATCHED VISUAL EVIDENCE image/);
+  assert.match(show.context, /Unsourced figures, percentages or thresholds are unknown/);
+  const plain = buildChatPrompt(founder, [{ role: 'user', content: 'How do I negotiate an influencer retainer, cross-posting and a make-good for a view guarantee?' }], 'normal', [founder.slug], null);
+  assert.doesNotMatch(plain.context, /The user asked to see a visual/);
+  assert.ok(plain.context.lastIndexOf('Unsourced figures, percentages or thresholds are unknown') > plain.context.lastIndexOf('</marketing_knowledge>'));
 });
