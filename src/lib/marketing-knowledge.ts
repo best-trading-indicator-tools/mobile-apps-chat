@@ -301,16 +301,24 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   const leading = [...preferred, ...news, ...examples.filter(note => !news.some(item => item.url === note.url))];
   const remaining = Math.max(0, budget - JSON.stringify(leading).length - 1);
   const pool = eligible.filter(note => !leading.some(example => example.url === note.url));
-  const reviewed = [...leading, ...retrieve(pool.filter(note => (!isDailyNote(note) || note.activationScope === 'app-platform-news') && !isGrowthGem(note)), remaining)].slice(0, 3);
-  // Growth Gems digests (curator-selected talk excerpts) supplement, never displace, the
-  // reviewed research: they fill open slots, else the best one joins compacted if it fits.
+  let reviewed = [...leading, ...retrieve(pool.filter(note => (!isDailyNote(note) || note.activationScope === 'app-platform-news') && !isGrowthGem(note)), remaining)].slice(0, 3);
+  // Growth Gems digests (curator-selected talk excerpts) supplement the reviewed research:
+  // they fill open slots, else the best one joins compacted if it fits. Only a gem that
+  // matches at least twice as strongly may replace the weakest (third) reviewed note.
+  const strongGems = retrieve(pool.filter(note => isGrowthGem(note) && strongGemMatch(note, active)), Number.MAX_SAFE_INTEGER) as MarketingKnowledgeDocument[];
+  const lexical = (note: KnowledgeDocument) => (rankKnowledge([note], input)[0]?.score ?? 0) * recencyWeight(note.publishedAt);
   const gems: MarketingKnowledgeDocument[] = [];
   let gemRoom = budget - JSON.stringify(reviewed).length - 1;
-  for (const note of retrieve(pool.filter(note => isGrowthGem(note) && strongGemMatch(note, active)), Number.MAX_SAFE_INTEGER) as MarketingKnowledgeDocument[]) {
+  for (const note of strongGems) {
     if (gems.length >= Math.max(1, 3 - reviewed.length)) break;
     const fitted = fitGemNote(note, gemRoom);
     if (!fitted) break;
     gems.push(fitted); gemRoom -= JSON.stringify(fitted).length + 1;
+  }
+  const third = reviewed[2];
+  if (!gems.length && strongGems[0] && third && !leading.includes(third) && lexical(strongGems[0]) >= 2 * lexical(third)) {
+    const fitted = fitGemNote(strongGems[0], budget - JSON.stringify(reviewed.slice(0, 2)).length - 1);
+    if (fitted) { reviewed = reviewed.slice(0, 2); gems.push(fitted); }
   }
   const selected = [...reviewed, ...gems];
   // Newsletter condensations are secondary and numerous: the best one joins as an

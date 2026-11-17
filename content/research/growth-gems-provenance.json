@@ -12,9 +12,9 @@
   "description": "Curated archive of insights from talks and podcasts about growing consumer subscription apps: each gem has a curator insight, a verbatim transcript excerpt, a timestamped source link, an AI-written context note and sometimes the curator's take. 2,855 reviewed gems on 2026-11-17.",
   "access": "Dave's beta access (email sign-in). The beta logs search text and filters with the access key; searches used generic growth topics only."
  },
- "coverage": "Fifteen topic searches on 2026-11-17 (paywall placement, hard paywall vs freemium, trials, pricing, onboarding length, cancellation and win-back, creative testing, influencers and UGC, organic TikTok, retention and habits, early-stage strategy, Meta structure and signals, user research, ASO, LTV and payback). About 100 reviewed gems were read in full detail and condensed into 32 topic notes. Raw (unreviewed) gems were not requested. Original recordings were not watched or transcribed by Sauce; figures are speakers' unaudited claims. Notes are paraphrased; verbatim quotes were not copied.",
+ "coverage": "Fifteen topic searches on 2026-11-17 (paywall placement, hard paywall vs freemium, trials, pricing, onboarding length, cancellation and win-back, creative testing, influencers and UGC, organic TikTok, retention and habits, early-stage strategy, Meta structure and signals, user research, ASO, LTV and payback). About 100 reviewed gems were read in full detail and condensed into 32 topic notes. A second pass the same day searched the remaining categories (Branding, Lifecycle Marketing, Offline, Ad Monetization, Apple Search Ads, SEO, Product, Strategy, Data, Paid UA beyond Meta) and added 11 notes; 151 distinct gems in all. Raw (unreviewed) gems were not requested. Original recordings were not watched or transcribed by Sauce; figures are speakers' unaudited claims. Notes are paraphrased; verbatim quotes were not copied.",
  "evidence": "curated",
- "retrieval": "Growth Gems notes (ids beginning growth-gems-) are a supplementary tier in src/lib/marketing-knowledge.ts: they fill open slots among the three shared notes, otherwise the best-ranked one joins compacted when budget remains. Reviewed research is never displaced; all 300 mentor scenarios and the earlier shared scenarios still pass, and nine new shared scenarios check retrieval.",
+ "retrieval": "Growth Gems notes (ids beginning growth-gems-) are a supplementary tier in src/lib/marketing-knowledge.ts: they fill open slots among the three shared notes, otherwise the best-ranked one joins compacted when budget remains. Reviewed research is never displaced; all 300 mentor scenarios and the earlier shared scenarios still pass, and nine new shared scenarios check retrieval. A Growth Gems note joins only when at least two specific topic words match the question. When three reviewed notes fill the budget, the best gem may replace the third reviewed note only if it matches at least twice as strongly (lexical score).",
  "notSaved": "No visuals saved. Gem images are curator-hosted reproductions (slides and screenshots) in a private beta, not the publishers' original files; a later pass could save originals from the linked talks.",
  "notes": [
   {
@@ -568,6 +568,218 @@
    ],
    "verdict": "complementary",
    "comparison": "Consistent with Adapty's LTV formulas and Lino Leighton's organic-first advice. No conflict found."
+  },
+  {
+   "id": "growth-gems-brand-and-performance-together",
+   "title": "Brand and performance are not opposites: protect the brand while buying users",
+   "speakers": "Thomas Petit; Thomas Hopkins (MasterClass); Jessica Gotti (Bend); Phil Carter (Elemental Growth); Melissa Cash (Pok Pok); Gonzalo Rodriguez (Papumba)",
+   "url": "https://www.youtube.com/watch?v=MHeCk0EdAlQ&t=769s",
+   "sources": "Beyond Bottom Funnel (Sylvain Gauchet); One Size Doesn't Fit All (SplitMetrics); Overcoming marketing challenges (Apptamin); The Anti-Addictive Playbook Behind Pok Pok (Subversive); Papumba (Purchasely)",
+   "gemIds": [
+    "1e0b622a-0831-42a3-9184-0f4978454fb6",
+    "82293cd0-dcb1-493d-a21c-5952791a6b8c",
+    "17d26483-7d8e-4348-9543-4531f447ca45",
+    "e612297a-2c58-4b21-8b29-a59c17041afa",
+    "8a3cf516-f259-4086-92bb-78e7ed243352"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-111-paid-acquisition-creatives",
+    "https://growthgems.substack.com/p/growth-gems-100",
+    "https://growthgems.substack.com/p/growth-gems-149-influencer-branding"
+   ],
+   "verdict": "context-dependent",
+   "comparison": "Complements Yasmin Saira's cult-brand notes (https://www.youtube.com/watch?v=3Hm8A7gHQqw) and the library's conversion-first app guidance. Hopkins keeps ads performance-driven; Phil Carter and Pok Pok argue for earlier brand investment. Both views apply at different stages and budgets."
+  },
+  {
+   "id": "growth-gems-positioning-in-customer-words",
+   "title": "Position with the customer's words, not your internal differentiator",
+   "speakers": "Melissa Cash (co-founder and CEO, Pok Pok)",
+   "url": "https://www.youtube.com/watch?v=gIOwAgaw6JA&t=1400s",
+   "sources": "The Anti-Addictive Playbook Behind Pok Pok's 9X Subscriber Growth (Subversive)",
+   "gemIds": [
+    "4cb8b60c-9a9a-4449-bf79-e0b9763fc9c2"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-149-influencer-branding"
+   ],
+   "verdict": "duplicate (partly)",
+   "comparison": "The Montessori repositioning is already summarised in The Mobile Takeaway (2026-10-07, Growth Gems #149); this note adds the timestamped source and the 'magic word' reasoning. Complements Hannah Parvaz's phrase banks and Yasmin Saira's customer-psychology step."
+  },
+  {
+   "id": "growth-gems-lifecycle-push-and-crm",
+   "title": "Push and CRM for subscription apps: engagement first, built around where users find value",
+   "speakers": "Jake Mor (Superwall); David Barnard (RevenueCat); Karan Tibdewal (Phiture); James Laurain; Tom Hammond; Ehren Maedge",
+   "url": "https://www.youtube.com/watch?v=h_9dyOe3ufA",
+   "sources": "Mobile Paywall Optimization (App Masters) and related talks (OneSignal, Qonversion, LTV Talks, App Masters, MoEngage)",
+   "gemIds": [
+    "8c6f0cf9-1da2-400b-a536-23221e16aeca",
+    "827a4d98-df0a-4530-8c60-b7c3d0004f97",
+    "f01cb494-ef63-491d-b86b-6b08225f3dcd",
+    "10fb47b6-5db9-48d1-be8a-70090095fce7",
+    "fb1a0672-d30d-4086-ba7a-28627a9d56f5",
+    "a6b37ab5-94eb-4833-ba3a-3cabb66447af"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-100",
+    "https://growthgems.substack.com/p/growth-gems-86-paid-acquisition-data"
+   ],
+   "verdict": "complementary",
+   "comparison": "Complements the Coches email-and-push reactivation case (https://www.braze.com/customers/coches-case-study) and Andy Carvell's stage view in this import. No conflict found."
+  },
+  {
+   "id": "growth-gems-offline-tv-and-out-of-home",
+   "title": "Offline channels: TV and radio reach older paying users, but billboards need a known brand",
+   "speakers": "Steven Meyers (SVP Growth, Babbel); Adam Hadi (Current); Jack Shukman (The Way)",
+   "url": "https://www.youtube.com/watch?v=NKvCJSy6AmQ&t=165s",
+   "sources": "Trying Offline Ads: Lessons Learned from Babbel (App Promotion Summit); How to Win with Offline Marketing (Mobile User Acquisition Show, 2021-02-28); Building The Way Meditation App (Lou Redmond)",
+   "gemIds": [
+    "6bd285ed-68a0-4289-b207-af7d4a68a6ab",
+    "026805be-d393-40de-8d13-f2613e789145",
+    "1c744838-361c-4c75-b59e-d0f21b1042b2",
+    "60812310-9f92-41ab-ab48-60192b528b48",
+    "bae1cdc1-e998-481d-aa44-7a44775fa84e"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-74-pricing-ua-admon",
+    "https://growthgems.substack.com/p/growth-gems-146-offline-ads-and-events"
+   ],
+   "verdict": "complementary",
+   "comparison": "No comparable offline-media evidence in the library before this import; Adam Hadi's caution aligns with the brand-and-performance note. No conflict found."
+  },
+  {
+   "id": "growth-gems-ads-inside-subscription-apps",
+   "title": "Adding ads to a subscription app: rewarded videos, segmentation, and ads as demand for ad-free",
+   "speakers": "Felix Braberg (ad monetization consultant); Cem Kansu (VP Product, Duolingo); Mathias Gredal Nørvig (CEO, SYBO / Subway Surfers)",
+   "url": "https://www.youtube.com/watch?v=0QFy1Qe6G_0&t=2573s",
+   "sources": "MAU live 2023 (two & a half gamers); Duolingo VP Product on Hypergrowth (Product School); What Subscription Apps Can Learn: Monetization From Gaming (Sub Club)",
+   "gemIds": [
+    "2ba5e01f-f0ec-4712-a20c-855cfc3a379a",
+    "ef4db19b-57fa-473f-89bb-b5d286b770f9",
+    "f368eebf-b86d-4b26-b275-39e065c9469c",
+    "49c2b58d-e9b5-4702-9045-48223ce5b60d",
+    "8639228f-2465-4267-b6e1-71020e825250"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-91-paid-ua-monetization-activation",
+    "https://growthgems.substack.com/p/growth-gems-83-pr-monetization"
+   ],
+   "verdict": "context-dependent",
+   "comparison": "Complements Adapty and Google AdMob's hybrid-monetization guidance (segmentation, regional tests). Gabriel A. reports interstitial ads cut trial starts 69.5% in an iOS app (https://x.com/dimtri_G/status/2117635411052732799): the risk applies to interstitials; Felix Braberg favours rewarded ads with segmentation."
+  },
+  {
+   "id": "growth-gems-apple-ads-placement-tiers-2026",
+   "title": "Apple Ads placements in 2026: search slots first, product page small, Today tab a brand play",
+   "speakers": "Thomas Petit (independent growth consultant)",
+   "url": "https://www.youtube.com/watch?v=Ft1AQVxOUQk&t=1251s",
+   "sources": "A New York App Week special (Sub Club Live by RevenueCat, 2026-10-23)",
+   "gemIds": [
+    "be7260eb-b6c8-4b3b-bb12-03514a61a407",
+    "1b994cfe-643e-435c-bc63-2e78699cea11"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-151-new-york-app-week"
+   ],
+   "verdict": "duplicate (partly)",
+   "comparison": "Thomas Petit's own mentor library already ranks search first, product page optional and Today/Search tab as no for performance (thomas-asa-max-conversions-placements, from the Apple Ads playbook skill). This note adds his October 2026 observation that the second search slot brings stickier 'explorers'. The Mobile Takeaway (2026-11-11) records the slot's launch."
+  },
+  {
+   "id": "growth-gems-seo-for-app-companies",
+   "title": "SEO for app companies: aggregator or integrator, match the search page, and link SEO pages into the product",
+   "speakers": "Kevin Indig (formerly Shopify); Noam Auerbach (Enhancv)",
+   "url": "https://www.youtube.com/watch?v=q5P9-DoVJuw",
+   "sources": "How Startups Should Think About SEO from Shopify's Former Director (The Breakout Growth Podcast); Making the magic happen with Product and Growth collaboration",
+   "gemIds": [
+    "b8705902-71fe-4048-b53e-3a2a486a8469",
+    "d80c46e2-e9c7-42d8-8419-5d46a24721e5",
+    "c9ea7b3f-61a5-42ab-ba7e-8682a81009b1",
+    "9ad41636-a3e5-4b7b-a8e0-b98ba6bdac7b"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-79-admon-creatives-seo",
+    "https://growthgems.substack.com/p/growth-gems-100"
+   ],
+   "verdict": "complementary",
+   "comparison": "Complements Ilias Ism's SEO methods and Jon Yongfook's SEO posts in their mentor libraries. No conflict found."
+  },
+  {
+   "id": "growth-gems-viral-hooks-and-core-retention",
+   "title": "Product: design a shareable moment for acquisition and a simple core habit for retention",
+   "speakers": "Joseph Choi (Consumer Club); Dmitry Gurski (CEO, Flo Health); Natalia Castillejo (Duolingo); Emmanuel Crevisier (CardPointers); Darius Mora (Reflectly)",
+   "url": "https://www.youtube.com/watch?v=_9agAuKOOPg&t=1364s",
+   "sources": "The Secrets of Consumer Club (Superwall); Dmitry Gurski on 20VC; How Duolingo Built Duolingo Max (Subversive); RAGA2025 (Sylvain Gauchet); Inside Bending Spoons (two & a half gamers)",
+   "gemIds": [
+    "718d7b33-d7e8-4881-9ff7-6ba61bc4e083",
+    "3eb66efc-6169-4bed-a943-ba06619cd25f",
+    "59155bc9-e736-476d-a7ca-b86a4320dda6",
+    "39d8f8a7-c69a-4f86-adbd-6c44bddcacd3",
+    "65eafb53-e4ff-4f14-8662-0cba1fccd145",
+    "42cda57f-6c64-47fd-bb17-bb18edcfeff8",
+    "6551bafa-e0bf-4b40-a189-de22b935410f"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-130-strategy-monetization"
+   ],
+   "verdict": "complementary",
+   "comparison": "Matches the library's feature-choice note built on David Attias's viral aha feature (https://x.com/david_attisaas/status/2116883958969651638) and the IKEA-effect research: viral moment for installs, core habit for retention. No conflict found."
+  },
+  {
+   "id": "growth-gems-strategy-coherent-model-and-focus",
+   "title": "Strategy: pick one coherent model, focus on one platform, and check the category before the product",
+   "speakers": "Anada Lakra (BoldVoice); Melissa Cash (Pok Pok); Dmitry Gurski (Flo Health); Anton Tatarinovich (Phiture); Vitaly (Adapty)",
+   "url": "https://www.youtube.com/watch?v=-5zgc14t2gc&t=1743s",
+   "sources": "Why BoldVoice charged from day 1 (Sub Club, 2026-09-16); The Anti-Addictive Playbook Behind Pok Pok (Subversive); Growing a Unicorn App (Business of Apps); ASO: Focus On What Actually Matters (AppTweak); $10K MRR Playbook (Adapty)",
+   "gemIds": [
+    "a7006b48-59da-4159-af70-135dc26a6e75",
+    "d711e107-bb03-44a5-986c-2da1ca2b74f9",
+    "5a9e4592-2cd3-4f8e-851c-8bbcacfc1128",
+    "c2f3907b-d075-4517-8bca-7d0fc3f4b508",
+    "b06628ab-4677-4018-85dc-beb28cf52eb6",
+    "b3ce34d2-2381-481a-a45c-063a7123d07a"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-149-influencer-branding"
+   ],
+   "verdict": "complementary",
+   "comparison": "Complements the hard-paywall and channel-fit notes in this import and Adapty's model guidance. Opal's freemium path and BoldVoice's direct monetization are both coherent for their audiences. No conflict found."
+  },
+  {
+   "id": "growth-gems-experimentation-pitfalls",
+   "title": "Experiments: read net revenue, segment by intent, expect 30–50% wins, and hold out for long-term effects",
+   "speakers": "Nick Godwin (Superwall); Anada Lakra (BoldVoice); Albert Cheng (Chess.com); Osman Mansur (Duolingo)",
+   "url": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=599s",
+   "sources": "Pick the Winner (Business of Apps, 2026-09-28); Why BoldVoice charged from day 1 (Sub Club); How Chess.com Became the World's Top Chess App (Subversive); Why You Should Test Everything (Sub Club)",
+   "gemIds": [
+    "c3b57499-2edc-4e92-bcdd-34c859df08b2",
+    "b3c18147-0eb1-42b7-ae72-903f162e12f9",
+    "a8b0df48-f331-4d72-b316-fcd0a9989758",
+    "415d56fd-8fde-43ad-b488-033496c9186d",
+    "f60b8b7f-b2b4-427e-a7c6-1fce0ef738b3",
+    "d5e05c81-122c-4937-8fc9-4c33e36ac26d"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-150-onboarding-activation",
+    "https://growthgems.substack.com/p/growth-gems-132-strategy-branding"
+   ],
+   "verdict": "complementary",
+   "comparison": "Consistent with Adapty's experiment discipline (winner = highest ARPU, wait for significance); Duolingo adds running retention tests three to four weeks even after significance. The design-your-trial failure case qualifies the earlier trial-design note."
+  },
+  {
+   "id": "growth-gems-tiktok-and-google-app-ads",
+   "title": "TikTok and Google app campaigns: Spark Ads, broad starts, TikTok-native creative, and video on Google iOS",
+   "speakers": "Alexis Jais-Nielsen (TikTok France); Matej Lancaric; Ekaterina Gamsriegler (Mimo); Ashley Black (Candid Consulting)",
+   "url": "https://www.youtube.com/watch?v=WzBT1tnUHpg&t=2258s",
+   "sources": "Build a winning ads machine for consumer apps (Sylvain Gauchet); How to Run Efficient UA On TikTok; Top App Marketers' Playbook for 2025 (SplitMetrics); An ex-Googler's guide to winning on iOS for Google UAC (Mobile User Acquisition Show)",
+   "gemIds": [
+    "a351a599-9413-4b7d-95d6-e15b2808ae7c",
+    "63a784c4-872b-4d85-a3d2-3b1f4f2f5818",
+    "cfccc453-d105-4af3-a093-9deade97fab2",
+    "5d6f9376-4969-4e56-919d-60f397a2bc6f"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-115-paid-ua-google-uac"
+   ],
+   "verdict": "complementary",
+   "comparison": "Complements Mau Baron's TikTok Spark Ads system (https://x.com/maubaron/status/2113025482392314181) and App Mafia's creative-fatigue lesson. No conflict found."
   }
  ],
  "conflicts": [
@@ -622,6 +834,6 @@
  ],
  "followUps": [
   "Thomas Petit and Anada Lakra are roster mentors; their gems could also be filed in their own libraries (content/founders/thomas-petit, content/founders/anada-lakra).",
-  "2,800+ further gems remain; extend topic by topic with the same comparison."
+  "About 2,700 further gems remain; extend topic by topic with the same comparison."
  ]
 }

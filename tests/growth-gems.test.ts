@@ -43,3 +43,10 @@ test('a Growth Gems note needs two specific topic words, so vague questions get 
   assert.deepEqual(gemsFor('Should I offer a discount when users try to cancel their subscription?'), ['growth-gems-cancellation-flows-and-win-back']);
   assert.deepEqual(gemsFor('How many ad creatives do I need to test before I find a winner?'), ['growth-gems-creative-testing-volume-and-hit-rate']);
 });
+
+test('a much stronger gem can replace only the weakest reviewed note', () => {
+  const selected = retrieveMarketingKnowledge('Should I add rewarded ads to my subscription app without hurting subscriptions?');
+  assert.ok(selected.some(note => note.id === 'growth-gems-ads-inside-subscription-apps'));
+  assert.ok(selected.some(note => note.id === 'gabriel-app-hybrid-ads'), 'the strongest reviewed evidence stays');
+  assert.ok(JSON.stringify(selected).length <= 8000);
+});
