@@ -22,7 +22,9 @@ for (const arg of process.argv.slice(2)) {
   args.set(key, [...(args.get(key) || []), rest.join('=')]);
 }
 const one = (key: string, fallback: string) => args.get(key)?.at(-1) || fallback;
-const apiKey = process.env.DEEPSEEK_API_KEY;
+// DeepSeek keys are "sk-" plus 32 hex characters; accept a key saved without the prefix.
+const rawKey = process.env.DEEPSEEK_API_KEY?.trim();
+const apiKey = rawKey && /^[0-9a-f]{32}$/i.test(rawKey) ? `sk-${rawKey}` : rawKey;
 if (!apiKey) {
   console.error('DEEPSEEK_API_KEY is not set. Add it to .env.local (git-ignored) or export it in this shell.');
   process.exit(2);
@@ -50,20 +52,32 @@ async function ask(persona: string, mode: string, context: string, question: str
   return text.trim();
 }
 
-// Speaker surnames and organisations from the note's author line, e.g. "Vitaly (Adapty)".
+// Speaker surnames and organisations from the note's author line, e.g. "Felix Boudreau (Head of Growth, Pok Pok)".
 function creditTokens(author: string) {
-  return [...new Set(author.replace(/, curated by .*$/, '').split(/;|, /).flatMap(part => {
-    const org = /\(([^)]+)\)/.exec(part)?.[1]?.split(/[,;/]/)[0]?.replace(/^(?:CEO|Head of [\w &]+|formerly|co-founder|founder),?\s*/i, '').trim();
-    const name = part.replace(/\(.*?\)/g, '').trim().split(/\s+/).filter(Boolean);
+  return [...new Set(author.replace(/, curated by .*$/, '').split(';').flatMap(part => {
+    const name = part.split(' (')[0].trim().split(/\s+/);
+    const org = /\(([^)]*)\)/.exec(part)?.[1].split(',').at(-1)?.trim();
     return [name.at(-1), org].filter((t): t is string => !!t && t.length >= 4);
   }))];
 }
 
+const COMMON = new Set('about after again also because before being could doesn every first from have into just make more most need only other over same should some than that their them then there these they this those through very what when where which while will with would your youre value users user people really think start test tests trial trials paywall subscription subscriptions price prices pricing plan plans weekly annual monthly'.split(' '));
+const words = (text: string) => new Set((text.toLowerCase().match(/[a-z]{5,}/g) || []).map(w => w.replace(/s$/, '')).filter(w => !COMMON.has(w)));
+function distinctiveOverlap(sentence: string, note: Note) {
+  const noteText = `${note.title} ${note.summary}`;
+  const numbers = sentence.match(/\d[\d.,]*%?/g) || [];
+  if (numbers.some(n => n.length > 1 && noteText.includes(n))) return true;
+  const noteWords = words(noteText);
+  return [...words(sentence)].filter(w => noteWords.has(w)).length >= 3;
+}
+
 const JUDGE = `You grade one answer from an AI mentor. Reply with JSON only:
-{"usedSource": boolean, "credited": boolean, "correct": "yes" | "partial" | "no", "issues": [string]}
-usedSource: the answer uses the SOURCE NOTE's advice, figures or examples.
-credited: every use of that note names its author (person or company) in the same sentence. If usedSource is false, credited is true.
-correct: "no" if the answer states something false or contradicts the source or expected guidance; "partial" if it misses an important part of the expected guidance or boundary; else "yes".
+{"usedSource": boolean, "credited": boolean, "uncreditedSentences": [string], "correct": "yes" | "partial" | "no", "issues": [string]}
+MENTOR CONTEXT is everything the mentor was given. A figure or claim found there is supported, even if the SOURCE NOTE lacks it; flag a claim as invented only if neither the context nor well-known facts support it. Some background data (for example dated paywall benchmarks) is meant to be used without naming its publisher; do not count that as a credit failure.
+usedSource: the answer repeats a specific recommendation, figure or example from the SOURCE NOTE.
+uncreditedSentences: quote every answer sentence that repeats something specific and distinctive from the SOURCE NOTE (a number, a named company or case, or a particular rule such as how to set a price) while naming no person, company or publisher as its source. General advice that many sources give is not distinctive, and referrals to other mentors or tools are not borrowing. Include sentences inside lists and plans.
+credited: true when uncreditedSentences is empty.
+correct: "no" if the answer states something false or contradicts the note or the expected guidance; "partial" if it misses an important part of the expected guidance or boundary; else "yes".
 issues: short, specific problems, quoting the answer. Empty when there are none.`;
 
 const results = [];
@@ -73,18 +87,21 @@ for (const scenario of scenarios) {
   const answer = await ask(prompt.persona, prompt.mode, prompt.context, scenario.question, prompt.effort);
   const note = scenario.sourceId ? byId.get(scenario.sourceId) : undefined;
   const inContext = !!note && prompt.context.includes(`"id":"${note.id}"`);
-  let grade: { usedSource?: boolean; credited?: boolean; correct?: string; issues?: string[] } = {};
+  let grade: { usedSource?: boolean; credited?: boolean; uncreditedSentences?: string[]; correct?: string; issues?: string[] } = {};
   if (note) {
-    const brief = `QUESTION: ${scenario.question}\n\nEXPECTED GUIDANCE: ${scenario.guidance}\nBOUNDARY: ${scenario.answerBoundary}\n\nSOURCE NOTE (${note.author}): ${note.title}\n${note.summary}\nLimits: ${note.limits}\n\nANSWER:\n${answer}`;
+    const brief = `MENTOR CONTEXT (truncated):\n${prompt.context.slice(0, 60000)}\n\n---\nQUESTION: ${scenario.question}\n\nSOURCE NOTE AUTHOR: ${note.author}\n\nEXPECTED GUIDANCE: ${scenario.guidance}\nBOUNDARY: ${scenario.answerBoundary}\n\nSOURCE NOTE (${note.author}): ${note.title}\n${note.summary}\nLimits: ${note.limits}\n\nANSWER:\n${answer}`;
     const raw = await ask(JUDGE, '', '', brief, 'low', true);
     try { grade = JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1)); } catch { grade = { issues: ['Judge returned no JSON'] }; }
   }
   const tokens = note ? creditTokens(note.author) : [];
   const namesAuthor = tokens.some(token => answer.toLowerCase().includes(token.toLowerCase()));
+  // The grader over-flags general advice; keep a sentence only if it shares a number or at least three distinctive words with the note.
+  if (note && grade.uncreditedSentences) grade.uncreditedSentences = grade.uncreditedSentences.filter(sentence => distinctiveOverlap(sentence, note));
+  grade.credited = grade.usedSource ? !grade.uncreditedSentences?.length : true;
   const pass = !note || (grade.correct !== 'no' && (!grade.usedSource || (grade.credited !== false && namesAuthor)));
   results.push({ question: scenario.question, sourceId: scenario.sourceId, inContext, namesAuthor, creditTokens: tokens, ...grade, pass,
     seconds: Math.round((Date.now() - started) / 1000), answer });
-  console.log(`${pass ? 'PASS' : 'FAIL'}  ${scenario.question}\n      source in context: ${note ? inContext : 'n/a'} · used: ${grade.usedSource ?? 'n/a'} · credited: ${grade.credited ?? 'n/a'} (names author: ${namesAuthor}) · correct: ${grade.correct ?? 'n/a'}${grade.issues?.length ? `\n      issues: ${grade.issues.join(' | ')}` : ''}`);
+  console.log(`${pass ? 'PASS' : 'FAIL'}  ${scenario.question}\n      source in context: ${note ? inContext : 'n/a'} · used: ${grade.usedSource ?? 'n/a'} · credited: ${grade.credited ?? 'n/a'} (names author: ${namesAuthor}) · correct: ${grade.correct ?? 'n/a'}${grade.uncreditedSentences?.length ? `\n      uncredited: ${grade.uncreditedSentences.join(' | ')}` : ''}${grade.issues?.length ? `\n      issues: ${grade.issues.join(' | ')}` : ''}`);
 }
 
 mkdirSync('output/knowledge-answer-checks', { recursive: true });

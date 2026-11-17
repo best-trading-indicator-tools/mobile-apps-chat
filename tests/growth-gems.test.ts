@@ -68,17 +68,18 @@ test('Growth Gems slides come from publisher videos with recorded crops and no p
   assert.equal(provenance.visuals.length, 9);
 });
 
-test('credited shared notes carry an explicit credit rule in chat context and host guidance', () => {
+test('host guidance carries the shared-research credit rule', () => {
   const context = marketingKnowledgeContext({ focus: 'Should I launch my new subscription app with a hard paywall and a free trial?', previous: '', app: '' });
-  assert.match(context, /CREDIT: these notes are other people’s research/);
-  assert.ok(context.indexOf('CREDIT:') < context.indexOf('<marketing_knowledge>'));
+  assert.ok(context.includes('<marketing_knowledge>'));
   assert.match(SHARED_CREDIT_RULE, /not your view or experience/);
 });
 
-test('the credit reminder closes the chat context when credited shared notes are present', async () => {
+test('a credit reminder naming the provided authors closes the chat context', async () => {
   const { buildChatPrompt } = await import('../src/lib/chat-prompt');
   const { getFounder } = await import('../src/lib/founders');
   const founder = getFounder('marc-louvion')!;
   const prompt = buildChatPrompt(founder, [{ role: 'user', content: 'Should I launch my new subscription app with a hard paywall and a free trial?' }], 'normal', [founder.slug], null);
-  assert.ok(prompt.context.lastIndexOf('names its author in that sentence, lists and plans included') > prompt.context.lastIndexOf('</marketing_knowledge>'));
+  const reminder = prompt.context.lastIndexOf('names that author in the same sentence, lists and plans included');
+  assert.ok(reminder > prompt.context.lastIndexOf('</marketing_knowledge>'));
+  assert.match(prompt.context.slice(reminder - 400, reminder), /Vitaly \(Adapty\)/);
 });

@@ -334,13 +334,21 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
 /** Stated next to the notes: models dropped the credit clause buried in the long rules above. */
 export const SHARED_CREDIT_RULE = 'CREDIT: these notes are other people’s research, not your view or experience. When your answer uses one without attribution=background, name its author in that sentence and, in writing, link its url.';
 
-/** Repeated last in the context: a step in a list or plan that comes from shared research still names its author. */
-export const SHARED_CREDIT_REMINDER = 'Last check: each idea, step or number from SHARED MARKETING KNOWLEDGE names its author in that sentence, lists and plans included.';
+/** Ends the chat context: naming the provided authors made models credit advice they otherwise voiced as their own. */
+export function sharedCreditReminder(notes: MarketingKnowledgeDocument[]) {
+  const labels = [...new Set(notes.filter(note => note.attribution !== 'background').flatMap(note =>
+    note.author.replace(/, curated by .*$/, '').split(';').map(part => {
+      const name = part.split(' (')[0].trim();
+      const org = /\(([^)]*)\)/.exec(part)?.[1].split(',').at(-1)?.trim();
+      return org && !name.includes(org) ? `${name} (${org})` : name;
+    })))].filter(Boolean).slice(0, 8);
+  if (!labels.length) return '';
+  return `Last check: the shared research above is by ${labels.join('; ')}. Each idea, step or number you take from it names that author in the same sentence, lists and plans included; never voice it as your own.`;
+}
 
 export function marketingKnowledgeContext(query: KnowledgeQuery, selected?: MarketingKnowledgeDocument[]): string {
   const notes = selected ?? retrieveMarketingKnowledge(query);
   if (!notes.length) return '';
-  const credited = notes.some(note => note.attribution !== 'background');
-  return '\nSHARED MARKETING KNOWLEDGE\n' + MARKETING_EVIDENCE_RULES + (credited ? '\n' + SHARED_CREDIT_RULE : '') +
+  return '\nSHARED MARKETING KNOWLEDGE\n' + MARKETING_EVIDENCE_RULES +
     '\n<marketing_knowledge>\n' + JSON.stringify(notes).replace(/</g, '\\u003c') + '\n</marketing_knowledge>';
 }
