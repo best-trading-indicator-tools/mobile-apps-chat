@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import notes from '../content/research/marketing-knowledge.json';
 import provenance from '../content/research/growth-gems-provenance.json';
-import { retrieveMarketingKnowledge } from '../src/lib/marketing-knowledge';
+import { marketingKnowledgeContext, retrieveMarketingKnowledge, SHARED_CREDIT_RULE } from '../src/lib/marketing-knowledge';
 
 const gems = notes.filter(note => note.id.startsWith('growth-gems-'));
 const isGem = (id: string) => id.startsWith('growth-gems-');
@@ -66,4 +66,11 @@ test('Growth Gems slides come from publisher videos with recorded crops and no p
     assert.ok(visuals.some(v => v.id === visual.visualId));
   }
   assert.equal(provenance.visuals.length, 9);
+});
+
+test('credited shared notes carry an explicit credit rule in chat context and host guidance', () => {
+  const context = marketingKnowledgeContext({ focus: 'Should I launch my new subscription app with a hard paywall and a free trial?', previous: '', app: '' });
+  assert.match(context, /CREDIT: these notes are other people’s research/);
+  assert.ok(context.indexOf('CREDIT:') < context.indexOf('<marketing_knowledge>'));
+  assert.match(SHARED_CREDIT_RULE, /Do not restate it as your own view/);
 });

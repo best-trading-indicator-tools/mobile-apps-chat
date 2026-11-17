@@ -331,9 +331,13 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   return selected.map(note => note === dailyNote || gems.some(gem => gem === note) ? note as MarketingKnowledgeDocument : eligible.find(document => document.id === note.id)!);
 }
 
+/** Stated next to the notes: models dropped the credit clause buried in the long rules above. */
+export const SHARED_CREDIT_RULE = 'CREDIT: these notes are other people’s research, not your experience or opinion. When a recommendation, number or example in your answer comes from a note without attribution=background, name its author in that same sentence (for example “[author], via [curator], recommends…”) and, in written answers, link that note’s url. Do not restate it as your own view.';
+
 export function marketingKnowledgeContext(query: KnowledgeQuery, selected?: MarketingKnowledgeDocument[]): string {
   const notes = selected ?? retrieveMarketingKnowledge(query);
   if (!notes.length) return '';
-  return '\nSHARED MARKETING KNOWLEDGE\n' + MARKETING_EVIDENCE_RULES +
+  const credited = notes.some(note => note.attribution !== 'background');
+  return '\nSHARED MARKETING KNOWLEDGE\n' + MARKETING_EVIDENCE_RULES + (credited ? '\n' + SHARED_CREDIT_RULE : '') +
     '\n<marketing_knowledge>\n' + JSON.stringify(notes).replace(/</g, '\\u003c') + '\n</marketing_knowledge>';
 }
