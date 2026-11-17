@@ -1,0 +1,100 @@
+# Daily Grok marketing sources
+
+Every morning, a local scheduled task (`gimmethesauce-grok-marketing-daily`, Claude desktop app on Dave's Mac) asks Grok on X which posts from the previous day went viral about marketing for apps or SaaS. It files the best ones as shared Sauce knowledge. Dave asked for it on November 17, 2026, after the Victor Guo content-goals video was added by hand. Shared, attributed research ("general marketing") is the target, not new mentor personas.
+
+This file is the runbook. The scheduled task reads it first on every run.
+
+## 1. Clean checkout
+
+Do not work in `/Users/dave/sauce` itself, because other tasks pull and commit there.
+
+```
+git -C /Users/dave/sauce fetch origin
+WT="$(mktemp -d)/sauce-grok-marketing"
+git -C /Users/dave/sauce worktree add --detach "$WT" origin/main
+ln -s /Users/dave/sauce/node_modules "$WT/node_modules"
+cp /Users/dave/sauce/.env.local "$WT/.env.local"   # DeepSeek key for the answer check; git-ignored, never commit it
+```
+
+`DAY` is yesterday's date in Paris time (YYYY-MM-DD). If `docs/grok-marketing-leads/$DAY.json` already exists on main, that day is done: report it and stop.
+
+## 2. Ask Grok on X (Claude in Chrome)
+
+- Load the Chrome tools in one ToolSearch call: tabs_context_mcp, tabs_create_mcp, navigate, computer, javascript_tool, get_page_text, tabs_close_mcp and browser_batch. Work in new tabs only, and close them at the end. Never sign out or change settings.
+- Use https://x.com/i/grok only, not grok.com. Load it fresh to get an empty chat. Set the model to Auto: the "Select a model …" button opens Auto / Fast / Expert.
+- To type, focus `[aria-label="Ask Grok (AI agent)"]`, run `document.execCommand('insertText', false, question)`, check the length, then click `button[aria-label="Send"]`. To clear a draft, press cmd+a then Backspace.
+- Wait until the "Stop" button disappears. Read the answer with get_page_text. If the URLs aren't in the text, read the link hrefs inside the answer with javascript_tool.
+- Ask exactly this, with the dates filled in:
+
+> Find the most viral posts on X published on {DAY} (Paris time) about marketing or growth for mobile apps or SaaS: organic content and UGC, short-form video formats and hooks, paid ads (Meta, TikTok, Apple Ads, Google), ASO, onboarding and paywalls, pricing, launches, distribution and creator programs. Keep only posts with concrete, reusable tactics, numbers, frameworks or case results, from people who actually do the work. Exclude memes, giveaways, pure product promos, engagement bait, AI-generated threads and reposts. For each post give: author name and @handle, the exact post URL (x.com/<handle>/status/<19-digit id>), views, likes and bookmarks, whether it is a text post, a thread, a video or a linked article, and one line on the tactic. List up to 15, most useful first.
+
+- If the answer is thin (fewer than 5 posts), ask one follow-up in the same chat: "Also search for viral posts from {DAY} about app marketing, SaaS growth, UGC, TikTok for apps, paywalls or Meta ads for apps, with the same rules."
+- On an X login page, a CAPTCHA or a Grok usage limit, stop asking. Say what you saw, and keep whatever answers you already have.
+
+## 3. Shortlist
+
+For every URL Grok gave:
+
+1. Keep it only if it is a real status URL with a 19-digit ID, published on `DAY` or within the 48 hours before it, by the author Grok named. Check the date through the FxTwitter mirror (`https://api.fxtwitter.com/<handle>/status/<id>`). Drop Grok links, profile pages, aggregators and screenshots of other people's posts.
+2. Drop duplicates. Remove a candidate whose canonical URL, or a quoted original, is already in `content/research/marketing-knowledge.json`, `content/founders/*/library.json`, `content/research/source-inbox.json`, `content/research/product-cases.json` or an earlier `docs/grok-marketing-leads/*.json`. Matching a title is not enough; compare URLs and status IDs.
+3. Score what is left on decision value for an app or SaaS maker:
+   - a concrete tactic, number or case beats opinion;
+   - an operator's own result beats a commentator's;
+   - substance (a thread, a long post, a video or an article) beats a one-liner.
+   Note any conflict of interest, such as the author selling the tool they recommend.
+4. Respect standing exclusions. Jake Castillo (@jakecastilloooo) asked for removal on November 4, 2026. Log his posts as `rejected` with that reason; the existing research of his that was kept is not extended. If an author is a roster mentor (`content/roster.json`), file that post in the mentor's library, following the master prompt, instead of shared knowledge.
+5. File the top 3 at most per run, plus any extra that is clearly exceptional, up to 5. Log the rest as `lead` with a reason.
+
+## 4. File each source with the knowledge master prompt
+
+Follow `docs/sauce-knowledge-master-prompt.txt` and `content/RESEARCH_LIBRARY.md` exactly, as done for `victor-guo-content-goals-2026-11-17`.
+
+- **Read the original.** Read the post text, the thread, the quoted post and the linked article through the FxTwitter mirror. If x.com returns 402, that's expected; use the mirror.
+- **Transcribe videos in full.** Download the video with `yt-dlp` into the scratchpad. Extract 16 kHz mono audio with ffmpeg. Transcribe it with `~/.hermes/hermes-agent/venv/bin/python -I` running faster-whisper `medium.en` (cached), split into roughly 140-second chunks run in parallel with 3 threads each. Read the whole transcript, and inspect frames for slides.
+- **Save useful visuals.** Save useful charts and slides as lossless WebP under `public/research/<slug>/`, removing presenter webcams. Keep hashes in `content/research/<slug>-provenance.json`. If a source has no useful image, say so.
+- **Choose where it goes.** Shared guidance goes to `content/research/marketing-knowledge.json`. An existing roster mentor's own decisions go to that mentor's library. A product, action and outcome go to `product-cases`. Keep notes small enough to fit the 8,000-character retrieval budget alongside other notes, at about 3,500 characters including two visuals. Split a long source into two notes if needed. Give each note a narrow `activationTopics` list.
+- **Compare it with the library.** Compare every material claim with the library (duplicate, complementary, context-dependent or conflict), naming the closest sources by URL. Keep both sides of any conflict and propose a concrete test.
+- **Add scenarios.** Add 2–4 realistic shared scenarios to `content/research/mentor-quality-baseline.json`. Add a test in `tests/marketing-knowledge.test.ts` when visuals are saved, and update the visual count there.
+- **Leave the narrative docs alone.** Do not edit `content/RESEARCH_LIBRARY.md` on daily runs, because content changes outside the knowledge paths trigger a site deploy. The leads log below is the record.
+
+## 5. Checks
+
+Run these in the worktree:
+
+```
+npm run visuals:build
+node --conditions=react-server --import tsx --test tests/marketing-knowledge.test.ts
+npm run knowledge:check && npm run knowledge:quality && npm run integrations:check
+npm run knowledge:answers -- --source=<note id prefix> --limit=6
+```
+
+Fix failures before pushing. A new note must not push an existing scenario out of its answer. Re-run `knowledge:quality` and read the failures. If the full suite might be affected, run `npm test`. Read every failed DeepSeek answer in `output/knowledge-answer-checks/`.
+
+## 6. Leads log, commit and push
+
+Write `docs/grok-marketing-leads/$DAY.json`:
+
+```json
+{"day":"2026-11-17","askedAt":"2026-11-18T06:05:00Z","grok":"answered|partial|blocked","candidates":[
+  {"url":"https://x.com/h/status/…","author":"@h","verdict":"filed|lead|duplicate|rejected","reason":"…","noteIds":["…"]}
+]}
+```
+
+Never include Grok conversation URLs, transcripts, cookies or credentials.
+
+Commit everything in one commit and push straight to `main` (never a pull request, never a force-push), ending the message with the Claude co-author line. If the push is rejected, run `git fetch origin && git rebase origin/main`, then push again, once. Check that the commit is on `origin/main`. The knowledge index publishes within about two hours; do not dispatch it by hand.
+
+Tested on November 17, 2026 for the 16th. Grok on X (Auto) took about three minutes and returned 11 posts with exact status URLs and engagement. That run was a test, so nothing was filed and no leads log was written.
+
+Then remove the worktree (`git -C /Users/dave/sauce worktree remove --force "$WT"`) and close the Chrome tabs.
+
+## 7. Report (in French, short)
+
+- the day and the Grok status;
+- the number of candidates, how many were filed, kept as leads, duplicates or rejected;
+- for each filed source: author, link, label, what it adds, the comparison verdict with the closest citations, and any proposed test;
+- the DeepSeek pass count;
+- the commit hash and whether it is pushed;
+- any block (X login, CAPTCHA, Grok limit).
+
+Embed the saved images with a short label.
