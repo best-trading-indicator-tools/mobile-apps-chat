@@ -2,7 +2,7 @@
 title: "Should you offer $10 monthly or $60 annually?"
 summary: "The annual offer collects six times as much at the first payment, but it does not automatically earn more. In this worked example, monthly contributes $59.28 per starting payer versus $39 annually; changing monthly renewal loss reverses the result."
 date: '2026-11-07'
-updated: '2026-11-08'
+updated: '2026-11-17'
 audience: App and SaaS makers
 topic: Subscription offer economics
 section: subscriptions
@@ -21,7 +21,7 @@ In the hypothetical example below, a monthly payer contributes **$59.28** in the
 
 ## Hold the customer horizon fixed
 
-Start one new paying customer on November 1. Compare the period up to, but not including, the following November 1. There are no trials, refunds, upgrades or new customers in this example. Prices exclude sales tax. Each offer has a hypothetical 15% fee and a $1 service cost for every month of paid access.
+Start one new paying customer on November 1. Compare the period up to, but not including, the following November 1. There are no trials, refunds, upgrades or new customers in this example. If your real choice is the offer for the first period, [compare App Store introductory offers per paywall view](/blog/app-store-introductory-offer-type). Prices exclude sales tax. Each offer has a hypothetical 15% fee and a $1 service cost for every month of paid access.
 
 The annual plan charges $60 at the start. It leaves $51 after fees and must fund twelve months of service. That gives **$51 − $12 = $39 contribution** before acquisition and company overhead. The first annual renewal is outside this horizon, so changing annual renewal loss cannot affect this first-year result.
 

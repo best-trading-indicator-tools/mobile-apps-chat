@@ -44,6 +44,6 @@ Conversion rose by 1.1 points, but slightly fewer people opened the page. The ex
 | Conversion falls, page open rate holds | The page: the rest of the screenshots, the preview video, ratings and the description |
 | Both hold, but downloads fall | Fewer impressions: rankings, featuring or campaigns |
 
-Once you know which part to change, test it. Changes to your default product page can go through product page optimization, and [a relative lift needs checking before you apply it](/blog/app-store-screenshot-test-relative-lift).
+Once you know which part to change, test it. If the change is a new set of screenshots, [check that most images in each set still show the app in use](/blog/app-store-screenshot-majority-check) before you submit it. Changes to your default product page can go through product page optimization, and [a relative lift needs checking before you apply it](/blog/app-store-screenshot-test-relative-lift).
 
 Bring your two weeks of numbers for one source to [Alex Vech’s AI mentor to pick the next test](/chat/alex-vech). Use aggregate counts only.

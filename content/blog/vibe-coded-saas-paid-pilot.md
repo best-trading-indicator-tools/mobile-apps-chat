@@ -2,6 +2,7 @@
 title: "Will someone pay for your vibe-coded SaaS? Run a bounded paid pilot"
 summary: "Offer one real outcome at a clear one-time price, rehearse failure and exit paths, then record delivery, refunds and founder help. Five hypothetical customers show why collecting $150 can still leave the product unready to scale."
 date: '2026-11-10'
+updated: '2026-11-17'
 audience: SaaS makers
 topic: First paid customers
 section: acquisition
@@ -75,4 +76,4 @@ A payment tests the offer. The accepted export tests delivery. A later purchase 
 
 In this batch, inspect C’s repaired export and E’s failed one before recruiting twenty more customers. Ask B and D what their next task required and why they chose another route. You have no basis to blame their decisions on the development method, the price or a missing feature without hearing the reason.
 
-Repeat the same narrow offer after fixing a reproducible delivery failure. Change the offer when customers consistently describe a different job. Expand only when you can state which outputs the product handles, how a failure is recovered and how much human work each delivery still requires. Keep the payment, delivery and repeat-use rows separate as the sample grows.
+Repeat the same narrow offer after fixing a reproducible delivery failure. Change the offer when customers consistently describe a different job. Expand only when you can state which outputs the product handles, how a failure is recovered and how much human work each delivery still requires. When you do open it up, [a Show HN can bring a first wide audience if people can try it without signing up](/blog/show-hn-saas-launch). Keep the payment, delivery and repeat-use rows separate as the sample grows.
