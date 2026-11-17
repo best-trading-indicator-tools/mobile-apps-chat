@@ -1,0 +1,124 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-17",
+ "label": "shared general knowledge / organic content marketing / content goals, reach versus depth, hook-structure-execution",
+ "requestedBy": "Dave shared https://x.com/victorgu0/status/2122767295630213543 and asked for “more general marketing content for gimme the sauce knowledge”.",
+ "author": {
+  "name": "Victor Guo",
+  "handle": "@victorgu0",
+  "profile": "https://x.com/victorgu0",
+  "description": "Growth at Composio (AI developer tool); self-described 19-year-old content strategist."
+ },
+ "coverage": "Post text read through the public FxTwitter mirror (x.com returned 402 to the fetcher). The 10:43 video was downloaded and its full narration transcribed locally with faster-whisper medium.en, then read; one frame every 15 seconds plus full-resolution frames of all framework and case slides were inspected. Engagement at check time: about 3.5K views, 117 likes, 103 bookmarks.",
+ "notes": [
+  "victor-guo-content-goals-2026-11-17",
+  "victor-guo-content-goals-hook-structure-execution-2026-11-17"
+ ],
+ "assets": [
+  {
+   "visualId": "victor-goals-reach-vs-depth",
+   "sourcePost": "https://x.com/victorgu0/status/2122767295630213543",
+   "timestampSeconds": 67,
+   "originalFile": "frame at 67 s of the original 1920x1080 X video (yt-dlp download, PNG via ffmpeg)",
+   "originalSha256": "c80b0c0d130f5e155faa0011fc882625473043e76fe7b398b7eb087cdbffe1c6",
+   "path": "public/research/victor-guo-content-goals/reach-vs-depth.webp",
+   "width": 1920,
+   "height": 1080,
+   "savedSha256": "b8036e3c44a90daaea436e4eecdfacbf98aa13c7973dfb28330bbe641b38dd92",
+   "decodedPixelsSha256": "ead789dfa23dcef43e5ec8b6164d0044a1201e30a6236de79b8f4e667f7ff3a3",
+   "transformation": "Presenter webcam corner (x 1400-1919, y 0-327) filled with the slide background colour RGB 253,253,253; no slide pixels were in that region (checked). No other change; losslessly encoded to WebP and decoded pixels verified identical to the cleaned frame. No AI cleanup.",
+   "visualReview": "Inspected after saving: complete title, curve, axis labels, annotations and text retained; webcam panel removed; no logos or author photo.",
+   "reviewed": true
+  },
+  {
+   "visualId": "victor-goals-three-videos-three-goals",
+   "sourcePost": "https://x.com/victorgu0/status/2122767295630213543",
+   "timestampSeconds": 172,
+   "originalFile": "frame at 172 s of the original 1920x1080 X video (yt-dlp download, PNG via ffmpeg)",
+   "originalSha256": "8c723aa1d04ec31cd0968c7523a12891ef83850dab01e746229799730da0cac6",
+   "path": "public/research/victor-guo-content-goals/three-videos-three-goals.webp",
+   "width": 1920,
+   "height": 1080,
+   "savedSha256": "0767d14b40e4c25f1aa277573a1f02bdc471cc1342525f34e017fdf5609910ad",
+   "decodedPixelsSha256": "840b85064df9da36779beec1babc8131b1d2bec98be4fb5ba671f6698347e667",
+   "transformation": "Presenter webcam corner (x 1400-1919, y 0-327) filled with the slide background colour RGB 253,253,253; no slide pixels were in that region (checked). No other change; losslessly encoded to WebP and decoded pixels verified identical to the cleaned frame. No AI cleanup.",
+   "visualReview": "Inspected after saving: complete title, curve, axis labels, annotations and text retained; webcam panel removed; no logos or author photo.",
+   "reviewed": true
+  },
+  {
+   "visualId": "victor-goals-hook-structure-execution",
+   "sourcePost": "https://x.com/victorgu0/status/2122767295630213543",
+   "timestampSeconds": 202,
+   "originalFile": "frame at 202 s of the original 1920x1080 X video (yt-dlp download, PNG via ffmpeg)",
+   "originalSha256": "d49577054d00906dc50e8dd6b029d3cfbb0be85eca8a218c9d9083c56cf5c1fc",
+   "path": "public/research/victor-guo-content-goals/hook-structure-execution.webp",
+   "width": 1920,
+   "height": 1080,
+   "savedSha256": "78af0d65c459d781f47939a26f8a2923dcd1568bb6a6b325345fd70fc9c462f8",
+   "decodedPixelsSha256": "f85d0209ebc71dbf10352a23bb3b30cc7d3c0a2c9da140acdc9efdfeeb520562",
+   "transformation": "Presenter webcam corner (x 1400-1919, y 0-327) filled with the slide background colour RGB 253,253,253; no slide pixels were in that region (checked). No other change; losslessly encoded to WebP and decoded pixels verified identical to the cleaned frame. No AI cleanup.",
+   "visualReview": "Inspected after saving: complete title, curve, axis labels, annotations and text retained; webcam panel removed; no logos or author photo.",
+   "reviewed": true
+  },
+  {
+   "visualId": "victor-goals-pushing-the-curve-out",
+   "sourcePost": "https://x.com/victorgu0/status/2122767295630213543",
+   "timestampSeconds": 607,
+   "originalFile": "frame at 607 s of the original 1920x1080 X video (yt-dlp download, PNG via ffmpeg)",
+   "originalSha256": "d9668ffb02c83c75f45dc69bad219eefa3f39738ee746cd54ba868e978c28668",
+   "path": "public/research/victor-guo-content-goals/pushing-the-curve-out.webp",
+   "width": 1920,
+   "height": 1080,
+   "savedSha256": "9da2ead4a83848c7be455d0422d98de13e9e81ed78300c6ee7eb02cb060fa52f",
+   "decodedPixelsSha256": "2aae878ef08433295e19658cacede02dfc85a621fb275cf9cebdbc4912c68541",
+   "transformation": "Presenter webcam corner (x 1400-1919, y 0-327) filled with the slide background colour RGB 253,253,253; no slide pixels were in that region (checked). No other change; losslessly encoded to WebP and decoded pixels verified identical to the cleaned frame. No AI cleanup.",
+   "visualReview": "Inspected after saving: complete title, curve, axis labels, annotations and text retained; webcam panel removed; no logos or author photo.",
+   "reviewed": true
+  },
+  {
+   "visualId": "victor-goals-summary",
+   "sourcePost": "https://x.com/victorgu0/status/2122767295630213543",
+   "timestampSeconds": 637,
+   "originalFile": "frame at 637 s of the original 1920x1080 X video (yt-dlp download, PNG via ffmpeg)",
+   "originalSha256": "6074e35650cfc80399ad4a86f614d8b81aaed14ed4ba8e81c3c80b8dec2101e3",
+   "path": "public/research/victor-guo-content-goals/summary.webp",
+   "width": 1920,
+   "height": 1080,
+   "savedSha256": "7031c5d615c1cb47afec18645e873478d9cb9e2f6bd2a98ca5fd6ec1e406ceee",
+   "decodedPixelsSha256": "3fce026705b4fe9a6b5fd26a6d0c760a963ed6efa4f4b841ba7172e57e132a50",
+   "transformation": "Presenter webcam corner (x 1400-1919, y 0-327) filled with the slide background colour RGB 253,253,253; no slide pixels were in that region (checked). No other change; losslessly encoded to WebP and decoded pixels verified identical to the cleaned frame. No AI cleanup.",
+   "visualReview": "Inspected after saving: complete title, curve, axis labels, annotations and text retained; webcam panel removed; no logos or author photo.",
+   "reviewed": true
+  }
+ ],
+ "excluded": [
+  "Nine hook, structure and execution case slides: each embeds a thumbnail of a third-party creator's or Victor's own video; their figures are kept in the note text instead.",
+  "Title slides (Views != Success, Who am I?), b-roll clips of the example videos and the presenter webcam."
+ ],
+ "comparison": {
+  "victor-guo-content-goals-2026-11-17": [
+   [
+    "complementary",
+    "Same author as victor-guo-viral-formats-2026-11-03 (https://x.com/victorgu0/status/2117693795076854052): that video covers finding and scaling formats; this one covers the step before and after (goal, then hook, structure, execution). The growth-strategy example in this video is that November 3 video; its 674K-view figure matches."
+   ],
+   [
+    "context-dependent",
+    "Views as a vanity metric: Julia Pintar (https://x.com/juliapintar/status/2119646827574435988), Dawson Gibbs (https://x.com/evodawson/status/2119982542417690965) and Hector Serrano / Wispr (500M views, few conversions; https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the) judge UGC on comments, shares and conversions. Victor agrees for conversion videos but treats views as the right metric when the goal is awareness. Both hold under their stated goal."
+   ]
+  ],
+  "victor-guo-content-goals-hook-structure-execution-2026-11-17": [
+   [
+    "context-dependent",
+    "CTA placement: Victor's conversion video ends with a spoken comment-keyword CTA and he reports 14K+ comments. Jack Friks (https://www.youtube.com/watch?v=9tOmppsiO2w, June 2025) says the call to action belongs in the caption or pinned comment because videos that look like ads die, though he regretted switching off comment-to-DM automation. Victor's case is a follow-along tutorial where the product setup is the payoff; Jack's is faceless image pages."
+   ],
+   [
+    "complementary",
+    "Comment-keyword automation is also described by Dawson Gibbs and Sarah Perl (Stella, https://starterstory.com/stories/she-built-this-300k-month-app-in-60-days); hook-qualifies-audience matches Julia Pintar's identity-targeting opening."
+   ]
+  ]
+ },
+ "conflicts": [],
+ "followUps": [
+  "Proposed test for the CTA-placement difference: for one conversion tutorial format, alternate a spoken end-of-video comment-keyword CTA with a caption/pinned-comment-only CTA across at least 10 posts each; decision metric is signups (or link DMs opened) per 1,000 views; guardrail is average watch time not dropping more than 10%. A spoken CTA that wins on signups per 1,000 views without the retention drop would favour Victor's placement for tutorials."
+ ]
+}

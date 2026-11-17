@@ -81,3 +81,4 @@ Six images from Thomas Petit's X posts are saved under `public/research/thomas-p
 
 Captions credit the original publisher alongside Thomas's post. Hashes are in `content/research/thomas-petit-x-provenance.json`.
 
+Five slides from [Victor Guo's November 17, 2026 content-goals video](https://x.com/victorgu0/status/2122767295630213543) are saved under `public/research/victor-guo-content-goals/`: reach versus depth, three videos on the curve, hook-structure-execution, pushing the curve out, and the summary. Each is one native 1920 × 1080 frame with the presenter webcam corner (x 1400–1919, y 0–327) filled with the slide's own background colour; no slide pixels were in that region. No AI cleanup. All are conceptual; the per-video numbers are self-reported. The nine case slides were left out because they embed creator video thumbnails. Hashes and timestamps are in `content/research/victor-guo-content-goals-provenance.json`.
