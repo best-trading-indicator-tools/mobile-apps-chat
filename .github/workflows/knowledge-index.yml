@@ -1,49 +1,12 @@
 name: Update knowledge index
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'content/roster.json'
-      - 'content/founders/**'
-      - 'content/research/mentor-quality-baseline.json'
-      - 'content/research/product-cases.json'
-      - 'content/research/marketing-knowledge.json'
-      - 'content/research/product-design-knowledge.json'
-      - 'content/research/ep-marketing-knowledge.json'
-      - 'tests/ep-marketing-knowledge.test.ts'
-      - 'content/research/shortformsavage-archive.json'
-      - 'content/research/mobile-takeaway-daily.json'
-      - 'tests/mobile-takeaway-daily.test.ts'
-      - 'public/research/**'
-      - 'src/lib/marketing-knowledge.ts'
-      - 'src/lib/knowledge-intent.ts'
-      - 'src/lib/search/shared.ts'
-      - 'src/lib/search-access-client.ts'
-      - 'tests/marketing-knowledge.test.ts'
-      - 'tests/podcast-visuals.test.ts'
-      - 'tests/app-case-visuals.test.ts'
-      - 'content/research/app-case-visual-*.json'
-      - 'content/research/podcast-visual-*.json'
-      - 'scripts/build-visual-library.mjs'
-      - 'src/lib/product-cases.ts'
-      - 'content/search/index.json'
-      - 'src/data/personas.generated.ts'
-      - 'src/data/knowledge.generated.ts'
-      - 'src/lib/search/corpus.ts'
-      - 'src/lib/search/embeddings.ts'
-      - 'src/lib/search/indexing.ts'
-      - 'src/lib/search/index-store.ts'
-      - 'src/lib/search/retrieval.ts'
-      - 'src/lib/knowledge-health/**'
-      - 'src/lib/context-selection.ts'
-      - 'src/lib/knowledge.ts'
-      - 'scripts/build-founders.mjs'
-      - 'scripts/index-knowledge.mts'
-      - 'scripts/mentor-quality.mts'
-      - 'tests/mentor-quality.test.ts'
-      - 'scripts/publish-knowledge.mjs'
-      - '.github/workflows/knowledge-index.yml'
+  # Every two hours instead of on every push: knowledge pushes come in bursts, and each
+  # run rebuilds the index and deploys (about 5 Actions minutes). A slot runs only when a
+  # path in scripts/knowledge-paths.json changed since the last indexed revision.
+  # Founder refresh and The Mobile Takeaway still dispatch it straight after they commit.
+  schedule:
+    - cron: '41 */2 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -52,10 +15,52 @@ concurrency:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
-  index-and-publish:
+  changes:
     if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      run: ${{ steps.decide.outputs.run }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          sparse-checkout: scripts/knowledge-paths.json
+          sparse-checkout-cone-mode: false
+      - name: Run only when knowledge changed since the last indexed revision
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          run=true
+          if [[ "$EVENT" == schedule ]]; then
+            # The last completed run, success or failure: a failed index is retried by hand, never by the schedule.
+            sha=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/knowledge-index.yml/runs?branch=main&status=completed&per_page=20" \
+              --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }} and (.conclusion == "success" or .conclusion == "failure"))][0].head_sha // ""') || sha=""
+            relevant=unknown
+            if [[ "$sha" == "$GITHUB_SHA" ]]; then
+              relevant=0
+            elif [[ -n "$sha" ]] && gh api "repos/$GITHUB_REPOSITORY/compare/$sha...$GITHUB_SHA" > compare.json \
+              && jq -e '.status == "ahead" and (.files | length) < 300' compare.json > /dev/null; then
+              relevant=$(jq -r '.files[].filename' compare.json | python3 -c '
+          import fnmatch, json, sys
+          spec = json.load(open("scripts/knowledge-paths.json"))
+          files = [f for f in sys.stdin.read().split() if f not in spec["derived"]]
+          print(sum(any(fnmatch.fnmatch(f, p) for p in spec["paths"]) for f in files))')
+            fi
+            if [[ "$relevant" == 0 ]]; then
+              run=false
+              echo "::notice::No knowledge path changed since ${sha}; nothing to index."
+            fi
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+  index-and-publish:
+    needs: changes
+    if: needs.changes.outputs.run == 'true' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

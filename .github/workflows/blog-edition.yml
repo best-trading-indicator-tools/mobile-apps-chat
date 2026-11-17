@@ -2,8 +2,9 @@ name: Publish reviewed blog edition
 on:
   workflow_dispatch:
   # Every push to main deploys the site, so nobody has to dispatch by hand. Docs-only and
-  # test-only pushes are skipped, and so are pushes that knowledge-index.yml deploys itself
-  # (see the guard step). GitHub-token pushes from other workflows never trigger this.
+  # test-only pushes are skipped, and so are knowledge-only pushes, which the scheduled
+  # knowledge-index.yml deploys (see the guard step). A run that main has already overtaken
+  # with another deploying push skips too. GitHub-token pushes from other workflows never trigger this.
   push:
     branches: [main]
     paths-ignore:
@@ -25,26 +26,50 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: main
+      # Pushes in a burst queue one run each, and each run deploys the current main. When main
+      # already has newer commits that get their own push deploy, this run would only repeat it.
+      - name: Skip when a newer main revision deploys anyway
+        id: newer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          skip=false
+          head=$(git rev-parse HEAD)
+          if [[ "$head" != "$GITHUB_SHA" ]] && gh api "repos/$GITHUB_REPOSITORY/compare/$GITHUB_SHA...$head" > "$RUNNER_TEMP/newer.json" \
+            && jq -e '.status == "ahead" and (.files | length) < 300' "$RUNNER_TEMP/newer.json" > /dev/null; then
+            # A newer file that is neither docs/tests (never deployed on push) nor knowledge-only
+            # (deployed by the scheduled knowledge index) means a later push run deploys main.
+            later=$(jq -r '.files[].filename' "$RUNNER_TEMP/newer.json" | python3 -c '
+          import fnmatch, json, sys
+          paths = json.load(open("scripts/knowledge-paths.json"))["paths"] + ["docs/**", "tests/**", "README.md", "AGENTS.md"]
+          print(sum(not any(fnmatch.fnmatch(f, p) for p in paths) for f in sys.stdin.read().split()))')
+            if [[ "$later" != 0 ]]; then
+              skip=true
+              echo "::notice::main moved to ${head::7} with changes that deploy on their own push; this run skips its repeat deploy."
+            fi
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        if: steps.newer.outputs.skip != 'true'
         with:
           node-version: '24'
           cache: npm
-      - name: Leave knowledge pushes to the knowledge index deploy
+      - name: Leave knowledge-only pushes to the scheduled knowledge index
         id: guard
-        if: github.event_name == 'push'
+        if: steps.newer.outputs.skip != 'true' && github.event_name == 'push'
         env:
           GH_TOKEN: ${{ github.token }}
           RANGE: ${{ github.event.before }}...${{ github.event.after }}
         run: |
           gh api "repos/${{ github.repository }}/compare/$RANGE" --jq '.files[].filename' > "$RUNNER_TEMP/changed.txt" || : > "$RUNNER_TEMP/changed.txt"
           node scripts/deploy-guard.mjs "$RUNNER_TEMP/changed.txt" >> "$GITHUB_OUTPUT"
-      - if: steps.guard.outputs.skip != 'true'
+      - if: steps.newer.outputs.skip != 'true' && steps.guard.outputs.skip != 'true'
         run: npm ci --ignore-scripts --no-audit --no-fund
-      - if: steps.guard.outputs.skip != 'true'
+      - if: steps.newer.outputs.skip != 'true' && steps.guard.outputs.skip != 'true'
         run: node scripts/build-blog.mjs
       - name: Deploy this revision and verify its promotion
         id: publish
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.newer.outputs.skip != 'true' && steps.guard.outputs.skip != 'true'
         run: node scripts/publish-knowledge.mjs --site-only
         env:
           VERCEL_TOKEN: ${{ secrets.SAUCE_VERCEL_DEPLOY_TOKEN }}
