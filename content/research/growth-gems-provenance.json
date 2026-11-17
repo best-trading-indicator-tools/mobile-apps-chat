@@ -12,7 +12,7 @@
   "description": "Curated archive of insights from talks and podcasts about growing consumer subscription apps: each gem has a curator insight, a verbatim transcript excerpt, a timestamped source link, an AI-written context note and sometimes the curator's take. 2,855 reviewed gems on 2026-11-17.",
   "access": "Dave's beta access (email sign-in). The beta logs search text and filters with the access key; searches used generic growth topics only."
  },
- "coverage": "Fifteen topic searches on 2026-11-17 (paywall placement, hard paywall vs freemium, trials, pricing, onboarding length, cancellation and win-back, creative testing, influencers and UGC, organic TikTok, retention and habits, early-stage strategy, Meta structure and signals, user research, ASO, LTV and payback). About 100 reviewed gems were read in full detail and condensed into 32 topic notes. A second pass the same day searched the remaining categories (Branding, Lifecycle Marketing, Offline, Ad Monetization, Apple Search Ads, SEO, Product, Strategy, Data, Paid UA beyond Meta) and added 11 notes; 151 distinct gems in all. Raw (unreviewed) gems were not requested. Original recordings were not watched or transcribed by Sauce; figures are speakers' unaudited claims. Notes are paraphrased; verbatim quotes were not copied.",
+ "coverage": "Fifteen topic searches on 2026-11-17 (paywall placement, hard paywall vs freemium, trials, pricing, onboarding length, cancellation and win-back, creative testing, influencers and UGC, organic TikTok, retention and habits, early-stage strategy, Meta structure and signals, user research, ASO, LTV and payback). About 100 reviewed gems were read in full detail and condensed into 32 topic notes. A second pass the same day searched the remaining categories (Branding, Lifecycle Marketing, Offline, Ad Monetization, Apple Search Ads, SEO, Product, Strategy, Data, Paid UA beyond Meta) and added 11 notes; 151 distinct gems in all. Raw (unreviewed) gems were not requested. Original recordings were not watched or transcribed by Sauce; figures are speakers' unaudited claims. Notes are paraphrased; verbatim quotes were not copied. A third pass on 2026-11-17 added 8 notes on web-to-app, referrals, international pricing and localization, plan mix, AI app pricing, store featuring, ad formats and Android versus iOS. 190 distinct gems across 51 notes.",
  "evidence": "curated",
  "retrieval": "Growth Gems notes (ids beginning growth-gems-) are a supplementary tier in src/lib/marketing-knowledge.ts: they fill open slots among the three shared notes, otherwise the best-ranked one joins compacted when budget remains. Reviewed research is never displaced; all 300 mentor scenarios and the earlier shared scenarios still pass, and nine new shared scenarios check retrieval. A Growth Gems note joins only when at least two specific topic words match the question. When three reviewed notes fill the budget, the best gem may replace the third reviewed note only if it matches at least twice as strongly (lexical score).",
  "notSaved": "No visuals saved. Gem images are curator-hosted reproductions (slides and screenshots) in a private beta, not the publishers' original files; a later pass could save originals from the linked talks.",
@@ -780,6 +780,164 @@
    ],
    "verdict": "complementary",
    "comparison": "Complements Mau Baron's TikTok Spark Ads system (https://x.com/maubaron/status/2113025482392314181) and App Mafia's creative-fatigue lesson. No conflict found."
+  },
+  {
+   "id": "growth-gems-ai-app-pricing-tiers-and-costs",
+   "title": "AI apps: tiered plans that cap AI usage, web checkout to absorb compute, and personalization for retention",
+   "speakers": "Phil Carter (Elemental Growth); Sylvain Gauchet (curator)",
+   "url": "https://www.youtube.com/watch?v=UYIgu02h8cs&t=3150s",
+   "sources": "The AI Growth Playbook for Subscription Apps (Sub Club); State of Web2App 2026 (FunnelFox); AI-Powered Subscription Growth (App Masters)",
+   "gemIds": [
+    "26723b24-f2cb-4b75-b978-197f9812d728",
+    "80b59635-fc87-4bef-8026-d8d2c1486b29",
+    "400122ef-0f98-47c8-88ad-c0b8431fcfe5",
+    "5a857ada-905d-4bb1-a787-a41d4d311d7d"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-147-tiktok-ads-and-caveats",
+    "https://growthgems.substack.com/p/growth-gems-140-onboarding-and-paid"
+   ],
+   "verdict": "complementary",
+   "comparison": "Complements the first-pass AI trial note and The Mobile Takeaway's Tolan unit-economics summary (https://www.youtube.com/watch?v=SDM2wLBf2ks), where Tolan moved from a hard paywall to freemium after bad reviews and routes routine chat to cheaper models. Context-dependent with hard-paywall predictions for AI apps."
+  },
+  {
+   "id": "growth-gems-store-featuring-and-quality-signals",
+   "title": "Store featuring: quality signals, steady promotional content, and off-store traction",
+   "speakers": "Dmitry Gurski (Flo Health); Ekaterina Gamsriegler (Mimo); Mathias Gredal Nørvig (SYBO / Subway Surfers); Gonzalo Rodriguez (Papumba)",
+   "url": "https://www.youtube.com/watch?v=qhybkNCbBmw&t=615s",
+   "sources": "Top App Marketers' Playbook for 2025 (SplitMetrics); Dmitry Gurski on 20VC; What Subscription Apps Can Learn: Monetization From Gaming (Sub Club)",
+   "gemIds": [
+    "348d975f-340b-414d-be40-a0e1dec11223",
+    "1d3b0ba4-252f-4108-8df8-20f80acf1790",
+    "d0fac55f-9a1d-404c-bf72-f95cfb2c1955"
+   ],
+   "editions": [],
+   "verdict": "complementary",
+   "comparison": "Complements the library's rating-prompt and ASO notes (Lino Leighton, LingQ) and Papumba's featuring-as-brand point. No conflict found."
+  },
+  {
+   "id": "growth-gems-ad-creative-formats-and-benchmarks",
+   "title": "Ad creative: lo-fi native formats, an angle-by-format matrix, modular hooks and hook-rate benchmarks",
+   "speakers": "Manson Chen (Sovran); Felix Boudreau (Pok Pok); Jordan Gladstone (formerly Dave)",
+   "url": "https://www.youtube.com/watch?v=_48xHTUsHuo&t=1951s",
+   "sources": "How to do Facebook creative testing in 2025 (Manson Chen | Sovran); How to 10X Your Creative Testing (Sylvain Gauchet); How We Scaled from 80k to 6m Users (Business of Apps, 2020-06-18)",
+   "gemIds": [
+    "57d426ca-c89c-40d5-826d-bd65d134d753",
+    "c23260c9-bf85-44dc-90d5-bfb887c9f606",
+    "a530505b-a7a9-4fe6-a363-57d29b1073c9",
+    "57e9f3c4-4208-4d39-8b13-a667f0a47ac8",
+    "7dc9e052-8c38-4d11-bdb7-198f404a5a7c"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-126-creatives-and-paid",
+    "https://growthgems.substack.com/p/-growth-gems-21-gems-from-how-we"
+   ],
+   "verdict": "complementary",
+   "comparison": "Complements Adapty State of Meta Ads 2026 format data and the first-pass creative notes. The hook and hold benchmarks are one practitioner's rules, not Adapty measurements. No conflict found."
+  },
+  {
+   "id": "growth-gems-platform-specific-monetization-android-ios",
+   "title": "Android versus iOS: different monetization per platform, Firebase events on Android, Play tests as an iOS lead",
+   "speakers": "Lose It! team (Burton); Ashley Black (Candid Consulting); Erik Hegely (Pixel Federation)",
+   "url": "https://www.youtube.com/watch?v=n6f0UVbATng&t=725s",
+   "sources": "The risks and rewards of paywalling a free feature: lessons from Lose It! (RevenueCat App Growth Annual 2025); An ex-Googler's guide to winning on iOS for Google UAC (Mobile User Acquisition Show); Pixel Federation and AppTweak (Business of Apps)",
+   "gemIds": [
+    "9f02453b-97e5-4372-973b-c958be3535a9",
+    "f147c247-2c40-4f85-a380-4bf86540c93e",
+    "37b7be55-ba08-4fc3-9fa9-6b3b5bb70b7a"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-134-insights-from-raga",
+    "https://growthgems.substack.com/p/growth-gems-115-paid-ua-google-uac"
+   ],
+   "verdict": "duplicate (partly)",
+   "comparison": "The Lose It! talk is already in the library as podcast visuals (Android rating and acquisition warning after paywalling the free scanner); this note adds the fix: free on Android with an interstitial ad, paywalled on iOS. Gabriel A.'s interstitial trial-start drop is the counter-risk on iOS."
+  },
+  {
+   "id": "growth-gems-web-to-app-when-and-how",
+   "title": "Web-to-app: choose it for slow time-to-aha, mirror Apple's sheet, and use post-purchase upsells",
+   "speakers": "Thomas Petit (on Mobile Dev Memo); Nicole Salzman Page (Zumba); Phil Carter (Elemental Growth); Emmanuel Crevisier (CardPointers); Todd Kane",
+   "url": "https://www.youtube.com/watch?v=iD_YbEW0Y3w&t=2213s",
+   "sources": "MDM Mailbag #8 with Thomas Petit (Mobile Dev Memo); Optimizing Funnels at Zumba (Sub Club); State of Web2App 2026 (FunnelFox); RAGA2025 (Sylvain Gauchet); How to unlock web-based flows (Mobile User Acquisition Show)",
+   "gemIds": [
+    "da944afa-2826-4d73-a419-b501eebf1ae3",
+    "35417918-453d-4156-a0c8-db19804de427",
+    "6d2f9c0d-7ddd-4c70-8c59-6a3c2478d2bd",
+    "a1215318-f387-4706-860b-21c63c09110a",
+    "00fb6995-76a0-4c4c-9f13-91e5cc595ef4",
+    "602ba547-8061-43ff-8376-2012040fb80d"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-148-acquisition-onboarding",
+    "https://growthgems.substack.com/p/growth-gems-138-user-research-retention",
+    "https://growthgems.substack.com/p/growth-gems-140-onboarding-and-paid",
+    "https://growthgems.substack.com/p/growth-gems-81-paid-ua-roas-web"
+   ],
+   "verdict": "context-dependent",
+   "comparison": "Adapty's persona recommends web checkout when there is a web presence, citing 65–120% revenue increases from bypassing the store cut; Thomas Petit calls fee savings the wrong reason and picks web by time-to-aha. Both agree web suits apps with web demand; they differ on the motive. Complements Thomas's MDM Mailbag #8 web-funnel notes in his library and Apple's web-subscription matching rule (Mobile Takeaway, October 20, 2026)."
+  },
+  {
+   "id": "growth-gems-referral-programs-realistic",
+   "title": "Referrals: a supporting channel, best for high prices, both-sided rewards and a few super-referrers",
+   "speakers": "Alex Ross (Gregarious); Asya Kuznetsova (Wise); Anthony Scarpaci; Phil Carter (Elemental Growth); Jack Shukman (The Way)",
+   "url": "https://www.youtube.com/watch?v=m1SguzopIx0&t=2654s",
+   "sources": "Designing Referral Programs That Actually Work (Botsi); How to Analyze Your Subscription App Business (RevenueCat); Organic User Growth: Referrals & Word of Mouth (Business of Apps); Scaling Beyond $10M (RevenueCat); Breaking Through A Competitive App Category (App Masters)",
+   "gemIds": [
+    "356d5c73-53d2-4b31-b18e-093b0cee8959",
+    "625f081e-3264-40bf-a168-73a5f7d368b2",
+    "15a8989b-03fb-4783-8e17-c1ed48c6221f",
+    "20bb3313-e60b-4601-accf-dd8434f9e99e",
+    "d65939b8-eb60-46a5-99db-37f545a6aca8",
+    "ebd19e6a-bd21-417b-bef1-0247e4ee97bd"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-77-acquisition-monetization",
+    "https://growthgems.substack.com/p/growth-gems-141-referral-programs"
+   ],
+   "verdict": "complementary",
+   "comparison": "Complements Jay Raavi on word of mouth beyond paid acquisition and Alex Vech's list of apps rewarding invites (https://x.com/VechAlex/status/2118423623597756800). No conflict found."
+  },
+  {
+   "id": "growth-gems-international-pricing-and-localization",
+   "title": "International pricing and localization: tiered markets, localized paywalls first, and less crowded countries",
+   "speakers": "Matt Long (Duolingo); Nick Godwin (Superwall); Kirill Potekhin (Adapty); Jake Mor (Superwall); Headspace with M&C Saatchi Performance; Vitaly (Adapty)",
+   "url": "https://www.youtube.com/watch?v=uddBhiOnOWs&t=896s",
+   "sources": "The Secret to App Conversion (App Promotion Summit); Pricing and packaging at Duolingo (Avenir Design); From 73,000 Paywalls (App Promotion Summit); Superwall's Jake Mor (NewForm); How Headspace Leverages Localization; $10K MRR Playbook (Adapty)",
+   "gemIds": [
+    "03819154-0741-4cba-897f-089532d48242",
+    "01cc015e-9a57-4eb2-8db9-65086988a0f0",
+    "24daa7cd-3559-4b7b-bca3-d909380b1ee5",
+    "c74e2b27-a648-4b53-beca-c6fe22b92e96",
+    "a557eedc-e25a-4cab-9215-821012008f68",
+    "7b2d738e-a433-49fa-bbb6-71496c43b4a5"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-133-onboarding-and-monetization",
+    "https://growthgems.substack.com/p/growth-gems-125-monetization-onboarding"
+   ],
+   "verdict": "complementary",
+   "comparison": "Consistent with Adapty's localized-pricing guidance (willingness to pay varies 2–3x by country; use a price index). No conflict found."
+  },
+  {
+   "id": "growth-gems-plan-mix-and-premium-options",
+   "title": "Plan mix: avoid mid-priced plans, lead with the higher plan, and offer a premium anchor",
+   "speakers": "Kirill Potekhin (Adapty); Daniel Layfield (Subscription Index); Andy Carvell (Phiture); Andrey Shakhtin (FunnelFox); Tammy Taw (Google Play)",
+   "url": "https://www.youtube.com/watch?v=h2z6RbZER6k&t=201s",
+   "sources": "From 73,000 Paywalls (App Promotion Summit); Maximizing LTV with Annual Plans (Subscription Index); Increasing Mobile Subscription Revenue (Mobile Growth Association, 2020-06-03); 5 Web2App Funnel Strategies (Business of Apps); Finding success on Google Play (RevenueCat)",
+   "gemIds": [
+    "4c2ed1db-e64e-4381-8dae-6c2e691316bb",
+    "355a9b73-8b72-4c1b-9aba-2a1f4c4a1d33",
+    "38ca84ee-0f58-40bd-824c-1dc02d0fadbd",
+    "32933f6d-f9ce-4a8c-9dc9-9bde228efb28",
+    "368f4af0-6662-4d41-a3e9-bddcaaffa089",
+    "c6e13d84-e074-4e5a-ae8e-9a671c967ac4"
+   ],
+   "editions": [
+    "https://growthgems.substack.com/p/growth-gems-112-subscription-monetization",
+    "https://growthgems.substack.com/p/-growth-gems-17-gems-from-increasing"
+   ],
+   "verdict": "context-dependent",
+   "comparison": "Adapty's paywall data finds apps with two plan lengths convert 67% better but more products win only 53% of A/B tests, and lifetime plans bring about 1% of revenue; FunnelFox's three-plan web layout is common practice, not proof. Andy Carvell's premium lifetime anchor differs from Jake Mor's view that lifetime lowers LTV (first-pass payback note): an anchor can help even if few buy it."
   }
  ],
  "conflicts": [
@@ -833,7 +991,10 @@
   "Cal AI influencer economics: overlaps the restored Jake Castillo shared notes; retained as attributed public research only, no persona."
  ],
  "followUps": [
-  "Thomas Petit and Anada Lakra are roster mentors; their gems could also be filed in their own libraries (content/founders/thomas-petit, content/founders/anada-lakra).",
-  "About 2,700 further gems remain; extend topic by topic with the same comparison."
+  "About 2,660 further gems remain; extend topic by topic with the same comparison."
+ ],
+ "mentorLibraries": [
+  "Thomas Petit (content/founders/thomas-petit/library.json): added thomas-sub-club-live-nyc-2026, his October 2026 Apple Ads placement tiers and second-slot 'explorers'. His Meta, paywall and web-funnel gems stay shared because his persona is scoped to Apple Ads.",
+  "Anada Lakra (content/founders/anada-lakra/library.json): extended the existing Sub Club episode record (2b2ee8bd0826d679) with four timestamped excerpts instead of adding a duplicate source."
  ]
 }

@@ -465,6 +465,24 @@
         "mobile advertising",
         "measurement"
       ]
+    },
+    {
+      "id": "thomas-sub-club-live-nyc-2026",
+      "url": "https://www.youtube.com/watch?v=Ft1AQVxOUQk",
+      "title": "Sub Club Live, New York App Week (Oct 2026): Apple Ads second search slot and placement tier list",
+      "type": "youtube",
+      "evidence": "curated",
+      "summary": "Two timestamped verbatim excerpts read via the Growth Gems archive (curated by Sylvain Gauchet) on 2026-11-17; the full video was not watched. 20:51: Thomas says Apple's second search ad slot, in position three and added about six months earlier, brings fewer but much stickier users; he calls them 'explorers' who scroll past the first result and behave differently through onboarding and trial. In the accounts he reviewed most ads ran there, and he notes results may vary by vertical. Apple does not yet report placement-level results or let advertisers bid on that slot alone (curator note). 23:06: his placement tier list puts search results on generic and competitor terms at the top, the product-page ad at the bottom of a listing next (very low volume, high-quality explorers that do not scale), and the Today tab lowest, an icon-only brand play bought by giants such as Google, Amazon, Temu and ChatGPT; he had not tested Maps and found News not ready. These are his observations from client accounts in October 2026, not published benchmarks.",
+      "checkedAt": "2026-11-17",
+      "publishedAt": "2026-10-23",
+      "topics": [
+        "Apple Ads",
+        "placements",
+        "second search slot",
+        "product page ad",
+        "Today tab",
+        "explorers"
+      ]
     }
   ]
 }
