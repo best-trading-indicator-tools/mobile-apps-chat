@@ -14950,7 +14950,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "title": "BoldVoice interview: failed recruiting startup, misleading paywall wins and product-led acquisition",
       "type": "article",
       "evidence": "verified",
-      "summary": "Anada says her earlier recruiting startup over-focused on its solution before understanding customers and was eventually closed. BoldVoice began with a simple paid model and trial so the team could prioritize onboarding and product quality. Later, a non-dismissible paywall and a forced discount increased trial starts but produced refunds that outweighed the gain. She describes restoring a limited day-one experience, including assessment results, before requiring a trial for continued lessons. Accent Oracle illustrates another tradeoff: shareable novelty can acquire attention, but humorous viral audiences need not have paid-acquisition intent. Publisher transcript passages on origin, experiments and acquisition reviewed. Outcomes and historical prices are attributed observations, not benchmarks.",
+      "summary": "Anada says her earlier recruiting startup over-focused on its solution before understanding customers and was eventually closed. BoldVoice began with a simple paid model and trial so the team could prioritize onboarding and product quality. Later, a non-dismissible paywall and a forced discount increased trial starts but produced refunds that outweighed the gain. She describes restoring a limited day-one experience, including assessment results, before requiring a trial for continued lessons. Accent Oracle illustrates another tradeoff: shareable novelty can acquire attention, but humorous viral audiences need not have paid-acquisition intent. Publisher transcript passages on origin, experiments and acquisition reviewed. Outcomes and historical prices are attributed observations, not benchmarks.\n\nAdditional timestamped passages (verbatim excerpts via Growth Gems, read 2026-11-17; YouTube https://www.youtube.com/watch?v=-5zgc14t2gc): 17:40 paywall changes that raised trial starts often showed little or negative net profit once conversions, declined payments and refunds were counted. 27:28 the 7-day trial paywall stays at the end of onboarding; only people who close it get a free demo before entering card details, because skeptical users see card entry as a barrier and removing the paywall for everyone frames the app as free. 29:03 she warns against a hodgepodge of competitors' tactics: Duolingo's freemium works because it teaches every level to a huge audience, while BoldVoice deliberately ignores beginners and charges intermediate and advanced speakers. 49:18 leading with an annual plan means cash arrives right after the trial, so first-year LTV to CAC per channel is known at once; she found TikTok the weakest channel for intent and loyalty. These are her reported observations without published figures.",
       "checkedAt": "2026-10-30",
       "topics": [
         "failure",
@@ -32484,6 +32484,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "view-through attribution",
         "mobile advertising",
         "measurement"
+      ]
+    },
+    {
+      "id": "thomas-sub-club-live-nyc-2026",
+      "url": "https://www.youtube.com/watch?v=Ft1AQVxOUQk",
+      "title": "Sub Club Live, New York App Week (Oct 2026): Apple Ads second search slot and placement tier list",
+      "type": "youtube",
+      "evidence": "curated",
+      "summary": "Two timestamped verbatim excerpts read via the Growth Gems archive (curated by Sylvain Gauchet) on 2026-11-17; the full video was not watched. 20:51: Thomas says Apple's second search ad slot, in position three and added about six months earlier, brings fewer but much stickier users; he calls them 'explorers' who scroll past the first result and behave differently through onboarding and trial. In the accounts he reviewed most ads ran there, and he notes results may vary by vertical. Apple does not yet report placement-level results or let advertisers bid on that slot alone (curator note). 23:06: his placement tier list puts search results on generic and competitor terms at the top, the product-page ad at the bottom of a listing next (very low volume, high-quality explorers that do not scale), and the Today tab lowest, an icon-only brand play bought by giants such as Google, Amazon, Temu and ChatGPT; he had not tested Maps and found News not ready. These are his observations from client accounts in October 2026, not published benchmarks.",
+      "checkedAt": "2026-11-17",
+      "publishedAt": "2026-10-23",
+      "topics": [
+        "Apple Ads",
+        "placements",
+        "second search slot",
+        "product page ad",
+        "Today tab",
+        "explorers"
       ]
     }
   ],

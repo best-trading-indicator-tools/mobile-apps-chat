@@ -41316,6 +41316,27 @@ export const FOUNDERS: Founder[] = [
           "measurement",
           "ads"
         ]
+      },
+      {
+        "id": "thomas-sub-club-live-nyc-2026",
+        "title": "Sub Club Live, New York App Week (Oct 2026): Apple Ads second search slot and placement tier list",
+        "url": "https://www.youtube.com/watch?v=Ft1AQVxOUQk",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-17",
+        "publishedAt": "2026-10-23",
+        "topics": [
+          "Apple Ads",
+          "placements",
+          "second search slot",
+          "product page ad",
+          "Today tab",
+          "explorers",
+          "onboarding",
+          "ads",
+          "product",
+          "brand"
+        ]
       }
     ]
   },
