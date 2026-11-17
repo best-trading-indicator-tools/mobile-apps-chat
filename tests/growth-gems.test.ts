@@ -54,5 +54,5 @@ test('a much stronger gem can replace only the weakest reviewed note', () => {
 test('compacted gems keep the decisive fact: Apple retention messaging and both organic positions lead their notes', () => {
   const byId = (id: string) => gems.find(note => note.id === id)!;
   assert.match(byId('growth-gems-cancellation-flows-and-win-back').summary.split('. ')[0], /retention messaging API/);
-  assert.match(byId('growth-gems-organic-validation-vs-organic-scale').summary.split(': ')[0] + byId('growth-gems-organic-validation-vs-organic-scale').summary.slice(0, 260), /validation tool.*million installs/s);
+  assert.match(byId('growth-gems-organic-validation-vs-organic-scale').summary.split(': ')[0] + byId('growth-gems-organic-validation-vs-organic-scale').summary.slice(0, 260), /validation tool[\s\S]*million installs/);
 });
