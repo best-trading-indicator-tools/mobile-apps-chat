@@ -483,6 +483,128 @@
         "Today tab",
         "explorers"
       ]
+    },
+    {
+      "id": "thomas-x-ad-tap-downloads-within-a-minute-2026",
+      "url": "https://x.com/Thomasbcn/status/2115363874572472716",
+      "title": "X post: Apple says 95% of downloads after an ad tap happen within a minute",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Thomas Petit highlights an Apple disclosure he had not noticed before: 95% of downloads after an Apple Ads tap occur within a minute (Apple Ads only, all countries, data from August 2024). It supports judging Apple Ads on tap-through installs and treating long attribution windows on search with suspicion.\nCoverage: Original X post read on 2026-11-17 in Chrome and through the public FxTwitter mirror, with its quoted post and attached image; replies and linked pages were not read unless stated. Limits: Apple’s own figure for one month in 2024; it describes timing after a tap, not incrementality or view-through effects.",
+      "checkedAt": "2026-11-17",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "Apple Ads",
+        "attribution",
+        "tap-through",
+        "attribution window"
+      ]
+    },
+    {
+      "id": "thomas-x-queries-without-ads-2026",
+      "url": "https://x.com/Thomasbcn/status/2119931715904750001",
+      "title": "X post: some App Store searches show no Apple Ads at all",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Thomas Petit reports something unusual on Apple Ads in November 2026: various search queries returning no ads in either search placement, and a Search tab with no ad for the first time in his experience. He calls them edge cases he had not seen in a long time.\nCoverage: Original X post read on 2026-11-17 in Chrome and through the public FxTwitter mirror, with its quoted post and attached image; replies and linked pages were not read unless stated. Limits: An anecdotal observation with no explanation, scale or data; check your own impression share before drawing conclusions.",
+      "checkedAt": "2026-11-17",
+      "publishedAt": "2026-11-09",
+      "topics": [
+        "Apple Ads",
+        "search results",
+        "impression share",
+        "Search tab",
+        "placements"
+      ]
+    },
+    {
+      "id": "thomas-x-ios-27-2-ad-highlighting-2026",
+      "url": "https://x.com/Thomasbcn/status/2102911567214051692",
+      "title": "X post: since iOS 27.2, Apple Ads look like organic search results (ad highlighting removed)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Thomas Petit reports that with iOS 27.2, on all devices worldwide and including the Search tab, the visual highlighting of Apple Ads is gone, six months after the third result slot became an ad. He frames it as a hit to ASO traffic and, in a companion post, as Apple copying Google’s long pattern of making ad labels less distinct to raise ad load (he attached Search Engine Land’s history of Google ad shading, https://x.com/Thomasbcn/status/2102904842238972155). He planned hard numbers and responses for his RAGA workshop on October 21, 2026.\nCoverage: Original X post read on 2026-11-17 in Chrome and through the public FxTwitter mirror, with its quoted post and attached image; replies and linked pages were not read unless stated. Limits: Early observation from screenshots shared with him; the workshop numbers were not read. The Google comparison is his interpretation. The effect on organic installs needs the advertiser’s own data.",
+      "checkedAt": "2026-11-17",
+      "publishedAt": "2026-09-24",
+      "topics": [
+        "Apple Ads",
+        "iOS 27.2",
+        "iOS27",
+        "ad highlighting",
+        "ad background",
+        "how ads look",
+        "ad labeling",
+        "search results",
+        "organic results",
+        "ASO"
+      ]
+    },
+    {
+      "id": "thomas-x-ios-27-adoption-curve-2026",
+      "url": "https://x.com/Thomasbcn/status/2108598533087486225",
+      "title": "X post: how fast iOS 27 changes may reach users (adoption curve estimate)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Because Apple Ads changes may depend on iOS 27.2, Thomas Petit estimated the iOS 27 adoption curve from past releases: under 50% of devices in Q4 2026, about 50% between January 9 and February 13, 2027, and about 80% between July and August 2027. His chart compares days to reach 50% adoption, from about 15 days for iOS 10 to about 97 days for iOS 26, with a projected 117-152 days for iOS 27, using Mixpanel, TelemetryDeck and Apple data.\nCoverage: Original X post read on 2026-11-17 in Chrome and through the public FxTwitter mirror, with its quoted post and attached image; replies and linked pages were not read unless stated. Limits: A projection from historical curves with an upper (base) and lower (delayed) range; panels read differently from Apple’s own figures.",
+      "checkedAt": "2026-11-17",
+      "publishedAt": "2026-10-09",
+      "topics": [
+        "iOS adoption",
+        "iOS 27",
+        "Apple Ads",
+        "rollout timing"
+      ]
+    },
+    {
+      "id": "thomas-x-meme-ads-approved-2026",
+      "url": "https://x.com/Thomasbcn/status/2108624692403651068",
+      "title": "X post: a meme creative was approved in Apple Ads",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Thomas Petit quoted a post reporting that a meme-style creative was approved in Apple Ads and said he was curious what Apple will and will not tolerate on the Store, organic and paid. The quoted author, who sells meme ad services, presented it as new creative freedom.\nCoverage: Original X post read on 2026-11-17 in Chrome and through the public FxTwitter mirror, with its quoted post and attached image; replies and linked pages were not read unless stated. Limits: One reported approval, from an author promoting a service; not an Apple policy statement. Approval can be inconsistent; keep creatives truthful and within App Review rules.",
+      "checkedAt": "2026-11-17",
+      "publishedAt": "2026-10-09",
+      "topics": [
+        "Apple Ads",
+        "custom product pages",
+        "creatives",
+        "memes",
+        "App Review"
+      ]
+    },
+    {
+      "id": "thomas-x-meta-muse-brand-defense-2026",
+      "url": "https://x.com/Thomasbcn/status/2097614744542724500",
+      "title": "X post: Meta runs Apple Ads on its own brand for its new app Muse",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Thomas Petit shows Meta running Apple Ads for its new app “Muse” on the search term “muse”, where the app ranked only #5 organically, so the ad puts it first above a similarly named brain-health app. An example of buying your own brand term when organic rank on a shared or new name is weak.\nCoverage: Original X post read on 2026-11-17 in Chrome and through the public FxTwitter mirror, with its quoted post and attached image; replies and linked pages were not read unless stated. Limits: One screenshot of one search; no spend or result data.",
+      "checkedAt": "2026-11-17",
+      "publishedAt": "2026-09-09",
+      "topics": [
+        "Apple Ads",
+        "brand defense",
+        "brand campaign",
+        "branded search",
+        "app launch"
+      ]
+    },
+    {
+      "id": "thomas-x-removed-apps-keywords-2026",
+      "url": "https://x.com/Thomasbcn/status/2118390776107299222",
+      "title": "X post: apps removed from the App Store as an Apple Ads keyword source",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Thomas Petit points to a list of 6,588 iOS apps that disappeared from the US App Store in the previous 60 days (appmarketspy.com/removed) and asks whether it is an Apple Ads treasure chest, implying their names can be keywords whose searchers no longer find the original app.\nCoverage: Original X post read on 2026-11-17 in Chrome and through the public FxTwitter mirror, with its quoted post and attached image; replies and linked pages were not read unless stated. Limits: A suggestion, not a tested result; bidding on another app’s name must respect Apple Ads policies on trademarks and relevance. The linked list was not reviewed.",
+      "checkedAt": "2026-11-17",
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "Apple Ads",
+        "keywords",
+        "competitor keywords",
+        "removed apps",
+        "keyword research"
+      ]
     }
   ]
 }

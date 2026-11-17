@@ -7621,7 +7621,7 @@
     {
       "slug": "thomas-petit",
       "reviewedAt": "2026-11-12",
-      "reviewBasis": "On 2026-11-12 the full Apple Ads playbook skill by Filip Kowalski (commit 3d3f687, SKILL.md plus sources and outdated-advice references) was read and labeled curated: an unofficial synthesis of Thomas Petit's public work, not written or endorsed by him. Primary sources read directly: the full RevenueCat ASA guide, the full Redbox High Hopes article, the full MADV 009 issue, the MDM Mailbag #8 transcript (audit and web-funnel sections), two original X posts via a public mirror API and Apple's Maximize Conversions documentation. The Sub Club 2023 page was read as publisher notes only. No talk recordings (Phiture AMA, Sub Club Live, ASO Conference, Growth Phestival) were watched. Generated-answer quality is unaudited.",
+      "reviewBasis": "On 2026-11-12 the full Apple Ads playbook skill by Filip Kowalski (commit 3d3f687, SKILL.md plus sources and outdated-advice references) was read and labeled curated: an unofficial synthesis of Thomas Petit's public work, not written or endorsed by him. Primary sources read directly: the full RevenueCat ASA guide, the full Redbox High Hopes article, the full MADV 009 issue, the MDM Mailbag #8 transcript (audit and web-funnel sections), two original X posts via a public mirror API and Apple's Maximize Conversions documentation. The Sub Club 2023 page was read as publisher notes only. No talk recordings (Phiture AMA, Sub Club Live, ASO Conference, Growth Phestival) were watched. Generated-answer quality is unaudited. November 17, 2026: seven Apple Ads posts from September to November 2026 added (ad-tap download timing, queries without ads, iOS 27.2 ad highlighting, iOS 27 adoption estimate, meme creative approval, Meta Muse brand bidding, removed apps as keywords); his broader ads posts went to shared knowledge (thomas-petit-x-).",
       "gaps": [
         "Most operating rules come from a third-party synthesis; the 2026 talks and AMAs it cites (Phiture Phield Notes #2, Sub Club Live October 2026, Growth Phestival, RevenueCat App Growth Annual) were not watched or transcribed here.",
         "No measured client outcomes: thresholds such as 80% share, a 20% bid step, 60-90% match rate and 5-20% of marketing spend are rules of thumb without audited data.",
@@ -7724,6 +7724,48 @@
           "sourceUrl": "https://www.youtube.com/watch?v=Ft1AQVxOUQk",
           "checkedAt": "2026-11-17",
           "verification": "Two timestamped verbatim excerpts (20:51, 23:06) read via the Growth Gems archive; full video not watched. No generated-answer review."
+        },
+        {
+          "sourceId": "thomas-x-ad-tap-downloads-within-a-minute-2026",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2115363874572472716",
+          "checkedAt": "2026-11-17",
+          "verification": "Original X post, quoted post and image read in Chrome and the FxTwitter mirror; linked pages not read. No generated-answer review."
+        },
+        {
+          "sourceId": "thomas-x-queries-without-ads-2026",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2119931715904750001",
+          "checkedAt": "2026-11-17",
+          "verification": "Original X post, quoted post and image read in Chrome and the FxTwitter mirror; linked pages not read. No generated-answer review."
+        },
+        {
+          "sourceId": "thomas-x-ios-27-2-ad-highlighting-2026",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2102911567214051692",
+          "checkedAt": "2026-11-17",
+          "verification": "Original X post, quoted post and image read in Chrome and the FxTwitter mirror; linked pages not read. No generated-answer review."
+        },
+        {
+          "sourceId": "thomas-x-ios-27-adoption-curve-2026",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2108598533087486225",
+          "checkedAt": "2026-11-17",
+          "verification": "Original X post, quoted post and image read in Chrome and the FxTwitter mirror; linked pages not read. No generated-answer review."
+        },
+        {
+          "sourceId": "thomas-x-meme-ads-approved-2026",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2108624692403651068",
+          "checkedAt": "2026-11-17",
+          "verification": "Original X post, quoted post and image read in Chrome and the FxTwitter mirror; linked pages not read. No generated-answer review."
+        },
+        {
+          "sourceId": "thomas-x-meta-muse-brand-defense-2026",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2097614744542724500",
+          "checkedAt": "2026-11-17",
+          "verification": "Original X post, quoted post and image read in Chrome and the FxTwitter mirror; linked pages not read. No generated-answer review."
+        },
+        {
+          "sourceId": "thomas-x-removed-apps-keywords-2026",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2118390776107299222",
+          "checkedAt": "2026-11-17",
+          "verification": "Original X post, quoted post and image read in Chrome and the FxTwitter mirror; linked pages not read. No generated-answer review."
         }
       ]
     },
