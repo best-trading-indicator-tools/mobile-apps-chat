@@ -42,16 +42,16 @@ const dailyDocuments = mobileTakeaway.documents as MarketingKnowledgeDocument[];
 const dailyIds = new Set(dailyDocuments.map(note => note.id));
 const isDailyNote = (note: MarketingKnowledgeDocument) => dailyIds.has(note.id);
 const isGrowthGem = (note: MarketingKnowledgeDocument) => note.id.startsWith('growth-gems-');
-/** Compact a Growth Gems note for a spare slot: drop retrieval tags, then trailing summary sentences, then the application and long coverage. */
+/** Compact a Growth Gems note for a spare slot: drop retrieval tags, then trailing summary sentences, then the application and long coverage, then its images. */
 function fitGemNote(note: MarketingKnowledgeDocument, maxChars: number): MarketingKnowledgeDocument | undefined {
   const base: MarketingKnowledgeDocument = { ...note };
   delete base.topics; delete base.activationTopics; delete base.activationPhrases;
   const sentences = note.summary.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g)?.map(s => s.trim()).filter(Boolean) || [note.summary];
   const shortCoverage = 'Growth Gems curator digest of talk excerpts; originals not watched; figures unaudited.';
-  for (const [application, coverage] of [[base.application, base.coverage], ['See the original source.', shortCoverage]]) {
+  for (const [application, coverage, visuals] of [[base.application, base.coverage, base.visuals], ['See the original source.', shortCoverage, base.visuals], ['See the original source.', shortCoverage, []]] as const) {
     for (let keep = sentences.length; keep >= 1; keep--) {
       const summary = keep === sentences.length ? note.summary : `${sentences.slice(0, keep).join(' ')} (Shortened; see the original.)`;
-      const candidate = { ...base, summary, application, coverage } as MarketingKnowledgeDocument;
+      const candidate = { ...base, summary, application, coverage, visuals: [...visuals] } as MarketingKnowledgeDocument;
       if (JSON.stringify(candidate).length + 1 <= maxChars) return candidate;
     }
   }

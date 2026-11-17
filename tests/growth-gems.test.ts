@@ -56,3 +56,14 @@ test('compacted gems keep the decisive fact: Apple retention messaging and both 
   assert.match(byId('growth-gems-cancellation-flows-and-win-back').summary.split('. ')[0], /retention messaging API/);
   assert.match(byId('growth-gems-organic-validation-vs-organic-scale').summary.split(': ')[0] + byId('growth-gems-organic-validation-vs-organic-scale').summary.slice(0, 260), /validation tool[\s\S]*million installs/);
 });
+
+test('Growth Gems slides come from publisher videos with recorded crops and no presenter panel', () => {
+  for (const visual of provenance.visuals) {
+    assert.match(visual.sourceUrl, /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]+&t=\d+s$/);
+    assert.deepEqual(visual.crop, [968, 272, 952, 536]);
+    assert.match(visual.presenterReview, /No presenter camera remains/);
+    const visuals: { id: string }[] = gems.find(note => note.id === visual.noteId)!.visuals;
+    assert.ok(visuals.some(v => v.id === visual.visualId));
+  }
+  assert.equal(provenance.visuals.length, 9);
+});

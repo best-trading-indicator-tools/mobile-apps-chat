@@ -15,7 +15,7 @@
  "coverage": "Fifteen topic searches on 2026-11-17 (paywall placement, hard paywall vs freemium, trials, pricing, onboarding length, cancellation and win-back, creative testing, influencers and UGC, organic TikTok, retention and habits, early-stage strategy, Meta structure and signals, user research, ASO, LTV and payback). About 100 reviewed gems were read in full detail and condensed into 32 topic notes. A second pass the same day searched the remaining categories (Branding, Lifecycle Marketing, Offline, Ad Monetization, Apple Search Ads, SEO, Product, Strategy, Data, Paid UA beyond Meta) and added 11 notes; 151 distinct gems in all. Raw (unreviewed) gems were not requested. Original recordings were not watched or transcribed by Sauce; figures are speakers' unaudited claims. Notes are paraphrased; verbatim quotes were not copied. A third pass on 2026-11-17 added 8 notes on web-to-app, referrals, international pricing and localization, plan mix, AI app pricing, store featuring, ad formats and Android versus iOS. 190 distinct gems across 51 notes.",
  "evidence": "curated",
  "retrieval": "Growth Gems notes (ids beginning growth-gems-) are a supplementary tier in src/lib/marketing-knowledge.ts: they fill open slots among the three shared notes, otherwise the best-ranked one joins compacted when budget remains. Reviewed research is never displaced; all 300 mentor scenarios and the earlier shared scenarios still pass, and nine new shared scenarios check retrieval. A Growth Gems note joins only when at least two specific topic words match the question. When three reviewed notes fill the budget, the best gem may replace the third reviewed note only if it matches at least twice as strongly (lexical score).",
- "notSaved": "No visuals saved. Gem images are curator-hosted reproductions (slides and screenshots) in a private beta, not the publishers' original files; a later pass could save originals from the linked talks.",
+ "notSaved": "Nine slides saved under public/research/growth-gems-talks/ from the original publishers' talk videos (Adapty's Kirill Potekhin and Superwall's Nick Godwin, both published by Business of Apps), not from Growth Gems' hosted copies; see visuals. Not saved: Pok Pok's MAU Vegas talk (the recording frames the speaker and shows slides only in distant wide shots), Passion's onboarding framework slide (a sparse conceptual graphic), the Thomas Petit freemium spectrum and Pok Pok paywall images (no original recording or deck located), and curator-hosted gem images generally.",
  "notes": [
   {
    "id": "growth-gems-paywall-placement-by-business-stage",
@@ -996,5 +996,223 @@
  "mentorLibraries": [
   "Thomas Petit (content/founders/thomas-petit/library.json): added thomas-sub-club-live-nyc-2026, his October 2026 Apple Ads placement tiers and second-slot 'explorers'. His Meta, paywall and web-funnel gems stay shared because his persona is scoped to Apple Ads.",
   "Anada Lakra (content/founders/anada-lakra/library.json): extended the existing Sub Club episode record (2b2ee8bd0826d679) with four timestamped excerpts instead of adding a duplicate source."
+ ],
+ "visuals": [
+  {
+   "visualId": "growth-gems-adapty-trial-retention",
+   "noteId": "growth-gems-trial-design-choices",
+   "sourceUrl": "https://www.youtube.com/watch?v=h2z6RbZER6k&t=131s",
+   "talk": "From 73,000 Paywalls: How We Found the Blueprint to Higher Conversion (App Promotion Summit, Business of Apps)",
+   "timestampSeconds": 131,
+   "path": "public/research/growth-gems-talks/adapty-trial-retention.webp",
+   "width": 952,
+   "height": 536,
+   "sourceWidth": 1920,
+   "sourceHeight": 1080,
+   "crop": [
+    968,
+    272,
+    952,
+    536
+   ],
+   "frameDecodedSha256": "48cf359d5358764b2376e93065d3d4a3da27600d8de3c6b95550d92f1ddfe0c3",
+   "savedSha256": "841f6e2c92477ec6fbaeea9ecc544c70092465d0a4be0e080ce8968d585277f0",
+   "decodedPixelsSha256": "cf1a19f77972753a9a68b3962937bddf8b8807064b6afca304ed6d6998be4f4b",
+   "extraction": "Short clip downloaded from the publisher's YouTube video (1080p, video only) on 2026-11-17 with yt-dlp; one native frame extracted with ffmpeg and cropped to the complete slide panel of the Business of Apps layout, excluding the separate speaker camera. Lossless WebP, decoded pixel equality checked. No resizing, generative reconstruction or AI cleanup.",
+   "presenterReview": "No presenter camera remains. Complete slide with title, chart labels, values, legends and publisher marks (Adapty or Superwall). Panel resolution is the video's slide panel (952 x 536), not the original deck.",
+   "reviewed": true
+  },
+  {
+   "visualId": "growth-gems-adapty-refund-by-price",
+   "noteId": "growth-gems-plan-mix-and-premium-options",
+   "sourceUrl": "https://www.youtube.com/watch?v=h2z6RbZER6k&t=196s",
+   "talk": "From 73,000 Paywalls: How We Found the Blueprint to Higher Conversion (App Promotion Summit, Business of Apps)",
+   "timestampSeconds": 196,
+   "path": "public/research/growth-gems-talks/adapty-refund-by-price.webp",
+   "width": 952,
+   "height": 536,
+   "sourceWidth": 1920,
+   "sourceHeight": 1080,
+   "crop": [
+    968,
+    272,
+    952,
+    536
+   ],
+   "frameDecodedSha256": "3595bd1359090c62da524c8f7cfb879b759270fefc234d12dc5452adcb3b960c",
+   "savedSha256": "cd248f1acef33a958e5d5c7eed7da5d63c4ceea1a6ba363fea7797a931f2fea4",
+   "decodedPixelsSha256": "40e5d6f1c38707343debb774a4b369a32ed7b05f786622a077e56ab9648a5f77",
+   "extraction": "Short clip downloaded from the publisher's YouTube video (1080p, video only) on 2026-11-17 with yt-dlp; one native frame extracted with ffmpeg and cropped to the complete slide panel of the Business of Apps layout, excluding the separate speaker camera. Lossless WebP, decoded pixel equality checked. No resizing, generative reconstruction or AI cleanup.",
+   "presenterReview": "No presenter camera remains. Complete slide with title, chart labels, values, legends and publisher marks (Adapty or Superwall). Panel resolution is the video's slide panel (952 x 536), not the original deck.",
+   "reviewed": true
+  },
+  {
+   "visualId": "growth-gems-adapty-ltv-by-price",
+   "noteId": "growth-gems-plan-mix-and-premium-options",
+   "sourceUrl": "https://www.youtube.com/watch?v=h2z6RbZER6k&t=212s",
+   "talk": "From 73,000 Paywalls: How We Found the Blueprint to Higher Conversion (App Promotion Summit, Business of Apps)",
+   "timestampSeconds": 212,
+   "path": "public/research/growth-gems-talks/adapty-ltv-by-price.webp",
+   "width": 952,
+   "height": 536,
+   "sourceWidth": 1920,
+   "sourceHeight": 1080,
+   "crop": [
+    968,
+    272,
+    952,
+    536
+   ],
+   "frameDecodedSha256": "eb7ba9f1f111ab787746af72271e3d75e9d276795029777f074c74d8c6762bee",
+   "savedSha256": "0dfd1ac07b6a975753670cec7c27542c53ca62c6fab1439a557a28f43d1e68a4",
+   "decodedPixelsSha256": "35e838807e13137fe867733e9a1a7eb227924280a7e7f451d2e7a7a039180394",
+   "extraction": "Short clip downloaded from the publisher's YouTube video (1080p, video only) on 2026-11-17 with yt-dlp; one native frame extracted with ffmpeg and cropped to the complete slide panel of the Business of Apps layout, excluding the separate speaker camera. Lossless WebP, decoded pixel equality checked. No resizing, generative reconstruction or AI cleanup.",
+   "presenterReview": "No presenter camera remains. Complete slide with title, chart labels, values, legends and publisher marks (Adapty or Superwall). Panel resolution is the video's slide panel (952 x 536), not the original deck.",
+   "reviewed": true
+  },
+  {
+   "visualId": "growth-gems-adapty-localization",
+   "noteId": "growth-gems-international-pricing-and-localization",
+   "sourceUrl": "https://www.youtube.com/watch?v=h2z6RbZER6k&t=320s",
+   "talk": "From 73,000 Paywalls: How We Found the Blueprint to Higher Conversion (App Promotion Summit, Business of Apps)",
+   "timestampSeconds": 320,
+   "path": "public/research/growth-gems-talks/adapty-localization.webp",
+   "width": 952,
+   "height": 536,
+   "sourceWidth": 1920,
+   "sourceHeight": 1080,
+   "crop": [
+    968,
+    272,
+    952,
+    536
+   ],
+   "frameDecodedSha256": "7c6fad06602054aa0d8a1e8872005ec80bcf0a544a7315742e6371afafa9ff2f",
+   "savedSha256": "61dd55003f6f63a904f2f83f701a37780f55b9544a2871142b6ca58d33764bc8",
+   "decodedPixelsSha256": "766a1ec4a8548a1c132b509488d5772b070fe335a6af01f2b9dd9347d5a09199",
+   "extraction": "Short clip downloaded from the publisher's YouTube video (1080p, video only) on 2026-11-17 with yt-dlp; one native frame extracted with ffmpeg and cropped to the complete slide panel of the Business of Apps layout, excluding the separate speaker camera. Lossless WebP, decoded pixel equality checked. No resizing, generative reconstruction or AI cleanup.",
+   "presenterReview": "No presenter camera remains. Complete slide with title, chart labels, values, legends and publisher marks (Adapty or Superwall). Panel resolution is the video's slide panel (952 x 536), not the original deck.",
+   "reviewed": true
+  },
+  {
+   "visualId": "growth-gems-superwall-tiered-markets",
+   "noteId": "growth-gems-international-pricing-and-localization",
+   "sourceUrl": "https://www.youtube.com/watch?v=uddBhiOnOWs&t=903s",
+   "talk": "The Secret to App Conversion (App Promotion Summit, Business of Apps)",
+   "timestampSeconds": 903,
+   "path": "public/research/growth-gems-talks/superwall-tiered-markets.webp",
+   "width": 952,
+   "height": 536,
+   "sourceWidth": 1920,
+   "sourceHeight": 1080,
+   "crop": [
+    968,
+    272,
+    952,
+    536
+   ],
+   "frameDecodedSha256": "6ac88e9f0c07652b7b2d257196c5e990758dd3972365030c48ba62ad814eea6e",
+   "savedSha256": "658f52cbbbcaae377fafcdaea66a4a66c98d1f2e6bfc50b7d672c03e612cfd74",
+   "decodedPixelsSha256": "f7ce358937815b3c90ea3e192c8bdeb59e7a83928c238d645ca3403b840b8166",
+   "extraction": "Short clip downloaded from the publisher's YouTube video (1080p, video only) on 2026-11-17 with yt-dlp; one native frame extracted with ffmpeg and cropped to the complete slide panel of the Business of Apps layout, excluding the separate speaker camera. Lossless WebP, decoded pixel equality checked. No resizing, generative reconstruction or AI cleanup.",
+   "presenterReview": "No presenter camera remains. Complete slide with title, chart labels, values, legends and publisher marks (Adapty or Superwall). Panel resolution is the video's slide panel (952 x 536), not the original deck.",
+   "reviewed": true
+  },
+  {
+   "visualId": "growth-gems-superwall-weekly-default",
+   "noteId": "growth-gems-default-plan-by-highest-arpu",
+   "sourceUrl": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=279s",
+   "talk": "Pick the Winner: Counterintuitive Monetization Experiments (Business of Apps, 2026-09-28)",
+   "timestampSeconds": 279,
+   "path": "public/research/growth-gems-talks/superwall-weekly-default.webp",
+   "width": 952,
+   "height": 536,
+   "sourceWidth": 1920,
+   "sourceHeight": 1080,
+   "crop": [
+    968,
+    272,
+    952,
+    536
+   ],
+   "frameDecodedSha256": "e480af7d519737028265ac617f89752d42d435b21a86f641bb45abfceed8c96f",
+   "savedSha256": "f124ac31d9bd8d511cdaada29edc044b5cb41f18caf650d0ac59cf30dda99077",
+   "decodedPixelsSha256": "7fc4f835cd64044ae35a7c93b513cf1e0c5de9cb855043bbb6c12bb7e9b8cbfe",
+   "extraction": "Short clip downloaded from the publisher's YouTube video (1080p, video only) on 2026-11-17 with yt-dlp; one native frame extracted with ffmpeg and cropped to the complete slide panel of the Business of Apps layout, excluding the separate speaker camera. Lossless WebP, decoded pixel equality checked. No resizing, generative reconstruction or AI cleanup.",
+   "presenterReview": "No presenter camera remains. Complete slide with title, chart labels, values, legends and publisher marks (Adapty or Superwall). Panel resolution is the video's slide panel (952 x 536), not the original deck.",
+   "reviewed": true
+  },
+  {
+   "visualId": "growth-gems-superwall-dyt-plant-care",
+   "noteId": "growth-gems-experimentation-pitfalls",
+   "sourceUrl": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=454s",
+   "talk": "Pick the Winner: Counterintuitive Monetization Experiments (Business of Apps, 2026-09-28)",
+   "timestampSeconds": 454,
+   "path": "public/research/growth-gems-talks/superwall-dyt-plant-care.webp",
+   "width": 952,
+   "height": 536,
+   "sourceWidth": 1920,
+   "sourceHeight": 1080,
+   "crop": [
+    968,
+    272,
+    952,
+    536
+   ],
+   "frameDecodedSha256": "db4d1f1f7130a52bf273cd8864e8b9a9dcc20ee1d7f1ae939908f4755d444379",
+   "savedSha256": "c24a4116f13c0617819322b397bb9f19540cf4c6cf41949d3d91fa9c85c7be21",
+   "decodedPixelsSha256": "b53a0db8f0073e44dccf9d1d73272a9a668a4e29a6edcf8d1b13fd3411682a66",
+   "extraction": "Short clip downloaded from the publisher's YouTube video (1080p, video only) on 2026-11-17 with yt-dlp; one native frame extracted with ffmpeg and cropped to the complete slide panel of the Business of Apps layout, excluding the separate speaker camera. Lossless WebP, decoded pixel equality checked. No resizing, generative reconstruction or AI cleanup.",
+   "presenterReview": "No presenter camera remains. Complete slide with title, chart labels, values, legends and publisher marks (Adapty or Superwall). Panel resolution is the video's slide panel (952 x 536), not the original deck.",
+   "reviewed": true
+  },
+  {
+   "visualId": "growth-gems-superwall-dyt-menufit",
+   "noteId": "growth-gems-experimentation-pitfalls",
+   "sourceUrl": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=595s",
+   "talk": "Pick the Winner: Counterintuitive Monetization Experiments (Business of Apps, 2026-09-28)",
+   "timestampSeconds": 595,
+   "path": "public/research/growth-gems-talks/superwall-dyt-menufit.webp",
+   "width": 952,
+   "height": 536,
+   "sourceWidth": 1920,
+   "sourceHeight": 1080,
+   "crop": [
+    968,
+    272,
+    952,
+    536
+   ],
+   "frameDecodedSha256": "227681cf7eb4e3da327cfff8033160c5272d17e69f98bb42a06b61e1393937ff",
+   "savedSha256": "351708759be24bdd29520ef6ba2895a1c7849cb1fa4f8d942c6f2c7d7c0ca109",
+   "decodedPixelsSha256": "002f86d096e41b6d25855374fc779a44859ce80d841f5b05e15cb9fc771e22bb",
+   "extraction": "Short clip downloaded from the publisher's YouTube video (1080p, video only) on 2026-11-17 with yt-dlp; one native frame extracted with ffmpeg and cropped to the complete slide panel of the Business of Apps layout, excluding the separate speaker camera. Lossless WebP, decoded pixel equality checked. No resizing, generative reconstruction or AI cleanup.",
+   "presenterReview": "No presenter camera remains. Complete slide with title, chart labels, values, legends and publisher marks (Adapty or Superwall). Panel resolution is the video's slide panel (952 x 536), not the original deck.",
+   "reviewed": true
+  },
+  {
+   "visualId": "growth-gems-superwall-retention-message",
+   "noteId": "growth-gems-cancellation-flows-and-win-back",
+   "sourceUrl": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=805s",
+   "talk": "Pick the Winner: Counterintuitive Monetization Experiments (Business of Apps, 2026-09-28)",
+   "timestampSeconds": 805,
+   "path": "public/research/growth-gems-talks/superwall-retention-message.webp",
+   "width": 952,
+   "height": 536,
+   "sourceWidth": 1920,
+   "sourceHeight": 1080,
+   "crop": [
+    968,
+    272,
+    952,
+    536
+   ],
+   "frameDecodedSha256": "16097a6838135767aa92defc76595a8354c4f9f4a9c7dfb81da7046920ae54fe",
+   "savedSha256": "6e575dd38748003939c6680ea6022a75b5214ba6329c3977478e452f4288e580",
+   "decodedPixelsSha256": "eb2025e642c56a32fc9bb19d2ae85e6f08c928deb0c3b977af638f512921a4fb",
+   "extraction": "Short clip downloaded from the publisher's YouTube video (1080p, video only) on 2026-11-17 with yt-dlp; one native frame extracted with ffmpeg and cropped to the complete slide panel of the Business of Apps layout, excluding the separate speaker camera. Lossless WebP, decoded pixel equality checked. No resizing, generative reconstruction or AI cleanup.",
+   "presenterReview": "No presenter camera remains. Complete slide with title, chart labels, values, legends and publisher marks (Adapty or Superwall). Panel resolution is the video's slide panel (952 x 536), not the original deck.",
+   "reviewed": true
+  }
  ]
 }

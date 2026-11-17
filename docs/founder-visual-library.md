@@ -1,6 +1,6 @@
 # Shared founder visual library
 
-The shared catalog contains **214 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 the four AppsFlyer Performance Index 2026 ranking charts and 44 AppsFlyer Q3 2026 gaming benchmark charts, plus two IKEA-effect research figures and two RevenueCat screenshots from yanme (@wbyanme). They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
+The shared catalog contains **224 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 the four AppsFlyer Performance Index 2026 ranking charts and 44 AppsFlyer Q3 2026 gaming benchmark charts, plus two IKEA-effect research figures and two RevenueCat screenshots from yanme (@wbyanme). They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
 
 - Knowledge and selection: `content/research/marketing-knowledge.json`, `src/lib/marketing-knowledge.ts`.
 - Browse: `/research/founder-visuals/index.html`; machine-readable copy: `catalog.json` beside it.
@@ -56,3 +56,17 @@ The full automatic transcript was read and 77 storyboard frames were inspected, 
 ## IKEA effect research figures
 
 Figures 2 and 3 of [Norton, Mochon & Ariely’s working paper](https://www.hbs.edu/ris/Publication%20Files/11-091.pdf) are saved under `public/research/ikea-effect-norton-2011/`: origami bids by makers, strangers and for expert work (Experiment 1B), and bids by finished versus stopped builders (Experiment 3). Pages were rendered at 200 dpi and cropped only to remove the running header and blank margin, then losslessly encoded. Titles, captions, axes and legends are complete. They are lab willingness-to-pay figures, not app retention data. Hashes are in `content/research/ikea-effect-provenance.json`.
+
+## Growth Gems talk slides
+
+Nine slides from two publishers' talk videos, found through the Growth Gems archive, are saved under `public/research/growth-gems-talks/`:
+- Four from Adapty's Kirill Potekhin, *From 73,000 Paywalls*: trial versus no-trial retention, refund rate by price tier, LTV by price tier and region, and paywall localization.
+- Five from Superwall's Nick Godwin, *Pick the Winner* and *The Secret to App Conversion*: tiered market segments, the weekly-default test, two design-your-trial tests (a plant-care loss and a MenuFit win), and copy versus promo on Apple's cancellation screen.
+
+Both talks were published by Business of Apps. Short 1080p clips were downloaded from the publishers' YouTube videos. Each slide is one native frame cropped to the complete 952 × 536 slide panel, with the separate speaker camera excluded, then losslessly encoded. They are vendor-reported or conceptual, as each caption states. The visuals are attached to the matching `growth-gems-` notes; hashes, crops and timestamps are in `content/research/growth-gems-provenance.json`.
+
+Not saved:
+- Pok Pok's MAU Vegas talk: its slides appear only in distant wide shots.
+- Passion's sparse onboarding graphic.
+- Thomas Petit's freemium spectrum: no original recording was found.
+

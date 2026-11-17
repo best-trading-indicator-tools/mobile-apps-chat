@@ -16555,7 +16555,35 @@
     "summary": "25:58: Nick Godwin describes a 'design your trial' paywall with two yearly plans, one with a free 7-day trial and one with 30 days for $5; he says initial conversion and long-run trial-to-paid both rise, while calling it one of his less data-backed plays (curator: Reframe does this). Steve P. Young (https://www.youtube.com/watch?v=wSXZRe7g5dQ&t=1515s) reports a utility app whose yearly-plus-7-day-trial paywall earned $800 in three months as users kept cancelling; a toggle paywall (trial on gives weekly, trial off gives yearly with no trial) earned $1,000 in the next three months. Ashley Fauset (Maple Media, https://www.youtube.com/watch?v=cGufAsTUSB0&t=1084s) says trial need depends on the app: PicStitch converts without one because the value is obvious, but removing the trial from the SwiftScan scanner lowered conversion because users needed to try it.",
     "application": "Sauce synthesis: keep a trial when users must experience the app before trusting it; test no-trial weekly plans for short-need utilities; test a paid long trial beside a free short one.",
     "limits": "Small revenue figures from one app across consecutive periods, not a controlled test; Superwall's claim has no published numbers. Library comparison: complements Adapty's category-dependent trial data and Gabriel A.'s paid-intro test. Max Hirsch's never-trial view ranks below this evidence. Superwall later saw it lose 2.7% ARR in a plant-care app.",
-    "visuals": []
+    "visuals": [
+      {
+        "id": "growth-gems-adapty-trial-retention",
+        "title": "Adapty: subscription retention with and without a free trial",
+        "url": "https://gimmethesauce.com/research/growth-gems-talks/adapty-trial-retention.webp",
+        "timestampSeconds": 131,
+        "sourceUrl": "https://www.youtube.com/watch?v=h2z6RbZER6k&t=131s",
+        "basis": "self-reported",
+        "topics": [
+          "free trial",
+          "trial",
+          "retention",
+          "weekly plan",
+          "monthly plan",
+          "annual plan",
+          "subscription retention"
+        ],
+        "caption": "Adapty slide 'Add a free trial to improve retention': subscription retention from day 0 to day 380 for weekly, monthly and annual plans with and without a trial, from Adapty's customer data as presented by Kirill Potekhin. Trial cohorts retain better on every plan in this chart. Vendor aggregate without app count, period or category mix on the slide; trial users are self-selected, so this is not a controlled trial effect.",
+        "publisher": "Adapty",
+        "speaker": "Kirill Potekhin (Adapty)",
+        "stage": "retention",
+        "kind": "chart",
+        "metrics": [
+          "retention"
+        ],
+        "decision": "Decide whether to add a trial and on which plan length.",
+        "credit": "Kirill Potekhin (Adapty) · From 73,000 Paywalls: How We Found the Blueprint to Higher Conversion (App Promotion Summit, Business of Apps) · 2:11"
+      }
+    ]
   },
   {
     "id": "growth-gems-web-funnels-discounted-paid-trials",
@@ -16764,7 +16792,36 @@
     "summary": "4:35: Nick Godwin says that for apps with high volume but low conversion or retention, the highest-ARPU plan is rarely annual; a tighter interval such as weekly or monthly usually wins, so the default should follow measured ARPU. In one high-volume, low-conversion app, defaulting to weekly ($5.99/week against $24.99/year with a 3-day trial) cut the annual share from 14.7% to 11.0% but raised day-60 ARPU by 4.3% (per the curator's image description). Tammy Taw (Google Play) says weekly plans suit lower-intent users who have not converted after several paywall views, not high-intent users, and that US weekly SKUs cost about 2.5 times the monthly price per month.",
     "application": "Sauce synthesis: pick the default plan from day-60 ARPU per paywall viewer, not habit; show weekly to repeat non-converters and keep annual prominent for high-intent users.",
     "limits": "Superwall's single example and a vendor talk; Google Play's ratio is a US observation. Library comparison: context-dependent with annual-first advice (Layfield, BoldVoice); consistent with Adapty's ARPU focus.",
-    "visuals": []
+    "visuals": [
+      {
+        "id": "growth-gems-superwall-weekly-default",
+        "title": "Superwall: weekly versus annual plan as the paywall default",
+        "url": "https://gimmethesauce.com/research/growth-gems-talks/superwall-weekly-default.webp",
+        "timestampSeconds": 279,
+        "sourceUrl": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=279s",
+        "basis": "self-reported",
+        "topics": [
+          "weekly plan",
+          "annual plan",
+          "default plan",
+          "paywall",
+          "arpu",
+          "plan mix"
+        ],
+        "caption": "Superwall test in one high-volume, low-conversion app: defaulting to the weekly plan (initial conversion under 3%, annual plan share 11.02%) raised D60 ARPU by 4.3% versus defaulting to annual with a 3-day free trial (annual share 14.7%). One vendor-reported test; sample size and significance are not shown.",
+        "publisher": "Superwall",
+        "speaker": "Nick Godwin (Superwall)",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": [
+          "D60 ARPU",
+          "annual plan share",
+          "initial conversion"
+        ],
+        "decision": "Choose the default plan by measured ARPU, not habit.",
+        "credit": "Nick Godwin (Superwall) · Pick the Winner: Counterintuitive Monetization Experiments (Business of Apps, 2026-09-28) · 4:39"
+      }
+    ]
   },
   {
     "id": "growth-gems-annual-plans-for-short-use-cases",
@@ -16940,7 +16997,34 @@
     "summary": "On iOS, Apple's retention messaging API now lets apps show a message or offer on the system cancellation screen; Nick Godwin (https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=798s) reports a copy-only 'before you cancel' message saved 19.5% of cancellers versus 16% for a promo offer and won in 88% of apps Superwall tested side by side. Daniel Layfield splits churn into voluntary (fix upstream product value) and involuntary (payment failures and recovery) (https://www.youtube.com/watch?v=ckHJO4VT7fk&t=1337s). For cancellation flows he starts with an open-ended survey for about a month, categorises reasons, then targets each; he calls it a band-aid while the product is fixed (25:22). With pause, temporary discounts (e.g. 50% off for three months) or downgrades he has seen 10–20% less churn, while warning that savvy users learn to game cancel offers (46:50). Dan Burcaw says a win-back email after cancellation often comes too late: show the offer in-app while a likely churner is still there, or let them go gracefully. Patrick Campbell reminds teams to win back past customers with new features and an offer; Michael Stysin (Qonversion) suggests asking the reason on cancellation and offering a discount when it is price.",
     "application": "Sauce synthesis: tag churn as voluntary or involuntary, run a cancellation survey, then test a loss-framed message before a discount; offer a discount only for price reasons and watch repeat discount takers.",
     "limits": "Superwall's figures are vendor aggregates without app counts; Layfield's 10–20% is from his implementations. App stores limit what cancellation flows can show. Library comparison: consistent with RevenueCat retention-messaging data (few accept discounts), Gabriel A. and Vahe Baghdasaryan; discounts fit custom web flows better than Apple's.",
-    "visuals": []
+    "visuals": [
+      {
+        "id": "growth-gems-superwall-retention-message",
+        "title": "Superwall: copy-only message versus promo offer on Apple's cancellation screen",
+        "url": "https://gimmethesauce.com/research/growth-gems-talks/superwall-retention-message.webp",
+        "timestampSeconds": 805,
+        "sourceUrl": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=805s",
+        "basis": "self-reported",
+        "topics": [
+          "cancellation flow",
+          "retention messaging",
+          "apple retention messaging api",
+          "save offer",
+          "discount",
+          "churn"
+        ],
+        "caption": "Superwall side-by-side test on Apple's cancellation screen: a 'Before you cancel' loss message saved 19.5% of cancellers versus 16.0% for a 'Special offer for you' promotion. The speaker says copy-only won in 88% of apps tested side by side. Vendor-reported; app count and sample are not on the slide.",
+        "publisher": "Superwall",
+        "speaker": "Nick Godwin (Superwall)",
+        "stage": "retention",
+        "kind": "comparison",
+        "metrics": [
+          "save rate"
+        ],
+        "decision": "Try a loss-framed message before a discount in the cancellation flow.",
+        "credit": "Nick Godwin (Superwall) · Pick the Winner: Counterintuitive Monetization Experiments (Business of Apps, 2026-09-28) · 13:25"
+      }
+    ]
   },
   {
     "id": "growth-gems-creative-testing-volume-and-hit-rate",
@@ -17937,7 +18021,64 @@
     "summary": "9:59: Nick Godwin says a test across the whole audience optimises for an 'average user' who may be only 20–40% of users; segment by usage intensity, for example with one onboarding question before the paywall. In a restaurant-ordering fitness app, people eating out three or more times a week behaved very differently from the rest. Curator Sylvain Gauchet still suggests a one-size test first, then splitting results by segment. 7:31: a design-your-trial paywall that usually lifts ARR lost 2.7% in a plant-care app while a near-identical test elsewhere gained 20.9%: check you are not the exception. Anada Lakra (https://www.youtube.com/watch?v=-5zgc14t2gc&t=1060s) found paywall changes that raised trial starts often produced little or negative net profit after conversions, failed payments and refunds. Albert Cheng (https://www.youtube.com/watch?v=kKxQBMnUoso&t=2063s) puts realistic win rates at 30–50%, higher in untouched funnel areas. Osman Mansur says Duolingo keeps 1–2% hold-out groups for big features and runs retention tests three to four weeks to rule out novelty, even when significance comes in a day.",
     "application": "Sauce synthesis: judge paywall tests on net revenue per install after refunds, read results by intent segment, run retention tests at least three weeks, and keep a small long-term holdout for major features.",
     "limits": "Vendor and company examples; Duolingo-scale practices need large traffic. Library comparison: consistent with Adapty's experiment discipline; adds holdouts, novelty windows and the design-your-trial failure case.",
-    "visuals": []
+    "visuals": [
+      {
+        "id": "growth-gems-superwall-dyt-plant-care",
+        "title": "Superwall: design-your-trial paywall that lost in a plant-care app",
+        "url": "https://gimmethesauce.com/research/growth-gems-talks/superwall-dyt-plant-care.webp",
+        "timestampSeconds": 454,
+        "sourceUrl": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=454s",
+        "basis": "self-reported",
+        "topics": [
+          "design your trial",
+          "free trial",
+          "paid trial",
+          "paywall test",
+          "a/b test",
+          "best practice"
+        ],
+        "caption": "Superwall test in a plant-care app: a 'choose your trial' paywall (7-day free or 30-day for $1.99) against a typical 7-day free trial. The variant had 26.2% initial conversion and 39.1% trial conversion versus 25.2% and 42.1%, and ARPU fell 2.7%. One vendor-reported test; the speaker attributes the loss to category and acquisition quality.",
+        "publisher": "Superwall",
+        "speaker": "Nick Godwin (Superwall)",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": [
+          "initial conversion",
+          "trial conversion",
+          "ARPU"
+        ],
+        "decision": "Check a 'best practice' in your own app before rolling it out.",
+        "credit": "Nick Godwin (Superwall) · Pick the Winner: Counterintuitive Monetization Experiments (Business of Apps, 2026-09-28) · 7:34"
+      },
+      {
+        "id": "growth-gems-superwall-dyt-menufit",
+        "title": "Superwall: design-your-trial paywall that won for MenuFit",
+        "url": "https://gimmethesauce.com/research/growth-gems-talks/superwall-dyt-menufit.webp",
+        "timestampSeconds": 595,
+        "sourceUrl": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=595s",
+        "basis": "self-reported",
+        "topics": [
+          "design your trial",
+          "free trial",
+          "paid trial",
+          "segmentation",
+          "paywall test",
+          "a/b test"
+        ],
+        "caption": "Superwall test for MenuFit, a restaurant-ordering fitness app: a 'choose your trial experience' paywall (7-day free or 30-day for $3.99) against a yearly $32 trial and $9.99 monthly control. Overall: initial conversion +17.9%, trial conversion -0.05%, ARPU +19.3%; it performed best across the whole audience. Vendor-reported; the talk adds that segments by eating-out frequency behaved very differently.",
+        "publisher": "Superwall",
+        "speaker": "Nick Godwin (Superwall)",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": [
+          "initial conversion",
+          "trial conversion",
+          "ARPU"
+        ],
+        "decision": "Read paywall tests by intent segment as well as overall.",
+        "credit": "Nick Godwin (Superwall) · Pick the Winner: Counterintuitive Monetization Experiments (Business of Apps, 2026-09-28) · 9:55"
+      }
+    ]
   },
   {
     "id": "growth-gems-tiktok-and-google-app-ads",
@@ -18280,7 +18421,56 @@
     "summary": "14:56: Nick Godwin says fast-growing apps group countries into tiers rather than tuning each: tier one (US, sometimes Canada and the UK) at the highest price, tier two at the next step-change in conversion and LTV, tier three at the lowest acceptable price. Matt Long (Duolingo, https://www.youtube.com/watch?v=9XQ9r6Cruw4&t=918s) describes a spectrum from copying global brands' prices, through user talks, experiments and purchasing-power adjustments, to economists' demand curves, which only pay off at large scale; curator Sylvain Gauchet prefers a price index built from a basket of comparable apps. Kirill Potekhin (Adapty, https://www.youtube.com/watch?v=h2z6RbZER6k&t=321s) reports localized paywalls convert 27% better on average than non-localized ones, so localize paywalls first. Jake Mor (https://www.youtube.com/watch?v=0_WKb05QuRk&t=1398s) says New York and California often bring 40–50% of US revenue, so other states could see tier-two prices. Vitaly (https://www.youtube.com/watch?v=8OQEg4Ii91Q&t=927s) cites an app that localized for Brazilian Portuguese and found Brazil its top LTV country, with ASO its top channel; Headspace used store tests to find market nuances.",
     "application": "Sauce synthesis: set three price tiers by conversion step-changes, localize the paywall before the rest of the app, and test one less crowded language market with localized store keywords.",
     "limits": "Vendor aggregates (Adapty) and anecdotes; within-country price discrimination may be restricted by store rules or law. Library comparison: consistent with Adapty's localized-pricing index; no conflict found.",
-    "visuals": []
+    "visuals": [
+      {
+        "id": "growth-gems-adapty-localization",
+        "title": "Adapty: paywall localization and conversion",
+        "url": "https://gimmethesauce.com/research/growth-gems-talks/adapty-localization.webp",
+        "timestampSeconds": 320,
+        "sourceUrl": "https://www.youtube.com/watch?v=h2z6RbZER6k&t=320s",
+        "basis": "self-reported",
+        "topics": [
+          "localization",
+          "localized paywall",
+          "paywall",
+          "conversion",
+          "international"
+        ],
+        "caption": "Adapty slide 'Localization is key': 4,000+ apps use AI localizations in Adapty and a +27% conversion increase after paywall localizations, beside a localized paywall example. Vendor-reported average; the comparison method, markets and period are not on the slide, and the vendor sells the localization feature.",
+        "publisher": "Adapty",
+        "speaker": "Kirill Potekhin (Adapty)",
+        "stage": "monetization",
+        "kind": "example",
+        "metrics": [
+          "conversion rate"
+        ],
+        "decision": "Localize the paywall before the rest of the app.",
+        "credit": "Kirill Potekhin (Adapty) · From 73,000 Paywalls: How We Found the Blueprint to Higher Conversion (App Promotion Summit, Business of Apps) · 5:20"
+      },
+      {
+        "id": "growth-gems-superwall-tiered-markets",
+        "title": "Superwall: tiered market segments for international pricing",
+        "url": "https://gimmethesauce.com/research/growth-gems-talks/superwall-tiered-markets.webp",
+        "timestampSeconds": 903,
+        "sourceUrl": "https://www.youtube.com/watch?v=uddBhiOnOWs&t=903s",
+        "basis": "conceptual",
+        "topics": [
+          "international pricing",
+          "country tiers",
+          "market segments",
+          "regional pricing",
+          "pricing"
+        ],
+        "caption": "Superwall slide 'Tiered market segments': tier 1 typically the US, sometimes Canada, GB and AU; the next set of markets identified by a step change in conversion rate; all other markets at the lowest price point. The third column is labeled 'Tier 2' on the original slide (presumably tier 3). Conceptual framework, no data.",
+        "publisher": "Superwall",
+        "speaker": "Nick Godwin (Superwall)",
+        "stage": "monetization",
+        "kind": "framework",
+        "metrics": [],
+        "decision": "Group countries into price tiers instead of tuning each country.",
+        "credit": "Nick Godwin (Superwall) · The Secret to App Conversion (App Promotion Summit, Business of Apps) · 15:03"
+      }
+    ]
   },
   {
     "id": "growth-gems-plan-mix-and-premium-options",
@@ -18324,6 +18514,62 @@
     "summary": "3:21: Kirill Potekhin (Adapty) says mid-priced plans do not improve conversion and hurt revenue, while higher subscription prices go with higher LTV; he suggests moving up gradually by raising prices or promoting longer periods, and cites Duolingo highlighting its family and annual plans. 2:18: weekly plans with trials lower the barrier to start; move retained weekly users up to annual. Daniel Layfield says upgrading monthly users later works less well than using every paywall cue (best value, savings) to sell the higher plan from the start. Andy Carvell (https://www.youtube.com/watch?v=XaAp3nJipvE&t=1215s) suggests a platinum option such as an expensive lifetime plan (Headspace once offered about $400) for users willing to pay a lot, which also makes other plans look cheaper. Andrey Shakhtin (FunnelFox) says web funnels commonly offer three plans (1 month, 3 months, 1 year, or 1 week, 1 month, 3 months). Tammy Taw (Google Play) suggests tiers and lengths, localized prices, offers, installments and prepaid plans now, new in-app purchases next, buyer segmentation later.",
     "application": "Sauce synthesis: drop plans priced in the middle with no distinct job, make the higher plan the visual default, and test a premium anchor plan, judging on revenue per paywall viewer.",
     "limits": "Vendor aggregates and practitioner rules; 'mid-priced' means price level, not the middle option of a three-tier layout. Library comparison: context-dependent: Adapty data favours two plan lengths and finds lifetime about 1% of revenue; Jake Mor warns lifetime can lower LTV.",
-    "visuals": []
+    "visuals": [
+      {
+        "id": "growth-gems-adapty-refund-by-price",
+        "title": "Adapty: refund rate by price tier",
+        "url": "https://gimmethesauce.com/research/growth-gems-talks/adapty-refund-by-price.webp",
+        "timestampSeconds": 196,
+        "sourceUrl": "https://www.youtube.com/watch?v=h2z6RbZER6k&t=196s",
+        "basis": "self-reported",
+        "topics": [
+          "refunds",
+          "refund rate",
+          "pricing",
+          "mid-priced plan",
+          "price tier"
+        ],
+        "caption": "Adapty slide 'Mid-range plans show the highest refund rate': 2.92% low-priced, 3.24% mid-range, 2.94% high-priced. Vendor aggregate; price-tier definitions, period and sample are not on the slide, and the differences are small.",
+        "publisher": "Adapty",
+        "speaker": "Kirill Potekhin (Adapty)",
+        "stage": "monetization",
+        "kind": "chart",
+        "metrics": [
+          "refund rate"
+        ],
+        "decision": "Check refunds before choosing a mid-priced plan.",
+        "credit": "Kirill Potekhin (Adapty) · From 73,000 Paywalls: How We Found the Blueprint to Higher Conversion (App Promotion Summit, Business of Apps) · 3:16"
+      },
+      {
+        "id": "growth-gems-adapty-ltv-by-price",
+        "title": "Adapty: monthly subscription LTV by price tier and region",
+        "url": "https://gimmethesauce.com/research/growth-gems-talks/adapty-ltv-by-price.webp",
+        "timestampSeconds": 212,
+        "sourceUrl": "https://www.youtube.com/watch?v=h2z6RbZER6k&t=212s",
+        "basis": "self-reported",
+        "topics": [
+          "ltv",
+          "pricing",
+          "price tier",
+          "premium pricing",
+          "regional pricing",
+          "APAC",
+          "Europe",
+          "LATAM",
+          "MEA",
+          "US"
+        ],
+        "caption": "Adapty slide 'Premium-priced plans drive stronger LTV': monthly-subscription LTV for low, mid and high price tiers in APAC, Europe, LATAM, MEA and the US; high-priced plans lead in every region (for example US $28.3, $47.3, $56.2). Vendor aggregate; tier boundaries, period and LTV horizon are not on the slide, and higher-priced apps may differ in category and quality.",
+        "publisher": "Adapty",
+        "speaker": "Kirill Potekhin (Adapty)",
+        "stage": "monetization",
+        "kind": "chart",
+        "metrics": [
+          "LTV"
+        ],
+        "decision": "Test a higher price tier instead of a mid-priced plan.",
+        "credit": "Kirill Potekhin (Adapty) · From 73,000 Paywalls: How We Found the Blueprint to Higher Conversion (App Promotion Summit, Business of Apps) · 3:32"
+      }
+    ]
   }
 ]

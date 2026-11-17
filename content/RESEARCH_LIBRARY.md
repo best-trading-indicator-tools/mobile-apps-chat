@@ -44,7 +44,7 @@ Filed as “shared general knowledge / consumer subscription app growth / Growth
 - The third pass covers web-to-app, referrals, international pricing and localization, plan mix, AI app pricing, store featuring, ad creative formats, and Android versus iOS monetization.
 - Mentor libraries: Thomas Petit gained his October 2026 Apple Ads placement source; his other gems stay shared because his persona covers Apple Ads only. Anada Lakra's existing Sub Club episode record gained four timestamped passages.
 
-Sauce did not watch the originals, so every figure is a speaker's unaudited claim. At Dave's request this is not a persona: the archive is mostly other people's insights, and a curator persona would need Sylvain's consent. No visuals were saved; the gem images are curator-hosted copies, not publisher originals.
+Sauce did not watch the originals, so every figure is a speaker's unaudited claim. At Dave's request this is not a persona: the archive is mostly other people's insights, and a curator persona would need Sylvain's consent. Nine original slides (four from Adapty's Kirill Potekhin, five from Superwall's Nick Godwin) were cropped from the publishers' talk videos rather than taken from the curator-hosted gem images. They are listed in `docs/founder-visual-library.md`.
 
 Retrieval treats these notes as a supplementary tier. A gem joins only when at least two specific topic words match the question. It fills open slots among the three shared notes, or joins in a compact form when budget remains. It replaces the third reviewed note only when it matches at least twice as strongly.
 
