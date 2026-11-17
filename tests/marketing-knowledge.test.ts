@@ -23,6 +23,7 @@ import appsFlyerGamingProvenance from '../content/research/appsflyer-gaming-q3-2
 import yanmeProvenance from '../content/research/yanme-provenance.json';
 import yasminCultBrandProvenance from '../content/research/yasmin-saira-cult-brand-provenance.json';
 import growthGemsProvenance from '../content/research/growth-gems-provenance.json';
+import thomasPetitXProvenance from '../content/research/thomas-petit-x-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -555,7 +556,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {

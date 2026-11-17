@@ -18571,5 +18571,543 @@
         "credit": "Kirill Potekhin (Adapty) · From 73,000 Paywalls: How We Found the Blueprint to Higher Conversion (App Promotion Summit, Business of Apps) · 3:32"
       }
     ]
+  },
+  {
+    "id": "thomas-petit-x-creative-volume-by-budget",
+    "title": "How many creatives your budget needs: Matej Lancaric’s table and AppsFlyer’s spend concentration",
+    "author": "Matej Lancaric (lancaric.me) and AppsFlyer, shared by Thomas Petit (@Thomasbcn)",
+    "url": "https://x.com/Thomasbcn/status/2122606268867047861",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-17",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "creative volume",
+      "creative testing",
+      "creatives per week",
+      "new concepts",
+      "budget",
+      "daily budget",
+      "applovin",
+      "appsflyer",
+      "creative report",
+      "spend concentration",
+      "ua",
+      "thomas petit"
+    ],
+    "activationTopics": [
+      "creative volume",
+      "creative testing",
+      "creatives per week",
+      "new concepts",
+      "daily budget",
+      "applovin",
+      "appsflyer",
+      "creative report",
+      "spend concentration",
+      "ua"
+    ],
+    "activationPhrases": [
+      "thomas petit",
+      "thomasbcn"
+    ],
+    "coverage": "Original X post text read on 2026-11-17 in Chrome and through the public FxTwitter mirror (full text, quoted post and media). Linked articles, decks and replies were not read unless stated. Discovered by reading his posts from September 1 to November 17, 2026.",
+    "summary": "On November 17, 2026 Thomas Petit shared Matej Lancaric’s starting-point table for how many creatives a daily budget needs, per game and OS. $500 a day: about 5 live AppLovin sets, 3 new creatives and 1 new concept a week. $1K: 10 sets, 4-5 creatives, 1 concept. $2K: ~15 sets, 6-8 creatives, 2 concepts. $5K: 20-25 sets max, 10-15 creatives, 3 concepts. $10K+: 20-25 sets rotated rather than added, 20+ creatives, 4-5 concepts. High-scale acquisition (~400K installs a day): 50-75 creatives a week (~200-300 a month) and 20 concepts. Soft launch: as budget allows, targeting 5 concepts. New concepts are counted inside the weekly total, and the table describes itself as account experience plus estimates to adjust for channel, lifecycle and production budget. On September 30 Thomas also shared the AppsFlyer Creative Optimization Report 2026: 2% of creatives capture 61% of spend and 10% capture over 75% (https://x.com/Thomasbcn/status/2105320064425562355), with average creative variations per app rising with spend tier.",
+    "application": "Sauce synthesis: set a weekly creative quota from daily spend before scaling, count new concepts inside it, and at higher spend rotate live sets instead of adding more.",
+    "limits": "Matej’s figures are a gaming UA practitioner’s estimates per game and OS on AppLovin; app and Meta-only budgets may need different volumes. The original source of the table was not located beyond Thomas’s post. AppsFlyer’s concentration figures differ by edition and segment: Manson Chen cites an earlier AppsFlyer finding of 2% of variations taking 68% of spend, and The Mobile Takeaway reports 43% non-gaming versus about 60% gaming for the top 2%.",
+    "visuals": [
+      {
+        "id": "thomas-petit-x-creative-budget",
+        "title": "Matej Lancaric: how many creatives your daily budget needs",
+        "url": "https://gimmethesauce.com/research/thomas-petit-x/creative-budget.webp",
+        "sourceUrl": "https://x.com/Thomasbcn/status/2122606268867047861",
+        "basis": "self-reported",
+        "topics": [
+          "creative volume",
+          "creative testing",
+          "budget",
+          "applovin",
+          "new concepts",
+          "creatives per week",
+          "mobile games"
+        ],
+        "caption": "Matej Lancaric's starting points per game and OS (shared by Thomas Petit, Nov 17, 2026): $500 a day ≈ 5 live AppLovin sets, 3 new creatives, 1 concept a week; $10K+ ≈ 20-25 sets rotated, 20+ creatives, 4-5 concepts. Account experience plus estimates.",
+        "publisher": "Matej Lancaric",
+        "speaker": "Matej Lancaric",
+        "stage": "acquisition",
+        "kind": "checklist",
+        "metrics": [
+          "creatives per week",
+          "concepts per week"
+        ],
+        "decision": "Size weekly creative output to daily spend before scaling.",
+        "credit": "Matej Lancaric (lancaric.me) · shared by Thomas Petit on X, Nov 17, 2026"
+      },
+      {
+        "id": "thomas-petit-x-appsflyer-creative-variations",
+        "title": "AppsFlyer: average creative variations per app by UA spend",
+        "url": "https://gimmethesauce.com/research/thomas-petit-x/appsflyer-creative-variations.webp",
+        "sourceUrl": "https://x.com/Thomasbcn/status/2105320064425562355",
+        "basis": "observed",
+        "topics": [
+          "creative volume",
+          "creative variations",
+          "ua spend",
+          "appsflyer",
+          "gaming",
+          "non-gaming"
+        ],
+        "caption": "AppsFlyer Creative Optimization Report 2026 (shared by Thomas Petit): average creative variations per app by UA spend tier, gaming and non-gaming, Q1 2024-Q1 2026; about 4K and 3.5K at the $7M+ tier.",
+        "publisher": "AppsFlyer",
+        "speaker": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "chart",
+        "metrics": [
+          "creative variations per app"
+        ],
+        "decision": "Compare your creative volume with apps at a similar spend tier.",
+        "credit": "AppsFlyer Creative Optimization Report 2026 · shared by Thomas Petit on X, Sep 30, 2026"
+      }
+    ]
+  },
+  {
+    "id": "thomas-petit-x-app-journey-matrix",
+    "title": "Thomas Petit: retire “web2app”; three paid UA journeys and why redirect is rising",
+    "author": "Thomas Petit (@Thomasbcn)",
+    "url": "https://x.com/Thomasbcn/status/2117657243197776159",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-03",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "web to app",
+      "web2app",
+      "redirect",
+      "app campaigns",
+      "web funnel",
+      "web flow",
+      "measurement",
+      "capi",
+      "skan",
+      "aem",
+      "uac",
+      "paid ua",
+      "user journey",
+      "thomas petit"
+    ],
+    "activationTopics": [
+      "web to app",
+      "web2app",
+      "redirect",
+      "app campaigns",
+      "web funnel",
+      "web flow",
+      "capi",
+      "skan",
+      "aem",
+      "uac",
+      "paid ua",
+      "user journey"
+    ],
+    "activationPhrases": [
+      "thomas petit",
+      "thomasbcn"
+    ],
+    "coverage": "Original X post text read on 2026-11-17 in Chrome and through the public FxTwitter mirror (full text, quoted post and media). Linked articles, decks and replies were not read unless stated. Discovered by reading his posts from September 1 to November 17, 2026.",
+    "summary": "Thomas Petit proposes retiring “web2app” and naming three paid UA journeys with the same destination but different measurement. App campaigns (AEM, UAC): ad, store, in-app; conversion in app, measured through SDK/MMP plus SKAN, modelled and often delayed; best for Android, native-only inventory (Apple Ads, Play placements), MMP-less apps and zero setup; weak on stability and apps without the ATT prompt. Web flow (web2app, web2web, quiz): ad, quiz, web payment through Stripe or similar; deterministic web CAPI data; best for long-onboarding verticals (health and fitness, education, astrology), fast iteration, personalization, coupons and affiliates and low install-rate products; weak for games, TikTok(?), high-trust verticals and indies. Redirect (“W2A”, EAC, mini landing page): ad, store, in-app, with conversion sent as web CAPI; deterministic; best for performance on Meta and Google Search; weak on compliance, DSPs, high view-through placements, initial setup and documentation, and the store bottleneck. He says redirect adoption is quietly soaring in 2026, and on November 6 shared Gessica Bicego’s RAGA slide that “cool kids are 80%+ redirect” (https://x.com/Thomasbcn/status/2118631713987351014).",
+    "application": "Sauce synthesis: pick the journey by where conversion happens and which signal the ad platform can read; consider redirect when Meta or Google Search performance matters and you can handle the setup and compliance.",
+    "limits": "A practitioner framework, not measured results. The “80%+ redirect” figure describes Gessica Bicego’s client sample as shown at RAGA, not the market. Store and platform rules on web purchase links vary by country and change often.",
+    "visuals": [
+      {
+        "id": "thomas-petit-x-app-journey-matrix",
+        "title": "Thomas Petit: App Journey Matrix (app campaigns, web flow, redirect)",
+        "url": "https://gimmethesauce.com/research/thomas-petit-x/app-journey-matrix.webp",
+        "sourceUrl": "https://x.com/Thomasbcn/status/2117657243197776159",
+        "basis": "conceptual",
+        "topics": [
+          "web to app",
+          "web2app",
+          "redirect",
+          "app campaigns",
+          "web funnel",
+          "measurement",
+          "capi",
+          "skan",
+          "user journey"
+        ],
+        "caption": "Thomas Petit's 2026 App Journey Matrix: app campaigns (ad, store, in-app; modelled and often delayed measurement), web flow (ad, quiz, web payment; deterministic via CAPI) and redirect (ad, store, in-app with web CAPI signal; deterministic), with best-for and not-ideal-for lists. A conceptual framework, not measured performance.",
+        "publisher": "Thomas Petit",
+        "speaker": "Thomas Petit",
+        "stage": "acquisition",
+        "kind": "framework",
+        "metrics": [],
+        "decision": "Choose the paid UA journey by where conversion happens and how it is measured.",
+        "credit": "Thomas Petit (@Thomasbcn) · X, Nov 3, 2026"
+      }
+    ]
+  },
+  {
+    "id": "thomas-petit-x-meta-cpm-vs-cac-2026",
+    "title": "Meta in 2026: CPMs up sharply while CAC fell and ROAS rose (Northbeam data via Thomas Petit)",
+    "author": "Thomas Petit (@Thomasbcn), re-plotting Northbeam data",
+    "url": "https://x.com/Thomasbcn/status/2115824830956388473",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-10-29",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "meta ads",
+      "cpm",
+      "cac",
+      "roas",
+      "northbeam",
+      "ad costs",
+      "meta targeting",
+      "placement targeting",
+      "reporting",
+      "benchmarks",
+      "thomas petit"
+    ],
+    "activationTopics": [
+      "meta ads",
+      "cpm",
+      "cac",
+      "roas",
+      "northbeam",
+      "ad costs",
+      "meta targeting",
+      "placement targeting"
+    ],
+    "activationPhrases": [
+      "thomas petit",
+      "thomasbcn"
+    ],
+    "coverage": "Original X post text read on 2026-11-17 in Chrome and through the public FxTwitter mirror (full text, quoted post and media). Linked articles, decks and replies were not read unless stated. Discovered by reading his posts from September 1 to November 17, 2026.",
+    "summary": "On October 28, 2026 Thomas Petit posted Northbeam data showing average weekly Meta CPMs about 12% above 2025 on average and 24% higher by late September ($20.42 against $16.53). A day later he added the other side: indexed to their own 2025 averages, first-time CAC was about 33% lower and blended ROAS about 34% higher, with CPM up about 28%, so advertisers and Meta were both winning, by a magnitude that surprised him. On November 3 he called CPM “the funniest metric in UA”, a red flag whenever quoted without lengthy context (https://x.com/Thomasbcn/status/2117767426553106647), and noted Northbeam’s customer base is over 50% Meta (1,000+ accounts, about $10B a year, mostly DTC). Separately (September 21) he relayed Marcus Burke’s observation that when Meta removed device and placement targeting it also removed the impression-device reporting breakdown that showed where ads served, such as Audience Network or desktop (https://x.com/Thomasbcn/status/2101967119483121960).",
+    "application": "Sauce synthesis: judge a Meta account on CAC, payback and ROAS for your own cohorts; treat a CPM change as context, not a verdict.",
+    "limits": "Northbeam accounts are mostly DTC e-commerce, not subscription apps; values were digitized from published charts (about ±$0.30) and re-plotted with Claude by Thomas. Correlation over one year, not causation. Marcus Burke states he cannot prove intent behind the reporting change.",
+    "visuals": [
+      {
+        "id": "thomas-petit-x-meta-cpm-2025-2026",
+        "title": "Meta CPMs 2025 vs 2026, week by week (Northbeam data)",
+        "url": "https://gimmethesauce.com/research/thomas-petit-x/meta-cpm-2025-2026.webp",
+        "sourceUrl": "https://x.com/Thomasbcn/status/2115485379486949567",
+        "basis": "observed",
+        "topics": [
+          "meta ads",
+          "cpm",
+          "northbeam",
+          "ad costs",
+          "bfcm",
+          "seasonality"
+        ],
+        "caption": "Average weekly Meta CPM across Northbeam accounts, 2026 against 2025: about +12% on average and +24% by late September ($20.42 vs $16.53), with the 2025 BFCM peak at $23.06. Northbeam customers are mostly DTC e-commerce (1,000+ accounts, about $10B a year, over 50% Meta), not apps. Values were digitized from Northbeam’s published chart (±~$0.30) and re-plotted with Claude by Thomas Petit.",
+        "publisher": "Northbeam",
+        "speaker": "Thomas Petit",
+        "stage": "acquisition",
+        "kind": "chart",
+        "metrics": [
+          "CPM"
+        ],
+        "decision": "Read CPM changes against CAC and ROAS, not alone.",
+        "credit": "Northbeam data, re-plotted by Thomas Petit with Claude · X, Oct 28, 2026"
+      },
+      {
+        "id": "thomas-petit-x-meta-cac-roas-2026",
+        "title": "Meta in 2026: CPMs up, new-customer CAC down, ROAS up (Northbeam data)",
+        "url": "https://gimmethesauce.com/research/thomas-petit-x/meta-cac-roas-2026.webp",
+        "sourceUrl": "https://x.com/Thomasbcn/status/2115824830956388473",
+        "basis": "observed",
+        "topics": [
+          "meta ads",
+          "cpm",
+          "cac",
+          "roas",
+          "northbeam",
+          "ad costs"
+        ],
+        "caption": "Northbeam weekly Meta metrics indexed to their own 2025 average: by October 2026 CPM was about +28%, first-time CAC about -33% and blended ROAS about +34% (2025 averages: CPM $16.00, CAC $272, ROAS 0.40). Mostly DTC e-commerce accounts, digitized from published charts and re-plotted with Claude by Thomas Petit; not app-install data.",
+        "publisher": "Northbeam",
+        "speaker": "Thomas Petit",
+        "stage": "acquisition",
+        "kind": "chart",
+        "metrics": [
+          "CPM",
+          "CAC",
+          "ROAS"
+        ],
+        "decision": "Do not judge Meta performance on CPM alone.",
+        "credit": "Northbeam data, re-plotted by Thomas Petit with Claude · X, Oct 29, 2026"
+      }
+    ],
+    "activationScope": "meta-ads"
+  },
+  {
+    "id": "thomas-petit-x-starting-paid-budget",
+    "title": "Starting paid UA: commit to enough conversions for the algorithm, or don’t start",
+    "author": "Thomas Petit (@Thomasbcn), commenting on Matt Swulinski",
+    "url": "https://x.com/Thomasbcn/status/2121716920454127751",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-14",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "paid ua",
+      "first paid campaign",
+      "budget",
+      "test budget",
+      "cac",
+      "learning phase",
+      "conversion data",
+      "creative budget",
+      "creator pay",
+      "meta ads",
+      "thomas petit"
+    ],
+    "activationTopics": [
+      "paid ua",
+      "first paid campaign",
+      "test budget",
+      "cac",
+      "learning phase",
+      "conversion data",
+      "creative budget",
+      "creator pay",
+      "meta ads"
+    ],
+    "activationPhrases": [
+      "thomas petit",
+      "thomasbcn"
+    ],
+    "coverage": "Original X post text read on 2026-11-17 in Chrome and through the public FxTwitter mirror (full text, quoted post and media). Linked articles, decks and replies were not read unless stated. Discovered by reading his posts from September 1 to November 17, 2026.",
+    "summary": "On November 14, 2026 Thomas Petit endorsed Matt Swulinski’s post (https://x.com/MattSwulinski/status/2121610856928796979) and added: conversion-driven ad delivery needs conversion data, networks have different learning curves, and if you cannot commit to 100+ conversions at a high CAC just for the machine to learn, and assess over the following weeks, better not even start. Swulinski’s points: expect a first paid CAC of $500-1,000; it takes about two months to go from really bad to worth scaling, so wall off the whole test budget first; give each ad or concept 2-3x the assumed CAC per day (for a $200 CAC, $600 a day); plan $30-40K a week ($100-200K a month); of every $100K, $80K to ads and $20K to creative; pay creators a percentage of spend and only fund creator ads below average CAC; expect to change the conversion action two or three times; and if it is purchase, switch to activation.",
+    "application": "Sauce synthesis: before a first paid test, budget for about 100 optimization events at a pessimistic CAC plus two months; if that is out of reach, use cheaper channels first.",
+    "limits": "Swulinski’s budgets describe a funded consumer brand, not an indie app; Thomas endorses the logic, not every figure. Context: Sauce’s library also holds smaller-budget routes (Gessica Bicego’s spend ladder, organic and creator tests) and Thomas’s older view that algorithmic platforms below roughly $10-20K a month rarely work.",
+    "visuals": []
+  },
+  {
+    "id": "thomas-petit-x-signal-engineering-fit",
+    "title": "Signal engineering is not for everyone; one vendor case study (Opal and Day30)",
+    "author": "Thomas Petit (@Thomasbcn)",
+    "url": "https://x.com/Thomasbcn/status/2118637011124785497",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "signal engineering",
+      "optimization event",
+      "meta ads",
+      "conversion value",
+      "predictive ltv",
+      "creative pipeline",
+      "day30",
+      "opal",
+      "thomas petit"
+    ],
+    "activationTopics": [
+      "signal engineering",
+      "optimization event",
+      "meta ads",
+      "conversion value",
+      "predictive ltv",
+      "creative pipeline",
+      "day30",
+      "opal"
+    ],
+    "activationPhrases": [
+      "thomas petit",
+      "thomasbcn"
+    ],
+    "coverage": "Original X post text read on 2026-11-17 in Chrome and through the public FxTwitter mirror (full text, quoted post and media). Linked articles, decks and replies were not read unless stated. Discovered by reading his posts from September 1 to November 17, 2026.",
+    "summary": "On November 6, 2026 Thomas Petit credited Gessica Bicego (@minigloo) for correcting a mistake he made a year earlier by not insisting “don’t do this at home”: signal engineering is not a fit for all, and sophisticated signals without the basics in place and with a weak creative pipeline will not solve anything and will most likely make things worse. On October 9 he shared a Day30 vendor case study with Opal: +20% CPI, same CPT and +33% month-0 ROAS (https://x.com/Thomasbcn/status/2108480981183197207).",
+    "application": "Sauce synthesis: fix tracking, a basic optimization event and the creative pipeline before engineering custom signals; treat vendor case studies as directional.",
+    "limits": "The Opal figures are a vendor case study (Day30), not an independent test. Complements the Growth Gems note on Thomas’s Paddle interview about over-engineering signals at low volume.",
+    "visuals": []
+  },
+  {
+    "id": "thomas-petit-x-organic-ugc-as-paid-creative",
+    "title": "Use organic viral UGC as a paid creative pipeline, not only for organic reach",
+    "author": "Thomas Petit (@Thomasbcn)",
+    "url": "https://x.com/Thomasbcn/status/2117314082155925790",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-02",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "ugc",
+      "organic tiktok",
+      "viral ugc",
+      "creative pipeline",
+      "paid ua",
+      "creators",
+      "spark ads",
+      "whitelisting",
+      "thomas petit"
+    ],
+    "activationTopics": [
+      "creative pipeline",
+      "whitelisting",
+      "spark ads",
+      "usage rights",
+      "ugc as ads"
+    ],
+    "activationPhrases": [
+      "thomas petit",
+      "thomasbcn"
+    ],
+    "coverage": "Original X post text read on 2026-11-17 in Chrome and through the public FxTwitter mirror (full text, quoted post and media). Linked articles, decks and replies were not read unless stated. Discovered by reading his posts from September 1 to November 17, 2026.",
+    "summary": "On November 2, 2026 Thomas Petit said he was always surprised that the organic TikTok and viral UGC model that exploded over the previous one or two years stayed focused on organic distribution, which in his view wastes 90% of its potential. A few teams moved early, but using it as a core creative pipeline for paid is finally becoming standard. He was quoting Diego Kafie, whose agency says many new brands now skip organic and run creator content directly as ads.",
+    "application": "Sauce synthesis: route the best organic or creator videos into paid testing, with usage rights agreed in the creator deal.",
+    "limits": "An opinion; the 90% is a figure of speech, not a measurement. Diego Kafie runs a creator agency. Relevant to the library’s organic-scale disagreement: it supports organic content as a creative source for paid rather than as the only channel.",
+    "visuals": []
+  },
+  {
+    "id": "thomas-petit-x-ios-install-sources",
+    "title": "Where iOS installs come from: search is not 65% (Zoomd/Sensor Tower), and 95% of ad-tap downloads happen within a minute",
+    "author": "Thomas Petit (@Thomasbcn), sharing Zoomd/Sensor Tower estimates and Apple disclosures",
+    "url": "https://x.com/Thomasbcn/status/2115364668713689138",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-10-28",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "app store",
+      "install sources",
+      "apple ads",
+      "organic search",
+      "aso",
+      "web referral",
+      "attribution",
+      "search ads",
+      "thomas petit"
+    ],
+    "activationTopics": [
+      "app store",
+      "install sources",
+      "apple ads",
+      "organic search",
+      "aso",
+      "web referral",
+      "attribution",
+      "search ads"
+    ],
+    "activationPhrases": [
+      "thomas petit",
+      "thomasbcn"
+    ],
+    "coverage": "Original X post text read on 2026-11-17 in Chrome and through the public FxTwitter mirror (full text, quoted post and media). Linked articles, decks and replies were not read unless stated. Discovered by reading his posts from September 1 to November 17, 2026.",
+    "summary": "On October 28, 2026 Thomas Petit noted Apple removed its debatable claim that 65% of App Store downloads happen directly after a search, and shared Zoomd’s Sensor Tower estimates for 31 top US Apple Ads advertisers (US iOS, July-September 2026): 26.5% organic search, 24.3% Apple Ads, 29.7% paid non-search, 15.8% web referrals and about 3.7% App Store browse, with large category differences (gaming 55.2% paid non-search; shopping 36.5% organic search). The same day he highlighted an Apple disclosure he had missed: 95% of downloads after an Apple Ads tap occur within a minute (August 2024, all countries) (https://x.com/Thomasbcn/status/2115363874572472716). On November 11 he added that, after 20 years of evidence on search ads, splitting brand from non-brand should be table stakes (https://x.com/Thomasbcn/status/2120339551390511568).",
+    "application": "Sauce synthesis: measure your own install sources before assuming search drives most downloads; keep brand and non-brand search reporting separate.",
+    "limits": "Sensor Tower estimates for 31 large US advertisers; Thomas’s post text says 24.5% for Apple Ads while the chart shows 24.3%. The 95% figure is Apple’s own, for Apple Ads taps.",
+    "visuals": [
+      {
+        "id": "thomas-petit-x-ios-install-sources",
+        "title": "Where top Apple Ads advertisers get their iOS installs (Zoomd / Sensor Tower)",
+        "url": "https://gimmethesauce.com/research/thomas-petit-x/ios-install-sources.webp",
+        "sourceUrl": "https://x.com/Thomasbcn/status/2115364668713689138",
+        "basis": "observed",
+        "topics": [
+          "app store",
+          "install sources",
+          "apple ads",
+          "organic search",
+          "web referral",
+          "aso",
+          "paid non-search"
+        ],
+        "caption": "Sensor Tower estimates published by Zoomd: share of US iOS installs by source for 31 top US Apple Ads advertisers, July-September 2026. Pooled: 26.5% organic search, 24.3% Apple Ads, 29.7% paid non-search, 15.8% web referral, remainder App Store browse; gaming leans on paid non-search (55.2%), shopping on organic search (36.5%). Estimates for large advertisers, not a census or a small-app benchmark.",
+        "publisher": "Zoomd",
+        "speaker": "Thomas Petit",
+        "stage": "acquisition",
+        "kind": "chart",
+        "metrics": [
+          "share of installs"
+        ],
+        "decision": "Check how much of your installs really come from search before planning ASO and Apple Ads.",
+        "credit": "Zoomd, Sensor Tower estimates (US iOS, Jul-Sep 2026) · shared by Thomas Petit on X, Oct 28, 2026"
+      }
+    ]
+  },
+  {
+    "id": "thomas-petit-x-chatgpt-ads",
+    "title": "ChatGPT ads for apps: pointers from Gabe Kwakyi’s deck and ad libraries to research them",
+    "author": "Thomas Petit (@Thomasbcn), sharing Gabe Kwakyi",
+    "url": "https://x.com/Thomasbcn/status/2102870152761253968",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-09-23",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "chatgpt ads",
+      "llm ads",
+      "ai ads",
+      "new ad channel",
+      "ad library",
+      "paid ua",
+      "cpa",
+      "thomas petit"
+    ],
+    "activationTopics": [
+      "chatgpt ads",
+      "llm ads",
+      "ai ads",
+      "new ad channel",
+      "ad library",
+      "paid ua",
+      "cpa"
+    ],
+    "activationPhrases": [
+      "thomas petit",
+      "thomasbcn"
+    ],
+    "coverage": "Original X post text read on 2026-11-17 in Chrome and through the public FxTwitter mirror (full text, quoted post and media). Linked articles, decks and replies were not read unless stated. Discovered by reading his posts from September 1 to November 17, 2026.",
+    "summary": "On September 23, 2026 Thomas Petit called Gabe Kwakyi’s deck on ChatGPT ads for apps “banger content”, with one easy pointer (use icons, not fancy images), one strategic take (wait for CPA to mature before judging) and the real value in slides 13-17 on handling the “context hints”. On November 2 he shared two unofficial ChatGPT ads libraries for research: AirOps (7,000+ brands listed, https://x.com/Thomasbcn/status/2117184412156936474) and LLMpulse (200,000+ ads).",
+    "application": "Sauce synthesis: if testing ChatGPT ads, start with icon creatives, give CPA time to stabilize, and study competitors in the public ad libraries first.",
+    "limits": "The deck itself was not read; the pointers are Thomas’s summary. The libraries are unofficial third-party tools; ChatGPT ads are a new channel with little public performance data.",
+    "visuals": []
+  },
+  {
+    "id": "thomas-petit-x-gaming-ua-signals-2026",
+    "title": "Gaming UA signals shared by Thomas Petit: AppLovin, playables on Snap, hybrid ROAS and spend concentration",
+    "author": "Thomas Petit (@Thomasbcn), sharing Matej Lancaric, Felix Braberg, Supercell/Snap, Singular and State of Playable",
+    "url": "https://x.com/Thomasbcn/status/2097651174224585132",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-09-09",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "mobile games",
+      "gaming ua",
+      "applovin",
+      "playable ads",
+      "snapchat",
+      "blended roas",
+      "hybrid monetization",
+      "cpi",
+      "singular",
+      "thomas petit"
+    ],
+    "activationTopics": [
+      "mobile games",
+      "gaming ua",
+      "applovin",
+      "playable ads",
+      "snapchat",
+      "blended roas",
+      "hybrid monetization",
+      "cpi",
+      "singular"
+    ],
+    "activationPhrases": [
+      "thomas petit",
+      "thomasbcn"
+    ],
+    "coverage": "Original X post text read on 2026-11-17 in Chrome and through the public FxTwitter mirror (full text, quoted post and media). Linked articles, decks and replies were not read unless stated. Discovered by reading his posts from September 1 to November 17, 2026.",
+    "summary": "Thomas Petit shared several gaming UA signals in autumn 2026. Matej Lancaric’s H1 2026 game UA survey (n=115): AppLovin in the top two on both OS, Meta king of iOS, Google king of Android (September 9). Supercell playables on Snap: -37% CPI and +19% ROAS, described as incremental, from vendor data (October 2, https://x.com/Thomasbcn/status/2106060376425275614). Felix Braberg on AppLovin “blended” ROAS campaigns for hybrid monetization: ad revenue wins day one, in-app purchases win the month (September 23, https://x.com/Thomasbcn/status/2102654299369345407). State of Playable: 60% of high-revenue games spend on UA, and 4% of them spend 67% of all budget (September 2). Singular Q3 2026: ad spend +15% quarter on quarter, CPI +12% on iOS worldwide and +14% on iOS US (October 2).",
+    "application": "Sauce synthesis: for games, test AppLovin and playable formats early, read hybrid campaigns on day-30 rather than day-1 ROAS, and budget for rising iOS CPIs.",
+    "limits": "Survey and vendor figures; Supercell/Snap results are vendor-reported. Gaming-specific; do not apply to subscription apps without testing.",
+    "visuals": [],
+    "activationScope": "mobile-games"
   }
 ]

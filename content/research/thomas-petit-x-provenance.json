@@ -1,0 +1,159 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-17",
+ "label": "shared general knowledge / marketing and ads (paid UA, creatives, measurement, Meta, gaming UA) / Thomas Petit on X",
+ "requestedBy": "Dave shared Matej Lancaric's creative budget table and asked to add Thomas Petit's X posts (https://x.com/Thomasbcn) as general marketing and ads knowledge, not as a persona. Thomas Petit already exists as the Apple Ads mentor; that persona is unchanged and these notes are shared research credited to him.",
+ "author": {
+  "name": "Thomas Petit",
+  "handle": "@Thomasbcn",
+  "profile": "https://x.com/Thomasbcn",
+  "description": "Independent mobile growth consultant (Apple Ads, paid UA, measurement, monetization)."
+ },
+ "discovery": "X search in Dave’s Chrome for from:Thomasbcn since 2026-09-01 (original posts, replies excluded) on 2026-11-17: about 300 posts loaded, 94 matched app growth and ads keywords. All 94 were read in full through the public FxTwitter mirror (text, quoted post, media).",
+ "coverage": "Original posts and quoted posts read in full; linked articles, decks (for example Gabe Kwakyi’s ChatGPT ads deck) and reply threads were not read unless stated in a note. Images inspected visually.",
+ "notes": [
+  "thomas-petit-x-creative-volume-by-budget",
+  "thomas-petit-x-app-journey-matrix",
+  "thomas-petit-x-meta-cpm-vs-cac-2026",
+  "thomas-petit-x-starting-paid-budget",
+  "thomas-petit-x-signal-engineering-fit",
+  "thomas-petit-x-organic-ugc-as-paid-creative",
+  "thomas-petit-x-ios-install-sources",
+  "thomas-petit-x-chatgpt-ads",
+  "thomas-petit-x-gaming-ua-signals-2026"
+ ],
+ "assets": [
+  {
+   "visualId": "thomas-petit-x-creative-budget",
+   "sourcePost": "https://x.com/Thomasbcn/status/2122606268867047861",
+   "originalFile": "creative-budget.jpg",
+   "originalSha256": "8be5ea2a3d59a84c9c7fa1ec80e1001ac6317503008e635b2f4adc2d25260b27",
+   "path": "public/research/thomas-petit-x/creative-budget.webp",
+   "width": 1499,
+   "height": 1049,
+   "savedSha256": "2d1daf46b94a3129ed690e9a9ca8bed0cc85b762117c739b4cdbb44ce102790c",
+   "decodedPixelsSha256": "f0c1cbcf56fd3b5972325ead8b48efa157d36a835e4585cd343786feea52df78",
+   "transformation": "Original X media file (name=orig) decoded and losslessly encoded to WebP; decoded pixel equality checked. No crop or resize.",
+   "visualReview": "Inspected: complete title, labels, values, legend and source credit retained; no presenter panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "thomas-petit-x-appsflyer-creative-variations",
+   "sourcePost": "https://x.com/Thomasbcn/status/2105320064425562355",
+   "originalFile": "appsflyer-creative.png",
+   "originalSha256": "b443f44ea098c6c89934e5e8b8721b2c099ec8a133de2fb6dfe4a6a8e64d0b91",
+   "path": "public/research/thomas-petit-x/appsflyer-creative-variations.webp",
+   "width": 1358,
+   "height": 764,
+   "savedSha256": "a1ba105130adc348867b16e546e79d71709e7c0f7109e3df40104d80b16eb961",
+   "decodedPixelsSha256": "5b4982c7876ff749fed2e0bfdf45255c101e3eeda2f8e20d9ad29d2b008c0ca3",
+   "transformation": "Original X media file (name=orig) decoded and losslessly encoded to WebP; decoded pixel equality checked. No crop or resize.",
+   "visualReview": "Inspected: complete title, labels, values, legend and source credit retained; no presenter panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "thomas-petit-x-app-journey-matrix",
+   "sourcePost": "https://x.com/Thomasbcn/status/2117657243197776159",
+   "originalFile": "user-journeys.jpg",
+   "originalSha256": "99afefc50a077c51bd1f10215343c411359262c38d7feeb2a363c55c9835d862",
+   "path": "public/research/thomas-petit-x/app-journey-matrix.webp",
+   "width": 1122,
+   "height": 1402,
+   "savedSha256": "02236655c9bbd7160fdb5b9e50a0eba1457dd86816f8f622452364848d3727e6",
+   "decodedPixelsSha256": "b7972ac219be21f54ef4367f7de2110f5fec4ddd40bd61bf75d54908d811be48",
+   "transformation": "Original X media file (name=orig) decoded and losslessly encoded to WebP; decoded pixel equality checked. No crop or resize.",
+   "visualReview": "Inspected: complete title, labels, values, legend and source credit retained; no presenter panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "thomas-petit-x-meta-cpm-2025-2026",
+   "sourcePost": "https://x.com/Thomasbcn/status/2115485379486949567",
+   "originalFile": "meta-cpm.jpg",
+   "originalSha256": "cba1b7684bd34c81f5d084285d92f3f3e5bd8e208dbcf0668a47ade2495dfe27",
+   "path": "public/research/thomas-petit-x/meta-cpm-2025-2026.webp",
+   "width": 2000,
+   "height": 1200,
+   "savedSha256": "26915d26bc20874ccfa83ed9fba6ba1f883fe8f122118a1d614336173a207303",
+   "decodedPixelsSha256": "c6e9ccb9682061f0511e01bd7885e93a1541b9d0a7276aa6a1b089b57b49063d",
+   "transformation": "Original X media file (name=orig) decoded and losslessly encoded to WebP; decoded pixel equality checked. No crop or resize.",
+   "visualReview": "Inspected: complete title, labels, values, legend and source credit retained; no presenter panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "thomas-petit-x-meta-cac-roas-2026",
+   "sourcePost": "https://x.com/Thomasbcn/status/2115824830956388473",
+   "originalFile": "meta-cac-roas.jpg",
+   "originalSha256": "f7ff0a8e631587e58ad373cabd0867d2b4b98bbfb0ec5febb718be0b8dcd03b9",
+   "path": "public/research/thomas-petit-x/meta-cac-roas-2026.webp",
+   "width": 2000,
+   "height": 1240,
+   "savedSha256": "f7e32a7484658672ad26a34e99e320bbec5d1a3163854bc5ad9cdc903a3b720e",
+   "decodedPixelsSha256": "d0d1402dc64e18155530ebf32d847c81b55da8f86719a05f28e810dfdce3225a",
+   "transformation": "Original X media file (name=orig) decoded and losslessly encoded to WebP; decoded pixel equality checked. No crop or resize.",
+   "visualReview": "Inspected: complete title, labels, values, legend and source credit retained; no presenter panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "thomas-petit-x-ios-install-sources",
+   "sourcePost": "https://x.com/Thomasbcn/status/2115364668713689138",
+   "originalFile": "download-sources.png",
+   "originalSha256": "800c26c5abc1a60ce0860a0a7c579c8255171ca4c7a53ce4db0ce0d7a1f4e9c8",
+   "path": "public/research/thomas-petit-x/ios-install-sources.webp",
+   "width": 778,
+   "height": 454,
+   "savedSha256": "0153cdda7ca081ccd09ffa8d7631ba9a339b7e095ebcc01f5c1f888a5b480f5e",
+   "decodedPixelsSha256": "20abd99ea8f62235b6bb6ad1c333fa1c53c3b32851f31a76eaf9899d996cfcbf",
+   "transformation": "Original X media file (name=orig) decoded and losslessly encoded to WebP; decoded pixel equality checked. No crop or resize.",
+   "visualReview": "Inspected: complete title, labels, values, legend and source credit retained; no presenter panel.",
+   "reviewed": true
+  }
+ ],
+ "excluded": [
+  "Apple Ads-specific posts (iOS 27.2 ad highlighting removed, Apple Ads adoption curve, unusual search results with no ads, Apple Ads hiring, memes approved in Apple Ads, Meta running Apple Ads for Muse, his 8-figure Apple Ads experience) belong in his Apple Ads mentor library, not shared knowledge; not added in this pass.",
+  "Already in the library: AppsFlyer Performance Index 2026 summary, Apple retention messaging (open to all and RevenueCat benchmarks), Growth Gems editions and MCP, Marcus Burke’s Meta workflows, Gessica Bicego’s deck.",
+  "Off-topic or commentary without decision value: Apple account terminations, AI fraud, energy, inflation, Google antitrust, X blue checks, events and job posts, link relays without his own take (Paddle, RevenueCat, Daphne Tideman, Hannah Parvaz, Eric Seufert articles not read)."
+ ],
+ "comparison": {
+  "thomas-petit-x-creative-volume-by-budget": [
+   "context-dependent",
+   "Complements Gessica Bicego’s Meta testing budget table and the Growth Gems creative-volume notes (Pok Pok, Manson Chen). The top-2% spend share differs by AppsFlyer edition and segment: 68% (earlier study cited by Manson Chen), 61% (2026 report shared by Thomas), 43% non-gaming and about 60% gaming (The Mobile Takeaway). Matej’s volumes are gaming and AppLovin specific."
+  ],
+  "thomas-petit-x-app-journey-matrix": [
+   "complementary",
+   "Complements Gessica Bicego’s Meta campaign types (redirect, AEM, SKAN, web quiz) and the Growth Gems web-to-app note (Thomas on time-to-aha, Zumba, Phil Carter). No conflict found."
+  ],
+  "thomas-petit-x-meta-cpm-vs-cac-2026": [
+   "complementary",
+   "New market data; complements Adapty State of Meta Ads 2026 (app medians) and Marcus Burke’s workflows. Northbeam is DTC e-commerce, so it is context for app advertisers, not an app benchmark."
+  ],
+  "thomas-petit-x-starting-paid-budget": [
+   "context-dependent",
+   "Consistent with Thomas’s 2023 view in his mentor library (algorithmic platforms below about $10-20K a month rarely work), Vitaly’s paid-after-revenue advice and the 10-events-a-day rule. Swulinski’s $100-200K a month budget fits funded consumer brands; the library’s indie routes (Gessica’s small-spend ladder, organic and creator tests) fit smaller budgets. His “switch purchase to activation” matches the volume-versus-depth trade-off."
+  ],
+  "thomas-petit-x-signal-engineering-fit": [
+   "complementary",
+   "Duplicates in spirit the Growth Gems note on Thomas’s Paddle interview (over-engineering at low volume) and adds Gessica’s correction and the Opal vendor case."
+  ],
+  "thomas-petit-x-organic-ugc-as-paid-creative": [
+   "context-dependent",
+   "Adds a third position to the library’s organic disagreement: organic UGC is most valuable as a creative pipeline for paid. Complements Darius Mora (creator content run as ads), Hector Serrano’s paid creator roster and Thomas’s Mobile Dev Memo advice to find hooks organically before Meta."
+  ],
+  "thomas-petit-x-ios-install-sources": [
+   "complementary",
+   "No earlier install-source breakdown in the library; consistent with Thomas’s Apple Ads library on brand versus non-brand reporting."
+  ],
+  "thomas-petit-x-chatgpt-ads": [
+   "complementary",
+   "New channel; the library only had Jake Mor’s note that attribution is coming to ChatGPT ads. No conflict found."
+  ],
+  "thomas-petit-x-gaming-ua-signals-2026": [
+   "complementary",
+   "Consistent with AppsFlyer’s gaming benchmarks and Performance Index (AppLovin leads gaming iOS). Scoped to mobile-game questions."
+  ]
+ },
+ "conflicts": [],
+ "followUps": [
+  "File Thomas’s Apple Ads posts from September to November 2026 in his mentor library (content/founders/thomas-petit).",
+  "Read Gabe Kwakyi’s ChatGPT ads deck (slides 13-17) and Matej Lancaric’s original creative table source if published."
+ ]
+}

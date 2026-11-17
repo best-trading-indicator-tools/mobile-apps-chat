@@ -41,7 +41,7 @@ test('a Growth Gems note needs two specific topic words, so vague questions get 
   const gemsFor = (question: string) => retrieveMarketingKnowledge(question).filter(note => isGem(note.id)).map(note => note.id);
   assert.deepEqual(gemsFor('How do I find my first SaaS customers?'), []);
   assert.deepEqual(gemsFor('Should I offer a discount when users try to cancel their subscription?'), ['growth-gems-cancellation-flows-and-win-back']);
-  assert.deepEqual(gemsFor('How many ad creatives do I need to test before I find a winner?'), ['growth-gems-creative-testing-volume-and-hit-rate']);
+  assert.deepEqual(gemsFor('Why haven\'t my first weeks of creative testing found a winner, and what hit rate should I expect?'), ['growth-gems-creative-testing-volume-and-hit-rate']);
 });
 
 test('a much stronger gem can replace only the weakest reviewed note', () => {

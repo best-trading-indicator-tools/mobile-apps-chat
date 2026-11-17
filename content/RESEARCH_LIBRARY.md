@@ -35,6 +35,23 @@ Every weekday issue of [The Mobile Takeaway](https://themobiletakeaway.com/archi
 
 These automatic notes are not compared one by one against the rest of the library, unlike the knowledge master prompt’s manual additions. Treat a disagreement with a reviewed note as an open question; the reviewed note keeps its weight. To promote an item to reviewed evidence, read or watch the original and file it with the master prompt. The October 28 persona snapshot (`mobile-takeaway.json`) is separate and unchanged.
 
+## Thomas Petit on X: shared ads knowledge (17 November 2026)
+
+At Dave's request, Thomas Petit's ([@Thomasbcn](https://x.com/Thomasbcn)) X posts are filed as “shared general knowledge / marketing and ads” in `content/research/marketing-knowledge.json`, under IDs beginning `thomas-petit-x-`. His Apple Ads mentor persona is unchanged. His original posts from September 1 to November 17, 2026 were listed in Chrome, and the 94 that matched app growth and ads were read in full through the FxTwitter mirror. Nine notes are labeled `verified`, each with his post URL:
+- Matej Lancaric's creative volume by budget, with AppsFlyer's spend concentration.
+- His App Journey Matrix (app campaigns, web flow, redirect).
+- Meta CPM versus CAC and ROAS in 2026, from Northbeam data.
+- Starting paid UA with enough conversions, after Matt Swulinski.
+- Signal engineering not being for everyone.
+- Organic UGC as a paid creative pipeline.
+- Where iOS installs come from (Zoomd/Sensor Tower).
+- ChatGPT ads pointers (after Gabe Kwakyi).
+- Gaming UA signals, scoped to game questions.
+
+Linked articles and decks were not read. Six images are saved; see `docs/founder-visual-library.md`. Apple Ads-specific posts were left for his mentor library.
+
+Comparison: no direct conflict was found. Two context-dependent differences are recorded. AppsFlyer's top-2% spend share varies by edition and segment (68%, 61%, 43% to 60%). Swulinski's $100–200K-a-month test budget fits funded brands, while the library's indie routes fit small budgets. The UGC note adds a third view to the organic disagreement: organic content as a source of paid creatives. Details are in `content/research/thomas-petit-x-provenance.json`. Five shared quality scenarios check retrieval.
+
 ## Growth Gems: consumer subscription app growth (17 November 2026)
 
 Filed as “shared general knowledge / consumer subscription app growth / Growth Gems” in `content/research/marketing-knowledge.json`, under IDs beginning `growth-gems-`. [Growth Gems](https://growthgems.substack.com) is Sylvain Gauchet's curated archive of talk and podcast insights. It was read through its private-beta MCP (`https://mcp.growthgems.co/mcp`, Dave's access) in three passes on the same day, covering 190 reviewed gems. Each gem has the curator's insight, a verbatim excerpt, a timestamped link and an AI context note. They were condensed into 51 paraphrased `curated` notes.

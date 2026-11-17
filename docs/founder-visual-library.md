@@ -1,6 +1,6 @@
 # Shared founder visual library
 
-The shared catalog contains **224 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 the four AppsFlyer Performance Index 2026 ranking charts and 44 AppsFlyer Q3 2026 gaming benchmark charts, plus two IKEA-effect research figures and two RevenueCat screenshots from yanme (@wbyanme). They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
+The shared catalog contains **230 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references, all 17 quantitative charts from Adapty State of Meta Ads 2026 the four AppsFlyer Performance Index 2026 ranking charts and 44 AppsFlyer Q3 2026 gaming benchmark charts, plus two IKEA-effect research figures and two RevenueCat screenshots from yanme (@wbyanme). They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
 
 - Knowledge and selection: `content/research/marketing-knowledge.json`, `src/lib/marketing-knowledge.ts`.
 - Browse: `/research/founder-visuals/index.html`; machine-readable copy: `catalog.json` beside it.
@@ -69,4 +69,15 @@ Not saved:
 - Pok Pok's MAU Vegas talk: its slides appear only in distant wide shots.
 - Passion's sparse onboarding graphic.
 - Thomas Petit's freemium spectrum: no original recording was found.
+
+## Thomas Petit on X: ads charts (17 November 2026)
+
+Six images from Thomas Petit's X posts are saved under `public/research/thomas-petit-x/`. They are the original X media files, losslessly converted with no crop:
+- Matej Lancaric's "How many creatives does your budget need?" table.
+- AppsFlyer's creative variations by spend tier (Creative Optimization Report 2026).
+- Thomas's App Journey Matrix: app campaigns, web flow and redirect.
+- Two Northbeam Meta charts that Thomas re-plotted with Claude: CPM 2025 vs 2026, and CPM against CAC and ROAS. Northbeam's data is DTC e-commerce, not apps.
+- Zoomd's Sensor Tower estimates of iOS install sources for top Apple Ads advertisers.
+
+Captions credit the original publisher alongside Thomas's post. Hashes are in `content/research/thomas-petit-x-provenance.json`.
 
