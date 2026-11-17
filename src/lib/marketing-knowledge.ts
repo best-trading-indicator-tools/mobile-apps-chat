@@ -332,7 +332,10 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
 }
 
 /** Stated next to the notes: models dropped the credit clause buried in the long rules above. */
-export const SHARED_CREDIT_RULE = 'CREDIT: these notes are other people’s research, not your experience or opinion. When a recommendation, number or example in your answer comes from a note without attribution=background, name its author in that same sentence (for example “[author], via [curator], recommends…”) and, in written answers, link that note’s url. Do not restate it as your own view.';
+export const SHARED_CREDIT_RULE = 'CREDIT: these notes are other people’s research, not your view or experience. When your answer uses one without attribution=background, name its author in that sentence and, in writing, link its url.';
+
+/** Repeated last in the context: a step in a list or plan that comes from shared research still names its author. */
+export const SHARED_CREDIT_REMINDER = 'Last check: each idea, step or number from SHARED MARKETING KNOWLEDGE names its author in that sentence, lists and plans included.';
 
 export function marketingKnowledgeContext(query: KnowledgeQuery, selected?: MarketingKnowledgeDocument[]): string {
   const notes = selected ?? retrieveMarketingKnowledge(query);

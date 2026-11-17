@@ -72,5 +72,13 @@ test('credited shared notes carry an explicit credit rule in chat context and ho
   const context = marketingKnowledgeContext({ focus: 'Should I launch my new subscription app with a hard paywall and a free trial?', previous: '', app: '' });
   assert.match(context, /CREDIT: these notes are other people’s research/);
   assert.ok(context.indexOf('CREDIT:') < context.indexOf('<marketing_knowledge>'));
-  assert.match(SHARED_CREDIT_RULE, /Do not restate it as your own view/);
+  assert.match(SHARED_CREDIT_RULE, /not your view or experience/);
+});
+
+test('the credit reminder closes the chat context when credited shared notes are present', async () => {
+  const { buildChatPrompt } = await import('../src/lib/chat-prompt');
+  const { getFounder } = await import('../src/lib/founders');
+  const founder = getFounder('marc-louvion')!;
+  const prompt = buildChatPrompt(founder, [{ role: 'user', content: 'Should I launch my new subscription app with a hard paywall and a free trial?' }], 'normal', [founder.slug], null);
+  assert.ok(prompt.context.lastIndexOf('names its author in that sentence, lists and plans included') > prompt.context.lastIndexOf('</marketing_knowledge>'));
 });
