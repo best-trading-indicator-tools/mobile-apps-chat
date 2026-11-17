@@ -41,6 +41,22 @@ export const MOBILE_TAKEAWAY_COVERAGE = mobileTakeaway.coverage;
 const dailyDocuments = mobileTakeaway.documents as MarketingKnowledgeDocument[];
 const dailyIds = new Set(dailyDocuments.map(note => note.id));
 const isDailyNote = (note: MarketingKnowledgeDocument) => dailyIds.has(note.id);
+const isGrowthGem = (note: MarketingKnowledgeDocument) => note.id.startsWith('growth-gems-');
+/** Compact a Growth Gems note for a spare slot: drop retrieval tags, then trailing summary sentences, then the application and long coverage. */
+function fitGemNote(note: MarketingKnowledgeDocument, maxChars: number): MarketingKnowledgeDocument | undefined {
+  const base: MarketingKnowledgeDocument = { ...note };
+  delete base.topics; delete base.activationTopics; delete base.activationPhrases;
+  const sentences = note.summary.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g)?.map(s => s.trim()).filter(Boolean) || [note.summary];
+  const shortCoverage = 'Growth Gems curator digest of talk excerpts; originals not watched; figures unaudited.';
+  for (const [application, coverage] of [[base.application, base.coverage], ['See the original source.', shortCoverage]]) {
+    for (let keep = sentences.length; keep >= 1; keep--) {
+      const summary = keep === sentences.length ? note.summary : `${sentences.slice(0, keep).join(' ')} (Shortened; see the original.)`;
+      const candidate = { ...base, summary, application, coverage } as MarketingKnowledgeDocument;
+      if (JSON.stringify(candidate).length + 1 <= maxChars) return candidate;
+    }
+  }
+  return undefined;
+}
 // Platform names and broad business words appear in most newsletter items; alone they
 // do not make a daily summary relevant enough to join the reviewed research.
 const broadDailyTerms = new Set('apple google ios android iphone ipad play pixel ai llm agent agents revenue mrr arr game games gaming downloads installs charts hiring hire team distribution'.split(' '));
@@ -280,7 +296,18 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   const leading = [...preferred, ...news, ...examples.filter(note => !news.some(item => item.url === note.url))];
   const remaining = Math.max(0, budget - JSON.stringify(leading).length - 1);
   const pool = eligible.filter(note => !leading.some(example => example.url === note.url));
-  const selected = [...leading, ...retrieve(pool.filter(note => !isDailyNote(note) || note.activationScope === 'app-platform-news'), remaining)].slice(0, 3);
+  const reviewed = [...leading, ...retrieve(pool.filter(note => (!isDailyNote(note) || note.activationScope === 'app-platform-news') && !isGrowthGem(note)), remaining)].slice(0, 3);
+  // Growth Gems digests (curator-selected talk excerpts) supplement, never displace, the
+  // reviewed research: they fill open slots, else the best one joins compacted if it fits.
+  const gems: MarketingKnowledgeDocument[] = [];
+  let gemRoom = budget - JSON.stringify(reviewed).length - 1;
+  for (const note of retrieve(pool.filter(isGrowthGem), Number.MAX_SAFE_INTEGER) as MarketingKnowledgeDocument[]) {
+    if (gems.length >= Math.max(1, 3 - reviewed.length)) break;
+    const fitted = fitGemNote(note, gemRoom);
+    if (!fitted) break;
+    gems.push(fitted); gemRoom -= JSON.stringify(fitted).length + 1;
+  }
+  const selected = [...reviewed, ...gems];
   // Newsletter condensations are secondary and numerous: the best one joins as an
   // extra fourth note, capped in size, never displacing the reviewed research above.
   const slot = Math.min(DAILY_SLOT_CHARS, budget - JSON.stringify(selected).length - 1);
@@ -288,7 +315,7 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
     && !selected.some(item => item.url === note.url)), budget)[0] as MarketingKnowledgeDocument | undefined : undefined;
   const dailyNote = daily ? fitDailyNote(daily, slot) : undefined;
   if (dailyNote) selected.push(dailyNote);
-  return selected.map(note => note === dailyNote ? dailyNote : eligible.find(document => document.id === note.id)!);
+  return selected.map(note => note === dailyNote || gems.some(gem => gem === note) ? note as MarketingKnowledgeDocument : eligible.find(document => document.id === note.id)!);
 }
 
 export function marketingKnowledgeContext(query: KnowledgeQuery, selected?: MarketingKnowledgeDocument[]): string {

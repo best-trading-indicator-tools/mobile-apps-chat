@@ -1,0 +1,38 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import notes from '../content/research/marketing-knowledge.json';
+import provenance from '../content/research/growth-gems-provenance.json';
+import { retrieveMarketingKnowledge } from '../src/lib/marketing-knowledge';
+
+const gems = notes.filter(note => note.id.startsWith('growth-gems-'));
+const isGem = (id: string) => id.startsWith('growth-gems-');
+
+test('Growth Gems notes are attributed curated research with a recorded library comparison', () => {
+  assert.equal(gems.length, provenance.notes.length);
+  for (const note of gems) {
+    assert.equal(note.evidence, 'curated');
+    assert.match(note.author, /curated by Growth Gems \(Sylvain Gauchet\)$/);
+    assert.match(note.limits, /Library comparison: /);
+    assert.ok(provenance.notes.some(row => row.id === note.id && row.url === note.url && row.gemIds.length > 0), note.id);
+  }
+});
+
+test('the trial and organic-scale disagreements stay visible, with Max Hirsch ranked below multi-app evidence', () => {
+  const trial = gems.find(note => note.id === 'growth-gems-start-with-hard-paywall-and-trial')!;
+  assert.match(trial.limits, /Max Hirsch .*ranks below/);
+  assert.match(gems.find(note => note.id === 'growth-gems-organic-validation-vs-organic-scale')!.limits, /CONFLICT/);
+  assert.equal(provenance.conflicts.length, 2);
+});
+
+test('at most one Growth Gems note joins a full answer, compacted within the shared budget', () => {
+  for (const question of ['Should I launch my new subscription app with a hard paywall and a free trial?', 'When should we ask for permissions during onboarding?']) {
+    const selected = retrieveMarketingKnowledge(question);
+    assert.ok(JSON.stringify(selected).length <= 8000, question);
+    assert.ok(selected.filter(note => isGem(note.id)).length <= 1, question);
+  }
+  const compact = retrieveMarketingKnowledge('Should I launch my new subscription app with a hard paywall and a free trial?').find(note => isGem(note.id));
+  assert.ok(compact, 'a relevant Growth Gems note joins when room remains');
+  assert.equal(compact.topics, undefined);
+  assert.ok(compact.author && compact.limits && compact.url);
+});
+

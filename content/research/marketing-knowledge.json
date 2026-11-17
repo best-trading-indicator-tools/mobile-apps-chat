@@ -16159,5 +16159,1286 @@
     "application": "Sauce synthesis for apps and SaaS: pick one signature content format that carries the message and run it consistently before adding more. Plan a few 'moments' a year: a launch, an absurd limited drop, a public stance or a response to news, each aimed at being talked about. Add a recurring ritual where users meet: weekly challenges, a Discord or Slack, live sessions, or user-run meetups (as Pieter Levels automated for Nomad List). Because moments are not judged on immediate ROI, track branded search, direct and organic installs or signups, referral share and community retention alongside cost. These steps are proposals, not results Yasmin reports.",
     "limits": "Yasmin's framework is her opinion, based on her own review of over 100 brands and her client work. She shows no data, sample, method or results. Psychology terms (self-congruity, in-group/out-group, Von Restorff) are her explanations, not tests she ran. Brand examples are her descriptions of mostly large consumer, fashion and food brands with retail, celebrity or big budgets. They were not checked and say nothing about conversion, revenue or cause. She sells a branding studio, a paid audit and a workbook linked from the video. Shared third-party research is not the selected mentor’s personal experience or endorsement. Context-dependent difference: Yasmin says campaigns should optimize for talkability, not conversions. The library's app guidance (Victor Guo's format playbook, yanme on installs versus payers) judges content on qualified installs, activation and paying users, not reach. Her examples are large consumer brands with retail or celebrity reach; a small app usually needs every spend to pay back. Proposed test: one talkability moment against an equal-cost month of conversion content. Metric: branded search plus unattributed organic installs over 4 weeks. Guardrail: cost per payer and paid conversion rate. Complementary: Pieter Levels' member-run Nomad List meetups.",
     "visuals": []
+  },
+  {
+    "id": "growth-gems-paywall-placement-by-business-stage",
+    "title": "Paywall placement depends on business stage and product maturity",
+    "author": "Hannah Parvaz (founder, Aperture; Curio), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=1tdA1pwpyoQ&t=1295s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "paywall",
+      "paywall placement",
+      "paywall timing",
+      "onboarding",
+      "activation",
+      "monetization",
+      "early stage",
+      "product maturity",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "paywall",
+      "paywall placement",
+      "paywall timing",
+      "onboarding",
+      "activation",
+      "monetization",
+      "early stage",
+      "product maturity"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 1 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "21:35: Asked how to combine activation with conversion after the host criticised long onboarding flows that end in a $25/month paywall, Hannah Parvaz says the answer depends on where the business is. A paywall inside onboarding lifts conversion so much that an early company that needs revenue to survive may reasonably care less about post-onboarding activation. A mature product with a confident value proposition (she cites Duolingo) can afford to delay the paywall until after activation.",
+    "application": "Sauce synthesis: decide paywall placement from runway and product confidence. Pre-revenue or short-runway apps test an onboarding paywall first; apps with proven retention and a free-tier growth loop can test a later paywall against it.",
+    "limits": "Opinion from a podcast answer; no figures for her claim that an onboarding paywall lifts conversion dramatically. Library comparison: context-dependent: the library's value-before-the-ask advice (Marc Lou, Alex Vech) fits mature products; Hannah ties placement to runway.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-separate-onboarding-and-later-paywalls",
+    "title": "Analyse onboarding and post-onboarding paywalls separately",
+    "author": "Thomas Petit (independent mobile growth consultant), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://apppromotionsummit.com/san-francisco/agenda/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "paywall",
+      "paywall testing",
+      "a/b test",
+      "onboarding paywall",
+      "freemium",
+      "hard paywall",
+      "multiple paywalls",
+      "conversion",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "paywall",
+      "paywall testing",
+      "a/b test",
+      "onboarding paywall",
+      "freemium",
+      "hard paywall",
+      "multiple paywalls",
+      "conversion"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 2 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "Thomas Petit says users convert differently during onboarding and afterwards, so the two moments probably deserve different paywalls, and A/B results should be read separately for the onboarding paywall and the later paywalls (Growth Gems #120 top gem). He adds that showing several paywalls during onboarding usually raises the install-to-paywall-view rate and often conversions, but it moves the app along the freemium-to-premium spectrum, so the value of the free cohort has to be decided first. Curator Sylvain Gauchet notes the position is not fixed: an app can start with a hard paywall while looking for product-market fit and move toward freemium later.",
+    "application": "Sauce synthesis: tag every paywall impression with its placement and report conversion per placement before declaring a paywall test winner. Before adding a second onboarding paywall, state what the free users are worth (virality, ads, later conversion).",
+    "limits": "Conference-talk guidance summarised by the curator; no numbers. The original session page is an agenda, not a recording. Library comparison: complements Jake Mor's revenue-by-placement post; no conflict found.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-onboarding-builds-value-paywall-shows-cost",
+    "title": "Onboarding builds perceived value; moving the paywall earlier can lift subscriptions",
+    "author": "Lea Samrani (VP of Product, Passion), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=xGAAtrccVIw&t=858s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "onboarding",
+      "paywall",
+      "perceived value",
+      "pricing",
+      "paywall placement",
+      "jobs to be done",
+      "conversion",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "onboarding",
+      "paywall",
+      "perceived value",
+      "pricing",
+      "paywall placement",
+      "jobs to be done",
+      "conversion"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 2 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "14:18: Lea Samrani frames onboarding as the place that builds perceived value and the paywall as the place that shows cost relative to that value; the more value is built, the higher the price users accept. For non-product-led apps she calls onboarding the first thing to test. 20:29: in one large app the team had placed the first paywall after the first product interaction, then moved it two screens earlier because the onboarding already explained the value, and reported a 15% increase in daily subscriptions. In another health and fitness app that only paywalled premium features, adding onboarding plus an early paywall reportedly lifted conversion to subscriber by 750%. The curator adds that Smart Tales reported +39% landing-to-paid after a jobs-to-be-done onboarding rework.",
+    "application": "Sauce synthesis: if onboarding already states the outcome, test the paywall a step or two earlier; judge by subscriptions per install and early refunds, not by paywall views.",
+    "limits": "Reported results from a talk; app names, sample sizes and test windows were not given in the gem. The speaker is named only in Growth Gems' AI context note. Library comparison: complements David Attias and Lino Leighton on onboarding; no conflict found.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-contextual-paywalls-by-feature-and-intent",
+    "title": "Tailor paywalls to the feature and the user's intent",
+    "author": "Dan Burcaw (App Masters guest); Nicole Salzman Page (Senior Product Manager, Zumba), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=-GHpDJm8MgY&t=1898s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "paywall",
+      "contextual paywall",
+      "feature gating",
+      "user intent",
+      "web checkout",
+      "app to web",
+      "in-app purchase",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "paywall",
+      "contextual paywall",
+      "feature gating",
+      "user intent",
+      "web checkout",
+      "app to web",
+      "in-app purchase"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 2 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "Dan Burcaw (https://www.youtube.com/watch?v=vofkNTANjAQ) recommends keeping the onboarding paywall but customising later paywalls to the feature the user is trying to unlock. 31:38: Nicole Page says Zumba is considering changing paywall message and offer by placement: its paywall right after a free beginner 'welcome class' converts well, so those higher-intent users might be sent to web checkout, while low-converting placements (early screens, settings) keep in-app purchase. Zumba had not yet run intent-based routing; it split users evenly between experiences at the time.",
+    "application": "Sauce synthesis: list every paywall trigger, rank them by conversion, and write the headline for the feature that triggered it. Intent-based web routing is an untested idea; test it only where web checkout is allowed and measure net revenue after refunds.",
+    "limits": "Zumba's routing is a plan, not a result. Curator Sylvain Gauchet says he had not seen any app do it. Web-checkout rules vary by store and region. Library comparison: complements Jake Mor on placements; respect Apple's web-subscription matching rule.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-onboarding-paywall-raised-retention-anecdote",
+    "title": "Adding a paywall to onboarding lifted sales and, reportedly, retention",
+    "author": "Steve P. Young (App Masters), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=b31W6M2qmGc&t=2250s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "onboarding paywall",
+      "retention",
+      "commitment",
+      "monetization",
+      "virality",
+      "freemium",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "onboarding paywall",
+      "retention",
+      "commitment",
+      "monetization",
+      "virality",
+      "freemium"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 1 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "37:30: Steve P. Young describes a past client with five million monthly active users and strong sharing that had avoided an onboarding paywall to protect virality. When it added one, aiming for retention, it saw higher sales and also higher retention. Growth Gems suggests a commitment effect from paying users.",
+    "application": "Sauce synthesis: a viral app need not assume an onboarding paywall hurts retention. Test it with paying-user retention and invites per active user as guardrails.",
+    "limits": "Single client anecdote from a host; no numbers, dates or retention definition. The commitment explanation is the curator's hypothesis. Library comparison: consistent with Adapty's hard-paywall retention benchmark; Opal's freemium path is the counter-case.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-start-with-hard-paywall-and-trial",
+    "title": "For a new subscription app, start with a hard paywall and a free trial at competitor prices",
+    "author": "Vitaly (Adapty), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=8OQEg4Ii91Q&t=2604s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "hard paywall",
+      "soft paywall",
+      "freemium",
+      "free trial",
+      "pricing",
+      "launch",
+      "new app",
+      "early stage",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "hard paywall",
+      "soft paywall",
+      "freemium",
+      "free trial",
+      "pricing",
+      "launch",
+      "new app",
+      "early stage"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 2 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "43:24: Vitaly of Adapty says soft and hard paywalls each win at different times, but for a new app he would start with the 'most hardcore option': only hard paywalls with free trials, prices matched to competitors, and many customer conversations. Jake Mor (Superwall, https://app.livestorm.co/revenuecat/paywall-optimization-and-best-practices/) makes a related point: many apps go freemium to convert users who do not know them yet, but a strong paywall that explains what the app does is often the better fix when users never reach the aha moment.",
+    "application": "Sauce synthesis: launch with a hard paywall and trial to find the most committed users and learn from them, then test softer options. Watch refunds and trial cancellations (see the BoldVoice caution) before adding forcing tactics.",
+    "limits": "Personal preference stated by a vendor representative; no data in the gem. Hard paywalls can limit organic growth later. Library comparison: supported by Adapty and RevenueCat hard-paywall data. Max Hirsch (small solo developer) says never offer a trial; that opinion ranks below this multi-app evidence.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-when-a-hard-paywall-fits",
+    "title": "When a hard paywall is the right model, and why it sharpens focus",
+    "author": "Felix Boudreau (Head of Growth, Pok Pok), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://slideslive.com/39019405/hard-paywalls-how-new-apps-can-thrive-in-a-crowded-category",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "hard paywall",
+      "soft paywall",
+      "freemium",
+      "free trial",
+      "kids apps",
+      "user is not the buyer",
+      "small team",
+      "paid ua",
+      "focus",
+      "experimentation",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "hard paywall",
+      "soft paywall",
+      "freemium",
+      "free trial",
+      "kids apps",
+      "user is not the buyer",
+      "small team",
+      "paid ua",
+      "focus",
+      "experimentation"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 3 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "Felix Boudreau lists when a hard paywall fits: a small team with little bandwidth, some budget for paid acquisition (organic grows less), no efficient way to use soft-paywall benefits such as ads or network effects, and a better fit with the mission. A soft paywall creates two flows and spreads experiments; a hard paywall concentrates tests at the start of the funnel: onboarding screens, prices and tiers (Growth Gems #116 top gem). For Pok Pok, a kids' app where the child plays and the parent pays, freemium would mean locked content and pop-up paywalls a child does not understand, so it runs a free trial with monthly and yearly plans and no free tier (https://www.youtube.com/watch?v=Z0QCm-Gm9p8&t=91s). Curator Sylvain Gauchet concludes a hard paywall is good for research, focus and onboarding work early on but may hurt acquisition in the long run.",
+    "application": "Sauce synthesis: choose a hard paywall when the team is small, paid acquisition is planned and the free tier has no growth job; for apps where the user is not the buyer, prefer a trial over a gated free tier.",
+    "limits": "Practitioner reasoning from one kids' app; no comparative numbers in the gems. Library comparison: matches Adapty: hard paywalls suit fitness, photo and utilities; productivity and education may need value first.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-boldvoice-free-demo-for-paywall-closers",
+    "title": "BoldVoice keeps the trial paywall and offers a free demo only to people who close it",
+    "author": "Anada Lakra (Co-founder and CEO, BoldVoice), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=-5zgc14t2gc&t=1362s",
+    "type": "youtube",
+    "evidence": "curated",
+    "publishedAt": "2026-09-16",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "paywall",
+      "free trial",
+      "free demo",
+      "skeptical users",
+      "onboarding paywall",
+      "hard paywall",
+      "refunds",
+      "close button",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "paywall",
+      "free trial",
+      "free demo",
+      "skeptical users",
+      "onboarding paywall",
+      "hard paywall",
+      "refunds",
+      "close button"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 2 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "27:28: BoldVoice keeps its 7-day trial paywall at the end of onboarding, so convinced users start the trial straight away, and offers a free demo before any card entry only to people who close the paywall. Anada Lakra says skeptical users burned by past trials see even a free card entry as a barrier, while removing the paywall for everyone risks framing the app as free and disappointing users when it appears later. 22:42 (already in Anada Lakra's library): removing the close button, or forcing a discounted trial on close, lifted trial starts but refunds rose by more than the extra trials once data matured. Curator Sylvain Gauchet: do not remove the end-of-onboarding paywall, at least not for everyone.",
+    "application": "Sauce synthesis: keep the onboarding paywall; give paywall closers a short free taste as a fallback; judge forcing tactics on refunds and trial-to-paid, never on trial starts alone.",
+    "limits": "One app's reported design; no numbers for the demo fallback. The refund result is reused from Anada Lakra's existing library note, not new evidence. Library comparison: partial duplicate of Anada Lakra's library note on refunds; adds the free-demo fallback.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-ai-apps-trial-length-and-compute-costs",
+    "title": "AI apps: compute costs push toward hard paywalls and shorter or capped trials",
+    "author": "Phil Carter (Elemental Growth); Hamza Alsamraee (NewForm), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=UYIgu02h8cs&t=3344s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "ai app",
+      "free trial",
+      "trial length",
+      "compute cost",
+      "hard paywall",
+      "target cpa",
+      "unit economics",
+      "usage cap",
+      "optimization event",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "ai app",
+      "free trial",
+      "trial length",
+      "compute cost",
+      "hard paywall",
+      "target cpa",
+      "unit economics",
+      "usage cap",
+      "optimization event"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 2 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "55:44: Phil Carter notes RevenueCat data showing longer trials (14 to 30 days) often convert better, yet most apps are moving to shorter trials. He suspects AI apps drive the trend: heavy free users run up compute costs and then churn. He suggests capping AI usage during trials rather than only shortening them. Hamza Alsamraee (https://www.youtube.com/watch?v=0_WKb05QuRk&t=1108s) predicts hard paywalls will spread because some AI apps' top users cost more than a few dollars a month. Curator Sylvain Gauchet warns that ad platforms optimising for trial starts find users who only want to try the app for free; bake AI costs into the target CPA before launching campaigns and consider optimising for a deeper event.",
+    "application": "Sauce synthesis: before setting a trial, model compute cost per trial user and per subscriber; set a trial usage cap; compute target CPA after AI costs.",
+    "limits": "Phil Carter's link to AI apps is a hypothesis, not a cut of the data. Hamza's view is a prediction. Library comparison: same RevenueCat trial-length study as The Mobile Takeaway summary; adds the AI-cost explanation.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-trial-design-choices",
+    "title": "Trial design: let users pick, or drop the trial where value is obvious",
+    "author": "Nick Godwin (Superwall); Steve P. Young (App Masters); Ashley Fauset (Maple Media), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=uddBhiOnOWs&t=1558s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "free trial",
+      "paid trial",
+      "intro offer",
+      "trial length",
+      "weekly subscription",
+      "yearly plan",
+      "utility app",
+      "paywall design",
+      "no trial",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "free trial",
+      "paid trial",
+      "intro offer",
+      "trial length",
+      "weekly subscription",
+      "yearly plan",
+      "utility app",
+      "paywall design",
+      "no trial"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 3 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "25:58: Nick Godwin describes a 'design your trial' paywall with two yearly plans, one with a free 7-day trial and one with 30 days for $5; he says initial conversion and long-run trial-to-paid both rise, while calling it one of his less data-backed plays (curator: Reframe does this). Steve P. Young (https://www.youtube.com/watch?v=wSXZRe7g5dQ&t=1515s) reports a utility app whose yearly-plus-7-day-trial paywall earned $800 in three months as users kept cancelling; a toggle paywall (trial on gives weekly, trial off gives yearly with no trial) earned $1,000 in the next three months. Ashley Fauset (Maple Media, https://www.youtube.com/watch?v=cGufAsTUSB0&t=1084s) says trial need depends on the app: PicStitch converts without one because the value is obvious, but removing the trial from the SwiftScan scanner lowered conversion because users needed to try it.",
+    "application": "Sauce synthesis: keep a trial when users must experience the app before trusting it; test no-trial weekly plans for short-need utilities; test a paid long trial beside a free short one.",
+    "limits": "Small revenue figures from one app across consecutive periods, not a controlled test; Superwall's claim has no published numbers. Library comparison: complements Adapty's category-dependent trial data and Gabriel A.'s paid-intro test. Max Hirsch's never-trial view ranks below this evidence.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-web-funnels-discounted-paid-trials",
+    "title": "On web funnels, a discounted first period can beat a free trial",
+    "author": "Leon Sasson (Rise Science), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=0Rx4S-TvZdI&t=1172s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "web funnel",
+      "web to app",
+      "free trial",
+      "paid trial",
+      "discount",
+      "ad optimization",
+      "signal quality",
+      "pricing",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "web funnel",
+      "web to app",
+      "free trial",
+      "paid trial",
+      "discount",
+      "ad optimization",
+      "signal quality",
+      "pricing"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 1 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "19:32: Rise Science mostly avoids free trials on its web funnel and offers a heavily discounted first period (for example half price for the first month). Leon Sasson says it helps the ad algorithm, which otherwise finds people who start a trial and cancel a minute later. Rise's web plans also skew to shorter monthly and quarterly terms than the app. He cautions that some companies find web free trials work equally well, so it must be tested per app and brand.",
+    "application": "Sauce synthesis: on a web checkout, test a discounted paid first period against a free trial, judged on paid conversions at 30 days and ad-platform CPA.",
+    "limits": "One company's experience; no figures. Library comparison: complements Adapty discount guidance; no conflict found.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-optimize-ads-beyond-trial-start",
+    "title": "Optimise paid campaigns on a richer event than the raw trial start",
+    "author": "Thomas Petit (independent mobile growth consultant), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.subclub.co/episode/thomas-petit-mobile-growth-consultant",
+    "type": "article",
+    "evidence": "curated",
+    "publishedAt": "2021-04-22",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "campaign optimization",
+      "optimization event",
+      "free trial",
+      "google ads",
+      "attribution",
+      "skan",
+      "trial to paid",
+      "paid ua",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "campaign optimization",
+      "optimization event",
+      "free trial",
+      "google ads",
+      "attribution",
+      "skan",
+      "trial to paid",
+      "paid ua"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 2 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "Thomas Petit warns that optimising Google campaigns for free trials can teach the algorithm to find users who know exactly how to cancel, lowering trial-to-paid conversion (2019). After ATT he says strong subscription advertisers use a composite event instead, for example a trial not cancelled within the first two hours combined with an engagement signal (2021).",
+    "application": "Sauce synthesis: build a qualified-trial event from early non-cancellation plus an engagement action, check that it predicts payment, and optimise toward it once volume allows.",
+    "limits": "Older guidance (2019 and 2021); platform event limits and SKAN rules have changed since. Check current platform requirements. Library comparison: complements Adapty Meta event data and Gessica Bicego; older guidance.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-early-paywall-tests-big-swings-first",
+    "title": "Early-stage paywall testing: big swings before micro-tests, then price elasticity",
+    "author": "Sviat Hnizdovskyi, curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.listennotes.com/podcasts/out-of-the-box/240-ab-tests-later-two-1TClVuqoPJX/?t=1241",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "paywall testing",
+      "a/b test",
+      "pricing",
+      "price elasticity",
+      "arpu",
+      "early stage",
+      "paywall frequency",
+      "annual plan",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "paywall testing",
+      "a/b test",
+      "pricing",
+      "price elasticity",
+      "arpu",
+      "early stage",
+      "paywall frequency",
+      "annual plan"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 1 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "Sviat Hnizdovskyi advises new apps not to test micro-improvements. First pit two or three proven paywall styles against each other (he cites Blinkist-style, Flo-style and a three-tier paywall) and compare ARPU over time; then test showing the paywall more often; then run price tests to learn elasticity. He names $49.99, $59.99 and $89.99 as yearly-price 'sweet spots'.",
+    "application": "Sauce synthesis: with low traffic, test whole paywall concepts on ARPU per install over a fixed window before button colours or copy tweaks.",
+    "limits": "Podcast guidance; the price points are his examples, not a benchmark study. Library comparison: context-dependent: Adapty tests pricing first; both judge by ARPU.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-price-increases-and-market-audits",
+    "title": "Price increases: test higher prices, raise monthly before cutting annual, audit by market",
+    "author": "Thomas Petit via Mobile Dev Memo; Daniel Layfield (Subscription Index); Miranda Paine (Head of Growth, Runna), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://mobiledevmemo.com/how-to-win-with-subscriptions-on-mobile/",
+    "type": "article",
+    "evidence": "curated",
+    "publishedAt": "2020-10-26",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "pricing",
+      "price increase",
+      "annual plan",
+      "monthly plan",
+      "price anchoring",
+      "international pricing",
+      "benchmarking",
+      "premium positioning",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "pricing",
+      "price increase",
+      "annual plan",
+      "monthly plan",
+      "price anchoring",
+      "international pricing",
+      "benchmarking",
+      "premium positioning"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 3 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "A 2020 Mobile Dev Memo episode (featuring Thomas Petit's tests, e.g. $50 versus $100) argues that in subscription apps the highest tested price usually wins, because the small share of people who pay are not very price-sensitive; Speechify at $150 is cited. Daniel Layfield (https://www.subscriptionindex.com/blog/webinar-maximizing-ltv-with-annual-plans-pricing-tactics-strategies at 19:55) suggests that if annual prices have not moved in a while, raise the monthly plan to widen the annual discount instead of lowering the annual price; curator Sylvain Gauchet says still A/B test it but it most likely works. Runna (https://www.youtube.com/watch?v=PGsBwJfQ1Kw&t=1901s) found its US prices ($17.99 monthly, $109.99 annual) low relative to the UK, benchmarked vertical competitors, and moved to $19.99 and $119.99, betting that people invest in health solutions that work.",
+    "application": "Sauce synthesis: test a higher price arm in every early pricing test, compare prices by market against competitors, and judge on revenue per install after refunds, not conversion rate.",
+    "limits": "'Highest price always wins' is a strong generalisation from selected tests in 2020; it will not hold for every audience or market. Runna's outcome figures were not given. Library comparison: context-dependent: Adapty finds higher prices raise LTV but monthly plans are the most price-sensitive.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-default-plan-by-highest-arpu",
+    "title": "Default the paywall to the plan with the highest ARPU, which is not always annual",
+    "author": "Nick Godwin (Head of Product & Customer Growth, Superwall); Tammy Taw (Google Play), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=275s",
+    "type": "youtube",
+    "evidence": "curated",
+    "publishedAt": "2026-09-28",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "weekly plan",
+      "annual plan",
+      "default plan",
+      "arpu",
+      "ltv",
+      "paywall",
+      "plan mix",
+      "low conversion",
+      "android",
+      "google play",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "weekly plan",
+      "annual plan",
+      "default plan",
+      "arpu",
+      "ltv",
+      "paywall",
+      "plan mix",
+      "low conversion",
+      "android",
+      "google play"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 2 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "4:35: Nick Godwin says that for apps with high volume but low conversion or retention, the highest-ARPU plan is rarely annual; a tighter interval such as weekly or monthly usually wins, so the default should follow measured ARPU. In one high-volume, low-conversion app, defaulting to weekly ($5.99/week against $24.99/year with a 3-day trial) cut the annual share from 14.7% to 11.0% but raised day-60 ARPU by 4.3% (per the curator's image description). Tammy Taw (Google Play) says weekly plans suit lower-intent users who have not converted after several paywall views, not high-intent users, and that US weekly SKUs cost about 2.5 times the monthly price per month.",
+    "application": "Sauce synthesis: pick the default plan from day-60 ARPU per paywall viewer, not habit; show weekly to repeat non-converters and keep annual prominent for high-intent users.",
+    "limits": "Superwall's single example and a vendor talk; Google Play's ratio is a US observation. Library comparison: context-dependent with annual-first advice (Layfield, BoldVoice); consistent with Adapty's ARPU focus.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-annual-plans-for-short-use-cases",
+    "title": "Push annual plans for short-term use cases such as education",
+    "author": "Daniel Layfield (Subscription Index; formerly Codecademy), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=ckHJO4VT7fk&t=1725s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "annual plan",
+      "education app",
+      "pricing",
+      "mrr",
+      "ltv",
+      "involuntary churn",
+      "payment failures",
+      "cash flow",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "annual plan",
+      "education app",
+      "pricing",
+      "mrr",
+      "ltv",
+      "involuntary churn",
+      "payment failures",
+      "cash flow"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 1 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "28:45: From Codecademy, where people learn to code for a limited time, Daniel Layfield calls moving users into annual plans perhaps the best tactic for growing MRR in short-use-case apps. One card charge instead of twelve reduces payment failures, cash arrives sooner and commitment rises, and some users renew. Growth Gems' summary adds his rule of pricing the annual plan at only one to two months more than average monthly LTV, reportedly lifting revenue by about 20%.",
+    "application": "Sauce synthesis: for apps people use for weeks or months, compute average monthly-subscriber LTV and test an annual price just above it.",
+    "limits": "The 1–2 months and ~20% figures come from the curator's insight, not the quoted excerpt; no dataset given. Library comparison: consistent with Adapty LTV data; contrast with the weekly-default note.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-longer-onboarding-for-complex-apps",
+    "title": "Onboarding length: longer, value-delivering onboarding can beat short flows for complex apps",
+    "author": "Daphne Tideman (growth advisor); Phil Carter (Elemental Growth); Ariel Michaeli (Appfigures), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=N-yksve6TlE&t=466s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "onboarding",
+      "onboarding length",
+      "activation",
+      "personalization",
+      "quiz",
+      "vanity metrics",
+      "completion rate",
+      "retention",
+      "ai onboarding",
+      "complex app",
+      "utility app",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "onboarding",
+      "onboarding length",
+      "activation",
+      "personalization",
+      "quiz",
+      "vanity metrics",
+      "completion rate",
+      "retention",
+      "ai onboarding",
+      "complex app",
+      "utility app"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 6 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "7:46–9:02: Daphne Tideman describes a complex app whose short question-only onboarding had over 90% completion on iOS and Android, yet most users were gone by day two: they landed in a complex product and hit 'now what?'. Completing questions is not experiencing value, and one question is not personalisation. The team lengthened onboarding with value-delivering setup steps before the paywall; completion fell and retention improved. She calls onboarding completion, and trial starts, vanity metrics. 47:31: an advisory client aimed at Gen Z replaced a static onboarding with an AI conversation of about eight questions; it took three times longer, more people completed it, and day-14 ARPU rose over 10x from a very low base. Phil Carter (https://www.youtube.com/watch?v=MdoUy6Q4Q0E&t=3134s) says length depends on the job: Noom uses over 100 screens to build intent for a personal plan, while AllTrails goes install, account, paywall, in. Ariel Michaeli (https://www.youtube.com/watch?v=AckpZt9DU-s&t=872s) says screen count matters less than the value each screen communicates.",
+    "application": "Sauce synthesis: for complex or personal-plan apps, add setup steps that deliver part of the value before the paywall and judge by day-2 retention and paid conversion, not completion. For in-the-moment utilities, keep the path to value short.",
+    "limits": "Advisory anecdotes without app names or sample sizes; the 10x lift starts from a very low base. Library comparison: agrees with David Attias and Tim Gabe; the shorter path-to-aha advice (Marc Lou, Alex Vech) fits simple products.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-web-onboarding-for-complex-high-ltv-offers",
+    "title": "Web onboarding suits high-LTV apps with a value proposition a short ad cannot explain",
+    "author": "Jessica Gotti (Head of Performance Marketing, Bend; formerly Paired), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=ibaTB7rIn1g&t=860s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "web onboarding",
+      "web to app",
+      "web funnel",
+      "quiz funnel",
+      "high ltv",
+      "relationship app",
+      "paid ua",
+      "cac",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "web onboarding",
+      "web to app",
+      "web funnel",
+      "quiz funnel",
+      "high ltv",
+      "relationship app",
+      "paid ua",
+      "cac"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 1 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "14:20: Jessica Gotti says web onboarding is a product in itself that needs time, budget and iteration. It works best for high-LTV businesses with complex value propositions: a relationship app like Paired is hard to sell in a 10–20 second ad, but a question-based web flow creates an emotional connection and educates users before they pay, improving conversion. She cautions it may not suit casual games or utilities whose need is obvious, and notes tools such as FunnelFox can cut the build effort.",
+    "application": "Sauce synthesis: consider a web quiz funnel only when LTV supports the build and the product needs explanation; keep simple web-to-app links for obvious-need apps.",
+    "limits": "Practitioner judgement; no conversion figures. Library comparison: complements the Calm web-quiz case; no conflict found.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-cancellation-flows-and-win-back",
+    "title": "Cancellation flows and win-back: survey first, act before the user leaves, try copy before discounts",
+    "author": "Daniel Layfield (Subscription Index); Nick Godwin (Superwall); Dan Burcaw; Patrick Campbell; Michael Stysin (Qonversion), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=XfcY_SdZaH8&t=2810s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "churn",
+      "cancellation flow",
+      "win-back",
+      "retention",
+      "voluntary churn",
+      "involuntary churn",
+      "discount",
+      "pause",
+      "retention messaging",
+      "apple retention messaging api",
+      "cancellation survey",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "churn",
+      "cancellation flow",
+      "win-back",
+      "retention",
+      "voluntary churn",
+      "involuntary churn",
+      "discount",
+      "pause",
+      "retention messaging",
+      "apple retention messaging api",
+      "cancellation survey"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 7 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "Daniel Layfield splits churn into voluntary (fix upstream product value) and involuntary (payment failures and recovery) (https://www.youtube.com/watch?v=ckHJO4VT7fk&t=1337s). For cancellation flows he starts with an open-ended survey for about a month, categorises reasons, then targets each; he calls it a band-aid while the product is fixed (25:22). With pause, temporary discounts (e.g. 50% off for three months) or downgrades he has seen 10–20% less churn, while warning that savvy users learn to game cancel offers (46:50). Nick Godwin (https://www.youtube.com/watch?v=m4Yw8_2mT1w&t=798s) reports that with Apple's retention messaging API, a copy-only 'before you cancel' message saved 19.5% of cancellers versus 16% for a promo offer and won in 88% of apps Superwall tested side by side. Dan Burcaw says a win-back email after cancellation often comes too late: show the offer in-app while a likely churner is still there, or let them go gracefully. Patrick Campbell reminds teams to win back past customers with new features and an offer; Michael Stysin (Qonversion) suggests asking the reason on cancellation and offering a discount when it is price.",
+    "application": "Sauce synthesis: tag churn as voluntary or involuntary, run a cancellation survey, then test a loss-framed message before a discount; offer a discount only for price reasons and watch repeat discount takers.",
+    "limits": "Superwall's figures are vendor aggregates without app counts; Layfield's 10–20% is from his implementations. App stores limit what cancellation flows can show. Library comparison: consistent with RevenueCat retention-messaging data (few accept discounts), Gabriel A. and Vahe Baghdasaryan; discounts fit custom web flows better than Apple's.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-creative-testing-volume-and-hit-rate",
+    "title": "Creative testing: plan for a low hit rate, a flat start and continuous testing",
+    "author": "Felix Boudreau (Head of Growth, Pok Pok); Manson Chen (Sovran); Darius Mora (Reflectly), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=9P6XRxYWNxs&t=89s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "creative testing",
+      "ad creatives",
+      "meta ads",
+      "paid ua",
+      "hit rate",
+      "creative volume",
+      "creative fatigue",
+      "testing budget",
+      "scaling",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "creative testing",
+      "ad creatives",
+      "meta ads",
+      "paid ua",
+      "hit rate",
+      "creative volume",
+      "creative fatigue",
+      "testing budget",
+      "scaling"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 4 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "1:29: Pok Pok multiplied its creative output tenfold; results stayed flat for a while, then the first creative win made learning compound, and Felix Boudreau reports Meta trials up over 200% with cost per trial down 70%. Curator Sylvain Gauchet adds Felix's estimate that top health and fitness apps test about 7,000 ads, and apps like Impulse or WalkFit about 50,000, because the hit rate is low. Manson Chen (https://www.youtube.com/watch?v=_48xHTUsHuo&t=280s) cites an AppsFlyer finding that 2% of ad variations get 68% of spend (ads under $50 spend excluded), so finding two top performers can take close to 100 creatives. He warns against stopping tests after a winner: as spend grows, ads fatigue, so keep an 'army' of new ads behind it, and he suggests about 10–20% of marketing budget for creative testing. Darius Mora (https://www.youtube.com/watch?v=xP3AziedKW0&t=2953s) sums up paid UA as creative testing volume and speed: whoever finds the winner first wins.",
+    "application": "Sauce synthesis: budget creative testing as a standing line, expect weeks without a winner, and judge the programme on cost per trial or payer after the first winners, not on the first batch.",
+    "limits": "Pok Pok's lifts are self-reported; the 7,000/50,000 counts are estimates; the AppsFlyer figure is quoted second-hand. Library comparison: complements Adapty spend concentration and Gessica Bicego's budgets; no conflict found.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-creative-iteration-vs-new-concepts",
+    "title": "Balance iterations on winners with genuinely new concepts",
+    "author": "Felix Boudreau (Pok Pok); Marco Lange (CTR Factory); Manson Chen (Sovran), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=9P6XRxYWNxs&t=741s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "creative iteration",
+      "new concepts",
+      "creative strategy",
+      "hook testing",
+      "ad set structure",
+      "meta ads",
+      "angles",
+      "formats",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "creative iteration",
+      "new concepts",
+      "creative strategy",
+      "hook testing",
+      "ad set structure",
+      "meta ads",
+      "angles",
+      "formats"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 3 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "12:21: Pok Pok keeps roughly 70% iterations and 30% net-new concepts, flipping toward new concepts when iterations stop paying off. Curator Sylvain Gauchet calls failing to iterate hard on a found winner the biggest low-hanging fruit he sees. Marco Lange (https://www.youtube.com/watch?v=eXmPmJuPz4c&t=2122s) warns of the opposite mistake, common in solo founders: audits where about 80% of tests are the same us-versus-them concept with only the competitor swapped, instead of new angles, formats and psychological concepts. Manson Chen (https://www.youtube.com/watch?v=_48xHTUsHuo&t=1589s) runs a separate testing campaign with one concept per ad set and four to six variations, changing one element (for example the text hook or visual hook) at a time; winners graduate to an evergreen ad set, near-misses get iterated, losers are cut.",
+    "application": "Sauce synthesis: review the last month of tests by concept; if more than about two thirds are one concept, add new angles; if no iterations exist on the current winner, add them.",
+    "limits": "Ratios are practitioner rules of thumb, not measured optima. Library comparison: heuristics differ (Julia Pintar's thirds, Gessica's 5-10 iterations); none is a measured optimum.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-micro-creators-and-influencer-economics",
+    "title": "Influencers and UGC: micro-creators paid per video, cheap niches, and content you can run as ads",
+    "author": "Melissa Cash (CEO, Pok Pok); Jake Castillo (co-founder, Cal AI; attributed public talk); Darius Mora (Reflectly); Joseph Choi (Consumer Club), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=gIOwAgaw6JA&t=1683s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "influencer marketing",
+      "ugc",
+      "micro creators",
+      "creator payment",
+      "performance bonus",
+      "cpm",
+      "creator sourcing",
+      "whitelisting",
+      "spark ads",
+      "creative templates",
+      "kids app",
+      "health and fitness",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "influencer marketing",
+      "ugc",
+      "micro creators",
+      "creator payment",
+      "performance bonus",
+      "cpm",
+      "creator sourcing",
+      "whitelisting",
+      "spark ads",
+      "creative templates",
+      "kids app",
+      "health and fitness"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 7 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "28:03: Pok Pok moved from traditional influencers to a portfolio of micro-creators chosen for content quality, many with about 2,000 followers and real parents, paid per video with engagement bonuses; a partnerships manager scouts TikTok first, then Instagram, for creators with a point of view across many content types, and decides quickly whom to keep (31:55). Jake Castillo (https://www.youtube.com/watch?v=8VuZR0QjOOE&t=191s) says influencers sell their audience plus its trust and scale by finding similar creators for a converting promo; Cal AI chose health and fitness because many creators there lacked brand deals and accepted $0.50–$3 CPMs (5:13). Darius Mora (https://www.youtube.com/watch?v=e99z7V_xiOA&t=960s) says the paid distribution is often not worth it on its own; the value is creator content that can run as ads, and Reflectly worked with creators of about 5,000–20,000 Instagram followers. Joseph Choi (https://www.youtube.com/watch?v=_9agAuKOOPg&t=1811s) cuts UGC costs by giving creators a proven video to copy second for second, paying for time rather than creative development. Felix Boudreau suggests the influencer or affiliate manager also handle UGC creator relationships.",
+    "application": "Sauce synthesis: look for niches with many creators and few sponsors, pay per video with a view or engagement bonus, and plan from the start to reuse the best creator videos as paid ads.",
+    "limits": "Cal AI CPMs and Pok Pok's model are self-reported; creator markets and rates change quickly. Jake Castillo's material is retained as attributed public research only; no persona. Library comparison: overlaps the Cal AI shared notes; complements Nick Lawton, Hector Serrano and Dawson Gibbs's CPM caution.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-organic-tiktok-as-angle-lab-before-paid",
+    "title": "Use organic TikTok to find the angle before paying for Meta, and hire real users as creators",
+    "author": "Thomas Petit (on Mobile Dev Memo); Greg Stewart (CEO, Ladder); Kenneth Schlenker (CEO, Opal), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=iD_YbEW0Y3w&t=1499s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "organic tiktok",
+      "hook validation",
+      "angle discovery",
+      "paid ua",
+      "meta ads",
+      "first ad spend",
+      "creator-led account",
+      "hire users",
+      "ladder",
+      "opal",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "organic tiktok",
+      "hook validation",
+      "angle discovery",
+      "paid ua",
+      "meta ads",
+      "first ad spend",
+      "creator-led account",
+      "hire users",
+      "ladder",
+      "opal"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 4 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "24:59: For an app going from zero to its first $5K of ad spend, Thomas Petit suggests posting on TikTok first because a fresh account can publish many weak videos and TikTok will still surface a good one; find the hook that catches organically, then put money behind it on Meta, whose algorithm finds interested users with less volume. Curator Sylvain Gauchet adds that many teams reach Meta with two mediocre videos and burn the budget on creative testing. Ladder (https://www.youtube.com/watch?v=t5hy3Y8A0F0&t=1104s) had its team use TikTok as consumers, then ran a coach account organically, reaching about 250,000 followers in roughly 50 days before spending on TikTok ads. Opal (https://www.youtube.com/watch?v=tJnJflSXaE4&t=2884s) hired a user who already mentioned Opal on TikTok to run a creator-style channel, Olivia Unplugged, reporting about 700,000 followers across platforms within months.",
+    "application": "Sauce synthesis: before the first paid test, post several organic variants per angle, carry the top two hooks into paid, and search for users already posting about the app to recruit as creators.",
+    "limits": "Self-reported audience figures; follower counts are reach, not installs or revenue. The Mobile Takeaway already holds a newsletter summary of the same Thomas Petit point. Library comparison: partial duplicate of The Mobile Takeaway's Growth Gems #148 summary; adds the timestamp and the Ladder and Opal cases.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-organic-validation-vs-organic-scale",
+    "title": "Organic video: validation tool or scalable channel? Practitioners disagree",
+    "author": "Desmond Ho (Life Reset); Hannah Parvaz (Aperture); Darius Mora (Reflectly), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=aGgFkAAnZFs&t=712s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "organic tiktok",
+      "organic growth",
+      "slideshow",
+      "carousel",
+      "multiple accounts",
+      "paid ua",
+      "scaling",
+      "product-market fit validation",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "organic tiktok",
+      "organic growth",
+      "slideshow",
+      "carousel",
+      "multiple accounts",
+      "paid ua",
+      "scaling",
+      "product-market fit validation"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 3 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "11:52: Desmond Ho (Life Reset) says organic video suited his start, validating product-market fit without budget, but is not the best strategy to scale; scaling needed paid ads. Curator Sylvain Gauchet agrees that viral organic content relies on cultural resonance that cannot be scaled predictably and treats organic as validation. Against that, Hannah Parvaz (https://www.youtube.com/watch?v=k5vhD6_PRqc&t=673s) cites a fitness app whose founders reached over a million installs from TikTok photo carousels (mirror selfies talking about the product) before starting paid ads, and Darius Mora (https://www.youtube.com/watch?v=xP3AziedKW0&t=3188s) describes running several TikTok accounts because TikTok distributes by content, not followers, so a first video on a new account can reach millions of views.",
+    "application": "Sauce synthesis: treat organic as a channel to measure, not an article of faith. Track installs and paying users per 1,000 organic views over a month and decide from that whether it scales for this app.",
+    "limits": "All three are anecdotes; the carousel app is unnamed. Context: Desmond's and Sylvain's view is a deliberate counterpoint to Sauce's organic-volume playbooks. Library comparison: CONFLICT with the library's organic-scale playbooks (yanme, David Attias Module 5, Lino Leighton). Keep both; measure payers per 1,000 organic views before choosing.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-map-activation-back-from-habit-moment",
+    "title": "Map activation backwards from a proven habit moment",
+    "author": "Jacob Rushfinn (founder, Retention.Blog), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=-6WmDL1HF2A&t=223s",
+    "type": "youtube",
+    "evidence": "curated",
+    "publishedAt": "2026-09-28",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "activation",
+      "aha moment",
+      "habit moment",
+      "retention",
+      "onboarding",
+      "setup",
+      "analytics",
+      "amplitude",
+      "mixpanel",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "activation",
+      "aha moment",
+      "habit moment",
+      "retention",
+      "onboarding",
+      "setup",
+      "analytics",
+      "amplitude",
+      "mixpanel"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 1 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "3:43: Jacob Rushfinn recommends starting from a behaviour shown quantitatively to predict long-term retention (the habit moment), then working back to the aha moment before it, then the setup step that makes the aha possible. His hypothetical meditation app: habit = meditating three times a week (predicting 20% higher retention), aha = the first meditation, setup = choosing a goal such as sleep or anxiety so the first session fits. Correlate actions with retention in Amplitude or Mixpanel, later with an analyst.",
+    "application": "Sauce synthesis: find the week-one action most correlated with month-two retention, then redesign onboarding so the setup and first aha lead straight to it.",
+    "limits": "The meditation numbers are an illustrative example, not a measured case; correlation does not prove the action causes retention. Library comparison: complements Marc Lou and Gabriel A.; correlation is not cause (Retention.Blog).",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-retention-by-stage-and-habit-mechanics",
+    "title": "Retention work by stage, and habit mechanics that worked: streaks, widgets, timed rewards",
+    "author": "Andy Carvell (Phiture); Kenneth Schlenker (CEO, Opal); Osman Mansur (Duolingo); Bohdan Lopatiy (Flo); Greg Stewart (CEO, Ladder), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://subscriptionleague.com/episode/phiture-all-about-retention-with-andy-carvell",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "retention",
+      "streaks",
+      "gamification",
+      "widget",
+      "habit loop",
+      "push notifications",
+      "crm",
+      "pre product-market fit",
+      "engagement",
+      "daily use",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "retention",
+      "streaks",
+      "gamification",
+      "widget",
+      "habit loop",
+      "push notifications",
+      "crm",
+      "pre product-market fit",
+      "engagement",
+      "daily use"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 5 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "4:40: Andy Carvell (Phiture) says pre-product-market-fit retention work means a solid product and retention analytics plus qualitative observation, since volume is too low for A/B tests; push, email and in-app CRM are boosters that need large cohorts later. Kenneth Schlenker (https://www.youtube.com/watch?v=tJnJflSXaE4&t=2993s) names streaks as Opal's biggest retention and growth win of the year, executed in the brand's style: an animated flame and opal gemstones at milestones rather than a generic emoji. Osman Mansur says Duolingo's iOS streak widget, where Duo grows angrier as practice lapses, exceeded expectations as a retention lever. Bohdan Lopatiy (Flo, https://www.youtube.com/watch?v=1C7x447L6fY&t=501s) points to Finch, which sends the mascot on an eight-hour trip that returns with rewards, as an artificial daily loop for apps without a natural daily use. Greg Stewart (Ladder, https://www.youtube.com/watch?v=t5hy3Y8A0F0&t=2193s) added badges and streaks gradually, each only when evidence showed it increased workouts.",
+    "application": "Sauce synthesis: before product-market fit, fix the core experience and instrument retention; afterwards, test one habit mechanic at a time against the app's core action rather than copying a feature list.",
+    "limits": "Company self-reports without effect sizes; host David Barnard notes streaks fail in many apps. Library comparison: no conflict found.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-product-before-paid-and-channel-fit",
+    "title": "Prove the product before pouring money in, but plan the channel from day one",
+    "author": "Gabe Kwakyi (CEO, Lingvano; Incipia); Jack Shukman (co-founder, The Way); Jacob Eiting (CEO, RevenueCat); Felix Boudreau (Pok Pok), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=PSZyo-Kfrcw&t=571s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "product-market fit",
+      "paid ua",
+      "when to start ads",
+      "strategy",
+      "distribution",
+      "product-market-channel fit",
+      "word of mouth",
+      "business model",
+      "early stage",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "product-market fit",
+      "paid ua",
+      "when to start ads",
+      "strategy",
+      "distribution",
+      "product-market-channel fit",
+      "word of mouth",
+      "business model",
+      "early stage"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 4 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "9:31: Gabe Kwakyi warns that pushing marketing money into a weak product kills it faster, while a product with good conversion, retention and ratings scales once the right creatives are found. Jack Shukman (https://www.youtube.com/watch?v=b31W6M2qmGc&t=1127s) says The Way focused on product first and started growth work, mostly organic, after three or four months of strong feedback, engagement and retention. Jacob Eiting (https://www.youtube.com/watch?v=p4C6i3xJKV0&t=1811s) adds that finding scalable, cheap installs is part of product-market-channel fit and should be thought through from the start. Felix Boudreau (https://www.youtube.com/watch?v=Z0QCm-Gm9p8&t=148s) notes that a trial-only model costs word of mouth, downloads and reviews compared with a free tier, so Pok Pok leans on paid ads and budgets for creative and user research.",
+    "application": "Sauce synthesis: before scaling spend, check paid conversion, early retention and ratings against a target; pick the business model and the main channel together, since a hard paywall shifts acquisition toward paid.",
+    "limits": "Practitioner opinions; no thresholds for 'strong' retention given. Library comparison: agrees with Lino Leighton's organic-first advice; Jacob Eiting adds channel planning from day one.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-meta-signal-volume-and-qualified-trials",
+    "title": "Meta signal engineering: optimise as deep as volume allows, about 10 events a day",
+    "author": "Thomas Petit (independent growth consultant); Marcus Burke (Ctrl Shift), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=nm2RngDr2AY&t=1473s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "meta ads",
+      "signal engineering",
+      "optimization event",
+      "learning phase",
+      "qualified trial",
+      "conversion volume",
+      "campaign budget",
+      "trial cancellations",
+      "ltv",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "meta ads",
+      "signal engineering",
+      "optimization event",
+      "learning phase",
+      "qualified trial",
+      "conversion volume",
+      "campaign budget",
+      "trial cancellations",
+      "ltv"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 5 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "24:33: Thomas Petit frames optimisation events as volume versus quality: even small advertisers can usually optimise deeper than installs, though an ideal 'converts, renews, refers' event would be too rare. In MDM Mailbag #3 (https://www.youtube.com/watch?v=NWJW9cCW_Ss&t=711s) he says he never runs a campaign that cannot reach about 10 events a day; a campaign at two or three a day should be stopped and given more budget, a different event, or dropped. On Paddle (https://www.youtube.com/watch?v=mR9d0EEodEI&t=874s) he adds that early-stage founders often over-engineer signals they lack the volume for (Growth Gems #148 top gem). Marcus Burke (52:15) optimises for trials still active after a cutoff: for one client 15% of cancellations happened within 10 minutes and 30% by hour 10, so those became the cutoffs, and Meta's age breakdown skewed older as the event got deeper, matching the client's better-converting users. He also describes a conflict (https://www.youtube.com/watch?v=T_4tnO3lDMg&t=1786s): campaigns optimised for direct weekly or monthly purchases while the product team pushed users into the yearly trial, shrinking the signal Meta learned from.",
+    "application": "Sauce synthesis: compute daily events per campaign from budget and conversion rate; pick the deepest event that clears about 10 a day; set qualified-trial cutoffs from your own cancellation timing; tell the product team when paywall changes cut the ad signal.",
+    "limits": "Rules of thumb; Meta's learning requirements change. Client numbers are self-reported. Library comparison: complements Marcus Burke's workflows, Adapty and Gessica Bicego; no conflict found.",
+    "visuals": [],
+    "activationScope": "meta-ads"
+  },
+  {
+    "id": "growth-gems-meta-campaign-structure-and-diversification",
+    "title": "Meta structure: separate testing and scaling, cap costs when scaling, diversify app and web campaigns",
+    "author": "Manson Chen (Sovran); Desmond Ho (Life Reset); Marcus Burke (Ctrl Shift), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=_48xHTUsHuo&t=1775s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "meta ads",
+      "campaign structure",
+      "testing campaign",
+      "scaling campaign",
+      "cost cap",
+      "bid cap",
+      "advantage plus",
+      "broad targeting",
+      "web campaigns",
+      "capi",
+      "diversification",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "meta ads",
+      "campaign structure",
+      "testing campaign",
+      "scaling campaign",
+      "cost cap",
+      "bid cap",
+      "advantage plus",
+      "broad targeting",
+      "web campaigns",
+      "capi",
+      "diversification"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 3 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "29:35: Manson Chen moves winning ads into an evergreen campaign with bid caps or cost caps and a very high daily budget, so spend is limited by the cost goal rather than the budget; lowest-cost bidding holds costs less well as budgets rise. He also advises broad targeting, excluding current subscribers and adding fresh creative. Desmond Ho (https://www.youtube.com/watch?v=aGgFkAAnZFs&t=1246s), who broke even on about $5K of January spend, uses two campaigns with broad Advantage+ targeting: a testing campaign fed with as many new creatives as possible each week, one concept per ad set, and a scaling campaign for winners. Marcus Burke (https://www.youtube.com/watch?v=nm2RngDr2AY&t=1245s) keeps at least one campaign optimising web events (a Sales campaign fed by the Conversions API from a web quiz) beside app campaigns, so budget can shift when Meta breaks one product, as when placement targeting failed and prices spiked for 10–15 of his client apps.",
+    "application": "Sauce synthesis: keep tests and scaling separate; when scaling, cap cost per result rather than raising budget on lowest cost; if a web funnel exists, run one web-event campaign as a hedge.",
+    "limits": "Practitioner setups; Meta campaign products change often. Thomas Petit warned in the same session against mixing signal sources. Library comparison: complements Gessica Bicego; Thomas Petit warned against mixing signals, so diversification is a hedge.",
+    "visuals": [],
+    "activationScope": "meta-ads"
+  },
+  {
+    "id": "growth-gems-customer-psychology-conversations",
+    "title": "Talk to customers as psychology conversations and keep their words",
+    "author": "Hannah Parvaz (founder, Aperture; Curio); Anada Lakra (CEO, BoldVoice); Aazar Shad, curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=k5vhD6_PRqc&t=1756s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "user research",
+      "customer interviews",
+      "jobs to be done",
+      "messaging",
+      "ad angles",
+      "voice of customer",
+      "creative research",
+      "reviews",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "user research",
+      "customer interviews",
+      "jobs to be done",
+      "messaging",
+      "ad angles",
+      "voice of customer",
+      "creative research",
+      "reviews"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 5 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "29:16: Hannah Parvaz starts creative work with the audience, through what she calls customer psychology conversations rather than user interviews: what was in their mind when they first heard of the product, what they felt at download, and expectations versus reality. She records calls to build banks of the words customers use at first use and later, for product and marketing copy (https://www.youtube.com/watch?v=XRajmyLlE1I), and notes the real competitor is often doing nothing. Curator Sylvain Gauchet adds a roundtable question from Moongate's David Muir: 'Why do you think the Meta algorithm targeted you for this product?' BoldVoice (https://www.youtube.com/watch?v=-5zgc14t2gc&t=2236s) sends automated 15-minute interview invites to a mix of long-time subscribers, recent converters and non-converters, booking whoever on the team is free, so everyone, engineers included, does at least two interviews a week. Aazar Shad (https://www.youtube.com/watch?v=eXmPmJuPz4c&t=1091s) combines jobs-to-be-done interviews with customer reviews to generate ad concepts.",
+    "application": "Sauce synthesis: run five or more short calls per segment, record them, keep a phrase bank, and turn the most repeated expectation gaps into hooks and paywall copy.",
+    "limits": "Method advice; no measured outcomes in these gems. Library comparison: complements Hannah Parvaz's onboarding notes and Yasmin Saira; no conflict found.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-aso-comprehension-ratings-and-custom-pages",
+    "title": "Store page: test comprehension, fix rating prompts, and use custom pages",
+    "author": "Hannah Parvaz (Aperture); LingQ team (Thomas); Lauren Park (M&C Saatchi Performance); Ekaterina Gamsriegler (Mimo); Steve P. Young (App Masters), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=1tdA1pwpyoQ&t=1703s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "aso",
+      "app store optimization",
+      "screenshots",
+      "comprehension testing",
+      "ratings",
+      "review prompt",
+      "custom product pages",
+      "custom store listings",
+      "keyword ranking",
+      "conversion rate",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "aso",
+      "app store optimization",
+      "screenshots",
+      "comprehension testing",
+      "ratings",
+      "review prompt",
+      "custom product pages",
+      "custom store listings",
+      "keyword ranking",
+      "conversion rate"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 6 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "28:23: Hannah Parvaz showed an audio journalism app's vague store screenshots to strangers and asked what the app did: about 20% understood. She edited and retested until comprehension reached about 90%, and reports that conversion, activation and deeper retention all improved after release. LingQ (https://www.youtube.com/watch?v=a0HsdH45chs&t=1059s) began ASO with rating-prompt timing and frequency and reports about five times more reviews and an average rating above 4.8, up from about 4.5–4.6, which made its keyword work more effective. Lauren Park (https://www.youtube.com/watch?v=PIJKXaAAOFo&t=477s) explains custom product pages (iOS) and custom store listings (Google Play) for matching pages to campaigns or needs; Headspace's sleep listing on Google Play reportedly lifted organic conversion 26%, and better keyword conversion can signal relevance and help rankings (12:41). Ekaterina Gamsriegler (Mimo, https://www.youtube.com/watch?v=qhybkNCbBmw&t=1482s) reuses paid custom-page learnings for organic listings. Steve P. Young (https://www.youtube.com/watch?v=wSXZRe7g5dQ&t=1382s) recounts a client whose keyword rank dropped the day it moved purchases from Apple IAP to Stripe, cutting App Store revenue about 90%; he presents it as one example suggesting revenue affects ranking.",
+    "application": "Sauce synthesis: before keyword work, ask ten people outside the team what the app does from the screenshots alone; fix the review prompt timing; build custom pages for the top campaign or keyword themes.",
+    "limits": "Self-reported results; the IAP-to-Stripe ranking link is a single anecdote and store ranking factors are not published. Library comparison: complements Lino Leighton's rating-prompt timing; no conflict found.",
+    "visuals": []
+  },
+  {
+    "id": "growth-gems-payback-ltv-and-when-to-pay-for-users",
+    "title": "Payback discipline: annual plans shorten feedback, LTV is an average, and paid UA needs cash",
+    "author": "Anada Lakra (BoldVoice); Vitaly (Adapty); Ekaterina Gamsriegler (Mimo); Jake Mor (Superwall); Kenneth Schlenker (Opal); Marcus Burke (Ctrl Shift), curated by Growth Gems (Sylvain Gauchet)",
+    "url": "https://www.youtube.com/watch?v=-5zgc14t2gc&t=2958s",
+    "type": "youtube",
+    "evidence": "curated",
+    "checkedAt": "2026-11-17",
+    "topics": [
+      "ltv",
+      "cac",
+      "payback period",
+      "annual plan",
+      "unit economics",
+      "paid ua",
+      "cash flow",
+      "lifetime plan",
+      "freemium",
+      "predictive ltv",
+      "revenue model",
+      "channel quality",
+      "growth gems"
+    ],
+    "activationTopics": [
+      "ltv",
+      "cac",
+      "payback period",
+      "annual plan",
+      "unit economics",
+      "paid ua",
+      "cash flow",
+      "lifetime plan",
+      "freemium",
+      "predictive ltv",
+      "revenue model",
+      "channel quality"
+    ],
+    "activationPhrases": [
+      "growth gems"
+    ],
+    "coverage": "Growth Gems MCP (curated by Sylvain Gauchet), read 2026-11-17: 6 reviewed gem(s) (insight, verbatim excerpt, AI context note, curator take). Originals not watched; figures are unaudited speaker claims. Details: growth-gems-provenance.json.",
+    "summary": "49:18: Anada Lakra leads with annual plans partly for measurement: cash arrives right after the 7-day trial, so first-year LTV to CAC per channel is known at once and can be reinvested, whereas a monthly subscriber may stay one month or 24; he found TikTok the weakest channel for intent and loyalty. Vitaly (Adapty, https://www.youtube.com/watch?v=8OQEg4Ii91Q&t=1106s) says he knows no one who started paid performance before meaningful revenue or investment, because breaking even means spending roughly one-year LTV (about $40–60 in his simple model) per customer upfront. Ekaterina Gamsriegler recommends a linked spreadsheet of funnel, trial opt-in, revenue per subscription, LTV and payback by plan to see which lever matters most (the curator links her template). Jake Mor notes LTV is an average hiding a wide spread and that lifetime plans attract users who would have stayed anyway, likely lowering LTV. Kenneth Schlenker (https://www.youtube.com/watch?v=tJnJflSXaE4&t=1032s) judges free-tier changes on both install LTV and overall free-plus-paid retention. Marcus Burke (https://www.youtube.com/watch?v=8whgBVOXGTY&t=2621s) says raw predictive LTV is not always what ad algorithms use best; specialist vendors skew values to show variance, which the curator says only pays off at high scale.",
+    "application": "Sauce synthesis: model one-year LTV and payback before paid UA, keep enough cash for the payback window, and compare channels on first-year revenue per acquired payer rather than trial cost.",
+    "limits": "Rules from practitioners and vendors; the $40–60 figure comes from a simple illustrative model. Library comparison: consistent with Adapty LTV formulas and Lino Leighton; no conflict found.",
+    "visuals": []
   }
 ]
