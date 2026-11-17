@@ -16187,7 +16187,8 @@
       "activation",
       "monetization",
       "early stage",
-      "product maturity"
+      "product maturity",
+      "onboard"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16225,7 +16226,10 @@
       "freemium",
       "hard paywall",
       "multiple paywalls",
-      "conversion"
+      "conversion",
+      "test",
+      "tests",
+      "onboard"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16261,7 +16265,10 @@
       "pricing",
       "paywall placement",
       "jobs to be done",
-      "conversion"
+      "conversion",
+      "onboard",
+      "price",
+      "prices"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16331,7 +16338,9 @@
       "commitment",
       "monetization",
       "virality",
-      "freemium"
+      "freemium",
+      "onboard",
+      "retain"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16369,7 +16378,9 @@
       "pricing",
       "launch",
       "new app",
-      "early stage"
+      "early stage",
+      "price",
+      "prices"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16450,7 +16461,8 @@
       "onboarding paywall",
       "hard paywall",
       "refunds",
-      "close button"
+      "close button",
+      "onboard"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16490,7 +16502,10 @@
       "target cpa",
       "unit economics",
       "usage cap",
-      "optimization event"
+      "optimization event",
+      "trial",
+      "optimize",
+      "optimise"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16530,7 +16545,8 @@
       "yearly plan",
       "utility app",
       "paywall design",
-      "no trial"
+      "no trial",
+      "trial"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16568,7 +16584,11 @@
       "discount",
       "ad optimization",
       "signal quality",
-      "pricing"
+      "pricing",
+      "optimize",
+      "optimise",
+      "price",
+      "prices"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16607,7 +16627,9 @@
       "attribution",
       "skan",
       "trial to paid",
-      "paid ua"
+      "paid ua",
+      "optimize",
+      "optimise"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16645,7 +16667,11 @@
       "arpu",
       "early stage",
       "paywall frequency",
-      "annual plan"
+      "annual plan",
+      "test",
+      "tests",
+      "price",
+      "prices"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16684,7 +16710,9 @@
       "price anchoring",
       "international pricing",
       "benchmarking",
-      "premium positioning"
+      "premium positioning",
+      "price",
+      "prices"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16765,7 +16793,10 @@
       "ltv",
       "involuntary churn",
       "payment failures",
-      "cash flow"
+      "cash flow",
+      "price",
+      "prices",
+      "cancel"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16809,7 +16840,9 @@
       "retention",
       "ai onboarding",
       "complex app",
-      "utility app"
+      "utility app",
+      "onboard",
+      "retain"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16847,7 +16880,8 @@
       "high ltv",
       "relationship app",
       "paid ua",
-      "cac"
+      "cac",
+      "onboard"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16891,7 +16925,13 @@
       "pause",
       "retention messaging",
       "apple retention messaging api",
-      "cancellation survey"
+      "cancellation survey",
+      "cancel",
+      "cancels",
+      "cancelling",
+      "retain",
+      "subscription",
+      "unsubscribe"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16931,7 +16971,13 @@
       "creative volume",
       "creative fatigue",
       "testing budget",
-      "scaling"
+      "scaling",
+      "test",
+      "tests",
+      "winner",
+      "winners",
+      "winning ad",
+      "creatives"
     ],
     "activationPhrases": [
       "growth gems"
@@ -16969,7 +17015,11 @@
       "ad set structure",
       "meta ads",
       "angles",
-      "formats"
+      "formats",
+      "test",
+      "tests",
+      "creatives",
+      "winner"
     ],
     "activationPhrases": [
       "growth gems"
@@ -17136,7 +17186,9 @@
       "setup",
       "analytics",
       "amplitude",
-      "mixpanel"
+      "mixpanel",
+      "retain",
+      "onboard"
     ],
     "activationPhrases": [
       "growth gems"
@@ -17178,7 +17230,8 @@
       "crm",
       "pre product-market fit",
       "engagement",
-      "daily use"
+      "daily use",
+      "retain"
     ],
     "activationPhrases": [
       "growth gems"
@@ -17258,7 +17311,12 @@
       "conversion volume",
       "campaign budget",
       "trial cancellations",
-      "ltv"
+      "ltv",
+      "optimize",
+      "optimise",
+      "cancel",
+      "cancels",
+      "cancelling"
     ],
     "activationPhrases": [
       "growth gems"
@@ -17303,7 +17361,9 @@
       "broad targeting",
       "web campaigns",
       "capi",
-      "diversification"
+      "diversification",
+      "test",
+      "tests"
     ],
     "activationPhrases": [
       "growth gems"
@@ -17384,7 +17444,11 @@
       "custom product pages",
       "custom store listings",
       "keyword ranking",
-      "conversion rate"
+      "conversion rate",
+      "optimize",
+      "optimise",
+      "test",
+      "tests"
     ],
     "activationPhrases": [
       "growth gems"

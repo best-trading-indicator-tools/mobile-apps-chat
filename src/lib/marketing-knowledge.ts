@@ -96,6 +96,11 @@ const documents = [...sources as MarketingKnowledgeDocument[], ...designKnowledg
 export const sharedMarketingDocuments = () => documents.filter(note => note.evidence === 'verified' || note.evidence === 'curated');
 // A broad background library must not fill the prompt on one incidental word.
 const broadBackgroundTerms = new Set(['customer', 'content', 'marketing', 'audience', 'product', 'software', 'tool', 'social', 'growth', 'sale', 'writing', 'research', 'platform', 'traffic', 'offer', 'brand', 'workflow', 'context', 'learning', 'background']);
+const broadGemTerms = new Set([...broadDailyTerms, ...broadBackgroundTerms, 'customers', 'user', 'users', 'gems']);
+/** A Growth Gems note joins only when at least two specific topic words match the question. */
+function strongGemMatch(document: MarketingKnowledgeDocument, active: Set<string>) {
+  return new Set(knowledgeTokens((document.activationTopics || []).join(' ')).filter(term => active.has(term) && !broadGemTerms.has(term))).size >= 2;
+}
 
 function matchesActiveTopic(document: MarketingKnowledgeDocument, active: Set<string>, phraseText: string) {
   if (document.activationPhrases?.some(phrase => phraseText.includes(' ' + phrase.toLowerCase() + ' '))) return true;
@@ -301,7 +306,7 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   // reviewed research: they fill open slots, else the best one joins compacted if it fits.
   const gems: MarketingKnowledgeDocument[] = [];
   let gemRoom = budget - JSON.stringify(reviewed).length - 1;
-  for (const note of retrieve(pool.filter(isGrowthGem), Number.MAX_SAFE_INTEGER) as MarketingKnowledgeDocument[]) {
+  for (const note of retrieve(pool.filter(note => isGrowthGem(note) && strongGemMatch(note, active)), Number.MAX_SAFE_INTEGER) as MarketingKnowledgeDocument[]) {
     if (gems.length >= Math.max(1, 3 - reviewed.length)) break;
     const fitted = fitGemNote(note, gemRoom);
     if (!fitted) break;

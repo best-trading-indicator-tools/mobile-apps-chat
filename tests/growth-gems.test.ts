@@ -36,3 +36,10 @@ test('at most one Growth Gems note joins a full answer, compacted within the sha
   assert.ok(compact.author && compact.limits && compact.url);
 });
 
+
+test('a Growth Gems note needs two specific topic words, so vague questions get none', () => {
+  const gemsFor = (question: string) => retrieveMarketingKnowledge(question).filter(note => isGem(note.id)).map(note => note.id);
+  assert.deepEqual(gemsFor('How do I find my first SaaS customers?'), []);
+  assert.deepEqual(gemsFor('Should I offer a discount when users try to cancel their subscription?'), ['growth-gems-cancellation-flows-and-win-back']);
+  assert.deepEqual(gemsFor('How many ad creatives do I need to test before I find a winner?'), ['growth-gems-creative-testing-volume-and-hit-rate']);
+});

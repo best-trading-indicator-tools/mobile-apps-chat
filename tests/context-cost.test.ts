@@ -54,9 +54,7 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // unchanged 8,000-character shared-knowledge budget (November 14, 2026).
   // 79,500 (November 16, 2026): the weekly refresh fills the same note and research budgets
   // more fully (+1,264 characters of context); no section budget was raised.
-  // 81,500 (November 17, 2026): one compacted Growth Gems note can use the room left inside the
-  // same 8,000-character shared-knowledge budget (+2,083 characters here); no section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 81500);
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 79500);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });
