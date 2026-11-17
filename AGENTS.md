@@ -17,7 +17,7 @@
 
 ## Adding Sauce knowledge
 
-- Whenever Dave asks to add or update Sauce knowledge, follow `docs/sauce-knowledge-master-prompt.txt`. Label the source and its scope, compare its claims with existing shared, mentor and product-case evidence, and report the verdict with links. For any conflict, preserve both positions and suggest a specific next step. Keep the reusable local prompt at `~/.codex/prompts/sauce-knowledge-master-prompt.txt` aligned with the repository copy.
+- Whenever Dave asks to add or update Sauce knowledge, follow `docs/sauce-knowledge-master-prompt.txt`. Before reporting, run its live answer check (`npm run knowledge:answers`, DeepSeek key in the git-ignored `.env.local`) and report the pass count. Label the source and its scope, compare its claims with existing shared, mentor and product-case evidence, and report the verdict with links. For any conflict, preserve both positions and suggest a specific next step. Keep the reusable local prompt at `~/.codex/prompts/sauce-knowledge-master-prompt.txt` aligned with the repository copy.
 
 ## AI provider preference
 
