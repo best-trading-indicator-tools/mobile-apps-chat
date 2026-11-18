@@ -42,6 +42,7 @@ For every URL Grok gave:
    - **Verified money:** the author is the founder, or the growth or marketing lead, of a product whose revenue an independent source confirms. Accepted sources are a TrustMRR or other Stripe-verified listing; Sensor Tower, AppMagic or Appfigures estimates for their own app; press or an acquisition with a figure; or the company's own public numbers. Aim for about $10K a month or more. Record the source URL and figure in the leads log.
    - **Not enough:** a screenshot or a "we hit $50K MRR" claim by the author alone. Neither is the reach of a marketer, agency, consultant, coach or newsletter, nor are followers, views or funding without revenue. Log those as `rejected` with the reason `no verified revenue`.
    If revenue can't be checked in about five minutes, log the post as `lead` with the reason `revenue unverified` rather than filing it.
+   Exception: on November 18, 2026 Dave chose to keep the two Victor Guo notes (`victor-guo-content-goals-*`) even though Composio's revenue isn't public. Don't flag or remove them; new Victor posts still have to pass the gate.
 4. Score what is left on decision value for an app or SaaS maker:
    - a concrete tactic, number or case beats opinion;
    - an operator's own result beats a commentator's;
