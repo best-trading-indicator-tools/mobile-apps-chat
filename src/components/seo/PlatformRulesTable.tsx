@@ -22,7 +22,7 @@ export function PlatformRulesTable({ rules }: { rules: ReleasedRule[] }) {
       <div className="flex flex-wrap gap-2" role="group" aria-label="Platform">
         {(['all', 'apple', 'google-play', 'stripe'] as const).map(p => <button key={p} type="button" aria-pressed={platform === p}
           onClick={() => { setPlatform(p); setArea('all'); }} className={`${chip} border-line-strong bg-panel text-muted hover:text-text`}>
-          {p !== 'all' && <span aria-hidden="true" className={`mr-2 inline-block size-2 rounded-full ${DOT[p]}`} />}{p === 'all' ? 'All platforms' : LABEL[p]}
+          {p !== 'all' && <span aria-hidden="true" className={`mr-2 inline-block size-2 rounded-full ${DOT[p]}`} />}{p === 'all' ? 'All platforms' : LABEL[p]} <span className="tabular-nums text-dim">{p === 'all' ? rules.length : rules.filter(r => r.platform === p).length}</span>
         </button>)}
       </div>
       <div className="flex gap-2">
