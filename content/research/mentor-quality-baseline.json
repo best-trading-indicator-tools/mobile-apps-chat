@@ -2162,6 +2162,38 @@
         "question": "What CPM and payout cap should I offer creators in a clipping campaign?",
         "guidance": "Give Michael Dawn's example ($2 per 1,000 views with a $200 cap to attract creators, then $1 and $100 once volume is there) and Max Hirsch's or Nick Lawton's alternatives if in context; say to judge on installs and paying users.",
         "answerBoundary": "Examples from specific campaigns, not market benchmarks; Michael's result is an outlier by his own account."
+      },
+      {
+        "sourceId": "jonny-scales-ugc-hook-testing-system-2026-11-17",
+        "sourceUrl": "https://x.com/jonnyscales/status/2122696886683341247",
+        "sourceTitle": "Jonny UGC: every creator films every hook, then freeze the winning hook and test the body",
+        "question": "I have 10 UGC creators for my app. How should I test hooks so one bad creator doesn't skew the results?",
+        "guidance": "Explain Jonny UGC's system: a weekly brief of 3 narratives with about 2 hooks each, every creator films every hook (about 10 data points per hook), kill hooks that flop across creators, then freeze the winner and test body, demo and CTA.",
+        "answerBoundary": "Self-reported agency claim ($8.5M ARR for clients) with no per-hook data; with few creators the sample per hook is too small."
+      },
+      {
+        "sourceId": "jonny-scales-ugc-hook-testing-system-2026-11-17",
+        "sourceUrl": "https://x.com/jonnyscales/status/2122696886683341247",
+        "sourceTitle": "Jonny UGC: every creator films every hook, then freeze the winning hook and test the body",
+        "question": "We found a UGC hook that went viral. What should we test next to get installs?",
+        "guidance": "Following Jonny UGC, keep the winning hook unchanged and send it back to the whole creator roster with new bodies, scripts, product demos and CTAs; judge on installs, not views.",
+        "answerBoundary": "Self-reported agency method; conversion testing results are not shown."
+      },
+      {
+        "sourceId": "andrey-chernyshuk-launch-video-storyboards-2026-11-17",
+        "sourceUrl": "https://x.com/dchernyshuk/status/2122681113579782150",
+        "sourceTitle": "Andrey (Skale): storyboarding SaaS launch videos from UI pieces, a controversial or bold-promise hook and a mechanism-led story",
+        "question": "How do I storyboard a launch video for my SaaS without a film crew?",
+        "guidance": "Explain Andrey's Map, Cut, Colorize process: map one product flow, cut the UI into bite-sized pieces (never a whole dashboard on one screen), add gradients, zooms and transitions; choose a 2D UI storyboard or a founder-led explainer.",
+        "answerBoundary": "Self-reported studio results (Bud launch about 700K views); views are not signups."
+      },
+      {
+        "sourceId": "andrey-chernyshuk-launch-video-storyboards-2026-11-17",
+        "sourceUrl": "https://x.com/dchernyshuk/status/2122681113579782150",
+        "sourceTitle": "Andrey (Skale): storyboarding SaaS launch videos from UI pieces, a controversial or bold-promise hook and a mechanism-led story",
+        "question": "What hook and structure should my startup's launch video on X use?",
+        "guidance": "Give Andrey's two hook types, controversy aimed at the ICP or a bold product promise, and the Aside flow: hook, problem, solution, payoff, trust; retention comes from explaining the mechanism. Mention Matt Epstein's before-and-after alternative if in context.",
+        "answerBoundary": "Examples from AI/dev-tool launches; consumer-app transfer is untested; the author sells launch videos."
       }
     ]
   },

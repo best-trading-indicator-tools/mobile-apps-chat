@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-17",
-  "count": 235,
+  "reviewedAt": "2026-11-18",
+  "count": 237,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -11135,6 +11135,90 @@
           ],
           "decision": "Check how much of your installs really come from search before planning ASO and Apple Ads.",
           "credit": "Zoomd, Sensor Tower estimates (US iOS, Jul-Sep 2026) · shared by Thomas Petit on X, Oct 28, 2026"
+        }
+      ]
+    },
+    {
+      "id": "andrey-chernyshuk-launch-video-storyboards-2026-11-17",
+      "title": "Andrey (Skale): storyboarding SaaS launch videos from UI pieces, a controversial or bold-promise hook and a mechanism-led story",
+      "author": "Andrey (@dchernyshuk), Head of Operations at Skale Solutions (launch-video studio)",
+      "url": "https://x.com/dchernyshuk/status/2122681113579782150",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-17",
+      "checkedAt": "2026-11-18",
+      "topics": [
+        "launch video",
+        "saas launch",
+        "startup launch video",
+        "storyboard",
+        "storyboarding",
+        "product video",
+        "motion design",
+        "ui animation",
+        "founder-led explainer",
+        "2d storyboard",
+        "hook",
+        "controversy hook",
+        "bold promise",
+        "retention",
+        "icp",
+        "x launch",
+        "skale",
+        "andrey"
+      ],
+      "activationTopics": [
+        "launch video",
+        "storyboard",
+        "storyboarding",
+        "saas launch",
+        "founder-led explainer",
+        "2d storyboard",
+        "bold promise",
+        "controversy hook",
+        "skale"
+      ],
+      "coverage": "Full X article read through the FxTwitter mirror on 2026-11-18; all 8 storyboard images inspected and 2 saved. The 700K-view claim was checked against the embedded launch post (@orchidsapp's Bud, 718K views at check time); the other launch videos were not watched.",
+      "summary": "Andrey says his first storyboard, for the Bud launch, got 700K views in 24 hours organically (718K when checked) and led to launch work for Cognition, Airwallex and Contra. A storyboard is built like a website: wireframe the flow and goal, detail the key section, gather references, set type, colour and layout, keep contrast between sections; it needs ICP and product knowledge plus UI and poster design. Hook: controversy (\"piss everyone off but your client's ICP\"; Aside: \"All the AI browsers suck. We killed them\") or a bold product promise (Typesafe: as smart as frontier models, 20–200x faster, 40–400x cheaper); don't attack an established competitor by name. Retention comes from explaining the mechanism. Aside's flow: controversial hook, problem, solution, payoff (it can refund your money), security (data stays local). Two types need no film crew: a 2D UI storyboard without footage and a founder-led explainer with footage. Process: Map one product flow (why it helps, who it's for, a walkthrough), Cut the UI library into bite-sized pieces (never a whole dashboard on one screen), Colorize with gradients, zooms and transitions.",
+      "application": "Sauce synthesis for a SaaS or app launch post: pick one flow, write the hook as a claim your ICP would fight for, follow hook > problem > solution > payoff > trust, and cut the UI into single-element shots. Judge the launch on signups or installs from the post, not views. Proposals, not Andrey's results.",
+      "limits": "Self-reported studio results; only the Bud view count was seen, and views are not signups. His studio sells launch videos (conflict of interest). Examples are AI/dev-tool launches on X; consumer-app transfer is untested. Not a Sauce mentor's own experience. Complements Matt Epstein's retention rules; context-dependent with his before-and-after format, which shows the outcome rather than explaining the mechanism.",
+      "visuals": [
+        {
+          "id": "andrey-aside-storyboard-snippets",
+          "title": "Aside launch storyboard: UI cut into single-element frames",
+          "url": "https://gimmethesauce.com/research/andrey-chernyshuk-launch-storyboards/aside-storyboard-snippets.webp",
+          "basis": "product-example",
+          "topics": [
+            "storyboard",
+            "launch video",
+            "2d storyboard",
+            "ui cuts",
+            "bold promise"
+          ],
+          "caption": "Andrey (Skale): frames from the Aside browser launch storyboard, each showing one UI element or one claim. A product example, not proof of performance.",
+          "publisher": "Andrey (Skale Solutions)",
+          "speaker": "Andrey",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": []
+        },
+        {
+          "id": "andrey-bevel-health-ui-cuts",
+          "title": "Bevel Health: a mobile app's UI cut into bite-sized storyboard pieces",
+          "url": "https://gimmethesauce.com/research/andrey-chernyshuk-launch-storyboards/bevel-health-ui-cuts.webp",
+          "basis": "product-example",
+          "topics": [
+            "storyboard",
+            "launch video",
+            "ui cuts",
+            "motion design"
+          ],
+          "caption": "Andrey (Skale): Bevel Health app UI cut into bite-sized storyboard pieces (data points, sleep card, assistant). A product example, not proof of performance.",
+          "publisher": "Andrey (Skale Solutions)",
+          "speaker": "Andrey",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": []
         }
       ]
     },

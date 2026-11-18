@@ -25,6 +25,7 @@ import yasminCultBrandProvenance from '../content/research/yasmin-saira-cult-bra
 import growthGemsProvenance from '../content/research/growth-gems-provenance.json';
 import thomasPetitXProvenance from '../content/research/thomas-petit-x-provenance.json';
 import victorGoalsProvenance from '../content/research/victor-guo-content-goals-provenance.json';
+import andreyStoryboardProvenance from '../content/research/andrey-chernyshuk-launch-storyboards-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -557,7 +558,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -776,4 +777,34 @@ test('Victor Guo content-goals notes answer goal, metric and hook questions with
     assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
   }
   assert.deepEqual(retrieveMarketingKnowledge('Fix my Python script'), []);
+});
+
+test('Nov 17 Grok intake notes answer their scenarios and keep Andrey storyboard pixels intact', async () => {
+  const ids = ['jonny-scales-ugc-hook-testing-system-2026-11-17', 'andrey-chernyshuk-launch-video-storyboards-2026-11-17'];
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 4);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.equal(notes[0]?.id, scenario.sourceId, scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  for (const note of sources.filter(n => ids.includes(n.id))) {
+    assert.match(note.limits, /Self-reported/);
+    assert.match(note.application, /Sauce synthesis/);
+  }
+  const note = sources.find(n => n.id === ids[1])!;
+  assert.deepEqual([note.id], andreyStoryboardProvenance.notes);
+  assert.equal(note.visuals.length, andreyStoryboardProvenance.assets.length);
+  for (const asset of andreyStoryboardProvenance.assets) {
+    const visual = note.visuals.find(v => v.id === asset.visualId)!;
+    assert.ok(visual, asset.visualId);
+    assert.equal(visual.basis, 'product-example');
+    assert.match(visual.caption, /Andrey \(Skale\)/);
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
 });

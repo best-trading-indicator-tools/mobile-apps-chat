@@ -1,0 +1,68 @@
+{
+  "day": "2026-11-17",
+  "askedAt": "2026-11-18T06:12:00Z",
+  "grok": "answered",
+  "note": "Grok on X (Auto) returned 7 posts after about 4 minutes; all 7 verified as published on 2026-11-17 via the FxTwitter mirror. No follow-up question was needed (7 >= 5).",
+  "candidates": [
+    {
+      "url": "https://x.com/jonnyscales/status/2122696886683341247",
+      "author": "@jonnyscales",
+      "verdict": "filed",
+      "reason": "Own agency result: '$8.5M in ARR' added for client apps (self-reported, end of this article). New in the library: every creator films every hook to remove creator variance, then freeze the winning hook and test the body. Complementary to Short Form Savages, Julia Pintar and Pok Pok iteration notes; context-dependent with Hector Serrano's open briefs; no direct conflict.",
+      "gate": "results:$8.5M ARR added for clients (this article)",
+      "noteIds": [
+        "jonny-scales-ugc-hook-testing-system-2026-11-17"
+      ]
+    },
+    {
+      "url": "https://x.com/dchernyshuk/status/2122681113579782150",
+      "author": "@dchernyshuk",
+      "verdict": "filed",
+      "reason": "Own result: his first storyboard (Bud launch) got 700K views in 24h (self-reported in this article; the embedded @orchidsapp post showed 718K views). New: storyboarding SaaS launch videos from UI pieces (Map, Cut, Colorize), controversy or bold-promise hooks, mechanism-led retention. Complementary to Matt Epstein's launch-video process; context-dependent with his before-and-after format; no direct conflict.",
+      "gate": "results:700K views on a storyboarded launch video (this article; 718K on https://x.com/orchidsapp/status/2046605073741119800)",
+      "noteIds": [
+        "andrey-chernyshuk-launch-video-storyboards-2026-11-17"
+      ]
+    },
+    {
+      "url": "https://x.com/zackpaid/status/2122629562848670001",
+      "author": "@zackpaid",
+      "verdict": "lead",
+      "reason": "Own agency results (e.g. $6.11 vs $14.16 CPL, $2.8M+ revenue from one iMessage ad) but for lead-gen in home services, finance and legal, not apps or SaaS; transfer to app installs untested. Overlaps the lo-fi native formats already in growth-gems-ad-creative-formats-and-benchmarks. Worth filing if an app-specific test appears.",
+      "gate": "results:CPL $6.11 vs $14.16 on a finance account (this article)",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/michaelonx_/status/2122714289794675193",
+      "author": "@michaelonx_",
+      "verdict": "rejected",
+      "reason": "No own results: a study of 100 other apps that reached $100k MRR (summary of other people's results).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/freddyfvng/status/2122743906550858062",
+      "author": "@freddyfvng",
+      "verdict": "rejected",
+      "reason": "No own results: restates Adapty's aggregate data on 30k subscription apps (a public report), not the author's own work. The weekly-plan and experiment findings are close to growth-gems-plan-mix-and-premium-options and growth-gems-trial-design-choices.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/boringmarketer/status/2122676452957049003",
+      "author": "@boringmarketer",
+      "verdict": "rejected",
+      "reason": "No own results: analysis of 336 Meta ads from 48 DTC brands run by others; DTC, not apps or SaaS.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/thegreatola/status/2122612283037696483",
+      "author": "@thegreatola",
+      "verdict": "rejected",
+      "reason": "No own results for the tactic: the AI-agent content engine is described with an estimated cost only; the author's results are follower growth for a past employer (followers alone do not count).",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-18",
+ "label": "shared general knowledge / launch videos / storyboarding SaaS launch videos",
+ "requestedBy": "Daily Grok marketing intake for 2026-11-17 (docs/grok-marketing-daily.md).",
+ "author": {
+  "name": "Andrey",
+  "handle": "@dchernyshuk",
+  "profile": "https://x.com/dchernyshuk",
+  "description": "Head of Operations at Skale Solutions, a launch-video studio."
+ },
+ "coverage": "Article text and all 8 article images read through the FxTwitter mirror. Engagement at check time: about 23.8K views, 559 likes, 1,079 bookmarks. The embedded Bud launch post (https://x.com/orchidsapp/status/2046605073741119800) showed 718K views. Six images were not saved: a decorative last storyboard, an Aside intro frame, Airwallex explorations, two Linearty UI sheets, and a Typesafe/Jev board showing the founder.",
+ "notes": [
+  "andrey-chernyshuk-launch-video-storyboards-2026-11-17"
+ ],
+ "assets": [
+  {
+   "visualId": "andrey-aside-storyboard-snippets",
+   "sourcePost": "https://x.com/dchernyshuk/status/2122681113579782150",
+   "originalFile": "https://pbs.twimg.com/media/HVt6qmQacAAv2mm.jpg (article caption: Snippets of Aside storyboard)",
+   "originalSha256": "d99bcfc3c895acc514ee4b6873c66fdf259a753345aabde2b50bfee274ebf1eb",
+   "path": "public/research/andrey-chernyshuk-launch-storyboards/aside-storyboard-snippets.webp",
+   "width": 3900,
+   "height": 3320,
+   "savedSha256": "843080f44c364bca2f1bd94892635751e167f6e920cde0ba1dda63eaa4cea320",
+   "decodedPixelsSha256": "0e9dbbacdb61bbdb4a49efb5b844d05cda85793b82d129d8c00507eb5460407a",
+   "transformation": "Original full-resolution image from the X article (pbs.twimg.com, name=orig). Alpha removed (none present), no crop or other change; losslessly encoded to WebP and decoded pixels verified identical to the original. No AI cleanup.",
+   "visualReview": "Inspected after saving: six complete frames, all text legible; no webcam, author photo or promotional banner.",
+   "reviewed": true
+  },
+  {
+   "visualId": "andrey-bevel-health-ui-cuts",
+   "sourcePost": "https://x.com/dchernyshuk/status/2122681113579782150",
+   "originalFile": "https://pbs.twimg.com/media/HXU-IAobIAAnJVO.jpg (article caption: Bevel Health UIs)",
+   "originalSha256": "cdbdecea2e97922d7eb9e60dbf0dd025d9e5c178656a2ab89f80897ec9c0882f",
+   "path": "public/research/andrey-chernyshuk-launch-storyboards/bevel-health-ui-cuts.webp",
+   "width": 3888,
+   "height": 3304,
+   "savedSha256": "b9aa4cf5f792170c8788ab1ef736e61dfe7da65de3d67ae85e11a3d0c3c8eb40",
+   "decodedPixelsSha256": "2c2585297fc72e048b1e7d8a34a6f7a76741f07b428a59dafd484157b1aafe6a",
+   "transformation": "Original full-resolution image from the X article (pbs.twimg.com, name=orig). Alpha removed (none present), no crop or other change; losslessly encoded to WebP and decoded pixels verified identical to the original. No AI cleanup.",
+   "visualReview": "Inspected after saving: six complete frames of app UI pieces, all text legible; no webcam, author photo or promotional banner.",
+   "reviewed": true
+  }
+ ]
+}
