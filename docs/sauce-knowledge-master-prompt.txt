@@ -24,7 +24,7 @@ Suggest a concrete next step whenever the comparison finds a material difference
 
 4. Check and report
 
-Commit completed changes and push directly to `main`. When several sources or fixes are in progress, commit them locally and push once for the whole batch: the knowledge index rebuilds and deploys every two hours when knowledge changed, so the batch is live within about two hours. Do not dispatch the index by hand to publish sooner unless David asks for it. Never open or propose a pull request. Verify the commit on the remote `main` before reporting it as pushed.
+Commit completed changes and push directly to `main`. When several sources or fixes are in progress, commit them locally and push once for the whole batch: the knowledge index rebuilds and deploys every four hours when knowledge changed, so the batch is live within about four hours. Do not dispatch the index by hand to publish sooner unless David asks for it. Never open or propose a pull request. Verify the commit on the remote `main` before reporting it as pushed.
 
 Follow the repository’s knowledge validation and publication procedure. Check that a realistic question retrieves the correctly labeled source under the intended scope.
 

@@ -89,7 +89,7 @@ Write `docs/grok-marketing-leads/$DAY.json`:
 
 Never include Grok conversation URLs, transcripts, cookies or credentials.
 
-Commit everything in one commit and push straight to `main` (never a pull request, never a force-push), ending the message with the Claude co-author line. If the push is rejected, run `git fetch origin && git rebase origin/main`, then push again, once. Check that the commit is on `origin/main`. The knowledge index publishes within about two hours; do not dispatch it by hand.
+Commit everything in one commit and push straight to `main` (never a pull request, never a force-push), ending the message with the Claude co-author line. If the push is rejected, run `git fetch origin && git rebase origin/main`, then push again, once. Check that the commit is on `origin/main`. The knowledge index publishes within about four hours; do not dispatch it by hand.
 
 Tested on November 17, 2026 for the 16th. Grok on X (Auto) took about three minutes and returned 11 posts with exact status URLs and engagement. That run was a test, so nothing was filed and no leads log was written.
 

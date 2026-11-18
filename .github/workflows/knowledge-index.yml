@@ -1,12 +1,12 @@
 name: Update knowledge index
 
 on:
-  # Every two hours instead of on every push: knowledge pushes come in bursts, and each
+  # Every four hours instead of on every push: knowledge pushes come in bursts, and each
   # run rebuilds the index and deploys (about 5 Actions minutes). A slot runs only when a
   # path in scripts/knowledge-paths.json changed since the last indexed revision.
   # Founder refresh and The Mobile Takeaway still dispatch it straight after they commit.
   schedule:
-    - cron: '41 */2 * * *'
+    - cron: '41 */4 * * *'
   workflow_dispatch:
 
 concurrency:
