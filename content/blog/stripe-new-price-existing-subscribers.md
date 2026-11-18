@@ -2,6 +2,7 @@
 title: "How do I raise my Stripe price for new customers only?"
 summary: "Create a new recurring Price and point new checkouts to it. Rehearse both a first purchase and a legacy renewal so you can verify who will actually be charged the new amount."
 date: '2026-11-09'
+updated: '2026-11-18'
 audience: SaaS makers
 topic: Subscription price changes
 section: subscriptions
@@ -18,7 +19,7 @@ Create a second Stripe Price for the new monthly amount and use its ID for new p
 
 ## Follow one new purchase and one renewal
 
-Suppose you sell a single-seat scheduling plan for $12 a month and decide to charge future customers $18. Both prices are in USD with the same monthly interval. There are no trials, discounts, taxes or prorations in this example.
+Suppose you sell a single-seat scheduling plan for $12 a month and decide to charge future customers $18. Both prices are in USD with the same monthly interval. There are no trials, discounts, taxes or prorations in this example. Customers who switch plans mid-period raise a separate question: [when to charge the prorated difference](/blog/stripe-upgrade-proration).
 
 In a sandbox, keep one existing subscription on the $12 Price. Create the $18 Price under the same product, then change a test checkout to use it. Check the following outcomes before touching the live purchase path.
 

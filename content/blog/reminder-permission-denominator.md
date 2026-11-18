@@ -2,6 +2,7 @@
 title: Measure whether reminders work before optimizing the permission prompt
 summary: "Compare completed tasks per eligible user after the reminders come due. Permission acceptance alone can rise while fewer people follow through."
 date: '2026-11-05'
+updated: '2026-11-18'
 audience: App makers
 topic: Activation
 section: activation
@@ -28,7 +29,7 @@ The same distinction matters beyond reminders: [a successful API request is not 
 
 ## Put the permission request in a decision someone recognizes
 
-A first-time user chooses a day, sees what the reminder will say and taps “Remind me.” At that point the system’s permission request answers a question the person has just raised. Preserve the saved task if they decline. On their next visit they should still be able to see it and mark it done. Apple recommends requesting authorization in context and lets apps inspect their current notification settings. [Apple’s notification authorization guide](https://developer.apple.com/documentation/usernotifications/asking-permission-to-use-notifications)
+A first-time user chooses a day, sees what the reminder will say and taps “Remind me.” At that point the system’s permission request answers a question the person has just raised. On iOS, [provisional notifications skip the prompt but arrive quietly](/blog/ios-provisional-notifications); compare them by the same outcome. Preserve the saved task if they decline. On their next visit they should still be able to see it and mark it done. Apple recommends requesting authorization in context and lets apps inspect their current notification settings. [Apple’s notification authorization guide](https://developer.apple.com/documentation/usernotifications/asking-permission-to-use-notifications)
 
 Have a teammate run four cases on a device: allow, decline, return with permission already denied, and save a second reminder after allowing the first. Watch where the same setup screen repeats or where the app claims a reminder is scheduled despite lacking permission. Those are product fixes you can make before interpreting an experiment.
 
