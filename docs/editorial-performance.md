@@ -151,3 +151,11 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - Signed back in to Bing Webmaster Tools with Google (account daveatt.attias@gmail.com, which owns the site). The daily task prompt now says how to sign in.
 - Bing: 0 impressions, 0 clicks (data to Nov 16). The homepage still shows the previous owner's record (last crawl Nov 8 2024, NOINDEX) after the Nov 13 and Nov 16 requests; not requested again today (3-day rule, next Nov 19).
 - URL Submission: 13 URLs accepted: today's two articles, `/stats`, `/voice`, `/platform-rules` and the 8 `/tools/subscription-pricing/{category}` calculators. Nothing from the Nov 18 releases is left to submit.
+
+### 2026-11-18: Yandex Webmaster added (Mac Chrome)
+
+- Site added to Yandex Webmaster under a new Yandex ID linked to Google (daveatt.attias@gmail.com) and verified as owner with `public/yandex_ee7197915c893e67.html` (commit 915e685).
+- Sitemap: not added. Yandex's Sitemap tool is read-only during an incident on their side; Yandex still reads the `Sitemap:` line in robots.txt. The daily task adds it once the tool accepts input.
+- Reindex pages (10 a day): `/`, `/blog`, today's two articles, `/tools`, `/benchmarks`, `/questions`, `/platform-rules`, `/directory`, `/vs`. All "In queue".
+- IndexNow already posts every change to Yandex directly since commit 011c3a4 (first run: HTTP 200 for 86 URLs).
+- Naver Search Advisor: not added. Claude in Chrome blocks the site, and a Naver account usually needs a Korean phone number. IndexNow covers Naver.

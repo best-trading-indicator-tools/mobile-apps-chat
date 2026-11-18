@@ -16,6 +16,7 @@ Chrome and the desktop app must be open. An expired Google or Microsoft session,
 3. **Bing Webmaster Tools.**
    - Search Performance totals and top pages/queries; Sitemaps last crawl; IndexNow receipts.
    - URL Inspection of the homepage and one or two recent articles. Until Bing reports the homepage indexed, request indexing of the homepage and submit today's articles plus any released URL not yet submitted through URL Submission (100 a day quota; never resubmit the same URL within 7 days).
+3b. **Yandex Webmaster** (site verified Nov 18 by `public/yandex_ee7197915c893e67.html`; keep that file). Read the search and indexed-page totals, add `sitemap.xml` once the Sitemap tool accepts input again, and send up to 10 URLs a day to Reindex pages: today's articles first, then important pages not sent before. Login is Yandex ID through Google (daveatt.attias@gmail.com); the Google button opens a popup the task cannot drive, so a signed-out session is reported as "Needs Dave".
 4. **Errors and fixes.** Run `npm run seo:health`, a free crawl of every live sitemap URL. It checks status codes, redirects, noindex, canonical, robots.txt, duplicate titles and descriptions, and broken internal links. Then read what the engines report:
    - Google: the Pages report (each error reason and its example URLs), sitemap errors, and the Enhancements and structured-data errors.
    - Bing: sitemap errors, Site Explorer errors, and Recommendations.
