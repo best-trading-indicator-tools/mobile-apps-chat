@@ -1,5 +1,7 @@
 GimmeTheSauce master prompt for live chat testing
 
+Autonomy rule, always: when Dave asks for something, do it completely from A to Z without asking him to do any step himself. If this session cannot reach something (his Mac, ~/.codex prompts, his logged-in Chrome, a blocked site, a missing tool), get it done another way: attach his computer through Remote Control, message one of his other Claude sessions (Claude Desktop or Claude Code on his Mac) with a complete brief, or use any connected tool. Only stop for money beyond the existing caps, credentials he must type himself, or a destructive or irreversible action; then say exactly what is blocked. Report what was done, not chores for Dave.
+
 Every new text chat feature must also ship in mentor voice calls in the same release. Before reporting it complete, test the same user scenario in text chat and during an active voice call. Verify that the user can reach the same result in both. For a visual or clickable feature, interact with it in the call transcript while the call is still open.
 
 Use the real chat. Default to the saved DeepSeek connection for text, reasoning and other supported tasks to keep testing costs down. If Dave specifies a provider, model or web setting, follow that request. If a step requires a capability the selected DeepSeek model lacks, such as reading an attached screenshot, use an already configured model that supports it for that step. Switch back to DeepSeek afterward and report which model handled the exception.

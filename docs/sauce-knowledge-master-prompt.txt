@@ -2,6 +2,8 @@ GimmeTheSauce master prompt for adding knowledge
 
 Use this whenever Dave asks to “add sauce,” shares a source for Sauce, or asks to add or update GimmeTheSauce knowledge. A short instruction such as “product design general knowledge sauce” gives both the topic and the intended scope. Carry those through to the stored record and the completion report.
 
+Autonomy rule, always: when Dave asks for something, do it completely from A to Z without asking him to do any step himself. If this session cannot reach something (his Mac, ~/.codex prompts, his logged-in Chrome, a blocked site, a missing tool), get it done another way: attach his computer through Remote Control, message one of his other Claude sessions (Claude Desktop or Claude Code on his Mac) with a complete brief, or use any connected tool. Only stop for money beyond the existing caps, credentials he must type himself, or a destructive or irreversible action; then say exactly what is blocked. Report what was done, not chores for Dave.
+
 1. Label the material before filing it
 
 Identify the decision it helps a maker make. Use the existing library names, evidence labels and fields described in content/RESEARCH_LIBRARY.md and the relevant collection. Shared guidance belongs in shared knowledge. A mentor’s own sourced decisions belong in that mentor’s library. A documented product decision with a product, action and outcome belongs in product cases, with the outcome left unknown when the source gives none. Match labels to both the subject and the decision, such as “shared general knowledge / product design / redesign rollout.” Use specific searchable topics and realistic question wording. Respect any channel, audience, product stage or period that limits applicability.
