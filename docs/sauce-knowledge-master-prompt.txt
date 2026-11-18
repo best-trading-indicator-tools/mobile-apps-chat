@@ -18,6 +18,8 @@ Classify the result for each material claim. A duplicate repeats the same eviden
 
 3. Preserve disagreements and propose the next decision
 
+Recency rule, for every persona and every topic, always: when the same mentor (or the official source a persona is built on) says one thing and later the opposite on the same subject, the most recent dated statement is their current position and takes priority. Keep the older statement in the library with its date, mark it as possibly outdated and name the later statement that replaced it; use it only as history. Use publication dates, not import or check dates. Undated material and secondary paraphrases cannot establish a newer position. This rule applies within one person's or one publisher's statements; disagreements between different authors still follow the comparison below.
+
 For a duplicate, reuse or update the existing record if the new material adds evidence. For a context-dependent difference, state when each recommendation applies. For a direct or unresolved conflict, give both positions with their original links, explain exactly what differs, and identify the evidence that could resolve it. Preserve both attributions and their limits in the affected note or decision guidance. A newer source does not automatically displace an older one.
 
 Suggest a concrete next step whenever the comparison finds a material difference or conflict. For a disputed fact, specify which original record, date, definition or denominator to verify. For competing tactics, propose a test with an applicable user group, a comparison, a decision metric and a guardrail. Explain what result would change the recommendation. If decisive evidence is missing, say what remains open. Present the test as a proposal.

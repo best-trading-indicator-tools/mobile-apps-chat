@@ -47,7 +47,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // Includes the expanded canonical mentor directory; source-section budgets
   // are asserted separately above so roster growth cannot hide unbounded research.
   // 41,000 leaves room for the November 10 AppsFlyer analyst directory line.
-  assert.ok(a.persona.length < 41000);
+  // 41,200 (November 18, 2026): Dave's standing rule that a mentor's most recent statement
+  // always wins adds about 110 characters to the shared rules (main was at 40,977).
+  assert.ok(a.persona.length < 41200);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the
@@ -56,7 +58,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // more fully (+1,264 characters of context); no section budget was raised.
   // 80,000 (November 17, 2026): Rob Hoffman's directory line adds 233 characters to the
   // persona (still under its 41,000 cap); main was at 79,490. No section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 80000);
+  // 80,200 (November 18, 2026): the same standing recency rule (about 110 characters of
+  // shared rules); no section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 80200);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });
