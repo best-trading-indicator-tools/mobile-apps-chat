@@ -135,6 +135,7 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 
 - Google indexing requested at 07:45-08:00 Paris for the 9 hubs planned for today, all "URL is not on Google": `/questions`, `/templates`, `/paywalls`, `/paywalls/health-fitness`, `/paywalls/finance`, `/paywalls/education`, `/benchmarks/paywall-conversion-rate`, `/benchmarks/meta-ads`, `/connect/tools`. Daily quota ran out at `/about` (the property allows about 9 a day). **The Mac task should not request these again today; request `/about` first on Nov 19.** Today's articles may hit the quota; leave them to the sitemap if so.
 - Bing Webmaster Tools was signed out, so `/stats` and `/voice` were not added to URL Submission; the Mac task should add them if it is signed in. IndexNow already covers both.
+- Released later on Nov 18: `/platform-rules` (App Store, Google Play and Stripe rules tracker), weekly archives `/trends/2026-w38` to `/trends/2026-w46` (one more each Monday), and `/tools/subscription-pricing/{category}` for the 8 benchmark categories. All are in the sitemap. **Nov 19 Google: request `/platform-rules` right after `/about`**, then the hubs already listed; leave the archives and category calculators to the sitemap. Bing URL Submission: `/platform-rules` and the 8 category calculators.
 
 ### 2026-11-18: search engines (Mac Chrome task)
 
