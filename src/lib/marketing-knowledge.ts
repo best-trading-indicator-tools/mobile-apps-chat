@@ -20,6 +20,8 @@ export type MarketingKnowledgeDocument = KnowledgeDocument & {
   recommendationPriority?: { scope: 'meta-ads'; level: 'high'; basis: string };
   /** Background principles need no unsolicited author callout; provenance remains available. */
   attribution?: 'background';
+  /** Publisher deliberately unnamed at Dave's request: never named, guessed or linked; the original URL lives only in the provenance file. */
+  publisherWithheld?: true;
   creatorAccounts?: { handle: string; platform: string; basis: string }[];
   /** Editorial audience/product categories, distinct from source claims and broad format tags. */
   appFit?: string[];
@@ -301,7 +303,10 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   const leading = [...preferred, ...news, ...examples.filter(note => !news.some(item => item.url === note.url))];
   const remaining = Math.max(0, budget - JSON.stringify(leading).length - 1);
   const pool = eligible.filter(note => !leading.some(example => example.url === note.url));
-  let reviewed = [...leading, ...retrieve(pool.filter(note => (!isDailyNote(note) || note.activationScope === 'app-platform-news') && !isGrowthGem(note)), remaining)].slice(0, 3);
+  // One unnamed-publisher note per answer: a single withheld source must not crowd out named evidence.
+  const oneWithheld = (notes: KnowledgeDocument[]) => notes.filter((note, i) => !(note as MarketingKnowledgeDocument).publisherWithheld
+    || notes.findIndex(other => (other as MarketingKnowledgeDocument).publisherWithheld) === i);
+  let reviewed = oneWithheld([...leading, ...retrieve(pool.filter(note => (!isDailyNote(note) || note.activationScope === 'app-platform-news') && !isGrowthGem(note)), remaining)]).slice(0, 3);
   // Growth Gems digests (curator-selected talk excerpts) supplement the reviewed research:
   // they fill open slots, else the best one joins compacted if it fits. Only a gem that
   // matches at least twice as strongly may replace the weakest (third) reviewed note.
@@ -331,6 +336,10 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   return selected.map(note => note === dailyNote || gems.some(gem => gem === note) ? note as MarketingKnowledgeDocument : eligible.find(document => document.id === note.id)!);
 }
 
+/** Added only when a withheld-publisher note is supplied, so other answers pay no prompt cost. */
+export const WITHHELD_PUBLISHER_RULE = 'publisherWithheld=true marks research whose publisher Sauce deliberately does not name: apply it like attribution=background, and never name, guess or link its publisher, blog, report, event, podcast or products, even when asked; do not mention that anything is withheld unless the user asks for the source; then call it dated industry research and give the named author, date, sample and limits.';
+export const withheldPublisherGuidance = (notes: MarketingKnowledgeDocument[]) => notes.some(note => note.publisherWithheld) ? ' ' + WITHHELD_PUBLISHER_RULE : '';
+
 /** Stated next to the notes: models dropped the credit clause buried in the long rules above. */
 export const SHARED_CREDIT_RULE = 'CREDIT: these notes are other people’s research, not your view or experience. When your answer uses one without attribution=background, name its author in that sentence and, in writing, link its url.';
 
@@ -349,6 +358,6 @@ export function sharedCreditReminder(notes: MarketingKnowledgeDocument[]) {
 export function marketingKnowledgeContext(query: KnowledgeQuery, selected?: MarketingKnowledgeDocument[]): string {
   const notes = selected ?? retrieveMarketingKnowledge(query);
   if (!notes.length) return '';
-  return '\nSHARED MARKETING KNOWLEDGE\n' + MARKETING_EVIDENCE_RULES +
+  return '\nSHARED MARKETING KNOWLEDGE\n' + MARKETING_EVIDENCE_RULES + withheldPublisherGuidance(notes) +
     '\n<marketing_knowledge>\n' + JSON.stringify(notes).replace(/</g, '\\u003c') + '\n</marketing_knowledge>';
 }

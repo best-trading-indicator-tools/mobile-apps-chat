@@ -860,3 +860,29 @@ test('Andrew Shin Santa Cruz Paleo UGC notes answer roster, format and creator-m
   }
   assert.ok(!retrieveMarketingKnowledge('How do I price a SaaS annual plan?').some(n => n.id.startsWith(prefix)));
 });
+
+test('withheld-publisher subscription notes answer their scenarios without ever naming or linking the publisher', () => {
+  const prefix = 'subscription-playbook-';
+  const notes = sources.filter(n => n.id.startsWith(prefix));
+  assert.equal(notes.length, 24);
+  const publisher = /revenue\s*cat|sub club|state of subscription apps|app growth annual|david barnard|charlie chapman|jacob eiting/i;
+  for (const note of notes) {
+    assert.equal(note.attribution, 'background');
+    assert.equal(note.publisherWithheld, true);
+    assert.equal(note.url, `withheld:${note.id}`);
+    assert.doesNotMatch(JSON.stringify(note), publisher, note.id);
+    assert.doesNotMatch(note.limits, /withheld/);
+  }
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId.startsWith(prefix));
+  assert.equal(scenarios.length, 24);
+  for (const scenario of scenarios) {
+    assert.doesNotMatch(JSON.stringify(scenario), publisher);
+    const retrieved = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(retrieved.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(retrieved).length <= 8000);
+  }
+  const web = buildChatPrompt(getFounder('marc-louvion')!, [{ role: 'user', content: 'Should my habit app run a 3-day or a 14-day free trial on the monthly plan?' }], 'normal', ['marc-louvion'], null);
+  assert.match(web.context, /publisherWithheld/);
+  assert.doesNotMatch(web.context, /revenuecat\.com/i);
+  assert.ok(!retrieveMarketingKnowledge('How do I write a cold email to investors?').some(n => n.id.startsWith(prefix)));
+});

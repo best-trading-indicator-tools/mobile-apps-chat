@@ -2282,6 +2282,198 @@
         "question": "How much do good UGC creators charge per video now, and how many views should I expect from each creator per month?",
         "guidance": "Give Andrew Shin's rates (a year ago $25 per video plus $1 CPM, now $50 plus $2-3 CPM for strong creators) and his standard of 1M views a month per creator under a $4 CPM, set from day one; compare Nick Lawton's $30-50 per approved video and recommend judging cost per install.",
         "answerBoundary": "His rates and targets for a CPG brand, not a market survey; Sprout's working floor is far lower (100K views in three months)."
+      },
+      {
+        "sourceId": "subscription-playbook-trial-length-benchmarks-2026",
+        "sourceUrl": "withheld:subscription-playbook-trial-length-benchmarks-2026",
+        "sourceTitle": "Free-trial length benchmarks (17,000+ apps): short trials are most common, longer trials often convert and renew better",
+        "question": "Should my habit app run a 3-day or a 14-day free trial on the monthly plan?",
+        "guidance": "Say short trials are the most common choice but longer monthly trials (10–16 days) show higher conversion and first renewal in a 17,000-app benchmark; recommend testing a longer arm and judging on trial-to-second-payment.",
+        "answerBoundary": "Correlational benchmark with self-selection; medians; not proof for one app."
+      },
+      {
+        "sourceId": "subscription-playbook-money-back-guarantee",
+        "sourceUrl": "withheld:subscription-playbook-money-back-guarantee",
+        "sourceTitle": "Daphne Tideman: money-back guarantee versus free trial — when a pay-upfront guarantee is worth testing",
+        "question": "Should I replace my free trial with a 30-day money-back guarantee?",
+        "guidance": "Explain it suits paid web or app-to-web funnels where a purchase event trains Meta, adds little on top of a free trial, should match time-to-value and be judged on net profit after the refund window closes; skip it pre-PMF or without paid UA.",
+        "answerBoundary": "Consultant framework; the Reading.com result is reported; store refunds are controlled by Apple and Google."
+      },
+      {
+        "sourceId": "subscription-playbook-holiday-offers-acquisition-2026",
+        "sourceUrl": "withheld:subscription-playbook-holiday-offers-acquisition-2026",
+        "sourceTitle": "Holiday offers benchmark (4,964 apps): Black Friday and New Year promotions coincide with more new payers; Christmas-only offers do not",
+        "question": "Is a Black Friday discount worth it for my subscription app, and should I also run a Christmas sale?",
+        "guidance": "Give the benchmark: detected Black Friday promos +20% new payers per day vs −16% without, about half from long-time free users; Christmas-only offers show no advantage; New Year offers +14%.",
+        "answerBoundary": "Associations across 4,964 apps, not causal; failed promotions are under-detected."
+      },
+      {
+        "sourceId": "subscription-playbook-holiday-paywall-patterns-2026",
+        "sourceUrl": "withheld:subscription-playbook-holiday-paywall-patterns-2026",
+        "sourceTitle": "Holiday paywalls: percentage-off, crossed-out prices, urgency, lifetime plans and single-plan layouts, plus what to test",
+        "question": "How should my Black Friday paywall look: big percentage off, countdown or a lifetime deal?",
+        "guidance": "Report that holiday paywalls far more often show percentage-off (61% at Black Friday), crossed-out prices, urgency, lifetime plans and single-plan layouts, and suggest testing these, pricing lifetime against annual.",
+        "answerBoundary": "Frequencies of what apps show, not proof of what converts."
+      },
+      {
+        "sourceId": "subscription-playbook-apple-retention-messaging-benchmarks",
+        "sourceUrl": "withheld:subscription-playbook-apple-retention-messaging-benchmarks",
+        "sourceTitle": "Apple Retention Messaging early benchmarks (22M messages, 309 apps): 17% median save rate, about 1% of offers accepted, no proven effect on cancellations",
+        "question": "What save rate should I expect from Apple’s retention messages and should I offer a discount there?",
+        "guidance": "Give the 17% median save rate, the ~1.1% offer acceptance, and that early data shows no clear cancellation effect; recommend testing copy versus offers and tracking renewals and revenue.",
+        "answerBoundary": "Early-access apps; save rate is not causal and ignores renewal."
+      },
+      {
+        "sourceId": "subscription-playbook-apple-retention-messaging-setup",
+        "sourceUrl": "withheld:subscription-playbook-apple-retention-messaging-setup",
+        "sourceTitle": "Setting up Apple Retention Messaging in App Store Connect: message angles, offer eligibility and why a discount can lose revenue",
+        "question": "How do I set up a retention message when users cancel in App Store Connect, and what should it say?",
+        "guidance": "Explain the App Store Connect limits (one message per subscription, offers only after a paid month, two-month wait), loss-framed copy without prices, and the Dipsea test where 50% off saved slightly more but earned less than half the revenue.",
+        "answerBoundary": "One reported test; terms as of November 2026."
+      },
+      {
+        "sourceId": "subscription-playbook-usage-churn-diagnosis",
+        "sourceUrl": "withheld:subscription-playbook-usage-churn-diagnosis",
+        "sourceTitle": "Daphne Tideman: “not enough usage” churn — diagnose usage versus price before reaching for a discount",
+        "question": "Most of my cancellations say it is too expensive. Should I send them a discount?",
+        "guidance": "Explain that stated reasons are unreliable, check whether price complaints come from light users and pre-cancellation usage, and avoid discounting usage churn (a 50%-off cohort had lower LTV).",
+        "answerBoundary": "Consultant framework; the exit-reason study is SaaS."
+      },
+      {
+        "sourceId": "subscription-playbook-usage-churn-habit-breaks",
+        "sourceUrl": "withheld:subscription-playbook-usage-churn-habit-breaks",
+        "sourceTitle": "Daphne Tideman: four habit-loop breaks behind usage churn and the fix for each",
+        "question": "Users stop opening my app after a few weeks. How do I find what is breaking?",
+        "guidance": "Use drop-off shape to identify trigger, action, reward or value breaks and match the fix (timed re-engagement, anchoring to routines, variable rewards and progress, outcome recaps).",
+        "answerBoundary": "Framework, not a measured model."
+      },
+      {
+        "sourceId": "subscription-playbook-paywall-placement-value",
+        "sourceUrl": "withheld:subscription-playbook-paywall-placement-value",
+        "sourceTitle": "Ekaterina Gamsriegler and Olha Yohansen: settle paywall placement by defining pre-paywall value, user context and the growth model",
+        "question": "Growth wants the paywall earlier and product wants it after users get value. Who is right?",
+        "guidance": "Separate curiosity-gap and freemium models, define the pre-paywall value type, and decide by context at install and the acquisition model.",
+        "answerBoundary": "Practitioner framework; no single correct placement."
+      },
+      {
+        "sourceId": "subscription-playbook-onboarding-heart-aha",
+        "sourceUrl": "withheld:subscription-playbook-onboarding-heart-aha",
+        "sourceTitle": "Olha Yohansen: onboarding with “heart” — specific users, their language and aha moments before the paywall",
+        "question": "How can I make my onboarding quiz convert better without changing the paywall?",
+        "guidance": "Rewrite questions in the user’s own words, add a specific aha before the paywall (projection, answers turned into product, loader), keep 75%+ from screen one to two, and judge on conversion plus cohort LTV.",
+        "answerBoundary": "Reported lifts without denominators."
+      },
+      {
+        "sourceId": "subscription-playbook-premium-win-lifecycle",
+        "sourceUrl": "withheld:subscription-playbook-premium-win-lifecycle",
+        "sourceTitle": "Alice Muir-Kocourková: re-onboard new subscribers to a first “premium win” to cut early cancellations",
+        "question": "People cancel right after they subscribe. What should I send new subscribers?",
+        "guidance": "Re-onboard payers: confirm the decision, show what is unlocked, send them to a first premium win with a seven-day journey, and suppress messages for engaged users.",
+        "answerBoundary": "Examples without measured outcomes."
+      },
+      {
+        "sourceId": "subscription-playbook-growth-stall-diagnostic",
+        "sourceUrl": "withheld:subscription-playbook-growth-stall-diagnostic",
+        "sourceTitle": "Daphne Tideman: a four-question growth-stall diagnostic (blip or stall, control, where it breaks, scale/fix/kill)",
+        "question": "My app’s new subscribers have been flat for six weeks. What should I do?",
+        "guidance": "Walk the four questions: blip or stall with preset thresholds, what is in your control, audit the funnel and team as a system, then scale, fix or kill one hypothesis at a time; mention the 4–5x target CAC kill rule.",
+        "answerBoundary": "Consultant framework; company examples are self-reported."
+      },
+      {
+        "sourceId": "subscription-playbook-measurement-decisions",
+        "sourceUrl": "withheld:subscription-playbook-measurement-decisions",
+        "sourceTitle": "Hannah Parvaz: measurement paralysis — know each number’s normal disagreement and match evidence to the decision",
+        "question": "Meta shows far fewer trials than App Store Connect. Which number should I trust?",
+        "guidance": "Do not force the numbers to match: learn the normal disagreement, use platform data for in-platform decisions and blended CAC as the anchor, and scale evidence with the stakes of the decision.",
+        "answerBoundary": "Client observations, not industry benchmarks."
+      },
+      {
+        "sourceId": "subscription-playbook-paid-channel-fix-pause-kill",
+        "sourceUrl": "withheld:subscription-playbook-paid-channel-fix-pause-kill",
+        "sourceTitle": "David Vargas: when to give up a paid UA channel — a 7-point self-check, five channel signals, then fix, pause or kill",
+        "question": "TikTok ads have not worked for three weeks. Should I kill the channel?",
+        "guidance": "Run the seven self-checks (conversion vs benchmarks, event volume, creative count and rotation, channel budget minimum, measurement baseline, delivery audience, setups) before blaming the channel; then fix, pause or kill.",
+        "answerBoundary": "Client-account examples; platforms change quickly."
+      },
+      {
+        "sourceId": "subscription-playbook-google-enhanced-app-campaigns",
+        "sourceUrl": "withheld:subscription-playbook-google-enhanced-app-campaigns",
+        "sourceTitle": "Lucas Moscon: Google enhanced app campaigns — web campaigns that redirect to the store for keyword control and better signals",
+        "question": "Is there a way to run Google search ads for my app with keyword-level control instead of App Campaigns?",
+        "guidance": "Describe enhanced app campaigns (web campaign redirecting to the store, offline conversions), starting with brand defense, the conversion-volume thresholds, and that the author sells the tracking links.",
+        "answerBoundary": "Vendor-authored; self-reported results."
+      },
+      {
+        "sourceId": "subscription-playbook-ai-differentiators-blank-box",
+        "sourceUrl": "withheld:subscription-playbook-ai-differentiators-blank-box",
+        "sourceTitle": "Daphne Tideman: why users pay for your app when AI chat is free — the Blank Box Test and six differentiators",
+        "question": "Why would anyone pay for my app when ChatGPT can do the same thing for free?",
+        "guidance": "Use the Blank Box Test and the six differentiators (structure, memory, habit, precision, connection, physical); note AI apps convert better but retain worse; sell outcomes, not \"AI-powered\".",
+        "answerBoundary": "Framework; company figures from public reports."
+      },
+      {
+        "sourceId": "subscription-playbook-physical-products-subscriptions",
+        "sourceUrl": "withheld:subscription-playbook-physical-products-subscriptions",
+        "sourceTitle": "Daphne Tideman: five ways to combine a subscription app with physical products, and the fairness rules",
+        "question": "Should my subscription app sell a physical product or merch?",
+        "guidance": "Explain the five models, that physical goods are sold outside IAP, the fairness rules and e-commerce margins, and suggest starting with an optional companion item.",
+        "answerBoundary": "Company figures from public statements."
+      },
+      {
+        "sourceId": "subscription-playbook-eu-alternative-payments-2026",
+        "sourceUrl": "withheld:subscription-playbook-eu-alternative-payments-2026",
+        "sourceTitle": "Apple’s October 2026 EU terms: commissions, provider fees and whether adding web or alternative checkout pays",
+        "question": "Should I add web checkout for EU users now that Apple lowered its fees?",
+        "guidance": "Give the October 2026 EU rates, provider fees and the worked example where IAP wins three of four comparisons, the 12-month election, and that it mainly suits larger apps.",
+        "answerBoundary": "Terms as of October 2026; conversion loss is an assumption."
+      },
+      {
+        "sourceId": "subscription-playbook-conference-babbel-burner-2026",
+        "sourceUrl": "withheld:subscription-playbook-conference-babbel-burner-2026",
+        "sourceTitle": "Julie Hansen (Babbel) and Greg Cohn (Burner): premium filtering, lifetime plans, and designing for churn and returners",
+        "question": "A lot of my cancelled users come back later. How should I treat them?",
+        "guidance": "Use Burner: measure returners’ share of new revenue, offer a cheap pause plan, and give returners a welcome-back path (what is new, generous trial, annual first), which doubled trial conversion.",
+        "answerBoundary": "Speaker-reported figures; reported by the founders, not audited."
+      },
+      {
+        "sourceId": "subscription-playbook-conference-tolan-onboarding-2026",
+        "sourceUrl": "withheld:subscription-playbook-conference-tolan-onboarding-2026",
+        "sourceTitle": "Ajay Mehta (Tolan) on AI compute costs and hybrid pricing; Ravi Mehta on onboarding length that builds confidence",
+        "question": "My AI companion app’s heaviest users cost more than they pay. How should I price it?",
+        "guidance": "Use Tolan: segment by cost to serve, add tiers up to an unlimited plan and one-off top-ups, launch costly features on top tiers, and judge plan mix on retention and billing success, not just conversion.",
+        "answerBoundary": "Speaker-reported; companion-app specifics."
+      },
+      {
+        "sourceId": "subscription-playbook-flo-monetization-experiments",
+        "sourceUrl": "withheld:subscription-playbook-flo-monetization-experiments",
+        "sourceTitle": "Mike Charniatsou (Flo): late conversions, evidence-led test iterations and “borrow the idea, not the solution”",
+        "question": "A competitor said their trial-reminder paywall lifted conversion 10%. Should I copy it?",
+        "guidance": "Use Mike Charniatsou’s point: borrow the idea, not the solution; copied paywalls failed at Flo and Loóna; iterate on evidence, not explanations; judge business growth, not reported test uplifts.",
+        "answerBoundary": "Interview claims, not audited."
+      },
+      {
+        "sourceId": "subscription-playbook-praktika-creator-program",
+        "sourceUrl": "withheld:subscription-playbook-praktika-creator-program",
+        "sourceTitle": "Adam Turaev (Praktika): one creator format took it from about $1M to $12M ARR, and how the creator program runs at $50M ARR",
+        "question": "How do I find small creators who can make a viral video for my language app?",
+        "guidance": "Describe Praktika’s filter (under 5,000 followers with outsized views), letting creators choose the angle, coaches managing 20–30 creators, and separate paid and organic rosters.",
+        "answerBoundary": "Founder-reported; one viral video is survivorship evidence."
+      },
+      {
+        "sourceId": "subscription-playbook-touch-grass-launch",
+        "sourceUrl": "withheld:subscription-playbook-touch-grass-launch",
+        "sourceTitle": "Rhys Kentish (Touch Grass): a viral preorder launch, a cloud-API cost trap and the retention problem after the spike",
+        "question": "I am about to post my app on Reddit. How do I avoid wasting a viral moment?",
+        "guidance": "Open preorders so traffic lands without a paywall, cap or move per-call cloud costs on-device, post in the European morning for US reach, and plan retention because spikes fade.",
+        "answerBoundary": "One founder’s case; reported by the founders, not audited."
+      },
+      {
+        "sourceId": "subscription-playbook-box-box-widget-app",
+        "sourceUrl": "withheld:subscription-playbook-box-box-widget-app",
+        "sourceTitle": "Box Box (F1 widgets): fan TikTok and lock-screen-widget timing drove growth; users asked to pay",
+        "question": "How did a small widget app go viral, and when should it start charging?",
+        "guidance": "Explain Box Box: fan TikTok and day-one lock-screen widgets during a trend, trademark clean-up, and a paid tier built from new features after users asked to pay.",
+        "answerBoundary": "Founder-reported figures; reported by the founders, not audited."
       }
     ]
   },

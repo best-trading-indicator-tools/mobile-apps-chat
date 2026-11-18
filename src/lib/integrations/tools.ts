@@ -16,7 +16,7 @@ import { PLATFORMS, releasedRules } from '../seo/platform-rules';
 import { readPublishedArticles } from '../blog-catalog';
 import { CASE_EVIDENCE_RULES, searchProductCases } from '../product-cases';
 import { KNOWLEDGE_CONFLICT_GUIDANCE } from '../answer-guidance';
-import { MARKETING_EVIDENCE_RULES, EP_SOURCE_COVERAGE, SHORT_FORM_SOURCE_COVERAGE, searchMarketingPosts, retrieveMarketingKnowledge, searchVisualKnowledge, VISUAL_STAGES, VISUAL_KINDS, VISUAL_BASES, VISUAL_PUBLISHERS } from '../marketing-knowledge';
+import { MARKETING_EVIDENCE_RULES, withheldPublisherGuidance, EP_SOURCE_COVERAGE, SHORT_FORM_SOURCE_COVERAGE, searchMarketingPosts, retrieveMarketingKnowledge, searchVisualKnowledge, VISUAL_STAGES, VISUAL_KINDS, VISUAL_BASES, VISUAL_PUBLISHERS } from '../marketing-knowledge';
 import { sponsoredFooter, SPONSOR_FOOTER_POLICY } from './sponsor';
 import { INTEGRATION_INSTRUCTIONS, listSchema, personaSchema, sourcesSchema, guidanceSchema, sectionSchema,
   appleSection, personaContext, searchSources, reviewGuidance } from './context';
@@ -32,7 +32,7 @@ export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
   connect_workspace: tool('Connect your private Sauce workspace', 'When the user wants to save a test from this assistant, return the authenticated connection URL and account setup page. This tool does not save anything or read browser data.', z.object({}).strict(), () => ({ url: `${SAUCE_ORIGIN}/mcp/workspace`, setupUrl: `${SAUCE_ORIGIN}/workspace`, instructions: 'Add the workspace MCP connection, sign in with email and approve access. Then list_workspace_products and save_experiment can save the selected test. Keep the public MCP connection for research without an account.' })),
   search_marketing_knowledge: tool('Find shared marketing lessons and diagrams', 'Search general SaaS and app marketing, viral content and creator-program research without choosing a mentor. Returns source notes with provenance, per-note background-attribution guidance and relevant source visuals with image URLs, optional video timestamps and evidence limits. Send only a short public topic.', z.object({
     query: z.string().trim().min(1).max(1000),
-  }).strict(), ({ query }) => ({ sources: retrieveMarketingKnowledge(query), guidance: MARKETING_EVIDENCE_RULES, conflictGuidance: KNOWLEDGE_CONFLICT_GUIDANCE })),
+  }).strict(), ({ query }) => { const sources = retrieveMarketingKnowledge(query); return { sources, guidance: MARKETING_EVIDENCE_RULES + withheldPublisherGuidance(sources), conflictGuidance: KNOWLEDGE_CONFLICT_GUIDANCE }; }),
   search_marketing_posts: tool('Browse Short Form Savages source posts', 'Search or page through the captured public post catalog, including replies. Research source only, not a persona. Returns at most 20-word excerpts, exact source links, dates and explicit coverage gaps; does not browse X or inspect media. Use search_marketing_knowledge for reviewed formats and app-specific test ideas.', z.object({
     query: z.string().trim().max(1000).optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(50).default(20),
   }).strict(), searchMarketingPosts),

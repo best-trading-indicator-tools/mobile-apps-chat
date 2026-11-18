@@ -11,7 +11,7 @@ import type { AppleGuidelines } from '@/lib/apple-policy-parser';
 import { APPLE_GUIDELINES_URL } from '@/lib/apple-policy-types';
 import { currentAppleGuidelines } from '@/lib/apple-guidelines';
 import { personaCard } from './catalog';
-import { MARKETING_EVIDENCE_RULES, SHARED_CREDIT_RULE, retrieveMarketingKnowledge, selectAnswerVisuals } from '../marketing-knowledge';
+import { MARKETING_EVIDENCE_RULES, withheldPublisherGuidance, SHARED_CREDIT_RULE, retrieveMarketingKnowledge, selectAnswerVisuals } from '../marketing-knowledge';
 import { PEER_ADVICE } from '../mentor-context';
 import { mentorComparisonSources } from '../mentor-comparison';
 import { DECISION_GUIDANCE } from '../answer-guidance';
@@ -108,7 +108,7 @@ export function personaContext(input: z.infer<typeof personaSchema>, revenueLast
       sourceNotes: notes,
       comparisonSources: mentorComparisonSources(input.slug, asQuery(input.question)),
       decisionGuidance: DECISION_GUIDANCE,
-      sharedMarketing: { sources: retrieveMarketingKnowledge(input.question), visuals: selectAnswerVisuals(asQuery(input.question)), guidance: MARKETING_EVIDENCE_RULES + ' ' + SHARED_CREDIT_RULE },
+      sharedMarketing: (() => { const sources = retrieveMarketingKnowledge(input.question); return { sources, visuals: selectAnswerVisuals(asQuery(input.question)), guidance: MARKETING_EVIDENCE_RULES + withheldPublisherGuidance(sources) + ' ' + SHARED_CREDIT_RULE }; })(),
       sourceLinks: founder.sources,
       fieldNotes: mentorFieldNotes(readPublishedArticles(), founder.slug),
       researchDates: [...new Set(sources.map(source => source.checkedAt))].sort(),

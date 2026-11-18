@@ -1,0 +1,285 @@
+{
+  "label": "shared general knowledge / subscription app growth / trials, paywalls, retention, pricing, paid UA, launches",
+  "publisherPolicy": "At Dave's request (18 November 2026) the publisher of this blog is never named in notes, titles, authors, prompts or answers. Notes carry publisherWithheld=true, attribution=background and a withheld: URL; the original URLs live only in this provenance file. Do not copy them into any served or prompted file.",
+  "checkedAt": "2026-11-18",
+  "scope": "All growth posts in the blog's RSS window (10 Sep - 17 Nov 2026), plus the October 2026 conference recap. Full article text read for every filed source; podcast entries are the publisher's written episode recaps (audio not heard).",
+  "sources": [
+    {
+      "noteId": "subscription-playbook-trial-length-benchmarks-2026",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/free-trial-length",
+      "publishedAt": "2026-09-28",
+      "author": "Industry benchmark analysis of 17,000+ subscription apps (App Store and Google Play)"
+    },
+    {
+      "noteId": "subscription-playbook-money-back-guarantee",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/money-back-guarantee",
+      "publishedAt": "2026-09-29",
+      "author": "Daphne Tideman, subscription-app growth consultant"
+    },
+    {
+      "noteId": "subscription-playbook-holiday-offers-acquisition-2026",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/holiday-offers-subscription-apps",
+      "publishedAt": "2026-10-27",
+      "author": "Industry benchmark analysis of 4,964 subscription apps, 2025–26 holiday season"
+    },
+    {
+      "noteId": "subscription-playbook-holiday-paywall-patterns-2026",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/holiday-offers-subscription-apps",
+      "publishedAt": "2026-10-27",
+      "author": "Industry benchmark analysis of 349 holiday paywalls vs 5,193 ordinary paywalls"
+    },
+    {
+      "noteId": "subscription-playbook-apple-retention-messaging-benchmarks",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/apple-retention-messaging-benchmarks",
+      "publishedAt": "2026-10-06",
+      "author": "Industry analysis of 22 million Apple retention messages across 309 early-access apps"
+    },
+    {
+      "noteId": "subscription-playbook-apple-retention-messaging-setup",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/apple-retention-messaging",
+      "publishedAt": "2026-11-05",
+      "author": "Subscription-app product guide (November 2026)"
+    },
+    {
+      "noteId": "subscription-playbook-usage-churn-diagnosis",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/not-enough-usage-churn",
+      "publishedAt": "2026-09-22",
+      "author": "Daphne Tideman, subscription-app growth consultant"
+    },
+    {
+      "noteId": "subscription-playbook-usage-churn-habit-breaks",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/not-enough-usage-churn",
+      "publishedAt": "2026-09-22",
+      "author": "Daphne Tideman, subscription-app growth consultant"
+    },
+    {
+      "noteId": "subscription-playbook-paywall-placement-value",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/app-value-paywall",
+      "publishedAt": "2026-11-17",
+      "author": "Ekaterina Gamsriegler (growth lead for education, health, productivity and finance apps) and Olha Yohansen (onboarding and monetization, 20+ B2C apps)"
+    },
+    {
+      "noteId": "subscription-playbook-onboarding-heart-aha",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/apps-with-heart",
+      "publishedAt": "2026-10-19",
+      "author": "Olha Yohansen, former onboarding lead at Flo Health, onboarding and monetization consultant"
+    },
+    {
+      "noteId": "subscription-playbook-premium-win-lifecycle",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/premium-win-lifecycle-messaging",
+      "publishedAt": "2026-09-10",
+      "author": "Alice Muir-Kocourková, lifecycle marketing specialist"
+    },
+    {
+      "noteId": "subscription-playbook-growth-stall-diagnostic",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/app-growth-stalled",
+      "publishedAt": "2026-10-06",
+      "author": "Daphne Tideman, subscription-app growth consultant and former Head of Growth at Heights"
+    },
+    {
+      "noteId": "subscription-playbook-measurement-decisions",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/measurement-paralysis",
+      "publishedAt": "2026-11-11",
+      "author": "Hannah Parvaz, founder of the growth agency Aperture"
+    },
+    {
+      "noteId": "subscription-playbook-paid-channel-fix-pause-kill",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/when-to-give-up-a-paid-channel",
+      "publishedAt": "2026-10-12",
+      "author": "David Vargas, mobile user-acquisition consultant"
+    },
+    {
+      "noteId": "subscription-playbook-google-enhanced-app-campaigns",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/enhanced-app-campaigns-google-ads",
+      "publishedAt": "2026-10-16",
+      "author": "Lucas Moscon, Appstack (sells certified tracking links and attribution for these campaigns)"
+    },
+    {
+      "noteId": "subscription-playbook-ai-differentiators-blank-box",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/differentiator-against-ai",
+      "publishedAt": "2026-09-17",
+      "author": "Daphne Tideman, subscription-app growth consultant"
+    },
+    {
+      "noteId": "subscription-playbook-physical-products-subscriptions",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/combining-subscriptions-physical-products",
+      "publishedAt": "2026-10-15",
+      "author": "Daphne Tideman, subscription-app growth consultant (former Head of Growth at an e-commerce brand)"
+    },
+    {
+      "noteId": "subscription-playbook-eu-alternative-payments-2026",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/apple-eu-app-store-fees",
+      "publishedAt": "2026-10-07",
+      "author": "Industry analysis of Apple’s EU App Store terms (October 2026)"
+    },
+    {
+      "noteId": "subscription-playbook-conference-babbel-burner-2026",
+      "originalUrl": "https://www.revenuecat.com/blog/company/app-growth-annual-2026",
+      "publishedAt": "2026-11-02",
+      "author": "Julie Hansen (CRO and US CEO, Babbel) and Greg Cohn (co-founder and CEO, Burner), October 2026 app-growth conference talks, written recap"
+    },
+    {
+      "noteId": "subscription-playbook-conference-tolan-onboarding-2026",
+      "originalUrl": "https://www.revenuecat.com/blog/company/app-growth-annual-2026",
+      "publishedAt": "2026-11-02",
+      "author": "Ajay Mehta (co-founder, Tolan) and Ravi Mehta (former CPO, Tinder), October 2026 app-growth conference talks, written recap"
+    },
+    {
+      "noteId": "subscription-playbook-flo-monetization-experiments",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/mike-charniatsou-flo-sub-club-podcast-2026",
+      "publishedAt": "2026-11-11",
+      "author": "Mike Charniatsou (growth and web onboarding, Flo; former CPO of Loóna), podcast interview recap"
+    },
+    {
+      "noteId": "subscription-playbook-praktika-creator-program",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/adam-turaev-praktika-sub-club-podcast-2026",
+      "publishedAt": "2026-10-28",
+      "author": "Adam Turaev (co-founder and CEO, Praktika), podcast interview recap"
+    },
+    {
+      "noteId": "subscription-playbook-touch-grass-launch",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/rhys-kentish-touch-grass-launched-podcast-2026",
+      "publishedAt": "2026-11-04",
+      "author": "Rhys Kentish (indie developer, Touch Grass), podcast interview recap"
+    },
+    {
+      "noteId": "subscription-playbook-box-box-widget-app",
+      "originalUrl": "https://www.revenuecat.com/blog/growth/ranjith-ramanan-kamal-kumar-box-box-club-launched-podcast-2026",
+      "publishedAt": "2026-10-07",
+      "author": "Ranjith Ramanan (designer) and Kamal Kumar (engineer), Box Box founders, podcast interview recap"
+    }
+  ],
+  "reviewedNotFiled": [
+    {
+      "url": "https://www.revenuecat.com/blog/growth/anada-lakra-boldvoice-sub-club-podcast-2026",
+      "reason": "Duplicate: already in Anada Lakra's mentor library (reused)."
+    },
+    {
+      "url": "https://www.revenuecat.com/blog/growth/celebs-ai-app-retention",
+      "reason": "Duplicate: already in Patrick Stuart Constant's mentor library (reused)."
+    },
+    {
+      "url": "https://www.revenuecat.com/blog/growth/yves-benchimol-weward-sub-club-podcast-2026",
+      "reason": "Duplicate: the same WeWard episode is already in Yves Benchimol's mentor library (reused)."
+    },
+    {
+      "url": "https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+      "reason": "Skipped: Jake Castillo requested removal on 4 Nov 2026 and his Cal AI economics are already retained as attributed research."
+    },
+    {
+      "url": "https://www.revenuecat.com/blog/growth/david-barnard-launch-center-pro-launched-podcast-2026",
+      "reason": "Skipped: the guest is the publisher's own podcast host; filing it would identify the publisher."
+    },
+    {
+      "url": "https://www.revenuecat.com/blog/growth/cesar-pinto-castillo-sofia-larsson-ambre-launched-podcast-2026",
+      "reason": "Read; little decision-relevant advice (origin story and a general 'experience beats features' view)."
+    },
+    {
+      "url": "https://www.revenuecat.com/blog/company/everything-we-announced-at-app-growth-annual-2026",
+      "reason": "Product announcements for the publisher's own tools."
+    },
+    {
+      "url": "engineering and company posts in the window",
+      "reason": "SDK, product and event posts, not maker decisions."
+    }
+  ],
+  "images": "No image saved. Every chart in the data posts carries the publisher's credit line ('Based on <publisher> analysis of N apps'); AGENTS.md forbids stripping credits and keeping them would name the publisher. Other images are third-party product screenshots or event photos.",
+  "comparison": [
+    {
+      "claim": "Longer free trials often convert and renew better than <=4-day trials",
+      "verdict": "complementary",
+      "closest": [
+        "growth-gems-ai-apps-trial-length-and-compute-costs (Phil Carter citing the same direction; Hamza Alsamraee on AI hard paywalls)",
+        "growth-gems-trial-design-choices (Nick Godwin, Steve P. Young)"
+      ],
+      "note": "Context-dependent for AI apps: the benchmark shows no renewal gain beyond 16 days for AI monthly plans, consistent with capping AI usage rather than lengthening trials."
+    },
+    {
+      "claim": "Money-back guarantee: test only with paid web funnels; park it pre-PMF",
+      "verdict": "context-dependent difference",
+      "closest": [
+        "david-attias library 4ea6beffe3c6ea1b (https://x.com/david_attisaas/status/2044707599208067266): early-stage hard paywall plus visible 7-day refund guarantee to get feedback from paying users"
+      ],
+      "note": "Different goals: Tideman optimises the ad purchase signal and net profit; Attias optimises early feedback quality. Proposed test: an early-stage app with some paid traffic splits new users between a free trial and a hard paywall with a visible 7-day refund promise; decision metric net revenue per 100 installs at day 35 plus number of written reasons received; guardrail refund rate under 10% and 1-star reviews mentioning billing. If the guarantee arm wins on both, recommend it before PMF too."
+    },
+    {
+      "claim": "Holiday promotions coincide with more new payers; Black Friday buyers earn 8% less each",
+      "verdict": "complementary",
+      "closest": [
+        "max-crakanthorp max-promo-margin (https://x.com/lifemaximised/status/2107617132104036607): recompute break-even ROAS at promotional margins"
+      ],
+      "note": "No conflict: the benchmark shows volume can offset lower revenue per buyer; Max's math decides whether paid traffic at the discount is profitable."
+    },
+    {
+      "claim": "Retention messaging: offers rarely accepted (1.1%), discounts can lose revenue",
+      "verdict": "complementary",
+      "closest": [
+        "growth-gems-cancellation-flows-and-win-back (Nick Godwin: copy-only message saved 19.5% vs 16% for a promo offer, won in 88% of apps tested)",
+        "alex-vech c4cee796f17dd6d7 (worth testing)",
+        "gabriel-app-churn-segments (inspect usage before discounting)"
+      ],
+      "note": "Different datasets, same direction: copy-first, selective offers."
+    },
+    {
+      "claim": "Usage churn is not fixed by discounts",
+      "verdict": "complementary",
+      "closest": [
+        "gabriel-app-churn-segments (https://x.com/dimtri_G/status/2102429969809035560)",
+        "joseph-choi retention-before-scale"
+      ]
+    },
+    {
+      "claim": "Onboarding length should fit stakes and context (25-step intake +40% at Sesame; 40+ questions for Meta-ad users)",
+      "verdict": "context-dependent difference",
+      "closest": [
+        "jack-friks 162f576a4888f559 (https://x.com/jackfriks/status/1985692666282057827): about three onboarding steps, against sunk-cost long onboarding",
+        "growth-gems-longer-onboarding-for-complex-apps (Daphne Tideman)",
+        "growth-gems-paywall-placement-by-business-stage (Hannah Parvaz)"
+      ],
+      "note": "Long intake applies to high-stakes or complex purchases and paid-ad couch users; Friks's short flow applies to simple tools and indie freemium. Proposed test: two onboarding lengths on paid traffic; decision metric trial-to-paid and 30-day refunds per install; guardrail day-7 retention."
+    },
+    {
+      "claim": "Copied paywall patterns (trial reminder, trial toggle) failed at Flo and Loóna",
+      "verdict": "context-dependent difference",
+      "closest": [
+        "alex-vech 59ffa99e9c11417f (five paywall patterns to test)",
+        "growth-gems-trial-design-choices (Steve P. Young's toggle win)"
+      ],
+      "note": "Not a conflict about the patterns: both sides say test; Charniatsou warns that another app's win is not evidence for yours."
+    },
+    {
+      "claim": "Measurement: platforms under-report; anchor on blended CAC",
+      "verdict": "complementary",
+      "closest": [
+        "gessica-meta-2026-measurement (20-40% Meta-MMP gap in her accounts)"
+      ],
+      "note": "Parvaz's single client gap (<1/3) is larger; both say triangulate, do not reconcile."
+    },
+    {
+      "claim": "Google enhanced app campaigns (redirect to store)",
+      "verdict": "complementary",
+      "closest": [
+        "thomas-petit-x-app-journey-matrix (https://x.com/Thomasbcn/status/2117657243197776159)",
+        "max-crakanthorp Google brand exclusions"
+      ],
+      "note": "Vendor-authored; no conflict found."
+    },
+    {
+      "claim": "Creator programs: let creators pick angles; organic and paid rosters separate",
+      "verdict": "complementary",
+      "closest": [
+        "thomas-petit UGC note (organic content as paid creative source)",
+        "hector-serrano- notes (Wispr Flow creator programs)"
+      ]
+    },
+    {
+      "claim": "Growth stall diagnostic, channel kill rules, AI differentiation, physical goods, EU fees, returners",
+      "verdict": "no conflict found in the material checked",
+      "closest": [
+        "lino-leighton 97bc1c3fb4f59cfa (plateau)",
+        "growth-gems-ai-app-pricing-tiers-and-costs",
+        "growth-gems-cancellation-flows-and-win-back"
+      ]
+    }
+  ]
+}
