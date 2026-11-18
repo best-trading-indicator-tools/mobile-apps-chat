@@ -2130,6 +2130,38 @@
         "question": "Should an educational founder video be polished or low production?",
         "guidance": "For an authority or educational goal, Victor Guo argues the audience wants value, not polish: a clear slideshow with a face in the corner, credibility first, fundamentals, then a few numbered sections; judge it on follows and saves.",
         "answerBoundary": "Self-reported results from one creator's X account; production preference depends on audience and goal."
+      },
+      {
+        "sourceId": "ira-bodnar-saas-churn-cut-2026-11-16",
+        "sourceUrl": "https://x.com/irabukht/status/2122309140236161464",
+        "sourceTitle": "Ira Bodnar (Ryze AI): eight changes that cut SaaS churn from 30% to 15% in two months",
+        "question": "Our SaaS churn is high. Where should we start cutting it?",
+        "guidance": "Split churn into failed payments and real cancellations; for web billing fix payment recovery first (Stripe Smart Retries, less strict fraud rules, an email right after a failed payment), then make the key activation step part of onboarding and show users their wins. Credit Ira Bodnar's 30% to 15% case.",
+        "answerBoundary": "Self-reported, one B2B SaaS, eight changes at once; Stripe steps don't apply to App Store or Google Play billing."
+      },
+      {
+        "sourceId": "ira-bodnar-saas-churn-cut-2026-11-16",
+        "sourceUrl": "https://x.com/irabukht/status/2122309140236161464",
+        "sourceTitle": "Ira Bodnar (Ryze AI): eight changes that cut SaaS churn from 30% to 15% in two months",
+        "question": "How do failed payments affect subscription churn and what can we do about it?",
+        "guidance": "Explain Ira Bodnar's report that turning on Stripe Smart Retries and loosening strict Radar rules cut churn by about half, and that an immediate failed-payment email wins back about 15%; mention the fraud-risk trade-off.",
+        "answerBoundary": "Self-reported web-billing SaaS figures; app-store subscriptions are retried by the store."
+      },
+      {
+        "sourceId": "michael-dawn-clipping-campaign-app-2026-11-16",
+        "sourceUrl": "https://x.com/michaelonx_/status/2122225408963928095",
+        "sourceTitle": "Michael Dawn: a mass UGC/clipping campaign for an app (3.27M views at $0.28 CPM in 14 days)",
+        "question": "How do I run a clipping campaign for my app on Content Rewards?",
+        "guidance": "Explain Michael Dawn's setup: open with a high per-1,000-view rate and a per-video cap, then lower it once volume comes; a one-page brief with three proven formats and ready footage; local creators for non-English markets; daily review, fast payouts and rejection of bought views; clippable long-form footage matters most.",
+        "answerBoundary": "Self-reported agency outlier under NDA (3.27M views at $0.28 CPM), inconsistent spend figures, no install numbers; views are not users."
+      },
+      {
+        "sourceId": "michael-dawn-clipping-campaign-app-2026-11-16",
+        "sourceUrl": "https://x.com/michaelonx_/status/2122225408963928095",
+        "sourceTitle": "Michael Dawn: a mass UGC/clipping campaign for an app (3.27M views at $0.28 CPM in 14 days)",
+        "question": "What CPM and payout cap should I offer creators in a clipping campaign?",
+        "guidance": "Give Michael Dawn's example ($2 per 1,000 views with a $200 cap to attract creators, then $1 and $100 once volume is there) and Max Hirsch's or Nick Lawton's alternatives if in context; say to judge on installs and paying users.",
+        "answerBoundary": "Examples from specific campaigns, not market benchmarks; Michael's result is an outlier by his own account."
       }
     ]
   },

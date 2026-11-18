@@ -2,7 +2,7 @@
   "day": "2026-11-16",
   "askedAt": "2026-11-17T20:39:13Z",
   "grok": "answered",
-  "note": "First run, done by hand on 2026-11-18 after Dave added the mentor / verified-revenue gate. Grok gave 11 posts.",
+  "note": "Run by hand on 2026-11-18. First screened with the verified-revenue gate, then re-screened the same day after Dave relaxed it to results the author announces (revenue, downloads, views).",
   "candidates": [
     {
       "url": "https://x.com/juliapintar/status/2122350371880554818",
@@ -25,32 +25,36 @@
     {
       "url": "https://x.com/irabukht/status/2122309140236161464",
       "author": "@irabukht",
-      "verdict": "lead",
-      "reason": "Revenue unverified: Ryze AI (a16z speedrun) has no TrustMRR listing or public revenue; churn 30% to 15% is self-reported.",
-      "gate": "none",
-      "noteIds": []
+      "verdict": "filed",
+      "reason": "Own result: churn 30% to 15% in two months at Ryze AI (self-reported in the post). Complements Vahe Baghdasaryan on involuntary churn; no conflict.",
+      "gate": "results:churn 30%->15% (this post)",
+      "noteIds": [
+        "ira-bodnar-saas-churn-cut-2026-11-16"
+      ]
     },
     {
       "url": "https://x.com/michaelonx_/status/2122225408963928095",
       "author": "@michaelonx_",
-      "verdict": "rejected",
-      "reason": "No verified revenue: agency (Nexgen) selling organic distribution.",
-      "gate": "none",
-      "noteIds": []
+      "verdict": "filed",
+      "reason": "Own client result: 3.27M views at $0.28 CPM in 14 days (self-reported, NDA). Complements Max Hirsch, Nick Lawton and Hector Serrano on view-paid creators; context-dependent with Hector's few-conversions experience; no direct conflict.",
+      "gate": "results:3,269,710 views, $0.28 CPM (this article)",
+      "noteIds": [
+        "michael-dawn-clipping-campaign-app-2026-11-16"
+      ]
     },
     {
       "url": "https://x.com/Kenny_GTM/status/2122396018008609118",
       "author": "@Kenny_GTM",
       "verdict": "rejected",
-      "reason": "No verified revenue: outbound tool/agency co-founder (Frontal AI); B2B outbound rather than app/SaaS marketing.",
-      "gate": "none",
+      "reason": "Off scope: career guide to becoming a GTM engineer (B2B outbound tooling), not app or SaaS marketing decisions.",
+      "gate": "results:300+ B2B clients (agency)",
       "noteIds": []
     },
     {
       "url": "https://x.com/natiakourdadze/status/2122312311029313758",
       "author": "@natiakourdadze",
       "verdict": "rejected",
-      "reason": "No verified revenue (course and tool seller); post is a marketing taxonomy with little decision value.",
+      "reason": "No own results: a marketing taxonomy map.",
       "gate": "none",
       "noteIds": []
     },
@@ -58,15 +62,15 @@
       "url": "https://x.com/heyadeel/status/2122239915652153641",
       "author": "@heyadeel",
       "verdict": "rejected",
-      "reason": "No verified revenue; $8 Apple Ads test is too small to generalize.",
-      "gate": "none",
+      "reason": "Own result but too small to generalize: 6 installs on $8 of Apple Ads.",
+      "gate": "results:$1.39 CPI on 6 installs",
       "noteIds": []
     },
     {
       "url": "https://x.com/Bogzabs96/status/2122386327861707093",
       "author": "@Bogzabs96",
       "verdict": "rejected",
-      "reason": "No verified revenue; DTC brand benchmark, not apps or SaaS.",
+      "reason": "Off scope: DTC brand ad-volume benchmark, not apps or SaaS.",
       "gate": "none",
       "noteIds": []
     },
@@ -74,7 +78,7 @@
       "url": "https://x.com/AdityaUmale17/status/2122323319504715821",
       "author": "@AdityaUmale17",
       "verdict": "rejected",
-      "reason": "No verified revenue; summary of other founders' interviews.",
+      "reason": "No own results: summary of other founders' interviews.",
       "gate": "none",
       "noteIds": []
     },
@@ -82,16 +86,16 @@
       "url": "https://x.com/align_all/status/2122333460920455443",
       "author": "@align_all",
       "verdict": "rejected",
-      "reason": "No verified revenue; restates Apple's transparency report.",
+      "reason": "No own results: restates Apple's transparency report.",
       "gate": "none",
       "noteIds": []
     },
     {
       "url": "https://x.com/naturallyshan/status/2122355592748515705",
       "author": "@naturallyshan",
-      "verdict": "rejected",
-      "reason": "No verified revenue; 377 views.",
-      "gate": "none",
+      "verdict": "lead",
+      "reason": "Own client example ($5 CPA at $50 LTV) but a one-line post with 377 views; too thin to file.",
+      "gate": "results:$5 CPA / $50 LTV",
       "noteIds": []
     }
   ]
