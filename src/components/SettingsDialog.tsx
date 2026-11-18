@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
   PROVIDER_INFO,
@@ -308,7 +309,7 @@ export function SettingsDialog() {
           if (startChat) router.push(`/chat/${startChat}`);
         }} className="mt-5 w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white">{startChat ? "Start chatting →" : "Done"}</button>}
         </>}
-        {!forSearch && <nav aria-label="Other ways to use Sauce" className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-4"><a href="/connect#ai-app" className="text-xs text-muted underline underline-offset-4">Use Sauce inside your AI app ↗</a></nav>}
+        {!forSearch && <nav aria-label="Other ways to use Sauce" className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-4"><Link href="/connect#ai-app" className="text-xs text-muted underline underline-offset-4">Use Sauce inside your AI app ↗</Link></nav>}
         <div className="mt-4 flex items-center justify-between gap-3 text-[11px] text-muted">
           <p>Sauce is free. Provider API charges may apply.</p>
           <button onClick={() => { close(); openWelcome(); }} className="shrink-0 underline underline-offset-4 hover:text-text">Getting started</button>

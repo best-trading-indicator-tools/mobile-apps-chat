@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import roster from "../../content/roster.json";
 import { openSettings } from "./settings-store";
@@ -463,9 +464,9 @@ export function WelcomeTour() {
                   Claude, ChatGPT, or another compatible assistant. Your
                   assistant’s plan and data policies apply.
                 </p>
-                <a href="/connect" onClick={finish}>
+                <Link href="/connect" onClick={finish}>
                   Optional connections ↗
-                </a>
+                </Link>
               </div>
             </details>
             <details className={styles.disclosure}>

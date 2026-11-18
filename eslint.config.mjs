@@ -13,6 +13,10 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
     "public/speech/**",
+    // Other sessions' git worktrees and local outputs are not this checkout's source.
+    ".claude/**",
+    "Claude outputs/**",
+    "supabase/.temp/**",
   ]),
 ]);
 
