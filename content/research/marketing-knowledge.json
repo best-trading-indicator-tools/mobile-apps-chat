@@ -19928,5 +19928,104 @@
         "metrics": []
       }
     ]
+  },
+  {
+    "id": "andrew-shin-santa-cruz-paleo-ugc-campaign-2026-11-17",
+    "title": "Andrew Shin (Launchpoint): five creators on fresh brand accounts, 12.4M organic views in 30 days for Santa Cruz Paleo",
+    "author": "Andrew Shin (@andrewcshin7), building Launchpoint; his agency ran the campaign",
+    "url": "https://x.com/andrewcshin7/status/2122768141805932621",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-17",
+    "checkedAt": "2026-11-18",
+    "topics": [
+      "organic ugc",
+      "small creator roster",
+      "five creators",
+      "dedicated brand accounts",
+      "post daily",
+      "talking head",
+      "text on screen",
+      "virality versus conversion",
+      "repeatable formats",
+      "comment iteration",
+      "organic to paid",
+      "cpg",
+      "santa cruz paleo",
+      "launchpoint",
+      "andrew shin"
+    ],
+    "activationTopics": [
+      "talking head",
+      "dedicated",
+      "committed",
+      "santa cruz paleo",
+      "launchpoint",
+      "andrew shin"
+    ],
+    "coverage": "Full 19:02 narration transcribed locally and read; frames checked every 15 s and around each caption. No image saved: captions are short text beside the presenter and example clips show third-party creators.",
+    "summary": "Andrew's agency ran the first UGC campaign of Santa Cruz Paleo, a clean-ingredient food and supplement brand, April 15 to May 15, 2026: 5 creators made 303 posts with 12.4M views in total across all five (946.4K likes, 51.2K shares, 14.3K comments), at what he calls a $0.60 CPM. Each creator ran a dedicated brand account from zero followers and posted at least daily (about 2 posts a day each; about 41K views per post), chosen for lifestyle fit so they stayed bought in. Formats had to repeat daily: one creator's 2x2 green-screen morning routine with a one-line product mention hit 1.3M, 1.1M, 685K and 439K views; another's best passed 2.4M. A one-word viewer comment became a better-performing follow-up. 99% of their videos are talking head with a spoken product mention: he says text-on-screen videos can go bigger, but conversion drops past about 1-1.5M views as the video stops being about the product. Flywheel: organic UGC finds winning formats, paid ads amplify them, paid results feed new creative; the founder planned his first big paid campaign for November 2026.",
+    "application": "Sauce synthesis for an app: start with 3-5 creators who already live the use case, one dedicated account each with the partnership disclosed, one repeatable format posted daily, comments mined for the next video, and only videos that converted organically moved into paid tests, with usage rights agreed up front. Judge installs or trials per 1,000 views, not views or CPM. Proposals, not Andrew's results.",
+    "limits": "Self-reported agency case; Andrew builds Launchpoint, the platform he credits (conflict of interest). A CPG brand, not an app; no sales or conversion data. The opening press graphic's $4M monthly revenue with zero ad spend describes the brand six months later, not this campaign. The $0.60 CPM (about $7.4K) does not reconcile with his $50-per-qualifying-video pay (303 x $50 = $15.2K, about $1.22 CPM). The 1-1.5M conversion drop is his observation. Complements Thomas Petit (organic UGC as paid creative), Dawson Gibbs and Hector Serrano (low CPM is not revenue). Context-dependent difference with yanme's text slideshows and Michael Dawn's 700-video clipping campaign. Proposed test: talking-head versus text-on-screen versions of one message on matched accounts, judged on tracked installs per 1,000 views, guardrail cost per payer.",
+    "visuals": [],
+    "activationPhrases": [
+      "few creators",
+      "five creators",
+      "small roster",
+      "text on screen",
+      "santa cruz"
+    ]
+  },
+  {
+    "id": "andrew-shin-ugc-creator-management-2026-11-17",
+    "title": "Andrew Shin: run a UGC roster with a strategist and a coach, a view-gated $50 fee and explicit targets (1M views a month, under $4 CPM)",
+    "author": "Andrew Shin (@andrewcshin7), building Launchpoint; his agency ran the campaign",
+    "url": "https://x.com/andrewcshin7/status/2122768141805932621",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-17",
+    "checkedAt": "2026-11-18",
+    "topics": [
+      "ugc creator management",
+      "creator coach",
+      "content strategist",
+      "ugc team",
+      "founder managing creators",
+      "pay per video",
+      "view threshold",
+      "base collectors",
+      "creator rates",
+      "creator expectations",
+      "views per creator",
+      "target cpm",
+      "leaderboard",
+      "creator vetting",
+      "andrew shin"
+    ],
+    "activationTopics": [
+      "coach",
+      "strategist",
+      "bare minimum",
+      "threshold",
+      "leaderboard",
+      "base collectors",
+      "andrew shin",
+      "launchpoint"
+    ],
+    "coverage": "Full 19:02 narration transcribed locally and read; frames checked every 15 s and around each caption. No image saved: captions are short text beside the presenter and example clips show third-party creators.",
+    "summary": "01:24-03:25: three hires: a content strategist who keeps handing creators new and iterated formats, a coach in constant contact with creators, and the creators. Combine the first two under about $10K a month, separate them from $50K; a serious founder should not manage creators personally. 03:26-04:16: a year ago a base deal was $25 per video plus $1 CPM; strong creators now expect $50 plus $2-3 CPM and get poached. 04:17-05:14: source via connections and UGC mentorship graduates; screen for responsiveness, urgency and a small task (trial video, on time to a kickoff call). 10:14-14:11, against 'base collectors' who aim only for the pay gate ($50 per video only above 1,000 views within 14 days) while stacking brand deals, his rules are: a coach watches for it; state the standard from day one, 1M views a month per creator under a $4 CPM (lower for a new brand), because offboarding someone never told is the coach's fault; track objective metrics such as posted or not; show a live leaderboard (Discord, Slack or Launchpoint); and keep a visible path from creator to coach.",
+    "application": "Sauce synthesis: write the targets, pay rule, measurement window and offboarding rule into the creator agreement before the first post; give one person daily creator contact; review a weekly ranking of posts, views and installs per creator. Andrew's own rule pays nothing below the gate; adding a bonus above it, or a guaranteed base for proven creators (the Julia Pintar and Hector Serrano approach), is an alternative, not his practice. Proposals, not Andrew's results.",
+    "limits": "Self-reported rules from an agency founder who sells Launchpoint and a creator mentorship (conflict of interest); rates and targets are his, for CPG. The view gate matches Nick Lawton's SideShift examples ($30-50 per approved video, often after 1,000 views); complements Hector Serrano's coaches. Context-dependent difference with Julia Pintar's guaranteed weekly base and Hector's retainer floor, and with Aaron Paul's Sprout guide, where the founder scripts the first 4-8 weeks; his 1M target is far above Sprout's 100K-in-three-months floor. Proposed test: split new creators between a view-gated fee and a guaranteed base with the same bonus, judged on cost per install and 60-day creator retention.",
+    "visuals": [],
+    "activationPhrases": [
+      "manage creators",
+      "manage our ugc creators",
+      "creator expectations",
+      "creator inflation",
+      "charge per video",
+      "creators charge",
+      "creator per month",
+      "views per creator"
+    ]
   }
 ]

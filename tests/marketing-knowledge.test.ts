@@ -839,3 +839,24 @@ test('official Instagram notes answer ranking, originality, Trial Reels and copy
     assert.equal(metadata.format, 'webp');
   }
 });
+
+test('Andrew Shin Santa Cruz Paleo UGC notes answer roster, format and creator-management questions', () => {
+  const prefix = 'andrew-shin-';
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId.startsWith(prefix));
+  assert.equal(scenarios.length, 5);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.equal(notes[0]?.id, scenario.sourceId, scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  const notes = sources.filter(n => n.id.startsWith(prefix));
+  assert.equal(notes.length, 2);
+  for (const note of notes) {
+    assert.match(note.limits, /Self-reported/);
+    assert.match(note.limits, /conflict of interest/);
+    assert.match(note.limits, /Proposed test/);
+    assert.match(note.application, /Sauce synthesis/);
+    assert.deepEqual(note.visuals, []);
+  }
+  assert.ok(!retrieveMarketingKnowledge('How do I price a SaaS annual plan?').some(n => n.id.startsWith(prefix)));
+});

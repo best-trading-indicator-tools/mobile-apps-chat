@@ -581,5 +581,44 @@
         "outcome": "Connor estimated roughly 35,000 website clicks from Casper. The episode provides no conversion rate from those clicks to paying users."
       }
     ]
+  },
+  {
+    "name": "Santa Cruz Paleo",
+    "niche": "Clean-ingredient paleo foods and supplements (electrolytes, protein powder, baked goods)",
+    "audience": "Health-focused shoppers who want snacks and supplements without artificial ingredients",
+    "platform": "Direct-to-consumer ecommerce brand",
+    "businessModel": "Consumer packaged goods sales",
+    "stage": "Growing on organic content; its first large paid campaign was planned for November 2026",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2026-11-17",
+      "signal": "A CPG Wire graphic shown in Andrew Shin's video says the brand reached $4 million in monthly revenue with zero ad spend. Reported, not verified, and not attributed to any single campaign.",
+      "source": "https://x.com/andrewcshin7/status/2122768141805932621"
+    },
+    "cases": [
+      {
+        "id": "santa-cruz-paleo-five-creator-organic-ugc",
+        "funnel": "Acquisition",
+        "topics": [
+          "organic UGC",
+          "five creators",
+          "dedicated brand accounts",
+          "talking head",
+          "daily posting",
+          "repeatable formats",
+          "CPM",
+          "views",
+          "organic to paid",
+          "CPG",
+          "supplements"
+        ],
+        "date": "2026-04-15",
+        "source": "https://x.com/andrewcshin7/status/2122768141805932621",
+        "attribution": "Andrew Shin, whose agency ran the campaign, in his November 17, 2026 X video",
+        "action": "For the brand's first UGC campaign, five creators chosen for lifestyle fit each ran a new brand-dedicated short-form account from zero followers, posted at least daily, mostly talking-head videos with a spoken product mention, and iterated on repeatable formats and viewer comments.",
+        "outcome": "Andrew reports 303 posts, 12.4M views, 946.4K likes, 51.2K shares and 14.3K comments from April 15 to May 15, 2026, at about a $0.60 CPM. He gives no sales, orders or conversion data, and the CPM does not reconcile with his stated $50-per-qualifying-video pay.",
+        "proposedTest": "Before copying it for an app, run talking-head and text-on-screen versions of the same message on matched creator accounts and compare tracked installs or trials per 1,000 views, with cost per payer as the guardrail."
+      }
+    ]
   }
 ]
