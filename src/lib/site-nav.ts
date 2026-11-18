@@ -30,6 +30,7 @@ export const NAV_GROUPS: NavGroup[] = [
     id: 'data', label: 'Trust & data', links: [
       { href: '/benchmarks', label: 'Benchmarks', note: 'Conversion, prices, LTV and Meta ads' },
       { href: '/benchmarks/check', label: 'Benchmark checker', note: 'Is your conversion rate good?' },
+      { href: '/platform-rules', label: 'Platform rules', note: 'App Store, Play and Stripe rules, sourced' },
       { href: '/revenue-index', label: 'Revenue Index', note: 'What founders publicly report' },
       { href: '/apps', label: 'Apps behind the mentors', note: 'How Cal AI, Quittr, Locket grew' },
       { href: '/security', label: 'Security & privacy', note: 'Free to use, your key stays yours' },

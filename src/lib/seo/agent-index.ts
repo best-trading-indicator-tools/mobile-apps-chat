@@ -66,7 +66,9 @@ ${WHEN_TO_USE}
 - [Templates](${ORIGIN}/templates): Paywall, onboarding, ad and UGC templates by niche
 - [Paywall examples](${ORIGIN}/paywalls): ${PAYWALL_COUNT} real paywalls and pricing pages from top-earning apps and SaaS, by niche
 - [Benchmark checker](${ORIGIN}/benchmarks/check): type a conversion rate or Meta ads cost and see its quartile for your category and region
-- [Trends](${ORIGIN}/trends): the app-industry themes, headlines and videos of the week, from daily newsletter notes
+- [Trends](${ORIGIN}/trends): the app-industry themes, headlines and videos of the week, from daily newsletter notes; each complete week is archived at /trends/{year}-w{week}
+- [Platform rules](${ORIGIN}/platform-rules): App Store, Google Play and Stripe rules that change subscription revenue (grace periods, billing retries, intro offers, testing, rollouts, trials, prices), each with its official source and check date
+- [Subscription pricing by category](${ORIGIN}/tools/subscription-pricing/health-and-fitness-apps): the pricing calculator pre-filled with a category's median weekly, monthly and annual prices; replace health-and-fitness-apps with any benchmark category slug
 - [Growth IQ](${ORIGIN}/growth-iq): three 10-question benchmark quizzes with a public leaderboard
 - [MCP tools](${ORIGIN}/connect/tools): Every tool the Sauce MCP server exposes
 - [Changelog](${ORIGIN}/changelog): New mentors, tools and features

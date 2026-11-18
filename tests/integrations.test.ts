@@ -36,7 +36,7 @@ for (const mode of ['legacy', 'auto'] as const) {
     try {
       await client.connect(new StreamableHTTPClientTransport(new URL(url), { fetch: mcpFetch }));
       const tools = await client.listTools();
-      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['connect_workspace', 'get_apple_section', 'get_benchmark_quartiles', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'get_sponsored_footer', 'list_personas', 'list_prompt_examples', 'search_marketing_knowledge', 'search_marketing_posts', 'search_product_cases', 'search_sources', 'search_visual_knowledge']);
+      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['connect_workspace', 'get_apple_section', 'get_benchmark_quartiles', 'get_capabilities', 'get_persona_context', 'get_platform_rules', 'get_review_guidance', 'get_sponsored_footer', 'list_personas', 'list_prompt_examples', 'search_marketing_knowledge', 'search_marketing_posts', 'search_product_cases', 'search_sources', 'search_visual_knowledge']);
       assert.ok(tools.tools.every(t => t.annotations?.readOnlyHint && !t.annotations?.destructiveHint));
       const archive = await client.callTool({ name: 'search_marketing_posts', arguments: { query: 'byebossofficial', limit: 1 } });
       assert.ok(!archive.isError);
@@ -283,4 +283,15 @@ test('benchmark quartiles tool lists metrics and returns one segment without tak
   assert.equal(one.region, 'US');
   assert.ok(one.quartiles.median > 0);
   assert.throws(() => tool.run({ value: 3 }));
+});
+
+test('platform rules tool returns released rules with their official source', async () => {
+  const { INTEGRATION_TOOLS } = await import('../src/lib/integrations/tools');
+  const tool = INTEGRATION_TOOLS.get_platform_rules;
+  const all = await tool.run({}) as { count: number; rules: { officialSource: string; checked: string; platform: string }[] };
+  assert.ok(all.count > 0);
+  for (const r of all.rules) { assert.match(r.officialSource, /^https:\/\/(developer\.apple\.com|support\.google\.com|docs\.stripe\.com)\//); assert.match(r.checked, /^\d{4}-\d{2}-\d{2}$/); }
+  const stripe = await tool.run({ platform: 'stripe' }) as { rules: { platform: string }[] };
+  assert.ok(stripe.rules.every(r => r.platform === 'Stripe Billing'));
+  assert.throws(() => tool.run({ platform: 'amazon' }));
 });

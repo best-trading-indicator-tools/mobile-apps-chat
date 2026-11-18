@@ -7,6 +7,9 @@ import {
   profileDescription, profileFaq, profileSources, similarMentors,
 } from '@/lib/seo/founder-profile';
 import { JsonLd } from './JsonLd';
+import { EvidenceGlance } from './EvidenceGlance';
+import { PageTools } from './PageTools';
+import type { ToolCard } from '@/lib/seo/page-tools';
 
 type Article = { slug: string; title: string; summary: string; mentors: string[] };
 
@@ -23,9 +26,10 @@ function displayDate(date?: string) {
  * Server-rendered profile under a mentor chat: who the person is, what they built,
  * their sourced playbook and the public material behind the AI mentor.
  */
-export function FounderProfile({ founder, articles }: { founder: Founder; articles: Article[] }) {
+export function FounderProfile({ founder, articles, tools = [] }: { founder: Founder; articles: Article[]; tools?: ToolCard[] }) {
   const person = isPersonProfile(founder);
-  const decisions = mentorDecisions(founder.slug).slice(0, DECISION_LIMIT);
+  const allDecisions = mentorDecisions(founder.slug);
+  const decisions = allDecisions.slice(0, DECISION_LIMIT);
   const gaps = mentorEvidenceGaps(founder.slug);
   const sources = profileSources(founder);
   const faq = profileFaq(founder);
@@ -97,6 +101,7 @@ export function FounderProfile({ founder, articles }: { founder: Founder; articl
         <a href={profile.url} rel="nofollow noopener" target="_blank" className="underline underline-offset-4 hover:text-text">{profile.label} ↗</a>
         {checked && <> · Research last checked {displayDate(checked)}</>}
       </p>
+      <EvidenceGlance sources={sources} decisions={allDecisions.length} gaps={gaps.length} notes={notes.length} checked={checked} />
 
       {decisions.length > 0 && <>
         <h2 className="mt-14 text-2xl font-semibold tracking-tight">{person ? `${founder.name}’s playbook, by decision` : 'What the research says, by decision'}</h2>
@@ -111,6 +116,7 @@ export function FounderProfile({ founder, articles }: { founder: Founder; articl
         </div>
       </>}
 
+      <PageTools tools={tools} heading={person ? `Tools for ${first}’s playbook` : 'Tools for this topic'} />
       {sources.length > 0 && <>
         <h2 className="mt-14 text-2xl font-semibold tracking-tight">Sources behind this AI mentor</h2>
         <p className="mt-2 text-sm leading-6 text-muted">{sources.length} public {sources.length === 1 ? 'source' : 'sources'}, newest first. Labels show how far each one was checked.</p>

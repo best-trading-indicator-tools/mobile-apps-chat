@@ -1,0 +1,252 @@
+{
+  "_note": "Platform rules that change subscription revenue. Each row restates a rule from the official page in `source`, as checked and cited in the field note `article`. A row appears on /platform-rules only once its article is released, and the test suite checks that the article cites the same official URL. Edit the article and this row together.",
+  "rules": [
+    {
+      "id": "apple-grace-period",
+      "platform": "apple",
+      "area": "Billing",
+      "rule": "Billing grace period length",
+      "value": "3, 16 or 28 days",
+      "detail": "Monthly and longer plans can keep access for 3, 16 or 28 days after a failed renewal; weekly plans get 3 or 6 days. A recovery inside the window keeps the original renewal date and the revenue for those days.",
+      "source": {
+        "title": "Enable Billing Grace Period",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions"
+      },
+      "article": "app-store-billing-grace-period-length"
+    },
+    {
+      "id": "apple-billing-retry",
+      "platform": "apple",
+      "area": "Billing",
+      "rule": "Billing retry window",
+      "value": "Up to 60 days",
+      "detail": "After a renewal fails for a billing reason, the App Store can keep retrying the payment for up to 60 days. Without a grace period, paid access pauses during the retries.",
+      "source": {
+        "title": "Reducing involuntary subscriber churn",
+        "url": "https://developer.apple.com/documentation/storekit/reducing-involuntary-subscriber-churn"
+      },
+      "article": "app-store-billing-grace-period-length"
+    },
+    {
+      "id": "apple-intro-offer-limit",
+      "platform": "apple",
+      "area": "Offers",
+      "rule": "Introductory offers",
+      "value": "1 per subscription group",
+      "detail": "Each person can redeem one introductory offer per subscription group. A created offer can’t be edited, only deleted and replaced, and each storefront allows one current and one future offer.",
+      "source": {
+        "title": "Set up introductory offers",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/set-up-introductory-offers-for-auto-renewable-subscriptions"
+      },
+      "article": "app-store-introductory-offer-type"
+    },
+    {
+      "id": "apple-screenshot-majority",
+      "platform": "apple",
+      "area": "App Review",
+      "rule": "Screenshots must show the app in use (2.3.3)",
+      "value": "More than half",
+      "detail": "More than half of the screenshots for each supported device must show the app in use, and Apple assesses each localization. Overlays are allowed if they don’t hide the main functionality.",
+      "source": {
+        "title": "Guideline 2.3.3: Screenshots",
+        "url": "https://developer.apple.com/help/app-review/guideline-reference/2-3-3-screenshots"
+      },
+      "article": "app-store-screenshot-majority-check"
+    },
+    {
+      "id": "apple-rating-prompt",
+      "platform": "apple",
+      "area": "App Review",
+      "rule": "Rating and review requests",
+      "value": "System prompt only",
+      "detail": "Use StoreKit’s review request; custom review prompts are not allowed. StoreKit decides whether the prompt appears, and the request has no effect in TestFlight.",
+      "source": {
+        "title": "RequestReviewAction",
+        "url": "https://developer.apple.com/documentation/storekit/requestreviewaction"
+      },
+      "article": "ios-rating-request-after-export"
+    },
+    {
+      "id": "apple-testflight-review",
+      "platform": "apple",
+      "area": "Testing",
+      "rule": "TestFlight external testing review",
+      "value": "First build only",
+      "detail": "The first build added to an external tester group goes to App Review; later builds may not need a full review. Internal testers on your App Store Connect team don’t wait for review.",
+      "source": {
+        "title": "TestFlight overview",
+        "url": "https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview"
+      },
+      "article": "testflight-external-beta-review"
+    },
+    {
+      "id": "apple-phased-release",
+      "platform": "apple",
+      "area": "Releases",
+      "rule": "Pausing a phased release",
+      "value": "Automatic updates only",
+      "detail": "A pause stops the update reaching more people with automatic updates on. Anyone can still download that version manually, new downloads get it, and an iOS build can’t be rolled back.",
+      "source": {
+        "title": "Release a version update in phases",
+        "url": "https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases"
+      },
+      "article": "app-store-phased-release-pause"
+    },
+    {
+      "id": "apple-conversion-rate",
+      "platform": "apple",
+      "area": "Store analytics",
+      "rule": "App Store conversion rate definition",
+      "value": "Downloads ÷ unique-device impressions",
+      "detail": "Total downloads and pre-orders divided by unique devices that saw the app for more than a second on the Today, Games, Apps or Search tabs, product page views included.",
+      "source": {
+        "title": "App Store Connect metric definitions",
+        "url": "https://developer.apple.com/help/app-store-connect-analytics/reference/metrics-definitions"
+      },
+      "article": "app-store-conversion-traffic-mix"
+    },
+    {
+      "id": "apple-ppo-confidence",
+      "platform": "apple",
+      "area": "Store analytics",
+      "rule": "Product page test results",
+      "value": "90% confidence",
+      "detail": "A treatment is labeled Performing Better or Performing Worse once Apple’s analysis reaches at least 90% confidence. Likely to be Inconclusive means the test may not conclude within 90 days.",
+      "source": {
+        "title": "Product page optimization",
+        "url": "https://developer.apple.com/help/app-store-connect-analytics/acquisition/product-page-optimization/"
+      },
+      "article": "app-store-screenshot-test-relative-lift"
+    },
+    {
+      "id": "play-closed-test",
+      "platform": "google-play",
+      "area": "Testing",
+      "rule": "Closed test before production (new personal accounts)",
+      "value": "12 testers × 14 days",
+      "detail": "Personal developer accounts created after November 13, 2023 need at least 12 testers opted into a closed test, each continuously for the preceding 14 days, before applying for production.",
+      "source": {
+        "title": "App testing requirements for new personal developer accounts",
+        "url": "https://support.google.com/googleplay/android-developer/answer/14151465?hl=en"
+      },
+      "article": "google-play-closed-test-tester-left"
+    },
+    {
+      "id": "play-production-engagement",
+      "platform": "google-play",
+      "area": "Testing",
+      "rule": "Why production access is refused",
+      "value": "Tester count or engagement",
+      "detail": "Google lists two reasons an app needs more testing: fewer than 12 opted-in testers, or insufficient tester engagement during the closed test.",
+      "source": {
+        "title": "App testing requirements for new personal developer accounts",
+        "url": "https://support.google.com/googleplay/android-developer/answer/14151465?hl=en"
+      },
+      "article": "google-play-production-access-more-testing"
+    },
+    {
+      "id": "play-halt-rollout",
+      "platform": "google-play",
+      "area": "Releases",
+      "rule": "Halting a staged rollout",
+      "value": "Stops new users only",
+      "detail": "Halting stops more users receiving the version; people who already have it stay on it. For a defect in the bundle, ship a fixed release with a higher version code.",
+      "source": {
+        "title": "Release app updates with staged rollouts",
+        "url": "https://support.google.com/googleplay/android-developer/answer/6346149?hl=en"
+      },
+      "article": "google-play-halt-staged-rollout"
+    },
+    {
+      "id": "stripe-trial-reminder",
+      "platform": "stripe",
+      "area": "Trials",
+      "rule": "Trial ending reminders",
+      "value": "7 days and 3 days",
+      "detail": "Stripe can email a hosted reminder 7 days before a trial ends (not in a sandbox). The customer.subscription.trial_will_end event fires 3 days before the end, or immediately on a shorter trial.",
+      "source": {
+        "title": "Subscription trials",
+        "url": "https://docs.stripe.com/billing/subscriptions/trials"
+      },
+      "article": "stripe-trial-without-card-end-behavior"
+    },
+    {
+      "id": "stripe-pause-portal",
+      "platform": "stripe",
+      "area": "Retention",
+      "rule": "Customer portal pauses",
+      "value": "Once every 12 months",
+      "detail": "Customers can pause from the portal for durations you choose (default one month, up to five options), and the subscription resumes on its own. In live mode each subscription can be paused once every 12 months.",
+      "source": {
+        "title": "Let customers pause subscriptions",
+        "url": "https://docs.stripe.com/customer-management/pause-subscriptions"
+      },
+      "article": "saas-pause-instead-of-cancel"
+    },
+    {
+      "id": "stripe-after-last-retry",
+      "platform": "stripe",
+      "area": "Billing",
+      "rule": "Subscription status after the last retry",
+      "value": "Unpaid, cancel or past due",
+      "detail": "Choose what happens when retries run out. Left past due, Stripe keeps creating invoices and charging the card each period; unpaid keeps the subscription so paying the open invoice restores it.",
+      "source": {
+        "title": "Smart Retries",
+        "url": "https://docs.stripe.com/billing/revenue-recovery/smart-retries"
+      },
+      "article": "saas-failed-payment-after-last-retry"
+    },
+    {
+      "id": "stripe-new-price",
+      "platform": "stripe",
+      "area": "Pricing",
+      "rule": "Changing a price",
+      "value": "Create a new Price",
+      "detail": "A different amount needs a new Price. Archiving the old Price blocks new purchases while existing subscriptions on it stay active; moving existing subscribers is a separate update.",
+      "source": {
+        "title": "Manage prices",
+        "url": "https://docs.stripe.com/products-prices/manage-prices"
+      },
+      "article": "stripe-new-price-existing-subscribers"
+    },
+    {
+      "id": "stripe-negative-proration",
+      "platform": "stripe",
+      "area": "Pricing",
+      "rule": "Downgrade prorations",
+      "value": "Credit, not refund",
+      "detail": "Negative prorations from a downgrade aren’t refunded automatically. They become a credit applied to future invoices.",
+      "source": {
+        "title": "Prorations",
+        "url": "https://docs.stripe.com/billing/subscriptions/prorations"
+      },
+      "article": "stripe-upgrade-proration"
+    },
+    {
+      "id": "stripe-idempotency",
+      "platform": "stripe",
+      "area": "Checkout",
+      "rule": "Retrying a request after a timeout",
+      "value": "Same key, same parameters",
+      "detail": "Retry an API v1 request with its original idempotency key and identical parameters within the key’s retention window. A fresh key can create a second Checkout Session for the same purchase.",
+      "source": {
+        "title": "Idempotent requests",
+        "url": "https://docs.stripe.com/api/idempotent_requests"
+      },
+      "article": "stripe-checkout-session-timeout-retry"
+    },
+    {
+      "id": "stripe-first-time-promo",
+      "platform": "stripe",
+      "area": "Checkout",
+      "rule": "First-purchase promotion codes",
+      "value": "No prior payments",
+      "detail": "A promotion code restricted to first_time_transaction only works for customers with no prior payments or non-void invoices. Customer balance credits apply to the next finalized invoice, up to its total.",
+      "source": {
+        "title": "Checkout discounts",
+        "url": "https://docs.stripe.com/payments/checkout/discounts"
+      },
+      "article": "saas-referral-credit-trigger"
+    }
+  ]
+}

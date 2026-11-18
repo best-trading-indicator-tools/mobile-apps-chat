@@ -175,6 +175,7 @@ function CategoryPage({ category }: { category: Category }) {
       <dd className="shrink-0 text-xl font-semibold tabular-nums">{r.value}</dd>
     </div>)}</dl>
     <p className="mt-3 text-sm leading-6 text-dim">“≈” marks a value the source gives as approximate. Missing metrics aren’t reported for this category. Each line opens the full table with regions and percentiles.</p>
+    <p className="mt-4"><Link href={'/tools/subscription-pricing/' + p.slug} className="inline-flex min-h-11 items-center rounded-full border border-line-strong bg-panel px-5 text-sm font-semibold hover:border-sauce">Model your {category} prices in the pricing calculator ↗</Link></p>
 
     {(() => { const n = NICHES.find(x => x.category === category); return n ? <>
       <SectionTitle>Paywalls of top-earning {category} apps</SectionTitle>

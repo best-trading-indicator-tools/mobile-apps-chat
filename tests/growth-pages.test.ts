@@ -176,3 +176,34 @@ test('sign-in can return to Growth IQ but nowhere unexpected', async () => {
   assert.equal(safeNext('/growth-iqevil'), '/workspace');
   assert.equal(safeNext('/growth-iq/../advertise'), '/workspace');
 });
+
+test('platform rules: every row cites its official source in its own article, and only released articles show', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { PLATFORM_RULES, releasedRules } = await import('../src/lib/seo/platform-rules');
+  const ids = new Set<string>();
+  for (const rule of PLATFORM_RULES) {
+    assert.ok(!ids.has(rule.id), 'duplicate id ' + rule.id); ids.add(rule.id);
+    const body = readFileSync(`content/blog/${rule.article}.md`, 'utf8');
+    assert.ok(body.includes('](' + rule.source.url), `${rule.id}: ${rule.article} must cite ${rule.source.url}`);
+  }
+  const shown = releasedRules([{ slug: 'app-store-billing-grace-period-length', title: 'Grace', date: '2026-11-14' }]);
+  assert.deepEqual(shown.map(r => r.id).sort(), ['apple-billing-retry', 'apple-grace-period']);
+  assert.equal(shown[0].checked, '2026-11-14');
+});
+
+test('trend archive weeks are complete Monday–Sunday weeks before the current one', async () => {
+  const { trendWeeks, getTrendWeek, trends } = await import('../src/lib/seo/trends');
+  const weeks = trendWeeks();
+  assert.ok(weeks.length > 0);
+  for (const w of weeks) {
+    assert.match(w.slug, /^\d{4}-w\d{2}$/);
+    assert.equal(new Date(w.from + 'T00:00:00Z').getUTCDay(), 1);
+    assert.equal(new Date(w.to + 'T00:00:00Z').getUTCDay(), 0);
+    assert.ok(w.to < trends().to || w.to === trends().to);
+  }
+  const last = weeks.at(-1)!;
+  const found = getTrendWeek(last.slug)!;
+  assert.equal(found.data.from, last.from);
+  assert.equal(found.next, undefined);
+  assert.equal(getTrendWeek('1999-w01'), undefined);
+});

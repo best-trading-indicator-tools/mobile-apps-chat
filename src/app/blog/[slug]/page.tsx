@@ -12,6 +12,8 @@ import { BlogCover } from '@/components/BlogCover';
 import { Avatar } from '@/components/Avatar';
 import { articleTopics, isReleasedBlogLink } from '@/lib/blog-navigation';
 import { breadcrumbs, faqPage, organization } from '@/lib/seo/site';
+import { PageTools } from '@/components/seo/PageTools';
+import { articleTools } from '@/lib/seo/page-tools';
 
 const articleFor = cache(async (slug: string) => {
   const published = await publishedArticles();
@@ -84,6 +86,7 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
           <p className="pb-5 pr-6 text-[0.975rem] leading-7 text-muted">{item.answer}</p>
         </details>)}</div>
       </section>}
+      <PageTools tools={articleTools(post, published)} />
       {related.length > 0 && <nav aria-label="Related articles" className="mt-10 border-t border-line pt-5">
         <h2 className="text-sm font-semibold text-muted">Related field notes</h2>
         <ul className="mt-2 space-y-2">{related.map(item => <li key={item.slug}><Link className="text-sauce underline underline-offset-4" href={'/blog/' + item.slug}>{item.title}</Link></li>)}</ul>

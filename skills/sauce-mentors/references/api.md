@@ -464,6 +464,34 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `get_platform_rules`
+
+Return platform rules that change subscription revenue (billing grace period, retries, introductory offers, review, testing, rollouts, trials, pauses, prices, prorations, idempotency), each with its key number, the official source URL, the date Sauce last checked it and the field note that applies it. Filter by platform or a short query. Confirm the official page before the user changes billing or submits a build.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "platform": {
+      "type": "string",
+      "enum": [
+        "apple",
+        "google-play",
+        "stripe"
+      ]
+    },
+    "query": {
+      "type": "string",
+      "maxLength": 80
+    }
+  },
+  "additionalProperties": false
+}
+```
+
 ### `get_apple_section`
 
 Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.
