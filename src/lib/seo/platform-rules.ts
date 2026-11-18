@@ -42,13 +42,13 @@ export const LIFECYCLE: { id: string; title: string; stops: { rule: string; stag
   { id: 'ship', title: 'Ship a build', stops: [
     { rule: 'play-closed-test', stage: 'Closed test', big: '12 testers × 14 days' },
     { rule: 'apple-testflight-review', stage: 'Beta review', big: 'First build reviewed' },
-    { rule: 'apple-screenshot-majority', stage: 'Store review', big: '> half the screenshots' },
+    { rule: 'apple-screenshot-majority', stage: 'Screenshots in review', big: 'Over half show the app' },
     { rule: 'apple-phased-release', stage: 'Roll out', big: 'Pause ≠ rollback' },
   ] },
   { id: 'bill', title: 'Bill a subscriber', stops: [
     { rule: 'apple-intro-offer-limit', stage: 'Intro offer', big: '1 per group' },
-    { rule: 'stripe-trial-reminder', stage: 'Trial ends', big: 'Reminders at 7 and 3 days' },
-    { rule: 'apple-grace-period', stage: 'Renewal fails', big: '3, 16 or 28 days of grace' },
+    { rule: 'stripe-trial-reminder', stage: 'Trial ending reminders', big: '7 and 3 days before' },
+    { rule: 'apple-grace-period', stage: 'Renewal fails: grace', big: '3, 16 or 28 days' },
     { rule: 'apple-billing-retry', stage: 'Billing retry', big: 'Up to 60 days' },
     { rule: 'stripe-after-last-retry', stage: 'Last retry', big: 'Unpaid or cancel' },
   ] },
