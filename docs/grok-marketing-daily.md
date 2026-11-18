@@ -37,13 +37,20 @@ For every URL Grok gave:
 
 1. Keep it only if it is a real status URL with a 19-digit ID, published on `DAY` or within the 48 hours before it, by the author Grok named. Check the date through the FxTwitter mirror (`https://api.fxtwitter.com/<handle>/status/<id>`). Drop Grok links, profile pages, aggregators and screenshots of other people's posts.
 2. Drop duplicates. Remove a candidate whose canonical URL, or a quoted original, is already in `content/research/marketing-knowledge.json`, `content/founders/*/library.json`, `content/research/source-inbox.json`, `content/research/product-cases.json` or an earlier `docs/grok-marketing-leads/*.json`. Matching a title is not enough; compare URLs and status IDs.
-3. Score what is left on decision value for an app or SaaS maker:
+3. Apply Dave's author gate (November 17, 2026): only mentors and people who make verified money count. Keep a post only if one of these holds:
+   - **Mentor:** the author is on the roster (`content/roster.json`, by X handle or name).
+   - **Verified money:** the author is the founder, or the growth or marketing lead, of a product whose revenue an independent source confirms. Accepted sources are a TrustMRR or other Stripe-verified listing; Sensor Tower, AppMagic or Appfigures estimates for their own app; press or an acquisition with a figure; or the company's own public numbers. Aim for about $10K a month or more. Record the source URL and figure in the leads log.
+   - **Not enough:** a screenshot or a "we hit $50K MRR" claim by the author alone. Neither is the reach of a marketer, agency, consultant, coach or newsletter, nor are followers, views or funding without revenue. Log those as `rejected` with the reason `no verified revenue`.
+   If revenue can't be checked in about five minutes, log the post as `lead` with the reason `revenue unverified` rather than filing it.
+4. Score what is left on decision value for an app or SaaS maker:
    - a concrete tactic, number or case beats opinion;
    - an operator's own result beats a commentator's;
    - substance (a thread, a long post, a video or an article) beats a one-liner.
    Note any conflict of interest, such as the author selling the tool they recommend.
-4. Respect standing exclusions. Jake Castillo (@jakecastilloooo) asked for removal on November 4, 2026. Log his posts as `rejected` with that reason; the existing research of his that was kept is not extended. If an author is a roster mentor (`content/roster.json`), file that post in the mentor's library, following the master prompt, instead of shared knowledge.
-5. File the top 3 at most per run, plus any extra that is clearly exceptional, up to 5. Log the rest as `lead` with a reason.
+5. Respect standing exclusions. Jake Castillo (@jakecastilloooo) asked for removal on November 4, 2026. Log his posts as `rejected` with that reason; the existing research of his that was kept is not extended.
+6. Attribute correctly. A roster mentor's post goes to that mentor's library (`content/founders/<slug>/library.json`, then `npm run founders`), credited to the mentor. A post by a verified-revenue non-mentor goes to shared general knowledge (`marketing-knowledge.json`), credited to its author by name.
+7. File only new, non-conflicting knowledge. Skip a post that only repeats what the library already says; log it as `duplicate` and name the closest note. Don't file a post that directly conflicts with existing library or mentor evidence. Log it as `conflict` with both positions, their links and a proposed test, and put it in the report so Dave decides. Complementary or context-dependent material is filed.
+8. File the top 3 at most per run, plus any extra that is clearly exceptional, up to 5. Log the rest as `lead` with a reason.
 
 ## 4. File each source with the knowledge master prompt
 
@@ -76,7 +83,7 @@ Write `docs/grok-marketing-leads/$DAY.json`:
 
 ```json
 {"day":"2026-11-17","askedAt":"2026-11-18T06:05:00Z","grok":"answered|partial|blocked","candidates":[
-  {"url":"https://x.com/h/status/…","author":"@h","verdict":"filed|lead|duplicate|rejected","reason":"…","noteIds":["…"]}
+  {"url":"https://x.com/h/status/…","author":"@h","verdict":"filed|lead|duplicate|conflict|rejected","reason":"…","gate":"mentor:<slug>|revenue:<source url and figure>|none","noteIds":["…"]}
 ]}
 ```
 

@@ -16673,6 +16673,40 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "comment and share signals",
         "app growth"
       ]
+    },
+    {
+      "id": "julia-pintar-ugc-psychology-nine-examples-2026-11-16",
+      "url": "https://x.com/juliapintar/status/2122350371880554818",
+      "title": "Julia Pintar: belonging, anticipation and ability in nine viral UGC examples",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia says nine creator-made UGC videos from Playkit campaigns drove 22.9M views, and breaks down why each made viewers want to try the app. She adds a third lever to her earlier belonging-and-anticipation framing: Belonging (“this is for someone like me”), Anticipation (“I want that outcome”) and Ability (“I could actually do this”).\nPrintify: “woman to woman” names who the advice is for, and showing Canva plus Printify lets viewers picture earning; a caveman-style explainer walks through designing and listing a product and says Printify handles printing and shipping, removing work a beginner assumes. Parrot: Spanish phrases for an argument (“I'm fed up”) give something usable right away.\nMozart (AI songs): a mother-in-law argument gives a situation to take sides in, so the song's message matters, not just the song; a prequel posted in reply to viewer reactions uses the first video's response to decide what to show next; cutting to the lyrics screen answers “which app do I use?”; the sister's laughter shows the social payoff of a diss track.\nQuizlet: defending a student criticized for studying in a café lets students who share the habit take her side; saying it is free removes cost as a barrier. Poppy (parenting): listing naps, snacks, appointments and diapers describes a mother's day she recognizes, and “it just helps carry the remembering” gives the app one clear job.\nCoverage: full post text read in Chrome on 2026-11-18; the nine embedded example videos were not watched or transcribed. The 22.9M views, 1.5B organic views and 14M downloads are Julia's own agency figures, not audited, and views are not installs or revenue.",
+      "checkedAt": "2026-11-18",
+      "publishedAt": "2026-11-16",
+      "topics": [
+        "consumer psychology",
+        "belonging",
+        "anticipation",
+        "ability",
+        "Printify",
+        "Parrot",
+        "Mozart",
+        "Quizlet",
+        "Poppy",
+        "follow-up videos",
+        "reply to comments",
+        "objection handling",
+        "views but no installs",
+        "try the app",
+        "next video",
+        "viewer reactions",
+        "follow-up video",
+        "prequel",
+        "which app",
+        "barrier",
+        "could actually use it"
+      ],
+      "principle": true
     }
   ],
   "matt-epstein": [

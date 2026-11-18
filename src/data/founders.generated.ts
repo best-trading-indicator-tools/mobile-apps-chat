@@ -21073,6 +21073,43 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "pricing"
         ]
+      },
+      {
+        "id": "julia-pintar-ugc-psychology-nine-examples-2026-11-16",
+        "title": "Julia Pintar: belonging, anticipation and ability in nine viral UGC examples",
+        "url": "https://x.com/juliapintar/status/2122350371880554818",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "consumer psychology",
+          "belonging",
+          "anticipation",
+          "ability",
+          "Printify",
+          "Parrot",
+          "Mozart",
+          "Quizlet",
+          "Poppy",
+          "follow-up videos",
+          "reply to comments",
+          "objection handling",
+          "views but no installs",
+          "try the app",
+          "next video",
+          "viewer reactions",
+          "follow-up video",
+          "prequel",
+          "which app",
+          "barrier",
+          "could actually use it",
+          "creator",
+          "ugc",
+          "product",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },

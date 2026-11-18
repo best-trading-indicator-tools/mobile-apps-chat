@@ -1,0 +1,98 @@
+{
+  "day": "2026-11-16",
+  "askedAt": "2026-11-17T20:39:13Z",
+  "grok": "answered",
+  "note": "First run, done by hand on 2026-11-18 after Dave added the mentor / verified-revenue gate. Grok gave 11 posts.",
+  "candidates": [
+    {
+      "url": "https://x.com/juliapintar/status/2122350371880554818",
+      "author": "@juliapintar",
+      "verdict": "filed",
+      "reason": "Roster mentor. New: Ability lever and the Mozart, Quizlet and Poppy examples; complementary to her Nov 8 and Nov 9 notes (same belonging/anticipation framing), no conflict.",
+      "gate": "mentor:julia-pintar",
+      "noteIds": [
+        "julia-pintar-ugc-psychology-nine-examples-2026-11-16"
+      ]
+    },
+    {
+      "url": "https://x.com/jakecastilloooo/status/2122344176197009885",
+      "author": "@jakecastilloooo",
+      "verdict": "rejected",
+      "reason": "Removal request of November 4, 2026.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/irabukht/status/2122309140236161464",
+      "author": "@irabukht",
+      "verdict": "lead",
+      "reason": "Revenue unverified: Ryze AI (a16z speedrun) has no TrustMRR listing or public revenue; churn 30% to 15% is self-reported.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/michaelonx_/status/2122225408963928095",
+      "author": "@michaelonx_",
+      "verdict": "rejected",
+      "reason": "No verified revenue: agency (Nexgen) selling organic distribution.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Kenny_GTM/status/2122396018008609118",
+      "author": "@Kenny_GTM",
+      "verdict": "rejected",
+      "reason": "No verified revenue: outbound tool/agency co-founder (Frontal AI); B2B outbound rather than app/SaaS marketing.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/natiakourdadze/status/2122312311029313758",
+      "author": "@natiakourdadze",
+      "verdict": "rejected",
+      "reason": "No verified revenue (course and tool seller); post is a marketing taxonomy with little decision value.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/heyadeel/status/2122239915652153641",
+      "author": "@heyadeel",
+      "verdict": "rejected",
+      "reason": "No verified revenue; $8 Apple Ads test is too small to generalize.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Bogzabs96/status/2122386327861707093",
+      "author": "@Bogzabs96",
+      "verdict": "rejected",
+      "reason": "No verified revenue; DTC brand benchmark, not apps or SaaS.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/AdityaUmale17/status/2122323319504715821",
+      "author": "@AdityaUmale17",
+      "verdict": "rejected",
+      "reason": "No verified revenue; summary of other founders' interviews.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/align_all/status/2122333460920455443",
+      "author": "@align_all",
+      "verdict": "rejected",
+      "reason": "No verified revenue; restates Apple's transparency report.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/naturallyshan/status/2122355592748515705",
+      "author": "@naturallyshan",
+      "verdict": "rejected",
+      "reason": "No verified revenue; 377 views.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}
