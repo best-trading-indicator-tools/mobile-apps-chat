@@ -13,7 +13,7 @@ concurrency:
   group: production-search-indexing
   cancel-in-progress: false
 jobs:
-  notify-bing:
+  notify-indexnow:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10

@@ -5,6 +5,22 @@ import { load } from 'cheerio';
 const origin = 'https://gimmethesauce.com';
 const key = '5d25e5adcc62f242bb4a1dbd84caef97';
 const checkpoint = 'seo/indexnow-submitted-v1.json';
+// Bing gates the checkpoint. IndexNow engines are meant to share submissions,
+// but a direct POST to each one gives its own receipt in the job log. Those are
+// best effort: a failure is logged and never blocks the Bing submission.
+const otherEngines = {
+  Yandex: 'https://yandex.com/indexnow',
+  Seznam: 'https://search.seznam.cz/indexnow',
+  Naver: 'https://searchadvisor.naver.com/indexnow',
+  Yep: 'https://indexnow.yep.com/indexnow',
+};
+const keyLocation = `${origin}/${key}.txt`;
+function submit(endpoint, urlList) {
+  return fetch(endpoint, {
+    method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
+    body: JSON.stringify({ host: new URL(origin).hostname, key, keyLocation, urlList }), signal: AbortSignal.timeout(30000),
+  });
+}
 
 async function getLive(url) {
   const response = await fetch(url, {
@@ -57,16 +73,23 @@ if (!changes.length) {
 } else {
   for (let start = 0; start < changes.length; start += 10000) {
     const urlList = changes.slice(start, start + 10000);
-    const response = await fetch('https://www.bing.com/indexnow', {
-      method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
-      body: JSON.stringify({ host: new URL(origin).hostname, key, urlList }), signal: AbortSignal.timeout(30000),
+    const [response, ...others] = await Promise.allSettled([
+      submit('https://www.bing.com/indexnow', urlList),
+      ...Object.values(otherEngines).map(endpoint => submit(endpoint, urlList)),
+    ]);
+    Object.keys(otherEngines).forEach((name, index) => {
+      const result = others[index];
+      console.log(result.status === 'fulfilled'
+        ? `${name} IndexNow returned HTTP ${result.value.status} for ${urlList.length} URLs.`
+        : `${name} IndexNow unavailable: ${result.reason?.message || result.reason}`);
     });
-    console.log(`Bing IndexNow returned HTTP ${response.status} for ${urlList.length} URLs.`);
-    if (response.status === 202) {
+    if (response.status === 'rejected') throw response.reason;
+    console.log(`Bing IndexNow returned HTTP ${response.value.status} for ${urlList.length} URLs.`);
+    if (response.value.status === 202) {
       console.log('URL batch received. Key verification pending. The next run will retry.');
       process.exit(0);
     }
-    if (response.status !== 200) throw new Error('IndexNow submission failed. The previous checkpoint is intact.');
+    if (response.value.status !== 200) throw new Error('IndexNow submission failed. The previous checkpoint is intact.');
   }
   await put(checkpoint, JSON.stringify(current), {
     access: 'private', addRandomSuffix: false, allowOverwrite: !!saved,

@@ -7,7 +7,7 @@ Private. The daily editorial run reads this before choosing topics, adds one dat
 | Source | What it answers | How it's read |
 | --- | --- | --- |
 | DataFast | Which blog and tool pages get visitors, from which source (Google, Bing, AI assistants, X), and the `article_view`, `content_mentor_click` and `tool_interacted` goals | `npm run blog:performance` (in the cloud session, prefix `NODE_USE_ENV_PROXY=1` so the proxy injects the token) |
-| Bing IndexNow | Whether Bing received new and changed URLs | `search-indexing.yml` job log, twice a day |
+| IndexNow (Bing, Yandex, Seznam, Naver, Yep) | Whether each IndexNow engine received new and changed URLs. Bing gates the checkpoint; the other four are best effort with their own receipt line. DuckDuckGo, Yahoo, Ecosia and Qwant use Bing results, so Bing indexing covers them; Google and Brave do not take IndexNow | `search-indexing.yml` job log, twice a day |
 | Bing Webmaster Tools | Impressions, clicks, queries, pages and indexed count on Bing | `search-indexing.yml` job log, once the `BING_WEBMASTER_API_KEY` secret exists. Until then, and for URL inspection, the daily Mac Chrome task |
 | Google Search Console | Impressions, clicks, queries and indexing on Google | Dave's daily Mac Chrome task (`docs/google-search-console-daily.md`), which adds a "Search engines" entry below; the cloud has no access |
 
