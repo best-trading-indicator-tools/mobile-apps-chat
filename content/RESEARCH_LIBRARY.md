@@ -37,6 +37,14 @@ Every weekday issue of [The Mobile Takeaway](https://themobiletakeaway.com/archi
 
 These automatic notes are not compared one by one against the rest of the library, unlike the knowledge master prompt’s manual additions. Treat a disagreement with a reviewed note as an open question; the reviewed note keeps its weight. To promote an item to reviewed evidence, read or watch the original and file it with the master prompt. The October 28 persona snapshot (`mobile-takeaway.json`) is separate and unchanged.
 
+## Top 100 X launch videos of 2026 (18 November 2026)
+
+Filed as “shared general knowledge / launch marketing / X launch videos” in `content/research/marketing-knowledge.json`, under IDs beginning `x-launch-top100-2026-`, credited to Ayman ([@aymanpakkada](https://x.com/aymanpakkada/status/2122795159058513973)), whose ranking (views on 17 November 2026, video launches only, max two per company) is the source. Eight notes: paid reach and like rate, length and silent demos, credential and contrarian openers, the video as proof, voice-clone launches, comedy skits, developer launches with one command, and launch post copy.
+
+Coverage: all 100 posts from his Notion list were fetched with their text, views, likes and length; the 59 with speech were transcribed locally (faster-whisper) and read. Videos were not watched frame by frame or stored. No visual saved: the tier list is a grid of other people's video thumbnails. Every link and number is in `content/research/x-launch-top100-2026-provenance.json`.
+
+Comparison: no direct conflict. Complementary with Andrey (Skale)'s storyboard note and Matt Epstein's hook and earned-attention guidance. Two context-dependent differences are recorded with proposed tests: silent UI demos from known brands versus “the problem before the product” for unknown founders, and Blue Phone naming the iPhone versus Andrey's rule against attacking a big competitor by name. Eight shared quality scenarios; DeepSeek screen 8/8.
+
 ## Subscription-app growth blog, publisher withheld (18 November 2026)
 
 Filed as “shared general knowledge / subscription app growth / trials, paywalls, retention, pricing, paid UA, launches” in `content/research/marketing-knowledge.json`, under IDs beginning `subscription-playbook-`. At Dave’s request the blog’s publisher is never named: the 24 notes carry `publisherWithheld: true`, `attribution: background` and a `withheld:<id>` URL, and the chat rule in `MARKETING_EVIDENCE_RULES` forbids naming, guessing or linking the publisher, even on request. Original URLs, the comparison verdicts, the skipped posts and proposed tests are only in `content/research/subscription-playbook-2026-11-18-provenance.json`; never copy them into a served or prompted file. Named guest authors (Daphne Tideman, Hannah Parvaz, David Vargas, Lucas Moscon, Ekaterina Gamsriegler, Olha Yohansen, Alice Muir-Kocourková) and podcast guests stay in the author field.

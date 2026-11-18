@@ -904,3 +904,22 @@ test('chat, voice and MCP never mention RevenueCat while the stored library keep
     assert.doesNotMatch(JSON.stringify(await executeIntegrationTool(tool, input)), named, tool);
   }
 });
+
+test('top-100 X launch video notes answer their scenarios and stay out of unrelated questions', () => {
+  const prefix = 'x-launch-top100-2026-';
+  const notes = sources.filter(n => n.id.startsWith(prefix));
+  assert.equal(notes.length, 8);
+  for (const note of notes) {
+    assert.equal(note.url, 'https://x.com/aymanpakkada/status/2122795159058513973');
+    assert.match(note.author, /@aymanpakkada/);
+  }
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId.startsWith(prefix));
+  assert.equal(scenarios.length, 8);
+  for (const scenario of scenarios) {
+    const retrieved = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(retrieved.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(retrieved).length <= 8000);
+  }
+  for (const question of ['How do I price a SaaS annual plan?', 'Should my habit app run a 3-day or a 14-day free trial?', 'How do I write a cold email to investors?'])
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => n.id.startsWith(prefix)), question);
+});

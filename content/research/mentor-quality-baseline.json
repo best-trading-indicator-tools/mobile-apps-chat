@@ -2474,6 +2474,70 @@
         "question": "How did a small widget app go viral, and when should it start charging?",
         "guidance": "Explain Box Box: fan TikTok and day-one lock-screen widgets during a trend, trademark clean-up, and a paid tier built from new features after users asked to pay.",
         "answerBoundary": "Founder-reported figures; reported by the founders, not audited."
+      },
+      {
+        "sourceId": "x-launch-top100-2026-paid-views-like-rate",
+        "sourceUrl": "https://x.com/aymanpakkada/status/2122795159058513973",
+        "sourceTitle": "Top 100 X launch videos of 2026: the view ranking is largely bought reach; judge a launch by like rate",
+        "question": "Our launch video got 40K views; the viral launches on X get 20M. How do I benchmark our launch?",
+        "guidance": "Explain that much of the top-100 view ranking is paid reach (median 0.073% likes per view; 11x, Superblocks, even xAI far lower) and to compare launches by likes, reposts and bookmarks per view instead of raw views.",
+        "answerBoundary": "Like rate is a proxy for paid promotion, not proof; correlational ranking of funded companies."
+      },
+      {
+        "sourceId": "x-launch-top100-2026-length-silent-demos",
+        "sourceUrl": "https://x.com/aymanpakkada/status/2122795159058513973",
+        "sourceTitle": "Top 100 X launch videos of 2026: median 80 seconds, and 41 of 100 have no speech at all",
+        "question": "How long should my product launch video on X be, and does it need a voiceover?",
+        "guidance": "Give the top-100 shape: median about 80 s, 41 of 100 silent UI demos mostly from known brands, very short only when the visual explains itself; an unknown founder needs words that state the claim.",
+        "answerBoundary": "Outlier ranking, not a test; length should follow the story."
+      },
+      {
+        "sourceId": "x-launch-top100-2026-credential-contrarian-openers",
+        "sourceUrl": "https://x.com/aymanpakkada/status/2122795159058513973",
+        "sourceTitle": "Top 100 X launch videos of 2026: founder credential confessions and one-sentence contrarian theses as openers",
+        "question": "What should the first line of my founder launch video say?",
+        "guidance": "Recommend a credential plus why-now confession (TypeSafe, SKY-001) or a one-sentence contrarian thesis (Pine, Koji, Lindy, CodeRabbit), then the product; no logo or history intro.",
+        "answerBoundary": "Quotes from automatic transcripts; correlation only."
+      },
+      {
+        "sourceId": "x-launch-top100-2026-proof-is-the-video",
+        "sourceUrl": "https://x.com/aymanpakkada/status/2122795159058513973",
+        "sourceTitle": "Top 100 X launch videos of 2026: the video itself is the proof (unedited recordings, \"you were talking to the AI\")",
+        "question": "How do I make people believe our AI demo is real in the launch video?",
+        "guidance": "Make the video the proof: unedited recording claims (ElevenLabs), one continuous run (GPT-6 Astra), or a reveal that the other person was the AI (Tavus Griffin).",
+        "answerBoundary": "Unedited claims are the publishers’, not verified."
+      },
+      {
+        "sourceId": "x-launch-top100-2026-voice-clone-launches",
+        "sourceUrl": "https://x.com/aymanpakkada/status/2122795159058513973",
+        "sourceTitle": "Top 100 X launch videos of 2026: voice-clone launches (live clone handoff, a famous creator’s clone that roasts)",
+        "question": "We clone voices. What launch video format should we use?",
+        "guidance": "Describe the live clone handoff (Fish Audio S2.1: the founder starts, the clone finishes) and the famous creator who grants permission before his clone roasts (Fish Audio Drama 3 with Uncle Roger); keep consent explicit.",
+        "answerBoundary": "Never imply an endorsement the real person did not give."
+      },
+      {
+        "sourceId": "x-launch-top100-2026-comedy-skits",
+        "sourceUrl": "https://x.com/aymanpakkada/status/2122795159058513973",
+        "sourceTitle": "Top 100 X launch videos of 2026: comedy skits where the joke carries the price or the feature",
+        "question": "Should our launch video be a funny skit?",
+        "guidance": "Yes if each joke carries a product fact: Sunra’s price-versus-banana props and dealer parody, Sidehoe’s feature punchlines, Cofounder’s real grandma, Apple’s cartoon sound effects; a skit that only entertains does not explain the launch.",
+        "answerBoundary": "Correlational; skits are about a tenth of the ranking."
+      },
+      {
+        "sourceId": "x-launch-top100-2026-dev-tool-one-command",
+        "sourceUrl": "https://x.com/aymanpakkada/status/2122795159058513973",
+        "sourceTitle": "Top 100 X launch videos of 2026: developer launches with one command, a coding-tool in-joke or a made-with-itself video",
+        "question": "How do I launch a developer tool or Claude Code skill on X?",
+        "guidance": "Put the install command in the post and make the video the tool’s own output (Remotion Skills: npx skills add, 8 s, 18.9M), or use a daily in-joke of the audience (Kickbacks and the Claude Code spinner).",
+        "answerBoundary": "A few examples from one ranking."
+      },
+      {
+        "sourceId": "x-launch-top100-2026-post-copy-patterns",
+        "sourceUrl": "https://x.com/aymanpakkada/status/2122795159058513973",
+        "sourceTitle": "Top 100 X launch videos of 2026: what the launch post text says (one-line claim, number stack, quotable product line)",
+        "question": "What should the text of my launch post on X look like?",
+        "guidance": "A one-line claim that works without the video, a stack of two or three credible numbers, and one quotable product line (Tuyo “Buy Now, Pay Maybe”, Blue “We switched 10 people from iPhone…”).",
+        "answerBoundary": "Patterns from the posts, not a controlled copy test."
       }
     ]
   },
