@@ -46505,6 +46505,50 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "adam-mosseri-silicon-valley-girl-reach-ai-2026-11",
+        "title": "Adam Mosseri on Silicon Valley Girl: sends per impression, comment-keyword hacks and Trial Reels (2026)",
+        "url": "https://www.youtube.com/watch?v=CN8c1edTCew",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "sends per impression",
+          "unconnected reach",
+          "connected reach",
+          "watch time",
+          "like rate",
+          "engagement rate",
+          "comment keyword",
+          "DM automation",
+          "Trial Reels",
+          "A/B testing",
+          "reach goal",
+          "Muse",
+          "audience insights",
+          "music choice",
+          "ranking measurement",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-edits-desktop-2026-11",
+        "title": "Adam Mosseri: Edits launches on Mac desktop (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DfXTeEvhDoV/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "Edits app",
+          "desktop editing",
+          "Mac",
+          "color correction",
+          "music tools"
+        ]
+      },
+      {
         "id": "adam-mosseri-long-form-colin-samir-payments-2026-11",
         "title": "Adam Mosseri with Colin and Samir on long-form video and payments, via SMT (2026)",
         "url": "https://www.socialmediatoday.com/news/instagram-tries-to-entice-long-form-creators/873820/",
@@ -46566,6 +46610,38 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "adam-mosseri-colin-samir-long-form-2026-10",
+        "title": "Adam Mosseri with Colin and Samir: long-form Features, carousels, sends per reach and AI content (2026)",
+        "url": "https://www.youtube.com/watch?v=sxizdQ2hRfk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "long-form video",
+          "Features",
+          "Instagram on TV",
+          "carousels",
+          "sends per reach",
+          "unconnected reach",
+          "watch time",
+          "originality",
+          "breakout content",
+          "recency",
+          "AI characters",
+          "AI labels",
+          "stolen jokes",
+          "creator monetization",
+          "channels",
+          "Muse",
+          "creator spotlights",
+          "ai",
+          "brand",
+          "creator",
+          "experiment"
+        ]
+      },
+      {
         "id": "adam-mosseri-threads-recommendations-following-feed-2026-10",
         "title": "Adam Mosseri: a following-only feed would mean less reach for everyone (2026)",
         "url": "https://www.threads.com/@mosseri/post/Dez_7aUkoDQ",
@@ -46603,6 +46679,28 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "adam-mosseri-kate-mackz-run-2026-10",
+        "title": "Adam Mosseri running with Kate Mackz: reach is a means to an end, monetise early, talk to your algorithm (2026)",
+        "url": "https://www.youtube.com/watch?v=sMYFqG_X-DE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "reach goal",
+          "personal brand",
+          "creator monetization",
+          "Your Algorithm",
+          "talk to the algorithm",
+          "authenticity",
+          "synthetic content",
+          "audio content",
+          "smart glasses",
+          "brand",
+          "ai"
+        ]
+      },
+      {
         "id": "adam-mosseri-edits-carousel-tools-2026-10",
         "title": "Edits adds carousel editing; SMT restates Mosseri's carousel reach claim (2026)",
         "url": "https://www.socialmediatoday.com/news/edits-app-gets-carousel-editing-tools/832448/",
@@ -46618,6 +46716,24 @@ export const FOUNDERS: Founder[] = [
           "re-showing carousels",
           "engagement",
           "production tools"
+        ]
+      },
+      {
+        "id": "adam-mosseri-more-mileage-from-winners-2026-09",
+        "title": "Adam Mosseri: get more from a post that worked without reposting it (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/Dd6ZKifBC1x/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-09-30",
+        "topics": [
+          "repurposing",
+          "winning content",
+          "carousel version",
+          "reel version",
+          "comments",
+          "originality",
+          "content iteration"
         ]
       },
       {
@@ -46725,6 +46841,106 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "adam-mosseri-throwing-fits-reach-slop-2026-08",
+        "title": "Adam Mosseri on Throwing Fits: no hidden reach suppression, worth-your-time ranking, influential followers (2026)",
+        "url": "https://www.youtube.com/watch?v=zHaardIm2rE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "reach goal",
+          "shadowban",
+          "Account Status",
+          "non-recommendable",
+          "worth your time survey",
+          "AI slop",
+          "synthetic creators",
+          "influential followers",
+          "account security",
+          "two-factor authentication",
+          "follower selling",
+          "creator",
+          "experiment",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-private-public-toggle-myth-2026-07",
+        "title": "Adam Mosseri: switching your account private and back to public does not boost reach (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DbA4_Iaha7s/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-07-20",
+        "topics": [
+          "private account",
+          "public account",
+          "reach myths",
+          "account settings"
+        ]
+      },
+      {
+        "id": "adam-mosseri-ai-translations-reach-2026-07",
+        "title": "Adam Mosseri: AI translations in 14 languages with lip sync, and schedule to get them ready (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DaxpKQfRaSV/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "AI translations",
+          "dubbing",
+          "lip sync",
+          "languages",
+          "international reach",
+          "captions",
+          "scheduling",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-lenny-podcast-ranking-ai-2026-07",
+        "title": "Adam Mosseri on Lenny's Podcast: exploration ranking, AI content and authenticity (2026)",
+        "url": "https://www.youtube.com/watch?v=yQ_EWmtfWvQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-07-09",
+        "topics": [
+          "exploration-based ranking",
+          "breakout content",
+          "small creators",
+          "embeddings",
+          "Your Algorithm",
+          "chronological feed",
+          "AI content ranking",
+          "camera-captured labels",
+          "authenticity",
+          "taste",
+          "product",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-delete-and-repost-2026-06",
+        "title": "Adam Mosseri: don't delete and repost a post that flopped (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DaNZGV3Bckh/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-06-30",
+        "topics": [
+          "delete and repost",
+          "flopped posts",
+          "reposting",
+          "Trial Reels",
+          "reach myths"
+        ]
+      },
+      {
         "id": "adam-mosseri-your-algorithm-access-tests-2026-06",
         "title": "Adam Mosseri previews more Your Algorithm entry points (2026)",
         "url": "https://www.socialmediatoday.com/news/instagram-tests-more-algorithm-controls/823936/",
@@ -46740,6 +46956,39 @@ export const FOUNDERS: Founder[] = [
           "conversational feedback",
           "feed controls",
           "tests"
+        ]
+      },
+      {
+        "id": "adam-mosseri-pivot-account-topic-2026-06",
+        "title": "Adam Mosseri: how to pivot an account to a new topic without starting over (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DZr6xxzhtvz/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-06-17",
+        "topics": [
+          "account pivot",
+          "niche change",
+          "archive posts",
+          "pinned posts",
+          "profile",
+          "new account"
+        ]
+      },
+      {
+        "id": "adam-mosseri-best-time-to-post-2026-06",
+        "title": "Adam Mosseri: there is no universal best time to post (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DZpkZ4lAsS3/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-06-16",
+        "topics": [
+          "posting time",
+          "best time to post",
+          "Insights",
+          "follower activity",
+          "time zones"
         ]
       },
       {
@@ -46800,7 +47049,22 @@ export const FOUNDERS: Founder[] = [
           "non-follower reach",
           "saves",
           "comments",
+          "ai",
           "retention"
+        ]
+      },
+      {
+        "id": "adam-mosseri-dm-replies-reach-myth-2026-05",
+        "title": "Adam Mosseri: DMing people back does not change your reach (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DYX3h7rxTKd/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-05-15",
+        "topics": [
+          "DMs",
+          "reach myths",
+          "engagement hacks"
         ]
       },
       {
@@ -46863,6 +47127,28 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "adam-mosseri-originality-aggregators-reel-2026-04",
+        "title": "Adam Mosseri explains the photo and carousel originality rule for aggregators (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DXwUplrhe4j/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-04-30",
+        "topics": [
+          "originality",
+          "aggregators",
+          "reposting",
+          "Account Status",
+          "recommendation eligibility",
+          "remix",
+          "repost button",
+          "collabs",
+          "carousels",
+          "photos",
+          "creator"
+        ]
+      },
+      {
         "id": "adam-mosseri-instagram-best-camera-settings-reels-edits-2026-04",
         "title": "Instagram/Edits: Best camera and export settings for high-quality Reels (2026)",
         "url": "https://creators.instagram.com/blog/best-camera-settings-instagram-reels",
@@ -46914,7 +47200,24 @@ export const FOUNDERS: Founder[] = [
           "testing content",
           "Reels",
           "posting time",
-          "creator tools"
+          "creator tools",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-scheduled-reels-reach-2026-03",
+        "title": "Adam Mosseri: scheduled Reels get the same distribution (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DWELQpFFJo-/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-03-19",
+        "topics": [
+          "scheduling",
+          "scheduled reels",
+          "reach myths",
+          "AI translations",
+          "distribution"
         ]
       },
       {
@@ -46935,6 +47238,23 @@ export const FOUNDERS: Founder[] = [
           "publishers",
           "creator",
           "revenue"
+        ]
+      },
+      {
+        "id": "adam-mosseri-consistency-without-burnout-2026-03",
+        "title": "Adam Mosseri: post consistently without burning out, batch, change outfits, schedule (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DVtMX7kAN8E/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-03-10",
+        "topics": [
+          "consistency",
+          "burnout",
+          "batching",
+          "scheduling",
+          "content planning",
+          "posting cadence"
         ]
       },
       {
@@ -46964,6 +47284,75 @@ export const FOUNDERS: Founder[] = [
           "retention",
           "brand",
           "ads"
+        ]
+      },
+      {
+        "id": "adam-mosseri-following-feed-stays-2026-02",
+        "title": "Adam Mosseri: the Following feed is not going away (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DVBOgtfEXtp/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-02-21",
+        "topics": [
+          "Following feed",
+          "chronological feed",
+          "ranked feed",
+          "rumours"
+        ]
+      },
+      {
+        "id": "adam-mosseri-edits-links-storyboards-2026-02",
+        "title": "Adam Mosseri: Edits clickable links, storyboards and subject effects (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DUWYYiTkRt1/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-02-04",
+        "topics": [
+          "Edits app",
+          "clickable links",
+          "storyboards",
+          "ideas tab",
+          "subject effects",
+          "Edits insights"
+        ]
+      },
+      {
+        "id": "adam-mosseri-other-editing-apps-wordmark-2026-01",
+        "title": "Adam Mosseri: editing in another app does not hurt reach, a visible wordmark does (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DTSuEP7kpX7/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-01-09",
+        "topics": [
+          "editing apps",
+          "CapCut",
+          "watermark",
+          "wordmark",
+          "reach myths",
+          "Edits app"
+        ]
+      },
+      {
+        "id": "adam-mosseri-reels-tips-2026-01",
+        "title": "Adam Mosseri: three tips for Reels creators in 2026, Edits Inspiration, Trial Reels and engagement rates (2026)",
+        "url": "https://www.instagram.com/mosseri/reel/DTI1lLIj3CG/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-01-05",
+        "topics": [
+          "Edits app",
+          "Inspiration tab",
+          "trends",
+          "Trial Reels",
+          "Insights",
+          "engagement rate",
+          "sends",
+          "experimentation",
+          "experiment"
         ]
       },
       {
@@ -47050,6 +47439,22 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "adam-mosseri-repost-own-post-2025-11",
+        "title": "Adam Mosseri: reposting your own post barely helps; reply to comments instead (2025)",
+        "url": "https://www.instagram.com/mosseri/reel/DRhURTtEZyc/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-11-26",
+        "topics": [
+          "reposts",
+          "repost button",
+          "comments",
+          "reply to comments",
+          "reach hacks"
+        ]
+      },
+      {
         "id": "adam-mosseri-weekly-ama-reupload-2025-11",
         "title": "Adam Mosseri weekly Instagram AMA, third-party re-upload: comments, captions, Trial Reels and posting time (2025)",
         "url": "https://www.youtube.com/watch?v=5nPdlvc6rkY",
@@ -47074,6 +47479,22 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "adam-mosseri-collabs-initiator-reach-2025-11",
+        "title": "Adam Mosseri: in a collab, the initiating account matters most for reach (2025)",
+        "url": "https://www.instagram.com/mosseri/reel/DRNMNP1D-Mq/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-11-18",
+        "topics": [
+          "collabs",
+          "collab posts",
+          "reach",
+          "two audiences",
+          "initiator"
+        ]
+      },
+      {
         "id": "adam-mosseri-josh-peck-good-guys-2025-11",
         "title": "Adam Mosseri on the Good Guys podcast with Josh Peck (2025)",
         "url": "https://www.youtube.com/watch?v=96iwtsFbvpg",
@@ -47095,6 +47516,45 @@ export const FOUNDERS: Founder[] = [
           "carousels vs video",
           "comment moderation",
           "distribution"
+        ]
+      },
+      {
+        "id": "adam-mosseri-five-reach-tactics-2025-11",
+        "title": "Adam Mosseri: five tactics for reach, hook, captions, translations, music and trials (2025)",
+        "url": "https://www.instagram.com/mosseri/reel/DQrPklCAXb1/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-11-05",
+        "topics": [
+          "hook",
+          "first 3 seconds",
+          "captions",
+          "sound-off viewing",
+          "AI translations",
+          "music",
+          "carousels",
+          "Trial Reels",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-reach-goal-concepts-experiment-2025-10",
+        "title": "Adam Mosseri: three foundations for reach, goal, repeatable concepts and experiments (2025)",
+        "url": "https://www.instagram.com/mosseri/reel/DQbr-g6EsRE/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-10-30",
+        "topics": [
+          "reach goal",
+          "content strategy",
+          "repeatable concepts",
+          "series",
+          "experimentation",
+          "audience interests",
+          "product",
+          "brand"
         ]
       },
       {
@@ -47257,7 +47717,8 @@ export const FOUNDERS: Founder[] = [
           "testing content",
           "Reels insights",
           "reposting old Reels",
-          "public accounts"
+          "public accounts",
+          "ai"
         ]
       },
       {
@@ -47930,6 +48391,29 @@ export const FOUNDERS: Founder[] = [
           "spam",
           "trending topics",
           "real-time conversation"
+        ]
+      },
+      {
+        "id": "adam-mosseri-20vc-video-feed-2023-07",
+        "title": "Adam Mosseri on 20VC: why video hurt engagement until sends, exploration ranking and Threads creators (2023)",
+        "url": "https://www.youtube.com/watch?v=wuWivVqB2qo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2023-07-24",
+        "topics": [
+          "Reels history",
+          "sends",
+          "video flywheel",
+          "feed",
+          "Stories",
+          "DMs",
+          "recommendations",
+          "exploration-based ranking",
+          "Threads",
+          "creators",
+          "revenue",
+          "ai"
         ]
       },
       {

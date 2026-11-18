@@ -36367,6 +36367,50 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-18"
     },
     {
+      "id": "adam-mosseri-silicon-valley-girl-reach-ai-2026-11",
+      "title": "Adam Mosseri on Silicon Valley Girl: sends per impression, comment-keyword hacks and Trial Reels (2026)",
+      "url": "https://www.youtube.com/watch?v=CN8c1edTCew",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "sends per impression",
+        "unconnected reach",
+        "connected reach",
+        "watch time",
+        "like rate",
+        "engagement rate",
+        "comment keyword",
+        "DM automation",
+        "Trial Reels",
+        "A/B testing",
+        "reach goal",
+        "Muse",
+        "audience insights",
+        "music choice",
+        "ranking measurement"
+      ],
+      "summary": "Full 45-minute interview transcribed locally with Whisper; most of it is about how he uses AI agents at work, the creator-relevant parts follow. Mosseri says unconnected reach (people who don't follow you) correlates most with sends per impression, while for followers watch time and like rate matter more; always look at rates, not totals (36:40-37:30). Reach is a means to an end: a smaller, more engaged or more valuable audience can be worth more than views, and he keeps posting creator-spotlight carousels that underperform because they fit his goal (25:50-28:00, 37:30-38:40). On \"comment a word and I'll DM you\" posts he says it is \"a little bit of an engagement hack. I don't love it, but it definitely does work right now\" (38:40-39:50). Trial Reels are \"not to be a testing platform\": the same video with different text overlays is read as the same video, and growth hackers posting \"the exact same video with the tiniest tweak a hundred times\" is \"an abuse of the system\"; he would consider supporting real A/B tests first-class (40:55-42:00). Ranking optimises what is easy to measure (likes, sends) more than whether something was worth your time, which Instagram tries to estimate (23:20-25:00). He suggests asking Muse who the most influential people following you are and which trends matter. Music in Reels and Stories should connect to the content (42:30-43:30). Reported by Instagram, unaudited. Statement date: 2026-11-17. Sauce reading: For growth, optimise sends per impression among non-followers; use Trial Reels for genuinely different takes, not mass near-duplicates; expect comment-keyword funnels to keep working only until Instagram changes them.",
+      "publishedAt": "2026-11-17",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-edits-desktop-2026-11",
+      "title": "Adam Mosseri: Edits launches on Mac desktop (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DfXTeEvhDoV/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "Edits app",
+        "desktop editing",
+        "Mac",
+        "color correction",
+        "music tools"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri announces Edits for Mac, worldwide, the most requested feature among \"more than 50 million people who use Edits every month\" (Reported by Instagram, unaudited.). It gives more room and precision for colour correction and music, for Instagram or any platform. Statement date: 2026-11-05. Sauce reading: Teams editing long or multi-platform videos can now use Edits on desktop; reach effects are not claimed.",
+      "publishedAt": "2026-11-05",
+      "checkedAt": "2026-11-18"
+    },
+    {
       "id": "adam-mosseri-long-form-colin-samir-payments-2026-11",
       "title": "Adam Mosseri with Colin and Samir on long-form video and payments, via SMT (2026)",
       "url": "https://www.socialmediatoday.com/news/instagram-tries-to-entice-long-form-creators/873820/",
@@ -36382,7 +36426,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Connected TV",
         "YouTube"
       ],
-      "summary": "SMT article paraphrasing Mosseri's interview with Colin and Samir (published around 26 October 2026; interview not watched here). Per SMT, Mosseri says long-form aims to compete with YouTube, whose growth is mostly on connected TVs, and Instagram wants to blend long and short, with long videos split into Reels. On pay, he says Instagram is still weighing options; he doesn't believe platform payments, performance incentives or bonuses are revenue drivers; mid-roll ads can be disruptive; one-off payments bootstrap Features but aren't sustainable; smaller payment schemes have been cost-negative. Creator Lia Haberman's screenshots show long-form placed at the top of Explore for some users, a placement observed by a third party, not confirmed by Mosseri. VidIQ's 'about 10% of YouTube earnings' is third-party. Paraphrase only. Statement date: 2026-10-26. Original post: https://www.threads.com/@liahaberman/post/DfQky3rGZFz. Sauce reading: Treat Instagram long-form as distribution plus Reels clips and brand-deal inventory, not as direct income, until a payout model is announced.",
+      "summary": "SMT article paraphrasing Mosseri's interview with Colin and Samir (published around 26 October 2026; interview not watched here). Per SMT, Mosseri says long-form aims to compete with YouTube, whose growth is mostly on connected TVs, and Instagram wants to blend long and short, with long videos split into Reels. On pay, he says Instagram is still weighing options; he doesn't believe platform payments, performance incentives or bonuses are revenue drivers; mid-roll ads can be disruptive; one-off payments bootstrap Features but aren't sustainable; smaller payment schemes have been cost-negative. Creator Lia Haberman's screenshots show long-form placed at the top of Explore for some users, a placement observed by a third party, not confirmed by Mosseri. VidIQ's 'about 10% of YouTube earnings' is third-party. Paraphrase only. Statement date: 2026-10-26. Original post: https://www.threads.com/@liahaberman/post/DfQky3rGZFz. Superseded as main source by adam-mosseri-colin-samir-long-form-2026-10, where the full interview was transcribed on 18 November 2026; use that note for his exact words. Sauce reading: Treat Instagram long-form as distribution plus Reels clips and brand-deal inventory, not as direct income, until a payout model is announced.",
       "publishedAt": "2026-11-04",
       "checkedAt": "2026-11-18"
     },
@@ -36424,6 +36468,35 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-18"
     },
     {
+      "id": "adam-mosseri-colin-samir-long-form-2026-10",
+      "title": "Adam Mosseri with Colin and Samir: long-form Features, carousels, sends per reach and AI content (2026)",
+      "url": "https://www.youtube.com/watch?v=sxizdQ2hRfk",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "long-form video",
+        "Features",
+        "Instagram on TV",
+        "carousels",
+        "sends per reach",
+        "unconnected reach",
+        "watch time",
+        "originality",
+        "breakout content",
+        "recency",
+        "AI characters",
+        "AI labels",
+        "stolen jokes",
+        "creator monetization",
+        "channels",
+        "Muse",
+        "creator spotlights"
+      ],
+      "summary": "Full 72-minute interview transcribed locally with Whisper (YouTube captions were refused); hosts' views kept apart. Mosseri says Instagram will support long horizontal videos (\"Features\"), surfaced from a Reel clip you tap into and as two-grid tiles in Explore, with uploads from desktop and a picked thumbnail; he still believes short video and friends are adjacent and long form is not, calls it \"a big risk\" and says it may not work (2:00-5:20, 38:30-39:00). Long form only succeeds if it grows sends, comments and DMs, not just watch time; Instagram \"focus[es] way less on watch time than all the competition\" but predicts how much of a video you will watch (42:00-45:00). For unconnected reach sends per reach matters most; for followers likes per reach and average watch time; Edits now computes these rates and Insights is getting them (45:40-46:30). Carousels with music can show in the Reels viewer and get a second chance in feed at slide two, and flipping drives likes and sends (23:20-24:00). Ranking values originality, breakouts (a new account can reach millions) and recency, not engagement alone (34:50-35:40). AI-generated characters are not ranked differently but must label themselves; AI ranking quality is weaker; bits stolen by AI characters may be treated as unoriginal (52:30-57:00). Pay: platform payouts stay break-even only; brand deals, subscriptions and bespoke bootstrap deals for Features (9:00-17:40, 49:00-51:40). You need not use every format; pick tools that fit your identity and goal (40:20-41:50). His own lesson: what works changes within months; his creator-spotlight format moved from Story to green screen to carousel (1:09:10-1:10:50). Reported by Instagram, unaudited. Statement date: 2026-10-26. Sauce reading: Track sends per reach for non-followers and likes plus watch time for followers, test music carousels, treat Features as an experiment fed by Reel clips, and re-invent a series format when it stops working instead of blaming ranking.",
+      "publishedAt": "2026-10-26",
+      "checkedAt": "2026-11-18"
+    },
+    {
       "id": "adam-mosseri-threads-recommendations-following-feed-2026-10",
       "title": "Adam Mosseri: a following-only feed would mean less reach for everyone (2026)",
       "url": "https://www.threads.com/@mosseri/post/Dez_7aUkoDQ",
@@ -36462,6 +36535,27 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-18"
     },
     {
+      "id": "adam-mosseri-kate-mackz-run-2026-10",
+      "title": "Adam Mosseri running with Kate Mackz: reach is a means to an end, monetise early, talk to your algorithm (2026)",
+      "url": "https://www.youtube.com/watch?v=sMYFqG_X-DE",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "reach goal",
+        "personal brand",
+        "creator monetization",
+        "Your Algorithm",
+        "talk to the algorithm",
+        "authenticity",
+        "synthetic content",
+        "audio content",
+        "smart glasses"
+      ],
+      "summary": "Full 22-minute interview transcribed locally with Whisper (mostly career talk while running). Mosseri says leaders and creators too often post because they think they should or chase reach: \"reach is a means to an end\", so define the end first and pick a content strategy that gets engagement and serves it (9:20-10:10). Creators should start experimenting with monetisation early but not quit other income until they reach critical mass (11:30-12:00). He expects Instagram to let you not only see but talk to your algorithm, because the same model that recommends could explain why it recommended something and take feedback; Your Algorithm is the first step (12:30-14:00). With more synthetic and over-produced content, people want more authenticity, and some will fake it (19:00-19:30). If attention shifts to glasses, some demand moves from visual to audio content; he stresses the uncertainty (17:15-18:00). Reported by Instagram, unaudited. Statement date: 2026-10-12. Sauce reading: Write down what reach is for (installs, sales, brand) before choosing formats, test monetisation early, and keep raw, human content in the mix as polished AI content grows.",
+      "publishedAt": "2026-10-12",
+      "checkedAt": "2026-11-18"
+    },
+    {
       "id": "adam-mosseri-edits-carousel-tools-2026-10",
       "title": "Edits adds carousel editing; SMT restates Mosseri's carousel reach claim (2026)",
       "url": "https://www.socialmediatoday.com/news/edits-app-gets-carousel-editing-tools/832448/",
@@ -36478,6 +36572,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "SMT article on Edits adding carousel creation tools (layouts, fonts, cutout stickers; iOS first, October 2026); the feature description is Instagram's. Mosseri appears only through SMT's paraphrase of a 2024 statement: carousels give more chances for engagement and reach because more slides mean more time spent. The article adds that Instagram re-shows carousels to followers starting at the second slide when they return; the sentence's attribution to Mosseri is unclear, so treat it as SMT's account. The Buffer figure (about 12% more engagement per carousel) is third-party. Earlier 2026 updates let creators reorder carousel items after posting and test per-item captions. No new Mosseri statement. Original post: https://www.instagram.com/p/DeMhid3kUtk (not readable without login). Sauce reading: Use carousels when content has several strong frames, putting a second hook on slide two, but don't treat format as a guaranteed reach boost.",
       "publishedAt": "2026-10-07",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-more-mileage-from-winners-2026-09",
+      "title": "Adam Mosseri: get more from a post that worked without reposting it (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/Dd6ZKifBC1x/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "repurposing",
+        "winning content",
+        "carousel version",
+        "reel version",
+        "comments",
+        "originality",
+        "content iteration"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says not to repost a Reel that did well: it will likely get less reach because people who saw it are less likely to interact, and it won't count as original. Instead: turn a Reel into a carousel of the same idea, or a carousel into a talk-to-camera Reel; read the comments, where followers say what they want more of; or recreate it later with new information, as he redoes his ranking explainer every year or two. Find the kernel of why it worked and build on it. Advice, not measured. Statement date: 2026-09-30. Sauce reading: When a format wins, iterate (new format, new information, follow-up from comments) rather than re-uploading it.",
+      "publishedAt": "2026-09-30",
       "checkedAt": "2026-11-18"
     },
     {
@@ -36519,7 +36632,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Your Algorithm",
         "burnout"
       ],
-      "summary": "SMT summary of a September 2026 series of Mosseri videos on his Instagram (posts Dc1CcoYgZD_, DdENi2fP59I, DdbYqrtPDzd, DdrY25_gNvi; videos not read; points from SMT's bullets in the article HTML). Per SMT, Mosseri says ranking predicts how each user will respond (watch, send to a friend, etc.); recency matters a lot, so the feed is roughly chronological; without ranking, frequent posters (brands) crowd feeds and creator reach falls; creators should watch engagement rates rather than total views or likes. He names four principles: originality (precedence to the original creator over reposters), recency, 'breaking' content (showing small creators' public posts to non-followers to gauge response) and larger AI models. Users can steer via favorites, Not interested and Your Algorithm. Creators should experiment because trends change, use Trial Reels, and post as much as they can while managing burnout. SMT calls the insights generic; that is opinion. Paraphrase only. Original post: https://www.instagram.com/p/DdENi2fP59I (not readable without login). Sauce reading: Post original content consistently at a sustainable pace, test new ideas with Trial Reels, and judge results by engagement rates rather than raw views.",
+      "summary": "SMT summary of a September 2026 series of Mosseri videos on his Instagram (posts Dc1CcoYgZD_, DdENi2fP59I, DdbYqrtPDzd, DdrY25_gNvi; videos not read; points from SMT's bullets in the article HTML). Per SMT, Mosseri says ranking predicts how each user will respond (watch, send to a friend, etc.); recency matters a lot, so the feed is roughly chronological; without ranking, frequent posters (brands) crowd feeds and creator reach falls; creators should watch engagement rates rather than total views or likes. He names four principles: originality (precedence to the original creator over reposters), recency, 'breaking' content (showing small creators' public posts to non-followers to gauge response) and larger AI models. Users can steer via favorites, Not interested and Your Algorithm. Creators should experiment because trends change, use Trial Reels, and post as much as they can while managing burnout. SMT calls the insights generic; that is opinion. Paraphrase only. Original post: https://www.instagram.com/p/DdENi2fP59I (not readable without login). On 18 November 2026 the four Reels were still not downloadable without a login (no audio track served), so this SMT summary remains the source. Sauce reading: Post original content consistently at a sustainable pace, test new ideas with Trial Reels, and judge results by engagement rates rather than raw views.",
       "publishedAt": "2026-09-24",
       "checkedAt": "2026-11-18"
     },
@@ -36580,6 +36693,103 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-18"
     },
     {
+      "id": "adam-mosseri-throwing-fits-reach-slop-2026-08",
+      "title": "Adam Mosseri on Throwing Fits: no hidden reach suppression, worth-your-time ranking, influential followers (2026)",
+      "url": "https://www.youtube.com/watch?v=zHaardIm2rE",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "reach goal",
+        "shadowban",
+        "Account Status",
+        "non-recommendable",
+        "worth your time survey",
+        "AI slop",
+        "synthetic creators",
+        "influential followers",
+        "account security",
+        "two-factor authentication",
+        "follower selling"
+      ],
+      "summary": "Full 84-minute interview transcribed locally with Whisper; mostly fashion and personal talk, the creator-relevant parts follow. Mosseri says the most common question he gets is how to get more reach; his answer is that reach is a means to an end, so experiment with content people interact with and send, aligned with your goal; a smaller following that serves the goal beats chasing numbers (10:10-11:55, 1:22:50-1:23:10). Instagram has \"no interest in surreptitiously suppressing people's reach\" to sell ads; when an account is non-recommendable or content is removed, Account Status shows it and you can appeal (38:55-39:50). He would rather have a smaller following that influential, tasteful accounts follow (\"influences the influencers\") (37:30-37:52). There is no slop classifier; Instagram ranks with \"worth your time\" surveys and sends, because people mostly send what they found worth their time (59:30-1:00:40). Synthetic creators will compete, but people seek content because of who made it and their taste; creators who experiment with AI tools will adapt best (43:20-44:20). Accounts get hacked by \"self-compromise\": services offering free followers take your login and use it to sell likes and follows; use an authenticator app, not SMS (44:45-46:20). Reported by Instagram, unaudited. Statement date: 2026-08-03. Sauce reading: Check Account Status before assuming hidden suppression, never give your login to follower services, turn on app-based 2FA, and value who follows you over how many.",
+      "publishedAt": "2026-08-03",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-private-public-toggle-myth-2026-07",
+      "title": "Adam Mosseri: switching your account private and back to public does not boost reach (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DbA4_Iaha7s/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "private account",
+        "public account",
+        "reach myths",
+        "account settings"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says making a public account private and then public again does not boost reach; it just annoys people who have to request to follow while you are private. Statement date: 2026-07-20. Sauce reading: Ignore the private-public toggle hack.",
+      "publishedAt": "2026-07-20",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-ai-translations-reach-2026-07",
+      "title": "Adam Mosseri: AI translations in 14 languages with lip sync, and schedule to get them ready (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DaxpKQfRaSV/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "AI translations",
+        "dubbing",
+        "lip sync",
+        "languages",
+        "international reach",
+        "captions",
+        "scheduling"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. On 14 July 2026 Mosseri says AI translations now support 14 languages, adding Japanese, Korean, French, German and Italian; the dub sounds like you, is lip-synced, and on-screen captions are translated too. In a 23 January 2026 Reel (https://www.instagram.com/mosseri/reel/DT2qWBWgYuN/, nine languages then) he advised picking all languages in the last step of posting (\"Translate this reel\") and scheduling the Reel ahead so translations are ready when it goes live. Reported by Instagram, unaudited. Statement date: 2026-07-14. Sauce reading: Turn on all translation languages for talking-head Reels and schedule them a few hours ahead; check views by language before investing in a market.",
+      "publishedAt": "2026-07-14",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-lenny-podcast-ranking-ai-2026-07",
+      "title": "Adam Mosseri on Lenny's Podcast: exploration ranking, AI content and authenticity (2026)",
+      "url": "https://www.youtube.com/watch?v=yQ_EWmtfWvQ",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "exploration-based ranking",
+        "breakout content",
+        "small creators",
+        "embeddings",
+        "Your Algorithm",
+        "chronological feed",
+        "AI content ranking",
+        "camera-captured labels",
+        "authenticity",
+        "taste"
+      ],
+      "summary": "Full 68-minute interview transcribed locally with Whisper; most of it is about running product teams with AI, the creator-relevant parts follow. Mosseri says the algorithm has far less semantic understanding than people assume: recommendations run on embeddings, giant vectors where similar videos sit close together, which is what Your Algorithm turns into readable topics (34:30-37:20). A pure chronological feed rewards whoever posts most, so feeds fill with publishers and large companies (38:40-39:20). Instagram has shifted from exploitation (showing what many already like) to exploration-based ranking, testing content on people who might like it, which \"is really good for niche creators and small creators\"; he credits TikTok for this and says Instagram now leads in some ranking areas (48:20-50:00). \"I don't think we're very good at ranking AI content yet\"; he does not want to filter AI content, only to tell people what it is, and thinks labelling camera-captured content may be more practical long term; fake AI accounts are a new spam vector (41:20-47:30). In a world of synthetic content he expects people to seek out creativity, authenticity and people more (42:30-43:40). Reported by Instagram, unaudited. Statement date: 2026-07-09. Sauce reading: A niche, original account can break out through exploration ranking; expect AI-generated content to rank less reliably and keep a recognisable human point of view.",
+      "publishedAt": "2026-07-09",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-delete-and-repost-2026-06",
+      "title": "Adam Mosseri: don't delete and repost a post that flopped (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DaNZGV3Bckh/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "delete and repost",
+        "flopped posts",
+        "reposting",
+        "Trial Reels",
+        "reach myths"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says deleting a weak post and posting it again does not work: the same content will probably perform the same, and followers who saw both are less likely to interact with the second, which may hurt reach. Instagram does not penalise it, but he does not recommend it; let the post sit (it may pick up later) and use Trial Reels to test before upgrading to followers. Reported by Instagram, unaudited. Statement date: 2026-06-30. Sauce reading: Leave flops up, learn from their rates, and test new versions as trials instead of re-uploading.",
+      "publishedAt": "2026-06-30",
+      "checkedAt": "2026-11-18"
+    },
+    {
       "id": "adam-mosseri-your-algorithm-access-tests-2026-06",
       "title": "Adam Mosseri previews more Your Algorithm entry points (2026)",
       "url": "https://www.socialmediatoday.com/news/instagram-tests-more-algorithm-controls/823936/",
@@ -36596,6 +36806,41 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "SMT article quoting a Mosseri post (late June 2026; not read): \"We're working on making Your Algorithm feel more present and useful across Instagram\", with some tests live, some coming and \"some might not work.\" He shows four ideas: pulling down from the home screen to open the topic panel, a topic prompt inserted between Reels, a control in the bottom bar of recommended Reels, and conversational prompts to refine recommendations without picking topics. He wants the algorithm to \"feel like something you talk to rather than something that happens to you.\" SMT's critique (illusion of control, no following-only feed, few will use it) is the journalist's opinion. All features are tests and may not ship. Original post: https://www.instagram.com/p/DaDWjlEG7vl (not readable without login). Sauce reading: Expect viewers to tune topics more directly over time; make each Reel's topic obvious early so it's classified correctly, and don't rely on tests that may be pulled.",
       "publishedAt": "2026-06-28",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-pivot-account-topic-2026-06",
+      "title": "Adam Mosseri: how to pivot an account to a new topic without starting over (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DZr6xxzhtvz/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "account pivot",
+        "niche change",
+        "archive posts",
+        "pinned posts",
+        "profile",
+        "new account"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. For creators changing topic, Mosseri suggests: post explaining the new focus so followers are not surprised; archive old content (not deleted, just off the profile) or pin a few posts explaining the pivot or showing the new focus; make the profile look at a glance like what it is about now. He thinks keeping the same profile is usually better than building a new one from scratch, though both are options. Advice, not measured. Statement date: 2026-06-17. Sauce reading: Before opening a fresh account for a new app, consider pivoting the existing one with an announcement post, archived old posts and pinned new-focus posts.",
+      "publishedAt": "2026-06-17",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-best-time-to-post-2026-06",
+      "title": "Adam Mosseri: there is no universal best time to post (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DZpkZ4lAsS3/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "posting time",
+        "best time to post",
+        "Insights",
+        "follower activity",
+        "time zones"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says there is no best time to post for everyone, because followers sit in different countries and time zones. Insights shows, for each day of the week, when most of your followers are on Instagram; if you want to optimise, post about an hour before that peak. He says it is \"not at all the most important thing\" and helps only at the margins. Reported by Instagram, unaudited. Statement date: 2026-06-16. Sauce reading: Use your own Insights activity chart, post shortly before the peak, then stop worrying about timing.",
+      "publishedAt": "2026-06-16",
       "checkedAt": "2026-11-18"
     },
     {
@@ -36654,8 +36899,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "saves",
         "comments"
       ],
-      "summary": "SMT article quoting a Mosseri video on his Instagram (late May 2026; not read). He says the thing to focus on is not how much reach a post got but engagement rates, to understand why reach went up or down: of everyone who saw the post, how many liked, sent, commented on or saved it. He says to compare connected reach (followers) with unconnected reach (non-followers), and that the most important rates differ: \"like rates matter more for your followers, and send rates matter more for those who don't follow you.\" SMT's further explanations (feed ranking per follower relationship, only a fraction of followers seeing each post, shares boosting Explore) and its view that his advice is usually vague are the journalist's, not Mosseri's. Ratios are reported by Instagram, unaudited; no figures given. Original post: https://www.instagram.com/p/DYzhl3iAXIo (not readable without login). Sauce reading: After each post, check like rate among followers and send rate among non-followers, and make more of the content that wins on the rate tied to your goal (retention vs growth).",
+      "summary": "SMT article quoting a Mosseri video on his Instagram (late May 2026; not read). He says the thing to focus on is not how much reach a post got but engagement rates, to understand why reach went up or down: of everyone who saw the post, how many liked, sent, commented on or saved it. He says to compare connected reach (followers) with unconnected reach (non-followers), and that the most important rates differ: \"like rates matter more for your followers, and send rates matter more for those who don't follow you.\" SMT's further explanations (feed ranking per follower relationship, only a fraction of followers seeing each post, shares boosting Explore) and its view that his advice is usually vague are the journalist's, not Mosseri's. Ratios are reported by Instagram, unaudited; no figures given. Original post: https://www.instagram.com/p/DYzhl3iAXIo (not readable without login). The original Reel was transcribed on 18 November 2026 (https://www.instagram.com/mosseri/reel/DYzhl3iAXIo/): the quotes above match, and he adds that Insights are also in Edits. Repeated in November 2026 (adam-mosseri-silicon-valley-girl-reach-ai-2026-11). Sauce reading: After each post, check like rate among followers and send rate among non-followers, and make more of the content that wins on the rate tied to your goal (retention vs growth).",
       "publishedAt": "2026-05-26",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-dm-replies-reach-myth-2026-05",
+      "title": "Adam Mosseri: DMing people back does not change your reach (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DYX3h7rxTKd/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "DMs",
+        "reach myths",
+        "engagement hacks"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says the rumour that DMing people gets you more reach is wrong: DMs are good for relationships but do not affect reach either way. Reported by Instagram, unaudited. Statement date: 2026-05-15. Sauce reading: Reply to DMs for the relationship or sales, not as a reach tactic.",
+      "publishedAt": "2026-05-15",
       "checkedAt": "2026-11-18"
     },
     {
@@ -36720,6 +36980,28 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-18"
     },
     {
+      "id": "adam-mosseri-originality-aggregators-reel-2026-04",
+      "title": "Adam Mosseri explains the photo and carousel originality rule for aggregators (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DXwUplrhe4j/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "originality",
+        "aggregators",
+        "reposting",
+        "Account Status",
+        "recommendation eligibility",
+        "remix",
+        "repost button",
+        "collabs",
+        "carousels",
+        "photos"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri explains that Instagram looks at everything an account posted over a month; if most of it is other accounts' content, the account is no longer recommended to non-followers (followers still see it). Until now only Reels counted; over the next month photos and carousels count too. Check Account Status and appeal if wrong. Aggregators who want reach should remix content to make it their own (green screen, own words, commentary), or use the repost button or a collab, which credit the original creator. Policy described by Instagram. Statement date: 2026-04-30. Sauce reading: Keep most posts original each month; when featuring others, add real commentary or use repost or collab.",
+      "publishedAt": "2026-04-30",
+      "checkedAt": "2026-11-18"
+    },
+    {
       "id": "adam-mosseri-instagram-best-camera-settings-reels-edits-2026-04",
       "title": "Instagram/Edits: Best camera and export settings for high-quality Reels (2026)",
       "url": "https://creators.instagram.com/blog/best-camera-settings-instagram-reels",
@@ -36772,8 +37054,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "posting time",
         "creator tools"
       ],
-      "summary": "SMT article quoting a Mosseri video (early April 2026; not read). He says someone asked in November why Trial Reels couldn't be scheduled, so Instagram built it. He restates how Trials work: a Reel is shown first to people who don't follow you, you see how it does, and \"if you like how it's doing, you can upgrade it and it'll show up for your followers but also on your profile.\" Now Trials can be scheduled ahead of time. Figures in the article (40% of Trial users posting more often, an 80% rise in non-follower Reels reach) are Instagram company claims cited by SMT, unaudited and without denominators here. Using Trials to repost old hits and timing schedules to regional engagement windows are SMT's suggestions, not Mosseri's. Original post: https://www.instagram.com/p/DWooFXuADXR (not readable without login). Sauce reading: Use scheduled Trial Reels to test new hooks or formats on non-followers and promote only the ones that perform; judge them on engagement, not just views.",
+      "summary": "SMT article quoting a Mosseri video (early April 2026; not read). He says someone asked in November why Trial Reels couldn't be scheduled, so Instagram built it. He restates how Trials work: a Reel is shown first to people who don't follow you, you see how it does, and \"if you like how it's doing, you can upgrade it and it'll show up for your followers but also on your profile.\" Now Trials can be scheduled ahead of time. Figures in the article (40% of Trial users posting more often, an 80% rise in non-follower Reels reach) are Instagram company claims cited by SMT, unaudited and without denominators here. Using Trials to repost old hits and timing schedules to regional engagement windows are SMT's suggestions, not Mosseri's. Original post: https://www.instagram.com/p/DWooFXuADXR (not readable without login). The original Reel was transcribed on 18 November 2026 (https://www.instagram.com/mosseri/reel/DWooFXuADXR/) and matches; it answers his 12 November 2025 Stories AMA Reel (https://www.instagram.com/mosseri/reel/DQ9RL8CknpY/) where scheduling trials was not yet possible. In November 2026 he added that Trial Reels are not an A/B testing tool and mass near-duplicate trials are abuse (adam-mosseri-silicon-valley-girl-reach-ai-2026-11). Sauce reading: Use scheduled Trial Reels to test new hooks or formats on non-followers and promote only the ones that perform; judge them on engagement, not just views.",
       "publishedAt": "2026-04-02",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-scheduled-reels-reach-2026-03",
+      "title": "Adam Mosseri: scheduled Reels get the same distribution (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DWELQpFFJo-/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "scheduling",
+        "scheduled reels",
+        "reach myths",
+        "AI translations"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says scheduling a Reel gives \"categorically\" no less distribution; it is treated like any other Reel. Scheduling can help: if you translate Reels it gives Instagram time to prepare up to nine languages before the Reel goes out. He scheduled the Reel itself. Reported by Instagram, unaudited. Statement date: 2026-03-19. Sauce reading: Schedule freely; schedule translated Reels a little ahead.",
+      "publishedAt": "2026-03-19",
       "checkedAt": "2026-11-18"
     },
     {
@@ -36793,6 +37091,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "SMT article on a March 2026 test letting some Meta Verified creators add links to post captions. Mosseri's own statement here is old: per Mashable (2023), he said post links would move Instagram \"meaningfully away from being a visual platform… and towards links and publishers and away from creators.\" The 2026 test is confirmed by an Instagram spokesperson (top-requested subscriber feature), not by Mosseri. A creator in the test reports a limit of 10 caption links per month; per SMT, only personal and professional creator accounts with Meta Verified are eligible, so brands and publishers can't post links. SMT's estimate of about 30 million Meta Verified subscribers (from 'Other' revenue divided by $15) is the journalist's rough calculation. Test status and limits may change; no reach effect of caption links is stated. Original post: https://www.threads.com/@itsatravelod/post/DVxO-9SDsh4. Sauce reading: If you have Meta Verified and test access, use the few caption links on posts that drive action; otherwise keep the link in bio, and don't assume link posts get extra reach.",
       "publishedAt": "2026-03-15",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-consistency-without-burnout-2026-03",
+      "title": "Adam Mosseri: post consistently without burning out, batch, change outfits, schedule (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DVtMX7kAN8E/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "consistency",
+        "burnout",
+        "batching",
+        "scheduling",
+        "content planning",
+        "posting cadence"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri shares his own routine: set aside 30 to 45 minutes a week and create all content then, knowing what you will film beforehand; change outfits or glasses between takes so a batch does not look recorded on one day; batch-edit in dedicated time; and schedule posts ahead so you are not worrying daily whether you posted enough. Personal practice, not a measured result. Statement date: 2026-03-10. Sauce reading: Batch a week of short videos in one session, vary the look between takes, and schedule them.",
+      "publishedAt": "2026-03-10",
       "checkedAt": "2026-11-18"
     },
     {
@@ -36818,6 +37134,78 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Full English automatic captions read (about 90 min), a podcast that is largely personal; the creator-relevant parts follow. Mosseri says ranking uses AI to put content you are likely to want at the top. It works on embeddings: videos similar to ones you engage with sit nearby. Topics can now be placed in the same space, which powers the 'Your Algorithm' topic controls in the Reels tab (18:00, 32:00-36:30). He says the industry optimizes what is easy to measure, such as instant reactions, more than what people value on reflection (30:00-31:30). On AI he says most content is a mix of captured and synthetic. Detecting AI will get harder, so signing camera captures and adding account context (country, account age, username changes) may be more practical (40:00-49:00). He floats surfacing who posted a meme or dance first so 'the value should go to the original creator' (50:00). Instagram is testing an opt-in version in India that opens on Stories and swipes into full-screen Reels. Photos stay but show one at a time, and wider rollout depends on adoption and retention (1:03:00-1:05:00). He describes channels as broadcast DMs for your most passionate fans and says content should fit that smaller group (1:05:00). Bonus tests pay for posts, but the extra posts are lower quality and the tests burn money. Subscriptions are growing; brand deals and partner ads remain the main income (1:13:00-1:16:30). He argues that rough, imperfect content works now because polish is cheap and 'imperfections are a indication of authenticity', though AI will copy that (1:17:00-1:19:00). Reported by Instagram, unaudited. Sauce reading: Favour raw, personal, original content and earn through brand deals, partner ads or subscriptions. Platform bonuses are unreliable, and the polished look will lose its edge as AI copies the raw style too.",
       "publishedAt": "2026-02-25",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-following-feed-stays-2026-02",
+      "title": "Adam Mosseri: the Following feed is not going away (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DVBOgtfEXtp/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "Following feed",
+        "chronological feed",
+        "ranked feed",
+        "rumours"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says a rumour that Instagram will remove the Following feed (posts from accounts you follow in chronological order) is false. It is not the default because when it is, a few accounts that post the most crowd out everyone else; tap the Instagram logo at the top and choose Following. Statement date: 2026-02-21. Sauce reading: Followers can still see you chronologically, but most reach comes from the ranked feed, so don't plan around volume posting.",
+      "publishedAt": "2026-02-21",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-edits-links-storyboards-2026-02",
+      "title": "Adam Mosseri: Edits clickable links, storyboards and subject effects (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DUWYYiTkRt1/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "Edits app",
+        "clickable links",
+        "storyboards",
+        "ideas tab",
+        "subject effects",
+        "Edits insights"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri recommends three Edits features: clickable links that make a Reel or profile tappable inside your video on Instagram; storyboards that turn an idea in the Ideas tab into a storyboard and then a timeline; and effects applied only to a selected subject, such as a blur. He reminds creators Edits also shows insights on how Reels perform. Feature description by Instagram. Statement date: 2026-02-04. Sauce reading: Use in-video links to send viewers to a related Reel or the app's profile, and plan series in Edits storyboards.",
+      "publishedAt": "2026-02-04",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-other-editing-apps-wordmark-2026-01",
+      "title": "Adam Mosseri: editing in another app does not hurt reach, a visible wordmark does (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DTSuEP7kpX7/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "editing apps",
+        "CapCut",
+        "watermark",
+        "wordmark",
+        "reach myths",
+        "Edits app"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says the rumour that videos edited in another app get demoted \"is not true\": you can edit anywhere and upload to Instagram without limited reach. The only exception is a wordmark, so make sure the uploaded video has no other app's logo on it. Reported by Instagram, unaudited. Statement date: 2026-01-09. This updates his August 2025 remark that videos made in Edits got a small, temporary reach help (adam-mosseri-edits-reach-boost-engagement-myth-2025-08). Sauce reading: Use any editor, but export without another platform's watermark or wordmark.",
+      "publishedAt": "2026-01-09",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-reels-tips-2026-01",
+      "title": "Adam Mosseri: three tips for Reels creators in 2026, Edits Inspiration, Trial Reels and engagement rates (2026)",
+      "url": "https://www.instagram.com/mosseri/reel/DTI1lLIj3CG/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "Edits app",
+        "Inspiration tab",
+        "trends",
+        "Trial Reels",
+        "Insights",
+        "engagement rate",
+        "sends",
+        "experimentation"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. For video creators going into 2026, Mosseri says: use the Edits app's Inspiration tab for ideas and to see what is trending; experiment with Trial Reels, shown to non-followers first and upgraded to followers and your profile if they do well; and watch insights, especially engagement rates in Edits (of everyone who saw a Reel, how many sent, liked or commented), to understand why a Reel over- or underperformed. Reported by Instagram, unaudited. Statement date: 2026-01-05. Sauce reading: Source ideas from Edits Inspiration, test them as trials, and diagnose each Reel by its rates, not its view count.",
+      "publishedAt": "2026-01-05",
       "checkedAt": "2026-11-18"
     },
     {
@@ -36904,6 +37292,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-18"
     },
     {
+      "id": "adam-mosseri-repost-own-post-2025-11",
+      "title": "Adam Mosseri: reposting your own post barely helps; reply to comments instead (2025)",
+      "url": "https://www.instagram.com/mosseri/reel/DRhURTtEZyc/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "reposts",
+        "repost button",
+        "comments",
+        "reply to comments",
+        "reach hacks"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says you can repost your own content, \"it might help a little bit on the margins\" but will not meaningfully change reach. To help a post go further, go into the comments, reply and like comments, and interact with people who engaged; that helps more than reposting. It will not hurt you either. Reported by Instagram, unaudited. Statement date: 2025-11-26. Sauce reading: Spend the first hour after posting answering comments rather than reposting your own post.",
+      "publishedAt": "2025-11-26",
+      "checkedAt": "2026-11-18"
+    },
+    {
       "id": "adam-mosseri-weekly-ama-reupload-2025-11",
       "title": "Adam Mosseri weekly Instagram AMA, third-party re-upload: comments, captions, Trial Reels and posting time (2025)",
       "url": "https://www.youtube.com/watch?v=5nPdlvc6rkY",
@@ -36924,6 +37329,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Full English automatic captions of a 4.6-minute video read. This is a third-party re-upload, on the 'Mosseri Instagram News' channel, of one of Mosseri's own Friday Stories AMAs; the original Instagram post was not identified. His reference to a judge ruling that Instagram competes with TikTok and YouTube places it just after the FTC v. Meta decision of mid-November 2025. Mosseri says commenting on your own posts does not raise reach, but replying to others' comments makes them likelier to engage later, which may help indirectly (0:05). Reels are capped at 3 minutes; longer video can be posted through the post flow, but 3 minutes or less is recommended for recommendation eligibility and ranking (0:40). AI-added captions get no distribution advantage over manual ones, but captions matter in feed because about half of feed scrolling is sound-off, while about 90% of plays are sound-on once someone taps into a video (reported, unaudited) (1:00). Reels versus carousels depends on the audience, so test both (1:20). Edits' insights section summarises comments (1:40). Posting time helps only on the margin: post just before your followers' online peak shown in Insights (2:10). Trial Reels have rolled out to public accounts with more than 1,000 followers; they are not shown to followers or on the profile unless you upgrade them (3:00). He does not use them himself. Algorithm controls are starting in Reels, then Explore and Feed. Sauce reading: Keep Reels at 3 minutes or less, add visible captions, reply to commenters, and use Trial Reels (public accounts over 1,000 followers) to test ideas without your followers seeing them, while treating posting time as a minor tweak.",
       "publishedAt": "2025-11-22",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-collabs-initiator-reach-2025-11",
+      "title": "Adam Mosseri: in a collab, the initiating account matters most for reach (2025)",
+      "url": "https://www.instagram.com/mosseri/reel/DRNMNP1D-Mq/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "collabs",
+        "collab posts",
+        "reach",
+        "two audiences",
+        "initiator"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says collabs show one post as if it came from up to five accounts, reaching each set of followers, and you can now start a collab after posting. Pro tip: \"for now, the initiator is the most important in terms of reach\", so if you want maximum reach, have the largest account initiate the collaboration; he says this \"shouldn't be the case\". Reported by Instagram, unaudited. Statement date: 2025-11-18. Sauce reading: For partner posts, have the bigger account start the collab and invite the smaller one; re-check, since he signals this may change.",
+      "publishedAt": "2025-11-18",
       "checkedAt": "2026-11-18"
     },
     {
@@ -36948,6 +37370,44 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Full English automatic captions of a 75-minute podcast read; long sponsor reads and banter skipped. Mosseri says there are many algorithms, changed slightly every day, and almost never in big steps (2:00-3:30). Ranking is mostly consumer-side: posting is 'like a DVD added to a DVD collection', not mail sent out (7:00-8:00). Follower distribution has no threshold to cross, though many followers are inactive or never scroll far enough; non-follower distribution is an audition system that tests every public post with a small reserved slice of impressions and graduates winners to larger pools (8:00-9:30). What the first hour shows is interaction rates, not raw views: a comment rate of 1.1% against an average of 1% is a meaningful delta (10:30-11:00). He advises waiting an hour or two before reading comments because the earliest commenters tend to be the harshest (11:00-12:00). Shadowban (1:03:00-1:06:00): reach can be limited for removed content or posts that break recommendation guidelines; check Account Status and appeal or delete. A reach dip after an off-topic (e.g. political) post comes from lower engagement per impression from followers who did not follow for that topic, not from politics being downranked. Memes are not universally stronger than video, and he regularly hears from creators whose carousels or photo Stories beat video (7:00, 1:06:00). Auto-translation with lip-sync into English, Spanish, Portuguese and Hindi should help reach more over time (17:00-19:00). A 'tune your algorithm' test for Reels had just started with a small US group (30:00-32:00). Instagram crossed 3 billion monthly users (reported, unaudited). Sauce reading: Read the first hour as like, comment and send rates against your own average rather than view counts, check Account Status before blaming a shadowban, and expect a temporary dip when you post off your usual topic.",
       "publishedAt": "2025-11-17",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-five-reach-tactics-2025-11",
+      "title": "Adam Mosseri: five tactics for reach, hook, captions, translations, music and trials (2025)",
+      "url": "https://www.instagram.com/mosseri/reel/DQrPklCAXb1/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "hook",
+        "first 3 seconds",
+        "captions",
+        "sound-off viewing",
+        "AI translations",
+        "music",
+        "carousels",
+        "Trial Reels"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri lists five things: a hook that gives a reason to keep watching in the first three seconds; captions, because about half the time people in feed have sound off; AI translations (then English, Spanish, Portuguese and Hindi, reaching more than half of users); music, especially on photos and carousels; and Trial Reels to test on non-followers before upgrading to followers and the profile. The sound-off and language-reach shares are Reported by Instagram, unaudited. Statement date: 2025-11-05. Sauce reading: Check every Reel for a 3-second hook, burned-in or auto captions, translations, music on still posts, and test risky ideas as trials.",
+      "publishedAt": "2025-11-05",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-reach-goal-concepts-experiment-2025-10",
+      "title": "Adam Mosseri: three foundations for reach, goal, repeatable concepts and experiments (2025)",
+      "url": "https://www.instagram.com/mosseri/reel/DQbr-g6EsRE/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "reach goal",
+        "content strategy",
+        "repeatable concepts",
+        "series",
+        "experimentation",
+        "audience interests"
+      ],
+      "summary": "Public Reel on his own account; audio transcribed locally with Whisper on 18 November 2026 (no login used), caption and date read. Mosseri says: first be clear about your goal, because reach is a means to an end (sell a product, build a brand, raise awareness); second, come up with repeatable concepts, since a new idea from scratch every day is hard and patterns tell people why to follow you; third, keep experimenting, because what resonates today may not next month even when ranking does not change, as people's interests change and ideas get tired. Reported by Instagram, unaudited. Statement date: 2025-10-30. Sauce reading: Define the business goal, build two or three repeatable series, and schedule regular experiments instead of chasing one-off ideas.",
+      "publishedAt": "2025-10-30",
       "checkedAt": "2026-11-18"
     },
     {
@@ -37013,7 +37473,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "views by language",
         "Reels best practices"
       ],
-      "summary": "Full text of the creators.instagram.com post dated 9 October 2025 (per the blog index), with a later 16 January update adding Bengali, Tamil, Telugu, Marathi and Kannada. Instagram team, no Mosseri byline. Meta AI can dub reels in the creator's own voice with optional lip sync, for free. Languages are English, Spanish, Hindi and Portuguese, then the update's additions. Creators can preview, approve or remove translations, and Insights shows views by language. Tips: face the camera and speak clearly without covering the mouth, use one speaker, limit background music and noise, and post consistently to build the new-language audience. Includes a creator testimonial. Claims are reported by Instagram. Sauce reading: For talking-head reels with one clear speaker, test Meta AI translation and check views by language before committing to a market.",
+      "summary": "Full text of the creators.instagram.com post dated 9 October 2025 (per the blog index), with a later 16 January update adding Bengali, Tamil, Telugu, Marathi and Kannada. Instagram team, no Mosseri byline. Meta AI can dub reels in the creator's own voice with optional lip sync, for free. Languages are English, Spanish, Hindi and Portuguese, then the update's additions. Creators can preview, approve or remove translations, and Insights shows views by language. Tips: face the camera and speak clearly without covering the mouth, use one speaker, limit background music and noise, and post consistently to build the new-language audience. Includes a creator testimonial. Claims are reported by Instagram. Possibly outdated: later Mosseri or Instagram statements changed this (adam-mosseri-ai-translations-reach-2026-07 (14 languages and caption translation by July 2026)). Sauce reading: For talking-head reels with one clear speaker, test Meta AI translation and check views by language before committing to a market.",
       "publishedAt": "2025-10-09",
       "checkedAt": "2026-11-18"
     },
@@ -37109,7 +37569,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "reposting old Reels",
         "public accounts"
       ],
-      "summary": "Social Media Today article (July 2025) on Trial Reels expanding. Per the article, Mosseri confirmed in early July 2025 that Trial Reels are available to all creators with at least 1,000 followers and a public account; his exact wording is not quoted. Instagram's own help text (quoted, not Mosseri) says you toggle Trial before sharing, the trial reel is shown to non-followers only, does not appear on your profile or to followers unless you later share it with everyone, and only you can see it is a trial. The article adds that about 24 hours after posting you can see views, likes, comments and shares, with comparisons to previous trials. Journalist observations, not Mosseri's: some creators re-post older Reels as trials as a growth tactic, and Meta might close this. Evidence limits: eligibility via paraphrase; feature launched in December 2024; the linked Threads post is by a third party. Sauce reading: If eligible, test new hooks or formats as Trial Reels with non-followers and share the winners with everyone, treating the tactic of re-posting old Reels as unconfirmed by Instagram.",
+      "summary": "Social Media Today article (July 2025) on Trial Reels expanding. Per the article, Mosseri confirmed in early July 2025 that Trial Reels are available to all creators with at least 1,000 followers and a public account; his exact wording is not quoted. Instagram's own help text (quoted, not Mosseri) says you toggle Trial before sharing, the trial reel is shown to non-followers only, does not appear on your profile or to followers unless you later share it with everyone, and only you can see it is a trial. The article adds that about 24 hours after posting you can see views, likes, comments and shares, with comparisons to previous trials. Journalist observations, not Mosseri's: some creators re-post older Reels as trials as a growth tactic, and Meta might close this. Evidence limits: eligibility via paraphrase; feature launched in December 2024; the linked Threads post is by a third party. In November 2026 Mosseri said Trial Reels are not a testing platform and posting the same video with tiny tweaks many times is abuse (adam-mosseri-silicon-valley-girl-reach-ai-2026-11), which weighs against the re-post-old-Reels tactic. Sauce reading: If eligible, test new hooks or formats as Trial Reels with non-followers and share the winners with everyone, treating the tactic of re-posting old Reels as unconfirmed by Instagram.",
       "publishedAt": "2025-07-13",
       "checkedAt": "2026-11-18"
     },
@@ -37786,6 +38246,28 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Social Media Today article (December 2023) quoting Mosseri's Threads posts about why Threads lacks chronological search and trending topics. Mosseri says a complete chronological list of every post with a word lets spammers and bad actors flood the view just by adding the words or tags, and that search products need some ranking; chronological results would still require omitting borderline junk that does not qualify for removal. SMT says he added the team is still iterating on real-time features. The one-tag-per-post limit is described by SMT as a spam safeguard, and the ideas of trust-ranked profiles or an editorial team are the journalist's speculation. Evidence limits: Threads, not Instagram; no data. Original post: https://www.threads.net/@mosseri/post/C0SpXQnJyKW. Sauce reading: On Threads, do not rely on stuffing tags or keywords for visibility in search; Mosseri says search is ranked to keep out spam, so post relevant content with one fitting tag.",
       "publishedAt": "2023-12-03",
+      "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "adam-mosseri-20vc-video-feed-2023-07",
+      "title": "Adam Mosseri on 20VC: why video hurt engagement until sends, exploration ranking and Threads creators (2023)",
+      "url": "https://www.youtube.com/watch?v=wuWivVqB2qo",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "Reels history",
+        "sends",
+        "video flywheel",
+        "feed",
+        "Stories",
+        "DMs",
+        "recommendations",
+        "exploration-based ranking",
+        "Threads",
+        "creators"
+      ],
+      "summary": "Full 88-minute interview transcribed locally with Whisper (July 2023, older context). Mosseri says more is shared in Stories and DMs than in Feed, which had become the third or fourth surface for teens, so Feed added recommendations to stay alive (21:00-22:40). Growing video first hurt revenue, comments, likes and sends; Reels became positive once people sent videos to friends and started conversations, a sends flywheel (46:00-47:40). The first Reels built on Stories failed and cost 9 to 12 months (32:00-33:10). TikTok was better at exploration-based ranking that breaks new talent, while Instagram leaned on content it knew people liked, reinforcing the existing hierarchy (34:20-34:45). For Threads he focused first on creators, without paying them (49:30-53:10). Reported by Instagram, unaudited. Statement date: 2023-07-24. Possibly outdated: later Mosseri or Instagram statements changed this (adam-mosseri-lenny-podcast-ranking-ai-2026-07 and adam-mosseri-colin-samir-long-form-2026-10 (2026: Instagram says it now uses exploration-based ranking that lets new accounts break out)). Sauce reading: Treat this as history of why sends matter; for current ranking advice use his 2025-2026 statements.",
+      "publishedAt": "2023-07-24",
       "checkedAt": "2026-11-18"
     },
     {

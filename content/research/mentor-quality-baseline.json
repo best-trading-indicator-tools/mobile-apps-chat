@@ -8181,10 +8181,10 @@
     {
       "slug": "adam-mosseri",
       "reviewedAt": "2026-11-18",
-      "reviewBasis": "Instagram blocks anonymous access to @mosseri, so his Reels and highlights were not read directly. Read instead: 122 Social Media Today articles that mention him (58 with in-scope statements quoted or paraphrased from his weekly videos and Stories Q&As, 2018 to November 2026), his 17 public Threads posts from September to November 2026, 27 official Instagram pages (20 in scope) and the full English automatic captions of 14 long interviews plus one re-upload of his weekly Q&A. Purely consumer features were excluded.",
+      "reviewBasis": "Second pass on 18 November 2026: 32 of his own performance Reels from October 2025 to November 2026 transcribed locally (19 new notes; four ranking-series Reels served no audio without login) and six long interviews transcribed in full (Colin and Samir, Silicon Valley Girl, Kate Mackz, Lenny's Podcast and Throwing Fits in 2026; 20VC in 2023). Also read: 122 Social Media Today articles that mention him (58 with in-scope statements quoted or paraphrased from his weekly videos and Stories Q&As, 2018 to November 2026), his 17 public Threads posts from September to November 2026, 27 official Instagram pages (20 in scope) and the full English automatic captions of 14 long interviews plus one re-upload of his weekly Q&A. Purely consumer features were excluded.",
       "gaps": [
-        "His Instagram Reels, Stories Q&As and highlights were not read directly because Instagram requires login; most weekly statements come through Social Media Today quotes and paraphrases.",
-        "Six long interviews (Colin and Samir 2026, 20VC, Lenny's Podcast, Silicon Valley Girl, Kate Mackz, Throwing Fits) were found but their captions could not be downloaded in this environment.",
+        "His Stories Q&As, highlights and the September 2026 ranking-series Reels were not read directly (login required); those statements come through Social Media Today quotes and paraphrases.",
+        "Interview and Reel transcripts are local Whisper transcriptions of the audio, not official captions; speakers in interviews were separated by context.",
         "Every figure he gives (test-audience sizes, sound-off share, share of original recommendations) is reported by Instagram and unaudited; no account data was checked.",
         "Ranking advice changes over time; notes keep dates and flag statements he later revised, but the newest public statement may postdate this review.",
         "His advice targets single creator accounts; multi-account app operations and paid distribution are outside what he addresses."
@@ -8209,8 +8209,8 @@
         {
           "sourceId": "adam-mosseri-instagram-trial-reels-launch-2024-12",
           "question": "How do we test a new Reel idea or format without annoying our current followers?",
-          "guidance": "Post it as a Trial Reel: turn on Trial before sharing and Instagram shows it to non-followers first, keeps it off your grid and out of followers’ Feed and Reels tab, and shows views, likes, comments and shares about 24 hours later with a comparison to earlier trials. Change one thing per trial (hook, format or topic), then share winners with everyone manually or let Instagram auto-share one that performs within 72 hours.",
-          "answerBoundary": "Trial Reels require a public professional account with at least 1,000 followers (Mosseri, July 2025); some followers can still see a trial through DMs or audio pages. Instagram has published no figure for how trial results predict a full post’s reach.",
+          "guidance": "Post it as a Trial Reel: turn on Trial before sharing and Instagram shows it to non-followers first, keeps it off your grid and out of followers’ Feed and Reels tab, and shows views, likes, comments and shares about 24 hours later with a comparison to earlier trials. Make each trial a genuinely different take (a new hook with new opening footage, a new format or a new topic), then share winners with everyone manually or let Instagram auto-share one that performs within 72 hours. Trials can be scheduled since April 2026.",
+          "answerBoundary": "Trial Reels require a public professional account with at least 1,000 followers (Mosseri, July 2025); some followers can still see a trial through DMs or audio pages. Instagram has published no figure for how trial results predict a full post’s reach. In November 2026 Mosseri said Trial Reels are not an A/B testing tool: the same video with only a different text overlay is read as the same video, and posting near-identical variants many times is treated as abuse.",
           "sourceUrl": "https://creators.instagram.com/blog/instagram-trial-reels",
           "sourceTitle": "Instagram: Trial Reels launch for creators (2024)"
         },
