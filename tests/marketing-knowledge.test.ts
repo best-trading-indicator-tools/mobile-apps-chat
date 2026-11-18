@@ -25,6 +25,7 @@ import yasminCultBrandProvenance from '../content/research/yasmin-saira-cult-bra
 import growthGemsProvenance from '../content/research/growth-gems-provenance.json';
 import thomasPetitXProvenance from '../content/research/thomas-petit-x-provenance.json';
 import victorGoalsProvenance from '../content/research/victor-guo-content-goals-provenance.json';
+import instagramMosseriProvenance from '../content/research/instagram-mosseri-visual-provenance.json';
 import andreyStoryboardProvenance from '../content/research/andrey-chernyshuk-launch-storyboards-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
@@ -558,7 +559,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -806,5 +807,35 @@ test('Nov 17 Grok intake notes answer their scenarios and keep Andrey storyboard
     const metadata = await sharp(bytes).metadata();
     assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
     assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
+});
+
+test('official Instagram notes answer ranking, originality, Trial Reels and copy questions with their saved images', async () => {
+  const prefix = 'instagram-';
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => instagramMosseriProvenance.notes.includes(d.sourceId));
+  assert.equal(scenarios.length, 6);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(note => note.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  const notes = sources.filter(n => instagramMosseriProvenance.notes.includes(n.id));
+  assert.deepEqual(notes.map(n => n.id), instagramMosseriProvenance.notes);
+  for (const note of notes) {
+    assert.ok(note.id.startsWith(prefix));
+    assert.match(note.application, /Sauce synthesis/);
+  }
+  const visuals = notes.flatMap(n => n.visuals);
+  assert.equal(visuals.length, instagramMosseriProvenance.assets.length);
+  for (const asset of instagramMosseriProvenance.assets) {
+    const visual = visuals.find(v => v.id === asset.visualId)!;
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    assert.ok(['conceptual', 'product-example'].includes(visual.basis));
+    const bytes = await readFile(join(process.cwd(), 'public', new URL(visual.url).pathname));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.equal(metadata.width, asset.width);
+    assert.equal(metadata.height, asset.height);
+    assert.equal(metadata.format, 'webp');
   }
 });

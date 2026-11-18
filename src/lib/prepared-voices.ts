@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "adam-mosseri": {
+    "audio": "/voices/adam-mosseri.wav",
+    "source": "https://www.threads.com/@colinandsamir/post/De90Pbuk52l",
+    "title": "Adam Mosseri \u00b7 long videos that also live as short clips",
+    "interval": "0:34.97\u20131:03.62",
+    "transcript": "And they're just two by ones, we call them. So they take up two grid spots. So the ideas that we're most excited about are long form videos that can also show up or present as short form videos, right? So for instance, I mean, you already do this a bunch, right? You do these podcasts. It's the easiest example. You slice it up. You use platforms like Instagram as the top of funnel to raise awareness. And then you kind of go to a podcast player or YouTube or wherever to watch the full length thing.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-18",
+      "audioSha256": "81b176abf2bf3b9542c3bf3a9737f1875ac05142b2c3536c73688d65b00d7313"
+    }
+  },
   "rob-hoffman": {
     "audio": "/voices/rob-hoffman.wav",
     "source": "https://www.youtube.com/watch?v=5-gShkE0hlY&t=35",

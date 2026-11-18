@@ -41,6 +41,7 @@ export const RECOGNITION_ORDER = [
   "mubbu",
   "antoine-bouganne",
   "rob-hoffman",
+  "adam-mosseri",
   "mauro-botanes",
   "jacob-rodri",
   "david-attias",

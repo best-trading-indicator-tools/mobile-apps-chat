@@ -189,3 +189,17 @@ test('AI search, GEO and comparison-page questions route to Rob Hoffman', () => 
   const general = recommendMentors({ problem: 'How do I fix SEO for my landing page on Google?', topicId: 'search', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
   assert.deepEqual(general.map(m => m.slug), ['ilias-ism', 'rob-hoffman', 'tibo-maker']);
 });
+
+test('Instagram reach, ranking and Trial Reels questions route to Adam Mosseri', () => {
+  for (const problem of ['Our Instagram reach dropped and our Reels get fewer views. How does the Instagram algorithm rank them?', 'Should we use trial reels to test a new format?', 'Are we shadowbanned on Instagram?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'instagram', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'adam-mosseri', problem);
+    }
+  }
+  const team = recommendMentors({ problem: 'Why did our Instagram views drop?', topicId: 'instagram', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+  assert.deepEqual(team.map(m => m.slug), ['adam-mosseri', 'karol-zdebel', 'julia-pintar']);
+  assert.equal(detectProblemTopics('How do I grow my Instagram account as a founder personal brand?')[0]?.id, 'personal-brand');
+});

@@ -46278,5 +46278,2096 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "adam-mosseri",
+    "kind": "expert",
+    "name": "Adam Mosseri",
+    "profile": {
+      "label": "Threads profile",
+      "url": "https://www.threads.com/@mosseri"
+    },
+    "headline": "Instagram reach · how Reels, Feed and Explore rank your posts",
+    "accent": "#e1306c",
+    "avatar": "/avatars/adam-mosseri.jpg",
+    "bio": "Independent AI mentor based on Adam Mosseri, Head of Instagram since 2018 (not its founder: Kevin Systrom and Mike Krieger started it). He previously led Facebook's News Feed. Learn what Instagram ranks on, which rates to read per post, what counts as original, how to test ideas with Trial Reels and which reach hacks to drop, with every statement dated.",
+    "apps": [
+      {
+        "name": "Instagram",
+        "note": "Head of Instagram since October 2018 (he did not found it)"
+      },
+      {
+        "name": "Edits",
+        "note": "Instagram's video editing app, launched under him in April 2025"
+      },
+      {
+        "name": "Facebook News Feed",
+        "note": "Led its product and engineering teams before Instagram"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Mosseri is an executive, not an indie founder; no personal revenue figure applies. Instagram figures he cites are reported by the company and unaudited.",
+    "exit": null,
+    "tags": [
+      "Instagram",
+      "Reels",
+      "Instagram algorithm",
+      "Sends per reach",
+      "Trial Reels",
+      "Originality",
+      "Account Status",
+      "Insights"
+    ],
+    "starters": [
+      "Our Reels get views but the account isn't growing. Which Instagram metrics should we look at?",
+      "Can we repost our TikToks on Instagram, or will that hurt our reach?",
+      "Our Instagram reach suddenly dropped. Are we shadowbanned?",
+      "How do Trial Reels work and when should we use them?",
+      "How often should we post on Instagram, and does posting time matter?",
+      "Do hashtags, long captions or engaging with our niche still help reach?"
+    ],
+    "sources": [
+      {
+        "title": "Adam Mosseri: Instagram Ranking Explained (2023)",
+        "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+        "type": "article"
+      },
+      {
+        "title": "Adam Mosseri: Shedding More Light on How Instagram Works (2021)",
+        "url": "https://about.instagram.com/blog/announcements/shedding-more-light-on-how-instagram-works",
+        "type": "article"
+      },
+      {
+        "title": "Instagram: Helping Creators Find New Audiences (ranking and originality changes, 2024)",
+        "url": "https://creators.instagram.com/recommendations-and-originality",
+        "type": "article"
+      },
+      {
+        "title": "Instagram: Rewarding original creators (photos and carousels originality rules, 2026)",
+        "url": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram",
+        "type": "article"
+      },
+      {
+        "title": "Instagram: Trial Reels launch for creators (2024)",
+        "url": "https://creators.instagram.com/blog/instagram-trial-reels",
+        "type": "article"
+      },
+      {
+        "title": "Instagram: What Creators Need To Know About Instagram Recommendations (2022, updated 2023)",
+        "url": "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators",
+        "type": "article"
+      },
+      {
+        "title": "Adam Mosseri: watch time, likes and sends are the top ranking signals (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/",
+        "type": "article"
+      },
+      {
+        "title": "Adam Mosseri: read engagement rates, likes for followers and sends for non-followers (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-engagement-rates-provide-insight-into-reach/821170/",
+        "type": "article"
+      },
+      {
+        "title": "Adam Mosseri on Colin and Samir: An honest conversation with the CEO of Instagram (2024)",
+        "url": "https://www.youtube.com/watch?v=HDzhA_UFrnA",
+        "type": "youtube"
+      },
+      {
+        "title": "Adam Mosseri on Grace Beverley's Working Hard podcast (2025)",
+        "url": "https://www.youtube.com/watch?v=6doEz_W5wjQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Adam Mosseri on the Good Guys podcast with Josh Peck (2025)",
+        "url": "https://www.youtube.com/watch?v=96iwtsFbvpg",
+        "type": "youtube"
+      },
+      {
+        "title": "Adam Mosseri on Semafor's Mixed Signals podcast (2025)",
+        "url": "https://www.youtube.com/watch?v=7afTeh_PQus",
+        "type": "youtube"
+      },
+      {
+        "title": "Adam Mosseri returns to Armchair Expert: Your Algorithm, AI labels and creator pay (2026)",
+        "url": "https://www.youtube.com/watch?v=ZPBSKgnzWu0",
+        "type": "youtube"
+      },
+      {
+        "title": "Adam Mosseri's algorithm explainer videos: ranking principles and posting tips (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-shares-algorithm-insights-and-posting-tips/831326/",
+        "type": "article"
+      },
+      {
+        "title": "Adam Mosseri on the temporary Edits reach boost and the 'engage with your niche' myth (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-mosseri-says-edits-reach-boost-engagement-myths/757268/",
+        "type": "article"
+      },
+      {
+        "title": "Instagram: Introducing content protection for original videos (2026)",
+        "url": "https://creators.instagram.com/blog/introducing-content-protection/",
+        "type": "article"
+      },
+      {
+        "title": "Adam Mosseri on Features long-form video: testing slowly, economics matter (2026)",
+        "url": "https://www.threads.com/@mosseri/post/DfA1glCj_5s",
+        "type": "article"
+      },
+      {
+        "title": "Adam Mosseri on Instagram (@mosseri): weekly Reels, Stories AMAs and highlights",
+        "url": "https://www.instagram.com/mosseri/",
+        "type": "article"
+      },
+      {
+        "title": "Adam Mosseri on Threads (@mosseri)",
+        "url": "https://www.threads.com/@mosseri",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "adam-mosseri-instagram-understanding-insights-creators-page-2026",
+        "title": "Instagram: Understanding Instagram Insights (creators page, read 2026)",
+        "url": "https://creators.instagram.com/grow/insights",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "Insights",
+          "views",
+          "viewers",
+          "followers vs non-followers",
+          "shares",
+          "comments",
+          "follows",
+          "content reach by type"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-help-recommendations-guidelines-2026",
+        "title": "Instagram Help Center: Recommendations on Instagram (guidelines, read 2026)",
+        "url": "https://help.instagram.com/313829416281232",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "Recommendations Guidelines",
+          "non-recommendable content",
+          "unoriginal content",
+          "engagement bait",
+          "account recommendations",
+          "AI-generated person",
+          "bought likes",
+          "sensitive content",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-content-protection-launch-2026-11",
+        "title": "Instagram: Introducing content protection for original videos (2026)",
+        "url": "https://creators.instagram.com/blog/introducing-content-protection/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "Content Protection",
+          "original content",
+          "reposts",
+          "credit link",
+          "Rights Manager",
+          "AI copies",
+          "allow list",
+          "originality",
+          "ai",
+          "brand"
+        ]
+      },
+      {
+        "id": "adam-mosseri-threads-content-protection-2026-11",
+        "title": "Adam Mosseri announces Content Protection for copied videos on Instagram (2026)",
+        "url": "https://www.threads.com/@mosseri/post/Df2cOYGmhgg",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "Content Protection",
+          "copied videos",
+          "originality",
+          "Instagram Insights",
+          "attribution links",
+          "AI copies",
+          "reposts",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-long-form-colin-samir-payments-2026-11",
+        "title": "Adam Mosseri with Colin and Samir on long-form video and payments, via SMT (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-tries-to-entice-long-form-creators/873820/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-11-04",
+        "topics": [
+          "long-form video",
+          "Features",
+          "creator payments",
+          "Explore placement",
+          "Reels clips",
+          "brand deals",
+          "Connected TV",
+          "YouTube",
+          "revenue",
+          "ads",
+          "creator",
+          "distribution",
+          "brand"
+        ]
+      },
+      {
+        "id": "adam-mosseri-long-form-features-payments-2026-11",
+        "title": "Instagram's Features long-form video and creator payments (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-offers-to-pay-creators-for-long-form-content/873402/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "long-form video",
+          "Features",
+          "creator payments",
+          "monetization",
+          "YouTube comparison",
+          "IGTV",
+          "one-off deals",
+          "brand"
+        ]
+      },
+      {
+        "id": "adam-mosseri-threads-long-form-features-2026-10",
+        "title": "Adam Mosseri on Features long-form video: testing slowly, economics matter (2026)",
+        "url": "https://www.threads.com/@mosseri/post/DfA1glCj_5s",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "long-form video",
+          "Features",
+          "creator payments",
+          "monetization",
+          "rollout",
+          "testing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "adam-mosseri-threads-recommendations-following-feed-2026-10",
+        "title": "Adam Mosseri: a following-only feed would mean less reach for everyone (2026)",
+        "url": "https://www.threads.com/@mosseri/post/Dez_7aUkoDQ",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "recommendations",
+          "following-only feed",
+          "chronological feed",
+          "reach",
+          "user agency",
+          "feed controls"
+        ]
+      },
+      {
+        "id": "adam-mosseri-ai-slop-replication-2026-10",
+        "title": "Adam Mosseri: AI content isn't throttled for being AI, but AI copying is a worry (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-says-stronger-ai-slop-prevention-is-needed/833416/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "AI content",
+          "AI slop",
+          "originality",
+          "copied content",
+          "AI labels",
+          "copyright claims",
+          "ranking",
+          "creator protection",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-edits-carousel-tools-2026-10",
+        "title": "Edits adds carousel editing; SMT restates Mosseri's carousel reach claim (2026)",
+        "url": "https://www.socialmediatoday.com/news/edits-app-gets-carousel-editing-tools/832448/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-10-07",
+        "topics": [
+          "carousels",
+          "Edits app",
+          "carousel editing",
+          "time spent",
+          "re-showing carousels",
+          "engagement",
+          "production tools"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-how-to-make-reels-guide-2026-09",
+        "title": "Instagram: How to make Instagram Reels, complete 2026 guide (2026)",
+        "url": "https://about.instagram.com/blog/tips-and-tricks/how-to-make-instagram-reels",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-09-28",
+        "topics": [
+          "Reels length",
+          "hooks",
+          "text overlays",
+          "captions",
+          "Edits app",
+          "Explore",
+          "collab",
+          "remix",
+          "covers"
+        ]
+      },
+      {
+        "id": "adam-mosseri-algorithm-explainer-series-2026-09",
+        "title": "Adam Mosseri's algorithm explainer videos: ranking principles and posting tips (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-shares-algorithm-insights-and-posting-tips/831326/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "Instagram ranking",
+          "originality",
+          "recency",
+          "new creators",
+          "engagement rate",
+          "Trial Reels",
+          "posting frequency",
+          "Not interested",
+          "Your Algorithm",
+          "burnout",
+          "creator",
+          "ai",
+          "experiment"
+        ]
+      },
+      {
+        "id": "adam-mosseri-edits-ai-usage-caps-subscription-2026-09",
+        "title": "Adam Mosseri on Edits AI usage caps and a coming subscription (2026)",
+        "url": "https://www.socialmediatoday.com/news/meta-announces-edits-plus-paid-subscription-tier/830473/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-09-15",
+        "topics": [
+          "Edits app",
+          "Edits Plus",
+          "AI editing tools",
+          "usage caps",
+          "subscription",
+          "video production",
+          "storage",
+          "ai",
+          "pricing"
+        ]
+      },
+      {
+        "id": "adam-mosseri-chronological-feed-defense-2026-09",
+        "title": "Adam Mosseri defends ranked feeds against chronological rules in Australia (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-warns-against-eliminating-algorithms/830130/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "chronological feed",
+          "ranking",
+          "creator reach",
+          "Australia regulation",
+          "posting frequency",
+          "brands vs creators",
+          "recommendations",
+          "launch",
+          "creator",
+          "brand"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-ai-generated-profile-label-2026-08",
+        "title": "Instagram: AI-generated profile label and reach limits (2026)",
+        "url": "https://creators.instagram.com/blog/ai-generated-profile-label",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-08-31",
+        "topics": [
+          "AI-generated profile label",
+          "AI content",
+          "recommendations eligibility",
+          "Account Status",
+          "AI avatars",
+          "reach limits",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-your-algorithm-access-tests-2026-06",
+        "title": "Adam Mosseri previews more Your Algorithm entry points (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-tests-more-algorithm-controls/823936/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-06-28",
+        "topics": [
+          "Your Algorithm",
+          "recommendation controls",
+          "Reels",
+          "topics",
+          "conversational feedback",
+          "feed controls",
+          "tests"
+        ]
+      },
+      {
+        "id": "adam-mosseri-edits-ai-assistant-insights-2026-06",
+        "title": "Edits desktop and AI production assistant, with Mosseri on future insights help (2026)",
+        "url": "https://www.socialmediatoday.com/news/edits-is-getting-a-desktop-version-and-an-ai-production-assistant/822864/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-06-14",
+        "topics": [
+          "Edits app",
+          "AI assistant",
+          "Edits desktop",
+          "content ideas",
+          "performance insights",
+          "video editing",
+          "creator tools",
+          "creator",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-your-algorithm-feed-essay-2026-06",
+        "title": "Adam Mosseri on Your Algorithm in the main feed and lost user agency (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-extends-your-algorithm-to-the-main-feed/822576/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "Your Algorithm",
+          "feed controls",
+          "recommendations",
+          "following",
+          "user agency",
+          "topics",
+          "AI personalization",
+          "main feed",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-engagement-rates-reach-2026-05",
+        "title": "Adam Mosseri: read engagement rates, likes for followers and sends for non-followers (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-engagement-rates-provide-insight-into-reach/821170/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-05-26",
+        "topics": [
+          "engagement rate",
+          "Instagram Insights",
+          "sends",
+          "likes",
+          "connected reach",
+          "unconnected reach",
+          "non-follower reach",
+          "saves",
+          "comments",
+          "retention"
+        ]
+      },
+      {
+        "id": "adam-mosseri-ai-creator-labels-2026-05",
+        "title": "Instagram adds 'AI creator' account labels (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-adds-ai-creator-labels/819267/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-05-04",
+        "topics": [
+          "AI creator label",
+          "AI info label",
+          "AI content",
+          "transparency",
+          "profile labels",
+          "originality",
+          "disclosure",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-rewarding-original-creators-2026-04",
+        "title": "Instagram: Rewarding original creators (photos and carousels originality rules, 2026)",
+        "url": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-04-30",
+        "topics": [
+          "original content",
+          "aggregators",
+          "photos and carousels",
+          "Account Status",
+          "30-day rolling originality",
+          "material edits",
+          "reposts",
+          "collabs",
+          "remix"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-original-content-guidelines-2026",
+        "title": "Instagram: Original content guidelines for creators (2026)",
+        "url": "https://creators.instagram.com/original-content-guidelines",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-04-30",
+        "topics": [
+          "original content",
+          "material edits",
+          "memes",
+          "aggregators",
+          "recommendation eligibility",
+          "Account Status",
+          "reposts",
+          "30-day rolling originality"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-best-camera-settings-reels-edits-2026-04",
+        "title": "Instagram/Edits: Best camera and export settings for high-quality Reels (2026)",
+        "url": "https://creators.instagram.com/blog/best-camera-settings-instagram-reels",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-04-09",
+        "topics": [
+          "video quality",
+          "export settings",
+          "Edits app",
+          "HDR",
+          "4K 60fps",
+          "priority processing",
+          "Reels reach",
+          "product"
+        ]
+      },
+      {
+        "id": "adam-mosseri-stories-reshare-hack-debunk-2026-04",
+        "title": "Adam Mosseri: resharing your post to Stories won't meaningfully raise reach (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-debunks-popular-engagement-hack/816781/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-04-06",
+        "topics": [
+          "Stories",
+          "resharing posts",
+          "reach hacks",
+          "Feed vs Stories reach",
+          "eligibility",
+          "Stories scheduling",
+          "audience patterns"
+        ]
+      },
+      {
+        "id": "adam-mosseri-trial-reels-scheduling-2026-04",
+        "title": "Adam Mosseri: Trial Reels can now be scheduled (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-allows-creators-to-schedule-trial-reels/816549/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-04-02",
+        "topics": [
+          "Trial Reels",
+          "scheduling",
+          "non-follower reach",
+          "testing content",
+          "Reels",
+          "posting time",
+          "creator tools"
+        ]
+      },
+      {
+        "id": "adam-mosseri-links-in-captions-test-2026-03",
+        "title": "Instagram tests caption links for Meta Verified creators, reversing Mosseri's 2023 stance (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-tests-links-in-post-captions-for-paying-users/814763/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-03-15",
+        "topics": [
+          "links in captions",
+          "link in bio",
+          "Meta Verified",
+          "traffic",
+          "creator monetization",
+          "sponsored links",
+          "publishers",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "adam-mosseri-armchair-expert-returns-2026-02",
+        "title": "Adam Mosseri returns to Armchair Expert: Your Algorithm, AI labels and creator pay (2026)",
+        "url": "https://www.youtube.com/watch?v=ZPBSKgnzWu0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-02-25",
+        "topics": [
+          "Your Algorithm controls",
+          "embeddings",
+          "ranking",
+          "AI content labels",
+          "content provenance",
+          "raw authentic content",
+          "Reels-first app test",
+          "DMs and Stories usage",
+          "broadcast channels",
+          "creator bonuses",
+          "subscriptions",
+          "partner ads",
+          "original creator credit",
+          "creator",
+          "ai",
+          "retention",
+          "brand",
+          "ads"
+        ]
+      },
+      {
+        "id": "adam-mosseri-ai-authenticity-2026-outlook-2026-01",
+        "title": "Adam Mosseri's 2026 outlook: authenticity becomes infinitely reproducible (2026)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-outlines-the-challenges-of-ai-content/808674/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2026-01-01",
+        "topics": [
+          "AI content",
+          "authenticity",
+          "originality",
+          "AI labels",
+          "raw content",
+          "creator verification",
+          "DM sharing",
+          "2026 outlook",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-semafor-mixed-signals-2025-12",
+        "title": "Adam Mosseri on Semafor's Mixed Signals podcast (2025)",
+        "url": "https://www.youtube.com/watch?v=7afTeh_PQus",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-12-19",
+        "topics": [
+          "exploration-based ranking",
+          "audition system",
+          "reach volatility",
+          "DMs and sharing",
+          "raw aesthetic",
+          "cross-posting",
+          "Instagram TV app",
+          "long-form video",
+          "AI content",
+          "AI translation",
+          "Your Algorithm",
+          "content search",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-hashtag-limit-five-2025-12",
+        "title": "Instagram limits hashtags to five, with Mosseri's record on hashtags (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-12-18",
+        "topics": [
+          "hashtags",
+          "hashtag limit",
+          "five hashtags",
+          "discovery",
+          "captions",
+          "Threads topic tags",
+          "Instagram reach",
+          "spam"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-your-algorithm-controls-2025-12",
+        "title": "Instagram: Your Algorithm topic controls for Reels, Explore and Feed (2025-2026)",
+        "url": "https://about.instagram.com/blog/announcements/reels-algorithm-control",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-12-10",
+        "topics": [
+          "Your Algorithm",
+          "topic interests",
+          "Reels recommendations",
+          "Explore",
+          "Feed recommendations",
+          "viewer controls",
+          "topic labels",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-weekly-ama-reupload-2025-11",
+        "title": "Adam Mosseri weekly Instagram AMA, third-party re-upload: comments, captions, Trial Reels and posting time (2025)",
+        "url": "https://www.youtube.com/watch?v=5nPdlvc6rkY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-11-22",
+        "topics": [
+          "replying to comments",
+          "Reels length",
+          "captions",
+          "sound-off viewing",
+          "carousels vs Reels",
+          "posting time",
+          "Trial Reels",
+          "Edits insights",
+          "comment summaries",
+          "Following feed",
+          "Your Algorithm",
+          "ai",
+          "distribution"
+        ]
+      },
+      {
+        "id": "adam-mosseri-josh-peck-good-guys-2025-11",
+        "title": "Adam Mosseri on the Good Guys podcast with Josh Peck (2025)",
+        "url": "https://www.youtube.com/watch?v=96iwtsFbvpg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-11-17",
+        "topics": [
+          "Instagram ranking",
+          "audition system",
+          "unconnected reach",
+          "early interaction rates",
+          "shadowban",
+          "account status",
+          "recommendation guidelines",
+          "topic pivots",
+          "Reels translation",
+          "Your Algorithm",
+          "carousels vs video",
+          "comment moderation",
+          "distribution"
+        ]
+      },
+      {
+        "id": "adam-mosseri-wvfrm-mkbhd-2025-10",
+        "title": "Adam Mosseri interviewed by Marques Brownlee on the Waveform Podcast: when will Instagram pay creators? (2025)",
+        "url": "https://www.youtube.com/watch?v=X9ZXhDyBN4k",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-10-14",
+        "topics": [
+          "originality",
+          "aggregators",
+          "timeliness",
+          "video vs photos",
+          "carousels",
+          "chronological feed",
+          "Your Algorithm controls",
+          "embeddings",
+          "recommendations",
+          "partner ads",
+          "creator monetization",
+          "revenue share",
+          "AI creators",
+          "reach competition",
+          "creator",
+          "revenue",
+          "brand",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-bloomberg-screentime-2025-10",
+        "title": "Adam Mosseri on new creator tools and growth, Bloomberg Screentime (2025)",
+        "url": "https://www.youtube.com/watch?v=PGz103vLvck",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-10-09",
+        "topics": [
+          "AI-generated content",
+          "AI labels",
+          "full-screen Reels-first feed",
+          "India Reels-first test",
+          "exploration-based ranking",
+          "small creators",
+          "TikTok comparison",
+          "DMs and sharing",
+          "content strategy",
+          "reach and goals",
+          "Instagram TV app",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-meta-ai-reels-translations-2025-10",
+        "title": "Instagram: Meta AI translations for Reels to reach new language audiences (2025)",
+        "url": "https://creators.instagram.com/blog/meta-ai-translations",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-10-09",
+        "topics": [
+          "Meta AI translations",
+          "dubbing",
+          "lip sync",
+          "international reach",
+          "views by language",
+          "Reels best practices",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-long-captions-reach-2025-08",
+        "title": "Adam Mosseri says long captions don't change reach (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-says-longer-captions-dont-impact-post-reach/758462/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-08-24",
+        "topics": [
+          "captions",
+          "caption length",
+          "Instagram reach",
+          "storytelling captions",
+          "unoriginal content",
+          "meme aggregators",
+          "ranking myths"
+        ]
+      },
+      {
+        "id": "adam-mosseri-screenshot-metric-request-2025-08",
+        "title": "Adam Mosseri on adding screenshots as an Instagram insight (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-considers-screenshot-tracking-metrics-views/757970/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-08-18",
+        "topics": [
+          "Instagram Insights",
+          "screenshots metric",
+          "measurement",
+          "views",
+          "sends",
+          "weekly AMA"
+        ]
+      },
+      {
+        "id": "adam-mosseri-edits-reach-boost-engagement-myth-2025-08",
+        "title": "Adam Mosseri on the temporary Edits reach boost and the 'engage with your niche' myth (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-mosseri-says-edits-reach-boost-engagement-myths/757268/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-08-10",
+        "topics": [
+          "Edits app",
+          "Reels reach",
+          "ranking signals",
+          "temporary reach boost",
+          "engagement myths",
+          "niche engagement",
+          "comment replies",
+          "pass-through content"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-link-in-bio-2025-07",
+        "title": "Adam Mosseri: saying 'link in bio' does not reduce reach (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-doesnt-penalize-posts-that-include-link-in-bio/753899/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-07-23",
+        "topics": [
+          "link in bio",
+          "captions",
+          "reach myths",
+          "calls to action",
+          "downranking",
+          "app marketing",
+          "traffic"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-trial-reels-expansion-2025-07",
+        "title": "Adam Mosseri confirms Trial Reels for creators with 1,000+ followers (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-expands-access-trial-reels/752895/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-07-13",
+        "topics": [
+          "Trial Reels",
+          "non-follower reach",
+          "eligibility",
+          "testing content",
+          "Reels insights",
+          "reposting old Reels",
+          "public accounts"
+        ]
+      },
+      {
+        "id": "adam-mosseri-mostlysane-2025-05",
+        "title": "Adam Mosseri with Prajakta Koli on MostlySane: creator strategy and AI (2025)",
+        "url": "https://www.youtube.com/watch?v=zf0-2HnAXkA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-05-16",
+        "topics": [
+          "content strategy",
+          "goals",
+          "sustainable posting cadence",
+          "Stories",
+          "broadcast channels",
+          "short-form video",
+          "AI translation",
+          "AI labels",
+          "profile search",
+          "India",
+          "creator",
+          "brand",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-hugodecrypte-interview-2025-05",
+        "title": "Adam Mosseri interviewed by HugoDécrypte (2025)",
+        "url": "https://www.youtube.com/watch?v=1zN72SOV89M",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-05-11",
+        "topics": [
+          "Insights metrics",
+          "sends per reach",
+          "likes per reach",
+          "average watch time",
+          "saves and profile taps",
+          "Reels vs photos",
+          "music on carousels",
+          "content strategy",
+          "recommendation reset",
+          "not interested",
+          "AI labels",
+          "Edits app",
+          "ai",
+          "launch"
+        ]
+      },
+      {
+        "id": "adam-mosseri-grace-beverley-working-hard-2025-05",
+        "title": "Adam Mosseri on Grace Beverley's Working Hard podcast (2025)",
+        "url": "https://www.youtube.com/watch?v=6doEz_W5wjQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-05-05",
+        "topics": [
+          "Insights metrics",
+          "likes per reach",
+          "sends per reach",
+          "average watch time",
+          "posting frequency",
+          "content series",
+          "creator burnout",
+          "reach goals",
+          "ranking changes",
+          "account status",
+          "Edits app",
+          "Stories and DMs usage",
+          "brand",
+          "creator",
+          "launch"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-edits-app-launch-2025-04",
+        "title": "Instagram: Introducing Edits video creation app (2025)",
+        "url": "https://edits.instagram.com/blog/edits-video-creation-app/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-04-22",
+        "topics": [
+          "Edits app",
+          "video production",
+          "watermark-free export",
+          "inspiration feed",
+          "trending audio",
+          "performance insights",
+          "frame-accurate timeline",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-brock-johnson-interview-2025-04",
+        "title": "Adam Mosseri answers creator growth questions with Brock Johnson (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-answers-creator-questions/744813/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-04-08",
+        "topics": [
+          "Feed vs Stories reach",
+          "connected vs unconnected reach",
+          "algorithm changes",
+          "reach swings",
+          "shadowban",
+          "hashtags",
+          "posting activity",
+          "search and SEO",
+          "optimising for time",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-edits-free-2025-04",
+        "title": "Adam Mosseri says Edits is coming soon and will be free (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-free-edits-video-editing-app-coming-soon/744139/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-04-01",
+        "topics": [
+          "Edits app",
+          "pricing",
+          "free tools",
+          "AI compute costs",
+          "beta testing",
+          "production workflow",
+          "launch timing",
+          "ai",
+          "launch"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-edits-test-bed-2025-02",
+        "title": "Adam Mosseri: new creative features will be tried first in Edits (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-test-new-ai-features-edits-app/739632/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-02-09",
+        "topics": [
+          "Edits app",
+          "feature testing",
+          "creative tools",
+          "photo editing",
+          "Reels editing",
+          "production workflow",
+          "shared codebase",
+          "launch",
+          "distribution"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-edits-ai-effects-2025-02",
+        "title": "Adam Mosseri on planned AI effects for Reels in Edits (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagran-previews-ai-features-coming-edits-app/738981/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-02-02",
+        "topics": [
+          "Edits app",
+          "AI video effects",
+          "Movie Gen",
+          "Reels editing",
+          "background replacement",
+          "production workflow",
+          "AI content",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-stories-ranking-2025-01",
+        "title": "Adam Mosseri explains how Instagram Stories are ranked (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-stories-ranking-factors-2025/738541/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-01-28",
+        "topics": [
+          "Stories ranking",
+          "Stories reach",
+          "Feed vs Stories",
+          "behind-the-scenes",
+          "close audience",
+          "Stories engagement",
+          "DM replies",
+          "2025 algorithm"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-top-three-signals-2025-01",
+        "title": "Adam Mosseri: watch time, likes and sends are the top ranking signals (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-01-22",
+        "topics": [
+          "Instagram ranking",
+          "watch time",
+          "likes per reach",
+          "sends per reach",
+          "connected vs unconnected reach",
+          "Insights",
+          "2025 algorithm",
+          "comments",
+          "Instagram metrics",
+          "Reels metrics",
+          "views",
+          "account growth",
+          "what metrics to track",
+          "Reels views not growing"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-finding-success-on-reels-2025-01",
+        "title": "Instagram: Finding success on reels in 2025 (3-minute reels and Edits, 2025)",
+        "url": "https://creators.instagram.com/blog/the-latest-with-instagram",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-01-21",
+        "topics": [
+          "Reels length",
+          "3-minute reels",
+          "recommendation eligibility",
+          "Edits app",
+          "trial reels",
+          "audio on photos and carousels",
+          "post consistently",
+          "original content",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-edits-announced-2025-01",
+        "title": "Adam Mosseri previews the Edits video editing app (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-launches-edits-video-editing-app-capcut/737775/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-01-19",
+        "topics": [
+          "Edits app",
+          "video editing",
+          "CapCut alternative",
+          "watermark-free export",
+          "production workflow",
+          "AI animation",
+          "collaboration on drafts",
+          "ai",
+          "launch"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-reels-3-minutes-2025-01",
+        "title": "Adam Mosseri announces three-minute Reels (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-officially-expands-reels-length-3-minutes/737766/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-01-18",
+        "topics": [
+          "Reels length",
+          "3-minute Reels",
+          "90-second limit",
+          "long-form video",
+          "Reels recommendations",
+          "creator feedback",
+          "TikTok alternative",
+          "creator",
+          "retention"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-2025-priorities-originality-2025-01",
+        "title": "Adam Mosseri's 2025 priorities: originality in ranking and messaging (2025)",
+        "url": "https://www.socialmediatoday.com/news/instagram-shares-key-focus-in-2025-ai-messaging/737196/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2025-01-13",
+        "topics": [
+          "2025 priorities",
+          "originality",
+          "original content ranking",
+          "aggregators",
+          "smaller creators",
+          "DM sharing",
+          "AI creative tools",
+          "messaging",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-hashtags-reach-2024-12",
+        "title": "Adam Mosseri on hashtags: community signal, little reach (2024)",
+        "url": "https://www.socialmediatoday.com/news/do-you-still-need-to-use-hashtags/735983/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-12-18",
+        "topics": [
+          "hashtags",
+          "reach",
+          "discovery",
+          "community",
+          "captions",
+          "keywords",
+          "following hashtags",
+          "search"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-trial-reels-launch-2024-12",
+        "title": "Instagram: Trial Reels launch for creators (2024)",
+        "url": "https://creators.instagram.com/blog/instagram-trial-reels",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-12-10",
+        "topics": [
+          "Trial Reels",
+          "non-follower testing",
+          "Reels experimentation",
+          "auto-share after 72 hours",
+          "Reels metrics",
+          "niche testing",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-recommendations-reset-2024-11",
+        "title": "Instagram: Reshape Your Instagram With a Recommendations Reset (2024)",
+        "url": "https://about.instagram.com/blog/announcements/reset-instagram-content-suggestions",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-11-19",
+        "topics": [
+          "recommendations reset",
+          "Explore",
+          "Reels",
+          "Feed",
+          "Not interested",
+          "Interested",
+          "teen accounts",
+          "viewer controls",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-sponsored-not-downranked-2024-11",
+        "title": "Adam Mosseri: Instagram does not downrank posts marked as sponsored (2024)",
+        "url": "https://www.socialmediatoday.com/news/instagram-says-does-not-reduce-the-reach-of-sponsored-content/732615/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-11-11",
+        "topics": [
+          "branded content",
+          "paid partnership label",
+          "sponsored content reach",
+          "downranking myths",
+          "disclosure",
+          "watermarks",
+          "brand logos",
+          "brand"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-carousels-reach-2024-10",
+        "title": "Adam Mosseri: why carousels often get more reach than photos (2024)",
+        "url": "https://www.socialmediatoday.com/news/ig-chief-recommends-posting-carousels-improve-reach/730232/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-10-17",
+        "topics": [
+          "carousels",
+          "carousel second chance",
+          "interactions",
+          "photo vs carousel",
+          "carousels with music",
+          "Reels tab eligibility",
+          "reach",
+          "product"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-best-practices-hub-launch-2024-10",
+        "title": "Instagram: Introducing best practices hub for creators (2024)",
+        "url": "https://creators.instagram.com/blog/best-practices-for-creators",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-10-01",
+        "topics": [
+          "best practices",
+          "professional dashboard",
+          "posting frequency",
+          "reel length",
+          "trending audio",
+          "hashtags",
+          "reach education"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-following-feed-2024-09",
+        "title": "Adam Mosseri explains why a Following-only feed does not work for Instagram (2024)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-says-following-feed-option-wont-work/728374/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-09-29",
+        "topics": [
+          "Following feed",
+          "chronological feed",
+          "recommendations",
+          "Favorites",
+          "snooze recommendations",
+          "user satisfaction",
+          "connected reach",
+          "Feed ranking",
+          "revenue",
+          "distribution"
+        ]
+      },
+      {
+        "id": "adam-mosseri-armchair-expert-2024-09",
+        "title": "Adam Mosseri on Armchair Expert: how Instagram ranking works (2024)",
+        "url": "https://www.youtube.com/watch?v=4PBM-iv7FAQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-09-01",
+        "topics": [
+          "Instagram ranking",
+          "engagement predictions",
+          "sends",
+          "recency",
+          "Feed",
+          "Explore",
+          "links",
+          "resharing",
+          "branded content disclosure",
+          "creators"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-reels-to-stories-collabs-2024-08",
+        "title": "Adam Mosseri tips: share Reels to Stories, let the bigger account start the collab (2024)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-shares-tips-improve-content-performance/725294/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-08-26",
+        "topics": [
+          "Reels to Stories",
+          "Stories reach",
+          "Feed reach",
+          "collab posts",
+          "collaborator ranking",
+          "reach tips",
+          "cross-posting"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-vertical-grid-2024-08",
+        "title": "Adam Mosseri flags a vertical profile grid replacing squares (2024)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-flags-coming-changes-profile-grid-displays/724532/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-08-18",
+        "topics": [
+          "profile grid",
+          "aspect ratio",
+          "vertical video",
+          "4:3 photos",
+          "9:16 Reels",
+          "profile presentation",
+          "cropping",
+          "production"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-views-metric-2024-08",
+        "title": "Instagram makes Views the primary metric; Mosseri's reach-over-followers message (2024)",
+        "url": "https://www.socialmediatoday.com/news/instagram-updates-metrics-to-focus-creators-on-views/723645/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-08-07",
+        "topics": [
+          "Views metric",
+          "Insights",
+          "repeat views",
+          "follower count",
+          "reach",
+          "sends per reach",
+          "carousels",
+          "Stories",
+          "measurement change",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-sends-key-focus-2024-07",
+        "title": "Adam Mosseri reiterates that sends are a key focus for reach (2024)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-reiterates-sends-now-key-focus/720531/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-07-02",
+        "topics": [
+          "sends",
+          "DM sharing",
+          "shareable content",
+          "reach over time",
+          "send counts",
+          "creator advice",
+          "Reels"
+        ]
+      },
+      {
+        "id": "adam-mosseri-colin-and-samir-interview-2024-06",
+        "title": "Adam Mosseri on Colin and Samir: An honest conversation with the CEO of Instagram (2024)",
+        "url": "https://www.youtube.com/watch?v=HDzhA_UFrnA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-06-10",
+        "topics": [
+          "Instagram ranking",
+          "sends per reach",
+          "connected vs unconnected reach",
+          "follower count",
+          "reach volatility",
+          "captions and sound-off viewing",
+          "first frame hook",
+          "originality and aggregators",
+          "account status",
+          "paid partnership label",
+          "partner ads",
+          "small creator brand deals",
+          "Made with AI label",
+          "creator bonuses",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-send-rates-reach-2024-05",
+        "title": "Adam Mosseri says sends per reach correlate most with reach (2024)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-post-share-rates-key-driver-reach/716540/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-05-19",
+        "topics": [
+          "sends",
+          "sends per reach",
+          "Instagram ranking",
+          "watch time",
+          "likes per reach",
+          "rates vs counts",
+          "Reels reach",
+          "shareable content"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-helping-creators-find-new-audiences-2024-04",
+        "title": "Instagram: Helping Creators Find New Audiences (ranking and originality changes, 2024)",
+        "url": "https://creators.instagram.com/recommendations-and-originality",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-04-30",
+        "topics": [
+          "Reels ranking",
+          "small creators",
+          "multistage exposure",
+          "original content",
+          "aggregators",
+          "reposted content labels",
+          "watermarks",
+          "Recommendations Guidelines",
+          "engagement bait",
+          "Account Status"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-nobody-reaches-all-followers-2024-04",
+        "title": "Adam Mosseri: nobody reaches all of their followers (2024)",
+        "url": "https://www.socialmediatoday.com/news/instagram-adds-notify-sticker-to-help-creators-maximize-fan-connections/712331/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-04-04",
+        "topics": [
+          "follower reach",
+          "Feed ranking",
+          "Notify sticker",
+          "Favorites",
+          "Stories stickers",
+          "connected reach",
+          "posting expectations",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-smt-follower-counts-2024-04",
+        "title": "Adam Mosseri says follower counts are not a good indicator of account value (2024)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-follower-counts-are-not-good-indicator/712090/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-04-02",
+        "topics": [
+          "follower count",
+          "engagement per post",
+          "account value",
+          "vanity metrics",
+          "Threads",
+          "creator metrics",
+          "reach",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-political-content-recommendations-2024-02",
+        "title": "Instagram: Continuing our approach to political content on Instagram and Threads (2024)",
+        "url": "https://about.instagram.com/blog/announcements/continuing-our-approach-to-political-content-on-instagram-and-threads",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2024-02-09",
+        "topics": [
+          "political content",
+          "recommendations eligibility",
+          "Account Status",
+          "Explore",
+          "Reels",
+          "Suggested Users",
+          "viewer controls"
+        ]
+      },
+      {
+        "id": "adam-mosseri-threads-search-ranking-2023-12",
+        "title": "Adam Mosseri on Threads: why search and tags need ranking rather than pure chronology (2023)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-offers-insight-content-ranking-threads/701380/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2023-12-03",
+        "topics": [
+          "Threads",
+          "search ranking",
+          "topic tags",
+          "chronological search",
+          "spam",
+          "trending topics",
+          "real-time conversation"
+        ]
+      },
+      {
+        "id": "adam-mosseri-reels-downloads-2023-06",
+        "title": "Adam Mosseri announces downloads of public Reels in the US, with a creator opt-out (2023)",
+        "url": "https://www.socialmediatoday.com/news/instagram-allow-users-download-publicly-posted-reels-content/653449/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2023-06-20",
+        "topics": [
+          "Reels downloads",
+          "content protection",
+          "cross-posting",
+          "watermarks",
+          "creator controls",
+          "off-platform sharing",
+          "Reels distribution"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-ranking-explained-2023-05",
+        "title": "Adam Mosseri: Instagram Ranking Explained (2023)",
+        "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2023-05-31",
+        "topics": [
+          "Instagram ranking",
+          "Feed ranking",
+          "Reels ranking",
+          "Explore ranking",
+          "Stories ranking",
+          "reshares",
+          "watch to completion",
+          "Account Status",
+          "shadowbanning",
+          "watermarks",
+          "Recommendations Guidelines",
+          "non-follower reach",
+          "ads"
+        ]
+      },
+      {
+        "id": "adam-mosseri-photos-rebalanced-2023-01",
+        "title": "Adam Mosseri says Instagram over-focused on video in 2022 and rebalanced ranking towards photos (2023)",
+        "url": "https://www.socialmediatoday.com/news/Instagram-Chief-Says-Photos-Will-Get-More-Focus-in-2023/640988/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2023-01-23",
+        "topics": [
+          "photos vs video",
+          "feed ranking",
+          "video focus",
+          "format balance",
+          "likes",
+          "comments",
+          "Reels",
+          "ranking correction"
+        ]
+      },
+      {
+        "id": "adam-mosseri-2023-priorities-discovery-2022-12",
+        "title": "Adam Mosseri's 2023 priorities: creativity tools, discovery of things you love and connection around content (2022)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-outlines-key-areas-of-focus-for-the-app-in-2023/639474/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2022-12-28",
+        "topics": [
+          "Instagram priorities 2023",
+          "discovery",
+          "recommendations",
+          "creative tools",
+          "DMs",
+          "sharing in messages",
+          "platform roadmap",
+          "Notes",
+          "ai"
+        ]
+      },
+      {
+        "id": "adam-mosseri-account-status-recommendation-eligibility-2022-12",
+        "title": "Adam Mosseri expands Account Status to show whether content can be recommended to non-followers (2022)",
+        "url": "https://www.socialmediatoday.com/news/Instagram-Adds-New-Account-Status-Updates-to-Signal-Shadowbans/638232/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2022-12-07",
+        "topics": [
+          "account status",
+          "shadowban",
+          "recommendation eligibility",
+          "non-follower reach",
+          "recommendation guidelines",
+          "professional accounts",
+          "reach diagnosis",
+          "content violations"
+        ]
+      },
+      {
+        "id": "adam-mosseri-brut-creators-2022-10",
+        "title": "Adam Mosseri answers creators for Brut: video, recommendations and reach (2022)",
+        "url": "https://www.youtube.com/watch?v=ydd1Wt3gA1U",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2022-10-17",
+        "topics": [
+          "full-screen feed test",
+          "video vs photos",
+          "recommendations in feed",
+          "non-follower reach",
+          "Insights",
+          "reach decline",
+          "long-form video",
+          "Reels length",
+          "creator bonuses",
+          "content strategy",
+          "comment controls",
+          "Professional Dashboard",
+          "ads"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-recommendations-eligibility-tips-creators-2022-08",
+        "title": "Instagram: What Creators Need To Know About Instagram Recommendations (2022, updated 2023)",
+        "url": "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2022-08-30",
+        "topics": [
+          "recommendations eligibility",
+          "Account Status",
+          "Recommendation Guidelines",
+          "original content",
+          "Reels best practices",
+          "first 3 seconds",
+          "Reels length",
+          "Search keywords",
+          "hashtags",
+          "Insights non-follower reach"
+        ]
+      },
+      {
+        "id": "adam-mosseri-full-screen-halt-recommendations-2022-07",
+        "title": "Adam Mosseri halts the full-screen feed test and scales back recommendations (Platformer interview, 2022)",
+        "url": "https://www.socialmediatoday.com/news/instagrams-chief-says-it-will-halt-its-full-screen-format-test-scale-back/628403/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2022-07-28",
+        "topics": [
+          "full-screen feed test",
+          "recommendations",
+          "non-follower reach",
+          "feed ranking",
+          "recommendation quality",
+          "user backlash",
+          "usage data",
+          "Zuckerberg AI recommendations"
+        ]
+      },
+      {
+        "id": "adam-mosseri-response-make-instagram-instagram-again-2022-07",
+        "title": "Adam Mosseri responds to the 'Make Instagram Instagram Again' backlash on video, recommendations and friends' posts (2022)",
+        "url": "https://www.socialmediatoday.com/news/instagrams-chief-explains-the-latest-changes-in-the-app-following-user-bac/628197/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2022-07-26",
+        "topics": [
+          "recommendations",
+          "video shift",
+          "full-screen feed test",
+          "Favorites",
+          "DMs",
+          "Stories",
+          "format preference ranking",
+          "user backlash"
+        ]
+      },
+      {
+        "id": "adam-mosseri-ranking-for-originality-2022-04",
+        "title": "Adam Mosseri announces ranking changes to value original content over reposts (2022)",
+        "url": "https://www.socialmediatoday.com/news/instagrams-updating-its-ranking-algorithm-to-put-more-focus-on-original-co/622424/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2022-04-20",
+        "topics": [
+          "original content",
+          "reposts",
+          "aggregators",
+          "ranking for originality",
+          "Explore",
+          "recommendations",
+          "UGC",
+          "product tags",
+          "enhanced tags",
+          "product",
+          "ugc"
+        ]
+      },
+      {
+        "id": "adam-mosseri-hashtags-dont-help-views-2022-04",
+        "title": "Adam Mosseri says hashtags don't really help views, with Socialinsider data on 75 million posts (2022)",
+        "url": "https://www.socialmediatoday.com/news/new-report-highlights-that-instagram-hashtags-dont-significantly-increase/622260/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2022-04-18",
+        "topics": [
+          "hashtags",
+          "reach",
+          "views",
+          "content categorization",
+          "Socialinsider",
+          "hashtag count",
+          "discovery",
+          "algorithm myths",
+          "distribution"
+        ]
+      },
+      {
+        "id": "adam-mosseri-following-favorites-feeds-2022-01",
+        "title": "Adam Mosseri previews Following and Favorites chronological feeds and more recommendations in Home (2022)",
+        "url": "https://www.socialmediatoday.com/news/instagram-launches-initial-test-of-algorithm-free-reverse-chronological-fe/616711/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2022-01-05",
+        "topics": [
+          "chronological feed",
+          "Following feed",
+          "Favorites",
+          "Home feed",
+          "recommendations",
+          "non-follower reach",
+          "feed ranking",
+          "user control"
+        ]
+      },
+      {
+        "id": "adam-mosseri-2022-priorities-video-reels-2021-12",
+        "title": "Adam Mosseri's 2022 priorities: double down on video, consolidate around Reels, more control and transparency (2021)",
+        "url": "https://www.socialmediatoday.com/news/instagrams-chief-outlines-the-key-areas-of-focus-for-the-app-in-2022/616571/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2021-12-28",
+        "topics": [
+          "Instagram priorities 2022",
+          "Reels",
+          "video consolidation",
+          "messaging",
+          "creator monetization",
+          "transparency",
+          "chronological feed",
+          "platform roadmap"
+        ]
+      },
+      {
+        "id": "adam-mosseri-breakfast-club-2021-07",
+        "title": "Adam Mosseri on The Breakfast Club: algorithms, verification and creator income (2021)",
+        "url": "https://www.youtube.com/watch?v=WRlbfPam6Fw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2021-07-27",
+        "topics": [
+          "account growth",
+          "experimentation",
+          "content consistency",
+          "video growth",
+          "fake followers",
+          "engagement bait services",
+          "verification",
+          "Explore",
+          "ad targeting",
+          "creator monetization",
+          "content takedowns",
+          "creator",
+          "experiment",
+          "ads"
+        ]
+      },
+      {
+        "id": "adam-mosseri-creator-week-qa-2021-06",
+        "title": "Adam Mosseri Creator Week Q&A on growing reach, TikTok's strengths and creator income (2021)",
+        "url": "https://www.socialmediatoday.com/news/instagram-chief-adam-mosseri-offers-insights-on-how-to-grow-reach-algorith/601667/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2021-06-10",
+        "topics": [
+          "Creator Week",
+          "reach growth",
+          "Reels ranking",
+          "TikTok comparison",
+          "new creator discovery",
+          "entertainment",
+          "creator monetization",
+          "algorithm myths",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-shedding-light-how-instagram-works-2021-06",
+        "title": "Adam Mosseri: Shedding More Light on How Instagram Works (2021)",
+        "url": "https://about.instagram.com/blog/announcements/shedding-more-light-on-how-instagram-works",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2021-06-08",
+        "topics": [
+          "Instagram ranking",
+          "Feed ranking",
+          "Stories ranking",
+          "Explore ranking",
+          "Reels ranking",
+          "shadowbanning",
+          "Recommendations Guidelines",
+          "watermarks",
+          "reshared Stories",
+          "signals and predictions"
+        ]
+      },
+      {
+        "id": "adam-mosseri-reshare-penalty-reversal-watermarks-2021-06",
+        "title": "Instagram reverses the Stories reach penalty for re-shared feed posts; Mosseri confirms watermarks reduce Reels reach (2021)",
+        "url": "https://www.socialmediatoday.com/news/instagram-reverses-reach-penalty-for-feed-posts-re-shared-to-stories-amid-a/601031/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2021-06-01",
+        "topics": [
+          "Stories ranking",
+          "reshares to Stories",
+          "reach penalty reversal",
+          "original content",
+          "watermarks",
+          "TikTok reposts",
+          "Reels reach",
+          "censorship claims"
+        ]
+      },
+      {
+        "id": "adam-mosseri-feed-reshares-to-stories-2021-05",
+        "title": "Adam Mosseri says many people dislike feed posts re-shared to Stories (Q&A reported by Social Media Today, 2021)",
+        "url": "https://www.socialmediatoday.com/news/instagram-tests-new-reshare-sticker-to-better-highlight-feed-posts-re-sha/599826/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2021-05-07",
+        "topics": [
+          "Stories ranking",
+          "reshares to Stories",
+          "feed post reshares",
+          "original Stories",
+          "duplicate content",
+          "reshare sticker",
+          "Stories reach"
+        ]
+      },
+      {
+        "id": "adam-mosseri-private-meme-pages-growth-hack-2020-08",
+        "title": "Adam Mosseri calls private-account follower farming by meme pages a growth hack Instagram wants to adjust (2020)",
+        "url": "https://www.socialmediatoday.com/news/instagram-adds-new-prompt-to-alert-users-when-they-seek-to-share-private-po/583843/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2020-08-19",
+        "topics": [
+          "follower growth",
+          "growth hacks",
+          "private accounts",
+          "meme pages",
+          "DM shares",
+          "inauthentic engagement",
+          "follower count meaning"
+        ]
+      },
+      {
+        "id": "adam-mosseri-news-feed-ranking-framework-2018-03",
+        "title": "Adam Mosseri explains Facebook News Feed ranking as inventory, signals, predictions and score (F8 2017, via Social Media Today 2018)",
+        "url": "https://www.socialmediatoday.com/news/keeping-up-with-the-algorithms-what-you-need-to-know-about-each-platforms/520012/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-18",
+        "publishedAt": "2018-03-27",
+        "topics": [
+          "feed ranking basics",
+          "inventory",
+          "signals",
+          "predictions",
+          "relevance score",
+          "Facebook News Feed",
+          "engagement prediction",
+          "algorithm explainer"
+        ]
+      },
+      {
+        "id": "adam-mosseri-instagram-profile",
+        "title": "Adam Mosseri on Instagram (@mosseri): weekly Reels, Stories AMAs and highlights",
+        "url": "https://www.instagram.com/mosseri/",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-18",
+        "topics": [
+          "Instagram",
+          "Reels",
+          "Stories AMA",
+          "highlights",
+          "creator tips",
+          "Instagram ranking",
+          "creator"
+        ]
+      },
+      {
+        "id": "adam-mosseri-threads-profile",
+        "title": "Adam Mosseri on Threads (@mosseri)",
+        "url": "https://www.threads.com/@mosseri",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-18",
+        "topics": [
+          "Threads",
+          "Instagram updates",
+          "long-form video",
+          "Content Protection",
+          "recommendations",
+          "product"
+        ]
+      }
+    ]
   }
 ];

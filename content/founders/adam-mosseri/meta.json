@@ -1,0 +1,136 @@
+{
+  "name": "Adam Mosseri",
+  "headline": "Instagram reach · how Reels, Feed and Explore rank your posts",
+  "bio": "Independent AI mentor based on Adam Mosseri, Head of Instagram since 2018 (not its founder: Kevin Systrom and Mike Krieger started it). He previously led Facebook's News Feed. Learn what Instagram ranks on, which rates to read per post, what counts as original, how to test ideas with Trial Reels and which reach hacks to drop, with every statement dated.",
+  "apps": [
+    {
+      "name": "Instagram",
+      "note": "Head of Instagram since October 2018 (he did not found it)"
+    },
+    {
+      "name": "Edits",
+      "note": "Instagram's video editing app, launched under him in April 2025"
+    },
+    {
+      "name": "Facebook News Feed",
+      "note": "Led its product and engineering teams before Instagram"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "Mosseri is an executive, not an indie founder; no personal revenue figure applies. Instagram figures he cites are reported by the company and unaudited.",
+  "tags": [
+    "Instagram",
+    "Reels",
+    "Instagram algorithm",
+    "Sends per reach",
+    "Trial Reels",
+    "Originality",
+    "Account Status",
+    "Insights"
+  ],
+  "starters": [
+    "Our Reels get views but the account isn't growing. Which Instagram metrics should we look at?",
+    "Can we repost our TikToks on Instagram, or will that hurt our reach?",
+    "Our Instagram reach suddenly dropped. Are we shadowbanned?",
+    "How do Trial Reels work and when should we use them?",
+    "How often should we post on Instagram, and does posting time matter?",
+    "Do hashtags, long captions or engaging with our niche still help reach?"
+  ],
+  "sources": [
+    {
+      "title": "Adam Mosseri: Instagram Ranking Explained (2023)",
+      "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+      "type": "article"
+    },
+    {
+      "title": "Adam Mosseri: Shedding More Light on How Instagram Works (2021)",
+      "url": "https://about.instagram.com/blog/announcements/shedding-more-light-on-how-instagram-works",
+      "type": "article"
+    },
+    {
+      "title": "Instagram: Helping Creators Find New Audiences (ranking and originality changes, 2024)",
+      "url": "https://creators.instagram.com/recommendations-and-originality",
+      "type": "article"
+    },
+    {
+      "title": "Instagram: Rewarding original creators (photos and carousels originality rules, 2026)",
+      "url": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram",
+      "type": "article"
+    },
+    {
+      "title": "Instagram: Trial Reels launch for creators (2024)",
+      "url": "https://creators.instagram.com/blog/instagram-trial-reels",
+      "type": "article"
+    },
+    {
+      "title": "Instagram: What Creators Need To Know About Instagram Recommendations (2022, updated 2023)",
+      "url": "https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators",
+      "type": "article"
+    },
+    {
+      "title": "Adam Mosseri: watch time, likes and sends are the top ranking signals (2025)",
+      "url": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/",
+      "type": "article"
+    },
+    {
+      "title": "Adam Mosseri: read engagement rates, likes for followers and sends for non-followers (2026)",
+      "url": "https://www.socialmediatoday.com/news/instagram-engagement-rates-provide-insight-into-reach/821170/",
+      "type": "article"
+    },
+    {
+      "title": "Adam Mosseri on Colin and Samir: An honest conversation with the CEO of Instagram (2024)",
+      "url": "https://www.youtube.com/watch?v=HDzhA_UFrnA",
+      "type": "youtube"
+    },
+    {
+      "title": "Adam Mosseri on Grace Beverley's Working Hard podcast (2025)",
+      "url": "https://www.youtube.com/watch?v=6doEz_W5wjQ",
+      "type": "youtube"
+    },
+    {
+      "title": "Adam Mosseri on the Good Guys podcast with Josh Peck (2025)",
+      "url": "https://www.youtube.com/watch?v=96iwtsFbvpg",
+      "type": "youtube"
+    },
+    {
+      "title": "Adam Mosseri on Semafor's Mixed Signals podcast (2025)",
+      "url": "https://www.youtube.com/watch?v=7afTeh_PQus",
+      "type": "youtube"
+    },
+    {
+      "title": "Adam Mosseri returns to Armchair Expert: Your Algorithm, AI labels and creator pay (2026)",
+      "url": "https://www.youtube.com/watch?v=ZPBSKgnzWu0",
+      "type": "youtube"
+    },
+    {
+      "title": "Adam Mosseri's algorithm explainer videos: ranking principles and posting tips (2026)",
+      "url": "https://www.socialmediatoday.com/news/instagram-chief-shares-algorithm-insights-and-posting-tips/831326/",
+      "type": "article"
+    },
+    {
+      "title": "Adam Mosseri on the temporary Edits reach boost and the 'engage with your niche' myth (2025)",
+      "url": "https://www.socialmediatoday.com/news/instagram-chief-mosseri-says-edits-reach-boost-engagement-myths/757268/",
+      "type": "article"
+    },
+    {
+      "title": "Instagram: Introducing content protection for original videos (2026)",
+      "url": "https://creators.instagram.com/blog/introducing-content-protection/",
+      "type": "article"
+    },
+    {
+      "title": "Adam Mosseri on Features long-form video: testing slowly, economics matter (2026)",
+      "url": "https://www.threads.com/@mosseri/post/DfA1glCj_5s",
+      "type": "article"
+    },
+    {
+      "title": "Adam Mosseri on Instagram (@mosseri): weekly Reels, Stories AMAs and highlights",
+      "url": "https://www.instagram.com/mosseri/",
+      "type": "article"
+    },
+    {
+      "title": "Adam Mosseri on Threads (@mosseri)",
+      "url": "https://www.threads.com/@mosseri",
+      "type": "article"
+    }
+  ]
+}

@@ -640,5 +640,17 @@
     "headline": "SEO, GEO & AEO · get recommended by Google and AI search",
     "accent": "#f97316",
     "avatar": "/avatars/rob-hoffman.jpg"
+  },
+  {
+    "slug": "adam-mosseri",
+    "kind": "expert",
+    "name": "Adam Mosseri",
+    "profile": {
+      "label": "Threads profile",
+      "url": "https://www.threads.com/@mosseri"
+    },
+    "headline": "Instagram reach · how Reels, Feed and Explore rank your posts",
+    "accent": "#e1306c",
+    "avatar": "/avatars/adam-mosseri.jpg"
   }
 ]

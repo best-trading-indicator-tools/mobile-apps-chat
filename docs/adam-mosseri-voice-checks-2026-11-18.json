@@ -1,0 +1,65 @@
+{
+  "checkedOn": "2026-11-18",
+  "slug": "adam-mosseri",
+  "source": {
+    "url": "https://www.threads.com/@colinandsamir/post/De90Pbuk52l",
+    "title": "Colin and Samir clip of their October 2026 interview with Adam Mosseri about long-form video (Features)",
+    "channel": "Colin and Samir (@colinandsamir), quoted by Adam Mosseri’s Threads post https://www.threads.com/@mosseri/post/De921QjmXvg (26 October 2026)",
+    "fullInterview": "https://www.youtube.com/watch?v=sxizdQ2hRfk",
+    "publishedAt": "2026-10-26",
+    "track": "Original English audio of the publisher’s 95.6-second interview clip (720×1280 MP4 served on the public Threads page). Two speakers in the clip; the selected interval is Mosseri alone, between a host’s “Oh yeah, I see them.” and his next sentence. No music bed.",
+    "sourceFileSha256": "1a2cc073a64b044973572b4c12ea18b0b2cd65d5d2d34cc35bab379139ed7cfb",
+    "startSeconds": 34.97,
+    "endSeconds": 63.62,
+    "whyNotYouTube": "YouTube refused audio and caption downloads from this environment (bot check). His own Instagram Reels require login. No login, cookies or bot-check workaround was used."
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "81b176abf2bf3b9542c3bf3a9737f1875ac05142b2c3536c73688d65b00d7313",
+    "sourceSha256": "8e5de19946045be767c3aacaec0553fed5bd71e773e5d9c67a45a7dc631ee513",
+    "sampleRate": 16000,
+    "durationSeconds": 28.65,
+    "clippedSamples": 0,
+    "peak": 0.83,
+    "musicScores": [
+      0.0002,
+      0.0001
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows; raw cut scored 0.0001 in both. Top labels Speech (0.65–0.70).",
+    "cleanup": "HTDemucs vocals via scripts/clean-voice-reference.py (the same helper npm run voice:prepare calls; the Threads MP4 is not a YouTube URL), no DNS64.",
+    "transcribedText": "And they're just two by ones, we call them. So they take up two grid spots. So the ideas that we're most excited about are long form videos that can also show up or present as short form videos, right? So for instance, I mean, you already do this a bunch, right? You do these podcasts. It's the easiest example. You slice it up. You use platforms like Instagram as the top of funnel to raise awareness. And then you kind of go to a podcast player or YouTube or wherever to watch the full length thing.",
+    "transcriber": "faster-whisper small (int8, CPU), local, language en",
+    "boundaries": "Starts at the energy minimum 0.05 s after the host finishes “Oh yeah, I see them.”; ends 0.1 s after “thing.”, before Mosseri continues with “Like let’s say…”."
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "textBytes": 162,
+      "sha256": "c58f37a546f72b84e4e7850336b25a25f682c5f836f31ceee404b4d24208d89f",
+      "durationSeconds": 7.66,
+      "clippedSamples": 0,
+      "retranscription": "Don't chase likes. Look at sends per reach and average watch time post-original work and use a trial reel to test a new idea on people who don't follow you yet.",
+      "match": "Exact apart from the ASR reading “post original” as “post-original”."
+    },
+    {
+      "language": "fr",
+      "model": "s2.1-pro-free",
+      "textBytes": 180,
+      "sha256": "d1c88b54ba82433a283910de0e30aefe22caf606ed09d0a2d764047fd1f4d88f",
+      "durationSeconds": 10.21,
+      "clippedSamples": 0,
+      "retranscription": "Nikopa après les likes, regarde les partages par contre touchés et le temps de visionnage moyenne, publie du contenu original et teste une nouvelle idée avec un real décès.",
+      "match": "Mostly matches; Whisper small misheard the opening “Ne cours pas”, “par compte” and “reel d’essai”, as expected for an English-accented French reply. Not checked with a larger model."
+    }
+  ],
+  "limits": "Automated local transcription, clipping and sound-event checks plus two generated replies. No subjective listening approval or likeness rating is recorded. Both call languages use this English reference, so French replies keep an English accent. The clip is published by the interviewers, not by Mosseri’s own account, though he reposted it.",
+  "cost": {
+    "provider": "Fish Audio",
+    "model": "s2.1-pro-free",
+    "requests": 2,
+    "textBytes": 342,
+    "estimatedUsd": 0,
+    "note": "Explicitly free model through the saved Fish connection of this environment (credential injected by the network proxy, not stored in the repository)."
+  }
+}

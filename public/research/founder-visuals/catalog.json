@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-18",
-  "count": 237,
+  "count": 249,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -11218,6 +11218,373 @@
           "speaker": "Andrey",
           "stage": "acquisition",
           "kind": "example",
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "instagram-ranking-explained-visuals-2023",
+      "title": "Instagram Ranking Explained: how Feed, Explore and Reels rank posts, and Account Status (Adam Mosseri, 2023)",
+      "author": "Adam Mosseri, Head of Instagram (about.instagram.com)",
+      "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2023-05-31",
+      "checkedAt": "2026-11-18",
+      "topics": [
+        "Instagram algorithm",
+        "Instagram ranking",
+        "Instagram reach",
+        "Reels ranking",
+        "Feed ranking",
+        "Explore page",
+        "Account Status",
+        "shadowban",
+        "sends",
+        "reshares",
+        "watch time",
+        "Mosseri"
+      ],
+      "coverage": "Full official page text read in headless Chromium; all five animated diagrams inspected and their final frames saved.",
+      "summary": "Mosseri’s official explainer (updated May 31, 2023): Instagram has no single algorithm; Feed, Stories, Explore, Reels and Search each rank differently. Feed and Stories favour people you follow and use your activity, information about the post and about the poster. Explore and Reels mostly show accounts you don’t follow; for Reels the most important predictions are whether you will reshare, watch to the end, like and visit the audio page. Reels with watermarks from other apps, low resolution or borders are less likely to be recommended. Account Status shows Creator and Business accounts whether they can be recommended to non-followers, with appeals. Mosseri says “shadowbanning” is not a thing in the sense people mean; reach is lost by breaking guidelines, which Account Status shows.",
+      "application": "Sauce synthesis: write each Reel to be shared and watched to the end by a stranger, upload clean original files, and check Account Status before assuming a hidden penalty.",
+      "limits": "Instagram’s own description of its system as of May 2023, without weights or measurements; Mosseri’s later statements (2024–2026) change the emphasis between sends, likes and watch time. Shared official source; also cited in Adam Mosseri’s mentor library.",
+      "visuals": [
+        {
+          "id": "instagram-ranking-each-surface-own-algorithm",
+          "title": "Each part of Instagram uses its own algorithm",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/ranking-each-surface-own-algorithm.webp",
+          "sourceUrl": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+          "basis": "conceptual",
+          "topics": [
+            "Instagram ranking",
+            "Feed",
+            "Stories",
+            "Explore",
+            "Reels",
+            "Search",
+            "algorithm"
+          ],
+          "caption": "Instagram diagram from Adam Mosseri’s May 31, 2023 “Instagram Ranking Explained”: Feed, Stories, Explore, Reels and Search each use their own ranking. Conceptual, not a ranking formula.",
+          "credit": "Instagram Ranking Explained (Adam Mosseri, about.instagram.com)",
+          "publisher": "Instagram",
+          "speaker": "Adam Mosseri",
+          "stage": "acquisition",
+          "kind": "diagram",
+          "metrics": []
+        },
+        {
+          "id": "instagram-ranking-feed-inputs",
+          "title": "What Instagram uses to rank Feed",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/ranking-feed-inputs.webp",
+          "sourceUrl": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+          "basis": "conceptual",
+          "topics": [
+            "Feed ranking",
+            "signals",
+            "likes",
+            "shares",
+            "saves",
+            "Instagram algorithm"
+          ],
+          "caption": "Instagram diagram (Mosseri, May 2023): Feed ranking uses your activity (likes, comments, shares, saves), information about the post and about the person who posted. Inputs only; no weights.",
+          "credit": "Instagram Ranking Explained (Adam Mosseri, about.instagram.com)",
+          "publisher": "Instagram",
+          "speaker": "Adam Mosseri",
+          "stage": "acquisition",
+          "kind": "diagram",
+          "metrics": []
+        },
+        {
+          "id": "instagram-ranking-explore-inputs",
+          "title": "What Instagram uses to rank Explore",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/ranking-explore-inputs.webp",
+          "sourceUrl": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+          "basis": "conceptual",
+          "topics": [
+            "Explore ranking",
+            "Explore page",
+            "signals",
+            "Instagram algorithm",
+            "discovery"
+          ],
+          "caption": "Instagram diagram (Mosseri, May 2023): Explore ranking uses information about the post, your past activity in Explore and information about the poster. Inputs only; no weights.",
+          "credit": "Instagram Ranking Explained (Adam Mosseri, about.instagram.com)",
+          "publisher": "Instagram",
+          "speaker": "Adam Mosseri",
+          "stage": "acquisition",
+          "kind": "diagram",
+          "metrics": []
+        },
+        {
+          "id": "instagram-ranking-reels-inputs",
+          "title": "What Instagram uses to rank Reels",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/ranking-reels-inputs.webp",
+          "sourceUrl": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+          "basis": "conceptual",
+          "topics": [
+            "Reels ranking",
+            "reshares",
+            "sends",
+            "watch time",
+            "Instagram algorithm"
+          ],
+          "caption": "Instagram diagram (Mosseri, May 2023): Reels ranking uses your activity, information about the reel and about the person who posted. Mosseri’s post names reshares, full watches, likes and audio-page visits as the top predictions; no weights shown.",
+          "credit": "Instagram Ranking Explained (Adam Mosseri, about.instagram.com)",
+          "publisher": "Instagram",
+          "speaker": "Adam Mosseri",
+          "stage": "acquisition",
+          "kind": "diagram",
+          "metrics": []
+        },
+        {
+          "id": "instagram-account-status-recommendable",
+          "title": "Account Status shows whether you can be recommended",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/account-status-recommendable.webp",
+          "sourceUrl": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+          "basis": "product-example",
+          "topics": [
+            "Account Status",
+            "shadowban",
+            "recommendations",
+            "non-followers",
+            "appeal",
+            "reach drop"
+          ],
+          "caption": "Instagram product screen (Mosseri, May 2023): Account Status tells Creator and Business accounts whether content can be recommended to non-followers, with a “Disagree with our decision” appeal. Product example, not a reach measurement.",
+          "credit": "Instagram Ranking Explained (Adam Mosseri, about.instagram.com)",
+          "publisher": "Instagram",
+          "speaker": "Adam Mosseri",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "instagram-originality-recommendations-visuals-2024-2026",
+      "title": "Instagram originality rules: small test audiences first, originals over copies (2024–2026)",
+      "author": "Instagram (creators.instagram.com)",
+      "url": "https://creators.instagram.com/recommendations-and-originality",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2024-04-30",
+      "checkedAt": "2026-11-18",
+      "topics": [
+        "originality",
+        "reposts",
+        "aggregators",
+        "watermark",
+        "unoriginal content",
+        "test audience",
+        "new accounts",
+        "small creators",
+        "Instagram reach",
+        "Reels distribution",
+        "TikTok repost",
+        "carousels",
+        "new Instagram account",
+        "no followers",
+        "few followers",
+        "Reels reach",
+        "reach non-followers"
+      ],
+      "coverage": "Full text of the April 30, 2024 creators.instagram.com post, the April 30, 2026 “Rewarding original creators” post and the original content guidelines read; four publisher images saved unchanged.",
+      "summary": "Instagram's official creators.instagram.com posts (April 30, 2024 and April 30, 2026) set these rules. April 2024: Instagram first shows each eligible reel to a small audience likely to enjoy it, whether or not they follow the account, then widens exposure in stages for reels that perform; only original reels without another app's watermark (such as TikTok's) and within the guidelines qualify. When identical copies exist, recommendations show the original and copies get a label linking to it; accounts that repeatedly repost without material changes leave recommendations. April 2026: the rules extend to photos and carousels, and an ineligible account recovers when a significant share of its posts in a rolling 30-day window are original. Borders, watermarks, subtitles or a caption credit alone do not make content original; commentary, new information, voiceover or remix can. Instagram reports that 75% of US recommendations now come from original posts (unaudited).",
+      "application": "Sauce synthesis: when advising, say these are Instagram's own originality rules. For app accounts, film or design your own material, never upload clips with another app's watermark, and feature other creators through collabs, remixes or Story shares rather than reuploads.",
+      "limits": "Official policy statements, not measured effects; the 75% figure is reported by Instagram. Mosseri’s later interview estimates for test-audience sizes (about 100, 1,000, 10,000 views) are not on these pages. Conflicts with tools in this library that clone posts to bypass duplicate detection.",
+      "visuals": [
+        {
+          "id": "instagram-recommendations-audience-matching-multistage",
+          "title": "How Instagram shows a reel to new audiences",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/recommendations-audience-matching-multistage.webp",
+          "sourceUrl": "https://creators.instagram.com/recommendations-and-originality",
+          "basis": "conceptual",
+          "topics": [
+            "test audience",
+            "non-followers",
+            "reach",
+            "new accounts",
+            "small creators",
+            "Reels distribution",
+            "originality"
+          ],
+          "caption": "Instagram diagram (April 30, 2024): content understanding, then a small matched test audience, then multistage exposure to wider audiences when the reel resonates. Conceptual; Instagram gives no stage sizes here.",
+          "credit": "Helping creators find new audiences (creators.instagram.com)",
+          "publisher": "Instagram",
+          "stage": "acquisition",
+          "kind": "diagram",
+          "metrics": []
+        },
+        {
+          "id": "instagram-original-recommended-instead-of-copies",
+          "title": "Instagram recommends the original instead of copies",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/original-recommended-instead-of-copies.webp",
+          "sourceUrl": "https://creators.instagram.com/recommendations-and-originality",
+          "basis": "product-example",
+          "topics": [
+            "originality",
+            "reposts",
+            "aggregators",
+            "copies",
+            "credit label"
+          ],
+          "caption": "Instagram product screens (April 30, 2024): a notification that Instagram is recommending the creator’s reel instead of copies, and a label crediting the original. Product example.",
+          "credit": "Helping creators find new audiences (creators.instagram.com)",
+          "publisher": "Instagram",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "metrics": []
+        },
+        {
+          "id": "instagram-original-vs-unoriginal-reel",
+          "title": "Original versus unoriginal reel",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/original-vs-unoriginal-reel.webp",
+          "sourceUrl": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram",
+          "basis": "product-example",
+          "topics": [
+            "originality",
+            "reposts",
+            "unoriginal content",
+            "aggregators",
+            "recommendations"
+          ],
+          "caption": "Instagram example (April 30, 2026): an original reel next to an unoriginal copy marked with a red cross. Since April 2026 accounts mainly posting unoriginal content lose recommendations until most posts in 30 days are original. Example, not a measurement.",
+          "credit": "Rewarding original creators on Instagram (creators.instagram.com)",
+          "publisher": "Instagram",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "metrics": []
+        },
+        {
+          "id": "instagram-original-vs-unoriginal-carousel",
+          "title": "Original versus unoriginal carousel",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/original-vs-unoriginal-carousel.webp",
+          "sourceUrl": "https://creators.instagram.com/original-content-guidelines",
+          "basis": "product-example",
+          "topics": [
+            "originality",
+            "carousels",
+            "photos",
+            "reposts",
+            "unoriginal content"
+          ],
+          "caption": "Instagram example from its original content guidelines (2026): an original carousel next to an unoriginal copy marked with a red cross; the 2026 rules extend originality to photos and carousels. Example, not a measurement.",
+          "credit": "Original content guidelines (creators.instagram.com)",
+          "publisher": "Instagram",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "instagram-trial-reels-visuals-2024",
+      "title": "Instagram Trial Reels: test a reel on non-followers first (2024)",
+      "author": "Instagram (creators.instagram.com)",
+      "url": "https://creators.instagram.com/blog/instagram-trial-reels",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2024-12-10",
+      "checkedAt": "2026-11-18",
+      "topics": [
+        "Trial Reels",
+        "trial reel",
+        "test new format",
+        "hook test",
+        "non-followers",
+        "Instagram Insights",
+        "auto-share",
+        "Reels testing"
+      ],
+      "coverage": "Full official page text read; two product-screen images saved unchanged.",
+      "summary": "Trial Reels (December 10, 2024) are shown to non-followers first: toggle Trial before sharing, the reel stays off your grid and out of followers’ Feed and Reels tab, and about 24 hours later the viewer shows views, likes, comments and shares compared with earlier trials. You can share a winner with everyone, or let Instagram share it automatically if it performs within 72 hours. Some followers can still see it through DMs or audio pages. Mosseri confirmed in July 2025 that Trial Reels are available to public accounts with at least 1,000 followers, and in April 2026 that they can be scheduled.",
+      "application": "Sauce synthesis: change one thing per trial (hook, format or topic) and promote only trials that beat your usual send and watch rates.",
+      "limits": "Official feature description; no published evidence that trial results predict full reach. Eligibility (1,000 followers) comes from Mosseri as reported by Social Media Today.",
+      "visuals": [
+        {
+          "id": "instagram-trial-reels-posting-flow",
+          "title": "Posting a Trial Reel",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/trial-reels-posting-flow.webp",
+          "sourceUrl": "https://creators.instagram.com/blog/instagram-trial-reels",
+          "basis": "product-example",
+          "topics": [
+            "Trial Reels",
+            "testing",
+            "non-followers",
+            "hooks",
+            "format test"
+          ],
+          "caption": "Instagram product screens (December 10, 2024): the Trial toggle when sharing a reel, the explainer and the profile’s drafts and trial reels entry. Trial Reels show to non-followers first; product example.",
+          "credit": "Introducing trial reels (creators.instagram.com)",
+          "publisher": "Instagram",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "metrics": []
+        },
+        {
+          "id": "instagram-trial-reels-settings-insights",
+          "title": "Trial Reel settings and insights",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/trial-reels-settings-insights.webp",
+          "sourceUrl": "https://creators.instagram.com/blog/instagram-trial-reels",
+          "basis": "product-example",
+          "topics": [
+            "Trial Reels",
+            "Insights",
+            "auto-share",
+            "testing",
+            "metrics"
+          ],
+          "caption": "Instagram product screens (December 10, 2024): trial settings with automatic sharing if it performs, and Trial reel insights (views, likes, comments, shares) about 24 hours later. Figures in the screens are illustrative.",
+          "credit": "Introducing trial reels (creators.instagram.com)",
+          "publisher": "Instagram",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "instagram-content-protection-visuals-2026",
+      "title": "Instagram Content Protection: find and act on copies of your videos (2026)",
+      "author": "Instagram (creators.instagram.com); announced by Adam Mosseri on Threads",
+      "url": "https://creators.instagram.com/blog/introducing-content-protection/",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-17",
+      "checkedAt": "2026-11-18",
+      "topics": [
+        "Content Protection",
+        "copied videos",
+        "originality",
+        "reposts",
+        "credit link",
+        "stolen content",
+        "Instagram Insights"
+      ],
+      "coverage": "Full official page text read; one product-screen image saved unchanged. Mosseri’s Threads announcement read.",
+      "summary": "Content Protection (rolling out from November 17, 2026) shows creators copies of their videos in insights, with match details, and lets them hide a copy or add a link back to the original. Mosseri wrote on Threads that Instagram is also working on catching harder copies, such as scripts or jokes re-shot with AI-swapped visuals, and that it will not get everything right at first.",
+      "application": "Sauce synthesis: if your app’s videos get reposted, use Content Protection to credit or hide copies rather than relying only on copyright claims.",
+      "limits": "New feature with gradual rollout; no figures on detection accuracy. Eligibility details may change.",
+      "visuals": [
+        {
+          "id": "instagram-content-protection-matches",
+          "title": "Content Protection matches for copied videos",
+          "url": "https://gimmethesauce.com/research/instagram-mosseri/content-protection-matches.webp",
+          "sourceUrl": "https://creators.instagram.com/blog/introducing-content-protection/",
+          "basis": "product-example",
+          "topics": [
+            "Content Protection",
+            "copies",
+            "originality",
+            "reposts",
+            "credit link"
+          ],
+          "caption": "Instagram product screens (November 17, 2026): Content Protection lists copies of your videos with match percentages and lets you hide a copy or add a link back to the original. Figures in the screens are illustrative.",
+          "credit": "Introducing Content Protection (creators.instagram.com)",
+          "publisher": "Instagram",
+          "stage": "acquisition",
+          "kind": "product screenshot",
           "metrics": []
         }
       ]
