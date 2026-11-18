@@ -130,3 +130,8 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - DataFast: still HTTP 403 "Your account does not have API access" (second day). No site or blog traffic numbers from the cloud until API access is restored in the DataFast dashboard.
 - Bing IndexNow (23:38 UTC run): HTTP 200 for 111 URLs, 6 article URLs. Bing Webmaster stats: skipped, no API key yet.
 - Adjustment: none to the topic mix, following the Nov 17 search-engine entry (blog impressions 24 to 26, median article age under 28 days). Sections vary: activation for the app guide (iOS provisional notifications) and subscriptions for the SaaS guide (Stripe upgrade proration). Their incoming links come from `reminder-permission-denominator` and `stripe-new-price-existing-subscribers`; the second of those is still unindexed, so the new link is outgoing only. Re-check the three unindexed guides on Nov 23, as planned.
+
+### 2026-11-18: manual Google requests (before the Mac task)
+
+- Google indexing requested at 07:45-08:00 Paris for the 9 hubs planned for today, all "URL is not on Google": `/questions`, `/templates`, `/paywalls`, `/paywalls/health-fitness`, `/paywalls/finance`, `/paywalls/education`, `/benchmarks/paywall-conversion-rate`, `/benchmarks/meta-ads`, `/connect/tools`. Daily quota ran out at `/about` (the property allows about 9 a day). **The Mac task should not request these again today; request `/about` first on Nov 19.** Today's articles may hit the quota; leave them to the sitemap if so.
+- Bing Webmaster Tools was signed out, so `/stats` and `/voice` were not added to URL Submission; the Mac task should add them if it is signed in. IndexNow already covers both.
