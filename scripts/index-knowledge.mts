@@ -1,7 +1,7 @@
 // The knowledge-update workflow calls this. Builds and chat never index content.
 import { readFile, writeFile, rename, mkdir } from 'node:fs/promises';
-import { PERSONAS } from '../src/data/personas.generated';
-import { KNOWLEDGE } from '../src/data/knowledge.generated';
+import { PERSONAS } from '../src/lib/library-data';
+import { KNOWLEDGE } from '../src/lib/library-data';
 import { personaPassages, type SearchIndex } from '../src/lib/search/corpus';
 import { sharedKnowledgePassages } from '../src/lib/search/shared';
 import { embed } from '../src/lib/search/embeddings';

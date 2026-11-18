@@ -8,7 +8,7 @@ import { POST as directoryPost } from '../src/app/mcp/directory/route';
 import { POST as apiPost, GET as apiGet } from '../src/app/api/integrations/route';
 import { GET as skillGet } from '../src/app/api/integrations/skill/route';
 import { getFounder, PERSONA_ROSTER } from '../src/lib/founders';
-import { KNOWLEDGE } from '../src/data/knowledge.generated';
+import { KNOWLEDGE } from '../src/lib/library-data';
 import { listPersonas } from '../src/lib/integrations/catalog';
 import { executeIntegrationTool, integrationToolCatalog } from '../src/lib/integrations/tools';
 

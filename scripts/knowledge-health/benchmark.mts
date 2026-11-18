@@ -8,7 +8,7 @@ const start = performance.now();
 const [{ PERSONAS }, { KNOWLEDGE }, { FOUNDERS }, { personaPassages }, { hybridSelect },
   { retrieveKnowledge }, { relevantResearch }, { buildChatPrompt }, { personaContext, searchSources }, { createIndexReader },
   { sharedKnowledgePassages, sharedSemanticScores }, { retrieveMarketingKnowledge }] = await Promise.all([
-  import('../../src/data/personas.generated'), import('../../src/data/knowledge.generated'), import('../../src/data/founders.generated'),
+  import('../../src/lib/library-data'), import('../../src/lib/library-data'), import('../../src/data/founders.generated'),
   import('../../src/lib/search/corpus'), import('../../src/lib/search/hybrid'), import('../../src/lib/knowledge'),
   import('../../src/lib/context-selection'), import('../../src/lib/chat-prompt'), import('../../src/lib/integrations/context'),
   import('../../src/lib/search/index-store'),

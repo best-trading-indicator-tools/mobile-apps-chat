@@ -1,5 +1,5 @@
 import "server-only";
-import { PERSONAS } from "@/data/personas.generated";
+import { PERSONAS } from "@/lib/library-data";
 import { isPaywallExpert, type Founder } from "./founders";
 
 import { relevantResearch, needsPaywallData } from "./context-selection";

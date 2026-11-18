@@ -1,7 +1,7 @@
 import 'server-only';
 import { createHmac, timingSafeEqual } from 'node:crypto';
-import { PERSONAS } from '@/data/personas.generated';
-import { KNOWLEDGE } from '@/data/knowledge.generated';
+import { PERSONAS } from '@/lib/library-data';
+import { KNOWLEDGE } from '@/lib/library-data';
 import { knowledgeQuery } from '../knowledge';
 import type { ChatTurn } from '../chat-types';
 import { contentId, personaPassages, type Passage } from './corpus';

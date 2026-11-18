@@ -15667,9 +15667,9 @@
     "limits": "“Customers” in the chart are new RevenueCat customers first seen, not paying subscribers. Read together, the screenshots suggest roughly one transaction per 100 new users in late January 2026; that is Sauce’s reading, not his figure. MRR is self-reported and unaudited, the app is unnamed, and seasonality, content and account count were not controlled. He sells the automation used. Context-dependent: Julia Pintar reports lower reach with clearer product-led creative can convert better; Lucas Carry said phone-farm volume without a working format failed him. Shared third-party research, not the selected mentor’s experience or endorsement.",
     "visuals": [
       {
-        "id": "wbyanme-revenuecat-new-customers",
+        "id": "wbyanme-dashboard-new-customers",
         "title": "New customers per day from organic slideshows, Sep 2025 to Jan 2026 (yanme’s app, RevenueCat)",
-        "url": "https://gimmethesauce.com/research/wbyanme-slideshow-volume/revenuecat-new-customers.webp",
+        "url": "https://gimmethesauce.com/research/wbyanme-slideshow-volume/dashboard-new-customers.webp",
         "sourceUrl": "https://x.com/wbyanme/status/2100608304703762495",
         "basis": "self-reported",
         "topics": [
@@ -15692,9 +15692,9 @@
         ]
       },
       {
-        "id": "wbyanme-revenuecat-revenue",
+        "id": "wbyanme-dashboard-revenue",
         "title": "Daily revenue and transactions over the same window (yanme’s app, RevenueCat)",
-        "url": "https://gimmethesauce.com/research/wbyanme-slideshow-volume/revenuecat-revenue.webp",
+        "url": "https://gimmethesauce.com/research/wbyanme-slideshow-volume/dashboard-revenue.webp",
         "sourceUrl": "https://x.com/wbyanme/status/2109527648053432429",
         "basis": "self-reported",
         "topics": [

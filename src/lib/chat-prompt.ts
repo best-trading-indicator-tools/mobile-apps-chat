@@ -2,8 +2,9 @@ import 'server-only';
 import { type Founder, isReportAnalyst, isPaywallExpert, PERSONA_ROSTER } from './founders';
 import { getMode } from './modes';
 import { personaPrompt, modePrompt, modeDeliveryReminder } from './prompt';
-import { PERSONAS } from '@/data/personas.generated';
-import { KNOWLEDGE } from '@/data/knowledge.generated';
+import { PERSONAS } from '@/lib/library-data';
+import { scrubPublisher, scrubPublisherDeep, WITHHELD_NAME_RULE } from './publisher-filter';
+import { KNOWLEDGE } from '@/lib/library-data';
 import { knowledgeQuery, retrieveKnowledge, knowledgeContext } from './knowledge';
 import { personaCore, relevantResearch, needsPaywallData } from './context-selection';
 import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from './paywall-reference';
@@ -94,12 +95,13 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
         + JSON.stringify(comparison).replace(/</g, '\\u003c') + '\n</comparison_sources>\n' : '')
       + (sharedCreditReminder(shared) ? '\n' + sharedCreditReminder(shared) : '')
       + (!voice && visuals.includes('<visual_evidence>') && SHOW_REQUEST.test(query.focus) ? '\n' + SHOW_IMAGE_REMINDER : '')
-      + '\n' + NO_NEW_NUMBERS
+      + '\n' + NO_NEW_NUMBERS + ' ' + WITHHELD_NAME_RULE
       + '\n' + (voice ? CALL_DELIVERY : modeDeliveryReminder(m)) + (apple ? "\n" + APPLE_POLICY_PRIORITY : '');
+    // Safety net over the already filtered library: founder fields and directories stay quiet too.
     return {
-      callVisuals: call?.visuals ?? [],
-      persona: stable,
-      context,
+      callVisuals: scrubPublisherDeep(call?.visuals ?? []),
+      persona: scrubPublisher(stable),
+      context: scrubPublisher(context),
       mode: (voice ? `Selected tone: ${m.label}. ${m.instructions}\n${CALL_DELIVERY}` : modePrompt(m, isReportAnalyst(founder))) + "\nMode changes delivery and depth, not the evidence or verdict. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
         + '\n' + DECISION_GUIDANCE
         + (hasVisuals ? ' For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested.' : ''),

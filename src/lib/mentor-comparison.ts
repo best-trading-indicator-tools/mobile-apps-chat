@@ -1,4 +1,4 @@
-import { KNOWLEDGE } from '@/data/knowledge.generated';
+import { KNOWLEDGE } from '@/lib/library-data';
 import { PERSONA_ROSTER } from './founders';
 import { EVIDENCE_LABEL, retrieveKnowledge, type KnowledgeDocument, type KnowledgeQuery } from './knowledge';
 import { sharedMarketingDocuments } from './marketing-knowledge';

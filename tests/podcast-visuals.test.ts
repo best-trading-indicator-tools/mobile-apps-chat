@@ -42,7 +42,7 @@ test('visual filters preserve publisher, evidence basis, bounds and unrelated-to
   const brett = searchVisualKnowledge({ query: 'Whop', publisher: 'Brett Malinowski', limit: 8 });
   assert.equal(brett.visuals.length, 2);
   assert.ok(brett.visuals.every(v => v.speaker === 'Brett Malinowski' && v.publisher === 'Brett Malinowski'));
-  const retention = searchVisualKnowledge({ publisher: 'RevenueCat', stage: 'retention', kind: 'chart', basis: 'self-reported', limit: 1 });
+  const retention = searchVisualKnowledge({ publisher: 'a billing tool', stage: 'retention', kind: 'chart', basis: 'self-reported', limit: 1 });
   assert.equal(retention.visuals[0]?.id, 'ladder-workouts-retention');
   assert.ok(retention.visuals[0].caption.includes('correlate'));
   assert.equal(searchVisualKnowledge({ query: 'retention', publisher: 'Nonexistent' }).total, 0);

@@ -20,6 +20,8 @@
 
 - Whenever Dave asks to add or update Sauce knowledge, follow `docs/sauce-knowledge-master-prompt.txt`. Before reporting, run its live answer check (`npm run knowledge:answers`, DeepSeek key in the git-ignored `.env.local`) and report the pass count. Label the source and its scope, compare its claims with existing shared, mentor and product-case evidence, and report the verdict with links. For any conflict, preserve both positions and suggest a specific next step. Keep the reusable local prompt at `~/.codex/prompts/sauce-knowledge-master-prompt.txt` aligned with the repository copy.
 
+- RevenueCat (18 November 2026, Dave's rule): keep every RevenueCat-sourced note, link and credit in the stored library, but answers never mention RevenueCat. `src/lib/publisher-filter.ts` rewrites what chat, voice calls, MCP tools and the search index see (`src/lib/library-data.ts`, shared notes, product cases), and the prompt says never to name it. New chat-facing data loads must go through that filter. Public pages keep the raw data.
+
 ## Do everything from A to Z
 
 - Dave gave a standing green light: when he asks for something, do the whole job end to end and never hand him steps to do. If this session lacks access (his Mac, `~/.codex/prompts`, his logged-in Chrome, a blocked site), use Remote Control to his computer or message his other Claude sessions (Claude Desktop, Claude Code on his Mac) with a full brief, or any connected tool. Stop only for spending beyond the existing caps, credentials only he can type, or destructive actions, and then say exactly what is blocked. The same rule is in `docs/sauce-knowledge-master-prompt.txt` and `docs/sauce-testing-master-prompt.txt`.

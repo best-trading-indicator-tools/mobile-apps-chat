@@ -1,6 +1,6 @@
 import 'server-only';
 import { z } from 'zod';
-import { KNOWLEDGE } from '@/data/knowledge.generated';
+import { KNOWLEDGE } from '@/lib/library-data';
 import { getFounder, type RevenueLast30Days } from '@/lib/founders';
 import { publicMode } from '@/lib/mode-catalog';
 import { discoveryPersona } from '@/lib/persona-discovery';

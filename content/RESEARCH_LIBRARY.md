@@ -45,6 +45,8 @@ Coverage: every growth post from 10 September to 17 November 2026 was read in fu
 
 Comparison: no direct conflict. Two context-dependent differences are recorded with proposed tests: money-back guarantees (consultant: park before product-market fit) versus David Attias’s early-stage hard paywall with a visible refund promise, and long confidence-building onboarding (Sesame, Olha Yohansen) versus Jack Friks’s three-step flow. Twenty-four shared quality scenarios check retrieval.
 
+Same day, Dave extended the rule to the whole library: every RevenueCat-sourced record keeps its credits and links on disk, but chat, voice and MCP see them through `src/lib/publisher-filter.ts` (links become `withheld:` stand-ins, credits and the report name become neutral wording), and the prompt says never to name it. Two yanme chart files were renamed from `revenuecat-*.webp` to `dashboard-*.webp`.
+
 ## Thomas Petit on X: shared ads knowledge (17 November 2026)
 
 At Dave's request, Thomas Petit's ([@Thomasbcn](https://x.com/Thomasbcn)) X posts are filed as “shared general knowledge / marketing and ads” in `content/research/marketing-knowledge.json`, under IDs beginning `thomas-petit-x-`. His Apple Ads mentor persona is unchanged. His original posts from September 1 to November 17, 2026 were listed in Chrome, and the 94 that matched app growth and ads were read in full through the FxTwitter mirror. Nine notes are labeled `verified`, each with his post URL:

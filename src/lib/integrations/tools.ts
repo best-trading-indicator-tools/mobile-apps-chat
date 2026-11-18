@@ -1,3 +1,4 @@
+import { scrubPublisherDeep } from '../publisher-filter';
 import { readMentorRevenue } from '../mentor-revenue';
 import 'server-only';
 import type { SupabaseClient } from '@supabase/supabase-js';
@@ -24,7 +25,11 @@ import { INTEGRATION_INSTRUCTIONS, listSchema, personaSchema, sourcesSchema, gui
 function tool<S extends z.ZodObject>(title: string, description: string, schema: S,
   handler: (input: z.infer<S>, signal?: AbortSignal, workspace?: SupabaseClient) => object | Promise<object>, external = false, readOnly = true) {
   return { title, description, schema: schema as z.ZodObject, external, readOnly,
-    run: (input: unknown, signal?: AbortSignal, workspace?: SupabaseClient): object | Promise<object> => handler(schema.parse(input), signal, workspace) };
+    run: (input: unknown, signal?: AbortSignal, workspace?: SupabaseClient): object | Promise<object> => {
+      // Tool results never mention the publisher Dave asked us not to name (publisher-filter.ts).
+      const result = handler(schema.parse(input), signal, workspace);
+      return result instanceof Promise ? result.then(scrubPublisherDeep) : scrubPublisherDeep(result);
+    } };
 }
 
 // MCP discovery, HTTP dispatch and the downloadable API reference share this registry.

@@ -6,6 +6,7 @@ import shortFormArchive from '../../content/research/shortformsavage-archive.jso
 import mobileTakeaway from '../../content/research/mobile-takeaway-daily.json';
 import { knowledgeTokens, rankKnowledge, recencyWeight, retrieveKnowledge, type KnowledgeDocument, type KnowledgeQuery } from './knowledge';
 import { resolvedKnowledgeQuery } from './knowledge-intent';
+import { scrubPublisherDeep } from './publisher-filter';
 
 export type MarketingVisual = { id: string; title: string; url: string; timestampSeconds?: number; sourceUrl?: string; sourceSlide?: number;
   basis: 'conceptual' | 'illustrative' | 'observed' | 'self-reported' | 'product-example' | 'reference'; topics: string[]; caption: string; credit?: string; publisher?: string; speaker?: string; stage?: string; kind?: string; metrics?: string[]; decision?: string };
@@ -93,7 +94,8 @@ function freshNews(notes: MarketingKnowledgeDocument[], query: KnowledgeQuery, m
   }
   return selected;
 }
-const documents = [...sources as MarketingKnowledgeDocument[], ...designKnowledge as MarketingKnowledgeDocument[], ...epKnowledge.documents as MarketingKnowledgeDocument[], ...archivedDocuments, ...dailyDocuments];
+// Chat, voice and MCP never see the publisher Dave asked us not to mention (publisher-filter.ts).
+const documents: MarketingKnowledgeDocument[] = scrubPublisherDeep([...sources as MarketingKnowledgeDocument[], ...designKnowledge as MarketingKnowledgeDocument[], ...epKnowledge.documents as MarketingKnowledgeDocument[], ...archivedDocuments, ...dailyDocuments]);
 /** Reviewed shared research is indexed separately, never impersonating a mentor. */
 export const sharedMarketingDocuments = () => documents.filter(note => note.evidence === 'verified' || note.evidence === 'curated');
 // A broad background library must not fill the prompt on one incidental word.

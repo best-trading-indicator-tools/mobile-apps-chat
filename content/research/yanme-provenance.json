@@ -62,11 +62,11 @@
   ],
   "assets": [
     {
-      "visualId": "wbyanme-revenuecat-new-customers",
+      "visualId": "wbyanme-dashboard-new-customers",
       "sourceId": "yanme-slideshow-volume-new-users-vs-payers",
       "sourceUrl": "https://x.com/wbyanme/status/2100608304703762495",
       "originalUrl": "https://pbs.twimg.com/media/HSba_6qaoAEAW08?format=jpg&name=orig",
-      "path": "public/research/wbyanme-slideshow-volume/revenuecat-new-customers.webp",
+      "path": "public/research/wbyanme-slideshow-volume/dashboard-new-customers.webp",
       "width": 2332,
       "height": 1234,
       "originalSha256": "98da58088fd1a2420a49c576fc52931d10b746ce3ca55048fb9f52a4e9027951",
@@ -77,11 +77,11 @@
       "basis": "self-reported (author's RevenueCat screenshot, unaudited)"
     },
     {
-      "visualId": "wbyanme-revenuecat-revenue",
+      "visualId": "wbyanme-dashboard-revenue",
       "sourceId": "yanme-slideshow-volume-new-users-vs-payers",
       "sourceUrl": "https://x.com/wbyanme/status/2109527648053432429",
       "originalUrl": "https://pbs.twimg.com/media/HUaLP-pa4AAVUAy?format=jpg&name=orig",
-      "path": "public/research/wbyanme-slideshow-volume/revenuecat-revenue.webp",
+      "path": "public/research/wbyanme-slideshow-volume/dashboard-revenue.webp",
       "width": 1173,
       "height": 686,
       "originalSha256": "96f646ecd4007389a498a3c706f124bf98ccacad3380f2e7b8d86636d0fef4e9",

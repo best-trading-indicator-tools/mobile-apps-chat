@@ -886,3 +886,21 @@ test('withheld-publisher subscription notes answer their scenarios without ever 
   assert.doesNotMatch(web.context, /revenuecat\.com/i);
   assert.ok(!retrieveMarketingKnowledge('How do I write a cold email to investors?').some(n => n.id.startsWith(prefix)));
 });
+
+test('chat, voice and MCP never mention RevenueCat while the stored library keeps its credits', async () => {
+  const { WITHHELD_NAME_RULE } = await import('../src/lib/publisher-filter');
+  const named = /Revenue ?Cat|revenuecat\.com/;
+  assert.ok(sourceRecords.some(note => named.test(JSON.stringify(note))), 'stored research keeps its original credits');
+  const questions = ['Show Vahe’s conversion plateau diagram for choosing when to offer a discount.', 'How should I structure Apple Search Ads campaigns when starting out?',
+    'What does a complete web quiz journey look like before a wellness-app trial?', 'Should my habit app run a 3-day or a 14-day free trial on the monthly plan?'];
+  for (const slug of ['marc-louvion', 'thomas-petit', 'anada-lakra']) for (const question of questions) for (const delivery of [undefined, 'voice'] as const) {
+    const prompt = buildChatPrompt(getFounder(slug)!, [{ role: 'user', content: question }], 'normal', [slug], null, false, undefined, delivery);
+    const text = [prompt.persona, prompt.context.replace(WITHHELD_NAME_RULE, ''), prompt.mode, JSON.stringify(prompt.callVisuals)].join('\n');
+    assert.doesNotMatch(text, named, `${slug} ${delivery ?? 'text'}: ${question}`);
+    assert.ok(prompt.context.includes(WITHHELD_NAME_RULE));
+  }
+  for (const [tool, input] of [['search_marketing_knowledge', { query: 'web quiz journey before a wellness trial' }], ['search_visual_knowledge', { query: 'conversion plateau discount timing' }],
+    ['get_persona_context', { slug: 'thomas-petit', question: 'How should I structure Apple Search Ads campaigns?' }]] as const) {
+    assert.doesNotMatch(JSON.stringify(await executeIntegrationTool(tool, input)), named, tool);
+  }
+});

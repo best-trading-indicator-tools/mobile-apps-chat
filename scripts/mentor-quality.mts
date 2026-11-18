@@ -1,11 +1,12 @@
 // Offline evidence checks. No embeddings, answer-model requests or credentials.
+import { scrubPublisherDeep } from '../src/lib/publisher-filter';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
 import { z } from 'zod';
 import { FOUNDERS } from '../src/data/founders.generated';
-import { PERSONAS } from '../src/data/personas.generated';
-import { KNOWLEDGE } from '../src/data/knowledge.generated';
+import { PERSONAS } from '../src/lib/library-data';
+import { KNOWLEDGE } from '../src/lib/library-data';
 import { retrieveKnowledge, hasKnowledge } from '../src/lib/knowledge';
 import { personaCore, relevantResearch } from '../src/lib/context-selection';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
@@ -21,7 +22,8 @@ const decision = z.object({ sourceId: z.string().min(1), sourceUrl: z.string().u
 const baselineSchema = z.object({ version: z.literal(1), reviewedAt: z.string(), scope: z.string(), entries: z.array(z.object({
   slug: z.string(), reviewedAt: z.string(), reviewBasis: z.string(), gaps: z.array(z.string().min(20)).min(1), decisions: z.array(decision).min(2),
 })), sharedMarketing: z.object({ reviewedAt: z.string(), reviewBasis: z.string(), decisions: z.array(decision).min(1) }) });
-export const baseline = baselineSchema.parse(JSON.parse(readFileSync(new URL('../content/research/mentor-quality-baseline.json', import.meta.url), 'utf8')));
+// Scenarios are compared with the library as chat sees it, after the publisher filter.
+export const baseline = scrubPublisherDeep(baselineSchema.parse(JSON.parse(readFileSync(new URL('../content/research/mentor-quality-baseline.json', import.meta.url), 'utf8'))));
 
 export function auditMentorQuality() {
   const failures: string[] = [];

@@ -16,7 +16,7 @@ import { getFounder } from '../src/lib/founders';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { streamChat } from '../src/lib/providers';
 import { sharedMarketingDocuments } from '../src/lib/marketing-knowledge';
-import { KNOWLEDGE } from '../src/data/knowledge.generated';
+import { KNOWLEDGE } from '../src/lib/library-data';
 import { priceVoiceUsage, type TokenUsage } from '../src/lib/voice-cost';
 
 type Scenario = { mentor: string; question: string; kind?: 'shared' | 'mentor'; sourceId?: string; guidance?: string; answerBoundary?: string };

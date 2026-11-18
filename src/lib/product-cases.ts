@@ -1,6 +1,7 @@
 import 'server-only';
 import products from '../../content/research/product-cases.json';
 import { knowledgeTokens, type KnowledgeQuery } from './knowledge';
+import { scrubPublisherDeep } from './publisher-filter';
 
 export const CASE_EVIDENCE_RULES = 'Credit the named source and link the dated case when using it. Keep company milestones separate from tactic outcomes. A null outcome means no result was reported. A proposed test has no measured result here. External analysis belongs to its author, even when a mentor helped build the product. Explain which similarities and differences matter for this maker. Compare the actual action, its operating conditions and the outcome; say what changes in your recommendation because of this case. Match metadata is a retrieval hint, not proof that the businesses are equivalent. A stage, audience or budget mismatch limits transfer; do not invent missing conditions.';
 
@@ -10,7 +11,7 @@ const ignored = new Set(['like', 'other', 'similar', 'example', 'product', 'user
 const terms = (text: string) => new Set(knowledgeTokens(text).filter(t => !ignored.has(t)));
 const hits = (a: Set<string>, b: Set<string>) => [...a].filter(t => b.has(t)).length;
 
-const catalog = products.flatMap(({ cases, ...product }) => cases.map(decision => ({
+const catalog = scrubPublisherDeep(products).flatMap(({ cases, ...product }) => cases.map(decision => ({
   record: { product, decision },
   name: normalize(product.name),
   niche: terms(product.niche + ' ' + product.audience),
