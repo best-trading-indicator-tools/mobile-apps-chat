@@ -78,14 +78,29 @@ function fitDailyNote(note: MarketingKnowledgeDocument, maxChars: number): Marke
   }
   return undefined;
 }
-/** "What's new" questions: among clearly relevant news (≥85% of the best keyword score), newest first. */
+/** "What's new" questions: news covering the most subject words first, then clearly relevant items (≥85% of the best keyword score), newest first. */
 const newsIntentWords = /\b(?:news|latest|newest|new|recent(?:ly)?|lately|this|last|week|month|today|yesterday|any|update[sd]?|announc\w*|changes?|changed|happen\w*|what'?s)\b/gi;
 function freshNews(notes: MarketingKnowledgeDocument[], query: KnowledgeQuery, maxChars: number) {
   // Every news note is tagged "news"; rank on the subject words, not the request for news.
-  const rows = rankKnowledge(notes, { ...query, focus: query.focus.replace(newsIntentWords, ' ') });
-  const best = Math.max(0, ...rows.map(row => row.score));
-  const ranked = rows.filter(row => row.score >= best * 0.85).map(row => ({ document: row.document as MarketingKnowledgeDocument, score: row.score }))
-    .sort((a, b) => (b.document.publishedAt || '').localeCompare(a.document.publishedAt || '') || b.score - a.score);
+  const subject = query.focus.replace(newsIntentWords, ' ');
+  // Prefer items that mention more of the subject: a long Google Play awards post repeats
+  // "Google Play" often enough to outscore a short item about Google Play fees.
+  const singular = (term: string) => term.length > 3 && term.endsWith('s') && !term.endsWith('ss') ? term.slice(0, -1) : term;
+  const terms = [...new Set(knowledgeTokens(subject).map(singular))];
+  const coverage = (note: KnowledgeDocument) => {
+    const words = new Set(knowledgeTokens(`${note.title} ${note.summary}`).map(singular));
+    return terms.filter(term => words.has(term)).length;
+  };
+  const scored = rankKnowledge(notes, { ...query, focus: subject });
+  const widest = Math.max(0, ...scored.map(row => coverage(row.document)));
+  // Within each coverage level: clearly relevant items (>=85% of that level's best score), newest first.
+  const ranked: { document: MarketingKnowledgeDocument; score: number }[] = [];
+  for (const level of widest > 1 ? [widest, widest - 1] : [widest]) {
+    const rows = scored.filter(row => coverage(row.document) === level);
+    const best = Math.max(0, ...rows.map(row => row.score));
+    ranked.push(...rows.filter(row => row.score >= best * 0.85).map(row => ({ document: row.document as MarketingKnowledgeDocument, score: row.score }))
+      .sort((a, b) => (b.document.publishedAt || '').localeCompare(a.document.publishedAt || '') || b.score - a.score));
+  }
   const selected: MarketingKnowledgeDocument[] = [];
   for (const { document } of ranked) {
     if (selected.length >= 2) break;
