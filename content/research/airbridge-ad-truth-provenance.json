@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "sourceUrl": "https://www.airbridge.io/en/usp/ad-truth",
+  "sourceUrlNote": "Reached through a Facebook ad; tracking query parameters dropped, only the clean URL stored.",
+  "sourceTitle": "See What Your Ads Bring Into Your App | Airbridge (og:title 'See what your ads bring into your app.')",
+  "author": "Airbridge, the mobile measurement product of AB180 Inc. (vendor marketing page; no named author).",
+  "publicationDate": null,
+  "publicationNote": "No publication or modified date on the page or in its metadata; the Open Graph image is named usp-ad-truth-2026-10.png, suggesting October 2026. Treated as undated; checked 2026-11-19.",
+  "checkedAt": "2026-11-19",
+  "label": "shared general knowledge / attribution and measurement / ad-platform dashboards versus independent (MMP) attribution of in-app trials and subscriptions",
+  "evidenceLabel": "Vendor-published sales page for its own product. Claims are the vendor's; the ad comparison is labelled 'Example data' on the page (invented, illustrative); setup time and price are listed claims as of 2026-11-19; nothing is audited.",
+  "reviewScope": "Complete page text read from the server HTML (hero, funnel diagram, example comparison, three setup steps, integrations, four FAQ answers, footer) and the rendered page inspected in headless Chromium. The page cites no report, study or blog post and gives no methodology, customer data or sample. Linked feature pages (iOS & SKAN, ROAS Measurement, Fraud Protection), pricing page and case studies were not read; they are outside this page's claims.",
+  "notOnPage": "No '$2K ad budget' or similar budget-credit offer appears on the clean URL as checked; the only offer is the 30-day free trial, recorded as promotional. Any offer in the Facebook ad itself was not seen and is not recorded.",
+  "excluded": "Airbridge logo, ad-network and subscription-tool logo row (Meta, Google Ads, TikTok, Apple Ads and three subscription/paywall tools), funnel hero animation and Open Graph image: logos, decorative or promotional. Customer logos in the footer.",
+  "comparison": {
+    "verdict": "Not imported before (no 'airbridge' or 'ad-truth' anywhere on main afe949c). No direct factual conflict; complementary on judging ads beyond installs, context-dependent on how much weight one attribution source deserves.",
+    "duplicate": [
+      "None: URL, title, publisher and 'ad truth' searched across content/, src/data and public/research."
+    ],
+    "complementary": [
+      "Marcus Burke, Nov 6 2026 (marketing-knowledge marcus-meta-workflows-2026-breakdown-reporting, https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/): Ad A $37 per trial but $102 per payer versus Ad B $54 and $88. Same lesson as Airbridge's example, from an anonymised real account rather than invented data.",
+      "Adapty State of Meta Ads 2026 (adapty-meta-q3-payers, https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=19): median cost per trial $25.42 vs cost per paying user $64.93; real cohort medians for the same downstream metrics.",
+      "Thomas Petit via Growth Gems (growth-gems-optimize-ads-beyond-trial-start, https://www.subclub.co/episode/thomas-petit-mobile-growth-consultant): optimise beyond trial start; older (2019/2021) but same direction.",
+      "Hannah Parvaz, Nov 11 2026 (subscription-playbook-measurement-decisions, publisher withheld): if platforms together claim more conversions than you acquired they cannot all be literal; supports Airbridge's one-campaign-per-install deduplication.",
+      "AppsFlyer founder library (content/founders/appsflyer/library.json, Performance Index definitions): AppsFlyer's own Single Source of Truth deduplicates SKAN and non-SKAN data; a competing MMP describing the same deduplication category."
+    ],
+    "contextDependent": [
+      "Gessica Bicego, Oct 21 2026 (gessica-meta-2026-measurement, https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026): triangulates Meta, MMP and blended results, sees a 20-40% Meta-MMP gap in her accounts and rejects any single source as complete truth; above about $5K/day she prefers modelled ROAS and incrementality. Airbridge's page (slug 'ad-truth') presents its one-report view as the answer. Both hold: one deduplicated report is useful for comparing channels at small and mid budgets; it is still a crediting rule, and incrementality and blended totals decide large budget moves.",
+      "Thomas Petit's Apple Ads skill (content/founders/thomas-petit/library.json): attribution can come from a subscription backend, an MMP or directly via AdServices. An MMP is one route, not a requirement, for a single-channel app."
+    ],
+    "directConflict": [],
+    "nextStep": "Proposed test for a subscription app buying on two or more networks: for four weeks run the attribution tool alongside platform dashboards and the subscription backend; for each campaign compute cost per trial and cost per paying subscriber (14-day matured cohorts) in each source. Decision metric: whether the ranking of campaigns by cost per payer differs enough to move budget. Guardrail: blended CAC (total spend divided by new payers from the store or backend) must not rise after reallocating. If rankings agree, the tool adds little at that budget; if they diverge, run a geo or time holdout on the largest channel before trusting either side."
+  },
+  "notes": [
+    "airbridge-ad-truth-dashboard-vs-in-app",
+    "airbridge-ad-truth-one-report-pricing"
+  ],
+  "assets": [
+    {
+      "visualId": "airbridge-ad-truth-dashboard-vs-in-app",
+      "sourceId": "airbridge-ad-truth-dashboard-vs-in-app",
+      "sourceImageUrl": null,
+      "sourceUrl": "https://www.airbridge.io/en/usp/ad-truth",
+      "path": "public/research/airbridge-ad-truth/dashboard-vs-in-app-example.webp",
+      "width": 2480,
+      "height": 1184,
+      "originalSha256": "659ebb26c1683f988f2f4f35516101a8aeb5f96b33dcacb1ed1e56cb57b15581",
+      "savedSha256": "5cbce349813ab2bc6dbced0f18e0d099da1eb8295db917a859879ea4e77051aa",
+      "decodedPixelsSha256": "13f2428ddc57c9ebfda6af2d6ded4105536e4ced19815ad07f4152f0ef9052d0",
+      "transformation": "The comparison is HTML, not an image file. Rendered in headless Chromium (1280 px viewport, device scale 2) on 2026-11-19 after the reveal animation; the fixed site header hidden so it would not cover the panel; element screenshot clipped to the comparison block (both panels, their headings and the 'EXAMPLE DATA' label), then lossless WebP (Pillow, method 6) with decoded RGB pixels identical to the PNG. No cleanup or resize.",
+      "review": "Both headings ('Judging by ad dashboards', 'Checking data in Airbridge'), all three ad cards with clicks, CPI, installs, sign-ups, trials and subscribers, and the 'EXAMPLE DATA' label are complete and legible. Vendor branding is part of the original panel. No presenter, no promotional banner."
+    }
+  ]
+}

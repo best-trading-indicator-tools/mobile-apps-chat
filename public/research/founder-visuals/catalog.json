@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-19",
-  "count": 258,
+  "count": 259,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -11998,6 +11998,67 @@
           "stage": "acquisition",
           "kind": "template",
           "decision": "Message commenters individually and send the link only after they ask."
+        }
+      ]
+    },
+    {
+      "author": "Airbridge (AB180 Inc.), vendor product page",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "id": "airbridge-ad-truth-dashboard-vs-in-app",
+      "title": "Airbridge: the cheapest cost per install can bring the fewest subscribers (vendor example, made-up data)",
+      "url": "https://www.airbridge.io/en/usp/ad-truth",
+      "topics": [
+        "attribution",
+        "cost per install",
+        "cost per subscriber",
+        "paid ads",
+        "ad creative",
+        "mobile measurement partner"
+      ],
+      "activationTopics": [
+        "attribution",
+        "cpi",
+        "mmp",
+        "ad",
+        "ads",
+        "campaign",
+        "campaigns"
+      ],
+      "activationPhrases": [
+        "cheapest cost per install",
+        "cost per install",
+        "ad dashboard",
+        "ads manager shows installs",
+        "which ad brings subscribers",
+        "cost per subscriber",
+        "which ads bring paying users",
+        "installs but no subscriptions"
+      ],
+      "coverage": "Full public page read Nov 19, 2026 (text, FAQ, pricing); no linked report or study exists on the page (provenance file).",
+      "summary": "Airbridge's subscription-app product page (checked Nov 19, 2026) argues that ad dashboards stop at clicks, installs and cost, while what matters happens later in the app: sign-ups, trials, subscriptions, revenue. Its example, labelled 'Example data' (illustrative, not customer data): a discount offer video ad at 21.4K clicks and $0.70 per install brings 3,050 installs, 420 sign-ups, 38 trials and 6 subscribers; a feature demo ad at $1.20 per install brings 1,780 installs, 74 trials, 19 subscribers; a founder story ad at $2.10 per install brings 1,010 installs, 112 trials, 38 subscribers. Sauce arithmetic: each ad spent about $2.1K (installs times CPI), so cost per subscriber is roughly $356, $112 and $56: the most expensive install was the cheapest subscriber.",
+      "application": "Sauce synthesis: rank ads and campaigns by cost per trial and cost per paying subscriber on matured cohorts, not by CPI or clicks; pass trial and subscription events back to the ad platforms and to whatever attribution source you use, and keep spend per ad comparable before judging.",
+      "limits": "Vendor-published sales page for its own attribution product (an MMP); undated, unaudited, no customer data or methodology. The three ads and every number are invented to illustrate the pitch; they show no real ad, no sample size and no cohort window. The cost-per-subscriber figures are Sauce's arithmetic on that example. Funnel tools other than an MMP (platform conversion events, subscription backends) can also report trials and payers per campaign. On iOS, per-ad trial and subscriber counts are incomplete for users who decline tracking (SKAdNetwork/AdAttributionKit report aggregated, delayed conversions), so compare ads on Android or consenting cohorts and blended totals too.",
+      "visuals": [
+        {
+          "id": "airbridge-ad-truth-dashboard-vs-in-app",
+          "title": "Ad dashboard view vs in-app results per ad (Airbridge example data)",
+          "url": "https://gimmethesauce.com/research/airbridge-ad-truth/dashboard-vs-in-app-example.webp",
+          "sourceUrl": "https://www.airbridge.io/en/usp/ad-truth",
+          "basis": "illustrative",
+          "topics": [
+            "attribution",
+            "cost per install",
+            "cost per subscriber",
+            "ad creative"
+          ],
+          "caption": "Vendor's made-up 'Example data': the $0.70-CPI discount ad brings 6 subscribers, the $2.10-CPI founder story ad 38, at about the same spend. Not real campaign results.",
+          "credit": "Airbridge, product page 'See what your ads bring into your app', checked Nov 19, 2026",
+          "publisher": "Airbridge",
+          "stage": "acquisition",
+          "kind": "comparison",
+          "decision": "Judge ads by cost per subscriber, not cost per install."
         }
       ]
     },
