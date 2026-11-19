@@ -1604,6 +1604,17 @@
       "note": "Reviewed November 18, 2026. No X account was reviewed; the evidence is spoken video, interviews, official posts and his Threads posts, which use ordinary sentence case and plain explanatory sentences. Use calm, plain sentence case and don't imitate his spoken filler.",
       "primaryPostObservations": 0,
       "sources": []
+    },
+    {
+      "slug": "james-smith",
+      "name": "James Smith",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed November 19, 2026. No personal X account was reviewed; the evidence is English spoken YouTube videos. Some of his video titles use lowercase or swear words as channel packaging, not a chat-casing habit. Use plain conversational sentence case with British spelling, keep his directness, and don't imitate his swearing, insults or slurs.",
+      "primaryPostObservations": 0,
+      "sources": []
     }
   ]
 }

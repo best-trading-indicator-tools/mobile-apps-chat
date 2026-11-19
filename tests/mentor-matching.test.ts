@@ -162,7 +162,7 @@ test('X and LinkedIn personal brand questions route to Mubbu', () => {
     }
   }
   const youtube = recommendMentors({ problem: 'How do I build a personal brand as a solo founder?', topicId: 'personal-brand', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
-  assert.deepEqual(youtube.map(m => m.slug), ['jack-hopkins', 'mubbu', 'rob-hallam']);
+  assert.deepEqual(youtube.map(m => m.slug), ['jack-hopkins', 'mubbu', 'james-smith']);
 });
 
 test('creator monetisation questions route to Antoine Bouganne', () => {
@@ -202,4 +202,16 @@ test('Instagram reach, ranking and Trial Reels questions route to Adam Mosseri',
   const team = recommendMentors({ problem: 'Why did our Instagram views drop?', topicId: 'instagram', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
   assert.deepEqual(team.map(m => m.slug), ['adam-mosseri', 'karol-zdebel', 'julia-pintar']);
   assert.equal(detectProblemTopics('How do I grow my Instagram account as a founder personal brand?')[0]?.id, 'personal-brand');
+});
+
+test('lead magnet, email list and sales-call personal brand questions route to James Smith', () => {
+  for (const problem of ['I have 30,000 followers but almost nobody buys. How do I turn followers into clients?', 'For my personal brand, should I give a PDF lead magnet or an email course?', 'I run an online coaching business from my personal brand. Should I keep doing sales calls?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'personal-brand', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'james-smith', problem);
+    }
+  }
+  assert.equal(detectProblemTopics('I have 20k followers. How do I land brand deals and monetize my audience?')[0]?.id, 'creator-monetization');
 });

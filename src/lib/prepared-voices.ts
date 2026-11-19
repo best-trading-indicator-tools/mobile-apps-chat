@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "james-smith": {
+    "audio": "/voices/james-smith.wav",
+    "source": "https://www.youtube.com/watch?v=Iy3ftQ_MuAM&t=7",
+    "title": "James Smith \u00b7 why every business needs a personal brand",
+    "interval": "0:07.55\u20130:33.53",
+    "transcript": "And I genuinely believe the only way for most people to survive is to create a personal brand. And very quickly, what that means is there needs to be a person associated to the business. Social media was built for people. You might love your local shop, Woolworths or Tesco or whatever, but you don't see it on social media and go, wow, can't wait to follow Tesco. You might love Michelin tyres, but you're not like, oh, I'm going to follow Michelin. You build connections with people. You go, wow, that person's really funny. I love that comedian. I'm following him.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-19",
+      "audioSha256": "bac098465699f7b805a06c9f9b63e98ea5cd1bc3bc953d6544eb159cb7de8b3c"
+    }
+  },
   "adam-mosseri": {
     "audio": "/voices/adam-mosseri.wav",
     "source": "https://www.threads.com/@colinandsamir/post/De90Pbuk52l",

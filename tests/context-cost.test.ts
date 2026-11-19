@@ -49,7 +49,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // 41,000 leaves room for the November 10 AppsFlyer analyst directory line.
   // 41,200 (November 18, 2026): Dave's standing rule that a mentor's most recent statement
   // always wins adds about 110 characters to the shared rules (main was at 40,977).
-  assert.ok(a.persona.length < 41200);
+  // 41,400 (November 19, 2026): James Smith's directory line adds 171 characters
+  // (main was at 41,084). No section budget was raised.
+  assert.ok(a.persona.length < 41400);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the

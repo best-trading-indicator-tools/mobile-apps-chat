@@ -1,0 +1,53 @@
+{
+  "checkedOn": "2026-11-19",
+  "slug": "james-smith",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=Iy3ftQ_MuAM&t=7",
+    "title": "You Have 3 Years Left To Build A Personal Brand",
+    "channel": "James Smith (@JamesSmithBusiness)",
+    "publishedAt": "2026-03-19",
+    "track": "Original English audio of a solo face-to-camera video on his own business channel; no other speaker and no music bed in the selected interval.",
+    "startSeconds": 7.55,
+    "endSeconds": 33.53
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "bac098465699f7b805a06c9f9b63e98ea5cd1bc3bc953d6544eb159cb7de8b3c",
+    "sourceSha256": "5c9c85cfcd2c7e89e2d4ff5fbc6408ce254e58cb950fdc7f044f17ada922bf6d",
+    "sampleRate": 16000,
+    "durationSeconds": 25.979,
+    "clippedSamples": 0,
+    "peak": 0.95,
+    "musicScores": [
+      0.0048,
+      0.0013
+    ],
+    "rawMusicScores": [
+      0.0013,
+      0.0012
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the raw cut and of the cleaned reference.",
+    "cleanup": "HTDemucs vocals via npm run voice:prepare (no DNS64; the raw track has no music bed)",
+    "transcribedText": "And I genuinely believe the only way for most people to survive is to create a personal brand. And very quickly, what that means is there needs to be a person associated to the business. Social media was built for people. You might love your local shop, Woolworths or Tesco or whatever, but you don't see it on social media and go, wow, can't wait to follow Tesco. You might love Michelin ties, but you're not like, oh, I'm going to follow Michelin. You build connections with people. You go, wow, that person's really funny. I love that comedian. I'm following him.",
+    "transcriber": "faster-whisper large-v3, local, language en",
+    "boundaries": "Starts 0.09 s after “limited.” (7.46 s) and 0.11 s before “And” (7.66 s); ends 0.05 s after “him.” (33.48 s), before “Believe it or not” (33.58 s).",
+    "ending": {
+      "lastWord": "him.",
+      "medianHz": 132.9,
+      "last400msMeanSemitones": -2.43,
+      "last3FramesSemitones": -5.85,
+      "limit": "Automated Praat estimate. No listening approval."
+    },
+    "rejectedCandidate": {
+      "interval": "0:00.00–0:25.35",
+      "sha256": "648b875786a91544559449dcd9c229126c5377f832abfad9d97455e142e084bd",
+      "reason": "Ended on a flat “Tesco.” (last 400 ms about 0 semitones from his median) and Whisper misheard the last words after cleanup."
+    }
+  },
+  "generated": [],
+  "limits": "No Fish synthesis was run because no Fish API key was available in this session; English and French reply checks remain to be done. Music scores and transcripts are automated screening, not proof of likeness or listening approval.",
+  "cost": {
+    "fishRequests": 0,
+    "estimatedUsd": 0
+  }
+}

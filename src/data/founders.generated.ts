@@ -48853,5 +48853,776 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "james-smith",
+    "kind": "expert",
+    "name": "James Smith",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@JamesSmithBusiness"
+    },
+    "headline": "Personal brand · content, leads & money",
+    "accent": "#2f6fe4",
+    "avatar": "/avatars/james-smith.jpg",
+    "bio": "Independent AI mentor based on James Smith (@JamesSmithBusiness), the British former personal trainer who built a large audience on Facebook, Instagram, TikTok and YouTube, wrote three Sunday Times number one bestsellers and co-founded the drink brand Neutonic. Turn a personal brand into leads and sales: post simple, useful content everywhere, grow an email list, sell from a page instead of a call and price for a business you can live with.",
+    "apps": [
+      {
+        "name": "Neutonic",
+        "note": "Nootropic drink and pouch brand he co-founded"
+      },
+      {
+        "name": "Business mentorship",
+        "note": "His mentorship and courses for small businesses on content, leads and money"
+      },
+      {
+        "name": "James Smith Academy",
+        "note": "His low-priced online fitness coaching app"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Follower counts, mentorship revenue, Neutonic sales and valuation come from his own videos. None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Personal brand",
+      "Short-form video",
+      "Email list",
+      "Lead magnets",
+      "No sales calls",
+      "Pricing",
+      "Instagram Edits",
+      "YouTube for business"
+    ],
+    "starters": [
+      "I have 30,000 followers but almost nobody buys. Where is my bottleneck?",
+      "What should I give people for their email address? I was going to make a PDF guide.",
+      "Everyone says to pick a niche. Should my content only talk to my ideal client?",
+      "Should I keep doing sales calls or send people to a sales page?",
+      "Everyone is editing Reels with Claude now. Am I falling behind if I edit them myself?",
+      "I only post on Instagram. Should I also post the same videos on TikTok, Facebook and LinkedIn?"
+    ],
+    "sources": [
+      {
+        "title": "James Smith: has Claude changed Instagram editing? Why AI edits don't replace content fundamentals (2026)",
+        "url": "https://www.youtube.com/watch?v=2ILpAiHIQL8",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: replace your PDF lead magnet with a daily email course (2026)",
+        "url": "https://www.youtube.com/watch?v=nv1s7QrpUwQ",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: stop narrowing your content to a niche; solve problems for everyone (2026)",
+        "url": "https://www.youtube.com/watch?v=cBYY4YySOHw",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: which platform should you post on? Everywhere, and repost your best videos (2026)",
+        "url": "https://www.youtube.com/watch?v=ZDYREDDh_94",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: no time, so should you use AI to write your content? (2026)",
+        "url": "https://www.youtube.com/watch?v=asvme_seZvc",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: growing on Instagram just changed; film on your phone, post more, skip the Trial Reels fear (2026)",
+        "url": "https://www.youtube.com/watch?v=cmgAFfLflFE",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: 250,000 followers, how do I make money? Build your own product, not brand deals (2026)",
+        "url": "https://www.youtube.com/watch?v=qrmbYn5NcJs",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: when sales calls still make sense, and why to replace them with a sales page (2026)",
+        "url": "https://www.youtube.com/watch?v=bXPh0aD7dRU",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: why charging less (and monthly) can beat high-ticket coaching (2026)",
+        "url": "https://www.youtube.com/watch?v=SbQdcCzNDeA",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: copy proven ideas (titles, formats, products) and do them better (2026)",
+        "url": "https://www.youtube.com/watch?v=-wTllBcmkg0",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: short-form just changed; shoot on your phone, edit in Edits and post fast (2026)",
+        "url": "https://www.youtube.com/watch?v=BAOPCOgh7ZU",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: content creation is the highest-leverage skill; treat it like an investment (2026)",
+        "url": "https://www.youtube.com/watch?v=SHYp9OZQWXQ",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith writes a marketing email to 403,000 subscribers in eight minutes (2026)",
+        "url": "https://www.youtube.com/watch?v=yZH4I5qWWtY",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: the first extra $2,000 a month changes everything (2026)",
+        "url": "https://www.youtube.com/watch?v=v3Myanuy80M",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: you're being lied to about paid ads; organic first, ads as the icing (2026)",
+        "url": "https://www.youtube.com/watch?v=zFhqPmZf6a0",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: turn a short video that pops into a YouTube video, with a product-hero thumbnail (2026)",
+        "url": "https://www.youtube.com/watch?v=mVCMW459GCM",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: how his mentorship made about $282,000 a month without sales calls (2026)",
+        "url": "https://www.youtube.com/watch?v=cwdUA4k_-6Q",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: how a small YouTube channel makes money (views before someone buys) (2026)",
+        "url": "https://www.youtube.com/watch?v=_Kx49G2_PyE",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: dictate ideas with WhisperFlow and refine them with Claude (2026)",
+        "url": "https://www.youtube.com/watch?v=g6JUad0zBRU",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith roasts coaches' Instagram pages: hooks, plain language and getting to the point (2026)",
+        "url": "https://www.youtube.com/watch?v=JjzGXLFdo1g",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: the psychology of people who don't post on social media (2026)",
+        "url": "https://www.youtube.com/watch?v=JEFYhSxDkq8",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: if you have a business, start a YouTube channel (2026)",
+        "url": "https://www.youtube.com/watch?v=i0WBjSFbffI",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: posting is the casino where your odds improve the longer you play (2026)",
+        "url": "https://www.youtube.com/watch?v=d0waETjszvQ",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: follower-based vs client-based audiences, and the four S's (2026)",
+        "url": "https://www.youtube.com/watch?v=YA8cN2iAg0Q",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: you have about three years left to build a personal brand (2026)",
+        "url": "https://www.youtube.com/watch?v=Iy3ftQ_MuAM",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: why no one cares about your offer on social media; sell by email instead (2026)",
+        "url": "https://www.youtube.com/watch?v=guoXM2ctF6Y",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: grow a personal brand by getting seven hours in front of people (2025)",
+        "url": "https://www.youtube.com/watch?v=HCosjRZuvMA",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith: how to build an audience of buyers, not viewers (2026)",
+        "url": "https://www.youtube.com/watch?v=lD5xR9PvAWo",
+        "type": "youtube"
+      },
+      {
+        "title": "James Smith on YouTube (@JamesSmithBusiness)",
+        "url": "https://www.youtube.com/@JamesSmithBusiness",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "james-smith-claude-editing-fundamentals-2026",
+        "title": "James Smith: has Claude changed Instagram editing? Why AI edits don't replace content fundamentals (2026)",
+        "url": "https://www.youtube.com/watch?v=2ILpAiHIQL8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "AI video editing",
+          "Claude",
+          "Instagram Reels",
+          "content fundamentals",
+          "hooks",
+          "lead magnet reels",
+          "editing",
+          "repetitions",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "james-smith-email-course-not-pdf-2026",
+        "title": "James Smith: replace your PDF lead magnet with a daily email course (2026)",
+        "url": "https://www.youtube.com/watch?v=nv1s7QrpUwQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-13",
+        "topics": [
+          "lead magnets",
+          "email list",
+          "email marketing",
+          "PDF guides",
+          "funnel bottleneck",
+          "autoresponder",
+          "email sequence",
+          "conversion"
+        ]
+      },
+      {
+        "id": "james-smith-dont-niche-content-2026",
+        "title": "James Smith: stop narrowing your content to a niche; solve problems for everyone (2026)",
+        "url": "https://www.youtube.com/watch?v=cBYY4YySOHw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "niche",
+          "positioning",
+          "target audience",
+          "content strategy",
+          "total addressable market",
+          "examples",
+          "Trojan horse offer",
+          "algorithm",
+          "followers to email to clients",
+          "ads",
+          "distribution"
+        ]
+      },
+      {
+        "id": "james-smith-post-everywhere-repost-2026",
+        "title": "James Smith: which platform should you post on? Everywhere, and repost your best videos (2026)",
+        "url": "https://www.youtube.com/watch?v=ZDYREDDh_94",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "platform choice",
+          "cross-posting",
+          "reposting",
+          "Facebook",
+          "LinkedIn video",
+          "TikTok",
+          "posting frequency",
+          "Trial Reels"
+        ]
+      },
+      {
+        "id": "james-smith-ai-copy-atrophy-2026",
+        "title": "James Smith: no time, so should you use AI to write your content? (2026)",
+        "url": "https://www.youtube.com/watch?v=asvme_seZvc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-03",
+        "topics": [
+          "AI writing",
+          "LinkedIn posts",
+          "copywriting",
+          "personality",
+          "standing out",
+          "creative skills",
+          "ai"
+        ]
+      },
+      {
+        "id": "james-smith-instagram-edits-yap-content-2026",
+        "title": "James Smith: growing on Instagram just changed; film on your phone, post more, skip the Trial Reels fear (2026)",
+        "url": "https://www.youtube.com/watch?v=cmgAFfLflFE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-09-27",
+        "topics": [
+          "Instagram growth",
+          "Instagram Edits",
+          "iPhone content",
+          "yap content",
+          "Trial Reels",
+          "posting frequency",
+          "lead magnets",
+          "story CTA",
+          "interest media"
+        ]
+      },
+      {
+        "id": "james-smith-audience-to-product-2026",
+        "title": "James Smith: 250,000 followers, how do I make money? Build your own product, not brand deals (2026)",
+        "url": "https://www.youtube.com/watch?v=qrmbYn5NcJs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-09-25",
+        "topics": [
+          "monetize followers",
+          "brand deals",
+          "affiliate codes",
+          "own product",
+          "email list",
+          "lead magnet naming",
+          "common enemy",
+          "cross-posting",
+          "platform risk",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "james-smith-sales-calls-phase-out-2026",
+        "title": "James Smith: when sales calls still make sense, and why to replace them with a sales page (2026)",
+        "url": "https://www.youtube.com/watch?v=bXPh0aD7dRU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-09-01",
+        "topics": [
+          "sales calls",
+          "high-ticket sales",
+          "closers",
+          "landing pages",
+          "sales page",
+          "money-back guarantee",
+          "A/B testing",
+          "opportunity cost",
+          "funnel",
+          "reverse sales call",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "james-smith-low-ticket-recurring-pricing-2026",
+        "title": "James Smith: why charging less (and monthly) can beat high-ticket coaching (2026)",
+        "url": "https://www.youtube.com/watch?v=SbQdcCzNDeA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-08-17",
+        "topics": [
+          "pricing",
+          "high ticket",
+          "low ticket",
+          "monthly recurring revenue",
+          "paid in full",
+          "lifestyle business",
+          "money-back guarantee",
+          "loss aversion",
+          "scaling coaching",
+          "revenue",
+          "creator",
+          "product"
+        ]
+      },
+      {
+        "id": "james-smith-steal-what-works-2026",
+        "title": "James Smith: copy proven ideas (titles, formats, products) and do them better (2026)",
+        "url": "https://www.youtube.com/watch?v=-wTllBcmkg0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "content ideas",
+          "outlier videos",
+          "YouTube packaging",
+          "titles",
+          "thumbnails",
+          "competitor research",
+          "product development",
+          "trend riding",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "james-smith-phone-content-ugc-revolution-2026",
+        "title": "James Smith: short-form just changed; shoot on your phone, edit in Edits and post fast (2026)",
+        "url": "https://www.youtube.com/watch?v=BAOPCOgh7ZU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-07-24",
+        "topics": [
+          "short-form video",
+          "Instagram Edits",
+          "iPhone content",
+          "UGC",
+          "low-production content",
+          "posting volume",
+          "founder content",
+          "events content",
+          "500 posts",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "james-smith-content-as-investment-2026",
+        "title": "James Smith: content creation is the highest-leverage skill; treat it like an investment (2026)",
+        "url": "https://www.youtube.com/watch?v=SHYp9OZQWXQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-07-10",
+        "topics": [
+          "content creation",
+          "getting started",
+          "first post",
+          "fear of posting",
+          "skill acquisition",
+          "personal brand",
+          "distribution"
+        ]
+      },
+      {
+        "id": "james-smith-write-email-to-403k-2026",
+        "title": "James Smith writes a marketing email to 403,000 subscribers in eight minutes (2026)",
+        "url": "https://www.youtube.com/watch?v=yZH4I5qWWtY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-07-06",
+        "topics": [
+          "email marketing",
+          "newsletter",
+          "email copywriting",
+          "subject line testing",
+          "Kit",
+          "PS call to action",
+          "storytelling",
+          "product"
+        ]
+      },
+      {
+        "id": "james-smith-first-2k-month-2026",
+        "title": "James Smith: the first extra $2,000 a month changes everything (2026)",
+        "url": "https://www.youtube.com/watch?v=v3Myanuy80M",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-06-25",
+        "topics": [
+          "first clients",
+          "getting started",
+          "posting daily",
+          "email list",
+          "personal trainer",
+          "small audience",
+          "raising prices",
+          "going full-time"
+        ]
+      },
+      {
+        "id": "james-smith-paid-ads-b2b-vs-b2c-2026",
+        "title": "James Smith: you're being lied to about paid ads; organic first, ads as the icing (2026)",
+        "url": "https://www.youtube.com/watch?v=zFhqPmZf6a0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-06-19",
+        "topics": [
+          "paid ads",
+          "Meta ads",
+          "ROAS",
+          "B2B vs B2C",
+          "organic content",
+          "margins",
+          "agencies",
+          "creative fatigue",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "james-smith-long-form-from-short-hits-2026",
+        "title": "James Smith: turn a short video that pops into a YouTube video, with a product-hero thumbnail (2026)",
+        "url": "https://www.youtube.com/watch?v=mVCMW459GCM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-06-06",
+        "topics": [
+          "YouTube",
+          "repurposing",
+          "outliers",
+          "thumbnails",
+          "titles",
+          "short to long form",
+          "Photoshop generative fill"
+        ]
+      },
+      {
+        "id": "james-smith-mentorship-funnel-no-calls-2026",
+        "title": "James Smith: how his mentorship made about $282,000 a month without sales calls (2026)",
+        "url": "https://www.youtube.com/watch?v=cwdUA4k_-6Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-05-26",
+        "topics": [
+          "funnel",
+          "YouTube and Instagram",
+          "lead magnet",
+          "email automation",
+          "webinar",
+          "pricing",
+          "average customer value",
+          "satellite courses",
+          "upsells",
+          "live events",
+          "chatbots",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
+        "id": "james-smith-views-before-a-sale-2026",
+        "title": "James Smith: how a small YouTube channel makes money (views before someone buys) (2026)",
+        "url": "https://www.youtube.com/watch?v=_Kx49G2_PyE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-05-26",
+        "topics": [
+          "small audience",
+          "YouTube for business",
+          "monetization",
+          "AdSense",
+          "lead generation",
+          "unit economics",
+          "local business"
+        ]
+      },
+      {
+        "id": "james-smith-whisperflow-claude-ideation-2026",
+        "title": "James Smith: dictate ideas with WhisperFlow and refine them with Claude (2026)",
+        "url": "https://www.youtube.com/watch?v=g6JUad0zBRU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-05-19",
+        "topics": [
+          "AI tools",
+          "Claude",
+          "dictation",
+          "WhisperFlow",
+          "ideation",
+          "content ideas",
+          "LinkedIn posts",
+          "titles",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "james-smith-roasting-coaches-instagram-2026",
+        "title": "James Smith roasts coaches' Instagram pages: hooks, plain language and getting to the point (2026)",
+        "url": "https://www.youtube.com/watch?v=JjzGXLFdo1g",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-05-17",
+        "topics": [
+          "Instagram profile review",
+          "hooks",
+          "bio",
+          "plain language",
+          "educational content",
+          "music in Reels",
+          "authority"
+        ]
+      },
+      {
+        "id": "james-smith-why-people-dont-post-2026",
+        "title": "James Smith: the psychology of people who don't post on social media (2026)",
+        "url": "https://www.youtube.com/watch?v=JEFYhSxDkq8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-05-15",
+        "topics": [
+          "fear of posting",
+          "privacy",
+          "personal brand",
+          "helping people",
+          "attribution pyramid",
+          "mindset"
+        ]
+      },
+      {
+        "id": "james-smith-youtube-for-business-2026",
+        "title": "James Smith: if you have a business, start a YouTube channel (2026)",
+        "url": "https://www.youtube.com/watch?v=i0WBjSFbffI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-04-23",
+        "topics": [
+          "YouTube",
+          "YouTube for business",
+          "lead generation",
+          "link tracking",
+          "small channel",
+          "AdSense",
+          "influencer vs business",
+          "brand"
+        ]
+      },
+      {
+        "id": "james-smith-content-as-positive-gambling-2026",
+        "title": "James Smith: posting is the casino where your odds improve the longer you play (2026)",
+        "url": "https://www.youtube.com/watch?v=d0waETjszvQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-04-09",
+        "topics": [
+          "posting consistency",
+          "skill acquisition",
+          "pattern recognition",
+          "content testing",
+          "outliers"
+        ]
+      },
+      {
+        "id": "james-smith-follower-vs-client-economy-2026",
+        "title": "James Smith: follower-based vs client-based audiences, and the four S's (2026)",
+        "url": "https://www.youtube.com/watch?v=YA8cN2iAg0Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-03-17",
+        "topics": [
+          "audience of buyers",
+          "followers vs buyers",
+          "four S system",
+          "content buckets",
+          "hooks",
+          "email list 20%",
+          "posting frequency",
+          "sponsorships"
+        ]
+      },
+      {
+        "id": "james-smith-personal-brand-urgency-2026",
+        "title": "James Smith: you have about three years left to build a personal brand (2026)",
+        "url": "https://www.youtube.com/watch?v=Iy3ftQ_MuAM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-03-19",
+        "topics": [
+          "personal brand",
+          "trust",
+          "content volume",
+          "camera equipment",
+          "organic and paid",
+          "AI content competition",
+          "brand",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "james-smith-dont-sell-on-social-2026",
+        "title": "James Smith: why no one cares about your offer on social media; sell by email instead (2026)",
+        "url": "https://www.youtube.com/watch?v=guoXM2ctF6Y",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-01-02",
+        "topics": [
+          "selling on social media",
+          "four S system",
+          "squeeze",
+          "lead magnets",
+          "email selling",
+          "webinar funnel",
+          "algorithm",
+          "engagement bait",
+          "ads"
+        ]
+      },
+      {
+        "id": "james-smith-personal-brand-in-5-minutes-2025",
+        "title": "James Smith: grow a personal brand by getting seven hours in front of people (2025)",
+        "url": "https://www.youtube.com/watch?v=HCosjRZuvMA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2025-12-18",
+        "topics": [
+          "personal brand",
+          "seven hours of content",
+          "long-form vs short-form",
+          "YouTube",
+          "live streaming",
+          "burnout"
+        ]
+      },
+      {
+        "id": "james-smith-audience-of-buyers-2026",
+        "title": "James Smith: how to build an audience of buyers, not viewers (2026)",
+        "url": "https://www.youtube.com/watch?v=lD5xR9PvAWo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-01-26",
+        "topics": [
+          "audience of buyers",
+          "followers but no sales",
+          "funnel bottleneck",
+          "virality",
+          "content buckets",
+          "four S system",
+          "email list 20%",
+          "pricing",
+          "raising prices",
+          "waitlist",
+          "revenue",
+          "launch"
+        ]
+      },
+      {
+        "id": "james-smith-channel",
+        "title": "James Smith on YouTube (@JamesSmithBusiness)",
+        "url": "https://www.youtube.com/@JamesSmithBusiness",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-19",
+        "topics": [
+          "personal brand",
+          "content",
+          "leads",
+          "email marketing",
+          "online coaching",
+          "brand",
+          "product"
+        ]
+      }
+    ]
   }
 ];

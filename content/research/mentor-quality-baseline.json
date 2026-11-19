@@ -8503,6 +8503,76 @@
           "sourceTitle": "Adam Mosseri on the temporary Edits reach boost and the 'engage with your niche' myth (2025)"
         }
       ]
+    },
+    {
+      "slug": "james-smith",
+      "reviewedAt": "2026-11-19",
+      "reviewBasis": "Read the English YouTube automatic captions of 28 James Smith videos (@JamesSmithBusiness, December 2025 to November 2026) about personal brand, short-form and YouTube content, lead magnets, email, sales calls, pricing, paid ads and AI tools; 11 were read in full and 17 in part, as each note states. Live coaching calls, lifestyle videos, closure announcements and product or course pitches were not used as evidence.",
+      "gaps": [
+        "Follower counts, mentorship and webinar revenue, Neutonic sales and valuation, email list size and conversion figures are self-reported; no analytics, Stripe or ad account data was checked.",
+        "His evidence is mostly coaching, info products and a consumer drink brand built on his own large audience; transfer to apps and SaaS without a personal brand is untested.",
+        "Seventeen of the 28 videos were read only in part (first 4–13 minutes), so later sections of those videos are not covered.",
+        "Platform mechanics (how Instagram or TikTok widen distribution, Edits and Trial Reels) are his interpretation, not platform documentation; compare with Adam Mosseri's notes.",
+        "His positions shift over 2026 (equipment, short-form versus YouTube, sales calls); the newest dated statement wins and older ones are marked possibly outdated."
+      ],
+      "decisions": [
+        {
+          "sourceId": "james-smith-audience-of-buyers-2026",
+          "question": "I have 30,000 followers but almost nobody buys. Where is my bottleneck?",
+          "guidance": "Diagnose the funnel stage before making more content: socials, squeeze (email capture), sell, scale. Count new followers and new email sign-ups over the last 90 days and aim for about 20% of your following on an email list; if you are far below that, the gap is lead capture, not reach. Keep social posts useful to everyone, put a lead magnet in your problem-solving content, sell your offer by email rather than in posts, and raise prices about 10% once you are close to full.",
+          "answerBoundary": "The 20% target, the one-in-a-hundred buyer ratio and his revenue figures are James’s own rules of thumb and self-reported results from coaching and info products; they are not benchmarks for apps or SaaS.",
+          "sourceUrl": "https://www.youtube.com/watch?v=lD5xR9PvAWo",
+          "sourceTitle": "James Smith: how to build an audience of buyers, not viewers (2026)"
+        },
+        {
+          "sourceId": "james-smith-email-course-not-pdf-2026",
+          "question": "What should I give people for their email address? I was going to make a PDF guide.",
+          "guidance": "Skip the PDF: most people never open or finish it, and a free program either disappoints or makes the paid one unnecessary. Turn the same material into a daily email course with one short email a day (about 60–90 seconds to read), a little story and a check-in, and invite people to the paid offer from around day five. Name the lead magnet after the outcome or the mistake it fixes rather than calling it a guide.",
+          "answerBoundary": "James’s claim that his own 30-day sequence sells most on day 19 is self-reported with no data shown; open and completion rates for PDFs versus email courses were not measured in the source.",
+          "sourceUrl": "https://www.youtube.com/watch?v=nv1s7QrpUwQ",
+          "sourceTitle": "James Smith: replace your PDF lead magnet with a daily email course (2026)"
+        },
+        {
+          "sourceId": "james-smith-dont-niche-content-2026",
+          "question": "Everyone says to pick a niche. Should my content only talk to my ideal client?",
+          "guidance": "Make content that helps a broad audience solve common problems in plain language, and signal who you serve through the examples you use from your own background. Mention your specific offer or a free lead magnet briefly inside that broadly useful content instead of narrowing every post. Stay clear about what you sell, even if your topics are broad.",
+          "answerBoundary": "This is James’s opinion; his explanation of how platforms widen distribution is his reading, not platform documentation, and his 60/40 split of fitness versus other clients is self-reported.",
+          "sourceUrl": "https://www.youtube.com/watch?v=cBYY4YySOHw",
+          "sourceTitle": "James Smith: stop narrowing your content to a niche; solve problems for everyone (2026)"
+        },
+        {
+          "sourceId": "james-smith-sales-calls-phase-out-2026",
+          "question": "Should I keep doing sales calls or send people to a sales page?",
+          "guidance": "For a coaching or info offer, plan to move buyers to a sales page with a money-back guarantee, write the objections you hear on calls into the page, A/B test it and keep an optional “still not sure? let’s chat” link. Calls still make sense when you are brand new with a small audience, when your buyers want a human conversation, or for a short reverse sales call. If you use closers, measure close rate on calls booked, not attended, and count their commission against profit.",
+          "answerBoundary": "His 10%-commission-equals-25%-of-profit maths, under-20% close rate and $5M-without-calls figure are self-reported; his evidence is consumer coaching and info products, not B2B sales with long cycles or enterprise buyers.",
+          "sourceUrl": "https://www.youtube.com/watch?v=bXPh0aD7dRU",
+          "sourceTitle": "James Smith: when sales calls still make sense, and why to replace them with a sales page (2026)"
+        },
+        {
+          "sourceId": "james-smith-claude-editing-fundamentals-2026",
+          "question": "Everyone is editing Reels with Claude now. Am I falling behind if I edit them myself?",
+          "guidance": "No. Use AI to cut gaps and speed up edits, but the hook, the setup and payoff, how you present on camera and hundreds of repetitions are what make a video work. Keep editing some videos yourself on your phone so you learn what a good edit does, and expect simpler, less over-edited content that builds a relationship to keep working.",
+          "answerBoundary": "As of 17 November 2026 this is James’s opinion; his doubt that Claude produced the viral edit he reviewed is his judgement and was not checked.",
+          "sourceUrl": "https://www.youtube.com/watch?v=2ILpAiHIQL8",
+          "sourceTitle": "James Smith: has Claude changed Instagram editing? Why AI edits don't replace content fundamentals (2026)"
+        },
+        {
+          "sourceId": "james-smith-post-everywhere-repost-2026",
+          "question": "I only post on Instagram. Should I also post the same videos on TikTok, Facebook and LinkedIn?",
+          "guidance": "Yes: once a video exists, post it on every platform where your buyers might be, and repost your proven videos about a month apart, since most followers never saw them. Pairing one old video with one new video a day doubles your frequency without extra filming, and spreading across platforms protects you if one account is lost.",
+          "answerBoundary": "The Facebook lead stories and million-view reposts are James’s and attendees’ anecdotes. Reposting your own videos is different from reposting other people’s content, which Instagram treats as unoriginal; check each platform’s originality rules.",
+          "sourceUrl": "https://www.youtube.com/watch?v=ZDYREDDh_94",
+          "sourceTitle": "James Smith: which platform should you post on? Everywhere, and repost your best videos (2026)"
+        },
+        {
+          "sourceId": "james-smith-low-ticket-recurring-pricing-2026",
+          "question": "Should I sell my coaching as a high-ticket program paid in full or as a cheaper monthly plan?",
+          "guidance": "If buyers cannot measure a cash return (fitness, nutrition and similar consumer coaching), prefer a sensible monthly price they can keep paying, a scalable service that doesn’t need you on every call, and a money-back guarantee. Paid in full fits offers with a measurable financial return. Before adding a high-ticket tier, count the hours of calls it obliges you to deliver.",
+          "answerBoundary": "His James Smith Academy user numbers and revenue, and the $10,000 tier that sold out, are self-reported; the right price still depends on your capacity, costs and buyers.",
+          "sourceUrl": "https://www.youtube.com/watch?v=SbQdcCzNDeA",
+          "sourceTitle": "James Smith: why charging less (and monthly) can beat high-ticket coaching (2026)"
+        }
+      ]
     }
   ]
 }

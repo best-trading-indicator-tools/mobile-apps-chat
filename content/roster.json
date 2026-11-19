@@ -652,5 +652,17 @@
     "headline": "Instagram reach · how Reels, Feed and Explore rank your posts",
     "accent": "#e1306c",
     "avatar": "/avatars/adam-mosseri.jpg"
+  },
+  {
+    "slug": "james-smith",
+    "kind": "expert",
+    "name": "James Smith",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@JamesSmithBusiness"
+    },
+    "headline": "Personal brand · content, leads & money",
+    "accent": "#2f6fe4",
+    "avatar": "/avatars/james-smith.jpg"
   }
 ]
