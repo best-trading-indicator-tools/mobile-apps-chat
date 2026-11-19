@@ -84,15 +84,29 @@
         "building-your-personal-brand (44,708 characters; introduction and pyramid read, the rest by headings; not used for a note)",
         "building-a-complete-content-strategy (the public page text ends at the start of the allocation step)"
       ],
-      "notUsed": "His \"sweeten the audio\" tip (speed 1.05x and pitch up, justified by a \"love frequency\") is an unsupported claim and was left out. His \"comment farming\" (planting unrelated visuals to provoke comments) and \"plant comments with friends\" are recorded here as observations only: Sauce does not coach seeded or bait engagement."
+      "notUsed": "His \"sweeten the audio\" tip (speed 1.05x and pitch up, justified by a \"love frequency\") is an unsupported claim and was left out. His \"comment farming\" (planting unrelated visuals to provoke comments) and \"plant comments with friends\" are recorded here as observations only: Sauce does not coach seeded or bait engagement. From the February 2026 interview, his suggestion to plant people in live-stream comments asking about coaching is recorded only as an observation and is not coached."
     },
-    "notRead": "About 239 of his 246 Instagram posts (the anonymous surface exposes the six latest plus the shared Reel); the announced five-part archetype series; Stories and comments; his Loom program videos; his YouTube and podcast appearances.",
+    "notRead": "About 239 of his 246 Instagram posts (the anonymous surface exposes the six latest plus the shared Reel); the announced five-part archetype series; Stories and comments; his Loom program videos; three further podcast or YouTube appearances listed as leads.",
     "leads": [
-      "https://www.youtube.com/watch?v=Vp3Uu2CIzPY (The Future of Personal Branding, guest appearance)",
-      "https://podcasts.apple.com/us/podcast/the-fastest-way-to-blow-up-any-personal-brand-in-2026/id1494972081?i=1000747940554",
-      "https://podcasts.apple.com/au/podcast/how-to-make-%24100k-a-month-with-content-in-2026-briar-cochran/id1895651498?i=1000764616933",
-      "https://podcasts.apple.com/au/podcast/briar-cochran-explains-the-genius-way-to-use-ai/id1609102004?i=1000785542099",
+      "https://www.youtube.com/watch?v=Vp3Uu2CIzPY (YouTube asked for a sign-in bot check; not read, no workaround used)",
+      "https://podcasts.apple.com/au/podcast/how-to-make-%24100k-a-month-with-content-in-2026-briar-cochran/id1895651498?i=1000764616933 (December 30, 2025, 3 h 07; not transcribed)",
       "https://open.spotify.com/episode/1ypJqokVm1vCwzFVADHDbb"
+    ],
+    "podcasts": [
+      {
+        "url": "https://podcasts.apple.com/au/podcast/briar-cochran-explains-the-genius-way-to-use-ai/id1609102004?i=1000785542099",
+        "show": "The Calum Johnson Show",
+        "date": "2026-08-24",
+        "durationSeconds": 5925,
+        "read": "Full public audio transcribed locally (faster-whisper small.en) and read in full; verbatim quotes checked. Sponsor read (Granola) and his skill giveaway excluded."
+      },
+      {
+        "url": "https://podcasts.apple.com/us/podcast/the-fastest-way-to-blow-up-any-personal-brand-in-2026/id1494972081?i=1000747940554",
+        "show": "the neelhome show",
+        "date": "2026-02-03",
+        "durationSeconds": 3861,
+        "read": "Full public audio transcribed locally and read in full; verbatim quotes checked. Host event pitches excluded. The \"Content, Connection, Conversion\" label in the episode description is the host's framing."
+      }
     ]
   },
   "visuals": "None saved. Every Reel frame shows the presenter (or other creators' thumbnails); the Substack images are client-result screenshots used as sales proof and personal photos.",
@@ -120,10 +134,12 @@
       "Volume: Briar (November 11, 2026) calls three posts a day to out-volume the algorithm F tier on Instagram; yanme and Matheus Gobbi run many TikTok slideshow posts a day per account; James Smith tells a dealer with stock to post several Reels a day. Platform and format differ (talking-head personal brand versus slideshow theme pages).",
       "Funnel mix: Briar suggests 10-25% bottom-of-funnel; Martin Wang's log of one creator shows 8 conversion Reels in 100 and 96.6% of views at the top.",
       "Time to money: Briar quotes 36 months before significant results from a personal brand; James Smith reports sales from one story for an owner with an existing offer (https://www.youtube.com/watch?v=cmgAFfLflFE). Authority building versus selling an existing service.",
-      "Why a video worked: Briar says one video cannot tell you; Martin Wang reads causes from a 100-Reel log. Compatible where Martin isolates one element (same trait, new partner)."
+      "Why a video worked: Briar says one video cannot tell you; Martin Wang reads causes from a 100-Reel log. Compatible where Martin isolates one element (same trait, new partner).",
+      "Weight of the hook: Briar (August 24, 2026) ranks idea, format, hook, storytelling and says hooks matter less than people think; Martin Wang's log attributes 60% of one creator's views to one opening sentence. Both put the subject first; in Martin's data the sentence and the subject (a type of person) are the same thing.",
+      "First offer: Briar rejects a low-priced community as a first offer and sells high-ticket service first; James Smith (james-smith-low-ticket-recurring-pricing-2026) describes low-ticket recurring offers. Service capacity and audience size decide."
     ],
     "directConflict": [
-      "AI in scripting, Briar versus Martin Wang. Briar (May 1, 2026, https://briarcochran1.substack.com/p/ai-and-content; November 11, 2026 Reel): with your own rules and a defined process, AI produces more and better ideas and scripts than manual work. Martin Wang (https://www.instagram.com/reel/DfQ6iDWgru4/ and his breakdown): do not have AI write scripts or hooks; use it only for notes. Both are self-reported with something to sell.",
+      "AI in content, Briar versus Martin Wang (narrowed after the August 24, 2026 interview). Briar (May 1, 2026, https://briarcochran1.substack.com/p/ai-and-content; August 24, 2026, https://podcasts.apple.com/au/podcast/briar-cochran-explains-the-genius-way-to-use-ai/id1609102004?i=1000785542099): agents given your own rules and process do research and ideation better than manual work; scripts are still written by people and delivered from bullet points. Martin Wang (https://www.instagram.com/reel/DfQ6iDWgru4/ and his breakdown): do not have AI write scripts or hooks or come up with the idea; use it only for notes. They now agree on scripts and still disagree on who produces ideas and hooks. Both are self-reported with something to sell.",
       "Niche versus broad for a small account, Briar versus Martin Wang and James Smith. Briar (February 27, 2026, https://briarcochran1.substack.com/p/i-just-analyzed-hormozis-first-3): stay about 70% niched until roughly 10,000 views a Reel; you earn broad and personal content. Martin Wang (https://www.instagram.com/reel/Dd2dgNpgxW8/): lead with a broad trait, niche as the example. James Smith (https://www.youtube.com/watch?v=cBYY4YySOHw): do not niche. Partly reconciled by goal (reach versus selling a service), but for an account under 10,000 followers that sells something the recommendations differ.",
       "Trial Reels as a test bed. Briar (April 22, 2026, https://briarcochran1.substack.com/p/things-winning-on-socials-rn: record ten a day on trials and move the winner; November 11, 2026: trials first is fine if you still post daily). Adam Mosseri (November 17, 2026, https://www.youtube.com/watch?v=CN8c1edTCew): not a testing platform; near-duplicates are an abuse. Same conflict as recorded for Martin Wang.",
       "Disputed fact, ranking signals. Briar (November 17, 2026): watch time, shares per view, saves per view. Mosseri (January 2025, https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/): watch time, likes, sends. To resolve: Instagram's current official statement; saves are not in Mosseri's list."
@@ -140,7 +156,11 @@
     "briar-cochran-stay-niched-until-you-earn-broad-content",
     "briar-cochran-pillars-funnel-stages-and-weekly-allocation",
     "briar-cochran-untangle-why-a-video-worked-isolate-variables",
-    "briar-cochran-research-first-and-ai-needs-your-ip-and-a-process"
+    "briar-cochran-research-first-and-ai-needs-your-ip-and-a-process",
+    "briar-cochran-ideas-first-audience-size-novelty-psychology",
+    "briar-cochran-ai-content-skill-six-parts-agents-execute-humans-script",
+    "briar-cochran-counter-positioning-four-ways-and-format-choice",
+    "briar-cochran-follower-quality-high-ticket-first-and-how-he-sells"
   ],
   "assets": []
 }

@@ -1053,7 +1053,7 @@ test('Martin Wang personal-brand notes answer their scenarios, stay credited and
 
 test('Briar Cochran notes answer their scenarios, stay credited and keep the disagreements with Martin Wang and Adam Mosseri', () => {
   const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => briarCochranProvenance.notes.includes(d.sourceId));
-  assert.equal(scenarios.length, 10);
+  assert.equal(scenarios.length, 14);
   for (const scenario of scenarios) {
     const notes = retrieveMarketingKnowledge(scenario.question);
     assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
@@ -1070,6 +1070,8 @@ test('Briar Cochran notes answer their scenarios, stay credited and keep the dis
   const limits = (id: string) => sources.find(n => n.id === id)!.limits;
   assert.match(limits('briar-cochran-research-first-and-ai-needs-your-ip-and-a-process'), /Martin Wang/);
   assert.match(limits('martin-wang-write-the-script-yourself-ai-gives-notes'), /Briar Cochran/);
+  assert.match(limits('briar-cochran-ai-content-skill-six-parts-agents-execute-humans-script'), /Martin Wang/);
+  assert.match(limits('briar-cochran-follower-quality-high-ticket-first-and-how-he-sells'), /does not coach staged engagement/);
   assert.match(limits('briar-cochran-stay-niched-until-you-earn-broad-content'), /Martin Wang.*James Smith/);
   assert.match(limits('briar-cochran-content-mindset-tier-list-trials-volume-ai'), /Direct conflict.*Mosseri/);
   assert.ok(!retrieveMarketingKnowledge('Should I A/B test a free trial against no trial for my app?').some(n => n.id.startsWith('briar-cochran-')));

@@ -171,7 +171,7 @@ Source list, hashes, exclusions and the full comparison are in `content/research
 
 Filed as “shared general knowledge / marketing / personal brand: short-form content strategy” in `content/research/marketing-knowledge.json`, under IDs beginning `briar-cochran-`. Dave shared [one Reel](https://www.instagram.com/reel/DfVq96XhnDD/) with “that guy too”, so Briar is a credited source like Martin Wang, kept separate from him, and not a persona. He runs the Oakline content agency and sells group consulting; every note flags that.
 
-Coverage: the shared Reel and five more from November 11 to 17, 2026 were read from Instagram's public embed pages (no login), with audio transcribed locally and frames inspected. His public [Substack](https://briarcochran1.substack.com/archive) was read: 16 of 19 posts in full and three long framework posts in part. About 239 older Instagram posts, his announced archetype series and his podcast appearances were not read. No image is saved: he is on camera in every frame and the Substack images are sales screenshots.
+Coverage: the shared Reel and five more from November 11 to 17, 2026 were read from Instagram's public embed pages (no login), with audio transcribed locally and frames inspected. His public [Substack](https://briarcochran1.substack.com/archive) was read: 16 of 19 posts in full and three long framework posts in part. About 239 older Instagram posts, his announced archetype series and three further podcast or YouTube appearances were not read. No image is saved: he is on camera in every frame and the Substack images are sales screenshots.
 
 Ten notes:
 
@@ -185,6 +185,8 @@ Ten notes:
 - Pillars, funnel stages and weekly allocation.
 - Isolating one variable to learn why a video worked.
 - Research first, and AI only with your own rules and a process.
+
+Added the same day from two guest interviews, each transcribed from the public audio and read in full ([The Calum Johnson Show, August 24, 2026](https://podcasts.apple.com/au/podcast/briar-cochran-explains-the-genius-way-to-use-ai/id1609102004?i=1000785542099) and [the neelhome show, February 3, 2026](https://podcasts.apple.com/us/podcast/the-fastest-way-to-blow-up-any-personal-brand-in-2026/id1494972081?i=1000747940554)): four more notes on ideas before hooks, his AI workflow (agents research and ideate, people still script), counter-positioning and format choice, and follower quality with a high-ticket-first offer. That makes fourteen notes and fourteen scenarios. The August interview narrows the AI disagreement with Martin Wang: both keep scripting human; they differ on who produces ideas and hooks.
 
 Evidence limits: opinion and consulting frameworks with self-reported agency figures; nothing shows retention or revenue for a tactic. His views on volume and Trial Reels changed during 2026, so the November 11 Reel is treated as current. Left out: his audio “sweetening” claim, and seeded or bait comments, which Sauce does not coach.
 
