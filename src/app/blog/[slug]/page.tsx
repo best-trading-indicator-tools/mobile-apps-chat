@@ -1,4 +1,5 @@
 import { ArticleAnalytics } from '@/components/ArticleAnalytics';
+import { NewsletterSignup } from '@/components/NewsletterSignup';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -97,6 +98,7 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
         <p className="mt-3 leading-7 text-muted">{post.prompt}</p>
         <BlogMentorLink source={{ kind: 'article', slug: post.slug, placement: 'final' }} mentors={post.mentors} roster={PERSONA_ROSTER.map(person => person.slug)} prompt={post.prompt} title={post.title} label={'Chat with ' + names} />
       </aside>
+      <NewsletterSignup placement="article" preview={published.filter(item => item.slug !== post.slug).slice(0, 3).map(item => ({ title: item.title, href: '/blog/' + item.slug }))} />
     </article>
   </main>;
 }

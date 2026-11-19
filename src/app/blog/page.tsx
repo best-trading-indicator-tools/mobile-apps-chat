@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BlogCover } from '@/components/BlogCover';
+import { NewsletterSignup } from '@/components/NewsletterSignup';
 import { displayArticleDate, publishedArticles } from '@/lib/blog';
 import { articleTopics } from '@/lib/blog-navigation';
 
@@ -24,6 +25,7 @@ export default async function Blog() {
     <p className="text-sm font-semibold text-sauce">GimmeTheSauce / Blog</p>
     <h1 className="mt-4 max-w-3xl text-5xl font-semibold tracking-tight sm:text-7xl">Field notes for <span className="font-serif font-normal italic">makers.</span></h1>
     <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">Practical guides to finding customers, measuring what they do, and deciding what to build next.</p>
+    <div className="mt-6"><NewsletterSignup placement="blog_index" compact /></div>
     <div className="mt-8 sm:mt-10">{months.map(month => <section key={month} aria-label={month} className="mb-12 border-t border-line">
     <h2 className="py-4 text-sm font-semibold text-muted">{new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(month + '-01T00:00:00Z'))}</h2>
     <div className="grid gap-x-7 gap-y-10 sm:grid-cols-2">

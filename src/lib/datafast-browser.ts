@@ -32,6 +32,12 @@ export function trackEngagementGoal(goal: EngagementGoal, persona: string, entry
     .catch(() => { /* Analytics must not interrupt a chat. */ });
 }
 
+export function trackNewsletterSignup(placement: 'article' | 'blog_index') {
+  // Placement only: never the email address.
+  void getBrowserDataFast()?.then(datafast => datafast.track('newsletter_signup', { placement }))
+    .catch(() => {});
+}
+
 export function trackArticleView(slug: string) {
   void getBrowserDataFast()?.then(datafast => datafast.track('article_view', { content_type: 'article', content_slug: slug }))
     .catch(() => {});
