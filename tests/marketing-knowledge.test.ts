@@ -41,6 +41,7 @@ import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
 import { POST as apiPost } from '../src/app/api/integrations/route';
 import { KNOWLEDGE } from '../src/data/knowledge.generated';
+import trialReelsPlaybookProvenance from '../content/research/instagram-trial-reels-playbook-2026-11-provenance.json';
 
 const sources = [...sourceRecords, ...designKnowledge] as MarketingKnowledgeDocument[];
 
@@ -1076,4 +1077,28 @@ test('Briar Cochran notes answer their scenarios, stay credited and keep the dis
   assert.match(limits('briar-cochran-content-mindset-tier-list-trials-volume-ai'), /Direct conflict.*Mosseri/);
   assert.ok(!retrieveMarketingKnowledge('Should I A/B test a free trial against no trial for my app?').some(n => n.id.startsWith('briar-cochran-')));
   assert.ok(!retrieveMarketingKnowledge('What is a good cost per install for Meta ads?').some(n => n.id.startsWith('briar-cochran-')));
+});
+
+test('Instagram Trial Reels playbook notes keep official and creator claims apart and answer their scenarios', () => {
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => trialReelsPlaybookProvenance.notes.includes(d.sourceId));
+  assert.equal(scenarios.length, 5);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  const [official, newVideo, spacing] = trialReelsPlaybookProvenance.notes.map(id => sources.find(n => n.id === id)!);
+  assert.equal(official.evidence, 'verified');
+  assert.match(official.url, /^https:\/\/help\.instagram\.com\//);
+  assert.match(official.summary, /previously shared the same content/);
+  for (const note of [newVideo, spacing]) {
+    assert.equal(note.evidence, 'curated');
+    assert.match(note.summary, /^Creator (?:and tool )?reports/);
+    assert.match(note.coverage, /Grok Expert/);
+  }
+  for (const note of [official, newVideo, spacing]) assert.match(note.application, /Sauce synthesis/);
+  // The 2024 note no longer advises one-element trial variants.
+  assert.doesNotMatch(sources.find(n => n.id === 'instagram-trial-reels-visuals-2024')!.application, /change one thing per trial/);
+  // A regular Reels question about followers does not pull the trial playbook.
+  assert.ok(!retrieveMarketingKnowledge('What time should I post my Instagram Reels for my followers?').some(n => n.id.startsWith('instagram-trial-reels-') && n.id.endsWith('2026-11')));
 });

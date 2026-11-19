@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "label": "shared general knowledge / organic short-form video / Instagram Trial Reels: what counts as a new video, spacing and judging",
+  "requestedBy": "Dave, November 19, 2026, after making three Trial Reel versions of one of his videos (“bonne sauce à ajouter dans gimmethesauce”).",
+  "checkedAt": "2026-11-19",
+  "notes": [
+    "instagram-trial-reels-help-2026-11-19",
+    "instagram-trial-reels-new-video-creator-reports-2026-11",
+    "instagram-trial-reels-spacing-judging-2026-11"
+  ],
+  "assets": [],
+  "visualsNote": "No image saved: the Help page has no images, the two blog posts carry only vendor artwork and tool screenshots, and the other creator posts were not opened.",
+  "sources": [
+    {
+      "url": "https://help.instagram.com/1013292530224018",
+      "title": "About trial reels on Instagram (Instagram Help Center)",
+      "kind": "official",
+      "published": null,
+      "review": "Read in full in Chrome on 2026-11-19; page undated. Quotes in the notes are verbatim."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CN8c1edTCew",
+      "title": "Adam Mosseri on Silicon Valley Girl",
+      "kind": "official (Head of Instagram, interview)",
+      "published": "2026-11-17",
+      "review": "Already transcribed in full in his mentor library (adam-mosseri-silicon-valley-girl-reach-ai-2026-11, 40:55–42:00); reused, not re-read."
+    },
+    {
+      "url": "https://www.favstash.app/blog/how-to-post-trial-reels",
+      "title": "How to Post Trial Reels: The 3-Hook Method (2026), FavStash Blog, by Sam",
+      "kind": "creator/vendor report",
+      "published": "2026-11-03",
+      "review": "Read in full on 2026-11-19. Vendor of scheduling and analytics; its flagged/passes table relays Reddit reports. Mirror, speed and font changes are not on this page (they come from the Grok summary)."
+    },
+    {
+      "url": "https://fliki.ai/blog/trial-reels-instagram",
+      "title": "Trial reels on Instagram, Fliki blog, by Shivam Aggarwal",
+      "kind": "creator/vendor report",
+      "published": "2026-09-29",
+      "review": "Read in full on 2026-11-19. Says to space variants at least 24 hours apart and keep the posting time constant; gives no daily limit."
+    },
+    {
+      "url": null,
+      "title": "Hookstudio, WKND Agency, @LyVietVu (2026-11-18), @milos_vfx, @itsbongoo, Plumefy (January 2026), TrialPilot datasets (720 trials and 1,810 trials, October 9–23, 2026)",
+      "kind": "creator reports",
+      "published": "2026-01 to 2026-11-18",
+      "review": "Surfaced and summarized by Grok Expert on X in Dave's Chrome on 2026-11-19; not opened one by one. A web search on 2026-11-19 found no public page for TrialPilot or Hookstudio, so their figures stay unverified and are labelled as such in the notes."
+    }
+  ],
+  "officialVersusReported": {
+    "official": [
+      "Same content may get limited reach; make a new reel (Help)",
+      "Trials ranked independently, no effect on standard reels (Help)",
+      "Insights within 24 hours; eligibility 200 professional / 1,000 personal; auto-share acts soon after publishing (Help)",
+      "Trials are not an A/B testing tool; text-overlay variants read as the same video; mass near-duplicates are abuse (Mosseri, 2026-11-17)"
+    ],
+    "reported": [
+      "Text-, music-, mirror-, speed- and font-only changes get flagged",
+      "New hook + new first shot + re-cut + 1–2 extra changes passes most often",
+      "Don't mirror text-heavy videos; don't post when the similar-content warning shows",
+      "One trial a day at the same hour; a four-hours-apart test still flagged",
+      "TrialPilot 77% / 94% / 99% of 72-hour views by 12 / 24 / 48 hours",
+      "Posting time barely matters for trials (TrialPilot 1,810 trials)",
+      "Own cover per trial"
+    ]
+  },
+  "comparison": {
+    "verdict": "Not imported before as a playbook. No direct conflict with an Instagram statement; one Sauce synthesis line in the 2024 note was outdated and is corrected.",
+    "duplicate": [
+      "instagram-trial-reels-visuals-2024 (official December 2024 launch post) covers what trials are, 24-hour insights and 72-hour auto-share: reused, not refiled. The new Help note adds the same-content rule, independent ranking and the 200-follower threshold."
+    ],
+    "complementary": [
+      "Adam Mosseri mentor library: adam-mosseri-silicon-valley-girl-reach-ai-2026-11 (2026-11-17, trials are not A/B tests), adam-mosseri-delete-and-repost-2026-06 (don't delete and repost, test with trials), adam-mosseri-trial-reels-scheduling-2026-04 (trials can be scheduled).",
+      "instagram-originality-recommendations-visuals-2024-2026: copies lose recommendations; the creator reports describe the same matching applied to trials.",
+      "jonny-scales-ugc-hook-testing-system-2026-11-17: freeze the winning hook, then vary the body; the trial notes add the platform's duplicate limit on hook tests."
+    ],
+    "contextDependent": [
+      "2024 note's Sauce synthesis said “change one thing per trial”. Mosseri (2026-11-17) and the creator reports say a one-element change reads as the same video. Recency rule: the application line was rewritten to test genuinely different takes. The 1,000-follower figure (Mosseri, July 2025) is superseded by the Help page's 200 for professional accounts.",
+      "Instagram has no published daily trial limit: creators report about five a day as safe (FavStash) while Hookstudio and Fliki advise one a day. The notes recommend one a day as the cautious option."
+    ],
+    "conflicts": [
+      "None with Instagram's own statements. The playbook's goal (several takes of one idea) sits close to what Mosseri calls abuse; the notes keep his line and frame variants as genuinely different takes."
+    ]
+  },
+  "proposedTest": "On one eligible account, post the same idea as three trials on consecutive days at one hour with auto-share off: A = new caption and overlay only, B = new spoken hook and first shot, C = B plus a re-cut and grade. Record whether the upload warning appears and views at 24 and 48 hours. Expected if the reports hold: A is warned or stalls, B and C get normal trial reach. A result where A matches B would weaken the creator reports.",
+  "excluded": "Any step meant to hide reposted content from detection (metadata scrubbing, re-encoding tricks) is left out under the Sauce rule against restriction evasion."
+}
