@@ -150,6 +150,19 @@
     "specialty": "paywalls"
   },
   {
+    "slug": "adapty-onboarding",
+    "name": "Adapty Onboarding Roaster",
+    "kind": "expert",
+    "specialty": "onboarding",
+    "profile": {
+      "label": "Read the onboarding report",
+      "url": "https://adapty.io/state-of-onboarding/"
+    },
+    "headline": "Your onboarding. The benchmarks. No sugarcoating.",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/adapty.svg"
+  },
+  {
     "slug": "marc-louvion",
     "name": "Marc Louvion",
     "handle": "marclou",

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "sourceUrl": "https://adapty.io/state-of-onboarding/",
+  "reportUrl": "https://adapty.io/state-of-onboarding/report/",
+  "sourceTitle": "State of Onboarding 2026",
+  "author": "Adapty",
+  "checkedAt": "2026-11-19",
+  "publicationDate": "2026-11-16",
+  "reportPeriod": "2025-11-01 to 2026-10-31 (App Store; per-user funnels and trials use November 2025 to September 2026, followed 30 days)",
+  "skill": {
+    "url": "https://github.com/vkharlan-adapt/state-of-onboarding-2026-skill",
+    "revision": "01809767acfdd6a14322c83fc42fdf1093ba9478",
+    "committedAt": "2026-11-13",
+    "license": "MIT, Copyright (c) 2026 Adapty Tech Inc.",
+    "skillSha256": "bfd94069b8d5a40f5b996443bbfa6f9db8b6d568969d7620fa63c97633ab6287",
+    "zipMatchesRepoSkill": true
+  },
+  "reviewScope": "SKILL.md read in full (five chapters, per-point text, data appendix tables A–L, audit procedure). The report page as served at adapty.io/state-of-onboarding/report/ was read as text and all 138 numeric values in it were compared with the skill: every report figure is in the skill except four prices and two percentages inside illustrative paywall mockups. One heading differs (report 1.4: 'Long onboarding flows take 12x longer, not just more screens'; skill: 'take minutes, short ones take seconds'); the numbers are identical.",
+  "linkCorrection": "The skill cites https://adapty.io/state-of-onboarding-2026/, which returned HTTP 404 on 2026-11-19. Sauce cites the landing page https://adapty.io/state-of-onboarding/ and section anchors of https://adapty.io/state-of-onboarding/report/.",
+  "visuals": {
+    "savedVisualCount": 0,
+    "basis": "Report charts are drawn client-side and the report page sits behind Adapty's free sign-up (a key emailed after registration). The gate was not bypassed, so no chart was rendered or saved. The landing and report pages' raster images were inspected: decorative teaser cards with cropped or unlabelled charts, phone mockups, stock portraits and logos, none a complete labelled chart. Every chart value is available as tables in the MIT skill, which the persona uses."
+  },
+  "limits": "Dated observational report from apps whose onboarding flows run on Adapty, App Store only. Underlying app data and causal effects were not independently audited. Chapter 3 uses ScreensDesign's top-50 US app library and describes design patterns, not performance. No generated-answer evaluation beyond the automated DeepSeek screen.",
+  "comparison": {
+    "verdict": "No direct conflict found in the material checked. Mostly complementary; two context-dependent differences recorded with proposed tests.",
+    "complementary": [
+      {
+        "source": "Adapty, State of Paywalls 2026 (Paywall Roaster persona)",
+        "url": "https://adapty.io/state-of-paywalls/",
+        "note": "Same publisher; onboarding paywalls convert almost 4x later ones and onboarding personalization lifted ARPU 13–35% in its tests. The onboarding report cites that range; different denominators (paywall viewers versus onboarding opens) are kept apart."
+      },
+      {
+        "source": "Marcus Burke, Meta ad-to-onboarding fit",
+        "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+        "note": "Same advice as 1.3/4.2: the first screen and paywall should continue the ad's promise."
+      },
+      {
+        "source": "Mau Baron, screen-level analytics (Prayer Lock 75% to 95% paywall reach)",
+        "url": "https://x.com/maubaron/status/2096731942263676958",
+        "note": "Consistent with measuring drop-off per screen (Table F)."
+      },
+      {
+        "source": "Vahe Baghdasaryan and Hannah Parvaz on carrying onboarding answers to the paywall",
+        "url": "https://x.com/vahebagdasar/status/2109993904787603965",
+        "note": "Consistent with 3.1/5.1: few apps reuse answers on the paywall."
+      },
+      {
+        "source": "David Attias, onboarding length matters less than relevance",
+        "url": "https://x.com/david_attisaas/status/2043933398129934562",
+        "note": "Consistent with 'keep questions you use later' (2.2)."
+      },
+      {
+        "source": "Alex Vech, skip onboarding when the tool is the product",
+        "url": "https://x.com/VechAlex/status/2039024591369130281",
+        "note": "Consistent with Utilities' 4-screen median and 10% personalization."
+      },
+      {
+        "source": "Daphne Tideman via Growth Gems: completion is a vanity metric",
+        "url": "https://www.youtube.com/watch?v=N-yksve6TlE&t=466s",
+        "note": "Consistent with 'judge length by revenue per open, not completion alone'."
+      }
+    ],
+    "contextDependent": [
+      {
+        "topic": "Short versus long onboarding",
+        "positions": [
+          "Adapty 2.3/2.4 (cross-app, observational): 1–5 screen flows start more trials per open (4.95% vs 2.13–2.84%) but 21+ flows sell more paid subscriptions and earn $1.39 per open; mostly Health & Fitness and Education.",
+          "Gabriel A. (one app, reported): a shorter flow raised paywall reach 97% vs 87% but produced 15% fewer trials; revenue not yet evaluated. https://x.com/dimtri_G/status/2112217459872993404",
+          "Jack Friks (opinion, Nov 2025): about three steps; long flows work through sunk cost. https://x.com/jackfriks/status/1985692666282057827"
+        ],
+        "why": "Cross-app medians mix categories that sell differently; within-app tests change only length. Neither establishes the effect for another app.",
+        "nextStep": "Proposed test: randomize new users in one app between the current flow and a version without questions the paywall or product never uses; primary metric revenue per onboarding open at day 30; guardrails trial-to-paid and day-one trial cancellations. A shorter flow that keeps revenue per open within noise and raises paywall reach would favour short; a drop in paid per open would favour keeping the questions."
+      },
+      {
+        "topic": "Sign-up during onboarding",
+        "positions": [
+          "Adapty Table J (design prevalence, not performance): sign-up appears in 48% of top apps' onboarding flows, 84% in Health & Fitness.",
+          "Lino Leighton (claim without a reported test): ask for an account only after purchase; he says it raises conversion by at least 3%. https://x.com/LinoLeighton/status/2098169349714726917"
+        ],
+        "why": "Prevalence among top apps is not evidence that sign-up converts; Lino's figure is unaudited.",
+        "nextStep": "Proposed test: move account creation after purchase for half of new users; primary metric paid per onboarding open; guardrails restore-purchase support tickets and day-7 retention."
+      }
+    ]
+  },
+  "notes": {
+    "mentorLibrary": "content/founders/adapty-onboarding/library.json (23 verified notes, one per report finding, anchored to report sections)",
+    "shared": [
+      "adapty-onboarding-2026-first-screen",
+      "adapty-onboarding-2026-length-revenue",
+      "adapty-onboarding-2026-answers-to-paywall",
+      "adapty-onboarding-2026-test-sizing"
+    ]
+  }
+}

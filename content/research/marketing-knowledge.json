@@ -21898,5 +21898,140 @@
     "application": "Sauce synthesis: once you buy on two or more networks, use one deduplicated attribution view so channels do not each claim the same payer, but keep it as one view among three: platform reports for in-platform optimisation, the attribution tool for cross-channel comparison, and blended totals (spend divided by new payers) as the anchor. Check the price at your event volume before committing.",
     "limits": "Vendor-published sales page for its own attribution product (an MMP); undated, unaudited, no customer data or methodology. 'One campaign per install' is a crediting rule (which touch wins), not proof that the ad caused the install; it is not an incrementality measurement. The page does not explain how per-ad trials and subscriptions are measured for iOS users who decline tracking (SKAdNetwork/AdAttributionKit data is aggregated and delayed). Setup time and prices are the vendor's claims as listed Nov 19, 2026 and can change; the 30-day trial is a promotional offer, not guidance.",
     "visuals": []
+  },
+  {
+    "author": "Adapty (State of Onboarding 2026)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-16",
+    "checkedAt": "2026-11-19",
+    "coverage": "Adapty's MIT skill read in full and the published report text checked number by number on Nov 19, 2026 (content/research/adapty-onboarding-provenance.json). Report charts sit behind a sign-up and were not saved.",
+    "visuals": [],
+    "id": "adapty-onboarding-2026-first-screen",
+    "title": "Adapty State of Onboarding 2026: 10.2% of onboarding sessions end on the first screen",
+    "url": "https://adapty.io/state-of-onboarding/report/#p13",
+    "topics": [
+      "onboarding",
+      "first screen",
+      "drop-off",
+      "ad promise",
+      "screen 1"
+    ],
+    "activationTopics": [
+      "drop-off",
+      "dropoff",
+      "screen"
+    ],
+    "activationPhrases": [
+      "onboarding drop-off",
+      "users quit on the first screen",
+      "first onboarding screen",
+      "onboarding drop off"
+    ],
+    "summary": "Adapty's State of Onboarding 2026 (App Store, Nov 2025–Oct 2026, median app): 10.2% of onboarding sessions end on screen 1 (p25–p75 6.2–18.2%), five times more than any later screen (screen 2 1.8%, screens 11–20 0.6% each). Users who get past the opening mostly finish. Adapty reads screen 1 as the ad handover: if it does not confirm what the creative promised, users leave.",
+    "application": "Sauce synthesis: measure drop-off per screen; if screen 1 loses more than the range, test a first screen that repeats the ad or store promise against the current one.",
+    "limits": "Per-session drop-off, not per-open completion; cross-app median from apps on Adapty, not a target or a forecast."
+  },
+  {
+    "author": "Adapty (State of Onboarding 2026)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-16",
+    "checkedAt": "2026-11-19",
+    "coverage": "Adapty's MIT skill read in full and the published report text checked number by number on Nov 19, 2026 (content/research/adapty-onboarding-provenance.json). Report charts sit behind a sign-up and were not saved.",
+    "visuals": [],
+    "id": "adapty-onboarding-2026-length-revenue",
+    "title": "Adapty State of Onboarding 2026: longer flows complete less but 21+ screen flows earn more per open (not causal)",
+    "url": "https://adapty.io/state-of-onboarding/report/#p24",
+    "topics": [
+      "onboarding",
+      "onboarding length",
+      "long onboarding",
+      "short onboarding",
+      "screens",
+      "revenue per open",
+      "completion"
+    ],
+    "activationTopics": [
+      "screens",
+      "length"
+    ],
+    "activationPhrases": [
+      "how long should my onboarding be",
+      "how many screens should my onboarding have",
+      "long or short onboarding",
+      "shorter onboarding"
+    ],
+    "summary": "Adapty's State of Onboarding 2026 (median app): completion per open falls with length, 89.7% for 1–5 screens, 74.7% for 6–10, 68.0% for 11–20 and 62.8% for 21+. Trial starts per open: 4.95%, 3.71%, 2.13%, 2.84%. Paid per open: 1.20%, 1.60%, 1.47%, 2.33%. Revenue per open: $0.36, $0.48, $0.33, $1.39. The median onboarding has 5 screens (Health & Fitness 12, Utilities 4).",
+    "application": "Sauce synthesis: judge length by paid conversion and revenue per open, not completion; drop questions nothing uses later and test length inside your own app.",
+    "limits": "Observational and not causal: 21+ screen flows are mostly Health & Fitness and Education quiz flows. Adding screens is not shown to raise revenue."
+  },
+  {
+    "author": "Adapty (State of Onboarding 2026)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-16",
+    "checkedAt": "2026-11-19",
+    "coverage": "Adapty's MIT skill read in full and the published report text checked number by number on Nov 19, 2026 (content/research/adapty-onboarding-provenance.json). Report charts sit behind a sign-up and were not saved.",
+    "visuals": [],
+    "id": "adapty-onboarding-2026-answers-to-paywall",
+    "title": "Adapty State of Onboarding 2026: half of top apps personalize onboarding, few carry the answers to the paywall",
+    "url": "https://adapty.io/state-of-onboarding/report/#p31",
+    "topics": [
+      "onboarding",
+      "personalization",
+      "quiz",
+      "paywall",
+      "goal",
+      "plan screen"
+    ],
+    "activationTopics": [
+      "quiz",
+      "personalize",
+      "personalized",
+      "personalization"
+    ],
+    "activationPhrases": [
+      "use quiz answers on the paywall",
+      "personalize the paywall",
+      "onboarding quiz"
+    ],
+    "summary": "Adapty's State of Onboarding 2026: 52% of top-50 US apps per category personalize the onboarding (quiz, plan screen or answer playback; Health & Fitness 88%, Utilities 10%), a third of quiz apps show no plan or playback, and only 9% of paywalls use the user's name or goal. In Adapty data only 19.2% of apps save user attributes during onboarding. Adapty cites State of Paywalls tests where onboarding personalization lifted ARPU 13–35%.",
+    "application": "Sauce synthesis: if the onboarding asks questions, test a paywall headline or plan that repeats the stated goal against the current paywall.",
+    "limits": "Top-app shares are design patterns from ScreensDesign (goal, name and paywall shares: manual check of 70 apps, a lower bound), not conversion. The ARPU range is other apps' test outcomes, not a forecast."
+  },
+  {
+    "author": "Adapty (State of Onboarding 2026)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-16",
+    "checkedAt": "2026-11-19",
+    "coverage": "Adapty's MIT skill read in full and the published report text checked number by number on Nov 19, 2026 (content/research/adapty-onboarding-provenance.json). Report charts sit behind a sign-up and were not saved.",
+    "visuals": [],
+    "id": "adapty-onboarding-2026-test-sizing",
+    "title": "Adapty State of Onboarding 2026: 1 in 6 onboarding tests finds a clear winner on paid conversion",
+    "url": "https://adapty.io/state-of-onboarding/report/#p53",
+    "topics": [
+      "onboarding",
+      "A/B test",
+      "test size",
+      "no winner",
+      "paid conversion",
+      "experiments"
+    ],
+    "activationTopics": [
+      "winner",
+      "inconclusive",
+      "variations"
+    ],
+    "activationPhrases": [
+      "onboarding a/b test",
+      "test my onboarding",
+      "no winner",
+      "inconclusive onboarding test"
+    ],
+    "summary": "Adapty's State of Onboarding 2026: 72.7% of onboarding A/B tests find a clear winner (p below 0.05) on completion, 28.1% on trial starts per open and 16.2% on paid conversion per open; the median variation collects 43 paid conversions. 23.5% of apps ran any onboarding test in the year (large apps 68.2%, small 15.5%) and 56.5% used one flow all year.",
+    "application": "Sauce synthesis: size onboarding tests for paid conversions, test fewer variations, and give a no-winner result more data before dropping it.",
+    "limits": "Win rates count tests, not lifts; apps on Adapty only."
   }
 ]

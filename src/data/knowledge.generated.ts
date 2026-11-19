@@ -12282,6 +12282,470 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     }
   ],
   "adapty": [],
+  "adapty-onboarding": [
+    {
+      "id": "adapty-onboarding-funnel",
+      "title": "Adapty State of Onboarding 2026: 9 in 10 users finish the onboarding. Most still don't pay",
+      "url": "https://adapty.io/state-of-onboarding/report/#p01",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "onboarding funnel",
+        "completion",
+        "paywall",
+        "trial",
+        "paid conversion",
+        "finish onboarding"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 0.1 9 in 10 users finish the onboarding. Most still don't pay. Per user, median app (users followed for 30 days): opened 100%, completed 91.3%, saw a paywall within 1 day 81.5%, started a trial within 30 days 4.45% (apps with trials), became paid within 30 days 1.75%. 94.7% of users who finish see a paywall within a day vs. 1.2% of those who leave early. The big drop is between the paywall and the purchase.\n\nLimits: Per-user funnel (users followed 30 days); not comparable with per-open completion."
+    },
+    {
+      "id": "adapty-onboarding-revenue-per-open",
+      "title": "Adapty State of Onboarding 2026: Entertainment earns $0.98 per open. Utilities earns $0.24",
+      "url": "https://adapty.io/state-of-onboarding/report/#p02",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "revenue per open",
+        "revenue",
+        "category",
+        "region",
+        "entertainment",
+        "utilities"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 0.2 Entertainment earns $0.98 per open. Utilities earns $0.24. The median app earns $0.37 in gross revenue per onboarding open. By region: US $0.56, LATAM $0.40, Europe $0.39, APAC $0.26, MEA $0.24. By category: Entertainment $0.98, Productivity $0.56, Education $0.50, Health & Fitness $0.48, Lifestyle $0.47, Photo & Video $0.32, Utilities $0.24. Utilities, the category with the highest completion, earns the least. (Table C)\n\n| Region | Category | Trial starts ÷ opens, % | New paid ÷ opens, % | Revenue per open, USD |\n|---|---|---|---|---|\n| All regions | All categories | 3.31 (1.1–6.54) | 1.4 (0.49–2.7) | 0.37 (0.12–0.87) |\n| US | All categories | 3.4 (1.15–6.76) | 2.06 (0.76–4.13) | 0.56 (0.23–1.56) |\n| Europe | All categories | 3.3 (1.16–6.43) | 1.04 (0.47–2.06) | 0.39 (0.12–0.76) |\n| APAC | All categories | 3.61 (1.28–7.42) | 1.02 (0.38–2.74) | 0.26 (0.09–0.64) |\n| LATAM | All categories | 4.1 (1.29–6.68) | 1.3 (0.47–2.76) | 0.40 (0.12–0.90) |\n| MEA | All categories | 2.45 (1.13–5.22) | 0.79 (0.3–2) | 0.24 (0.08–0.60) |\n\nLimits: Gross revenue before store fees, including renewals; not net revenue or LTV."
+    },
+    {
+      "id": "adapty-onboarding-completion-benchmarks",
+      "title": "Adapty State of Onboarding 2026: US users are the least likely to finish the onboarding",
+      "url": "https://adapty.io/state-of-onboarding/report/#p11",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "completion rate",
+        "onboarding completion",
+        "benchmark",
+        "region",
+        "category",
+        "US"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 1.1 US users are the least likely to finish the onboarding. Completion per open, median app: 79.4% (p90 94.1%). US 70.0%, 11–15 points below every other region (LATAM 85.3%, MEA 82.7%, APAC 82.6%, Europe 80.8%). That's the reverse of State of Paywalls, where the US converted best. By category: Utilities 89.8%, Photo & Video 84.4%, Productivity 82.6%, Lifestyle 77.2%, Education 67.0%, Entertainment 66.3%, Health & Fitness 65.1%. The categories with the longest flows lose the most users. (Table A)\n\nLimits: Completion per open (Table A); per-user completion is a different metric.",
+      "principle": true
+    },
+    {
+      "id": "adapty-onboarding-paid-per-open",
+      "title": "Adapty State of Onboarding 2026: The US completes least and converts most",
+      "url": "https://adapty.io/state-of-onboarding/report/#p12",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "paid conversion",
+        "paid per open",
+        "conversion",
+        "US",
+        "category"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 1.2 The US completes least and converts most. New paid subscriptions per onboarding open (direct purchases plus trial conversions): all 1.40%; US 2.06%, about twice Europe (1.04%) and APAC (1.02%); LATAM 1.30%, MEA 0.79%. By category: Health & Fitness and Entertainment 2.38%, Education 2.18%, Productivity 1.93%, Lifestyle 1.72%, Photo & Video 1.16%, Utilities 0.87%. The category ranking is close to the reverse of completion. (Table C)\n\nLimits: Observational; categories that complete least sell most because they sell differently."
+    },
+    {
+      "id": "adapty-onboarding-first-screen",
+      "title": "Adapty State of Onboarding 2026: 10.2% of sessions end on the very first screen",
+      "url": "https://adapty.io/state-of-onboarding/report/#p13",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "first screen",
+        "drop-off",
+        "drop off",
+        "screen 1",
+        "quit",
+        "leave",
+        "ad promise",
+        "sessions"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 1.3 10.2% of sessions end on the very first screen. That's five times more than on any later screen: screen 2 1.8%, screen 3 1.5%, screens 4–10 1.2% down to 0.5%, screens 11–20 0.6% per screen on average. Users who get past the opening mostly finish. Screen 1 is where the ad hands over: if it doesn't confirm what the creative promised, users leave before the onboarding starts. (Table F)\n\n| Screen | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11–20 (avg per screen) |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Median | 10.2 | 1.8 | 1.5 | 1.2 | 1.0 | 0.8 | 0.6 | 0.6 | 0.7 | 0.5 | 0.6 |\n| p25–p75 | 6.2–18.2 | 0.7–5.4 | 0.6–4.2 | 0.4–3.3 | 0.4–2.6 | 0.3–2.2 | 0.3–1.4 | 0.3–1.6 | 0.3–1.1 | 0.1–1.1 | 0.3–1.2 |\n\nLimits: Per-session drop-off, a different denominator from per-open completion; a cross-app median, not a target.",
+      "principle": true
+    },
+    {
+      "id": "adapty-onboarding-time-to-complete",
+      "title": "Adapty State of Onboarding 2026: Long onboarding flows take minutes, short ones take seconds",
+      "url": "https://adapty.io/state-of-onboarding/report/#p14",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "time to complete",
+        "seconds",
+        "onboarding length",
+        "duration"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 1.4 Long onboarding flows take minutes, short ones take seconds. The median onboarding takes 14 seconds to complete. 1–5 screens 6 s, 6–10 32 s, 11–20 71 s, 21+ 172 s (almost three minutes). Users spend about 2 s per screen in short flows and about 5.5 s in long ones, where many screens are questions. (Table E)\n\nLimits: Each app's most-used onboarding; describes time, not quality."
+    },
+    {
+      "id": "adapty-onboarding-countries",
+      "title": "Adapty State of Onboarding 2026: Hungary finishes 31 points more often than Switzerland",
+      "url": "https://adapty.io/state-of-onboarding/report/#p15",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "country",
+        "countries",
+        "Switzerland",
+        "Hungary",
+        "UK",
+        "Australia",
+        "Brazil",
+        "completion",
+        "revenue per open"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 1.5 Hungary finishes 31 points more often than Switzerland. Country completion ranges from 59.8% (Switzerland) to 90.9% (Hungary). Wealthy, English-speaking markets finish least: Switzerland, Ireland 61.3%, Denmark 62.1%, Austria 62.6%, Finland 62.7%, South Africa 67.4%, New Zealand 67.7%, US 70.0%, Australia 72.5%, UK 76.1%. Latin America and Southeast Asia finish most, around 90%. Completion and value run in opposite directions: Australia earns $1.23 per open and the UK $0.87, while Brazil completes 86.4% and earns $0.26. (Table H)\n\nLimits: Countries need 10+ qualifying apps; countries near the floor have wide ranges. Full table H is in the persona pack."
+    },
+    {
+      "id": "adapty-onboarding-screens-by-category",
+      "title": "Adapty State of Onboarding 2026: Health & Fitness flows run 3x longer than Utilities",
+      "url": "https://adapty.io/state-of-onboarding/report/#p21",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "onboarding length",
+        "screens",
+        "how many screens",
+        "category",
+        "health & fitness",
+        "education",
+        "utilities"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 2.1 Health & Fitness flows run 3x longer than Utilities. The median onboarding has 5 screens (p25 3, p75 9, p90 20). Health & Fitness 12, Education 9, Lifestyle 8, Entertainment 8, Photo & Video 5, Productivity 4, Utilities 4. The long categories sell a personal plan, which needs questions first. (Table E)\n\nLimits: Screen counts of each app's most-used onboarding; a median is not a recommended length."
+    },
+    {
+      "id": "adapty-onboarding-length-completion",
+      "title": "Adapty State of Onboarding 2026: Every extra screen costs completion",
+      "url": "https://adapty.io/state-of-onboarding/report/#p22",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "onboarding length",
+        "completion",
+        "extra screen",
+        "long onboarding",
+        "short onboarding",
+        "drop-off",
+        "mid-flow"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 2.2 Every extra screen costs completion. Completion per open: 1–5 screens 89.7%, 6–10 74.7%, 11–20 68.0%, 21+ 62.8%. Short flows lose users on screen 1 (8.6%); long flows lose them mid-flow (19.3% in 21+ screen flows). Under 1% leave on the second-to-last screen in every bucket: users who reach the end stay for the paywall. (Table E)\n\nLimits: Observational, across apps; not a within-app test of adding or removing screens."
+    },
+    {
+      "id": "adapty-onboarding-length-conversion",
+      "title": "Adapty State of Onboarding 2026: Longer flows start fewer trials but sell more subscriptions",
+      "url": "https://adapty.io/state-of-onboarding/report/#p23",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "onboarding length",
+        "trial starts",
+        "paid conversion",
+        "long onboarding",
+        "short onboarding"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 2.3 Longer flows start fewer trials but sell more subscriptions. Trial starts per open (apps with trials): 4.95% for 1–5 screens, 3.71% for 6–10, 2.13% for 11–20, 2.84% for 21+. New paid subscriptions per open: 1.20%, 1.60%, 1.47%, 2.33%. Not causal: long flows are mostly Health & Fitness and Education. Length doesn't stop apps from selling. (Table E)\n\nLimits: Not causal: long flows are mostly Health & Fitness and Education."
+    },
+    {
+      "id": "adapty-onboarding-length-revenue",
+      "title": "Adapty State of Onboarding 2026: The longest onboarding flows earn 4x more per open",
+      "url": "https://adapty.io/state-of-onboarding/report/#p24",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "onboarding length",
+        "revenue per open",
+        "long onboarding",
+        "21 screens",
+        "more screens",
+        "add screens"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 2.4 The longest onboarding flows earn 4x more per open. Revenue per open: 1–5 screens $0.36, 6–10 $0.48, 11–20 $0.33, 21+ $1.39. Revenue per new paid subscriber: $28.2, $27.4, $33.1, $49.4. Between 1 and 20 screens, revenue per open stays at $0.33–0.48; the gain at 21+ comes with the quiz-led flows of Health & Fitness and Education. Not causal. (Table E)\n\n| Screens | Completion per open, % | Trial starts ÷ opens, % | New paid ÷ opens, % | Revenue per open, USD | Revenue per new paid subscriber, USD | Seconds to complete |\n|---|---|---|---|---|---|---|\n| 1–5 | 89.7 (78.7–93.2) | 4.95 (1.30–8.15) | 1.20 (0.44–2.45) | 0.36 (0.10–0.73) | 28.2 | 6 (4–11; p90 17) |\n| 6–10 | 74.7 (60.4–87.8) | 3.71 (1.69–6.68) | 1.60 (0.58–3.37) | 0.48 (0.15–0.86) | 27.4 | 32 (17–49; p90 64) |\n| 11–20 | 68.0 (50.7–85.4) | 2.13 (0.55–4.40) | 1.47 (0.30–3.89) | 0.33 (0.13–1.21) | 33.1 | 71 (39–101; p90 134) |\n| 21+ | 62.8 (30.8–74.1) | 2.84 (0.62–5.42) | 2.33 (0.81–7.27) | 1.39 (0.29–3.59) | 49.4 | 172 (110–198; p90 275) |\n\nLimits: Not causal: the 21+ gain comes with the quiz-led flows of Health & Fitness and Education. Adding screens is not shown to raise revenue.",
+      "principle": true
+    },
+    {
+      "id": "adapty-onboarding-personalization-top-apps",
+      "title": "Adapty State of Onboarding 2026: 52% of top apps personalize. Few carry it to the paywall",
+      "url": "https://adapty.io/state-of-onboarding/report/#p31",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "personalization",
+        "personalize",
+        "quiz",
+        "plan screen",
+        "paywall",
+        "goal",
+        "name question",
+        "top apps"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 3.1 52% of top apps personalize. Few carry it to the paywall. Personalizes = has a quiz, a \"building your plan\" screen or a screen that plays an answer back. All 7 categories 52%: Health & Fitness 88%, Education 80%, Lifestyle 73%, Entertainment 40%, Photo & Video 40%, Productivity 30%, Utilities 10%. A third of top apps with a quiz (33%) show no plan screen and no playback: users answer, then see nothing change. Personalization signals, share of top apps: quiz 46%, goal or intent question 34%, \"building your plan\" screen 34%, name question 26%, \"How did you hear about us?\" 16% (42% in Health & Fitness, 0% in Utilities), reinforcement screen 12%, health-data request 12%, paywall uses name or goal 9% (all in Health & Fitness, Education and Lifestyle). Goal, name and paywall shares come from a manual check of 70 apps and are a lower bound. (Table I)\n\nLimits: ScreensDesign library of the top 50 US App Store apps per category: design patterns, not conversion evidence. Goal, name and paywall shares come from a manual check of 70 apps (a lower bound)."
+    },
+    {
+      "id": "adapty-onboarding-eight-screens",
+      "title": "Adapty State of Onboarding 2026: the eight screens top apps add to their onboarding",
+      "url": "https://adapty.io/state-of-onboarding/report/#p34",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "top apps",
+        "feature carousel",
+        "quiz",
+        "social proof",
+        "notification warm-up",
+        "sign-up",
+        "rating prompt",
+        "welcome screen",
+        "anatomy"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). The 8 common screens of a top-grossing onboarding: (share of top apps with at least one, all 7 categories, typical order, not measured): feature carousel 54%, quiz 46%, social proof 41%, notification warm-up 39%, \"building your plan\" 34%, sign-up 48%, rating prompt warm-up 37%, welcome screen after purchase 52%.\n\nLimits: ScreensDesign library of the top 50 US App Store apps per category: design patterns, not conversion evidence. Typical order, not measured."
+    },
+    {
+      "id": "adapty-onboarding-category-promise",
+      "title": "Adapty State of Onboarding 2026: Each category sells a different promise before the paywall",
+      "url": "https://adapty.io/state-of-onboarding/report/#p32",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "top apps",
+        "design",
+        "testimonials",
+        "before/after",
+        "discount",
+        "trial timeline",
+        "price per week",
+        "category",
+        "copy",
+        "quiz"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 3.2 Each category sells a different promise before the paywall. Health & Fitness and Education sell the plan: a quiz, a \"building your plan\" screen (about 70%) and testimonials (54–62%). Photo & Video sells the result: before/after screens in 54% and a discount offer in 74%. Education explains the trial most: a trial timeline in 50% vs. 10% in Utilities. Lifestyle shows the price per week or day most often (65%). (Table J)\n\nLimits: ScreensDesign library of the top 50 US App Store apps per category: design patterns, not conversion evidence.",
+      "principle": true
+    },
+    {
+      "id": "adapty-onboarding-paywall-position",
+      "title": "Adapty State of Onboarding 2026: Top apps put the paywall last, not first",
+      "url": "https://adapty.io/state-of-onboarding/report/#p33",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "paywall position",
+        "paywall placement",
+        "paywall at the end",
+        "paywall first",
+        "top apps",
+        "two paywalls"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 3.3 Top apps put the paywall last, not first. First paywall position, 20 top apps checked screen by screen: end of the onboarding 14, mid-flow 3, first 3 screens 1, not in the recording 2. Only 2 of 20 show it straight after a \"your plan is ready\" screen; the screen before it varies (sign-up, social proof, a trial explainer, a privacy prompt). One paywall is the norm: 2+ paywalls in 8% of top apps (Health & Fitness 12%, Photo & Video 12%, Lifestyle, Entertainment and Productivity 8%, Education and Utilities 4%).\n\nLimits: 20 top apps checked screen by screen; patterns, not performance."
+    },
+    {
+      "id": "adapty-onboarding-finishers-pay",
+      "title": "Adapty State of Onboarding 2026: Finishing the onboarding is the strongest predictor of paying",
+      "url": "https://adapty.io/state-of-onboarding/report/#p41",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "finish onboarding",
+        "completers",
+        "trial",
+        "paid",
+        "leave early",
+        "skip"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 4.1 Finishing the onboarding is the strongest predictor of paying. Within 30 days, users who complete the onboarding start trials at 5.47% vs. 0.24% for users who leave early (14x), and become paid at 2.00% vs. 0.09%. Not causal: users who leave early had less intent, and almost none of them see a paywall.\n\nLimits: Not causal: users who leave early had less intent, and almost none of them see a paywall."
+    },
+    {
+      "id": "adapty-onboarding-ad-vs-organic",
+      "title": "Adapty State of Onboarding 2026: Ad users finish the onboarding 5 points more often than organic users",
+      "url": "https://adapty.io/state-of-onboarding/report/#p42",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "Meta ads",
+        "paid traffic",
+        "organic",
+        "Apple Search Ads",
+        "ad users",
+        "completion",
+        "ads"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 4.2 Ad users finish the onboarding 5 points more often than organic users. Same apps, median per-app gap: all paid traffic +5.0 points completion, +0.28 points paid within 30 days; Apple Search Ads +3.5 and 0.00; Meta +10.7 and +1.19. Group medians: completion all paid 86.0% vs. organic 76.2%, Apple Search Ads 83.4% vs. 79.2%, Meta 67.0% vs. 55.5%; paid within 30 days all paid 2.00% vs. 1.79%, Apple Search Ads 1.83% vs. 1.65%, Meta 5.49% vs. 4.75%. Ads deliver intent; the onboarding's job is to keep it by continuing the promise that made the user tap.\n\n| Traffic | Completion, paid users | Completion, organic users | Gap, points (median per-app gap) | Paid, paid users | Paid, organic users | Gap, points (median per-app gap) |\n|---|---|---|---|---|---|---|\n| All paid traffic | 86.0 | 76.2 | +5.0 | 2.00 | 1.79 | +0.28 |\n| Apple Search Ads | 83.4 | 79.2 | +3.5 | 1.83 | 1.65 | 0.00 |\n| Meta | 67.0 | 55.5 | +10.7 | 5.49 | 4.75 | +1.19 |\n\nLimits: Same apps in both groups; paid = Apple Search Ads plus networks tracked by AppsFlyer or Adjust. Not a forecast for one campaign; TikTok and Google ads are not broken out.",
+      "principle": true
+    },
+    {
+      "id": "adapty-onboarding-trial-quality-length",
+      "title": "Adapty State of Onboarding 2026: Longer onboarding flows produce trials that convert better",
+      "url": "https://adapty.io/state-of-onboarding/report/#p43",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "trial to paid",
+        "trial quality",
+        "day-one cancellations",
+        "cancelled",
+        "onboarding length",
+        "trials"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 4.3 Longer onboarding flows produce trials that convert better. Trial → paid: 1–5 screens 19.7%, 6–10 25.3%, 11–20 30.0%, 21+ 30.4%. Trials cancelled within 24 hours: 59.8%, 54.2%, 35.7%, 41.2%. With 2.3: long flows start fewer trials, but those trials are better qualified. One reading: users who answered questions know what they're paying for.\n\nLimits: Observational, across apps."
+    },
+    {
+      "id": "adapty-onboarding-trial-region-plan",
+      "title": "Adapty State of Onboarding 2026: US trials convert best; European trials cancel fastest",
+      "url": "https://adapty.io/state-of-onboarding/report/#p44",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "trial to paid",
+        "weekly trial",
+        "monthly trial",
+        "annual trial",
+        "day-one cancellations",
+        "cancel",
+        "Europe",
+        "US",
+        "region"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 4.4 US trials convert best; European trials cancel fastest. By plan: weekly 20.4% trial → paid, 58.8% cancelled within 24 h; monthly 26.8% / 49.6%; annual 22.0% / 45.3%. By region: US 29.1% / 44.0%, Europe 18.5% / 62.2%, APAC 16.7% / 54.7%, LATAM 17.8% / 59.2%, MEA 18.3% / 56.0%. All apps 22.2% / 53.2%. By category (only three clear the floor): Health & Fitness 33.8% / 37.5%, Lifestyle 27.5% / 45.8%, Utilities 19.7% / 58.7%. (Table D)\n\n| Region | Category | Trial → paid | Cancelled within 24 h |\n|---|---|---|---|\n| All regions | All categories | 22.2 (16.3–30.4) | 53.2 (41.2–62.9) |\n| US | All categories | 29.1 (22–40.3) | 44 (36.9–55.7) |\n| Europe | All categories | 18.5 (12.1–30.3) | 62.2 (48.3–68.2) |\n| APAC | All categories | 16.7 (10.8–24.2) | 54.7 (42.2–64.3) |\n| LATAM | All categories | 17.8 (12.5–28.2) | 59.2 (46.9–67) |\n| MEA | All categories | 18.3 (11.5–22.6) | 56 (42.8–62.9) |\n\nLimits: Day-one cancellation = auto-renew turned off within 24 hours of the trial start; trials started Nov 2025–Sep 2026.",
+      "principle": true
+    },
+    {
+      "id": "adapty-onboarding-plan-mix",
+      "title": "Adapty State of Onboarding 2026: Weekly plans dominate everywhere except Health & Fitness",
+      "url": "https://adapty.io/state-of-onboarding/report/#p45",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "weekly plan",
+        "annual plan",
+        "plan mix",
+        "weekly",
+        "annual",
+        "health & fitness"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 4.5 Weekly plans dominate everywhere except Health & Fitness. 62% of apps sell mostly weekly plans to users who went through the onboarding (over half of their sales); 17% sell mostly annual. The median app's mix is 71% weekly. Health & Fitness: 35% of apps mostly annual, 29% mostly weekly. US has the largest annual share (19% of the median app's sales); APAC the largest weekly share (84%). (Table G)\n\nLimits: Share of the median app's sales after the onboarding; Entertainment has too few apps."
+    },
+    {
+      "id": "adapty-onboarding-save-answers",
+      "title": "Adapty State of Onboarding 2026: Only 1 in 5 apps save what users answer",
+      "url": "https://adapty.io/state-of-onboarding/report/#p51",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "personalization",
+        "save answers",
+        "user attributes",
+        "quiz answers",
+        "paywall",
+        "ARPU"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 5.1 Only 1 in 5 apps save what users answer. 19.2% of apps write new user attributes during the onboarding, the closest signal of quiz answers being kept. Small apps 15.0%, mid 26.1%, large 40.9%. The rest show every user the same paywall. In State of Paywalls, onboarding personalization lifted ARPU by 13–35%.\n\nLimits: Writing user attributes is the closest signal of answers being kept, not proof of use. The 13–35% ARPU lift is from State of Paywalls tests elsewhere, not a forecast.",
+      "principle": true
+    },
+    {
+      "id": "adapty-onboarding-testing-frequency",
+      "title": "Adapty State of Onboarding 2026: Large apps run 11 onboarding variations a year; most small apps never test",
+      "url": "https://adapty.io/state-of-onboarding/report/#p52",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "A/B test",
+        "onboarding test",
+        "variations",
+        "experiments",
+        "small apps",
+        "large apps"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 5.2 Large apps run 11 onboarding variations a year; most small apps never test. Apps with at least one onboarding A/B test in the year: all 23.5%, small 15.5%, mid 34.8%, large 68.2%. Onboarding variations used in a year, median app: all 1, small 1, mid 3, large 11. 56.5% of apps used a single onboarding variation all year.\n\nLimits: App size by monthly onboarding opens: small under 1k, mid 1k–10k, large 10k+."
+    },
+    {
+      "id": "adapty-onboarding-test-winners",
+      "title": "Adapty State of Onboarding 2026: 1 in 6 onboarding tests finds a clear winner on paid conversion",
+      "url": "https://adapty.io/state-of-onboarding/report/#p53",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "onboarding",
+        "A/B test",
+        "no winner",
+        "test size",
+        "sample size",
+        "paid conversion",
+        "significance",
+        "experiment"
+      ],
+      "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 5.3 1 in 6 onboarding tests finds a clear winner on paid conversion. Share of tests with a clear winner: completion 72.7%, trial starts per open 28.1%, paid conversion per open 16.2%. Relative gap between the best and worst variation, median test: completion 6.6%, trial starts 11.3%, paid conversion 15.5%. Most tests are too small to prove it: the median variation collects 43 paid conversions. \"No winner\" usually means \"not enough data yet\".\n\nLimits: Clear winner = best and worst variations differ at p < 0.05. Win rates count tests, not lifts.",
+      "principle": true
+    }
+  ],
   "marc-louvion": [
     {
       "id": "a4174b809fbcc0e8",

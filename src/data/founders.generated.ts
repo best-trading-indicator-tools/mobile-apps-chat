@@ -14954,6 +14954,494 @@ export const FOUNDERS: Founder[] = [
     "library": []
   },
   {
+    "slug": "adapty-onboarding",
+    "kind": "expert",
+    "specialty": "onboarding",
+    "name": "Adapty Onboarding Roaster",
+    "profile": {
+      "label": "Read the onboarding report",
+      "url": "https://adapty.io/state-of-onboarding/"
+    },
+    "headline": "Your onboarding. The benchmarks. No sugarcoating.",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/adapty.svg",
+    "bio": "Benchmark your onboarding completion, drop-off, trials and revenue per open against Adapty’s State of Onboarding 2026, or send screenshots of every screen for a scorecard against top apps in your category and the three tests to run first.",
+    "apps": [
+      {
+        "name": "State of Onboarding 2026",
+        "note": "App Store · Nov 2025–Oct 2026 · 5 regions · 7 categories"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "",
+    "exit": null,
+    "tags": [
+      "Onboarding roast",
+      "Completion & drop-off",
+      "Quizzes & personalization",
+      "A/B tests",
+      "Benchmarks"
+    ],
+    "starters": [
+      "Roast my onboarding screenshots. What should I test first?",
+      "My Health & Fitness app sells mostly in the US. 18 screens, 61% of opens complete it. How do I compare?",
+      "How many screens should my onboarding have for my category?",
+      "Users finish the onboarding but few pay. What should we test first?",
+      "Most of our weekly trials are cancelled on day one. What should we change?",
+      "Our onboarding A/B test found no winner. Should we drop the idea?"
+    ],
+    "sources": [
+      {
+        "title": "State of Onboarding 2026 — report",
+        "url": "https://adapty.io/state-of-onboarding/",
+        "type": "article"
+      },
+      {
+        "title": "State of Onboarding 2026 — source skill",
+        "url": "https://github.com/vkharlan-adapt/state-of-onboarding-2026-skill",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "adapty-onboarding-funnel",
+        "title": "Adapty State of Onboarding 2026: 9 in 10 users finish the onboarding. Most still don't pay",
+        "url": "https://adapty.io/state-of-onboarding/report/#p01",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "onboarding funnel",
+          "completion",
+          "paywall",
+          "trial",
+          "paid conversion",
+          "finish onboarding"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-revenue-per-open",
+        "title": "Adapty State of Onboarding 2026: Entertainment earns $0.98 per open. Utilities earns $0.24",
+        "url": "https://adapty.io/state-of-onboarding/report/#p02",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "revenue per open",
+          "revenue",
+          "category",
+          "region",
+          "entertainment",
+          "utilities"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-completion-benchmarks",
+        "title": "Adapty State of Onboarding 2026: US users are the least likely to finish the onboarding",
+        "url": "https://adapty.io/state-of-onboarding/report/#p11",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "completion rate",
+          "onboarding completion",
+          "benchmark",
+          "region",
+          "category",
+          "US"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-paid-per-open",
+        "title": "Adapty State of Onboarding 2026: The US completes least and converts most",
+        "url": "https://adapty.io/state-of-onboarding/report/#p12",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "paid conversion",
+          "paid per open",
+          "conversion",
+          "US",
+          "category"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-first-screen",
+        "title": "Adapty State of Onboarding 2026: 10.2% of sessions end on the very first screen",
+        "url": "https://adapty.io/state-of-onboarding/report/#p13",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "first screen",
+          "drop-off",
+          "drop off",
+          "screen 1",
+          "quit",
+          "leave",
+          "ad promise",
+          "sessions"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-time-to-complete",
+        "title": "Adapty State of Onboarding 2026: Long onboarding flows take minutes, short ones take seconds",
+        "url": "https://adapty.io/state-of-onboarding/report/#p14",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "time to complete",
+          "seconds",
+          "onboarding length",
+          "duration"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-countries",
+        "title": "Adapty State of Onboarding 2026: Hungary finishes 31 points more often than Switzerland",
+        "url": "https://adapty.io/state-of-onboarding/report/#p15",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "country",
+          "countries",
+          "Switzerland",
+          "Hungary",
+          "UK",
+          "Australia",
+          "Brazil",
+          "completion",
+          "revenue per open"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-screens-by-category",
+        "title": "Adapty State of Onboarding 2026: Health & Fitness flows run 3x longer than Utilities",
+        "url": "https://adapty.io/state-of-onboarding/report/#p21",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "onboarding length",
+          "screens",
+          "how many screens",
+          "category",
+          "health & fitness",
+          "education",
+          "utilities"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-length-completion",
+        "title": "Adapty State of Onboarding 2026: Every extra screen costs completion",
+        "url": "https://adapty.io/state-of-onboarding/report/#p22",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "onboarding length",
+          "completion",
+          "extra screen",
+          "long onboarding",
+          "short onboarding",
+          "drop-off",
+          "mid-flow",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-length-conversion",
+        "title": "Adapty State of Onboarding 2026: Longer flows start fewer trials but sell more subscriptions",
+        "url": "https://adapty.io/state-of-onboarding/report/#p23",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "onboarding length",
+          "trial starts",
+          "paid conversion",
+          "long onboarding",
+          "short onboarding"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-length-revenue",
+        "title": "Adapty State of Onboarding 2026: The longest onboarding flows earn 4x more per open",
+        "url": "https://adapty.io/state-of-onboarding/report/#p24",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "onboarding length",
+          "revenue per open",
+          "long onboarding",
+          "21 screens",
+          "more screens",
+          "add screens",
+          "revenue"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-personalization-top-apps",
+        "title": "Adapty State of Onboarding 2026: 52% of top apps personalize. Few carry it to the paywall",
+        "url": "https://adapty.io/state-of-onboarding/report/#p31",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "personalization",
+          "personalize",
+          "quiz",
+          "plan screen",
+          "paywall",
+          "goal",
+          "name question",
+          "top apps"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-eight-screens",
+        "title": "Adapty State of Onboarding 2026: the eight screens top apps add to their onboarding",
+        "url": "https://adapty.io/state-of-onboarding/report/#p34",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "top apps",
+          "feature carousel",
+          "quiz",
+          "social proof",
+          "notification warm-up",
+          "sign-up",
+          "rating prompt",
+          "welcome screen",
+          "anatomy"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-category-promise",
+        "title": "Adapty State of Onboarding 2026: Each category sells a different promise before the paywall",
+        "url": "https://adapty.io/state-of-onboarding/report/#p32",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "top apps",
+          "design",
+          "testimonials",
+          "before/after",
+          "discount",
+          "trial timeline",
+          "price per week",
+          "category",
+          "copy",
+          "quiz",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-paywall-position",
+        "title": "Adapty State of Onboarding 2026: Top apps put the paywall last, not first",
+        "url": "https://adapty.io/state-of-onboarding/report/#p33",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "paywall position",
+          "paywall placement",
+          "paywall at the end",
+          "paywall first",
+          "top apps",
+          "two paywalls",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-finishers-pay",
+        "title": "Adapty State of Onboarding 2026: Finishing the onboarding is the strongest predictor of paying",
+        "url": "https://adapty.io/state-of-onboarding/report/#p41",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "finish onboarding",
+          "completers",
+          "trial",
+          "paid",
+          "leave early",
+          "skip",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-ad-vs-organic",
+        "title": "Adapty State of Onboarding 2026: Ad users finish the onboarding 5 points more often than organic users",
+        "url": "https://adapty.io/state-of-onboarding/report/#p42",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "Meta ads",
+          "paid traffic",
+          "organic",
+          "Apple Search Ads",
+          "ad users",
+          "completion",
+          "ads"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-trial-quality-length",
+        "title": "Adapty State of Onboarding 2026: Longer onboarding flows produce trials that convert better",
+        "url": "https://adapty.io/state-of-onboarding/report/#p43",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "trial to paid",
+          "trial quality",
+          "day-one cancellations",
+          "cancelled",
+          "onboarding length",
+          "trials"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-trial-region-plan",
+        "title": "Adapty State of Onboarding 2026: US trials convert best; European trials cancel fastest",
+        "url": "https://adapty.io/state-of-onboarding/report/#p44",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "trial to paid",
+          "weekly trial",
+          "monthly trial",
+          "annual trial",
+          "day-one cancellations",
+          "cancel",
+          "Europe",
+          "US",
+          "region"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-plan-mix",
+        "title": "Adapty State of Onboarding 2026: Weekly plans dominate everywhere except Health & Fitness",
+        "url": "https://adapty.io/state-of-onboarding/report/#p45",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "weekly plan",
+          "annual plan",
+          "plan mix",
+          "weekly",
+          "annual",
+          "health & fitness"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-save-answers",
+        "title": "Adapty State of Onboarding 2026: Only 1 in 5 apps save what users answer",
+        "url": "https://adapty.io/state-of-onboarding/report/#p51",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "personalization",
+          "save answers",
+          "user attributes",
+          "quiz answers",
+          "paywall",
+          "ARPU"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-testing-frequency",
+        "title": "Adapty State of Onboarding 2026: Large apps run 11 onboarding variations a year; most small apps never test",
+        "url": "https://adapty.io/state-of-onboarding/report/#p52",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "A/B test",
+          "onboarding test",
+          "variations",
+          "experiments",
+          "small apps",
+          "large apps"
+        ]
+      },
+      {
+        "id": "adapty-onboarding-test-winners",
+        "title": "Adapty State of Onboarding 2026: 1 in 6 onboarding tests finds a clear winner on paid conversion",
+        "url": "https://adapty.io/state-of-onboarding/report/#p53",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "onboarding",
+          "A/B test",
+          "no winner",
+          "test size",
+          "sample size",
+          "paid conversion",
+          "significance",
+          "experiment"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "marc-louvion",
     "kind": "founder",
     "name": "Marc Louvion",

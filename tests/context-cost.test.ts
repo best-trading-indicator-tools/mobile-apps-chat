@@ -53,7 +53,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // (main was at 41,084). No section budget was raised.
   // 41,500 (November 19, 2026): the Reddit App Marketer directory line adds 151 characters
   // (main was at 41,255). No section budget was raised.
-  assert.ok(a.persona.length < 41500);
+  // 41,700 (November 19, 2026): the Adapty Onboarding Roaster directory line adds about 150 characters
+  // (main was at 41,406). No section budget was raised.
+  assert.ok(a.persona.length < 41700);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the
@@ -66,7 +68,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // shared rules); no section budget was raised.
   // 80,400 (November 19, 2026): the Reddit App Marketer directory line (151 characters);
   // main was at 80,112. No section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 80400);
+  // 80,600 (November 19, 2026): the Adapty Onboarding Roaster directory line (about 150 characters);
+  // main was at 80,263. No section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 80600);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });
