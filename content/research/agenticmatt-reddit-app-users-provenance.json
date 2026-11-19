@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users",
+  "sourceTitle": "How to get app users from Reddit without getting banned",
+  "author": "Matt Neves (@agenticmatt; Agentic Matt). Byline, meta author and footer name Matt Neves; profile links to x.com/agenticmatt, instagram.com/agenticmatt, tiktok.com/@agenticmatt and youtube.com/@agenticmatt.",
+  "publicationDate": "2026-10-19",
+  "publicationNote": "Page shows 'Updated Oct 19, 2026'; article:published_time is 2026-10-19.",
+  "checkedAt": "2026-11-19",
+  "label": "Reddit App Marketer persona / organic acquisition / Reddit community marketing, first users and beta testers",
+  "reviewScope": "Complete guide text read from the public page (13 sections, the ad-versus-person copy table, the where-to-start table and all templates and prompts). The five inline screenshots were downloaded at their original resolution and inspected. Linked Reddit help-centre pages, Reddit's Q1 2026 shareholder letter, Semrush, Sistrix/Amsive, Paul Graham's essay and Matt's other guides were not re-read; their figures are recorded as the guide cites them.",
+  "secondSource": {
+    "url": "https://www.instagram.com/reel/DeuaAHUJ6Ig/",
+    "method": "Instagram public embed page (https://www.instagram.com/reel/DeuaAHUJ6Ig/embed/captioned/) rendered in headless Chromium without logging in; the 55.4 s MP4 the embed serves was downloaded, its original audio transcribed locally with faster-whisper (small, English) and 12 frames inspected (one every 4.6 s). The video file is not stored or republished.",
+    "videoSha256": "69f984341b2ded2a1aa5e1b32562ed4609f8e7d7d260014267e8da05f3bdd4a4",
+    "caption": "Reddit is the best place to find beta testers. Comment REDDIT for the full guide",
+    "engagementAtReading": "914 likes, 310 comments shown on the embed (engagement, not results)",
+    "adds": "Same tester advice as the guide plus the on-screen 'Before you post' checklist (find a niche community, say you built it, explain the problem, ask for feedback, free tier or extended trial). No new figures.",
+    "notSaved": "Every frame shows the presenter on camera with screenshot overlays that duplicate the guide's own images, so no reel frame is saved (presenter rule)."
+  },
+  "excluded": "Guide cover images for related guides, the author photo (matt.jpg), newsletter sign-up blocks and the Open Graph image: decorative, promotional or author portraits.",
+  "avatar": {
+    "file": "public/avatars/reddit-app-marketer.svg",
+    "basis": "Reddit's official logo mark (Snoo in speech bubble), path from Simple Icons' reddit.svg, colour #FF4500, on a white disc as for adapty.svg. Identifies the topic only; the persona states it is not affiliated with or endorsed by Reddit."
+  },
+  "limits": "Matt's outcomes are self-reported from one app (Prospect Ping) and are not controlled tests; no install, signup, retention or revenue counts. Other founders' outcomes are their reports relayed by the guide. Reddit rules and filters change after October 19, 2026. Search and AI-citation figures are third-party claims cited by the guide.",
+  "comparison": {
+    "verdict": "No direct conflict with reviewed advice; one direct conflict with a reported covert tactic already marked off-limits in the library.",
+    "duplicate": [
+      "None. No earlier record of this guide or reel (URL, title and author searched)."
+    ],
+    "complementary": [
+      "Tibo Maker, 'How to use Reddit to grow your product, explained in 88 seconds' (content/founders/tibo-maker/library.json d24e4579cbb27383, https://x.com/tibo_maker/status/2121188913255415933): search buyer phrases, answer concretely, mention the product once, check AI-cited threads. Agrees with answering existing threads and with the search/AI longevity argument.",
+      "Tibo Maker on Reddit threads and AI answers (679b17cc468d82fb, https://x.com/tibo_maker/status/2119780865131548954): same AI-visibility premise; Tibo's excerpt has no metrics.",
+      "App Mafia 4.4.2 Reddit Marketing (marketing-knowledge appmafia-4-4-2-reddit-marketing) and 1.1.2 Reddit and X: participate transparently, disclose, promote only where rules permit, use community language for problems. Same position.",
+      "David Attias's September 30, 2025 open question on promoting in niche subreddits without readers noticing (david-attias x-archive-1973058288942985715, https://x.com/david_attisaas/status/1973058288942985715): the library had no answer; Matt's guide answers it with disclosure, not concealment."
+    ],
+    "contextDependent": [
+      "Tibo Maker favours fresh threads, replying early and daily participation for buyer-intent SaaS questions; Matt adds that old threads keep being found and caps direct messages at a few a day, one per person. Both apply: reply early in new threads, and still answer older ranking threads.",
+      "Rob Hoffman cites a study ranking YouTube above Reddit in Google AI Overview citations (content/founders/rob-hoffman/library.json); Matt cites Semrush's ChatGPT Search and AI Mode shares for Reddit. Different engines and metrics, so not a conflict; neither measures a specific app's thread."
+    ],
+    "directConflict": [
+      "Alex Slater (content/founders/alex-slater/library.json slater-blueprint-reddit-launch, https://www.youtube.com/watch?v=FvY8RZHTwTU&t=11814s) reports early QUITTR sales from an open r/NoFap founder post, then commenting as an ordinary user to slip past self-promotion rules. The open post agrees with Matt; the undisclosed comments conflict with Matt's guide and Reddit Rule 5, and the library already marks them off-limits. Both positions are preserved; the persona never recommends the covert tactic."
+    ],
+    "nextStep": "Proposed test for a builder with an app and no users: in one problem community that allows it, publish a disclosed tester post with one real screenshot versus a text-only version a few weeks apart (or in two comparable communities), and compare tester requests and activated testers per post through a tracked link on your own site, with removals and moderator warnings as the guardrail. Matt's 3-versus-26 upvote anecdote would only change the recommendation if screenshot posts produced more activated testers, not just upvotes."
+  },
+  "notes": [
+    "agenticmatt-reddit-disclose",
+    "agenticmatt-reddit-feedback-not-downloads",
+    "agenticmatt-reddit-screenshot",
+    "agenticmatt-reddit-dm-commenters"
+  ],
+  "assets": [
+    {
+      "visualId": "agenticmatt-reddit-removed-post",
+      "sourceId": "agenticmatt-reddit-disclose",
+      "sourceImageUrl": "https://agenticmatt.co/images/guides/reddit-removed-post.png",
+      "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#dont-be-sneaky-people-can-tell",
+      "path": "public/research/agenticmatt-reddit-app-users/removed-post.webp",
+      "width": 1125,
+      "height": 1116,
+      "originalSha256": "acf061487c92a991deb220b9a4e10202f0bf5d068378288fc1c35393a33b028d",
+      "savedSha256": "69a384c17ab8dfb3417fd2b2449f1fccfe6c60fda923456044e8ba57780d14f8",
+      "decodedPixelsSha256": "5c34205098d05fcf4791bc9001df369872291778267e3eb48772d5d48b49c372",
+      "transformation": "Lossless WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the original PNG; no crop, resize or cleanup.",
+      "review": "Complete r/baseball post with title, body, comment count and the moderator removal notice citing Rule 9.00; usernames blurred by the author; no presenter panel."
+    },
+    {
+      "visualId": "agenticmatt-reddit-so-this-is-an-ad",
+      "sourceId": "agenticmatt-reddit-disclose",
+      "sourceImageUrl": "https://agenticmatt.co/images/guides/reddit-so-this-is-an-ad.png",
+      "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#dont-be-sneaky-people-can-tell",
+      "path": "public/research/agenticmatt-reddit-app-users/so-this-is-an-ad.webp",
+      "width": 1125,
+      "height": 785,
+      "originalSha256": "9e9115dd33703e821fd5dcee283085e17267d9ce5f47d1679534703f575dd1bb",
+      "savedSha256": "d313a953f333d91bafb2da457219a9ba8592351b62f0760349425936b2072d4b",
+      "decodedPixelsSha256": "18322561e687048bbe31454ef96cde125177d04377a111a4cabd4605cebeed7b",
+      "transformation": "Lossless WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the original PNG; no crop, resize or cleanup.",
+      "review": "Two top replies fully legible; usernames and avatars blurred by the author."
+    },
+    {
+      "visualId": "agenticmatt-reddit-tester-post",
+      "sourceId": "agenticmatt-reddit-feedback-not-downloads",
+      "sourceImageUrl": "https://agenticmatt.co/images/guides/reddit-tester-post.png",
+      "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#ask-for-feedback-not-downloads",
+      "path": "public/research/agenticmatt-reddit-app-users/tester-post.webp",
+      "width": 1175,
+      "height": 973,
+      "originalSha256": "1b49f3602adfb04ce285f8eab236db952e45088a1775b0673b9b99a6835494f3",
+      "savedSha256": "cd8522f6e87da80af4a470f99ed4ff89bfc5cf5b7b992b74108f4a0923708adf",
+      "decodedPixelsSha256": "3cbe68e3dc291146b29663f318b483f14a526982a8280a3a24d11bb65a74cab0",
+      "transformation": "Lossless WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the original PNG; no crop, resize or cleanup.",
+      "review": "r/DynastyBaseball post title, body excerpt, first reply and the author's 'DM me for access code' reply legible."
+    },
+    {
+      "visualId": "agenticmatt-reddit-text-vs-screenshot",
+      "sourceId": "agenticmatt-reddit-screenshot",
+      "sourceImageUrl": "https://agenticmatt.co/images/guides/reddit-text-vs-screenshot.png",
+      "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#put-a-real-screenshot-in-the-post",
+      "path": "public/research/agenticmatt-reddit-app-users/text-vs-screenshot.webp",
+      "width": 1240,
+      "height": 515,
+      "originalSha256": "342c89e68c5ed1d8aa65bedb46928a2b07e67353a5020261041e0cd02298a568",
+      "savedSha256": "cc6bcb064b2ad8cdda71f21da0e5dccabe226889d2e1d0295ff5c62a05d02046",
+      "decodedPixelsSha256": "32548bfca7ffd273f3e394bc3615930395641382a84667ac2c4fe27d927d9508",
+      "transformation": "Lossless WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the original PNG; no crop, resize or cleanup.",
+      "review": "Author-composed comparison with both labels ('March, text only: 3 upvotes, 8 comments'; 'May, with a screenshot: 26 upvotes, 27 comments') and both post rows complete."
+    },
+    {
+      "visualId": "agenticmatt-reddit-dm-commenter",
+      "sourceId": "agenticmatt-reddit-dm-commenters",
+      "sourceImageUrl": "https://agenticmatt.co/images/guides/reddit-dm.png",
+      "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#message-the-people-in-the-comments",
+      "path": "public/research/agenticmatt-reddit-app-users/dm-commenter.webp",
+      "width": 1180,
+      "height": 585,
+      "originalSha256": "802eafd22aba7765d736448f2115df53abff07554b0b9c38807e6b0146d071dd",
+      "savedSha256": "35535e69bd2f97ad245810d30ec782d8d5115b9d9e314aa072eeb635051964a3",
+      "decodedPixelsSha256": "40b9788580d9c1a617ba4a2cec43cff0195c0b8d7bc9f11db72e963bc0e58ec6",
+      "transformation": "Lossless WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the original PNG; no crop, resize or cleanup.",
+      "review": "Full three-message Reddit chat dated May 13 with timestamps; usernames blurred by the author; link text legible."
+    }
+  ]
+}

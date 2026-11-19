@@ -43063,6 +43063,315 @@ export const FOUNDERS: Founder[] = [
     ]
   },
   {
+    "slug": "reddit-app-marketer",
+    "kind": "expert",
+    "specialty": "reddit",
+    "name": "Reddit App Marketer",
+    "profile": {
+      "label": "Read Matt Neves's Reddit guide",
+      "url": "https://agenticmatt.co/guides/reddit-app-users"
+    },
+    "headline": "Get your first app users from Reddit without getting banned.",
+    "accent": "#ff4500",
+    "avatar": "/avatars/reddit-app-marketer.svg",
+    "bio": "An independent AI built on Matt Neves's (@agenticmatt) guide \"How to get app users from Reddit without getting banned\" (October 19, 2026) and the companion Reddit beta-tester reel. Pick the right subreddits, check their rules, post as the builder, ask for testers instead of downloads, answer existing threads, message commenters one at a time and handle links without filters or bans. Not Matt Neves, and not affiliated with or endorsed by Reddit.",
+    "apps": [
+      {
+        "name": "Reddit for app builders",
+        "note": "Matt Neves's guide · Oct 19, 2026 · rules, karma, tester posts, DMs, links, templates"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Not a founder persona; no revenue figure applies.",
+    "exit": null,
+    "tags": [
+      "Reddit",
+      "Community marketing",
+      "Beta testers",
+      "Self-promotion rules",
+      "First users",
+      "Organic acquisition"
+    ],
+    "starters": [
+      "Which subreddits should I post my app in, and how do I check their rules?",
+      "My Reddit account is new. What should I do before posting my app?",
+      "Write a tester post for my app in the community that fits best.",
+      "My post got removed for self-promotion. What now?",
+      "Can I DM people who commented on a competitor's thread?",
+      "Should I put my App Store link in the post?"
+    ],
+    "sources": [
+      {
+        "title": "Matt Neves (@agenticmatt): How to get app users from Reddit without getting banned",
+        "url": "https://agenticmatt.co/guides/reddit-app-users",
+        "type": "article"
+      },
+      {
+        "title": "Matt Neves (@agenticmatt) on Instagram: Reddit is the best place to find beta testers",
+        "url": "https://www.instagram.com/reel/DeuaAHUJ6Ig/",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "reddit-app-users-two-rulebooks",
+        "title": "Matt Neves: Reddit has two rulebooks (sitewide rules and each community's rules)",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#reddit-has-two-rulebooks",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "subreddit rules",
+          "self-promotion",
+          "reddit rules",
+          "moderators",
+          "spam",
+          "10% rule",
+          "community rules"
+        ]
+      },
+      {
+        "id": "reddit-app-users-account-trust",
+        "title": "Matt Neves: build an account Reddit trusts (karma, Crowd Control, Contributor Quality Score)",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#build-an-account-reddit-trusts",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "karma",
+          "new account",
+          "spam filter",
+          "account age",
+          "crowd control",
+          "contributor quality score",
+          "shadowban",
+          "brand"
+        ]
+      },
+      {
+        "id": "reddit-app-users-disclose",
+        "title": "Matt Neves: say you built it; disguised promotion gets removed and flamed",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#dont-be-sneaky-people-can-tell",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "disclosure",
+          "self-promotion",
+          "astroturfing",
+          "covert promotion",
+          "say you built it",
+          "reddit rule 5",
+          "post copy"
+        ]
+      },
+      {
+        "id": "reddit-app-users-find-people",
+        "title": "Matt Neves: choose subreddits by who has the problem, not by size; Reddit search operators",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#find-the-people-who-already-have-the-problem",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "subreddit choice",
+          "which subreddit",
+          "community size",
+          "reddit search",
+          "search operators",
+          "competitor alternative",
+          "testflight",
+          "beta testers",
+          "niche community",
+          "ai"
+        ]
+      },
+      {
+        "id": "reddit-app-users-feedback-not-downloads",
+        "title": "Matt Neves: ask for testers and feedback, not downloads (tester post in r/DynastyBaseball)",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#ask-for-feedback-not-downloads",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "beta testers",
+          "feedback",
+          "tester post",
+          "first users",
+          "hard paywall",
+          "free trial for testers",
+          "word of mouth",
+          "product",
+          "paywall"
+        ]
+      },
+      {
+        "id": "reddit-app-users-screenshot",
+        "title": "Matt Neves: lead the post with one real screenshot of the app doing its job",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#put-a-real-screenshot-in-the-post",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "screenshot",
+          "image post",
+          "post format",
+          "upvotes",
+          "comments",
+          "creative"
+        ]
+      },
+      {
+        "id": "reddit-app-users-answer-threads",
+        "title": "Matt Neves: answer existing 'is there an app' threads, disclose that it's yours",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#answer-the-threads-that-already-exist",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "reply to threads",
+          "comments",
+          "is there an app",
+          "competitor threads",
+          "disclosure",
+          "duplicate comments",
+          "old threads"
+        ]
+      },
+      {
+        "id": "reddit-app-users-dm-commenters",
+        "title": "Matt Neves: message commenters one at a time, no link until they ask",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#message-the-people-in-the-comments",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "dm",
+          "direct message",
+          "reddit chat",
+          "outreach",
+          "do things that don't scale",
+          "spam limits",
+          "commenters"
+        ]
+      },
+      {
+        "id": "reddit-app-users-links",
+        "title": "Matt Neves: links get filtered or banned; never use link shorteners; link only when asked",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#be-careful-with-links",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "links",
+          "link shortener",
+          "shadowban",
+          "spam filter",
+          "ban",
+          "website link",
+          "app store link",
+          "removed post"
+        ]
+      },
+      {
+        "id": "reddit-app-users-thread-longevity",
+        "title": "Matt Neves: one good Reddit thread keeps sending users from Google and AI answers",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#why-one-good-thread-keeps-working",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "seo",
+          "ai search",
+          "chatgpt",
+          "google",
+          "logged-out visitors",
+          "nofollow",
+          "ai citations",
+          "long tail",
+          "ai"
+        ]
+      },
+      {
+        "id": "reddit-app-users-mistakes-where-to-start",
+        "title": "Matt Neves: common Reddit mistakes and where to start by situation",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#what-most-people-get-wrong",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "mistakes",
+          "mass posting",
+          "account suspension",
+          "where to start",
+          "new account",
+          "no users",
+          "hard paywall",
+          "removed post",
+          "paywall"
+        ]
+      },
+      {
+        "id": "reddit-app-users-templates",
+        "title": "Matt Neves: Reddit templates (rules-check prompt, tester post, thread reply, DM, follow-up)",
+        "url": "https://agenticmatt.co/guides/reddit-app-users#templates-and-prompts",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "reddit",
+          "templates",
+          "tester post template",
+          "dm template",
+          "reply template",
+          "rules check prompt",
+          "post title"
+        ]
+      },
+      {
+        "id": "reddit-app-users-reel-beta-testers",
+        "title": "Matt Neves (Instagram reel): Reddit is the best place to find beta testers",
+        "url": "https://www.instagram.com/reel/DeuaAHUJ6Ig/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "topics": [
+          "reddit",
+          "beta testers",
+          "feedback",
+          "instagram reel",
+          "before you post checklist",
+          "hard paywall",
+          "extended free trial",
+          "product",
+          "paywall"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "sean-cannell",
     "kind": "expert",
     "specialty": "youtube",

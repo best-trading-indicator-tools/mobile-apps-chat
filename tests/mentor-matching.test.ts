@@ -215,3 +215,15 @@ test('lead magnet, email list and sales-call personal brand questions route to J
   }
   assert.equal(detectProblemTopics('I have 20k followers. How do I land brand deals and monetize my audience?')[0]?.id, 'creator-monetization');
 });
+
+test('Reddit questions route to the Reddit App Marketer', () => {
+  for (const problem of ['How do I get my first app users from Reddit without getting banned?', 'Which subreddits should I post my app in?', 'My post got removed from a subreddit for self-promotion. What now?', 'Can I DM redditors who commented on a competitor thread?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'reddit', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'reddit-app-marketer', problem);
+    }
+  }
+  assert.notEqual(detectProblemTopics('How do I get my first 100 users?')[0]?.id, 'reddit');
+});

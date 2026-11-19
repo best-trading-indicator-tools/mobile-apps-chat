@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "reddit-app-users-two-rulebooks",
+      "title": "Matt Neves: Reddit has two rulebooks (sitewide rules and each community's rules)",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#reddit-has-two-rulebooks",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "subreddit rules",
+        "self-promotion",
+        "reddit rules",
+        "moderators",
+        "spam",
+        "10% rule",
+        "community rules"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Reddit's sitewide rules apply everywhere; two decide most app-builder outcomes: Rule 2 (participate authentically where you have a personal interest; no spam or disruptive behavior) and Rule 5 (you need not use your real name, but do not intentionally mislead or impersonate deceptively). Reddit defines spam as repeated or unsolicited actions, automated or manual, that negatively affect users or communities; the penalty is content removal and temporary or permanent account bans. Each subreddit adds its own rules enforced by its moderators; Reddit tells moderators promotional content is not inherently spam but some communities ban it. Examples cited: r/baseball Rule 9 allows self-promotion only with explicit prior moderator approval (Matt's first post there was removed); r/androidapps bans self-promotion, tester requests and app feedback; r/TestFlight and r/alphaandbetausers exist to recruit testers; r/SideProject is for sharing and feedback; r/startups routes feedback and beta-tester requests to its weekly Feedback Friday thread. Many niche communities have no promotion rule, which is not a free pass: moderators can still remove spam and Rule 2 still applies. There is no sitewide '10% rule'; Reddit describes it as something some communities use. Matt's step: read each community's sidebar and rules before posting, run the rules-check prompt on your draft, and message the moderators when the rules don't answer the question. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-account-trust",
+      "title": "Matt Neves: build an account Reddit trusts (karma, Crowd Control, Contributor Quality Score)",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#build-an-account-reddit-trusts",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "karma",
+        "new account",
+        "spam filter",
+        "account age",
+        "crowd control",
+        "contributor quality score",
+        "shadowban"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Reddit filters accounts before anyone reads the post, without an error: the post simply doesn't show. Karma reflects upvotes and downvotes on your posts and comments, and some communities require a minimum. Brand-new low-karma accounts hit Reddit's spam filter (Reddit's words), and Reddit Premium does not affect it. Moderators can also filter by standing in their community: Crowd Control at its strictest filters accounts with negative community karma, new accounts and non-members. Reddit also keeps a hidden Contributor Quality Score that moderators can filter on. Ignore advice such as '30 days and 100 karma': Reddit says the karma and account-age thresholds communities use are not disclosed. Matt's step, before the first post and in every new community: spend a couple of weeks being useful where your users are (answer questions, share what you know, upvote good posts); Reddit says even a small amount of karma from commenting in a community can help you past the filter. Your history is also the first thing people check when they suspect a spammer. No account-age or karma number is established by this source. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-disclose",
+      "title": "Matt Neves: say you built it; disguised promotion gets removed and flamed",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#dont-be-sneaky-people-can-tell",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "disclosure",
+        "self-promotion",
+        "astroturfing",
+        "covert promotion",
+        "say you built it",
+        "reddit rule 5",
+        "post copy"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Matt's first post about the app hid it: no name, no link, just a question ('Why is following specific baseball players still so clunky?') in r/baseball. Moderators removed it for Rule 9.00 (self-promotion only with prior approval) and the top replies were 'So this is an ad' and 'An ad that doesn't mention the name of what they're advertising or provide a link to their site. The best kind.' (both shown in the guide's screenshots). In another thread a commenter described the same pattern as being subtle by 'asking questions' rather than directly promoting. Matt's lesson: pretending is worse than pitching. It also breaks Reddit Rule 5 (no deceptive misleading about who you are); r/iosapps removes posts with undisclosed developer affiliation; Reddit's business guide says to clearly identify as a business or its representative and to engage before posting. Copy contrast from the guide's table: 'Check out the best app for tracking prospects!' sounds like an ad; 'I built an app because I kept missing my guys' call-ups' sounds like a person. 'Download now, link below' versus 'It's free for testers right now. Happy to send it.' A feature list versus 'It pings you when a player you follow is on deck.' 'Let me know what you think!' versus 'What would make this most useful for you?' Saying 'I built this' is what makes people willing to help. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-find-people",
+      "title": "Matt Neves: choose subreddits by who has the problem, not by size; Reddit search operators",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#find-the-people-who-already-have-the-problem",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "subreddit choice",
+        "which subreddit",
+        "community size",
+        "reddit search",
+        "search operators",
+        "competitor alternative",
+        "testflight",
+        "beta testers",
+        "niche community"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Who is in a community matters more than its size: the guide cites one founder who posted the same thing in a 95,000-member and a 9,500-member subreddit and got nearly the same visits (that founder's reported claim). For Matt's minor-league baseball tracker the right place was not an app community but r/DynastyBaseball, where fantasy players manage rosters of minor-league prospects. Three places to look: communities about the problem rather than about apps; threads where people describe the problem or ask about a competitor; and tester communities (r/TestFlight, r/alphaandbetausers, weekly feedback threads such as r/startups Feedback Friday). Reddit search supports title:, subreddit: and selftext: plus AND, OR, NOT in capitals, e.g. title:\"is there an app\", subreddit:DynastyBaseball alerts OR tracker, or \"[competitor name]\" alternative; Reddit's AI search answers with links to the threads it used. Matt's exercise: write down five communities and five threads, and for each community note whether it allows self-promotion, tester requests and links. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-feedback-not-downloads",
+      "title": "Matt Neves: ask for testers and feedback, not downloads (tester post in r/DynastyBaseball)",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#ask-for-feedback-not-downloads",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "beta testers",
+        "feedback",
+        "tester post",
+        "first users",
+        "hard paywall",
+        "free trial for testers",
+        "word of mouth"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. After the removal Matt asked for testers instead of customers: in r/DynastyBaseball Matt said what the app was and why it was built, and asked one question, what would make it genuinely useful. Same app and audience as the flamed post; the differences were saying it was Matt's own, saying what it did and asking for help instead of attention. The guide's screenshot shows the post 'Built something for tracking prospects and dynasty stashes. Looking for feedback' with the first reply 'Sounds awesome! I'd love to test it out!' and Matt's reply 'DM me for access code'. Months later a user from an earlier thread wrote: 'You implemented the carrot drop-down to show splits for current year by level based on our thread. I keep telling my buddies about it to sign up.' A community moderator also replied on a later post with a feature idea. Works when people can try something today, even rough, and you will change it based on what they say; fails when you only want downloads or there is nothing to test (an idea with no product reads as market research). Steps: say you built it in the first line; describe the problem in the community's words; make it free for testers (Matt's app has a free tier; with a hard paywall, give testers an extended free trial or a code); end with one real question; reply to every comment and post an update when you ship what someone asked for. Single anecdote, no install or conversion counts given. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-screenshot",
+      "title": "Matt Neves: lead the post with one real screenshot of the app doing its job",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#put-a-real-screenshot-in-the-post",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "screenshot",
+        "image post",
+        "post format",
+        "upvotes",
+        "comments",
+        "creative"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. A screenshot of the app doing its main job explains it before anyone reads. Matt's own r/DynastyBaseball posts: March, text only, 3 upvotes and 8 comments; May, with a screenshot, 26 upvotes and 27 comments ('I built Fantrax sync for tracking all your dynasty prospects in one place'). Matt flags that other things changed between March and May (more features, some readers already knew the app), so this is a self-reported before/after, not a controlled test; Matt still leads with an image. Good screenshot: the moment the app does its job (Matt's 'your player is on deck' alert), a before and after, the one screen people would show a friend. Weak: logo, App Store banner, a six-screen collage. Never: a mockup of a feature that doesn't exist (testers find out and it reads as an ad). Some communities disallow image posts or require a flair; check the rules list first. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-answer-threads",
+      "title": "Matt Neves: answer existing 'is there an app' threads, disclose that it's yours",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#answer-the-threads-that-already-exist",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "reply to threads",
+        "comments",
+        "is there an app",
+        "competitor threads",
+        "disclosure",
+        "duplicate comments",
+        "old threads"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Threads asking 'is there an app that does X?', 'what do you use for Y?' or 'anything better than [competitor]?' are the warmest place on Reddit because the asker already wants a solution. Help first, mention your app second, and say it's yours. Matt's reply template: 'I had the same problem, so I ended up building [app]. It does [the one thing they asked about]. It's free while I'm testing it, and I'd love to know if it works for you.' Don't post 'this app is the way to go!' as if you were a happy user: that is the sneaky version Rule 5 bans, people check post histories, and r/iosapps requires disclosing your relationship when a comment promotes your app. Answer the actual question and say so if another tool fits better. Don't paste the same reply everywhere: Reddit lists repeatedly posting the same or similar comments in a thread, community or across communities as something that gets accounts removed, and auto-collapses comments detected as likely spam or low quality. Old threads count: people still find two-year-old threads from Google. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-dm-commenters",
+      "title": "Matt Neves: message commenters one at a time, no link until they ask",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#message-the-people-in-the-comments",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "dm",
+        "direct message",
+        "reddit chat",
+        "outreach",
+        "do things that don't scale",
+        "spam limits",
+        "commenters"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Everyone commenting on a thread about your problem or a competitor has shown they care, so Matt messaged them one by one. The guide's screenshot (May 13): 'Hey! Saw you commented about minor league player tracking. I made an app that lets you track MILB player stats in one place plus sends live notifications for on-deck, not in starting lineup, promotions, post game stats, etc. Would love to get your feedback on it!' Reply two minutes later: 'Sure please send'; only then did Matt send the link: 'Sweet! Download is on prospectping.com - let me know all your thoughts and anything that would make it easier on your end'. Why it works: the first line is about them, one sentence on the app in their words, it asks for feedback not a download, and it has no link. Reddit lists sending large amounts of chat messages to users who are not expecting them as spam, so: only message people who talked about the problem; write each message to what that person said, no copy-paste; one message each and leave it if they don't answer; send a few a day, not a batch. It is slow and doesn't scale on purpose; the guide cites Paul Graham's 'Do Things That Don't Scale' (Airbnb founders meeting hosts door to door). No reply or conversion rate is given beyond this example. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-links",
+      "title": "Matt Neves: links get filtered or banned; never use link shorteners; link only when asked",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#be-careful-with-links",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "links",
+        "link shortener",
+        "shadowban",
+        "spam filter",
+        "ban",
+        "website link",
+        "app store link",
+        "removed post"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Links are where most honest people get banned; some of what happens is invisible. Moderator filters can hold a post with a link, Reddit's spam filter can remove it, and Reddiquette says shadow banning (you can see your posts and votes, nobody else can) can and will take place. If a post gets no response at all, open it in a private, logged-out window; if you can't see it, nobody can. Never use a link shortener: Reddit has a sitewide warning about them and Reddiquette lists using them under things not to do. Honest links still get people banned: the guide cites a founder whose post reached the top of r/startups for the month, then linked their own video in the comments, said it was theirs, and was permanently banned (that founder's report). Options, chosen by each community's rules: 'Message me and I'll send it' (the person asks, so the link is never unsolicited; on Matt's tester post the reply was 'DM me for access code'); 'Comment and I'll send it'; a link in the post only where the rules allow it and never in the title. When you send one, send one link: your own website with both store links, which works on iPhone and Android and looks less like spam than a raw store link (Matt uses prospectping.com). Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-thread-longevity",
+      "title": "Matt Neves: one good Reddit thread keeps sending users from Google and AI answers",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#why-one-good-thread-keeps-working",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "seo",
+        "ai search",
+        "chatgpt",
+        "google",
+        "logged-out visitors",
+        "nofollow",
+        "ai citations",
+        "long tail"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Most Reddit readers never post and many aren't logged in. Figures the guide cites (third-party, not Matt's data): Reddit's Q1 2026 shareholder letter, 74.8 million of 126.8 million daily visitors logged out, the logged-out group up 26% in a year; the Reddit-Google data partnership expanded in February 2024 (Reuters reported about $60 million a year; Google says it did not include ranking Reddit higher); Sistrix data showing Reddit's Google visibility rose about 14 times from July 2023 to July 2024; a Semrush test of 217,000 prompts finding Reddit links in 12.6% of ChatGPT Search answers and 9% of Google AI Mode answers, with most cited Reddit posts under 20 upvotes and 20 comments. Matt's inference: a modest thread where people discuss your app can send users for years, and Matt believes Reddit threads are a big reason ChatGPT knows the app but says this cannot be proved, nor which thread did it (unmeasured). SEO write-ups report Reddit marks outside links nofollow, so the link itself probably helps little; the thread does: a real question, real answers, the app named in the words people search with. Step: answer every question in your thread fully and in plain words, naming the problem as users would type it into Google. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-mistakes-where-to-start",
+      "title": "Matt Neves: common Reddit mistakes and where to start by situation",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#what-most-people-get-wrong",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "mistakes",
+        "mass posting",
+        "account suspension",
+        "where to start",
+        "new account",
+        "no users",
+        "hard paywall",
+        "removed post"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Myths: 'Reddit hates founders' (it hates being sold to; those who say 'I built this' up front get the most help); 'post in as many subreddits as possible' (fastest way into the spam filter: the guide cites a founder who posted five times in seven days across four subreddits and was permanently suspended for repeated violation of Reddit's spam policy; one community that fits beats ten that don't); 'I'll just pretend to be a user' (post histories get checked, you lose the thread and community, and it breaks Rule 5); 'the download is the goal' (the feedback is: a tester who sees you build their request recommends the app). Where to start: a new Reddit account, a couple of weeks of helpful comments in two or three of your communities; an app and no users, one tester post with a screenshot in the best-fitting community; threads about the problem or a competitor, answer the thread, say it's yours, then message a few commenters; removed before, read that community's rules and ask the mods what they allow; a hard paywall, free access or an extended trial for testers. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-templates",
+      "title": "Matt Neves: Reddit templates (rules-check prompt, tester post, thread reply, DM, follow-up)",
+      "url": "https://agenticmatt.co/guides/reddit-app-users#templates-and-prompts",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "reddit",
+        "templates",
+        "tester post template",
+        "dm template",
+        "reply template",
+        "rules check prompt",
+        "post title"
+      ],
+      "summary": "From Matt Neves (@agenticmatt), \"How to get app users from Reddit without getting banned\", Agentic Matt guide, updated October 19, 2026. Rules-check prompt (paste into ChatGPT or Claude): 'I built [app], which [one line]. I want to post in r/[community] asking for beta testers. Here are the community's rules and sidebar: [paste]. Here's my draft: [paste].' Then ask: is a post like this allowed (quote the deciding rule); are links allowed in the post, the comments or not at all; is there a flair, day or thread to use; do the rules mention account age or karma; rewrite the draft to follow the rules; and if the rules don't answer something, tell me to ask the moderators instead of guessing. Tester post: title 'I built [app] for [the people in this community] and I'm looking for a few testers'; body 'I kept running into [the problem, in this community's words], so I built [app]. It does [one thing].' plus one screenshot of the app doing that thing, 'It's free for testers right now. Message me and I'll send it.' and 'What would make this most useful for you?' Thread reply: 'I had the same problem, so I ended up building [app]. It does [the thing they asked about]. It's free while I'm testing it. Happy to send it if you want to try it.' DM to a commenter: 'Hey! Saw you commented about [the exact thing they said]. I built [app], which [one sentence on what it does, in their words]. Would love your feedback on it if you're up for testing it.' When they say yes: 'Sweet! It's on [your site]. Let me know all your thoughts, and anything that would make it easier on your end.' Templates are Matt's; adapt to each community's rules. Coverage: full guide text and all five inline screenshots read on November 19, 2026. Matt's own post results are self-reported, single-app observations (a minor-league baseball tracker, Prospect Ping), not controlled tests; Reddit rule quotes are as the guide quoted them on that date and may change."
+    },
+    {
+      "id": "reddit-app-users-reel-beta-testers",
+      "title": "Matt Neves (Instagram reel): Reddit is the best place to find beta testers",
+      "url": "https://www.instagram.com/reel/DeuaAHUJ6Ig/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "reddit",
+        "beta testers",
+        "feedback",
+        "instagram reel",
+        "before you post checklist",
+        "hard paywall",
+        "extended free trial"
+      ],
+      "summary": "Matt Neves (@agenticmatt) Instagram reel, 55 seconds, caption 'Reddit is the best place to find beta testers. Comment REDDIT for the full guide' (comment-keyword call to action for the guide above). Read on November 19, 2026 from Instagram's public embed page without logging in; the original audio was transcribed locally (faster-whisper) and 12 frames inspected. Matt says that on first promoting the app on Reddit, being sneaky about it got them flamed, so they switched from acquiring customers to finding beta testers, 'because a download doesn't mean much if they don't love the product anyways'. For the baseball app Matt asked people in dynasty leagues to test it and say what was missing; their feedback showed what to build while turning testers into users, and one commenter said Matt had added a requested feature and started recommending the app to friends: 'a much better outcome than dropping a link and hoping for the best'. On-screen 'Before you post' checklist: find a niche community, say you built it, explain the problem, ask for feedback, free tier or extended trial ('My app has a free tier which makes the ask much easier. If yours has a hard paywall, give testers an extended free trial.'). The reel repeats the guide's tester section in short form and adds no new figures; the embed showed 914 likes and 310 comments at the time of reading (engagement, not results). Presenter-on-camera frames were not saved as visuals. Exact posting date not shown on the embed."
+    }
+  ]
+}

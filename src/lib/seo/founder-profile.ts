@@ -63,6 +63,11 @@ export function profileFaq(founder: Founder): { question: string; answer: string
   const starters = founder.starters.slice(0, 4).map(s => `“${s}”`).join(', ');
   if (!isPersonProfile(founder)) {
     const publisher = reportPublisher(founder);
+    if (founder.specialty === 'reddit') return [
+      { question: `What is the ${founder.name}?`, answer: founder.bio },
+      { question: `Is the ${founder.name} Matt Neves or affiliated with Reddit?`, answer: 'No. It is an independent AI expert on GimmeTheSauce built on Matt Neves’s public guide and reel about getting app users from Reddit. Matt Neves and Reddit do not write, review or endorse its answers, which are AI-generated and can be wrong.' },
+      ...(starters ? [{ question: `What can I ask the ${founder.name}?`, answer: `For example: ${starters}.` }] : []),
+    ];
     return [
       { question: `What is the ${founder.name}?`, answer: founder.bio },
       { question: `Is the ${founder.name} affiliated with ${publisher ?? 'the organization it studies'}?`, answer: publisher

@@ -566,6 +566,19 @@
     "avatar": "/avatars/appsflyer.png"
   },
   {
+    "slug": "reddit-app-marketer",
+    "name": "Reddit App Marketer",
+    "kind": "expert",
+    "specialty": "reddit",
+    "profile": {
+      "label": "Read Matt Neves's Reddit guide",
+      "url": "https://agenticmatt.co/guides/reddit-app-users"
+    },
+    "headline": "Get your first app users from Reddit without getting banned.",
+    "accent": "#ff4500",
+    "avatar": "/avatars/reddit-app-marketer.svg"
+  },
+  {
     "slug": "sean-cannell",
     "name": "Sean Cannell",
     "kind": "expert",

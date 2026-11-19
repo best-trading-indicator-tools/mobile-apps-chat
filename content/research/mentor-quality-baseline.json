@@ -2570,6 +2570,38 @@
         "question": "How do I test hooks, bodies and payoffs separately with a few UGC creators?",
         "guidance": "Describe Daniel Kwon's kaleidoscoping: 3 creators reply to 3 validated stitch hooks, then recombine 3 hooks × 3 bodies × 3 payoffs into up to 27 variants and keep what brings installs and payers; mention Jonny UGC's freeze-the-hook alternative if in context.",
         "answerBoundary": "A concept with no per-variant results shown."
+      },
+      {
+        "sourceId": "agenticmatt-reddit-disclose",
+        "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#dont-be-sneaky-people-can-tell",
+        "sourceTitle": "Matt Neves: on Reddit, say you built it; a disguised question post was removed and flamed",
+        "question": "Can I promote my app on Reddit without getting banned for self-promotion?",
+        "guidance": "Read the subreddit's rules first, say you built the app in the first line and ask the moderators when self-promotion rules are unclear; never hide the app behind a question.",
+        "answerBoundary": "One app's self-reported removal example; Reddit and subreddit rules are dated October 19, 2026 and change."
+      },
+      {
+        "sourceId": "agenticmatt-reddit-feedback-not-downloads",
+        "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#ask-for-feedback-not-downloads",
+        "sourceTitle": "Matt Neves: ask a Reddit community for testers and feedback, not downloads",
+        "question": "How do I find beta testers for my app on Reddit?",
+        "guidance": "Post once in the community that has the problem, say you built it, offer free tester access and end with one concrete feedback question; reply to every comment.",
+        "answerBoundary": "A single self-reported anecdote from Matt Neves's own app; no install or conversion counts."
+      },
+      {
+        "sourceId": "agenticmatt-reddit-screenshot",
+        "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#put-a-real-screenshot-in-the-post",
+        "sourceTitle": "Matt Neves: a Reddit post with a real app screenshot drew more engagement than text only",
+        "question": "Should my Reddit post about my app have a screenshot or just text?",
+        "guidance": "Lead with one real screenshot of the app doing its main job where image posts are allowed; no mockups, logos or collages.",
+        "answerBoundary": "Matt Neves's 3-versus-26 upvote comparison is a before/after with other changes in between, not a controlled test."
+      },
+      {
+        "sourceId": "agenticmatt-reddit-dm-commenters",
+        "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#message-the-people-in-the-comments",
+        "sourceTitle": "Matt Neves: message Reddit commenters one at a time, link only after they ask",
+        "question": "Is it OK to DM Reddit commenters about my app?",
+        "guidance": "Message only people who discussed the problem, one personal message each with no link, a few a day, and send the link only after they ask.",
+        "answerBoundary": "Reddit lists unexpected mass messages as spam; one example, no response rate."
       }
     ]
   },
@@ -7904,6 +7936,82 @@
           "sourceUrl": "https://x.com/AppsFlyer/status/2117598920637354426",
           "checkedAt": "2026-11-16",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
+      ]
+    },
+    {
+      "slug": "reddit-app-marketer",
+      "reviewedAt": "2026-11-19",
+      "reviewBasis": "Matt Neves's (@agenticmatt) guide \"How to get app users from Reddit without getting banned\" (updated October 19, 2026) read in full on November 19, 2026: all 13 sections, the copy and where-to-start tables, every template and prompt, and the five inline screenshots (saved as shared visuals). The companion 55-second Instagram reel was read from Instagram's public embed page without logging in: caption, locally transcribed audio and 12 sampled frames. Reddit help-centre and policy pages linked from the guide were not re-read; rule wording is as the guide quoted it. No generated-answer evaluation beyond the automated DeepSeek screen.",
+      "gaps": [
+        "Matt's outcomes come from one app (Prospect Ping) and are self-reported anecdotes, not controlled tests; the guide gives no install, signup, retention or revenue counts from Reddit.",
+        "Reddit and subreddit rules are quoted as of October 19, 2026 and change; community thresholds for karma and account age are undisclosed by Reddit, so no numeric threshold is available.",
+        "Search and AI-citation figures (Reddit's Q1 2026 logged-out visitors, Sistrix, Semrush, the Google partnership) are third-party claims cited by the guide and were not independently checked."
+      ],
+      "decisions": [
+        {
+          "sourceId": "reddit-app-users-two-rulebooks",
+          "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#reddit-has-two-rulebooks",
+          "sourceTitle": "Reddit has two rulebooks",
+          "question": "This subreddit has no self-promotion rule. Can I just post my app there?",
+          "guidance": "Read the community's rules and sidebar before posting, use its tester thread, flair or day where one exists, and message the moderators when the rules don't settle it; a missing promotion rule is not permission.",
+          "answerBoundary": "Rules are quoted as the guide quoted them on October 19, 2026 and vary by community; there is no sitewide 10% rule, and moderators decide what counts as spam."
+        },
+        {
+          "sourceId": "reddit-app-users-account-trust",
+          "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#build-an-account-reddit-trusts",
+          "sourceTitle": "Build an account Reddit trusts",
+          "question": "My Reddit account is brand new. How much karma do I need before I post my app?",
+          "guidance": "Spend a couple of weeks commenting helpfully in the communities where your users are before the first post, and treat any specific karma or account-age number as unknown.",
+          "answerBoundary": "Reddit does not disclose the karma and account-age thresholds communities use, so no number guarantees getting past spam filters or Crowd Control."
+        },
+        {
+          "sourceId": "reddit-app-users-disclose",
+          "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#dont-be-sneaky-people-can-tell",
+          "sourceTitle": "Don't be sneaky. People can tell.",
+          "question": "Should I post a question about the problem on Reddit without naming my app, so it doesn't look like self-promotion?",
+          "guidance": "Say you built it in the first line and what it does; never hide the app behind a question or pose as a happy user, because disguised promotion gets removed and flamed.",
+          "answerBoundary": "Matt's removed r/baseball post is one self-reported example; disguised promotion also breaks Reddit's Rule 5 and many communities' disclosure rules, so it is not a tactic to test."
+        },
+        {
+          "sourceId": "reddit-app-users-feedback-not-downloads",
+          "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#ask-for-feedback-not-downloads",
+          "sourceTitle": "Ask for feedback, not downloads",
+          "question": "My app has no users yet. What should my first Reddit post ask for: downloads or beta testers?",
+          "guidance": "Ask the community that has the problem for testers and one concrete feedback question, keep it free for testers (an extended trial or code if you have a hard paywall), and reply to every comment.",
+          "answerBoundary": "The tester-turned-advocate story is a single self-reported anecdote with no install, retention or conversion counts."
+        },
+        {
+          "sourceId": "reddit-app-users-screenshot",
+          "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#put-a-real-screenshot-in-the-post",
+          "sourceTitle": "Put a real screenshot in the post",
+          "question": "Should my Reddit post about my app include a screenshot or just text?",
+          "guidance": "Lead with one real screenshot of the app doing its main job, never a mockup or logo, after checking the community allows image posts or needs a flair.",
+          "answerBoundary": "The 3-versus-26 upvote comparison is Matt's own March-to-May before/after with other changes in between, not a controlled test."
+        },
+        {
+          "sourceId": "reddit-app-users-dm-commenters",
+          "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#message-the-people-in-the-comments",
+          "sourceTitle": "Message the people in the comments",
+          "question": "Can I DM people who commented on a competitor's Reddit thread to tell them about my app?",
+          "guidance": "Message only people who commented about the problem, one personal message each with no link, send the link only after they ask, and send a few a day rather than a batch.",
+          "answerBoundary": "Reddit lists unexpected mass chat messages as spam; the guide shows one reply example and gives no response or conversion rate."
+        },
+        {
+          "sourceId": "reddit-app-users-links",
+          "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#be-careful-with-links",
+          "sourceTitle": "Be careful with links",
+          "question": "Should I put my App Store link in my Reddit post or use a link shortener to track clicks?",
+          "guidance": "Offer to send the link when people ask, or link only where the rules allow and never in the title, using one link to your own website with both store links and never a link shortener.",
+          "answerBoundary": "Link treatment varies by community and Reddit's filters can hide posts silently; the permanent-ban example is another founder's report, not a measured rate."
+        },
+        {
+          "sourceId": "reddit-app-users-thread-longevity",
+          "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users#why-one-good-thread-keeps-working",
+          "sourceTitle": "Why one good thread keeps working",
+          "question": "My Reddit thread about my app only got a few upvotes. Is it still worth answering every comment for Google and ChatGPT?",
+          "guidance": "Answer every question in the thread fully, naming the problem in the words users search with, because modest threads can keep being found through Google and AI answers.",
+          "answerBoundary": "Search and AI-citation figures are third-party studies the guide cites; Matt cannot prove which thread made ChatGPT know the app, and outside links are reported to be nofollow."
         }
       ]
     },

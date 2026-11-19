@@ -21555,5 +21555,246 @@
         "metrics": []
       }
     ]
+  },
+  {
+    "author": "Matt Neves (@agenticmatt)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-10-19",
+    "checkedAt": "2026-11-19",
+    "id": "agenticmatt-reddit-disclose",
+    "title": "Matt Neves: on Reddit, say you built it; a disguised question post was removed and flamed",
+    "url": "https://agenticmatt.co/guides/reddit-app-users#dont-be-sneaky-people-can-tell",
+    "topics": [
+      "reddit",
+      "self-promotion",
+      "disclosure",
+      "first users"
+    ],
+    "activationTopics": [
+      "reddit",
+      "subreddit",
+      "subreddits",
+      "redditors"
+    ],
+    "activationPhrases": [
+      "promote my app on reddit",
+      "self-promotion on reddit",
+      "subreddit rules",
+      "reddit self-promotion"
+    ],
+    "coverage": "Full guide and screenshots read Nov 19, 2026 (provenance file).",
+    "summary": "Matt Neves's (@agenticmatt) October 19, 2026 guide: a post hiding the app behind a question was removed from r/baseball under Rule 9.00 (self-promotion needs prior mod approval); top reply: 'So this is an ad'. Pretending is worse than pitching and breaks Reddit Rule 5. Say 'I built this' up front and what it does.",
+    "application": "Sauce synthesis: read the rules, disclose you built it, ask the mods when unclear.",
+    "limits": "One app's self-reported examples; no controlled test or conversion counts. Rules as quoted Oct 19, 2026.",
+    "visuals": [
+      {
+        "id": "agenticmatt-reddit-removed-post",
+        "title": "Reddit: disguised app post removed (r/baseball Rule 9.00)",
+        "url": "https://gimmethesauce.com/research/agenticmatt-reddit-app-users/removed-post.webp",
+        "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users",
+        "basis": "observed",
+        "topics": [
+          "reddit",
+          "self-promotion",
+          "removed post"
+        ],
+        "caption": "r/baseball question post removed under Rule 9.00 (self-promotion needs prior mod approval). One example.",
+        "credit": "Matt Neves (@agenticmatt), Oct 19, 2026",
+        "publisher": "Agentic Matt",
+        "stage": "acquisition",
+        "kind": "product-example",
+        "decision": "Disclose that you built the app instead of hiding it."
+      },
+      {
+        "id": "agenticmatt-reddit-so-this-is-an-ad",
+        "title": "Reddit replies to a disguised app post: 'So this is an ad'",
+        "url": "https://gimmethesauce.com/research/agenticmatt-reddit-app-users/so-this-is-an-ad.webp",
+        "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users",
+        "basis": "observed",
+        "topics": [
+          "reddit",
+          "disclosure",
+          "astroturfing"
+        ],
+        "caption": "Top replies: 'So this is an ad' and 'An ad that doesn't mention the name... The best kind.' One thread.",
+        "credit": "Matt Neves (@agenticmatt), Oct 19, 2026",
+        "publisher": "Agentic Matt",
+        "stage": "acquisition",
+        "kind": "product-example",
+        "decision": "Disclose that you built the app instead of hiding it."
+      }
+    ]
+  },
+  {
+    "author": "Matt Neves (@agenticmatt)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-10-19",
+    "checkedAt": "2026-11-19",
+    "id": "agenticmatt-reddit-feedback-not-downloads",
+    "title": "Matt Neves: ask a Reddit community for testers and feedback, not downloads",
+    "url": "https://agenticmatt.co/guides/reddit-app-users#ask-for-feedback-not-downloads",
+    "topics": [
+      "reddit",
+      "beta testers",
+      "feedback",
+      "first users",
+      "community marketing"
+    ],
+    "activationTopics": [
+      "testers",
+      "tester",
+      "beta",
+      "feedback"
+    ],
+    "activationPhrases": [
+      "beta testers on reddit",
+      "reddit tester post",
+      "find testers",
+      "first users from reddit",
+      "feedback on reddit"
+    ],
+    "coverage": "Full guide and screenshots read Nov 19, 2026 (provenance file).",
+    "summary": "Matt Neves's (@agenticmatt) October 19, 2026 guide: after a removal, Matt asked r/DynastyBaseball for testers instead of customers, saying what was built and why and asking one question (what would make this genuinely useful?). First reply: 'Sounds awesome! I'd love to test it out!'; Matt answered 'DM me for access code'. Months later a tester wrote that a feature built from the thread made them keep telling friends to sign up. Steps: say you built it, use the community's words, free for testers (extended trial or code with a hard paywall), one real question, reply to every comment. Single self-reported anecdote; no install or conversion counts.",
+    "application": "Sauce synthesis: post once in the community that has the problem, say you built it, offer free tester access (an extended trial or code if paywalled), end with one concrete question and reply to every comment; track testers and feedback, not upvotes.",
+    "limits": "One app's self-reported examples; no controlled test or conversion counts. Rules as quoted Oct 19, 2026.",
+    "visuals": [
+      {
+        "id": "agenticmatt-reddit-tester-post",
+        "title": "Reddit tester post: 'Built something for tracking prospects and dynasty stashes. Looking for feedback'",
+        "url": "https://gimmethesauce.com/research/agenticmatt-reddit-app-users/tester-post.webp",
+        "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users",
+        "basis": "observed",
+        "topics": [
+          "reddit",
+          "beta testers",
+          "tester post",
+          "feedback",
+          "dm for access"
+        ],
+        "caption": "Matt Neves's r/DynastyBaseball tester post, with the first reply 'Sounds awesome! I'd love to test it out!' and Matt's answer 'DM me for access code' (link sent only on request). Self-reported single example.",
+        "credit": "Matt Neves (@agenticmatt), Oct 19, 2026",
+        "publisher": "Agentic Matt",
+        "stage": "acquisition",
+        "kind": "product-example",
+        "decision": "Ask for testers and feedback in the community with the problem, and send the link only when people ask."
+      }
+    ]
+  },
+  {
+    "author": "Matt Neves (@agenticmatt)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-10-19",
+    "checkedAt": "2026-11-19",
+    "id": "agenticmatt-reddit-screenshot",
+    "title": "Matt Neves: a Reddit post with a real app screenshot drew more engagement than text only",
+    "url": "https://agenticmatt.co/guides/reddit-app-users#put-a-real-screenshot-in-the-post",
+    "topics": [
+      "reddit",
+      "screenshot",
+      "post format",
+      "engagement",
+      "first users"
+    ],
+    "activationTopics": [
+      "screenshot",
+      "screenshots",
+      "image",
+      "upvotes"
+    ],
+    "activationPhrases": [
+      "reddit screenshot",
+      "image post reddit",
+      "text post reddit",
+      "reddit post format"
+    ],
+    "coverage": "Full guide and screenshots read Nov 19, 2026 (provenance file).",
+    "summary": "Matt Neves's (@agenticmatt) October 19, 2026 guide: in r/DynastyBaseball a March text-only post got 3 upvotes and 8 comments; a May post with a screenshot of the app got 26 upvotes and 27 comments. Matt notes other things changed (more features, some readers knew the app), so it is a before/after, not a test. Show the moment the app does its job; not a logo, store banner, collage or mockup. Check the community allows image posts or needs a flair.",
+    "application": "Sauce synthesis: lead a Reddit post with one real screenshot of the app doing its main job (no mockups or logos) where image posts are allowed; compare tester sign-ups or replies, not just upvotes.",
+    "limits": "One app's self-reported examples; no controlled test or conversion counts. Rules as quoted Oct 19, 2026.",
+    "visuals": [
+      {
+        "id": "agenticmatt-reddit-text-vs-screenshot",
+        "title": "Reddit text-only versus screenshot post: 3 versus 26 upvotes",
+        "url": "https://gimmethesauce.com/research/agenticmatt-reddit-app-users/text-vs-screenshot.webp",
+        "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users",
+        "basis": "self-reported",
+        "topics": [
+          "reddit",
+          "screenshot",
+          "upvotes",
+          "comments",
+          "post format"
+        ],
+        "caption": "Matt Neves's own r/DynastyBaseball posts: March, text only, 3 upvotes and 8 comments; May, with a screenshot, 26 upvotes and 27 comments. Other things changed in between (more features, some readers knew the app); before/after, not a controlled test.",
+        "credit": "Matt Neves (@agenticmatt), Oct 19, 2026",
+        "publisher": "Agentic Matt",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "decision": "Lead with one real screenshot of the app doing its job."
+      }
+    ]
+  },
+  {
+    "author": "Matt Neves (@agenticmatt)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-10-19",
+    "checkedAt": "2026-11-19",
+    "id": "agenticmatt-reddit-dm-commenters",
+    "title": "Matt Neves: message Reddit commenters one at a time, link only after they ask",
+    "url": "https://agenticmatt.co/guides/reddit-app-users#message-the-people-in-the-comments",
+    "topics": [
+      "reddit",
+      "dm",
+      "outreach",
+      "first users",
+      "beta testers"
+    ],
+    "activationTopics": [
+      "dm",
+      "dms",
+      "message",
+      "messages",
+      "messaging",
+      "commenters",
+      "outreach"
+    ],
+    "activationPhrases": [
+      "dm",
+      "dms",
+      "direct message",
+      "reddit dm",
+      "message commenters",
+      "reddit chat"
+    ],
+    "coverage": "Full guide and screenshots read Nov 19, 2026 (provenance file).",
+    "summary": "Matt Neves's (@agenticmatt) October 19, 2026 guide: Matt messaged people who commented about the problem, one by one: 'Hey! Saw you commented about minor league player tracking...' with one line on the app and a feedback ask, no link. Reply two minutes later: 'Sure please send'; only then the link to Matt's own site. Reddit lists unexpected mass chat messages as spam, so: only people who discussed the problem, each message written to what they said, one message each, a few a day. One example; no response rate.",
+    "application": "Sauce synthesis: message only people who discussed the problem, one personal message each without a link, a few a day; send your own site link only after they say yes.",
+    "limits": "One app's self-reported examples; no controlled test or conversion counts. Rules as quoted Oct 19, 2026.",
+    "visuals": [
+      {
+        "id": "agenticmatt-reddit-dm-commenter",
+        "title": "Reddit DM to a commenter: personal opener, feedback ask, link only after 'Sure please send'",
+        "url": "https://gimmethesauce.com/research/agenticmatt-reddit-app-users/dm-commenter.webp",
+        "sourceUrl": "https://agenticmatt.co/guides/reddit-app-users",
+        "basis": "observed",
+        "topics": [
+          "reddit",
+          "dm",
+          "outreach",
+          "template",
+          "links"
+        ],
+        "caption": "Matt Neves's Reddit chat (May 13): 'Hey! Saw you commented about minor league player tracking...' asking for feedback with no link; reply 'Sure please send' two minutes later, then the link to prospectping.com. One example, no response rate.",
+        "credit": "Matt Neves (@agenticmatt), Oct 19, 2026",
+        "publisher": "Agentic Matt",
+        "stage": "acquisition",
+        "kind": "template",
+        "decision": "Message commenters individually and send the link only after they ask."
+      }
+    ]
   }
 ]

@@ -8,7 +8,7 @@ export const REVENUE_PERIOD = "Revenue last 30 days";
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
-  specialty?: "paywalls" | "subscriptions" | "meta-ads" | "mobile-ua" | "search" | "ugc" | "launch" | "youtube" | "app-review" | "x-growth";
+  specialty?: "paywalls" | "subscriptions" | "meta-ads" | "mobile-ua" | "search" | "ugc" | "launch" | "youtube" | "app-review" | "x-growth" | "reddit";
   name: string;
   handle?: string;
   profile?: { label: string; url: string };
@@ -59,6 +59,7 @@ export function personaExpertise(founder: Founder): string {
   if (founder.specialty === "youtube") return "YouTube · Channel strategy & community";
   if (founder.specialty === "launch") return "Launch videos · Storytelling";
   if (founder.specialty === "x-growth") return "X growth · Attention & virality";
+  if (founder.specialty === "reddit") return "Reddit · Communities & first users";
   return founder.tags.slice(0, 2).join(" · ") || founder.headline;
 }
 
@@ -79,6 +80,11 @@ export function isReportAnalyst(founder: Founder): boolean {
   return isAdaptyExpert(founder) || founder.specialty === "mobile-ua";
 }
 
+/** Source-built experts with no personal founder experience: report analysts and guide-built experts. */
+export function isSourceBuiltExpert(founder: Founder): boolean {
+  return isReportAnalyst(founder) || founder.specialty === "reddit";
+}
+
 /** Disclaimer name for report analysts; null for founders and the App Review persona. */
 export function reportPublisher(founder: Founder): string | null {
   if (isAdaptyExpert(founder)) return "Adapty";
@@ -97,6 +103,7 @@ export function personaSubtitle(founder: Founder): string {
   if (founder.specialty === "youtube") return "AI persona · YouTube channel strategy";
   if (founder.specialty === "launch") return "AI persona · Launch videos & strategy";
   if (founder.specialty === "x-growth") return "AI persona · X growth & virality";
+  if (founder.specialty === "reddit") return "AI expert · built on Matt Neves's Reddit guide";
   return founder.handle ? `AI persona · @${founder.handle}` : "AI founder persona";
 }
 
