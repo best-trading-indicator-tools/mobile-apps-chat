@@ -8,17 +8,24 @@ Sending can't be undone. Never call `send_campaign`, `schedule_campaign`, `send_
 
 ## Format
 
-- **When:** every Tuesday, 15:00 Paris (morning on the US East Coast).
-- **What:** "the 3 field notes worth your week". Three field notes released that week, each with its key number, one "test this week" line and a link. Then one AI mentor invitation that fits one of the three (always say it's an AI persona), and a reply ask ("what are you building?").
-- **Voice:** David, first person, short sentences, lowercase subject lines. Copy the numbers from the article summaries exactly, keep "hypothetical" where the article says so, and link only released articles (an article dated after the send date 404s).
-- **Length:** readable in 2 minutes. No news roundups, no sponsors yet.
+- **When:** once a week, every Tuesday at 15:00 Paris (morning on the US East Coast). Weekly, not daily: a small new list on a new sending domain needs steady volume and high opens, and three well-sourced moves a week is what the library can support at full quality. Revisit twice a week once opens stay above 40% for a month.
+- **What:** "the sauce". Three moves from GimmeTheSauce mentors, taken from their own dated posts, podcasts and interviews in the knowledge library (GimmeTheSauce MCP `search_sources`). Each has the founder's number or decision, its evidence limit in plain words, one "try this week" line and the source link. Then one AI mentor invitation (always say it's an AI persona) and a reply ask ("what are you building?").
+- **Sourcing rules:** use only `verified` sources, prefer the last 30 days, copy numbers exactly, keep the limits the library records (self-reported, not audited, etc.) and never put words in a founder's mouth. Field notes can appear as a fourth item, only once released.
+- **Voice:** David, first person, short sentences, lowercase subject lines. Readable in 2 minutes. No sponsors yet.
+
+## Deliverability
+
+- Send from our own subdomain `news.gimmethesauce.com`, kept apart from `mail.gimmethesauce.com` (Resend, login and check-in emails), so a newsletter complaint never hurts sign-in emails. It was added in MailCheap on 19 November 2026 and needs three DNS records at the domain's DNS host before it can send: CNAME `ps1._domainkey.news` → `1783.customers.postshiba.com` (DKIM), CNAME `rp.news` → `rp.postshiba.com` (return path, SPF) and TXT `_dmarc.news` → `v=DMARC1; p=none;`. Then run `check_domain` and switch the newsletter's `fromEmail` to `david@news.gimmethesauce.com`. Move DMARC to `p=quarantine` once reports look clean.
+- Until then it sends from the shared `hello@gimmethesauce.mailcheap.ai`.
+- Confirmed opt-in stays on, list cleanup stays on (last-chance email after 6 ignored issues or 180 days), the form has a honeypot. No bought, scraped or imported lists, ever.
+- Keep issues light: few links, no link shorteners, no image-only emails, run `get_campaign_tips` before each send. Ask for replies: replies are the strongest inbox signal.
 
 ## What's set up (19 November 2026)
 
 - Signup form on, open to any site (a listed site blocks direct posts), confirmed opt-in, MailCheap honeypot field `website`.
 - `src/components/NewsletterSignup.tsx` posts to the MailCheap endpoint from the end of every field note (with the three latest notes as the preview) and under the /blog intro. It tracks `newsletter_signup` in DataFast with the placement only, never the email.
-- Automation "Welcome: new subscribers" (off until David approves): email 1 on joining (three starter notes + reply ask), email 2 three days later (AI mentors invitation).
-- Draft campaign "issue-1" for Tuesday 24 November 2026 (magic links, App Store intro offers, Search Console zero clicks).
+- Automation "Welcome: new subscribers" (off until David approves): email 1 on joining (how the sauce works, three starter notes, reply ask), email 2 three days later (AI mentors invitation).
+- Draft campaign "issue-1" for Tuesday 24 November 2026: Marc Lou's TrustMRR revenue buckets, Pieter Levels' ~$300/month expenses, Jason Fried's five-minute decisions.
 
 ## Growth plan, in order
 
@@ -27,5 +34,6 @@ Sending can't be undone. Never call `send_campaign`, `schedule_campaign`, `send_
 3. **Archive:** every sent issue becomes a public page with its own signup form, so issues also bring search traffic.
 4. **Lead magnet (next):** a free "founder playbook pack" PDF for subscribers, delivered with a `lead-magnet` automation on a tag.
 5. **Swaps:** once past ~500 subscribers, trade recommendations with app/SaaS newsletters of a similar size.
+6. **Tyler Denk's stack (beehiiv, Feb 2026 interview in the library):** social previews of each issue, a post-send recap, a lead magnet that fits the audience and a simple referral offer. Add the referral offer once there are readers to refer.
 
 Measure weekly with `get_overview` (subscribers, opens, clicks) and DataFast `newsletter_signup` by placement.

@@ -60,14 +60,14 @@ export function NewsletterSignup({ placement, preview = [], compact = false }: {
     <div className="grid gap-0 sm:grid-cols-[1.15fr_1fr]">
       <div className="p-6 sm:p-8">
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Every Tuesday</p>
-        <h2 id={'newsletter-' + placement} className="mt-3 text-2xl font-semibold leading-tight tracking-tight">The 3 field notes worth your week, in one email.</h2>
-        <p className="mt-3 leading-7 text-muted">Real numbers, the founder playbook behind each one and one test to run before Friday. No fluff.</p>
+        <h2 id={'newsletter-' + placement} className="mt-3 text-2xl font-semibold leading-tight tracking-tight">The sauce from founders who print, every Tuesday.</h2>
+        <p className="mt-3 leading-7 text-muted">3 moves from Pieter Levels, Marc Lou, Jason Fried and the other mentors, straight from their own posts and podcasts. Each one with its source and one thing to try that week.</p>
         <div className="mt-5">{form}</div>
         {status === 'error' && <p role="alert" className="mt-2 text-sm text-[#ffb08a]">{message}</p>}
         {!done && status !== 'error' && <p className="mt-2 text-sm text-dim">Free. Unsubscribe in one click.</p>}
       </div>
-      {preview.length > 0 && <div className="border-t border-line bg-bg p-6 sm:border-l sm:border-t-0 sm:p-8" aria-label="Recent field notes in the newsletter">
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-dim">This week’s issue</p>
+      {preview.length > 0 && <div className="border-t border-line bg-bg p-6 sm:border-l sm:border-t-0 sm:p-8" aria-label="Recent field notes">
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-dim">Latest field notes</p>
         <ol className="mt-4 space-y-4">{preview.slice(0, 3).map((item, index) => <li key={item.href} className="flex gap-3">
           <span aria-hidden="true" className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-sauce-soft text-xs font-semibold text-sauce">{index + 1}</span>
           <a href={item.href} className="text-[0.95rem] leading-6 text-text hover:text-sauce">{item.title}</a>
