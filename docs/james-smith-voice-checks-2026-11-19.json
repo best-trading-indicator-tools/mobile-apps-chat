@@ -44,10 +44,24 @@
       "reason": "Ended on a flat “Tesco.” (last 400 ms about 0 semitones from his median) and Whisper misheard the last words after cleanup."
     }
   },
-  "generated": [],
-  "limits": "No Fish synthesis was run because no Fish API key was available in this session; English and French reply checks remain to be done. Music scores and transcripts are automated screening, not proof of likeness or listening approval.",
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "textBytes": 141,
+      "sha256": "be154758e7437017784b2fddc4b311ae15303782ef49c0f77ba9d7dc961d3856",
+      "durationSeconds": 8.27,
+      "clippedSamples": 0,
+      "musicScore": 0.0019,
+      "retranscription": "Stop sending people a PDF they will never open. Turn it into a short email every day for a week, and invite them to your program on day five.",
+      "match": "Exact after normalizing case and punctuation."
+    }
+  ],
+  "limits": "One English Fish S2.1 Pro Free reply was generated with the Fish key David supplied and retranscribed locally (faster-whisper large-v3). James is English-speaking, so no French reply is needed: French references are only for French mentors. Music scores and transcripts are automated screening, not proof of likeness or listening approval.",
   "cost": {
-    "fishRequests": 0,
-    "estimatedUsd": 0
+    "fishRequests": 2,
+    "textBytes": 294,
+    "estimatedUsd": 0,
+    "note": "A French test request was sent before David said French is only for French mentors; it was discarded and not evaluated."
   }
 }
