@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-19",
-  "count": 259,
+  "count": 265,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -12059,6 +12059,280 @@
           "stage": "acquisition",
           "kind": "comparison",
           "decision": "Judge ads by cost per subscriber, not cost per install."
+        }
+      ]
+    },
+    {
+      "id": "martin-wang-videos-about-a-type-of-person-mirror-content",
+      "title": "Martin Wang: personal-brand Reels about a type of person beat tips and pep talks (100-Reel breakdown of Nate Gaffney)",
+      "author": "Martin Wang (@martinwang.mp4), Instagram creator on content strategy and founder of Creative Mode, a paid creator-breakdown membership",
+      "url": "https://www.joincreativemode.com/library/nategaffney",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "Martin Wang",
+        "martinwang.mp4",
+        "Creative Mode",
+        "personal brand",
+        "Instagram Reels",
+        "talking head",
+        "mirror content",
+        "shareable content",
+        "relatable content",
+        "follower growth",
+        "content pillars",
+        "tips content",
+        "motivational content",
+        "Nate Gaffney"
+      ],
+      "activationTopics": [
+        "martinwang",
+        "gaffney",
+        "followers",
+        "relatable",
+        "shareable",
+        "pep talk",
+        "motivational"
+      ],
+      "activationPhrases": [
+        "martin wang",
+        "creative mode by",
+        "personal brand",
+        "grow my instagram",
+        "grow on instagram",
+        "instagram followers",
+        "gain followers",
+        "tips videos",
+        "educational content",
+        "motivational content",
+        "relatable content",
+        "shareable content",
+        "flat views",
+        "views are flat",
+        "what should i post"
+      ],
+      "coverage": "Free public page on joincreativemode.com opened in headless Chromium on November 19, 2026 without logging in; the whole breakdown (about 46,000 characters, all charts, the 100-Reel table and the three scripting examples its copy button supplies) was read. Undated: it analyses Reels from July 2 to October 18, 2026 and cites the profile on October 28, 2026. The linked Nate Gaffney Reels were not watched, so the view counts are Martin's log, not re-measured.",
+      "summary": "Martin logged the 100 most recent Reels of creator Nate Gaffney (July 2 to October 18, 2026; 57.8M views) and scored each against Nate's median of 141,925 views. Measured in his log: the 48 Reels describing a type of person took 95.4% of views; 30 creator-growth Reels took 3.4% and 22 mindset Reels 1.1%. 24 of the 48 people Reels reached 5x the median; none of the other 52 did. By what the Reel does for the viewer: \"mirror\" Reels (describing the viewer or someone they know) had a typical score of 4.80x, teaching 0.20x, story 0.19x, pep talk 0.08x. Before the first people Reel on July 30 the typical score was 0.09x, after it 3.67x; that 31-second Reel got 3.57M views against 1.48M for all 46 July Reels. Nate had posted the theory (\"make your audience feel seen\") twice in July at 0.07x-0.08x: it only worked once the subject was a person the viewer could send it to. Reported, in Nate's own announcements: 10K followers on July 29, 910K on October 28. Martin says it fits a person talking to camera in almost any niche, not company or product accounts, shops, news accounts or faceless pages.",
+      "application": "Sauce synthesis: for a founder or expert building a personal brand, test one series of Reels that describe a recognisable type of person in your audience instead of another tip. Judge it on sends per reach and follows from non-followers over 5-10 posts against your own median, then check whether the new followers click, sign up or buy before shifting the whole account.",
+      "limits": "One creator, one platform, 109 days: correlation in a single account, not a controlled test; topic, hook, series wrapper and posting date changed together. Views and follower milestones are public counts and Nate's own statements, not audited. Reach is not revenue: nothing here measures leads or sales. Martin sells Creative Mode (paid monthly or annual membership, doors announced for December 8, 2026) and this free breakdown is its lead magnet. Context-dependent against James Smith (problem-solving content for buyers, views don't pay bills) and Antoine Bouganne (teaching videos earned more follows per view on TikTok). Shared third-party research, not the selected mentor's experience.",
+      "visuals": [
+        {
+          "id": "martin-wang-pillars-share-of-reels-vs-views",
+          "title": "Share of Reels posted versus share of views by content pillar (Nate Gaffney, 100 Reels)",
+          "url": "https://gimmethesauce.com/research/martin-wang-creative-mode/pillars-share-of-reels-vs-views.webp",
+          "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+          "basis": "observed",
+          "topics": [
+            "content pillars",
+            "personal brand",
+            "Instagram Reels",
+            "shareable content"
+          ],
+          "caption": "People Reels were 48% of posts and 95.4% of views; creator-growth tips 30% and 3.4%; mindset 22% and 1.1%. One creator, Jul 2-Oct 18, 2026, logged by Martin Wang.",
+          "credit": "Martin Wang (@martinwang.mp4), Creative Mode breakdown of @nategaffney, data to Oct 28, 2026",
+          "publisher": "Martin Wang / Creative Mode",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "Find which content pillar earns your views before posting more of the others."
+        },
+        {
+          "id": "martin-wang-content-type-mirror-teaching-story",
+          "title": "Typical score by content type: mirror, teaching, story, pep talk (Nate Gaffney, 100 Reels)",
+          "url": "https://gimmethesauce.com/research/martin-wang-creative-mode/content-type-mirror-teaching-story.webp",
+          "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+          "basis": "observed",
+          "topics": [
+            "mirror content",
+            "tips content",
+            "motivational content",
+            "personal brand"
+          ],
+          "caption": "Typical views as a multiple of his median: mirror 4.80x (47 Reels, 93.3% of views), teaching 0.20x, story 0.19x, pep talk 0.08x. One creator, not a benchmark.",
+          "credit": "Martin Wang (@martinwang.mp4), Creative Mode breakdown of @nategaffney, data to Oct 28, 2026",
+          "publisher": "Martin Wang / Creative Mode",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "Choose between describing the viewer, teaching, storytelling and pep talks."
+        }
+      ]
+    },
+    {
+      "id": "martin-wang-rare-breed-hook-virtue-plus-flaw",
+      "title": "Martin Wang: the \"rare breed of person who is both...\" hook, and why a virtue plus a lovable flaw beat two virtues",
+      "author": "Martin Wang (@martinwang.mp4), Instagram creator on content strategy and founder of Creative Mode, a paid creator-breakdown membership",
+      "url": "https://www.joincreativemode.com/library/nategaffney",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "Martin Wang",
+        "martinwang.mp4",
+        "Creative Mode",
+        "personal brand",
+        "Instagram Reels",
+        "talking head",
+        "hook formula",
+        "opening line",
+        "contrast hook",
+        "rare breed hook",
+        "virtue plus flaw",
+        "script hook",
+        "Nate Gaffney"
+      ],
+      "activationTopics": [
+        "martinwang",
+        "gaffney",
+        "rare breed"
+      ],
+      "activationPhrases": [
+        "martin wang",
+        "creative mode by",
+        "rare breed",
+        "rare type of person",
+        "opening line",
+        "first sentence",
+        "hook formula",
+        "hook for my reel",
+        "hook for a talking head",
+        "talking head hook",
+        "personal brand hook",
+        "virtue and a flaw"
+      ],
+      "coverage": "Free public page on joincreativemode.com opened in headless Chromium on November 19, 2026 without logging in; the whole breakdown (about 46,000 characters, all charts, the 100-Reel table and the three scripting examples its copy button supplies) was read. Undated: it analyses Reels from July 2 to October 18, 2026 and cites the profile on October 28, 2026. The linked Nate Gaffney Reels were not watched, so the view counts are Martin's log, not re-measured.",
+      "summary": "In Martin's log of Nate Gaffney's 100 Reels, 21 open with a version of \"There's a rare breed of person who is both [virtue] and [lovable flaw]\". They are 21% of posts, 60.3% of views and 8 of the top 10; all 21 reached at least 2x his median and 15 reached 5x (typical 7.13x). Other openers: \"someone said / I found out\" 14 Reels, 2.85x; results numbers 15 Reels, 0.46x; direct pep talk 20 Reels, 0.08x. Within the formula, 13 virtue-plus-mischief pairs (empathetic but a menace) had a typical 11.1x with 7 above 10x; 8 virtue-plus-virtue pairs had 5.40x with 2 above 10x. Four Reels added a serious-job versus silly-job line (\"the emotional intelligence of a therapist, the impulse control of a raccoon\"): typical 12.4x, all above 7x. Same trait, new partner: pattern recognition alone 1.33x (189K views); with empathy 42.8x (6.08M); with playfulness 27.6x; with sarcasm 13.8x. Martin's explanation (his reading, not measured): \"rare\" makes viewers check whether it is them, \"both\" makes them picture one friend, and the flaw makes it specific and funny enough to send. Use \"they\", not \"you\".",
+      "application": "Sauce synthesis: write your own pairs from traits your buyers are proud of and flaws they joke about, name the type, and keep the claim true to people you actually know. When a trait works, keep it and change its partner. Compare openers on three-second hold and sends per reach, not on views alone.",
+      "limits": "One creator's Reels on Instagram, July-October 2026; small groups (4, 8, 13 Reels) and the best pairs were also later series episodes, so the hook is confounded with the series and with a growing account. The \"why\" is Martin's interpretation. A formula many creators copy can wear out. Martin sells Creative Mode (paid monthly or annual membership, doors announced for December 8, 2026) and this free breakdown is its lead magnet. Complementary: Adam Mosseri says sends per impression correlate most with reach to non-followers. Shared third-party research, not the selected mentor's experience.",
+      "visuals": [
+        {
+          "id": "martin-wang-hook-patterns-share-of-views",
+          "title": "Hook patterns by share of all views (Nate Gaffney, 100 Reels)",
+          "url": "https://gimmethesauce.com/research/martin-wang-creative-mode/hook-patterns-share-of-views.webp",
+          "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+          "basis": "observed",
+          "topics": [
+            "hook formula",
+            "opening line",
+            "rare breed hook",
+            "Instagram Reels"
+          ],
+          "caption": "\"Rare type: A + B\" opens 21 Reels and takes 60.3% of views (typical 7.13x); results-number hooks 15 Reels, 0.46x; direct pep talks 20 Reels, 0.08x. One creator's log.",
+          "credit": "Martin Wang (@martinwang.mp4), Creative Mode breakdown of @nategaffney, data to Oct 28, 2026",
+          "publisher": "Martin Wang / Creative Mode",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "Pick an opening-line pattern for a talking-head Reel."
+        },
+        {
+          "id": "martin-wang-rare-breed-pairs-virtue-mischief",
+          "title": "Every \"rare breed\" Reel by type of pair: virtue + mischief versus virtue + virtue",
+          "url": "https://gimmethesauce.com/research/martin-wang-creative-mode/rare-breed-pairs-virtue-mischief.webp",
+          "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+          "basis": "observed",
+          "topics": [
+            "virtue plus flaw",
+            "rare breed hook",
+            "contrast hook"
+          ],
+          "caption": "13 virtue-plus-mischief Reels: typical 11.1x, 7 above 10x. 8 virtue-plus-virtue Reels: typical 5.40x, 2 above 10x (including the 42.8x top Reel). Small groups, one creator.",
+          "credit": "Martin Wang (@martinwang.mp4), Creative Mode breakdown of @nategaffney, data to Oct 28, 2026",
+          "publisher": "Martin Wang / Creative Mode",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "Decide whether to pair a virtue with a flaw or with another virtue."
+        },
+        {
+          "id": "martin-wang-pattern-recognition-trait-partners",
+          "title": "\"Pattern recognition\" Reels by the trait it was paired with",
+          "url": "https://gimmethesauce.com/research/martin-wang-creative-mode/pattern-recognition-trait-partners.webp",
+          "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+          "basis": "observed",
+          "topics": [
+            "hook formula",
+            "virtue plus flaw",
+            "iterate a winning topic"
+          ],
+          "caption": "The same trait scored 1.33x alone, 42.8x with empathy, 27.6x with playfulness and 13.8x with sarcasm. Four Reels from one creator.",
+          "credit": "Martin Wang (@martinwang.mp4), Creative Mode breakdown of @nategaffney, data to Oct 28, 2026",
+          "publisher": "Martin Wang / Creative Mode",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "When a topic works, keep it and swap the second element."
+        }
+      ]
+    },
+    {
+      "id": "martin-wang-reach-reels-versus-lead-reels-funnel",
+      "title": "Martin Wang: let wide Reels earn reach, then use occasional results Reels with a comment keyword to turn it into leads",
+      "author": "Martin Wang (@martinwang.mp4), Instagram creator on content strategy and founder of Creative Mode, a paid creator-breakdown membership",
+      "url": "https://www.joincreativemode.com/library/nategaffney",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-19",
+      "topics": [
+        "Martin Wang",
+        "martinwang.mp4",
+        "Creative Mode",
+        "personal brand",
+        "Instagram Reels",
+        "talking head",
+        "content funnel",
+        "top of funnel",
+        "lead magnet",
+        "comment keyword",
+        "milestone Reel",
+        "results Reel",
+        "leads from content",
+        "views versus leads",
+        "Nate Gaffney"
+      ],
+      "activationTopics": [
+        "martinwang",
+        "gaffney",
+        "milestone"
+      ],
+      "activationPhrases": [
+        "martin wang",
+        "creative mode by",
+        "followers into leads",
+        "followers into customers",
+        "views into leads",
+        "viral but no sales",
+        "views but no leads",
+        "comment keyword",
+        "comment a word",
+        "lead magnet",
+        "milestone reel",
+        "results reel",
+        "content funnel",
+        "top of funnel",
+        "monetize my audience",
+        "monetize my following",
+        "monetise my audience"
+      ],
+      "coverage": "Free public page on joincreativemode.com opened in headless Chromium on November 19, 2026 without logging in; the whole breakdown (about 46,000 characters, all charts, the 100-Reel table and the three scripting examples its copy button supplies) was read. Undated: it analyses Reels from July 2 to October 18, 2026 and cites the profile on October 28, 2026. The linked Nate Gaffney Reels were not watched, so the view counts are Martin's log, not re-measured.",
+      "summary": "Martin sorts Nate Gaffney's 100 Reels by funnel stage (his own tagging). Top, problem-unaware (70 Reels, 96.6% of views): people Reels and pep talks with nothing to sell; only the people Reels worked (95.4% of views against 1.1% for pep talks). Middle, creator how-tos (22 Reels, 1.4% of views): only small creators care, and Nate stopped posting them in August. Bottom (8 milestone Reels, 2.1% of views but 25% of all comments): \"10K to 300K in 28 days. Comment SERIES for the playbook.\" Their comment rate was 2.6%, 16 times his people Reels; one August 29 Reel had 307K views and 19,111 comments. Martin's bucket table calls milestones the \"monetizer\" (typical 0.77x, 0 of 8 at 5x) and growth how-tos, creator mindset, pep talks and personal stories \"dead weight\" (0.07x-0.11x). His takeaway: viewers and buyers are different people; the wide content does not need to be about the product, the viral series is itself the proof, and after a big week you post one results Reel that names a free resource behind a keyword. Martin does the same: his November 2026 Reels end on \"comment BREAKDOWN\" for this breakdown.",
+      "application": "Sauce synthesis: keep two jobs apart. Count reach content on sends and non-follower reach, and conversion content on comments, sign-ups and sales per post. Before copying the keyword step, check that the free resource leads to something you sell and track sign-ups from it, because a comment count is not a lead count.",
+      "limits": "Comment counts on keyword posts are inflated by the mechanic itself and say nothing about emails, calls or revenue; none are reported. Funnel stages are Martin's labels. One creator selling to other creators, where growth is the proof; an app or other product does not get that for free. Martin sells Creative Mode (paid monthly or annual membership, doors announced for December 8, 2026) and this free breakdown is its lead magnet. Context-dependent with James Smith: he also separates broad content from a lead magnet, but warns that an audience built on one kind of content (his AG1 and Whoop tear-downs) did not buy, and sells by email. Adam Mosseri (November 17, 2026) calls comment-keyword posts an engagement hack that works \"right now\". Shared third-party research, not the selected mentor's experience.",
+      "visuals": [
+        {
+          "id": "martin-wang-buckets-where-views-come-from",
+          "title": "Where the views come from: 11 content buckets with Reels, share of views and hit rate",
+          "url": "https://gimmethesauce.com/research/martin-wang-creative-mode/buckets-where-views-come-from.webp",
+          "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+          "basis": "observed",
+          "topics": [
+            "content funnel",
+            "content pillars",
+            "milestone Reel",
+            "lead magnet"
+          ],
+          "caption": "Good-plus-mischief pairs: 13 Reels, 38.7% of views, 10 of 13 at 5x. Milestones (\"monetizer\"): 8 Reels, 2.1% of views, none at 5x. How-tos, mindset, pep talks and personal stories: under 1% each. One creator; the \"play\" labels are Martin Wang's.",
+          "credit": "Martin Wang (@martinwang.mp4), Creative Mode breakdown of @nategaffney, data to Oct 28, 2026",
+          "publisher": "Martin Wang / Creative Mode",
+          "stage": "acquisition",
+          "kind": "table",
+          "decision": "Separate the content that earns reach from the content that converts."
         }
       ]
     },

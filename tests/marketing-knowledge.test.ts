@@ -31,6 +31,7 @@ import gobbiCarouselProvenance from '../content/research/matheus-gobbi-carousel-
 import kwonStoryProvenance from '../content/research/daniel-kwon-story-market-fit-provenance.json';
 import redditGuideProvenance from '../content/research/agenticmatt-reddit-app-users-provenance.json';
 import airbridgeAdTruthProvenance from '../content/research/airbridge-ad-truth-provenance.json';
+import martinWangProvenance from '../content/research/martin-wang-personal-brand-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -563,7 +564,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -1011,4 +1012,40 @@ test('Airbridge ad-truth notes stay labelled vendor claims, answer their scenari
   }
   // Organic slideshow questions keep their own evidence instead of the paid-ads note.
   assert.ok(!retrieveMarketingKnowledge('My TikTok slideshows bring lots of installs but very few paying subscribers. Should I just post more?').some(n => n.id.startsWith('airbridge-ad-truth')));
+});
+
+test('Martin Wang personal-brand notes answer their scenarios, stay credited and self-reported, and keep chart pixels intact', async () => {
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => martinWangProvenance.notes.includes(d.sourceId));
+  assert.equal(scenarios.length, 8);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  for (const id of martinWangProvenance.notes) {
+    const note = sources.find(n => n.id === id)!;
+    assert.match(note.author, /^Martin Wang \(@martinwang\.mp4\)/);
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.match(note.limits, /Creative Mode \(paid/);
+    assert.match(note.limits, /not the selected mentor/);
+  }
+  // He is a shared source, not a mentor.
+  assert.equal(getFounder('martin-wang'), undefined);
+  assert.equal(martinWangProvenance.assets.length, 6);
+  for (const asset of martinWangProvenance.assets) {
+    const visual = sources.find(n => n.id === asset.sourceId)!.visuals.find(v => v.id === asset.visualId)!;
+    assert.ok(visual, asset.visualId);
+    assert.equal(visual.basis, 'observed');
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
+  // The Trial Reels conflict with Adam Mosseri stays on the note.
+  assert.match(sources.find(n => n.id === 'martin-wang-first-reel-checklist-48-hour-check')!.limits, /Direct conflict.*Mosseri/);
+  // App questions keep their own evidence.
+  assert.ok(!retrieveMarketingKnowledge('Should I A/B test a free trial against no trial for my app?').some(n => n.id.startsWith('martin-wang-')));
+  assert.ok(!retrieveMarketingKnowledge('What is a good cost per install for Meta ads?').some(n => n.id.startsWith('martin-wang-')));
 });

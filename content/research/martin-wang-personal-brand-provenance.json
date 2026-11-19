@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "request": "Dave, November 19, 2026: \"good sauce account for marketing personal brand gimmethesauce\" with the profile link (tracking query dropped; clean URL stored).",
+  "sourceUrl": "https://www.instagram.com/martinwang.mp4",
+  "author": "Martin Wang (@martinwang.mp4). Profile name \"Martin Wang | Content Strategy\"; 384K-390K followers and 354 posts shown on Instagram's public embed on November 19, 2026. His own bio screenshot in the November 14 Reel reads \"Brand strategist @theschoolofhardknockz\" (self-described, not verified with that company). Founder of Creative Mode (joincreativemode.com, \"Creative Mode by Martin Wang\"), which links back to this Instagram account.",
+  "checkedAt": "2026-11-19",
+  "label": "shared general knowledge / marketing / personal brand: Instagram Reels content strategy (people-type series, hooks, shareable closes, reach versus lead content, adapting proven formats, scripting)",
+  "personaDecision": "Filed as a shared source credited by name, not a mentor: no roster entry, persona, avatar or voice, following the yanme and Thomas Petit X precedents. A mentor persona is possible if Dave asks for one.",
+  "commercialInterest": "Martin sells Creative Mode / \"Creator Breakdowns\": a paid membership (monthly or annual, 30-day refund policy dated October 29, 2026) with a waitlist and doors announced for Tuesday December 8, 2026. The free Nate Gaffney breakdown is its lead magnet and his November Reels end on \"comment BREAKDOWN\". Nothing was bought, no email was submitted and no member area was opened.",
+  "method": {
+    "instagram": "No login, no bot-check or private-API workaround. https://www.instagram.com/martinwang.mp4/embed/ (public profile embed) rendered in headless Chromium lists his six latest posts; each was opened at /reel/<code>/embed/captioned/. Where the embed served the MP4 it was downloaded, the original audio transcribed locally with faster-whisper (small.en, int8, VAD), a frame every 3 seconds inspected and the caption read. Videos are not stored or republished. The anonymous profile, /reels/ tab and Threads profile all redirect to login and were not read. Web searches found no further Reel URLs.",
+    "creativeMode": "https://www.joincreativemode.com/ (home, waitlist, library, resources, refund policy) read in headless Chromium. The library marks the Nate Gaffney breakdown FREE and \"open to everyone\"; it was read through the public page https://www.joincreativemode.com/library/nategaffney (the breakdown renders in a frame on that page): full text (about 46,000 characters), every chart, the 100-Reel table, the interactive first-Reel section and the three scripting sessions the page's \"Copy everything for AI\" button supplies. Other breakdowns are members-only and were not accessed."
+  },
+  "coverage": {
+    "reelsWithAudioTranscribed": [
+      {
+        "url": "https://www.instagram.com/reel/DfyTiUNgoUC/",
+        "date": "2026-11-16",
+        "dateBasis": "embed timestamp",
+        "durationSeconds": 57.1,
+        "videoSha256": "787c4ebdd596e8f9abd90fe7ef41efedda568af29676aa6a1c78d79debf4df87",
+        "read": "\"Their video / My video\": four format pairs with on-screen view counters, then the pitch. Caption read in full.",
+        "engagementAtReading": "3,282 likes, 3,454 comments"
+      },
+      {
+        "url": "https://www.instagram.com/reel/Df3nW2KgD4E/",
+        "date": "2026-11-18",
+        "dateBasis": "embed timestamp",
+        "durationSeconds": 50.5,
+        "videoSha256": "bcfaea92d73b0b79e725c65a2f741387b413b4d72928dde4327184b9393a1d75",
+        "read": "\"Watch how this creator copied me\": side-by-side of his November 13 Reel and another creator's November 15 version, an Insights screenshot (30 days: 11,688,275 views, 366,842 followers, +218,941 net followers) and frames of the breakdown's charts.",
+        "engagementAtReading": "310 likes, 67 comments"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DftMcLbAgSx/",
+        "date": "2026-11-14",
+        "dateBasis": "embed timestamp",
+        "durationSeconds": 14.2,
+        "videoSha256": "2b81a63cc597198783d9e0fbffb0e1c869a40dfddc70739a763f2ff6ee372102",
+        "read": "\"What you see vs what you don't see\": his bio at 35 posts / 44 followers, 100 / 10K, 280 / 50K and 334 / 200K, over clips of him working. No lesson spoken (the audio is a count).",
+        "engagementAtReading": "2,582 likes, 41 comments"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DfQ6iDWgru4/",
+        "date": "2026-11-03",
+        "dateBasis": "embed timestamp",
+        "durationSeconds": 63.6,
+        "videoSha256": "5a3d91fdd53e41729d3be6d4b040d8fcb3e18d58c21ee205d7042b6dfcff3f8a",
+        "read": "\"The Delusional Believer\", Rare Traits Among Successful People episode 1. Matches the final script in the breakdown's first scripting session.",
+        "engagementAtReading": "41,537 likes, 450 comments"
+      },
+      {
+        "url": "https://www.instagram.com/reel/Dd2dgNpgxW8/",
+        "date": "2026-09-29",
+        "dateBasis": "derived from the post ID (the embed gave no timestamp); the same derivation matches the five dated posts to within three minutes",
+        "durationSeconds": 67.1,
+        "videoSha256": "2e267343788a6bc0480efa3cf4de3667e4476ba2062da3b647e5c9c0312a6a44",
+        "read": "\"The Self Sabotaging Empath\", linked from the breakdown as his proof. ",
+        "engagementAtReading": "67,563 likes, 1,075 comments"
+      }
+    ],
+    "captionOnly": [
+      {
+        "url": "https://www.instagram.com/reel/Df5VKkiSy-B/",
+        "date": "2026-11-18",
+        "why": "The embed shows only \"Watch on Instagram\" (licensed music), so no video was served. Caption: \"The good ending is possible. Keep going!!!\" No lesson."
+      },
+      {
+        "url": "https://www.instagram.com/p/Df0GtGhklk5/",
+        "date": "2026-11-16",
+        "why": "Personal photo carousel (GTA 5 nostalgia). Not marketing content."
+      }
+    ],
+    "notRead": "About 347 of his 354 posts. The anonymous surface exposes only the six latest; the Reels he adapted from other creators, the earlier Rare Traits episodes and his November 13 relationship-timeline Reel are leads. His Instagram bio link, Stories and comments were not read. Dave's signed-in Chrome was not attached, so the full Reel list was not opened.",
+    "breakdown": "Read in full. Publication date not shown; it analyses Reels from July 2 to October 18, 2026 and cites Nate Gaffney's profile on October 28, 2026."
+  },
+  "limits": [
+    "The breakdown's numbers are Martin's own log of one creator's public Reels (views, likes, comments, transcripts); the Reels were not re-watched or re-counted here. Scores are views divided by the median of the 100 Reels (141,925).",
+    "One creator, one platform, about 16 weeks: correlations inside one account, with topic, hook, series wrapper and account size changing together.",
+    "Nate Gaffney's follower milestones are his own announcements. Martin states Nate is not affiliated with and has not reviewed the breakdown.",
+    "Martin's own growth claims are self-reported and inconsistent across posts: \"200,000 followers in one month\" (November 18 Reel), \"in the last 45 days\" (November 16 Reel), \"50K to 249K in 55 posts\" (breakdown), \"200k in 45 days after plateauing for 6 months\" (waitlist). His Insights screenshot shows +218,941 net followers in the 30 days to mid-November 2026; unaudited.",
+    "No leads, sales or revenue are reported anywhere; comment counts on keyword posts are not leads."
+  ],
+  "excluded": [
+    "Every Reel frame: all show the presenter or other creators, so no Reel frame is saved (presenter rule).",
+    "The breakdown's follower-curve, posting-order and all-100-Reels charts: interactive scatter and bar charts whose labels appear only on tap, so a still would lose values.",
+    "Video thumbnails of Nate Gaffney and the before/after profile screenshots: creator photos.",
+    "The breakdown's fill-in script generator and its AI prompt: product features; the prompt's instructions were read as source text and not executed."
+  ],
+  "comparison": {
+    "verdict": "Not imported before (no record of the profile, the breakdown URL, any of the Reel IDs or the author on main 01343bd). Mostly complementary or context-dependent; one direct conflict (Trial Reels as a hook test).",
+    "duplicate": [
+      "None. Searched content/, src/data and public/research for martinwang, Martin Wang, joincreativemode, nategaffney and each Reel ID."
+    ],
+    "complementary": [
+      "Adam Mosseri, November 17, 2026 (adam-mosseri-silicon-valley-girl-reach-ai-2026-11, https://www.youtube.com/watch?v=CN8c1edTCew): reach to non-followers correlates most with sends per impression. Supports designing Reels people send to one friend. Earlier: sends as a key focus (July 2024, https://www.socialmediatoday.com/news/instagram-chief-reiterates-sends-now-key-focus/720531/) and watch time, likes and sends as top signals (January 2025).",
+      "James Smith, August 3, 2026 (james-smith-steal-what-works-2026, https://www.youtube.com/watch?v=-wTllBcmkg0): copy proven titles and formats and do your own version. Same position as Martin's \"their video / my video\"; Martin adds that copies fail when only the surface is copied.",
+      "Victor Guo, November 3, 2026 (victor-guo-viral-formats-2026-11-03, https://x.com/victorgu0/status/2117693795076854052): find outlier formats from small accounts, execute better or move them to another niche.",
+      "James Smith, November 2, 2026 (james-smith-dont-niche-content-2026, https://www.youtube.com/watch?v=cBYY4YySOHw): stop narrowing content to a niche; signal who you serve through examples. Matches \"start with the trait, bring the niche in as the example\".",
+      "Yasmin Saira (yasmin-saira-cult-brand-world-content-campaigns-experiences, https://www.youtube.com/watch?v=3Hm8A7gHQqw): a signature content format; and the Short Form Savages recurring character. Martin's series data is a measured single-account example of the same idea.",
+      "Adam Mosseri, April 30, 2026 (adam-mosseri-originality-aggregators-reel-2026-04, https://www.instagram.com/mosseri/reel/DXwUplrhe4j/): accounts that mostly post others' content lose recommendations. Consistent with Martin re-filming formats with his own story; kept as a boundary on the copy note."
+    ],
+    "contextDependent": [
+      "Reach content versus buyer content. James Smith (james-smith-audience-of-buyers-2026, https://www.youtube.com/watch?v=lD5xR9PvAWo; james-smith-dont-sell-on-social-2026, https://www.youtube.com/watch?v=guoXM2ctF6Y) says views do not pay bills, plans buckets around buyers' problems, and found that an audience built on tear-downs did not buy. Martin's log shows teaching Reels at 0.20x and identity Reels at 4.80x of median views and treats wide content as the top of a funnel closed by milestone Reels. Both hold: Martin measures reach, James measures money. Wide identity content suits a creator whose proof is growth itself; a seller of a specific service needs the problem content James describes somewhere in the mix.",
+      "Teaching and follows. Antoine Bouganne, March 6, 2026 (antoine-ten-thousand-followers-2026, https://www.youtube.com/watch?v=QhL6b0Phw0g): on his TikTok, teaching videos earned more follows per view than pranks. Different platform and comparison (teaching versus pranks, follows per view versus total views).",
+      "Audience first. Victor Guo, November 17, 2026 (victor-guo-content-goals-2026-11-17, https://x.com/victorgu0/status/2122767295630213543): pick who and what action first; a hook that pulls the wrong audience produces views that mean nothing. Martin opens broad and narrows in the middle.",
+      "Remaking winners. Adam Mosseri, September 30, 2026 (adam-mosseri-more-mileage-from-winners-2026-09, https://www.instagram.com/mosseri/reel/Dd6ZKifBC1x/): do not repost a Reel that did well; recreate it later with new information. Nate's remakes were newly filmed 4-5 days later, which is recreation, though sooner than Mosseri suggests. James Smith (james-smith-post-everywhere-repost-2026, https://www.youtube.com/watch?v=ZDYREDDh_94) reposts the same video about a month apart; that existing James-Mosseri difference is unchanged.",
+      "Comment keywords. Mosseri (November 17, 2026) calls them an engagement hack that works \"right now\"; Jack Friks keeps the CTA in the caption or a pinned comment; Victor Guo ends a tutorial on a spoken keyword. Martin and Nate use a keyword only on occasional results Reels.",
+      "AI in scripting. Ernesto Lopez's viral-video skill pack (ernesto-viral-video-skills-script-review) and Matheus Gobbi's AI-assisted carousels (matheus-gobbi-carousel-distribution-system-2026-11-18, https://x.com/matheusgobbidev/status/2123077912052080669) draft with AI; Martin limits AI to notes on a self-written script. Volume formats versus a personal voice on camera."
+    ],
+    "directConflict": [
+      "Trial Reels as a hook test. Martin (breakdown, undated, data to October 28, 2026, https://www.joincreativemode.com/library/nategaffney#first-reel): film two videos identical except for the hook, post both as Trial Reels and keep the one that holds viewers longer. Adam Mosseri (November 17, 2026, https://www.youtube.com/watch?v=CN8c1edTCew, 40:55-42:00): Trial Reels are \"not to be a testing platform\"; the same video with different text overlays is read as the same video; mass near-duplicates are \"an abuse of the system\". Both positions are kept on the note. Mosseri's is the more recent and the platform's own statement."
+    ],
+    "nextStep": "Proposed test for the Trial Reels conflict, on one account with at least 10 prior Reels: for four concepts, film two full takes that differ in the spoken first sentence (re-performed, not the same file with a new overlay) and post each pair as Trial Reels a day apart, alternating which hook goes first. Decision metric: the share of pairs in which the two takes show clearly different three-second hold and non-follower reach. Guardrail: Account Status stays clean and regular Reels keep their median reach. If the second take of each pair is consistently suppressed whatever the hook, Mosseri's reading holds and hooks should be tested on separate concepts instead; if results track the hook, Martin's test is usable with re-filmed takes. For the reach-versus-buyers difference: run a people-type series for 10 posts beside the usual problem-solving posts and compare sign-ups or enquiries per 1,000 non-follower views, not views."
+  },
+  "notes": [
+    "martin-wang-videos-about-a-type-of-person-mirror-content",
+    "martin-wang-rare-breed-hook-virtue-plus-flaw",
+    "martin-wang-series-two-exit-close-reshoot-winners",
+    "martin-wang-reach-reels-versus-lead-reels-funnel",
+    "martin-wang-start-with-the-trait-not-the-niche",
+    "martin-wang-write-the-script-yourself-ai-gives-notes",
+    "martin-wang-first-reel-checklist-48-hour-check",
+    "martin-wang-copy-the-reason-a-format-went-viral"
+  ],
+  "assets": [
+    {
+      "visualId": "martin-wang-hook-patterns-share-of-views",
+      "sourceId": "martin-wang-rare-breed-hook-virtue-plus-flaw",
+      "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+      "sourceElement": ".chart containing #hooks",
+      "path": "public/research/martin-wang-creative-mode/hook-patterns-share-of-views.webp",
+      "width": 1440,
+      "height": 1034,
+      "originalSha256": "ba2f0d8254c2b7c719c5fb74eeb48f2f53907559519916f036c980cdaf9901f8",
+      "savedSha256": "484abfd8ce3c781ffcfe3d89bdcce1ed61a8a18e6002e2be02766ccfa5f27852",
+      "decodedPixelsSha256": "031a0e65971501d14970fc6f75f102cd7a477348d67bc3dfcfc07f4a26927ab3",
+      "transformation": "The chart is HTML, so the block was rendered in headless Chromium (viewport 1000 px wide, device scale 2) inside the public page and captured as an element screenshot (PNG, originalSha256), then losslessly encoded to WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the PNG. No crop, resize, cleanup or AI editing.",
+      "review": "Complete bar chart: title, ten hook patterns each with Reel count and typical score, and the share-of-views value on every bar. No photo, thumbnail or presenter."
+    },
+    {
+      "visualId": "martin-wang-rare-breed-pairs-virtue-mischief",
+      "sourceId": "martin-wang-rare-breed-hook-virtue-plus-flaw",
+      "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+      "sourceElement": ".chart containing #pairs",
+      "path": "public/research/martin-wang-creative-mode/rare-breed-pairs-virtue-mischief.webp",
+      "width": 1440,
+      "height": 1644,
+      "originalSha256": "e46c9697d42f64c0cc387262e4084abe91790c3b565617cad8683093a297b188",
+      "savedSha256": "d2e70326e481ff98b4df7889a42c9493c7ac1905fff75a1bbfe49aeb818d784b",
+      "decodedPixelsSha256": "90d4dc4830db342037f7e7c67828f1ad261a983ba0491767cc074ce46334d644",
+      "transformation": "The chart is HTML, so the block was rendered in headless Chromium (viewport 1000 px wide, device scale 2) inside the public page and captured as an element screenshot (PNG, originalSha256), then losslessly encoded to WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the PNG. No crop, resize, cleanup or AI editing.",
+      "review": "Complete chart: both group headers with typical scores, all 21 Reel titles and score labels. Text and bars only."
+    },
+    {
+      "visualId": "martin-wang-pattern-recognition-trait-partners",
+      "sourceId": "martin-wang-rare-breed-hook-virtue-plus-flaw",
+      "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+      "sourceElement": ".chart containing #ladder",
+      "path": "public/research/martin-wang-creative-mode/pattern-recognition-trait-partners.webp",
+      "width": 1440,
+      "height": 486,
+      "originalSha256": "393d0e514fdafdb28ddd185403025378c7f386c07b3e07f65a5faaa8696e59f4",
+      "savedSha256": "f646399352de0018e7cdad0a79a22fafffb46919f0f30a97ab56264803bc8b82",
+      "decodedPixelsSha256": "82b0c930bf5638528908e74505eaba18f24e05c78ffd0a7c8c8da6d112e17065",
+      "transformation": "The chart is HTML, so the block was rendered in headless Chromium (viewport 1000 px wide, device scale 2) inside the public page and captured as an element screenshot (PNG, originalSha256), then losslessly encoded to WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the PNG. No crop, resize, cleanup or AI editing.",
+      "review": "Complete four-bar chart with view counts and scores. Text and bars only."
+    },
+    {
+      "visualId": "martin-wang-buckets-where-views-come-from",
+      "sourceId": "martin-wang-reach-reels-versus-lead-reels-funnel",
+      "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+      "sourceElement": "second table.btable",
+      "path": "public/research/martin-wang-creative-mode/buckets-where-views-come-from.webp",
+      "width": 1436,
+      "height": 1002,
+      "originalSha256": "90840414d8a8b02b275d7260455a5c044f4e1208ba712c623dd90f911ca9e65a",
+      "savedSha256": "5e6da7b0b63abcdfe4d6b453f0e3259c7bd857a0f9dee36a4f32bfabbec18bff",
+      "decodedPixelsSha256": "733fd0fd91e10ffa9896efbe954de14f22405f47b14df6502f28a677b9d1e018",
+      "transformation": "The chart is HTML, so the block was rendered in headless Chromium (viewport 1000 px wide, device scale 2) inside the public page and captured as an element screenshot (PNG, originalSha256), then losslessly encoded to WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the PNG. No crop, resize, cleanup or AI editing.",
+      "review": "Complete table: header row and all 11 buckets with play label, Reels, share of views, typical score and 5x hit rate. Text only."
+    },
+    {
+      "visualId": "martin-wang-content-type-mirror-teaching-story",
+      "sourceId": "martin-wang-videos-about-a-type-of-person-mirror-content",
+      "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+      "sourceElement": ".chart containing #types",
+      "path": "public/research/martin-wang-creative-mode/content-type-mirror-teaching-story.webp",
+      "width": 1440,
+      "height": 486,
+      "originalSha256": "f943427e450837e38ea9e06a86f625242af9ab0e62a34c88b9c632ad1228d7d1",
+      "savedSha256": "56207f52a8ee5e24556f1e65711d9ce31167367e0d2034b27a300e95114789da",
+      "decodedPixelsSha256": "3a7b9baf7cb454c5e73c09f0c529bf7716890e32b7b79f5de45f167c3fed1629",
+      "transformation": "The chart is HTML, so the block was rendered in headless Chromium (viewport 1000 px wide, device scale 2) inside the public page and captured as an element screenshot (PNG, originalSha256), then losslessly encoded to WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the PNG. No crop, resize, cleanup or AI editing.",
+      "review": "Complete four-bar chart with Reel counts, share of views and typical scores. Text and bars only."
+    },
+    {
+      "visualId": "martin-wang-pillars-share-of-reels-vs-views",
+      "sourceId": "martin-wang-videos-about-a-type-of-person-mirror-content",
+      "sourceUrl": "https://www.joincreativemode.com/library/nategaffney",
+      "sourceElement": ".chart containing #pillars",
+      "path": "public/research/martin-wang-creative-mode/pillars-share-of-reels-vs-views.webp",
+      "width": 1440,
+      "height": 542,
+      "originalSha256": "6ee61fe35bd5889f0258fde3cfa517ee0ac5812fd6183e51066d9bd933799281",
+      "savedSha256": "532984fa762aa0ae59086a4a1f4a6c09d8a6b5a31f40114cf072c1a24f68a619",
+      "decodedPixelsSha256": "c3aedbec577d2aa5d584d7c875ffcf96f6196344f54a89a9fabf4714cc7abebb",
+      "transformation": "The chart is HTML, so the block was rendered in headless Chromium (viewport 1000 px wide, device scale 2) inside the public page and captured as an element screenshot (PNG, originalSha256), then losslessly encoded to WebP (Pillow, lossless=True, method 6); decoded RGB pixels identical to the PNG. No crop, resize, cleanup or AI editing.",
+      "review": "Complete chart with legend, three pillars and both values per pillar. Text and bars only."
+    }
+  ]
+}

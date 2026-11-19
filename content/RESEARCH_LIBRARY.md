@@ -136,6 +136,37 @@ Two direct conflicts are preserved, each with a proposed test:
 
 Source list, hashes, exclusions and the full comparison are in `content/research/yanme-provenance.json`. Nine shared quality scenarios check retrieval.
 
+## Martin Wang (@martinwang.mp4): personal-brand content strategy (19 November 2026)
+
+Filed as “shared general knowledge / marketing / personal brand: Instagram Reels content strategy” in `content/research/marketing-knowledge.json`, under IDs beginning `martin-wang-`. Dave shared the [Instagram account](https://www.instagram.com/martinwang.mp4) as a source, so Martin is not a persona: no roster entry, avatar or voice. He runs Creative Mode, a paid creator-breakdown membership (doors announced for December 8, 2026), and every note flags that interest.
+
+Coverage: Instagram's anonymous surface shows only his six latest posts out of 354; the profile, Reels tab and Threads redirect to login and no login or workaround was used. Five Reels were read from the public embed pages with their audio transcribed locally and frames inspected (September 29, November 3, 14, 16 and 18, 2026); two more posts were read as captions only. The main text source is his free breakdown [How Nate Gaffney Went From 10K to 910K Followers in 91 Days](https://www.joincreativemode.com/library/nategaffney), read in full with its 100-Reel table and three scripting sessions. About 347 older posts and the members-only breakdowns were not read.
+
+Eight notes:
+
+- Reels about a type of person against tips and pep talks (95.4% of one creator's views).
+- The “rare breed of person who is both…” hook, and a virtue plus a flaw against two virtues.
+- A named series, the two-exit close and re-shooting winners.
+- Reach Reels against occasional results Reels with a comment keyword.
+- Starting with a trait, not the niche, and how he adapted the format.
+- Writing the script yourself and using AI only for notes.
+- A first-Reel checklist and what to change after 48 hours.
+- Copying why a format went viral, not its surface.
+
+Six data charts are saved under `public/research/martin-wang-creative-mode/` (rendered from the page, lossless WebP). No Reel frame is saved because the presenter is in every one.
+
+Evidence limits: the numbers are Martin's own log of one creator's public Reels over about 16 weeks, not re-measured, and they describe reach, not leads or revenue. His own growth claims are self-reported and differ between posts (200K followers “in one month”, “in 45 days”, 50K to 249K “in 55 posts”).
+
+Comparison: no duplicate. Complementary: Adam Mosseri on sends per impression, James Smith's “copy proven ideas” and “stop narrowing to a niche”, Victor Guo on outlier formats, Yasmin Saira's signature format. Context-dependent:
+
+- Reach against buyers: [James Smith](https://www.youtube.com/watch?v=lD5xR9PvAWo) plans content around buyers' problems and says views don't pay bills; Martin's log favours identity content for reach and converts with occasional results Reels. Proposed test: a 10-post people series beside the usual problem posts, judged on sign-ups per 1,000 non-follower views.
+- Remaking winners: [Adam Mosseri](https://www.instagram.com/mosseri/reel/Dd6ZKifBC1x/) says not to repost a hit and to recreate it later; the remakes Martin describes were newly filmed days later.
+- AI in scripting: Ernesto Lopez's skill pack and Matheus Gobbi draft with AI; Martin limits it to notes.
+
+One direct conflict, preserved on the note: Martin suggests posting two videos identical except for the hook as Trial Reels; [Adam Mosseri said on November 17, 2026](https://www.youtube.com/watch?v=CN8c1edTCew) that Trial Reels are “not to be a testing platform” and near-duplicates read as the same video. Proposed test: two re-filmed takes per concept posted as Trials a day apart, alternating order, judged on whether three-second hold and non-follower reach track the hook or the posting order.
+
+Source list, hashes, exclusions and the full comparison are in `content/research/martin-wang-personal-brand-provenance.json`. Eight shared quality scenarios check retrieval.
+
 ## Yasmin Saira: how to build a cult brand
 
 Filed November 15, 2026 as “shared general knowledge / brand strategy / cult brand building” in `content/research/marketing-knowledge.json`, under IDs beginning `yasmin-saira-cult-brand-`. Source: [How to a build cult brand in 2026](https://www.youtube.com/watch?v=3Hm8A7gHQqw) by Yasmin Saira (@TheoryofKhaos), published February 6, 2026. The 14:32 captions were read in full, the slides inspected, and brand names misheard by the captions corrected from the visuals. Notes use background attribution. Four notes, one per step of her formula:
