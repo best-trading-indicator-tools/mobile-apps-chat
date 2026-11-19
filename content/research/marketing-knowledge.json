@@ -21384,5 +21384,176 @@
     "application": "Sauce synthesis: write line one so it works without the video, follow with the two or three numbers that make it credible, and keep one memorable sentence people can quote. One-line posts work for brands people already follow.",
     "limits": "Views are X counts on 17 Nov 2026 and include paid promotion and autoplay impressions; like rates are a proxy, not proof of paid views. A ranking of outliers, not a controlled test: correlation only. Mostly funded AI, dev-tool and hardware companies.",
     "visuals": []
+  },
+  {
+    "id": "matheus-gobbi-carousel-distribution-system-2026-11-18",
+    "title": "Matheus Gobbi (FitFolio): a TikTok carousel distribution system, optimizing for views with the app entering at slide 4",
+    "author": "Matheus Gobbi (@matheusgobbidev), solo founder of the FitFolio fitness app",
+    "url": "https://x.com/matheusgobbidev/status/2123077912052080669",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-18",
+    "checkedAt": "2026-11-19",
+    "topics": [
+      "carousel",
+      "tiktok carousel",
+      "photo carousel",
+      "slideshow",
+      "tiktok slideshow",
+      "instagram carousel",
+      "organic distribution",
+      "multiple accounts",
+      "theme pages",
+      "persona accounts",
+      "account warm-up",
+      "list hook",
+      "first-person hook",
+      "product placement",
+      "slide 4",
+      "views to downloads",
+      "fitness app",
+      "fitfolio",
+      "matheus gobbi"
+    ],
+    "activationTopics": [
+      "carousel",
+      "tiktok carousel",
+      "photo carousel",
+      "carousel hook",
+      "theme pages",
+      "persona accounts",
+      "fitfolio",
+      "matheus gobbi"
+    ],
+    "coverage": "Full X article (Portuguese, 187 blocks) read through the FxTwitter mirror on 2026-11-19, with all 8 article images inspected and 2 saved. The 12.2M views (two accounts), 100M+ organic TikTok views and 150K downloads come from his own article images; no download or revenue dashboard is shown.",
+    "summary": "Matheus reports 100M+ organic TikTok views from AI-assisted carousels and 150K mostly organic FitFolio downloads (self-reported; a screenshot shows 4.3M and 7.9M post views on two of his 16 accounts). Carousels hold 20–40 seconds of reading, earn saves and put viewers in a processing mindset; TikTok converts better than Instagram, so winners move from TikTok to Instagram. Conversion is low (practitioners he cites say about 1 download per 2,000 views), so every post is optimized for views and formats are judged by total downloads. Setup: 16 accounts × 5 posts a day = 80 posts (his summary says 8 × 5 = 40). Warm each new account 20 minutes a day by following, liking and saving niche content; own accounts never interact with each other. Each account is a persona theme page with real photos, not a brand profile. Hook: \"[5–7] [things] that [result]\", first person (\"I\" beats \"you\"), a real situation not a feature, a second line in parentheses (\"the 3rd changed everything\"), up to about 12 words; avoid questions. Number the slides, 5–10 slides, text on every slide, short lines, concrete numbers, no emoji. The app appears around slide 4 as a real screenshot in use, as the turning point of the story; never the App Store page and no pitch on the last slide (end on the last tip or \"save this and follow\"). Caption: 4–6 hashtags and one real sentence. Copy outliers (50–100K+ views, under 30 days old, several accounts, easy to replicate); four skeletons: pain funnel, list, identity, quick shot. Views guide: under 300 = account problem, 300–1K = content, 1–5K = keep iterating, 5–100K = hook works, 100K+ = scale. Squeeze a winner until it dies. Downloads but no payers: stop posting and fix onboarding or the paywall.",
+    "application": "Sauce synthesis for an app maker starting carousels: launch several persona theme pages, write list hooks in first person, place a real in-use screenshot mid-story, and review weekly by downloads per format, not per post. Use the views guide to decide whether to fix the account, the content or the hook. Proposals, not Matheus's measured results.",
+    "limits": "Self-reported figures from his own article images; downloads, conversion and revenue are not shown and the 1-per-2,000 ratio is other practitioners' estimate. Account and post counts differ inside the article (16 × 5 vs 8 × 5). Context-dependent with yanme (https://x.com/wbyanme/status/2109562886037364920), who says returns diminish after 3 posts per account per day; proposed test: same niche, 3 vs 5 posts per account per day for 3 weeks, metric downloads per account per day, guardrail median views per post. Complements yanme on volume not fixing payer conversion (https://x.com/wbyanme/status/2109527648053432429) and Short Form Savages' problem-solution-result sequence. One fitness app; other niches untested. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "matheus-gobbi-tiktok-results-two-accounts",
+        "title": "Matheus Gobbi: 12.2M carousel views on two of his 16 TikTok accounts",
+        "url": "https://gimmethesauce.com/research/matheus-gobbi-carousel-distribution/tiktok-results-two-accounts.webp",
+        "basis": "self-reported",
+        "topics": [
+          "tiktok carousel",
+          "carousel",
+          "multiple accounts",
+          "views"
+        ],
+        "caption": "Matheus Gobbi: TikTok analytics for two of his 16 carousel accounts (4.3M and 7.9M post views). Self-reported screenshot; views, not downloads.",
+        "publisher": "Matheus Gobbi (FitFolio)",
+        "speaker": "Matheus Gobbi",
+        "stage": "acquisition",
+        "kind": "chart",
+        "metrics": [
+          "post views",
+          "profile views",
+          "likes",
+          "shares"
+        ]
+      },
+      {
+        "id": "matheus-gobbi-how-to-read-carousel-views",
+        "title": "Matheus Gobbi: how to read a carousel's views",
+        "url": "https://gimmethesauce.com/research/matheus-gobbi-carousel-distribution/how-to-read-carousel-views.webp",
+        "basis": "conceptual",
+        "topics": [
+          "carousel",
+          "views",
+          "carousel hook",
+          "scale"
+        ],
+        "caption": "Matheus Gobbi: views thresholds for a carousel (under 300 account problem, 300–1K content, 1–5K iterate, 5–100K hook works, 100K+ scale) and the rule to stop posting when downloads don't pay. His heuristic, not a measured benchmark.",
+        "publisher": "Matheus Gobbi (FitFolio)",
+        "speaker": "Matheus Gobbi",
+        "stage": "acquisition",
+        "kind": "framework",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18",
+    "title": "Daniel Kwon: story-market fit for UGC (what, why, how, then kaleidoscoping hooks, bodies and payoffs)",
+    "author": "Daniel Kwon (@dantioxidants), app founder with three viral app exits",
+    "url": "https://x.com/dantioxidants/status/2123137893246107976",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-18",
+    "checkedAt": "2026-11-19",
+    "topics": [
+      "ugc",
+      "ugc agency",
+      "ugc conversion",
+      "story-market fit",
+      "kaleidoscoping",
+      "hook bank",
+      "hook research",
+      "stitch hooks",
+      "story matrix",
+      "hook body payoff",
+      "psychographic customer profile",
+      "narrative bible",
+      "product-content fit",
+      "creator variance",
+      "views but no revenue",
+      "daniel kwon"
+    ],
+    "activationTopics": [
+      "kaleidoscoping",
+      "hook bank",
+      "stitch hooks",
+      "story matrix",
+      "narrative bible",
+      "ugc agency",
+      "daniel kwon"
+    ],
+    "activationPhrases": [
+      "story-market fit",
+      "story market fit"
+    ],
+    "coverage": "Full 6:40 video transcribed locally (faster-whisper medium.en) on 2026-11-19 and frames inspected; two slides saved (one cropped to remove the presenter portrait). The free workbook he mentions was not opened.",
+    "summary": "Daniel says he co-founded his first app in 2023 and took it to six figures of MRR in under two months purely from organic social, then exited three viral apps; the post adds 500M+ views and $10M in revenue (all self-reported). His point: agencies that never scaled their own product optimize for virality at the lowest CPM and cannot guarantee revenue. Organic is driven by variance in story, format and creator; he cites a Lightreel study of 4.5M TikToks where talking-head videos converted best and creator type mattered about twice as much as format, so arbitraging formats with volume hits diminishing returns. Instead find story-market fit in five steps. 1 What: write a narrative bible around a psychographic customer profile (PCP) and the main user action (his first app: write faster with AI), with objections (why, what they tried, what situation). 2 Why: ask why repeatedly to get about three psychographic whys (busy work, the school system, being graded on what doesn't matter) and mine existing posts into a hook bank of stitch hooks. 3 How: how does the product bridge the gap; the more visual the mechanism, the more the product becomes content. Loop steps 1–3 and adjust the product. 4 Make content: you or creators reply to the mined stitch hooks, and a story matrix tracks hook, body and payoff. 5 Kaleidoscoping: treat organic like paid ads, e.g. 3 creators reply to 3 stitch hooks, then mix 3 hooks × 3 bodies × 3 payoffs into up to 27 variants to validate bodies and payoffs.",
+    "application": "Sauce synthesis: before hiring more creators, write the user action, three whys and the visual product mechanism; mine 3 stitch hooks your audience already reacts to, have creators reply, recombine into hook × body × payoff variants and keep the combinations that bring installs and payers, not views. Proposals, not Daniel's measured results.",
+    "limits": "Self-reported results with no dashboards, and his apps are not named in the video; the Lightreel figures are a third-party study he cites, not checked here. No per-variant data or conversion numbers are shown. Complements Jonny UGC (https://x.com/jonnyscales/status/2122696886683341247), who freezes a winning hook and then tests bodies; context-dependent with volume-first slideshow operators such as yanme (https://x.com/wbyanme/status/2109527648053432429) and Matheus Gobbi: both agree volume does not fix conversion. Proposed test: same budget, a story-matrix batch (27 recombined variants) vs a volume batch of new formats, metric paying users per 1,000 views, guardrail cost per post. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "daniel-kwon-five-step-story-market-fit",
+        "title": "Daniel Kwon: five steps to story-market fit",
+        "url": "https://gimmethesauce.com/research/daniel-kwon-story-market-fit/five-step-story-market-fit.webp",
+        "basis": "conceptual",
+        "topics": [
+          "story-market fit",
+          "hook bank",
+          "kaleidoscoping",
+          "ugc"
+        ],
+        "caption": "Daniel Kwon: his five steps, what, why, how, make content, kaleidoscoping. A framework slide from his video, not measured evidence.",
+        "publisher": "Daniel Kwon",
+        "speaker": "Daniel Kwon",
+        "stage": "acquisition",
+        "kind": "framework",
+        "metrics": []
+      },
+      {
+        "id": "daniel-kwon-kaleidoscoping-3x3x3",
+        "title": "Daniel Kwon: kaleidoscoping, 3 hooks × 3 bodies × 3 payoffs = 27 variants",
+        "url": "https://gimmethesauce.com/research/daniel-kwon-story-market-fit/kaleidoscoping-3x3x3.webp",
+        "basis": "conceptual",
+        "topics": [
+          "kaleidoscoping",
+          "story matrix",
+          "hook body payoff",
+          "stitch hooks"
+        ],
+        "caption": "Daniel Kwon: a hook ring of three stitch hooks, a body ring of three creators' replies and a payoff ring of three payoffs make 27 combinations to test. A concept, not test results.",
+        "publisher": "Daniel Kwon",
+        "speaker": "Daniel Kwon",
+        "stage": "acquisition",
+        "kind": "framework",
+        "metrics": []
+      }
+    ]
   }
 ]

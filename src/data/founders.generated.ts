@@ -21110,6 +21110,32 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "revenue"
         ]
+      },
+      {
+        "id": "julia-pintar-show-framework-ugc-2026-11-18",
+        "title": "Julia Pintar: the SHOW framework for UGC that converts (specific problem, how, outcome, where)",
+        "url": "https://x.com/juliapintar/status/2123197273995972693",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-19",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "SHOW framework",
+          "UGC structure",
+          "UGC script",
+          "specific problem",
+          "pain point hook",
+          "product as solution",
+          "outcome",
+          "where to download",
+          "call to action",
+          "CTA",
+          "viral but no conversions",
+          "UGC conversion",
+          "ugc",
+          "product",
+          "creator"
+        ]
       }
     ]
   },

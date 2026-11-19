@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-19",
+ "label": "shared general knowledge / UGC / story-market fit and kaleidoscoping",
+ "requestedBy": "Daily Grok marketing intake for 2026-11-18 (docs/grok-marketing-daily.md).",
+ "author": {
+  "name": "Daniel Kwon",
+  "handle": "@dantioxidants",
+  "profile": "https://x.com/dantioxidants",
+  "description": "App founder; bio says 3 viral app exits."
+ },
+ "coverage": "Post text and the full 6:40 video (https://video.twimg.com/amplify_video/2123135994681593858/vid/avc1/1440x1080/6OXRqjQEKC2ItEPC.mp4, sha256 20bbf55b373723b0137906429174496117dae26e73f16246083396bf202c0047) read via the FxTwitter mirror; audio transcribed locally with faster-whisper medium.en in three chunks; frames sampled and inspected. Engagement at check time: about 4.1K views, 97 likes, 86 bookmarks. Not saved: the narrative-bible and why-ladder slides (repeated in the note), example creator videos (third-party faces) and the Lightreel chart (third-party study, not checked).",
+ "notes": [
+  "daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18"
+ ],
+ "assets": [
+  {
+   "visualId": "daniel-kwon-five-step-story-market-fit",
+   "sourcePost": "https://x.com/dantioxidants/status/2123137893246107976",
+   "originalFile": "Video frame at 2:40 (Fig. 9), extracted losslessly to PNG",
+   "originalSha256": "1e750163b38d92c12b7938483becf26715d18c521bce3420e0f538fa558a130b",
+   "path": "public/research/daniel-kwon-story-market-fit/five-step-story-market-fit.webp",
+   "width": 700,
+   "height": 1080,
+   "savedSha256": "348be890ada6e51390e0f6aa237db99d26d3ef58f8c644b4c3ab4791cfefa33e",
+   "decodedPixelsSha256": "ddf494bcd3781bbcfc30ac7f7f2576c1f9b3b92a7b5e46471fb4c8d41d4d8c1c",
+   "transformation": "Frame at 160 s cropped to x=735..1435 (700x1080) to remove the stylized presenter portrait panel (webcam rule). Losslessly encoded to WebP; decoded pixels verified identical to the extracted frame. No AI cleanup.",
+   "visualReview": "Inspected after saving: all five steps, the workbook icon and the Story-Market Fit label legible; no presenter portrait.",
+   "reviewed": true
+  },
+  {
+   "visualId": "daniel-kwon-kaleidoscoping-3x3x3",
+   "sourcePost": "https://x.com/dantioxidants/status/2123137893246107976",
+   "originalFile": "Video frame at 5:47.5 (Fig. 14), extracted losslessly to PNG",
+   "originalSha256": "0475efa35bb87c630c897eebcc0669b54b14ed52f1befbcdcf86487b46b856a8",
+   "path": "public/research/daniel-kwon-story-market-fit/kaleidoscoping-3x3x3.webp",
+   "width": 1440,
+   "height": 1080,
+   "savedSha256": "088575551f8d66b5ed31b13921b20c664573bb12ede937ee60fb6348dddc05a5",
+   "decodedPixelsSha256": "11255056a37dd05e21706a2b8396a5ef0f1bd1b46602676036161b7e80a55b23",
+   "transformation": "Full frame at 347.5 s, chosen as the first frame with every ring sharp and the full 3 × 3 × 3 = 27 equation; no crop. Losslessly encoded to WebP; decoded pixels verified identical to the extracted frame. No AI cleanup.",
+   "visualReview": "Inspected after saving: hook, body and payoff rings, the equation and all legend lines legible; no presenter or webcam.",
+   "reviewed": true
+  }
+ ]
+}

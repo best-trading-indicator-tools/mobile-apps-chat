@@ -27,6 +27,8 @@ import thomasPetitXProvenance from '../content/research/thomas-petit-x-provenanc
 import victorGoalsProvenance from '../content/research/victor-guo-content-goals-provenance.json';
 import instagramMosseriProvenance from '../content/research/instagram-mosseri-visual-provenance.json';
 import andreyStoryboardProvenance from '../content/research/andrey-chernyshuk-launch-storyboards-provenance.json';
+import gobbiCarouselProvenance from '../content/research/matheus-gobbi-carousel-distribution-provenance.json';
+import kwonStoryProvenance from '../content/research/daniel-kwon-story-market-fit-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -559,7 +561,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -922,4 +924,34 @@ test('top-100 X launch video notes answer their scenarios and stay out of unrela
   }
   for (const question of ['How do I price a SaaS annual plan?', 'Should my habit app run a 3-day or a 14-day free trial?', 'How do I write a cold email to investors?'])
     assert.ok(!retrieveMarketingKnowledge(question).some(n => n.id.startsWith(prefix)), question);
+});
+
+test('Nov 18 Grok intake notes answer their scenarios and keep Gobbi and Kwon visual pixels intact', async () => {
+  const provenance = [gobbiCarouselProvenance, kwonStoryProvenance];
+  const ids = provenance.flatMap(p => p.notes);
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 4);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.equal(notes[0]?.id, scenario.sourceId, scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  for (const prov of provenance) {
+    const note = sources.find(n => n.id === prov.notes[0])!;
+    assert.match(note.limits, /Self-reported/);
+    assert.match(note.application, /Sauce synthesis/);
+    assert.equal(note.visuals.length, prov.assets.length);
+    for (const asset of prov.assets) {
+      const visual = note.visuals.find(v => v.id === asset.visualId)!;
+      assert.ok(visual, asset.visualId);
+      assert.equal(publicMediaUrl(visual.url), visual.url);
+      const bytes = await readFile(join(process.cwd(), asset.path));
+      assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+      const metadata = await sharp(bytes).metadata();
+      assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+      assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+    }
+  }
+  const results = sources.find(n => n.id === 'matheus-gobbi-carousel-distribution-system-2026-11-18')!.visuals.find(v => v.id === 'matheus-gobbi-tiktok-results-two-accounts')!;
+  assert.equal(results.basis, 'self-reported');
 });

@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-19",
+ "label": "shared general knowledge / organic distribution / TikTok carousel distribution system",
+ "requestedBy": "Daily Grok marketing intake for 2026-11-18 (docs/grok-marketing-daily.md).",
+ "author": {
+  "name": "Matheus Gobbi",
+  "handle": "@matheusgobbidev",
+  "profile": "https://x.com/matheusgobbidev",
+  "description": "Solo founder of the FitFolio fitness app (@appfitfolio)."
+ },
+ "coverage": "Article (Portuguese, 187 blocks) and all 8 article images read through the FxTwitter mirror. Engagement at check time: about 20.2K views, 280 likes, 503 bookmarks. Six images were not saved: the cover, four section illustrations without data, and a summary diagram that repeats the text (it also states 150K downloads, almost all organic).",
+ "notes": [
+  "matheus-gobbi-carousel-distribution-system-2026-11-18"
+ ],
+ "assets": [
+  {
+   "visualId": "matheus-gobbi-tiktok-results-two-accounts",
+   "sourcePost": "https://x.com/matheusgobbidev/status/2123077912052080669",
+   "originalFile": "https://pbs.twimg.com/media/HXahs-VW8AAiCTs.jpg (article image: 12,2 milhões de views em duas contas)",
+   "originalSha256": "9d6abe25057144ad100be42356e1d6ba8aa7f8d8d1e005347786c73a9be43a31",
+   "path": "public/research/matheus-gobbi-carousel-distribution/tiktok-results-two-accounts.webp",
+   "width": 1600,
+   "height": 1110,
+   "savedSha256": "396874cf2a41ecba9920a8903445cf1de692b4a802721fb1e98d226536170f40",
+   "decodedPixelsSha256": "98d7ce6fafe73b1072ddba89a169c7562839e6775953db4589b8b167d4142265",
+   "transformation": "Original full-resolution image from the X article (pbs.twimg.com, name=orig). No crop or other change; losslessly encoded to WebP and decoded pixels verified identical to the original. No AI cleanup.",
+   "visualReview": "Inspected after saving: two TikTok analytics panels with complete labels and values; no webcam, author photo or promotional banner. Portuguese labels kept as published.",
+   "reviewed": true
+  },
+  {
+   "visualId": "matheus-gobbi-how-to-read-carousel-views",
+   "sourcePost": "https://x.com/matheusgobbidev/status/2123077912052080669",
+   "originalFile": "https://pbs.twimg.com/media/HXasp8AXEAAFw5v.png (article image: Como ler as views)",
+   "originalSha256": "6bf3243213d40b07bb566539fbee2a52b5a706a5acf4ac280db3438fb94b63c3",
+   "path": "public/research/matheus-gobbi-carousel-distribution/how-to-read-carousel-views.webp",
+   "width": 2400,
+   "height": 1350,
+   "savedSha256": "a3da759c809912796be45806731052275be35da45afef01a2cee06deef481e65",
+   "decodedPixelsSha256": "33da6681260e7fc41aa198988fbb8196efa1afe5a1a7033da98154d0a884e61c",
+   "transformation": "Original full-resolution PNG from the X article. Alpha removed, no crop or other change; losslessly encoded to WebP and decoded pixels verified identical to the alpha-removed original. No AI cleanup.",
+   "visualReview": "Inspected after saving: all five thresholds and the footer rule legible (Portuguese); no webcam, author photo or promotional banner.",
+   "reviewed": true
+  }
+ ]
+}

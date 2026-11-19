@@ -2538,6 +2538,38 @@
         "question": "What should the text of my launch post on X look like?",
         "guidance": "A one-line claim that works without the video, a stack of two or three credible numbers, and one quotable product line (Tuyo “Buy Now, Pay Maybe”, Blue “We switched 10 people from iPhone…”).",
         "answerBoundary": "Patterns from the posts, not a controlled copy test."
+      },
+      {
+        "sourceId": "matheus-gobbi-carousel-distribution-system-2026-11-18",
+        "sourceUrl": "https://x.com/matheusgobbidev/status/2123077912052080669",
+        "sourceTitle": "Matheus Gobbi (FitFolio): a TikTok carousel distribution system, optimizing for views with the app entering at slide 4",
+        "question": "Where should my app appear in a TikTok carousel, and how should the carousel end?",
+        "guidance": "Give Matheus Gobbi's rule: never at the start; a real in-use screenshot around slide 4 as the turning point of the story, never the App Store page, and no pitch on the last slide (end on the last tip or 'save this and follow').",
+        "answerBoundary": "Self-reported FitFolio results (100M+ views, 150K downloads); conversion data per placement is not shown."
+      },
+      {
+        "sourceId": "matheus-gobbi-carousel-distribution-system-2026-11-18",
+        "sourceUrl": "https://x.com/matheusgobbidev/status/2123077912052080669",
+        "sourceTitle": "Matheus Gobbi (FitFolio): a TikTok carousel distribution system, optimizing for views with the app entering at slide 4",
+        "question": "My TikTok carousels get 800 views each. Is it the account, the content or the hook, and how many accounts should I run?",
+        "guidance": "Use Matheus Gobbi's views guide (under 300 account, 300–1K content, 1–5K iterate, 5–100K hook works, 100K+ scale) and his setup of several warmed persona accounts posting 5 a day; mention yanme's limit of about 3 posts per account per day if in context.",
+        "answerBoundary": "Heuristic thresholds, not measured benchmarks; his account counts differ inside the article (16 vs 8)."
+      },
+      {
+        "sourceId": "daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18",
+        "sourceUrl": "https://x.com/dantioxidants/status/2123137893246107976",
+        "sourceTitle": "Daniel Kwon: story-market fit for UGC (what, why, how, then kaleidoscoping hooks, bodies and payoffs)",
+        "question": "Our UGC agency gets us millions of views but no revenue. What should we change?",
+        "guidance": "Explain Daniel Kwon's story-market fit: define the user action, ask why to get about three psychographic whys, show the product as the visual how, mine stitch hooks into a hook bank, and judge stories on conversion and LTV rather than views at the lowest CPM.",
+        "answerBoundary": "Self-reported results (six-figure MRR, $10M revenue, 3 exits) without dashboards; the Lightreel figures he cites were not checked."
+      },
+      {
+        "sourceId": "daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18",
+        "sourceUrl": "https://x.com/dantioxidants/status/2123137893246107976",
+        "sourceTitle": "Daniel Kwon: story-market fit for UGC (what, why, how, then kaleidoscoping hooks, bodies and payoffs)",
+        "question": "How do I test hooks, bodies and payoffs separately with a few UGC creators?",
+        "guidance": "Describe Daniel Kwon's kaleidoscoping: 3 creators reply to 3 validated stitch hooks, then recombine 3 hooks × 3 bodies × 3 payoffs into up to 27 variants and keep what brings installs and payers; mention Jonny UGC's freeze-the-hook alternative if in context.",
+        "answerBoundary": "A concept with no per-variant results shown."
       }
     ]
   },
@@ -4716,6 +4748,22 @@
           "answerBoundary": "One illustrative example from her agency, not a measured follow-up lift.",
           "sourceUrl": "https://x.com/juliapintar/status/2122350371880554818",
           "sourceTitle": "Julia Pintar: belonging, anticipation and ability in nine viral UGC examples"
+        },
+        {
+          "sourceId": "julia-pintar-show-framework-ugc-2026-11-18",
+          "sourceUrl": "https://x.com/juliapintar/status/2123197273995972693",
+          "sourceTitle": "Julia Pintar: the SHOW framework for UGC that converts (specific problem, how, outcome, where)",
+          "question": "What structure should every UGC video for my app follow so it converts, not just goes viral?",
+          "guidance": "Give Julia's SHOW framework: specific problem in the first 3 seconds, how (show the product as the answer), outcome (the result in the creator's life), where (exactly where to get it).",
+          "answerBoundary": "Self-reported agency volume; no conversion data per step."
+        },
+        {
+          "sourceId": "julia-pintar-show-framework-ugc-2026-11-18",
+          "sourceUrl": "https://x.com/juliapintar/status/2123197273995972693",
+          "sourceTitle": "Julia Pintar: the SHOW framework for UGC that converts (specific problem, how, outcome, where)",
+          "question": "Should my UGC video tell people where to download the app?",
+          "guidance": "Following Julia's Where step, yes for talking UGC: show typing the URL or say to search the App Store, in the video or the comments; note that carousel operators like Matheus Gobbi avoid a pitch on the last slide if in context.",
+          "answerBoundary": "No measured lift from the Where step is shown; format-dependent."
         }
       ],
       "reviewedAt": "2026-11-08",

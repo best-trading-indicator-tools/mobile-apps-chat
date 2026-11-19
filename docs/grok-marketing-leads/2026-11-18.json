@@ -1,0 +1,94 @@
+{
+  "day": "2026-11-18",
+  "askedAt": "2026-11-19T06:10:00Z",
+  "grok": "answered",
+  "note": "Grok on X (Auto) returned 10 posts after about 1.5 minutes of thinking; all 10 verified through the FxTwitter mirror as real status URLs by the named authors, created on 2026-11-18 UTC (Julia Pintar's at 23:30 UTC, 00:30 on the 19th in Paris, inside the 48-hour window). No follow-up question was needed (10 >= 5). None was already in the library, the leads logs or the inbox.",
+  "candidates": [
+    {
+      "url": "https://x.com/matheusgobbidev/status/2123077912052080669",
+      "author": "@matheusgobbidev",
+      "verdict": "filed",
+      "reason": "Own results in his article images: 100M+ organic TikTok views from carousels, 12.2M views on two of his 16 accounts (analytics screenshot) and 150K mostly organic FitFolio downloads (summary diagram), all self-reported. New: a full carousel distribution system (persona theme pages, list hooks in first person, app at slide 4 as a real screenshot, no pitch at the end, views thresholds). Context-dependent with yanme's 3 posts per account per day limit (test proposed); complementary to yanme on volume not fixing payer conversion and to Short Form Savages' problem-solution-result sequence.",
+      "gate": "results:100M+ organic TikTok views and 150K downloads (images in this article)",
+      "noteIds": [
+        "matheus-gobbi-carousel-distribution-system-2026-11-18"
+      ]
+    },
+    {
+      "url": "https://x.com/dantioxidants/status/2123137893246107976",
+      "author": "@dantioxidants",
+      "verdict": "filed",
+      "reason": "Own results: first app to six figures of MRR in under two months from organic social (this video), 500M+ views leading to $10M revenue and 3 viral app exits (this post), self-reported. New: story-market fit (what, why, how loop; hook bank of mined stitch hooks; story matrix) and kaleidoscoping 3 hooks x 3 bodies x 3 payoffs = 27 variants. Complementary to Jonny UGC's freeze-the-hook system; context-dependent with volume-first slideshow operators (test proposed).",
+      "gate": "results:six-figure MRR in under 2 months (this video); $10M revenue from 500M+ views (this post)",
+      "noteIds": [
+        "daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18"
+      ]
+    },
+    {
+      "url": "https://x.com/juliapintar/status/2123197273995972693",
+      "author": "@juliapintar",
+      "verdict": "filed",
+      "reason": "Roster mentor. SHOW framework (specific problem, how, outcome, where). Mostly restates her November 10 product-led conversion video (https://x.com/juliapintar/status/2119461365652083025); adds the explicit Where step. Filed compactly to her library because it contrasts with Gobbi's no-pitch carousel ending (context-dependent: talking UGC vs list carousel).",
+      "gate": "mentor:julia-pintar",
+      "noteIds": [
+        "julia-pintar-show-framework-ugc-2026-11-18"
+      ]
+    },
+    {
+      "url": "https://x.com/adamlyttleapps/status/2122904507067851114",
+      "author": "@adamlyttleapps",
+      "verdict": "duplicate",
+      "reason": "Roster mentor. External traffic (SEO, referrals) creating download velocity that lifts App Store rankings is already in the library: mobile-takeaway-2026-08-25-3-free-ways-to-promote-your-app-this-afternoon (https://www.youtube.com/watch?v=QP4-qJQqER0) and his free web game note fe5622e7034a6341 (https://x.com/adamlyttleapps/status/2119588112313794747). New only in degree: traffic must be sustained, not bursts, and a #14 rank for 'multiplication math games' (popularity 28, difficulty 56); his chart starts when the keyword was added on Nov 15, so it does not separate metadata from external traffic.",
+      "gate": "mentor:adam-lyttle",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/oliverbrocato/status/2122858326568706332",
+      "author": "@oliverbrocato",
+      "verdict": "lead",
+      "reason": "Roster mentor, but a secondhand anecdote: two unnamed founders at 7 figures a month cut Meta spend by 70% and 100% because of rising CPMs, plus his opinion that B2B compounds better than consumer apps. No tactic, numbers of his own or named source; close to his existing b2b-sales-reset note. Worth filing if the founders or CPM data become public.",
+      "gate": "mentor:oliver-brocato",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/BuildingWaves/status/2122991333644374204",
+      "author": "@BuildingWaves",
+      "verdict": "lead",
+      "reason": "Own result: Voicy stuck at $12.5k MRR (this post and bio, self-reported). The post is a plan (more upgrade CTAs, localized prices, trial-limit tests, onboarding judged on activation, cut unused features) with no outcome yet. Revisit when he reports what moved MRR.",
+      "gate": "results:$12.5k MRR (this post and bio)",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/julscales/status/2123064291305640065",
+      "author": "@julscales",
+      "verdict": "lead",
+      "reason": "Own result: first iOS app reached about 7,000 downloads, $3,800 revenue and $3,100 MRR in one month from organic TikTok only (this post, self-reported). No tactic, format or account detail to file; follow for a breakdown.",
+      "gate": "results:$3,100 MRR and 7,000 downloads in month one (this post)",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/itsbongoo/status/2123136439018029507",
+      "author": "@itsbongoo",
+      "verdict": "rejected",
+      "reason": "No own results: a study of what top subscription apps do in onboarding (other people's results); the post and bio give no MRR or download figure of his own.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/YanCarso/status/2123101100936949981",
+      "author": "@YanCarso",
+      "verdict": "rejected",
+      "reason": "No own results: 80 fill-in-the-blank Meta ad hook templates with no performance data; the bio mentions a sold app but no figure.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/ChadAppDev/status/2123090844563435637",
+      "author": "@ChadAppDev",
+      "verdict": "rejected",
+      "reason": "No own results: a product walkthrough of Adapty onboarding analytics and A/B tests with no numbers from his own app.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}

@@ -16707,6 +16707,31 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "could actually use it"
       ],
       "principle": true
+    },
+    {
+      "id": "julia-pintar-show-framework-ugc-2026-11-18",
+      "url": "https://x.com/juliapintar/status/2123197273995972693",
+      "title": "Julia Pintar: the SHOW framework for UGC that converts (specific problem, how, outcome, where)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia says her agency has posted about 200K UGC videos for 100+ companies (the post; in the video she says over 100,000, with a16z- and Y Combinator-backed clients) and uses SHOW in every video. S, specific problem: name one pain point of the target audience in the first 3 seconds (lose weight, better grades, more money) so viewers know the video is for them; her own hook \"if you need your UGC videos to get you downloads\" is the example. H, how: show the product in the video or describe it thoroughly as the answer; skipping this is how a viral video gets no conversions. O, outcome: say how the product changed the creator's life (\"this note-taking app got me an A+\", \"I lost 20 pounds\") so the result feels within reach. W, where: tell people exactly where to get it, e.g. show yourself typing the URL in a browser or say to search the App Store, in the video or in the comments.\nThis restates the product-as-solution and credible-benefit steps of her November 10 video (https://x.com/juliapintar/status/2119461365652083025) and adds the explicit Where step. Context-dependent with Matheus Gobbi's carousel advice (https://x.com/matheusgobbidev/status/2123077912052080669), who ends without a pitch and never shows the App Store page: Where suits a talking UGC video, his rule a list carousel. Possible test: the same video with and without the Where step, metric installs per 1,000 views, guardrail completion rate.\nCoverage: full 1:40 video transcribed locally (faster-whisper) on 2026-11-19. Video volume and outcome examples are self-reported and unaudited; no conversion data per step is shown.",
+      "checkedAt": "2026-11-19",
+      "publishedAt": "2026-11-18",
+      "topics": [
+        "SHOW framework",
+        "UGC structure",
+        "UGC script",
+        "specific problem",
+        "pain point hook",
+        "product as solution",
+        "outcome",
+        "where to download",
+        "call to action",
+        "CTA",
+        "viral but no conversions",
+        "UGC conversion"
+      ],
+      "principle": true
     }
   ],
   "matt-epstein": [
