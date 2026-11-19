@@ -2,6 +2,7 @@
 title: "Your SaaS makes new users confirm their email first. Where do the missing 12% go?"
 summary: "Time each confirmation and split the people who never confirm by cause. In a hypothetical week of 400 signups, 352 confirm within seven days; 20 of the other 48 typed an address that bounced. Fix delivery and typos before removing the step."
 date: '2026-11-16'
+updated: '2026-11-19'
 audience: SaaS makers
 topic: Signup confirmation
 section: activation
@@ -42,7 +43,7 @@ The 40 people who confirm between one and 24 hours left and came back. A confirm
 Your email provider’s logs show 20 of the 48 addresses bounced: typos such as a misspelled domain, or addresses that don’t exist. That is 5% of all signups. The other 28 have no recorded failure. Their messages were accepted, but you can’t tell from the logs whether they reached the inbox, went to spam or were ignored.
 
 - **Bounces (20).** Suggest a correction for common domain typos before submitting. Show the address on the waiting screen with an easy way to change it.
-- **No recorded failure (28).** Make the waiting screen say exactly what to do: the address, the sender name to look for, a resend button with a short cooldown, and the spam folder. Check delivery to each major mailbox provider again.
+- **No recorded failure (28).** Make the waiting screen say exactly what to do: the address, the sender name to look for, a resend button with a short cooldown, and the spam folder. Check delivery to each major mailbox provider again. Some may have clicked and seen an error because an email scanner used the link first: [count your link errors by type](/blog/magic-link-expired-email-scanners).
 - **Late confirmations (40 in the first day).** Keep the link working long enough for someone who returns the next morning, and send them back to the step they started.
 
 ## Decide whether to keep the step

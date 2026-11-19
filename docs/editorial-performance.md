@@ -159,3 +159,10 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - Reindex pages (10 a day): `/`, `/blog`, today's two articles, `/tools`, `/benchmarks`, `/questions`, `/platform-rules`, `/directory`, `/vs`. All "In queue".
 - IndexNow already posts every change to Yandex directly since commit 011c3a4 (first run: HTTP 200 for 86 URLs).
 - Naver Search Advisor: not added. Claude in Chrome blocks the site, and a Naver account usually needs a Korean phone number. IndexNow covers Naver.
+
+### 2026-11-19: daily review (cloud)
+
+- 34 articles released. 8 queued before today's edition.
+- DataFast: still HTTP 403 "Your account does not have API access" (third day).
+- IndexNow (23:38 UTC run): HTTP 200 from Bing, Yandex, Seznam, Naver and Yep for 23 URLs, 6 article URLs. Bing Webmaster stats: skipped, no API key yet.
+- Adjustment: none to the topic mix. Google's blog data has not moved since Nov 17, and the median article age is under 28 days. Sections rotate: the app guide is acquisition (App Store in-app events) and the SaaS guide is activation (magic links used up by email scanners). Their incoming links come from the Nov 19 App Store page-open guide and the Nov 16 email-confirmation guide.
