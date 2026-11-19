@@ -1,6 +1,6 @@
 # GimmeTheSauce newsletter
 
-The newsletter runs on MailCheap (Starter plan, 20,000 emails and 10,000 subscribers a month), driven from Claude through the `mailcheap` MCP server. Newsletter slug: `gimmethesauce`. Public archive: https://gimmethesauce.mailcheap.ai/. Sender: David Attias, `hello@gimmethesauce.mailcheap.ai`.
+The newsletter runs on MailCheap (Starter plan, 20,000 emails and 10,000 subscribers a month), driven from Claude through the `mailcheap` MCP server. Newsletter slug: `gimmethesauce`. Public archive: https://gimmethesauce.mailcheap.ai/. Sender: David Attias, `david@news.gimmethesauce.com`.
 
 ## Hard rule
 
@@ -15,8 +15,8 @@ Sending can't be undone. Never call `send_campaign`, `schedule_campaign`, `send_
 
 ## Deliverability
 
-- Send from our own subdomain `news.gimmethesauce.com`, kept apart from `mail.gimmethesauce.com` (Resend, login and check-in emails), so a newsletter complaint never hurts sign-in emails. It was added in MailCheap on 19 November 2026 and needs three DNS records at the domain's DNS host before it can send: CNAME `ps1._domainkey.news` → `1783.customers.postshiba.com` (DKIM), CNAME `rp.news` → `rp.postshiba.com` (return path, SPF) and TXT `_dmarc.news` → `v=DMARC1; p=none;`. Then run `check_domain` and switch the newsletter's `fromEmail` to `david@news.gimmethesauce.com`. Move DMARC to `p=quarantine` once reports look clean.
-- Until then it sends from the shared `hello@gimmethesauce.mailcheap.ai`.
+- Sends from `david@news.gimmethesauce.com`, our own subdomain, kept apart from `mail.gimmethesauce.com` (Resend, login and check-in emails) so a newsletter complaint never hurts sign-in emails. Verified in MailCheap on 19 November 2026. Its DNS lives at Porkbun (nameservers `*.ns.porkbun.com`): CNAME `ps1._domainkey.news` → `1783.customers.postshiba.com` (DKIM), CNAME `rp.news` → `rp.postshiba.com` (return path, SPF) and TXT `_dmarc.news` → `v=DMARC1; p=none;`. Move DMARC to `p=quarantine` once reports look clean. Don't delete or change these records.
+- `news.gimmethesauce.com` has no mailbox, so `replyTo` is the shared `hello@gimmethesauce.mailcheap.ai`, which MailCheap forwards to the account owner without showing David's personal address.
 - Confirmed opt-in stays on, list cleanup stays on (last-chance email after 6 ignored issues or 180 days), the form has a honeypot. No bought, scraped or imported lists, ever.
 - Keep issues light: few links, no link shorteners, no image-only emails, run `get_campaign_tips` before each send. Ask for replies: replies are the strongest inbox signal.
 
