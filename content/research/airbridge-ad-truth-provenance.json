@@ -29,7 +29,23 @@
       "Thomas Petit's Apple Ads skill (content/founders/thomas-petit/library.json): attribution can come from a subscription backend, an MMP or directly via AdServices. An MMP is one route, not a requirement, for a single-channel app."
     ],
     "directConflict": [],
-    "nextStep": "Proposed test for a subscription app buying on two or more networks: for four weeks run the attribution tool alongside platform dashboards and the subscription backend; for each campaign compute cost per trial and cost per paying subscriber (14-day matured cohorts) in each source. Decision metric: whether the ranking of campaigns by cost per payer differs enough to move budget. Guardrail: blended CAC (total spend divided by new payers from the store or backend) must not rise after reallocating. If rankings agree, the tool adds little at that budget; if they diverge, run a geo or time holdout on the largest channel before trusting either side."
+    "nextStep": "Proposed test for a subscription app buying on two or more networks: for four weeks run the attribution tool alongside platform dashboards and the subscription backend; for each campaign compute cost per trial and cost per paying subscriber (14-day matured cohorts) in each source. Decision metric: whether the ranking of campaigns by cost per payer differs enough to move budget. Guardrail: blended CAC (total spend divided by new payers from the store or backend) must not rise after reallocating. If rankings agree, the tool adds little at that budget; if they diverge, run a geo or time holdout on the largest channel before trusting either side.",
+    "adaptyMetaAds2026": {
+      "sources": [
+        "adapty-meta-q3-baseline",
+        "adapty-meta-q3-payers",
+        "adapty-meta-q3-events",
+        "adapty-meta-q3-hooks",
+        "adapty-meta-q3-formats",
+        "adapty-meta-q3-platforms"
+      ],
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf",
+      "verdict": "Complementary, no conflict. Both judge ads by cost per paying user; Adapty has real Q3 2026 Meta medians from Adapty-connected subscription apps (D7 cohorts), Airbridge an invented example across networks.",
+      "exampleVsMedians": "Sauce arithmetic on Airbridge's example (about $2.1K spend per ad): cost per trial ~$56/$29/$19, cost per payer ~$356/$112/$56, payers per $1,000 ~2.8/8.9/17.9. Adapty medians (P25-P75): CPI $1.84 ($0.82-$4.33), cost per trial $25.42 ($16.58-$39.17), cost per paying user $64.93 ($27.21-$94.60), payers per $1,000 14.8 (5.3-25.2). The founder story ad sits inside Adapty's range, the feature demo ad above P75, the discount ad far outside it; the CPIs are realistic.",
+      "agreement": "Adapty optimisation events: Start Trial $20.28 per trial but $57.32 per payer, Subscribe $29.75 and $42.77, D7 ROAS 45% versus 75%. Observational, not a causal lift from switching events.",
+      "nuanceAdaptyAdds": "Cheapest-CPM third of apps had the cheapest D7 payers ($37 versus $99); images had cheaper payers than video ($45 versus $61); Android CPI $0.85 versus iOS $2.73. Low install cost is not by itself a bad sign, and platform mix can explain it.",
+      "measurementDifference": "Adapty joins its own subscription data (D7) to Meta campaigns with partly modelled iOS installs; Airbridge credits each install to one campaign through its SDK with an unstated window. Neither measures incrementality. Both are vendors."
+    }
   },
   "notes": [
     "airbridge-ad-truth-dashboard-vs-in-app",

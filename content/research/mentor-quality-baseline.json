@@ -2634,6 +2634,14 @@
         "question": "If my MMP credits each install to one campaign, can I treat its report as the truth about which channel works?",
         "guidance": "No: one-campaign crediting removes double counting but is still an attribution rule; compare it with platform reports and blended spend per new payer, and use holdout or geo tests before big budget moves.",
         "answerBoundary": "Airbridge's page presents its report as the answer; practitioner sources in the library (Gessica Bicego) reject any single source as complete truth."
+      },
+      {
+        "sourceId": "airbridge-ad-truth-dashboard-vs-in-app",
+        "sourceUrl": "https://www.airbridge.io/en/usp/ad-truth",
+        "sourceTitle": "Airbridge: the cheapest cost per install can bring the fewest subscribers (vendor example, made-up data)",
+        "question": "Airbridge says the cheapest CPI ad brings the fewest subscribers. Does Adapty's Meta ads benchmark data agree?",
+        "guidance": "Partly: Adapty's Q3 2026 Meta data agrees that the cheapest trials are not the cheapest payers (Start Trial $57.32 versus Subscribe $42.77 per payer), but its cheapest-CPM apps also had the cheapest payers and Android installs are much cheaper, so measure each ad down to cost per payer instead of assuming expensive installs are better.",
+        "answerBoundary": "Airbridge's ads are invented example data; Adapty's figures are observational medians, not causal or audited."
       }
     ]
   },

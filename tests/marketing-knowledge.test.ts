@@ -988,7 +988,7 @@ test('Matt Neves Reddit guide notes answer their scenarios, credit the author an
 
 test('Airbridge ad-truth notes stay labelled vendor claims, answer their scenarios and keep the example panel intact', async () => {
   const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => airbridgeAdTruthProvenance.notes.includes(d.sourceId));
-  assert.equal(scenarios.length, 4);
+  assert.equal(scenarios.length, 5);
   for (const scenario of scenarios) {
     const notes = retrieveMarketingKnowledge(scenario.question);
     assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
