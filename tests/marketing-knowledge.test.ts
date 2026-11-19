@@ -32,6 +32,7 @@ import kwonStoryProvenance from '../content/research/daniel-kwon-story-market-fi
 import redditGuideProvenance from '../content/research/agenticmatt-reddit-app-users-provenance.json';
 import airbridgeAdTruthProvenance from '../content/research/airbridge-ad-truth-provenance.json';
 import martinWangProvenance from '../content/research/martin-wang-personal-brand-provenance.json';
+import briarCochranProvenance from '../content/research/briar-cochran-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -1048,4 +1049,29 @@ test('Martin Wang personal-brand notes answer their scenarios, stay credited and
   // App questions keep their own evidence.
   assert.ok(!retrieveMarketingKnowledge('Should I A/B test a free trial against no trial for my app?').some(n => n.id.startsWith('martin-wang-')));
   assert.ok(!retrieveMarketingKnowledge('What is a good cost per install for Meta ads?').some(n => n.id.startsWith('martin-wang-')));
+});
+
+test('Briar Cochran notes answer their scenarios, stay credited and keep the disagreements with Martin Wang and Adam Mosseri', () => {
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => briarCochranProvenance.notes.includes(d.sourceId));
+  assert.equal(scenarios.length, 10);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  for (const id of briarCochranProvenance.notes) {
+    const note = sources.find(n => n.id === id)!;
+    assert.match(note.author, /^Briar Cochran \(@briarcochran\)/);
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.match(note.limits, /Briar sells content services/);
+    assert.equal(note.visuals.length, 0);
+  }
+  assert.equal(getFounder('briar-cochran'), undefined);
+  const limits = (id: string) => sources.find(n => n.id === id)!.limits;
+  assert.match(limits('briar-cochran-research-first-and-ai-needs-your-ip-and-a-process'), /Martin Wang/);
+  assert.match(limits('martin-wang-write-the-script-yourself-ai-gives-notes'), /Briar Cochran/);
+  assert.match(limits('briar-cochran-stay-niched-until-you-earn-broad-content'), /Martin Wang.*James Smith/);
+  assert.match(limits('briar-cochran-content-mindset-tier-list-trials-volume-ai'), /Direct conflict.*Mosseri/);
+  assert.ok(!retrieveMarketingKnowledge('Should I A/B test a free trial against no trial for my app?').some(n => n.id.startsWith('briar-cochran-')));
+  assert.ok(!retrieveMarketingKnowledge('What is a good cost per install for Meta ads?').some(n => n.id.startsWith('briar-cochran-')));
 });

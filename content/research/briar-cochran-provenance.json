@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "request": "Dave, November 19, 2026, relayed by the coordinating session: \"that guy too !!!\" with the Reel link (tracking query dropped; clean URL stored). Same scope as the Martin Wang request of the same day.",
+  "sourceUrl": "https://www.instagram.com/reel/DfVq96XhnDD/",
+  "accountUrl": "https://www.instagram.com/briarcochran",
+  "author": "Briar Cochran (@briarcochran). 74.4K followers and 246 posts on Instagram's public embed on November 19, 2026. Wears an Oakline cap in the Reel and co-posts with @oaklinecontent; podcast listings describe Oakline as his content agency (listing text, not verified). His Substack (briarcochran1.substack.com, \"All things Short-Form Content\") tells readers to DM @briarcochran on Instagram, which ties the two together.",
+  "checkedAt": "2026-11-19",
+  "label": "shared general knowledge / marketing / personal brand: short-form content strategy (hook wording, curiosity and retention, content goals, niche and funnel mix, testing, research and AI)",
+  "personaDecision": "Shared source credited by name, not a mentor: no roster entry, persona, avatar or voice. Kept separate from Martin Wang (own ID prefix, provenance and scenarios). A persona is possible if Dave asks.",
+  "duplicateCheck": "No earlier record: briarcochran, Briar Cochran, Oakline, the Substack domain and each Reel ID searched across content/, src/data and public/research on main 1caba5c.",
+  "commercialInterest": "He sells Oakline agency services (a scenario in his own Reel uses an $8,000-a-month client), a six-month group consulting program with limited \"spots\", one-to-one calls (one post calls a call a \"$5,700\" session) and a live masterclass; most Substack posts end with a pitch. Nothing was bought and no email was submitted.",
+  "method": {
+    "instagram": "Same as the Martin Wang source: no login, no bot-check or private-API workaround. The Reel Dave shared and the public profile embed (six latest posts) were rendered in headless Chromium; each Reel was opened at /reel/<code>/embed/captioned/, the MP4 the embed serves downloaded, audio transcribed locally with faster-whisper (small.en) and a frame every six to seven seconds inspected. Videos are not stored or republished.",
+    "substack": "Public archive and post pages of briarcochran1.substack.com rendered in headless Chromium (no sign-in, no subscription). 19 posts from October 30, 2025 to September 26, 2026."
+  },
+  "coverage": {
+    "reelsWithAudioTranscribed": [
+      {
+        "url": "https://www.instagram.com/reel/DfVq96XhnDD/",
+        "date": "2026-11-04",
+        "dateBasis": "derived from the post ID (the embed gave no timestamp)",
+        "durationSeconds": 124.3,
+        "videoSha256": "b48eabadc23f9b664b38e8a50060447ae13c37ea80a515d41d3f016776479e55",
+        "read": "The Reel Dave picked: unexpectedness and extremity cues in hook wording. Read in full.",
+        "engagementAtReading": "2,467 likes, 80 comments"
+      },
+      {
+        "url": "https://www.instagram.com/reel/Df3FFS3hClF/",
+        "date": "2026-11-17",
+        "dateBasis": "embed timestamp",
+        "durationSeconds": 143.2,
+        "videoSha256": "ac10f5d7ec67dcb651ce4ec281c3847f26cd2decf3c40a5f292cba19b44974eb",
+        "read": "Five creator archetypes; start of a series.",
+        "engagementAtReading": "161 likes, 22 comments"
+      },
+      {
+        "url": "https://www.instagram.com/reel/Df1BkJChg0X/",
+        "date": "2026-11-17",
+        "dateBasis": "embed timestamp",
+        "durationSeconds": 79.4,
+        "videoSha256": "1f12c60b132189aaa96cfc2617d713c6d14ad4fc9d03457199b8f8abc2948454",
+        "read": "Ten re-hooks for the 40% mark. No caption.",
+        "engagementAtReading": "719 likes"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DfuelpJNHYZ/",
+        "date": "2026-11-14",
+        "dateBasis": "embed timestamp",
+        "durationSeconds": 136.3,
+        "videoSha256": "18d45c0dd5dbf6fa5ae3a15f8fecc63b21ccf84e767956e620446eed407d3a22",
+        "read": "Podcast clip with @presmilton: why five outlier YouTube thumbnails and titles worked. Used in the curiosity note.",
+        "engagementAtReading": "203 likes, 32 comments"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DfsBf8RBVM-/",
+        "date": "2026-11-13",
+        "dateBasis": "embed timestamp",
+        "durationSeconds": 162.1,
+        "videoSha256": "cdc32b4d9a79080e9a5b81df724ef2d8a746093ec842de3a8d3658398a386cc4",
+        "read": "Four agency scenarios (with @oaklinecontent): impatient client, outlier video, creator rejecting research, editor missing the brief.",
+        "engagementAtReading": "765 likes, 33 comments"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DflajQqh5vD/",
+        "date": "2026-11-11",
+        "dateBasis": "embed timestamp",
+        "durationSeconds": 140.9,
+        "videoSha256": "ccfb283c07e81f4e0df6be15bbb7be7a4f85ce8c8d879bd9786042079e7f708f",
+        "read": "Content mindset tier ranking.",
+        "engagementAtReading": "1,632 likes, 31 comments"
+      }
+    ],
+    "captionOnly": [
+      {
+        "url": "https://www.instagram.com/p/DfySEGZoHSb/",
+        "date": "2026-11-16",
+        "why": "Personal photo carousel (\"exploring new nickname: the omahog\"). Not marketing content."
+      }
+    ],
+    "substack": {
+      "readInFull": 16,
+      "readInPart": [
+        "the-four-questions-framework-on-defining (18,224 characters; opening, positioning and allocation sections read, the rest by headings)",
+        "building-your-personal-brand (44,708 characters; introduction and pyramid read, the rest by headings; not used for a note)",
+        "building-a-complete-content-strategy (the public page text ends at the start of the allocation step)"
+      ],
+      "notUsed": "His \"sweeten the audio\" tip (speed 1.05x and pitch up, justified by a \"love frequency\") is an unsupported claim and was left out. His \"comment farming\" (planting unrelated visuals to provoke comments) and \"plant comments with friends\" are recorded here as observations only: Sauce does not coach seeded or bait engagement."
+    },
+    "notRead": "About 239 of his 246 Instagram posts (the anonymous surface exposes the six latest plus the shared Reel); the announced five-part archetype series; Stories and comments; his Loom program videos; his YouTube and podcast appearances.",
+    "leads": [
+      "https://www.youtube.com/watch?v=Vp3Uu2CIzPY (The Future of Personal Branding, guest appearance)",
+      "https://podcasts.apple.com/us/podcast/the-fastest-way-to-blow-up-any-personal-brand-in-2026/id1494972081?i=1000747940554",
+      "https://podcasts.apple.com/au/podcast/how-to-make-%24100k-a-month-with-content-in-2026-briar-cochran/id1895651498?i=1000764616933",
+      "https://podcasts.apple.com/au/podcast/briar-cochran-explains-the-genius-way-to-use-ai/id1609102004?i=1000785542099",
+      "https://open.spotify.com/episode/1ypJqokVm1vCwzFVADHDbb"
+    ]
+  },
+  "visuals": "None saved. Every Reel frame shows the presenter (or other creators' thumbnails); the Substack images are client-result screenshots used as sales proof and personal photos.",
+  "limits": [
+    "Opinion and consulting frameworks: no Reel or post shows retention graphs, view comparisons or revenue for the tactic it teaches.",
+    "Agency and personal figures are self-reported (0 followers a year before November 2025, 5,000 pieces posted in a year, 200+ ideas a week, 250M views a month, podcast-listing revenue claims).",
+    "His Hormozi analysis is his own categorisation and like counts, without a published method.",
+    "Two long posts say they were formatted or summarised by AI from his calls and voice notes; one credits Caleb Ralston for about half its ideas.",
+    "His positions on volume and Trial Reels changed during 2026; the most recent dated statement (November 11, 2026) is treated as his advice."
+  ],
+  "comparison": {
+    "verdict": "Not imported before. Mostly complementary or context-dependent with the library. Against Martin Wang (filed the same day): agreement on copying principles rather than surface; two preserved disagreements (AI in scripting, niche versus broad content for a small account). One direct conflict with Adam Mosseri (Trial Reels as a test bed) and one disputed fact (ranking signals).",
+    "duplicate": [
+      "None."
+    ],
+    "complementary": [
+      "Victor Guo, November 17, 2026 (victor-guo-content-goals-2026-11-17, https://x.com/victorgu0/status/2122767295630213543): choose the goal and metric first. Same idea as Briar's archetypes.",
+      "James Smith (james-smith-audience-of-buyers-2026, https://www.youtube.com/watch?v=lD5xR9PvAWo): content buckets and buyers over viewers; matches the pillars and funnel notes.",
+      "Ernesto Lopez (ernesto-viral-video-skills-hooks and -retention, https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#retention): clear then surprising hooks, re-hooks through the video.",
+      "Martin Wang (martin-wang-copy-the-reason-a-format-went-viral, https://www.instagram.com/reel/DfyTiUNgoUC/): copy why a format worked, not its text. Briar ranks copying hooks identically C tier and says research is \"not copying\".",
+      "Martin Wang's contrast pair (martin-wang-rare-breed-hook-virtue-plus-flaw): an unexpected flaw beside a virtue is a specific case of Briar's unexpectedness."
+    ],
+    "contextDependent": [
+      "After an outlier: Briar returns to the topic weekly with a new format; Martin Wang reports re-shoots four to five days later and says within a week (martin-wang-series-two-exit-close-reshoot-winners); Adam Mosseri says recreate later with new information (https://www.instagram.com/mosseri/reel/Dd6ZKifBC1x/); James Smith reposts the same file about a month apart. All agree on not flooding the feed with the same video; they differ on the interval.",
+      "Volume: Briar (November 11, 2026) calls three posts a day to out-volume the algorithm F tier on Instagram; yanme and Matheus Gobbi run many TikTok slideshow posts a day per account; James Smith tells a dealer with stock to post several Reels a day. Platform and format differ (talking-head personal brand versus slideshow theme pages).",
+      "Funnel mix: Briar suggests 10-25% bottom-of-funnel; Martin Wang's log of one creator shows 8 conversion Reels in 100 and 96.6% of views at the top.",
+      "Time to money: Briar quotes 36 months before significant results from a personal brand; James Smith reports sales from one story for an owner with an existing offer (https://www.youtube.com/watch?v=cmgAFfLflFE). Authority building versus selling an existing service.",
+      "Why a video worked: Briar says one video cannot tell you; Martin Wang reads causes from a 100-Reel log. Compatible where Martin isolates one element (same trait, new partner)."
+    ],
+    "directConflict": [
+      "AI in scripting, Briar versus Martin Wang. Briar (May 1, 2026, https://briarcochran1.substack.com/p/ai-and-content; November 11, 2026 Reel): with your own rules and a defined process, AI produces more and better ideas and scripts than manual work. Martin Wang (https://www.instagram.com/reel/DfQ6iDWgru4/ and his breakdown): do not have AI write scripts or hooks; use it only for notes. Both are self-reported with something to sell.",
+      "Niche versus broad for a small account, Briar versus Martin Wang and James Smith. Briar (February 27, 2026, https://briarcochran1.substack.com/p/i-just-analyzed-hormozis-first-3): stay about 70% niched until roughly 10,000 views a Reel; you earn broad and personal content. Martin Wang (https://www.instagram.com/reel/Dd2dgNpgxW8/): lead with a broad trait, niche as the example. James Smith (https://www.youtube.com/watch?v=cBYY4YySOHw): do not niche. Partly reconciled by goal (reach versus selling a service), but for an account under 10,000 followers that sells something the recommendations differ.",
+      "Trial Reels as a test bed. Briar (April 22, 2026, https://briarcochran1.substack.com/p/things-winning-on-socials-rn: record ten a day on trials and move the winner; November 11, 2026: trials first is fine if you still post daily). Adam Mosseri (November 17, 2026, https://www.youtube.com/watch?v=CN8c1edTCew): not a testing platform; near-duplicates are an abuse. Same conflict as recorded for Martin Wang.",
+      "Disputed fact, ranking signals. Briar (November 17, 2026): watch time, shares per view, saves per view. Mosseri (January 2025, https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/): watch time, likes, sends. To resolve: Instagram's current official statement; saves are not in Mosseri's list."
+    ],
+    "nextStep": "Proposed tests. (1) AI scripting: over four weeks, alternate posts where the script is self-written with AI notes only and posts where an AI system given your written rules and three good examples drafts the script and you edit lightly; same topics pool and format. Metric: median three-second hold and sends per reach; guardrail: time spent per post and any factual error caught in review. If the AI-drafted set matches within noise at lower time cost, Briar's workflow is justified for that account; if self-written wins clearly, keep Martin's. (2) Niche versus broad under 10,000 followers: for six weeks post 70% niched and 30% broad-trait videos, tagged. Metric: profile visits to sign-ups or enquiries per 1,000 views by tag, with follower growth as the secondary. Guardrail: do not judge on views alone. If broad posts bring followers who never enquire, Briar's ratio holds for that business; if they convert at a similar rate, widen. (3) Trial Reels: as in the Martin Wang provenance file."
+  },
+  "notes": [
+    "briar-cochran-unexpected-extreme-words-in-hooks-deliver-on-them",
+    "briar-cochran-five-creator-archetypes-match-advice-to-goal",
+    "briar-cochran-rehook-at-the-40-percent-mark",
+    "briar-cochran-curiosity-open-loops-and-bridging-to-an-offer",
+    "briar-cochran-content-mindset-tier-list-trials-volume-ai",
+    "briar-cochran-space-out-an-outlier-and-vary-the-format",
+    "briar-cochran-stay-niched-until-you-earn-broad-content",
+    "briar-cochran-pillars-funnel-stages-and-weekly-allocation",
+    "briar-cochran-untangle-why-a-video-worked-isolate-variables",
+    "briar-cochran-research-first-and-ai-needs-your-ip-and-a-process"
+  ],
+  "assets": []
+}

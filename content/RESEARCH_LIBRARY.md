@@ -167,6 +167,36 @@ One direct conflict, preserved on the note: Martin suggests posting two videos i
 
 Source list, hashes, exclusions and the full comparison are in `content/research/martin-wang-personal-brand-provenance.json`. Eight shared quality scenarios check retrieval.
 
+## Briar Cochran (@briarcochran): short-form content strategy (19 November 2026)
+
+Filed as “shared general knowledge / marketing / personal brand: short-form content strategy” in `content/research/marketing-knowledge.json`, under IDs beginning `briar-cochran-`. Dave shared [one Reel](https://www.instagram.com/reel/DfVq96XhnDD/) with “that guy too”, so Briar is a credited source like Martin Wang, kept separate from him, and not a persona. He runs the Oakline content agency and sells group consulting; every note flags that.
+
+Coverage: the shared Reel and five more from November 11 to 17, 2026 were read from Instagram's public embed pages (no login), with audio transcribed locally and frames inspected. His public [Substack](https://briarcochran1.substack.com/archive) was read: 16 of 19 posts in full and three long framework posts in part. About 239 older Instagram posts, his announced archetype series and his podcast appearances were not read. No image is saved: he is on camera in every frame and the Substack images are sales screenshots.
+
+Ten notes:
+
+- Unexpected, extreme words in hooks, and delivering on them (the Reel Dave picked).
+- Five creator archetypes: match advice to your goal.
+- A re-hook at the 40% mark, with ten lines.
+- Curiosity as a withheld payoff, and bridging a problem loop to an offer.
+- His tier list on daily posting, volume, Trial Reels, copying hooks, perfectionism and AI.
+- Spacing out an outlier topic weekly with a new format.
+- Staying niched until about 10,000 views a Reel (his count of Alex Hormozi's first 1,000 posts).
+- Pillars, funnel stages and weekly allocation.
+- Isolating one variable to learn why a video worked.
+- Research first, and AI only with your own rules and a process.
+
+Evidence limits: opinion and consulting frameworks with self-reported agency figures; nothing shows retention or revenue for a tactic. His views on volume and Trial Reels changed during 2026, so the November 11 Reel is treated as current. Left out: his audio “sweetening” claim, and seeded or bait comments, which Sauce does not coach.
+
+Comparison: no duplicate. He agrees with Martin Wang on copying principles rather than surface, and with Victor Guo and James Smith on choosing the goal first. Preserved disagreements, each with a proposed test in the provenance file:
+
+- AI in scripting: Briar says a well-instructed AI system out-produces manual work; [Martin Wang](https://www.instagram.com/reel/DfQ6iDWgru4/) limits AI to notes on a self-written script.
+- Niche: Briar keeps a small account about 70% niched; Martin Wang and [James Smith](https://www.youtube.com/watch?v=cBYY4YySOHw) favour broad content from the start.
+- Trial Reels as a test bed, against [Adam Mosseri's November 17, 2026 statement](https://www.youtube.com/watch?v=CN8c1edTCew).
+- Ranking signals: Briar lists saves per view; Mosseri lists likes and sends.
+
+Details are in `content/research/briar-cochran-provenance.json`. Ten shared quality scenarios check retrieval.
+
 ## Yasmin Saira: how to build a cult brand
 
 Filed November 15, 2026 as “shared general knowledge / brand strategy / cult brand building” in `content/research/marketing-knowledge.json`, under IDs beginning `yasmin-saira-cult-brand-`. Source: [How to a build cult brand in 2026](https://www.youtube.com/watch?v=3Hm8A7gHQqw) by Yasmin Saira (@TheoryofKhaos), published February 6, 2026. The 14:32 captions were read in full, the slides inspected, and brand names misheard by the captions corrected from the visuals. Notes use background attribution. Four notes, one per step of her formula:
