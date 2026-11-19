@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "sourceUrl": "https://x.com/DerickCarneiro_/status/2123414633935520052",
+  "sourceTitle": "how I write ads that make strangers buy (X Article)",
+  "author": "Derick Carneiro (@DerickCarneiro_). X bio: \"$40M in 6mo @ 22. Wrote the #1 supp VSLs ($300M+)\" (self-reported). The article says it was written by him and only translated to English with AI.",
+  "publicationDate": "2026-11-19",
+  "checkedAt": "2026-11-19",
+  "label": "shared general knowledge / ads / cold-traffic ad copy and creative strategy (four sales, 17 elements, premises-target-brief-writing, risk mix)",
+  "requestedBy": "Dave, Nov 19 2026: \"ads gimmethesauce general ads sauce\" with the article link.",
+  "evidenceLabel": "Practitioner opinion and teaching framework from direct-response ecommerce (supplements on Meta). Results ($300M+ sold, $100K-$300K a day) are self-reported and unverified; the worked example (an ad for Aurivita Cayenne Pepper) is hypothetical, for a brand he says he does not work with, with no results.",
+  "reviewScope": "Whole article text read in Chrome (all parts and steps). The linked final ad copy Google Doc was read in full. Not reviewed: the produced ad video (Google Drive link) and the two GetHookd reference ads linked as \"Creative - GetHookd\".",
+  "images": {
+    "saved": [],
+    "reviewed": [
+      "pbs.twimg.com/media/HXfeQREW8AE3CxM (3000x1200): article header art, decorative.",
+      "pbs.twimg.com/media/HXfabt5XgAAnBCR (1080x1080): the supplement's product photo with claim badges, promotional.",
+      "pbs.twimg.com/media/HXfgnQaXUAAhLu2 (1536x2752): the example visual hook, a sexualised render of a video-game protagonist holding a rotting banana beside a shirtless patient; third-party IP and the excluded part of the example.",
+      "pbs.twimg.com/media/HXfgW1xWkAI99xV (2000x593): six frames of the produced ad with the same character holding the product."
+    ],
+    "reason": "No chart, table, framework slide or product screenshot that answers an app-maker question; the framework is text only."
+  },
+  "excluded": "Per Dave's Nov 10 rule to file only knowledge that does not conflict with the library: (1) the example's visual bet on a well-known video-game character, sexualised, conflicts with the library's original-or-licensed-assets guidance (Joseph Choi creative pyramid: 'not permission to reuse assets'; Short Form Savages notes: 'Use original or licensed assets'); (2) the supplement's medical claims and fear lines ('The blue pill should be BANNED for men with diabetes', erections 'come back harder') are unverified health claims and conflict with the library's guidance against deceptive marketing (same basis as the AppMagic Homescapes exclusion); (3) the Black Friday 'stock is almost gone' close is filed only as 'state urgency only when true'. The framework itself (four sales, 17 elements, research order, mechanism ladder, brief vs reference, risk mix) is filed.",
+  "comparison": {
+    "verdict": "Not imported before (no 'Derick', 'Carneiro', 'four sales' or the article URL on main 111c4ae). No direct conflict with filed advice; complementary to the library's creative-strategy notes, context-dependent on product reveal timing and on offer mechanics for apps.",
+    "duplicate": [
+      "Partial: Tuan Le, Nov 4 2026 (tuan-le-repeatable-video-formats-2026-11-04, https://x.com/tuanle/status/2117796688278532144) maps a reference video second by second and adapts its structure; Derick's mini-blocks step is the same idea applied to ad copy. Kept as a separate note because Derick adds that the brief, not the reference, decides the content."
+    ],
+    "complementary": [
+      "Daniel Kwon, Nov 18 2026 (daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18, https://x.com/dantioxidants/status/2123137893246107976): user action, three whys and a visual product mechanism before hooks; close to Derick's hope sale.",
+      "Joseph Choi / Superwall (podcast-visual-joseph-creative-pyramid, https://www.youtube.com/watch?v=0mOLs315i04&t=692): reproduction, one-variable iteration and transferring a concept; matches Derick's 'reuse validated elements, bet on one'.",
+      "Growth Gems (growth-gems-creative-iteration-vs-new-concepts, https://www.youtube.com/watch?v=9P6XRxYWNxs&t=741s): Pok Pok's ~70% iterations / 30% new concepts and Marco Lange's warning against 80% same-concept tests; Derick's conservative-moderate-aggressive mix is another way to balance the same trade-off.",
+      "Victor Guo, Nov 3 2026 and Tuan Le: choose the audience first and research what it watches beyond the category; same as Derick's behaviour-first research.",
+      "Yasmin Saira (yasmin-saira-cult-brand-message-purpose-enemy-leader): an enemy the audience already resents; Derick's point of contact and 'what they already believe' play the same role in ads.",
+      "Gessica Bicego, Oct 21 2026 (gessica-meta-2026-creative-testing) and Thomas Petit / Matej Lancaric, Nov 17 2026 (thomas-petit-x-creative-volume-by-budget): how many concepts a budget can test; Derick says how to compose each concept, not how many."
+    ],
+    "contextDependent": [
+      "Product reveal timing: Derick reveals the product after the hope sale for cold, problem-aware, skeptical audiences. The top-100 X launch notes (x-launch-top100-2026-, Ayman, Nov 17 2026) and Short Form Savages ('make the product the content') favour showing the product early for launches to an existing audience and for products whose demo is the hook. Both hold for their audience.",
+      "Guarantees: Derick's 120-day money-back guarantee is ecommerce. For apps, Daphne Tideman (subscription-playbook-money-back-guarantee, publisher withheld) notes stores control in-app refunds, so guarantees fit only web or app-to-web funnels; the free trial usually plays the risk-reversal role in apps.",
+      "Urgency: the holiday paywall benchmark (subscription-playbook-holiday-paywall-patterns-2026, publisher withheld) shows countdowns and urgency are frequent on Black Friday paywalls but measures frequency, not conversion; Derick's urgency is filed as 'only when true'.",
+      "Research depth: Derick calls deep psychographic research low leverage; Joseph Choi's content-market fit research (podcast-visual-joseph-content-market-fit) asks for audience questions and outcomes. Context: copying psychographics works in mature markets with many winning ads; new categories have no winners to copy."
+    ],
+    "directConflict": [],
+    "nextStep": "Proposed test for a subscription app running cold Meta or TikTok ads to a problem-aware audience: two concepts with the same hook and audience, (A) indirect, with the app revealed after a mechanism explanation (~40-60% of the video), (B) direct demo from the first seconds. Three variants each, same budget. Decision metric: cost per paying user on D7 cohorts; guardrails: 3-second hold rate and refund or cancellation rate. If A wins on payers despite a lower click rate, adopt mechanism-first scripts for cold audiences; if B wins, keep the demo-first format."
+  },
+  "notes": [
+    "derick-carneiro-cold-ads-four-sales-17-elements",
+    "derick-carneiro-cold-ads-premises-target-research",
+    "derick-carneiro-cold-ads-mechanism-ladder",
+    "derick-carneiro-cold-ads-topic-format-concept-hooks-writing",
+    "derick-carneiro-cold-ads-offer-close-risk-mix"
+  ],
+  "assets": []
+}

@@ -31,6 +31,28 @@ No direct conflict was found. On pay, recruiting, creator fit and the drawbacks 
 
 The [AppMagic 10-Years Anniversary Report](https://appmagic.rocks/research/10years-industry-report) (published November 2, 2026) is filed as shared general knowledge for app market context, under IDs beginning with `appmagic-decade-2026-`. The report unlocks after a short quiz; the quiz was completed with arbitrary answers and its eleven answer explanations were read. The unlock form then asked for contact details. Nothing was submitted, and the same PDF was taken from the public file URL that the quiz page references. All 78 pages were read and inspected. Seven notes cover non-game apps overtaking games, AI assistants (ChatGPT, Gemini) in the charts, and dating, streaming, learning and social leaders. The remaining notes cover platform shifts (ATT, Google Play third-party stores and D2C), entering crowded game genres, hybridcasual and comebacks, and Steam friendslop. Nine charts are stored under `public/research/appmagic-decade-2026/`: five complete pages and four original quiz images, all uncropped. Hashes and the comparison verdict are recorded in `content/research/appmagic-decade-2026-provenance.json`. All figures are AppMagic estimates of app store purchases as of October 2026. Before this report, the library held no decade-level store data. As Dave requested, only additions that do not conflict with the library were filed. AppMagic’s claim that Homescapes’ misleading distress ads still work was excluded because it conflicts with the library’s guidance against deceptive marketing.
 
+## Derick Carneiro: how to write cold-traffic ads (19 November 2026)
+
+Filed as “shared general knowledge / ads / cold-traffic ad copy and creative strategy” in `content/research/marketing-knowledge.json`, under IDs beginning `derick-carneiro-cold-ads-`. Source: Derick Carneiro's X Article [how I write ads that make strangers buy](https://x.com/DerickCarneiro_/status/2123414633935520052) (published November 19, 2026). The whole article and the linked final ad copy were read. The produced video and the two GetHookd reference ads were not watched. Five `verified` notes:
+- the four sales (content, hope, value, impulse) and 17 elements;
+- premises, then market, segment and avatar, copied from winning ads, with research time spent on behaviour;
+- the mechanism ladder (point of contact, problem, function, solution, conditions, USP);
+- topic, format, concept and hooks, plus his rule that the brief decides what is said and the reference ad decides order and rhythm (including when AI writes);
+- the value and close stage, plus a conservative / moderate / aggressive risk mix per batch.
+
+Evidence limits: the framework comes from ecommerce supplements, his results are self-reported, and the worked example has no results. Excluded under Dave's non-conflicting-only rule:
+- the example's sexualised video-game character, which is third-party IP and conflicts with the original-or-licensed-assets guidance;
+- its unverified health claims and fear lines, which conflict with the deceptive-marketing guidance (same basis as the AppMagic exclusion).
+
+His "stock is almost gone" close is filed only as "urgency only when true". No images saved: the four inline images are header art, a product photo and the excluded character render.
+
+Comparison: no direct conflict. Partial duplicate of Tuan Le's reference beat sheet. Complementary to Daniel Kwon's story-market fit, Joseph Choi's creative pyramid, Growth Gems' iteration-versus-new-concepts split and Yasmin Saira's enemy. Context-dependent:
+- Product reveal: mechanism-first for cold, skeptical audiences versus demo-first launches (top-100 X launches, Short Form Savages).
+- Money-back guarantees: these fit app-to-web funnels only, since stores control refunds (Daphne Tideman).
+- Urgency frequency on holiday paywalls is not evidence that urgency converts.
+
+The proposed indirect-versus-direct test is in `content/research/derick-carneiro-cold-ads-provenance.json`. Five shared scenarios check retrieval.
+
 ## Instagram Trial Reels playbook (19 November 2026)
 
 Filed at Dave's request as “shared general knowledge / organic short-form video / Instagram Trial Reels: what counts as a new video, spacing and judging” in `content/research/marketing-knowledge.json`, three notes beginning `instagram-trial-reels-`. Dave had just made three Trial Reel versions of one video, and the research was done with Grok Expert on X in his Chrome on November 19, 2026.

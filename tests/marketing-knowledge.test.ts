@@ -31,6 +31,7 @@ import gobbiCarouselProvenance from '../content/research/matheus-gobbi-carousel-
 import kwonStoryProvenance from '../content/research/daniel-kwon-story-market-fit-provenance.json';
 import redditGuideProvenance from '../content/research/agenticmatt-reddit-app-users-provenance.json';
 import airbridgeAdTruthProvenance from '../content/research/airbridge-ad-truth-provenance.json';
+import derickColdAdsProvenance from '../content/research/derick-carneiro-cold-ads-provenance.json';
 import martinWangProvenance from '../content/research/martin-wang-personal-brand-provenance.json';
 import briarCochranProvenance from '../content/research/briar-cochran-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
@@ -1101,4 +1102,25 @@ test('Instagram Trial Reels playbook notes keep official and creator claims apar
   assert.doesNotMatch(sources.find(n => n.id === 'instagram-trial-reels-visuals-2024')!.application, /change one thing per trial/);
   // A regular Reels question about followers does not pull the trial playbook.
   assert.ok(!retrieveMarketingKnowledge('What time should I post my Instagram Reels for my followers?').some(n => n.id.startsWith('instagram-trial-reels-') && n.id.endsWith('2026-11')));
+});
+
+test('Derick Carneiro cold-ads notes answer their scenarios, keep his credit and stay out of unrelated questions', () => {
+  const prefix = 'derick-carneiro-cold-ads-';
+  const notes = sources.filter(n => n.id.startsWith(prefix));
+  assert.deepEqual(notes.map(n => n.id).sort(), [...derickColdAdsProvenance.notes].sort());
+  for (const note of notes) {
+    assert.equal(note.url, 'https://x.com/DerickCarneiro_/status/2123414633935520052');
+    assert.match(note.author, /@DerickCarneiro_/);
+    assert.match(note.application, /Sauce synthesis/);
+    assert.match(note.limits, /Self-reported/);
+  }
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId.startsWith(prefix));
+  assert.equal(scenarios.length, 5);
+  for (const scenario of scenarios) {
+    const retrieved = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(retrieved.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(retrieved).length <= 8000);
+  }
+  for (const question of ['How do I write a cold email to investors?', 'How do I price a SaaS annual plan?', 'Should my habit app run a 3-day or a 14-day free trial?'])
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => n.id.startsWith(prefix)), question);
 });

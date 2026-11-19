@@ -2882,6 +2882,46 @@
         "question": "When should I judge which Instagram trial reel won, and how do I show the winner to my followers?",
         "guidance": "Look at 24 hours and decide at 48: TrialPilot's 720 trials had about 94% of their 72-hour views by 24 hours and 99% by 48. Then share only the winner with the trial's Share to everyone button instead of re-uploading it.",
         "answerBoundary": "TrialPilot's data is a tool's unaudited sample relayed through a Grok summary."
+      },
+      {
+        "sourceId": "derick-carneiro-cold-ads-four-sales-17-elements",
+        "sourceUrl": "https://x.com/DerickCarneiro_/status/2123414633935520052",
+        "sourceTitle": "Derick Carneiro: a cold-traffic ad makes four sales before the product (content, hope, value, impulse) through 17 elements",
+        "question": "I am writing a cold Meta ad for my habit app. What should the script cover before I show the app?",
+        "guidance": "Cover four sales: content (why watch) and hope (what has been stopping them and the mechanism that fixes it) before the app appears, then value (why this app, where the app is revealed) and impulse (why act now); for problem-aware cold audiences do not open on the product.",
+        "answerBoundary": "Derick's framework is opinion from supplement ecommerce, with self-reported results and no app data."
+      },
+      {
+        "sourceId": "derick-carneiro-cold-ads-premises-target-research",
+        "sourceUrl": "https://x.com/DerickCarneiro_/status/2123414633935520052",
+        "sourceTitle": "Derick Carneiro: premises, then market, segment and avatar; copy the market and segment from winning ads and spend research time on behaviour",
+        "question": "How much audience research should I do before writing ads for my app, and where do I find the segment?",
+        "guidance": "Take market and segment from ads that already win (yours and competitors' in an ad library); skip weeks of psychographic research and spend research time on what the audience watches, searches and talks about now.",
+        "answerBoundary": "Derick's claim that psychographics barely change is opinion; his tool picks (GetHookd, TrendTrack) are his own."
+      },
+      {
+        "sourceId": "derick-carneiro-cold-ads-mechanism-ladder",
+        "sourceUrl": "https://x.com/DerickCarneiro_/status/2123414633935520052",
+        "sourceTitle": "Derick Carneiro: build the mechanism from what the audience already believes (point of contact, problem, function, solution, conditions, USP)",
+        "question": "How do I explain in an ad why my app works when other apps failed for people?",
+        "guidance": "Start from what viewers already blame (point of contact), connect the dots to the real cause, name the action needed and why past tools could not do it, then show the app meets each condition; keep every claim true.",
+        "answerBoundary": "His worked example is a supplement with unverified health claims, not filed as health information."
+      },
+      {
+        "sourceId": "derick-carneiro-cold-ads-topic-format-concept-hooks-writing",
+        "sourceUrl": "https://x.com/DerickCarneiro_/status/2123414633935520052",
+        "sourceTitle": "Derick Carneiro: topic from behaviour research, format borrowed from performing ads, concept = characters + narrative + topic, proven hook structures; the brief decides what, the reference decides order",
+        "question": "Can I just ask ChatGPT or Claude to write my app ad? I keep getting bland scripts.",
+        "guidance": "Give the model a brief first (avatar, mechanism, offer, topic, angle) plus a transcribed reference ad split into beats: the brief decides what is said, the reference decides order and rhythm.",
+        "answerBoundary": "No measured results for his process; the example ad's game-character visual is third-party IP and not a recommendation."
+      },
+      {
+        "sourceId": "derick-carneiro-cold-ads-offer-close-risk-mix",
+        "sourceUrl": "https://x.com/DerickCarneiro_/status/2123414633935520052",
+        "sourceTitle": "Derick Carneiro: value and close (features mapped to four levers, per-day anchoring, guarantee longer than time-to-result, gain now / lose later) and a conservative-moderate-aggressive risk mix per batch",
+        "question": "How many of my ads in a creative batch should be risky new ideas versus safe variations?",
+        "guidance": "Count the new bets in each ad (format, concept, hook, segment): run a few conservative ads, many moderate ones that bet only on concept or format over a proven market, segment and mechanism, and some aggressive ones; one winning bet pays for the rest.",
+        "answerBoundary": "Derick gives no split counts or results; compare with Pok Pok's roughly 70/30 iteration-to-new-concept split."
       }
     ]
   },
