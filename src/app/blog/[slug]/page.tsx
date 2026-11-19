@@ -11,7 +11,7 @@ import { BlogMentorLink } from '@/components/BlogMentorLink';
 import { BlogCover } from '@/components/BlogCover';
 import { Avatar } from '@/components/Avatar';
 import { articleTopics, isReleasedBlogLink } from '@/lib/blog-navigation';
-import { breadcrumbs, faqPage, organization } from '@/lib/seo/site';
+import { breadcrumbs, faqPage, organization, ownImageRights } from '@/lib/seo/site';
 import { PageTools } from '@/components/seo/PageTools';
 import { articleTools } from '@/lib/seo/page-tools';
 
@@ -46,7 +46,7 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
     datePublished: post.date, dateModified: post.updated || post.date, articleSection: post.topic, inLanguage: 'en',
     author: { '@type': 'Organization', name: 'GimmeTheSauce editorial', url: origin + '/blog' },
     publisher: { '@type': 'Organization', name: 'GimmeTheSauce', url: origin },
-    image: { '@type': 'ImageObject', url: origin + post.image.src, width: post.image.width, height: post.image.height, caption: post.imageCaption },
+    image: { '@type': 'ImageObject', url: origin + post.image.src, contentUrl: origin + post.image.src, width: post.image.width, height: post.image.height, caption: post.imageCaption, ...ownImageRights(post.date) },
   };
   return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8 sm:pt-14">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': [

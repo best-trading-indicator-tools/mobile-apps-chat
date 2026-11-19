@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { GALLERY_NICHES, PAYWALL_FILTERS, galleryCards, gallerySentence, getGalleryNiche, paywallSource, paywallSummary, paywallsForNiche } from '@/lib/seo/paywall-library';
-import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';
+import { breadcrumbs, faqPage, ORIGIN, organization, thirdPartyImageRights } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, SectionTitle } from '@/components/seo/PageParts';
 import { PaywallExplorer } from '@/components/seo/PaywallExplorer';
@@ -38,7 +38,7 @@ export default async function PaywallNichePage({ params }: PageProps<'/paywalls/
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Paywall examples', path: '/paywalls' }, { name: g.label, path: '/paywalls/' + g.id }]),
       { '@type': 'CollectionPage', '@id': url, name: g.title, description: sentence, url,
         mainEntity: { '@type': 'ItemList', numberOfItems: cards.length, itemListElement: cards.map((c, i) => ({ '@type': 'ListItem', position: i + 1,
-          item: { '@type': 'ImageObject', name: `${c.app} ${wide ? 'pricing page' : 'paywall'}`, contentUrl: ORIGIN + c.image, width: c.width, height: c.height, creditText: wide ? c.app : 'Adapty Paywall Library', acquireLicensePage: c.sourcePage } })) } },
+          item: { '@type': 'ImageObject', name: `${c.app} ${wide ? 'pricing page' : 'paywall'}`, contentUrl: ORIGIN + c.image, width: c.width, height: c.height, ...thirdPartyImageRights(c.app, c.sourcePage, wide ? c.app : `${c.app} via Adapty Paywall Library`) } })) } },
       faqPage([{ question, answer: sentence }])]} />
     <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Paywall examples', href: '/paywalls' }, { name: g.label }]} />
     <header className="mt-6 max-w-3xl">

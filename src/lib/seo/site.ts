@@ -20,6 +20,28 @@ export const organization = {
   sameAs: [X_PROFILE],
 };
 
+// Google Image metadata: who made an image, the credit line, the copyright and where its terms live.
+export const IMAGE_TERMS = ORIGIN + '/trust#images';
+export function ownImageRights(date?: string) {
+  const year = (date || new Date().toISOString()).slice(0, 4);
+  return {
+    creator: { '@type': 'Organization', name: SITE_NAME, url: ORIGIN },
+    creditText: SITE_NAME,
+    copyrightNotice: `© ${year} ${SITE_NAME}`,
+    license: IMAGE_TERMS,
+    acquireLicensePage: IMAGE_TERMS,
+  };
+}
+export function thirdPartyImageRights(owner: string, sourcePage: string, credit = owner) {
+  return {
+    creator: { '@type': 'Organization', name: owner },
+    creditText: credit,
+    copyrightNotice: `© ${owner}`,
+    license: IMAGE_TERMS,
+    acquireLicensePage: sourcePage,
+  };
+}
+
 export function breadcrumbs(items: Crumb[]) {
   return {
     '@type': 'BreadcrumbList',

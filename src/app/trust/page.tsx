@@ -117,6 +117,12 @@ export default function TrustPage() {
         <p className="mt-4 text-xs leading-relaxed text-muted">Voice dictation uses your browser’s speech service, which may process audio remotely. Video transcription runs locally after downloading a model on first use. The promises here concern API keys entered in Settings and the application paths reviewed; they do not cover a key pasted into ordinary chat text.</p>
       </section>
 
+      <section id="images" aria-labelledby="images-heading" className="mt-5 scroll-mt-6 rounded-3xl border border-line bg-panel p-6 sm:p-8">
+        <h2 id="images-heading" className="text-2xl font-semibold tracking-tight">Images and credits</h2>
+        <p className="mt-3 text-sm leading-relaxed text-muted">Field-note covers and site graphics are made by GimmeTheSauce, © GimmeTheSauce, all rights reserved. To reuse one, ask <a href="https://x.com/david_attisaas" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">@david_attisaas ↗</a> and credit GimmeTheSauce with a link to the page it came from.</p>
+        <p className="mt-3 text-sm leading-relaxed text-muted">Paywall and pricing-page screenshots show other companies’ products. Their designs and names belong to those companies; they appear here, credited and linked to their source, for comparison and commentary. GimmeTheSauce does not license them: ask the owner to reuse one.</p>
+      </section>
+
       <section aria-labelledby="who" className="mt-5 rounded-3xl border border-line bg-panel p-6 sm:p-8">
         <h2 id="who" className="text-2xl font-semibold tracking-tight">Built by David Attias</h2>
         <p className="mt-3 text-sm leading-relaxed text-muted">Questions about a request or something that looks wrong? Contact <a href="https://x.com/david_attisaas" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">@david_attisaas ↗</a>. Send the request path and time, with credentials and private content removed.</p>
