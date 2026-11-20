@@ -1,0 +1,6264 @@
+{
+ "version": 1,
+ "request": "Dave, November 20, 2026: \"good sauce for gimmethesauce, check his entire account, check with my chrome and remmeber the skills/rules\" with a phone screenshot of the @personalbrandtips Reels tab.",
+ "sourceUrl": "https://www.instagram.com/personalbrandtips/reels/",
+ "accountUrl": "https://www.instagram.com/personalbrandtips/",
+ "author": "Zach Rance (@personalbrandtips), verified account. Profile in Dave's signed-in Chrome on November 20, 2026: \"Zach Rance | Content Strategy & Personal Branding\", 549 posts, 38.2K followers, bio \"I help u get more views\" and \"managing 40+ personal brands\" (an email address in the bio is not stored). His pinned Reel (June 10, 2026) says he was on CBS's Big Brother in 2014, then ran brand deals, a content agency and UGC work (self-reported).",
+ "checkedAt": "2026-11-20",
+ "label": "shared general knowledge / marketing / personal brand: short-form talking-head content system (low-effort yap format, editing, posting volume and Trial Reels, remaking winners, script structure, idea bank and positioning, hook research, AI use, packaging value for saves and carousels, Stories and comment keywords)",
+ "personaDecision": "Shared source credited by name, not a mentor: no roster entry, persona, avatar or voice. Own ID prefix (zach-rance-), provenance and scenarios. A persona is possible if Dave asks.",
+ "duplicateCheck": "No earlier record: personalbrandtips, Zach Rance, zachrance, yapcollege and the Reel IDs searched across content/, src/data, public/research, docs and skills on main 6a23ba6.",
+ "commercialInterest": "He sells content services and coaching: the bio says he manages 40+ personal brands; dozens of Reels end with a comment keyword (SPEED, STORY, GAP, \"hot take\", \"yeah\") that triggers a DM with a PDF, an SOP or an offer to work with him; he promotes a course waitlist (22 lessons, October 28, 2026), a free \"Yap College\" community, UGC services, a low-ticket product for realtors and, in September to November 2025, social-media management for realtors. Nothing was bought, no keyword was commented and no DM was sent.",
+ "method": {
+  "listing": "The Reels tab of instagram.com/personalbrandtips was opened in Dave's signed-in Chrome (Claude in Chrome) and scrolled to the end; the Reel links and the view counts shown on the grid were read from the page (774 Reels). No private API, no automation of the account, nothing posted or liked.",
+  "transcripts": "Each Reel's audio and public metadata (date, caption, like and comment counts) were fetched from its public Reel page without login (yt-dlp), transcribed locally with Whisper large-v3-turbo (MLX), and summarised per Reel with DeepSeek (deepseek-v4-flash) to find topics, claims and dated positions. Every note was then written from the full transcripts of its cited Reels, not from the summaries. Audio and video are not stored in the repository or republished.",
+  "frames": "Frames of the November 11, 2026 Reel (filler-word table) and the October 29, 2026 Reel (\"make ur vidz better\") were inspected from the downloaded video."
+ },
+ "coverage": {
+  "reelsListed": 774,
+  "reelsTranscribed": 769,
+  "audioHours": 13.9,
+  "firstReel": "2025-09-04",
+  "lastReel": "2026-11-11",
+  "reelsByMonth": {
+   "2025-09": 16,
+   "2025-10": 11,
+   "2025-11": 63,
+   "2025-12": 20,
+   "2026-01": 28,
+   "2026-02": 55,
+   "2026-03": 12,
+   "2026-04": 68,
+   "2026-05": 115,
+   "2026-06": 56,
+   "2026-07": 92,
+   "2026-08": 95,
+   "2026-09": 90,
+   "2026-10": 46,
+   "2026-11": 2
+  },
+  "notTranscribed": {
+   "DeAI2aYIHID": "public page asked for login",
+   "DXXavi2iBf0": "no audio track",
+   "DWha3_1h31o": "no audio track",
+   "DVcYuTtCEmn": "public page asked for login",
+   "DURVYUMCPGe": "no audio track"
+  },
+  "notRead": "Photo posts and carousels outside the Reels tab, Stories and Highlights (testimonials, tutorials), comments under the Reels, his YouTube video, his course, the Yap College community and the realtor account he mentions. The profile counts 549 posts while the Reels tab listed 774; the difference was not resolved.",
+  "reelIndex": [
+   {
+    "code": "DZaw4F5oiFk",
+    "date": "2026-06-10",
+    "viewsShown": 32400,
+    "likes": 614,
+    "comments": 44,
+    "seconds": 178
+   },
+   {
+    "code": "DflJg3GqE1f",
+    "date": "2026-11-11",
+    "viewsShown": 9218,
+    "likes": 222,
+    "comments": 4,
+    "seconds": 62
+   },
+   {
+    "code": "Dfk3teLKYKM",
+    "date": "2026-11-10",
+    "viewsShown": 14300,
+    "likes": 315,
+    "comments": 7,
+    "seconds": 133
+   },
+   {
+    "code": "DfGimgXos6l",
+    "date": "2026-10-30",
+    "viewsShown": 15100,
+    "likes": 234,
+    "comments": 18,
+    "seconds": 77
+   },
+   {
+    "code": "DfGiEICoFyc",
+    "date": "2026-10-30",
+    "viewsShown": 16000,
+    "likes": 409,
+    "comments": 14,
+    "seconds": 101
+   },
+   {
+    "code": "DfGhMaZoQ0V",
+    "date": "2026-10-30",
+    "viewsShown": 34800,
+    "likes": 585,
+    "comments": 8,
+    "seconds": 33
+   },
+   {
+    "code": "DfF5l4HIQfv",
+    "date": "2026-10-29",
+    "viewsShown": 8446,
+    "likes": 171,
+    "comments": 11,
+    "seconds": 56
+   },
+   {
+    "code": "DfFKjOJoXeE",
+    "date": "2026-10-29",
+    "viewsShown": 5372,
+    "likes": 60,
+    "comments": 2,
+    "seconds": 59
+   },
+   {
+    "code": "DfFGXEEo8lz",
+    "date": "2026-10-29",
+    "viewsShown": 13100,
+    "likes": 372,
+    "comments": 34,
+    "seconds": 54
+   },
+   {
+    "code": "DfFBOfqIUDC",
+    "date": "2026-10-29",
+    "viewsShown": 6995,
+    "likes": 119,
+    "comments": 2,
+    "seconds": 66
+   },
+   {
+    "code": "DfD26CxogK5",
+    "date": "2026-10-29",
+    "viewsShown": 4810,
+    "likes": 71,
+    "comments": 2,
+    "seconds": 761
+   },
+   {
+    "code": "DfDgpxPoc-w",
+    "date": "2026-10-28",
+    "viewsShown": 14800,
+    "likes": 322,
+    "comments": 33,
+    "seconds": 177
+   },
+   {
+    "code": "De7Y70No5th",
+    "date": "2026-10-25",
+    "viewsShown": 17600,
+    "likes": 296,
+    "comments": 114,
+    "seconds": 61
+   },
+   {
+    "code": "De5K6mzIHkA",
+    "date": "2026-10-24",
+    "viewsShown": 7415,
+    "likes": 94,
+    "comments": 4,
+    "seconds": 40
+   },
+   {
+    "code": "De36yF_oVze",
+    "date": "2026-10-24",
+    "viewsShown": 8063,
+    "likes": 140,
+    "comments": 4,
+    "seconds": 34
+   },
+   {
+    "code": "De38OuioHwm",
+    "date": "2026-10-24",
+    "viewsShown": 19600,
+    "likes": 335,
+    "comments": 107,
+    "seconds": 51
+   },
+   {
+    "code": "De2rdQ_IPSG",
+    "date": "2026-10-23",
+    "viewsShown": 10600,
+    "likes": 177,
+    "comments": 4,
+    "seconds": 54
+   },
+   {
+    "code": "De1YVGeIg_G",
+    "date": "2026-10-23",
+    "viewsShown": 11300,
+    "likes": 178,
+    "comments": 4,
+    "seconds": 59
+   },
+   {
+    "code": "De0lqVmIiL2",
+    "date": "2026-10-23",
+    "viewsShown": 9127,
+    "likes": 144,
+    "comments": 11,
+    "seconds": 43
+   },
+   {
+    "code": "De0k_45okEY",
+    "date": "2026-10-23",
+    "viewsShown": 6062,
+    "likes": 101,
+    "comments": 3,
+    "seconds": 89
+   },
+   {
+    "code": "Dez-9ufIFFn",
+    "date": "2026-10-22",
+    "viewsShown": 18200,
+    "likes": 325,
+    "comments": 11,
+    "seconds": 29
+   },
+   {
+    "code": "Dep15Vzoa7f",
+    "date": "2026-10-18",
+    "viewsShown": 12600,
+    "likes": 289,
+    "comments": 17,
+    "seconds": 62
+   },
+   {
+    "code": "Desx5xlIJVp",
+    "date": "2026-10-20",
+    "viewsShown": 4670,
+    "likes": 93,
+    "comments": 1,
+    "seconds": 47
+   },
+   {
+    "code": "DesrCJ3oHkS",
+    "date": "2026-10-20",
+    "viewsShown": 4964,
+    "likes": 97,
+    "comments": 4,
+    "seconds": 75
+   },
+   {
+    "code": "Desxd79o3UD",
+    "date": "2026-10-20",
+    "viewsShown": 6806,
+    "likes": 148,
+    "comments": 4,
+    "seconds": 74
+   },
+   {
+    "code": "DepCsIFIGlo",
+    "date": "2026-10-18",
+    "viewsShown": 15800,
+    "likes": 271,
+    "comments": 8,
+    "seconds": 58
+   },
+   {
+    "code": "DepTOwdoVpi",
+    "date": "2026-10-18",
+    "viewsShown": 5096,
+    "likes": 88,
+    "comments": 13,
+    "seconds": 175
+   },
+   {
+    "code": "Deflx-cI-uh",
+    "date": "2026-10-14",
+    "viewsShown": 3491,
+    "likes": 35,
+    "comments": 9,
+    "seconds": 166
+   },
+   {
+    "code": "Deeoogao9Hu",
+    "date": "2026-10-14",
+    "viewsShown": 5658,
+    "likes": 168,
+    "comments": 7,
+    "seconds": 54
+   },
+   {
+    "code": "DeeaT3hIwH_",
+    "date": "2026-10-14",
+    "viewsShown": 6324,
+    "likes": 111,
+    "comments": 3,
+    "seconds": 85
+   },
+   {
+    "code": "DeeZHSoIR2t",
+    "date": "2026-10-14",
+    "viewsShown": 7416,
+    "likes": 177,
+    "comments": 5,
+    "seconds": 75
+   },
+   {
+    "code": "Deeb3l0o59E",
+    "date": "2026-10-14",
+    "viewsShown": 4521,
+    "likes": 57,
+    "comments": 2,
+    "seconds": 72
+   },
+   {
+    "code": "DedC9_aopDK",
+    "date": "2026-10-14",
+    "viewsShown": 7133,
+    "likes": 94,
+    "comments": 6,
+    "seconds": 73
+   },
+   {
+    "code": "Deb6rUJoURO",
+    "date": "2026-10-13",
+    "viewsShown": 4751,
+    "likes": 132,
+    "comments": 6,
+    "seconds": 60
+   },
+   {
+    "code": "DecTSzuIYyN",
+    "date": "2026-10-13",
+    "viewsShown": 5924,
+    "likes": 170,
+    "comments": 7,
+    "seconds": 66
+   },
+   {
+    "code": "DecUOfnIO-f",
+    "date": "2026-10-13",
+    "viewsShown": 3708,
+    "likes": 61,
+    "comments": 6,
+    "seconds": 56
+   },
+   {
+    "code": "DecQZoQIb-5",
+    "date": "2026-10-13",
+    "viewsShown": 2647,
+    "likes": 25,
+    "comments": 0,
+    "seconds": 98
+   },
+   {
+    "code": "DecCB36I9Ox",
+    "date": "2026-10-13",
+    "viewsShown": 13600,
+    "likes": 300,
+    "comments": 10,
+    "seconds": 56
+   },
+   {
+    "code": "DeIgyX-IlTa",
+    "date": "2026-10-06",
+    "viewsShown": 6766,
+    "likes": 141,
+    "comments": 10,
+    "seconds": 58
+   },
+   {
+    "code": "DeIfV0BoM1Q",
+    "date": "2026-10-06",
+    "viewsShown": 12800,
+    "likes": 147,
+    "comments": 14,
+    "seconds": 31
+   },
+   {
+    "code": "DeIdRFPIvFZ",
+    "date": "2026-10-06",
+    "viewsShown": 13200,
+    "likes": 297,
+    "comments": 58,
+    "seconds": 64
+   },
+   {
+    "code": "DeCz_NrILkx",
+    "date": "2026-10-03",
+    "viewsShown": 9897,
+    "likes": 185,
+    "comments": 6,
+    "seconds": 44
+   },
+   {
+    "code": "DeCVMAyIbu3",
+    "date": "2026-10-03",
+    "viewsShown": 10700,
+    "likes": 363,
+    "comments": 11,
+    "seconds": 54
+   },
+   {
+    "code": "DeCRQaroZNN",
+    "date": "2026-10-03",
+    "viewsShown": 12700,
+    "likes": 144,
+    "comments": 5,
+    "seconds": 42
+   },
+   {
+    "code": "Dd_uF87Iqop",
+    "date": "2026-10-02",
+    "viewsShown": 8395,
+    "likes": 257,
+    "comments": 5,
+    "seconds": 48
+   },
+   {
+    "code": "DeAHYnNIfIf",
+    "date": "2026-10-02",
+    "viewsShown": 8768,
+    "likes": 146,
+    "comments": 6,
+    "seconds": 58
+   },
+   {
+    "code": "Dd_4KcUox04",
+    "date": "2026-10-02",
+    "viewsShown": 5157,
+    "likes": 91,
+    "comments": 7,
+    "seconds": 56
+   },
+   {
+    "code": "Dd_o4SoIOo0",
+    "date": "2026-10-02",
+    "viewsShown": 7000,
+    "likes": 116,
+    "comments": 1,
+    "seconds": 55
+   },
+   {
+    "code": "Dd_k3esotjV",
+    "date": "2026-10-02",
+    "viewsShown": 8421,
+    "likes": 153,
+    "comments": 2,
+    "seconds": 68
+   },
+   {
+    "code": "Dd7BuiUo-fS",
+    "date": "2026-09-30",
+    "viewsShown": 23000,
+    "likes": 538,
+    "comments": 39,
+    "seconds": 19
+   },
+   {
+    "code": "Dd5OAgAojzH",
+    "date": "2026-09-30",
+    "viewsShown": 22700,
+    "likes": 630,
+    "comments": 29,
+    "seconds": 42
+   },
+   {
+    "code": "Dd47Q0RoLI6",
+    "date": "2026-09-29",
+    "viewsShown": 4886,
+    "likes": 111,
+    "comments": 2,
+    "seconds": 46
+   },
+   {
+    "code": "Dd18VTwoycj",
+    "date": "2026-09-28",
+    "viewsShown": 5275,
+    "likes": 138,
+    "comments": 8,
+    "seconds": 50
+   },
+   {
+    "code": "Dd2GtOKo2h6",
+    "date": "2026-09-28",
+    "viewsShown": 5222,
+    "likes": 91,
+    "comments": 7,
+    "seconds": 56
+   },
+   {
+    "code": "Dd19aOUIbsF",
+    "date": "2026-09-28",
+    "viewsShown": 4142,
+    "likes": 76,
+    "comments": 3,
+    "seconds": 58
+   },
+   {
+    "code": "Dd1hnLxoR33",
+    "date": "2026-09-28",
+    "viewsShown": 5689,
+    "likes": 120,
+    "comments": 15,
+    "seconds": 179
+   },
+   {
+    "code": "Ddwn5eUoM_7",
+    "date": "2026-09-26",
+    "viewsShown": 4616,
+    "likes": 105,
+    "comments": 7,
+    "seconds": 61
+   },
+   {
+    "code": "DdwiUUNId3w",
+    "date": "2026-09-26",
+    "viewsShown": 8641,
+    "likes": 218,
+    "comments": 9,
+    "seconds": 51
+   },
+   {
+    "code": "Ddt-sRkoMK7",
+    "date": "2026-09-25",
+    "viewsShown": 4768,
+    "likes": 85,
+    "comments": 13,
+    "seconds": 49
+   },
+   {
+    "code": "Ddt66mCI5sC",
+    "date": "2026-09-25",
+    "viewsShown": 9187,
+    "likes": 161,
+    "comments": 18,
+    "seconds": 47
+   },
+   {
+    "code": "Ddu6VJCoLy3",
+    "date": "2026-09-26",
+    "viewsShown": 5383,
+    "likes": 110,
+    "comments": 11,
+    "seconds": 426
+   },
+   {
+    "code": "DduOXKTIyLm",
+    "date": "2026-09-25",
+    "viewsShown": 9497,
+    "likes": 187,
+    "comments": 7,
+    "seconds": 57
+   },
+   {
+    "code": "DduA7DPIHmZ",
+    "date": "2026-09-25",
+    "viewsShown": 13700,
+    "likes": 241,
+    "comments": 6,
+    "seconds": 52
+   },
+   {
+    "code": "DdsGPmHoe3_",
+    "date": "2026-09-24",
+    "viewsShown": 11500,
+    "likes": 372,
+    "comments": 11,
+    "seconds": 62
+   },
+   {
+    "code": "DdrsCHUIFsO",
+    "date": "2026-09-24",
+    "viewsShown": 6371,
+    "likes": 219,
+    "comments": 12,
+    "seconds": 67
+   },
+   {
+    "code": "Ddrefwlo5Yg",
+    "date": "2026-09-24",
+    "viewsShown": 22600,
+    "likes": 547,
+    "comments": 16,
+    "seconds": 62
+   },
+   {
+    "code": "DdpAf2SoWTG",
+    "date": "2026-09-23",
+    "viewsShown": 5753,
+    "likes": 172,
+    "comments": 3,
+    "seconds": 52
+   },
+   {
+    "code": "Ddo4RZIoR8I",
+    "date": "2026-09-23",
+    "viewsShown": 6373,
+    "likes": 192,
+    "comments": 6,
+    "seconds": 57
+   },
+   {
+    "code": "Ddo360voqkl",
+    "date": "2026-09-23",
+    "viewsShown": 5219,
+    "likes": 74,
+    "comments": 1,
+    "seconds": 49
+   },
+   {
+    "code": "DdpgQFEoY8Q",
+    "date": "2026-09-23",
+    "viewsShown": 25000,
+    "likes": 765,
+    "comments": 22,
+    "seconds": 42
+   },
+   {
+    "code": "DdpEYpCIMe4",
+    "date": "2026-09-23",
+    "viewsShown": 7999,
+    "likes": 130,
+    "comments": 5,
+    "seconds": 56
+   },
+   {
+    "code": "Ddjbk5IIQbq",
+    "date": "2026-09-21",
+    "viewsShown": 2944,
+    "likes": 33,
+    "comments": 2,
+    "seconds": 102
+   },
+   {
+    "code": "DdoVMbwoe6g",
+    "date": "2026-09-23",
+    "viewsShown": 18000,
+    "likes": 347,
+    "comments": 24,
+    "seconds": 30
+   },
+   {
+    "code": "DdnHUwWISEG",
+    "date": "2026-09-23",
+    "viewsShown": 13800,
+    "likes": 335,
+    "comments": 18,
+    "seconds": 67
+   },
+   {
+    "code": "Ddm0s5yIQQg",
+    "date": "2026-09-22",
+    "viewsShown": 90300,
+    "likes": 2402,
+    "comments": 50,
+    "seconds": 43
+   },
+   {
+    "code": "DdeXrpRoIGF",
+    "date": "2026-09-19",
+    "viewsShown": 3757,
+    "likes": 60,
+    "comments": 3,
+    "seconds": 76
+   },
+   {
+    "code": "DdeXrF0o8Yj",
+    "date": "2026-09-19",
+    "viewsShown": 5492,
+    "likes": 160,
+    "comments": 11,
+    "seconds": 143
+   },
+   {
+    "code": "Ddef_2ZoO-q",
+    "date": "2026-09-19",
+    "viewsShown": 4227,
+    "likes": 59,
+    "comments": 2,
+    "seconds": 36
+   },
+   {
+    "code": "DdeIm_ZRmDy",
+    "date": "2026-09-19",
+    "viewsShown": 8784,
+    "likes": 200,
+    "comments": 10,
+    "seconds": 51
+   },
+   {
+    "code": "DdaAkowBlt6",
+    "date": "2026-09-17",
+    "viewsShown": 3659,
+    "likes": 61,
+    "comments": 1,
+    "seconds": 447
+   },
+   {
+    "code": "DdZAIKNoSIV",
+    "date": "2026-09-17",
+    "viewsShown": 3518,
+    "likes": 59,
+    "comments": 4,
+    "seconds": 148
+   },
+   {
+    "code": "DdWv4s1IEpA",
+    "date": "2026-09-16",
+    "viewsShown": 3296,
+    "likes": 27,
+    "comments": 0,
+    "seconds": 37
+   },
+   {
+    "code": "DdW6ahPo7lS",
+    "date": "2026-09-16",
+    "viewsShown": 4456,
+    "likes": 49,
+    "comments": 1,
+    "seconds": 58
+   },
+   {
+    "code": "DdW5nzcIVpP",
+    "date": "2026-09-16",
+    "viewsShown": 4300,
+    "likes": 69,
+    "comments": 10,
+    "seconds": 20
+   },
+   {
+    "code": "DdWzv1yoGJ7",
+    "date": "2026-09-16",
+    "viewsShown": 13800,
+    "likes": 307,
+    "comments": 17,
+    "seconds": 115
+   },
+   {
+    "code": "DdT_6-3okrN",
+    "date": "2026-09-15",
+    "viewsShown": 4657,
+    "likes": 102,
+    "comments": 3,
+    "seconds": 65
+   },
+   {
+    "code": "DdUAyjTI28g",
+    "date": "2026-09-15",
+    "viewsShown": 3800,
+    "likes": 81,
+    "comments": 2,
+    "seconds": 66
+   },
+   {
+    "code": "DdUCB3HoHJC",
+    "date": "2026-09-15",
+    "viewsShown": 3009,
+    "likes": 54,
+    "comments": 1,
+    "seconds": 56
+   },
+   {
+    "code": "DdUy_dVolzZ",
+    "date": "2026-09-15",
+    "viewsShown": 10700,
+    "likes": 378,
+    "comments": 34,
+    "seconds": 109
+   },
+   {
+    "code": "DdU46b_ITCZ",
+    "date": "2026-09-15",
+    "viewsShown": 2914,
+    "likes": 31,
+    "comments": 5,
+    "seconds": 59
+   },
+   {
+    "code": "DdU4CGjIk-J",
+    "date": "2026-09-15",
+    "viewsShown": 3871,
+    "likes": 85,
+    "comments": 3,
+    "seconds": 44
+   },
+   {
+    "code": "DdUFhR7oKYM",
+    "date": "2026-09-15",
+    "viewsShown": 9476,
+    "likes": 180,
+    "comments": 4,
+    "seconds": 62
+   },
+   {
+    "code": "DdUDXM3ou-5",
+    "date": "2026-09-15",
+    "viewsShown": 5922,
+    "likes": 93,
+    "comments": 11,
+    "seconds": 41
+   },
+   {
+    "code": "DdUBW8jot7J",
+    "date": "2026-09-15",
+    "viewsShown": 5692,
+    "likes": 74,
+    "comments": 1,
+    "seconds": 58
+   },
+   {
+    "code": "DbVrYrtIa0S",
+    "date": "2026-07-28",
+    "viewsShown": 1186,
+    "likes": 16,
+    "comments": 1,
+    "seconds": 59
+   },
+   {
+    "code": "Dbtoovwofv6",
+    "date": "2026-08-06",
+    "viewsShown": 1074,
+    "likes": 16,
+    "comments": 2,
+    "seconds": 73
+   },
+   {
+    "code": "Db4JjpeIk6P",
+    "date": "2026-08-10",
+    "viewsShown": 1042,
+    "likes": 13,
+    "comments": 2,
+    "seconds": 60
+   },
+   {
+    "code": "Db8kllxoGpG",
+    "date": "2026-08-12",
+    "viewsShown": 1026,
+    "likes": 9,
+    "comments": 0,
+    "seconds": 63
+   },
+   {
+    "code": "DctmIRNtVZE",
+    "date": "2026-08-31",
+    "viewsShown": 990,
+    "likes": 32,
+    "comments": 0,
+    "seconds": 30
+   },
+   {
+    "code": "Dcq2xz8o7Q2",
+    "date": "2026-08-30",
+    "viewsShown": 954,
+    "likes": 14,
+    "comments": 2,
+    "seconds": 46
+   },
+   {
+    "code": "DcuFyfKouCG",
+    "date": "2026-08-31",
+    "viewsShown": 1050,
+    "likes": 18,
+    "comments": 0,
+    "seconds": 69
+   },
+   {
+    "code": "Dc36c_vMwBb",
+    "date": "2026-09-04",
+    "viewsShown": 2537,
+    "likes": 26,
+    "comments": 0,
+    "seconds": 48
+   },
+   {
+    "code": "DdRwS9dQ7Yw",
+    "date": "2026-09-14",
+    "viewsShown": 3111,
+    "likes": 71,
+    "comments": 4,
+    "seconds": 281
+   },
+   {
+    "code": "DdMoTRGIRPZ",
+    "date": "2026-09-12",
+    "viewsShown": 9500,
+    "likes": 133,
+    "comments": 11,
+    "seconds": 37
+   },
+   {
+    "code": "DdMRL0_oD2T",
+    "date": "2026-09-12",
+    "viewsShown": 4344,
+    "likes": 94,
+    "comments": 6,
+    "seconds": 239
+   },
+   {
+    "code": "DdJeg3jslF1",
+    "date": "2026-09-11",
+    "viewsShown": 11400,
+    "likes": 191,
+    "comments": 12,
+    "seconds": 29
+   },
+   {
+    "code": "DdE4zLrRZCE",
+    "date": "2026-09-09",
+    "viewsShown": 3567,
+    "likes": 81,
+    "comments": 4,
+    "seconds": 57
+   },
+   {
+    "code": "DdHQV55Isxz",
+    "date": "2026-09-10",
+    "viewsShown": 4143,
+    "likes": 72,
+    "comments": 3,
+    "seconds": 75
+   },
+   {
+    "code": "DdHPcY7I3Xs",
+    "date": "2026-09-10",
+    "viewsShown": 4553,
+    "likes": 86,
+    "comments": 9,
+    "seconds": 297
+   },
+   {
+    "code": "DdAMUGaIRuM",
+    "date": "2026-09-07",
+    "viewsShown": 3093,
+    "likes": 44,
+    "comments": 4,
+    "seconds": 60
+   },
+   {
+    "code": "DdE6yedo09l",
+    "date": "2026-09-09",
+    "viewsShown": 10100,
+    "likes": 256,
+    "comments": 43,
+    "seconds": 61
+   },
+   {
+    "code": "DdFOUE4IRr1",
+    "date": "2026-09-09",
+    "viewsShown": 6244,
+    "likes": 114,
+    "comments": 1,
+    "seconds": 34
+   },
+   {
+    "code": "DdFNF_Coit9",
+    "date": "2026-09-09",
+    "viewsShown": 3642,
+    "likes": 80,
+    "comments": 3,
+    "seconds": 51
+   },
+   {
+    "code": "DdFJAqGIXFP",
+    "date": "2026-09-09",
+    "viewsShown": 27200,
+    "likes": 565,
+    "comments": 14,
+    "seconds": 34
+   },
+   {
+    "code": "DdETuULofqv",
+    "date": "2026-09-09",
+    "viewsShown": 5079,
+    "likes": 123,
+    "comments": 10,
+    "seconds": 486
+   },
+   {
+    "code": "DdC8XxEIUmT",
+    "date": "2026-09-09",
+    "viewsShown": 3973,
+    "likes": 90,
+    "comments": 13,
+    "seconds": 371
+   },
+   {
+    "code": "DdAcAWZoDgM",
+    "date": "2026-09-08",
+    "viewsShown": 3971,
+    "likes": 105,
+    "comments": 5,
+    "seconds": 136
+   },
+   {
+    "code": "DdAb8oUo0xW",
+    "date": "2026-09-08",
+    "viewsShown": 14500,
+    "likes": 392,
+    "comments": 15,
+    "seconds": 47
+   },
+   {
+    "code": "DdAaBUDI2Gm",
+    "date": "2026-09-08",
+    "viewsShown": 31600,
+    "likes": 784,
+    "comments": 32,
+    "seconds": 37
+   },
+   {
+    "code": "DdAKHMso79b",
+    "date": "2026-09-07",
+    "viewsShown": 3234,
+    "likes": 21,
+    "comments": 15,
+    "seconds": 41
+   },
+   {
+    "code": "DdAIaKXoAHV",
+    "date": "2026-09-07",
+    "viewsShown": 3649,
+    "likes": 68,
+    "comments": 27,
+    "seconds": 178
+   },
+   {
+    "code": "Dc__a9_ofl6",
+    "date": "2026-09-07",
+    "viewsShown": 4761,
+    "likes": 78,
+    "comments": 5,
+    "seconds": 67
+   },
+   {
+    "code": "Dc_-rSXIWU5",
+    "date": "2026-09-07",
+    "viewsShown": 50600,
+    "likes": 600,
+    "comments": 175,
+    "seconds": 87
+   },
+   {
+    "code": "Dc_9vCZonZL",
+    "date": "2026-09-07",
+    "viewsShown": 5343,
+    "likes": 141,
+    "comments": 8,
+    "seconds": 61
+   },
+   {
+    "code": "Dc_uRAuIoPF",
+    "date": "2026-09-07",
+    "viewsShown": 81900,
+    "likes": 1936,
+    "comments": 56,
+    "seconds": 54
+   },
+   {
+    "code": "Dc_ifbJICNE",
+    "date": "2026-09-07",
+    "viewsShown": 4736,
+    "likes": 80,
+    "comments": 4,
+    "seconds": 370
+   },
+   {
+    "code": "Dc_fOWYoyZ-",
+    "date": "2026-09-07",
+    "viewsShown": 2915,
+    "likes": 39,
+    "comments": 3,
+    "seconds": 55
+   },
+   {
+    "code": "Dc81WyIIV1k",
+    "date": "2026-09-06",
+    "viewsShown": 5280,
+    "likes": 135,
+    "comments": 8,
+    "seconds": 193
+   },
+   {
+    "code": "Dc31qoxI7wh",
+    "date": "2026-09-04",
+    "viewsShown": 9284,
+    "likes": 361,
+    "comments": 23,
+    "seconds": 267
+   },
+   {
+    "code": "Dc3zDaRovwc",
+    "date": "2026-09-04",
+    "viewsShown": 6995,
+    "likes": 123,
+    "comments": 6,
+    "seconds": 76
+   },
+   {
+    "code": "DczAQE4IXc3",
+    "date": "2026-09-02",
+    "viewsShown": 2916,
+    "likes": 29,
+    "comments": 2,
+    "seconds": 65
+   },
+   {
+    "code": "DczKkTqIFE3",
+    "date": "2026-09-02",
+    "viewsShown": 4578,
+    "likes": 41,
+    "comments": 6,
+    "seconds": 80
+   },
+   {
+    "code": "Dc1yOi8oTlc",
+    "date": "2026-09-03",
+    "viewsShown": 2917,
+    "likes": 32,
+    "comments": 2,
+    "seconds": 49
+   },
+   {
+    "code": "Dcy9HZMK_Lz",
+    "date": "2026-09-02",
+    "viewsShown": 6942,
+    "likes": 90,
+    "comments": 4,
+    "seconds": 59
+   },
+   {
+    "code": "DczYbvuIDFA",
+    "date": "2026-09-02",
+    "viewsShown": 5239,
+    "likes": 77,
+    "comments": 2,
+    "seconds": 513
+   },
+   {
+    "code": "DcylbGdq3ff",
+    "date": "2026-09-02",
+    "viewsShown": 6051,
+    "likes": 100,
+    "comments": 2,
+    "seconds": 67
+   },
+   {
+    "code": "Dcy3LSJIVke",
+    "date": "2026-09-02",
+    "viewsShown": 242000,
+    "likes": 4608,
+    "comments": 89,
+    "seconds": 48
+   },
+   {
+    "code": "Dcv6R8uImOS",
+    "date": "2026-09-01",
+    "viewsShown": 8573,
+    "likes": 167,
+    "comments": 11,
+    "seconds": 89
+   },
+   {
+    "code": "DcyvA_soHtY",
+    "date": "2026-09-02",
+    "viewsShown": 23300,
+    "likes": 586,
+    "comments": 56,
+    "seconds": 129
+   },
+   {
+    "code": "DcylnHmoMwJ",
+    "date": "2026-09-02",
+    "viewsShown": 9810,
+    "likes": 195,
+    "comments": 37,
+    "seconds": 766
+   },
+   {
+    "code": "Dcvn83goKmi",
+    "date": "2026-09-01",
+    "viewsShown": 4294,
+    "likes": 58,
+    "comments": 4,
+    "seconds": 106
+   },
+   {
+    "code": "Dcv-jxOo4jy",
+    "date": "2026-09-01",
+    "viewsShown": 3970,
+    "likes": 41,
+    "comments": 5,
+    "seconds": 141
+   },
+   {
+    "code": "DcwwqPtIvPh",
+    "date": "2026-09-01",
+    "viewsShown": 8157,
+    "likes": 158,
+    "comments": 4,
+    "seconds": 67
+   },
+   {
+    "code": "DcwyRvIiE3c",
+    "date": "2026-09-01",
+    "viewsShown": 2837,
+    "likes": 26,
+    "comments": 1,
+    "seconds": 799
+   },
+   {
+    "code": "DcwCnzSol9j",
+    "date": "2026-09-01",
+    "viewsShown": 18200,
+    "likes": 370,
+    "comments": 60,
+    "seconds": 61
+   },
+   {
+    "code": "DcuHQgaox7l",
+    "date": "2026-08-31",
+    "viewsShown": 4196,
+    "likes": 85,
+    "comments": 5,
+    "seconds": 84
+   },
+   {
+    "code": "DcvmbUaoSAG",
+    "date": "2026-09-01",
+    "viewsShown": 8344,
+    "likes": 198,
+    "comments": 12,
+    "seconds": 110
+   },
+   {
+    "code": "DcuECJIoiOf",
+    "date": "2026-08-31",
+    "viewsShown": 9452,
+    "likes": 143,
+    "comments": 22,
+    "seconds": 41
+   },
+   {
+    "code": "Dcq4dOuotxZ",
+    "date": "2026-08-30",
+    "viewsShown": 368000,
+    "likes": 21740,
+    "comments": 881,
+    "seconds": 50
+   },
+   {
+    "code": "DcoI2oLIGCD",
+    "date": "2026-08-29",
+    "viewsShown": 4053,
+    "likes": 90,
+    "comments": 2,
+    "seconds": 91
+   },
+   {
+    "code": "DcoOVpwID-s",
+    "date": "2026-08-29",
+    "viewsShown": 8723,
+    "likes": 149,
+    "comments": 33,
+    "seconds": 56
+   },
+   {
+    "code": "Dcn-3xHIF4D",
+    "date": "2026-08-29",
+    "viewsShown": 3966,
+    "likes": 87,
+    "comments": 2,
+    "seconds": 39
+   },
+   {
+    "code": "DcoQRevo3rm",
+    "date": "2026-08-29",
+    "viewsShown": 3844,
+    "likes": 77,
+    "comments": 2,
+    "seconds": 69
+   },
+   {
+    "code": "DclWrTrow2N",
+    "date": "2026-08-28",
+    "viewsShown": 2736,
+    "likes": 47,
+    "comments": 1,
+    "seconds": 145
+   },
+   {
+    "code": "DcmSZ9AIBv6",
+    "date": "2026-08-28",
+    "viewsShown": 3329,
+    "likes": 75,
+    "comments": 6,
+    "seconds": 53
+   },
+   {
+    "code": "DclVmaZoh2b",
+    "date": "2026-08-28",
+    "viewsShown": 3177,
+    "likes": 75,
+    "comments": 8,
+    "seconds": 55
+   },
+   {
+    "code": "DcoLHRzogGa",
+    "date": "2026-08-29",
+    "viewsShown": 7700,
+    "likes": 201,
+    "comments": 8,
+    "seconds": 40
+   },
+   {
+    "code": "DclcmzBIdYL",
+    "date": "2026-08-28",
+    "viewsShown": 2774,
+    "likes": 68,
+    "comments": 5,
+    "seconds": 66
+   },
+   {
+    "code": "Dcm6CGyofTj",
+    "date": "2026-08-29",
+    "viewsShown": 5023,
+    "likes": 95,
+    "comments": 0,
+    "seconds": 90
+   },
+   {
+    "code": "DcmabinIxO0",
+    "date": "2026-08-28",
+    "viewsShown": 5958,
+    "likes": 114,
+    "comments": 13,
+    "seconds": 52
+   },
+   {
+    "code": "DclbKXgo3Eo",
+    "date": "2026-08-28",
+    "viewsShown": 15100,
+    "likes": 307,
+    "comments": 14,
+    "seconds": 73
+   },
+   {
+    "code": "DciwNoco2Un",
+    "date": "2026-08-27",
+    "viewsShown": 4561,
+    "likes": 72,
+    "comments": 5,
+    "seconds": 60
+   },
+   {
+    "code": "DcgxPiXo9a8",
+    "date": "2026-08-26",
+    "viewsShown": 2383,
+    "likes": 22,
+    "comments": 0,
+    "seconds": 62
+   },
+   {
+    "code": "Dci456NIDqw",
+    "date": "2026-08-27",
+    "viewsShown": 9737,
+    "likes": 221,
+    "comments": 8,
+    "seconds": 54
+   },
+   {
+    "code": "Dci1eG3oXxo",
+    "date": "2026-08-27",
+    "viewsShown": 6274,
+    "likes": 133,
+    "comments": 15,
+    "seconds": 104
+   },
+   {
+    "code": "Dciy7Z2oZSO",
+    "date": "2026-08-27",
+    "viewsShown": 3996,
+    "likes": 83,
+    "comments": 3,
+    "seconds": 64
+   },
+   {
+    "code": "Dciz4euodNg",
+    "date": "2026-08-27",
+    "viewsShown": 3985,
+    "likes": 82,
+    "comments": 2,
+    "seconds": 57
+   },
+   {
+    "code": "Dci2XFIosY4",
+    "date": "2026-08-27",
+    "viewsShown": 7030,
+    "likes": 169,
+    "comments": 11,
+    "seconds": 69
+   },
+   {
+    "code": "Dci3k7PoMjw",
+    "date": "2026-08-27",
+    "viewsShown": 20700,
+    "likes": 518,
+    "comments": 20,
+    "seconds": 46
+   },
+   {
+    "code": "DchuEUmImAA",
+    "date": "2026-08-27",
+    "viewsShown": 3695,
+    "likes": 70,
+    "comments": 2,
+    "seconds": 200
+   },
+   {
+    "code": "Dcg_KxfoGJj",
+    "date": "2026-08-26",
+    "viewsShown": 5099,
+    "likes": 172,
+    "comments": 17,
+    "seconds": 49
+   },
+   {
+    "code": "DchADy2oPEi",
+    "date": "2026-08-26",
+    "viewsShown": 121000,
+    "likes": 2871,
+    "comments": 263,
+    "seconds": 43
+   },
+   {
+    "code": "DcgKyaqIWRI",
+    "date": "2026-08-26",
+    "viewsShown": 4605,
+    "likes": 94,
+    "comments": 5,
+    "seconds": 174
+   },
+   {
+    "code": "DcgM-61oy79",
+    "date": "2026-08-26",
+    "viewsShown": 2372,
+    "likes": 30,
+    "comments": 4,
+    "seconds": 179
+   },
+   {
+    "code": "Dcd007tob9h",
+    "date": "2026-08-25",
+    "viewsShown": 4231,
+    "likes": 77,
+    "comments": 15,
+    "seconds": 112
+   },
+   {
+    "code": "DcZNON5otLl",
+    "date": "2026-08-23",
+    "viewsShown": 8805,
+    "likes": 181,
+    "comments": 113,
+    "seconds": 178
+   },
+   {
+    "code": "DcURcGWBuUx",
+    "date": "2026-08-21",
+    "viewsShown": 6732,
+    "likes": 89,
+    "comments": 6,
+    "seconds": 2
+   },
+   {
+    "code": "DcIlD1JovCA",
+    "date": "2026-08-17",
+    "viewsShown": 9234,
+    "likes": 131,
+    "comments": 6,
+    "seconds": 14
+   },
+   {
+    "code": "Db8l5sfoP8D",
+    "date": "2026-08-12",
+    "viewsShown": 5767,
+    "likes": 141,
+    "comments": 5,
+    "seconds": 53
+   },
+   {
+    "code": "Db60iv_oILF",
+    "date": "2026-08-11",
+    "viewsShown": 7544,
+    "likes": 76,
+    "comments": 6,
+    "seconds": 28
+   },
+   {
+    "code": "Db3FKUNIZ92",
+    "date": "2026-08-10",
+    "viewsShown": 6963,
+    "likes": 186,
+    "comments": 4,
+    "seconds": 118
+   },
+   {
+    "code": "Db4FlE5ogMp",
+    "date": "2026-08-10",
+    "viewsShown": 7009,
+    "likes": 150,
+    "comments": 9,
+    "seconds": 96
+   },
+   {
+    "code": "Db4LAf2o8Md",
+    "date": "2026-08-10",
+    "viewsShown": 4877,
+    "likes": 152,
+    "comments": 10,
+    "seconds": 130
+   },
+   {
+    "code": "Db4GCX4oCrR",
+    "date": "2026-08-10",
+    "viewsShown": 5042,
+    "likes": 89,
+    "comments": 10,
+    "seconds": 148
+   },
+   {
+    "code": "Db4QRHloun-",
+    "date": "2026-08-11",
+    "viewsShown": 6315,
+    "likes": 185,
+    "comments": 6,
+    "seconds": 61
+   },
+   {
+    "code": "Db3JBnNoKrA",
+    "date": "2026-08-10",
+    "viewsShown": 3530,
+    "likes": 70,
+    "comments": 4,
+    "seconds": 98
+   },
+   {
+    "code": "Db3rpq0IcmD",
+    "date": "2026-08-10",
+    "viewsShown": 4942,
+    "likes": 98,
+    "comments": 15,
+    "seconds": 135
+   },
+   {
+    "code": "Db07E1ko5Nd",
+    "date": "2026-08-09",
+    "viewsShown": 3447,
+    "likes": 61,
+    "comments": 3,
+    "seconds": 59
+   },
+   {
+    "code": "Db3pW0tIQLw",
+    "date": "2026-08-10",
+    "viewsShown": 2238,
+    "likes": 29,
+    "comments": 0,
+    "seconds": 61
+   },
+   {
+    "code": "Db3Gm1WI37Z",
+    "date": "2026-08-10",
+    "viewsShown": 3578,
+    "likes": 75,
+    "comments": 3,
+    "seconds": 96
+   },
+   {
+    "code": "Db3INXiI96U",
+    "date": "2026-08-10",
+    "viewsShown": 6616,
+    "likes": 172,
+    "comments": 5,
+    "seconds": 96
+   },
+   {
+    "code": "Db0wz0KInMu",
+    "date": "2026-08-09",
+    "viewsShown": 2461,
+    "likes": 55,
+    "comments": 1,
+    "seconds": 63
+   },
+   {
+    "code": "Db02RnRohl5",
+    "date": "2026-08-09",
+    "viewsShown": 4314,
+    "likes": 110,
+    "comments": 6,
+    "seconds": 165
+   },
+   {
+    "code": "Db04gMKoX-u",
+    "date": "2026-08-09",
+    "viewsShown": 6094,
+    "likes": 183,
+    "comments": 22,
+    "seconds": 177
+   },
+   {
+    "code": "Db00tykoXQm",
+    "date": "2026-08-09",
+    "viewsShown": 6262,
+    "likes": 150,
+    "comments": 3,
+    "seconds": 81
+   },
+   {
+    "code": "DbvyPk9o7t4",
+    "date": "2026-08-07",
+    "viewsShown": 3545,
+    "likes": 56,
+    "comments": 6,
+    "seconds": 74
+   },
+   {
+    "code": "DbvxH08I0Eq",
+    "date": "2026-08-07",
+    "viewsShown": 5071,
+    "likes": 139,
+    "comments": 7,
+    "seconds": 57
+   },
+   {
+    "code": "DbtQalvIsps",
+    "date": "2026-08-06",
+    "viewsShown": 3141,
+    "likes": 52,
+    "comments": 7,
+    "seconds": 58
+   },
+   {
+    "code": "DbtnBhpods-",
+    "date": "2026-08-06",
+    "viewsShown": 30400,
+    "likes": 723,
+    "comments": 89,
+    "seconds": 57
+   },
+   {
+    "code": "DbtBSyWIrof",
+    "date": "2026-08-06",
+    "viewsShown": 4270,
+    "likes": 106,
+    "comments": 17,
+    "seconds": 123
+   },
+   {
+    "code": "DbtAa3xoAOI",
+    "date": "2026-08-06",
+    "viewsShown": 3608,
+    "likes": 75,
+    "comments": 11,
+    "seconds": 79
+   },
+   {
+    "code": "Dbs1I8GIm9I",
+    "date": "2026-08-06",
+    "viewsShown": 2807,
+    "likes": 58,
+    "comments": 2,
+    "seconds": 56
+   },
+   {
+    "code": "Dbs4M7cIpef",
+    "date": "2026-08-06",
+    "viewsShown": 2830,
+    "likes": 83,
+    "comments": 3,
+    "seconds": 54
+   },
+   {
+    "code": "Dbqj8TMo5Nc",
+    "date": "2026-08-05",
+    "viewsShown": 2814,
+    "likes": 66,
+    "comments": 5,
+    "seconds": 83
+   },
+   {
+    "code": "DbrBWAJI7Vv",
+    "date": "2026-08-05",
+    "viewsShown": 3235,
+    "likes": 89,
+    "comments": 2,
+    "seconds": 60
+   },
+   {
+    "code": "DbrFKM6o8gW",
+    "date": "2026-08-05",
+    "viewsShown": 4327,
+    "likes": 100,
+    "comments": 30,
+    "seconds": 68
+   },
+   {
+    "code": "DbrB6KpItcs",
+    "date": "2026-08-05",
+    "viewsShown": 2471,
+    "likes": 35,
+    "comments": 3,
+    "seconds": 54
+   },
+   {
+    "code": "DbrHiNzouVW",
+    "date": "2026-08-05",
+    "viewsShown": 2751,
+    "likes": 62,
+    "comments": 4,
+    "seconds": 111
+   },
+   {
+    "code": "DbqlVi5M5Nm",
+    "date": "2026-08-05",
+    "viewsShown": 4845,
+    "likes": 97,
+    "comments": 9,
+    "seconds": 90
+   },
+   {
+    "code": "DbqnkyTokcF",
+    "date": "2026-08-05",
+    "viewsShown": 10700,
+    "likes": 300,
+    "comments": 9,
+    "seconds": 67
+   },
+   {
+    "code": "Dbqk9eHINUu",
+    "date": "2026-08-05",
+    "viewsShown": 5373,
+    "likes": 175,
+    "comments": 7,
+    "seconds": 101
+   },
+   {
+    "code": "Dbokd38oHqK",
+    "date": "2026-08-04",
+    "viewsShown": 4493,
+    "likes": 126,
+    "comments": 8,
+    "seconds": 64
+   },
+   {
+    "code": "DXrQ9U3iO_6",
+    "date": "2026-04-28",
+    "viewsShown": 1799,
+    "likes": 12,
+    "comments": 2,
+    "seconds": 38
+   },
+   {
+    "code": "DXrRadZiFeX",
+    "date": "2026-04-28",
+    "viewsShown": 1587,
+    "likes": 10,
+    "comments": 4,
+    "seconds": 42
+   },
+   {
+    "code": "DXtxawriMZL",
+    "date": "2026-04-29",
+    "viewsShown": 766,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 58
+   },
+   {
+    "code": "DX94jSUIrv9",
+    "date": "2026-05-05",
+    "viewsShown": 992,
+    "likes": 14,
+    "comments": 1,
+    "seconds": 31
+   },
+   {
+    "code": "DYDD1CiIghn",
+    "date": "2026-05-07",
+    "viewsShown": 1503,
+    "likes": 9,
+    "comments": 3,
+    "seconds": 89
+   },
+   {
+    "code": "DZCx0Kzozfp",
+    "date": "2026-06-01",
+    "viewsShown": 1010,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 53
+   },
+   {
+    "code": "DZDsO6mIuM2",
+    "date": "2026-06-01",
+    "viewsShown": 812,
+    "likes": 9,
+    "comments": 1,
+    "seconds": 47
+   },
+   {
+    "code": "DZIKyekovk5",
+    "date": "2026-06-03",
+    "viewsShown": 672,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 73
+   },
+   {
+    "code": "DalUHvVIjpp",
+    "date": "2026-07-09",
+    "viewsShown": 720,
+    "likes": 9,
+    "comments": 1,
+    "seconds": 67
+   },
+   {
+    "code": "DbolE-5IjBx",
+    "date": "2026-08-04",
+    "viewsShown": 14100,
+    "likes": 554,
+    "comments": 35,
+    "seconds": 76
+   },
+   {
+    "code": "DboiTfWIuMz",
+    "date": "2026-08-04",
+    "viewsShown": 3301,
+    "likes": 77,
+    "comments": 4,
+    "seconds": 72
+   },
+   {
+    "code": "DboguXeI8ox",
+    "date": "2026-08-04",
+    "viewsShown": 1831,
+    "likes": 38,
+    "comments": 3,
+    "seconds": 94
+   },
+   {
+    "code": "DbofhHtIYK3",
+    "date": "2026-08-04",
+    "viewsShown": 3900,
+    "likes": 101,
+    "comments": 7,
+    "seconds": 64
+   },
+   {
+    "code": "DblglylRVLN",
+    "date": "2026-08-03",
+    "viewsShown": 1971,
+    "likes": 37,
+    "comments": 0,
+    "seconds": 77
+   },
+   {
+    "code": "DblezL3RxZU",
+    "date": "2026-08-03",
+    "viewsShown": 3200,
+    "likes": 48,
+    "comments": 5,
+    "seconds": 82
+   },
+   {
+    "code": "Dbl0q6zvv5T",
+    "date": "2026-08-03",
+    "viewsShown": 2445,
+    "likes": 42,
+    "comments": 4,
+    "seconds": 65
+   },
+   {
+    "code": "Dbl7qrbvLeM",
+    "date": "2026-08-03",
+    "viewsShown": 2846,
+    "likes": 59,
+    "comments": 1,
+    "seconds": 61
+   },
+   {
+    "code": "DbmehWbsmU0",
+    "date": "2026-08-04",
+    "viewsShown": 1923,
+    "likes": 57,
+    "comments": 2,
+    "seconds": 175
+   },
+   {
+    "code": "Dbmb52PRx9o",
+    "date": "2026-08-04",
+    "viewsShown": 7753,
+    "likes": 222,
+    "comments": 178,
+    "seconds": 175
+   },
+   {
+    "code": "DblGnM5o3SU",
+    "date": "2026-08-03",
+    "viewsShown": 3760,
+    "likes": 64,
+    "comments": 23,
+    "seconds": 74
+   },
+   {
+    "code": "DbljUiYI-pG",
+    "date": "2026-08-03",
+    "viewsShown": 9209,
+    "likes": 240,
+    "comments": 41,
+    "seconds": 66
+   },
+   {
+    "code": "DbiyvrXIluj",
+    "date": "2026-08-02",
+    "viewsShown": 7142,
+    "likes": 172,
+    "comments": 9,
+    "seconds": 64
+   },
+   {
+    "code": "DbiqClQIyER",
+    "date": "2026-08-02",
+    "viewsShown": 59800,
+    "likes": 1339,
+    "comments": 26,
+    "seconds": 50
+   },
+   {
+    "code": "DbiilF9ICe7",
+    "date": "2026-08-02",
+    "viewsShown": 3829,
+    "likes": 97,
+    "comments": 1,
+    "seconds": 57
+   },
+   {
+    "code": "DbgxrmqIWTA",
+    "date": "2026-08-01",
+    "viewsShown": 3451,
+    "likes": 59,
+    "comments": 1,
+    "seconds": 72
+   },
+   {
+    "code": "Dbgysy_IYUe",
+    "date": "2026-08-01",
+    "viewsShown": 3812,
+    "likes": 63,
+    "comments": 4,
+    "seconds": 83
+   },
+   {
+    "code": "Dbg2n_iol1X",
+    "date": "2026-08-01",
+    "viewsShown": 4561,
+    "likes": 92,
+    "comments": 8,
+    "seconds": 44
+   },
+   {
+    "code": "Dbg3gkYoWpU",
+    "date": "2026-08-01",
+    "viewsShown": 4275,
+    "likes": 76,
+    "comments": 3,
+    "seconds": 56
+   },
+   {
+    "code": "Dbg6q_eoK3D",
+    "date": "2026-08-01",
+    "viewsShown": 11100,
+    "likes": 336,
+    "comments": 9,
+    "seconds": 63
+   },
+   {
+    "code": "Dbg1BEDoiwf",
+    "date": "2026-08-01",
+    "viewsShown": 4781,
+    "likes": 118,
+    "comments": 18,
+    "seconds": 62
+   },
+   {
+    "code": "DbgwonBIP71",
+    "date": "2026-08-01",
+    "viewsShown": 4329,
+    "likes": 78,
+    "comments": 4,
+    "seconds": 61
+   },
+   {
+    "code": "Dbg2kY8o0iw",
+    "date": "2026-08-01",
+    "viewsShown": 182000,
+    "likes": 3946,
+    "comments": 154,
+    "seconds": 38
+   },
+   {
+    "code": "DbbIbV3ozuu",
+    "date": "2026-07-30",
+    "viewsShown": 5683,
+    "likes": 126,
+    "comments": 4,
+    "seconds": 53
+   },
+   {
+    "code": "DbbLRISosKi",
+    "date": "2026-07-30",
+    "viewsShown": 3967,
+    "likes": 64,
+    "comments": 4,
+    "seconds": 72
+   },
+   {
+    "code": "DbbKT76oEmv",
+    "date": "2026-07-30",
+    "viewsShown": 3372,
+    "likes": 39,
+    "comments": 4,
+    "seconds": 82
+   },
+   {
+    "code": "Dba_e3Ko4bV",
+    "date": "2026-07-30",
+    "viewsShown": 11100,
+    "likes": 317,
+    "comments": 25,
+    "seconds": 64
+   },
+   {
+    "code": "DbbFqnkCvXz",
+    "date": "2026-07-30",
+    "viewsShown": 14300,
+    "likes": 253,
+    "comments": 129,
+    "seconds": 54
+   },
+   {
+    "code": "DbV2GDDI8_5",
+    "date": "2026-07-28",
+    "viewsShown": 2678,
+    "likes": 38,
+    "comments": 4,
+    "seconds": 55
+   },
+   {
+    "code": "DbY6XWooIlp",
+    "date": "2026-07-29",
+    "viewsShown": 3267,
+    "likes": 100,
+    "comments": 11,
+    "seconds": 51
+   },
+   {
+    "code": "DbYLE3fIjaW",
+    "date": "2026-07-29",
+    "viewsShown": 5096,
+    "likes": 72,
+    "comments": 17,
+    "seconds": 46
+   },
+   {
+    "code": "DbZNp58omEf",
+    "date": "2026-07-29",
+    "viewsShown": 2870,
+    "likes": 76,
+    "comments": 13,
+    "seconds": 80
+   },
+   {
+    "code": "DbY3WWrIVnn",
+    "date": "2026-07-29",
+    "viewsShown": 5297,
+    "likes": 129,
+    "comments": 2,
+    "seconds": 61
+   },
+   {
+    "code": "DbV9iegI78G",
+    "date": "2026-07-28",
+    "viewsShown": 2422,
+    "likes": 65,
+    "comments": 5,
+    "seconds": 74
+   },
+   {
+    "code": "DbV9D_iol0m",
+    "date": "2026-07-28",
+    "viewsShown": 3133,
+    "likes": 76,
+    "comments": 8,
+    "seconds": 70
+   },
+   {
+    "code": "DbVs54lI6ga",
+    "date": "2026-07-28",
+    "viewsShown": 2352,
+    "likes": 38,
+    "comments": 0,
+    "seconds": 60
+   },
+   {
+    "code": "DbV32PFIYDo",
+    "date": "2026-07-28",
+    "viewsShown": 4851,
+    "likes": 112,
+    "comments": 3,
+    "seconds": 45
+   },
+   {
+    "code": "DbOryZrI1a-",
+    "date": "2026-07-25",
+    "viewsShown": 163000,
+    "likes": 5606,
+    "comments": 581,
+    "seconds": 52
+   },
+   {
+    "code": "DbOXsttIzIw",
+    "date": "2026-07-25",
+    "viewsShown": 4330,
+    "likes": 57,
+    "comments": 7,
+    "seconds": 41
+   },
+   {
+    "code": "DbLyZlAoWwe",
+    "date": "2026-07-24",
+    "viewsShown": 3772,
+    "likes": 96,
+    "comments": 7,
+    "seconds": 55
+   },
+   {
+    "code": "DbMMPCIItvr",
+    "date": "2026-07-24",
+    "viewsShown": 3218,
+    "likes": 59,
+    "comments": 11,
+    "seconds": 49
+   },
+   {
+    "code": "DbLXOiToTqy",
+    "date": "2026-07-24",
+    "viewsShown": 4239,
+    "likes": 104,
+    "comments": 5,
+    "seconds": 56
+   },
+   {
+    "code": "DbLjvT5obmj",
+    "date": "2026-07-24",
+    "viewsShown": 2959,
+    "likes": 56,
+    "comments": 5,
+    "seconds": 52
+   },
+   {
+    "code": "DbLd9cMoXeJ",
+    "date": "2026-07-24",
+    "viewsShown": 8544,
+    "likes": 203,
+    "comments": 12,
+    "seconds": 59
+   },
+   {
+    "code": "DbLZfXFIVB1",
+    "date": "2026-07-24",
+    "viewsShown": 11400,
+    "likes": 261,
+    "comments": 18,
+    "seconds": 36
+   },
+   {
+    "code": "DbJ_rfNIzmw",
+    "date": "2026-07-24",
+    "viewsShown": 2703,
+    "likes": 55,
+    "comments": 17,
+    "seconds": 74
+   },
+   {
+    "code": "DbLs2e7oZQ5",
+    "date": "2026-07-24",
+    "viewsShown": 4063,
+    "likes": 50,
+    "comments": 9,
+    "seconds": 52
+   },
+   {
+    "code": "DbJg4AzoVrj",
+    "date": "2026-07-23",
+    "viewsShown": 13100,
+    "likes": 257,
+    "comments": 15,
+    "seconds": 66
+   },
+   {
+    "code": "DbI-Z1JogVc",
+    "date": "2026-07-23",
+    "viewsShown": 2249,
+    "likes": 44,
+    "comments": 4,
+    "seconds": 71
+   },
+   {
+    "code": "DbJeTrtoWoD",
+    "date": "2026-07-23",
+    "viewsShown": 3362,
+    "likes": 35,
+    "comments": 2,
+    "seconds": 44
+   },
+   {
+    "code": "DbJ5XyeIsam",
+    "date": "2026-07-23",
+    "viewsShown": 3681,
+    "likes": 74,
+    "comments": 10,
+    "seconds": 61
+   },
+   {
+    "code": "DbJ6h5koK6s",
+    "date": "2026-07-24",
+    "viewsShown": 3897,
+    "likes": 92,
+    "comments": 7,
+    "seconds": 56
+   },
+   {
+    "code": "DbJ7i5xIYcJ",
+    "date": "2026-07-24",
+    "viewsShown": 5982,
+    "likes": 121,
+    "comments": 5,
+    "seconds": 60
+   },
+   {
+    "code": "DbHX0FzI2vl",
+    "date": "2026-07-23",
+    "viewsShown": 3306,
+    "likes": 52,
+    "comments": 2,
+    "seconds": 16
+   },
+   {
+    "code": "DbHVCCXoyzD",
+    "date": "2026-07-23",
+    "viewsShown": 2963,
+    "likes": 74,
+    "comments": 7,
+    "seconds": 55
+   },
+   {
+    "code": "DbI61OaoiWi",
+    "date": "2026-07-23",
+    "viewsShown": 8663,
+    "likes": 238,
+    "comments": 41,
+    "seconds": 90
+   },
+   {
+    "code": "DbHQGa4oemq",
+    "date": "2026-07-22",
+    "viewsShown": 3580,
+    "likes": 86,
+    "comments": 3,
+    "seconds": 68
+   },
+   {
+    "code": "DbGO4QmoiCX",
+    "date": "2026-07-22",
+    "viewsShown": 2830,
+    "likes": 63,
+    "comments": 3,
+    "seconds": 66
+   },
+   {
+    "code": "DbGMMHLqa_2",
+    "date": "2026-07-22",
+    "viewsShown": 2930,
+    "likes": 71,
+    "comments": 2,
+    "seconds": 72
+   },
+   {
+    "code": "DbB5aqxowc2",
+    "date": "2026-07-20",
+    "viewsShown": 2982,
+    "likes": 51,
+    "comments": 11,
+    "seconds": 68
+   },
+   {
+    "code": "DbBiThwIA72",
+    "date": "2026-07-20",
+    "viewsShown": 2236,
+    "likes": 38,
+    "comments": 9,
+    "seconds": 47
+   },
+   {
+    "code": "DbBhcN2oZLS",
+    "date": "2026-07-20",
+    "viewsShown": 2432,
+    "likes": 40,
+    "comments": 0,
+    "seconds": 51
+   },
+   {
+    "code": "DbBYj1BIGQK",
+    "date": "2026-07-20",
+    "viewsShown": 5184,
+    "likes": 54,
+    "comments": 4,
+    "seconds": 22
+   },
+   {
+    "code": "DbBOMQso-Hl",
+    "date": "2026-07-20",
+    "viewsShown": 8186,
+    "likes": 222,
+    "comments": 23,
+    "seconds": 58
+   },
+   {
+    "code": "DbBLirBIxzz",
+    "date": "2026-07-20",
+    "viewsShown": 3641,
+    "likes": 95,
+    "comments": 4,
+    "seconds": 49
+   },
+   {
+    "code": "Da-4mxKqGT-",
+    "date": "2026-07-19",
+    "viewsShown": 4141,
+    "likes": 86,
+    "comments": 15,
+    "seconds": 79
+   },
+   {
+    "code": "Da-2PmsoV2f",
+    "date": "2026-07-19",
+    "viewsShown": 6089,
+    "likes": 205,
+    "comments": 13,
+    "seconds": 49
+   },
+   {
+    "code": "Da-wpDwokG6",
+    "date": "2026-07-19",
+    "viewsShown": 5260,
+    "likes": 98,
+    "comments": 12,
+    "seconds": 43
+   },
+   {
+    "code": "Da8TIAJovWM",
+    "date": "2026-07-18",
+    "viewsShown": 2843,
+    "likes": 60,
+    "comments": 10,
+    "seconds": 178
+   },
+   {
+    "code": "Da5iUKoIoPW",
+    "date": "2026-07-17",
+    "viewsShown": 7734,
+    "likes": 231,
+    "comments": 13,
+    "seconds": 51
+   },
+   {
+    "code": "Da3c9I7II4N",
+    "date": "2026-07-16",
+    "viewsShown": 4124,
+    "likes": 46,
+    "comments": 0,
+    "seconds": 11
+   },
+   {
+    "code": "Da2x2Neok_x",
+    "date": "2026-07-16",
+    "viewsShown": 198000,
+    "likes": 6016,
+    "comments": 534,
+    "seconds": 43
+   },
+   {
+    "code": "Da1H0iloVJD",
+    "date": "2026-07-15",
+    "viewsShown": 32299,
+    "likes": 1008,
+    "comments": 45,
+    "seconds": 48
+   },
+   {
+    "code": "Da0fecCIBqg",
+    "date": "2026-07-15",
+    "viewsShown": 2598,
+    "likes": 42,
+    "comments": 3,
+    "seconds": 42
+   },
+   {
+    "code": "DaygA6CIZ7J",
+    "date": "2026-07-14",
+    "viewsShown": 4160,
+    "likes": 82,
+    "comments": 4,
+    "seconds": 62
+   },
+   {
+    "code": "DayRHIno1Cr",
+    "date": "2026-07-14",
+    "viewsShown": 3616,
+    "likes": 58,
+    "comments": 3,
+    "seconds": 44
+   },
+   {
+    "code": "DayJZayoICF",
+    "date": "2026-07-14",
+    "viewsShown": 6634,
+    "likes": 120,
+    "comments": 8,
+    "seconds": 64
+   },
+   {
+    "code": "DaxwANLIlSA",
+    "date": "2026-07-14",
+    "viewsShown": 2276,
+    "likes": 34,
+    "comments": 2,
+    "seconds": 57
+   },
+   {
+    "code": "DaoPPu4IYmX",
+    "date": "2026-07-10",
+    "viewsShown": 2033,
+    "likes": 14,
+    "comments": 0,
+    "seconds": 58
+   },
+   {
+    "code": "DaitIYzopVL",
+    "date": "2026-07-08",
+    "viewsShown": 4810,
+    "likes": 90,
+    "comments": 14,
+    "seconds": 51
+   },
+   {
+    "code": "Dai3UiaIzPK",
+    "date": "2026-07-08",
+    "viewsShown": 3396,
+    "likes": 104,
+    "comments": 9,
+    "seconds": 58
+   },
+   {
+    "code": "DaiIcgLIbcD",
+    "date": "2026-07-08",
+    "viewsShown": 2956,
+    "likes": 57,
+    "comments": 4,
+    "seconds": 53
+   },
+   {
+    "code": "Dag3VjHIHFB",
+    "date": "2026-07-08",
+    "viewsShown": 2690,
+    "likes": 69,
+    "comments": 3,
+    "seconds": 36
+   },
+   {
+    "code": "DagG-QWlJKy",
+    "date": "2026-07-07",
+    "viewsShown": 5425,
+    "likes": 119,
+    "comments": 4,
+    "seconds": 46
+   },
+   {
+    "code": "DagP0R_qdbR",
+    "date": "2026-07-07",
+    "viewsShown": 5548,
+    "likes": 128,
+    "comments": 0,
+    "seconds": 58
+   },
+   {
+    "code": "Daft5Hto3Ym",
+    "date": "2026-07-07",
+    "viewsShown": 4772,
+    "likes": 79,
+    "comments": 33,
+    "seconds": 44
+   },
+   {
+    "code": "DafpTjmI2uS",
+    "date": "2026-07-07",
+    "viewsShown": 2304,
+    "likes": 44,
+    "comments": 3,
+    "seconds": 52
+   },
+   {
+    "code": "DafoOR_I90d",
+    "date": "2026-07-07",
+    "viewsShown": 3160,
+    "likes": 69,
+    "comments": 8,
+    "seconds": 27
+   },
+   {
+    "code": "DafghpsIYJw",
+    "date": "2026-07-07",
+    "viewsShown": 1628,
+    "likes": 19,
+    "comments": 0,
+    "seconds": 52
+   },
+   {
+    "code": "Dac4x9BIKHS",
+    "date": "2026-07-06",
+    "viewsShown": 1499,
+    "likes": 11,
+    "comments": 0,
+    "seconds": 56
+   },
+   {
+    "code": "DadfJ_rqJY3",
+    "date": "2026-07-06",
+    "viewsShown": 9903,
+    "likes": 295,
+    "comments": 19,
+    "seconds": 81
+   },
+   {
+    "code": "Dac7EDGoo5b",
+    "date": "2026-07-06",
+    "viewsShown": 3479,
+    "likes": 54,
+    "comments": 3,
+    "seconds": 89
+   },
+   {
+    "code": "Dac2Vn_IXtw",
+    "date": "2026-07-06",
+    "viewsShown": 3825,
+    "likes": 86,
+    "comments": 8,
+    "seconds": 57
+   },
+   {
+    "code": "DaVUZqxKCkE",
+    "date": "2026-07-03",
+    "viewsShown": 3849,
+    "likes": 87,
+    "comments": 11,
+    "seconds": 52
+   },
+   {
+    "code": "DaYGVmbqSYb",
+    "date": "2026-07-04",
+    "viewsShown": 3373,
+    "likes": 77,
+    "comments": 9,
+    "seconds": 78
+   },
+   {
+    "code": "DaWCkCKI3Eq",
+    "date": "2026-07-03",
+    "viewsShown": 2299,
+    "likes": 31,
+    "comments": 3,
+    "seconds": 76
+   },
+   {
+    "code": "DaWF7uPIj3x",
+    "date": "2026-07-03",
+    "viewsShown": 3989,
+    "likes": 46,
+    "comments": 6,
+    "seconds": 57
+   },
+   {
+    "code": "DaWC_2nITOx",
+    "date": "2026-07-03",
+    "viewsShown": 3079,
+    "likes": 30,
+    "comments": 2,
+    "seconds": 55
+   },
+   {
+    "code": "DaV9wPfIsdV",
+    "date": "2026-07-03",
+    "viewsShown": 10500,
+    "likes": 254,
+    "comments": 25,
+    "seconds": 55
+   },
+   {
+    "code": "DaV0aHqIO-I",
+    "date": "2026-07-03",
+    "viewsShown": 5217,
+    "likes": 88,
+    "comments": 10,
+    "seconds": 61
+   },
+   {
+    "code": "DaV3N_koq-A",
+    "date": "2026-07-03",
+    "viewsShown": 2866,
+    "likes": 67,
+    "comments": 4,
+    "seconds": 81
+   },
+   {
+    "code": "DaVwyLzqLem",
+    "date": "2026-07-03",
+    "viewsShown": 2052,
+    "likes": 22,
+    "comments": 0,
+    "seconds": 39
+   },
+   {
+    "code": "DaVW4hYI4eQ",
+    "date": "2026-07-03",
+    "viewsShown": 2377,
+    "likes": 62,
+    "comments": 3,
+    "seconds": 60
+   },
+   {
+    "code": "DaVWt9vIsca",
+    "date": "2026-07-03",
+    "viewsShown": 4732,
+    "likes": 82,
+    "comments": 28,
+    "seconds": 54
+   },
+   {
+    "code": "DaVXsIzKa9v",
+    "date": "2026-07-03",
+    "viewsShown": 3027,
+    "likes": 70,
+    "comments": 2,
+    "seconds": 59
+   },
+   {
+    "code": "DaVNKx-Ibci",
+    "date": "2026-07-03",
+    "viewsShown": 10700,
+    "likes": 253,
+    "comments": 7,
+    "seconds": 50
+   },
+   {
+    "code": "DaTlt6EIHn2",
+    "date": "2026-07-02",
+    "viewsShown": 5005,
+    "likes": 58,
+    "comments": 46,
+    "seconds": 46
+   },
+   {
+    "code": "DaTcQmyIA2u",
+    "date": "2026-07-02",
+    "viewsShown": 2808,
+    "likes": 39,
+    "comments": 7,
+    "seconds": 36
+   },
+   {
+    "code": "DaQMJL0qPDV",
+    "date": "2026-07-01",
+    "viewsShown": 3883,
+    "likes": 102,
+    "comments": 3,
+    "seconds": 64
+   },
+   {
+    "code": "DaQGiNloOyG",
+    "date": "2026-07-01",
+    "viewsShown": 3931,
+    "likes": 74,
+    "comments": 8,
+    "seconds": 55
+   },
+   {
+    "code": "DaQKd5WIC_C",
+    "date": "2026-07-01",
+    "viewsShown": 19100,
+    "likes": 266,
+    "comments": 303,
+    "seconds": 32
+   },
+   {
+    "code": "DaQFl8PIwLX",
+    "date": "2026-07-01",
+    "viewsShown": 2230,
+    "likes": 67,
+    "comments": 4,
+    "seconds": 59
+   },
+   {
+    "code": "DaQElE0Iktx",
+    "date": "2026-07-01",
+    "viewsShown": 3713,
+    "likes": 85,
+    "comments": 7,
+    "seconds": 55
+   },
+   {
+    "code": "DZ8hQVlonCT",
+    "date": "2026-06-23",
+    "viewsShown": 4359,
+    "likes": 35,
+    "comments": 67,
+    "seconds": 23
+   },
+   {
+    "code": "DZ8fQ5Ko5Tk",
+    "date": "2026-06-23",
+    "viewsShown": 2610,
+    "likes": 22,
+    "comments": 1,
+    "seconds": 61
+   },
+   {
+    "code": "DZ8ePHsIpU4",
+    "date": "2026-06-23",
+    "viewsShown": 12100,
+    "likes": 235,
+    "comments": 32,
+    "seconds": 62
+   },
+   {
+    "code": "DZ8dBgJo3kG",
+    "date": "2026-06-23",
+    "viewsShown": 4196,
+    "likes": 68,
+    "comments": 2,
+    "seconds": 54
+   },
+   {
+    "code": "DZ75kMKIijR",
+    "date": "2026-06-23",
+    "viewsShown": 3128,
+    "likes": 38,
+    "comments": 0,
+    "seconds": 51
+   },
+   {
+    "code": "DZ5fKd4owEl",
+    "date": "2026-06-22",
+    "viewsShown": 3654,
+    "likes": 68,
+    "comments": 9,
+    "seconds": 57
+   },
+   {
+    "code": "DZ5gL18oSEA",
+    "date": "2026-06-22",
+    "viewsShown": 4226,
+    "likes": 54,
+    "comments": 11,
+    "seconds": 63
+   },
+   {
+    "code": "DZ5gzaeoH2j",
+    "date": "2026-06-22",
+    "viewsShown": 4208,
+    "likes": 76,
+    "comments": 7,
+    "seconds": 59
+   },
+   {
+    "code": "DZ5fo23IC5s",
+    "date": "2026-06-22",
+    "viewsShown": 4227,
+    "likes": 95,
+    "comments": 4,
+    "seconds": 59
+   },
+   {
+    "code": "DZ3k-kjo2Nu",
+    "date": "2026-06-22",
+    "viewsShown": 3823,
+    "likes": 38,
+    "comments": 1,
+    "seconds": 20
+   },
+   {
+    "code": "DZviyUpIj40",
+    "date": "2026-06-18",
+    "viewsShown": 4681,
+    "likes": 113,
+    "comments": 4,
+    "seconds": 52
+   },
+   {
+    "code": "DZvePhKoMfp",
+    "date": "2026-06-18",
+    "viewsShown": 5904,
+    "likes": 80,
+    "comments": 29,
+    "seconds": 52
+   },
+   {
+    "code": "DZr9etuotdl",
+    "date": "2026-06-17",
+    "viewsShown": 4650,
+    "likes": 66,
+    "comments": 12,
+    "seconds": 54
+   },
+   {
+    "code": "DZpsrvxIC_1",
+    "date": "2026-06-16",
+    "viewsShown": 2492,
+    "likes": 44,
+    "comments": 8,
+    "seconds": 58
+   },
+   {
+    "code": "DZpcfkkIqOS",
+    "date": "2026-06-16",
+    "viewsShown": 8304,
+    "likes": 254,
+    "comments": 12,
+    "seconds": 58
+   },
+   {
+    "code": "DZoDEZOIlkE",
+    "date": "2026-06-15",
+    "viewsShown": 4472,
+    "likes": 92,
+    "comments": 2,
+    "seconds": 33
+   },
+   {
+    "code": "DZnocB4Ih73",
+    "date": "2026-06-15",
+    "viewsShown": 4542,
+    "likes": 149,
+    "comments": 13,
+    "seconds": 56
+   },
+   {
+    "code": "DZnCmR2ID8G",
+    "date": "2026-06-15",
+    "viewsShown": 8425,
+    "likes": 257,
+    "comments": 16,
+    "seconds": 59
+   },
+   {
+    "code": "DZkQ_EQodNt",
+    "date": "2026-06-14",
+    "viewsShown": 4043,
+    "likes": 98,
+    "comments": 2,
+    "seconds": 79
+   },
+   {
+    "code": "DZfklPOIDI_",
+    "date": "2026-06-13",
+    "viewsShown": 3910,
+    "likes": 86,
+    "comments": 13,
+    "seconds": 56
+   },
+   {
+    "code": "DZfMHzboVzv",
+    "date": "2026-06-12",
+    "viewsShown": 3252,
+    "likes": 41,
+    "comments": 0,
+    "seconds": 72
+   },
+   {
+    "code": "DZc8YtbIdV9",
+    "date": "2026-06-11",
+    "viewsShown": 2835,
+    "likes": 57,
+    "comments": 5,
+    "seconds": 51
+   },
+   {
+    "code": "DZc-jOXI5lE",
+    "date": "2026-06-11",
+    "viewsShown": 11300,
+    "likes": 297,
+    "comments": 12,
+    "seconds": 50
+   },
+   {
+    "code": "DZayY0WoAHO",
+    "date": "2026-06-10",
+    "viewsShown": 2818,
+    "likes": 24,
+    "comments": 3,
+    "seconds": 57
+   },
+   {
+    "code": "DZXcVweoxgw",
+    "date": "2026-06-09",
+    "viewsShown": 83600,
+    "likes": 2100,
+    "comments": 1115,
+    "seconds": 53
+   },
+   {
+    "code": "DX4Z17lIMiq",
+    "date": "2026-05-03",
+    "viewsShown": 1190,
+    "likes": 13,
+    "comments": 1,
+    "seconds": 42
+   },
+   {
+    "code": "DX4YB7YoANw",
+    "date": "2026-05-03",
+    "viewsShown": 1025,
+    "likes": 10,
+    "comments": 2,
+    "seconds": 29
+   },
+   {
+    "code": "DX4ZNtvICrI",
+    "date": "2026-05-03",
+    "viewsShown": 873,
+    "likes": 15,
+    "comments": 2,
+    "seconds": 55
+   },
+   {
+    "code": "DX95pC7IQWk",
+    "date": "2026-05-05",
+    "viewsShown": 824,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 44
+   },
+   {
+    "code": "DYASZdaoVKk",
+    "date": "2026-05-06",
+    "viewsShown": 772,
+    "likes": 10,
+    "comments": 1,
+    "seconds": 42
+   },
+   {
+    "code": "DYAy1rHo91s",
+    "date": "2026-05-06",
+    "viewsShown": 1156,
+    "likes": 29,
+    "comments": 3,
+    "seconds": 50
+   },
+   {
+    "code": "DZI4m3KoKVn",
+    "date": "2026-06-03",
+    "viewsShown": 1366,
+    "likes": 26,
+    "comments": 2,
+    "seconds": 63
+   },
+   {
+    "code": "DZU3bbTIXAv",
+    "date": "2026-06-08",
+    "viewsShown": 4450,
+    "likes": 115,
+    "comments": 11,
+    "seconds": 54
+   },
+   {
+    "code": "DZShi_xIk_n",
+    "date": "2026-06-07",
+    "viewsShown": 2832,
+    "likes": 73,
+    "comments": 7,
+    "seconds": 74
+   },
+   {
+    "code": "DZScLE0oJaw",
+    "date": "2026-06-07",
+    "viewsShown": 5884,
+    "likes": 206,
+    "comments": 11,
+    "seconds": 136
+   },
+   {
+    "code": "DZSXw5kovI6",
+    "date": "2026-06-07",
+    "viewsShown": 1864,
+    "likes": 48,
+    "comments": 0,
+    "seconds": 38
+   },
+   {
+    "code": "DZSZtqJICE8",
+    "date": "2026-06-07",
+    "viewsShown": 4749,
+    "likes": 80,
+    "comments": 5,
+    "seconds": 54
+   },
+   {
+    "code": "DZNVbaRIpK6",
+    "date": "2026-06-05",
+    "viewsShown": 1669,
+    "likes": 28,
+    "comments": 1,
+    "seconds": 56
+   },
+   {
+    "code": "DZQ2_8oo9pe",
+    "date": "2026-06-06",
+    "viewsShown": 4641,
+    "likes": 80,
+    "comments": 18,
+    "seconds": 45
+   },
+   {
+    "code": "DZNX8KIIuvV",
+    "date": "2026-06-05",
+    "viewsShown": 3133,
+    "likes": 81,
+    "comments": 7,
+    "seconds": 55
+   },
+   {
+    "code": "DZDuI-yItbw",
+    "date": "2026-06-01",
+    "viewsShown": 1659,
+    "likes": 36,
+    "comments": 4,
+    "seconds": 59
+   },
+   {
+    "code": "DZIMedbIbMA",
+    "date": "2026-06-03",
+    "viewsShown": 1726,
+    "likes": 21,
+    "comments": 1,
+    "seconds": 59
+   },
+   {
+    "code": "DZNURfuIPnm",
+    "date": "2026-06-05",
+    "viewsShown": 3136,
+    "likes": 77,
+    "comments": 1,
+    "seconds": 62
+   },
+   {
+    "code": "DZLlCE5I2nk",
+    "date": "2026-06-04",
+    "viewsShown": 3067,
+    "likes": 55,
+    "comments": 16,
+    "seconds": 50
+   },
+   {
+    "code": "DZNJpSeI0kb",
+    "date": "2026-06-05",
+    "viewsShown": 3480,
+    "likes": 68,
+    "comments": 9,
+    "seconds": 54
+   },
+   {
+    "code": "DZLZq0fo6G0",
+    "date": "2026-06-04",
+    "viewsShown": 5891,
+    "likes": 94,
+    "comments": 24,
+    "seconds": 51
+   },
+   {
+    "code": "DZKop6nokHk",
+    "date": "2026-06-04",
+    "viewsShown": 13500,
+    "likes": 240,
+    "comments": 32,
+    "seconds": 30
+   },
+   {
+    "code": "DZI9ptsILrI",
+    "date": "2026-06-03",
+    "viewsShown": 10400,
+    "likes": 153,
+    "comments": 25,
+    "seconds": 21
+   },
+   {
+    "code": "DZIIJJ8oB94",
+    "date": "2026-06-03",
+    "viewsShown": 1891,
+    "likes": 39,
+    "comments": 5,
+    "seconds": 76
+   },
+   {
+    "code": "DZIIe85obN2",
+    "date": "2026-06-03",
+    "viewsShown": 2278,
+    "likes": 49,
+    "comments": 1,
+    "seconds": 74
+   },
+   {
+    "code": "DZInM8soEk8",
+    "date": "2026-06-03",
+    "viewsShown": 3954,
+    "likes": 56,
+    "comments": 15,
+    "seconds": 68
+   },
+   {
+    "code": "DZIJXfxo034",
+    "date": "2026-06-03",
+    "viewsShown": 2080,
+    "likes": 44,
+    "comments": 0,
+    "seconds": 70
+   },
+   {
+    "code": "DYhWWIdI2Xm",
+    "date": "2026-05-19",
+    "viewsShown": 913,
+    "likes": 16,
+    "comments": 0,
+    "seconds": 63
+   },
+   {
+    "code": "DYkUfz8IsvD",
+    "date": "2026-05-20",
+    "viewsShown": 1982,
+    "likes": 32,
+    "comments": 3,
+    "seconds": 45
+   },
+   {
+    "code": "DZAnpA3oUWR",
+    "date": "2026-05-31",
+    "viewsShown": 1628,
+    "likes": 22,
+    "comments": 1,
+    "seconds": 54
+   },
+   {
+    "code": "DZDtNbaISuo",
+    "date": "2026-06-01",
+    "viewsShown": 2657,
+    "likes": 56,
+    "comments": 4,
+    "seconds": 41
+   },
+   {
+    "code": "DZGBwp6IF4z",
+    "date": "2026-06-02",
+    "viewsShown": 3050,
+    "likes": 76,
+    "comments": 8,
+    "seconds": 38
+   },
+   {
+    "code": "DZFiES8o7TZ",
+    "date": "2026-06-02",
+    "viewsShown": 5022,
+    "likes": 139,
+    "comments": 12,
+    "seconds": 51
+   },
+   {
+    "code": "DZC8R8fIoiR",
+    "date": "2026-06-01",
+    "viewsShown": 4219,
+    "likes": 56,
+    "comments": 2,
+    "seconds": 70
+   },
+   {
+    "code": "DZC1J9sIOxN",
+    "date": "2026-06-01",
+    "viewsShown": 4395,
+    "likes": 78,
+    "comments": 4,
+    "seconds": 53
+   },
+   {
+    "code": "DZC3Ne5IJh0",
+    "date": "2026-06-01",
+    "viewsShown": 4177,
+    "likes": 84,
+    "comments": 5,
+    "seconds": 31
+   },
+   {
+    "code": "DZAhiQiISMM",
+    "date": "2026-05-31",
+    "viewsShown": 4215,
+    "likes": 122,
+    "comments": 9,
+    "seconds": 61
+   },
+   {
+    "code": "DY8BPNioFLr",
+    "date": "2026-05-29",
+    "viewsShown": 1707,
+    "likes": 35,
+    "comments": 1,
+    "seconds": 55
+   },
+   {
+    "code": "DZAgbg3oIu2",
+    "date": "2026-05-31",
+    "viewsShown": 3530,
+    "likes": 54,
+    "comments": 2,
+    "seconds": 50
+   },
+   {
+    "code": "DY-RKgHoUTG",
+    "date": "2026-05-30",
+    "viewsShown": 1595,
+    "likes": 30,
+    "comments": 5,
+    "seconds": 59
+   },
+   {
+    "code": "DY-R2U_oedw",
+    "date": "2026-05-30",
+    "viewsShown": 3125,
+    "likes": 65,
+    "comments": 6,
+    "seconds": 72
+   },
+   {
+    "code": "DY-QJG1II6h",
+    "date": "2026-05-30",
+    "viewsShown": 2593,
+    "likes": 54,
+    "comments": 3,
+    "seconds": 70
+   },
+   {
+    "code": "DY791m6olRQ",
+    "date": "2026-05-29",
+    "viewsShown": 1851,
+    "likes": 59,
+    "comments": 7,
+    "seconds": 55
+   },
+   {
+    "code": "DY4x_mMRr5O",
+    "date": "2026-05-28",
+    "viewsShown": 4019,
+    "likes": 69,
+    "comments": 2,
+    "seconds": 51
+   },
+   {
+    "code": "DY8EQQkohve",
+    "date": "2026-05-29",
+    "viewsShown": 5029,
+    "likes": 106,
+    "comments": 11,
+    "seconds": 76
+   },
+   {
+    "code": "DY5ujiLof-U",
+    "date": "2026-05-29",
+    "viewsShown": 3514,
+    "likes": 84,
+    "comments": 4,
+    "seconds": 52
+   },
+   {
+    "code": "DY4kvJ8odlF",
+    "date": "2026-05-28",
+    "viewsShown": 3321,
+    "likes": 76,
+    "comments": 2,
+    "seconds": 59
+   },
+   {
+    "code": "DY223gPoJUk",
+    "date": "2026-05-27",
+    "viewsShown": 3298,
+    "likes": 71,
+    "comments": 4,
+    "seconds": 57
+   },
+   {
+    "code": "DY4pMUCIU0O",
+    "date": "2026-05-28",
+    "viewsShown": 3321,
+    "likes": 69,
+    "comments": 5,
+    "seconds": 55
+   },
+   {
+    "code": "DY4ivdAIAav",
+    "date": "2026-05-28",
+    "viewsShown": 5298,
+    "likes": 123,
+    "comments": 7,
+    "seconds": 25
+   },
+   {
+    "code": "DY15ahnIYeq",
+    "date": "2026-05-27",
+    "viewsShown": 3290,
+    "likes": 67,
+    "comments": 19,
+    "seconds": 59
+   },
+   {
+    "code": "DY1_NLJIxhO",
+    "date": "2026-05-27",
+    "viewsShown": 3196,
+    "likes": 77,
+    "comments": 9,
+    "seconds": 59
+   },
+   {
+    "code": "DY0he6oo9HC",
+    "date": "2026-05-26",
+    "viewsShown": 2770,
+    "likes": 74,
+    "comments": 6,
+    "seconds": 46
+   },
+   {
+    "code": "DY0g7q9o1Hv",
+    "date": "2026-05-26",
+    "viewsShown": 3217,
+    "likes": 96,
+    "comments": 7,
+    "seconds": 57
+   },
+   {
+    "code": "DY0gBu4Ic6f",
+    "date": "2026-05-26",
+    "viewsShown": 4883,
+    "likes": 100,
+    "comments": 7,
+    "seconds": 48
+   },
+   {
+    "code": "DY0G54nordL",
+    "date": "2026-05-26",
+    "viewsShown": 2324,
+    "likes": 41,
+    "comments": 4,
+    "seconds": 52
+   },
+   {
+    "code": "DYxtpfAoY8e",
+    "date": "2026-05-25",
+    "viewsShown": 3357,
+    "likes": 52,
+    "comments": 0,
+    "seconds": 31
+   },
+   {
+    "code": "DYxYvxCIQfO",
+    "date": "2026-05-25",
+    "viewsShown": 3641,
+    "likes": 61,
+    "comments": 3,
+    "seconds": 58
+   },
+   {
+    "code": "DYxX5KPoeay",
+    "date": "2026-05-25",
+    "viewsShown": 3379,
+    "likes": 91,
+    "comments": 6,
+    "seconds": 52
+   },
+   {
+    "code": "DYuJNCPoXlh",
+    "date": "2026-05-24",
+    "viewsShown": 2958,
+    "likes": 65,
+    "comments": 4,
+    "seconds": 42
+   },
+   {
+    "code": "DYuJj4PoRtK",
+    "date": "2026-05-24",
+    "viewsShown": 2510,
+    "likes": 67,
+    "comments": 4,
+    "seconds": 44
+   },
+   {
+    "code": "DYnIDryovRL",
+    "date": "2026-05-21",
+    "viewsShown": 1989,
+    "likes": 44,
+    "comments": 2,
+    "seconds": 46
+   },
+   {
+    "code": "DYpaTxFo_Km",
+    "date": "2026-05-22",
+    "viewsShown": 3286,
+    "likes": 90,
+    "comments": 15,
+    "seconds": 61
+   },
+   {
+    "code": "DYpbFJCIhQF",
+    "date": "2026-05-22",
+    "viewsShown": 3159,
+    "likes": 101,
+    "comments": 16,
+    "seconds": 42
+   },
+   {
+    "code": "DYR2-DKIcRQ",
+    "date": "2026-05-13",
+    "viewsShown": 1750,
+    "likes": 32,
+    "comments": 0,
+    "seconds": 26
+   },
+   {
+    "code": "DYSGAP1o1Rr",
+    "date": "2026-05-13",
+    "viewsShown": 1268,
+    "likes": 26,
+    "comments": 3,
+    "seconds": 38
+   },
+   {
+    "code": "DYXFoJjoRZO",
+    "date": "2026-05-15",
+    "viewsShown": 1339,
+    "likes": 37,
+    "comments": 2,
+    "seconds": 29
+   },
+   {
+    "code": "DYZqM7LoRac",
+    "date": "2026-05-16",
+    "viewsShown": 1284,
+    "likes": 28,
+    "comments": 1,
+    "seconds": 42
+   },
+   {
+    "code": "DYcwcMjIXZc",
+    "date": "2026-05-17",
+    "viewsShown": 1298,
+    "likes": 30,
+    "comments": 1,
+    "seconds": 62
+   },
+   {
+    "code": "DYfaJLGIO4k",
+    "date": "2026-05-18",
+    "viewsShown": 1515,
+    "likes": 34,
+    "comments": 3,
+    "seconds": 48
+   },
+   {
+    "code": "DYnFPtHIzDI",
+    "date": "2026-05-21",
+    "viewsShown": 2254,
+    "likes": 68,
+    "comments": 2,
+    "seconds": 47
+   },
+   {
+    "code": "DYnEmg7orBw",
+    "date": "2026-05-21",
+    "viewsShown": 3741,
+    "likes": 100,
+    "comments": 6,
+    "seconds": 52
+   },
+   {
+    "code": "DYnIunvIqnE",
+    "date": "2026-05-21",
+    "viewsShown": 4069,
+    "likes": 41,
+    "comments": 7,
+    "seconds": 41
+   },
+   {
+    "code": "DYkVABDo3dz",
+    "date": "2026-05-20",
+    "viewsShown": 5116,
+    "likes": 70,
+    "comments": 5,
+    "seconds": 54
+   },
+   {
+    "code": "DYkTGnPIx7E",
+    "date": "2026-05-20",
+    "viewsShown": 3724,
+    "likes": 98,
+    "comments": 9,
+    "seconds": 41
+   },
+   {
+    "code": "DYkRwb9oTTe",
+    "date": "2026-05-20",
+    "viewsShown": 102000,
+    "likes": 3047,
+    "comments": 78,
+    "seconds": 52
+   },
+   {
+    "code": "DYkWTFnID6p",
+    "date": "2026-05-20",
+    "viewsShown": 4131,
+    "likes": 117,
+    "comments": 7,
+    "seconds": 54
+   },
+   {
+    "code": "DYksjKpIyi3",
+    "date": "2026-05-20",
+    "viewsShown": 4244,
+    "likes": 111,
+    "comments": 9,
+    "seconds": 52
+   },
+   {
+    "code": "DYhUDWForD5",
+    "date": "2026-05-19",
+    "viewsShown": 3199,
+    "likes": 53,
+    "comments": 0,
+    "seconds": 49
+   },
+   {
+    "code": "DYfZVMqoSH-",
+    "date": "2026-05-18",
+    "viewsShown": 3111,
+    "likes": 91,
+    "comments": 4,
+    "seconds": 58
+   },
+   {
+    "code": "DYfbVQjokpL",
+    "date": "2026-05-18",
+    "viewsShown": 4529,
+    "likes": 126,
+    "comments": 6,
+    "seconds": 90
+   },
+   {
+    "code": "DYZy_69I_G2",
+    "date": "2026-05-16",
+    "viewsShown": 1767,
+    "likes": 24,
+    "comments": 1,
+    "seconds": 44
+   },
+   {
+    "code": "DYcvpOto5hx",
+    "date": "2026-05-17",
+    "viewsShown": 3223,
+    "likes": 81,
+    "comments": 6,
+    "seconds": 36
+   },
+   {
+    "code": "DYcxC2UoYX1",
+    "date": "2026-05-17",
+    "viewsShown": 3586,
+    "likes": 86,
+    "comments": 6,
+    "seconds": 54
+   },
+   {
+    "code": "DYZsLqmoCnl",
+    "date": "2026-05-16",
+    "viewsShown": 2016,
+    "likes": 63,
+    "comments": 4,
+    "seconds": 45
+   },
+   {
+    "code": "DYZ0aP2I-UP",
+    "date": "2026-05-16",
+    "viewsShown": 3124,
+    "likes": 71,
+    "comments": 4,
+    "seconds": 31
+   },
+   {
+    "code": "DYUjpmBIE4V",
+    "date": "2026-05-14",
+    "viewsShown": 2016,
+    "likes": 50,
+    "comments": 4,
+    "seconds": 41
+   },
+   {
+    "code": "DYUywFgoZ3r",
+    "date": "2026-05-14",
+    "viewsShown": 3275,
+    "likes": 60,
+    "comments": 4,
+    "seconds": 17
+   },
+   {
+    "code": "DYXDtFNoXyV",
+    "date": "2026-05-15",
+    "viewsShown": 5845,
+    "likes": 240,
+    "comments": 13,
+    "seconds": 67
+   },
+   {
+    "code": "DYUkJ8romtl",
+    "date": "2026-05-14",
+    "viewsShown": 5203,
+    "likes": 172,
+    "comments": 10,
+    "seconds": 57
+   },
+   {
+    "code": "DYNI6ntISTf",
+    "date": "2026-05-11",
+    "viewsShown": 2114,
+    "likes": 40,
+    "comments": 1,
+    "seconds": 38
+   },
+   {
+    "code": "DYUlQEboBKO",
+    "date": "2026-05-14",
+    "viewsShown": 81800,
+    "likes": 1989,
+    "comments": 142,
+    "seconds": 32
+   },
+   {
+    "code": "DYUoYxqoM7y",
+    "date": "2026-05-14",
+    "viewsShown": 2068,
+    "likes": 26,
+    "comments": 3,
+    "seconds": 32
+   },
+   {
+    "code": "DYSb5c0ocZx",
+    "date": "2026-05-13",
+    "viewsShown": 3112,
+    "likes": 61,
+    "comments": 6,
+    "seconds": 35
+   },
+   {
+    "code": "DYSC8ygoldS",
+    "date": "2026-05-13",
+    "viewsShown": 2677,
+    "likes": 56,
+    "comments": 6,
+    "seconds": 59
+   },
+   {
+    "code": "DYPQn3vIjfC",
+    "date": "2026-05-12",
+    "viewsShown": 1988,
+    "likes": 38,
+    "comments": 3,
+    "seconds": 76
+   },
+   {
+    "code": "DYPb0hfIsKY",
+    "date": "2026-05-12",
+    "viewsShown": 1831,
+    "likes": 43,
+    "comments": 5,
+    "seconds": 39
+   },
+   {
+    "code": "DYS8Y2Lo3Kg",
+    "date": "2026-05-13",
+    "viewsShown": 1896,
+    "likes": 36,
+    "comments": 9,
+    "seconds": 40
+   },
+   {
+    "code": "DYPhVaVo7bU",
+    "date": "2026-05-12",
+    "viewsShown": 142000,
+    "likes": 5987,
+    "comments": 283,
+    "seconds": 42
+   },
+   {
+    "code": "DYPPhPAICj0",
+    "date": "2026-05-12",
+    "viewsShown": 3654,
+    "likes": 70,
+    "comments": 15,
+    "seconds": 44
+   },
+   {
+    "code": "DYPPFsAIQSR",
+    "date": "2026-05-12",
+    "viewsShown": 8331,
+    "likes": 168,
+    "comments": 9,
+    "seconds": 51
+   },
+   {
+    "code": "DYPR-HFoQg9",
+    "date": "2026-05-12",
+    "viewsShown": 3702,
+    "likes": 59,
+    "comments": 6,
+    "seconds": 54
+   },
+   {
+    "code": "DYM-tXRo6OW",
+    "date": "2026-05-11",
+    "viewsShown": 123000,
+    "likes": 2334,
+    "comments": 167,
+    "seconds": 42
+   },
+   {
+    "code": "DYNJCrcIJd5",
+    "date": "2026-05-11",
+    "viewsShown": 2357,
+    "likes": 37,
+    "comments": 3,
+    "seconds": 60
+   },
+   {
+    "code": "DYH76SBIEQK",
+    "date": "2026-05-09",
+    "viewsShown": 1667,
+    "likes": 22,
+    "comments": 4,
+    "seconds": 44
+   },
+   {
+    "code": "DYLII2aowx7",
+    "date": "2026-05-10",
+    "viewsShown": 1371,
+    "likes": 25,
+    "comments": 3,
+    "seconds": 40
+   },
+   {
+    "code": "DYLKD5WoIHQ",
+    "date": "2026-05-10",
+    "viewsShown": 2630,
+    "likes": 54,
+    "comments": 4,
+    "seconds": 40
+   },
+   {
+    "code": "DYH6o8koNzt",
+    "date": "2026-05-09",
+    "viewsShown": 2351,
+    "likes": 54,
+    "comments": 11,
+    "seconds": 41
+   },
+   {
+    "code": "DYLJOWzoN1u",
+    "date": "2026-05-10",
+    "viewsShown": 1543,
+    "likes": 21,
+    "comments": 2,
+    "seconds": 39
+   },
+   {
+    "code": "DYH8eGNo_fO",
+    "date": "2026-05-09",
+    "viewsShown": 2975,
+    "likes": 66,
+    "comments": 26,
+    "seconds": 50
+   },
+   {
+    "code": "DYKPWIbo_xs",
+    "date": "2026-05-10",
+    "viewsShown": 2591,
+    "likes": 33,
+    "comments": 1,
+    "seconds": 79
+   },
+   {
+    "code": "DYH7dFyI6ir",
+    "date": "2026-05-09",
+    "viewsShown": 13800,
+    "likes": 141,
+    "comments": 81,
+    "seconds": 27
+   },
+   {
+    "code": "DYDA6O5ov1q",
+    "date": "2026-05-07",
+    "viewsShown": 1441,
+    "likes": 45,
+    "comments": 5,
+    "seconds": 44
+   },
+   {
+    "code": "DYFO0pdoQgx",
+    "date": "2026-05-08",
+    "viewsShown": 2401,
+    "likes": 27,
+    "comments": 26,
+    "seconds": 48
+   },
+   {
+    "code": "DYFOMWJIhxw",
+    "date": "2026-05-08",
+    "viewsShown": 4132,
+    "likes": 39,
+    "comments": 12,
+    "seconds": 31
+   },
+   {
+    "code": "DYFT3kVIQsW",
+    "date": "2026-05-08",
+    "viewsShown": 22800,
+    "likes": 418,
+    "comments": 17,
+    "seconds": 44
+   },
+   {
+    "code": "DYH4WzrolZz",
+    "date": "2026-05-09",
+    "viewsShown": 3046,
+    "likes": 54,
+    "comments": 3,
+    "seconds": 76
+   },
+   {
+    "code": "DYFR7A3ow3o",
+    "date": "2026-05-08",
+    "viewsShown": 1528,
+    "likes": 31,
+    "comments": 1,
+    "seconds": 39
+   },
+   {
+    "code": "DYFPa-qIcm2",
+    "date": "2026-05-08",
+    "viewsShown": 2223,
+    "likes": 30,
+    "comments": 4,
+    "seconds": 47
+   },
+   {
+    "code": "DXzuDVIoREO",
+    "date": "2026-05-01",
+    "viewsShown": 1607,
+    "likes": 23,
+    "comments": 2,
+    "seconds": 38
+   },
+   {
+    "code": "DX4YP0yoEWj",
+    "date": "2026-05-03",
+    "viewsShown": 1203,
+    "likes": 25,
+    "comments": 3,
+    "seconds": 45
+   },
+   {
+    "code": "DXZsh1HiFHI",
+    "date": "2026-04-21",
+    "viewsShown": 1926,
+    "likes": 24,
+    "comments": 0,
+    "seconds": 23
+   },
+   {
+    "code": "DYDAclTIG3s",
+    "date": "2026-05-07",
+    "viewsShown": 4964,
+    "likes": 39,
+    "comments": 18,
+    "seconds": 25
+   },
+   {
+    "code": "DYATonhoU8B",
+    "date": "2026-05-06",
+    "viewsShown": 1868,
+    "likes": 33,
+    "comments": 6,
+    "seconds": 45
+   },
+   {
+    "code": "DYAz3OboBM9",
+    "date": "2026-05-06",
+    "viewsShown": 2900,
+    "likes": 27,
+    "comments": 8,
+    "seconds": 43
+   },
+   {
+    "code": "DYAyBoSoYE2",
+    "date": "2026-05-06",
+    "viewsShown": 2521,
+    "likes": 43,
+    "comments": 9,
+    "seconds": 47
+   },
+   {
+    "code": "DX96txxIPoX",
+    "date": "2026-05-05",
+    "viewsShown": 127000,
+    "likes": 3753,
+    "comments": 208,
+    "seconds": 47
+   },
+   {
+    "code": "DX94N39IWAa",
+    "date": "2026-05-05",
+    "viewsShown": 1730,
+    "likes": 21,
+    "comments": 1,
+    "seconds": 32
+   },
+   {
+    "code": "DX95EwuonjY",
+    "date": "2026-05-05",
+    "viewsShown": 1069,
+    "likes": 13,
+    "comments": 5,
+    "seconds": 43
+   },
+   {
+    "code": "DX73mviIOz_",
+    "date": "2026-05-04",
+    "viewsShown": 3392,
+    "likes": 55,
+    "comments": 12,
+    "seconds": 41
+   },
+   {
+    "code": "DX5dBl6o-dx",
+    "date": "2026-05-04",
+    "viewsShown": 1737,
+    "likes": 31,
+    "comments": 0,
+    "seconds": 49
+   },
+   {
+    "code": "DX4YrTtIIe6",
+    "date": "2026-05-03",
+    "viewsShown": 1363,
+    "likes": 30,
+    "comments": 5,
+    "seconds": 44
+   },
+   {
+    "code": "DX2Oj3dITTK",
+    "date": "2026-05-02",
+    "viewsShown": 2485,
+    "likes": 43,
+    "comments": 2,
+    "seconds": 25
+   },
+   {
+    "code": "DXzvVQOod-g",
+    "date": "2026-05-01",
+    "viewsShown": 2113,
+    "likes": 40,
+    "comments": 10,
+    "seconds": 55
+   },
+   {
+    "code": "DX1hSOno2zN",
+    "date": "2026-05-02",
+    "viewsShown": 2148,
+    "likes": 25,
+    "comments": 0,
+    "seconds": 50
+   },
+   {
+    "code": "DX4WCaqIsHO",
+    "date": "2026-05-03",
+    "viewsShown": 2876,
+    "likes": 26,
+    "comments": 5,
+    "seconds": 38
+   },
+   {
+    "code": "DXzuiunoyCD",
+    "date": "2026-05-01",
+    "viewsShown": 2567,
+    "likes": 48,
+    "comments": 13,
+    "seconds": 57
+   },
+   {
+    "code": "DX2OxyPo8tU",
+    "date": "2026-05-02",
+    "viewsShown": 15700,
+    "likes": 163,
+    "comments": 83,
+    "seconds": 35
+   },
+   {
+    "code": "DXzpA-NIke2",
+    "date": "2026-05-01",
+    "viewsShown": 3371,
+    "likes": 57,
+    "comments": 4,
+    "seconds": 51
+   },
+   {
+    "code": "DXzu9wtoXh2",
+    "date": "2026-05-01",
+    "viewsShown": 4407,
+    "likes": 56,
+    "comments": 21,
+    "seconds": 34
+   },
+   {
+    "code": "DXz3jmDoBm1",
+    "date": "2026-05-01",
+    "viewsShown": 11000,
+    "likes": 211,
+    "comments": 13,
+    "seconds": 60
+   },
+   {
+    "code": "DXwpr8pIF0U",
+    "date": "2026-04-30",
+    "viewsShown": 3487,
+    "likes": 51,
+    "comments": 6,
+    "seconds": 34
+   },
+   {
+    "code": "DXuINzViJRT",
+    "date": "2026-04-29",
+    "viewsShown": 5278,
+    "likes": 90,
+    "comments": 5,
+    "seconds": 38
+   },
+   {
+    "code": "DXo-dm1iEKu",
+    "date": "2026-04-27",
+    "viewsShown": 2114,
+    "likes": 21,
+    "comments": 4,
+    "seconds": 31
+   },
+   {
+    "code": "DXpHtgwiIIu",
+    "date": "2026-04-27",
+    "viewsShown": 1872,
+    "likes": 34,
+    "comments": 9,
+    "seconds": 32
+   },
+   {
+    "code": "DXpHOrDiLA_",
+    "date": "2026-04-27",
+    "viewsShown": 920,
+    "likes": 17,
+    "comments": 5,
+    "seconds": 38
+   },
+   {
+    "code": "DXpGHJAiMMS",
+    "date": "2026-04-27",
+    "viewsShown": 804,
+    "likes": 12,
+    "comments": 7,
+    "seconds": 38
+   },
+   {
+    "code": "DXmNTeeCFb4",
+    "date": "2026-04-26",
+    "viewsShown": 970,
+    "likes": 18,
+    "comments": 2,
+    "seconds": 39
+   },
+   {
+    "code": "DXb6MeniCh1",
+    "date": "2026-04-22",
+    "viewsShown": 678,
+    "likes": 7,
+    "comments": 1,
+    "seconds": 46
+   },
+   {
+    "code": "DXbtVNLiNW4",
+    "date": "2026-04-22",
+    "viewsShown": 3003,
+    "likes": 7,
+    "comments": 7,
+    "seconds": 5
+   },
+   {
+    "code": "DXaZ82WiCxe",
+    "date": "2026-04-21",
+    "viewsShown": 1718,
+    "likes": 25,
+    "comments": 5,
+    "seconds": 26
+   },
+   {
+    "code": "DXZ9kGNiMic",
+    "date": "2026-04-21",
+    "viewsShown": 627,
+    "likes": 10,
+    "comments": 16,
+    "seconds": 25
+   },
+   {
+    "code": "DXZytoYiNVa",
+    "date": "2026-04-21",
+    "viewsShown": 807,
+    "likes": 9,
+    "comments": 0,
+    "seconds": 8
+   },
+   {
+    "code": "DXZwjsxiL8m",
+    "date": "2026-04-21",
+    "viewsShown": 515,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 54
+   },
+   {
+    "code": "DXZphN4iFj3",
+    "date": "2026-04-21",
+    "viewsShown": 1791,
+    "likes": 26,
+    "comments": 1,
+    "seconds": 25
+   },
+   {
+    "code": "DXZkbskiDtQ",
+    "date": "2026-04-21",
+    "viewsShown": 411,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 20
+   },
+   {
+    "code": "DXZTGgECB-b",
+    "date": "2026-04-21",
+    "viewsShown": 2570,
+    "likes": 26,
+    "comments": 12,
+    "seconds": 19
+   },
+   {
+    "code": "DXZSYvPCCWn",
+    "date": "2026-04-21",
+    "viewsShown": 766,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 5
+   },
+   {
+    "code": "DXWvuWjiO7n",
+    "date": "2026-04-20",
+    "viewsShown": 2626,
+    "likes": 67,
+    "comments": 19,
+    "seconds": 8
+   },
+   {
+    "code": "DXW0ljmiMwd",
+    "date": "2026-04-20",
+    "viewsShown": 1838,
+    "likes": 12,
+    "comments": 0,
+    "seconds": 35
+   },
+   {
+    "code": "DXUirYoCFay",
+    "date": "2026-04-19",
+    "viewsShown": 1187,
+    "likes": 17,
+    "comments": 0,
+    "seconds": 9
+   },
+   {
+    "code": "DXUidfGiEUe",
+    "date": "2026-04-19",
+    "viewsShown": 684,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 9
+   },
+   {
+    "code": "DXPmIB5CLCt",
+    "date": "2026-04-17",
+    "viewsShown": 837,
+    "likes": 8,
+    "comments": 3,
+    "seconds": 28
+   },
+   {
+    "code": "DXPlo8RiBrC",
+    "date": "2026-04-17",
+    "viewsShown": 281,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 35
+   },
+   {
+    "code": "DXPXhE9iNaU",
+    "date": "2026-04-17",
+    "viewsShown": 432,
+    "likes": 9,
+    "comments": 1,
+    "seconds": 42
+   },
+   {
+    "code": "DXPWUyhCPRj",
+    "date": "2026-04-17",
+    "viewsShown": 320,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 20
+   },
+   {
+    "code": "DXO-CaKCNzh",
+    "date": "2026-04-17",
+    "viewsShown": 513,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 34
+   },
+   {
+    "code": "DXNHMGMCCn1",
+    "date": "2026-04-16",
+    "viewsShown": 420,
+    "likes": 8,
+    "comments": 2,
+    "seconds": 56
+   },
+   {
+    "code": "DXNGovBCOwS",
+    "date": "2026-04-16",
+    "viewsShown": 888,
+    "likes": 7,
+    "comments": 0,
+    "seconds": 60
+   },
+   {
+    "code": "DXM7XadiEeK",
+    "date": "2026-04-16",
+    "viewsShown": 1397,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 17
+   },
+   {
+    "code": "DXM46K3iO_u",
+    "date": "2026-04-16",
+    "viewsShown": 764,
+    "likes": 10,
+    "comments": 0,
+    "seconds": 49
+   },
+   {
+    "code": "DXM4SnhCBSB",
+    "date": "2026-04-16",
+    "viewsShown": 2300,
+    "likes": 19,
+    "comments": 1,
+    "seconds": 21
+   },
+   {
+    "code": "DXMplrUCLMO",
+    "date": "2026-04-16",
+    "viewsShown": 524,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 14
+   },
+   {
+    "code": "DXMpJDSiOE9",
+    "date": "2026-04-16",
+    "viewsShown": 15000,
+    "likes": 35,
+    "comments": 8,
+    "seconds": 43
+   },
+   {
+    "code": "DXK4zyhCK3p",
+    "date": "2026-04-15",
+    "viewsShown": 904,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 35
+   },
+   {
+    "code": "DXFMvFsCAkt",
+    "date": "2026-04-13",
+    "viewsShown": 1334,
+    "likes": 25,
+    "comments": 0,
+    "seconds": 29
+   },
+   {
+    "code": "DXCeP5sCJgG",
+    "date": "2026-04-12",
+    "viewsShown": 14900,
+    "likes": 83,
+    "comments": 50,
+    "seconds": 10
+   },
+   {
+    "code": "DXCcDX5CEYx",
+    "date": "2026-04-12",
+    "viewsShown": 620,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 19
+   },
+   {
+    "code": "DXCbRpKCLlg",
+    "date": "2026-04-12",
+    "viewsShown": 371,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 33
+   },
+   {
+    "code": "DW_mmYMiGjn",
+    "date": "2026-04-11",
+    "viewsShown": 567,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 60
+   },
+   {
+    "code": "DW_l7bBCI0P",
+    "date": "2026-04-11",
+    "viewsShown": 501,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 34
+   },
+   {
+    "code": "DW_k5ibiOzS",
+    "date": "2026-04-11",
+    "viewsShown": 300,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 17
+   },
+   {
+    "code": "DW_kHgbiA1i",
+    "date": "2026-04-11",
+    "viewsShown": 509,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 53
+   },
+   {
+    "code": "DW-SojuiGpy",
+    "date": "2026-04-11",
+    "viewsShown": 798,
+    "likes": 21,
+    "comments": 5,
+    "seconds": 31
+   },
+   {
+    "code": "DW9orhsCPNw",
+    "date": "2026-04-10",
+    "viewsShown": 1317,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 52
+   },
+   {
+    "code": "DW9oRDTiFxb",
+    "date": "2026-04-10",
+    "viewsShown": 1333,
+    "likes": 12,
+    "comments": 4,
+    "seconds": 52
+   },
+   {
+    "code": "DW9khvHCKwm",
+    "date": "2026-04-10",
+    "viewsShown": 556,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 139
+   },
+   {
+    "code": "DW9iASUiPS7",
+    "date": "2026-04-10",
+    "viewsShown": 403,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 34
+   },
+   {
+    "code": "DW9hZUHiEfw",
+    "date": "2026-04-10",
+    "viewsShown": 638,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 118
+   },
+   {
+    "code": "DW9DKWtiD8T",
+    "date": "2026-04-10",
+    "viewsShown": 646,
+    "likes": 10,
+    "comments": 1,
+    "seconds": 28
+   },
+   {
+    "code": "DW9BIqAiOMC",
+    "date": "2026-04-10",
+    "viewsShown": 489,
+    "likes": 4,
+    "comments": 1,
+    "seconds": 13
+   },
+   {
+    "code": "DW9AT-9iOgJ",
+    "date": "2026-04-10",
+    "viewsShown": 505,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 42
+   },
+   {
+    "code": "DW4fc_2CIqI",
+    "date": "2026-04-08",
+    "viewsShown": 401,
+    "likes": 8,
+    "comments": 1,
+    "seconds": 31
+   },
+   {
+    "code": "DWy8pJEEeRN",
+    "date": "2026-04-06",
+    "viewsShown": 324,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 18
+   },
+   {
+    "code": "DWy5hVKkSzY",
+    "date": "2026-04-06",
+    "viewsShown": 1022,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 28
+   },
+   {
+    "code": "DWtltbCiPVU",
+    "date": "2026-04-04",
+    "viewsShown": 3210,
+    "likes": 17,
+    "comments": 3,
+    "seconds": 37
+   },
+   {
+    "code": "DWtj8sGCJtW",
+    "date": "2026-04-04",
+    "viewsShown": 279,
+    "likes": 9,
+    "comments": 1,
+    "seconds": 33
+   },
+   {
+    "code": "DWrIVkniL_N",
+    "date": "2026-04-03",
+    "viewsShown": 2974,
+    "likes": 25,
+    "comments": 5,
+    "seconds": 19
+   },
+   {
+    "code": "DWrENQ0iIfn",
+    "date": "2026-04-03",
+    "viewsShown": 453,
+    "likes": 3,
+    "comments": 1,
+    "seconds": 32
+   },
+   {
+    "code": "DWrC67qiAIv",
+    "date": "2026-04-03",
+    "viewsShown": 542,
+    "likes": 13,
+    "comments": 3,
+    "seconds": 16
+   },
+   {
+    "code": "DWrCaEnCIcv",
+    "date": "2026-04-03",
+    "viewsShown": 502,
+    "likes": 8,
+    "comments": 1,
+    "seconds": 59
+   },
+   {
+    "code": "DWq_wBqiA0N",
+    "date": "2026-04-03",
+    "viewsShown": 447,
+    "likes": 5,
+    "comments": 1,
+    "seconds": 43
+   },
+   {
+    "code": "DWom_DbB78n",
+    "date": "2026-04-02",
+    "viewsShown": 293,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 27
+   },
+   {
+    "code": "DWmg8wbCHiu",
+    "date": "2026-04-01",
+    "viewsShown": 840,
+    "likes": 9,
+    "comments": 2,
+    "seconds": 11
+   },
+   {
+    "code": "DWmdoYiCHvO",
+    "date": "2026-04-01",
+    "viewsShown": 489,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 7
+   },
+   {
+    "code": "DWjhU0ciCjS",
+    "date": "2026-03-31",
+    "viewsShown": 2914,
+    "likes": 22,
+    "comments": 0,
+    "seconds": 3
+   },
+   {
+    "code": "DWhPjl4CIFF",
+    "date": "2026-03-30",
+    "viewsShown": 235,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 56
+   },
+   {
+    "code": "DWgxMcOiH7e",
+    "date": "2026-03-30",
+    "viewsShown": 400,
+    "likes": 5,
+    "comments": 1,
+    "seconds": 63
+   },
+   {
+    "code": "DWehuXriHo2",
+    "date": "2026-03-29",
+    "viewsShown": 358,
+    "likes": 4,
+    "comments": 1,
+    "seconds": 21
+   },
+   {
+    "code": "DWXQFDhCOqV",
+    "date": "2026-03-26",
+    "viewsShown": 1846,
+    "likes": 18,
+    "comments": 0,
+    "seconds": 7
+   },
+   {
+    "code": "DWWewuriMxH",
+    "date": "2026-03-26",
+    "viewsShown": 1251,
+    "likes": 5,
+    "comments": 1,
+    "seconds": 27
+   },
+   {
+    "code": "DWWcOUOiOEv",
+    "date": "2026-03-26",
+    "viewsShown": 1194,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 11
+   },
+   {
+    "code": "DWWbGn2CM9G",
+    "date": "2026-03-26",
+    "viewsShown": 485,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 6
+   },
+   {
+    "code": "DWUqOoDCDU-",
+    "date": "2026-03-25",
+    "viewsShown": 219,
+    "likes": 2,
+    "comments": 1,
+    "seconds": 36
+   },
+   {
+    "code": "DWUKv68CHsA",
+    "date": "2026-03-25",
+    "viewsShown": 742,
+    "likes": 7,
+    "comments": 0,
+    "seconds": 39
+   },
+   {
+    "code": "DWEuk01iPZ-",
+    "date": "2026-03-19",
+    "viewsShown": 162,
+    "likes": 5,
+    "comments": 2,
+    "seconds": 30
+   },
+   {
+    "code": "DVbnPdiiEl-",
+    "date": "2026-03-03",
+    "viewsShown": 407,
+    "likes": 12,
+    "comments": 2,
+    "seconds": 30
+   },
+   {
+    "code": "DVTspG4iHoy",
+    "date": "2026-02-28",
+    "viewsShown": 2145,
+    "likes": 33,
+    "comments": 0,
+    "seconds": 6
+   },
+   {
+    "code": "DVM_4TViFyz",
+    "date": "2026-02-26",
+    "viewsShown": 2593,
+    "likes": 33,
+    "comments": 2,
+    "seconds": 7
+   },
+   {
+    "code": "DVI8hqziPBy",
+    "date": "2026-02-24",
+    "viewsShown": 854,
+    "likes": 13,
+    "comments": 2,
+    "seconds": 7
+   },
+   {
+    "code": "DVG57mnCPwE",
+    "date": "2026-02-23",
+    "viewsShown": 3164,
+    "likes": 19,
+    "comments": 0,
+    "seconds": 2
+   },
+   {
+    "code": "DVBf5txiGJA",
+    "date": "2026-02-21",
+    "viewsShown": 426,
+    "likes": 7,
+    "comments": 1,
+    "seconds": 30
+   },
+   {
+    "code": "DU_Nq-VCNvf",
+    "date": "2026-02-20",
+    "viewsShown": 638,
+    "likes": 17,
+    "comments": 1,
+    "seconds": 54
+   },
+   {
+    "code": "DU9TMpMiDED",
+    "date": "2026-02-19",
+    "viewsShown": 259,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 32
+   },
+   {
+    "code": "DU9E9nhiEHq",
+    "date": "2026-02-19",
+    "viewsShown": 1703,
+    "likes": 29,
+    "comments": 3,
+    "seconds": 11
+   },
+   {
+    "code": "DU8yM9CiBnh",
+    "date": "2026-02-19",
+    "viewsShown": 226,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 39
+   },
+   {
+    "code": "DU8fRWbCJbr",
+    "date": "2026-02-19",
+    "viewsShown": 644,
+    "likes": 26,
+    "comments": 4,
+    "seconds": 8
+   },
+   {
+    "code": "DU6tkQ-iJtM",
+    "date": "2026-02-18",
+    "viewsShown": 215,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 169
+   },
+   {
+    "code": "DU5ntDnCENl",
+    "date": "2026-02-18",
+    "viewsShown": 1172,
+    "likes": 10,
+    "comments": 2,
+    "seconds": 41
+   },
+   {
+    "code": "DU4V2ZIiFc_",
+    "date": "2026-02-18",
+    "viewsShown": 203,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 172
+   },
+   {
+    "code": "DU4Byy_CII8",
+    "date": "2026-02-17",
+    "viewsShown": 240,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 53
+   },
+   {
+    "code": "DU3pcGsCByS",
+    "date": "2026-02-17",
+    "viewsShown": 225,
+    "likes": 6,
+    "comments": 1,
+    "seconds": 68
+   },
+   {
+    "code": "DU2Fj17FQRR",
+    "date": "2026-02-17",
+    "viewsShown": 620,
+    "likes": 10,
+    "comments": 1,
+    "seconds": 13
+   },
+   {
+    "code": "DU11dLiCJn0",
+    "date": "2026-02-17",
+    "viewsShown": 239,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 52
+   },
+   {
+    "code": "DU1rEKqCARk",
+    "date": "2026-02-17",
+    "viewsShown": 281,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 72
+   },
+   {
+    "code": "DU1KyCTiHBv",
+    "date": "2026-02-16",
+    "viewsShown": 425,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 23
+   },
+   {
+    "code": "DUylJCliKwh",
+    "date": "2026-02-15",
+    "viewsShown": 77,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 358
+   },
+   {
+    "code": "DUyAFO0lau7",
+    "date": "2026-02-15",
+    "viewsShown": 181,
+    "likes": 0,
+    "comments": 0,
+    "seconds": 76
+   },
+   {
+    "code": "DUwjm-5CHjt",
+    "date": "2026-02-15",
+    "viewsShown": 293,
+    "likes": 10,
+    "comments": 0,
+    "seconds": 30
+   },
+   {
+    "code": "DUvp74PiN0O",
+    "date": "2026-02-14",
+    "viewsShown": 134,
+    "likes": 10,
+    "comments": 0,
+    "seconds": 60
+   },
+   {
+    "code": "DUvmH9AiL0i",
+    "date": "2026-02-14",
+    "viewsShown": 264,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 54
+   },
+   {
+    "code": "DUtEPiAlU31",
+    "date": "2026-02-13",
+    "viewsShown": 204,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 54
+   },
+   {
+    "code": "DUrqdC7FaTk",
+    "date": "2026-02-13",
+    "viewsShown": 228,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 78
+   },
+   {
+    "code": "DUq5vRclYrf",
+    "date": "2026-02-12",
+    "viewsShown": 1204,
+    "likes": 12,
+    "comments": 2,
+    "seconds": 38
+   },
+   {
+    "code": "DUq0B_AiPtz",
+    "date": "2026-02-12",
+    "viewsShown": 212,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 17
+   },
+   {
+    "code": "DUquOp8CNAX",
+    "date": "2026-02-12",
+    "viewsShown": 306,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 37
+   },
+   {
+    "code": "DUqq69OCBgz",
+    "date": "2026-02-12",
+    "viewsShown": 268,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 104
+   },
+   {
+    "code": "DUorMLSCMuy",
+    "date": "2026-02-11",
+    "viewsShown": 201,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 46
+   },
+   {
+    "code": "DUoSBhVCIcl",
+    "date": "2026-02-11",
+    "viewsShown": 628,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 50
+   },
+   {
+    "code": "DUlW-dEFeiE",
+    "date": "2026-02-11",
+    "viewsShown": 2786,
+    "likes": 27,
+    "comments": 0,
+    "seconds": 30
+   },
+   {
+    "code": "DUnuEr1lV8H",
+    "date": "2026-02-11",
+    "viewsShown": 246,
+    "likes": 3,
+    "comments": 1,
+    "seconds": 136
+   },
+   {
+    "code": "DUmjbG-CGOB",
+    "date": "2026-02-11",
+    "viewsShown": 270,
+    "likes": 0,
+    "comments": 0,
+    "seconds": 13
+   },
+   {
+    "code": "DUmb-WkiFBM",
+    "date": "2026-02-11",
+    "viewsShown": 261,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 19
+   },
+   {
+    "code": "DUmbBgVCJL0",
+    "date": "2026-02-11",
+    "viewsShown": 64,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 435
+   },
+   {
+    "code": "DUmXX8cCKjf",
+    "date": "2026-02-11",
+    "viewsShown": 193,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 43
+   },
+   {
+    "code": "DUl_nQLlZ4d",
+    "date": "2026-02-10",
+    "viewsShown": 1742,
+    "likes": 32,
+    "comments": 2,
+    "seconds": 38
+   },
+   {
+    "code": "DUlV3H7lUMQ",
+    "date": "2026-02-10",
+    "viewsShown": 716,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 110
+   },
+   {
+    "code": "DUlJZ13iDMy",
+    "date": "2026-02-10",
+    "viewsShown": 53,
+    "likes": 1,
+    "comments": 11,
+    "seconds": 428
+   },
+   {
+    "code": "DUlF48rCOkL",
+    "date": "2026-02-10",
+    "viewsShown": 695,
+    "likes": 14,
+    "comments": 0,
+    "seconds": 44
+   },
+   {
+    "code": "DUlBVNoiBtd",
+    "date": "2026-02-10",
+    "viewsShown": 196,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 35
+   },
+   {
+    "code": "DUj5-K0CCiS",
+    "date": "2026-02-10",
+    "viewsShown": 232,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 86
+   },
+   {
+    "code": "DUjRMf0CBm7",
+    "date": "2026-02-09",
+    "viewsShown": 220,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 56
+   },
+   {
+    "code": "DUjP3P2iL0f",
+    "date": "2026-02-09",
+    "viewsShown": 63,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 271
+   },
+   {
+    "code": "DUcLGBeCEd_",
+    "date": "2026-02-07",
+    "viewsShown": 88,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 12
+   },
+   {
+    "code": "DUbvFLaCKR7",
+    "date": "2026-02-06",
+    "viewsShown": 219,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 23
+   },
+   {
+    "code": "DUbCl8ECATl",
+    "date": "2026-02-06",
+    "viewsShown": 263,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 4
+   },
+   {
+    "code": "DUZoauNCOtb",
+    "date": "2026-02-06",
+    "viewsShown": 304,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 33
+   },
+   {
+    "code": "DUV5zdQCIwx",
+    "date": "2026-02-04",
+    "viewsShown": 198,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 42
+   },
+   {
+    "code": "DUUJhcFCKYM",
+    "date": "2026-02-03",
+    "viewsShown": 141,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 97
+   },
+   {
+    "code": "DUTk7SRlXHe",
+    "date": "2026-02-03",
+    "viewsShown": 204,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 2
+   },
+   {
+    "code": "DUOPL_fiBrr",
+    "date": "2026-02-01",
+    "viewsShown": 241,
+    "likes": 7,
+    "comments": 2,
+    "seconds": 86
+   },
+   {
+    "code": "DUOEVTrCNct",
+    "date": "2026-02-01",
+    "viewsShown": 73,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 435
+   },
+   {
+    "code": "DT4LIS5CGD3",
+    "date": "2026-01-24",
+    "viewsShown": 194,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 105
+   },
+   {
+    "code": "DT4ICMkiCai",
+    "date": "2026-01-24",
+    "viewsShown": 248,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 56
+   },
+   {
+    "code": "DT1Ykk7lWT4",
+    "date": "2026-01-23",
+    "viewsShown": 1227,
+    "likes": 55,
+    "comments": 1,
+    "seconds": 5
+   },
+   {
+    "code": "DT1XwtQCGkf",
+    "date": "2026-01-23",
+    "viewsShown": 222,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 57
+   },
+   {
+    "code": "DTywxdOCCws",
+    "date": "2026-01-22",
+    "viewsShown": 233,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 31
+   },
+   {
+    "code": "DTwPNG2CNYX",
+    "date": "2026-01-21",
+    "viewsShown": 245,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 86
+   },
+   {
+    "code": "DTv9idiiIYL",
+    "date": "2026-01-20",
+    "viewsShown": 258,
+    "likes": 3,
+    "comments": 1,
+    "seconds": 53
+   },
+   {
+    "code": "DTveSXbCM0p",
+    "date": "2026-01-20",
+    "viewsShown": 289,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 38
+   },
+   {
+    "code": "DTqCpCZiDK2",
+    "date": "2026-01-18",
+    "viewsShown": 340,
+    "likes": 4,
+    "comments": 1,
+    "seconds": 16
+   },
+   {
+    "code": "DToju7viGgg",
+    "date": "2026-01-18",
+    "viewsShown": 2524,
+    "likes": 15,
+    "comments": 2,
+    "seconds": 7
+   },
+   {
+    "code": "DToDTx0iCsk",
+    "date": "2026-01-17",
+    "viewsShown": 352,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 44
+   },
+   {
+    "code": "DToB-kQiNpv",
+    "date": "2026-01-17",
+    "viewsShown": 214,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 48
+   },
+   {
+    "code": "DToBZFxCMGu",
+    "date": "2026-01-17",
+    "viewsShown": 262,
+    "likes": 9,
+    "comments": 2,
+    "seconds": 43
+   },
+   {
+    "code": "DTnoloGiPvh",
+    "date": "2026-01-17",
+    "viewsShown": 260,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 39
+   },
+   {
+    "code": "DTlwsgHCLnj",
+    "date": "2026-01-16",
+    "viewsShown": 260,
+    "likes": 10,
+    "comments": 0,
+    "seconds": 36
+   },
+   {
+    "code": "DTk5nOzCCQD",
+    "date": "2026-01-16",
+    "viewsShown": 381,
+    "likes": 8,
+    "comments": 1,
+    "seconds": 60
+   },
+   {
+    "code": "DTjW6N2iOz8",
+    "date": "2026-01-16",
+    "viewsShown": 2401,
+    "likes": 73,
+    "comments": 3,
+    "seconds": 65
+   },
+   {
+    "code": "DTjJREDCI39",
+    "date": "2026-01-15",
+    "viewsShown": 222,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 55
+   },
+   {
+    "code": "DTiQjRfCH0y",
+    "date": "2026-01-15",
+    "viewsShown": 1389,
+    "likes": 19,
+    "comments": 0,
+    "seconds": 35
+   },
+   {
+    "code": "DTg2zGMFcDR",
+    "date": "2026-01-15",
+    "viewsShown": 359,
+    "likes": 4,
+    "comments": 1,
+    "seconds": 11
+   },
+   {
+    "code": "DTeYWTQiB04",
+    "date": "2026-01-14",
+    "viewsShown": 208,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 57
+   },
+   {
+    "code": "DTgshsaiGCG",
+    "date": "2026-01-15",
+    "viewsShown": 292,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 27
+   },
+   {
+    "code": "DTgHeelCMsj",
+    "date": "2026-01-14",
+    "viewsShown": 181,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 47
+   },
+   {
+    "code": "DTfr0GDlT8R",
+    "date": "2026-01-14",
+    "viewsShown": 318,
+    "likes": 11,
+    "comments": 3,
+    "seconds": 33
+   },
+   {
+    "code": "DTeQ1tJlWOJ",
+    "date": "2026-01-14",
+    "viewsShown": 208,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 36
+   },
+   {
+    "code": "DTds3xlCC-M",
+    "date": "2026-01-13",
+    "viewsShown": 267,
+    "likes": 16,
+    "comments": 0,
+    "seconds": 45
+   },
+   {
+    "code": "DTLmeNxiKQH",
+    "date": "2026-01-06",
+    "viewsShown": 373,
+    "likes": 16,
+    "comments": 5,
+    "seconds": 44
+   },
+   {
+    "code": "DTA-VyAiOAI",
+    "date": "2026-01-02",
+    "viewsShown": 222,
+    "likes": 7,
+    "comments": 0,
+    "seconds": 56
+   },
+   {
+    "code": "DS5Hy7YiKVC",
+    "date": "2025-12-30",
+    "viewsShown": 254,
+    "likes": 9,
+    "comments": 0,
+    "seconds": 35
+   },
+   {
+    "code": "DS3PAMyiMaQ",
+    "date": "2025-12-29",
+    "viewsShown": 306,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 10
+   },
+   {
+    "code": "DS3L9dZCBzY",
+    "date": "2025-12-29",
+    "viewsShown": 204,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 51
+   },
+   {
+    "code": "DS3HlOYCGrz",
+    "date": "2025-12-29",
+    "viewsShown": 218,
+    "likes": 3,
+    "comments": 1,
+    "seconds": 39
+   },
+   {
+    "code": "DSpkaZniO1S",
+    "date": "2025-12-24",
+    "viewsShown": 263,
+    "likes": 16,
+    "comments": 1,
+    "seconds": 94
+   },
+   {
+    "code": "DSktxuhiMy_",
+    "date": "2025-12-22",
+    "viewsShown": 286,
+    "likes": 9,
+    "comments": 2,
+    "seconds": 78
+   },
+   {
+    "code": "DSKk2h0CGBJ",
+    "date": "2025-12-12",
+    "viewsShown": 5862,
+    "likes": 83,
+    "comments": 5,
+    "seconds": 13
+   },
+   {
+    "code": "DSIQJzSiF-f",
+    "date": "2025-12-11",
+    "viewsShown": 3001,
+    "likes": 49,
+    "comments": 3,
+    "seconds": 49
+   },
+   {
+    "code": "DSF2BgUCDwO",
+    "date": "2025-12-10",
+    "viewsShown": 2561,
+    "likes": 33,
+    "comments": 2,
+    "seconds": 36
+   },
+   {
+    "code": "DSFrGsRCGqv",
+    "date": "2025-12-10",
+    "viewsShown": 1940,
+    "likes": 53,
+    "comments": 3,
+    "seconds": 12
+   },
+   {
+    "code": "DSDogdmCBIU",
+    "date": "2025-12-09",
+    "viewsShown": 407,
+    "likes": 19,
+    "comments": 2,
+    "seconds": 106
+   },
+   {
+    "code": "DSDHa2PiG3q",
+    "date": "2025-12-09",
+    "viewsShown": 376,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 22
+   },
+   {
+    "code": "DR95bQRCKpK",
+    "date": "2025-12-07",
+    "viewsShown": 388,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 25
+   },
+   {
+    "code": "DR5AaehiPSU",
+    "date": "2025-12-05",
+    "viewsShown": 1876,
+    "likes": 21,
+    "comments": 0,
+    "seconds": 11
+   },
+   {
+    "code": "DR45qtZCMjO",
+    "date": "2025-12-05",
+    "viewsShown": 448,
+    "likes": 9,
+    "comments": 1,
+    "seconds": 3
+   },
+   {
+    "code": "DR2mpZ-DzUK",
+    "date": "2025-12-04",
+    "viewsShown": 300,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 45
+   },
+   {
+    "code": "DR18XGjiCA_",
+    "date": "2025-12-04",
+    "viewsShown": 295,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 52
+   },
+   {
+    "code": "DR0OoW1iO_V",
+    "date": "2025-12-03",
+    "viewsShown": 380,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 42
+   },
+   {
+    "code": "DRwyqhwCGqZ",
+    "date": "2025-12-02",
+    "viewsShown": 247,
+    "likes": 7,
+    "comments": 0,
+    "seconds": 59
+   },
+   {
+    "code": "DRvbLTgCIYh",
+    "date": "2025-12-02",
+    "viewsShown": 327,
+    "likes": 11,
+    "comments": 4,
+    "seconds": 56
+   },
+   {
+    "code": "DRsm15AiDz0",
+    "date": "2025-11-30",
+    "viewsShown": 217,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 80
+   },
+   {
+    "code": "DRsHE2kiJO-",
+    "date": "2025-11-30",
+    "viewsShown": 369,
+    "likes": 11,
+    "comments": 2,
+    "seconds": 66
+   },
+   {
+    "code": "DRrxnrtiG6h",
+    "date": "2025-11-30",
+    "viewsShown": 614,
+    "likes": 4,
+    "comments": 2,
+    "seconds": 104
+   },
+   {
+    "code": "DRpde14iMix",
+    "date": "2025-11-29",
+    "viewsShown": 374,
+    "likes": 10,
+    "comments": 6,
+    "seconds": 66
+   },
+   {
+    "code": "DRm8HZ6iFdX",
+    "date": "2025-11-28",
+    "viewsShown": 303,
+    "likes": 7,
+    "comments": 1,
+    "seconds": 46
+   },
+   {
+    "code": "DRm4XUZCPrY",
+    "date": "2025-11-28",
+    "viewsShown": 370,
+    "likes": 13,
+    "comments": 1,
+    "seconds": 30
+   },
+   {
+    "code": "DRm19xwiDQ1",
+    "date": "2025-11-28",
+    "viewsShown": 80,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 378
+   },
+   {
+    "code": "DRmqXcnjZAW",
+    "date": "2025-11-28",
+    "viewsShown": 149,
+    "likes": 1,
+    "comments": 1,
+    "seconds": 57
+   },
+   {
+    "code": "DRk9Xrwjdi-",
+    "date": "2025-11-27",
+    "viewsShown": 277,
+    "likes": 6,
+    "comments": 1,
+    "seconds": 93
+   },
+   {
+    "code": "DRiOMVKCGDm",
+    "date": "2025-11-26",
+    "viewsShown": 259,
+    "likes": 4,
+    "comments": 1,
+    "seconds": 42
+   },
+   {
+    "code": "DRiMCVCiA3O",
+    "date": "2025-11-26",
+    "viewsShown": 213,
+    "likes": 3,
+    "comments": 1,
+    "seconds": 146
+   },
+   {
+    "code": "DRiDGt_CFVx",
+    "date": "2025-11-26",
+    "viewsShown": 321,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 47
+   },
+   {
+    "code": "DRh3HlVCJmF",
+    "date": "2025-11-26",
+    "viewsShown": 276,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 46
+   },
+   {
+    "code": "DRhqEvNiPKK",
+    "date": "2025-11-26",
+    "viewsShown": 305,
+    "likes": 5,
+    "comments": 1,
+    "seconds": 69
+   },
+   {
+    "code": "DRhlpExiKSY",
+    "date": "2025-11-26",
+    "viewsShown": 197,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 42
+   },
+   {
+    "code": "DRhjbA_iBx2",
+    "date": "2025-11-26",
+    "viewsShown": 273,
+    "likes": 2,
+    "comments": 1,
+    "seconds": 72
+   },
+   {
+    "code": "DRheKjLCGDX",
+    "date": "2025-11-26",
+    "viewsShown": 223,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 45
+   },
+   {
+    "code": "DRfjaa0CF4b",
+    "date": "2025-11-25",
+    "viewsShown": 252,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 75
+   },
+   {
+    "code": "DRfXECEiK1f",
+    "date": "2025-11-25",
+    "viewsShown": 221,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 13
+   },
+   {
+    "code": "DRfMTZQCKPd",
+    "date": "2025-11-25",
+    "viewsShown": 230,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 56
+   },
+   {
+    "code": "DRdBurdCNIz",
+    "date": "2025-11-24",
+    "viewsShown": 553,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 32
+   },
+   {
+    "code": "DRcqpW4iIE0",
+    "date": "2025-11-24",
+    "viewsShown": 348,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 0
+   },
+   {
+    "code": "DRavi__DcRX",
+    "date": "2025-11-23",
+    "viewsShown": 4007,
+    "likes": 10,
+    "comments": 3,
+    "seconds": 49
+   },
+   {
+    "code": "DRaby3aCLUE",
+    "date": "2025-11-23",
+    "viewsShown": 4075,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 18
+   },
+   {
+    "code": "DRXHncDiABj",
+    "date": "2025-11-22",
+    "viewsShown": 347,
+    "likes": 10,
+    "comments": 0,
+    "seconds": 34
+   },
+   {
+    "code": "DRWM4-EDV58",
+    "date": "2025-11-22",
+    "viewsShown": 5220,
+    "likes": 13,
+    "comments": 1,
+    "seconds": 3
+   },
+   {
+    "code": "DRVU_6PiG1B",
+    "date": "2025-11-21",
+    "viewsShown": 405,
+    "likes": 11,
+    "comments": 0,
+    "seconds": 98
+   },
+   {
+    "code": "DRVTswdiP54",
+    "date": "2025-11-21",
+    "viewsShown": 250,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 8
+   },
+   {
+    "code": "DRVJFoliOWE",
+    "date": "2025-11-21",
+    "viewsShown": 259,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 29
+   },
+   {
+    "code": "DRU-RCSiC7l",
+    "date": "2025-11-21",
+    "viewsShown": 1938,
+    "likes": 31,
+    "comments": 3,
+    "seconds": 41
+   },
+   {
+    "code": "DRUmQHoiHpc",
+    "date": "2025-11-21",
+    "viewsShown": 214,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 58
+   },
+   {
+    "code": "DRUkx0pCFxr",
+    "date": "2025-11-21",
+    "viewsShown": 243,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 48
+   },
+   {
+    "code": "DRSAklliNtX",
+    "date": "2025-11-20",
+    "viewsShown": 288,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 45
+   },
+   {
+    "code": "DRSAJJ8iPen",
+    "date": "2025-11-20",
+    "viewsShown": 213,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 70
+   },
+   {
+    "code": "DRQzWmCCL1M",
+    "date": "2025-11-20",
+    "viewsShown": 604,
+    "likes": 7,
+    "comments": 0,
+    "seconds": 55
+   },
+   {
+    "code": "DRQx3FjiFht",
+    "date": "2025-11-20",
+    "viewsShown": 302,
+    "likes": 0,
+    "comments": 0,
+    "seconds": 27
+   },
+   {
+    "code": "DRQW3gVCB3Z",
+    "date": "2025-11-19",
+    "viewsShown": 281,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 45
+   },
+   {
+    "code": "DRNe3Qoj-Pk",
+    "date": "2025-11-18",
+    "viewsShown": 194,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 80
+   },
+   {
+    "code": "DRKU2tTEcmC",
+    "date": "2025-11-17",
+    "viewsShown": 263,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 14
+   },
+   {
+    "code": "DRKTOGYkWVD",
+    "date": "2025-11-17",
+    "viewsShown": 221,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 13
+   },
+   {
+    "code": "DRKSPP5ERYH",
+    "date": "2025-11-17",
+    "viewsShown": 119,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 104
+   },
+   {
+    "code": "DRAdnx5iAiJ",
+    "date": "2025-11-13",
+    "viewsShown": 385,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 8
+   },
+   {
+    "code": "DRAFMRwDRs-",
+    "date": "2025-11-13",
+    "viewsShown": 99,
+    "likes": 1,
+    "comments": 1,
+    "seconds": 61
+   },
+   {
+    "code": "DRAAG-uiBEk",
+    "date": "2025-11-13",
+    "viewsShown": 164,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 36
+   },
+   {
+    "code": "DQ-rSXFCFRt",
+    "date": "2025-11-13",
+    "viewsShown": 71,
+    "likes": 6,
+    "comments": 1,
+    "seconds": 14
+   },
+   {
+    "code": "DQ-ajKrjflj",
+    "date": "2025-11-12",
+    "viewsShown": 449,
+    "likes": 8,
+    "comments": 2,
+    "seconds": 53
+   },
+   {
+    "code": "DQ-H-cBiAMh",
+    "date": "2025-11-12",
+    "viewsShown": 79,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 79
+   },
+   {
+    "code": "DQ94kCQD2M2",
+    "date": "2025-11-12",
+    "viewsShown": 173,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 52
+   },
+   {
+    "code": "DQ7MuTXD7AM",
+    "date": "2025-11-11",
+    "viewsShown": 711,
+    "likes": 12,
+    "comments": 2,
+    "seconds": 43
+   },
+   {
+    "code": "DQ6zqzdCBWY",
+    "date": "2025-11-11",
+    "viewsShown": 191,
+    "likes": 7,
+    "comments": 0,
+    "seconds": 36
+   },
+   {
+    "code": "DQ6yv_uCEFB",
+    "date": "2025-11-11",
+    "viewsShown": 166,
+    "likes": 4,
+    "comments": 1,
+    "seconds": 154
+   },
+   {
+    "code": "DQ6wD9jCFqg",
+    "date": "2025-11-11",
+    "viewsShown": 75,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 43
+   },
+   {
+    "code": "DQ4ScDhiG3_",
+    "date": "2025-11-10",
+    "viewsShown": 1141,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 119
+   },
+   {
+    "code": "DQ2sZvKjXGg",
+    "date": "2025-11-09",
+    "viewsShown": 181,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 133
+   },
+   {
+    "code": "DQw97R6j0Y7",
+    "date": "2025-11-07",
+    "viewsShown": 75,
+    "likes": 4,
+    "comments": 1,
+    "seconds": 31
+   },
+   {
+    "code": "DQwrucMiJJT",
+    "date": "2025-11-07",
+    "viewsShown": 157,
+    "likes": 1,
+    "comments": 0,
+    "seconds": 101
+   },
+   {
+    "code": "DQwYZDriJGk",
+    "date": "2025-11-07",
+    "viewsShown": 218,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 72
+   },
+   {
+    "code": "DQu_wKfjUyb",
+    "date": "2025-11-06",
+    "viewsShown": 184,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 37
+   },
+   {
+    "code": "DQuAdq0ERWq",
+    "date": "2025-11-06",
+    "viewsShown": 783,
+    "likes": 13,
+    "comments": 0,
+    "seconds": 52
+   },
+   {
+    "code": "DQtjhKZEQCo",
+    "date": "2025-11-06",
+    "viewsShown": 16900,
+    "likes": 100,
+    "comments": 2,
+    "seconds": 58
+   },
+   {
+    "code": "DQsoD7HjEOJ",
+    "date": "2025-11-06",
+    "viewsShown": 176,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 58
+   },
+   {
+    "code": "DQsT35XD8pU",
+    "date": "2025-11-05",
+    "viewsShown": 160,
+    "likes": 6,
+    "comments": 1,
+    "seconds": 108
+   },
+   {
+    "code": "DQkdzEBj9Ib",
+    "date": "2025-11-02",
+    "viewsShown": 222,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 37
+   },
+   {
+    "code": "DQdIfYxDSMn",
+    "date": "2025-10-31",
+    "viewsShown": 152,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 94
+   },
+   {
+    "code": "DQcT5SCD0m9",
+    "date": "2025-10-30",
+    "viewsShown": 84,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 136
+   },
+   {
+    "code": "DQHhW1Njgn7",
+    "date": "2025-10-22",
+    "viewsShown": 1396,
+    "likes": 31,
+    "comments": 3,
+    "seconds": 70
+   },
+   {
+    "code": "DP9mSlCD4o0",
+    "date": "2025-10-18",
+    "viewsShown": 342,
+    "likes": 7,
+    "comments": 0,
+    "seconds": 45
+   },
+   {
+    "code": "DP6nW5pDd0D",
+    "date": "2025-10-17",
+    "viewsShown": 733,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 17
+   },
+   {
+    "code": "DPl9DjtkdPq",
+    "date": "2025-10-09",
+    "viewsShown": 2516,
+    "likes": 17,
+    "comments": 0,
+    "seconds": 9
+   },
+   {
+    "code": "DPh5iBFjaAb",
+    "date": "2025-10-08",
+    "viewsShown": 349,
+    "likes": 11,
+    "comments": 0,
+    "seconds": 42
+   },
+   {
+    "code": "DPd_gU1jdVM",
+    "date": "2025-10-06",
+    "viewsShown": 249,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 40
+   },
+   {
+    "code": "DPZ3VSak9xJ",
+    "date": "2025-10-04",
+    "viewsShown": 499,
+    "likes": 16,
+    "comments": 8,
+    "seconds": 45
+   },
+   {
+    "code": "DPWS3UqjWJx",
+    "date": "2025-10-03",
+    "viewsShown": 201,
+    "likes": 6,
+    "comments": 0,
+    "seconds": 39
+   },
+   {
+    "code": "DPRtmIpD5B7",
+    "date": "2025-10-01",
+    "viewsShown": 1054,
+    "likes": 29,
+    "comments": 4,
+    "seconds": 12
+   },
+   {
+    "code": "DPPszQ-jQwg",
+    "date": "2025-09-30",
+    "viewsShown": 230,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 15
+   },
+   {
+    "code": "DPO5ruHDZhH",
+    "date": "2025-09-30",
+    "viewsShown": 188,
+    "likes": 8,
+    "comments": 0,
+    "seconds": 39
+   },
+   {
+    "code": "DPFhhpcDdRu",
+    "date": "2025-09-27",
+    "viewsShown": 1903,
+    "likes": 12,
+    "comments": 3,
+    "seconds": 17
+   },
+   {
+    "code": "DO82AYclQH0",
+    "date": "2025-09-23",
+    "viewsShown": 185,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 33
+   },
+   {
+    "code": "DO2BckSDSAE",
+    "date": "2025-09-21",
+    "viewsShown": 292,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 21
+   },
+   {
+    "code": "DOyiy_VFX56",
+    "date": "2025-09-19",
+    "viewsShown": 726,
+    "likes": 10,
+    "comments": 1,
+    "seconds": 19
+   },
+   {
+    "code": "DOv-EFdlWXk",
+    "date": "2025-09-18",
+    "viewsShown": 198,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 12
+   },
+   {
+    "code": "DOvsXgzDe7Z",
+    "date": "2025-09-18",
+    "viewsShown": 174,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 17
+   },
+   {
+    "code": "DOtd9U3CE2Q",
+    "date": "2025-09-17",
+    "viewsShown": 208,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 36
+   },
+   {
+    "code": "DOtZO-uFVdC",
+    "date": "2025-09-17",
+    "viewsShown": 269,
+    "likes": 3,
+    "comments": 0,
+    "seconds": 15
+   },
+   {
+    "code": "DOs3U0bCFsS",
+    "date": "2025-09-17",
+    "viewsShown": 141,
+    "likes": 2,
+    "comments": 0,
+    "seconds": 40
+   },
+   {
+    "code": "DOr93fGDREE",
+    "date": "2025-09-17",
+    "viewsShown": 271,
+    "likes": 4,
+    "comments": 0,
+    "seconds": 81
+   },
+   {
+    "code": "DOr34KYDR7f",
+    "date": "2025-09-17",
+    "viewsShown": 259,
+    "likes": 2,
+    "comments": 1,
+    "seconds": 43
+   },
+   {
+    "code": "DOrNEFHFXao",
+    "date": "2025-09-16",
+    "viewsShown": 575,
+    "likes": 6,
+    "comments": 1,
+    "seconds": 28
+   },
+   {
+    "code": "DOgJ31MDHzB",
+    "date": "2025-09-12",
+    "viewsShown": 275,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 29
+   },
+   {
+    "code": "DOLs0ihjRA0",
+    "date": "2025-09-04",
+    "viewsShown": 221,
+    "likes": 5,
+    "comments": 0,
+    "seconds": 68
+   }
+  ],
+  "reelIndexNote": "One row per transcribed Reel: code (instagram.com/reel/<code>/), date, views shown on the grid on November 20, 2026, likes and comments from the public page, and audio length in seconds."
+ },
+ "accountObservation": "Computed from the grid view counts and Reel dates on November 20, 2026: the 205 Reels dated September 2025 to March 2026 had a median of 264 views; 115 Reels are dated May 2026 when he switched to ten Trials a day; the 138 Reels dated September to November 11, 2026 had a median of 6,372. Ten Reels show 100K+ views, all between May 5 and September 2, 2026 (top: 368K, August 30). Survivor bias: by his own method only winning Trials are shared to the page, and Trials that were never shared do not appear on the grid.",
+ "visuals": "One saved: the \"how to speak short form\" filler-words table from the November 11, 2026 Reel, cropped to the white overlay without the presenter. Every other frame shows him on camera; the \"make ur vidz better\" overlay (two numbered lines) was too thin to save.",
+ "limits": [
+  "Opinion and a personal routine: no Reel shows retention graphs or a controlled comparison for the tactic it teaches.",
+  "Follower, view and income figures are self-reported (0 to 33,000 followers in seven to eight months, 7,000 followers from one Reel, \"$100,000 a month\" goal \"20% of the way there\").",
+  "Grid view counts are Instagram's display (rounded, e.g. 32.4K) and include only Reels on the page.",
+  "His arithmetic is sometimes wrong (October 30, 2026: ten posts a day at 300 views called 3,000 views a month).",
+  "Positions changed: in 2025 he scripted skits with ChatGPT and sold realtor content services; from May 2026 he rejects AI scripts. On August 30, 2026 he said nobody wants to learn on social media; on November 10, 2026 he credits packaged step-by-step value. The later statements are treated as current.",
+  "Transcripts are machine-made; quotes in the notes were checked against the transcript of the cited Reel."
+ ],
+ "comparison": {
+  "verdict": "Not imported before. Mostly complementary with Martin Wang, Briar Cochran, Ernesto Lopez and Victor Guo. One direct conflict with Adam Mosseri (remaking a winner as near-identical versions), one disagreement between authors on posting volume (Briar Cochran, creator reports on Trial spacing), one disputed signal (saves versus sends) and the existing niche disagreement.",
+  "duplicate": [
+   "None."
+  ],
+  "complementary": [
+   "Martin Wang (martin-wang-write-the-script-yourself-ai-gives-notes, https://www.instagram.com/reel/DfQ6iDWgru4/): write the script yourself, AI for notes. Same position as Zach's October 23, 2026 Reel.",
+   "Martin Wang (martin-wang-copy-the-reason-a-format-went-viral) and Victor Guo (victor-guo-viral-formats-2026-11-03): outlier research; Zach mines the top comment for the hook.",
+   "Ernesto Lopez (ernesto-viral-video-skills-hooks, -retention): clear-then-surprising hooks and tight pacing; matches the edit SOP and hot-take opening.",
+   "yanme (yanme-tiktok-cold-start-more-posts, https://x.com/wbyanme/status/2112447336349946205): more distinct posts mean more cold-start tests (TikTok).",
+   "Martin Wang (martin-wang-reach-reels-versus-lead-reels-funnel) and Briar Cochran (briar-cochran-curiosity-open-loops-and-bridging-to-an-offer): comment-keyword lead Reels and bridges to an offer, like Zach's Story sequence."
+  ],
+  "contextDependent": [
+   "Niche: Zach about 90% niche and 10% broad (July 6, 2026); Briar Cochran about 70/20/10 for small accounts (https://briarcochran1.substack.com/p/i-just-analyzed-hormozis-first-3); Martin Wang starts from a broad trait; James Smith (https://www.youtube.com/watch?v=cBYY4YySOHw) says do not niche. Partly reconciled by goal (selling a service versus reach).",
+   "AI: Zach and Martin Wang keep scripting human; Briar Cochran (https://briarcochran1.substack.com/p/ai-and-content) and Ernesto Lopez's pack draft with AI under rules and review."
+  ],
+  "conflicts": [
+   "Remaking winners as versions. Zach (October 28, 2026, https://www.instagram.com/reel/DfDgpxPoc-w/): three versions of the winning file (tighter cut, music, visuals) posted to find the real winner. Adam Mosseri (November 17, 2026, https://www.youtube.com/watch?v=CN8c1edTCew): the same video with different text overlays is read as the same video; the tiniest tweak posted many times is \"an abuse of the system\". Creator reports (instagram-trial-reels-new-video-creator-reports-2026-11) say music-only and text-only changes are often flagged. Mosseri is newer and the platform. Proposed test: for five winners, post one version that only adds music or an overlay and one that is re-recorded with a new opening shot and spoken hook, a day apart in alternating order; decision metric non-follower reach and saves per view at 48 hours; guardrail: any \"similar content\" or originality notice in Account Status stops the test.",
+   "Posting volume. Zach (October 30, 2026): ramp to ten distinct Trials a day. Briar Cochran (November 11, 2026, https://www.instagram.com/reel/DflajQqh5vD/): posting three times a day to out-volume the algorithm is F tier because it fatigues the audience. Creator reports (instagram-trial-reels-spacing-judging-2026-11, https://fliki.ai/blog/trial-reels-instagram): one Trial a day, spaced 24 hours. Instagram publishes no daily limit. Proposed test for a new account: two four-week blocks, three distinct Trials a day versus ten a day (same topics, alternating order); metric followers and saves per 1,000 non-follower views and the founder's hours; guardrail: stop if median non-follower reach per Trial falls by half.",
+   "Disputed signal. Zach (October 22, 2026) treats saves as what brings a viewer back; Mosseri (November 17, 2026) says non-follower reach correlates most with sends per impression; Briar Cochran lists saves per view. Resolve by reading the latest Instagram statement and comparing saves and sends per view on your own winners."
+  ]
+ },
+ "notes": [
+  "zach-rance-low-effort-yap-format-text-hook-captions",
+  "zach-rance-fast-edit-sop-captions-flush-cut-filler",
+  "zach-rance-ten-trial-reels-a-day-move-winners",
+  "zach-rance-remake-winners-three-versions-spider-web",
+  "zach-rance-hot-take-defend-value-script",
+  "zach-rance-four-pillars-25-subtopics-idea-bank-positioning",
+  "zach-rance-outlier-top-comment-as-hook",
+  "zach-rance-write-your-own-script-ai-for-ideas-and-cuts",
+  "zach-rance-package-value-above-your-head-saves-carousels",
+  "zach-rance-four-frame-story-sequence-polls-comment-cta"
+ ],
+ "assets": [
+  {
+   "visualId": "zach-rance-filler-words-vs-filler-sentences",
+   "sourceId": "zach-rance-fast-edit-sop-captions-flush-cut-filler",
+   "sourceUrl": "https://www.instagram.com/reel/DflJg3GqE1f/",
+   "path": "public/research/zach-rance-personal-brand-tips/filler-words-vs-filler-sentences.webp",
+   "width": 1150,
+   "height": 604,
+   "originalSha256": "5fc46ce9468d52355f32678828a64f6020422d2cc0d550653160978f220f8b0c",
+   "cropPngSha256": "296a967b7d8c44a7dbe3244c63f0a2fb50f94a83c0ed6230e25c0db0300143f6",
+   "savedSha256": "0d31561f601b589bc0d42915fd347c8d9062495878906774d9de2496fe2f5fb8",
+   "decodedPixelsSha256": "d59ac15e7cd369704c39c9059661d3d9f752e9f9cc2245210fd50df466141ed8",
+   "transformation": "Frame at 3.0 s of the publisher's 1440x2560 MP4 (originalSha256 is the MP4) extracted with ffmpeg as PNG; cropped to the white overlay box detected by pixel threshold (x 144-1293, y 424-1027); losslessly encoded to WebP (Pillow, lossless=True, method 6) with decoded pixels identical to the crop. No resize, cleanup or AI editing.",
+   "review": "Complete table: both headings and all five filler words and five filler sentences. No presenter, caption bar or background in the crop; the on-screen title \"how to speak short form\" sits outside the box and is given in the caption."
+  }
+ ]
+}

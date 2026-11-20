@@ -231,6 +231,36 @@ Comparison: no duplicate. He agrees with Martin Wang on copying principles rathe
 
 Details are in `content/research/briar-cochran-provenance.json`. Ten shared quality scenarios check retrieval.
 
+## Zach Rance (@personalbrandtips): talking-head content system (20 November 2026)
+
+Filed as “shared general knowledge / marketing / personal brand: short-form talking-head content system” in `content/research/marketing-knowledge.json`, under IDs beginning `zach-rance-`. Dave asked for “his entire account”, so Zach is a credited source like Martin Wang and Briar Cochran, not a persona. He sells content services and coaching (bio: “managing 40+ personal brands”; comment-keyword DMs, a course waitlist, a free “Yap College”); every note flags that.
+
+Coverage: the [Reels tab](https://www.instagram.com/personalbrandtips/reels/) was scrolled to the end in Dave's signed-in Chrome (774 Reels, September 4, 2025 to November 11, 2026). 769 were transcribed locally from their public pages without login (13.9 hours of audio, Whisper large-v3-turbo); three have no audio and two asked for login. DeepSeek summarised every Reel to map topics and dated positions; each note was written from the full transcripts of the Reels it cites. Photo posts, Stories, Highlights, comments, his course and his realtor account were not read.
+
+Ten notes:
+
+- The low-effort “yap” Reel: front camera, text hook above the head, auto captions below the chin.
+- His fast edit (captions flush, talking in the first frame, subheader) and cutting filler words and filler sentences, with the [November 11 table](https://www.instagram.com/reel/DflJg3GqE1f/) saved as a visual.
+- Ten Trial Reels a day and his share threshold (about 400 non-followers and two or three saves).
+- Remaking a winner in three versions, then the “spider web” of subtopics.
+- Script: hot take, defence, tactical or inspirational value; rehearsal instead of a teleprompter.
+- Idea bank (four pillars × 25 subtopics × hot takes × five Ws), about 90% niche and 10% broad, and “enemies” as positioning.
+- Using an outlier video's most-liked comment as the next hook.
+- Writing scripts yourself; AI only for topic lists and cuts (his 2025 AI-scripted skits are history).
+- Packaging value on screen for saves, carousels from video screenshots, the “POV: I'm your coach” Reel.
+- A four-frame Story sequence, daily audience polls and comment keywords.
+
+Account observation: the 205 Reels dated September 2025 to March 2026 had a median of 264 grid views; the 138 dated September to November 2026 had 6,372 after he moved to ten Trials a day in May. That is survivor data (unshared Trials never reach the grid) with other changes at the same time, and his follower figures are self-reported.
+
+Comparison: no duplicate. Agrees with Martin Wang on human-written scripts; complementary with Ernesto Lopez, Victor Guo and yanme. Preserved disagreements, with proposed tests in the provenance file:
+
+- Remaking a winner as near-identical versions, against [Adam Mosseri's November 17, 2026 statement](https://www.youtube.com/watch?v=CN8c1edTCew) and creator reports that music-only or text-only changes are flagged (direct conflict; Mosseri is newer and the platform).
+- Ten Trials a day, against [Briar Cochran](https://www.instagram.com/reel/DflajQqh5vD/) (F tier for out-volume posting) and creator reports of one Trial a day.
+- Saves as the signal that brings a viewer back, against Mosseri's sends per impression.
+- Niche share: Briar Cochran's 70/20/10, Martin Wang's trait-first and James Smith's no-niche advice.
+
+Details are in `content/research/zach-rance-personal-brand-provenance.json`. Ten shared quality scenarios check retrieval.
+
 ## Yasmin Saira: how to build a cult brand
 
 Filed November 15, 2026 as “shared general knowledge / brand strategy / cult brand building” in `content/research/marketing-knowledge.json`, under IDs beginning `yasmin-saira-cult-brand-`. Source: [How to a build cult brand in 2026](https://www.youtube.com/watch?v=3Hm8A7gHQqw) by Yasmin Saira (@TheoryofKhaos), published February 6, 2026. The 14:32 captions were read in full, the slides inspected, and brand names misheard by the captions corrected from the visuals. Notes use background attribution. Four notes, one per step of her formula:

@@ -2,6 +2,7 @@ import timDesignVisuals from '../content/research/tim-gabe-design-visuals.json';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
@@ -34,6 +35,7 @@ import airbridgeAdTruthProvenance from '../content/research/airbridge-ad-truth-p
 import derickColdAdsProvenance from '../content/research/derick-carneiro-cold-ads-provenance.json';
 import martinWangProvenance from '../content/research/martin-wang-personal-brand-provenance.json';
 import briarCochranProvenance from '../content/research/briar-cochran-provenance.json';
+import zachRanceProvenance from '../content/research/zach-rance-personal-brand-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -567,7 +569,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -1144,4 +1146,31 @@ test('Nov 19 Grok intake notes answer their scenarios, keep self-reported limits
   }
   for (const question of ['How do I write a cold email to investors?', 'How should I structure my onboarding screens?', 'Should my habit app run a 3-day or a 14-day free trial?'])
     assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
+});
+
+test('Zach Rance notes answer their scenarios, stay credited and keep the conflicts with Adam Mosseri and Briar Cochran', () => {
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => zachRanceProvenance.notes.includes(d.sourceId));
+  assert.equal(scenarios.length, 10);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  for (const id of zachRanceProvenance.notes) {
+    const note = sources.find(n => n.id === id)!;
+    assert.match(note.author, /^Zach Rance \(@personalbrandtips\)/);
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.match(note.limits, /Zach sells content services and coaching/);
+  }
+  assert.equal(getFounder('zach-rance'), undefined);
+  const note = (id: string) => sources.find(n => n.id === id)!;
+  assert.match(note('zach-rance-remake-winners-three-versions-spider-web').limits, /Direct conflict: Adam Mosseri/);
+  assert.match(note('zach-rance-ten-trial-reels-a-day-move-winners').limits, /Briar Cochran.*Mosseri/);
+  assert.match(note('briar-cochran-content-mindset-tier-list-trials-volume-ai').limits, /Zach Rance/);
+  assert.match(note('martin-wang-write-the-script-yourself-ai-gives-notes').limits, /Zach Rance/);
+  const visual = note('zach-rance-fast-edit-sop-captions-flush-cut-filler').visuals[0];
+  assert.equal(visual.basis, 'conceptual');
+  assert.ok(existsSync(join(process.cwd(), 'public', new URL(visual.url).pathname)));
+  assert.ok(!retrieveMarketingKnowledge('Should I A/B test a free trial against no trial for my app?').some(n => n.id.startsWith('zach-rance-')));
+  assert.ok(!retrieveMarketingKnowledge('What is a good cost per install for Meta ads?').some(n => n.id.startsWith('zach-rance-')));
 });

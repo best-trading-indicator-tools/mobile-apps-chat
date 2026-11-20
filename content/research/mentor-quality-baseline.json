@@ -2994,6 +2994,86 @@
         "question": "What CPM should our UGC campaign reach?",
         "guidance": "Cite Holly Frick: Playkit tells clients to expect about a $3.60 CPM by week six (one campaign hit it in 2.5 weeks); campaigns usually hit stride around month three.",
         "answerBoundary": "Agency target, self-reported; CPM here is UGC cost per 1,000 views, not paid-ads CPM."
+      },
+      {
+        "sourceId": "zach-rance-low-effort-yap-format-text-hook-captions",
+        "sourceUrl": "https://www.instagram.com/reel/De0k_45okEY/",
+        "sourceTitle": "Zach Rance: the low-effort \"yap\" Reel: phone, front camera, text hook above your head, auto captions below your chin",
+        "question": "Do I need a good camera and polished edits for my founder Reels, or can I just talk to my phone?",
+        "guidance": "Zach Rance: a low-effort front-camera yap with a text hook above your head and auto captions below your chin, on a topic people care about with a bold opinion; production is low effort, the idea is not.",
+        "answerBoundary": "His own account; the grid shows only shared winners, and there is no retention comparison with polished videos."
+      },
+      {
+        "sourceId": "zach-rance-fast-edit-sop-captions-flush-cut-filler",
+        "sourceUrl": "https://www.instagram.com/reel/Da2x2Neok_x/",
+        "sourceTitle": "Zach Rance: his fast edit (captions flush, talking in the first frame, text hook plus subheader) and cutting filler words and filler sentences",
+        "question": "My Reels feel slow and wordy. How should I edit them and what should I cut?",
+        "guidance": "Zach Rance: auto captions, close every gap so caption blocks touch, be talking in the first frame, text hook plus a subheader; cut filler words and filler sentences, using AI on your transcript only to find cuts.",
+        "answerBoundary": "An editing routine, not a measured retention result."
+      },
+      {
+        "sourceId": "zach-rance-ten-trial-reels-a-day-move-winners",
+        "sourceUrl": "https://www.instagram.com/reel/DfGiEICoFyc/",
+        "sourceTitle": "Zach Rance: post ten Trial Reels a day, move the winners to your page (and what his own grid shows)",
+        "question": "How many Reels a day should I post to grow from zero, and which Trial Reels should I share to my page?",
+        "guidance": "Zach Rance: ramp to about ten distinct videos a day as Trial Reels and share those reaching about 400 non-followers with two or three saves; his grid median rose from 264 to 6,372 views.",
+        "answerBoundary": "Survivor numbers and self-reported followers; Briar Cochran and creator reports disagree on volume, and Adam Mosseri says Trials are not a testing platform."
+      },
+      {
+        "sourceId": "zach-rance-remake-winners-three-versions-spider-web",
+        "sourceUrl": "https://www.instagram.com/reel/DfDgpxPoc-w/",
+        "sourceTitle": "Zach Rance: remake a winning Trial in three versions, then spider-web its subtopics",
+        "question": "One of my Reels did well. How do I iterate on a winning video without just reposting it?",
+        "guidance": "Zach Rance: he makes three versions (tighter cut, music, on-screen visuals) after 24 hours and spider-webs the topic into subtopic videos; Sauce favours the subtopic videos and re-recorded versions.",
+        "answerBoundary": "Direct conflict with Adam Mosseri on near-duplicate versions; his own workflow without data."
+      },
+      {
+        "sourceId": "zach-rance-hot-take-defend-value-script",
+        "sourceUrl": "https://www.instagram.com/reel/DepCsIFIGlo/",
+        "sourceTitle": "Zach Rance: script every talking-head video as hot take, defence, then tactical or inspirational value, and rehearse instead of a teleprompter",
+        "question": "How should I structure the script of a talking-head Reel, and should I use a teleprompter?",
+        "guidance": "Zach Rance: open with a hot take, defend it with two to four reasons, then give tactical or inspirational value and a call to action; rehearse and re-record from the start rather than use a teleprompter.",
+        "answerBoundary": "One creator's writing rule; claims must stay true and defensible."
+      },
+      {
+        "sourceId": "zach-rance-four-pillars-25-subtopics-idea-bank-positioning",
+        "sourceUrl": "https://www.instagram.com/reel/DbtnBhpods-/",
+        "sourceTitle": "Zach Rance: an idea bank of four pillars, 25 subtopics each and hot takes, plus 90% niche and enemies for positioning",
+        "question": "I keep running out of content ideas for my niche. How do I build a list of video topics?",
+        "guidance": "Zach Rance: an I-help statement, four pillars, 25 subtopics each, hot takes per subtopic and the five Ws; about 90% niche and 10% broad; enemies as beliefs you oppose.",
+        "answerBoundary": "Planning advice; the 90/10 split comes from one realtor account and other authors disagree on niching."
+      },
+      {
+        "sourceId": "zach-rance-outlier-top-comment-as-hook",
+        "sourceUrl": "https://www.instagram.com/reel/DYPhVaVo7bU/",
+        "sourceTitle": "Zach Rance: find a 5x to 10x outlier and use its most-liked comment as your next hook",
+        "question": "Where can I find hook ideas that people already react to?",
+        "guidance": "Zach Rance: find 5x to 10x outlier videos by views per follower and use the most-liked comment as your next hook, staying on the topic with a clear hot take.",
+        "answerBoundary": "A research habit without tested results; credit quoted commenters."
+      },
+      {
+        "sourceId": "zach-rance-write-your-own-script-ai-for-ideas-and-cuts",
+        "sourceUrl": "https://www.instagram.com/reel/De0lqVmIiL2/",
+        "sourceTitle": "Zach Rance: write your script yourself; use AI for topic lists and to cut filler, not to write",
+        "question": "Should I use ChatGPT to write my Reel scripts?",
+        "guidance": "Zach Rance: no, write scripts yourself; use AI for topic and myth lists and to find filler to cut. His 2025 AI-scripted skits are history.",
+        "answerBoundary": "Opinion without a comparison; Briar Cochran sees more room for AI."
+      },
+      {
+        "sourceId": "zach-rance-package-value-above-your-head-saves-carousels",
+        "sourceUrl": "https://www.instagram.com/reel/Dfk3teLKYKM/",
+        "sourceTitle": "Zach Rance: package tactical value as an on-screen SOP for saves, turn videos into carousels, and the \"POV: I'm your coach\" Reel",
+        "question": "How do I get more saves on my Reels and turn a video into a carousel?",
+        "guidance": "Zach Rance: put the step-by-step process on screen above your head in the first frame, and build carousels from ten screenshots of a video with text in an empty corner.",
+        "answerBoundary": "Self-reported figures; Mosseri puts sends per impression first for non-follower reach."
+      },
+      {
+        "sourceId": "zach-rance-four-frame-story-sequence-polls-comment-cta",
+        "sourceUrl": "https://www.instagram.com/reel/De7Y70No5th/",
+        "sourceTitle": "Zach Rance: a four-frame Story sequence for leads, daily audience polls, and comment keywords instead of link clicks",
+        "question": "How should I use Instagram Stories to get leads?",
+        "guidance": "Zach Rance: four frames posted together (ICP callout or hot take, open loop, value, comment-keyword call to action), and daily audience polls to lift Story views.",
+        "answerBoundary": "His routine; Mosseri calls comment-keyword DMs an engagement hack that works for now."
       }
     ]
   },
