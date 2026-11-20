@@ -123,10 +123,12 @@ export default function Home() {
 
       {/* Hero */}
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-10 pb-20 text-center sm:pt-16">
-        <a href="#free" className="rise mb-7 inline-flex max-w-full items-center gap-3 rounded-full border border-[#2f5a40] bg-[#102017] py-2 pl-2 pr-4 text-left text-sm text-[#d7f5e1] transition-colors hover:border-[#4b8a63] hover:bg-[#15291d] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none sm:mb-9 sm:text-base">
-          <span className="shrink-0 rounded-full bg-[#4ade80] px-3 py-1 text-sm font-bold uppercase tracking-[0.08em] text-[#06210f] sm:text-base">100% free</span>
-          <span>Uses your ChatGPT, Claude or Grok plan<span className="hidden sm:inline"> · no card, no sign-up</span></span>
-          <span aria-hidden="true" className="shrink-0 text-[#86efac]">↓</span>
+        <a href="#free" className="rise group mb-7 inline-flex max-w-full items-stretch overflow-hidden rounded-xl border border-[#34363d] bg-[#17181c] text-left text-sm transition-colors hover:border-[#565a63] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none sm:mb-9 sm:text-[15px]">
+          <span className="flex shrink-0 items-center border-r border-[#34363d] bg-[#1f2126] px-3 text-base font-semibold tracking-[-0.03em] text-[#ff945e] sm:px-3.5 sm:text-lg">$0</span>
+          <span className="flex items-center gap-3 py-2 pl-3 pr-3.5 sm:pl-3.5">
+            <span><b className="font-semibold text-text">100% free</b> <span className="text-muted">with the ChatGPT, Claude or Grok plan you already pay for</span></span>
+            <span aria-hidden="true" className="shrink-0 text-muted transition-transform group-hover:translate-y-0.5 group-hover:text-text motion-reduce:transition-none">↓</span>
+          </span>
         </a>
         <h1 className="rise mx-auto max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
           Get the <span className="font-serif italic font-normal sauce-text pr-1">sauce</span> straight from the
