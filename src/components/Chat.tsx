@@ -50,7 +50,7 @@ import { mentorRetryContext, runMentorRound } from "@/lib/mentor-round";
 import { recordConversationUsage } from "@/lib/conversation-usage";
 import { releasedContentAttribution } from '@/lib/content-attribution';
 import { recordChatEngagement } from '@/lib/chat-engagement';
-import { claimTeamRoastAutosend, openRoastStarter, openTeamRoast, roastOpeningMessage, ROAST_ENTRY, TEAM_ROAST_ENTRY, TEAM_ROAST_HOST } from '@/lib/roast-entry';
+import { claimTeamRoastAutosend, hasTeamRoastImages, openRoastStarter, openTeamRoast, roastOpeningMessage, ROAST_ENTRY, takeTeamRoastImages, TEAM_ROAST_ENTRY } from '@/lib/roast-entry';
 import { openTeamStarter, type TeamStarter } from '@/lib/team-starters';
 import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles } from "./app-profile-store";
@@ -112,7 +112,8 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
   const startCall = searchParams.get("call") === "1";
   const urlMode = searchParams.get("mode");
   const roastStarter = searchParams.get('starter') === 'free-roast' && founder.slug === 'marc-louvion';
-  const teamRoastStarter = searchParams.get('starter') === 'team-roast' && founder.slug === TEAM_ROAST_HOST;
+  // The homepage roast box can open a team hosted by any founder the visitor picked.
+  const teamRoastStarter = searchParams.get('starter') === 'team-roast';
   const teamStarter = teamStarters.find(example => example.id === searchParams.get('team') && example.mentors[0] === founder.slug);
   const defaultMode: ModeId = MODES.some(mode => mode.id === urlMode) ? urlMode as ModeId : isPaywallExpert(founder) ? "roast" : "normal";
   const chats = personaConversations(snapshot, founder.slug);
@@ -127,7 +128,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
       return;
     }
     if (teamRoastStarter) {
-      const chat = openTeamRoast(repository);
+      const chat = openTeamRoast(repository, founder.slug);
       router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
       return;
     }
@@ -536,12 +537,21 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
   );
 
   // The homepage roast box already asked: send its question once, as soon as the team chat opens.
+  const roastImagesFor = useRef<string | null>(null);
   useEffect(() => {
     if (thread.entry !== TEAM_ROAST_ENTRY || messages.length || !input.trim()) return;
+    // Screenshots from the box join first; the render that has them in state sends.
+    if (hasTeamRoastImages(thread.id)) {
+      roastImagesFor.current = thread.id;
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- screenshots handed over from the homepage box in session storage
+      setImages(takeTeamRoastImages(thread.id));
+      return;
+    }
+    if (roastImagesFor.current === thread.id && !images.length) return;
     // Claimed when the timer fires, so an effect replay that clears it cannot lose the send.
     const timer = setTimeout(() => { if (claimTeamRoastAutosend(thread.id)) void send(input); }, 0);
     return () => clearTimeout(timer);
-  }, [thread.entry, thread.id, messages.length, input, send]);
+  }, [thread.entry, thread.id, messages.length, input, images, send]);
 
   async function retryReply(index: number) {
     if (sendingRef.current || preparingRef.current || transcribing) return;
@@ -676,7 +686,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
 
             {freeRoastDone && !conn && (
               <div role="status" className="mt-6 rounded-2xl border border-sauce bg-sauce-soft px-4 py-3 text-sm text-text">
-                {Math.max(0, FREE_REPLIES_PER_DAY - freeRepliesUsed()) > 0 ? `${FREE_REPLIES_PER_DAY - freeRepliesUsed()} free replies left today. Ask a follow-up below.` : "You’ve used today’s free replies. Continue with the AI on your computer, or come back tomorrow."}{" "}
+                {Math.max(0, FREE_REPLIES_PER_DAY - freeRepliesUsed()) > 0 ? "Ask a follow-up below, or keep going with your ChatGPT, Claude or Grok plan." : "Keep going with your ChatGPT, Claude or Grok plan, or your API key."}{" "}
                 <button onClick={() => openSettings()} className="font-semibold underline underline-offset-4">Connect your AI</button>
               </div>
             )}
@@ -869,7 +879,6 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
                   </>
                 ) : (
                   <>
-                    <span title="Included replies: one mentor and two follow-ups, or one opening round with up to three mentors, while Sauce’s shared daily allowance is available.">Up to {FREE_REPLIES_PER_DAY} replies/day included</span> ·{" "}
                     <a href="/workspace" className="text-muted underline underline-offset-4 hover:text-text">Workspace</a> ·{" "}
                     <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Connect your AI</button> ·{" "}
                   </>

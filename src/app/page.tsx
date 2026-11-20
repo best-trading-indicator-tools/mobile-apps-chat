@@ -101,7 +101,6 @@ export default function Home() {
   const podium = RANKED.slice(0, 3);
   const rest = RANKED.slice(3);
   const featuredFounders = PERSONA_ROSTER.filter(founder => founder.kind !== "expert" && founder.slug !== "aaron-paul").slice(0, 24);
-  const founderRows = [featuredFounders.slice(0, 12), featuredFounders.slice(12)];
   return (
     <div className="relative overflow-x-clip">
       <JsonLd nodes={[
@@ -131,8 +130,7 @@ export default function Home() {
           founders for free.
         </h1>
         <div className="rise">
-          <HomeRoastBox mentors={TEAM_ROAST_MENTORS} />
-        </div>
+          <HomeRoastBox mentors={TEAM_ROAST_MENTORS} founders={featuredFounders.map(f => ({ slug: f.slug, name: f.name, avatar: f.avatar }))}>
         <p className="rise mx-auto mt-7 max-w-3xl text-[15px] leading-relaxed text-muted sm:text-base">
           AI versions of the founders behind Cal AI, TrustMRR and Photo AI.<br className="hidden sm:block" />{" "}
           They roast your idea, your product or your marketing. Screenshots and videos welcome.
@@ -145,13 +143,8 @@ export default function Home() {
             Watch demo <span className={actions.duration} aria-label="48 seconds">0:48</span>
           </a>
         </div>
-        <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
-          {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">
-            {row.map((f) => <Link key={f.slug} href={`/chat/${f.slug}`} aria-label={`Chat with ${f.name}`} title={f.name} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">
-              <Avatar src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
-            </Link>)}
-          </div>)}
-        </nav>
+          </HomeRoastBox>
+        </div>
       </section>
 
       <FreeWithYourAI />

@@ -54,3 +54,13 @@ export function trackToolAction(goal:'tool_interacted'|'tool_saved'|'tool_export
   if(!metadata.content_slug)return;
   void getBrowserDataFast()?.then(datafast=>datafast.track(goal,metadata)).catch(()=>{});
 }
+
+export type HomeRoastGoal = 'home_roast_focus' | 'home_roast_submit';
+export type HomeRoastMetadata = { team: 'default' | 'custom'; mentors: string; starter: string; screenshots: string };
+
+/** Top of the homepage funnel. The chat adds chat_started, chat_first_reply and chat_continued (entry home_team_roast_v1). */
+export function trackHomeRoast(goal: HomeRoastGoal, metadata?: HomeRoastMetadata) {
+  // Fixed metadata only: never the question, file names or pictures.
+  void getBrowserDataFast()?.then(datafast => datafast.track(goal, metadata ?? {}))
+    .catch(() => { /* Analytics must not interrupt the homepage. */ });
+}

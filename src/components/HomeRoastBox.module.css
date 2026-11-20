@@ -36,7 +36,7 @@
 .input {
   display: block;
   width: 100%;
-  min-height: 92px;
+  min-height: 80px;
   max-height: 200px;
   margin-top: 6px;
   padding: 0;
@@ -110,10 +110,47 @@
 @media (max-width: 639px) {
   .form { margin-top: 26px; }
   .field { padding: 16px 16px 14px; border-radius: 18px; }
-  .input { min-height: 108px; font-size: 17px; }
+  .input { min-height: 84px; font-size: 17px; }
   .foot { flex-direction: column; align-items: stretch; gap: 14px; }
   .go { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   .field, .go { transition: none; }
 }
+
+/* Drop a screenshot anywhere on the box. */
+.dragging { border-color: #f35a20; border-style: dashed; }
+.shots { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; list-style: none; padding: 0; }
+.shots li { position: relative; }
+.shots img { display: block; width: 64px; height: 64px; object-fit: cover; border: 1px solid #34363d; border-radius: 10px; background: #1f2126; }
+.shots button { position: absolute; top: -7px; right: -7px; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #f4f2ed; color: #111; font-size: 14px; line-height: 1; }
+.shots button:focus-visible { outline: 2px solid var(--sauce); outline-offset: 2px; }
+.shotLoading { display: grid; place-items: center; width: 64px; height: 64px; border: 1px dashed #4a4c54; border-radius: 10px; color: #a4a2a0; font-size: 12px; }
+
+/* One tap starts the sentence. */
+.starters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 13px; border: 1px solid #3a3b42; border-radius: 999px; background: #1c1d21; color: #d9d7d2; font-size: 14px; transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease; }
+.chip:focus-visible { outline: 2px solid var(--sauce); outline-offset: 2px; }
+.chipOn { border-color: #f35a20; background: #26272c; color: #fff4ec; }
+.attach { color: #b7b5b0; }
+.attach:disabled { opacity: .45; }
+@media (hover: hover) { .chip:not(:disabled):hover { border-color: #5a5c64; color: #f4f2ed; } .chipOn:hover { border-color: #f35a20; } }
+
+/* Pick who roasts you: up to three founders, selected ones ringed in orange. */
+.picker { margin-top: 34px; }
+.pickerLabel { color: #d9d7d2; font-size: 14px; font-weight: 500; }
+.pickerLabel span { color: #8b8a90; font-weight: 400; }
+.pickerRows { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 14px; }
+.pickerRow { display: flex; justify-content: center; }
+.pickerRow > * + * { margin-left: -12px; }
+.pick { position: relative; border-radius: 50%; transition: transform 200ms cubic-bezier(.34, 1.56, .64, 1); }
+.pick:focus-visible { z-index: 2; outline: 2px solid var(--sauce); outline-offset: 3px; }
+.pickOn { z-index: 1; box-shadow: 0 0 0 3px #07070a, 0 0 0 5px #f35a20; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .pick:hover { z-index: 3; transform: translateY(-4px) scale(1.12); } }
+@media (min-width: 1024px) { .pickerRows { flex-direction: row; justify-content: center; gap: 0; } .pickerRows > * + * { margin-left: -12px; } }
+@media (max-width: 639px) { .pickerRow > * + * { margin-left: -18px; } }
+@media (prefers-reduced-motion: reduce) { .chip, .pick { transition: none; } }
+.change { margin-left: 6px; color: #b7b5b0; font-size: 13px; font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
+.change:focus-visible { outline: 2px solid var(--sauce); outline-offset: 2px; }
+@media (hover: hover) { .change:hover { color: #f4f2ed; } }
+.picker { scroll-margin: 120px; }
