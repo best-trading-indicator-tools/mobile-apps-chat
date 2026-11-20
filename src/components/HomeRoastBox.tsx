@@ -9,7 +9,7 @@ import type { ImageAttachment } from '@/lib/chat-types';
 import { stashTeamRoast, TEAM_ROAST_MAX_IMAGES, TEAM_ROAST_MAX_LENGTH, TEAM_ROAST_MAX_MENTORS, teamRoastUrl } from '@/lib/roast-entry';
 import styles from './HomeRoastBox.module.css';
 
-type Mentor = { slug: string; name: string; avatar: string; accent?: string };
+type Mentor = { slug: string; name: string; avatar: string; accent?: string; headline?: string };
 
 // The first is the static placeholder; "Try an example" fills them one after another.
 const EXAMPLES = [
@@ -37,11 +37,15 @@ const IMAGE_MAX_BYTES = 700_000;
 const firstName = (name: string) => name.split(' ')[0];
 
 /** The homepage roast: one question (and screenshots), answered by up to three founders the visitor picks. */
-export function HomeRoastBox({ mentors, founders, children }: { mentors: Mentor[]; founders: Mentor[]; children?: ReactNode }) {
+export function HomeRoastBox({ mentors, founders, roster, children }: { mentors: Mentor[]; founders: Mentor[]; roster: Mentor[]; children?: ReactNode }) {
   const router = useRouter();
   const field = useRef<HTMLTextAreaElement>(null);
   const filePicker = useRef<HTMLInputElement>(null);
-  const pickerRef = useRef<HTMLDivElement>(null);
+  const boxRef = useRef<HTMLDivElement>(null);
+  const searchRef = useRef<HTMLInputElement>(null);
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const [query, setQuery] = useState('');
+  const [flash, setFlash] = useState(0);
   const [text, setText] = useState('');
   const [hint, setHint] = useState('');
   const [busy, setBusy] = useState(false);
@@ -74,18 +78,39 @@ export function HomeRoastBox({ mentors, founders, children }: { mentors: Mentor[
     setText(value); setHint(''); focusEnd(value);
   }
 
-  // First pick replaces the suggested team; then up to three, and a second tap removes.
-  function pick(founder: Mentor) {
-    setHint('');
-    if (!custom) { setTeam([founder]); setCustom(true); return; }
-    if (team.some(mentor => mentor.slug === founder.slug)) {
-      const rest = team.filter(mentor => mentor.slug !== founder.slug);
-      if (rest.length) setTeam(rest); else { setTeam(mentors); setCustom(false); }
-      return;
-    }
-    if (team.length >= TEAM_ROAST_MAX_MENTORS) { setHint(`Up to ${TEAM_ROAST_MAX_MENTORS} founders per roast. Tap one to remove it.`); return; }
-    setTeam([...team, founder]);
+  const full = team.length >= TEAM_ROAST_MAX_MENTORS;
+  const inTeam = (slug: string) => team.some(mentor => mentor.slug === slug);
+
+  // In the picker: a tap adds or removes; the box always shows who will answer.
+  function toggle(founder: Mentor) {
+    setHint(''); setCustom(true);
+    if (inTeam(founder.slug)) { setTeam(team.filter(mentor => mentor.slug !== founder.slug)); return; }
+    if (!full) setTeam([...team, founder]);
   }
+
+  function openPicker() {
+    setPickerOpen(true); setQuery('');
+    requestAnimationFrame(() => searchRef.current?.focus({ preventScroll: true }));
+  }
+
+  function closePicker() {
+    setPickerOpen(false);
+    if (!team.length) { setTeam(mentors); setCustom(false); }
+  }
+
+  // From the avatar row under the box: the founder goes into the box, which scrolls back into view.
+  function addFromRow(founder: Mentor) {
+    setHint('');
+    if (!custom) { setTeam([founder]); setCustom(true); }
+    else if (inTeam(founder.slug)) setTeam(team.length > 1 ? team.filter(mentor => mentor.slug !== founder.slug) : team);
+    else if (!full) setTeam([...team, founder]);
+    else { setHint(`Up to ${TEAM_ROAST_MAX_MENTORS} founders per roast. Remove one in the box to add ${firstName(founder.name)}.`); openPicker(); }
+    setFlash(value => value + 1);
+    boxRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  const search = query.trim().toLowerCase();
+  const options = search ? roster.filter(f => `${f.name} ${f.headline ?? ''}`.toLowerCase().includes(search)) : roster;
 
   async function addImages(files: File[]) {
     const pictures = files.filter(file => IMAGE_TYPES.includes(file.type));
@@ -116,6 +141,7 @@ export function HomeRoastBox({ mentors, founders, children }: { mentors: Mentor[
   function submit(event?: FormEvent) {
     event?.preventDefault();
     if (busy || preparing) return;
+    if (!team.length) { setHint('Pick at least one founder.'); openPicker(); return; }
     const words = (starter ? text.slice(starter.text.length) : text).trim();
     if (!words && !images.length) {
       setHint(starter ? 'Add a few words or a screenshot.' : 'Describe your app first: what it does and who it’s for.');
@@ -135,7 +161,7 @@ export function HomeRoastBox({ mentors, founders, children }: { mentors: Mentor[
 
   return <>
     <form className={styles.form} onSubmit={submit} aria-label="Roast my product">
-      <div className={`${styles.field} ${dragging ? styles.dragging : ''}`}
+      <div ref={boxRef} className={`${styles.field} ${dragging ? styles.dragging : ''}`}
         onDragOver={event => { if ([...event.dataTransfer.items].some(item => item.kind === 'file')) { event.preventDefault(); setDragging(true); } }}
         onDragLeave={event => { if (!event.currentTarget.contains(event.relatedTarget as Node)) setDragging(false); }}
         onDrop={drop}>
@@ -161,21 +187,51 @@ export function HomeRoastBox({ mentors, founders, children }: { mentors: Mentor[
         <div className={styles.starters} role="group" aria-label="Start with">
           {STARTERS.map(item => <button key={item.id} type="button" aria-pressed={starter?.id === item.id}
             className={`${styles.chip} ${starter?.id === item.id ? styles.chipOn : ''}`} onClick={() => applyStarter(item)}>{item.label}</button>)}
-          <button type="button" className={`${styles.chip} ${styles.attach}`} disabled={images.length >= TEAM_ROAST_MAX_IMAGES || preparing}
-            onClick={() => filePicker.current?.click()}>
-            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2" stroke="currentColor" strokeWidth="1.5" /><circle cx="7.5" cy="8.5" r="1.5" fill="currentColor" /><path d="m3 14 4.5-4 3.5 3 2.5-2 3.5 3" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" /></svg>
-            Screenshot
-          </button>
           <input ref={filePicker} type="file" accept={IMAGE_TYPES.join(',')} multiple hidden
             onChange={event => { void addImages([...(event.target.files ?? [])]); event.target.value = ''; }} />
         </div>
+        <div className={styles.attachRow}>
+          <button type="button" className={styles.attach} disabled={images.length >= TEAM_ROAST_MAX_IMAGES || preparing} onClick={() => filePicker.current?.click()}>
+            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2" stroke="currentColor" strokeWidth="1.5" /><circle cx="7.5" cy="8.5" r="1.5" fill="currentColor" /><path d="m3 14 4.5-4 3.5 3 2.5-2 3.5 3" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" /></svg>
+            Add screenshots
+          </button>
+          <span>of your app, paywall, onboarding, App Store page or an ad. Up to {TEAM_ROAST_MAX_IMAGES}; you can also paste or drop them.</span>
+        </div>
         {hint && <p className={styles.hint} role="alert">{hint}</p>}
+        {pickerOpen && <div className={styles.panel} role="group" aria-labelledby="home-roast-panel-title"
+          onKeyDown={event => { if (event.key === 'Escape') { event.stopPropagation(); closePicker(); } }}>
+          <div className={styles.panelHead}>
+            <p id="home-roast-panel-title"><b>Who roasts you?</b> <span>{team.length} of {TEAM_ROAST_MAX_MENTORS} picked{full ? ' · tap a name to remove it' : ''}</span></p>
+            <div className={styles.panelActions}>
+              {team.length > 0 && <button type="button" className={styles.clear} onClick={() => { setTeam([]); setCustom(true); }}>Clear</button>}
+              <button type="button" className={styles.done} onClick={closePicker}>Done</button>
+            </div>
+          </div>
+          <input ref={searchRef} type="search" className={styles.search} value={query} onChange={event => setQuery(event.target.value)}
+            placeholder={`Search ${roster.length} founders and experts`} aria-label="Search founders and experts" />
+          <ul className={styles.options}>
+            {options.map(founder => {
+              const on = inTeam(founder.slug);
+              return <li key={founder.slug}>
+                <button type="button" aria-pressed={on} disabled={!on && full} className={`${styles.option} ${on ? styles.optionOn : ''}`} onClick={() => toggle(founder)}>
+                  <Avatar src={founder.avatar} name={founder.name} size={36} accent="#1c1d21" ring />
+                  <span className={styles.optionText}><b>{founder.name}</b>{founder.headline && <span>{founder.headline}</span>}</span>
+                  <span className={styles.check} aria-hidden="true">{on ? '✓' : '+'}</span>
+                </button>
+              </li>;
+            })}
+            {!options.length && <li className={styles.empty}>No founder or expert matches “{query.trim()}”.</li>}
+          </ul>
+        </div>}
         <div className={styles.foot}>
-          <p className={styles.team}>
+          <p key={flash} className={`${styles.team} ${flash ? styles.flash : ''}`}>
             <span className={styles.faces} aria-hidden="true">
               {team.map(mentor => <Avatar key={mentor.slug} src={mentor.avatar} name={mentor.name} size={34} accent="#141416" ring eager />)}
             </span>
-            <span aria-live="polite"><b>{teamLabel} <button type="button" className={styles.change} onClick={() => pickerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' })}>Change</button></b><span>{team.length > 1 ? 'AI mentors · they roast it together' : 'AI mentor · roasts it for you'}</span></span>
+            <span aria-live="polite">
+              <b>{team.length ? teamLabel : 'Pick at least one founder'}</b>
+              {!pickerOpen && <button type="button" className={styles.change} aria-expanded={false} onClick={openPicker}>Change mentors</button>}
+            </span>
           </p>
           <button type="submit" className={styles.go} disabled={busy || preparing}>
             <span>{busy ? 'Opening…' : <>Roast <em>it</em></>}</span>
@@ -187,12 +243,12 @@ export function HomeRoastBox({ mentors, founders, children }: { mentors: Mentor[
       </div>
     </form>
     {children}
-    <div className={styles.picker} ref={pickerRef}>
-      <p className={styles.pickerLabel} id="home-roast-pick">Pick who roasts you <span>· up to {TEAM_ROAST_MAX_MENTORS}</span></p>
+    <div className={styles.picker}>
+      <p className={styles.pickerLabel} id="home-roast-pick">Tap a founder to add them to your roast <span aria-hidden="true">↑</span></p>
       <div role="group" aria-labelledby="home-roast-pick" className={styles.pickerRows}>
         {rows.map((row, index) => <div key={index} className={styles.pickerRow}>
-          {row.map(founder => <button key={founder.slug} type="button" aria-pressed={selected.has(founder.slug)} aria-label={founder.name} title={founder.name}
-            className={`${styles.pick} ${selected.has(founder.slug) ? styles.pickOn : ''}`} onClick={() => pick(founder)}>
+          {row.map(founder => <button key={founder.slug} type="button" aria-pressed={selected.has(founder.slug)} aria-label={`${founder.name}${selected.has(founder.slug) ? ', in your roast' : ''}`} title={founder.name}
+            className={`${styles.pick} ${selected.has(founder.slug) ? styles.pickOn : ''}`} onClick={() => addFromRow(founder)}>
             <Avatar src={founder.avatar} name={founder.name} size={42} accent="#07070a" ring eager />
           </button>)}
         </div>)}

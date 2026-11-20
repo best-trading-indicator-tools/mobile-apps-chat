@@ -132,8 +132,6 @@
 .chip { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 13px; border: 1px solid #3a3b42; border-radius: 999px; background: #1c1d21; color: #d9d7d2; font-size: 14px; transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease; }
 .chip:focus-visible { outline: 2px solid var(--sauce); outline-offset: 2px; }
 .chipOn { border-color: #f35a20; background: #26272c; color: #fff4ec; }
-.attach { color: #b7b5b0; }
-.attach:disabled { opacity: .45; }
 @media (hover: hover) { .chip:not(:disabled):hover { border-color: #5a5c64; color: #f4f2ed; } .chipOn:hover { border-color: #f35a20; } }
 
 /* Pick who roasts you: up to three founders, selected ones ringed in orange. */
@@ -150,7 +148,52 @@
 @media (min-width: 1024px) { .pickerRows { flex-direction: row; justify-content: center; gap: 0; } .pickerRows > * + * { margin-left: -12px; } }
 @media (max-width: 639px) { .pickerRow > * + * { margin-left: -18px; } }
 @media (prefers-reduced-motion: reduce) { .chip, .pick { transition: none; } }
-.change { margin-left: 6px; color: #b7b5b0; font-size: 13px; font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
 .change:focus-visible { outline: 2px solid var(--sauce); outline-offset: 2px; }
 @media (hover: hover) { .change:hover { color: #f4f2ed; } }
 .picker { scroll-margin: 120px; }
+
+/* "Add screenshots" says what to add, with paste and drop as alternatives. */
+.attachRow { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; margin-top: 12px; color: #a4a2a0; font-size: 13.5px; line-height: 1.45; }
+.attach { display: inline-flex; flex: none; align-items: center; gap: 8px; min-height: 36px; padding: 0 13px; border: 1px dashed #4a4c54; border-radius: 10px; background: #1a1b1f; color: #f4f2ed; font-size: 14px; font-weight: 500; }
+.attach:disabled { opacity: .45; }
+.attach:focus-visible { outline: 2px solid var(--sauce); outline-offset: 2px; }
+@media (hover: hover) { .attach:not(:disabled):hover { border-color: #f35a20; } }
+
+/* Change mentors: an inline picker inside the box, so the choice lands where it is used. */
+.change { display: block; margin-top: 2px; color: #ff945e; font-size: 13.5px; text-decoration: underline; text-underline-offset: 3px; }
+.change:focus-visible { outline: 2px solid var(--sauce); outline-offset: 2px; }
+@media (hover: hover) { .change:hover { color: #ffb58d; } }
+.panel { margin-top: 14px; padding: 14px; border: 1px solid #34363d; border-radius: 14px; background: #1a1b1f; }
+.panelHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.panelHead p { font-size: 14px; color: #a4a2a0; }
+.panelHead b { color: #f4f2ed; font-size: 15px; font-weight: 600; margin-right: 4px; }
+.panelActions { display: flex; flex: none; align-items: center; gap: 10px; }
+.clear { min-height: 32px; color: #b7b5b0; font-size: 13.5px; text-decoration: underline; text-underline-offset: 3px; }
+.done { min-height: 34px; padding: 0 14px; border-radius: 9px; background: #f0f1f3; color: #17191e; font-size: 14px; font-weight: 600; }
+.clear:focus-visible, .done:focus-visible { outline: 2px solid var(--sauce); outline-offset: 2px; }
+.search { display: block; width: 100%; min-height: 40px; margin-top: 12px; padding: 0 12px; border: 1px solid #34363d; border-radius: 10px; background: #141416; color: #f4f2ed; font-size: 15px; outline: none; }
+.search:focus { border-color: #f35a20; }
+.search::placeholder { color: #77767c; }
+.options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; max-height: 300px; margin-top: 10px; padding: 0 2px 0 0; overflow-y: auto; list-style: none; overscroll-behavior: contain; }
+.option { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 7px 10px; border: 1px solid transparent; border-radius: 10px; background: #141416; text-align: left; }
+.option:disabled { opacity: .4; cursor: not-allowed; }
+.option:focus-visible { outline: 2px solid var(--sauce); outline-offset: 1px; }
+.optionOn { border-color: #f35a20; background: #222328; }
+.optionText { min-width: 0; flex: 1; }
+.optionText b { display: block; color: #f4f2ed; font-size: 14px; font-weight: 600; }
+.optionText span { display: block; overflow: hidden; color: #a4a2a0; font-size: 12.5px; white-space: nowrap; text-overflow: ellipsis; }
+.check { display: grid; flex: none; place-items: center; width: 24px; height: 24px; border: 1px solid #4a4c54; border-radius: 50%; color: #b7b5b0; font-size: 14px; line-height: 1; }
+.optionOn .check { border-color: #f35a20; background: #f35a20; color: #fff; }
+@media (hover: hover) { .option:not(:disabled):hover { border-color: #4a4c54; } .optionOn:hover { border-color: #f35a20; } }
+.empty { grid-column: 1 / -1; padding: 12px 4px; color: #a4a2a0; font-size: 14px; }
+
+/* A founder added from the row lights up the box's team. */
+@keyframes teamFlash { from { background: #3a2417; } to { background: transparent; } }
+.flash { border-radius: 12px; animation: teamFlash 1.2s ease-out; }
+@media (prefers-reduced-motion: reduce) { .flash { animation: none; } }
+@media (max-width: 639px) {
+  .options { grid-template-columns: minmax(0, 1fr); max-height: 260px; }
+  .panelHead { align-items: flex-start; }
+  .attachRow span { flex-basis: 100%; }
+}
+@media (max-width: 639px) { .panelHead p span { display: block; margin-top: 2px; } }

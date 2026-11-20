@@ -130,7 +130,8 @@ export default function Home() {
           founders for free.
         </h1>
         <div className="rise">
-          <HomeRoastBox mentors={TEAM_ROAST_MENTORS} founders={featuredFounders.map(f => ({ slug: f.slug, name: f.name, avatar: f.avatar }))}>
+          <HomeRoastBox mentors={TEAM_ROAST_MENTORS} founders={featuredFounders.map(f => ({ slug: f.slug, name: f.name, avatar: f.avatar }))}
+            roster={PERSONA_ROSTER.map(f => ({ slug: f.slug, name: f.name, avatar: f.avatar, headline: f.headline }))}>
         <p className="rise mx-auto mt-7 max-w-3xl text-[15px] leading-relaxed text-muted sm:text-base">
           AI versions of the founders behind Cal AI, TrustMRR and Photo AI.<br className="hidden sm:block" />{" "}
           They roast your idea, your product or your marketing. Screenshots and videos welcome.
