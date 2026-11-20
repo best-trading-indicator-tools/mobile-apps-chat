@@ -131,8 +131,8 @@ export default function Home() {
           </span>
         </a>
         <h1 className="rise mx-auto max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
-          Get the <span className="font-serif italic font-normal sauce-text pr-1">sauce</span> straight from the
-          founders who print.
+          Get <span className="font-serif italic font-normal sauce-text pr-1">roasted</span> by your favorite
+          founder for free.
         </h1>
         <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
           Build your mobile app or SaaS with free AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
