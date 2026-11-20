@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sourceUrl": "https://x.com/hollyfrick_/status/2123431173107954079",
+  "sourceTitle": "X thread: 18 things before you spend a dollar on UGC",
+  "author": "Holly Frick (@hollyfrick_). X bio: UGC engineer at Playkit, building ugctrackr.com (self-reported).",
+  "publicationDate": "2026-11-19",
+  "checkedAt": "2026-11-20",
+  "label": "shared general knowledge / ugc / campaign operations from 220M+ views across 6 consumer apps",
+  "requestedBy": "Daily Grok marketing intake (scheduled task gimmethesauce-grok-marketing-daily), Grok on X asked on 2026-11-20 for 2026-11-19.",
+  "evidenceLabel": "Agency practitioner rules, self-reported results, apps unnamed; conflict of interest (sells UGC services and a tracker).",
+  "reviewScope": "Full 21-post thread read on 2026-11-20 (in X in Chrome and each post through the FxTwitter mirror). Text only; no images.",
+  "images": {
+    "saved": [],
+    "reviewed": [],
+    "reason": "Text-only thread."
+  },
+  "comparison": {
+    "verdict": "New; complementary to existing UGC notes; one figure (TikTok conversion) differs from Matheus Gobbi and is flagged with a test.",
+    "complementary": [
+      "Andrew Shin (https://x.com/andrewcshin7/status/2122768141805932621): creator management and pay.",
+      "Victor Guo (https://x.com/victorgu0/status/2117693795076854052): viral format research.",
+      "Julia Pintar library (same agency)."
+    ],
+    "contextDependent": [
+      "Matheus Gobbi (https://x.com/matheusgobbidev/status/2123077912052080669): carousel-only volume system vs Holly's video-led mix with carousel test slots.",
+      "Conversion: Holly's '1M views ~ 1% on TikTok' (ambiguous base) vs Gobbi's ~1 download per 2,000 views; both say TikTok converts better than Instagram."
+    ],
+    "directConflict": [],
+    "nextStep": "Post the same asset on TikTok and Instagram for 4 weeks and track installs per 1,000 views by platform."
+  },
+  "notes": [
+    "holly-frick-ugc-campaign-rules-2026-11-19"
+  ],
+  "assets": []
+}

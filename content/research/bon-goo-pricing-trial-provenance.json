@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sourceUrl": "https://x.com/itsbongoo/status/2123272187884822707",
+  "sourceTitle": "X post: 10 lessons from $8k+ in 2 months",
+  "author": "Bon Goo (@itsbongoo), 20, building apps (self-reported).",
+  "publicationDate": "2026-11-19",
+  "checkedAt": "2026-11-20",
+  "label": "shared general knowledge / pricing and paywalls / trial and plan-mix lessons from one consumer app",
+  "requestedBy": "Daily Grok marketing intake (scheduled task gimmethesauce-grok-marketing-daily), Grok on X asked on 2026-11-20 for 2026-11-19.",
+  "evidenceLabel": "Practitioner lessons, self-reported revenue; one dashboard screenshot.",
+  "reviewScope": "Full X post and its single image (a subscription-dashboard screenshot) read on 2026-11-20 through the FxTwitter mirror. Image not saved: it shows a third-party dashboard brand; its figures are transcribed below.",
+  "images": {
+    "saved": [],
+    "reviewed": [
+      "pbs.twimg.com/media/HXdgzSkb0AAHPFT (945x2048): subscription dashboard screenshot (44 active trials, 120 active subscriptions, $485 MRR, $4,582 revenue and 2,279 new customers in the last 28 days). Figures transcribed into the note; image not saved because it shows a third-party dashboard brand."
+    ]
+  },
+  "comparison": {
+    "verdict": "New figures; context-dependent with existing trial evidence, no direct conflict.",
+    "complementary": [
+      "Growth Gems plan mix and premium options (https://www.youtube.com/watch?v=h2z6RbZER6k&t=201s): weekly plan as an anchor."
+    ],
+    "contextDependent": [
+      "Ashley Fauset, Maple Media (https://www.youtube.com/watch?v=cGufAsTUSB0&t=1084s): trial need depends on how obvious the value is.",
+      "Alex Slater (alex-slater library): on Reset no trial earned about 20x the proceeds.",
+      "endy (https://x.com/endyjtwn/status/2123468934724923698): no trial beat a 3-day trial."
+    ],
+    "directConflict": [],
+    "nextStep": "2x2 paywall test (low/high annual x trial/no trial), metric net revenue per paywall view at day 35 after refunds."
+  },
+  "notes": [
+    "bon-goo-pricing-trial-lessons-2026-11-19"
+  ],
+  "assets": []
+}

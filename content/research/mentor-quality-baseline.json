@@ -2922,6 +2922,78 @@
         "question": "How many of my ads in a creative batch should be risky new ideas versus safe variations?",
         "guidance": "Count the new bets in each ad (format, concept, hook, segment): run a few conservative ads, many moderate ones that bet only on concept or format over a proven market, segment and mechanism, and some aggressive ones; one winning bet pays for the rest.",
         "answerBoundary": "Derick gives no split counts or results; compare with Pok Pok's roughly 70/30 iteration-to-new-concept split."
+      },
+      {
+        "sourceId": "saurav-salesrobot-bootstrapped-saas-channels-2026-11-19",
+        "sourceUrl": "https://x.com/saguppa/status/2123302757562294383",
+        "sourceTitle": "Saurav (SalesRobot): $1.2M bootstrapped B2B SaaS revenue from outbound, then SEO, then LinkedIn content; price cut, content pruning and the agency segment",
+        "question": "Our B2B SaaS blog gets flat SEO traffic after months of agency content. Should we publish more posts?",
+        "guidance": "Cite Saurav (SalesRobot): after an agency left clicks flat at 4K for 6 months, deleting 40% of the content took them to 12K in 90 days; audit and prune thin pages before buying more content.",
+        "answerBoundary": "Self-reported, one B2B SaaS; causation is the founder's reading."
+      },
+      {
+        "sourceId": "saurav-salesrobot-bootstrapped-saas-channels-2026-11-19",
+        "sourceUrl": "https://x.com/saguppa/status/2123302757562294383",
+        "sourceTitle": "Saurav (SalesRobot): $1.2M bootstrapped B2B SaaS revenue from outbound, then SEO, then LinkedIn content; price cut, content pruning and the agency segment",
+        "question": "Which channels should a bootstrapped B2B SaaS add first, and in what order?",
+        "guidance": "Describe Saurav's sequence for SalesRobot: outbound first, then SEO, then LinkedIn content, with all three together in 2025 growing more than the four previous years; affiliates now bring about 20% of new MRR.",
+        "answerBoundary": "One company's path to about $1M ARR, self-reported; B2B, not consumer apps."
+      },
+      {
+        "sourceId": "bon-goo-pricing-trial-lessons-2026-11-19",
+        "sourceUrl": "https://x.com/itsbongoo/status/2123272187884822707",
+        "sourceTitle": "Bon Goo: 10 pricing and trial lessons from $8K+ in 2 months (higher price with a 7-day trial made 6x more, weekly plan 3% of revenue, 1 in 3 trials convert)",
+        "question": "Should I lower my annual price or add a free trial to my subscription app?",
+        "guidance": "Cite Bon Goo: a $49.99/yr plan with a 7-day trial made 6x more than $24.99/yr with no trial; say both changed together and suggest a 2x2 test of price and trial, mentioning that other apps found no trial better.",
+        "answerBoundary": "One app, self-reported; the comparison does not isolate price from trial."
+      },
+      {
+        "sourceId": "bon-goo-pricing-trial-lessons-2026-11-19",
+        "sourceUrl": "https://x.com/itsbongoo/status/2123272187884822707",
+        "sourceTitle": "Bon Goo: 10 pricing and trial lessons from $8K+ in 2 months (higher price with a 7-day trial made 6x more, weekly plan 3% of revenue, 1 in 3 trials convert)",
+        "question": "Is a weekly plan worth keeping on my paywall if almost nobody buys it?",
+        "guidance": "Use Bon Goo's case: the weekly plan made 3% of revenue and mainly anchors the yearly plan as cheap; check its revenue share and its effect on yearly uptake before removing it.",
+        "answerBoundary": "Single-app figure, not a benchmark."
+      },
+      {
+        "sourceId": "endy-golf-app-organic-funnel-2026-11-19",
+        "sourceUrl": "https://x.com/endyjtwn/status/2123468934724923698",
+        "sourceTitle": "endy: golf app to ~$1K and 980 downloads in 6 weeks with $0 ads (funnel rates, soft slideshow CTA, 80% App Store search, hard paywall without trial, win-back offer)",
+        "question": "Most of my downloads come from App Store search after people see my TikToks. What should I change on the store page, and is Apple's free $100 Search Ads credit worth using?",
+        "guidance": "Use endy's golf app: 80% of downloads came from App Store search (TikTok viewers searching the name plus keywords); adding an app preview video raised downloads at the same TikTok reach; Apple's free $100 search ads credit brought under 50 downloads and almost no payers. Mention that endy keeps the app off hard CTAs and on the last slide so viewers search.",
+        "answerBoundary": "One small app over 6 weeks, self-reported; not a benchmark for paid search."
+      },
+      {
+        "sourceId": "endy-golf-app-organic-funnel-2026-11-19",
+        "sourceUrl": "https://x.com/endyjtwn/status/2123468934724923698",
+        "sourceTitle": "endy: golf app to ~$1K and 980 downloads in 6 weeks with $0 ads (funnel rates, soft slideshow CTA, 80% App Store search, hard paywall without trial, win-back offer)",
+        "question": "What funnel conversion rates should a small organic subscription app expect from App Store page to paid?",
+        "guidance": "Give endy's self-reported rates as one reference: impression to download about 10%, download to paywall about 75%, paywall to paid about 7%, LTV about $25 per payer after 6 weeks, hard paywall with no trial.",
+        "answerBoundary": "One small app over 6 weeks, not a benchmark."
+      },
+      {
+        "sourceId": "holly-frick-ugc-campaign-rules-2026-11-19",
+        "sourceUrl": "https://x.com/hollyfrick_/status/2123431173107954079",
+        "sourceTitle": "Holly Frick (Playkit): 18 UGC campaign rules from 220M+ views across 6 consumer apps (format test mix, proven = 5 x 100K, ~$3.60 CPM by week 6, cut 3 creators weekly, comments first)",
+        "question": "How many UGC videos a week should we post at the start, and when do we scale a format?",
+        "guidance": "Use Holly Frick's rules: weeks 1-2 about 5 talking demos, 5 long-text and 5 talking-style videos plus 1-2 carousels; by week 3 the winner gets about 8 posts a week; call a format proven only after 5 separate 100K+ videos, then make 3 versions of each.",
+        "answerBoundary": "Agency thresholds from 6 unnamed apps, self-reported; Holly sells UGC services."
+      },
+      {
+        "sourceId": "holly-frick-ugc-campaign-rules-2026-11-19",
+        "sourceUrl": "https://x.com/hollyfrick_/status/2123431173107954079",
+        "sourceTitle": "Holly Frick (Playkit): 18 UGC campaign rules from 220M+ views across 6 consumer apps (format test mix, proven = 5 x 100K, ~$3.60 CPM by week 6, cut 3 creators weekly, comments first)",
+        "question": "Our UGC creators get views but we can't tell which videos actually drive downloads. How should we judge them?",
+        "guidance": "Use Holly Frick's comments-first rule: a 40K-view video with 100 'what app is this?' comments beats 250K views with none; at 50K views seed comments and film a reply to the top 'what app' comment; cut the 3 lowest-view creators weekly.",
+        "answerBoundary": "Heuristics, self-reported; not measured attribution."
+      },
+      {
+        "sourceId": "holly-frick-ugc-campaign-rules-2026-11-19",
+        "sourceUrl": "https://x.com/hollyfrick_/status/2123431173107954079",
+        "sourceTitle": "Holly Frick (Playkit): 18 UGC campaign rules from 220M+ views across 6 consumer apps (format test mix, proven = 5 x 100K, ~$3.60 CPM by week 6, cut 3 creators weekly, comments first)",
+        "question": "What CPM should our UGC campaign reach?",
+        "guidance": "Cite Holly Frick: Playkit tells clients to expect about a $3.60 CPM by week six (one campaign hit it in 2.5 weeks); campaigns usually hit stride around month three.",
+        "answerBoundary": "Agency target, self-reported; CPM here is UGC cost per 1,000 views, not paid-ads CPM."
       }
     ]
   },

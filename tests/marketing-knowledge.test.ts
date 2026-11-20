@@ -1124,3 +1124,24 @@ test('Derick Carneiro cold-ads notes answer their scenarios, keep his credit and
   for (const question of ['How do I write a cold email to investors?', 'How do I price a SaaS annual plan?', 'Should my habit app run a 3-day or a 14-day free trial?'])
     assert.ok(!retrieveMarketingKnowledge(question).some(n => n.id.startsWith(prefix)), question);
 });
+
+test('Nov 19 Grok intake notes answer their scenarios, keep self-reported limits and stay out of unrelated questions', () => {
+  const ids = ['saurav-salesrobot-bootstrapped-saas-channels-2026-11-19', 'bon-goo-pricing-trial-lessons-2026-11-19', 'endy-golf-app-organic-funnel-2026-11-19', 'holly-frick-ugc-campaign-rules-2026-11-19'];
+  for (const id of ids) {
+    const note = sources.find(n => n.id === id);
+    assert.ok(note, id);
+    assert.match(note.url, /^https:\/\/x\.com\/[^/]+\/status\/\d{19}$/);
+    assert.match(note.application, /Sauce synthesis/);
+    assert.match(note.limits, /[Ss]elf-reported/);
+    assert.doesNotMatch(JSON.stringify(note), /RevenueCat/i);
+    const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId === id);
+    assert.ok(scenarios.length >= 2, id);
+    for (const scenario of scenarios) {
+      const retrieved = retrieveMarketingKnowledge(scenario.question);
+      assert.ok(retrieved.some(n => n.id === id), scenario.question);
+      assert.ok(JSON.stringify(retrieved).length <= 8000);
+    }
+  }
+  for (const question of ['How do I write a cold email to investors?', 'How should I structure my onboarding screens?', 'Should my habit app run a 3-day or a 14-day free trial?'])
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
+});

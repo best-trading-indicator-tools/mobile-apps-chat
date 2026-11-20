@@ -1,0 +1,120 @@
+{
+  "day": "2026-11-19",
+  "askedAt": "2026-11-20T06:05:00Z",
+  "grok": "answered",
+  "note": "Grok on X (Auto) thought for about 4 minutes and returned 13 posts; all 13 verified through the FxTwitter mirror as real status URLs by the named authors, created on 2026-11-19 UTC. No follow-up needed (13 >= 5). None was already in the library, mentor libraries, source inbox, product cases or earlier leads logs; no author is on the roster. Four filed (Holly Frick as the exceptional fourth).",
+  "candidates": [
+    {
+      "url": "https://x.com/saguppa/status/2123302757562294383",
+      "author": "@saguppa",
+      "verdict": "filed",
+      "reason": "Own results: $1.2M revenue (~$1M ARR) bootstrapped LinkedIn SaaS SalesRobot, months above $90K (this post), self-reported. New: channel order outbound then SEO then LinkedIn content; $179 to $99 price cut; deleting 40% of SEO content took clicks 4K to 12K in 90 days; affiliates ~20% of new MRR; agencies 5% of customers, 30% of revenue. Context-dependent with Growth Gems price-increase notes (B2B vs consumer); no direct conflict.",
+      "gate": "revenue:$1.2M revenue, ~$1M ARR (this post)",
+      "noteIds": [
+        "saurav-salesrobot-bootstrapped-saas-channels-2026-11-19"
+      ]
+    },
+    {
+      "url": "https://x.com/itsbongoo/status/2123272187884822707",
+      "author": "@itsbongoo",
+      "verdict": "filed",
+      "reason": "Own results: $8K+ in 2 months (this post); dashboard image shows $4,582 revenue last 28 days, $485 MRR, 120 subscriptions, self-reported. New: $49.99/yr + 7-day trial made 6x more than $24.99/yr without trial; weekly plan 3% of revenue; 1 in 3 trials convert; ~1/3 of yearly users turn off renewal early; refunds from confusion. Context-dependent with Ashley Fauset, Alex Slater (Reset) and endy on trials (2x2 test proposed). Image not saved (third-party dashboard branding).",
+      "gate": "revenue:$8K+ in 2 months (this post and its dashboard image)",
+      "noteIds": [
+        "bon-goo-pricing-trial-lessons-2026-11-19"
+      ]
+    },
+    {
+      "url": "https://x.com/endyjtwn/status/2123468934724923698",
+      "author": "@endyjtwn",
+      "verdict": "filed",
+      "reason": "Own results: ~$1K revenue, 980+ downloads, ~370K monthly views, $0 ads in 6 weeks (this X Article), self-reported. New: funnel rates (10% impression to download, 75% to paywall, 7% paid, $25 LTV), last-slide soft CTA (two mid CTAs cut views ~2K to 500), 80% downloads from App Store search, preview video lift, $100 Apple Search Ads credit flop, hard paywall without trial beat 3-day trial, 50% win-back ~10% of revenue. Context-dependent with Matheus Gobbi (slide 4) and Julia Pintar SHOW on CTA placement; STOPPR on trials.",
+      "gate": "revenue:~$1K and 980 downloads in 6 weeks (this X Article)",
+      "noteIds": [
+        "endy-golf-app-organic-funnel-2026-11-19"
+      ]
+    },
+    {
+      "url": "https://x.com/hollyfrick_/status/2123431173107954079",
+      "author": "@hollyfrick_",
+      "verdict": "filed",
+      "reason": "Own results: 220M+ views across 6 consumer app UGC campaigns run (biggest 109M across 5,095 videos), Playkit 755M views, self-reported in this thread. Exceptional 21-post thread of numeric rules: format test mix, proven = 5 x 100K, ~$3.60 CPM by week 6, cut 3 creators weekly, view alerts, Loom feedback +12K views/week, comments-first judging, TikTok vs Instagram conversion. Conflict of interest: sells UGC services and a tracker. The TikTok conversion figure is ambiguous and higher than Matheus Gobbi's; test proposed.",
+      "gate": "results:220M+ views on client campaigns (this thread)",
+      "noteIds": [
+        "holly-frick-ugc-campaign-rules-2026-11-19"
+      ]
+    },
+    {
+      "url": "https://x.com/AtharvaXDevs/status/2123410967740436568",
+      "author": "@AtharvaXDevs",
+      "verdict": "lead",
+      "reason": "Own result is creator-side income (~$500 from one platform this month), not app or SaaS growth. Useful later as a list of paid X creator-campaign platforms (unfair, hyperorganic, directly, pixero, Made for Collab) for launch campaigns; low decision value for app makers today.",
+      "gate": "results:~$500 creator earnings (this post), creator side",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/karbonx6/status/2123266630864056825",
+      "author": "@karbonx6",
+      "verdict": "lead",
+      "reason": "Own figure is $3 MRR at day 10 of a public $0 to $1K MRR experiment with AI agents running marketing; author is a sponsor's ambassador (conflict of interest). Revisit if the weekly numbers show a result.",
+      "gate": "results:$3 MRR (this X Article)",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/SlowbrewedS/status/2123498207086866457",
+      "author": "@SlowbrewedS",
+      "verdict": "rejected",
+      "reason": "no own results: freemium to hard paywall with trial says annual uptake 'went up' with no figure; qualitative only. Day-5 trial reminder tactic noted; close to existing trial notes.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/cesaralvarezll/status/2123490299938787338",
+      "author": "@cesaralvarezll",
+      "verdict": "rejected",
+      "reason": "no own results: format advice (screen recording + talking head); bio cites followers only.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/cesaralvarezll/status/2123440257823539546",
+      "author": "@cesaralvarezll",
+      "verdict": "rejected",
+      "reason": "no own results: teardown of another company's onboarding and paywall (claimed ~$200K MRR, not the author's).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/paco_roadto10/status/2123325416341414096",
+      "author": "@paco_roadto10",
+      "verdict": "rejected",
+      "reason": "no own results: analysis of other apps' slideshow use (quotes a list of 100 apps).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/rsalimx/status/2123468780885967121",
+      "author": "@rsalimx",
+      "verdict": "rejected",
+      "reason": "no own results: web2app funnel tool test with no outcome; promotional tone.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/WasimShips/status/2123295452061704686",
+      "author": "@WasimShips",
+      "verdict": "rejected",
+      "reason": "no own results: summary of another founder's Reddit-agency story.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/tyd3n_/status/2123476146650051023",
+      "author": "@tyd3n_",
+      "verdict": "rejected",
+      "reason": "no own results: ASO screenshot advice; author sells a screenshot tool.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}

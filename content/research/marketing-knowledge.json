@@ -23716,5 +23716,177 @@
     "application": "Sauce synthesis for apps: map each feature in the script to odds, dream, effort or time and cut the rest; anchor the subscription against what the problem costs, per day or per week. In a creative batch, label each ad by how many new bets it carries (new format, new concept, new hook, new segment): run a few conservative ads (no new bet), many moderate ones (one or two bets on proven market, segment and mechanism) and some aggressive ones (several bets), so one winning bet can pay for the rest. Derick gives no exact split. Only state urgency that is true (a real launch price or deadline).",
     "limits": "Self-reported: his \"$300M+ sold in 3 years at 22\" and \"$100K-$300K a day if you apply this\" are unverified claims, and the worked example is a hypothetical ad for a brand he does not work for, with no results. The framework comes from direct-response ecommerce (a supplement sold on Meta with a landing page), not from apps; app stores control in-app refunds, so a money-back guarantee only fits web or app-to-web funnels; stock scarcity does not exist for software. The Black Friday scarcity lines are his hypothetical copy, not filed as a tactic to copy unless true. No split counts or results are given for the conservative/moderate/aggressive mix.",
     "visuals": []
+  },
+  {
+    "id": "saurav-salesrobot-bootstrapped-saas-channels-2026-11-19",
+    "title": "Saurav (SalesRobot): $1.2M bootstrapped B2B SaaS revenue from outbound, then SEO, then LinkedIn content; price cut, content pruning and the agency segment",
+    "author": "Saurav (@saguppa), founder of SalesRobot, a bootstrapped LinkedIn automation SaaS",
+    "url": "https://x.com/saguppa/status/2123302757562294383",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-19",
+    "checkedAt": "2026-11-20",
+    "topics": [
+      "b2b saas growth",
+      "bootstrapped saas",
+      "saas pricing",
+      "price cut",
+      "seo content pruning",
+      "outbound",
+      "linkedin content",
+      "affiliates",
+      "agency segment",
+      "trial activation",
+      "channel stacking",
+      "saurav",
+      "salesrobot"
+    ],
+    "activationTopics": [
+      "saurav",
+      "salesrobot",
+      "pruning",
+      "affiliates",
+      "outbound",
+      "bootstrapped"
+    ],
+    "activationPhrases": [
+      "b2b saas",
+      "seo traffic",
+      "delete old blog posts"
+    ],
+    "coverage": "Full X post (text only, no thread, no image in the mirror; the revenue chart the post mentions was not visible) read through the FxTwitter mirror on 2026-11-20.",
+    "summary": "Saurav reports that the LinkedIn automation SaaS (started 2020, India, no investors, profitable) crossed $1.2M in revenue (clarified as revenue, with ARR around $1M and an uneven monthly line), over $3M cash collected in six years, with recent months above $90K; first $10K a month came within 3 months (all self-reported). Channel order: outbound first, then SEO, then LinkedIn content; running all three together in 2025 grew more than the previous four years combined. Fixes that paid: price $179 a month for 2 years, cut to $99, growth sped up right away; fixing an unstable backend (March 2025) took trial-to-first-campaign from 20% to 50% in a month; after a bad SEO agency left clicks flat at 4K for 6 months, deleting 40% of the content took them to 12K in 90 days. Working now: affiliates about 20% of new MRR; LinkedIn about 10–20% of free trials at around 50K impressions a week; a 2023 blog post recently closed a $5K MRR agency deal. Agencies are about 5% of customers and 30% of revenue; the next goal ($3–5M ARR) is to make agencies 60% of revenue. In hindsight: once the product works, 80% of time on marketing, 20% on product.",
+    "application": "Sauce synthesis for SaaS: add channels in sequence (outbound for first customers, SEO, then founder content) and only run them together once each works; treat activation bugs as a growth problem (measure trial-to-first-key-action); audit and delete thin SEO pages before buying more content; look for a segment that is a small share of customers but a large share of revenue and price and sell to it. Proposals drawn from one company, not measured advice.",
+    "limits": "Self-reported, single B2B SaaS; no dashboard visible in the mirror; the price cut, backend fix and content pruning happened alongside other changes, so causation is the founder's reading. B2B LinkedIn tooling, not consumer apps. Closest library sources: Growth Gems on price increases and market audits (https://mobiledevmemo.com/how-to-win-with-subscriptions-on-mobile/) argues for testing higher prices in consumer subscriptions; the price cut is context-dependent (B2B, price ceiling vs competitors), not a conflict. Affiliates: complementary to Growth Gems micro-creators and referral notes (https://www.youtube.com/watch?v=m1SguzopIx0&t=2654s). No library note on SEO content pruning or outbound before this. Proposed test: price A/B on new trials only (current vs lower tier), metric revenue per trial at 60 days, guardrail churn.",
+    "visuals": []
+  },
+  {
+    "id": "bon-goo-pricing-trial-lessons-2026-11-19",
+    "title": "Bon Goo: 10 pricing and trial lessons from $8K+ in 2 months (higher price with a 7-day trial made 6x more, weekly plan 3% of revenue, 1 in 3 trials convert)",
+    "author": "Bon Goo (@itsbongoo), 20-year-old consumer app founder",
+    "url": "https://x.com/itsbongoo/status/2123272187884822707",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-19",
+    "checkedAt": "2026-11-20",
+    "topics": [
+      "paywall pricing",
+      "free trial",
+      "trial vs no trial",
+      "annual price",
+      "weekly plan decoy",
+      "trial conversion",
+      "yearly cancellation",
+      "refunds",
+      "mrr vs revenue",
+      "country revenue",
+      "bon goo"
+    ],
+    "activationTopics": [
+      "bongoo",
+      "bon goo",
+      "refunds",
+      "decoy"
+    ],
+    "activationPhrases": [
+      "weekly plan worth",
+      "lower my annual price",
+      "higher price with a trial",
+      "charge more with a free trial"
+    ],
+    "coverage": "Full X post and its single image (a subscription-dashboard screenshot) read on 2026-11-20 through the FxTwitter mirror. Image not saved: it shows a third-party dashboard brand; its figures are transcribed below.",
+    "summary": "Bon Goo reports making $8K+ from the app in 2 months (self-reported; the dashboard screenshot shows $4,582 revenue and 2,279 new customers in the last 28 days, 120 active subscriptions, 44 active trials and $485 MRR). Lessons: a $49.99/yr plan with a 7-day trial made 6x more than a $24.99/yr plan with no trial; the weekly plan made 3% of revenue and exists to make yearly look cheap; 1 in 3 trials become paying users and the other two decide in the first 24 hours, so put the best experience on day 1; about a third of yearly subscribers turn off renewal soon after buying, so upfront cash is not a business; revenue and MRR tell different stories; most money comes from one country (localize for it); refunds come from confused users, so make the price impossible to miss; one good day of content beat a month of features; treat the paywall as the product; you only know the app works once people renew.",
+    "application": "Sauce synthesis: test price and trial together (a higher annual with a trial against a lower annual without one) rather than price alone; read weekly plans as an anchor and check their revenue share; design day 1 of the trial for the core value; track yearly auto-renew-off rate and refunds as signals of price clarity. Proposals from one app, not benchmarks.",
+    "limits": "Self-reported, one young app, app not named; the 6x compares two bundles (price and trial changed together), so it does not isolate either. Revenue figures mix yearly upfront cash, as Bon Goo notes ($485 MRR vs $4,582 in 28 days). Context-dependent with the library: Ashley Fauset (Maple Media, https://www.youtube.com/watch?v=cGufAsTUSB0&t=1084s) says trial need depends on how obvious the value is; Alex Slater's Reset test (alex-slater library) found no trial earned about 20x the proceeds despite lower conversion; endy's golf app (https://x.com/endyjtwn/status/2123468934724923698) found no trial worked better. Weekly decoy: complementary to Growth Gems plan-mix notes (https://www.youtube.com/watch?v=h2z6RbZER6k&t=201s). Proposed test: 4-cell paywall test (low/high annual x trial/no trial), metric net revenue per paywall view at day 35 after refunds.",
+    "visuals": []
+  },
+  {
+    "id": "endy-golf-app-organic-funnel-2026-11-19",
+    "title": "endy: golf app to ~$1K and 980 downloads in 6 weeks with $0 ads (funnel rates, soft slideshow CTA, 80% App Store search, hard paywall without trial, win-back offer)",
+    "author": "endy (@endyjtwn), solo founder of an unnamed golf app, ex-software engineer and product",
+    "url": "https://x.com/endyjtwn/status/2123468934724923698",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-19",
+    "checkedAt": "2026-11-20",
+    "topics": [
+      "organic funnel",
+      "tiktok slideshows",
+      "soft cta",
+      "app name in video",
+      "aso",
+      "app preview video",
+      "apple search ads credit",
+      "hard paywall",
+      "no trial",
+      "win-back offer",
+      "funnel conversion rates",
+      "indie app",
+      "golf app",
+      "endy"
+    ],
+    "activationTopics": [
+      "endy",
+      "golf"
+    ],
+    "activationPhrases": [
+      "download cta",
+      "funnel conversion rates",
+      "app store page to paid",
+      "cta tanked my views",
+      "from app store search",
+      "free $100 search ads credit"
+    ],
+    "coverage": "Full X Article (\"My golf app made $1k in 6 weeks with $0 on ads\") read through the FxTwitter mirror on 2026-11-20. The embedded example TikTok and the decorative cover image were not saved.",
+    "summary": "endy reports, since turning on a hard paywall in October: ~$1K revenue, 980+ downloads, ~370K monthly views across TikTok, Instagram and YouTube, $0 on ads (self-reported, app unnamed until $5K MRR). Funnel: impression to download ~10% (App Store), download to paywall ~75%, paywall to paid ~7%, LTV ~$25 per payer so far; about 4 in 10 weekly subscribers have cancelled; yearly plans are ~2/3 of revenue. Content: 5 TikTok accounts, 1 Instagram, 1 YouTube; the winner is a photo slideshow (pretty golf course photo plus a relatable list, caption written as a question to pull comments); also UGC-style tip dumps, short videos using the app cross-posted to Reels and Shorts, and test slots for new formats; Claude finds formats weekly and batches posts, a scheduler posts some accounts. CTAs: the app appears only on the last slide as part of the story; hard CTAs (phone, logo, \"Download now\") tanked views, two mid-carousel CTAs dropped a post from ~2K to 500 views; videos show the action and screens but not the app name; the bio says to search the App Store. ASO: 80% of downloads come from App Store search (social viewers searching the name plus keywords); adding an app preview video raised downloads at the same reach; 20 blog posts each answer one Google question; Apple's free $100 search ads credit brought under 50 downloads with almost no payers. Onboarding: one action per screen with skip, a free sample of features before the paywall, 2 personalizing questions. Pricing: hard paywall, no trial (beat a 3-day trial in endy's test), the higher price converted better, a 50% off yearly win-back when leaving brings ~10% of revenue.",
+    "application": "Sauce synthesis for a small organic app: track the four funnel rates above against your own; keep the app on the last slide and test removing hard CTAs; add an App Store preview video once social traffic searches your name; test a leave-intent annual discount. Proposals from one app.",
+    "limits": "Self-reported, 6 weeks of data, small samples (one ~2K vs 500 views comparison), app unnamed. Context-dependent: Matheus Gobbi (https://x.com/matheusgobbidev/status/2123077912052080669) places the app at slide 4 as a real screenshot, endy on the last slide, both avoid a hard pitch; Julia Pintar's SHOW framework (julia-pintar library) says where to get the product explicitly in talking UGC. Trial: STOPPR (david-attias library) reports 7% without and 13% with a trial (trial starts, not paid), Bon Goo found trial plus higher price 6x better; endy found no trial better. Proposed test: same slideshow batch with the app on slide 4 vs last slide vs last slide plus a hard CTA, metric installs per 10K views from store search lift.",
+    "visuals": []
+  },
+  {
+    "id": "holly-frick-ugc-campaign-rules-2026-11-19",
+    "title": "Holly Frick (Playkit): 18 UGC campaign rules from 220M+ views across 6 consumer apps (format test mix, proven = 5 x 100K, ~$3.60 CPM by week 6, cut 3 creators weekly, comments first)",
+    "author": "Holly Frick (@hollyfrick_), UGC engineer at Playkit (the UGC agency co-founded by Sauce mentor Julia Pintar)",
+    "url": "https://x.com/hollyfrick_/status/2123431173107954079",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-19",
+    "checkedAt": "2026-11-20",
+    "topics": [
+      "ugc campaign",
+      "ugc agency",
+      "creator management",
+      "format testing",
+      "proven format",
+      "ugc cpm",
+      "creator cuts",
+      "view alerts",
+      "comment seeding",
+      "carousels vs videos",
+      "tiktok vs instagram conversion",
+      "meme videos",
+      "save rate",
+      "posting volume",
+      "holly frick",
+      "playkit"
+    ],
+    "activationTopics": [
+      "holly",
+      "frick",
+      "playkit",
+      "cpm"
+    ],
+    "activationPhrases": [
+      "scale a format",
+      "ugc videos a week",
+      "drive downloads",
+      "when is a format proven",
+      "which creators to cut"
+    ],
+    "coverage": "Full 21-post thread read on 2026-11-20 (in X in Chrome and each post through the FxTwitter mirror). Text only; no images.",
+    "summary": "Holly reports that the 6 consumer apps run UGC for this year did 220M+ views (biggest campaign 109M across 5,095 videos, smallest 10M); at Playkit 209 videos (0.3%) made 64.6% of 755M views, so the job is finding outliers fast (self-reported). Rules: use the app before writing hooks and find why someone picks it over 5 look-alikes; research only formats from the last 90 days; with no category UGC to copy, put category hooks on meme sounds (a fan fiction account went from ~300 views to 7.56M in 2.5 weeks); jump on trends early (most of one 86M, 10-week campaign). Weeks 1–2: about 5 talking demos, 5 long-text and 5 talking-style videos a week plus 1–2 carousels; from week 3 the winning format gets ~8 posts a week, others 2–3; keep 1–2 test slots (one week 19 carousels got 5.97M views vs 449K for 155 videos). Expect about $3.60 CPM by week 6. A format is proven after 5 separate 100K+ videos, then make 3 versions of each. Outliers dominate (one creator's 3 videos = 59% of 25.4M; one talking video = 12.1M of 39.3M). Cut the 3 lowest-view creators weekly; give a good creator a new account first. Alerts: under 100 views delete and repost, over 10K make more. Loom feedback before and after posting added ~12K average views a week. Views without intent mislead: a self-care carousel got millions and barely moved downloads, a creator talking into a mic got 200K and downloads rose; judge by comments (40K views with 100 \"what app is this?\" beats 250K with none); at 50K views seed comments and film a reply to the top \"what app\" comment. Meme videos lift the account for product videos. Pronunciation-fix videos saved at 1.9% vs 0.47% for vocabulary. Same content on Instagram sometimes beat TikTok on views, but the rule of thumb given is 1M views gives about 1% conversion on TikTok vs 0.05% on Instagram. Volume: about 150 posts a week vs a client's 3; one carousel brought 500 downloads in a week; campaigns hit stride around month 3.",
+    "application": "Sauce synthesis for a UGC program: start with a balanced format mix and test slots, scale a format only after repeated 100K hits, cut and re-account creators weekly on views, add pre- and post-post feedback, and rank videos by purchase-intent comments, not views. Thresholds are Holly's, not benchmarks.",
+    "limits": "Self-reported agency results, apps unnamed; Holly sells UGC services (Playkit) and a tracker (ugctrackr.com), a conflict of interest. The \"1M views ~ 1% conversion on TikTok\" is ambiguous (base not defined) and much higher than Matheus Gobbi's ~1 download per 2,000 views (https://x.com/matheusgobbidev/status/2123077912052080669); both agree TikTok converts better than Instagram. Complementary to Andrew Shin's creator management and pay (https://x.com/andrewcshin7/status/2122768141805932621), Victor Guo's viral-format research (https://x.com/victorgu0/status/2117693795076854052) and Julia Pintar's library (same agency). Context-dependent with Matheus Gobbi's carousel-only volume system: Holly keeps carousels as a test slot inside a video-led mix. Proposed test: track installs per 1,000 views by platform for the same asset posted on TikTok and Instagram for 4 weeks to settle the conversion gap for your app. Not a Sauce mentor's own experience.",
+    "visuals": []
   }
 ]

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sourceUrl": "https://x.com/saguppa/status/2123302757562294383",
+  "sourceTitle": "X post: $1.2M revenue with a bootstrapped SaaS",
+  "author": "Saurav (@saguppa). X bio: \"Scaled SalesRobot (LI lead gen SaaS) to $1 mln ARR\" (self-reported).",
+  "publicationDate": "2026-11-19",
+  "checkedAt": "2026-11-20",
+  "label": "shared general knowledge / saas growth / bootstrapped B2B SaaS channels, pricing and content pruning",
+  "requestedBy": "Daily Grok marketing intake (scheduled task gimmethesauce-grok-marketing-daily), Grok on X asked on 2026-11-20 for 2026-11-19.",
+  "evidenceLabel": "Practitioner case, self-reported revenue ($1.2M revenue, ~$1M ARR); no dashboard visible.",
+  "reviewScope": "Full X post (text only, no thread, no image in the mirror; the revenue chart the post mentions was not visible) read through the FxTwitter mirror on 2026-11-20.",
+  "images": {
+    "saved": [],
+    "reviewed": [],
+    "reason": "The mirror returned no image; the revenue chart the post mentions was not available."
+  },
+  "comparison": {
+    "verdict": "New: no SalesRobot, Saurav, outbound or SEO content-pruning note in the library. No direct conflict.",
+    "complementary": [
+      "Growth Gems micro-creators and referral programs (https://www.youtube.com/watch?v=m1SguzopIx0&t=2654s): affiliates as a channel."
+    ],
+    "contextDependent": [
+      "Growth Gems price increases and market audits (https://mobiledevmemo.com/how-to-win-with-subscriptions-on-mobile/) favour testing higher consumer prices; Saurav's B2B price cut from $179 to $99 sped growth. Context: B2B tool against cheaper competitors vs consumer subscriptions."
+    ],
+    "directConflict": [],
+    "nextStep": "Price test on new trials only (current vs lower tier), metric revenue per trial at 60 days, guardrail churn."
+  },
+  "notes": [
+    "saurav-salesrobot-bootstrapped-saas-channels-2026-11-19"
+  ],
+  "assets": []
+}

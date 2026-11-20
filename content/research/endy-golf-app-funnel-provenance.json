@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sourceUrl": "https://x.com/endyjtwn/status/2123468934724923698",
+  "sourceTitle": "X Article: My golf app made $1k in 6 weeks with $0 on ads",
+  "author": "endy (@endyjtwn). X bio: building a golf app, ex-software engineer and product.",
+  "publicationDate": "2026-11-19",
+  "checkedAt": "2026-11-20",
+  "label": "shared general knowledge / organic growth / small-app funnel, soft CTAs, ASO and hard paywall",
+  "requestedBy": "Daily Grok marketing intake (scheduled task gimmethesauce-grok-marketing-daily), Grok on X asked on 2026-11-20 for 2026-11-19.",
+  "evidenceLabel": "Practitioner case, self-reported (~$1K revenue, 980+ downloads, 6 weeks); app unnamed.",
+  "reviewScope": "Full X Article (\"My golf app made $1k in 6 weeks with $0 on ads\") read through the FxTwitter mirror on 2026-11-20. The embedded example TikTok and the decorative cover image were not saved.",
+  "images": {
+    "saved": [],
+    "reviewed": [
+      "pbs.twimg.com/media/HXhXiKPbYAAQpjc (1200x480 preview): decorative article cover (pixel-art figure, $1,000 text)."
+    ],
+    "reason": "No chart or product screenshot in the article; one embedded TikTok link only."
+  },
+  "comparison": {
+    "verdict": "New; context-dependent on CTA placement and trials, no direct conflict.",
+    "complementary": [
+      "Matheus Gobbi (https://x.com/matheusgobbidev/status/2123077912052080669): carousels without a hard pitch."
+    ],
+    "contextDependent": [
+      "Matheus Gobbi puts the app at slide 4 as a screenshot; endy on the last slide.",
+      "Julia Pintar SHOW framework (julia-pintar library): say where to get it in talking UGC.",
+      "STOPPR (david-attias library): 7% without vs 13% with a trial (trial starts); endy found no trial better."
+    ],
+    "directConflict": [],
+    "nextStep": "Same slideshow batch with the app on slide 4 vs last slide vs last slide plus a hard CTA, metric installs per 10K views."
+  },
+  "notes": [
+    "endy-golf-app-organic-funnel-2026-11-19"
+  ],
+  "assets": []
+}
