@@ -30,6 +30,7 @@ import instagramMosseriProvenance from '../content/research/instagram-mosseri-vi
 import andreyStoryboardProvenance from '../content/research/andrey-chernyshuk-launch-storyboards-provenance.json';
 import gobbiCarouselProvenance from '../content/research/matheus-gobbi-carousel-distribution-provenance.json';
 import kwonStoryProvenance from '../content/research/daniel-kwon-story-market-fit-provenance.json';
+import kwonFirstScreenProvenance from '../content/research/daniel-kwon-first-screen-story-provenance.json';
 import redditGuideProvenance from '../content/research/agenticmatt-reddit-app-users-provenance.json';
 import airbridgeAdTruthProvenance from '../content/research/airbridge-ad-truth-provenance.json';
 import derickColdAdsProvenance from '../content/research/derick-carneiro-cold-ads-provenance.json';
@@ -569,7 +570,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + kwonFirstScreenProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -962,6 +963,37 @@ test('Nov 18 Grok intake notes answer their scenarios and keep Gobbi and Kwon vi
   }
   const results = sources.find(n => n.id === 'matheus-gobbi-carousel-distribution-system-2026-11-18')!.visuals.find(v => v.id === 'matheus-gobbi-tiktok-results-two-accounts')!;
   assert.equal(results.basis, 'self-reported');
+});
+
+test('Nov 20 Daniel Kwon notes answer their scenarios, supersede the 27-variant advice and keep visual pixels intact', async () => {
+  const ids = kwonFirstScreenProvenance.notes;
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 4);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  for (const question of ['Which filters should we show first when our search screen has room for only three?', 'How do I price a SaaS annual plan?'])
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
+  const older = sources.find(n => n.id === 'daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18')!;
+  assert.match(older.summary, /Possibly outdated in part/);
+  const notes = ids.map(id => sources.find(n => n.id === id)!);
+  for (const note of notes) {
+    assert.match(note.limits, /reports|Self-reported/);
+    assert.match(note.application, /Sauce synthesis/);
+  }
+  assert.equal(notes.reduce((sum, note) => sum + note.visuals.length, 0), kwonFirstScreenProvenance.assets.length);
+  for (const asset of kwonFirstScreenProvenance.assets) {
+    const visual = notes.flatMap(n => n.visuals).find(v => v.id === asset.visualId)!;
+    assert.ok(visual, asset.visualId);
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
 });
 
 test('Matt Neves Reddit guide notes answer their scenarios, credit the author and keep screenshot pixels intact', async () => {

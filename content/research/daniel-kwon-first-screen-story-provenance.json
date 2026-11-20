@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-20",
+ "label": "shared general knowledge / UGC / first-screen promise, story hunt and kaleidoscoping (update)",
+ "requestedBy": "Dave shared the post with \"good sauce\" (no scope given); filed beside Daniel Kwon's 18 Nov note.",
+ "author": {
+  "name": "Daniel Kwon",
+  "handle": "@dantioxidants",
+  "profile": "https://x.com/dantioxidants",
+  "description": "App founder; co-founded Conch; bio links certain.so; says 3 viral app exits."
+ },
+ "coverage": "Full X article 2123652590432899073 (\"how i find the story that makes ugc actually convert\", 192 blocks) read through the FxTwitter mirror (https://api.fxtwitter.com/dantioxidants/status/2123857742276288591) on 2026-11-20, published the same day at 19:15 UTC. No video, quoted post or thread continuation. All six article images inspected and saved. Engagement at check time: 76 views, 1 like, 1 reply.",
+ "notes": [
+  "daniel-kwon-first-screen-story-hunt-2026-11-20",
+  "daniel-kwon-meta-muse-story-walkthrough-2026-11-20"
+ ],
+ "recency": "Supersedes part of daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18 (18 Nov video): make 3 videos with one variable, not up to 27 variants; that note is marked possibly outdated on this point.",
+ "assets": [
+  {
+   "visualId": "daniel-kwon-views-vs-users-two-screens",
+   "sourcePost": "https://x.com/dantioxidants/status/2123857742276288591",
+   "originalFile": "Article cover image: https://pbs.twimg.com/media/HXi8G7AXgAAagRK.jpg?name=orig (JPEG, the publisher's original; no PNG is served)",
+   "originalSha256": "23a8cce46a1a8937ac194eb9a0520d04ba1b57d25612108c62fd429222ee9cc4",
+   "path": "public/research/daniel-kwon-story-market-fit/views-vs-users-two-screens.webp",
+   "width": 1612,
+   "height": 645,
+   "savedSha256": "516ba9f0f3f24f7308b3af81f7839decbeb3bd7450072e7ab80ef2af4992052d",
+   "decodedPixelsSha256": "fd6de9006ac785f0bd8fe05c4cd0885cdae9734f3ea2949317fe759d218dad02",
+   "transformation": "Original JPEG decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No crop, no AI cleanup.",
+   "visualReview": "Inspected after saving: both phone icons, the \"screen 1 · the feed\" and \"screen 2 · your first screen\" labels and the views/users words legible. No presenter webcam or stage panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "daniel-kwon-conch-hook-body-payoff",
+   "sourcePost": "https://x.com/dantioxidants/status/2123857742276288591",
+   "originalFile": "Article image after \"you tell it why → what → how\": https://pbs.twimg.com/media/HXlgG69WUAAtXB-.jpg?name=orig (JPEG, the publisher's original; no PNG is served)",
+   "originalSha256": "f52d4c95c003385d23c21a79be4d362b5e2e0b2618ac50082cdea3518737b030",
+   "path": "public/research/daniel-kwon-story-market-fit/conch-hook-body-payoff.webp",
+   "width": 1400,
+   "height": 1172,
+   "savedSha256": "b15d62b2d5547e43d7eda9653a0b3cd68b3f7c4be00574995b0ce280bd3b18df",
+   "decodedPixelsSha256": "7ee31b04db8d12b0b336b43ab4af63d542afd6a901d61fe13844192c7d763e0e",
+   "transformation": "Original JPEG decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No crop, no AI cleanup.",
+   "visualReview": "Inspected after saving: research/tell orders, hook/body/payoff labels, the classroom hook frame and both product screens (29 and 100 scores) and captions legible. Third-party product example; the classroom frame is part of the original campaign example. No presenter webcam or stage panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "daniel-kwon-seven-step-story-loop",
+   "sourcePost": "https://x.com/dantioxidants/status/2123857742276288591",
+   "originalFile": "Article image after \"the loop\": https://pbs.twimg.com/media/HXlgtsIWQAAfAjd.jpg?name=orig (JPEG, the publisher's original; no PNG is served)",
+   "originalSha256": "5dcf8f068f028f95e340451ae9939f88e0a2fc909d6f0e4a39d7e79bfe06ab71",
+   "path": "public/research/daniel-kwon-story-market-fit/seven-step-story-loop.webp",
+   "width": 1400,
+   "height": 1032,
+   "savedSha256": "ba351ec8f5f3bfb0288c9bda85739d4dcff8b40d75c89b06d2be79a52d85ebbb",
+   "decodedPixelsSha256": "3cdbbf16870af6bbda2f3ece637424690ee84bd984fc08aa089b73bc1d8396da",
+   "transformation": "Original JPEG decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No crop, no AI cleanup.",
+   "visualReview": "Inspected after saving: all seven numbered steps, the loop arrow and the product-content fit label legible. No presenter webcam or stage panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "daniel-kwon-muse-marketing-vs-usage",
+   "sourcePost": "https://x.com/dantioxidants/status/2123857742276288591",
+   "originalFile": "Article image in \"step 1: the what\": https://pbs.twimg.com/media/HXlg4mSXoAEElU8.jpg?name=orig (JPEG, the publisher's original; no PNG is served)",
+   "originalSha256": "a9ff106a0a4bdd04bcf886784fd3802ec293725bb26dcce084b781ae42f723bb",
+   "path": "public/research/daniel-kwon-story-market-fit/muse-marketing-vs-usage.webp",
+   "width": 1400,
+   "height": 787,
+   "savedSha256": "caf1f8a28172845f4a4e62eded60d811eaca19d00afdb323ef13a7a71bf9e48b",
+   "decodedPixelsSha256": "2b8b8b378eb81fe466dc715dcf2b2809f101e14788e2145ee9e4ab383df0add7",
+   "transformation": "Original JPEG decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No crop, no AI cleanup.",
+   "visualReview": "Inspected after saving: all quotes and their source labels (homepage, App Store, #metapartner videos, Q3 earnings call) legible. No presenter webcam or stage panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "daniel-kwon-muse-feed-already-proved",
+   "sourcePost": "https://x.com/dantioxidants/status/2123857742276288591",
+   "originalFile": "Article image in \"step 3: the hunt\": https://pbs.twimg.com/media/HXlhDguWcAA13ZS.jpg?name=orig (JPEG, the publisher's original; no PNG is served)",
+   "originalSha256": "5260dd3410c22748a760ca91d5779ce8ee9502aa0baac5e7a17a92f03abff240",
+   "path": "public/research/daniel-kwon-story-market-fit/muse-feed-already-proved.webp",
+   "width": 1400,
+   "height": 1163,
+   "savedSha256": "c9e3f760b44f24d62950e697c3bedc65985a822fd6542313a80c117004294a7c",
+   "decodedPixelsSha256": "67e75a4fe87ea8105b81f7a8f0b46e59519e744d5b69a68acf9fd84926cc51b3",
+   "transformation": "Original JPEG decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No crop, no AI cleanup.",
+   "visualReview": "Inspected after saving: title, date line (YouTube Shorts, Nov 20, 2026), all six rows, search terms, titles and view counts legible. No presenter webcam or stage panel.",
+   "reviewed": true
+  },
+  {
+   "visualId": "daniel-kwon-lock-two-swap-one",
+   "sourcePost": "https://x.com/dantioxidants/status/2123857742276288591",
+   "originalFile": "Article image in \"step 7: kaleidoscope\": https://pbs.twimg.com/media/HXlhLVEW0AAWcDG.jpg?name=orig (JPEG, the publisher's original; no PNG is served)",
+   "originalSha256": "e521e59c959ace2466864b4d28a54d5947661adb3a21bf933d7dca44a8db7755",
+   "path": "public/research/daniel-kwon-story-market-fit/lock-two-swap-one.webp",
+   "width": 1400,
+   "height": 1050,
+   "savedSha256": "560f64114196415aa6a66c614f6960890a889000cf84e1e2e2848cad8602ac0a",
+   "decodedPixelsSha256": "42f2834062215324cade09e1569c7704325e74189dd291ff1a396e75d5a7c433",
+   "transformation": "Original JPEG decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No crop, no AI cleanup.",
+   "visualReview": "Inspected after saving: the 3×3 grid with locked/test labels, \"27 possible videos → 3 videos\" and the footnote legible. No presenter webcam or stage panel.",
+   "reviewed": true
+  }
+ ],
+ "noteUrls": {
+  "daniel-kwon-first-screen-story-hunt-2026-11-20": "https://x.com/dantioxidants/status/2123857742276288591",
+  "daniel-kwon-meta-muse-story-walkthrough-2026-11-20": "https://x.com/i/article/2123652590432899073 (the same article's own URL, so the two notes stay distinct in retrieval)"
+ }
+}

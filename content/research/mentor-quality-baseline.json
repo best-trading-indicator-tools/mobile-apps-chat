@@ -2568,8 +2568,40 @@
         "sourceUrl": "https://x.com/dantioxidants/status/2123137893246107976",
         "sourceTitle": "Daniel Kwon: story-market fit for UGC (what, why, how, then kaleidoscoping hooks, bodies and payoffs)",
         "question": "How do I test hooks, bodies and payoffs separately with a few UGC creators?",
-        "guidance": "Describe Daniel Kwon's kaleidoscoping: 3 creators reply to 3 validated stitch hooks, then recombine 3 hooks × 3 bodies × 3 payoffs into up to 27 variants and keep what brings installs and payers; mention Jonny UGC's freeze-the-hook alternative if in context.",
+        "guidance": "Describe Daniel Kwon's current kaleidoscoping (20 Nov 2026 update): 3 hooks × 3 bodies × 3 payoffs make 27 possible videos, but lock the two pieces that won twice and swap one, so 3 videos test one variable; his 18 Nov version (recombine up to 27 variants) is older. Mention Jonny UGC's freeze-the-hook alternative if in context.",
         "answerBoundary": "A concept with no per-variant results shown."
+      },
+      {
+        "sourceId": "daniel-kwon-first-screen-story-hunt-2026-11-20",
+        "sourceUrl": "https://x.com/dantioxidants/status/2123857742276288591",
+        "sourceTitle": "Daniel Kwon: a UGC video has two jobs, the feed and your first screen (the story hunt, won-twice reads and lock-two-swap-one)",
+        "question": "Our UGC videos get views and some downloads, but people open the app and leave. Is it the videos or the app?",
+        "guidance": "Use Daniel Kwon's two jobs: the video's promise (screen 1) must be kept by the app's first screen (screen 2). Check whether a new user reaches the proof moment shown in the video in the first session; if not, find a promise the first screen can keep or change the product rather than rewriting the script, and drop hooks the payoff can't show.",
+        "answerBoundary": "Self-reported results without dashboards; a framework, not a measured lift."
+      },
+      {
+        "sourceId": "daniel-kwon-first-screen-story-hunt-2026-11-20",
+        "sourceUrl": "https://x.com/dantioxidants/status/2123857742276288591",
+        "sourceTitle": "Daniel Kwon: a UGC video has two jobs, the feed and your first screen (the story hunt, won-twice reads and lock-two-swap-one)",
+        "question": "One of our creator videos just went viral. Should we make 50 more like it right away?",
+        "guidance": "Give Daniel Kwon's read: first find which piece won (hook = still watching after 2-3 seconds, body = reached the payoff, payoff = installs or the key action on screen 2); a piece counts once it has won twice (a stitched hook already won once), so revalidate with another creator, then lock it and swap one piece at a time; scale the story scored on conversions, not views.",
+        "answerBoundary": "His heuristic for noisy organic data, not a controlled test; others in the library scale a winner immediately."
+      },
+      {
+        "sourceId": "daniel-kwon-first-screen-story-hunt-2026-11-20",
+        "sourceUrl": "https://x.com/dantioxidants/status/2123857742276288591",
+        "sourceTitle": "Daniel Kwon: a UGC video has two jobs, the feed and your first screen (the story hunt, won-twice reads and lock-two-swap-one)",
+        "question": "How do I research which UGC story to give 20 creators before launching a creator program?",
+        "guidance": "Follow Daniel Kwon's hunt: define the user action, list several psychographic whys, turn each into search terms and search TikTok, Reels and Shorts, save the actual videos, stitch million-view talking-head hooks or counter the belief they end in, rank whys by what the feed already proved, then give all creators one story (two or three narratives at most), each video with its own link or code and a 'where did you hear about us?' question.",
+        "answerBoundary": "Self-reported results; his Meta Muse walkthrough is a proposal with no outcome."
+      },
+      {
+        "sourceId": "daniel-kwon-meta-muse-story-walkthrough-2026-11-20",
+        "sourceUrl": "https://x.com/i/article/2123652590432899073",
+        "sourceTitle": "Daniel Kwon: running story-market fit on Meta's Muse agent (Marketplace whys, first-screen check, creator test plan)",
+        "question": "Our AI assistant app is marketed for productivity, but most people actually use it for shopping. What should our creator videos show?",
+        "guidance": "Use Daniel Kwon's Muse walkthrough: build stories around the action people already do (for Muse, hunting Facebook Marketplace), rank whys by what the feed already proved (the nest: furnish an apartment cheaply), make sure the first session can set up the proof moment (set a watch; test creator links that pre-fill the creator's settings), and test 2 narratives × 3 formats with 3–5 creators, each video tracked with its own link or code.",
+        "answerBoundary": "A proposal on a product he hasn't worked on, no results; Meta's numbers and the Shorts views are as he reports them."
       },
       {
         "sourceId": "agenticmatt-reddit-disclose",

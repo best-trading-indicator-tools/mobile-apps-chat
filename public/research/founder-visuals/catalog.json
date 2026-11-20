@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-20",
-  "count": 266,
+  "count": 272,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -11718,9 +11718,9 @@
         "story market fit"
       ],
       "coverage": "Full 6:40 video transcribed locally (faster-whisper medium.en) on 2026-11-19 and frames inspected; two slides saved (one cropped to remove the presenter portrait). The free workbook he mentions was not opened.",
-      "summary": "Daniel says he co-founded his first app in 2023 and took it to six figures of MRR in under two months purely from organic social, then exited three viral apps; the post adds 500M+ views and $10M in revenue (all self-reported). His point: agencies that never scaled their own product optimize for virality at the lowest CPM and cannot guarantee revenue. Organic is driven by variance in story, format and creator; he cites a Lightreel study of 4.5M TikToks where talking-head videos converted best and creator type mattered about twice as much as format, so arbitraging formats with volume hits diminishing returns. Instead find story-market fit in five steps. 1 What: write a narrative bible around a psychographic customer profile (PCP) and the main user action (his first app: write faster with AI), with objections (why, what they tried, what situation). 2 Why: ask why repeatedly to get about three psychographic whys (busy work, the school system, being graded on what doesn't matter) and mine existing posts into a hook bank of stitch hooks. 3 How: how does the product bridge the gap; the more visual the mechanism, the more the product becomes content. Loop steps 1–3 and adjust the product. 4 Make content: you or creators reply to the mined stitch hooks, and a story matrix tracks hook, body and payoff. 5 Kaleidoscoping: treat organic like paid ads, e.g. 3 creators reply to 3 stitch hooks, then mix 3 hooks × 3 bodies × 3 payoffs into up to 27 variants to validate bodies and payoffs.",
+      "summary": "Daniel says he co-founded his first app in 2023 and took it to six figures of MRR in under two months purely from organic social, then exited three viral apps; the post adds 500M+ views and $10M in revenue (all self-reported). His point: agencies that never scaled their own product optimize for virality at the lowest CPM and cannot guarantee revenue. Organic is driven by variance in story, format and creator; he cites a Lightreel study of 4.5M TikToks where talking-head videos converted best and creator type mattered about twice as much as format, so arbitraging formats with volume hits diminishing returns. Instead find story-market fit in five steps. 1 What: write a narrative bible around a psychographic customer profile (PCP) and the main user action (his first app: write faster with AI), with objections (why, what they tried, what situation). 2 Why: ask why repeatedly to get about three psychographic whys (busy work, the school system, being graded on what doesn't matter) and mine existing posts into a hook bank of stitch hooks. 3 How: how does the product bridge the gap; the more visual the mechanism, the more the product becomes content. Loop steps 1–3 and adjust the product. 4 Make content: you or creators reply to the mined stitch hooks, and a story matrix tracks hook, body and payoff. 5 Kaleidoscoping: treat organic like paid ads, e.g. 3 creators reply to 3 stitch hooks, then mix 3 hooks × 3 bodies × 3 payoffs into up to 27 variants to validate bodies and payoffs. Possibly outdated in part: his later article of 20 Nov 2026 (https://x.com/dantioxidants/status/2123857742276288591) says not to make all 27 combinations but to lock the two pieces that won twice and swap one (3 videos, one variable), and adds the hunt, test and read steps; use that note for current advice.",
       "application": "Sauce synthesis: before hiring more creators, write the user action, three whys and the visual product mechanism; mine 3 stitch hooks your audience already reacts to, have creators reply, recombine into hook × body × payoff variants and keep the combinations that bring installs and payers, not views. Proposals, not Daniel's measured results.",
-      "limits": "Self-reported results with no dashboards, and his apps are not named in the video; the Lightreel figures are a third-party study he cites, not checked here. No per-variant data or conversion numbers are shown. Complements Jonny UGC (https://x.com/jonnyscales/status/2122696886683341247), who freezes a winning hook and then tests bodies; context-dependent with volume-first slideshow operators such as yanme (https://x.com/wbyanme/status/2109527648053432429) and Matheus Gobbi: both agree volume does not fix conversion. Proposed test: same budget, a story-matrix batch (27 recombined variants) vs a volume batch of new formats, metric paying users per 1,000 views, guardrail cost per post. Not a Sauce mentor's own experience.",
+      "limits": "Self-reported results with no dashboards, and his apps are not named in the video; the Lightreel figures are a third-party study he cites, not checked here. No per-variant data or conversion numbers are shown. Complements Jonny UGC (https://x.com/jonnyscales/status/2122696886683341247), who freezes a winning hook and then tests bodies; context-dependent with volume-first slideshow operators such as yanme (https://x.com/wbyanme/status/2109527648053432429) and Matheus Gobbi: both agree volume does not fix conversion. Proposed test: same budget, a story-matrix batch (lock two pieces, swap one, per his 20 Nov update) vs a volume batch of new formats, metric paying users per 1,000 views, guardrail cost per post. Not a Sauce mentor's own experience.",
       "visuals": [
         {
           "id": "daniel-kwon-five-step-story-market-fit",
@@ -11758,6 +11758,217 @@
           "kind": "framework",
           "metrics": []
         }
+      ]
+    },
+    {
+      "id": "daniel-kwon-first-screen-story-hunt-2026-11-20",
+      "title": "Daniel Kwon: a UGC video has two jobs, the feed and your first screen (the story hunt, won-twice reads and lock-two-swap-one)",
+      "author": "Daniel Kwon (@dantioxidants), app founder with three viral app exits",
+      "url": "https://x.com/dantioxidants/status/2123857742276288591",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-20",
+      "checkedAt": "2026-11-20",
+      "topics": [
+        "ugc",
+        "ugc conversion",
+        "ugc agency",
+        "views but no users",
+        "first screen",
+        "promise continuity",
+        "product-content fit",
+        "story-market fit",
+        "story hunt",
+        "hook research",
+        "stitch hooks",
+        "counter narrative",
+        "talking head",
+        "creator program",
+        "hook body payoff",
+        "kaleidoscoping",
+        "viral video",
+        "daniel kwon"
+      ],
+      "activationTopics": [
+        "kaleidoscoping",
+        "stitch hooks",
+        "daniel kwon"
+      ],
+      "activationPhrases": [
+        "story-market fit",
+        "story market fit",
+        "product-content fit",
+        "keep the promise",
+        "keeps the promise",
+        "won twice",
+        "lock two",
+        "open the app and leave",
+        "views but no users",
+        "views and no users",
+        "went viral",
+        "ugc story",
+        "creator program",
+        "counter narrative",
+        "story hunt"
+      ],
+      "coverage": "Full X article read on 2026-11-20, the day it was published; six images saved. Meta Muse walkthrough is a separate note.",
+      "summary": "Daniel (self-reported: 500M+ views, $10M revenue, three app exits) says most UGC fails after the view, and cloning formats across a hundred creators is a race to the bottom. A UGC video has two jobs: in the feed, a promise that keeps a stranger watching; then your app's first screen must keep it, or you get views with no users. Find the one story the product proves on its first screen (story-market fit); talking head is still the highest-EV format, so start there. Tell it why → what → how: the why (a psychographic 0-to-1) is the hook, the what (the user action, filmable) is the body and the scoreboard, the how (the first visual proof moment in the app) is the payoff. Steps: 1 what; 2 several whys; 3 hunt: search each why on TikTok, Reels and Shorts, save the videos, stitch million-view talking-head hooks or counter their belief, rank whys by what the feed proved; 4 first-screen check: can a new user reach the proof moment in session 1? If not, find a promise it can keep, else change the product, not the script, and cut hooks the payoff can't show; 5 test two or three narratives across formats and creators, one story for all creators; 6 read: when a video goes viral, don't just make more of it; find which piece won by its own number: hook = share still watching after 2–3 seconds, body = share reaching the payoff, payoff = share who install or do the key action on screen 2. A piece counts only once it has won twice, so revalidate with another creator first; 7 kaleidoscope: of 27 hook × body × payoff videos make 3, lock two and swap one. Scale a story that keeps converting, scored on conversions, then add paid. Tag each video with its own link or code and ask \"where did you hear about us?\"",
+      "application": "Sauce synthesis: write the user action, three to five whys and the first in-app proof moment; check a new user reaches it in session 1 before briefing creators. Read hook, body and payoff separately, lock only pieces that won twice, change one piece per round. Proposals, not his measured results.",
+      "limits": "Self-reported, no dashboards. Conch's example sold an AI-detection bypass for essays: use the structure, not the use case. Recency: updates his 18 Nov video (https://x.com/dantioxidants/status/2123137893246107976): lock two, swap one, not up to 27 variants. Context-dependent: Matheus Gobbi (https://x.com/matheusgobbidev/status/2123077912052080669) squeezes a winner at once; Daniel waits for a second win. Test: remake half of the next breakouts at once, revalidate half with a second creator; metric installs per 1,000 views over 14 days, guardrail posts per week. Not a Sauce mentor's experience.",
+      "visuals": [
+        {
+          "id": "daniel-kwon-views-vs-users-two-screens",
+          "title": "Daniel Kwon: screen 1 is the feed (views), screen 2 is your first screen (users)",
+          "url": "https://gimmethesauce.com/research/daniel-kwon-story-market-fit/views-vs-users-two-screens.webp",
+          "basis": "conceptual",
+          "topics": [
+            "first screen",
+            "ugc conversion",
+            "views but no users",
+            "promise continuity"
+          ],
+          "caption": "Daniel Kwon: a UGC video's two jobs, the feed earns views and your product's first screen turns them into users. A concept diagram, not measured evidence.",
+          "publisher": "Daniel Kwon",
+          "speaker": "Daniel Kwon",
+          "stage": "acquisition",
+          "kind": "diagram",
+          "metrics": []
+        },
+        {
+          "id": "daniel-kwon-conch-hook-body-payoff",
+          "title": "Daniel Kwon: research what → why → how, tell why → what → how (Conch example)",
+          "url": "https://gimmethesauce.com/research/daniel-kwon-story-market-fit/conch-hook-body-payoff.webp",
+          "basis": "product-example",
+          "topics": [
+            "hook body payoff",
+            "story-market fit",
+            "conch",
+            "ugc"
+          ],
+          "caption": "Daniel Kwon: hook = the why (the fear they feel), body = the what (the essay gets flagged), payoff = the how (the product fixes it), shown with his first app's screens. A product example, not proof of a lift; the use case is not endorsed.",
+          "publisher": "Daniel Kwon",
+          "speaker": "Daniel Kwon",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": []
+        },
+        {
+          "id": "daniel-kwon-seven-step-story-loop",
+          "title": "Daniel Kwon: what → why → hunt → how, loop to product-content fit, then test → read → kaleidoscope",
+          "url": "https://gimmethesauce.com/research/daniel-kwon-story-market-fit/seven-step-story-loop.webp",
+          "basis": "conceptual",
+          "topics": [
+            "product-content fit",
+            "story hunt",
+            "kaleidoscoping",
+            "story-market fit"
+          ],
+          "caption": "Daniel Kwon's seven steps: loop the user action, psychographic whys, the TikTok/Reels/Shorts hunt and the proof moment until the how keeps the promise, then test narratives, read hook, body or payoff, and lock two, swap one. A framework, not measured evidence.",
+          "publisher": "Daniel Kwon",
+          "speaker": "Daniel Kwon",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": []
+        },
+        {
+          "id": "daniel-kwon-lock-two-swap-one",
+          "title": "Daniel Kwon: 27 possible videos → 3 videos, lock the body and payoff and swap one hook at a time",
+          "url": "https://gimmethesauce.com/research/daniel-kwon-story-market-fit/lock-two-swap-one.webp",
+          "basis": "conceptual",
+          "topics": [
+            "kaleidoscoping",
+            "hook body payoff",
+            "hook testing",
+            "ugc"
+          ],
+          "caption": "Daniel Kwon (Nov 20, 2026): lock the revalidated body and payoff and test one hook at a time, 3 videos and one variable instead of 27 combinations. Replaces his Nov 18 'up to 27 variants'. A framework, not test results.",
+          "publisher": "Daniel Kwon",
+          "speaker": "Daniel Kwon",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "daniel-kwon-meta-muse-story-walkthrough-2026-11-20",
+      "title": "Daniel Kwon: running story-market fit on Meta's Muse agent (Marketplace whys, first-screen check, creator test plan)",
+      "author": "Daniel Kwon (@dantioxidants), app founder with three viral app exits",
+      "url": "https://x.com/i/article/2123652590432899073",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-20",
+      "checkedAt": "2026-11-20",
+      "topics": [
+        "meta muse",
+        "ai agent",
+        "ai assistant",
+        "positioning",
+        "productivity",
+        "shopping",
+        "use case",
+        "facebook marketplace",
+        "story hunt",
+        "first screen",
+        "creator videos",
+        "creator attribution",
+        "deep link",
+        "daniel kwon"
+      ],
+      "activationTopics": [
+        "muse",
+        "marketplace",
+        "daniel kwon"
+      ],
+      "coverage": "Second half of his 20 Nov 2026 article (https://x.com/dantioxidants/status/2123857742276288591), read on 2026-11-20; two images saved.",
+      "summary": "Daniel applies his process to Meta's Muse agent, a product he has not worked on. Meta's own figures, as he quotes them: more than 10 million people in the US and Canada set Muse up in about six weeks after the Sept 8 launch; about a quarter use it on a given day; shopping is the most common use case, with an average purchase over $200 (a price, not a user count). Yet its marketing sells productivity (\"AI that gets it done\"). His what: hunting Facebook Marketplace, as a Marketplace watch in Muse. Of five whys (scroll, nest, flip, haggle, seller), one YouTube Short each on Nov 20 had 13M, 946K, 1.9M, 7M and 4.5M views; the only Muse-plus-Marketplace video, seller-side, had 10.8K. He picks the nest (furnish an apartment cheaply, stitching a viral \"furnished my apartment for under $200\" tour), counters the scroll, parks the seller and flip, and uses the haggle as a payoff. First-screen problem: \"gets it done\" leaves new users with nothing to ask and an alert can't fire in session 1, so set the watch in session 1 and get a fast payoff; test creator links that open Muse pre-filled with the creator's settings. Plan: 2 narratives × 3 formats (talking head, price tour, a daily series) with 3–5 creators who live the story, each video with its own link or code and a source question; the winning hook brings people who set a watch, not the most views.",
+      "application": "Sauce synthesis: build creator stories around what users actually do most, not the positioning, and send creator traffic into a pre-filled first step. Proposals, not results.",
+      "limits": "An untested proposal on a product he hasn't worked on; Meta's numbers and the Shorts views are as he reports them (one video per search, one date; views, not conversions). Not a Sauce mentor's experience.",
+      "visuals": [
+        {
+          "id": "daniel-kwon-muse-marketing-vs-usage",
+          "title": "Daniel Kwon: what Muse's marketing shows vs what people use it for",
+          "url": "https://gimmethesauce.com/research/daniel-kwon-story-market-fit/muse-marketing-vs-usage.webp",
+          "basis": "reference",
+          "topics": [
+            "meta muse",
+            "positioning",
+            "shopping",
+            "productivity",
+            "use case"
+          ],
+          "caption": "Daniel Kwon: Meta Muse's homepage, App Store and partner videos sell productivity while Meta says shopping is the most common use case. Quotes as he reports them, not checked by Sauce.",
+          "publisher": "Daniel Kwon",
+          "speaker": "Daniel Kwon",
+          "stage": "strategy",
+          "kind": "comparison",
+          "metrics": []
+        },
+        {
+          "id": "daniel-kwon-muse-feed-already-proved",
+          "title": "Daniel Kwon: what the feed already proved, one big Marketplace short per why (YouTube Shorts, Nov 20, 2026)",
+          "url": "https://gimmethesauce.com/research/daniel-kwon-story-market-fit/muse-feed-already-proved.webp",
+          "basis": "observed",
+          "topics": [
+            "story hunt",
+            "hook research",
+            "meta muse",
+            "ugc"
+          ],
+          "caption": "Daniel Kwon's hunt for Muse: one large YouTube Short per why on Nov 20, 2026 (scroll 13M, nest 946K, flip 1.9M, haggle 7M, seller 4.5M, Muse 10.8K views). His observation of single videos, not a market measurement; views, not conversions.",
+          "publisher": "Daniel Kwon",
+          "speaker": "Daniel Kwon",
+          "stage": "acquisition",
+          "kind": "table",
+          "metrics": [
+            "views"
+          ]
+        }
+      ],
+      "activationPhrases": [
+        "actually use it for",
+        "actually use the app for",
+        "most common use case"
       ]
     },
     {
