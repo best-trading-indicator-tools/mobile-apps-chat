@@ -4,7 +4,6 @@ import { connection } from 'next/server';
 import { PERSONA_ROSTER } from '@/lib/founders';
 import { publicGrowthTools } from '@/lib/growth-tools-server';
 import { publishedArticles } from '@/lib/blog';
-import { FREE_REPLIES_PER_DAY } from '@/lib/free-allowance';
 import { SPONSOR_EMAIL } from '@/lib/sponsorship';
 import { QUESTIONS } from '@/lib/seo/questions';
 import { BENCHMARKS } from '@/lib/seo/benchmarks';
@@ -24,7 +23,7 @@ const PRINCIPLES = [
   ['Sources first', 'Each mentor is built from a founder’s or specialist’s public interviews, posts and reports. The sources are listed on the mentor’s page, with dates and limits.'],
   ['AI, clearly labeled', 'Mentors are AI personas, not the real people. The founders don’t write, review or endorse the replies.'],
   ['Evidence over hype', 'Self-reported revenue stays labeled as self-reported. When a source doesn’t cover your situation, the mentor says so.'],
-  ['Free to use', `No subscription and no card. ${FREE_REPLIES_PER_DAY} replies a day without a key, or bring your own AI. Clearly labeled sponsors pay for the site.`],
+  ['Free to use', 'No subscription and no card. It runs on your own ChatGPT, Claude or Grok plan, or your API key. Clearly labeled sponsors pay for the site.'],
 ];
 
 export default async function About() {

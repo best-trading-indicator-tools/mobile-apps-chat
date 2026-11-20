@@ -86,6 +86,8 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 
 ## Interface styling
 
+- Dave's rule, 20 November 2026: never mention the "3 free replies a day" in user-facing copy (website pages, welcome dialog, MCP capabilities, portable skill, launch materials). Say that Sauce is free and runs on the visitor's own ChatGPT, Claude or Grok plan, or their own API key: two options, presented as either/or, never as steps to combine. On the homepage hero, say "free" once (the headline).
+
 - Always embed each user-facing image and screenshot directly in the final chat response with a short label so David can see every screen without a download.
 
 - For product design, screen critiques, onboarding, paywalls and user-facing interaction changes, apply `.agents/skills/tim-gabe-product-design/SKILL.md`. Claude Code loads an identical copy from `.claude/skills/tim-gabe-product-design/`; update both copies together. Use Tim Gabe’s criteria first and Wyatt Feaster’s compatible examples for implementation details.

@@ -13,7 +13,6 @@ import { VoiceModeSection } from '@/components/VoiceModeSection';
 import { TEAM_ROAST_GUESTS, TEAM_ROAST_HOST } from '@/lib/roast-entry';
 import { HomeRoastBox } from '@/components/HomeRoastBox';
 import { MentorTeamPrompts } from '@/components/MentorTeamPrompts';
-import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
 import { AskAiLinks } from '@/components/seo/AskAiLinks';
 import { SiteHeader } from '@/components/site/SiteHeader';
@@ -38,7 +37,7 @@ const HOME_SECTIONS = [
 const HOME_FAQ = [
   {
     question: "Is GimmeTheSauce free forever?",
-    answer: "Yes. GimmeTheSauce is free forever. Sponsors support the site, and you can start chatting with a mentor without signing up.",
+    answer: "Yes. GimmeTheSauce is free forever. It runs on the ChatGPT, Claude or Grok plan you already have, or on your own API key. Sponsors support the site.",
   },
   {
     question: "Can I use my existing AI subscription without an API key?",
@@ -124,7 +123,7 @@ export default function Home() {
       {/* Hero */}
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-10 pb-20 text-center sm:pt-16">
         <a href="#free" className="rise group mb-7 inline-flex max-w-full items-center justify-center gap-2.5 text-center text-sm text-muted transition-colors hover:text-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none sm:mb-9 sm:text-[15px]">
-          <span><b className="font-semibold text-text">100% free</b> with the ChatGPT, Claude or Grok plan you already pay for</span>
+          <span>Runs on the <b className="font-semibold text-text">ChatGPT, Claude or Grok plan</b> you already pay for</span>
           <span aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-y-0.5 motion-reduce:transition-none">↓</span>
         </a>
         <h1 className="rise mx-auto max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
@@ -135,7 +134,7 @@ export default function Home() {
           <HomeRoastBox mentors={TEAM_ROAST_MENTORS} />
         </div>
         <p className="rise mx-auto mt-7 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-          Build your mobile app or SaaS with free AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
+          Build your mobile app or SaaS with AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
           Upload screenshots or videos for advice, feedback or a roast.
         </p>
         <div className={`rise ${actions.row} ${actions.after}`}>
@@ -146,7 +145,6 @@ export default function Home() {
             Watch demo <span className={actions.duration} aria-label="48 seconds">0:48</span>
           </a>
         </div>
-        <p className="rise mt-4 text-sm text-text">Free forever. No AI plan yet? You still get {FREE_REPLIES_PER_DAY} free replies a day. <a href="#free" className="whitespace-nowrap text-muted underline underline-offset-4 hover:text-text">How it’s free</a></p>
         <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
           {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">
             {row.map((f) => <Link key={f.slug} href={`/chat/${f.slug}`} aria-label={`Chat with ${f.name}`} title={f.name} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">
@@ -375,7 +373,6 @@ export default function Home() {
             <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted">YOUR PRODUCT, MOVING FORWARD</p>
             <h2 className="mt-3 text-3xl font-medium tracking-tight sm:text-4xl">From advice to progress.</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted">Get a mentor review here on Sauce. Turn one recommendation into a test, keep it in Workspace, and come back with what you learned.</p>
-            <p className="mt-3 text-sm leading-relaxed text-muted">{FREE_REPLIES_PER_DAY} free replies per day: a review and two follow-ups with one mentor, or one roast from a team of three, while the shared daily allowance is available. No account or API key needed to start.</p>
             <Link href="/start" className="mt-6 inline-flex min-h-11 items-center gap-4 rounded-lg bg-[#eff0f2] px-5 py-3 text-sm font-semibold text-[#17191c] hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">Find my mentors <span aria-hidden="true">↗</span></Link>
             <Link href="/workspace" className="ml-5 inline-flex min-h-11 items-center gap-2 py-3 text-sm text-text hover:underline">Open workspace <span aria-hidden="true">↗</span></Link>
           </div>

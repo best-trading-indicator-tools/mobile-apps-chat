@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { Avatar } from "./Avatar";
+import { Fragment } from "react";
 import { LandingMotion } from "./LandingMotion";
 import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
-import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import styles from "./FreeWithYourAI.module.css";
 
 const ACCESS = [
@@ -10,17 +10,11 @@ const ACCESS = [
     name: "Your ChatGPT, Claude or Grok plan",
     detail: "Pair it once from the connection page. Your plan’s usage limits apply.",
     cost: "Nothing extra",
-    featured: true,
   },
   {
     name: "Your API key",
     detail: "Claude, OpenAI, Gemini, Grok or DeepSeek. The key stays in your browser.",
     cost: "Your provider’s API rates",
-  },
-  {
-    name: "Nothing yet",
-    detail: "No sign-up, no key, no card.",
-    cost: `${FREE_REPLIES_PER_DAY} free replies a day`,
   },
 ];
 
@@ -40,17 +34,21 @@ export function FreeWithYourAI() {
       <div className={styles.head}>
         <p className={styles.eyebrow}>Free forever</p>
         <h2 id="free-title" className={styles.title}>Runs on the AI<br /><span className={styles.serif}>you already pay for.</span></h2>
-        <p className={styles.lede}>Sauce costs nothing. Connect the ChatGPT, Claude or Grok plan you already have, add an API key, or start with no account at all.</p>
+        <p className={styles.lede}>Sauce costs nothing. Connect the ChatGPT, Claude or Grok plan you already have, or use your API key instead.</p>
       </div>
 
       <LandingMotion className={styles.flow}>
-        <ul className={styles.access} aria-label="Ways to use Sauce">
-          {ACCESS.map(option => <li key={option.name} className={`${styles.plug} ${option.featured ? styles.featured : ""}`}>
-            <b>{option.name}</b>
-            <span>{option.detail}</span>
-            <span className={styles.cost}><span className={styles.costLabel}>You pay</span> {option.cost}</span>
-          </li>)}
-        </ul>
+        <div className={styles.access}>
+          <p className={styles.accessLabel}>Pick one</p>
+          {ACCESS.map((option, index) => <Fragment key={option.name}>
+            {index > 0 && <p className={styles.or}><span>or</span></p>}
+            <div className={styles.plug}>
+              <b>{option.name}</b>
+              <span>{option.detail}</span>
+              <span className={styles.cost}><span className={styles.costLabel}>You pay</span> {option.cost}</span>
+            </div>
+          </Fragment>)}
+        </div>
         <div className={styles.wire} aria-hidden="true"><i /></div>
         <div className={styles.hub}>
           <span className={styles.hubLabel}>GimmeTheSauce</span>

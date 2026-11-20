@@ -14,7 +14,6 @@ import { Avatar } from "./Avatar";
 import { useAccount } from "./AccountState";
 import { getChatHistory } from "./chat-history-store";
 import { ROAST_ENTRY, stashTeamRoast, TEAM_ROAST_GUESTS, TEAM_ROAST_HOST, TEAM_ROAST_MAX_LENGTH, TEAM_ROAST_URL } from "@/lib/roast-entry";
-import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import styles from "./WelcomeTour.module.css";
 
 const STEPS = ["Ask", "Context", "Test", "Workspace"];
@@ -305,7 +304,7 @@ export function WelcomeTour() {
               </div>
               {starterError && <p role="alert">{starterError}</p>}
             </form>
-            <div className={styles.reviewFoot}><p>Free forever: {FREE_REPLIES_PER_DAY} replies a day with no sign-in, or use your ChatGPT, Claude or Grok plan.</p>
+            <div className={styles.reviewFoot}><p>Free forever: it runs on your ChatGPT, Claude or Grok plan, or your API key.</p>
               <button type="button" onClick={() => go("/start")}>Find a mentor <span aria-hidden="true">↗</span></button>
             </div>
           </>

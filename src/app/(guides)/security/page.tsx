@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { FREE_REPLIES_PER_DAY } from '@/lib/free-allowance';
 import { SPONSOR_EMAIL } from '@/lib/sponsorship';
 import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
@@ -12,10 +11,10 @@ const description = 'GimmeTheSauce is free. Your API key is saved only in your b
 export const metadata: Metadata = { title, description, alternates: { canonical: '/security' }, openGraph: { title, description, url: '/security' } };
 
 const PROMISES = [
-  { title: 'Free to use', body: `No subscription and no card. Start with ${FREE_REPLIES_PER_DAY} free replies a day, no key needed. If you connect your own AI key, your provider bills you directly. Sauce never charges you.` },
+  { title: 'Free to use', body: 'No subscription and no card. Sauce runs on your own ChatGPT, Claude or Grok plan, or your API key; with a key, your provider bills you directly. Sauce never charges you.' },
   { title: 'Your key stays in your browser', body: 'It is saved in this browser only, sent over HTTPS with each request and used to call your provider. It is never written to our database, to cookies or to our application logs.' },
   { title: 'Your chats stay on your device', body: 'Conversations are saved in your browser. Nothing goes to our database unless you sign in and choose to sync a chat.' },
-  { title: 'Or use no key at all', body: 'Use the free replies, your existing ChatGPT or Claude subscription through the connector, or the MCP research connector inside your own assistant.' },
+  { title: 'Or use no key at all', body: 'Use your existing ChatGPT or Claude subscription through the connector, or the MCP research connector inside your own assistant.' },
 ];
 
 const DEVICE = ['Your API key', 'Chat history and drafts', 'Settings and preferences'];
@@ -38,11 +37,11 @@ const CONTROLS = [
 ];
 
 const FAQ = [
-  { question: 'Is GimmeTheSauce free?', answer: `Yes. There is no subscription and you never pay Sauce. You get ${FREE_REPLIES_PER_DAY} free replies a day with no key, while the shared daily allowance lasts. With your own AI key, your provider bills you directly for what you use. Sponsors support the site.` },
+  { question: 'Is GimmeTheSauce free?', answer: 'Yes. There is no subscription and you never pay Sauce. It runs on the ChatGPT, Claude or Grok plan you already have, or on your own API key, where your provider bills you directly for what you use. Sponsors support the site.' },
   { question: 'Do you store my API key?', answer: 'No. Your key is saved only in your browser. Our server receives it with each request, uses it to call your provider and keeps it only in memory while that request runs. It is never written to our database, to cookies or to our application logs.' },
   { question: 'Can anyone else use my key?', answer: 'Sauce only uses it for your own chats (replies, chat titles and optional web lookup), and only with the provider you chose. Anyone with access to your browser profile could use a saved key, so remove it on a shared computer and use a dedicated key with a spending limit.' },
   { question: 'Do you store my conversations?', answer: 'Not unless you choose to. Chats are saved in your browser. If you sign in and sync a chat, a private copy is stored in your account. Your AI provider receives the messages it answers, under its own policies.' },
-  { question: 'Can I use Sauce without an API key?', answer: `Yes, in three ways: ${FREE_REPLIES_PER_DAY} free replies a day, your existing ChatGPT or Claude subscription through the Sauce connector on your computer, or the free MCP research connector inside your own assistant.` },
+  { question: 'Can I use Sauce without an API key?', answer: 'Yes, in two ways: your existing ChatGPT or Claude subscription through the Sauce connector on your computer, or the MCP research connector inside your own assistant.' },
   { question: 'Has this been audited?', answer: 'The key handling was reviewed and is covered by automated security tests, but it was not an independent audit. The technical details and the limits of that review are published on our API key page.' },
   { question: 'How do I report a security issue?', answer: `Email ${SPONSOR_EMAIL} with what you found and how to reproduce it. Please don’t include a real API key.` },
 ];
@@ -82,7 +81,7 @@ export default function Security() {
     <SectionTitle>What we can’t promise</SectionTitle>
     <div className="mt-4 rounded-2xl border border-line bg-panel p-6 text-sm leading-7 text-muted">
       <p>We’d rather be precise than reassuring. Because our server forwards your requests, it necessarily receives your key while each request runs, so you are trusting Sauce and its hosting during that moment. Our key handling was reviewed and is covered by automated security tests, but it has not been independently audited. Your AI provider keeps its own records under its own policies.</p>
-      <p className="mt-3">If you’d rather not share a key at all, use the free replies, your own ChatGPT or Claude subscription, or the MCP connector. <Link href="/trust" className="text-text underline underline-offset-4">Read the full technical details ↗</Link></p>
+      <p className="mt-3">If you’d rather not share a key at all, use your own ChatGPT or Claude subscription, or the MCP connector. <Link href="/trust" className="text-text underline underline-offset-4">Read the full technical details ↗</Link></p>
     </div>
 
     <SectionTitle id="report">Report a security issue</SectionTitle>
@@ -93,7 +92,7 @@ export default function Security() {
 
     <aside className="mt-12 rounded-2xl border border-line-strong bg-panel p-6 sm:p-8">
       <h2 className="text-2xl font-semibold">Try it without a key</h2>
-      <p className="mt-2 text-sm leading-6 text-muted">Describe your product problem and get {FREE_REPLIES_PER_DAY} free replies today. No account, no card, no API key.</p>
+      <p className="mt-2 text-sm leading-6 text-muted">Describe your product problem and get a mentor’s take. No subscription, no card.</p>
       <Link href="/start" className="mt-5 inline-flex min-h-11 items-center rounded-full bg-sauce px-5 font-semibold text-bg hover:bg-[#ff824d]">Find my mentors ↗</Link>
     </aside>
   </main>;

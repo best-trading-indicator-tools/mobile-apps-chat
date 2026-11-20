@@ -8,14 +8,16 @@
 
 /* Access flow: three ways in, Sauce at $0, a mentor reply out. */
 .flow { display: grid; grid-template-columns: minmax(0, 1.25fr) 40px minmax(0, .72fr) 40px minmax(0, 1fr); align-items: center; margin-top: 40px; padding: 20px; border: 1px solid #26282e; border-radius: 22px; background: var(--surface); }
-.access { display: grid; gap: 10px; list-style: none; margin: 0; padding: 0; }
+.access { display: grid; gap: 10px; }
+.accessLabel { font: 12px var(--font-geist-mono), monospace; letter-spacing: .08em; text-transform: uppercase; color: #8d919a; }
+.or { display: flex; align-items: center; gap: 12px; font: 13px var(--font-geist-mono), monospace; letter-spacing: .08em; text-transform: uppercase; color: #ff945e; }
+.or::before, .or::after { content: ""; flex: 1; height: 1px; background: #2f3238; }
 .plug { display: grid; gap: 4px; padding: 14px 16px; border: 1px solid var(--edge); border-radius: 14px; background: var(--raised); }
 .plug b { font-size: 15px; font-weight: 600; letter-spacing: -.01em; color: var(--ink); }
 .plug > span { font-size: 14px; line-height: 1.5; color: var(--soft); }
 .plug .cost { margin-top: 4px; color: var(--ink); font-size: 14px; }
 .costLabel { margin-right: 6px; font: 12px var(--font-geist-mono), monospace; letter-spacing: .04em; text-transform: uppercase; color: #8d919a; }
-.featured { border-color: #3f424a; background: #202227; box-shadow: inset 2px 0 0 var(--orange); }
-.featured .cost { color: #ffb58d; }
+.plug .cost { color: #ffb58d; }
 
 .wire { position: relative; height: 1px; background: linear-gradient(90deg, #4a4f58, #8a5a3f); margin: 0 6px; }
 .wire i { position: absolute; top: -3px; left: 0; width: 7px; height: 7px; border-radius: 50%; background: var(--orange); opacity: 0; }
@@ -69,8 +71,7 @@
 
 /* One short entrance: options settle, a dot travels each wire, the reply lands. */
 .flow[data-revealed="true"] .plug { animation: settle .6s var(--ease) both; }
-.flow[data-revealed="true"] .plug:nth-child(2) { animation-delay: .1s; }
-.flow[data-revealed="true"] .plug:nth-child(3) { animation-delay: .2s; }
+.flow[data-revealed="true"] .plug:last-child { animation-delay: .15s; }
 .flow[data-revealed="true"] .wire i { animation: travel .6s .45s var(--ease) both; }
 .flow[data-revealed="true"] .wireOut i { animation-delay: 1.05s; }
 .flow[data-revealed="true"] .hub { animation: settle .65s .7s var(--ease) both; }
