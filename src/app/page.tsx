@@ -123,12 +123,9 @@ export default function Home() {
 
       {/* Hero */}
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-10 pb-20 text-center sm:pt-16">
-        <a href="#free" className="rise group mb-7 inline-flex max-w-full items-stretch overflow-hidden rounded-xl border border-[#34363d] bg-[#17181c] text-left text-sm transition-colors hover:border-[#565a63] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none sm:mb-9 sm:text-[15px]">
-          <span className="flex shrink-0 items-center border-r border-[#34363d] bg-[#1f2126] px-3 text-base font-semibold tracking-[-0.03em] text-[#ff945e] sm:px-3.5 sm:text-lg">$0</span>
-          <span className="flex items-center gap-3 py-2 pl-3 pr-3.5 sm:pl-3.5">
-            <span><b className="font-semibold text-text">100% free</b> <span className="text-muted">with the ChatGPT, Claude or Grok plan you already pay for</span></span>
-            <span aria-hidden="true" className="shrink-0 text-muted transition-transform group-hover:translate-y-0.5 group-hover:text-text motion-reduce:transition-none">↓</span>
-          </span>
+        <a href="#free" className="rise group mb-7 inline-flex max-w-full items-center justify-center gap-2.5 text-center text-sm text-muted transition-colors hover:text-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none sm:mb-9 sm:text-[15px]">
+          <span><b className="font-semibold text-text">100% free</b> with the ChatGPT, Claude or Grok plan you already pay for</span>
+          <span aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-y-0.5 motion-reduce:transition-none">↓</span>
         </a>
         <h1 className="rise mx-auto max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
           Get <span className="font-serif italic font-normal sauce-text pr-1">roasted</span> by your favorite
