@@ -29065,10 +29065,13 @@ export const FOUNDERS: Founder[] = [
       "Due diligence",
       "Sound-off demos",
       "MVP",
-      "Organic growth"
+      "Organic growth",
+      "100 downloads a day",
+      "iPhone farm"
     ],
     "starters": [
       "What should I verify before buying this mobile app?",
+      "I get 30 downloads a day. Should I fix my onboarding or paywall first?",
       "How do I value my app using profit, acquisition costs and retention?",
       "Help me prepare my app for sale and plan the asset transfer.",
       "Find the one viral feature my app is missing.",
