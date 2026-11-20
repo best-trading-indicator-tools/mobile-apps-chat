@@ -2,6 +2,7 @@
 title: "Will your next TestFlight build wait for Beta App Review?"
 summary: "Only the first build you add to an external group goes to App Review; later builds may not need a full review. Internal testers don’t wait at all. Plan the beta around that, and around each build’s 90-day test window."
 date: '2026-11-17'
+updated: '2026-11-20'
 audience: App makers
 topic: TestFlight betas
 section: app-review
@@ -36,7 +37,7 @@ Each build can be tested for up to 90 days. Build 12, uploaded November 17, stop
 
 ## Write the review information once
 
-If testers must sign in, the reviewer needs to sign in too. Give a review account that reaches the features you want tested, with sample data. [The same rehearsal you use for an App Store submission](/blog/app-review-demo-account-rehearsal) applies here, and the account will be ready again at launch.
+If testers must sign in, the reviewer needs to sign in too. Give a review account that reaches the features you want tested, with sample data. [The same rehearsal you use for an App Store submission](/blog/app-review-demo-account-rehearsal) applies here, and the account will be ready again at launch. If people can create accounts in your app, also check that [the delete option will pass review](/blog/ios-account-deletion-app-review).
 
 If you’re also running an Android beta, Google’s rules are different. A new personal Play account must keep enough testers opted in for a set period before it can apply for production. [Count those testers separately](/blog/google-play-closed-test-tester-left).
 

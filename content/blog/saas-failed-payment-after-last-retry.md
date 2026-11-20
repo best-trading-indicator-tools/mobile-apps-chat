@@ -2,6 +2,7 @@
 title: "A SaaS renewal failed. What should Stripe do after the last retry?"
 summary: "Choose cancel, unpaid or past-due before you need it, and tie access to each status. In a hypothetical month of 80 failed $49 renewals, 44 recover within Stripe’s default two-week retries and 6 return later. Leaving the rest past-due would bill 30 people $1,470 every month."
 date: '2026-11-17'
+updated: '2026-11-20'
 audience: SaaS makers
 topic: Failed payments
 section: subscriptions
@@ -44,7 +45,7 @@ Whether an unpaid customer must settle every old invoice or only the latest depe
 
 ## Tie access to the status
 
-Decide how long a `past_due` customer keeps access during the retries. Keeping it for the two weeks avoids locking out the 44 who recover. It also gives the 30 non-payers two free weeks. Stop access at `unpaid` or `canceled`. Show a page that keeps their data, states the amount due and links to update the card.
+Decide how long a `past_due` customer keeps access during the retries. Keeping it for the two weeks avoids locking out the 44 who recover. It also gives the 30 non-payers two free weeks. Stop access at `unpaid` or `canceled`. Company customers who pay by invoice reach the same statuses after their due date; [set up their invoice billing](/blog/stripe-invoice-net-30-b2b) with the same rule. Show a page that keeps their data, states the amount due and links to update the card.
 
 Listen for `invoice.payment_failed` and subscription status changes, and verify webhook signatures. An App Store app has a different mechanism for the same problem: [Apple’s billing grace period](/blog/app-store-billing-grace-period-length). If your trials start without a card, [decide what happens when they end](/blog/stripe-trial-without-card-end-behavior) using the same statuses.
 
