@@ -72,6 +72,9 @@ Dave likes faint inline message suggestions that are inserted with Tab, like the
 SAVED VISUALS FEEDBACK FROM 16 NOVEMBER 2026
 Dave: pages with images, videos, diagrams or schemas feel much more premium than pages with only text and icons. He named /security as the example. Review text-and-icon-only pages and give each one a visual that carries its main message. This applies to new SEO, trust and reference pages as well as landing sections.
 
+SAVED PRICING-CLARITY DIRECTION FROM 20 NOVEMBER 2026
+Dave reported that visitors did not understand that Sauce is free with their own AI access, or why it beats ChatGPT, Claude or Grok alone for scaling an app or SaaS. The homepage now answers both right under the hero (#free): a flow diagram from the three ways in (ChatGPT, Claude or Grok plan; API key; nothing, 3 free replies a day) through Sauce at $0 to a mentor reply, then a same-model comparison table linking to /vs pages. Keep "free" and "your own plan" visible in the hero line and the welcome dialog. Comparison rows must stay fair: the assistants have projects, memory and web search. Not yet user-approved visually.
+
 MANDATORY SECOND DESIGN PASS
 After implementation, revisit the original complaint and inspect the rendered result separately from coding it.
 - Does it now feel deliberately designed and materially better, rather than lightly recolored?

@@ -305,7 +305,7 @@ export function WelcomeTour() {
               </div>
               {starterError && <p role="alert">{starterError}</p>}
             </form>
-            <div className={styles.reviewFoot}><p>{FREE_REPLIES_PER_DAY} free replies per day while available. No sign-in.</p>
+            <div className={styles.reviewFoot}><p>Free forever: {FREE_REPLIES_PER_DAY} replies a day with no sign-in, or use your ChatGPT, Claude or Grok plan.</p>
               <button type="button" onClick={() => go("/start")}>Find a mentor <span aria-hidden="true">↗</span></button>
             </div>
           </>

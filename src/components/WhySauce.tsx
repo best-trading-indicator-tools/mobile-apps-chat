@@ -79,14 +79,6 @@ export function WhySauce() {
             </div>
           </article>
         </div>
-        <details className={styles.details}>
-          <summary>Why use Sauce alongside ChatGPT, Claude or Grok?<span aria-hidden="true">+</span></summary>
-          <div className={styles.faqBody}>
-            <p>Asking the same question doesn’t mean the assistant has the same sources. Each AI mentor draws on curated founder posts, interviews and product examples, including material that may not be available through web search. You can inspect the source library behind the persona.</p>
-            <p><strong>“My creator ad gets installs, but almost nobody starts a trial.”</strong> Show the ad and onboarding to Julia Pintar’s and Vahe Baghdasaryan’s AI mentors. Ask Julia what the ad promises and Vahe whether the trial screen delivers on it.</p>
-            <p><strong>“I have one week to ship. What can I cut and still charge for?”</strong> Ask Pieter Levels’ AI mentor what to cut, then Marc Lou’s AI mentor which cuts would remove the reason to pay.</p>
-          </div>
-        </details>
         <p className={styles.modelNote}><span aria-hidden="true">✳</span><span><strong>Still powered by the model you choose.</strong> Better context for a useful decision — including “keep this as it is.”</span></p>
       </div>
     </section>

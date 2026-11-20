@@ -7,6 +7,7 @@ import { formatMonthlyRevenue, getFounder, personaExpertise, RANKED, PERSONA_ROS
 import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { UploadShowcase } from "@/components/UploadShowcase";
 import { WhySauce } from "@/components/WhySauce";
+import { FreeWithYourAI } from "@/components/FreeWithYourAI";
 import { DemoVideo } from "@/components/DemoVideo";
 import { VoiceModeSection } from '@/components/VoiceModeSection';
 import { TEAM_ROAST_GUESTS, TEAM_ROAST_HOST } from '@/lib/roast-entry';
@@ -27,6 +28,7 @@ const TEAM_ROAST_MENTORS = [TEAM_ROAST_HOST, ...TEAM_ROAST_GUESTS].map(slug => {
 });
 
 const HOME_SECTIONS = [
+  { href: '/#free', label: 'Free with your AI', note: 'Use your ChatGPT, Claude or Grok plan' },
   { href: '/#mentor-teams', label: 'Mentor teams', note: 'Several founders on one question' },
   { href: '/#founders', label: 'Founders', note: 'Who you can ask, ranked by revenue' },
   { href: '/#modes', label: 'Reply modes', note: 'Normal, roast, deep dive and more' },
@@ -40,12 +42,12 @@ const HOME_FAQ = [
   },
   {
     question: "Can I use my existing AI subscription without an API key?",
-    answer: "Yes, if your plan includes a supported assistant. Sign in to Codex for ChatGPT, or Claude Code for Claude, on your computer. Open gimmethesauce.com/connect, choose “Use your own AI” and pick your assistant. Run the command shown in Terminal and leave it open, then click Pair and approve the request in Terminal. Your plan’s usage limits apply.",
+    answer: "Yes, if your plan includes a supported assistant. Sign in to Codex for ChatGPT, Claude Code for Claude, or Grok CLI for Grok, on your computer. Open gimmethesauce.com/connect, choose “Use your own AI” and pick your assistant. Run the command shown in Terminal and leave it open, then click Pair and approve the request in Terminal. Your plan’s usage limits apply.",
     link: { href: "/connect#computer", label: "Connect your assistant" },
   },
   {
-    question: "Why use Sauce if I already use ChatGPT or Claude?",
-    answer: "Sauce brings a mentor’s research and your product brief into the conversation. Ask where your onboarding loses people, for example. A mentor can pull up a relevant app flow, chart or slide, explain what’s worth keeping, and challenge a change that doesn’t fit your app.",
+    question: "Why use Sauce if I already use ChatGPT, Claude or Grok?",
+    answer: "Sauce runs on the same model, but brings a mentor’s research and your product brief into the conversation. Ask where your onboarding loses people, for example. A mentor can pull up a relevant app flow, chart or slide, explain what’s worth keeping, and challenge a change that doesn’t fit your app.",
   },
   {
     question: "Is my API key safe?",
@@ -140,7 +142,7 @@ export default function Home() {
             Watch demo <span className={actions.duration} aria-label="48 seconds">0:48</span>
           </a>
         </div>
-        <p className="rise mt-4 text-sm text-text">Free forever. No sign-up needed.</p>
+        <p className="rise mt-4 text-sm text-text">Free forever. Runs on your ChatGPT, Claude or Grok plan, or {FREE_REPLIES_PER_DAY} free replies a day. <a href="#free" className="whitespace-nowrap text-muted underline underline-offset-4 hover:text-text">How it’s free</a></p>
         <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
           {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">
             {row.map((f) => <Link key={f.slug} href={`/chat/${f.slug}`} aria-label={`Chat with ${f.name}`} title={f.name} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">
@@ -149,6 +151,8 @@ export default function Home() {
           </div>)}
         </nav>
       </section>
+
+      <FreeWithYourAI />
 
       <MentorTeamPrompts teams={websiteTeamPrompts()} />
 

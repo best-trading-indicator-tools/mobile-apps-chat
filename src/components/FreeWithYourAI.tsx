@@ -1,0 +1,100 @@
+import Link from "next/link";
+import { Avatar } from "./Avatar";
+import { LandingMotion } from "./LandingMotion";
+import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
+import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
+import styles from "./FreeWithYourAI.module.css";
+
+const ACCESS = [
+  {
+    name: "Your ChatGPT, Claude or Grok plan",
+    detail: "Pair it once from the connection page. Your plan’s usage limits apply.",
+    cost: "Nothing extra",
+    featured: true,
+  },
+  {
+    name: "Your API key",
+    detail: "Claude, OpenAI, Gemini, Grok or DeepSeek. The key stays in your browser.",
+    cost: "Your provider’s API rates",
+  },
+  {
+    name: "Nothing yet",
+    detail: "No sign-up, no key, no card.",
+    cost: `${FREE_REPLIES_PER_DAY} free replies a day`,
+  },
+];
+
+const ROWS: [string, string, string][] = [
+  ["Where the advice comes from", "Its training, plus whatever a web search turns up", `Curated posts, interviews and talks behind ${PERSONA_ROSTER.length} founders and experts, with links you can open`],
+  ["Your app", "Whatever you put in projects or memory", "Your store listing or brief, saved once and picked in any mentor chat"],
+  ["When founders disagree", "One blended answer, unless you prompt for personas", "Each founder’s most recent dated statement wins; disagreements stay visible"],
+  ["App Store rules", "Its training, or a web search if it runs one", "Apple’s official guidelines, checked for replies about your app"],
+  ["Perspectives", "One voice", "@mention several mentors into one chat or call"],
+  ["After the answer", "A chat history", "Track this test in Workspace, then review the results with your mentors"],
+];
+
+export function FreeWithYourAI() {
+  const mentor = getFounder("zach-yadegari");
+  return (
+    <section id="free" aria-labelledby="free-title" className={`relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-24 sm:px-6 ${styles.section}`}>
+      <div className={styles.head}>
+        <p className={styles.eyebrow}>Free forever</p>
+        <h2 id="free-title" className={styles.title}>Runs on the AI<br /><span className={styles.serif}>you already pay for.</span></h2>
+        <p className={styles.lede}>Sauce costs nothing. Connect the ChatGPT, Claude or Grok plan you already have, add an API key, or start with no account at all.</p>
+      </div>
+
+      <LandingMotion className={styles.flow}>
+        <ul className={styles.access} aria-label="Ways to use Sauce">
+          {ACCESS.map(option => <li key={option.name} className={`${styles.plug} ${option.featured ? styles.featured : ""}`}>
+            <b>{option.name}</b>
+            <span>{option.detail}</span>
+            <span className={styles.cost}><span className={styles.costLabel}>You pay</span> {option.cost}</span>
+          </li>)}
+        </ul>
+        <div className={styles.wire} aria-hidden="true"><i /></div>
+        <div className={styles.hub}>
+          <span className={styles.hubLabel}>GimmeTheSauce</span>
+          <span className={styles.price}>$0</span>
+          <span className={styles.hubChips}><span>{PERSONA_ROSTER.length} mentors</span><span>Your app</span><span>Sources</span></span>
+        </div>
+        <div className={`${styles.wire} ${styles.wireOut}`} aria-hidden="true"><i /></div>
+        <div className={styles.reply} aria-hidden="true">
+          <div className={styles.replyHead}>
+            {mentor && <Avatar src={mentor.avatar} name={mentor.name} size={36} />}
+            <div><b>{mentor?.name ?? "Your mentor"}</b><span>AI mentor</span></div>
+          </div>
+          <p>Show the result in the first two seconds, then measure installs from that video.</p>
+          <span className={styles.sourceChip}>↗ 3 sources</span>
+        </div>
+      </LandingMotion>
+      <p className={styles.flowNote}>Illustration. With a plan, a one-line connector on your computer generates the replies; it needs Node.js 22 or later. <Link href="/connect#computer">Connect your plan <span aria-hidden="true">↗</span></Link></p>
+
+      <div className={styles.compare} aria-labelledby="compare-title">
+        <div className={styles.compareHead}>
+          <div>
+            <p className={styles.eyebrow}>Why not just ask ChatGPT?</p>
+            <h3 id="compare-title" className={styles.subtitle}>Same model. <span className={styles.serif}>Far more to work with.</span></h3>
+          </div>
+          <p className={styles.question}><span>Same question, asked both ways</span>“My app gets installs, but almost nobody starts a trial. What should I change?”</p>
+        </div>
+        <table className={styles.table}>
+          <thead>
+            <tr><th scope="col"><span className="sr-only">What changes</span></th><th scope="col">ChatGPT, Claude or Grok alone</th><th scope="col" className={styles.sauceCol}>The same model in Sauce</th></tr>
+          </thead>
+          <tbody>
+            {ROWS.map(([topic, alone, sauce]) => <tr key={topic}>
+              <th scope="row">{topic}</th>
+              <td data-label="Alone">{alone}</td>
+              <td data-label="In Sauce" className={styles.sauceCol}>{sauce}</td>
+            </tr>)}
+          </tbody>
+        </table>
+        <p className={styles.vsLinks}>Detailed comparisons: <Link href="/vs/chatgpt">ChatGPT</Link> · <Link href="/vs/claude">Claude</Link> · <Link href="/vs/grok">Grok</Link></p>
+        <div className={styles.actions}>
+          <Link href="/start" className={styles.primary}>Ask a mentor for free <span aria-hidden="true">↗</span></Link>
+          <Link href="/connect#computer" className={styles.secondary}>Connect my ChatGPT, Claude or Grok <span aria-hidden="true">↗</span></Link>
+        </div>
+      </div>
+    </section>
+  );
+}
