@@ -55,7 +55,7 @@ export function FreeWithYourAI() {
         <div className={styles.hub}>
           <span className={styles.hubLabel}>GimmeTheSauce</span>
           <span className={styles.price}>$0</span>
-          <span className={styles.hubChips}><span>{PERSONA_ROSTER.length} mentors</span><span>Your app</span><span>Sources</span></span>
+          <span className={styles.hubChips}><span>{PERSONA_ROSTER.length} founder mentors</span><span>Your app, saved once</span><span>Sources you can open</span></span>
         </div>
         <div className={`${styles.wire} ${styles.wireOut}`} aria-hidden="true"><i /></div>
         <div className={styles.reply} aria-hidden="true">
