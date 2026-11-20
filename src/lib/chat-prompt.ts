@@ -30,6 +30,7 @@ import { discoveryPersona } from './persona-discovery';
 import { measureKnowledge } from './knowledge-health/runtime';
 import { canOfferProductDesigner } from './product-design';
 import { productDesignReferralGuidance, adaptyReferralGuidance } from './mentor-referrals';
+import { adaptyReportInvitation } from './adapty-reports';
 
 // Use the same specialties as discovery. Keep the directory in the cacheable prefix
 // so a follow-up such as “who here knows about that?” can use the full conversation.
@@ -95,6 +96,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
         + JSON.stringify(comparison).replace(/</g, '\\u003c') + '\n</comparison_sources>\n' : '')
       + (sharedCreditReminder(shared) ? '\n' + sharedCreditReminder(shared) : '')
       + (!voice && visuals.includes('<visual_evidence>') && SHOW_REQUEST.test(query.focus) ? '\n' + SHOW_IMAGE_REMINDER : '')
+      + adaptyReportInvitation(founder.slug, voice ? 'voice' : 'website')
       + '\n' + NO_NEW_NUMBERS + ' ' + WITHHELD_NAME_RULE
       + '\n' + (voice ? CALL_DELIVERY : modeDeliveryReminder(m)) + (apple ? "\n" + APPLE_POLICY_PRIORITY : '');
     // Safety net over the already filtered library: founder fields and directories stay quiet too.

@@ -20,6 +20,7 @@ import { readPublishedArticles } from '../blog-catalog';
 import { mentorFieldNotes } from '../blog-navigation';
 import { isProductDesignQuestion, PRODUCT_DESIGN_MENTOR } from '../product-design';
 import { productDesignReferralGuidance, adaptyReferralGuidance } from '../mentor-referrals';
+import { adaptyReportInvitation } from '../adapty-reports';
 
 const slug = z.string().min(1).max(80).regex(/^[a-z0-9-]+$/);
 const query = z.string().trim().min(1).max(1000);
@@ -119,7 +120,7 @@ export function personaContext(input: z.infer<typeof personaSchema>, revenueLast
         paywalls: `For iOS paywalls/subscriptions, call get_review_guidance(topic="paywalls", persona="${founder.slug}", question=<short topic>).`,
       },
       // Last field deliberately clarifies host-specific output and capability differences.
-      hostAdapter: HOST_REPLY_GUIDE + adaptyReferralGuidance([founder.slug], 'host')
+      hostAdapter: HOST_REPLY_GUIDE + adaptyReferralGuidance([founder.slug], 'host') + adaptyReportInvitation(founder.slug, 'host')
         + (founder.slug !== PRODUCT_DESIGN_MENTOR && isProductDesignQuestion(input.question || '') ? productDesignReferralGuidance('host') : ''),
     };
   });

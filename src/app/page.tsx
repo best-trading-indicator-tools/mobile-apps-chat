@@ -273,6 +273,11 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-muted">Adapty Subscriptions Expert · Pricing, LTV & retention</p><h2 className="mt-2 text-2xl font-semibold">Make sense of your subscription numbers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Compare your pricing, trial funnel and retention with the State of In-App Subscriptions 2026 report. Bring your metrics to explore acquisition payback and decide what to test next.</p></div>
           <span className="shrink-0 rounded-full bg-panel px-5 py-3 text-sm font-medium">Talk subscriptions ↗</span>
         </Link>
+        <Link href="/chat/adapty-onboarding?mode=roast" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-line transition hover:bg-panel-strong">
+          <Avatar src="/avatars/adapty.svg" name="Adapty Onboarding Roaster" size={60} accent="#a78bfa" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-muted">Adapty Onboarding Roaster · Completion, drop-off & tests</p><h2 className="mt-2 text-2xl font-semibold">Find where your onboarding loses people.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload every onboarding screen or bring your completion and drop-off numbers. Compare them with the State of Onboarding 2026 benchmarks for your category and pick the first test.</p></div>
+          <span className="shrink-0 rounded-full bg-panel px-5 py-3 text-sm font-medium">Roast my onboarding ↗</span>
+        </Link>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {RANKED.filter(f => ["vahe-baghdasaryan", "tibo-maker", "pieter-levels", "lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
             <Link key={f.slug} href={`/chat/${f.slug}`} className="surface-panel flex items-center gap-4 rounded-2xl p-5 transition hover:bg-panel-strong">
