@@ -122,13 +122,18 @@ export default function Home() {
       </>} />
 
       {/* Hero */}
-      <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-14 pb-20 text-center sm:pt-24">
+      <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-10 pb-20 text-center sm:pt-16">
+        <a href="#free" className="rise mb-7 inline-flex max-w-full items-center gap-3 rounded-full border border-[#2f5a40] bg-[#102017] py-2 pl-2 pr-4 text-left text-sm text-[#d7f5e1] transition-colors hover:border-[#4b8a63] hover:bg-[#15291d] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none sm:mb-9 sm:text-base">
+          <span className="shrink-0 rounded-full bg-[#4ade80] px-3 py-1 text-sm font-bold uppercase tracking-[0.08em] text-[#06210f] sm:text-base">100% free</span>
+          <span>Uses your ChatGPT, Claude or Grok plan<span className="hidden sm:inline"> · no card, no sign-up</span></span>
+          <span aria-hidden="true" className="shrink-0 text-[#86efac]">↓</span>
+        </a>
         <h1 className="rise mx-auto max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
           Get the <span className="font-serif italic font-normal sauce-text pr-1">sauce</span> straight from the
           founders who print.
         </h1>
         <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-          Build your mobile app or SaaS with AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
+          Build your mobile app or SaaS with free AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
           Upload screenshots or videos for advice, feedback or a roast.
         </p>
         <div className="rise">
@@ -142,7 +147,7 @@ export default function Home() {
             Watch demo <span className={actions.duration} aria-label="48 seconds">0:48</span>
           </a>
         </div>
-        <p className="rise mt-4 text-sm text-text">Free forever. Runs on your ChatGPT, Claude or Grok plan, or {FREE_REPLIES_PER_DAY} free replies a day. <a href="#free" className="whitespace-nowrap text-muted underline underline-offset-4 hover:text-text">How it’s free</a></p>
+        <p className="rise mt-4 text-sm text-text">Free forever. No AI plan yet? You still get {FREE_REPLIES_PER_DAY} free replies a day. <a href="#free" className="whitespace-nowrap text-muted underline underline-offset-4 hover:text-text">How it’s free</a></p>
         <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
           {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">
             {row.map((f) => <Link key={f.slug} href={`/chat/${f.slug}`} aria-label={`Chat with ${f.name}`} title={f.name} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">

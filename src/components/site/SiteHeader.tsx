@@ -112,7 +112,7 @@ export function SiteHeader({ pageLinks = [], pageLabel, actions, width = 'max-w-
       <div className="flex items-center gap-2">
         {actions && <div className="hidden items-center gap-2 lg:flex">{actions}</div>}
         {!onStart && <Link href="/start" className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-sauce px-3.5 py-2 text-sm font-semibold text-bg hover:bg-[#ff824d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text sm:px-4">
-          <span className="sm:hidden">Find a mentor</span><span className="hidden sm:inline">Find your mentor</span><span aria-hidden="true" className="ms-1">↗</span>
+          <span className="hidden max-[359px]:inline">Start</span><span className="max-[359px]:hidden sm:hidden">Find a mentor</span><span className="hidden sm:inline">Find your mentor</span><span aria-hidden="true" className="ms-1">↗</span>
         </Link>}
         <button ref={burger} type="button" aria-expanded={mobileOpen} aria-controls={panelId} aria-label="Open menu" onClick={() => setMobileOpen(true)}
           className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-text hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-sauce lg:hidden">
