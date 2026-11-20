@@ -133,9 +133,9 @@ export default function Home() {
         <div className="rise">
           <HomeRoastBox mentors={TEAM_ROAST_MENTORS} />
         </div>
-        <p className="rise mx-auto mt-7 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-          Build your mobile app or SaaS with AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
-          Upload screenshots or videos for advice, feedback or a roast.
+        <p className="rise mx-auto mt-7 max-w-3xl text-[15px] leading-relaxed text-muted sm:text-base">
+          AI versions of the founders behind Cal AI, TrustMRR and Photo AI.<br className="hidden sm:block" />{" "}
+          They roast your idea, your product or your marketing. Screenshots and videos welcome.
         </p>
         <div className={`rise ${actions.row} ${actions.after}`}>
           <a href="#demo" className={actions.demo}>
