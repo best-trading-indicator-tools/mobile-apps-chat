@@ -1,74 +1,93 @@
 .form {
-  max-width: 640px;
+  max-width: 760px;
   margin: 36px auto 0;
 }
-.row { position: relative; }
+/* A composer, like the chat's: label, text, then who answers and the action. */
 .field {
-  display: flex;
-  align-items: flex-end;
-  gap: 8px;
-  padding: 8px;
+  padding: 18px 20px 16px;
   border: 1px solid #3a3b42;
-  border-radius: 16px;
+  border-radius: 20px;
   background: #141416;
-  box-shadow: 0 18px 50px -24px rgba(243, 90, 32, .45);
+  box-shadow: 0 24px 60px -28px rgba(243, 90, 32, .5);
   text-align: left;
   transition: border-color 140ms ease;
 }
 .field:focus-within { border-color: #f35a20; }
-.inputWrap {
-  position: relative;
-  flex: 1;
-  min-width: 0;
+.top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+.label {
+  color: #f4f2ed;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+.example {
+  min-height: 32px;
+  color: #b7b5b0;
+  font-size: 14px;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 .input {
   display: block;
   width: 100%;
-  min-height: 52px;
-  max-height: 160px;
-  padding: 8px 10px;
+  min-height: 92px;
+  max-height: 200px;
+  margin-top: 6px;
+  padding: 0;
   border: 0;
   outline: none;
   resize: none;
   background: transparent;
   color: #f4f2ed;
-  font-size: 16px;
+  font-size: 19px;
   line-height: 1.45;
 }
-.input::placeholder { color: #8b8a90; }
-/* The typed example sits exactly where the visitor's text will start. */
-.typed {
-  position: absolute;
-  inset: 8px 10px auto;
-  color: #8b8a90;
-  font-size: 16px;
-  line-height: 1.45;
-  text-align: left;
-  pointer-events: none;
+.input::placeholder { color: #77767c; }
+.hint {
+  margin-top: 8px;
+  color: #ffb08a;
+  font-size: 13px;
 }
-.caret {
-  display: inline-block;
-  width: 1px;
-  height: 1.1em;
-  margin-left: 2px;
-  vertical-align: -.15em;
-  background: var(--sauce);
-  animation: caret 1s steps(1) infinite;
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #2a2b31;
 }
-@keyframes caret { 50% { opacity: 0; } }
+.team {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.team b { display: block; color: #f4f2ed; font-size: 15px; font-weight: 600; }
+.team span span { display: block; color: #a4a2a0; }
+.faces { display: flex; flex: none; }
+.faces > * + * { margin-left: -10px; }
 .go {
   display: inline-flex;
   flex: none;
   align-items: center;
   justify-content: center;
   gap: 11px;
-  min-height: 52px;
-  padding: 0 20px;
-  border-radius: 12px;
+  min-height: 56px;
+  padding: 0 26px;
+  border-radius: 14px;
   background: #f35a20;
   color: #fff9ef;
   font-family: var(--font-instrument-serif), Georgia, serif;
-  font-size: 24px;
+  font-size: 26px;
   font-weight: 700;
   line-height: 1;
   letter-spacing: -.015em;
@@ -79,41 +98,6 @@
 .go:disabled { opacity: .8; }
 .go:focus-visible, .example:focus-visible { outline: 2px solid var(--sauce); outline-offset: 3px; }
 .arrow { flex: none; }
-.hint {
-  margin: 10px auto 0;
-  color: #ffb08a;
-  font-size: 13px;
-}
-.example {
-  position: absolute;
-  top: 50%;
-  left: calc(100% + 18px);
-  min-height: 44px;
-  padding: 0 2px;
-  transform: translateY(-50%);
-  color: #b7b5b0;
-  font-size: 14px;
-  white-space: nowrap;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.hidden { visibility: hidden; }
-/* No room beside the box: right-aligned just under it. */
-@media (max-width: 959px) {
-  .example { position: static; display: block; min-height: 36px; margin: 6px 4px 0 auto; transform: none; }
-  .hidden { display: none; }
-}
-.team {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  margin-top: 14px;
-  color: #c9c7c2;
-  font-size: 14px;
-}
-.faces { display: flex; }
-.faces > * + * { margin-left: -9px; }
 @media (hover: hover) {
   .go:hover { background-color: #bc390e; }
   .example:hover { color: #f4f2ed; }
@@ -124,13 +108,12 @@
 }
 .go:active { background-color: #a7310b; }
 @media (max-width: 639px) {
-  .form { max-width: 420px; margin-top: 28px; }
-  .field { flex-direction: column; align-items: stretch; }
-  .input { min-height: 72px; }
-  .go { font-size: 24px; }
-  .team { flex-direction: column; gap: 6px; font-size: 13px; }
+  .form { margin-top: 26px; }
+  .field { padding: 16px 16px 14px; border-radius: 18px; }
+  .input { min-height: 108px; font-size: 17px; }
+  .foot { flex-direction: column; align-items: stretch; gap: 14px; }
+  .go { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   .field, .go { transition: none; }
-  .caret { animation: none; }
 }

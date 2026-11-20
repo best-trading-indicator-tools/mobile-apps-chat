@@ -131,13 +131,13 @@ export default function Home() {
           Get <span className="font-serif italic font-normal sauce-text pr-1">roasted</span> by your favorite
           founder for free.
         </h1>
-        <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-          Build your mobile app or SaaS with free AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
-          Upload screenshots or videos for advice, feedback or a roast.
-        </p>
         <div className="rise">
           <HomeRoastBox mentors={TEAM_ROAST_MENTORS} />
         </div>
+        <p className="rise mx-auto mt-7 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
+          Build your mobile app or SaaS with free AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
+          Upload screenshots or videos for advice, feedback or a roast.
+        </p>
         <div className={`rise ${actions.row} ${actions.after}`}>
           <a href="#demo" className={actions.demo}>
             <span className={actions.play} aria-hidden="true">
