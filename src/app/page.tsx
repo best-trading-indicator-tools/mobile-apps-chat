@@ -128,7 +128,7 @@ export default function Home() {
         </a>
         <h1 className="rise mx-auto max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
           Get <span className="font-serif italic font-normal sauce-text pr-1">roasted</span> by your favorite
-          founder for free.
+          founders for free.
         </h1>
         <div className="rise">
           <HomeRoastBox mentors={TEAM_ROAST_MENTORS} />
