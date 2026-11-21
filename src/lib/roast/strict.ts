@@ -1,0 +1,53 @@
+// Extra checks on roast text, after the shared fact guard (verify.ts). Pure, so tests pin them.
+import { splitSentences, type Fact } from './verify';
+
+/** "F2 says the median is 53" → "the median is 53"; "(F3)" and a stray "F4" disappear. Bracketed tags are removed elsewhere. */
+export const dropBareFactIds = (t: string) => t
+  .replace(/\b(?:as\s+|per\s+)?F\d{1,3}\s+(?:says|shows|notes|states)(?:\s+that)?\s+/gi, '')
+  .replace(/\s*\((?:F\d{1,3}(?:,\s*)?)+\)/g, '')
+  .replace(/(^|[\s,;:])F\d{1,3}(?=[\s,.;:!?]|$)/g, '$1')
+  .replace(/\s+([.,;:!?])/g, '$1').replace(/\s{2,}/g, ' ').trim();
+
+const BARE = /\b(\d{1,3})\s+(?:of them\s+|others?\s+|leaders?\s+|apps?\s+|top apps?\s+)?(?:use|uses|show|shows|open|opens|have|has|put|puts|offer|offers|lead|leads|preselect|preselects|mention|mentions|list|lists)\b/gi;
+/**
+ * A bare count about other apps ("7 use a benefit line") must be the first number of an
+ * "X of Y" count in some fact; otherwise its sentence is dropped. Counts with "of" are the shared guard's job.
+ */
+export function checkBareCounts(text: string, facts: Fact[]): string {
+  if (!text) return text;
+  const allowed = new Set(facts.flatMap(f => [...f.text.matchAll(/\b(\d+)\s+of\s+(?:the\s+)?(?:top\s+)?\d+/gi)].map(m => Number(m[1]))));
+  return splitSentences(text).filter(s => {
+    const plain = s.replace(/“[^”]*”|"[^"]*"/g, ' ').replace(/\b\d+\s+of\s+(?:the\s+)?(?:top\s+)?\d+/gi, ' ');
+    return [...plain.matchAll(BARE)].every(m => allowed.has(Number(m[1])));
+  }).join('').trim();
+}
+
+const SHORT = /\b(\d+(?:\.\d+)?)\s?([KkM])\b(?!\s?(?:chars|characters|words))/g;
+const BIG = /\b\d{1,3}(?:[ ,.\u202f\u00a0]\d{3})+\b|\b\d{4,}\b/g;
+/**
+ * Exact large numbers ("296,783 ratings"), quoted proposed copy included, must match a number
+ * the roast was given; years pass. Rounded forms ("296K") are not checked here.
+ */
+export function checkBigNumbers(text: string, allowed: number[]): string {
+  if (!text || !allowed.length) return text;
+  return splitSentences(text).filter(s => [...s.matchAll(SHORT)].every(m => {
+    // "296K" or "1.2M": within one unit of the last digit shown.
+    const unit = m[2].toUpperCase() === 'M' ? 1e6 : 1e3, decimals = m[1].split('.')[1]?.length ?? 0;
+    const n = Number(m[1]) * unit, step = unit / 10 ** decimals;
+    return allowed.some(a => Math.abs(n - a) < step);
+  }) && [...s.matchAll(BIG)].every(m => {
+    const n = Number(m[0].replace(/[ ,.\u202f\u00a0]/g, ''));
+    // Exact, or a round figure (ends in 000) within 1%: “296,000 ratings” is fair for 296,265; “296,783” is invented.
+    return (n >= 1990 && n <= 2035) || allowed.some(a => a === n || (a > 0 && n % 1000 === 0 && Math.abs(n - a) / a <= 0.01));
+  })).join('').trim();
+}
+
+/** Both checks on every field a roast shows. */
+export function strictRoast<C extends { verdict: string; leak: { issue: string; why: string; fix: string }; actions: { fixNow: string; testNext: string; ignore: string } }, S extends { roast: string; fix: string }>(common: C, sections: S[], facts: Fact[], numbers?: number[]) {
+  const g = (t: string) => { const x = checkBareCounts(dropBareFactIds(t), facts); return numbers ? checkBigNumbers(x, numbers) : x; };
+  return {
+    common: { ...common, verdict: g(common.verdict), leak: { issue: g(common.leak.issue), why: g(common.leak.why), fix: g(common.leak.fix) }, actions: { fixNow: g(common.actions.fixNow), testNext: g(common.actions.testNext), ignore: g(common.actions.ignore) } },
+    sections: sections.map(s => ({ ...s, roast: g(s.roast), fix: g(s.fix) })).filter(s => s.roast),
+    text: g,
+  };
+}

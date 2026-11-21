@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-21",
+  "markets": [
+    {
+      "country": "us",
+      "currency": "USD"
+    },
+    {
+      "country": "gb",
+      "currency": "GBP"
+    },
+    {
+      "country": "fr",
+      "currency": "EUR"
+    },
+    {
+      "country": "de",
+      "currency": "EUR"
+    },
+    {
+      "country": "es",
+      "currency": "EUR"
+    },
+    {
+      "country": "it",
+      "currency": "EUR"
+    },
+    {
+      "country": "br",
+      "currency": "BRL"
+    },
+    {
+      "country": "mx",
+      "currency": "MXN"
+    },
+    {
+      "country": "jp",
+      "currency": "JPY"
+    },
+    {
+      "country": "kr",
+      "currency": "KRW"
+    }
+  ],
+  "fx": {
+    "source": "European Central Bank euro foreign exchange reference rates",
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+    "date": "2026-11-20",
+    "base": "EUR",
+    "rates": {
+      "USD": 1.099,
+      "GBP": 0.83735,
+      "BRL": 6.5259,
+      "MXN": 20.9547,
+      "JPY": 174.35,
+      "KRW": 1472.04,
+      "INR": 101.85,
+      "CAD": 1.5723,
+      "AUD": 1.6487,
+      "CHF": 0.9223,
+      "TRY": 55.5788,
+      "PLN": 4.4583,
+      "SEK": 11.2125
+    }
+  },
+  "bigMac": {
+    "source": "The Economist, Big Mac index (local price of a Big Mac)",
+    "url": "https://github.com/TheEconomist/big-mac-data",
+    "date": "2026-07-01",
+    "note": "The index has one Euro area row: France, Germany, Spain and Italy use it.",
+    "prices": {
+      "us": {
+        "iso3": "USA",
+        "name": "United States",
+        "currency": "USD",
+        "local": 6.22
+      },
+      "gb": {
+        "iso3": "GBR",
+        "name": "Britain",
+        "currency": "GBP",
+        "local": 5.49
+      },
+      "fr": {
+        "iso3": "EUZ",
+        "name": "Euro area",
+        "currency": "EUR",
+        "local": 6.19
+      },
+      "de": {
+        "iso3": "EUZ",
+        "name": "Euro area",
+        "currency": "EUR",
+        "local": 6.19
+      },
+      "es": {
+        "iso3": "EUZ",
+        "name": "Euro area",
+        "currency": "EUR",
+        "local": 6.19
+      },
+      "it": {
+        "iso3": "EUZ",
+        "name": "Euro area",
+        "currency": "EUR",
+        "local": 6.19
+      },
+      "br": {
+        "iso3": "BRA",
+        "name": "Brazil",
+        "currency": "BRL",
+        "local": 23.9
+      },
+      "mx": {
+        "iso3": "MEX",
+        "name": "Mexico",
+        "currency": "MXN",
+        "local": 109
+      },
+      "jp": {
+        "iso3": "JPN",
+        "name": "Japan",
+        "currency": "JPY",
+        "local": 500
+      },
+      "kr": {
+        "iso3": "KOR",
+        "name": "South Korea",
+        "currency": "KRW",
+        "local": 5700
+      }
+    }
+  },
+  "netflix": {
+    "source": "Netflix Help Center, Plans and Pricing (Standard plan, monthly)",
+    "url": "https://help.netflix.com/en/node/24926",
+    "checkedAt": "2026-11-21",
+    "prices": {
+      "us": {
+        "currency": "USD",
+        "monthly": 19.99
+      },
+      "gb": {
+        "currency": "GBP",
+        "monthly": 13.99
+      },
+      "fr": {
+        "currency": "EUR",
+        "monthly": 14.99
+      },
+      "de": {
+        "currency": "EUR",
+        "monthly": 15.99
+      },
+      "es": {
+        "currency": "EUR",
+        "monthly": 14.99
+      },
+      "it": {
+        "currency": "EUR",
+        "monthly": 14.99
+      },
+      "br": {
+        "currency": "BRL",
+        "monthly": 51.9
+      },
+      "mx": {
+        "currency": "MXN",
+        "monthly": 269
+      },
+      "jp": {
+        "currency": "JPY",
+        "monthly": 1790
+      },
+      "kr": {
+        "currency": "KRW",
+        "monthly": 13500
+      }
+    }
+  },
+  "limits": "Big Mac and Netflix are purchasing-power anchors, not benchmarks for app prices. FX is one day’s ECB reference rate. App Store prices include VAT where the storefront does."
+}

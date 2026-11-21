@@ -84,3 +84,19 @@ export function paywallBenchmarkFacts(niche: string): string[] {
   if (k) facts.push(`2026 iOS benchmark, ${k.row[0]}: ${k.row[1]}% of trial starts are 1–3-day trials, ${k.row[2]}% are 4–7-day trials, ${k.row[3]}% are 8+ days.`);
   return facts;
 }
+
+const PLAN_TABLE = { week: 'Weekly', month: 'Monthly', year: 'Annual' } as const;
+/**
+ * One cell of table D (median full subscription price, USD; European prices include VAT) for a
+ * niche, plan length and region (US, Europe, APAC, LATAM, MEA). Copied, never computed.
+ */
+export function regionalPriceMedian(niche: string, plan: string, region: string): { category: string; value: number; label: string } | null {
+  const table = PLAN_TABLE[plan as keyof typeof PLAN_TABLE];
+  if (!table) return null;
+  const label = BENCHMARK_CATEGORY[niche] ?? 'All categories';
+  const t = tableRow('### D. Median full subscription price, USD', label, `**${table}**`) ?? tableRow('### D. Median full subscription price, USD', 'All categories', `**${table}**`);
+  const col = t?.head.indexOf(region) ?? -1;
+  const cell = t && col > 0 ? t.row[col] : undefined;
+  const value = cell ? Number(/^\$([\d.]+)/.exec(cell)?.[1]) : NaN;
+  return t && Number.isFinite(value) ? { category: t.row[0], value, label: `2026 iOS benchmark, ${t.row[0]}: median ${region} ${table.toLowerCase()} price $${value.toFixed(2)}` } : null;
+}

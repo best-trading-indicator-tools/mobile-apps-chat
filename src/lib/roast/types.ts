@@ -32,5 +32,26 @@ export type RoastResult = {
   checkedAt: string;
   /** Hook Roast only. */
   hook?: HookReport;
-};
+} & RoastExtras;
 export type RoastError = { error: string; status: number };
+
+/** One market in the localization strip (App Store storefront, or a paywall locale read from screenshots). */
+export type RoastLocale = {
+  country: string; flag: string; name: string; lang: string; currency?: string;
+  /** Store description (or paywall copy) language vs the market's language. */
+  listing: 'home' | 'native' | 'translated' | 'untranslated' | 'unavailable' | 'unknown'; listingLang?: string;
+  /** The app binary supports the market's language (Apple's language list). */
+  appSpeaks?: boolean;
+  shots: 'home' | 'same' | 'translated' | 'own' | 'none' | 'unknown'; shotLang?: string;
+  rating?: number; ratings?: number;
+  /** The US price other rows are compared with. */
+  baseline?: string;
+  price?: { local: string; usd: number; bigMacs: number; parity?: number; verdict?: 'cheaper' | 'parity' | 'pricier'; netflix?: number; vsUs?: number; plan?: string; item?: string; usPrice?: string; usBigMacs?: number;
+    median?: { region: string; value: number; label: string; gap: number } };
+};
+export type RoastLocalization = { kind: 'store' | 'paywall'; title: string; rows: RoastLocale[]; summary: string[]; anchor?: string; checkedAt: string;
+  credits: { label: string; url: string }[]; evidence?: { text: string; who: string; url?: string }[] };
+/** An Apple App Review Guideline the visible listing or paywall may break. */
+export type RoastGuideline = { id: string; title: string; evidence: string; fix: string; url: string; source: 'rule' | 'review' };
+/** Optional extras (added Nov 2026). Older clients ignore them. */
+export type RoastExtras = { localization?: RoastLocalization; storePrices?: RoastLocalization; guidelines?: RoastGuideline[] };

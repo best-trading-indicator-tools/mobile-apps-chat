@@ -30,7 +30,7 @@ export default function Page() {
     <section className="roast-method">
       <div><p className="roast-kicker">How the Sauce Score works</p><h2>Half measured, half roasted.</h2></div>
       <div className="roast-method-steps">
-        <p><b>1 · Measured.</b> Your screens are read element by element, the same way as the 300+ paywalls in the Sauce library, then counted against the top earners in your category: default plan, trial, proof, button copy, close button.</p>
+        <p><b>1 · Measured.</b> Your screens are read element by element, the same way as the 300+ paywalls in the Sauce library, then counted against the top earners in your category: default plan, trial, proof, button copy, close button. Its language and currency are read too: each plan is set against the 2026 median price of its region, and a second-country version or your App Store link shows whether you localize copy and prices.</p>
         <p><b>2 · Roasted.</b> The review uses dated 2026 iOS subscription benchmarks (prices, trial lengths, plan mix) and notes from founders in the Sauce library, cited beside each point.</p>
         <p><b>3 · Your next step.</b> One leak, one A/B test, and the mentors to argue with in chat, screenshots included. Re-roast after you ship.</p>
       </div>

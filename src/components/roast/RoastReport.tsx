@@ -9,6 +9,7 @@ import { trackToolAction } from '@/lib/datafast-browser';
 import type { HookCard, RoastComparison, RoastResult } from '@/lib/roast/types';
 import { SaveReplyTestDialog } from '@/components/SaveReplyTestDialog';
 import { Avatar } from '@/components/Avatar';
+import { RoastExtrasBlock } from './RoastLocalization';
 
 export type RoastMentor = { slug: string; name: string; avatar: string };
 const HISTORY = 'sauce.roast-history.v1';
@@ -113,6 +114,8 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
       </div>
       <p className="roast-credit">Source: {result.peerSet.credit.replace(/\.$/, '')}, checked {result.peerSet.checkedAt.slice(0, 10)}. What top apps do is a pattern, not proof that it causes their revenue.</p>
     </section>
+
+    <RoastExtrasBlock result={result} />
 
     {(shots.length > 0 || result.peers.length > 0) && <section className="roast-wall">
       <div className="roast-section-head"><div><p className="roast-kicker">Side by side</p><h3>{result.kind === 'app-store' ? 'Your screenshots, then the leaders’ first screenshot' : 'Your paywall, then the ones making money'}</h3></div></div>

@@ -8,10 +8,14 @@ import { trackToolAction } from '@/lib/datafast-browser';
 import { recordRoast, RoastProgress, RoastReport, type HistoryRow, type RoastMentor } from './RoastReport';
 
 export type NicheTop = { app: string; image: string; width: number; height: number; revenue: string };
-const MAX_STEPS = 5, TYPES = ['image/png', 'image/jpeg', 'image/webp'];
+const MAX_STEPS = 5, MAX_LOCALE = 2, MAX_IMAGES = 6, TYPES = ['image/png', 'image/jpeg', 'image/webp'];
 
 export function PaywallRoast({ roster, niches, tops }: { roster: RoastMentor[]; niches: { id: string; label: string }[]; tops: Record<string, NicheTop[]> }) {
   const [images, setImages] = useState<ImageAttachment[]>([]);
+  const [images2, setImages2] = useState<ImageAttachment[]>([]);
+  const [appUrl, setAppUrl] = useState('');
+  const [sent2, setSent2] = useState<ImageAttachment[]>([]);
+  const localeInput = useRef<HTMLInputElement>(null);
   const [niche, setNiche] = useState('');
   const [app, setApp] = useState('');
   const [note, setNote] = useState('');
@@ -28,13 +32,24 @@ export function PaywallRoast({ roster, niches, tops }: { roster: RoastMentor[]; 
   async function add(files: File[]) {
     const pictures = files.filter(f => TYPES.includes(f.type));
     if (!pictures.length) { if (files.length) setError('Add PNG, JPEG or WebP screenshots.'); return; }
-    const room = MAX_STEPS - images.length;
+    const room = Math.min(MAX_STEPS - images.length, MAX_IMAGES - images.length - images2.length);
     if (room <= 0) { setError(`Up to ${MAX_STEPS} screenshots, one per step.`); return; }
     setPreparing(true); setError('');
     try {
       const ready = await Promise.all(pictures.slice(0, room).map(f => prepareImage(f, { maxBytes: 440_000 })));
       setImages(current => [...current, ...ready].slice(0, MAX_STEPS));
       if (pictures.length > room) setError(`Up to ${MAX_STEPS} screenshots: the extra ones were left out.`);
+    } catch (e) { setError((e as Error).message); }
+    finally { setPreparing(false); }
+  }
+  async function addLocale(files: File[]) {
+    const pictures = files.filter(f => TYPES.includes(f.type));
+    const room = Math.min(MAX_LOCALE - images2.length, MAX_IMAGES - images.length - images2.length);
+    if (!pictures.length || room <= 0) { setError(room <= 0 ? `Up to ${MAX_IMAGES} screenshots in all.` : 'Add PNG, JPEG or WebP screenshots.'); return; }
+    setPreparing(true); setError('');
+    try {
+      const ready = await Promise.all(pictures.slice(0, room).map(f => prepareImage(f, { maxBytes: 440_000 })));
+      setImages2(current => [...current, ...ready.map((r, i) => ({ ...r, id: `locale-${Date.now()}-${i}` }))].slice(0, MAX_LOCALE));
     } catch (e) { setError((e as Error).message); }
     finally { setPreparing(false); }
   }
@@ -46,16 +61,18 @@ export function PaywallRoast({ roster, niches, tops }: { roster: RoastMentor[]; 
     event.preventDefault();
     if (!images.length) { setError('Add at least one paywall screenshot.'); return; }
     if (!niche) { setError('Choose your app’s category so we compare you with the right apps.'); document.getElementById('roast-niche')?.focus(); return; }
+    if (appUrl.trim() && !/^https:\/\/apps\.apple\.com\/.+\/id\d{5,15}/i.test(appUrl.trim())) { setError('Paste a full App Store link, like https://apps.apple.com/us/app/…/id123456789, or leave it empty.'); return; }
+    if (images.length + images2.length > MAX_IMAGES) { setError(`Up to ${MAX_IMAGES} screenshots in all. Remove a step or a second-country screen.`); return; }
     setBusy(true); setError(''); setResult(null);
     trackToolAction('tool_interacted', 'paywall-roast');
     try {
       const res = await fetch('/api/roast/paywall', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ images: images.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), niche, app, note }) });
+        body: JSON.stringify({ images: images.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), images2: images2.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), niche, app, note, appUrl: appUrl.trim() }) });
       const data = await res.json().catch(() => ({ error: 'The roast failed this time. Try again in a minute.' }));
       if (!res.ok) throw new Error(data.error || 'The roast failed this time. Try again in a minute.');
       const r = data as RoastResult;
       setPrevious(recordRoast(r, `${niche}:${app.trim().toLowerCase() || 'paywall'}`));
-      setSent(images); setResult(r);
+      setSent(images); setSent2(images2); setResult(r);
     } catch (e) { setError((e as Error).message); }
     finally { setBusy(false); }
   }
@@ -94,6 +111,22 @@ export function PaywallRoast({ roster, niches, tops }: { roster: RoastMentor[]; 
           </ol>}
         {preparing && <p className="roast-hint">Preparing screenshots…</p>}
       </div>
+      <details className="roast-locale" open={images2.length > 0 || undefined}>
+        <summary>Sell in several countries? <span>Add the same paywall in a second country, or your App Store link, to check translation and local prices</span></summary>
+        <div className="roast-locale-body">
+          <input ref={localeInput} type="file" accept="image/png,image/jpeg,image/webp" multiple hidden onChange={e => { void addLocale([...(e.target.files ?? [])]); e.target.value = ''; }} />
+          <ol className="roast-steps roast-steps-small">{images2.map((img, i) => <li key={img.id}>
+            {/* eslint-disable-next-line @next/next/no-img-element -- local preview */}
+            <img src={img.dataUrl} alt={`Second country, screen ${i + 1}`} />
+            <span className="roast-step-label">B{images2.length > 1 ? ` ${i + 1}` : ''}</span>
+            <div className="roast-step-tools"><button type="button" aria-label={`Remove second-country screen ${i + 1}`} disabled={busy} onClick={() => setImages2(list => list.filter(x => x.id !== img.id))}>×</button></div>
+          </li>)}
+            {images2.length < MAX_LOCALE && <li><button type="button" className="roast-step-add" onClick={() => localeInput.current?.click()} disabled={busy}>+ Same paywall, another country</button></li>}
+          </ol>
+          <label className="roast-locale-url"><span>App Store link <em>optional · reads your in-app prices in 6 countries</em></span>
+            <input type="url" inputMode="url" value={appUrl} maxLength={300} onChange={e => { setAppUrl(e.target.value); setError(''); }} placeholder="https://apps.apple.com/us/app/your-app/id123456789" disabled={busy} /></label>
+        </div>
+      </details>
       <div className="roast-fields">
         <label><span>Category</span>
           <select id="roast-niche" value={niche} onChange={e => { setNiche(e.target.value); setError(''); }} disabled={busy}>
@@ -110,7 +143,7 @@ export function PaywallRoast({ roster, niches, tops }: { roster: RoastMentor[]; 
     </form>
     {busy && <RoastProgress kind="paywall" />}
     {result && <RoastReport result={result} roster={roster} previous={previous} images={sent}
-      shots={sent.map((img, i) => ({ src: img.dataUrl, label: sent.length > 1 ? `Step ${i + 1}` : 'Your paywall' }))}
-      onAgain={() => { setResult(null); setImages([]); window.scrollTo({ top: 0, behavior: 'smooth' }); }} />}
+      shots={[...sent.map((img, i) => ({ src: img.dataUrl, label: sent.length > 1 ? `Step ${i + 1}` : 'Your paywall' })), ...sent2.map((img, i) => ({ src: img.dataUrl, label: `Second country${sent2.length > 1 ? ` ${i + 1}` : ''}` }))]}
+      onAgain={() => { setResult(null); setImages([]); setImages2([]); setAppUrl(''); window.scrollTo({ top: 0, behavior: 'smooth' }); }} />}
   </>;
 }

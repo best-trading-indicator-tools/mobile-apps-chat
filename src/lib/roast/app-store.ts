@@ -16,6 +16,10 @@ import { callCost, estimateTokens, roastJson, roastModel, type RoastModel } from
 import { daysSince, formatCount, hasDescriptor, infoRow, patternRow, rankRow, sauceScore, towardMedianRow } from './score';
 import { roastMentors, roastSources, sourcesForPrompt } from './sources';
 import type { RoastComparison, RoastError, RoastPeer, RoastResult } from './types';
+import { loadStorefronts } from './storefronts';
+import { strictRoast } from './strict';
+import { storeLocalization } from './localization';
+import { cleanGuidelineRisks, guidelinesForPrompt, metadataRules, STORE_GUIDELINES } from './guidelines';
 
 const SECTIONS = [
   { id: 'title', title: 'Title & subtitle' },
@@ -30,7 +34,7 @@ type HeadlineType = typeof HEADLINE_TYPES[number];
 /** What the store exposes about one app, plus how its first screenshot reads. */
 export type StoreFacts = {
   id: string; name: string; subtitle: string; developer: string; icon: string; url: string; rank?: number;
-  ratings: number; rating: number; updated: string; screenshots: string[]; hasVideo: boolean; page: boolean;
+  ratings: number; rating: number; updated: string; screenshots: string[]; hasVideo: boolean; page: boolean; descChars?: number;
   first?: { headline: string; type: HeadlineType; proof: boolean };
 };
 type PeerCache = { version: 1; day: string; country: string; genre: number; genreName: string; peers: StoreFacts[]; read: boolean };
@@ -79,6 +83,7 @@ function factsFrom(app: Record<string, unknown>, listing: StoreListing | null, h
     icon: str(app.artworkUrl512 ?? app.artworkUrl100, 400), url: `https://apps.apple.com/${country}/app/id${id}`,
     ratings: num(app.userRatingCount) ?? 0, rating: num(app.averageUserRating) ?? 0, updated: str(app.currentVersionReleaseDate, 40),
     screenshots: [...new Set(shots)].slice(0, 10), hasVideo: !!(listing?.previews?.length || media.previews.length), page: !!html,
+    descChars: typeof app.description === 'string' ? app.description.length : undefined,
   };
 }
 
@@ -163,6 +168,30 @@ export function appStoreComparisons(me: StoreFacts, peers: StoreFacts[], now = D
   return rows;
 }
 
+const descPeersAll = (peers: StoreFacts[]) => peers.map(p => p.descChars ?? 0).filter(Boolean);
+/** Search phrases the listing targets: the title's descriptor and the subtitle's parts, 2–4 words. */
+export function keywordPhrases(name: string, subtitle: string): string[] {
+  const descriptor = name.split(/\s[-–—:|]\s|:\s/).slice(1).join(' ');
+  const parts = [descriptor, ...subtitle.split(/[,&|·•+]|\s(?:and|with|for)\s/i)].map(p => p.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim());
+  return [...new Set(parts.filter(p => { const w = p.split(' ').length; return w >= 2 && w <= 4 && p.length <= 40; }))].slice(0, 3);
+}
+type KeywordRank = { term: string; rank: number | null; first: string; next: string };
+async function keywordRanks(me: StoreFacts, country: string, signal: AbortSignal): Promise<KeywordRank[]> {
+  const terms = keywordPhrases(me.name, me.subtitle);
+  const out = await Promise.all(terms.map(async term => {
+    try {
+      const r = await boundedFetch(`https://itunes.apple.com/search?term=${encodeURIComponent(term)}&country=${country}&entity=software&limit=25`, AbortSignal.any([signal, AbortSignal.timeout(6000)]), 'listing');
+      const results = arr(obj(JSON.parse(decode(r))).results).map(obj);
+      const i = results.findIndex(a => String(a.trackId) === me.id);
+      const others = results.filter(a => String(a.trackId) !== me.id).map(a => str(a.trackName, 40));
+      return { term, rank: i >= 0 ? i + 1 : null, first: others[0] ?? '', next: others[0] ?? '' } satisfies KeywordRank;
+    } catch { return null; }
+  }));
+  return out.filter((x): x is KeywordRank => !!x);
+}
+export const keywordRows = (ranks: KeywordRank[]): RoastComparison[] => ranks.map((k, i) => infoRow(`kw-${i}`, `Search rank: “${k.term}”`, k.rank ? `#${k.rank}` : 'Not in top 25', k.rank === 1 ? `next: ${k.next || '—'}` : k.first ? `#1 ${k.first}` : '—'));
+export const keywordFacts = (ranks: KeywordRank[], country: string) => ranks.map(k => `In ${country.toUpperCase()} App Store search for “${k.term}”, the app ${k.rank ? `ranks #${k.rank} of 25` : 'is not in the top 25'}${k.rank === 1 ? '' : k.first ? ` (first result: ${k.first})` : ''}.`);
+
 export async function roastAppStore(url: string, request: Request, signal: AbortSignal): Promise<RoastResult | RoastError> {
   let link;
   try { link = parseStoreUrl(url); } catch (e) { return { error: (e as Error).message, status: 400 }; }
@@ -180,36 +209,52 @@ export async function roastAppStore(url: string, request: Request, signal: Abort
   const genre = num(app.primaryGenreId), genreName = str(app.primaryGenreName, 60) || 'its category';
   if (!genre) return { error: 'Apple did not say which category this app is in.', status: 502 };
 
-  let peerLoad;
-  try { peerLoad = await loadPeers(link.country, genre, genreName, model, timed); }
-  catch { return { error: 'Apple’s top charts could not be read right now. Try again in a minute.', status: 502 }; }
-  const sources = roastSources(`App Store listing ${genreName} screenshots first screenshot caption title subtitle keywords ASO ratings conversion`, ['adam-lyttle', 'david-attias', 'connor-burd', 'alex-slater', 'thomas-petit']);
+  // Peers, other storefronts and search ranks load together; none of them needs the model yet.
+  const [peerRes, storeRes, ranks] = await Promise.all([
+    loadPeers(link.country, genre, genreName, model, timed).then(v => ({ ok: true as const, v }), () => ({ ok: false as const })),
+    loadStorefronts(me.id, link.country, model, timed, { homeHtml: html }).catch(() => null),
+    keywordRanks(me, link.country, timed).catch(() => [] as KeywordRank[]),
+  ]);
+  if (!peerRes.ok) return { error: 'Apple’s top charts could not be read right now. Try again in a minute.', status: 502 };
+  const peerLoad = peerRes.v;
+  const sources = roastSources(`App Store listing ${genreName} screenshots first screenshot caption title subtitle keywords ASO ratings conversion localization`, ['adam-lyttle', 'david-attias', 'connor-burd', 'alex-slater', 'thomas-petit']);
   const shotUrls = me.screenshots.slice(0, MY_SHOTS);
   const peers0 = peerLoad.cache.peers.filter(p => p.id !== me.id);
+  const today = new Date().toISOString();
+  // Facts from other storefronts use what is known before the screenshot-language read (it runs beside the roast).
+  const loc0 = storeRes ? storeLocalization(link.country, storeRes.fronts, storeRes.appLangs, today) : null;
+  const extraFacts = [...(loc0?.facts ?? []), ...keywordFacts(ranks, link.country)];
+  const factsFor = (ps: StoreFacts[]) => numberFacts([...storeCountLines(ps), ...extraFacts]);
+  const ruleHits = metadataRules(me.name, me.subtitle);
   const peerText = (ps: StoreFacts[]) => ps.slice(0, 10).map(p => `#${p.rank} ${p.name}${p.subtitle ? ` — “${p.subtitle}”` : ''}: ${formatCount(p.ratings)} ratings, ${p.rating.toFixed(1)}★, ${p.screenshots.length} screenshots${p.hasVideo ? ', video' : ''}${p.first ? `; screenshot 1: “${p.first.headline || 'no caption'}” (${p.first.type})` : ''}`).join('\n');
   const prompt = (ps: StoreFacts[]) => `Roast this App Store listing. Images are its first ${shotUrls.length} screenshots, in store order.
 APP: ${me.name}${me.subtitle ? ` — subtitle “${me.subtitle}”` : ' (no subtitle found)'} · ${genreName} · ${me.developer}
 ${formatCount(me.ratings)} ratings, ${me.rating ? me.rating.toFixed(1) + '★' : 'no rating'} · ${me.screenshots.length} screenshots${me.hasVideo ? ' · preview video' : ' · no preview video'} · last update ${me.updated.slice(0, 10) || 'unknown'}
+Exact ratings count: ${me.ratings.toLocaleString('en-US')} · name ${me.name.length}/30 characters · subtitle ${me.subtitle.length}/30 · description ${me.descChars ?? 'unknown'}/4,000
+Title ${hasDescriptor(me.name) ? `already carries a keyword after the brand: “${me.name.split(/\s[-–—:|]\s|:\s/).slice(1).join(' ')}”` : 'is the brand only, no keyword after it'}
 Price: ${listing?.downloadPrice ?? 'unknown'}${listing?.purchases.length ? ` · in-app: ${listing.purchases.slice(0, 6).join('; ')}` : ''}
 Description (first 1,200 characters): ${(listing?.description ?? str(app.description, 1200)).slice(0, 1200)}
 
 REFERENCE SET: top-grossing ${genreName} apps in the ${link.country.toUpperCase()} store today:
 ${peerText(ps)}
 
-NUMBERED FACTS. The only counts or shares about other apps you may state, each tagged with its id:
-${factsForPrompt(numberFacts(storeCountLines(ps)))}
+NUMBERED FACTS. The only counts, shares, ranks or prices about other apps, other countries or search you may state, each tagged with its id:
+${factsForPrompt(factsFor(ps))}
 
 MENTOR AND RESEARCH NOTES (cite by id):
 ${sourcesForPrompt(sources)}
 
+APPLE GUIDELINES you may flag, only with something visible in the listing or screenshots (else return []): ${guidelinesForPrompt(STORE_GUIDELINES)}.
+
 Return JSON:
-{"slots":[{"slot":1,"headline":"<caption exactly as written, empty if none>","type":"benefit|feature|brand|social-proof|none","proof":bool,"verdict":"keep|tweak|replace","reason":"<max 18 words: why, plus the new caption if tweak/replace>"}],
+{"slots":[{"slot":1,"headline":"<caption exactly as written, empty if none>","type":"benefit|feature|brand|social-proof|none","proof":bool,"readable":<false if the caption is hard to read at search-result size>,"verdict":"keep|tweak|replace","reason":"<max 18 words: why, plus the new caption if tweak/replace>"}],
 "verdict":"<one savage-but-fair sentence, max 20 words>",
 "leak":{"issue":"<the single biggest reason browsers don't download>","why":"<grounded in the reference set>","fix":"<exact change, with new copy>"},
 "sections":[${SECTIONS.map(s => `{"id":"${s.id}","score":0-10,"roast":"<one punchline, max 15 words>","fix":"<one change, max 20 words${s.id === 'title' ? ', with a rewritten title and subtitle within 30 characters each' : ''}>","sources":["s1"]}`).join(',')}],
+"guidelines":[{"id":"2.3.3","evidence":"<what is visible, max 18 words>","fix":"<max 18 words>"}],
 "actions":{"fixNow":"<do today>","testNext":"<one product page or custom product page test, with the metric>","ignore":"<a tempting change that won't matter yet>"},
 "chatQuestion":"<the one question to ask the mentors next, first person>"}`;
-  const cost = peerLoad.cost + callCost(model, estimateTokens(ROAST_STYLE + prompt(peers0), shotUrls.length), MAX_OUTPUT);
+  const cost = peerLoad.cost + (storeRes?.cost ?? 0) + callCost(model, estimateTokens(ROAST_STYLE + prompt(peers0), shotUrls.length), MAX_OUTPUT);
   const reserved = await reserveToolRoast(request, cost);
   if (reserved !== 'ok') return reserved === 'used'
     ? { error: 'You’ve used today’s free roasts. Come back tomorrow, or keep going with the mentors in chat.', status: 429 }
@@ -217,18 +262,31 @@ Return JSON:
 
   const [peerCache, images] = await Promise.all([peerLoad.read().catch(() => peerLoad.cache), Promise.all(shotUrls.map((u, i) => fetchShot(u, timed, i + 1)))]);
   const peers = peerCache.peers.filter(p => p.id !== me.id);
-  const raw = obj(await roastJson(model, { system: ROAST_STYLE, text: prompt(peers), images: images.filter((x): x is ImageAttachment => !!x), maxOutputTokens: MAX_OUTPUT, signal: timed }));
+  const [rawOut, frontsRead] = await Promise.all([
+    roastJson(model, { system: ROAST_STYLE, text: prompt(peers), images: images.filter((x): x is ImageAttachment => !!x), maxOutputTokens: MAX_OUTPUT, signal: timed }),
+    storeRes ? storeRes.read().catch(() => storeRes.fronts) : Promise.resolve(null),
+  ]);
+  const raw = obj(rawOut);
   const ids = new Set(sources.map(s => s.id));
-  const storeFacts = numberFacts(storeCountLines(peers));
+  const storeFacts = factsFor(peers);
   const guarded = guardRoast(cleanCommon(raw), cleanSections(raw.sections, SECTIONS, ids), storeFacts);
-  const { sections } = guarded, common = guarded.common;
+  const known = [me.ratings, ...peers.map(p => p.ratings), me.descChars ?? 0, ...descPeersAll(peers), 4000,
+    ...storeFacts.flatMap(f => [...f.text.matchAll(/\d{1,3}(?:[ ,.  ]\d{3})+|\d{4,}/g)].map(m => Number(m[0].replace(/[ ,.  ]/g, ''))))];
+  const strict = strictRoast(guarded.common, guarded.sections, storeFacts, known);
+  const { sections, common } = strict;
   if (guarded.removed.length) console.info('sauce_roast_guard', { kind: 'app-store', removed: guarded.removed.length });
   if (sections.length < 3) return { error: 'The roast came back incomplete. Try again in a minute.', status: 502 };
   const firstSlot = obj(arr(raw.slots)[0]);
   if (shotUrls.length) me.first = { headline: str(firstSlot.headline, 140), type: HEADLINE_TYPES.find(t => t === firstSlot.type) ?? 'none', proof: bool(firstSlot.proof) };
   const comparisons = appStoreComparisons(me, peers);
+  const descPeers = peers.map(p => p.descChars).filter((n): n is number => typeof n === 'number');
+  if (me.descChars !== undefined) comparisons.push(infoRow('description', 'Description length (of 4,000)', `${me.descChars.toLocaleString('en-US')} chars`, descPeers.length ? `median ${Math.round(median(descPeers)!).toLocaleString('en-US')}` : 'no data'));
+  comparisons.push(...keywordRows(ranks));
   const { score, parts } = sauceScore(comparisons, sections);
   const cited = sections.flatMap(s => s.sources);
+  const localization = storeRes && frontsRead ? storeLocalization(link.country, frontsRead, storeRes.appLangs, today).localization : undefined;
+  const guidelines = cleanGuidelineRisks(raw.guidelines, STORE_GUIDELINES, ruleHits).map(g => ({ ...g, evidence: stripSourceTags(scrubClaims(g.evidence, storeFacts).text), fix: stripSourceTags(scrubClaims(g.fix, storeFacts).text) })).filter(g => g.evidence);
+  const readable = arr(raw.slots).map(obj);
   const cards: RoastPeer[] = peers.filter(p => p.screenshots[0]).slice(0, 6).map(p => ({
     name: p.name, image: smallShot(p.screenshots[0], 392), width: 392, height: 696, href: p.url,
     caption: `#${p.rank} top grossing · ${formatCount(p.ratings)} ratings`,
@@ -236,13 +294,17 @@ Return JSON:
   }));
   return {
     kind: 'app-store', id: randomUUID(), score, scoreParts: parts, ...common, sections, comparisons,
-    slots: cleanSlots(raw.slots, shotUrls.length).map(slot => ({ ...slot, reason: stripSourceTags(scrubClaims(slot.reason, storeFacts).text) })).filter(slot => slot.reason),
+    slots: cleanSlots(raw.slots, shotUrls.length).map(slot => {
+      const hard = readable.find(r => num(r.slot) === slot.slot)?.readable === false;
+      return { ...slot, reason: strict.text(stripSourceTags(scrubClaims(`${hard ? 'Hard to read at search size. ' : ''}${slot.reason}`, storeFacts).text)) };
+    }).filter(slot => slot.reason),
     peers: cards, peerSet: { label: `Top ${peers.length} grossing ${genreName} apps, ${link.country.toUpperCase()} store`, count: peers.length, credit: 'Apple’s public top grossing chart and store listings, read today; how each screenshot 1 opens is read by AI once a day', url: `https://apps.apple.com/${link.country}/charts/iphone`, checkedAt: peerCache.day },
     sources: sources.filter(s => cited.includes(s.id)).map(({ id, title, url, who, date }) => ({ id, title, url, who, date })),
     mentors: roastMentors(cited, sources, ['adam-lyttle', 'david-attias', 'connor-burd']),
     subject: { name: me.name, detail: `${genreName}${me.subtitle ? ` · ${me.subtitle}` : ''}`, icon: me.icon, url: me.url },
     shots: shotUrls.map(u => smallShot(u, 392)),
     chatBrief: chatBrief({ tool: 'App Store Roast', subject: `${me.name} (${me.url})`, score, leak: common.leak.issue, fix: common.leak.fix, question: common.chatQuestion }),
-    checkedAt: new Date().toISOString(),
+    checkedAt: today,
+    ...(localization ? { localization } : {}), ...(guidelines.length ? { guidelines } : {}),
   };
 }

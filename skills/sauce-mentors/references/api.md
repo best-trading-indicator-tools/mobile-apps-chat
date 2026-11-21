@@ -588,6 +588,46 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `check_local_pricing`
+
+For an App Store link: each of 8 storefronts (US, UK, France, Germany, Spain, Brazil, Japan, South Korea) with listing language, whether screenshot 1 differs from home, ratings, and the same in-app purchase priced in local currency, in USD and in local Big Macs against the US. For a paywall category: the dated 2026 median weekly, monthly and annual subscription prices by region (US, Europe, APAC, LATAM, MEA). Also returns what the Sauce knowledge base supports about localizing paywalls and prices, with its limits. Fetches public Apple pages; no model calls.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "maxLength": 300,
+      "format": "uri"
+    },
+    "niche": {
+      "type": "string",
+      "enum": [
+        "health-fitness",
+        "education",
+        "productivity",
+        "photo-video",
+        "lifestyle",
+        "utilities",
+        "graphics-design",
+        "entertainment",
+        "finance",
+        "food-drink",
+        "books",
+        "social",
+        "music",
+        "business"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
+```
+
 ### `get_apple_section`
 
 Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.

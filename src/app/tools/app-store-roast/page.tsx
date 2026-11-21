@@ -54,7 +54,7 @@ export default function Page() {
     <section className="roast-method">
       <div><p className="roast-kicker">How the Sauce Score works</p><h2>Half measured, half roasted.</h2></div>
       <div className="roast-method-steps">
-        <p><b>1 · Measured.</b> Your listing against the top-grossing apps of your category in your store, read from Apple today: characters used, keyword in the title, screenshots, video, ratings, update rhythm and how screenshot 1 opens.</p>
+        <p><b>1 · Measured.</b> Your listing against the top-grossing apps of your category in your store, read from Apple today: characters used, keyword in the title, screenshots, video, ratings, update rhythm, how screenshot 1 opens and your search rank for your own keywords. Then 8 storefronts: is your page translated, are your screenshots, and is the same purchase priced for local wallets.</p>
         <p><b>2 · Roasted.</b> An AI reads your screenshots and writes the review from notes by founders and ASO practitioners in the Sauce library, cited beside each point.</p>
         <p><b>3 · Your next step.</b> One leak to fix today, one test to run, and the mentors to argue with in chat. Re-roast after you ship to see the score move.</p>
       </div>
