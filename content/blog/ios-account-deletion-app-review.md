@@ -19,7 +19,7 @@ Yes, if someone can find it in your app, delete the whole account from there or 
 ## What Apple asks for
 
 - **Easy to find.** Usually in the account settings.
-- **The whole account.** Delete the account record and the personal data tied to it, including content people posted in apps that share user content. Accounts your app creates automatically, sometimes called guest accounts, need a delete option too.
+- **The whole account.** Delete the account record and the personal data tied to it, including content people posted in apps that share user content. Accounts your app creates automatically, sometimes called guest accounts, need a delete option too. If people don’t need an account to get your app’s first result, [let them try it before you ask for one](/blog/ios-app-sign-up-before-first-use).
 - **A web page is allowed** if the app links directly to the page where deletion is completed.
 - **Confirmation is allowed.** You can verify identity, for example with a code sent to the account’s email, but a flow that is unnecessarily difficult won’t pass review.
 - **Manual deletion is allowed** if it takes a reasonable time. Tell people how long and confirm when it’s done.

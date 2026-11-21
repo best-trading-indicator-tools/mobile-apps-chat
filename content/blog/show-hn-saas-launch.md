@@ -2,6 +2,7 @@
 title: "Should you launch your SaaS with a Show HN?"
 summary: "Only if people can try it without signing up and you can answer questions in the thread. Judge it by who is still using the product a week later, not by the spike. In a hypothetical launch, 2,400 visitors become 120 signups and 18 active users."
 date: '2026-11-21'
+updated: '2026-11-21'
 audience: SaaS makers
 topic: Launch channels
 section: acquisition
@@ -28,7 +29,7 @@ A Show HN brings a burst of attention for a short time. It works better when rea
 
 ## Measure the launch by what stays
 
-Tag the link or filter your analytics by the Hacker News referrer, then follow one cohort. A hypothetical launch:
+[Tag the link](/blog/utm-links-saas-launch-signups) or filter your analytics by the Hacker News referrer, then follow one cohort. A hypothetical launch:
 
 | Step | People | Share of visitors |
 | --- | ---: | ---: |
