@@ -1,7 +1,8 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
-import { trackNewsletterSignup } from '@/lib/datafast-browser';
+import { trackNewsletterSignup, type NewsletterPlacement } from '@/lib/datafast-browser';
+import { markNewsletterSubscribed } from './newsletter-store';
 
 // MailCheap's public signup endpoint for the GimmeTheSauce newsletter. It accepts browser
 // posts from any site (CORS), applies confirmed opt-in and drops the hidden "website" honeypot.
@@ -10,7 +11,8 @@ export const NEWSLETTER_ENDPOINT = 'https://mailcheap.ai/api/embed/6afeb6674b1e0
 type Status = 'idle' | 'sending' | 'confirm' | 'joined' | 'error';
 type Preview = { title: string; href: string };
 
-export function NewsletterSignup({ placement, preview = [], compact = false }: { placement: 'article' | 'blog_index'; preview?: Preview[]; compact?: boolean }) {
+// Shared by the inline forms and the corner popup.
+export function useNewsletterSignup(placement: NewsletterPlacement) {
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState<Status>('idle');
   const [message, setMessage] = useState('');
@@ -29,6 +31,7 @@ export function NewsletterSignup({ placement, preview = [], compact = false }: {
       const result = await response.json().catch(() => ({})) as { ok?: boolean; pending?: boolean; error?: string };
       if (!response.ok || !result.ok) throw new Error(result.error || 'That didn’t work. Try again in a minute.');
       setStatus(result.pending ? 'confirm' : 'joined');
+      markNewsletterSubscribed();
       trackNewsletterSignup(placement);
     } catch (error) {
       setStatus('error');
@@ -36,10 +39,16 @@ export function NewsletterSignup({ placement, preview = [], compact = false }: {
     }
   }
 
+  return { email, setEmail, status, message, submit, done: status === 'confirm' || status === 'joined' };
+}
+
+export function NewsletterSignup({ placement, preview = [], compact = false }: { placement: 'article' | 'blog_index'; preview?: Preview[]; compact?: boolean }) {
+  const { email, setEmail, status, message, submit } = useNewsletterSignup(placement);
+
   const done = status === 'confirm' || status === 'joined';
   const form = done
     ? <p role="status" className="rounded-xl border border-line-strong bg-bg px-4 py-3 text-[0.975rem] leading-7 text-text">
-        {status === 'confirm' ? <>Check your inbox and click <strong>Confirm</strong>. The next issue lands on Tuesday.</> : <>You’re in. The next issue lands on Tuesday.</>}
+        {status === 'confirm' ? <>Check your inbox and click <strong>Confirm</strong>. The next issue lands on Tuesday or Friday.</> : <>You’re in. The next issue lands on Tuesday or Friday.</>}
       </p>
     : <form action={NEWSLETTER_ENDPOINT} method="post" onSubmit={submit} className="flex flex-col gap-2.5 sm:flex-row">
         <label className="sr-only" htmlFor={'newsletter-email-' + placement}>Email address</label>
@@ -53,15 +62,15 @@ export function NewsletterSignup({ placement, preview = [], compact = false }: {
 
   if (compact) return <section aria-label="Newsletter" className="max-w-xl">
     {form}
-    <p className="mt-2 text-sm text-muted">{status === 'error' ? <span role="alert" className="text-[#ffb08a]">{message}</span> : 'One email every Tuesday. Unsubscribe in one click.'}</p>
+    <p className="mt-2 text-sm text-muted">{status === 'error' ? <span role="alert" className="text-[#ffb08a]">{message}</span> : 'Two short emails a week, Tuesday and Friday. Unsubscribe in one click.'}</p>
   </section>;
 
   return <section aria-labelledby={'newsletter-' + placement} className="mt-10 overflow-hidden rounded-2xl border border-line-strong bg-panel">
     <div className="grid gap-0 sm:grid-cols-[1.15fr_1fr]">
       <div className="p-6 sm:p-8">
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Every Tuesday</p>
-        <h2 id={'newsletter-' + placement} className="mt-3 text-2xl font-semibold leading-tight tracking-tight">The sauce from founders who print, every Tuesday.</h2>
-        <p className="mt-3 leading-7 text-muted">3 moves from Pieter Levels, Marc Lou, Jason Fried and the other mentors, straight from their own posts and podcasts. Each one with its source and one thing to try that week.</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Every Tuesday and Friday</p>
+        <h2 id={'newsletter-' + placement} className="mt-3 text-2xl font-semibold leading-tight tracking-tight">The sauce from founders who print, twice a week.</h2>
+        <p className="mt-3 leading-7 text-muted">3 moves from Pieter Levels, Marc Lou, Jason Fried and the other mentors, straight from their own posts and podcasts: their real numbers, how they did it, its source and one thing to try that week.</p>
         <div className="mt-5">{form}</div>
         {status === 'error' && <p role="alert" className="mt-2 text-sm text-[#ffb08a]">{message}</p>}
         {!done && status !== 'error' && <p className="mt-2 text-sm text-dim">Free. Unsubscribe in one click.</p>}
