@@ -95,6 +95,13 @@ export const chapters: Chapter[] = [
         ],
       },
       {
+        h: 'David Attias: length by niche, and a first screen that shows the app',
+        p: [
+          'David Attias gives the same rule from the maker’s side in his October 30, 2026 live: long onboardings for health and sport, short ones for AI photo or video apps and for utilities such as calculators and PDF scanners. For a first version, 10 to 15 screens is fine; then watch whether the people who finish it pay. If they finish and don’t pay, the onboarding or the paywall failed to convince [david-flow].',
+          'In his October 2026 design live he adds one screen to every onboarding, whatever the niche: open on a 10 to 12-second video that shows what the app does, and reuse the same video as the App Store preview [david-design]. It is his recommendation, not a tested result, so measure how many people leave on that first screen before and after you add it.',
+        ],
+      },
+      {
         h: 'Every question must change something',
         p: [
           'Tim Gabe’s test for each question: name the visible change its answer makes to the first experience. If you cannot, defer the question until it does some work. Then compare a shorter path with a personalized one using everyone who entered as the denominator, because people who finish a long quiz are self-selected [tim-q].',
@@ -115,6 +122,8 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Keep a question only if its answer visibly changes what the user sees next, write it in their words, and judge length on paid conversion per open, not on completion.',
     sources: {
+      'david-flow': doc('david-attias', 'live-2026-10-30-copy-flowbuilder-asc'),
+      'david-design': doc('david-attias', 'live-2026-10-22-design-references-colors'),
       length: note('adapty-onboarding-2026-length-revenue'), quality: ob('trial-quality-length'), categories: ob('screens-by-category'),
       complex: note('growth-gems-longer-onboarding-for-complex-apps'), tolan: note('subscription-playbook-conference-tolan-onboarding-2026'),
       'tim-q': d('tim-gabe', 'Should I cut the onboarding questionnaire'), personal: ob('personalization-top-apps'),
@@ -127,6 +136,12 @@ export const chapters: Chapter[] = [
       { q: 'What is Tim Gabe’s test for keeping an onboarding question?', options: ['It must fit on one line', 'You can name the visible change its answer makes to the first experience', 'It must be multiple choice', 'It must come before the paywall'], answer: 1, why: 'For each question, name the visible change its answer makes; defer questions that do no work yet [tim-q].' },
       { q: 'Daphne Tideman’s app had very high onboarding completion, yet most users were gone by day two. Why?', options: ['The paywall was too expensive', 'Users finished the questions but landed in a complex product without experiencing any value', 'The app sent too many notifications', 'Completion was counted per session'], answer: 1, why: 'Completing questions is not experiencing value; adding setup steps that delivered value lowered completion and improved retention [complex].' },
       { q: 'A new onboarding step at Flo kept losing conversion. What was the real cause?', options: ['The design of the screen', 'Most users could not answer the question and hit a dead end', 'The price on the paywall', 'It was asked too late in the flow'], answer: 1, why: 'About 75% of users could not answer it; rewritten with the medical team and skip logic, it won 23% [flo].' },
+      {
+        q: 'You are not sure how long your first onboarding should be. What does David Attias suggest?',
+        options: ['Exactly three screens', 'Start with 10 to 15 screens, then check whether finishers pay', 'Over a hundred screens', 'No onboarding at all'],
+        answer: 1,
+        why: 'For a first version he finds 10 to 15 screens fine, then checks whether the people who finish the onboarding pay [david-flow].',
+      },
     ],
   },
 
@@ -164,6 +179,13 @@ export const chapters: Chapter[] = [
         fig: { visual: '/research/podcast-visuals/joseph-onboarding-payoff.webp' },
       },
       {
+        h: 'Make the result worth showing',
+        p: [
+          'A first result can also be the thing users share. In his October 2026 viral-design live, David Attias says people don’t share to help an app; they share because they identify with the action, to show off. A lifter shares his workout tracker to tell friends he trains, Spotify Wrapped spreads because people are proud of their taste, and a Strava run spreads because the route on the map is theirs [david-share].',
+          'So design the result screen as something a user would want to show a partner or a friend, and make it visual: what spreads is what gets shared, not what gets likes. He finds leaderboards, communities and AI chats overdone. In private niches, such as a religion app, keep personal information out of sharing and look at what the top earners in that niche offer instead [david-share].',
+        ],
+      },
+      {
         h: 'After the onboarding: the first action',
         p: [
           'Finishing the onboarding is not the result. Tim Gabe and the Undertone team separate a high onboarding completion rate from actually recording a session, the action the product exists for, and design for the moment people reopen the app on their own [undertone].',
@@ -174,6 +196,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Pick the action that predicts retention, cut everything optional before the first result, and ask for an account or money only once the user has felt the value.',
     sources: {
+      'david-share': doc('david-attias', 'live-2026-10-22-identity-sharing'),
       rushfinn: note('growth-gems-map-activation-back-from-habit-moment'), 'marc-aha': note('marc-lou-aha-flow-visual'),
       duolingo: { kind: 'data', id: 'duolingo' }, 'house-value': house('value-before'), tolan: note('subscription-playbook-conference-tolan-onboarding-2026'),
       promise: ob('category-promise'), placement: note('subscription-playbook-paywall-placement-value'), olha: note('subscription-playbook-onboarding-heart-aha'),
@@ -186,6 +209,12 @@ export const chapters: Chapter[] = [
       { q: 'When does David Attias want an app to ask for sign-up?', options: ['On the very first screen', 'After a value moment or a short demo', 'Never', 'Only once the trial has ended'], answer: 1, why: 'In 7 of his 20 recorded roasts: give a value moment or a short demo before the paywall, and ask for sign-up after it, not before [house-value].' },
       { q: 'New users finish the onboarding but leave before logging a workout. What does Mauro Botanes do first?', options: ['Redesign the whole home screen', 'Measure the path to the first logged set and watch someone who stalls', 'Invite them to a Discord community', 'Make the trial longer'], answer: 1, why: 'He measures the path from onboarding completion to the first logged set, names the obstacle and tests one change [mauro].' },
       { q: 'What do Tim Gabe and the Undertone team distinguish from a high onboarding completion rate?', options: ['High App Store ratings', 'Actually recording a session, the action the product exists for', 'Notification opt-ins', 'Paywall views'], answer: 1, why: 'They separate completing the onboarding from recording a session, then design for the moment people return on their own [undertone].' },
+      {
+        q: 'Why do people share a result from an app, according to David Attias?',
+        options: ['To help the app grow', 'Because a share button is visible', 'Because the result says something about who they are', 'Because they get a reward'],
+        answer: 2,
+        why: 'He says people share because they identify with the action shown, to show off, like a lifter’s workout or Spotify Wrapped [david-share].',
+      },
     ],
   },
 

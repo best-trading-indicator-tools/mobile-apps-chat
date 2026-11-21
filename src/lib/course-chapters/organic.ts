@@ -122,6 +122,13 @@ export const chapters: Chapter[] = [
         fig: { visual: '/research/viral-feature-examples/brickit-bricks-to-build.webp' },
       },
       {
+        h: 'A feature that sells without a word',
+        p: [
+          'David Attias sets the bar in his October 15, 2026 live: now that building an app is easy, a good niche is not enough. The app needs one “magic” visual feature that a short video shows so clearly that viewers react even if the creator says nothing. Text and chat features don’t qualify [david-magic].',
+          'His examples are the ones that launched categories: Cal AI’s meal-photo scan, Umax’s face rating, Strava’s route map and Locket’s partner widget. The first app with such a feature gains most, and copiers can still do well early in a trend. He also calls slideshows the most scalable format, because an AI agent can make and post them across many accounts [david-magic].',
+        ],
+      },
+      {
         h: 'Founder-led: you, a phone and an opinion',
         p: [
           'If you have no creators yet, start with yourself. Zach Rance’s low-effort format: talk to the front camera for about 45 seconds, put a text hook above your head and auto captions below your chin, and post. The low effort is in production, not in the idea: the topic must be one people care about, the script simple and the opinion clear [zach-yap].',
@@ -143,6 +150,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Start with a person talking or a cheap slideshow, make the product’s visible result the payoff, and copy the reason a format works, never its footage.',
     sources: {
+      'david-magic': { kind: 'doc', mentor: 'david-attias', id: 'live-2026-10-15-magic-feature-copy-stack' },
       'kwon-screen': note('daniel-kwon-first-screen-story-hunt-2026-11-20'), 'kwon-smf': note('daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18'),
       'victor-formats': note('victor-guo-viral-formats-2026-11-03'), 'julia-state': note('julia-ugc-101-state-of-ugc-source'),
       'andrew-paleo': note('andrew-shin-santa-cruz-paleo-ugc-campaign-2026-11-17'), 'julia-show': d('julia-pintar', 'What structure should every UGC video'),
@@ -161,6 +169,12 @@ export const chapters: Chapter[] = [
       { q: 'In Matheus Gobbi’s carousels, where does the app appear?', options: ['On the first slide, as the hook', 'On the last slide, as an App Store page', 'Only in the bio', 'Around slide 4, as a real screenshot in use'], answer: 3, why: 'The app enters around slide 4 as a real in-use screenshot, the turning point of the story, never as the App Store page [matheus].' },
       { q: 'Why, according to Martin Wang, do most people flop when they copy a viral format?', options: ['They post at the wrong time', 'They copy its surface text and clips instead of why it worked', 'They use a different platform', 'Their accounts are too new'], answer: 1, why: 'Copying the surface does not carry the reason it went viral; keep the reason and tell your own story [martin-copy].' },
       { q: 'What does Julia Pintar’s SHOW structure open with?', options: ['The app’s name', 'A discount code', 'A specific problem in the first 3 seconds', 'A question about the viewer’s day'], answer: 2, why: 'SHOW starts with a specific problem in the first 3 seconds, then how the product answers it, the outcome, and where to get it [julia-show].' },
+      {
+        q: 'Now that building an app is easy, what does David Attias say the app needs for short videos?',
+        options: ['A visual feature viewers understand even if nobody talks', 'A longer onboarding', 'A chat feature', 'A lower price'],
+        answer: 0,
+        why: 'He says the app needs one visual “magic” feature a short video shows so clearly that viewers react even if the creator says nothing; text and chat features do not qualify [david-magic].',
+      },
     ],
   },
 

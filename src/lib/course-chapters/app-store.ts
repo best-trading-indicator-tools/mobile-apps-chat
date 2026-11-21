@@ -162,6 +162,7 @@ export const chapters: Chapter[] = [
           'In 11 of 20 roasts David asks for one big title per screenshot that states the outcome for the user, not the feature, and cuts the rest of the text [house-one-title]. For a habit tracker whose screenshots showed changing colors and a filling grid, his advice was to say what the habit helps the user accomplish, without promising health or financial transformations the app cannot back [david-habit].',
           'Cal AI’s sequence is a clean example: a photo of a plate becomes a calorie estimate, then daily tracking and longer-term progress, so the core result is clear in four screens. The case study’s revenue growth cannot be credited to these screenshots, but the order shows how to tell a result instead of listing features [calai].',
           'Then check that strangers understand it. Hannah Parvaz showed an audio journalism app’s vague screenshots to people outside the team and asked what the app did: about 20% understood. She edited and retested until about 90% did, and reports that conversion, activation and retention improved after release [gg-aso].',
+          'His October 2026 design live gives three rewrites to borrow the logic from: not “subscription tracker” but “stop paying for what you no longer use”; not “meal planner” but an answer to “what do we eat tonight?”; not an AI room-decoration app but “see the result before buying the furniture” [david-shots].',
         ],
         fig: { visual: '/research/app-case-visuals/cal-ai-product-promise.webp' },
       },
@@ -170,6 +171,7 @@ export const chapters: Chapter[] = [
         p: [
           'David gives the first three screenshots three jobs: the promise, the proof, then the mechanism; later screens answer objections, add genuine proof and cover edge cases. Write short concrete headlines first, with one message and one focal point per slide and a continuous transformation story [david-ppm].',
           'For screenshot 1, his roast rule in 10 of 20 sessions is the app name, one bold claim and proof such as stars, a ratings count or downloads; a feature label is not a claim [house-first-claim]. The proof must be real: in 5 of 20 sessions he flags pages that say “free” when the app is paid, users when they mean downloads, or ratings they do not have [house-honest].',
+          'In the same live he checks the search page itself: only the first three screenshots show there, so small cards inside them become unreadable, and if those three don’t say what the app is, a muscle tracker can read as a card game. A before-and-after also needs a visibly different “before” [david-shots].',
         ],
       },
       {
@@ -183,6 +185,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Make every caption readable on a phone, give each screenshot one outcome, open with promise, proof and mechanism, and test the slot count and a preview video instead of assuming they help.',
     sources: {
+      'david-shots': doc('david-attias', 'live-2026-10-22-store-screenshot-copy'),
       'house-readable': house('readable'),
       'david-july': doc('david-attias', 'roast-2026-07-01-real-device-first-use'),
       'house-frame': house('phone-frame'),

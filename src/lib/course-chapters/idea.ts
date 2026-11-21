@@ -306,6 +306,14 @@ export const chapters: Chapter[] = [
         fig: { visual: '/research/daniel-kwon-story-market-fit/muse-feed-already-proved.webp' },
       },
       {
+        h: 'David Attias’s checklist before any code',
+        p: [
+          'In his October 15, 2026 live for app makers, David Attias runs his checks before writing a line. Search first: a Google Trends curve that keeps rising for the words people really type, which he asks an AI to list for the target country. Then video: many recent TikTok, Instagram or YouTube videos on the subject above 100K views, several million being a very good sign. And money: does this audience have it and spend it [david-demand]?',
+          'Then the competitors. He wants two to four apps in the niche each earning around $100K a month, estimated with a revenue tool, and he reads their recent one-star reviews: bugs, an ugly design or a broken promise in an app that still earns is the opening he looks for, while complaints that it is not free don’t count [david-rivals]. His Hyrox example shows why the order matters: rising searches and big videos, but every app he found earned under $5K a month, so he dropped the niche [david-demand].',
+          'Read these as his heuristics, not measured cut-offs: Google Trends alone shows relative interest, and revenue tools give estimates [david-check]. The checklist tells you where to look; the conversations and paid tests in this chapter remain the proof.',
+        ],
+      },
+      {
         h: 'Keep every test honest',
         p: [
           'Fake doors and mockups are useful only if they stay truthful. Jay Raavi’s boundary is explicit: do not repeat fake availability claims [raavi]. On Reddit, say in the first line that you built the app and what it does; disguised promotion gets removed and flamed [reddit].',
@@ -316,6 +324,9 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Ask people what they did, try to get paid by hand before you build, and use video tests for what they measure: interest in the message, not proof of a product.',
     sources: {
+      'david-demand': doc('david-attias', 'live-2026-10-15-demand-signals'),
+      'david-rivals': doc('david-attias', 'live-2026-10-15-competitors-reviews'),
+      'david-check': d('david-attias', 'How do I check that my app niche is worth building'),
       'raavi-doc': doc('jay-raavi', 'b7d4a237933b0aa3'),
       raavi: d('jay-raavi', 'How can I validate a meetup'),
       psych: note('growth-gems-customer-psychology-conversations'),
@@ -359,6 +370,12 @@ export const chapters: Chapter[] = [
         answer: 2,
         why: 'Say you built it in the first line and what it does; disguised promotion gets removed and flamed [reddit].',
       },
+      {
+        q: 'Which one-star reviews of a competitor does David Attias read as an opening?',
+        options: ['Reviews complaining that the app is not free', 'Recent reviews about bugs, ugliness or a broken promise in an app that still earns', 'Any review older than two years', 'Reviews praising the design'],
+        answer: 1,
+        why: 'He reads recent one-star reviews: bugs, an ugly design or a broken promise in an app that still earns well mean an opening, while complaints that it is not free do not count [david-rivals].',
+      },
     ],
   },
 
@@ -393,6 +410,14 @@ export const chapters: Chapter[] = [
         ],
       },
       {
+        h: 'A first version in an afternoon: David Attias’s scope',
+        p: [
+          'David Attias pushes the timeline further. In his October 30, 2026 live he says a first version can be built and submitted to App Store Connect in under four hours with a $100-a-month Claude or ChatGPT plan: one project per app, parallel threads for the onboarding, the paywall and the viral feature, fed with a reference app’s screenshots and a screen recording of its animations [david-mvp].',
+          'His scope is tight: onboarding, paywall, one viral feature and the profile page Apple requires. No AI coach, no chat, no community, no streaks at this stage. He expects the AI to get about 80% to 90% right and tests every button on the simulator [david-mvp]. The four hours are his target for that scope; a native permission, a harder feature or a review round changes the estimate.',
+          'On how close to copy, his own advice moved. His October lives told first-time makers to copy a proven app as closely as possible [david-flow]. His newer November 7 position is the current one: use the reference app’s revenue as a demand signal, but make the copy, colors, imagery and flows original, and don’t build a close copy in public [david-copy]. That is the structure-not-content rule above.',
+        ],
+      },
+      {
         h: 'Make it look worth paying for',
         p: [
           'If you charge from day one, looks are part of the scope. Alex Slater argues that spelling mistakes, default icons, small default text and an obviously vibe-coded look reduce willingness to pay. He positioned QUITTR as a modern self-improvement product for Gen Z, against incumbents that looked like stock-photo therapy apps [slater-design].',
@@ -402,6 +427,9 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Scope one feature that shows the outcome, build it in days, make sure it truly works and looks paid-for, and borrow structure from apps that earn without copying their content.',
     sources: {
+      'david-mvp': doc('david-attias', 'live-2026-10-30-four-hour-mvp'),
+      'david-flow': doc('david-attias', 'live-2026-10-30-copy-flowbuilder-asc'),
+      'david-copy': d('david-attias', 'I want to clone a successful app'),
       'lino-d': d('lino-leighton', 'How should I choose the first feature'),
       lino: doc('lino-leighton', 'f96b78ae6d456203'),
       'slater-mvp': doc('alex-slater', 'slater-blueprint-mvp-scope'),
@@ -444,6 +472,12 @@ export const chapters: Chapter[] = [
         options: ['By downloads, such as 1, 10, then 100', 'By monthly revenue', 'By number of features', 'By follower count'],
         answer: 0,
         why: 'He sets early goals by downloads (1, 10, 100…) rather than revenue [slater-mvp].',
+      },
+      {
+        q: 'What does David Attias leave out of a first version?',
+        options: ['The paywall', 'The onboarding', 'AI coaches, chat, community and streaks', 'The profile page Apple requires'],
+        answer: 2,
+        why: 'His first version is onboarding, paywall, one viral feature and the required profile page, with no AI coach, chat, community or streaks yet [david-mvp].',
       },
     ],
   },
