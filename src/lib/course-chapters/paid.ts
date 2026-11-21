@@ -400,7 +400,7 @@ export const chapters: Chapter[] = [
   {
     id: 'scale-and-diversify',
     title: 'Scaling budgets and adding networks',
-    summary: 'Raise spend in steps, hedge against one platform, pick the next network and decide when to cut one.',
+    summary: 'Raise spend in steps, hedge against one platform, run TikTok Spark Ads, add networks and decide when to cut one.',
     minutes: 8,
     intro: 'Once one channel pays back, the questions change: how fast to raise the budget, how much to depend on one platform, and which network to add next. Scaling exposes everything a small test hid, from creative fatigue to a single account ban [vech].',
     sections: [
@@ -426,15 +426,17 @@ export const chapters: Chapter[] = [
         p: [
           'AppsFlyer’s 2026 Performance Index ranks Apple Ads first for iOS non-gaming apps, then Meta Ads, Google Ads and TikTok for Business [pi]. On Android non-gaming, Google Ads leads, followed by Meta Ads and TikTok for Business [pia].',
           'A rank is not a return. The 2026 power rank combines install volume with the change in advertisers’ spend; it does not measure ROAS, retention or profit for any app [rank]. Use it to shortlist, then test one higher-ranked alternative with a fixed budget, a payer-cost metric and a refund or retention guardrail [next].',
+          'Google App Campaigns give no keyword choice, and brand searches can inflate their results. Lucas Moscon, whose company sells the tracking links this needs, describes enhanced app campaigns: web campaigns that redirect to the store, unlocking keyword-level Search and YouTube Shorts placements, starting with brand defense and aiming for about 10 primary conversions per campaign per day [eac]. On Google iOS campaigns, Ashley Black adds that without substantial video you limit reach [tg].',
         ],
         fig: { visual: '/research/appsflyer-performance-index-2026/ios-non-gaming.webp' },
       },
       {
-        h: 'TikTok and Google',
+        h: 'TikTok Spark Ads',
         p: [
-          'On TikTok, a TikTok France representative says Spark Ads, which sponsor an organic video, beat all of TikTok’s benchmarks, and Matej Lancaric starts with a very broad audience and lowest-cost optimization. Mimo only made TikTok work in 2024, after many tries, using fresh creatives distinct from its Meta ones [tg]. Anada Lakra found TikTok the weakest channel for intent and loyalty [payback].',
-          'Platforms also break. David Vargas saw TikTok CPIs of $27.50 against $3–5 on Meta after TikTok merged two campaign types, with TikTok reporting 80–100% fewer installs than App Store Connect. Those figures come from his client accounts over limited windows [vargas].',
-          'Google App Campaigns give no keyword choice, and brand searches can inflate their results. Lucas Moscon, whose company sells the tracking links this needs, describes enhanced app campaigns: web campaigns that redirect to the store, unlocking keyword-level Search and YouTube Shorts placements, starting with brand defense and aiming for about 10 primary conversions per campaign per day [eac]. On Google iOS campaigns, Ashley Black adds that without substantial video you limit reach [tg].',
+          'A Spark Ad pays to promote a video that already exists as an organic TikTok post, instead of a separate ad. A TikTok France representative says Spark Ads beat all of TikTok’s benchmarks for any campaign type, so prefer them to regular ads, and Matej Lancaric starts with a very broad audience and lowest-cost optimization. Mimo only made TikTok work in 2024, after many tries, with fresh creatives distinct from its Meta ones [tg]. Thomas Petit says running organic and creator videos as a core creative pipeline for paid is finally becoming standard [organic].',
+          'Mau Baron’s system, which he credits with taking his app from $3K to $25K a month on ads alone after more than $100K of TikTok spend: post organically first to find the format, install an MMP for attribution, push every video as a Spark Ad, run one broad US-only campaign with all the videos, start around $100 a day, raise spend 15 to 20% a week, and switch off any creative below 1.5x ROAS. His April 2026 post suggested starting at $50 a day; the October 2026 version is the current one, and all of it is his self-reported operating rules [mau].',
+          'Founders disagree on which videos to push. David Attias promotes a video when it beats the account’s average in its first one or two hours, from a TikTok Ads Manager account rather than the in-app Promote boost, with country, age, gender and device filters and a button to the App Store or a web paywall [david]. Mau pushes every video, because one of his best ads had only 300 organic views: the algorithm judges better than the founder [mau]. Early on, Spark Ads on a 15-year-old creator’s videos cost him about $3 per trial, against about $10 on Meta at $20 a day [prayer].',
+          'Spark Ads only last as long as the supply of videos and the rights to run them. Mau says creative fatigue kills paid campaigns, so a weekly content machine has to keep feeding new videos [mau]; Ernesto Lopez says Prayer Lock’s growth stalled while the team relied on Spark Ads, until it expanded through organic creator formats [ernesto]. Running a creator’s video as an ad needs separately agreed paid-usage rights [rights]. And watch the platform: after TikTok merged two campaign types, David Vargas saw CPIs of $27.50 against $3–5 on Meta, with TikTok reporting 80–100% fewer installs than App Store Connect [vargas]. Anada Lakra found TikTok the weakest channel for intent and loyalty [payback].',
         ],
       },
       {
@@ -463,6 +465,12 @@ export const chapters: Chapter[] = [
       rank: d('appsflyer', 'AppLovin ranks'),
       next: d('appsflyer', 'Our iOS non-gaming subscription app'),
       tg: note('growth-gems-tiktok-and-google-app-ads'),
+      organic: note('thomas-petit-x-organic-ugc-as-paid-creative'),
+      mau: doc('mau-baron', 'c72bb1c19f3a76f1'),
+      prayer: doc('mau-baron', 'd1f7bc11aca97664'),
+      david: doc('david-attias', 'live-2026-10-22-android-churn-ads'),
+      ernesto: doc('ernesto-lopez', 'depth-ff9b1e62230d'),
+      rights: note('appmafia-4-3-1-different-channels'),
       payback: note('growth-gems-payback-ltv-and-when-to-pay-for-users'),
       vargas: note('subscription-playbook-paid-channel-fix-pause-kill'),
       eac: note('subscription-playbook-google-enhanced-app-campaigns'),
@@ -474,7 +482,7 @@ export const chapters: Chapter[] = [
       { q: 'Your iOS subscription app runs only on Meta and you want a second network. How do you test it?', options: ['Move half the budget to the top-ranked network', 'Test one higher-ranked alternative with a fixed budget, a payer-cost metric and a refund or retention guardrail', 'Launch every network at once', 'Wait until Meta stops working'], answer: 1, why: 'Test one higher-ranked alternative such as Apple Ads, Google Ads or TikTok with a fixed budget, a payer-cost metric and a guardrail [next].' },
       { q: 'Meta CPMs rose while first-time CAC fell in Northbeam’s data. What does that teach you?', options: ['A CPM change alone is not a verdict on a channel', 'Rising CPM always means losses', 'CAC is meaningless', 'Always buy the cheapest CPM'], answer: 0, why: 'Indexed to their 2025 averages, CPM was up about 28% while first-time CAC fell about 33% and ROAS rose about 34% [cpm].' },
       { q: 'Before blaming a channel, how much optimization-event volume does David Vargas want?', options: ['One event a week', 'About 10 a day or 50 a week', 'A thousand a day', 'None: budget is all that matters'], answer: 1, why: 'Among his seven checks: about 10 optimization events a day or 50 a week [vargas].' },
-      { q: 'How does Manson Chen scale winning Meta ads?', options: ['Raise the budget on lowest-cost bidding', 'Duplicate them into new ad accounts', 'Move them to an evergreen campaign with cost or bid caps and a high daily budget', 'Turn off every other ad'], answer: 2, why: 'He moves winners into an evergreen campaign with bid or cost caps and a very high daily budget, so the cost goal limits spend [structure].' },
+      { q: 'In Mau Baron’s TikTok Spark Ads system, when does a creative get switched off?', options: ['When organic views stay under 300', 'Below 1.5x ROAS', 'After one week, whatever its results', 'Never: TikTok decides'], answer: 1, why: 'He switches off any creative below 1.5x ROAS, a self-reported operating rule; one of his best ads had only 300 organic views, so organic views are not the test [mau].' },
       { q: 'What risk did Alex Vech’s growth on Meta alone expose?', options: ['Platform concentration: repeated Meta bans', 'Running too many networks', 'CPMs that were too low', 'Trials that were too long'], answer: 0, why: 'After six to eight Meta bans he sold, partly to escape platform risk [vech]; budget for concentration risk alongside your winners [vechd].' },
     ],
   },

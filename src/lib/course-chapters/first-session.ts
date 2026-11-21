@@ -12,6 +12,58 @@ const ob = (id: string) => doc('adapty-onboarding', `adapty-onboarding-${id}`);
 
 export const chapters: Chapter[] = [
   {
+    id: 'not-before-100',
+    title: 'Not before 100 downloads a day',
+    summary: 'Why traffic comes before onboarding and paywall work, the order to optimize in once you have it, and the two things you fix right away.',
+    minutes: 6,
+    intro: 'This step is about the first session, but it starts with a warning. Tuning an onboarding that ten people a day see is guesswork. David Attias’s rule is simple: first get enough people into the app, then make the first session better. This chapter explains the rule, its reasons and its exceptions, so you know whether the rest of this step is for you yet.',
+    sections: [
+      {
+        h: 'The rule: downloads first',
+        p: [
+          'Once your app is live on the App Store or Google Play, David says your single obsession should be reaching at least 100 downloads a day, organic or paid. Until then, questions like what to change in the onboarding, the paywall or which feature to add are good questions for later [live].',
+          'He calls 100 an arbitrary floor, chosen on purpose. Getting 10 to 30 downloads a day is easy even without a viral video, so 100 forces a real step up in distribution, and more is better [live]. If you are not there yet, go back to the Organic step: views that turn into downloads are the work of the moment.',
+        ],
+      },
+      {
+        h: 'Why you cannot optimize below that',
+        p: [
+          'At 20 to 30 downloads a day there is not enough data to optimize anything: a change to a screen looks like a win or a loss by chance. And if a badly warmed-up account brings views from outside your target market, those downloads are almost worthless as a signal, because they are not the people you sell to [live].',
+          'Reaching that volume takes more reach than founders expect. Jack Friks reported millions of views over the last 30 days for his couples app, and an average of 60 to 100 downloads a day; he called it a good start with a lot of work left [jack]. Alex Slater sets his first goals the same way, in downloads (1, 10, then 100) rather than revenue [slater].',
+        ],
+        fig: { visual: '/research/founder-visuals/marc-onboarding-funnel.webp' },
+      },
+      {
+        h: 'The order once you get there',
+        p: [
+          'David’s funnel order has three stages: first, views that turn into downloads; second, onboarding completion; third, how many people reach the paywall and pay. Above 100 downloads a day, analyze onboarding completion first, then paywall views and payments [live].',
+          'Later refinements come after that, such as a different onboarding by source, one for TikTok and one for Instagram, or by audience. The skills follow the same order: making views, then views that reach the App Store page and install, then conversion optimization [live]. Marc Lou’s funnel, shown with this chapter, makes the same point visually: each stage loses people, so the later stages only become readable once enough traffic enters at the top [marc].',
+        ],
+      },
+      {
+        h: 'Two things you fix right away',
+        p: [
+          'The rule has exceptions. Fix bugs in the onboarding or on the payment page immediately, whatever your traffic: a broken purchase screen is not an optimization question. A bug in the screens after the purchase can wait [live].',
+          'If your live app has no viral feature, add one, and only one, before you push distribution. And when the funnel is visibly broken, for example a listing that works but almost nobody finishing the onboarding, work on the funnel anyway [live].',
+        ],
+      },
+    ],
+    takeaway: 'Get to about 100 downloads a day from your target market first, fix only bugs and one viral feature meanwhile, then optimize onboarding completion and the paywall in that order [live].',
+    sources: {
+      live: doc('david-attias', 'live-2026-11-19-100-downloads'),
+      jack: doc('jack-friks', '874b9a238021ec94'),
+      slater: doc('alex-slater', 'slater-blueprint-mvp-scope'),
+      marc: visual('/research/founder-visuals/marc-onboarding-funnel.webp'),
+    },
+    quiz: [
+      { q: 'How many downloads a day does David Attias want before you work on the onboarding or the paywall?', options: ['At least 100', 'About 10', 'About 30', 'At least 1,000'], answer: 0, why: 'Once the app is live, his single obsession is reaching at least 100 downloads a day, organic or paid [live].' },
+      { q: 'Why is 20 to 30 downloads a day not enough to optimize?', options: ['There is not enough data, so a change looks like a win or a loss by chance', 'Apple hides apps below that level', 'The paywall cannot be shown to so few people', 'Ad platforms stop counting installs'], answer: 0, why: 'At 20 to 30 downloads a day there is not enough data to optimize [live].' },
+      { q: 'Once you pass 100 downloads a day, what do you analyze first?', options: ['Onboarding completion', 'The price of the annual plan', 'New features', 'The app icon'], answer: 0, why: 'Above 100 a day, analyze onboarding completion, then paywall views and payments [live].' },
+      { q: 'Your app gets 15 downloads a day. Which change should you still make now?', options: ['Fix a bug on the payment page', 'Redesign the paywall', 'Add three new features', 'A/B test two onboardings'], answer: 0, why: 'Bugs in the onboarding or on the payment page are fixed right away, whatever the traffic [live].' },
+      { q: 'Why can downloads from a badly warmed-up account mislead you?', options: ['Its views can come from outside your target market', 'They are counted twice by the store', 'They always convert better', 'They lower your App Store rating'], answer: 0, why: 'A botched warm-up can bring views from outside the target market, and those downloads are almost worthless as a signal [live].' },
+    ],
+  },
+  {
     id: 'decided-in-session-one',
     title: 'Why day 1 is decided in the first session',
     summary: 'Where new users leave, what finishing the onboarding tells you, and how to count it without fooling yourself.',

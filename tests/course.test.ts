@@ -20,6 +20,8 @@ test('the course has eight distinct steps and retention comes before paid ads', 
   assert.equal(new Set(COURSE_IDS).size, 8);
   assert.ok(COURSE_IDS.indexOf('retention') < COURSE_IDS.indexOf('paid'));
   assert.ok(COURSE_IDS.indexOf('first-session') < COURSE_IDS.indexOf('paywall'));
+  // David's rule: reach 100 downloads a day (store page, then organic) before optimizing onboarding and paywall.
+  assert.ok(COURSE_IDS.indexOf('app-store') < COURSE_IDS.indexOf('organic') && COURSE_IDS.indexOf('organic') < COURSE_IDS.indexOf('first-session'));
 });
 
 test('lesson copy carries no numbers of its own: figures come from sourced tools and decisions', () => {
@@ -71,7 +73,7 @@ test('the MCP course tool returns the outline and a full step', () => {
   assert.match(step.chapters[0].sections[0].text.join(' '), /\[\d+\]/);
   assert.ok(step.chapters[0].notes.every(n => /^https:\/\//.test(n.url)));
   assert.ok(step.tools.some(t => t.url.endsWith('/tools/paywall-roast')));
-  assert.equal(step.next?.id, 'app-store');
+  assert.equal(step.next?.id, 'retention');
 });
 
 // Day labels (D1, day 7, screen one) are names, not claims; every other number must be in a cited source.

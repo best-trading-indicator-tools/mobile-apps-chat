@@ -1,0 +1,16 @@
+{
+  "title": "David Attias — November 19, 2026 live, reviewed source note",
+  "author": "David Attias (@david_attisaas)",
+  "scope": "A French live David gave for his paid Cash App app-maker community. Sauce summary only; the recording and private links are not published.",
+  "checkedAt": "2026-11-21",
+  "method": "Automatic French transcript of the owner's recording, read on November 20, 2026; slides unavailable.",
+  "notes": [
+    {
+      "id": "live-2026-11-19-100-downloads",
+      "url": "https://gimmethesauce.com/research/david-attias-live-2026-11-19/source-notes.html#live-2026-11-19-100-downloads",
+      "title": "David Attias live: reach 100 downloads a day before optimizing onboarding, paywall or features",
+      "summary": "In his November 19, 2026 French live for the Cash App app-maker community (the first of a series on marketing tools), David says that once an app is live on the App Store or Google Play, the maker's single obsession is reaching at least 100 downloads a day, organic or paid. He calls 100 an arbitrary floor: 10 to 30 a day is easy even without a viral video, so 100 forces a step up, and more is better. Until then, questions such as what to change in the onboarding, the paywall or which feature to add are for later. His funnel order: (1) views that turn into downloads, (2) onboarding completion, (3) how many reach the paywall and pay. His reasons: at 20 to 30 downloads a day there is not enough data to optimize, and if a botched warm-up brings views from outside the target market, those downloads are almost worthless as a signal. Above 100 a day, analyze onboarding completion, then paywall views and payments; later refinements include a different onboarding by source (TikTok, Instagram) or audience. Two exceptions: fix bugs in the onboarding or on the payment page right away (a bug in screens after the purchase can wait), and if the live app has no viral feature, add one, and only one. When the funnel is visibly broken, for example a working listing but almost nobody finishing the onboarding, work on the funnel anyway. Skills come in that order: making views, making views that reach the App Store page and install, then conversion optimization. Source and limits: David's teaching view in a live presented from slides; Sauce read the automatic French transcript of the owner's recording on November 20, 2026, without the slides, so numbers read off a slide may be incomplete. Not a measured experiment.",
+      "publishedAt": "2026-11-19"
+    }
+  ]
+}

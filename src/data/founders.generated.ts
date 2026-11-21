@@ -32486,6 +32486,26 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "brand"
         ]
+      },
+      {
+        "id": "live-2026-11-19-100-downloads",
+        "title": "David Attias live: reach 100 downloads a day before optimizing onboarding, paywall or features",
+        "url": "https://gimmethesauce.com/research/david-attias-live-2026-11-19/source-notes.html#live-2026-11-19-100-downloads",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-21",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "100 downloads a day",
+          "funnel order",
+          "onboarding",
+          "paywall",
+          "prioritization",
+          "viral feature",
+          "bugs",
+          "distribution first",
+          "experiment"
+        ]
       }
     ]
   },

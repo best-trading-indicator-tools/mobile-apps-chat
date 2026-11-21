@@ -68,6 +68,42 @@ export const COURSE_STEPS: CourseStep[] = [
     prompt: 'I’m setting my price. App: [what it does, who it’s for]. Plans I’m considering: [weekly / monthly / annual prices]. Costs per user: [AI or server costs]. Which plan mix would you start with, and what would make you change it?',
   },
   {
+    id: 'app-store', short: 'App Store page', title: 'Make your App Store page sell',
+    goal: 'A listing that holds up against the top-grossing apps of your category, in the countries that matter to you.',
+    why: 'Every channel you open next lands on this page. Fix it before you pay to send people there.',
+    moves: [
+      'Roast your listing against today’s top grossing of your category.',
+      'Rewrite the title, subtitle and first screenshot from the result.',
+      'Localize first in the countries where you already have ratings.',
+    ],
+    actions: ['app-store-roast', null, null],
+    done: 'Your listing is scored and the first screenshot is rewritten.',
+    tools: ['app-store-roast'], links: [
+      { href: '/playbooks/seo-and-aso', label: 'SEO, GEO & ASO playbook', note: 'Get found on the App Store and in AI answers' },
+      { href: '/platform-rules', label: 'Platform rules', note: 'App Store and Play rules, sourced' },
+    ],
+    playbook: 'seo-and-aso', topic: /app store|\baso\b|store page|store listing|listing|ratings?\b/i, house: { kind: 'app-store', ids: ['readable', 'one-title', 'icon', 'localize'] }, roasts: ['app-store'],
+    prompt: 'My App Store page: [link]. Category: [category]. What I changed after the roast: [changes]. What would you rewrite next, and which country would you localize first?',
+  },
+  {
+    id: 'organic', short: 'Organic', title: 'Reach 100 downloads a day, without ads',
+    goal: 'At least 100 downloads a day in your target market, before you optimize the onboarding or the paywall.',
+    why: 'Below about 100 downloads a day there is not enough data to optimize anything. Views that turn into downloads come first; the hook decides whether anyone watches the rest.',
+    moves: [
+      'Roast your hooks against the most-viewed app hooks of your category.',
+      'Forecast what your content plan could earn in MRR.',
+      'Before paying a creator, find the deal that breaks even.',
+    ],
+    actions: ['hook-roast', 'views-to-mrr', 'creator-deal'],
+    done: 'You get about 100 downloads a day or more, from the market you sell in.',
+    tools: ['hook-roast', 'views-to-mrr', 'creator-deal', 'influencer-profit'], links: [
+      { href: '/playbooks/ugc', label: 'UGC & creators playbook', note: 'Hooks, briefs and creator deals' },
+      { href: '/playbooks/organic-growth', label: 'Organic growth playbook', note: 'Founder content and launches' },
+    ],
+    playbook: 'ugc', topic: /hook|creator|ugc|tiktok|video|content|viral|influencer|launch/i, roasts: ['hook'],
+    prompt: 'My app: [what it does, who it’s for]. My three hooks: [hooks]. My content plan: [accounts, posts a week, creators]. Which hook would you post first, and how would you brief a creator?',
+  },
+  {
     id: 'first-session', short: 'First session', title: 'Win the first session (D1)',
     goal: 'An onboarding that gets a new user to a real result in the first session, and a reason to open the app tomorrow.',
     why: 'The first session decides whether someone opens your app the next day. Every screen before the first result has to earn its place.',
@@ -102,42 +138,6 @@ export const COURSE_STEPS: CourseStep[] = [
     ],
     playbook: 'paywalls', topic: /paywall|trial|conversion|convert|discount/i, quiz: 'paywalls', house: { kind: 'paywall', ids: ['premium', 'two-plans', 'discount-math'] }, roasts: ['paywall'],
     prompt: 'My paywall: [describe it or paste the roast]. Trial: [length, which plans]. Conversion today: [x% of viewers]. What would you test first, and how long should the test run before I judge it?',
-  },
-  {
-    id: 'app-store', short: 'App Store page', title: 'Make your App Store page sell',
-    goal: 'A listing that holds up against the top-grossing apps of your category, in the countries that matter to you.',
-    why: 'Every channel you open next lands on this page. Fix it before you pay to send people there.',
-    moves: [
-      'Roast your listing against today’s top grossing of your category.',
-      'Rewrite the title, subtitle and first screenshot from the result.',
-      'Localize first in the countries where you already have ratings.',
-    ],
-    actions: ['app-store-roast', null, null],
-    done: 'Your listing is scored and the first screenshot is rewritten.',
-    tools: ['app-store-roast'], links: [
-      { href: '/playbooks/seo-and-aso', label: 'SEO, GEO & ASO playbook', note: 'Get found on the App Store and in AI answers' },
-      { href: '/platform-rules', label: 'Platform rules', note: 'App Store and Play rules, sourced' },
-    ],
-    playbook: 'seo-and-aso', topic: /app store|\baso\b|store page|store listing|listing|ratings?\b/i, house: { kind: 'app-store', ids: ['readable', 'one-title', 'icon', 'localize'] }, roasts: ['app-store'],
-    prompt: 'My App Store page: [link]. Category: [category]. What I changed after the roast: [changes]. What would you rewrite next, and which country would you localize first?',
-  },
-  {
-    id: 'organic', short: 'Organic', title: 'Get your first users without ads',
-    goal: 'Hooks tested against videos that already reached millions, and a creator deal you can afford.',
-    why: 'Short videos and creators are how many of the founders behind Sauce found their first users. The hook decides whether anyone watches the rest.',
-    moves: [
-      'Roast your hooks against the most-viewed app hooks of your category.',
-      'Forecast what your content plan could earn in MRR.',
-      'Before paying a creator, find the deal that breaks even.',
-    ],
-    actions: ['hook-roast', 'views-to-mrr', 'creator-deal'],
-    done: 'Three hooks scored, one posted, and a creator offer you can afford.',
-    tools: ['hook-roast', 'views-to-mrr', 'creator-deal', 'influencer-profit'], links: [
-      { href: '/playbooks/ugc', label: 'UGC & creators playbook', note: 'Hooks, briefs and creator deals' },
-      { href: '/playbooks/organic-growth', label: 'Organic growth playbook', note: 'Founder content and launches' },
-    ],
-    playbook: 'ugc', topic: /hook|creator|ugc|tiktok|video|content|viral|influencer|launch/i, roasts: ['hook'],
-    prompt: 'My app: [what it does, who it’s for]. My three hooks: [hooks]. My content plan: [accounts, posts a week, creators]. Which hook would you post first, and how would you brief a creator?',
   },
   {
     id: 'retention', short: 'Retention', title: 'Keep them: D7, D30 and renewals',
@@ -175,6 +175,7 @@ export const COURSE_STEPS: CourseStep[] = [
     playbook: 'paid-acquisition', topic: /\bads?\b|roas|\bcac\b|\bcpi\b|attribution|campaign|payback|meta|search ads|scale/i, quiz: 'acquisition', roasts: [],
     prompt: 'I want to scale with paid ads. Customer value: [LTV after fees and refunds]. Current CPI or CAC: [numbers]. Channel: [Meta, Apple Ads, TikTok]. When would you raise the budget, and what would you test first?',
   },
+
 ];
 
 export const COURSE_IDS = COURSE_STEPS.map(s => s.id);

@@ -685,7 +685,7 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
 ### `get_course`
 
-Return the Sauce course “From idea to revenue”: eight steps in the order founders face them (idea, price, first session, paywall, App Store page, organic growth, retention, paid ads). Without a step, the outline with links; with a step id, its chapters (each with sub-sections of text, numbered source notes and the quiz that opens the next chapter on the website), the moves to make on the user’s app, the checkpoint, the free tools and pages for it, more founders’ sourced decisions (with source links and limits), any live-roast rules, the Growth IQ quiz and a mentor draft. Use it when a maker asks where to start or what to do next. Static data; no model calls.
+Return the Sauce course “From idea to revenue”: eight steps in the order founders face them (idea, price, App Store page, organic growth to at least 100 downloads a day, first session, paywall, retention, paid ads). Without a step, the outline with links; with a step id, its chapters (each with sub-sections of text, numbered source notes and the quiz that opens the next chapter on the website), the moves to make on the user’s app, the checkpoint, the free tools and pages for it, more founders’ sourced decisions (with source links and limits), any live-roast rules, the Growth IQ quiz and a mentor draft. Use it when a maker asks where to start or what to do next. Static data; no model calls.
 
 Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
@@ -699,10 +699,10 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
       "enum": [
         "idea",
         "price",
-        "first-session",
-        "paywall",
         "app-store",
         "organic",
+        "first-session",
+        "paywall",
         "retention",
         "paid"
       ]

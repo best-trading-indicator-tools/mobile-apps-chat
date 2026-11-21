@@ -14,7 +14,7 @@ import { StepVisual } from '@/components/course/CourseVisuals';
 import '@/components/course/course.css';
 
 const title = 'Free App Growth Course: From Idea to Revenue, Step by Step';
-const description = 'Eight steps in the order app founders face them: idea, price, first session, paywall, App Store page, organic growth, retention and paid ads. Each step has a sourced lesson, a free tool to run on your own app and a checkpoint.';
+const description = 'Eight steps in the order app founders face them: idea, price, App Store page, organic growth to 100 downloads a day, first session, paywall, retention and paid ads. Each step has a sourced lesson, a free tool to run on your own app and a checkpoint.';
 export const metadata: Metadata = { title, description, alternates: { canonical: '/course' }, openGraph: { title, description, url: '/course' } };
 export const instant = false;
 
@@ -65,7 +65,7 @@ export default async function CoursePage() {
 
     <section className="course-why">
       <h2>Why this order</h2>
-      <p>Each step pays for the next. A price tells you what ads and creators you can afford. Retention comes before paid ads: money spent bringing people to an app that loses them is spent twice. Skip a step you have already done, and come back to it when its numbers move.</p>
+      <p>Each step pays for the next. A price tells you what ads and creators you can afford. Traffic comes before tuning: launch with a simple onboarding and paywall, then get your store page and your content to about 100 downloads a day, because below that there is not enough data to optimize anything (David Attias’s rule; fix bugs and add one viral feature meanwhile). Then improve the first session and the paywall. Retention comes before paid ads: money spent bringing people to an app that loses them is spent twice.</p>
       <p className="course-why-links"><Link href="/playbooks">All playbooks</Link><Link href="/tools">All free tools</Link><Link href="/growth-iq">Growth IQ quizzes</Link></p>
     </section>
   </main>;
