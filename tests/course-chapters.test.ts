@@ -42,7 +42,7 @@ for (const step of COURSE_IDS) {
         assert.equal(q.options.length, 4, `${where}: “${q.q}” needs 4 options`);
         assert.equal(new Set(q.options).size, 4, `${where}: “${q.q}” has duplicate options`);
         assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4, `${where}: “${q.q}” answer index`);
-        assert.match(q.why, MARK, `${where}: “${q.q}” explanation must cite a source`);
+        assert.match(q.why, /\[[a-z0-9-]+\]/, `${where}: “${q.q}” explanation must cite a source`);
         checkCited(`${where} quiz`, `${q.options[q.answer]} ${q.why}`, text);
       }
       const shown = JSON.stringify([c.title, c.summary, c.intro, c.sections, c.takeaway, c.quiz]);
