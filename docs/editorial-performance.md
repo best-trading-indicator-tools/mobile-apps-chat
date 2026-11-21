@@ -200,3 +200,9 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - `npm run blog:performance` failed locally: DataFast `/admin/websites` answered "Unauthorized: Invalid token" (the local token, not the API outage of Nov 17–19). No visitor or entrance numbers today.
 - The Nov 20 search-engine follow-up asked for contextual links into `saas-invitation-delivered-not-joined` and `first-paying-customer-from-bing`. Both already have incoming body links from released guides (`saas-email-confirmation-drop-off`, `local-social-app-match-density`; `search-console-top-position-no-clicks`, `which-search-query-deserves-a-new-page`), and the new UTM guide adds one more to the Bing article.
 - Adjustment: none to the topic mix. Sections rotate: activation for the app guide (sign-up before first use) and acquisition for the SaaS guide (tagged launch links).
+
+### 2026-11-21: daily review (cloud)
+
+- DataFast from the cloud works (the Mac run's "Invalid token" is local). Last 28 days: 1,144 site visitors (X 893, Direct 243, Google 18). 26 blog or tool pages had 71 visitors. Search and AI-assistant entrances to blog or tool pages: still 0. Last 7 days: 187 visitors (Direct 102, X 85), 16 on blog or tool pages; `article_view` 3, `content_mentor_click` 0.
+- The Mac run had already filled November 25, so this edition fills November 26: an app subscriptions guide (App Store win-back offers) and a SaaS activation guide (invitation links that expire). The second gives `saas-invitation-delivered-not-joined` one more incoming link. The Show HN guide now also links to `first-paying-customer-from-bing`.
+- Two daily editions now run, the cloud task at 06:43 Paris and a Mac task a few minutes later. Each fills the earliest empty date, so the queue grows by two dates a day and the editions share Actions minutes. Dave should keep one of them.

@@ -2,6 +2,7 @@
 title: "Should your SaaS add Sign in with Google next to email signup?"
 summary: "Measure completion and first use by method, per person. In a hypothetical week of 500 signup starts, adding Google lifts completed signups from 88% to 92%, while first projects rise only from 62.5% to 64% of starts. Check account linking before you launch it."
 date: '2026-11-19'
+updated: '2026-11-21'
 audience: SaaS makers
 topic: Signup methods
 section: activation
@@ -40,6 +41,6 @@ Completed signups rise from 88% to 92.2% of starts. First projects rise only fro
 
 ## Count people, not identities
 
-Report one row per person, with the method they used first. A linked Google identity is not a new signup. Compare weeks with the same traffic sources: a launch or a different audience changes completion more than a button does.
+Report one row per person, with the method they used first. A linked Google identity is not a new signup. Teammates who join by invitation need their own check: [make sure the invitation still works when they open it](/blog/saas-invitation-link-expired). Compare weeks with the same traffic sources: a launch or a different audience changes completion more than a button does.
 
 Bring your counts by method and your provider’s linking rules to [Marc Louvion’s AI mentor to decide what to ship](/chat/marc-louvion). Use counts, not email addresses.

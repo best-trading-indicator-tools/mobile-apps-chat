@@ -2,6 +2,7 @@
 title: "Free trial, pay as you go or pay up front: which App Store intro offer should your app use?"
 summary: "Compare offers per paywall view, over the same six months, and count who is still paying at the end. In a hypothetical example a one-week trial and a $2.99 pay-as-you-go offer collect almost the same cash, but the discount keeps 62 subscribers against 43."
 date: '2026-11-21'
+updated: '2026-11-21'
 audience: App makers
 topic: Introductory offers
 section: subscriptions
@@ -44,7 +45,7 @@ Measure from paywall views, not offer starts. A trial with 300 starts and a disc
 
 ## Plan the test around eligibility
 
-Because eligibility is per subscription group, a person who used a trial can’t later take your discount in the same group. Compare offers by storefront or by period rather than switching one person between them, and keep the price, paywall and traffic sources the same.
+Because eligibility is per subscription group, a person who used a trial can’t later take your discount in the same group. Compare offers by storefront or by period rather than switching one person between them, and keep the price, paywall and traffic sources the same. People who already subscribed and left are a separate audience: [a win-back offer](/blog/app-store-win-back-offer) targets them.
 
 If the real question is whether to sell annual plans, that’s a different trade-off: [compare cash up front with contribution over the year](/blog/annual-discount-cash-versus-contribution).
 

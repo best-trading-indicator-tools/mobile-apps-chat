@@ -38,6 +38,6 @@ A Show HN brings a burst of attention for a short time. It works better when rea
 | Signed up | 120 | 5% |
 | Still active after 7 days | 18 | 0.75% |
 
-The 2,400 is the number people tweet. The **18** is the number to compare with other channels. Whether 18 of 120 signups still active after a week, 15%, is good depends on what your other channels deliver; a launch day crowd mostly comes to look. Also write down what the thread taught you: the objections, the comparisons people made and the features they asked about.
+The 2,400 is the number people tweet. The **18** is the number to compare with other channels. A channel that sends a handful of visitors can still bring your first payer; [see how to read one customer who came from Bing](/blog/first-paying-customer-from-bing). Whether 18 of 120 signups still active after a week, 15%, is good depends on what your other channels deliver; a launch day crowd mostly comes to look. Also write down what the thread taught you: the objections, the comparisons people made and the features they asked about.
 
 Bring your demo, your first-comment draft and what you’ll measure to [Guillermo Rauch’s AI mentor to prepare the launch](/chat/guillermo-rauch). Use counts, not usernames.
