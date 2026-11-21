@@ -24,6 +24,8 @@ import { sponsoredFooter, SPONSOR_FOOTER_POLICY } from './sponsor';
 import { viralHooks, HOOK_CATEGORY_IDS } from '../roast/hook-tool';
 import { localPricingCheck, LOCAL_PRICING_NICHES } from '../roast/localization-tool';
 import { roastChecklist } from '../roast/checklist-tool';
+import { diagnoseRetentionTool } from '../retention/tool';
+import { CATEGORY_IDS as RETENTION_CATEGORY_IDS, GAME_GENRES } from '../retention/diagnose';
 import { courseTool } from '../course-server';
 import { COURSE_IDS } from '../course';
 import { INTEGRATION_INSTRUCTIONS, listSchema, personaSchema, sourcesSchema, guidanceSchema, sectionSchema,
@@ -93,6 +95,11 @@ export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
   get_course: tool('Follow the step-by-step growth course', 'Return the Sauce course “From idea to revenue”: eight steps in the order founders face them (idea, price, first session, paywall, App Store page, organic growth, retention, paid ads). Without a step, the outline with links; with a step id, its goal, the moves to make on the user’s app, the checkpoint, the free tools and pages for it, the founders’ sourced decisions that teach it (with source links and limits), any live-roast rules, the Growth IQ quiz and a mentor draft. Use it when a maker asks where to start or what to do next. Static data; no model calls.', z.object({
     step: z.enum(COURSE_IDS as [string, ...string[]]).optional(),
   }).strict(), ({ step }) => courseTool(step)),
+  diagnose_retention: tool('Diagnose D1, D7 and D30 retention against benchmarks', 'Run the Retention Doctor: compare the user’s day-N retention (D1, D7, D30, optional D60/D90) with dated published benchmarks for the same category and definition (GameAnalytics 2026 quartiles and AppsFlyer Q3 2026 genres for games, Adjust 2024 medians for other apps), find the stage where users leak (first session, day 1 → 7, day 7 → 30, trial end, first renewal) and return three ranked tests with sourced founder advice. Subscription apps can add trial → paid, trials cancelled within 24 hours and first renewal (Adapty 2026 benchmarks). Ask whether the numbers count users active on day N (classic) or on day N or later (rolling): rolling numbers are refused, never compared. Percentages as numbers, e.g. 27 for 27%. Static data; no model calls.', z.object({
+    category: z.enum(RETENTION_CATEGORY_IDS), genre: z.enum(GAME_GENRES).optional(), platform: z.enum(['all', 'ios', 'android']).default('all'), definition: z.enum(['classic', 'rolling']),
+    d1: z.number().gt(0).max(100), d7: z.number().gt(0).max(100).optional(), d30: z.number().gt(0).max(100).optional(), d60: z.number().gt(0).max(100).optional(), d90: z.number().gt(0).max(100).optional(),
+    subscription: z.boolean().default(false), region: z.enum(['All', 'US', 'Europe', 'APAC', 'LATAM', 'MEA']).default('All'), trialToPaid: z.number().gt(0).max(100).optional(), trialCancel24h: z.number().gt(0).max(100).optional(), firstRenewal: z.number().gt(0).max(100).optional(),
+  }).strict(), input => diagnoseRetentionTool(input)),
   get_apple_section: tool('Read one Apple guideline in full', 'Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.', sectionSchema, appleSection, true),
 };
 

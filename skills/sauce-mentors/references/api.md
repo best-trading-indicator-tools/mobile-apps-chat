@@ -683,6 +683,136 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `diagnose_retention`
+
+Run the Retention Doctor: compare the user’s day-N retention (D1, D7, D30, optional D60/D90) with dated published benchmarks for the same category and definition (GameAnalytics 2026 quartiles and AppsFlyer Q3 2026 genres for games, Adjust 2024 medians for other apps), find the stage where users leak (first session, day 1 → 7, day 7 → 30, trial end, first renewal) and return three ranked tests with sourced founder advice. Subscription apps can add trial → paid, trials cancelled within 24 hours and first renewal (Adapty 2026 benchmarks). Ask whether the numbers count users active on day N (classic) or on day N or later (rolling): rolling numbers are refused, never compared. Percentages as numbers, e.g. 27 for 27%. Static data; no model calls.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "games",
+        "health-fitness",
+        "education",
+        "productivity",
+        "utilities",
+        "photo-video",
+        "graphics-design",
+        "lifestyle",
+        "entertainment",
+        "social",
+        "finance",
+        "shopping",
+        "travel",
+        "food-drink",
+        "other"
+      ]
+    },
+    "genre": {
+      "type": "string",
+      "enum": [
+        "Puzzle",
+        "Hypercasual",
+        "Match",
+        "Simulation",
+        "RPG",
+        "Strategy",
+        "Action",
+        "Sports",
+        "Casino"
+      ]
+    },
+    "platform": {
+      "default": "all",
+      "type": "string",
+      "enum": [
+        "all",
+        "ios",
+        "android"
+      ]
+    },
+    "definition": {
+      "type": "string",
+      "enum": [
+        "classic",
+        "rolling"
+      ]
+    },
+    "d1": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "d7": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "d30": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "d60": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "d90": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "subscription": {
+      "default": false,
+      "type": "boolean"
+    },
+    "region": {
+      "default": "All",
+      "type": "string",
+      "enum": [
+        "All",
+        "US",
+        "Europe",
+        "APAC",
+        "LATAM",
+        "MEA"
+      ]
+    },
+    "trialToPaid": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "trialCancel24h": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "firstRenewal": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    }
+  },
+  "required": [
+    "category",
+    "platform",
+    "definition",
+    "d1",
+    "subscription",
+    "region"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `get_apple_section`
 
 Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.

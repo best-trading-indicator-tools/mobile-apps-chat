@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-21",
+  "purpose": "Published, citable day-N user retention benchmarks used by the Retention Doctor (/tools/retention-doctor) and the diagnose_retention MCP tool. Every value below was read on the publisher's own page on the check date; nothing is estimated. Subscription benchmarks (trial to paid, day-one trial cancellations, first renewal) are not repeated here: the tool reads them from src/data/public-report-tables.json (Adapty State of Paywalls 2026 and State of In-App Subscriptions 2026), the same tables as /benchmarks.",
+  "definitionNote": "All three sources report day-N (classic) retention: the share of a cohort that comes back on day N after install. None reports rolling or unbounded retention (active on day N or later), so the tool refuses to compare rolling numbers with them.",
+  "sources": {
+    "adjust-2024": {
+      "publisher": "Adjust",
+      "title": "What makes a good app retention rate?",
+      "author": "Prashansa Shrestha",
+      "url": "https://www.adjust.com/blog/what-makes-a-good-retention-rate/",
+      "publishedAt": "2024-04-16",
+      "checkedAt": "2026-11-21",
+      "dataPeriod": "Not stated on the page (published April 2024).",
+      "sample": "Apps measured by Adjust. App count and install thresholds not stated.",
+      "statistic": "Median for the all-vertical and per-platform rows (stated: \"we calculated the median retention rates across all our verticals combined, broken out by platform\"). The per-vertical day 1 figures do not state the statistic; the text calls the fintech figure an \"average\".",
+      "definition": "Retention on day N after install; Adjust: \"'day' is defined as a 'period of 24 hours'\". Day-N (classic) reading; the page does not mention an on-or-after variant.",
+      "limits": "Two years old at the check date and the data period is not stated. Vertical figures exist for day 1 only; days 7, 14 and 30 exist only for all verticals combined. Chart values were read from the page text and its rendered tables; the per-vertical chart shows only day 1. Adjust's undated user-retention guide prints different vertical numbers (for example social day 1 at 23%) without a period, so it is not used.",
+      "rows": {
+        "all": { "label": "All verticals, all platforms", "d1": 26, "d7": 13, "d14": 10, "d30": 7 },
+        "ios": { "label": "All verticals, iOS", "d1": 27, "d7": 14, "d14": 11, "d30": 8 },
+        "android": { "label": "All verticals, Android", "d1": 24, "d7": 11, "d14": 8, "d30": 6 }
+      },
+      "verticalD1": {
+        "Entertainment": 20,
+        "Fintech": 22,
+        "Food & drink": 13,
+        "Games": 29,
+        "Health & fitness": 27,
+        "Shopping": 18,
+        "Social": 29,
+        "Travel": 16,
+        "Utilities": 21
+      }
+    },
+    "gameanalytics-2026": {
+      "publisher": "GameAnalytics",
+      "title": "2026 Mobile & PC Gaming Benchmarks",
+      "author": "Tomas Hubka",
+      "url": "https://www.gameanalytics.com/reports/2026-mobile-pc-gaming-benchmarks",
+      "publishedAt": "2026-08-24",
+      "publishedAtNote": "The page shows \"Last updated: August 24, 2026\".",
+      "checkedAt": "2026-11-21",
+      "dataPeriod": "Calendar year 2025 (January 1 to December 31).",
+      "sample": "16,000+ mobile games integrated with GameAnalytics, at least 1,000 MAU, iOS and Android combined, all genres and regions. Genre-level cuts are not in this edition.",
+      "statistic": "Percentiles across games of weekly data: P25 (bottom quarter boundary), P50 (median), P75 (top quarter), P90 (top 10%). Several values are printed as ranges or approximations; both ends are kept.",
+      "definition": "\"Retention measures the percentage of players who return to your game after their initial play session, typically tracked on key milestones like Day 1 (D1), Day 7 (D7), and Day 30 (D30).\" Day-N (classic) reading; no on-or-after variant is mentioned.",
+      "limits": "Includes many small games (1,000 MAU floor), so medians sit far below paid-UA cohorts of established games. No genre split. Values are read from the report text; where the text gives a range (\"6-7%\") or an approximation (\"just under 4%\"), the tool shows the printed text and compares with the range.",
+      "percentiles": {
+        "d1": {
+          "p25": { "low": 12.45, "high": 13.42, "printed": "declined from 13.42% to 12.45% during 2025" },
+          "p50": { "low": 22, "high": 22, "printed": "around 22%" },
+          "p75": { "low": 30, "high": 30, "printed": "just above 30%" },
+          "p90": { "low": 40, "high": 40, "printed": "around 40%" }
+        },
+        "d7": {
+          "p25": { "low": 1.67, "high": 1.94, "printed": "1.67% to 1.94%" },
+          "p50": { "low": 4, "high": 4, "printed": "just under 4%" },
+          "p75": { "low": 6, "high": 7, "printed": "6-7%" },
+          "p90": { "low": 11, "high": 12, "printed": "11-12%" }
+        },
+        "d30": {
+          "p25": { "low": 0.5, "high": 0.5, "printed": "below 0.5%" },
+          "p50": { "low": 0.68, "high": 0.79, "printed": "around 0.68-0.79%" },
+          "p75": { "low": 1.6, "high": 1.8, "printed": "1.6-1.8%" }
+        }
+      }
+    },
+    "appsflyer-gaming-q3-2026": {
+      "publisher": "AppsFlyer",
+      "title": "Gaming app market benchmarks for Q3 2026",
+      "author": "Shani Rosenfelder",
+      "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/#h-retention-rate-paid-media-cohort",
+      "publishedAt": "2026-11-05",
+      "checkedAt": "2026-11-21",
+      "dataPeriod": "Q3 2026.",
+      "sample": "Paid-media users of AppsFlyer-measured games that meet AppsFlyer's thresholds. Only the US rows are used here.",
+      "statistic": "Not stated in the post. AppsFlyer's benchmarks FAQ describes per-app averages for its benchmark site.",
+      "definition": "AppsFlyer metric definitions: \"The percentage of users who opened the app 1, 7, or 30 days after installing it within a given quarter.\" Day-N (classic) reading.",
+      "limits": "Paid-media cohorts only, US only here, games only, days 1 and 7 only. Not independently audited. Already summarized in the knowledge base as appsflyer-gaming-q3-2026-retention (provenance: appsflyer-gaming-q3-2026-provenance.json).",
+      "usRows": {
+        "Puzzle": { "ios": { "d1": 34.08, "d7": 14.06 }, "android": { "d1": 29.2, "d7": 11.12 } },
+        "Hypercasual": { "ios": { "d1": 28.22, "d7": 6.51 }, "android": { "d1": 22.67, "d7": 5.02 } },
+        "Match": { "ios": { "d1": 33.34, "d7": 13.96 }, "android": { "d1": 29.9, "d7": 11.62 } },
+        "Simulation": { "ios": { "d1": 31.95, "d7": 9.87 }, "android": { "d1": 23.19, "d7": 5.91 } },
+        "RPG": { "ios": { "d1": 33.31, "d7": 12.05 }, "android": { "d1": 29.32, "d7": 10.1 } },
+        "Strategy": { "ios": { "d1": 29.17, "d7": 9.98 }, "android": { "d1": 25.79, "d7": 8.35 } },
+        "Action": { "ios": { "d1": 32.75, "d7": 9.5 }, "android": { "d1": 23.54, "d7": 5.81 } },
+        "Sports": { "ios": { "d1": 33.5, "d7": 13.67 }, "android": { "d1": 26.33, "d7": 9.77 } },
+        "Casino": { "ios": { "d1": 28.68, "d7": 11.3 }, "android": { "d1": 24.84, "d7": 9.03 } }
+      }
+    }
+  },
+  "notFound": [
+    "No published day 60 or day 90 user-retention benchmark by category was found in the knowledge base or these sources; the tool plots D60/D90 without a comparison.",
+    "No published rolling (unbounded) retention benchmark was found.",
+    "Non-game categories have a published day 1 figure only for Adjust's nine verticals; days 7 and 30 fall back to Adjust's all-vertical medians, labeled as such. Education, Productivity, Photo & Video, Graphics & Design and Lifestyle have no published day 1 user-retention figure in these sources.",
+    "The Growth Gems benchmark index (10 reports) has subscriber retention by plan and category but no day-N user retention by category."
+  ],
+  "comparison": {
+    "verdict": "Context-dependent, not conflicting.",
+    "notes": [
+      "GameAnalytics' 2025 median game D1 (around 22%) sits below Adjust's games D1 (29%) and far below AppsFlyer's Q3 2026 US paid-media D1 (22.67% to 34.08% by genre and platform). The sets differ: GameAnalytics includes every game above 1,000 MAU, AppsFlyer counts paid-media cohorts of games above its thresholds, Adjust's period is not stated. The tool shows each with its segment instead of averaging them.",
+      "GameAnalytics' median D7 (just under 4%) and AppsFlyer's US paid D7 (5.02% to 14.06%) differ for the same reason."
+    ],
+    "nextStep": "Compare a game with the GameAnalytics quartiles first, then with the AppsFlyer row for its genre and platform if most installs are paid US users."
+  }
+}
