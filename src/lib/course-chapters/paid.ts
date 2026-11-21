@@ -1,7 +1,7 @@
 import type { Chapter, LessonSource } from '../course-lessons';
 
-// Step "paid": Scale with paid ads. Six chapters, from deciding whether you are ready to pay for users
-// to scaling budgets across networks. Every number is checked against the sources its paragraph cites.
+// Step "paid": Scale with paid ads. Seven chapters, from deciding whether you are ready to pay for users
+// to scaling budgets across networks and adding Android. Every number is checked against the sources its paragraph cites.
 
 const d = (mentor: string, q: string): LessonSource => ({ kind: 'decision', mentor, q });
 const note = (id: string): LessonSource => ({ kind: 'note', id });
@@ -496,6 +496,87 @@ export const chapters: Chapter[] = [
       { q: 'A UGC video went viral organically. What do Mau Baron’s and Carl’s results say about running it as a Spark Ad?', options: ['It is sure to be a winning ad', 'Organic views do not predict ad results: test it on paid conversions', 'Never spark a viral video', 'Only spark it if it has 1M views'], answer: 1, why: 'Carl’s Spark Ads on 6 viral videos had little success [carl-ugc], and one of Mau’s best ads had only 300 organic views [mau].' },
       { q: 'In Mau Baron’s TikTok Spark Ads system, when does a creative get switched off?', options: ['When organic views stay under 300', 'Below 1.5x ROAS', 'After one week, whatever its results', 'Never: TikTok decides'], answer: 1, why: 'He switches off any creative below 1.5x ROAS, a self-reported operating rule; one of his best ads had only 300 organic views, so organic views are not the test [mau].' },
       { q: 'What risk did Alex Vech’s growth on Meta alone expose?', options: ['Platform concentration: repeated Meta bans', 'Running too many networks', 'CPMs that were too low', 'Trials that were too long'], answer: 0, why: 'After six to eight Meta bans he sold, partly to escape platform risk [vech]; budget for concentration risk alongside your winners [vechd].' },
+    ],
+  },
+
+  {
+    id: 'android',
+    title: 'Android: is it worth it, and how to price and market it',
+    summary: 'When an Android version pays off, why David puts a new video first, how to price Android differently, how marketing changes there, and how to run two platforms without mixing their numbers.',
+    minutes: 9,
+    intro: 'Sooner or later someone asks for the Android version. This chapter weighs what Android brings, when to build it, how to price it and how to market it. Android users do not behave like iPhone users, and the playbook for one platform does not carry over unchanged.',
+    sections: [
+      {
+        h: 'Is Android worth building?',
+        p: [
+          'Founders disagree loudly. Lino Leighton says his Android launch made just over $300 in 3 weeks while the app gets more than 17K downloads a month, and calls Android barely worth building for [lino-300]. Ernesto Lopez reports the opposite: an Android version his team launched and forgot hit 50k downloads three months later, and he says anyone telling you not to launch on Android is not serious [ernesto-android].',
+          'Michael Que sits in between: his iOS app makes 10x his Android revenue, but with AI it took about an hour to get the Android version running, and that revenue still pays his rent every month [que]. George Lampropoulos puts Android at about 20% of the revenue potential of a Swift app [george-android].',
+          'Missing it can cost reach. Jack Friks says Lovelee went viral and passed 150K downloads while iPhone-only, which he estimates cost him roughly 100K free downloads, before he launched it on Android [friks-android]. A second platform is also insurance: when Prayer Lock was banned from the App Store, its cofounder said they still had Android [prayer].',
+        ],
+      },
+      {
+        h: 'David’s rule: a new video first, then the port',
+        p: [
+          'David Attias answered the question in his October 2026 live Q&A: a new viral video would likely earn more than an Android port, so let an AI model port the app while you keep posting [david]. It fits the order of this course: reach about 100 downloads a day before you optimize anything else [hundred].',
+          'Choose a stack that makes the port cheap. In his October 15, 2026 live he recommends React Native with Expo over Swift, native Android or Flutter, partly because over-the-air updates skip store review [magic]. Josh Mohrer went the other way: he relaunched Wave AI natively in Swift and Kotlin after leaving React Native [wave].',
+          'Some apps are harder to port. David says an app blocker that relies on Apple’s native APIs may be harder outside Swift, and that he did not know how much [david]. Check which platform features your viral moment depends on before you promise Android users anything.',
+        ],
+      },
+      {
+        h: 'Price Android differently',
+        p: [
+          'Android users tend to spend less. For an iOS app with Android demand, David would price lower, would not be surprised by about 50% less, a guess he labels as such, and would add a trial, because he finds Android users, especially French ones, spend less [david]. Lino Leighton saw his download-to-paid conversion drop sharply after expanding to Android, without publishing a platform split [lino-conv].',
+          'Test the offer on Android itself. Gabriel A. replaced a three-day free trial with seven days of access for a small introductory payment, and reports revenue per user up 39% and D30 LTV up 55%. Price and duration changed together, so the result does not show which one mattered [gabriel].',
+          'You may monetize the same feature differently on each platform. Lose It! made its barcode scanner free again on Android, paid for by an ad after each scan, while keeping it behind the paywall on iOS, because reviews showed Android users accept ads and iOS users do not [platform]. Google Play’s Tammy Taw suggests localized prices, offers, installments and prepaid plans as the first levers to try [planmix].',
+        ],
+      },
+      {
+        h: 'Market Android its own way',
+        p: [
+          'Android installs are cheaper. Adapty’s Q3 2026 Meta benchmark shows a median cost per install of $0.85 on Android against $2.73 on iOS, and 5.6 installs per thousand impressions against 2.4 [cpi]. A cheaper install is not a cheaper customer: compare revenue per install by platform before you move budget [cpi][lino-conv].',
+          'The network order changes too. AppsFlyer’s 2026 index puts Apple Ads first for iOS non-gaming apps [pi], while on Android Google Ads leads, followed by Meta Ads and TikTok for Business [pia]. Ashley Black says bidding on Firebase events is a must in Google campaigns on Android [platform], and Google’s Play Store inventory only exists there [tg].',
+          'Use Google Play as a test bench. Erik Hegely suggests regular store listing tests on Google Play, carrying the winners to the iOS App Store while watching live conversion [platform]. Your Spark Ads can follow the same split: David targets them with age, gender, device and country filters [david].',
+        ],
+        fig: { visual: '/research/adapty-meta-q3-2026/platforms.webp' },
+      },
+      {
+        h: 'Run two platforms without mixing them up',
+        p: [
+          'Prepare for questions about the difference. If prices or features differ by platform, Lose It! advises preparing support scripts for cross-platform complaints, although users rarely compare platforms [platform].',
+          'Own the code. Connor McLaren reports paying someone to build Quittr for Android, then not getting the source code, and hiring again for a $5k rebuild on a 14-day timeline [quittr]. Put code ownership and repository access in the contract before the first payment.',
+          'Read every number per platform. Lino’s blended conversion looked worse once Android arrived [lino-conv], so split revenue per install, trial conversion, refunds and retention by platform, and judge each network on your own payer cost and revenue at the same maturity, not on its rank [pia].',
+        ],
+      },
+    ],
+    takeaway: 'Port to Android once a new video is no longer the better use of your time, price it lower with a trial and test the offer there, buy Android installs judged on revenue per install, and read every number per platform.',
+    sources: {
+      'lino-300': doc('lino-leighton', '3d644885c8ccce11'),
+      'ernesto-android': doc('ernesto-lopez', '9a7083700efc6390'),
+      que: doc('michael-que', '44de2c2b0760aac6'),
+      'george-android': doc('george-lampropoulos', 'dd6b03b65c0d84d8'),
+      'friks-android': doc('jack-friks', 'c501382c45da9f40'),
+      prayer: doc('mau-baron', 'f4f24a90a4cd8fb8'),
+      david: doc('david-attias', 'live-2026-10-22-android-churn-ads'),
+      hundred: doc('david-attias', 'live-2026-11-19-100-downloads'),
+      magic: doc('david-attias', 'live-2026-10-15-magic-feature-copy-stack'),
+      wave: doc('josh-mohrer', 'fbcec41535ad2b6e'),
+      'lino-conv': doc('lino-leighton', 'bc60ddc8ee9bff42'),
+      gabriel: note('gabriel-app-paid-intro'),
+      platform: note('growth-gems-platform-specific-monetization-android-ios'),
+      planmix: note('growth-gems-plan-mix-and-premium-options'),
+      cpi: note('adapty-meta-q3-platforms'),
+      pi: note('appsflyer-pi-2026-ios-non-gaming'),
+      pia: note('appsflyer-pi-2026-android-non-gaming'),
+      tg: note('growth-gems-tiktok-and-google-app-ads'),
+      quittr: doc('connor-mclaren', 'ad713c40aeae2e55'),
+    },
+    quiz: [
+      { q: 'What does David Attias say usually earns more than an Android port?', options: ['A lower iOS price', 'A new viral video', 'A second paywall', 'A web funnel'], answer: 1, why: 'He says a new viral video would likely earn more than an Android port, so let AI port the app while you keep posting [david].' },
+      { q: 'How would David price the Android version of an iOS app?', options: ['Higher than on iOS', 'Lower, perhaps about half, with a trial', 'The same, without a trial', 'Free, with ads only'], answer: 1, why: 'He would price lower, would not be surprised by about 50% less (a guess), and would add a trial, because he finds Android users spend less [david].' },
+      { q: 'In Adapty’s Meta benchmark, how do Android installs compare with iOS installs?', options: ['Cheaper: a median cost per install of $0.85 against $2.73', 'More expensive', 'About the same price', 'Android was not measured'], answer: 0, why: 'The median cost per install was $0.85 on Android against $2.73 on iOS; a cheaper install is not a cheaper customer [cpi].' },
+      { q: 'Why does Lose It! monetize its barcode scanner differently on each platform?', options: ['Reviews showed Android users accept ads and iOS users do not', 'Google forbids paywalls', 'Apple forbids ads', 'The scanner costs more to run on Android'], answer: 0, why: 'It made the scanner free with an ad after each scan on Android and kept it paywalled on iOS, because reviews showed Android users accept ads and iOS users do not [platform].' },
+      { q: 'Gabriel A. reports large gains from a paid introductory offer on Android. Why can’t you credit the payment alone?', options: ['Price and access duration changed together', 'It was measured on iOS', 'It had no revenue data', 'It ran for a single day'], answer: 0, why: 'The paid intro also gave seven days instead of a three-day trial, so the result does not isolate charging from longer access [gabriel].' },
+      { q: 'Which ad network does AppsFlyer’s index rank first for Android non-gaming apps?', options: ['Apple Ads', 'Google Ads', 'Snapchat', 'Unity Ads'], answer: 1, why: 'Google Ads leads on Android non-gaming, followed by Meta Ads and TikTok for Business; a rank is not a return [pia].' },
     ],
   },
 ];

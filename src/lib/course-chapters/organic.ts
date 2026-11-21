@@ -1,14 +1,107 @@
 import type { Chapter, DataId, LessonSource } from '../course-lessons';
 
-// Step "organic": get your first users without ads. Six chapters, each ending on a quiz.
+// Step "organic": get your first users without ads. Seven chapters, each ending on a quiz.
 // Every number in a paragraph, a right answer or a `why` appears in a source that the same text cites.
 
 const d = (mentor: string, q: string): LessonSource => ({ kind: 'decision', mentor, q });
 const note = (id: string): LessonSource => ({ kind: 'note', id });
 const visual = (url: string): LessonSource => ({ kind: 'visual', url });
 const data = (id: DataId): LessonSource => ({ kind: 'data', id });
+const doc = (mentor: string, id: string): LessonSource => ({ kind: 'doc', mentor, id });
 
 export const chapters: Chapter[] = [
+  {
+    id: 'viral-feature',
+    title: 'Build a feature people want to show',
+    summary: 'What a viral feature is, why people share, how to find yours before you code, how to wire sharing and referrals into the product, and how to measure it.',
+    minutes: 10,
+    intro: 'Before you write a single hook, give your videos something worth showing. A viral feature is a real part of your product whose payoff a stranger understands at a glance, and that your users are proud to show to the people around them. It makes every video easier to make, and it turns your users into a channel.',
+    sections: [
+      {
+        h: 'What a viral feature is',
+        p: [
+          'David Attias defines it as a real feature whose distinctive payoff is visible in a short video and understood in under two seconds. The reaction he wants is surprise, then the urge to download the app and see whether it works on your own input. His examples: Cal AI turning a meal photo into a calorie estimate, Strava drawing a recorded run on a map, and RizzGPT reading a Tinder conversation to suggest a reply [aha].',
+          'In his October 15, 2026 live he explains why it matters more than ever: building an app has become technically easy, so a good niche is no longer enough. The app needs a “magic” feature that a video shows so clearly that viewers react even if the creator says nothing. Text and chat features do not qualify: it must be visual and beautiful [magic].',
+          'What does not qualify: a generic streak, community or panic-button screen is a weak opener for a cold audience [aha]. In his October 2026 live on viral design he adds that leaderboards, communities and AI chats are overdone now, and that the apps that broke through did it with a new, beautiful feature [identity].',
+        ],
+        fig: { visual: '/research/viral-feature-examples/strava-recorded-run-map.webp' },
+      },
+      {
+        h: 'People share what says who they are',
+        p: [
+          'Nobody shares to help your app. David says people share because they identify with what the screen shows and want to show it off: a lifter shares a workout to tell friends he is someone who trains, and Spotify Wrapped spreads because people are proud of their taste. A viral screen is one a user wants to show parents, a partner or friends because it is beautiful or cool [identity].',
+          'Hunter Isaacson adds a social test: people avoid sharing apps that make them look weird. He credits NGL’s more than 300 million downloads to letting users look socially accepted; that causal link is his assertion, not a measured result [ngl].',
+          'Wins work the same way. CardPointers designs its wins, a premium redemption or a $100 saving, as screenshots users brag about in communities [moment]. For private niches, such as a religion app, David says not to make private information shareable: look at what the top-earning apps in that niche let people share instead, such as quotes or positive affirmations [identity].',
+          'A streak shows the limit. David’s STOPPR streak counter, built in April 2025, gave friends a personal achievement to recognize [streak], but his later advice is not to lead a video for strangers with a streak [aha]. Between friends, pride travels; in a cold feed, only a payoff a stranger understands does.',
+        ],
+      },
+      {
+        h: 'Find yours before you write code',
+        p: [
+          'David’s method is a prompt: describe the app, who it is for, its current features, prices and technical stack, and ask the smartest AI model you have for three visual, shareable feature ideas. Not every idea is good, but he says some of the ones you try will be very good [identity]. His published sound-off version scores ten candidates on visual impact, silent clarity, personal appeal, monetization fit and feasibility, and cuts any candidate below 7/10 for silent clarity [soundoff].',
+          'The same prompt sets timing targets: the opening should show a change in about two seconds, and the user’s action should give a result in under ten seconds. It asks for an 8–15-second storyboard and five prototype hooks to test before any code is written. These are design heuristics, not measured virality [soundoff].',
+          'Borrow mechanics across niches. David suggests adapting a proven payoff to a new audience, such as a walking map for dogs [aha]. Joseph Choi gives the same advice: not every app has a ready viral idea, so reverse-engineer what makes a good TikTok moment and build it as a feature [moment].',
+          'Keep the feature tied to what people pay for. The prompt checks the connection to the paid value, with a blurred preview or one free try as two ways to test it [soundoff], and Hevy’s Guillem Ros never put a paywall on a viral moment, because that is how new users arrive [hevy].',
+        ],
+      },
+      {
+        h: 'Wire the share into a loop',
+        p: [
+          'A share is only the first step of a loop. App Mafia’s viral design lesson separates explicit loops, where someone is asked to follow a link or accept an invite, from implicit loops, where an exported image or video is recognizable through its branding. NGL’s loop ran from a friend’s shared link to sending a message, getting your own link and sharing the replies [loops].',
+          'Small details change how often people share. Alex Slater says adding text and a highlight above the share buttons raised his product’s K-factor, without giving numbers [slater]. Fitbod builds sharing on its core hook: a shared workout rescales for the person who receives it, and guest passes give three free workouts. In a 2021 survey, 83% of its active subscribers said they had referred someone, a self-reported figure [fitbod].',
+          'Make the invitation survive the install. David built a Locket-inspired STOPPR widget that shares a no-sugar streak with accountability partners: a friend who has the app opens the link straight into the widget, while a new recipient goes to the store and a deferred link restores the invitation after install. He reported no invite or install counts [widget].',
+        ],
+        fig: { visual: '/research/app-case-visuals/robinhood-referral-sharing.webp' },
+      },
+      {
+        h: 'Referral programs: a helper, not the engine',
+        p: [
+          'A paid referral program rarely carries growth on its own. Alex Ross reports referrals at about 2% of his app’s growth against 10% from word of mouth, which comes from a product people want to share [referrals]. Jon Yongfook’s referral credit had no noticeable effect on his first 25 paying customers [yongfook].',
+          'The reward depends on your price. Phil Carter says cash incentives work for high-priced subscriptions, while at Quizlet’s $10–20 a year there is too little margin, so lean on the good feeling of sharing or non-cash perks. Wise cares most about giving the invited friend free use, and The Way gives invited friends extra free sessions [referrals]. Alex Vech lists apps that reward invites with free Premium, extra credits or, at RIZZ, $5 cash when the referred friend pays [vech].',
+          'Referrals follow a power law, so give your few super-referrers direct attention, and read referral rates by how long users have been around, since long-time users have already invited their networks [referrals]. Aaron Paul adds a 2026 twist: his app’s 3-friends referral barely moved conversion, but it got users commenting about it under the videos. He argues that the K-factor that matters in consumer apps is now the one of the video about your app [aaron].',
+        ],
+      },
+      {
+        h: 'Measure the moment and the habit separately',
+        p: [
+          'Joseph Choi’s Cal AI example separates two jobs: the photo scan creates the viral moment, but daily calorie tracking is what keeps people [moment]. The Sauce synthesis of David’s posts gives each its own number: installs per thousand views for the viral part, and D30 retention for what users build and keep [mix].',
+          'Track every step of the loop, from the share to the recipient’s action, their activation and their own next share, rather than treating raw downloads as proof that a loop exists [loops]. And prepare for the spike: David says virality cannot be forced, but the onboarding and the product should be ready when a video suddenly sends downloads [ready].',
+          'Price can serve the loop too. George Lampropoulos says he priced Wrestle AI for mindshare rather than the highest revenue per user, and reports an extra $20k a month in December and January, largely from K-factor and word of mouth [george].',
+        ],
+      },
+    ],
+    takeaway: 'Build one visual feature a stranger understands in two seconds and a user is proud to show, keep it outside the paywall, wire the share into a loop that survives the install, and measure installs per view separately from retention.',
+    sources: {
+      aha: doc('david-attias', 'x-2116883958969651638'),
+      magic: doc('david-attias', 'live-2026-10-15-magic-feature-copy-stack'),
+      identity: doc('david-attias', 'live-2026-10-22-identity-sharing'),
+      ngl: doc('hunter-isaacson', '8c1f6a16deb93ff8'),
+      moment: note('growth-gems-viral-hooks-and-core-retention'),
+      streak: doc('david-attias', 'x-1912196983671971961'),
+      soundoff: doc('david-attias', 'sound-off-feature'),
+      hevy: doc('guillem-ros', 'd4488736b0420ab6'),
+      loops: note('appmafia-2-x-viral-app-design'),
+      slater: doc('alex-slater', 'dc293e7ac60a6aaa'),
+      fitbod: doc('jesse-venticinque', '4ea2db5c6dbdb589'),
+      widget: doc('david-attias', 'x-1925620652888740221'),
+      referrals: note('growth-gems-referral-programs-realistic'),
+      yongfook: doc('jon-yongfook', 'yongfook-first-customers'),
+      vech: doc('alex-vech', '753ac366e64dce48'),
+      aaron: doc('aaron-paul', 'e0203e05df3aaad2'),
+      mix: note('feature-choice-viral-aha-or-build-it-yourself'),
+      ready: doc('david-attias', 'x-archive-1918006513697701989'),
+      george: doc('george-lampropoulos', '1e8f8a7b6d685f3e'),
+    },
+    quiz: [
+      { q: 'What is David Attias’s definition of a viral feature?', options: ['A leaderboard where friends compete', 'A real feature whose payoff a stranger understands in a short video in under two seconds', 'A daily streak counter', 'An AI chat that can answer anything'], answer: 1, why: 'He defines it as a real feature whose distinctive payoff is visible in short-form video and understood in under two seconds; a generic streak or community screen is a weak opener [aha].' },
+      { q: 'Why do people share a screen from an app, according to David?', options: ['To help the founder grow', 'Because it says something about who they are', 'Because the app asks them to', 'To earn a reward'], answer: 1, why: 'People share because they identify with the action shown and want to show it off, like a lifter sharing a workout [identity].' },
+      { q: 'You build a religion app. What should your shareable feature avoid?', options: ['Being visual', 'Using quotes', 'Making private information shareable', 'Being free'], answer: 2, why: 'For private niches he says not to make private information shareable, and to look at what the top-earning apps in that niche let people share [identity].' },
+      { q: 'Alex Ross compared referrals with word of mouth in his app. What did he find?', options: ['Referrals drove most of the growth', 'Referrals about 2% of growth, word of mouth about 10%', 'Both brought nothing', 'Word of mouth only started after a referral program'], answer: 1, why: 'Referrals were about 2% of growth against 10% from word of mouth, which comes from a product people want to share [referrals].' },
+      { q: 'Your subscription is cheap. Which referral reward fits, according to Phil Carter?', options: ['Large cash payments', 'Non-cash perks or the good feeling of sharing', 'A lifetime plan for every referrer', 'No sharing at all'], answer: 1, why: 'Cash incentives work for high-priced subscriptions; at low prices there is too little margin, so lean on non-cash perks or the good feeling of sharing [referrals].' },
+      { q: 'How do you judge a viral feature apart from what keeps users?', options: ['By total likes', 'By installs per thousand views, with D30 retention for what users build and keep', 'By the number of comments', 'By total downloads only'], answer: 1, why: 'The viral part is measured by installs per views, and what users build and keep by D30 retention [mix].' },
+    ],
+  },
+
   {
     id: 'hooks-first-seconds',
     title: 'Hooks: win the first seconds',

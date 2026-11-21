@@ -1,6 +1,6 @@
 import type { Chapter, DataId, LessonSource } from '../course-lessons';
 
-// Step "paywall": Build a paywall that converts. Six chapters, from reading the paywalls that earn
+// Step "paywall": Build a paywall that converts. Seven chapters, from reading the paywalls that earn
 // to judging experiments on revenue. Every paragraph cites its sources with [key]; every number in a
 // paragraph, a right answer or a `why` appears in a source that the same text cites.
 
@@ -464,6 +464,84 @@ export const chapters: Chapter[] = [
       { q: 'What win rate should you realistically expect from your experiments?', options: ['About 30–50% of tests', 'About 90–100% of tests', 'Every single test', 'Under 1% of tests'], answer: 0, why: 'Albert Cheng puts realistic win rates at 30–50%, higher in untouched parts of the funnel [pitfalls].' },
       { q: 'Paywall conversion fell as your ad spending grew. What does Jake Mor check first?', options: ['Whether scaling changed the audience', 'Whether the button faded', 'Whether Apple changed its fees', 'Whether the trial is too long'], answer: 0, why: 'He checks whether scaling acquisition changed the audience before treating an old paywall winner as permanent [audience].' },
       { q: 'A harder paywall raised trial starts. What did Anada Lakra follow before keeping it?', options: ['Refunds and real product use', 'App Store ranking', 'Paywall views', 'Social shares'], answer: 0, why: 'She followed the gain through refunds and meaningful product use, since trial starts are not net revenue [anada].' },
+    ],
+  },
+
+  {
+    id: 'web-to-app-and-app-to-web',
+    title: 'Web-to-app and app-to-web: getting paid outside the store',
+    summary: 'The two routes outside in-app purchase, when a web funnel is worth building, how to build it, the link-out rules in the US and the EU, and what you gain besides fees.',
+    minutes: 10,
+    intro: 'The App Store is not the only place where people can pay you. This chapter covers the two routes outside it: web-to-app, where people pay on the web before they install, and app-to-web, where your paywall links out to a web checkout. Both can pay off, neither is free, and the rules change by country.',
+    sections: [
+      {
+        h: 'Two routes, three journeys',
+        p: [
+          'Selling outside the store takes two very different forms. In web-to-app, the ad sends people to a web page or a quiz, they pay on the web through Stripe or a similar provider, and only then install the app and log in [journeys]. In app-to-web, people install the app as usual and the paywall offers a link to pay on the web, next to the in-app purchase [app2web].',
+          'Thomas Petit suggests dropping the word “web2app” and naming three paid journeys. App campaigns send the ad to the store and measure the in-app conversion through modelled, often delayed data. A web flow sends the ad to a quiz and a web payment, with data the ad platform can read exactly. A redirect passes the ad through a small web page on the way to the store, then reports the in-app conversion back as web data [journeys].',
+          'Redirect is the quiet favorite of 2026 in his account: he says its adoption is soaring. Gessica Bicego says redirect campaigns take roughly 80% of spend in the apps she works with and are her usual starting point, while web quizzes are generally not her best default; that share describes her clients, not the market [journeys][gessica].',
+        ],
+        fig: { visual: '/research/thomas-petit-x/app-journey-matrix.webp' },
+      },
+      {
+        h: 'When a web funnel is worth building',
+        p: [
+          'Choose it for how long your product takes to explain, not to save fees. Thomas Petit says apps with an instant wow, such as games, photo and video editors or simple utilities, are hard to move to the web, while health and fitness, education, dating or fintech apps that need explaining suit a web flow. He also recalls a web funnel of his that failed after more than a million dollars [w2a].',
+          'Jessica Gotti, head of performance marketing at Bend, calls web onboarding a product in itself that needs time, budget and iteration. It works best for high-value subscriptions with a promise a 10–20 second ad cannot explain, such as the relationship app Paired, and may not suit casual games or utilities whose need is obvious [gotti].',
+          'Its supporters are loud. Ernesto Lopez claims every app above $200K a month uses web funnels for its Meta ads, citing 3% instead of 30% in fees, ads that optimize better and full attribution [ernesto]. Read it as one founder’s conviction: Thomas Petit calls fees the wrong reason to switch, and Gessica Bicego rarely starts with a web quiz [w2a][gessica].',
+        ],
+      },
+      {
+        h: 'Build the web funnel',
+        p: [
+          'Mirror what people already know. Zumba lets users pick monthly or yearly in the app, then shows a stripped-down web page that mirrors Apple’s purchase sheet, which the team says helped conversion a lot, without giving a figure [w2a]. Andrey Shakhtin of FunnelFox says web funnels commonly offer three plans: a month, three months and a year, or a week, a month and three months [planmix].',
+          'On the web you can drop the free trial. Rise Science mostly offers a heavily discounted first period instead, such as half price for the first month, because a free trial teaches the ad algorithm to find people who start it and cancel a minute later. Some companies find web trials work as well, so test it [rise]. A money-back guarantee mostly lives in web funnels, because the stores control in-app refunds: Reading.com replaced the trial with a 30-day guarantee on part of its web funnel, and conversion fell but buyers had higher intent [guarantee].',
+          'Watch the step the store used to do for you. After paying on the web, people still have to install the app and log in, and Sylvain Gauchet warns to watch that purchase-to-login funnel [w2a]. Thomas Petit’s rules of thumb: about 50% bouncing on the first page is reasonable, judge conversion from visitors who stayed to payment, and remember that harder web paywalls can raise short-term conversion but also refunds and chargebacks [mailbag].',
+        ],
+      },
+      {
+        h: 'App-to-web: a link on your paywall',
+        p: [
+          'In the United States, Jake Mor summarized Apple’s position in June 2026: you may link out to a web checkout for any reason, but in addition to in-app purchase, not instead of it. The link must open Safari rather than an in-app browser, apart from case-by-case exceptions, and the paywall must still offer the in-app option rather than bury it in settings [app2web].',
+          'The EU works differently. Since 1 October 2026, apps on EU storefronts can add a web link-out or another in-app checkout beside Apple’s, with Apple’s option at least as prominent. Commissions drop but do not vanish: 26% or 15% through Apple, 15% or 10% for a web link-out, and your choice holds for 12 months across all EU storefronts [eu].',
+          'The math cuts both ways. Alex Slater reports a Reset test that sent buyers to Stripe, at about 3% in fees: it converted less than Apple’s purchase but earned almost double the revenue per user [web-checkout]. The EU worked example, with 5% provider fees and 5% fewer purchases, has Apple winning three of four comparisons, so small apps on the 15% rate probably should not bother unless they need pricing Apple does not support [eu].',
+          'Rules move fast. Store rules on external purchase links vary by country and change often [w2a], and AppMagic reports that in 2026 third-party app stores became directly downloadable from Google Play in the US [platforms]. Check the current terms for each storefront before you ship a link; the flow still has to pass App Review [eu].',
+        ],
+      },
+      {
+        h: 'What you gain besides fees',
+        p: [
+          'Phil Carter lists three gains: faster iteration without app review, more exact data for ad networks, and fees you avoid [w2a]. CardPointers gives webinar and creator audiences a web link with about 30% off, funded by the fee it avoids, and keeps attribution for each partner [w2a].',
+          'Some things only work on the web. Thomas Petit calls post-purchase upsells, such as PDFs, methods or body scans, the real prize, because they are hard to sell as in-app purchases; Sylvain Gauchet finds that overstated but a nice bonus at scale [w2a]. Physical goods must be sold outside in-app purchase, without Apple’s commission [physical], and Visible sells a heart-rate armband at cost, which forces web checkout and lets members pay from health savings accounts [visible].',
+          'Count the whole bill before you switch. A payment provider adds roughly 5% on a €9.99 subscription, and a merchant of record about 3.5 points more. Rerun the worked example with your own revenue, provider fee and a 5–10% conversion loss before you enable anything [eu].',
+        ],
+      },
+    ],
+    takeaway: 'Build a web funnel when your product needs explaining, add a paywall link-out where the storefront allows it and the math works, and judge both on net revenue after fees, refunds and the buyers lost between payment and login.',
+    sources: {
+      journeys: note('thomas-petit-x-app-journey-matrix'),
+      app2web: doc('jake-mor', '62593317e57c3816'),
+      gessica: note('gessica-meta-2026-campaign-types'),
+      w2a: note('growth-gems-web-to-app-when-and-how'),
+      gotti: note('growth-gems-web-onboarding-for-complex-high-ltv-offers'),
+      ernesto: doc('ernesto-lopez', '5392718614f96261'),
+      planmix: note('growth-gems-plan-mix-and-premium-options'),
+      rise: note('growth-gems-web-funnels-discounted-paid-trials'),
+      guarantee: note('subscription-playbook-money-back-guarantee'),
+      mailbag: doc('thomas-petit', 'thomas-mdm-mailbag-8-2026'),
+      eu: note('subscription-playbook-eu-alternative-payments-2026'),
+      'web-checkout': doc('alex-slater', 'slater-blueprint-web-checkout'),
+      platforms: note('appmagic-decade-2026-platform-shifts'),
+      physical: note('subscription-playbook-physical-products-subscriptions'),
+      visible: doc('luke-martin-fuller', '7fa1ebe36f3e964b'),
+    },
+    quiz: [
+      { q: 'What should decide whether you build a web funnel, according to Thomas Petit?', options: ['The fees you save', 'How long your product takes to explain before people buy', 'Whether your competitors have one', 'The country you live in'], answer: 1, why: 'He chooses web-to-app by time-to-aha, not fee savings: apps that need explaining suit a web flow, instant-wow apps do not [w2a].' },
+      { q: 'In the United States, how may an iOS app link out to a web checkout, per Jake Mor’s summary of Apple’s position?', options: ['Instead of in-app purchase', 'In addition to in-app purchase, opening Safari, with the in-app option kept on the paywall', 'Only inside an in-app browser', 'Not at all'], answer: 1, why: 'A web checkout link can be used in addition to, not instead of, in-app purchase; it must open Safari, and the paywall must still offer the in-app option [app2web].' },
+      { q: 'Why does Rise Science prefer a discounted first period to a free trial on its web funnel?', options: ['Apple requires it', 'A free trial teaches the ad algorithm to find people who start a trial and cancel', 'Discounts are cheaper to build', 'Users dislike trials everywhere'], answer: 1, why: 'Leon Sasson says the discounted first period helps the ad algorithm, which otherwise finds people who start a trial and cancel a minute later [rise].' },
+      { q: 'Which Meta campaign type does Gessica Bicego usually start with?', options: ['A web quiz', 'Redirect', 'SKAN', 'Search only'], answer: 1, why: 'Redirect campaigns account for roughly 80% of spend in the apps she works with and are her usual starting point; web quizzes are generally not her best default [gessica].' },
+      { q: 'Half the visitors leave your web funnel on its first page. What does Thomas Petit say?', options: ['That is reasonable: judge conversion from the visitors who stayed to payment', 'Shut the funnel down', 'Add a harder paywall', 'Move the payment to the first page'], answer: 0, why: 'He calls about 50% bounce on the first page reasonable and judges conversion from non-bounced visitors to payment [mailbag].' },
+      { q: 'Which step does the store handle for you that a web funnel must manage itself?', options: ['Taking the payment', 'Getting the buyer to install the app and log in', 'Showing the ads', 'Writing the onboarding'], answer: 1, why: 'After a web purchase people still have to install the app and log in, so watch the purchase-to-login funnel [w2a].' },
     ],
   },
 ];

@@ -69,17 +69,24 @@ export const stepFinished = (p: CourseProgress, map: CourseMap, step: string) =>
   const s = map.find(x => x.id === step);
   return !!s && s.chapters.length > 0 && s.chapters.every(c => chapterPassed(p, step, c.id));
 };
-/** A step opens once every step before it is finished. */
+/**
+ * A step opens once every step before it is finished. A learner who already passed a chapter of this step
+ * or a later one keeps access, so a chapter added to an earlier step later never locks them out.
+ */
 export const stepOpen = (p: CourseProgress, map: CourseMap, step: string) => {
   const i = map.findIndex(x => x.id === step);
-  return i <= 0 || map.slice(0, i).every(s => stepFinished(p, map, s.id));
+  if (i <= 0 || map.slice(0, i).every(s => stepFinished(p, map, s.id))) return true;
+  return map.slice(i).some(s => s.chapters.some(c => chapterPassed(p, s.id, c.id)));
 };
-/** A chapter opens once its step is open and every chapter before it in the step is passed. */
+/**
+ * A chapter opens once its step is open and the chapter before it is passed. Passing chapters in order means
+ * every earlier one is passed too; a chapter added later in front of passed ones does not lock what comes after.
+ */
 export const chapterOpen = (p: CourseProgress, map: CourseMap, step: string, chapter: string) => {
   const s = map.find(x => x.id === step);
   if (!s || !stepOpen(p, map, step)) return false;
   const i = s.chapters.findIndex(c => c.id === chapter);
-  return i <= 0 || s.chapters.slice(0, i).every(c => chapterPassed(p, step, c.id));
+  return i <= 0 || s.chapters.slice(i - 1).some(c => chapterPassed(p, step, c.id));
 };
 /** Where to go next: the first chapter not yet passed, in course order. */
 export function nextChapter(p: CourseProgress, map: CourseMap) {
