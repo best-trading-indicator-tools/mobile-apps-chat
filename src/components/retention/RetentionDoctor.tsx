@@ -173,7 +173,8 @@ function Report({ top, input, d, previous, reference, roster, onboardingRoast, o
   // One mentor per test first (the lead voice on that leak), then the rest, up to three.
   const known = (s: string) => roster.some(m => m.slug === s);
   const team = [...new Set([...d.tests.map(t => t.mentors.find(known)).filter((s): s is string => !!s), ...d.tests.flatMap(t => t.mentors).filter(known)])].slice(0, 3);
-  const benchLabel = d.points.find(p => p.bench)?.bench?.label ?? 'Benchmark';
+  // Name every segment the line is drawn from: a category D1 can sit next to all-vertical D7 and D30.
+  const benchLabel = [...new Set(d.points.flatMap(p => p.bench ? [p.bench.label] : []))].join(' · ') || 'Benchmark';
   const fallbacks = [...new Set(d.points.map(p => p.bench?.fallback).filter(Boolean))];
   const changes = previous ? DAYS.filter(x => input[x] !== undefined && previous.values[x] !== undefined).map(x => ({ day: x, delta: input[x]! - previous.values[x]! })) : [];
   const scoreDelta = previous && previous.score !== null && d.score !== null ? d.score - previous.score : null;
