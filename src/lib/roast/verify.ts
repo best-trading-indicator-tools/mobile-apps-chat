@@ -10,7 +10,7 @@ export const factsForPrompt = (facts: Fact[]) => facts.map(f => `[${f.id}] ${f.t
 const QUOTED = /“[^”]*”|"[^"]*"|‘[^’]*’|'[^']{2,}'/g;
 const TAG = /\[(F\d{1,3})\]/g;
 type Claims = { shares: number[]; counts: [number, number][]; sizes: number[] };
-/** Options: `sizes` also checks view counts ("4.6M", "800K views", "1.2 million") and word counts ("12 words"). */
+/** Options: `sizes` also checks view counts ("4.6M", "800K views", "1.2 million"), word counts ("12 words") and multiples ("14×", "3x"). */
 export type GuardOptions = { sizes?: boolean };
 const SIZE = /(\d+(?:[.,]\d+)?)\s?(?:(k|m|b)\b|(thousand|million|billion)\b|(words?)\b)/gi;
 const MULT: Record<string, number> = { k: 1e3, m: 1e6, b: 1e9, thousand: 1e3, million: 1e6, billion: 1e9 };
@@ -25,7 +25,8 @@ function claims(text: string, opts: GuardOptions = {}): Claims {
   return {
     shares: [...plain.matchAll(/(\d+(?:[.,]\d+)?)\s?(?:%|percent\b)/gi)].map(m => Number(m[1].replace(',', '.'))),
     counts: [...(opts.sizes ? spellCounts(plain) : plain).matchAll(/\b(\d+)\s+(?:of|out of)\s+(?:the\s+)?(?:top\s+)?(\d+)\b/gi)].map(m => [Number(m[1]), Number(m[2])] as [number, number]),
-    sizes: opts.sizes ? [...plain.matchAll(SIZE)].map(m => Number(m[1].replace(',', '.')) * (MULT[(m[2] || m[3] || '').toLowerCase()] ?? 1)) : [],
+    sizes: opts.sizes ? [...plain.matchAll(SIZE)].map(m => Number(m[1].replace(',', '.')) * (MULT[(m[2] || m[3] || '').toLowerCase()] ?? 1))
+      .concat([...plain.matchAll(/(\d+(?:[.,]\d+)?)\s?[×x](?![\p{L}\p{N}])/gu)].map(m => Number(m[1].replace(',', '.')))) : [],
   };
 }
 export function claimNumbers(sentence: string, opts: GuardOptions = {}): number[] {

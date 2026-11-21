@@ -14,7 +14,9 @@ export type HookClaim = { author: string; handle: string; url: string; postedAt:
 export type NewsletterLine = { publisher: string; title: string; url: string; date: string; app: string | null; hook: string; views: number | null; note: string };
 export type HookCategory = { id: string; label: string };
 
-type Base = { checkedAt: string; window: { from: string; to: string }; categories: HookCategory[]; hooks: ReferenceHook[]; claims: HookClaim[]; newsletter: NewsletterLine[];
+export type TwinPost = { id: string; hook: string; rawType: string; format: string; views: number; postedAt: string; measuredAt: string; ageDays: number; page: string; post: string };
+export type TwinAccount = { creator: string; brand: string; category: string; platform: string; posts: TwinPost[] };
+type Base = { twins: { checkedAt: string; method: string; limits: string; accounts: TwinAccount[] }; checkedAt: string; window: { from: string; to: string }; categories: HookCategory[]; hooks: ReferenceHook[]; claims: HookClaim[]; newsletter: NewsletterLine[];
   sources: Record<string, { name: string; url: string; evidence: string; method: string; limits: string }> };
 export const HOOK_BASE = base as unknown as Base;
 export const HOOK_CATEGORIES = HOOK_BASE.categories;
@@ -92,3 +94,51 @@ export function hookFactLines(peers: TypedHook[], label: string, closest: TypedH
 }
 
 export const viewsLabel = (n: number) => formatCount(n);
+
+// Twin hooks: one account, one app, one format, different opening lines. A line posted several times is one
+// line; its value is the median of its posts. The gap between the best and worst line only means something
+// next to the spread of the same line reposted on the same account, so both are computed.
+const lineKey = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+export type TwinLine = { hook: string; posts: number; views: number; min: number; max: number; url: string };
+export type TwinStats = { account: TwinAccount; format: string; posts: number; best: TwinLine; worst: TwinLine; gap: number; repost: TwinLine | null; spread: number | null };
+const round1 = (n: number) => Math.round(n * 10) / 10;
+/** The account's most common format (ties: the one with more views); only those posts are compared. */
+export function mainFormat(account: TwinAccount): string {
+  const count = new Map<string, { n: number; v: number }>();
+  for (const p of account.posts) { const c = count.get(p.format) ?? { n: 0, v: 0 }; count.set(p.format, { n: c.n + 1, v: c.v + p.views }); }
+  return [...count.entries()].sort((a, b) => b[1].n - a[1].n || b[1].v - a[1].v || a[0].localeCompare(b[0]))[0][0];
+}
+export function twinStats(account: TwinAccount): TwinStats | null {
+  const format = mainFormat(account);
+  const posts = account.posts.filter(p => p.format === format);
+  if (posts.length < 3) return null;
+  const groups = new Map<string, TwinPost[]>();
+  for (const p of posts) groups.set(lineKey(p.hook), [...(groups.get(lineKey(p.hook)) ?? []), p]);
+  const lines: TwinLine[] = [...groups.values()].map(ps => {
+    const v = ps.map(p => p.views), top = [...ps].sort((a, b) => b.views - a.views)[0];
+    return { hook: top.hook, posts: ps.length, views: median(v) ?? 0, min: Math.min(...v), max: Math.max(...v), url: top.page };
+  });
+  if (lines.length < 2) return null;
+  const sorted = [...lines].sort((a, b) => b.views - a.views || a.hook.localeCompare(b.hook));
+  const best = sorted[0], worst = sorted[sorted.length - 1];
+  const repost = lines.filter(l => l.posts >= 2).sort((a, b) => b.max / b.min - a.max / a.min)[0] ?? null;
+  return { account, format, posts: posts.length, best, worst, gap: round1(best.views / worst.views), repost, spread: repost ? round1(repost.max / repost.min) : null };
+}
+export const allTwins = () => HOOK_BASE.twins.accounts.map(twinStats).filter((t): t is TwinStats => !!t);
+export function twinSummary() {
+  const t = allTwins(), spreads = t.map(x => x.spread).filter((x): x is number => x !== null);
+  return { accounts: t.length, posts: t.reduce((n, x) => n + x.posts, 0), medianGap: round1(median(t.map(x => x.gap)) ?? 0),
+    biggerThanReposts: t.filter(x => x.spread !== null && x.gap > x.spread).length, withReposts: spreads.length, medianSpread: spreads.length ? round1(median(spreads) ?? 0) : null };
+}
+/** The twin account to show for a category: its own if there is one, else the largest gap anywhere. */
+export const twinFor = (category: string) => allTwins().find(t => t.account.category === category) ?? null;
+export function twinFactLines(t: TwinStats | null): string[] {
+  const s = twinSummary();
+  const out = [`Same account, same app, same format, different hook: on ${s.accounts} accounts the best line got a median ${s.medianGap}× the views of the worst line on the same account`];
+  if (s.medianSpread !== null) out.push(`The same line reposted on the same account varied by a median ${s.medianSpread}× (on ${s.withReposts} accounts); the hook gap was larger than that on ${s.biggerThanReposts} of ${s.withReposts}`);
+  if (t) {
+    out.push(`On @${t.account.creator} (${t.account.brand}, ${t.account.platform}, format "${t.format}") the line "${t.best.hook}" got ${formatCount(t.best.views)} views${t.best.posts > 1 ? ` (median of ${t.best.posts} posts)` : ''} and "${t.worst.hook}" got ${formatCount(t.worst.views)}${t.worst.posts > 1 ? ` (median of ${t.worst.posts} posts)` : ''}: ${t.gap}× apart`);
+    if (t.repost) out.push(`On the same account, "${t.repost.hook}" posted ${t.repost.posts} times ranged from ${formatCount(t.repost.min)} to ${formatCount(t.repost.max)} views (${t.spread}×)`);
+  }
+  return out;
+}

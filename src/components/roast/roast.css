@@ -244,3 +244,15 @@
   .roast-rewrites p{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){.roast-hook-tile{animation:none}}
+/* Twin hooks: one account, best line vs worst line */
+.roast-twin{margin-top:8px}
+.roast-twin-who{margin:-4px 0 10px;font-size:13px;color:var(--dim)}
+.roast-twin-pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:stretch}
+.roast-twin-pair a{display:grid;gap:6px;align-content:start;background:#121216;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--text)}
+.roast-twin-pair a:first-child{border-color:#1f5134}.roast-twin-pair a:last-of-type{border-color:#4a2b1e}
+.roast-twin-pair a:hover{border-color:#ff8a57}
+.roast-twin-pair q{font-size:16px;line-height:1.4;font-weight:600}
+.roast-twin-pair b{font:700 20px var(--font-geist-mono),monospace}.roast-twin-pair a:first-child b{color:#86efac}.roast-twin-pair a:last-of-type b{color:#ffb4a1}
+.roast-twin-pair small{font-size:12px;color:var(--dim)}
+.roast-twin-gap{align-self:center;font:700 22px var(--font-geist-mono),monospace;color:#ffb08f}
+@media (max-width:640px){.roast-twin-pair{grid-template-columns:1fr}.roast-twin-gap{justify-self:center}}

@@ -192,6 +192,20 @@ function HookTile({ card, mine }: { card: HookCard; mine?: boolean }) {
   </figure>;
 }
 
+/** Twin hooks: one account, one app, one format, best line against worst line, with the repost spread beside it. */
+function TwinBlock({ twin }: { twin: NonNullable<NonNullable<RoastResult['hook']>['twin']> }) {
+  const line = (l: typeof twin.best) => <a href={l.url} target="_blank" rel="noopener noreferrer"><q>{l.hook}</q><b>{views(l.views)}</b>{l.posts > 1 && <small>median of {l.posts} posts</small>}</a>;
+  const noisy = twin.repost && twin.repost.spread >= twin.gap;
+  return <div className="roast-twin">
+    <h3 className="roast-subhead">Same account, only the hook changed</h3>
+    <p className="roast-twin-who">@{twin.creator} · {twin.brand.split(/\s[-–—:]\s|:\s/)[0]} · {twin.format}{twin.sameCategory ? '' : ` · ${twin.category}`}</p>
+    <div className="roast-twin-pair">{line(twin.best)}<span className="roast-twin-gap">{twin.gap}×</span>{line(twin.worst)}</div>
+    <p className="roast-credit">{twin.repost
+      ? `The same line posted ${twin.repost.posts} times on this account ranged from ${views(twin.repost.min)} to ${views(twin.repost.max)} views (${twin.repost.spread}×)${noisy ? ', as wide as the hook gap: post a hook twice before you judge it.' : '.'}`
+      : 'No line was reposted on this account, so its repost spread is unknown.'} Across {twin.summary.accounts} accounts the best line got a median {twin.summary.medianGap}× the worst{twin.summary.medianSpread !== null ? `; the same line reposted varied a median ${twin.summary.medianSpread}×` : ''}.</p>
+  </div>;
+}
+
 /** Hook Roast: the user's hook beside the closest viral hooks, then three rewrites tied to a real hook. */
 function HookSection({ report }: { report: NonNullable<RoastResult['hook']> }) {
   return <section className="roast-wall roast-hooks">
@@ -202,6 +216,7 @@ function HookSection({ report }: { report: NonNullable<RoastResult['hook']> }) {
       <div className="roast-divider" aria-hidden="true"><span>Viral</span></div>
       {report.closest.map(c => <HookTile key={c.url} card={c} />)}
     </div>
+    {report.twin && <TwinBlock twin={report.twin} />}
     {report.rewrites.length > 0 && <>
       <h3 className="roast-subhead">Three rewrites</h3>
       <ol className="roast-rewrites">{report.rewrites.map(r => <li key={r.text}>

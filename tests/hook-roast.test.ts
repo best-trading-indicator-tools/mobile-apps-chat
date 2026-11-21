@@ -68,3 +68,34 @@ test('spelled-out counts are claims too (hook guard)', () => {
   assert.equal(scrubClaims('Twenty-one of 36 top hooks ask a question [F1].', facts, { sizes: true }).removed.length, 1);
   assert.equal(scrubClaims('Fifteen of 36 top hooks ask a question.', facts, { sizes: true }).removed.length, 1);
 });
+
+test('twin hooks: one account, its main format, best line vs worst line, repost spread beside it', async () => {
+  const { allTwins, twinSummary, mainFormat, twinStats } = await import('../src/lib/roast/hook-data');
+  const twins = allTwins();
+  assert.ok(twins.length >= 5);
+  for (const t of twins) {
+    assert.ok(t.posts >= 3 && t.best.views >= t.worst.views && t.gap >= 1);
+    assert.ok(t.account.posts.every(p => p.ageDays >= 5), 'young videos are left out');
+    assert.equal(t.format, mainFormat(t.account));
+  }
+  const s = twinSummary();
+  assert.equal(s.accounts, twins.length);
+  assert.ok(s.biggerThanReposts <= s.withReposts);
+  const fake = { creator: 'x', brand: 'App', category: 'education', platform: 'TikTok', posts: [
+    { id: '1', hook: 'Line A', rawType: 'Question', format: 'F', views: 1000, postedAt: '', measuredAt: '', ageDays: 9, page: 'p1', post: '' },
+    { id: '2', hook: 'line a!', rawType: 'Question', format: 'F', views: 3000, postedAt: '', measuredAt: '', ageDays: 9, page: 'p2', post: '' },
+    { id: '3', hook: 'Line B', rawType: 'Question', format: 'F', views: 100, postedAt: '', measuredAt: '', ageDays: 9, page: 'p3', post: '' },
+    { id: '4', hook: 'Line C', rawType: 'Question', format: 'G', views: 9e6, postedAt: '', measuredAt: '', ageDays: 9, page: 'p4', post: '' },
+  ] };
+  const t = twinStats(fake)!;
+  assert.equal(t.best.views, 2000, 'a reposted line counts once, at its median');
+  assert.equal(t.worst.hook, 'Line B');
+  assert.equal(t.gap, 20);
+  assert.equal(t.spread, 3);
+});
+
+test('multiples are checked like view counts in the hook guard', () => {
+  const facts = numberFacts(['the two lines were 24.2× apart']);
+  assert.equal(scrubClaims('Swapping the noun was worth 24× [F1].', facts, { sizes: true }).removed.length, 0);
+  assert.equal(scrubClaims('Swapping the noun was worth 50x [F1].', facts, { sizes: true }).removed.length, 1);
+});

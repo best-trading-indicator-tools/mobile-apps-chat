@@ -5792,5 +5792,1040 @@
    "views": null,
    "note": "Named by the newsletter as a recurring hook of the app's creator network; no view count in the free preview."
   }
- ]
+ ],
+ "twins": {
+  "checkedAt": "2026-11-21",
+  "method": "Accounts that post many videos for one app in one format. For each, every video posted in the 90 days to 2026-11-21 that DarkUGC lists (up to 10, newest first), with exact views read from the darkugc.com page. Videos measured less than 5 days after posting are left out, because young videos have not finished collecting views. Accounts with fewer than 4 remaining videos are left out.",
+  "limits": "Same account, same app and same format, but the rest of the video can differ, and posting day, sound and the algorithm also vary. The same line reposted on the same account already varies a lot, so a gap between two different hooks only means something when it is larger than that repost spread. Views are DarkUGC's stored count on measuredAt, not live.",
+  "accounts": [
+   {
+    "creator": "aniportuguese",
+    "brand": "Tooter",
+    "category": "education",
+    "platform": "TikTok",
+    "posts": [
+     {
+      "id": "tt-7705542056826998029",
+      "hook": "How do you say \"rose\" in Spanish?",
+      "rawType": "Question",
+      "format": "Reacts to the app",
+      "views": 4638029,
+      "postedAt": "2026-11-07",
+      "measuredAt": "2026-11-12",
+      "ageDays": 5,
+      "page": "https://darkugc.com/video/tt-7705542056826998029",
+      "post": "https://www.tiktok.com/@aniportuguese/video/7705542056826998029"
+     },
+     {
+      "id": "tt-7703298517179141389",
+      "hook": "How do you say three in Spanish?",
+      "rawType": "Question",
+      "format": "Reacts to the app",
+      "views": 2687569,
+      "postedAt": "2026-11-01",
+      "measuredAt": "2026-11-12",
+      "ageDays": 11,
+      "page": "https://darkugc.com/video/tt-7703298517179141389",
+      "post": "https://www.tiktok.com/@aniportuguese/video/7703298517179141389"
+     },
+     {
+      "id": "tt-7704773982381198605",
+      "hook": "How do you say llama in Spanish?",
+      "rawType": "Question",
+      "format": "Reacts to the app",
+      "views": 1999073,
+      "postedAt": "2026-11-05",
+      "measuredAt": "2026-11-12",
+      "ageDays": 7,
+      "page": "https://darkugc.com/video/tt-7704773982381198605",
+      "post": "https://www.tiktok.com/@aniportuguese/video/7704773982381198605"
+     },
+     {
+      "id": "tt-7700654098453908750",
+      "hook": "How do you say when in Spanish?",
+      "rawType": "Curiosity gap",
+      "format": "Reacts to the app",
+      "views": 506351,
+      "postedAt": "2026-10-25",
+      "measuredAt": "2026-11-12",
+      "ageDays": 18,
+      "page": "https://darkugc.com/video/tt-7700654098453908750",
+      "post": "https://www.tiktok.com/@aniportuguese/video/7700654098453908750"
+     },
+     {
+      "id": "tt-7701066202696781069",
+      "hook": "How do you say \"I want\" in Spanish?",
+      "rawType": "Curiosity gap",
+      "format": "Reacts to the app",
+      "views": 339332,
+      "postedAt": "2026-10-26",
+      "measuredAt": "2026-11-12",
+      "ageDays": 17,
+      "page": "https://darkugc.com/video/tt-7701066202696781069",
+      "post": "https://www.tiktok.com/@aniportuguese/video/7701066202696781069"
+     },
+     {
+      "id": "tt-7700298024404208910",
+      "hook": "How do you say the Pope in Spanish?",
+      "rawType": "Curiosity gap",
+      "format": "Reacts to the app",
+      "views": 295581,
+      "postedAt": "2026-10-24",
+      "measuredAt": "2026-11-12",
+      "ageDays": 19,
+      "page": "https://darkugc.com/video/tt-7700298024404208910",
+      "post": "https://www.tiktok.com/@aniportuguese/video/7700298024404208910"
+     },
+     {
+      "id": "tt-7699556498376068366",
+      "hook": "How do you say face in Spanish?",
+      "rawType": "Curiosity gap",
+      "format": "Reacts to the app",
+      "views": 225629,
+      "postedAt": "2026-10-22",
+      "measuredAt": "2026-11-12",
+      "ageDays": 21,
+      "page": "https://darkugc.com/video/tt-7699556498376068366",
+      "post": "https://www.tiktok.com/@aniportuguese/video/7699556498376068366"
+     },
+     {
+      "id": "tt-7702518557308996878",
+      "hook": "How do you say sure in Spanish?",
+      "rawType": "Question",
+      "format": "Reacts to the app",
+      "views": 191451,
+      "postedAt": "2026-10-30",
+      "measuredAt": "2026-11-12",
+      "ageDays": 13,
+      "page": "https://darkugc.com/video/tt-7702518557308996878",
+      "post": "https://www.tiktok.com/@aniportuguese/video/7702518557308996878"
+     },
+     {
+      "id": "tt-7704412355253390606",
+      "hook": "How do you say \"nothing\" in Spanish?",
+      "rawType": "Curiosity gap",
+      "format": "App talks back",
+      "views": 80800,
+      "postedAt": "2026-11-04",
+      "measuredAt": "2026-11-14",
+      "ageDays": 10,
+      "page": "https://darkugc.com/video/tt-7704412355253390606",
+      "post": "https://www.tiktok.com/@aniportuguese/video/7704412355253390606"
+     }
+    ]
+   },
+   {
+    "creator": "lily.girltea",
+    "brand": "FollowSpy",
+    "category": "social",
+    "platform": "TikTok",
+    "posts": [
+     {
+      "id": "tt-7689293822349577486",
+      "hook": "Question: I know cheating back is wrong but those who did it, did it make you feel better after?",
+      "rawType": "Question",
+      "format": "Text + daily moment",
+      "views": 2200000,
+      "postedAt": "2026-09-25",
+      "measuredAt": "2026-10-08",
+      "ageDays": 13,
+      "page": "https://darkugc.com/video/tt-7689293822349577486",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7689293822349577486"
+     },
+     {
+      "id": "tt-7689686533238000910",
+      "hook": "I saw a video that said; “If you want your relationship to last forever you must forgive at least one case of cheating” I’d honestly rather spend the rest of my life single than to accept something so disgusting",
+      "rawType": "Bold claim",
+      "format": "Text + cooking & chores",
+      "views": 1200000,
+      "postedAt": "2026-09-26",
+      "measuredAt": "2026-10-08",
+      "ageDays": 12,
+      "page": "https://darkugc.com/video/tt-7689686533238000910",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7689686533238000910"
+     },
+     {
+      "id": "tt-7691769768562461965",
+      "hook": "I start to miss him until I remember how mean and cruel he was in our last few moments together as if he hated me the entire relationship",
+      "rawType": "Problem",
+      "format": "Text + daily moment",
+      "views": 1056716,
+      "postedAt": "2026-10-01",
+      "measuredAt": "2026-10-25",
+      "ageDays": 23,
+      "page": "https://darkugc.com/video/tt-7691769768562461965",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7691769768562461965"
+     },
+     {
+      "id": "tt-7690659402352790798",
+      "hook": "Am I the only one that gets so self conscious and insecure when you're with your partner and there's an attractive person nearby…",
+      "rawType": "Question",
+      "format": "Text + daily moment",
+      "views": 965700,
+      "postedAt": "2026-09-28",
+      "measuredAt": "2026-10-08",
+      "ageDays": 9,
+      "page": "https://darkugc.com/video/tt-7690659402352790798",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7690659402352790798"
+     },
+     {
+      "id": "tt-7691152402153573645",
+      "hook": "A man can have a double life and STILL be with you everyday. I've seen it",
+      "rawType": "Bold claim",
+      "format": "Text + get ready",
+      "views": 670400,
+      "postedAt": "2026-09-30",
+      "measuredAt": "2026-10-08",
+      "ageDays": 8,
+      "page": "https://darkugc.com/video/tt-7691152402153573645",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7691152402153573645"
+     },
+     {
+      "id": "tt-7689725749330300173",
+      "hook": "When a good man is in love with you, his biggest fear is hurting you. When a bad man is in love with you, his biggest fear is losing you. Read that again.",
+      "rawType": "Bold claim",
+      "format": "Text + get ready",
+      "views": 668400,
+      "postedAt": "2026-09-26",
+      "measuredAt": "2026-10-08",
+      "ageDays": 12,
+      "page": "https://darkugc.com/video/tt-7689725749330300173",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7689725749330300173"
+     },
+     {
+      "id": "tt-7691466138315934990",
+      "hook": "Women never reveal the truth about what they experience in a relationship until it really ends, just to prevent their social circle from hating the man they love so much",
+      "rawType": "Bold claim",
+      "format": "Text + cooking & chores",
+      "views": 363600,
+      "postedAt": "2026-09-30",
+      "measuredAt": "2026-10-08",
+      "ageDays": 7,
+      "page": "https://darkugc.com/video/tt-7691466138315934990",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7691466138315934990"
+     },
+     {
+      "id": "tt-7690835024832220430",
+      "hook": "No revenge because someday he will have to wipe his daughters tears because of a boy like him",
+      "rawType": "Pov",
+      "format": "Text + get ready",
+      "views": 225854,
+      "postedAt": "2026-09-29",
+      "measuredAt": "2026-10-25",
+      "ageDays": 26,
+      "page": "https://darkugc.com/video/tt-7690835024832220430",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7690835024832220430"
+     },
+     {
+      "id": "tt-7691212810184854798",
+      "hook": "Letting go is hard. But, staying with a man who makes you explain every day how you want to be loved is draining.",
+      "rawType": "Problem",
+      "format": "Text + daily moment",
+      "views": 196593,
+      "postedAt": "2026-09-30",
+      "measuredAt": "2026-10-25",
+      "ageDays": 25,
+      "page": "https://darkugc.com/video/tt-7691212810184854798",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7691212810184854798"
+     },
+     {
+      "id": "tt-7690095352694803725",
+      "hook": "My ex would get mad at me for not trusting him but then he cheated on me",
+      "rawType": "Problem",
+      "format": "Text + get ready",
+      "views": 57949,
+      "postedAt": "2026-09-27",
+      "measuredAt": "2026-10-25",
+      "ageDays": 28,
+      "page": "https://darkugc.com/video/tt-7690095352694803725",
+      "post": "https://www.tiktok.com/@lily.girltea/video/7690095352694803725"
+     }
+    ]
+   },
+   {
+    "creator": "sevi.ldr",
+    "brand": "Tethered",
+    "category": "relationships",
+    "platform": "TikTok",
+    "posts": [
+     {
+      "id": "tt-7683908557669960981",
+      "hook": "lowkey just craving a BIG hug from my baby right now",
+      "rawType": "Pov",
+      "format": "Lock screen reveal",
+      "views": 4594355,
+      "postedAt": "2026-09-10",
+      "measuredAt": "2026-10-15",
+      "ageDays": 34,
+      "page": "https://darkugc.com/video/tt-7683908557669960981",
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7683908557669960981"
+     },
+     {
+      "id": "tt-7686875250700700949",
+      "hook": "Lowkey just craving a BIG hug from my baby right now",
+      "rawType": "Problem",
+      "format": "Lock screen reveal",
+      "views": 3067255,
+      "postedAt": "2026-09-18",
+      "measuredAt": "2026-10-15",
+      "ageDays": 26,
+      "page": "https://darkugc.com/video/tt-7686875250700700949",
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7686875250700700949"
+     },
+     {
+      "id": "tt-7691743098430344468",
+      "hook": "lowkey just craving a BIG hug from my baby right now",
+      "rawType": "Pov",
+      "format": "Lock screen reveal",
+      "views": 2567518,
+      "postedAt": "2026-10-01",
+      "measuredAt": "2026-10-15",
+      "ageDays": 13,
+      "page": "https://darkugc.com/video/tt-7691743098430344468",
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7691743098430344468"
+     },
+     {
+      "id": "tt-7692454793670970644",
+      "hook": "me wishing i kissed you just one more time and hugged you tighter bc now im missing you like crazy",
+      "rawType": "Pov",
+      "format": "Lock screen reveal",
+      "views": 2537139,
+      "postedAt": "2026-10-03",
+      "measuredAt": "2026-10-15",
+      "ageDays": 11,
+      "page": "https://darkugc.com/video/tt-7692454793670970644",
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7692454793670970644"
+     },
+     {
+      "id": "tt-7683010044929035540",
+      "hook": "lowkey just craving a BIG hug from my baby right now",
+      "rawType": "Pov",
+      "format": "Lock screen reveal",
+      "views": 1923646,
+      "postedAt": "2026-09-08",
+      "measuredAt": "2026-10-15",
+      "ageDays": 37,
+      "page": "https://darkugc.com/video/tt-7683010044929035540",
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7683010044929035540"
+     },
+     {
+      "id": "tt-7680892015822769429",
+      "hook": "lowkey just craving a BIG hug from my baby right now",
+      "rawType": "Pov",
+      "format": "Lock screen reveal",
+      "views": 1919890,
+      "postedAt": "2026-09-02",
+      "measuredAt": "2026-10-15",
+      "ageDays": 43,
+      "page": "https://darkugc.com/video/tt-7680892015822769429",
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7680892015822769429"
+     },
+     {
+      "id": "tt-7683131701580582164",
+      "hook": "hate being so far from the only person i wanna be around",
+      "rawType": "Problem",
+      "format": "Lock screen reveal",
+      "views": 213867,
+      "postedAt": "2026-09-08",
+      "measuredAt": "2026-10-15",
+      "ageDays": 37,
+      "page": "https://darkugc.com/video/tt-7683131701580582164",
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7683131701580582164"
+     }
+    ]
+   },
+   {
+    "creator": "studyingwkristen",
+    "brand": "Focustown: Pomodoro Timer",
+    "category": "productivity",
+    "platform": "Instagram",
+    "posts": [
+     {
+      "id": "ig-DevaU_hjCfO",
+      "hook": "From 11:00 p.m. to 7:00 a.m. you're sleeping.",
+      "rawType": "Problem",
+      "format": "Screen demo",
+      "views": 545782,
+      "postedAt": "2026-10-21",
+      "measuredAt": "2026-10-26",
+      "ageDays": 5,
+      "page": "https://darkugc.com/video/ig-DevaU_hjCfO",
+      "post": "https://www.instagram.com/reel/DevaU_hjCfO/"
+     },
+     {
+      "id": "ig-DeoNMgukUoW",
+      "hook": "Get at least 8 hours of sleep.",
+      "rawType": "List",
+      "format": "Tips & lessons",
+      "views": 228274,
+      "postedAt": "2026-10-18",
+      "measuredAt": "2026-10-26",
+      "ageDays": 8,
+      "page": "https://darkugc.com/video/ig-DeoNMgukUoW",
+      "post": "https://www.instagram.com/reel/DeoNMgukUoW/"
+     },
+     {
+      "id": "ig-Des7HKVCEFT",
+      "hook": "from 11:00 to 7:00 a.m. you're sleeping",
+      "rawType": "Problem",
+      "format": "Screen demo",
+      "views": 216754,
+      "postedAt": "2026-10-20",
+      "measuredAt": "2026-10-26",
+      "ageDays": 6,
+      "page": "https://darkugc.com/video/ig-Des7HKVCEFT",
+      "post": "https://www.instagram.com/reel/Des7HKVCEFT/"
+     },
+     {
+      "id": "ig-DeqkSU9jbII",
+      "hook": "\"The perfect trio doesn't exist\" 🤯",
+      "rawType": "Curiosity gap",
+      "format": "Screen demo",
+      "views": 216667,
+      "postedAt": "2026-10-19",
+      "measuredAt": "2026-10-25",
+      "ageDays": 6,
+      "page": "https://darkugc.com/video/ig-DeqkSU9jbII",
+      "post": "https://www.instagram.com/reel/DeqkSU9jbII/"
+     },
+     {
+      "id": "tt-7698953305388567839",
+      "hook": "From 11:00 p.m. to 7:00 a.m. you're sleeping, and from 8:00 a.m. to 5:00 p.m. you're in class,",
+      "rawType": "Problem",
+      "format": "Screen demo",
+      "views": 99223,
+      "postedAt": "2026-10-21",
+      "measuredAt": "2026-10-26",
+      "ageDays": 5,
+      "page": "https://darkugc.com/video/tt-7698953305388567839",
+      "post": "https://www.tiktok.com/@studyingwkristen/video/7698953305388567839"
+     },
+     {
+      "id": "ig-DeqrKlFk3LN",
+      "hook": "If you have an upcoming exam you should be studying for,",
+      "rawType": "Problem",
+      "format": "Explainer + screen",
+      "views": 76011,
+      "postedAt": "2026-10-19",
+      "measuredAt": "2026-10-26",
+      "ageDays": 7,
+      "page": "https://darkugc.com/video/ig-DeqrKlFk3LN",
+      "post": "https://www.instagram.com/reel/DeqrKlFk3LN/"
+     }
+    ]
+   },
+   {
+    "creator": "teacherlaura62",
+    "brand": "GPTZero",
+    "category": "utilities",
+    "platform": "TikTok",
+    "posts": [
+     {
+      "id": "tt-7686315740521205022",
+      "hook": "POV: Your student just submitted THIS as their paper 👀",
+      "rawType": "Pov",
+      "format": "Text story → screen proof",
+      "views": 2926849,
+      "postedAt": "2026-09-17",
+      "measuredAt": "2026-10-16",
+      "ageDays": 29,
+      "page": "https://darkugc.com/video/tt-7686315740521205022",
+      "post": "https://www.tiktok.com/@teacherlaura62/video/7686315740521205022"
+     },
+     {
+      "id": "tt-7685440081934535966",
+      "hook": "POV: Your student just submitted THIS as her final 👀",
+      "rawType": "Pov",
+      "format": "Problem → app answer",
+      "views": 2231750,
+      "postedAt": "2026-09-14",
+      "measuredAt": "2026-10-16",
+      "ageDays": 32,
+      "page": "https://darkugc.com/video/tt-7685440081934535966",
+      "post": "https://www.tiktok.com/@teacherlaura62/video/7685440081934535966"
+     },
+     {
+      "id": "tt-7686890599353437470",
+      "hook": "Let's scan my student's paper to see if she ACTUALLY wrote it",
+      "rawType": "Curiosity gap",
+      "format": "Text story → screen proof",
+      "views": 1955882,
+      "postedAt": "2026-09-18",
+      "measuredAt": "2026-10-16",
+      "ageDays": 28,
+      "page": "https://darkugc.com/video/tt-7686890599353437470",
+      "post": "https://www.tiktok.com/@teacherlaura62/video/7686890599353437470"
+     },
+     {
+      "id": "tt-7691298912036015390",
+      "hook": "My student just submitted THIS as her paper👀",
+      "rawType": "Shock",
+      "format": "Reacts to the app",
+      "views": 783934,
+      "postedAt": "2026-09-30",
+      "measuredAt": "2026-10-16",
+      "ageDays": 16,
+      "page": "https://darkugc.com/video/tt-7691298912036015390",
+      "post": "https://www.tiktok.com/@teacherlaura62/video/7691298912036015390"
+     }
+    ]
+   },
+   {
+    "creator": "investigatewithmia",
+    "brand": "Peekie",
+    "category": "entertainment",
+    "platform": "TikTok",
+    "posts": [
+     {
+      "id": "tt-7698412054129970454",
+      "hook": "My gfs new obsession is a game where you stalk a guys phone to see if he's cheating on his girlfriend!",
+      "rawType": "Curiosity gap",
+      "format": "Reacts to the app",
+      "views": 4050832,
+      "postedAt": "2026-10-19",
+      "measuredAt": "2026-11-07",
+      "ageDays": 19,
+      "page": "https://darkugc.com/video/tt-7698412054129970454",
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7698412054129970454"
+     },
+     {
+      "id": "tt-7695801498768330006",
+      "hook": "new obsession is a game stalking a missing girls phone to find out what happened to her",
+      "rawType": "Curiosity gap",
+      "format": "Screen demo",
+      "views": 2518064,
+      "postedAt": "2026-10-12",
+      "measuredAt": "2026-11-07",
+      "ageDays": 26,
+      "page": "https://darkugc.com/video/tt-7695801498768330006",
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7695801498768330006"
+     },
+     {
+      "id": "tt-7694281219575516418",
+      "hook": "my gf is obsessed with a game where she stalks a missing girls phone to find out what happened to her",
+      "rawType": "Curiosity gap",
+      "format": "Reacts to the app",
+      "views": 1662505,
+      "postedAt": "2026-10-08",
+      "measuredAt": "2026-11-07",
+      "ageDays": 30,
+      "page": "https://darkugc.com/video/tt-7694281219575516418",
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7694281219575516418"
+     },
+     {
+      "id": "tt-7696186585540349187",
+      "hook": "When you need to work but you're the only detective helping find this missing girl 🥲",
+      "rawType": "Relatable",
+      "format": "Screen demo",
+      "views": 322469,
+      "postedAt": "2026-10-13",
+      "measuredAt": "2026-11-07",
+      "ageDays": 25,
+      "page": "https://darkugc.com/video/tt-7696186585540349187",
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7696186585540349187"
+     },
+     {
+      "id": "tt-7695408856033152278",
+      "hook": "How do I tell people that I'm a detective looking into a real case about a missing girl 🤯",
+      "rawType": "Curiosity gap",
+      "format": "Reacts to the app",
+      "views": 190908,
+      "postedAt": "2026-10-11",
+      "measuredAt": "2026-11-07",
+      "ageDays": 27,
+      "page": "https://darkugc.com/video/tt-7695408856033152278",
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7695408856033152278"
+     },
+     {
+      "id": "tt-7698772652604820738",
+      "hook": "my gf won't stop playing a game where you go through a missing girls phone to find out what happened to her",
+      "rawType": "Pov",
+      "format": "Screen demo",
+      "views": 145961,
+      "postedAt": "2026-10-20",
+      "measuredAt": "2026-11-07",
+      "ageDays": 18,
+      "page": "https://darkugc.com/video/tt-7698772652604820738",
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7698772652604820738"
+     },
+     {
+      "id": "tt-7699093670368251158",
+      "hook": "my new obsession: going through a missing girls phone to find if her boyfriend was cheating before she disappeared!!",
+      "rawType": "Curiosity gap",
+      "format": "Reacts to the app",
+      "views": 133166,
+      "postedAt": "2026-10-21",
+      "measuredAt": "2026-11-07",
+      "ageDays": 17,
+      "page": "https://darkugc.com/video/tt-7699093670368251158",
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7699093670368251158"
+     },
+     {
+      "id": "tt-7695005434146606358",
+      "hook": "this is my 5th work 'break' to play a game where a man hides so many secrets from his girlfriend who then goes MISSING 😭",
+      "rawType": "Curiosity gap",
+      "format": "Screen demo",
+      "views": 109052,
+      "postedAt": "2026-10-10",
+      "measuredAt": "2026-11-07",
+      "ageDays": 28,
+      "page": "https://darkugc.com/video/tt-7695005434146606358",
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7695005434146606358"
+     },
+     {
+      "id": "ig-DeSVkwwiXMK",
+      "hook": "I know that I should sleep, but the obsession over a game where I stalk a missing girls phone is loud",
+      "rawType": "Problem",
+      "format": "Screen demo",
+      "views": 102310,
+      "postedAt": "2026-10-09",
+      "measuredAt": "2026-11-07",
+      "ageDays": 29,
+      "page": "https://darkugc.com/video/ig-DeSVkwwiXMK",
+      "post": "https://www.instagram.com/reel/DeSVkwwiXMK/"
+     },
+     {
+      "id": "tt-7705445480226049283",
+      "hook": "my gfs new obsession: a game where you stalk a missing girl's phone to find out what happened to her",
+      "rawType": "Curiosity gap",
+      "format": "Screen demo",
+      "views": 55869,
+      "postedAt": "2026-11-07",
+      "measuredAt": "2026-11-13",
+      "ageDays": 6,
+      "page": "https://darkugc.com/video/tt-7705445480226049283",
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7705445480226049283"
+     }
+    ]
+   },
+   {
+    "creator": "s.ummerspretty",
+    "brand": "Prettier - Glow Up Instantly App",
+    "category": "fashion-beauty",
+    "platform": "TikTok",
+    "posts": [
+     {
+      "id": "tt-7683992109908495629",
+      "hook": "this tiktok update is so cool omg",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 1309651,
+      "postedAt": "2026-09-10",
+      "measuredAt": "2026-10-16",
+      "ageDays": 36,
+      "page": "https://darkugc.com/video/tt-7683992109908495629",
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7683992109908495629"
+     },
+     {
+      "id": "tt-7688445237194214687",
+      "hook": "yall wtf did i just discover 😭😭",
+      "rawType": "Shock",
+      "format": "Screen demo",
+      "views": 1287524,
+      "postedAt": "2026-09-22",
+      "measuredAt": "2026-10-16",
+      "ageDays": 24,
+      "page": "https://darkugc.com/video/tt-7688445237194214687",
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7688445237194214687"
+     },
+     {
+      "id": "tt-7691143959057419534",
+      "hook": "yall better RUN theres a new tiktok update 😭😭",
+      "rawType": "Shock",
+      "format": "Reacts to the app",
+      "views": 762292,
+      "postedAt": "2026-09-30",
+      "measuredAt": "2026-10-16",
+      "ageDays": 16,
+      "page": "https://darkugc.com/video/tt-7691143959057419534",
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7691143959057419534"
+     },
+     {
+      "id": "tt-7685560584582089998",
+      "hook": "this tiktok update is so cool wth 😭",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 399298,
+      "postedAt": "2026-09-15",
+      "measuredAt": "2026-10-16",
+      "ageDays": 31,
+      "page": "https://darkugc.com/video/tt-7685560584582089998",
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7685560584582089998"
+     },
+     {
+      "id": "tt-7688540777374436639",
+      "hook": "yall gotta RUN theres a new tiktok update 😭😭",
+      "rawType": "Curiosity gap",
+      "format": "Screen demo",
+      "views": 269009,
+      "postedAt": "2026-09-23",
+      "measuredAt": "2026-10-16",
+      "ageDays": 23,
+      "page": "https://darkugc.com/video/tt-7688540777374436639",
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7688540777374436639"
+     },
+     {
+      "id": "tt-7682972086482128159",
+      "hook": "omg wtf theres a new tiktok update 😭😭😭",
+      "rawType": "Shock",
+      "format": "Screen demo",
+      "views": 191537,
+      "postedAt": "2026-09-08",
+      "measuredAt": "2026-10-16",
+      "ageDays": 38,
+      "page": "https://darkugc.com/video/tt-7682972086482128159",
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7682972086482128159"
+     },
+     {
+      "id": "tt-7684756740394568990",
+      "hook": "my bestie showed me this",
+      "rawType": "Curiosity gap",
+      "format": "Screen demo",
+      "views": 114531,
+      "postedAt": "2026-09-12",
+      "measuredAt": "2026-10-16",
+      "ageDays": 34,
+      "page": "https://darkugc.com/video/tt-7684756740394568990",
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7684756740394568990"
+     },
+     {
+      "id": "tt-7684823759685045534",
+      "hook": "yall wtf did i just discover 😭",
+      "rawType": "Shock",
+      "format": "Screen demo",
+      "views": 104529,
+      "postedAt": "2026-09-13",
+      "measuredAt": "2026-10-16",
+      "ageDays": 33,
+      "page": "https://darkugc.com/video/tt-7684823759685045534",
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7684823759685045534"
+     },
+     {
+      "id": "tt-7689963523010563358",
+      "hook": "yall im gonna get KILLED for sharing this secret",
+      "rawType": "Curiosity gap",
+      "format": "Screen demo",
+      "views": 60811,
+      "postedAt": "2026-09-26",
+      "measuredAt": "2026-10-25",
+      "ageDays": 28,
+      "page": "https://darkugc.com/video/tt-7689963523010563358",
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7689963523010563358"
+     }
+    ]
+   },
+   {
+    "creator": "alessio.hackss",
+    "brand": "Composio",
+    "category": "developer-tools",
+    "platform": "TikTok",
+    "posts": [
+     {
+      "id": "tt-7693353411583970580",
+      "hook": "I emailed 100 million people and asked them each for $1.",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 539714,
+      "postedAt": "2026-10-06",
+      "measuredAt": "2026-10-21",
+      "ageDays": 15,
+      "page": "https://darkugc.com/video/tt-7693353411583970580",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7693353411583970580"
+     },
+     {
+      "id": "tt-7691498145498385685",
+      "hook": "Why would you get a job when you can just ask 75 million people for $1?",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 306986,
+      "postedAt": "2026-10-01",
+      "measuredAt": "2026-10-21",
+      "ageDays": 20,
+      "page": "https://darkugc.com/video/tt-7691498145498385685",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7691498145498385685"
+     },
+     {
+      "id": "tt-7690733398410661141",
+      "hook": "Why would you get a job when you can just ask 50 million people for a dollar?",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 201133,
+      "postedAt": "2026-09-28",
+      "measuredAt": "2026-10-21",
+      "ageDays": 22,
+      "page": "https://darkugc.com/video/tt-7690733398410661141",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7690733398410661141"
+     },
+     {
+      "id": "tt-7692596464459025665",
+      "hook": "What would happen if you asked every single e-scooter company for a free e-scooter?",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 170036,
+      "postedAt": "2026-10-04",
+      "measuredAt": "2026-10-21",
+      "ageDays": 17,
+      "page": "https://darkugc.com/video/tt-7692596464459025665",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7692596464459025665"
+     },
+     {
+      "id": "tt-7696683329008995604",
+      "hook": "Why would you waste your money buying a car when you can just email every single car company for a free car?",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 76952,
+      "postedAt": "2026-10-15",
+      "measuredAt": "2026-10-21",
+      "ageDays": 6,
+      "page": "https://darkugc.com/video/tt-7696683329008995604",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7696683329008995604"
+     },
+     {
+      "id": "tt-7694726081814809877",
+      "hook": "Why would you get a job when you can just ask 1 million people for $10?",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 74414,
+      "postedAt": "2026-10-09",
+      "measuredAt": "2026-10-21",
+      "ageDays": 12,
+      "page": "https://darkugc.com/video/tt-7694726081814809877",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7694726081814809877"
+     },
+     {
+      "id": "tt-7692450936605789461",
+      "hook": "Why would you get a job when you can just ask 100,000 people for $10?",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 68539,
+      "postedAt": "2026-10-03",
+      "measuredAt": "2026-10-21",
+      "ageDays": 18,
+      "page": "https://darkugc.com/video/tt-7692450936605789461",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7692450936605789461"
+     },
+     {
+      "id": "tt-7689852789278641428",
+      "hook": "why would you get a job when you can just ask 30 million people for $1?",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 65156,
+      "postedAt": "2026-09-26",
+      "measuredAt": "2026-10-21",
+      "ageDays": 25,
+      "page": "https://darkugc.com/video/tt-7689852789278641428",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7689852789278641428"
+     },
+     {
+      "id": "tt-7697040486112103700",
+      "hook": "why would you get a job when you can just ask 75 million people for $1?",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 64237,
+      "postedAt": "2026-10-15",
+      "measuredAt": "2026-10-21",
+      "ageDays": 5,
+      "page": "https://darkugc.com/video/tt-7697040486112103700",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7697040486112103700"
+     },
+     {
+      "id": "tt-7696500324462415124",
+      "hook": "I emailed 5 million people and asked them each for $1.",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 54193,
+      "postedAt": "2026-10-14",
+      "measuredAt": "2026-10-21",
+      "ageDays": 7,
+      "page": "https://darkugc.com/video/tt-7696500324462415124",
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7696500324462415124"
+     }
+    ]
+   },
+   {
+    "creator": "jacksonsgotflights",
+    "brand": "Airclub",
+    "category": "travel",
+    "platform": "TikTok",
+    "posts": [
+     {
+      "id": "tt-7692247377331113229",
+      "hook": "The Japan trip with your friends is $650 right now. Lock in.",
+      "rawType": "Bold claim",
+      "format": "Explainer + screen",
+      "views": 1029273,
+      "postedAt": "2026-10-03",
+      "measuredAt": "2026-10-21",
+      "ageDays": 18,
+      "page": "https://darkugc.com/video/tt-7692247377331113229",
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7692247377331113229"
+     },
+     {
+      "id": "tt-7687790690419363086",
+      "hook": "Bro the Ireland trip with your friends is less than $500 right now. Lock in.",
+      "rawType": "Bold claim",
+      "format": "Explainer + screen",
+      "views": 958025,
+      "postedAt": "2026-09-21",
+      "measuredAt": "2026-10-21",
+      "ageDays": 30,
+      "page": "https://darkugc.com/video/tt-7687790690419363086",
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7687790690419363086"
+     },
+     {
+      "id": "tt-7688077391939308813",
+      "hook": "The 2030 World Cup has the potential to be the best friends trip literally of all time",
+      "rawType": "Bold claim",
+      "format": "Explainer + screen",
+      "views": 464614,
+      "postedAt": "2026-09-21",
+      "measuredAt": "2026-10-21",
+      "ageDays": 29,
+      "page": "https://darkugc.com/video/tt-7688077391939308813",
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7688077391939308813"
+     },
+     {
+      "id": "tt-7689104212499729677",
+      "hook": "The 2030 World Cup, I fear, is going to be the greatest friends trip of all time.",
+      "rawType": "Bold claim",
+      "format": "Explainer + screen",
+      "views": 253267,
+      "postedAt": "2026-09-24",
+      "measuredAt": "2026-10-21",
+      "ageDays": 27,
+      "page": "https://darkugc.com/video/tt-7689104212499729677",
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7689104212499729677"
+     },
+     {
+      "id": "tt-7688155499258301710",
+      "hook": "The Amsterdam trip is less than $500 right now.",
+      "rawType": "Bold claim",
+      "format": "Explainer + screen",
+      "views": 207666,
+      "postedAt": "2026-09-22",
+      "measuredAt": "2026-10-21",
+      "ageDays": 29,
+      "page": "https://darkugc.com/video/tt-7688155499258301710",
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7688155499258301710"
+     },
+     {
+      "id": "tt-7688439721986428174",
+      "hook": "If you're looking for the place to go to Costa Rica with your friends for 8 days, $370.",
+      "rawType": "Bold claim",
+      "format": "Explainer + screen",
+      "views": 104849,
+      "postedAt": "2026-09-22",
+      "measuredAt": "2026-10-21",
+      "ageDays": 28,
+      "page": "https://darkugc.com/video/tt-7688439721986428174",
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7688439721986428174"
+     },
+     {
+      "id": "tt-7691140269374229774",
+      "hook": "The Switzerland trip is less than $600 to fly there right now. Lock in.",
+      "rawType": "Bold claim",
+      "format": "Explainer + screen",
+      "views": 75970,
+      "postedAt": "2026-09-30",
+      "measuredAt": "2026-10-21",
+      "ageDays": 21,
+      "page": "https://darkugc.com/video/tt-7691140269374229774",
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7691140269374229774"
+     },
+     {
+      "id": "tt-7693638019013774605",
+      "hook": "A Costa Rica trip could potentially be the absolute move.",
+      "rawType": "Bold claim",
+      "format": "Explainer + screen",
+      "views": 63361,
+      "postedAt": "2026-10-06",
+      "measuredAt": "2026-10-21",
+      "ageDays": 14,
+      "page": "https://darkugc.com/video/tt-7693638019013774605",
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7693638019013774605"
+     },
+     {
+      "id": "tt-7685475775545429262",
+      "hook": "One thing I've learned about this app is that if you mention the words Grand Tetons",
+      "rawType": "Curiosity gap",
+      "format": "Explainer + screen",
+      "views": 57539,
+      "postedAt": "2026-09-14",
+      "measuredAt": "2026-10-21",
+      "ageDays": 36,
+      "page": "https://darkugc.com/video/tt-7685475775545429262",
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7685475775545429262"
+     }
+    ]
+   },
+   {
+    "creator": "nickistrunk.cooks",
+    "brand": "TapCook",
+    "category": "food-drink",
+    "platform": "TikTok",
+    "posts": [
+     {
+      "id": "tt-7680996264984579341",
+      "hook": "I've been shopping at Kroger for 7 years & I'M JUST NOW FINDING THIS?!!!",
+      "rawType": "Shock",
+      "format": "Screen demo",
+      "views": 1314194,
+      "postedAt": "2026-09-02",
+      "measuredAt": "2026-10-26",
+      "ageDays": 53,
+      "page": "https://darkugc.com/video/tt-7680996264984579341",
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7680996264984579341"
+     },
+     {
+      "id": "tt-7679584167264374030",
+      "hook": "I've been shopping at Kroger for 7 years & I'M JUST NOW FINDING THIS?!!!",
+      "rawType": "Curiosity gap",
+      "format": "Screen demo",
+      "views": 1112497,
+      "postedAt": "2026-08-29",
+      "measuredAt": "2026-10-26",
+      "ageDays": 57,
+      "page": "https://darkugc.com/video/tt-7679584167264374030",
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7679584167264374030"
+     },
+     {
+      "id": "tt-7680730621173419277",
+      "hook": "I've been shopping at Kroger for 7 years & I'M JUST NOW FINDING THIS?!!! 😭😭😭",
+      "rawType": "Shock",
+      "format": "Screen demo",
+      "views": 578789,
+      "postedAt": "2026-09-02",
+      "measuredAt": "2026-10-26",
+      "ageDays": 54,
+      "page": "https://darkugc.com/video/tt-7680730621173419277",
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7680730621173419277"
+     },
+     {
+      "id": "tt-7678803213952371981",
+      "hook": "I've been shopping at Kroger for 7 years & I'm JUST NOW FINDING THIS?!!! 💀💀💀",
+      "rawType": "Shock",
+      "format": "Screen demo",
+      "views": 169447,
+      "postedAt": "2026-08-27",
+      "measuredAt": "2026-10-26",
+      "ageDays": 59,
+      "page": "https://darkugc.com/video/tt-7678803213952371981",
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7678803213952371981"
+     },
+     {
+      "id": "tt-7679559120923413774",
+      "hook": "I've been shopping at Meijer for 7 years & I'M JUST NOW FINDING THIS?!! 💀💀💀",
+      "rawType": "Shock",
+      "format": "Screen demo",
+      "views": 154859,
+      "postedAt": "2026-08-29",
+      "measuredAt": "2026-10-26",
+      "ageDays": 57,
+      "page": "https://darkugc.com/video/tt-7679559120923413774",
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7679559120923413774"
+     }
+    ]
+   }
+  ]
+ }
 }
