@@ -10,20 +10,20 @@ export type WallHook = { id: string; hook: string; views: number; viewsLabel: st
 export type WallCategory = { id: string; label: string; count: number; image: string };
 const MAX = 280;
 const MONTH = 'month';
+/** Fan slots left to right, with the rank shown in each: #1 sits in the middle. */
+const FAN: [string, number][] = [['l2', 3], ['l1', 1], ['c', 0], ['r1', 2], ['r2', 4]];
 const EXAMPLES = [
   { label: 'A weak one', hook: 'Introducing FitPlan, the AI workout app that helps you reach your goals', category: 'health-fitness', app: 'FitPlan' },
   { label: 'A strong one', hook: 'WHAT is my husband’s alarm 😭', category: 'health-fitness', app: '' },
 ];
 
-function Frame({ h, className = '', decorative = false }: { h: WallHook; className?: string; decorative?: boolean }) {
-  const inner = <>
+function Frame({ h, className = '', eager = false }: { h: WallHook; className?: string; eager?: boolean }) {
+  return <a className={`hk-card ${className}`} href={h.page} target="_blank" rel="noopener noreferrer" aria-label={`“${h.hook}”, ${h.viewsLabel} views, ${h.app} (opens DarkUGC)`}>
     {/* eslint-disable-next-line @next/next/no-img-element -- stored first frame of the video */}
-    <img src={h.image} alt="" width={270} height={480} loading={decorative ? 'eager' : 'lazy'} />
+    <img src={h.image} alt="" width={270} height={480} loading={eager ? 'eager' : 'lazy'} />
     <span className="hk-views"><EyeIcon />{h.viewsLabel}</span>
     <span className="hk-app">{h.app}</span>
-  </>;
-  return decorative ? <span className={`hk-card ${className}`}>{inner}</span>
-    : <a className={`hk-card ${className}`} href={h.page} target="_blank" rel="noopener noreferrer" aria-label={`“${h.hook}”, ${h.viewsLabel} views, ${h.app} (opens DarkUGC)`}>{inner}</a>;
+  </a>;
 }
 const EyeIcon = () => <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M8 3C4 3 1.5 8 1.5 8S4 13 8 13s6.5-5 6.5-5S12 3 8 3Zm0 8a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z" fill="currentColor" /></svg>;
 
@@ -42,8 +42,8 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
 
   const tabs = useMemo(() => [{ id: MONTH, label: '1M+ this month', count: month.length, image: wall.find(h => h.id === month[0])?.image ?? '' }, ...categories], [categories, month, wall]);
   const hooks = useMemo(() => shown === MONTH ? month.map(id => wall.find(h => h.id === id)!).filter(Boolean) : wall.filter(h => h.category === shown), [shown, month, wall]);
-  // The fan: the user's hook in the middle, the best hooks of the shown tab around it.
-  const fan = hooks.slice(0, 4);
+  // The fan: the five most-viewed hooks of the shown tab, #1 in the middle.
+  const fan = hooks.slice(0, 5);
 
   // Like a channel guide: the tabs advance on their own until the visitor picks one.
   useEffect(() => {
@@ -74,7 +74,6 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
     finally { setBusy(false); }
   }
 
-  const preview = hook.trim() && !/^https?:\/\//i.test(hook.trim()) ? hook.trim() : '';
   const activeLabel = tabs.find(t => t.id === shown)?.label ?? '';
   return <>
     <section className="hk-hero">
@@ -101,13 +100,13 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
             {error && <p className="roast-error" role="alert">{error}</p>}
           </form>
         </div>
-        <div className="hk-stage" aria-hidden="true">
+        <div className="hk-stage">
           <div className="hk-fan" key={shown}>
-            {[fan[2], fan[0]].filter(Boolean).map((h, i) => <Frame key={h.id} h={h} className={`hk-fan-l${2 - i}`} decorative />)}
-            <figure className="hk-you"><span>{preview || 'Type your hook: it shows up here'}</span><figcaption>Your hook</figcaption></figure>
-            {[fan[1], fan[3]].filter(Boolean).map((h, i) => <Frame key={h.id} h={h} className={`hk-fan-r${i + 1}`} decorative />)}
+            {FAN.map(([slot, i]) => fan[i] && <Frame key={fan[i].id} h={fan[i]} className={`hk-fan-${slot}`} eager />)}
           </div>
-          <p className="hk-fan-caption">Your hook next to the 4 most-viewed <b>{shown === MONTH ? 'app hooks this month' : `${activeLabel} hooks`}</b></p>
+          <p className="hk-fan-caption">{shown === MONTH
+            ? <>The <b>most-viewed app hooks</b> of the last 30 days.</>
+            : <>The <b>most-viewed {activeLabel} hooks</b>. Yours is scored against all {hooks.length}.</>}</p>
         </div>
       </div>
       <div className="hk-tabs" role="tablist" aria-label="Viral hooks by category">
