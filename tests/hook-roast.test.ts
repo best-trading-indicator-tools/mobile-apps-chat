@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { brandTokens, hookFeatures, normalizeHookType, quantile } from '../src/lib/roast/hook-features';
 import { closestHooks, HOOK_BASE, HOOK_CATEGORIES, hookComparisons, hookFactLines, hooksFor, lengthRow, recentHooks, typeRow } from '../src/lib/roast/hook-data';
@@ -17,6 +18,10 @@ test('hook reference base: dated, sourced and inside its window', () => {
     assert.match(h.post, /^https:\/\/www\.(tiktok|instagram)\.com\//);
   }
   for (const c of HOOK_CATEGORIES) assert.ok(hooksFor(c.id).length >= 10, `${c.id} has too few hooks`);
+  for (const h of [...HOOK_BASE.hooks, ...HOOK_BASE.twins.accounts.flatMap(a => a.posts)]) {
+    assert.match(h.cover ?? '', /^\/research\/app-hooks\/(tt|ig)-[\w-]+\.webp$/, `${h.id} cover`);
+    assert.ok(existsSync(`public${h.cover}`), `${h.id} cover file`);
+  }
   for (const c of HOOK_BASE.claims) assert.match(c.url, /^https:\/\/x\.com\/\w+\/status\/\d+$/);
   for (const n of HOOK_BASE.newsletter) assert.match(n.url, /^https:\/\/www\.socialgrowthengineers\.com\//);
   assert.equal(HOOK_BASE.sources.x.evidence, 'practitioner-claim');

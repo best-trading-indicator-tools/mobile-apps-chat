@@ -185,31 +185,39 @@ const TOOL: Record<RoastResult['kind'], string> = { 'app-store': 'App Store Roas
 const SLUG: Record<RoastResult['kind'], string> = { 'app-store': 'app-store-roast', paywall: 'paywall-roast', hook: 'hook-roast' };
 const views = (n: number) => n >= 1e6 ? `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : String(n);
 
+const appName = (brand: string) => brand.split(/\s[-–—:]\s|:\s/)[0];
+/** A viral hook as its real first frame (the line is on screen), views underneath; the user's hook as text. */
 function HookTile({ card, mine }: { card: HookCard; mine?: boolean }) {
   return <figure className={`roast-hook-tile${mine ? ' roast-hook-you' : ''}`}>
-    <span className="roast-hook-caption">{card.hook}</span>
-    <figcaption>{mine ? 'You' : <><a href={card.url} target="_blank" rel="noopener noreferrer"><b>{views(card.views)}</b> views</a><small>{card.brand} · {card.type}</small></>}</figcaption>
+    {mine || !card.image ? <span className="roast-hook-caption">{card.hook}</span>
+      : <a href={card.url} target="_blank" rel="noopener noreferrer" aria-label={`“${card.hook}”, ${views(card.views)} views (opens DarkUGC)`}>
+        {/* eslint-disable-next-line @next/next/no-img-element -- stored first frame of the video */}
+        <img className="roast-hook-frame" src={card.image} alt={card.hook} width={270} height={480} loading="lazy" /></a>}
+    <figcaption>{mine ? 'You' : <><span><b>{views(card.views)}</b> views</span><small>{appName(card.brand)}</small></>}</figcaption>
   </figure>;
 }
 
 /** Twin hooks: one account, one app, one format, best line against worst line, with the repost spread beside it. */
 function TwinBlock({ twin }: { twin: NonNullable<NonNullable<RoastResult['hook']>['twin']> }) {
-  const line = (l: typeof twin.best) => <a href={l.url} target="_blank" rel="noopener noreferrer"><q>{l.hook}</q><b>{views(l.views)}</b>{l.posts > 1 && <small>median of {l.posts} posts</small>}</a>;
+  const side = (l: typeof twin.best, tone: string) => <a className={`roast-twin-side ${tone}`} href={l.url} target="_blank" rel="noopener noreferrer">
+    {l.image
+      // eslint-disable-next-line @next/next/no-img-element -- stored first frame of the video
+      ? <img className="roast-hook-frame" src={l.image} alt={l.hook} width={270} height={480} loading="lazy" />
+      : <span className="roast-hook-caption">{l.hook}</span>}
+    <q>{l.hook}</q><b>{views(l.views)}</b>{l.posts > 1 && <small>median of {l.posts} posts</small>}</a>;
   const noisy = twin.repost && twin.repost.spread >= twin.gap;
   return <div className="roast-twin">
-    <h3 className="roast-subhead">Same account, only the hook changed</h3>
-    <p className="roast-twin-who">@{twin.creator} · {twin.brand.split(/\s[-–—:]\s|:\s/)[0]} · {twin.format}{twin.sameCategory ? '' : ` · ${twin.category}`}</p>
-    <div className="roast-twin-pair">{line(twin.best)}<span className="roast-twin-gap">{twin.gap}×</span>{line(twin.worst)}</div>
-    <p className="roast-credit">{twin.repost
-      ? `The same line posted ${twin.repost.posts} times on this account ranged from ${views(twin.repost.min)} to ${views(twin.repost.max)} views (${twin.repost.spread}×)${noisy ? ', as wide as the hook gap: post a hook twice before you judge it.' : '.'}`
-      : 'No line was reposted on this account, so its repost spread is unknown.'} Across {twin.summary.accounts} accounts the best line got a median {twin.summary.medianGap}× the worst{twin.summary.medianSpread !== null ? `; the same line reposted varied a median ${twin.summary.medianSpread}×` : ''}.</p>
+    <h3 className="roast-subhead">Same creator, same app, new hook</h3>
+    <p className="roast-twin-who">@{twin.creator} · {appName(twin.brand)}{twin.sameCategory ? '' : ` · ${twin.category}`}</p>
+    <div className="roast-twin-pair">{side(twin.best, 'win')}<span className="roast-twin-gap">{twin.gap}×</span>{side(twin.worst, 'lose')}</div>
+    <p className="roast-credit">{twin.repost ? `Same line reposted here: ${views(twin.repost.min)}–${views(twin.repost.max)} (${twin.repost.spread}×)${noisy ? '. Post a hook twice before judging it.' : '.'} ` : ''}Median over {twin.summary.accounts} creators: {twin.summary.medianGap}×.</p>
   </div>;
 }
 
 /** Hook Roast: the user's hook beside the closest viral hooks, then three rewrites tied to a real hook. */
 function HookSection({ report }: { report: NonNullable<RoastResult['hook']> }) {
   return <section className="roast-wall roast-hooks">
-    <div className="roast-section-head"><div><p className="roast-kicker">Side by side</p><h3>Your hook, then the closest hooks that went viral</h3></div></div>
+    <div className="roast-section-head"><div><p className="roast-kicker">Side by side</p><h3>Closest hooks that went viral</h3></div></div>
     {report.source === 'caption' && <p className="roast-credit">Read from the TikTok caption. Paste the spoken first line for a sharper roast.</p>}
     <div className="roast-strip">
       <HookTile mine card={{ hook: report.text, brand: '', views: 0, platform: '', postedAt: '', url: '', type: report.type, evidence: 'measured' }} />
@@ -221,7 +229,7 @@ function HookSection({ report }: { report: NonNullable<RoastResult['hook']> }) {
       <h3 className="roast-subhead">Three rewrites</h3>
       <ol className="roast-rewrites">{report.rewrites.map(r => <li key={r.text}>
         <p>“{r.text}”</p>
-        <span>{r.pattern}{r.ref && <> · from <a href={r.ref.url} target="_blank" rel="noopener noreferrer">{r.ref.brand.split(/\s[-–—:]\s|:\s/)[0]}, {views(r.ref.views)} views</a></>}</span>
+        <span>{r.ref ? <>like <a href={r.ref.url} target="_blank" rel="noopener noreferrer">{appName(r.ref.brand)}, {views(r.ref.views)}</a></> : r.pattern}</span>
       </li>)}</ol>
     </>}
     {report.claims.length > 0 && <details className="roast-claims"><summary>Hooks practitioners shared on X this month (their numbers, not measured)</summary>

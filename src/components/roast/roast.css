@@ -256,3 +256,22 @@
 .roast-twin-pair small{font-size:12px;color:var(--dim)}
 .roast-twin-gap{align-self:center;font:700 22px var(--font-geist-mono),monospace;color:#ffb08f}
 @media (max-width:640px){.roast-twin-pair{grid-template-columns:1fr}.roast-twin-gap{justify-self:center}}
+/* Real first frames: the viral line is already on screen */
+.roast-hook-frame{display:block;width:100%;aspect-ratio:9/16;height:auto;object-fit:cover;border-radius:18px;border:1px solid var(--line-strong);background:#0b0b0e}
+.roast-hook-tile>a{display:block;border-radius:18px}.roast-hook-tile>a:hover .roast-hook-frame{border-color:#ff8a57}
+.roast-hook-stage .roast-hook-tile .roast-hook-frame{height:217px;width:122px}
+.roast-hooks .roast-hook-tile .roast-hook-frame{width:168px;height:299px}
+.roast-hooks .roast-hook-you .roast-hook-caption{height:299px}
+.roast-twin-pair{grid-template-columns:auto auto auto;justify-content:start;align-items:center}
+.roast-twin-side{display:grid!important;gap:6px;justify-items:start;padding:0!important;background:none!important;border:0!important}
+.roast-twin-side .roast-hook-frame{width:150px;height:267px}
+.roast-twin-side.win .roast-hook-frame{border:2px solid #1f5134}.roast-twin-side.lose .roast-hook-frame{border:2px solid #4a2b1e}
+.roast-twin-side.win b{color:#86efac}.roast-twin-side.lose b{color:#ffb4a1}
+.roast-twin-gap{font-size:30px;padding:0 6px}
+@media (max-width:640px){
+  .roast-hook-stage .roast-hook-tile .roast-hook-frame{width:98px;height:174px}
+  .roast-hooks .roast-hook-tile .roast-hook-frame{width:150px;height:267px}.roast-hooks .roast-hook-you .roast-hook-caption{height:267px}
+  .roast-twin-pair{grid-template-columns:1fr auto 1fr}.roast-twin-side .roast-hook-frame{width:100%;height:auto}.roast-twin-gap{font-size:22px;padding:0}
+}
+.roast-twin-side{max-width:150px}.roast-twin-side q{font-size:14px;line-height:1.35;font-weight:600;color:#f5f5f4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:640px){.roast-twin-side{max-width:none}}

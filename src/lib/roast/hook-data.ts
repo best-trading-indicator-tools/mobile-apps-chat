@@ -8,13 +8,13 @@ import { HOOK_TYPE_LABEL, hookFeatures, normalizeHookType, overlap, quantile, ty
 
 export type ReferenceHook = {
   id: string; category: string; hook: string; kind: 'spoken' | 'on-screen'; rawType: string; views: number; likes: number | null;
-  platform: 'TikTok' | 'Instagram'; brand: string; creator: string; postedAt: string; language: string | null; measuredAt: string | null; format: string | null; page: string; post: string;
+  platform: 'TikTok' | 'Instagram'; brand: string; creator: string; postedAt: string; language: string | null; measuredAt: string | null; format: string | null; page: string; post: string; cover?: string;
 };
 export type HookClaim = { author: string; handle: string; url: string; postedAt: string; app: string | null; hook: string; exact: boolean; views: number | null; saves?: number; note: string };
 export type NewsletterLine = { publisher: string; title: string; url: string; date: string; app: string | null; hook: string; views: number | null; note: string };
 export type HookCategory = { id: string; label: string };
 
-export type TwinPost = { id: string; hook: string; rawType: string; format: string; views: number; postedAt: string; measuredAt: string; ageDays: number; page: string; post: string };
+export type TwinPost = { id: string; hook: string; rawType: string; format: string; views: number; postedAt: string; measuredAt: string; ageDays: number; page: string; post: string; cover?: string };
 export type TwinAccount = { creator: string; brand: string; category: string; platform: string; posts: TwinPost[] };
 type Base = { twins: { checkedAt: string; method: string; limits: string; accounts: TwinAccount[] }; checkedAt: string; window: { from: string; to: string }; categories: HookCategory[]; hooks: ReferenceHook[]; claims: HookClaim[]; newsletter: NewsletterLine[];
   sources: Record<string, { name: string; url: string; evidence: string; method: string; limits: string }> };
@@ -99,7 +99,7 @@ export const viewsLabel = (n: number) => formatCount(n);
 // line; its value is the median of its posts. The gap between the best and worst line only means something
 // next to the spread of the same line reposted on the same account, so both are computed.
 const lineKey = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
-export type TwinLine = { hook: string; posts: number; views: number; min: number; max: number; url: string };
+export type TwinLine = { hook: string; posts: number; views: number; min: number; max: number; url: string; image?: string };
 export type TwinStats = { account: TwinAccount; format: string; posts: number; best: TwinLine; worst: TwinLine; gap: number; repost: TwinLine | null; spread: number | null };
 const round1 = (n: number) => Math.round(n * 10) / 10;
 /** The account's most common format (ties: the one with more views); only those posts are compared. */
@@ -116,7 +116,7 @@ export function twinStats(account: TwinAccount): TwinStats | null {
   for (const p of posts) groups.set(lineKey(p.hook), [...(groups.get(lineKey(p.hook)) ?? []), p]);
   const lines: TwinLine[] = [...groups.values()].map(ps => {
     const v = ps.map(p => p.views), top = [...ps].sort((a, b) => b.views - a.views)[0];
-    return { hook: top.hook, posts: ps.length, views: median(v) ?? 0, min: Math.min(...v), max: Math.max(...v), url: top.page };
+    return { hook: top.hook, posts: ps.length, views: median(v) ?? 0, min: Math.min(...v), max: Math.max(...v), url: top.page, image: top.cover };
   });
   if (lines.length < 2) return null;
   const sorted = [...lines].sort((a, b) => b.views - a.views || a.hook.localeCompare(b.hook));

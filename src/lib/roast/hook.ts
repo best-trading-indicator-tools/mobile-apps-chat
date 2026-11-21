@@ -20,7 +20,7 @@ const SECTIONS = [
 ];
 const MAX_OUTPUT = 1800;
 
-export const card = (h: TypedHook): HookCard => ({ hook: h.hook, brand: h.brand, views: h.views, platform: h.platform, postedAt: h.postedAt, url: h.page, type: HOOK_TYPE_LABEL[h.type], evidence: 'measured' });
+export const card = (h: TypedHook): HookCard => ({ hook: h.hook, brand: h.brand, views: h.views, platform: h.platform, postedAt: h.postedAt, url: h.page, type: HOOK_TYPE_LABEL[h.type], evidence: 'measured', image: h.cover });
 
 const VIDEO_URL = /^https?:\/\/(?:www\.|vm\.|vt\.|m\.)?(tiktok\.com|instagram\.com)\/\S+$/i;
 const postKey = (url: string) => /\/(?:video|reel|reels|p)\/([\w-]+)/.exec(url)?.[1] ?? null;
@@ -45,7 +45,7 @@ export async function resolveHook(input: string, signal: AbortSignal): Promise<{
 
 const twinCard = (t: TwinStats, category: string): HookTwin => ({ creator: t.account.creator, brand: t.account.brand, platform: t.account.platform, format: t.format,
   category: categoryLabel(t.account.category), sameCategory: t.account.category === category,
-  best: { hook: t.best.hook, posts: t.best.posts, views: t.best.views, url: t.best.url }, worst: { hook: t.worst.hook, posts: t.worst.posts, views: t.worst.views, url: t.worst.url },
+  best: { hook: t.best.hook, posts: t.best.posts, views: t.best.views, url: t.best.url, image: t.best.image }, worst: { hook: t.worst.hook, posts: t.worst.posts, views: t.worst.views, url: t.worst.url, image: t.worst.image },
   gap: t.gap, repost: t.repost && t.spread !== null ? { hook: t.repost.hook, posts: t.repost.posts, min: t.repost.min, max: t.repost.max, spread: t.spread } : null, summary: twinSummary() });
 
 export async function roastHook(input: { hook: string; category: string; app: string; about: string }, request: Request, signal: AbortSignal): Promise<RoastResult | RoastError> {

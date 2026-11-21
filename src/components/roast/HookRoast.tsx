@@ -5,7 +5,7 @@ import type { RoastResult } from '@/lib/roast/types';
 import { trackToolAction } from '@/lib/datafast-browser';
 import { recordRoast, RoastProgress, RoastReport, type HistoryRow, type RoastMentor } from './RoastReport';
 
-export type HookTile = { hook: string; brand: string; views: string; platform: string; url: string };
+export type HookTile = { hook: string; brand: string; views: string; platform: string; url: string; image?: string };
 const MAX = 280;
 const EXAMPLES = [
   { label: 'A weak one', hook: 'Introducing FitPlan, the AI workout app that helps you reach your goals', category: 'health-fitness', app: 'FitPlan' },
@@ -47,8 +47,11 @@ export function HookRoast({ roster, categories, tiles }: { roster: RoastMentor[]
         <figcaption>You</figcaption>
       </figure>
       {tiles.slice(0, 3).map((t, i) => <figure key={t.url} className={`roast-hook-tile roast-phone-${i}`}>
-        <span className="roast-hook-caption">{t.hook}</span>
-        <figcaption><span><b>{t.views}</b> views</span><small>{t.brand} · {t.platform}</small></figcaption>
+        {t.image
+          // eslint-disable-next-line @next/next/no-img-element -- stored first frame of the video
+          ? <img className="roast-hook-frame" src={t.image} alt="" width={270} height={480} />
+          : <span className="roast-hook-caption">{t.hook}</span>}
+        <figcaption><span><b>{t.views}</b> views</span><small>{t.brand}</small></figcaption>
       </figure>)}
     </div>
     <form className="roast-form" onSubmit={roast} aria-busy={busy}>

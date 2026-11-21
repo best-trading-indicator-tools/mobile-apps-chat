@@ -7,11 +7,11 @@ export type RoastComparison = { id: string; label: string; you: string; peers: s
 export type RoastSection = { id: string; title: string; score: number; roast: string; fix: string; sources: string[] };
 export type RoastSlot = { slot: number; headline: string; verdict: 'keep' | 'tweak' | 'replace'; reason: string };
 /** A real hook with measured views (Hook Roast). `ref` ties a rewrite to the hook whose pattern it borrows. */
-export type HookCard = { hook: string; brand: string; views: number; platform: string; postedAt: string; url: string; type: string; evidence: 'measured' | 'practitioner-claim' | 'newsletter-reported'; who?: string };
+export type HookCard = { hook: string; brand: string; views: number; platform: string; postedAt: string; url: string; type: string; evidence: 'measured' | 'practitioner-claim' | 'newsletter-reported'; who?: string; image?: string };
 export type HookReport = { text: string; source: 'typed' | 'base' | 'caption'; type: string; words: number; closest: HookCard[]; rewrites: { text: string; pattern: string; ref?: HookCard }[]; claims: HookCard[]; month: { count: number; label: string }; twin?: HookTwin };
 /** One account, one app, one format: its best and worst opening line, and how much the same line varies when reposted. */
 export type HookTwin = { creator: string; brand: string; platform: string; format: string; category: string; sameCategory: boolean;
-  best: { hook: string; posts: number; views: number; url: string }; worst: { hook: string; posts: number; views: number; url: string }; gap: number;
+  best: { hook: string; posts: number; views: number; url: string; image?: string }; worst: { hook: string; posts: number; views: number; url: string; image?: string }; gap: number;
   repost: { hook: string; posts: number; min: number; max: number; spread: number } | null; summary: { accounts: number; posts: number; medianGap: number; medianSpread: number | null; withReposts: number; biggerThanReposts: number } };
 export type RoastPeer = { name: string; image: string; width: number; height: number; caption: string; facts: string[]; href?: string; closest?: boolean };
 export type RoastResult = {

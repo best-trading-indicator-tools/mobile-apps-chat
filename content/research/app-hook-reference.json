@@ -12,7 +12,8 @@
    "url": "https://darkugc.com",
    "evidence": "measured",
    "method": "For each category, the top hooks by views among app UGC videos posted in the 90 days to 2026-11-21 with at least 300K views (DarkUGC MCP top_hooks, sorted by views; up to 36 per category), plus every app hook over 1M views posted in the last 30 days. Hook text is the spoken opening line when DarkUGC transcribed one, otherwise the on-screen text. Hook type is DarkUGC's automated label. Exact view, like and comment counts were then read from each public darkugc.com video page on 2026-11-21.",
-   "limits": "Views are DarkUGC's latest stored count, captured on the measuredAt date, not live. The library tracks small creator accounts posting for apps, not every app video. Selecting the most-viewed hooks shows what viral hooks look like, not which hook causes views; a category can be dominated by one brand's creator network (Social: FollowSpy; Entertainment: Peekie; Finance: Kalshi; Developer tools: Composio). Hook types are automated labels. Non-English hooks are kept as posted."
+   "limits": "Views are DarkUGC's latest stored count, captured on the measuredAt date, not live. The library tracks small creator accounts posting for apps, not every app video. Selecting the most-viewed hooks shows what viral hooks look like, not which hook causes views; a category can be dominated by one brand's creator network (Social: FollowSpy; Entertainment: Peekie; Finance: Kalshi; Developer tools: Composio). Hook types are automated labels. Non-English hooks are kept as posted.",
+   "covers": "The first frame of each video, from DarkUGC's public thumbnail of the post (/api/library/media/<id>/thumb), resized to 270×480 WebP on 2026-11-21 and shown with a link to the video page. No overlay, crop of the frame only."
   },
   "x": {
    "name": "Posts on X found with Grok",
@@ -122,7 +123,8 @@
    "format": "Problem → app answer",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dd2t6QhM9m6",
-   "post": "https://www.instagram.com/reel/Dd2t6QhM9m6/"
+   "post": "https://www.instagram.com/reel/Dd2t6QhM9m6/",
+   "cover": "/research/app-hooks/ig-Dd2t6QhM9m6.webp"
   },
   {
    "id": "ig-DcibDXKCYF3",
@@ -143,7 +145,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DcibDXKCYF3",
-   "post": "https://www.instagram.com/reel/DcibDXKCYF3/"
+   "post": "https://www.instagram.com/reel/DcibDXKCYF3/",
+   "cover": "/research/app-hooks/ig-DcibDXKCYF3.webp"
   },
   {
    "id": "tt-7691355585903709470",
@@ -164,7 +167,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7691355585903709470",
-   "post": "https://www.tiktok.com/@mark_startupguide/video/7691355585903709470"
+   "post": "https://www.tiktok.com/@mark_startupguide/video/7691355585903709470",
+   "cover": "/research/app-hooks/tt-7691355585903709470.webp"
   },
   {
    "id": "tt-7690896886890368269",
@@ -185,7 +189,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7690896886890368269",
-   "post": "https://www.tiktok.com/@michaelholso/video/7690896886890368269"
+   "post": "https://www.tiktok.com/@michaelholso/video/7690896886890368269",
+   "cover": "/research/app-hooks/tt-7690896886890368269.webp"
   },
   {
    "id": "tt-7681935186233265428",
@@ -206,7 +211,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681935186233265428",
-   "post": "https://www.tiktok.com/@hustlewithchacha1/video/7681935186233265428"
+   "post": "https://www.tiktok.com/@hustlewithchacha1/video/7681935186233265428",
+   "cover": "/research/app-hooks/tt-7681935186233265428.webp"
   },
   {
    "id": "ig-DcuRYlnFWsu",
@@ -227,7 +233,8 @@
    "format": "Tips & lessons",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DcuRYlnFWsu",
-   "post": "https://www.instagram.com/reel/DcuRYlnFWsu/"
+   "post": "https://www.instagram.com/reel/DcuRYlnFWsu/",
+   "cover": "/research/app-hooks/ig-DcuRYlnFWsu.webp"
   },
   {
    "id": "tt-7691301493000916237",
@@ -248,7 +255,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7691301493000916237",
-   "post": "https://www.tiktok.com/@michaelholso/video/7691301493000916237"
+   "post": "https://www.tiktok.com/@michaelholso/video/7691301493000916237",
+   "cover": "/research/app-hooks/tt-7691301493000916237.webp"
   },
   {
    "id": "ig-DePvmz6xgzD",
@@ -269,7 +277,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DePvmz6xgzD",
-   "post": "https://www.instagram.com/reel/DePvmz6xgzD/"
+   "post": "https://www.instagram.com/reel/DePvmz6xgzD/",
+   "cover": "/research/app-hooks/ig-DePvmz6xgzD.webp"
   },
   {
    "id": "ig-Dd-Kku6xDCd",
@@ -290,7 +299,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dd-Kku6xDCd",
-   "post": "https://www.instagram.com/reel/Dd-Kku6xDCd/"
+   "post": "https://www.instagram.com/reel/Dd-Kku6xDCd/",
+   "cover": "/research/app-hooks/ig-Dd-Kku6xDCd.webp"
   },
   {
    "id": "tt-7693330436902161695",
@@ -311,7 +321,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7693330436902161695",
-   "post": "https://www.tiktok.com/@susanvibecodes/video/7693330436902161695"
+   "post": "https://www.tiktok.com/@susanvibecodes/video/7693330436902161695",
+   "cover": "/research/app-hooks/tt-7693330436902161695.webp"
   },
   {
    "id": "tt-7690142460353301773",
@@ -332,7 +343,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7690142460353301773",
-   "post": "https://www.tiktok.com/@maioney5/video/7690142460353301773"
+   "post": "https://www.tiktok.com/@maioney5/video/7690142460353301773",
+   "cover": "/research/app-hooks/tt-7690142460353301773.webp"
   },
   {
    "id": "tt-7689439027698715918",
@@ -353,7 +365,8 @@
    "format": "Input → AI result",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689439027698715918",
-   "post": "https://www.tiktok.com/@maioney5/video/7689439027698715918"
+   "post": "https://www.tiktok.com/@maioney5/video/7689439027698715918",
+   "cover": "/research/app-hooks/tt-7689439027698715918.webp"
   },
   {
    "id": "tt-7681866992361508110",
@@ -374,7 +387,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681866992361508110",
-   "post": "https://www.tiktok.com/@adrii.jamz/video/7681866992361508110"
+   "post": "https://www.tiktok.com/@adrii.jamz/video/7681866992361508110",
+   "cover": "/research/app-hooks/tt-7681866992361508110.webp"
   },
   {
    "id": "tt-7691536981939014943",
@@ -395,7 +409,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7691536981939014943",
-   "post": "https://www.tiktok.com/@shellyyy0707/video/7691536981939014943"
+   "post": "https://www.tiktok.com/@shellyyy0707/video/7691536981939014943",
+   "cover": "/research/app-hooks/tt-7691536981939014943.webp"
   },
   {
    "id": "ig-DeXpzHhuiSe",
@@ -416,7 +431,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeXpzHhuiSe",
-   "post": "https://www.instagram.com/reel/DeXpzHhuiSe/"
+   "post": "https://www.instagram.com/reel/DeXpzHhuiSe/",
+   "cover": "/research/app-hooks/ig-DeXpzHhuiSe.webp"
   },
   {
    "id": "tt-7690929617070263573",
@@ -437,7 +453,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7690929617070263573",
-   "post": "https://www.tiktok.com/@siimipie/video/7690929617070263573"
+   "post": "https://www.tiktok.com/@siimipie/video/7690929617070263573",
+   "cover": "/research/app-hooks/tt-7690929617070263573.webp"
   },
   {
    "id": "tt-7685037655188327711",
@@ -458,7 +475,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685037655188327711",
-   "post": "https://www.tiktok.com/@techwithliv7/video/7685037655188327711"
+   "post": "https://www.tiktok.com/@techwithliv7/video/7685037655188327711",
+   "cover": "/research/app-hooks/tt-7685037655188327711.webp"
   },
   {
    "id": "tt-7690352442759761184",
@@ -479,7 +497,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7690352442759761184",
-   "post": "https://www.tiktok.com/@dani.evans8/video/7690352442759761184"
+   "post": "https://www.tiktok.com/@dani.evans8/video/7690352442759761184",
+   "cover": "/research/app-hooks/tt-7690352442759761184.webp"
   },
   {
    "id": "ig-DcrweShN9YE",
@@ -500,7 +519,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DcrweShN9YE",
-   "post": "https://www.instagram.com/reel/DcrweShN9YE/"
+   "post": "https://www.instagram.com/reel/DcrweShN9YE/",
+   "cover": "/research/app-hooks/ig-DcrweShN9YE.webp"
   },
   {
    "id": "ig-DdzqllyghE_",
@@ -521,7 +541,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdzqllyghE_",
-   "post": "https://www.instagram.com/reel/DdzqllyghE_/"
+   "post": "https://www.instagram.com/reel/DdzqllyghE_/",
+   "cover": "/research/app-hooks/ig-DdzqllyghE_.webp"
   },
   {
    "id": "tt-7678677336337730823",
@@ -542,7 +563,8 @@
    "format": "Tips & lessons",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7678677336337730823",
-   "post": "https://www.tiktok.com/@methodswithdylan/video/7678677336337730823"
+   "post": "https://www.tiktok.com/@methodswithdylan/video/7678677336337730823",
+   "cover": "/research/app-hooks/tt-7678677336337730823.webp"
   },
   {
    "id": "tt-7693931696021835038",
@@ -563,7 +585,8 @@
    "format": "AI text prank",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7693931696021835038",
-   "post": "https://www.tiktok.com/@willow.pranked/video/7693931696021835038"
+   "post": "https://www.tiktok.com/@willow.pranked/video/7693931696021835038",
+   "cover": "/research/app-hooks/tt-7693931696021835038.webp"
   },
   {
    "id": "ig-DeiGVtUhKKm",
@@ -584,7 +607,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeiGVtUhKKm",
-   "post": "https://www.instagram.com/reel/DeiGVtUhKKm/"
+   "post": "https://www.instagram.com/reel/DeiGVtUhKKm/",
+   "cover": "/research/app-hooks/ig-DeiGVtUhKKm.webp"
   },
   {
    "id": "ig-Der5UrozwcW",
@@ -605,7 +629,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Der5UrozwcW",
-   "post": "https://www.instagram.com/reel/Der5UrozwcW/"
+   "post": "https://www.instagram.com/reel/Der5UrozwcW/",
+   "cover": "/research/app-hooks/ig-Der5UrozwcW.webp"
   },
   {
    "id": "tt-7689268419199274292",
@@ -626,7 +651,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689268419199274292",
-   "post": "https://www.tiktok.com/@larpingwgio/video/7689268419199274292"
+   "post": "https://www.tiktok.com/@larpingwgio/video/7689268419199274292",
+   "cover": "/research/app-hooks/tt-7689268419199274292.webp"
   },
   {
    "id": "tt-7689219198685285646",
@@ -647,7 +673,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689219198685285646",
-   "post": "https://www.tiktok.com/@oliviainthekitchen/video/7689219198685285646"
+   "post": "https://www.tiktok.com/@oliviainthekitchen/video/7689219198685285646",
+   "cover": "/research/app-hooks/tt-7689219198685285646.webp"
   },
   {
    "id": "tt-7691557014224358670",
@@ -668,7 +695,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7691557014224358670",
-   "post": "https://www.tiktok.com/@maioney5/video/7691557014224358670"
+   "post": "https://www.tiktok.com/@maioney5/video/7691557014224358670",
+   "cover": "/research/app-hooks/tt-7691557014224358670.webp"
   },
   {
    "id": "ig-De2eoeHhkaK",
@@ -689,7 +717,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/ig-De2eoeHhkaK",
-   "post": "https://www.instagram.com/reel/De2eoeHhkaK/"
+   "post": "https://www.instagram.com/reel/De2eoeHhkaK/",
+   "cover": "/research/app-hooks/ig-De2eoeHhkaK.webp"
   },
   {
    "id": "tt-7680305287823199502",
@@ -710,7 +739,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680305287823199502",
-   "post": "https://www.tiktok.com/@moxitaylor/video/7680305287823199502"
+   "post": "https://www.tiktok.com/@moxitaylor/video/7680305287823199502",
+   "cover": "/research/app-hooks/tt-7680305287823199502.webp"
   },
   {
    "id": "tt-7680412956332461326",
@@ -731,7 +761,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680412956332461326",
-   "post": "https://www.tiktok.com/@moxitaylor/video/7680412956332461326"
+   "post": "https://www.tiktok.com/@moxitaylor/video/7680412956332461326",
+   "cover": "/research/app-hooks/tt-7680412956332461326.webp"
   },
   {
    "id": "ig-De1P68AvppG",
@@ -752,7 +783,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/ig-De1P68AvppG",
-   "post": "https://www.instagram.com/reel/De1P68AvppG/"
+   "post": "https://www.instagram.com/reel/De1P68AvppG/",
+   "cover": "/research/app-hooks/ig-De1P68AvppG.webp"
   },
   {
    "id": "tt-7691773034335702302",
@@ -773,7 +805,8 @@
    "format": "AI text prank",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7691773034335702302",
-   "post": "https://www.tiktok.com/@jojo.aitools/video/7691773034335702302"
+   "post": "https://www.tiktok.com/@jojo.aitools/video/7691773034335702302",
+   "cover": "/research/app-hooks/tt-7691773034335702302.webp"
   },
   {
    "id": "tt-7696292384304336136",
@@ -794,7 +827,8 @@
    "format": "Reacts to the app",
    "language": "Tagalog",
    "page": "https://darkugc.com/video/tt-7696292384304336136",
-   "post": "https://www.tiktok.com/@neil_valeza24/video/7696292384304336136"
+   "post": "https://www.tiktok.com/@neil_valeza24/video/7696292384304336136",
+   "cover": "/research/app-hooks/tt-7696292384304336136.webp"
   },
   {
    "id": "tt-7699970509290720525",
@@ -815,7 +849,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7699970509290720525",
-   "post": "https://www.tiktok.com/@oliviainthekitchen/video/7699970509290720525"
+   "post": "https://www.tiktok.com/@oliviainthekitchen/video/7699970509290720525",
+   "cover": "/research/app-hooks/tt-7699970509290720525.webp"
   },
   {
    "id": "tt-7699143069198847246",
@@ -836,7 +871,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7699143069198847246",
-   "post": "https://www.tiktok.com/@mimi.jams/video/7699143069198847246"
+   "post": "https://www.tiktok.com/@mimi.jams/video/7699143069198847246",
+   "cover": "/research/app-hooks/tt-7699143069198847246.webp"
   },
   {
    "id": "tt-7682510634994453790",
@@ -857,7 +893,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7682510634994453790",
-   "post": "https://www.tiktok.com/@techwithliv7/video/7682510634994453790"
+   "post": "https://www.tiktok.com/@techwithliv7/video/7682510634994453790",
+   "cover": "/research/app-hooks/tt-7682510634994453790.webp"
   },
   {
    "id": "ig-DeSw5n8JSHE",
@@ -878,7 +915,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeSw5n8JSHE",
-   "post": "https://www.instagram.com/reel/DeSw5n8JSHE/"
+   "post": "https://www.instagram.com/reel/DeSw5n8JSHE/",
+   "cover": "/research/app-hooks/ig-DeSw5n8JSHE.webp"
   },
   {
    "id": "ig-DeS7dBSREXu",
@@ -899,7 +937,8 @@
    "format": "Text-message song",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeS7dBSREXu",
-   "post": "https://www.instagram.com/reel/DeS7dBSREXu/"
+   "post": "https://www.instagram.com/reel/DeS7dBSREXu/",
+   "cover": "/research/app-hooks/ig-DeS7dBSREXu.webp"
   },
   {
    "id": "tt-7685357085982313742",
@@ -920,7 +959,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685357085982313742",
-   "post": "https://www.tiktok.com/@jacobcreatesugc/video/7685357085982313742"
+   "post": "https://www.tiktok.com/@jacobcreatesugc/video/7685357085982313742",
+   "cover": "/research/app-hooks/tt-7685357085982313742.webp"
   },
   {
    "id": "ig-Dd4K63VKmsi",
@@ -941,7 +981,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dd4K63VKmsi",
-   "post": "https://www.instagram.com/reel/Dd4K63VKmsi/"
+   "post": "https://www.instagram.com/reel/Dd4K63VKmsi/",
+   "cover": "/research/app-hooks/ig-Dd4K63VKmsi.webp"
   },
   {
    "id": "ig-DfqFmoIOs18",
@@ -962,7 +1003,8 @@
    "format": "Other",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DfqFmoIOs18",
-   "post": "https://www.instagram.com/reel/DfqFmoIOs18/"
+   "post": "https://www.instagram.com/reel/DfqFmoIOs18/",
+   "cover": "/research/app-hooks/ig-DfqFmoIOs18.webp"
   },
   {
    "id": "ig-Dfsx_zyNn8f",
@@ -983,7 +1025,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dfsx_zyNn8f",
-   "post": "https://www.instagram.com/reel/Dfsx_zyNn8f/"
+   "post": "https://www.instagram.com/reel/Dfsx_zyNn8f/",
+   "cover": "/research/app-hooks/ig-Dfsx_zyNn8f.webp"
   },
   {
    "id": "tt-7709869143092235533",
@@ -1004,7 +1047,8 @@
    "format": "Input → AI result",
    "language": "No speech",
    "page": "https://darkugc.com/video/tt-7709869143092235533",
-   "post": "https://www.tiktok.com/@maioney5/video/7709869143092235533"
+   "post": "https://www.tiktok.com/@maioney5/video/7709869143092235533",
+   "cover": "/research/app-hooks/tt-7709869143092235533.webp"
   },
   {
    "id": "tt-7681110285658213652",
@@ -1025,7 +1069,8 @@
    "format": "Storytime & rant",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681110285658213652",
-   "post": "https://www.tiktok.com/@alessio.hackss/video/7681110285658213652"
+   "post": "https://www.tiktok.com/@alessio.hackss/video/7681110285658213652",
+   "cover": "/research/app-hooks/tt-7681110285658213652.webp"
   },
   {
    "id": "tt-7696006452212665622",
@@ -1046,7 +1091,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7696006452212665622",
-   "post": "https://www.tiktok.com/@kai.clm444/video/7696006452212665622"
+   "post": "https://www.tiktok.com/@kai.clm444/video/7696006452212665622",
+   "cover": "/research/app-hooks/tt-7696006452212665622.webp"
   },
   {
    "id": "tt-7681522595824422165",
@@ -1067,7 +1113,8 @@
    "format": "Storytime & rant",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681522595824422165",
-   "post": "https://www.tiktok.com/@alessio.hackss/video/7681522595824422165"
+   "post": "https://www.tiktok.com/@alessio.hackss/video/7681522595824422165",
+   "cover": "/research/app-hooks/tt-7681522595824422165.webp"
   },
   {
    "id": "tt-7679452206931741972",
@@ -1088,7 +1135,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7679452206931741972",
-   "post": "https://www.tiktok.com/@alessio.hackss/video/7679452206931741972"
+   "post": "https://www.tiktok.com/@alessio.hackss/video/7679452206931741972",
+   "cover": "/research/app-hooks/tt-7679452206931741972.webp"
   },
   {
    "id": "tt-7684856725291142421",
@@ -1109,7 +1157,8 @@
    "format": "Storytime & rant",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7684856725291142421",
-   "post": "https://www.tiktok.com/@alessio.hackss/video/7684856725291142421"
+   "post": "https://www.tiktok.com/@alessio.hackss/video/7684856725291142421",
+   "cover": "/research/app-hooks/tt-7684856725291142421.webp"
   },
   {
    "id": "tt-7688900698834029857",
@@ -1130,7 +1179,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7688900698834029857",
-   "post": "https://www.tiktok.com/@creating.kj/video/7688900698834029857"
+   "post": "https://www.tiktok.com/@creating.kj/video/7688900698834029857",
+   "cover": "/research/app-hooks/tt-7688900698834029857.webp"
   },
   {
    "id": "tt-7687236064091606293",
@@ -1151,7 +1201,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7687236064091606293",
-   "post": "https://www.tiktok.com/@alessio.hackss/video/7687236064091606293"
+   "post": "https://www.tiktok.com/@alessio.hackss/video/7687236064091606293",
+   "cover": "/research/app-hooks/tt-7687236064091606293.webp"
   },
   {
    "id": "tt-7688894741466975509",
@@ -1172,7 +1223,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7688894741466975509",
-   "post": "https://www.tiktok.com/@alessio.hackss/video/7688894741466975509"
+   "post": "https://www.tiktok.com/@alessio.hackss/video/7688894741466975509",
+   "cover": "/research/app-hooks/tt-7688894741466975509.webp"
   },
   {
    "id": "tt-7682181975486074125",
@@ -1193,7 +1245,8 @@
    "format": "Storytime & rant",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7682181975486074125",
-   "post": "https://www.tiktok.com/@chriscompi/video/7682181975486074125"
+   "post": "https://www.tiktok.com/@chriscompi/video/7682181975486074125",
+   "cover": "/research/app-hooks/tt-7682181975486074125.webp"
   },
   {
    "id": "ig-Dc7Z-oiOErn",
@@ -1214,7 +1267,8 @@
    "format": "Storytime & rant",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dc7Z-oiOErn",
-   "post": "https://www.instagram.com/reel/Dc7Z-oiOErn/"
+   "post": "https://www.instagram.com/reel/Dc7Z-oiOErn/",
+   "cover": "/research/app-hooks/ig-Dc7Z-oiOErn.webp"
   },
   {
    "id": "ig-Dec88-WS8n_",
@@ -1235,7 +1289,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dec88-WS8n_",
-   "post": "https://www.instagram.com/reel/Dec88-WS8n_/"
+   "post": "https://www.instagram.com/reel/Dec88-WS8n_/",
+   "cover": "/research/app-hooks/ig-Dec88-WS8n_.webp"
   },
   {
    "id": "ig-DdFKV7oSmQY",
@@ -1256,7 +1311,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdFKV7oSmQY",
-   "post": "https://www.instagram.com/reel/DdFKV7oSmQY/"
+   "post": "https://www.instagram.com/reel/DdFKV7oSmQY/",
+   "cover": "/research/app-hooks/ig-DdFKV7oSmQY.webp"
   },
   {
    "id": "tt-7692012462790544660",
@@ -1277,7 +1333,8 @@
    "format": "Explainer + screen",
    "language": "Indonesian",
    "page": "https://darkugc.com/video/tt-7692012462790544660",
-   "post": "https://www.tiktok.com/@petteryanto_tech/video/7692012462790544660"
+   "post": "https://www.tiktok.com/@petteryanto_tech/video/7692012462790544660",
+   "cover": "/research/app-hooks/tt-7692012462790544660.webp"
   },
   {
    "id": "ig-Dc8LKE0hjss",
@@ -1298,7 +1355,8 @@
    "format": "Acted sketch",
    "language": "Hindi",
    "page": "https://darkugc.com/video/ig-Dc8LKE0hjss",
-   "post": "https://www.instagram.com/reel/Dc8LKE0hjss/"
+   "post": "https://www.instagram.com/reel/Dc8LKE0hjss/",
+   "cover": "/research/app-hooks/ig-Dc8LKE0hjss.webp"
   },
   {
    "id": "ig-Ddt6M7XIIyt",
@@ -1319,7 +1377,8 @@
    "format": "App talks back",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Ddt6M7XIIyt",
-   "post": "https://www.instagram.com/reel/Ddt6M7XIIyt/"
+   "post": "https://www.instagram.com/reel/Ddt6M7XIIyt/",
+   "cover": "/research/app-hooks/ig-Ddt6M7XIIyt.webp"
   },
   {
    "id": "tt-7693222387138989342",
@@ -1340,7 +1399,8 @@
    "format": "Tips & lessons",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7693222387138989342",
-   "post": "https://www.tiktok.com/@tommy.learningspanish/video/7693222387138989342"
+   "post": "https://www.tiktok.com/@tommy.learningspanish/video/7693222387138989342",
+   "cover": "/research/app-hooks/tt-7693222387138989342.webp"
   },
   {
    "id": "tt-7675265085740289288",
@@ -1361,7 +1421,8 @@
    "format": "Explainer + screen",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7675265085740289288",
-   "post": "https://www.tiktok.com/@bycovii/video/7675265085740289288"
+   "post": "https://www.tiktok.com/@bycovii/video/7675265085740289288",
+   "cover": "/research/app-hooks/tt-7675265085740289288.webp"
   },
   {
    "id": "ig-Dd4agx4v3Lh",
@@ -1382,7 +1443,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dd4agx4v3Lh",
-   "post": "https://www.instagram.com/reel/Dd4agx4v3Lh/"
+   "post": "https://www.instagram.com/reel/Dd4agx4v3Lh/",
+   "cover": "/research/app-hooks/ig-Dd4agx4v3Lh.webp"
   },
   {
    "id": "tt-7680436856638426388",
@@ -1403,7 +1465,8 @@
    "format": "App talks back",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7680436856638426388",
-   "post": "https://www.tiktok.com/@spanishwithmel/video/7680436856638426388"
+   "post": "https://www.tiktok.com/@spanishwithmel/video/7680436856638426388",
+   "cover": "/research/app-hooks/tt-7680436856638426388.webp"
   },
   {
    "id": "ig-DeLszeTM2pT",
@@ -1424,7 +1487,8 @@
    "format": "App talks back",
    "language": "Korean",
    "page": "https://darkugc.com/video/ig-DeLszeTM2pT",
-   "post": "https://www.instagram.com/reel/DeLszeTM2pT/"
+   "post": "https://www.instagram.com/reel/DeLszeTM2pT/",
+   "cover": "/research/app-hooks/ig-DeLszeTM2pT.webp"
   },
   {
    "id": "ig-Dd-vX_auION",
@@ -1445,7 +1509,8 @@
    "format": "App talks back",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dd-vX_auION",
-   "post": "https://www.instagram.com/reel/Dd-vX_auION/"
+   "post": "https://www.instagram.com/reel/Dd-vX_auION/",
+   "cover": "/research/app-hooks/ig-Dd-vX_auION.webp"
   },
   {
    "id": "ig-DdhpimWoUVF",
@@ -1466,7 +1531,8 @@
    "format": "App talks back",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdhpimWoUVF",
-   "post": "https://www.instagram.com/reel/DdhpimWoUVF/"
+   "post": "https://www.instagram.com/reel/DdhpimWoUVF/",
+   "cover": "/research/app-hooks/ig-DdhpimWoUVF.webp"
   },
   {
    "id": "ig-DeRKlGix7NK",
@@ -1487,7 +1553,8 @@
    "format": "App talks back",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeRKlGix7NK",
-   "post": "https://www.instagram.com/reel/DeRKlGix7NK/"
+   "post": "https://www.instagram.com/reel/DeRKlGix7NK/",
+   "cover": "/research/app-hooks/ig-DeRKlGix7NK.webp"
   },
   {
    "id": "tt-7688865329589570829",
@@ -1508,7 +1575,8 @@
    "format": "Dance, lip-sync & pose",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7688865329589570829",
-   "post": "https://www.tiktok.com/@kevinbestudying/video/7688865329589570829"
+   "post": "https://www.tiktok.com/@kevinbestudying/video/7688865329589570829",
+   "cover": "/research/app-hooks/tt-7688865329589570829.webp"
   },
   {
    "id": "ig-Ddu0PFlA8uI",
@@ -1529,7 +1597,8 @@
    "format": "Secret AI helper",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Ddu0PFlA8uI",
-   "post": "https://www.instagram.com/reel/Ddu0PFlA8uI/"
+   "post": "https://www.instagram.com/reel/Ddu0PFlA8uI/",
+   "cover": "/research/app-hooks/ig-Ddu0PFlA8uI.webp"
   },
   {
    "id": "ig-DdvvEO4J040",
@@ -1550,7 +1619,8 @@
    "format": "App talks back",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdvvEO4J040",
-   "post": "https://www.instagram.com/reel/DdvvEO4J040/"
+   "post": "https://www.instagram.com/reel/DdvvEO4J040/",
+   "cover": "/research/app-hooks/ig-DdvvEO4J040.webp"
   },
   {
    "id": "tt-7705542056826998029",
@@ -1571,7 +1641,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7705542056826998029",
-   "post": "https://www.tiktok.com/@aniportuguese/video/7705542056826998029"
+   "post": "https://www.tiktok.com/@aniportuguese/video/7705542056826998029",
+   "cover": "/research/app-hooks/tt-7705542056826998029.webp"
   },
   {
    "id": "tt-7683538123434790177",
@@ -1592,7 +1663,8 @@
    "format": "Explainer + screen",
    "language": "French",
    "page": "https://darkugc.com/video/tt-7683538123434790177",
-   "post": "https://www.tiktok.com/@learnwithlanto/video/7683538123434790177"
+   "post": "https://www.tiktok.com/@learnwithlanto/video/7683538123434790177",
+   "cover": "/research/app-hooks/tt-7683538123434790177.webp"
   },
   {
    "id": "ig-DeX1ofwuO57",
@@ -1613,7 +1685,8 @@
    "format": "Dance, lip-sync & pose",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeX1ofwuO57",
-   "post": "https://www.instagram.com/reel/DeX1ofwuO57/"
+   "post": "https://www.instagram.com/reel/DeX1ofwuO57/",
+   "cover": "/research/app-hooks/ig-DeX1ofwuO57.webp"
   },
   {
    "id": "tt-7685738259632098593",
@@ -1634,7 +1707,8 @@
    "format": "App talks back",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685738259632098593",
-   "post": "https://www.tiktok.com/@irene.learns.english/video/7685738259632098593"
+   "post": "https://www.tiktok.com/@irene.learns.english/video/7685738259632098593",
+   "cover": "/research/app-hooks/tt-7685738259632098593.webp"
   },
   {
    "id": "tt-7676402992773369096",
@@ -1655,7 +1729,8 @@
    "format": "Problem → app answer",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7676402992773369096",
-   "post": "https://www.tiktok.com/@phila.shangeee/video/7676402992773369096"
+   "post": "https://www.tiktok.com/@phila.shangeee/video/7676402992773369096",
+   "cover": "/research/app-hooks/tt-7676402992773369096.webp"
   },
   {
    "id": "ig-DdPgSzHS8Zf",
@@ -1676,7 +1751,8 @@
    "format": "Dance, lip-sync & pose",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdPgSzHS8Zf",
-   "post": "https://www.instagram.com/reel/DdPgSzHS8Zf/"
+   "post": "https://www.instagram.com/reel/DdPgSzHS8Zf/",
+   "cover": "/research/app-hooks/ig-DdPgSzHS8Zf.webp"
   },
   {
    "id": "ig-DdBnuq4zRHs",
@@ -1697,7 +1773,8 @@
    "format": "Dance, lip-sync & pose",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdBnuq4zRHs",
-   "post": "https://www.instagram.com/reel/DdBnuq4zRHs/"
+   "post": "https://www.instagram.com/reel/DdBnuq4zRHs/",
+   "cover": "/research/app-hooks/ig-DdBnuq4zRHs.webp"
   },
   {
    "id": "tt-7687717492814335262",
@@ -1718,7 +1795,8 @@
    "format": "Lyric translation reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7687717492814335262",
-   "post": "https://www.tiktok.com/@emma.slowlyfluent/video/7687717492814335262"
+   "post": "https://www.tiktok.com/@emma.slowlyfluent/video/7687717492814335262",
+   "cover": "/research/app-hooks/tt-7687717492814335262.webp"
   },
   {
    "id": "tt-7687619554079493409",
@@ -1739,7 +1817,8 @@
    "format": "App talks back",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7687619554079493409",
-   "post": "https://www.tiktok.com/@irene.learns.english/video/7687619554079493409"
+   "post": "https://www.tiktok.com/@irene.learns.english/video/7687619554079493409",
+   "cover": "/research/app-hooks/tt-7687619554079493409.webp"
   },
   {
    "id": "ig-DeVDn3-SJnY",
@@ -1760,7 +1839,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeVDn3-SJnY",
-   "post": "https://www.instagram.com/reel/DeVDn3-SJnY/"
+   "post": "https://www.instagram.com/reel/DeVDn3-SJnY/",
+   "cover": "/research/app-hooks/ig-DeVDn3-SJnY.webp"
   },
   {
    "id": "ig-DdGwKNyJ2NZ",
@@ -1781,7 +1861,8 @@
    "format": "App talks back",
    "language": "Arabic",
    "page": "https://darkugc.com/video/ig-DdGwKNyJ2NZ",
-   "post": "https://www.instagram.com/reel/DdGwKNyJ2NZ/"
+   "post": "https://www.instagram.com/reel/DdGwKNyJ2NZ/",
+   "cover": "/research/app-hooks/ig-DdGwKNyJ2NZ.webp"
   },
   {
    "id": "tt-7682439164587019538",
@@ -1802,7 +1883,8 @@
    "format": "App talks back",
    "language": "Thai",
    "page": "https://darkugc.com/video/tt-7682439164587019538",
-   "post": "https://www.tiktok.com/@angellingojourney/video/7682439164587019538"
+   "post": "https://www.tiktok.com/@angellingojourney/video/7682439164587019538",
+   "cover": "/research/app-hooks/tt-7682439164587019538.webp"
   },
   {
    "id": "tt-7689923613176122656",
@@ -1823,7 +1905,8 @@
    "format": "Reacts to the app",
    "language": "German",
    "page": "https://darkugc.com/video/tt-7689923613176122656",
-   "post": "https://www.tiktok.com/@studytipsbyemma/video/7689923613176122656"
+   "post": "https://www.tiktok.com/@studytipsbyemma/video/7689923613176122656",
+   "cover": "/research/app-hooks/tt-7689923613176122656.webp"
   },
   {
    "id": "tt-7682510771317640462",
@@ -1844,7 +1927,8 @@
    "format": "App talks back",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7682510771317640462",
-   "post": "https://www.tiktok.com/@nialearns/video/7682510771317640462"
+   "post": "https://www.tiktok.com/@nialearns/video/7682510771317640462",
+   "cover": "/research/app-hooks/tt-7682510771317640462.webp"
   },
   {
    "id": "tt-7703298517179141389",
@@ -1865,7 +1949,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7703298517179141389",
-   "post": "https://www.tiktok.com/@aniportuguese/video/7703298517179141389"
+   "post": "https://www.tiktok.com/@aniportuguese/video/7703298517179141389",
+   "cover": "/research/app-hooks/tt-7703298517179141389.webp"
   },
   {
    "id": "tt-7704773982381198605",
@@ -1886,7 +1971,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7704773982381198605",
-   "post": "https://www.tiktok.com/@aniportuguese/video/7704773982381198605"
+   "post": "https://www.tiktok.com/@aniportuguese/video/7704773982381198605",
+   "cover": "/research/app-hooks/tt-7704773982381198605.webp"
   },
   {
    "id": "ig-DfBaJkKu23j",
@@ -1907,7 +1993,8 @@
    "format": "App talks back",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DfBaJkKu23j",
-   "post": "https://www.instagram.com/reel/DfBaJkKu23j/"
+   "post": "https://www.instagram.com/reel/DfBaJkKu23j/",
+   "cover": "/research/app-hooks/ig-DfBaJkKu23j.webp"
   },
   {
    "id": "ig-DfP1h4By84A",
@@ -1928,7 +2015,8 @@
    "format": "Secret AI helper",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DfP1h4By84A",
-   "post": "https://www.instagram.com/reel/DfP1h4By84A/"
+   "post": "https://www.instagram.com/reel/DfP1h4By84A/",
+   "cover": "/research/app-hooks/ig-DfP1h4By84A.webp"
   },
   {
    "id": "ig-DfpuPyKPtYc",
@@ -1949,7 +2037,8 @@
    "format": "Tips & lessons",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DfpuPyKPtYc",
-   "post": "https://www.instagram.com/reel/DfpuPyKPtYc/"
+   "post": "https://www.instagram.com/reel/DfpuPyKPtYc/",
+   "cover": "/research/app-hooks/ig-DfpuPyKPtYc.webp"
   },
   {
    "id": "tt-7700229368190078216",
@@ -1970,7 +2059,8 @@
    "format": "Secret AI helper",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7700229368190078216",
-   "post": "https://www.tiktok.com/@lockin_with_jonna/video/7700229368190078216"
+   "post": "https://www.tiktok.com/@lockin_with_jonna/video/7700229368190078216",
+   "cover": "/research/app-hooks/tt-7700229368190078216.webp"
   },
   {
    "id": "tt-7684637393672080662",
@@ -1991,7 +2081,8 @@
    "format": "Reacts to the app",
    "language": "No speech",
    "page": "https://darkugc.com/video/tt-7684637393672080662",
-   "post": "https://www.tiktok.com/@investigatewithmia/video/7684637393672080662"
+   "post": "https://www.tiktok.com/@investigatewithmia/video/7684637393672080662",
+   "cover": "/research/app-hooks/tt-7684637393672080662.webp"
   },
   {
    "id": "tt-7682010933870398722",
@@ -2012,7 +2103,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7682010933870398722",
-   "post": "https://www.tiktok.com/@investigatewithmia/video/7682010933870398722"
+   "post": "https://www.tiktok.com/@investigatewithmia/video/7682010933870398722",
+   "cover": "/research/app-hooks/tt-7682010933870398722.webp"
   },
   {
    "id": "tt-7685301167680785686",
@@ -2033,7 +2125,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685301167680785686",
-   "post": "https://www.tiktok.com/@investigatewithmia/video/7685301167680785686"
+   "post": "https://www.tiktok.com/@investigatewithmia/video/7685301167680785686",
+   "cover": "/research/app-hooks/tt-7685301167680785686.webp"
   },
   {
    "id": "tt-7698412054129970454",
@@ -2054,7 +2147,8 @@
    "format": "Reacts to the app",
    "language": "No speech",
    "page": "https://darkugc.com/video/tt-7698412054129970454",
-   "post": "https://www.tiktok.com/@investigatewithmia/video/7698412054129970454"
+   "post": "https://www.tiktok.com/@investigatewithmia/video/7698412054129970454",
+   "cover": "/research/app-hooks/tt-7698412054129970454.webp"
   },
   {
    "id": "ig-DcrUeSKxNxG",
@@ -2075,7 +2169,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DcrUeSKxNxG",
-   "post": "https://www.instagram.com/reel/DcrUeSKxNxG/"
+   "post": "https://www.instagram.com/reel/DcrUeSKxNxG/",
+   "cover": "/research/app-hooks/ig-DcrUeSKxNxG.webp"
   },
   {
    "id": "tt-7681807525842324766",
@@ -2096,7 +2191,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681807525842324766",
-   "post": "https://www.tiktok.com/@kayywithpeekie/video/7681807525842324766"
+   "post": "https://www.tiktok.com/@kayywithpeekie/video/7681807525842324766",
+   "cover": "/research/app-hooks/tt-7681807525842324766.webp"
   },
   {
    "id": "tt-7680214680756964638",
@@ -2117,7 +2213,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680214680756964638",
-   "post": "https://www.tiktok.com/@baileysmagicworld/video/7680214680756964638"
+   "post": "https://www.tiktok.com/@baileysmagicworld/video/7680214680756964638",
+   "cover": "/research/app-hooks/tt-7680214680756964638.webp"
   },
   {
    "id": "tt-7692900113168993558",
@@ -2138,7 +2235,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7692900113168993558",
-   "post": "https://www.tiktok.com/@investigatewithmia/video/7692900113168993558"
+   "post": "https://www.tiktok.com/@investigatewithmia/video/7692900113168993558",
+   "cover": "/research/app-hooks/tt-7692900113168993558.webp"
   },
   {
    "id": "tt-7690755579345751348",
@@ -2159,7 +2257,8 @@
    "format": "Screen demo",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7690755579345751348",
-   "post": "https://www.tiktok.com/@panchazdetective/video/7690755579345751348"
+   "post": "https://www.tiktok.com/@panchazdetective/video/7690755579345751348",
+   "cover": "/research/app-hooks/tt-7690755579345751348.webp"
   },
   {
    "id": "tt-7695801498768330006",
@@ -2180,7 +2279,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7695801498768330006",
-   "post": "https://www.tiktok.com/@investigatewithmia/video/7695801498768330006"
+   "post": "https://www.tiktok.com/@investigatewithmia/video/7695801498768330006",
+   "cover": "/research/app-hooks/tt-7695801498768330006.webp"
   },
   {
    "id": "tt-7681851466222439710",
@@ -2201,7 +2301,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681851466222439710",
-   "post": "https://www.tiktok.com/@s.ummerspretty/video/7681851466222439710"
+   "post": "https://www.tiktok.com/@s.ummerspretty/video/7681851466222439710",
+   "cover": "/research/app-hooks/tt-7681851466222439710.webp"
   },
   {
    "id": "tt-7681395175456853278",
@@ -2222,7 +2323,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681395175456853278",
-   "post": "https://www.tiktok.com/@s.ummerspretty/video/7681395175456853278"
+   "post": "https://www.tiktok.com/@s.ummerspretty/video/7681395175456853278",
+   "cover": "/research/app-hooks/tt-7681395175456853278.webp"
   },
   {
    "id": "tt-7687391761752198413",
@@ -2243,7 +2345,8 @@
    "format": "Text + get ready",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7687391761752198413",
-   "post": "https://www.tiktok.com/@clearskincam/video/7687391761752198413"
+   "post": "https://www.tiktok.com/@clearskincam/video/7687391761752198413",
+   "cover": "/research/app-hooks/tt-7687391761752198413.webp"
   },
   {
    "id": "tt-7682600670096067871",
@@ -2264,7 +2367,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7682600670096067871",
-   "post": "https://www.tiktok.com/@s.ummerspretty/video/7682600670096067871"
+   "post": "https://www.tiktok.com/@s.ummerspretty/video/7682600670096067871",
+   "cover": "/research/app-hooks/tt-7682600670096067871.webp"
   },
   {
    "id": "tt-7683992109908495629",
@@ -2285,7 +2389,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7683992109908495629",
-   "post": "https://www.tiktok.com/@s.ummerspretty/video/7683992109908495629"
+   "post": "https://www.tiktok.com/@s.ummerspretty/video/7683992109908495629",
+   "cover": "/research/app-hooks/tt-7683992109908495629.webp"
   },
   {
    "id": "tt-7688445237194214687",
@@ -2306,7 +2411,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7688445237194214687",
-   "post": "https://www.tiktok.com/@s.ummerspretty/video/7688445237194214687"
+   "post": "https://www.tiktok.com/@s.ummerspretty/video/7688445237194214687",
+   "cover": "/research/app-hooks/tt-7688445237194214687.webp"
   },
   {
    "id": "tt-7679542930708679967",
@@ -2327,7 +2433,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7679542930708679967",
-   "post": "https://www.tiktok.com/@s.ummerspretty/video/7679542930708679967"
+   "post": "https://www.tiktok.com/@s.ummerspretty/video/7679542930708679967",
+   "cover": "/research/app-hooks/tt-7679542930708679967.webp"
   },
   {
    "id": "tt-7686336412840496414",
@@ -2348,7 +2455,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686336412840496414",
-   "post": "https://www.tiktok.com/@miaroseskin/video/7686336412840496414"
+   "post": "https://www.tiktok.com/@miaroseskin/video/7686336412840496414",
+   "cover": "/research/app-hooks/tt-7686336412840496414.webp"
   },
   {
    "id": "tt-7682236473269144846",
@@ -2369,7 +2477,8 @@
    "format": "Text + get ready",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7682236473269144846",
-   "post": "https://www.tiktok.com/@shonnaskincarequeen/video/7682236473269144846"
+   "post": "https://www.tiktok.com/@shonnaskincarequeen/video/7682236473269144846",
+   "cover": "/research/app-hooks/tt-7682236473269144846.webp"
   },
   {
    "id": "tt-7679628879673183519",
@@ -2390,7 +2499,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7679628879673183519",
-   "post": "https://www.tiktok.com/@s.ummerspretty/video/7679628879673183519"
+   "post": "https://www.tiktok.com/@s.ummerspretty/video/7679628879673183519",
+   "cover": "/research/app-hooks/tt-7679628879673183519.webp"
   },
   {
    "id": "tt-7692520314470731038",
@@ -2411,7 +2521,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7692520314470731038",
-   "post": "https://www.tiktok.com/@amir8nouri/video/7692520314470731038"
+   "post": "https://www.tiktok.com/@amir8nouri/video/7692520314470731038",
+   "cover": "/research/app-hooks/tt-7692520314470731038.webp"
   },
   {
    "id": "tt-7689259792774352142",
@@ -2432,7 +2543,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689259792774352142",
-   "post": "https://www.tiktok.com/@itsbrandotv_/video/7689259792774352142"
+   "post": "https://www.tiktok.com/@itsbrandotv_/video/7689259792774352142",
+   "cover": "/research/app-hooks/tt-7689259792774352142.webp"
   },
   {
    "id": "tt-7693292408066297101",
@@ -2453,7 +2565,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7693292408066297101",
-   "post": "https://www.tiktok.com/@sugenious_/video/7693292408066297101"
+   "post": "https://www.tiktok.com/@sugenious_/video/7693292408066297101",
+   "cover": "/research/app-hooks/tt-7693292408066297101.webp"
   },
   {
    "id": "tt-7689990366874914079",
@@ -2474,7 +2587,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689990366874914079",
-   "post": "https://www.tiktok.com/@amir8nouri/video/7689990366874914079"
+   "post": "https://www.tiktok.com/@amir8nouri/video/7689990366874914079",
+   "cover": "/research/app-hooks/tt-7689990366874914079.webp"
   },
   {
    "id": "tt-7686226396162559263",
@@ -2495,7 +2609,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686226396162559263",
-   "post": "https://www.tiktok.com/@dudeski.talks.ball/video/7686226396162559263"
+   "post": "https://www.tiktok.com/@dudeski.talks.ball/video/7686226396162559263",
+   "cover": "/research/app-hooks/tt-7686226396162559263.webp"
   },
   {
    "id": "tt-7688769164177198350",
@@ -2516,7 +2631,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7688769164177198350",
-   "post": "https://www.tiktok.com/@girltradez/video/7688769164177198350"
+   "post": "https://www.tiktok.com/@girltradez/video/7688769164177198350",
+   "cover": "/research/app-hooks/tt-7688769164177198350.webp"
   },
   {
    "id": "tt-7688770337399409933",
@@ -2537,7 +2653,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7688770337399409933",
-   "post": "https://www.tiktok.com/@girltradez/video/7688770337399409933"
+   "post": "https://www.tiktok.com/@girltradez/video/7688770337399409933",
+   "cover": "/research/app-hooks/tt-7688770337399409933.webp"
   },
   {
    "id": "tt-7688804576312446238",
@@ -2558,7 +2675,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7688804576312446238",
-   "post": "https://www.tiktok.com/@tyknewit/video/7688804576312446238"
+   "post": "https://www.tiktok.com/@tyknewit/video/7688804576312446238",
+   "cover": "/research/app-hooks/tt-7688804576312446238.webp"
   },
   {
    "id": "tt-7681466730421570847",
@@ -2579,7 +2697,8 @@
    "format": "Tips & lessons",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681466730421570847",
-   "post": "https://www.tiktok.com/@tiamomof1/video/7681466730421570847"
+   "post": "https://www.tiktok.com/@tiamomof1/video/7681466730421570847",
+   "cover": "/research/app-hooks/tt-7681466730421570847.webp"
   },
   {
    "id": "tt-7693640380956413215",
@@ -2600,7 +2719,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7693640380956413215",
-   "post": "https://www.tiktok.com/@chatttterboxxx/video/7693640380956413215"
+   "post": "https://www.tiktok.com/@chatttterboxxx/video/7693640380956413215",
+   "cover": "/research/app-hooks/tt-7693640380956413215.webp"
   },
   {
    "id": "ig-DeTj-86tSsh",
@@ -2621,7 +2741,8 @@
    "format": "Problem → app answer",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeTj-86tSsh",
-   "post": "https://www.instagram.com/reel/DeTj-86tSsh/"
+   "post": "https://www.instagram.com/reel/DeTj-86tSsh/",
+   "cover": "/research/app-hooks/ig-DeTj-86tSsh.webp"
   },
   {
    "id": "ig-DewiJ6kNZaq",
@@ -2642,7 +2763,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DewiJ6kNZaq",
-   "post": "https://www.instagram.com/reel/DewiJ6kNZaq/"
+   "post": "https://www.instagram.com/reel/DewiJ6kNZaq/",
+   "cover": "/research/app-hooks/ig-DewiJ6kNZaq.webp"
   },
   {
    "id": "ig-DdAhOhxxmyD",
@@ -2663,7 +2785,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdAhOhxxmyD",
-   "post": "https://www.instagram.com/reel/DdAhOhxxmyD/"
+   "post": "https://www.instagram.com/reel/DdAhOhxxmyD/",
+   "cover": "/research/app-hooks/ig-DdAhOhxxmyD.webp"
   },
   {
    "id": "ig-Dcyinfdulul",
@@ -2684,7 +2807,8 @@
    "format": "Tips & lessons",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dcyinfdulul",
-   "post": "https://www.instagram.com/reel/Dcyinfdulul/"
+   "post": "https://www.instagram.com/reel/Dcyinfdulul/",
+   "cover": "/research/app-hooks/ig-Dcyinfdulul.webp"
   },
   {
    "id": "ig-DdEJX3yPM7i",
@@ -2705,7 +2829,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdEJX3yPM7i",
-   "post": "https://www.instagram.com/reel/DdEJX3yPM7i/"
+   "post": "https://www.instagram.com/reel/DdEJX3yPM7i/",
+   "cover": "/research/app-hooks/ig-DdEJX3yPM7i.webp"
   },
   {
    "id": "ig-Ddv_sLdRXPn",
@@ -2726,7 +2851,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Ddv_sLdRXPn",
-   "post": "https://www.instagram.com/reel/Ddv_sLdRXPn/"
+   "post": "https://www.instagram.com/reel/Ddv_sLdRXPn/",
+   "cover": "/research/app-hooks/ig-Ddv_sLdRXPn.webp"
   },
   {
    "id": "tt-7680996264984579341",
@@ -2747,7 +2873,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680996264984579341",
-   "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7680996264984579341"
+   "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7680996264984579341",
+   "cover": "/research/app-hooks/tt-7680996264984579341.webp"
   },
   {
    "id": "tt-7696733543405276429",
@@ -2768,7 +2895,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7696733543405276429",
-   "post": "https://www.tiktok.com/@cooks.with.teese/video/7696733543405276429"
+   "post": "https://www.tiktok.com/@cooks.with.teese/video/7696733543405276429",
+   "cover": "/research/app-hooks/tt-7696733543405276429.webp"
   },
   {
    "id": "tt-7681805261492718861",
@@ -2789,7 +2917,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681805261492718861",
-   "post": "https://www.tiktok.com/@cookingwlil/video/7681805261492718861"
+   "post": "https://www.tiktok.com/@cookingwlil/video/7681805261492718861",
+   "cover": "/research/app-hooks/tt-7681805261492718861.webp"
   },
   {
    "id": "tt-7679584167264374030",
@@ -2810,7 +2939,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7679584167264374030",
-   "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7679584167264374030"
+   "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7679584167264374030",
+   "cover": "/research/app-hooks/tt-7679584167264374030.webp"
   },
   {
    "id": "ig-DdmzsXziRAi",
@@ -2831,7 +2961,8 @@
    "format": "App challenge struggle",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdmzsXziRAi",
-   "post": "https://www.instagram.com/reel/DdmzsXziRAi/"
+   "post": "https://www.instagram.com/reel/DdmzsXziRAi/",
+   "cover": "/research/app-hooks/ig-DdmzsXziRAi.webp"
   },
   {
    "id": "ig-DefwT7iPWZ-",
@@ -2852,7 +2983,8 @@
    "format": "App challenge struggle",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DefwT7iPWZ-",
-   "post": "https://www.instagram.com/reel/DefwT7iPWZ-/"
+   "post": "https://www.instagram.com/reel/DefwT7iPWZ-/",
+   "cover": "/research/app-hooks/ig-DefwT7iPWZ-.webp"
   },
   {
    "id": "ig-DedE-aeuIWB",
@@ -2873,7 +3005,8 @@
    "format": "App challenge struggle",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DedE-aeuIWB",
-   "post": "https://www.instagram.com/reel/DedE-aeuIWB/"
+   "post": "https://www.instagram.com/reel/DedE-aeuIWB/",
+   "cover": "/research/app-hooks/ig-DedE-aeuIWB.webp"
   },
   {
    "id": "ig-DchfDqVvGYD",
@@ -2894,7 +3027,8 @@
    "format": "App challenge struggle",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DchfDqVvGYD",
-   "post": "https://www.instagram.com/reel/DchfDqVvGYD/"
+   "post": "https://www.instagram.com/reel/DchfDqVvGYD/",
+   "cover": "/research/app-hooks/ig-DchfDqVvGYD.webp"
   },
   {
    "id": "tt-7692866211423472910",
@@ -2915,7 +3049,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7692866211423472910",
-   "post": "https://www.tiktok.com/@jocelynwalking/video/7692866211423472910"
+   "post": "https://www.tiktok.com/@jocelynwalking/video/7692866211423472910",
+   "cover": "/research/app-hooks/tt-7692866211423472910.webp"
   },
   {
    "id": "ig-DcjTPInpa60",
@@ -2936,7 +3071,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DcjTPInpa60",
-   "post": "https://www.instagram.com/reel/DcjTPInpa60/"
+   "post": "https://www.instagram.com/reel/DcjTPInpa60/",
+   "cover": "/research/app-hooks/ig-DcjTPInpa60.webp"
   },
   {
    "id": "ig-DcuxpJXPjIp",
@@ -2957,7 +3093,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DcuxpJXPjIp",
-   "post": "https://www.instagram.com/reel/DcuxpJXPjIp/"
+   "post": "https://www.instagram.com/reel/DcuxpJXPjIp/",
+   "cover": "/research/app-hooks/ig-DcuxpJXPjIp.webp"
   },
   {
    "id": "ig-DdcdmKGDG8h",
@@ -2978,7 +3115,8 @@
    "format": "App challenge struggle",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdcdmKGDG8h",
-   "post": "https://www.instagram.com/reel/DdcdmKGDG8h/"
+   "post": "https://www.instagram.com/reel/DdcdmKGDG8h/",
+   "cover": "/research/app-hooks/ig-DdcdmKGDG8h.webp"
   },
   {
    "id": "ig-Dczrgt5SVK3",
@@ -2999,7 +3137,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dczrgt5SVK3",
-   "post": "https://www.instagram.com/reel/Dczrgt5SVK3/"
+   "post": "https://www.instagram.com/reel/Dczrgt5SVK3/",
+   "cover": "/research/app-hooks/ig-Dczrgt5SVK3.webp"
   },
   {
    "id": "tt-7683586686642687253",
@@ -3020,7 +3159,8 @@
    "format": "Problem → app answer",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7683586686642687253",
-   "post": "https://www.tiktok.com/@kass.lifts/video/7683586686642687253"
+   "post": "https://www.tiktok.com/@kass.lifts/video/7683586686642687253",
+   "cover": "/research/app-hooks/tt-7683586686642687253.webp"
   },
   {
    "id": "tt-7684533237800094990",
@@ -3041,7 +3181,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7684533237800094990",
-   "post": "https://www.tiktok.com/@alignwithemma/video/7684533237800094990"
+   "post": "https://www.tiktok.com/@alignwithemma/video/7684533237800094990",
+   "cover": "/research/app-hooks/tt-7684533237800094990.webp"
   },
   {
    "id": "tt-7682104302764051728",
@@ -3062,7 +3203,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7682104302764051728",
-   "post": "https://www.tiktok.com/@yu.journeyy/video/7682104302764051728"
+   "post": "https://www.tiktok.com/@yu.journeyy/video/7682104302764051728",
+   "cover": "/research/app-hooks/tt-7682104302764051728.webp"
   },
   {
    "id": "ig-DfuiqeZBpZl",
@@ -3083,7 +3225,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DfuiqeZBpZl",
-   "post": "https://www.instagram.com/reel/DfuiqeZBpZl/"
+   "post": "https://www.instagram.com/reel/DfuiqeZBpZl/",
+   "cover": "/research/app-hooks/ig-DfuiqeZBpZl.webp"
   },
   {
    "id": "ig-DdkNgTDBoRZ",
@@ -3104,7 +3247,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdkNgTDBoRZ",
-   "post": "https://www.instagram.com/reel/DdkNgTDBoRZ/"
+   "post": "https://www.instagram.com/reel/DdkNgTDBoRZ/",
+   "cover": "/research/app-hooks/ig-DdkNgTDBoRZ.webp"
   },
   {
    "id": "tt-7685870931197119762",
@@ -3125,7 +3269,8 @@
    "format": "Acted sketch",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7685870931197119762",
-   "post": "https://www.tiktok.com/@josema_ft/video/7685870931197119762"
+   "post": "https://www.tiktok.com/@josema_ft/video/7685870931197119762",
+   "cover": "/research/app-hooks/tt-7685870931197119762.webp"
   },
   {
    "id": "tt-7690368951766764814",
@@ -3146,7 +3291,8 @@
    "format": "Dance, lip-sync & pose",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7690368951766764814",
-   "post": "https://www.tiktok.com/@alignwithsadie/video/7690368951766764814"
+   "post": "https://www.tiktok.com/@alignwithsadie/video/7690368951766764814",
+   "cover": "/research/app-hooks/tt-7690368951766764814.webp"
   },
   {
    "id": "tt-7680986755436203294",
@@ -3167,7 +3313,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680986755436203294",
-   "post": "https://www.tiktok.com/@lindslovexoxo/video/7680986755436203294"
+   "post": "https://www.tiktok.com/@lindslovexoxo/video/7680986755436203294",
+   "cover": "/research/app-hooks/tt-7680986755436203294.webp"
   },
   {
    "id": "tt-7681051472158526740",
@@ -3188,7 +3335,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681051472158526740",
-   "post": "https://www.tiktok.com/@selflove.withv/video/7681051472158526740"
+   "post": "https://www.tiktok.com/@selflove.withv/video/7681051472158526740",
+   "cover": "/research/app-hooks/tt-7681051472158526740.webp"
   },
   {
    "id": "tt-7685979047247088903",
@@ -3209,7 +3357,8 @@
    "format": "Problem → app answer",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7685979047247088903",
-   "post": "https://www.tiktok.com/@karla.musa/video/7685979047247088903"
+   "post": "https://www.tiktok.com/@karla.musa/video/7685979047247088903",
+   "cover": "/research/app-hooks/tt-7685979047247088903.webp"
   },
   {
    "id": "ig-Dfa_L-WJ_HI",
@@ -3230,7 +3379,8 @@
    "format": "App challenge struggle",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dfa_L-WJ_HI",
-   "post": "https://www.instagram.com/reel/Dfa_L-WJ_HI/"
+   "post": "https://www.instagram.com/reel/Dfa_L-WJ_HI/",
+   "cover": "/research/app-hooks/ig-Dfa_L-WJ_HI.webp"
   },
   {
    "id": "ig-DfYT3wZRrP8",
@@ -3251,7 +3401,8 @@
    "format": "App challenge struggle",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DfYT3wZRrP8",
-   "post": "https://www.instagram.com/reel/DfYT3wZRrP8/"
+   "post": "https://www.instagram.com/reel/DfYT3wZRrP8/",
+   "cover": "/research/app-hooks/ig-DfYT3wZRrP8.webp"
   },
   {
    "id": "tt-7684030747799194901",
@@ -3272,7 +3423,8 @@
    "format": "Explainer + screen",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7684030747799194901",
-   "post": "https://www.tiktok.com/@ecowithnani/video/7684030747799194901"
+   "post": "https://www.tiktok.com/@ecowithnani/video/7684030747799194901",
+   "cover": "/research/app-hooks/tt-7684030747799194901.webp"
   },
   {
    "id": "ig-DedzSAMET7j",
@@ -3293,7 +3445,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DedzSAMET7j",
-   "post": "https://www.instagram.com/reel/DedzSAMET7j/"
+   "post": "https://www.instagram.com/reel/DedzSAMET7j/",
+   "cover": "/research/app-hooks/ig-DedzSAMET7j.webp"
   },
   {
    "id": "tt-7686531408206056717",
@@ -3314,7 +3467,8 @@
    "format": "Confrontation with proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686531408206056717",
-   "post": "https://www.tiktok.com/@productivitywork/video/7686531408206056717"
+   "post": "https://www.tiktok.com/@productivitywork/video/7686531408206056717",
+   "cover": "/research/app-hooks/tt-7686531408206056717.webp"
   },
   {
    "id": "tt-7685188590225378580",
@@ -3335,7 +3489,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685188590225378580",
-   "post": "https://www.tiktok.com/@malerie.frances/video/7685188590225378580"
+   "post": "https://www.tiktok.com/@malerie.frances/video/7685188590225378580",
+   "cover": "/research/app-hooks/tt-7685188590225378580.webp"
   },
   {
    "id": "ig-DdFih-yt-b5",
@@ -3356,7 +3511,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdFih-yt-b5",
-   "post": "https://www.instagram.com/reel/DdFih-yt-b5/"
+   "post": "https://www.instagram.com/reel/DdFih-yt-b5/",
+   "cover": "/research/app-hooks/ig-DdFih-yt-b5.webp"
   },
   {
    "id": "ig-Dea8jkGAkok",
@@ -3377,7 +3533,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dea8jkGAkok",
-   "post": "https://www.instagram.com/reel/Dea8jkGAkok/"
+   "post": "https://www.instagram.com/reel/Dea8jkGAkok/",
+   "cover": "/research/app-hooks/ig-Dea8jkGAkok.webp"
   },
   {
    "id": "tt-7693394411459235085",
@@ -3398,7 +3555,8 @@
    "format": "Confrontation with proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7693394411459235085",
-   "post": "https://www.tiktok.com/@kathrine.works/video/7693394411459235085"
+   "post": "https://www.tiktok.com/@kathrine.works/video/7693394411459235085",
+   "cover": "/research/app-hooks/tt-7693394411459235085.webp"
   },
   {
    "id": "ig-DcuCrIRxSOk",
@@ -3419,7 +3577,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DcuCrIRxSOk",
-   "post": "https://www.instagram.com/reel/DcuCrIRxSOk/"
+   "post": "https://www.instagram.com/reel/DcuCrIRxSOk/",
+   "cover": "/research/app-hooks/ig-DcuCrIRxSOk.webp"
   },
   {
    "id": "tt-7681738556133444884",
@@ -3440,7 +3599,8 @@
    "format": "Explainer + screen",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7681738556133444884",
-   "post": "https://www.tiktok.com/@heidi.ecogpt/video/7681738556133444884"
+   "post": "https://www.tiktok.com/@heidi.ecogpt/video/7681738556133444884",
+   "cover": "/research/app-hooks/tt-7681738556133444884.webp"
   },
   {
    "id": "tt-7681444140936138015",
@@ -3461,7 +3621,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681444140936138015",
-   "post": "https://www.tiktok.com/@girlatworkk/video/7681444140936138015"
+   "post": "https://www.tiktok.com/@girlatworkk/video/7681444140936138015",
+   "cover": "/research/app-hooks/tt-7681444140936138015.webp"
   },
   {
    "id": "ig-DdIIGU0NsBd",
@@ -3482,7 +3643,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdIIGU0NsBd",
-   "post": "https://www.instagram.com/reel/DdIIGU0NsBd/"
+   "post": "https://www.instagram.com/reel/DdIIGU0NsBd/",
+   "cover": "/research/app-hooks/ig-DdIIGU0NsBd.webp"
   },
   {
    "id": "ig-DdTK3nbRYxH",
@@ -3503,7 +3665,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdTK3nbRYxH",
-   "post": "https://www.instagram.com/reel/DdTK3nbRYxH/"
+   "post": "https://www.instagram.com/reel/DdTK3nbRYxH/",
+   "cover": "/research/app-hooks/ig-DdTK3nbRYxH.webp"
   },
   {
    "id": "ig-Deey_ckNF5s",
@@ -3524,7 +3687,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Deey_ckNF5s",
-   "post": "https://www.instagram.com/reel/Deey_ckNF5s/"
+   "post": "https://www.instagram.com/reel/Deey_ckNF5s/",
+   "cover": "/research/app-hooks/ig-Deey_ckNF5s.webp"
   },
   {
    "id": "ig-DdJjph_Nn_B",
@@ -3545,7 +3709,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdJjph_Nn_B",
-   "post": "https://www.instagram.com/reel/DdJjph_Nn_B/"
+   "post": "https://www.instagram.com/reel/DdJjph_Nn_B/",
+   "cover": "/research/app-hooks/ig-DdJjph_Nn_B.webp"
   },
   {
    "id": "ig-DdnVKwFRIeL",
@@ -3566,7 +3731,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdnVKwFRIeL",
-   "post": "https://www.instagram.com/reel/DdnVKwFRIeL/"
+   "post": "https://www.instagram.com/reel/DdnVKwFRIeL/",
+   "cover": "/research/app-hooks/ig-DdnVKwFRIeL.webp"
   },
   {
    "id": "ig-DeQ19hdAEGo",
@@ -3587,7 +3753,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeQ19hdAEGo",
-   "post": "https://www.instagram.com/reel/DeQ19hdAEGo/"
+   "post": "https://www.instagram.com/reel/DeQ19hdAEGo/",
+   "cover": "/research/app-hooks/ig-DeQ19hdAEGo.webp"
   },
   {
    "id": "ig-DfVIu_0tRzG",
@@ -3608,7 +3775,8 @@
    "format": "Acted sketch",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DfVIu_0tRzG",
-   "post": "https://www.instagram.com/reel/DfVIu_0tRzG/"
+   "post": "https://www.instagram.com/reel/DfVIu_0tRzG/",
+   "cover": "/research/app-hooks/ig-DfVIu_0tRzG.webp"
   },
   {
    "id": "tt-7682922090248424725",
@@ -3629,7 +3797,8 @@
    "format": "Explainer + screen",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7682922090248424725",
-   "post": "https://www.tiktok.com/@ecologiaconyhis/video/7682922090248424725"
+   "post": "https://www.tiktok.com/@ecologiaconyhis/video/7682922090248424725",
+   "cover": "/research/app-hooks/tt-7682922090248424725.webp"
   },
   {
    "id": "tt-7685909367253634334",
@@ -3650,7 +3819,8 @@
    "format": "Tips & lessons",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685909367253634334",
-   "post": "https://www.tiktok.com/@resetwithmax/video/7685909367253634334"
+   "post": "https://www.tiktok.com/@resetwithmax/video/7685909367253634334",
+   "cover": "/research/app-hooks/tt-7685909367253634334.webp"
   },
   {
    "id": "tt-7681053403459357960",
@@ -3671,7 +3841,8 @@
    "format": "Explainer + screen",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7681053403459357960",
-   "post": "https://www.tiktok.com/@marival.ecogpt/video/7681053403459357960"
+   "post": "https://www.tiktok.com/@marival.ecogpt/video/7681053403459357960",
+   "cover": "/research/app-hooks/tt-7681053403459357960.webp"
   },
   {
    "id": "tt-7687922845032434964",
@@ -3692,7 +3863,8 @@
    "format": "Acted sketch",
    "language": "Tagalog",
    "page": "https://darkugc.com/video/tt-7687922845032434964",
-   "post": "https://www.tiktok.com/@le_lelekk/video/7687922845032434964"
+   "post": "https://www.tiktok.com/@le_lelekk/video/7687922845032434964",
+   "cover": "/research/app-hooks/tt-7687922845032434964.webp"
   },
   {
    "id": "tt-7683908557669960981",
@@ -3713,7 +3885,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7683908557669960981",
-   "post": "https://www.tiktok.com/@sevi.ldr/video/7683908557669960981"
+   "post": "https://www.tiktok.com/@sevi.ldr/video/7683908557669960981",
+   "cover": "/research/app-hooks/tt-7683908557669960981.webp"
   },
   {
    "id": "tt-7682125908718652694",
@@ -3734,7 +3907,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7682125908718652694",
-   "post": "https://www.tiktok.com/@lovewithhenry/video/7682125908718652694"
+   "post": "https://www.tiktok.com/@lovewithhenry/video/7682125908718652694",
+   "cover": "/research/app-hooks/tt-7682125908718652694.webp"
   },
   {
    "id": "tt-7689079900849884417",
@@ -3755,7 +3929,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689079900849884417",
-   "post": "https://www.tiktok.com/@yu.ldr/video/7689079900849884417"
+   "post": "https://www.tiktok.com/@yu.ldr/video/7689079900849884417",
+   "cover": "/research/app-hooks/tt-7689079900849884417.webp"
   },
   {
    "id": "tt-7686875250700700949",
@@ -3776,7 +3951,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686875250700700949",
-   "post": "https://www.tiktok.com/@sevi.ldr/video/7686875250700700949"
+   "post": "https://www.tiktok.com/@sevi.ldr/video/7686875250700700949",
+   "cover": "/research/app-hooks/tt-7686875250700700949.webp"
   },
   {
    "id": "tt-7678665920092458241",
@@ -3797,7 +3973,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7678665920092458241",
-   "post": "https://www.tiktok.com/@yu.ldr/video/7678665920092458241"
+   "post": "https://www.tiktok.com/@yu.ldr/video/7678665920092458241",
+   "cover": "/research/app-hooks/tt-7678665920092458241.webp"
   },
   {
    "id": "tt-7692340391894437128",
@@ -3818,7 +3995,8 @@
    "format": "Lock screen reveal",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7692340391894437128",
-   "post": "https://www.tiktok.com/@love8.leo/video/7692340391894437128"
+   "post": "https://www.tiktok.com/@love8.leo/video/7692340391894437128",
+   "cover": "/research/app-hooks/tt-7692340391894437128.webp"
   },
   {
    "id": "tt-7691743098430344468",
@@ -3839,7 +4017,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7691743098430344468",
-   "post": "https://www.tiktok.com/@sevi.ldr/video/7691743098430344468"
+   "post": "https://www.tiktok.com/@sevi.ldr/video/7691743098430344468",
+   "cover": "/research/app-hooks/tt-7691743098430344468.webp"
   },
   {
    "id": "tt-7692454793670970644",
@@ -3860,7 +4039,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7692454793670970644",
-   "post": "https://www.tiktok.com/@sevi.ldr/video/7692454793670970644"
+   "post": "https://www.tiktok.com/@sevi.ldr/video/7692454793670970644",
+   "cover": "/research/app-hooks/tt-7692454793670970644.webp"
   },
   {
    "id": "tt-7689555461699341582",
@@ -3881,7 +4061,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689555461699341582",
-   "post": "https://www.tiktok.com/@lovewith.hailey/video/7689555461699341582"
+   "post": "https://www.tiktok.com/@lovewith.hailey/video/7689555461699341582",
+   "cover": "/research/app-hooks/tt-7689555461699341582.webp"
   },
   {
    "id": "ig-Dc0AZcjsm7s",
@@ -3902,7 +4083,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dc0AZcjsm7s",
-   "post": "https://www.instagram.com/reel/Dc0AZcjsm7s/"
+   "post": "https://www.instagram.com/reel/Dc0AZcjsm7s/",
+   "cover": "/research/app-hooks/ig-Dc0AZcjsm7s.webp"
   },
   {
    "id": "tt-7693865100981062919",
@@ -3923,7 +4105,8 @@
    "format": "Lock screen reveal",
    "language": "Vietnamese",
    "page": "https://darkugc.com/video/tt-7693865100981062919",
-   "post": "https://www.tiktok.com/@tpp_love8/video/7693865100981062919"
+   "post": "https://www.tiktok.com/@tpp_love8/video/7693865100981062919",
+   "cover": "/research/app-hooks/tt-7693865100981062919.webp"
   },
   {
    "id": "ig-DdK_REAMASh",
@@ -3944,7 +4127,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdK_REAMASh",
-   "post": "https://www.instagram.com/reel/DdK_REAMASh/"
+   "post": "https://www.instagram.com/reel/DdK_REAMASh/",
+   "cover": "/research/app-hooks/ig-DdK_REAMASh.webp"
   },
   {
    "id": "tt-7691822145218923783",
@@ -3965,7 +4149,8 @@
    "format": "Confrontation with proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7691822145218923783",
-   "post": "https://www.tiktok.com/@nova.lee.finds.ou/video/7691822145218923783"
+   "post": "https://www.tiktok.com/@nova.lee.finds.ou/video/7691822145218923783",
+   "cover": "/research/app-hooks/tt-7691822145218923783.webp"
   },
   {
    "id": "ig-DeV5c3MBEhR",
@@ -3986,7 +4171,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeV5c3MBEhR",
-   "post": "https://www.instagram.com/reel/DeV5c3MBEhR/"
+   "post": "https://www.instagram.com/reel/DeV5c3MBEhR/",
+   "cover": "/research/app-hooks/ig-DeV5c3MBEhR.webp"
   },
   {
    "id": "tt-7689040036578331911",
@@ -4007,7 +4193,8 @@
    "format": "Montage",
    "language": "Vietnamese",
    "page": "https://darkugc.com/video/tt-7689040036578331911",
-   "post": "https://www.tiktok.com/@chick.love8/video/7689040036578331911"
+   "post": "https://www.tiktok.com/@chick.love8/video/7689040036578331911",
+   "cover": "/research/app-hooks/tt-7689040036578331911.webp"
   },
   {
    "id": "tt-7685661197839895829",
@@ -4028,7 +4215,8 @@
    "format": "Problem → app answer",
    "language": "Thai",
    "page": "https://darkugc.com/video/tt-7685661197839895829",
-   "post": "https://www.tiktok.com/@jomin_m0x/video/7685661197839895829"
+   "post": "https://www.tiktok.com/@jomin_m0x/video/7685661197839895829",
+   "cover": "/research/app-hooks/tt-7685661197839895829.webp"
   },
   {
    "id": "tt-7685844635855506719",
@@ -4049,7 +4237,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685844635855506719",
-   "post": "https://www.tiktok.com/@healwith.katara/video/7685844635855506719"
+   "post": "https://www.tiktok.com/@healwith.katara/video/7685844635855506719",
+   "cover": "/research/app-hooks/tt-7685844635855506719.webp"
   },
   {
    "id": "tt-7683010044929035540",
@@ -4070,7 +4259,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7683010044929035540",
-   "post": "https://www.tiktok.com/@sevi.ldr/video/7683010044929035540"
+   "post": "https://www.tiktok.com/@sevi.ldr/video/7683010044929035540",
+   "cover": "/research/app-hooks/tt-7683010044929035540.webp"
   },
   {
    "id": "tt-7680892015822769429",
@@ -4091,7 +4281,8 @@
    "format": "Lock screen reveal",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680892015822769429",
-   "post": "https://www.tiktok.com/@sevi.ldr/video/7680892015822769429"
+   "post": "https://www.tiktok.com/@sevi.ldr/video/7680892015822769429",
+   "cover": "/research/app-hooks/tt-7680892015822769429.webp"
   },
   {
    "id": "ig-DcaD4DOMnz1",
@@ -4112,7 +4303,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DcaD4DOMnz1",
-   "post": "https://www.instagram.com/reel/DcaD4DOMnz1/"
+   "post": "https://www.instagram.com/reel/DcaD4DOMnz1/",
+   "cover": "/research/app-hooks/ig-DcaD4DOMnz1.webp"
   },
   {
    "id": "tt-7680653288240368927",
@@ -4133,7 +4325,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680653288240368927",
-   "post": "https://www.tiktok.com/@shopitupxkayda/video/7680653288240368927"
+   "post": "https://www.tiktok.com/@shopitupxkayda/video/7680653288240368927",
+   "cover": "/research/app-hooks/tt-7680653288240368927.webp"
   },
   {
    "id": "tt-7677480135167200532",
@@ -4154,7 +4347,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7677480135167200532",
-   "post": "https://www.tiktok.com/@rebeccas.findss/video/7677480135167200532"
+   "post": "https://www.tiktok.com/@rebeccas.findss/video/7677480135167200532",
+   "cover": "/research/app-hooks/tt-7677480135167200532.webp"
   },
   {
    "id": "ig-Dc7LVPygDfc",
@@ -4175,7 +4369,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dc7LVPygDfc",
-   "post": "https://www.instagram.com/reel/Dc7LVPygDfc/"
+   "post": "https://www.instagram.com/reel/Dc7LVPygDfc/",
+   "cover": "/research/app-hooks/ig-Dc7LVPygDfc.webp"
   },
   {
    "id": "tt-7677786625568558354",
@@ -4196,7 +4391,8 @@
    "format": "Screen demo",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7677786625568558354",
-   "post": "https://www.tiktok.com/@angiemodfits/video/7677786625568558354"
+   "post": "https://www.tiktok.com/@angiemodfits/video/7677786625568558354",
+   "cover": "/research/app-hooks/tt-7677786625568558354.webp"
   },
   {
    "id": "tt-7691112333099289908",
@@ -4217,7 +4413,8 @@
    "format": "Screen demo",
    "language": "Spanish",
    "page": "https://darkugc.com/video/tt-7691112333099289908",
-   "post": "https://www.tiktok.com/@myoutfitslab/video/7691112333099289908"
+   "post": "https://www.tiktok.com/@myoutfitslab/video/7691112333099289908",
+   "cover": "/research/app-hooks/tt-7691112333099289908.webp"
   },
   {
    "id": "tt-7677429305189698837",
@@ -4238,7 +4435,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7677429305189698837",
-   "post": "https://www.tiktok.com/@dailydealsbylo/video/7677429305189698837"
+   "post": "https://www.tiktok.com/@dailydealsbylo/video/7677429305189698837",
+   "cover": "/research/app-hooks/tt-7677429305189698837.webp"
   },
   {
    "id": "ig-DcoHS4Fo38a",
@@ -4259,7 +4457,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DcoHS4Fo38a",
-   "post": "https://www.instagram.com/reel/DcoHS4Fo38a/"
+   "post": "https://www.instagram.com/reel/DcoHS4Fo38a/",
+   "cover": "/research/app-hooks/ig-DcoHS4Fo38a.webp"
   },
   {
    "id": "tt-7678170879720836366",
@@ -4280,7 +4479,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7678170879720836366",
-   "post": "https://www.tiktok.com/@sophieworewhat/video/7678170879720836366"
+   "post": "https://www.tiktok.com/@sophieworewhat/video/7678170879720836366",
+   "cover": "/research/app-hooks/tt-7678170879720836366.webp"
   },
   {
    "id": "tt-7685236120589847821",
@@ -4301,7 +4501,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685236120589847821",
-   "post": "https://www.tiktok.com/@sophieworewhat/video/7685236120589847821"
+   "post": "https://www.tiktok.com/@sophieworewhat/video/7685236120589847821",
+   "cover": "/research/app-hooks/tt-7685236120589847821.webp"
   },
   {
    "id": "tt-7688010362356043039",
@@ -4322,7 +4523,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7688010362356043039",
-   "post": "https://www.tiktok.com/@maddygirlsgirl/video/7688010362356043039"
+   "post": "https://www.tiktok.com/@maddygirlsgirl/video/7688010362356043039",
+   "cover": "/research/app-hooks/tt-7688010362356043039.webp"
   },
   {
    "id": "tt-7680383645965700366",
@@ -4343,7 +4545,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680383645965700366",
-   "post": "https://www.tiktok.com/@cat.girltea/video/7680383645965700366"
+   "post": "https://www.tiktok.com/@cat.girltea/video/7680383645965700366",
+   "cover": "/research/app-hooks/tt-7680383645965700366.webp"
   },
   {
    "id": "tt-7683545996277665037",
@@ -4364,7 +4567,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7683545996277665037",
-   "post": "https://www.tiktok.com/@lily.girltea/video/7683545996277665037"
+   "post": "https://www.tiktok.com/@lily.girltea/video/7683545996277665037",
+   "cover": "/research/app-hooks/tt-7683545996277665037.webp"
   },
   {
    "id": "tt-7677807565316656397",
@@ -4385,7 +4589,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7677807565316656397",
-   "post": "https://www.tiktok.com/@lily.girltea/video/7677807565316656397"
+   "post": "https://www.tiktok.com/@lily.girltea/video/7677807565316656397",
+   "cover": "/research/app-hooks/tt-7677807565316656397.webp"
   },
   {
    "id": "tt-7680571663917911318",
@@ -4406,7 +4611,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680571663917911318",
-   "post": "https://www.tiktok.com/@fashionbyleesh/video/7680571663917911318"
+   "post": "https://www.tiktok.com/@fashionbyleesh/video/7680571663917911318",
+   "cover": "/research/app-hooks/tt-7680571663917911318.webp"
   },
   {
    "id": "ig-DdujCyqhBgD",
@@ -4427,7 +4633,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdujCyqhBgD",
-   "post": "https://www.instagram.com/reel/DdujCyqhBgD/"
+   "post": "https://www.instagram.com/reel/DdujCyqhBgD/",
+   "cover": "/research/app-hooks/ig-DdujCyqhBgD.webp"
   },
   {
    "id": "ig-DdhHbVTtqrT",
@@ -4448,7 +4655,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdhHbVTtqrT",
-   "post": "https://www.instagram.com/reel/DdhHbVTtqrT/"
+   "post": "https://www.instagram.com/reel/DdhHbVTtqrT/",
+   "cover": "/research/app-hooks/ig-DdhHbVTtqrT.webp"
   },
   {
    "id": "tt-7677601480148405536",
@@ -4469,7 +4677,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7677601480148405536",
-   "post": "https://www.tiktok.com/@s.ecrettacc.vero/video/7677601480148405536"
+   "post": "https://www.tiktok.com/@s.ecrettacc.vero/video/7677601480148405536",
+   "cover": "/research/app-hooks/tt-7677601480148405536.webp"
   },
   {
    "id": "tt-7686692171860282637",
@@ -4490,7 +4699,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686692171860282637",
-   "post": "https://www.tiktok.com/@lily.girltea/video/7686692171860282637"
+   "post": "https://www.tiktok.com/@lily.girltea/video/7686692171860282637",
+   "cover": "/research/app-hooks/tt-7686692171860282637.webp"
   },
   {
    "id": "tt-7686091684282731809",
@@ -4511,7 +4721,8 @@
    "format": "Reacts to the app",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686091684282731809",
-   "post": "https://www.tiktok.com/@s.ecrettacc.vero/video/7686091684282731809"
+   "post": "https://www.tiktok.com/@s.ecrettacc.vero/video/7686091684282731809",
+   "cover": "/research/app-hooks/tt-7686091684282731809.webp"
   },
   {
    "id": "tt-7683040286846602503",
@@ -4532,7 +4743,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7683040286846602503",
-   "post": "https://www.tiktok.com/@by.ciairl/video/7683040286846602503"
+   "post": "https://www.tiktok.com/@by.ciairl/video/7683040286846602503",
+   "cover": "/research/app-hooks/tt-7683040286846602503.webp"
   },
   {
    "id": "ig-DdpSTkcxSKB",
@@ -4553,7 +4765,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdpSTkcxSKB",
-   "post": "https://www.instagram.com/reel/DdpSTkcxSKB/"
+   "post": "https://www.instagram.com/reel/DdpSTkcxSKB/",
+   "cover": "/research/app-hooks/ig-DdpSTkcxSKB.webp"
   },
   {
    "id": "tt-7689860997217013010",
@@ -4574,7 +4787,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689860997217013010",
-   "post": "https://www.tiktok.com/@chels.forthegirlies/video/7689860997217013010"
+   "post": "https://www.tiktok.com/@chels.forthegirlies/video/7689860997217013010",
+   "cover": "/research/app-hooks/tt-7689860997217013010.webp"
   },
   {
    "id": "tt-7681175404379442446",
@@ -4595,7 +4809,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681175404379442446",
-   "post": "https://www.tiktok.com/@lily.girltea/video/7681175404379442446"
+   "post": "https://www.tiktok.com/@lily.girltea/video/7681175404379442446",
+   "cover": "/research/app-hooks/tt-7681175404379442446.webp"
   },
   {
    "id": "tt-7693597019482393878",
@@ -4616,7 +4831,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7693597019482393878",
-   "post": "https://www.tiktok.com/@kia.girlhacks/video/7693597019482393878"
+   "post": "https://www.tiktok.com/@kia.girlhacks/video/7693597019482393878",
+   "cover": "/research/app-hooks/tt-7693597019482393878.webp"
   },
   {
    "id": "ig-DdkFnm0JR1K",
@@ -4637,7 +4853,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdkFnm0JR1K",
-   "post": "https://www.instagram.com/reel/DdkFnm0JR1K/"
+   "post": "https://www.instagram.com/reel/DdkFnm0JR1K/",
+   "cover": "/research/app-hooks/ig-DdkFnm0JR1K.webp"
   },
   {
    "id": "tt-7683197040943402242",
@@ -4658,7 +4875,8 @@
    "format": "Montage",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7683197040943402242",
-   "post": "https://www.tiktok.com/@fashionbycharlotte/video/7683197040943402242"
+   "post": "https://www.tiktok.com/@fashionbycharlotte/video/7683197040943402242",
+   "cover": "/research/app-hooks/tt-7683197040943402242.webp"
   },
   {
    "id": "tt-7680348515838545165",
@@ -4679,7 +4897,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680348515838545165",
-   "post": "https://www.tiktok.com/@lily.girltea/video/7680348515838545165"
+   "post": "https://www.tiktok.com/@lily.girltea/video/7680348515838545165",
+   "cover": "/research/app-hooks/tt-7680348515838545165.webp"
   },
   {
    "id": "tt-7689800408771972382",
@@ -4700,7 +4919,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689800408771972382",
-   "post": "https://www.tiktok.com/@maddygirlsgirl/video/7689800408771972382"
+   "post": "https://www.tiktok.com/@maddygirlsgirl/video/7689800408771972382",
+   "cover": "/research/app-hooks/tt-7689800408771972382.webp"
   },
   {
    "id": "tt-7680375558663867662",
@@ -4721,7 +4941,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7680375558663867662",
-   "post": "https://www.tiktok.com/@adri.girlcode/video/7680375558663867662"
+   "post": "https://www.tiktok.com/@adri.girlcode/video/7680375558663867662",
+   "cover": "/research/app-hooks/tt-7680375558663867662.webp"
   },
   {
    "id": "tt-7681093831441353997",
@@ -4742,7 +4963,8 @@
    "format": "Text + get ready",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681093831441353997",
-   "post": "https://www.tiktok.com/@lily.girltea/video/7681093831441353997"
+   "post": "https://www.tiktok.com/@lily.girltea/video/7681093831441353997",
+   "cover": "/research/app-hooks/tt-7681093831441353997.webp"
   },
   {
    "id": "tt-7678063730273291542",
@@ -4763,7 +4985,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7678063730273291542",
-   "post": "https://www.tiktok.com/@mia.girlcode/video/7678063730273291542"
+   "post": "https://www.tiktok.com/@mia.girlcode/video/7678063730273291542",
+   "cover": "/research/app-hooks/tt-7678063730273291542.webp"
   },
   {
    "id": "tt-7681490963625217294",
@@ -4784,7 +5007,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7681490963625217294",
-   "post": "https://www.tiktok.com/@lily.girltea/video/7681490963625217294"
+   "post": "https://www.tiktok.com/@lily.girltea/video/7681490963625217294",
+   "cover": "/research/app-hooks/tt-7681490963625217294.webp"
   },
   {
    "id": "tt-7679533352105381133",
@@ -4805,7 +5029,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7679533352105381133",
-   "post": "https://www.tiktok.com/@lily.girltea/video/7679533352105381133"
+   "post": "https://www.tiktok.com/@lily.girltea/video/7679533352105381133",
+   "cover": "/research/app-hooks/tt-7679533352105381133.webp"
   },
   {
    "id": "tt-7684212250923519262",
@@ -4826,7 +5051,8 @@
    "format": "Dance, lip-sync & pose",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7684212250923519262",
-   "post": "https://www.tiktok.com/@nekopola/video/7684212250923519262"
+   "post": "https://www.tiktok.com/@nekopola/video/7684212250923519262",
+   "cover": "/research/app-hooks/tt-7684212250923519262.webp"
   },
   {
    "id": "tt-7679580876241505558",
@@ -4847,7 +5073,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7679580876241505558",
-   "post": "https://www.tiktok.com/@mia.girlcode/video/7679580876241505558"
+   "post": "https://www.tiktok.com/@mia.girlcode/video/7679580876241505558",
+   "cover": "/research/app-hooks/tt-7679580876241505558.webp"
   },
   {
    "id": "ig-DdXKhAShAjE",
@@ -4868,7 +5095,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdXKhAShAjE",
-   "post": "https://www.instagram.com/reel/DdXKhAShAjE/"
+   "post": "https://www.instagram.com/reel/DdXKhAShAjE/",
+   "cover": "/research/app-hooks/ig-DdXKhAShAjE.webp"
   },
   {
    "id": "tt-7685762483545459981",
@@ -4889,7 +5117,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685762483545459981",
-   "post": "https://www.tiktok.com/@lily.girltea/video/7685762483545459981"
+   "post": "https://www.tiktok.com/@lily.girltea/video/7685762483545459981",
+   "cover": "/research/app-hooks/tt-7685762483545459981.webp"
   },
   {
    "id": "ig-Dd4YfpIqHYX",
@@ -4910,7 +5139,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dd4YfpIqHYX",
-   "post": "https://www.instagram.com/reel/Dd4YfpIqHYX/"
+   "post": "https://www.instagram.com/reel/Dd4YfpIqHYX/",
+   "cover": "/research/app-hooks/ig-Dd4YfpIqHYX.webp"
   },
   {
    "id": "ig-Dd7kt-vBdVK",
@@ -4931,7 +5161,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dd7kt-vBdVK",
-   "post": "https://www.instagram.com/reel/Dd7kt-vBdVK/"
+   "post": "https://www.instagram.com/reel/Dd7kt-vBdVK/",
+   "cover": "/research/app-hooks/ig-Dd7kt-vBdVK.webp"
   },
   {
    "id": "ig-De2Qo1wuCdl",
@@ -4952,7 +5183,8 @@
    "format": "Text + cooking & chores",
    "language": "English",
    "page": "https://darkugc.com/video/ig-De2Qo1wuCdl",
-   "post": "https://www.instagram.com/reel/De2Qo1wuCdl/"
+   "post": "https://www.instagram.com/reel/De2Qo1wuCdl/",
+   "cover": "/research/app-hooks/ig-De2Qo1wuCdl.webp"
   },
   {
    "id": "ig-Dd66S9RtEbt",
@@ -4973,7 +5205,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dd66S9RtEbt",
-   "post": "https://www.instagram.com/reel/Dd66S9RtEbt/"
+   "post": "https://www.instagram.com/reel/Dd66S9RtEbt/",
+   "cover": "/research/app-hooks/ig-Dd66S9RtEbt.webp"
   },
   {
    "id": "tt-7692439867153763615",
@@ -4994,7 +5227,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7692439867153763615",
-   "post": "https://www.tiktok.com/@kaymanifesting/video/7692439867153763615"
+   "post": "https://www.tiktok.com/@kaymanifesting/video/7692439867153763615",
+   "cover": "/research/app-hooks/tt-7692439867153763615.webp"
   },
   {
    "id": "tt-7682942507872701727",
@@ -5015,7 +5249,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7682942507872701727",
-   "post": "https://www.tiktok.com/@annie.manifests/video/7682942507872701727"
+   "post": "https://www.tiktok.com/@annie.manifests/video/7682942507872701727",
+   "cover": "/research/app-hooks/tt-7682942507872701727.webp"
   },
   {
    "id": "ig-DfFxJukB6BZ",
@@ -5036,7 +5271,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DfFxJukB6BZ",
-   "post": "https://www.instagram.com/reel/DfFxJukB6BZ/"
+   "post": "https://www.instagram.com/reel/DfFxJukB6BZ/",
+   "cover": "/research/app-hooks/ig-DfFxJukB6BZ.webp"
   },
   {
    "id": "tt-7683276616742604054",
@@ -5057,7 +5293,8 @@
    "format": "Tips & lessons",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7683276616742604054",
-   "post": "https://www.tiktok.com/@charlotte.biblechat/video/7683276616742604054"
+   "post": "https://www.tiktok.com/@charlotte.biblechat/video/7683276616742604054",
+   "cover": "/research/app-hooks/tt-7683276616742604054.webp"
   },
   {
    "id": "tt-7677655674834177293",
@@ -5078,7 +5315,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7677655674834177293",
-   "post": "https://www.tiktok.com/@victoria.blessed70/video/7677655674834177293"
+   "post": "https://www.tiktok.com/@victoria.blessed70/video/7677655674834177293",
+   "cover": "/research/app-hooks/tt-7677655674834177293.webp"
   },
   {
    "id": "tt-7696972755480169741",
@@ -5099,7 +5337,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7696972755480169741",
-   "post": "https://www.tiktok.com/@victoria.blessed70/video/7696972755480169741"
+   "post": "https://www.tiktok.com/@victoria.blessed70/video/7696972755480169741",
+   "cover": "/research/app-hooks/tt-7696972755480169741.webp"
   },
   {
    "id": "tt-7687018041422499086",
@@ -5120,7 +5359,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7687018041422499086",
-   "post": "https://www.tiktok.com/@victoria.blessed70/video/7687018041422499086"
+   "post": "https://www.tiktok.com/@victoria.blessed70/video/7687018041422499086",
+   "cover": "/research/app-hooks/tt-7687018041422499086.webp"
   },
   {
    "id": "tt-7698496550212750605",
@@ -5141,7 +5381,8 @@
    "format": "Text + daily moment",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7698496550212750605",
-   "post": "https://www.tiktok.com/@victoria.blessed70/video/7698496550212750605"
+   "post": "https://www.tiktok.com/@victoria.blessed70/video/7698496550212750605",
+   "cover": "/research/app-hooks/tt-7698496550212750605.webp"
   },
   {
    "id": "ig-DeIigdyRkL-",
@@ -5162,7 +5403,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeIigdyRkL-",
-   "post": "https://www.instagram.com/reel/DeIigdyRkL-/"
+   "post": "https://www.instagram.com/reel/DeIigdyRkL-/",
+   "cover": "/research/app-hooks/ig-DeIigdyRkL-.webp"
   },
   {
    "id": "tt-7678375671571270942",
@@ -5183,7 +5425,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7678375671571270942",
-   "post": "https://www.tiktok.com/@travelwithezra8/video/7678375671571270942"
+   "post": "https://www.tiktok.com/@travelwithezra8/video/7678375671571270942",
+   "cover": "/research/app-hooks/tt-7678375671571270942.webp"
   },
   {
    "id": "tt-7686597496079977741",
@@ -5204,7 +5447,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686597496079977741",
-   "post": "https://www.tiktok.com/@hadiflights/video/7686597496079977741"
+   "post": "https://www.tiktok.com/@hadiflights/video/7686597496079977741",
+   "cover": "/research/app-hooks/tt-7686597496079977741.webp"
   },
   {
    "id": "tt-7686321892948544789",
@@ -5225,7 +5469,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686321892948544789",
-   "post": "https://www.tiktok.com/@travelhackswith.lo/video/7686321892948544789"
+   "post": "https://www.tiktok.com/@travelhackswith.lo/video/7686321892948544789",
+   "cover": "/research/app-hooks/tt-7686321892948544789.webp"
   },
   {
    "id": "ig-DdXhJ2cCGoi",
@@ -5246,7 +5491,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdXhJ2cCGoi",
-   "post": "https://www.instagram.com/reel/DdXhJ2cCGoi/"
+   "post": "https://www.instagram.com/reel/DdXhJ2cCGoi/",
+   "cover": "/research/app-hooks/ig-DdXhJ2cCGoi.webp"
   },
   {
    "id": "tt-7692247377331113229",
@@ -5267,7 +5513,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7692247377331113229",
-   "post": "https://www.tiktok.com/@jacksonsgotflights/video/7692247377331113229"
+   "post": "https://www.tiktok.com/@jacksonsgotflights/video/7692247377331113229",
+   "cover": "/research/app-hooks/tt-7692247377331113229.webp"
   },
   {
    "id": "tt-7683217062977703199",
@@ -5288,7 +5535,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7683217062977703199",
-   "post": "https://www.tiktok.com/@hadiflights/video/7683217062977703199"
+   "post": "https://www.tiktok.com/@hadiflights/video/7683217062977703199",
+   "cover": "/research/app-hooks/tt-7683217062977703199.webp"
   },
   {
    "id": "tt-7687790690419363086",
@@ -5309,7 +5557,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7687790690419363086",
-   "post": "https://www.tiktok.com/@jacksonsgotflights/video/7687790690419363086"
+   "post": "https://www.tiktok.com/@jacksonsgotflights/video/7687790690419363086",
+   "cover": "/research/app-hooks/tt-7687790690419363086.webp"
   },
   {
    "id": "tt-7679523414641593613",
@@ -5330,7 +5579,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7679523414641593613",
-   "post": "https://www.tiktok.com/@jacksonsgotflights/video/7679523414641593613"
+   "post": "https://www.tiktok.com/@jacksonsgotflights/video/7679523414641593613",
+   "cover": "/research/app-hooks/tt-7679523414641593613.webp"
   },
   {
    "id": "ig-DdRglB3pQdF",
@@ -5351,7 +5601,8 @@
    "format": "Explainer + screen",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DdRglB3pQdF",
-   "post": "https://www.instagram.com/reel/DdRglB3pQdF/"
+   "post": "https://www.instagram.com/reel/DdRglB3pQdF/",
+   "cover": "/research/app-hooks/ig-DdRglB3pQdF.webp"
   },
   {
    "id": "tt-7692110342456986913",
@@ -5372,7 +5623,8 @@
    "format": "Reacts to the app",
    "language": "Italian",
    "page": "https://darkugc.com/video/tt-7692110342456986913",
-   "post": "https://www.tiktok.com/@whereissilvia0/video/7692110342456986913"
+   "post": "https://www.tiktok.com/@whereissilvia0/video/7692110342456986913",
+   "cover": "/research/app-hooks/tt-7692110342456986913.webp"
   },
   {
    "id": "tt-7686315740521205022",
@@ -5393,7 +5645,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686315740521205022",
-   "post": "https://www.tiktok.com/@teacherlaura62/video/7686315740521205022"
+   "post": "https://www.tiktok.com/@teacherlaura62/video/7686315740521205022",
+   "cover": "/research/app-hooks/tt-7686315740521205022.webp"
   },
   {
    "id": "tt-7685440081934535966",
@@ -5414,7 +5667,8 @@
    "format": "Problem → app answer",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685440081934535966",
-   "post": "https://www.tiktok.com/@teacherlaura62/video/7685440081934535966"
+   "post": "https://www.tiktok.com/@teacherlaura62/video/7685440081934535966",
+   "cover": "/research/app-hooks/tt-7685440081934535966.webp"
   },
   {
    "id": "tt-7686890599353437470",
@@ -5435,7 +5689,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7686890599353437470",
-   "post": "https://www.tiktok.com/@teacherlaura62/video/7686890599353437470"
+   "post": "https://www.tiktok.com/@teacherlaura62/video/7686890599353437470",
+   "cover": "/research/app-hooks/tt-7686890599353437470.webp"
   },
   {
    "id": "tt-7699833813018496286",
@@ -5456,7 +5711,8 @@
    "format": "Screen demo",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7699833813018496286",
-   "post": "https://www.tiktok.com/@teacherlaura62/video/7699833813018496286"
+   "post": "https://www.tiktok.com/@teacherlaura62/video/7699833813018496286",
+   "cover": "/research/app-hooks/tt-7699833813018496286.webp"
   },
   {
    "id": "tt-7678595803853753613",
@@ -5477,7 +5733,8 @@
    "format": "Reacts to the app",
    "language": "Arabic",
    "page": "https://darkugc.com/video/tt-7678595803853753613",
-   "post": "https://www.tiktok.com/@nicothefujo/video/7678595803853753613"
+   "post": "https://www.tiktok.com/@nicothefujo/video/7678595803853753613",
+   "cover": "/research/app-hooks/tt-7678595803853753613.webp"
   },
   {
    "id": "ig-DeSMif3o32k",
@@ -5498,7 +5755,8 @@
    "format": "App challenge struggle",
    "language": "English",
    "page": "https://darkugc.com/video/ig-DeSMif3o32k",
-   "post": "https://www.instagram.com/reel/DeSMif3o32k/"
+   "post": "https://www.instagram.com/reel/DeSMif3o32k/",
+   "cover": "/research/app-hooks/ig-DeSMif3o32k.webp"
   },
   {
    "id": "ig-Df0qcd3AnmC",
@@ -5519,7 +5777,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Df0qcd3AnmC",
-   "post": "https://www.instagram.com/reel/Df0qcd3AnmC/"
+   "post": "https://www.instagram.com/reel/Df0qcd3AnmC/",
+   "cover": "/research/app-hooks/ig-Df0qcd3AnmC.webp"
   },
   {
    "id": "tt-7689858112018189581",
@@ -5540,7 +5799,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7689858112018189581",
-   "post": "https://www.tiktok.com/@teacher_lily05/video/7689858112018189581"
+   "post": "https://www.tiktok.com/@teacher_lily05/video/7689858112018189581",
+   "cover": "/research/app-hooks/tt-7689858112018189581.webp"
   },
   {
    "id": "tt-7685867727906524430",
@@ -5561,7 +5821,8 @@
    "format": "Text story → screen proof",
    "language": "English",
    "page": "https://darkugc.com/video/tt-7685867727906524430",
-   "post": "https://www.tiktok.com/@ms.rachel.teaches/video/7685867727906524430"
+   "post": "https://www.tiktok.com/@ms.rachel.teaches/video/7685867727906524430",
+   "cover": "/research/app-hooks/tt-7685867727906524430.webp"
   },
   {
    "id": "ig-Dfc-9e7I_g9",
@@ -5582,7 +5843,8 @@
    "format": "App challenge struggle",
    "language": "English",
    "page": "https://darkugc.com/video/ig-Dfc-9e7I_g9",
-   "post": "https://www.instagram.com/reel/Dfc-9e7I_g9/"
+   "post": "https://www.instagram.com/reel/Dfc-9e7I_g9/",
+   "cover": "/research/app-hooks/ig-Dfc-9e7I_g9.webp"
   }
  ],
  "claims": [
@@ -5814,7 +6076,8 @@
       "measuredAt": "2026-11-12",
       "ageDays": 5,
       "page": "https://darkugc.com/video/tt-7705542056826998029",
-      "post": "https://www.tiktok.com/@aniportuguese/video/7705542056826998029"
+      "post": "https://www.tiktok.com/@aniportuguese/video/7705542056826998029",
+      "cover": "/research/app-hooks/tt-7705542056826998029.webp"
      },
      {
       "id": "tt-7703298517179141389",
@@ -5826,7 +6089,8 @@
       "measuredAt": "2026-11-12",
       "ageDays": 11,
       "page": "https://darkugc.com/video/tt-7703298517179141389",
-      "post": "https://www.tiktok.com/@aniportuguese/video/7703298517179141389"
+      "post": "https://www.tiktok.com/@aniportuguese/video/7703298517179141389",
+      "cover": "/research/app-hooks/tt-7703298517179141389.webp"
      },
      {
       "id": "tt-7704773982381198605",
@@ -5838,7 +6102,8 @@
       "measuredAt": "2026-11-12",
       "ageDays": 7,
       "page": "https://darkugc.com/video/tt-7704773982381198605",
-      "post": "https://www.tiktok.com/@aniportuguese/video/7704773982381198605"
+      "post": "https://www.tiktok.com/@aniportuguese/video/7704773982381198605",
+      "cover": "/research/app-hooks/tt-7704773982381198605.webp"
      },
      {
       "id": "tt-7700654098453908750",
@@ -5850,7 +6115,8 @@
       "measuredAt": "2026-11-12",
       "ageDays": 18,
       "page": "https://darkugc.com/video/tt-7700654098453908750",
-      "post": "https://www.tiktok.com/@aniportuguese/video/7700654098453908750"
+      "post": "https://www.tiktok.com/@aniportuguese/video/7700654098453908750",
+      "cover": "/research/app-hooks/tt-7700654098453908750.webp"
      },
      {
       "id": "tt-7701066202696781069",
@@ -5862,7 +6128,8 @@
       "measuredAt": "2026-11-12",
       "ageDays": 17,
       "page": "https://darkugc.com/video/tt-7701066202696781069",
-      "post": "https://www.tiktok.com/@aniportuguese/video/7701066202696781069"
+      "post": "https://www.tiktok.com/@aniportuguese/video/7701066202696781069",
+      "cover": "/research/app-hooks/tt-7701066202696781069.webp"
      },
      {
       "id": "tt-7700298024404208910",
@@ -5874,7 +6141,8 @@
       "measuredAt": "2026-11-12",
       "ageDays": 19,
       "page": "https://darkugc.com/video/tt-7700298024404208910",
-      "post": "https://www.tiktok.com/@aniportuguese/video/7700298024404208910"
+      "post": "https://www.tiktok.com/@aniportuguese/video/7700298024404208910",
+      "cover": "/research/app-hooks/tt-7700298024404208910.webp"
      },
      {
       "id": "tt-7699556498376068366",
@@ -5886,7 +6154,8 @@
       "measuredAt": "2026-11-12",
       "ageDays": 21,
       "page": "https://darkugc.com/video/tt-7699556498376068366",
-      "post": "https://www.tiktok.com/@aniportuguese/video/7699556498376068366"
+      "post": "https://www.tiktok.com/@aniportuguese/video/7699556498376068366",
+      "cover": "/research/app-hooks/tt-7699556498376068366.webp"
      },
      {
       "id": "tt-7702518557308996878",
@@ -5898,7 +6167,8 @@
       "measuredAt": "2026-11-12",
       "ageDays": 13,
       "page": "https://darkugc.com/video/tt-7702518557308996878",
-      "post": "https://www.tiktok.com/@aniportuguese/video/7702518557308996878"
+      "post": "https://www.tiktok.com/@aniportuguese/video/7702518557308996878",
+      "cover": "/research/app-hooks/tt-7702518557308996878.webp"
      },
      {
       "id": "tt-7704412355253390606",
@@ -5910,7 +6180,8 @@
       "measuredAt": "2026-11-14",
       "ageDays": 10,
       "page": "https://darkugc.com/video/tt-7704412355253390606",
-      "post": "https://www.tiktok.com/@aniportuguese/video/7704412355253390606"
+      "post": "https://www.tiktok.com/@aniportuguese/video/7704412355253390606",
+      "cover": "/research/app-hooks/tt-7704412355253390606.webp"
      }
     ]
    },
@@ -5930,7 +6201,8 @@
       "measuredAt": "2026-10-08",
       "ageDays": 13,
       "page": "https://darkugc.com/video/tt-7689293822349577486",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7689293822349577486"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7689293822349577486",
+      "cover": "/research/app-hooks/tt-7689293822349577486.webp"
      },
      {
       "id": "tt-7689686533238000910",
@@ -5942,7 +6214,8 @@
       "measuredAt": "2026-10-08",
       "ageDays": 12,
       "page": "https://darkugc.com/video/tt-7689686533238000910",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7689686533238000910"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7689686533238000910",
+      "cover": "/research/app-hooks/tt-7689686533238000910.webp"
      },
      {
       "id": "tt-7691769768562461965",
@@ -5954,7 +6227,8 @@
       "measuredAt": "2026-10-25",
       "ageDays": 23,
       "page": "https://darkugc.com/video/tt-7691769768562461965",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7691769768562461965"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7691769768562461965",
+      "cover": "/research/app-hooks/tt-7691769768562461965.webp"
      },
      {
       "id": "tt-7690659402352790798",
@@ -5966,7 +6240,8 @@
       "measuredAt": "2026-10-08",
       "ageDays": 9,
       "page": "https://darkugc.com/video/tt-7690659402352790798",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7690659402352790798"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7690659402352790798",
+      "cover": "/research/app-hooks/tt-7690659402352790798.webp"
      },
      {
       "id": "tt-7691152402153573645",
@@ -5978,7 +6253,8 @@
       "measuredAt": "2026-10-08",
       "ageDays": 8,
       "page": "https://darkugc.com/video/tt-7691152402153573645",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7691152402153573645"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7691152402153573645",
+      "cover": "/research/app-hooks/tt-7691152402153573645.webp"
      },
      {
       "id": "tt-7689725749330300173",
@@ -5990,7 +6266,8 @@
       "measuredAt": "2026-10-08",
       "ageDays": 12,
       "page": "https://darkugc.com/video/tt-7689725749330300173",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7689725749330300173"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7689725749330300173",
+      "cover": "/research/app-hooks/tt-7689725749330300173.webp"
      },
      {
       "id": "tt-7691466138315934990",
@@ -6002,7 +6279,8 @@
       "measuredAt": "2026-10-08",
       "ageDays": 7,
       "page": "https://darkugc.com/video/tt-7691466138315934990",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7691466138315934990"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7691466138315934990",
+      "cover": "/research/app-hooks/tt-7691466138315934990.webp"
      },
      {
       "id": "tt-7690835024832220430",
@@ -6014,7 +6292,8 @@
       "measuredAt": "2026-10-25",
       "ageDays": 26,
       "page": "https://darkugc.com/video/tt-7690835024832220430",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7690835024832220430"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7690835024832220430",
+      "cover": "/research/app-hooks/tt-7690835024832220430.webp"
      },
      {
       "id": "tt-7691212810184854798",
@@ -6026,7 +6305,8 @@
       "measuredAt": "2026-10-25",
       "ageDays": 25,
       "page": "https://darkugc.com/video/tt-7691212810184854798",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7691212810184854798"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7691212810184854798",
+      "cover": "/research/app-hooks/tt-7691212810184854798.webp"
      },
      {
       "id": "tt-7690095352694803725",
@@ -6038,7 +6318,8 @@
       "measuredAt": "2026-10-25",
       "ageDays": 28,
       "page": "https://darkugc.com/video/tt-7690095352694803725",
-      "post": "https://www.tiktok.com/@lily.girltea/video/7690095352694803725"
+      "post": "https://www.tiktok.com/@lily.girltea/video/7690095352694803725",
+      "cover": "/research/app-hooks/tt-7690095352694803725.webp"
      }
     ]
    },
@@ -6058,7 +6339,8 @@
       "measuredAt": "2026-10-15",
       "ageDays": 34,
       "page": "https://darkugc.com/video/tt-7683908557669960981",
-      "post": "https://www.tiktok.com/@sevi.ldr/video/7683908557669960981"
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7683908557669960981",
+      "cover": "/research/app-hooks/tt-7683908557669960981.webp"
      },
      {
       "id": "tt-7686875250700700949",
@@ -6070,7 +6352,8 @@
       "measuredAt": "2026-10-15",
       "ageDays": 26,
       "page": "https://darkugc.com/video/tt-7686875250700700949",
-      "post": "https://www.tiktok.com/@sevi.ldr/video/7686875250700700949"
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7686875250700700949",
+      "cover": "/research/app-hooks/tt-7686875250700700949.webp"
      },
      {
       "id": "tt-7691743098430344468",
@@ -6082,7 +6365,8 @@
       "measuredAt": "2026-10-15",
       "ageDays": 13,
       "page": "https://darkugc.com/video/tt-7691743098430344468",
-      "post": "https://www.tiktok.com/@sevi.ldr/video/7691743098430344468"
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7691743098430344468",
+      "cover": "/research/app-hooks/tt-7691743098430344468.webp"
      },
      {
       "id": "tt-7692454793670970644",
@@ -6094,7 +6378,8 @@
       "measuredAt": "2026-10-15",
       "ageDays": 11,
       "page": "https://darkugc.com/video/tt-7692454793670970644",
-      "post": "https://www.tiktok.com/@sevi.ldr/video/7692454793670970644"
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7692454793670970644",
+      "cover": "/research/app-hooks/tt-7692454793670970644.webp"
      },
      {
       "id": "tt-7683010044929035540",
@@ -6106,7 +6391,8 @@
       "measuredAt": "2026-10-15",
       "ageDays": 37,
       "page": "https://darkugc.com/video/tt-7683010044929035540",
-      "post": "https://www.tiktok.com/@sevi.ldr/video/7683010044929035540"
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7683010044929035540",
+      "cover": "/research/app-hooks/tt-7683010044929035540.webp"
      },
      {
       "id": "tt-7680892015822769429",
@@ -6118,7 +6404,8 @@
       "measuredAt": "2026-10-15",
       "ageDays": 43,
       "page": "https://darkugc.com/video/tt-7680892015822769429",
-      "post": "https://www.tiktok.com/@sevi.ldr/video/7680892015822769429"
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7680892015822769429",
+      "cover": "/research/app-hooks/tt-7680892015822769429.webp"
      },
      {
       "id": "tt-7683131701580582164",
@@ -6130,7 +6417,8 @@
       "measuredAt": "2026-10-15",
       "ageDays": 37,
       "page": "https://darkugc.com/video/tt-7683131701580582164",
-      "post": "https://www.tiktok.com/@sevi.ldr/video/7683131701580582164"
+      "post": "https://www.tiktok.com/@sevi.ldr/video/7683131701580582164",
+      "cover": "/research/app-hooks/tt-7683131701580582164.webp"
      }
     ]
    },
@@ -6150,7 +6438,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 5,
       "page": "https://darkugc.com/video/ig-DevaU_hjCfO",
-      "post": "https://www.instagram.com/reel/DevaU_hjCfO/"
+      "post": "https://www.instagram.com/reel/DevaU_hjCfO/",
+      "cover": "/research/app-hooks/ig-DevaU_hjCfO.webp"
      },
      {
       "id": "ig-DeoNMgukUoW",
@@ -6162,7 +6451,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 8,
       "page": "https://darkugc.com/video/ig-DeoNMgukUoW",
-      "post": "https://www.instagram.com/reel/DeoNMgukUoW/"
+      "post": "https://www.instagram.com/reel/DeoNMgukUoW/",
+      "cover": "/research/app-hooks/ig-DeoNMgukUoW.webp"
      },
      {
       "id": "ig-Des7HKVCEFT",
@@ -6174,7 +6464,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 6,
       "page": "https://darkugc.com/video/ig-Des7HKVCEFT",
-      "post": "https://www.instagram.com/reel/Des7HKVCEFT/"
+      "post": "https://www.instagram.com/reel/Des7HKVCEFT/",
+      "cover": "/research/app-hooks/ig-Des7HKVCEFT.webp"
      },
      {
       "id": "ig-DeqkSU9jbII",
@@ -6186,7 +6477,8 @@
       "measuredAt": "2026-10-25",
       "ageDays": 6,
       "page": "https://darkugc.com/video/ig-DeqkSU9jbII",
-      "post": "https://www.instagram.com/reel/DeqkSU9jbII/"
+      "post": "https://www.instagram.com/reel/DeqkSU9jbII/",
+      "cover": "/research/app-hooks/ig-DeqkSU9jbII.webp"
      },
      {
       "id": "tt-7698953305388567839",
@@ -6198,7 +6490,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 5,
       "page": "https://darkugc.com/video/tt-7698953305388567839",
-      "post": "https://www.tiktok.com/@studyingwkristen/video/7698953305388567839"
+      "post": "https://www.tiktok.com/@studyingwkristen/video/7698953305388567839",
+      "cover": "/research/app-hooks/tt-7698953305388567839.webp"
      },
      {
       "id": "ig-DeqrKlFk3LN",
@@ -6210,7 +6503,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 7,
       "page": "https://darkugc.com/video/ig-DeqrKlFk3LN",
-      "post": "https://www.instagram.com/reel/DeqrKlFk3LN/"
+      "post": "https://www.instagram.com/reel/DeqrKlFk3LN/",
+      "cover": "/research/app-hooks/ig-DeqrKlFk3LN.webp"
      }
     ]
    },
@@ -6230,7 +6524,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 29,
       "page": "https://darkugc.com/video/tt-7686315740521205022",
-      "post": "https://www.tiktok.com/@teacherlaura62/video/7686315740521205022"
+      "post": "https://www.tiktok.com/@teacherlaura62/video/7686315740521205022",
+      "cover": "/research/app-hooks/tt-7686315740521205022.webp"
      },
      {
       "id": "tt-7685440081934535966",
@@ -6242,7 +6537,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 32,
       "page": "https://darkugc.com/video/tt-7685440081934535966",
-      "post": "https://www.tiktok.com/@teacherlaura62/video/7685440081934535966"
+      "post": "https://www.tiktok.com/@teacherlaura62/video/7685440081934535966",
+      "cover": "/research/app-hooks/tt-7685440081934535966.webp"
      },
      {
       "id": "tt-7686890599353437470",
@@ -6254,7 +6550,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 28,
       "page": "https://darkugc.com/video/tt-7686890599353437470",
-      "post": "https://www.tiktok.com/@teacherlaura62/video/7686890599353437470"
+      "post": "https://www.tiktok.com/@teacherlaura62/video/7686890599353437470",
+      "cover": "/research/app-hooks/tt-7686890599353437470.webp"
      },
      {
       "id": "tt-7691298912036015390",
@@ -6266,7 +6563,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 16,
       "page": "https://darkugc.com/video/tt-7691298912036015390",
-      "post": "https://www.tiktok.com/@teacherlaura62/video/7691298912036015390"
+      "post": "https://www.tiktok.com/@teacherlaura62/video/7691298912036015390",
+      "cover": "/research/app-hooks/tt-7691298912036015390.webp"
      }
     ]
    },
@@ -6286,7 +6584,8 @@
       "measuredAt": "2026-11-07",
       "ageDays": 19,
       "page": "https://darkugc.com/video/tt-7698412054129970454",
-      "post": "https://www.tiktok.com/@investigatewithmia/video/7698412054129970454"
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7698412054129970454",
+      "cover": "/research/app-hooks/tt-7698412054129970454.webp"
      },
      {
       "id": "tt-7695801498768330006",
@@ -6298,7 +6597,8 @@
       "measuredAt": "2026-11-07",
       "ageDays": 26,
       "page": "https://darkugc.com/video/tt-7695801498768330006",
-      "post": "https://www.tiktok.com/@investigatewithmia/video/7695801498768330006"
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7695801498768330006",
+      "cover": "/research/app-hooks/tt-7695801498768330006.webp"
      },
      {
       "id": "tt-7694281219575516418",
@@ -6310,7 +6610,8 @@
       "measuredAt": "2026-11-07",
       "ageDays": 30,
       "page": "https://darkugc.com/video/tt-7694281219575516418",
-      "post": "https://www.tiktok.com/@investigatewithmia/video/7694281219575516418"
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7694281219575516418",
+      "cover": "/research/app-hooks/tt-7694281219575516418.webp"
      },
      {
       "id": "tt-7696186585540349187",
@@ -6322,7 +6623,8 @@
       "measuredAt": "2026-11-07",
       "ageDays": 25,
       "page": "https://darkugc.com/video/tt-7696186585540349187",
-      "post": "https://www.tiktok.com/@investigatewithmia/video/7696186585540349187"
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7696186585540349187",
+      "cover": "/research/app-hooks/tt-7696186585540349187.webp"
      },
      {
       "id": "tt-7695408856033152278",
@@ -6334,7 +6636,8 @@
       "measuredAt": "2026-11-07",
       "ageDays": 27,
       "page": "https://darkugc.com/video/tt-7695408856033152278",
-      "post": "https://www.tiktok.com/@investigatewithmia/video/7695408856033152278"
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7695408856033152278",
+      "cover": "/research/app-hooks/tt-7695408856033152278.webp"
      },
      {
       "id": "tt-7698772652604820738",
@@ -6346,7 +6649,8 @@
       "measuredAt": "2026-11-07",
       "ageDays": 18,
       "page": "https://darkugc.com/video/tt-7698772652604820738",
-      "post": "https://www.tiktok.com/@investigatewithmia/video/7698772652604820738"
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7698772652604820738",
+      "cover": "/research/app-hooks/tt-7698772652604820738.webp"
      },
      {
       "id": "tt-7699093670368251158",
@@ -6358,7 +6662,8 @@
       "measuredAt": "2026-11-07",
       "ageDays": 17,
       "page": "https://darkugc.com/video/tt-7699093670368251158",
-      "post": "https://www.tiktok.com/@investigatewithmia/video/7699093670368251158"
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7699093670368251158",
+      "cover": "/research/app-hooks/tt-7699093670368251158.webp"
      },
      {
       "id": "tt-7695005434146606358",
@@ -6370,7 +6675,8 @@
       "measuredAt": "2026-11-07",
       "ageDays": 28,
       "page": "https://darkugc.com/video/tt-7695005434146606358",
-      "post": "https://www.tiktok.com/@investigatewithmia/video/7695005434146606358"
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7695005434146606358",
+      "cover": "/research/app-hooks/tt-7695005434146606358.webp"
      },
      {
       "id": "ig-DeSVkwwiXMK",
@@ -6382,7 +6688,8 @@
       "measuredAt": "2026-11-07",
       "ageDays": 29,
       "page": "https://darkugc.com/video/ig-DeSVkwwiXMK",
-      "post": "https://www.instagram.com/reel/DeSVkwwiXMK/"
+      "post": "https://www.instagram.com/reel/DeSVkwwiXMK/",
+      "cover": "/research/app-hooks/ig-DeSVkwwiXMK.webp"
      },
      {
       "id": "tt-7705445480226049283",
@@ -6394,7 +6701,8 @@
       "measuredAt": "2026-11-13",
       "ageDays": 6,
       "page": "https://darkugc.com/video/tt-7705445480226049283",
-      "post": "https://www.tiktok.com/@investigatewithmia/video/7705445480226049283"
+      "post": "https://www.tiktok.com/@investigatewithmia/video/7705445480226049283",
+      "cover": "/research/app-hooks/tt-7705445480226049283.webp"
      }
     ]
    },
@@ -6414,7 +6722,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 36,
       "page": "https://darkugc.com/video/tt-7683992109908495629",
-      "post": "https://www.tiktok.com/@s.ummerspretty/video/7683992109908495629"
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7683992109908495629",
+      "cover": "/research/app-hooks/tt-7683992109908495629.webp"
      },
      {
       "id": "tt-7688445237194214687",
@@ -6426,7 +6735,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 24,
       "page": "https://darkugc.com/video/tt-7688445237194214687",
-      "post": "https://www.tiktok.com/@s.ummerspretty/video/7688445237194214687"
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7688445237194214687",
+      "cover": "/research/app-hooks/tt-7688445237194214687.webp"
      },
      {
       "id": "tt-7691143959057419534",
@@ -6438,7 +6748,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 16,
       "page": "https://darkugc.com/video/tt-7691143959057419534",
-      "post": "https://www.tiktok.com/@s.ummerspretty/video/7691143959057419534"
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7691143959057419534",
+      "cover": "/research/app-hooks/tt-7691143959057419534.webp"
      },
      {
       "id": "tt-7685560584582089998",
@@ -6450,7 +6761,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 31,
       "page": "https://darkugc.com/video/tt-7685560584582089998",
-      "post": "https://www.tiktok.com/@s.ummerspretty/video/7685560584582089998"
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7685560584582089998",
+      "cover": "/research/app-hooks/tt-7685560584582089998.webp"
      },
      {
       "id": "tt-7688540777374436639",
@@ -6462,7 +6774,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 23,
       "page": "https://darkugc.com/video/tt-7688540777374436639",
-      "post": "https://www.tiktok.com/@s.ummerspretty/video/7688540777374436639"
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7688540777374436639",
+      "cover": "/research/app-hooks/tt-7688540777374436639.webp"
      },
      {
       "id": "tt-7682972086482128159",
@@ -6474,7 +6787,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 38,
       "page": "https://darkugc.com/video/tt-7682972086482128159",
-      "post": "https://www.tiktok.com/@s.ummerspretty/video/7682972086482128159"
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7682972086482128159",
+      "cover": "/research/app-hooks/tt-7682972086482128159.webp"
      },
      {
       "id": "tt-7684756740394568990",
@@ -6486,7 +6800,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 34,
       "page": "https://darkugc.com/video/tt-7684756740394568990",
-      "post": "https://www.tiktok.com/@s.ummerspretty/video/7684756740394568990"
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7684756740394568990",
+      "cover": "/research/app-hooks/tt-7684756740394568990.webp"
      },
      {
       "id": "tt-7684823759685045534",
@@ -6498,7 +6813,8 @@
       "measuredAt": "2026-10-16",
       "ageDays": 33,
       "page": "https://darkugc.com/video/tt-7684823759685045534",
-      "post": "https://www.tiktok.com/@s.ummerspretty/video/7684823759685045534"
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7684823759685045534",
+      "cover": "/research/app-hooks/tt-7684823759685045534.webp"
      },
      {
       "id": "tt-7689963523010563358",
@@ -6510,7 +6826,8 @@
       "measuredAt": "2026-10-25",
       "ageDays": 28,
       "page": "https://darkugc.com/video/tt-7689963523010563358",
-      "post": "https://www.tiktok.com/@s.ummerspretty/video/7689963523010563358"
+      "post": "https://www.tiktok.com/@s.ummerspretty/video/7689963523010563358",
+      "cover": "/research/app-hooks/tt-7689963523010563358.webp"
      }
     ]
    },
@@ -6530,7 +6847,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 15,
       "page": "https://darkugc.com/video/tt-7693353411583970580",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7693353411583970580"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7693353411583970580",
+      "cover": "/research/app-hooks/tt-7693353411583970580.webp"
      },
      {
       "id": "tt-7691498145498385685",
@@ -6542,7 +6860,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 20,
       "page": "https://darkugc.com/video/tt-7691498145498385685",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7691498145498385685"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7691498145498385685",
+      "cover": "/research/app-hooks/tt-7691498145498385685.webp"
      },
      {
       "id": "tt-7690733398410661141",
@@ -6554,7 +6873,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 22,
       "page": "https://darkugc.com/video/tt-7690733398410661141",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7690733398410661141"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7690733398410661141",
+      "cover": "/research/app-hooks/tt-7690733398410661141.webp"
      },
      {
       "id": "tt-7692596464459025665",
@@ -6566,7 +6886,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 17,
       "page": "https://darkugc.com/video/tt-7692596464459025665",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7692596464459025665"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7692596464459025665",
+      "cover": "/research/app-hooks/tt-7692596464459025665.webp"
      },
      {
       "id": "tt-7696683329008995604",
@@ -6578,7 +6899,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 6,
       "page": "https://darkugc.com/video/tt-7696683329008995604",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7696683329008995604"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7696683329008995604",
+      "cover": "/research/app-hooks/tt-7696683329008995604.webp"
      },
      {
       "id": "tt-7694726081814809877",
@@ -6590,7 +6912,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 12,
       "page": "https://darkugc.com/video/tt-7694726081814809877",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7694726081814809877"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7694726081814809877",
+      "cover": "/research/app-hooks/tt-7694726081814809877.webp"
      },
      {
       "id": "tt-7692450936605789461",
@@ -6602,7 +6925,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 18,
       "page": "https://darkugc.com/video/tt-7692450936605789461",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7692450936605789461"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7692450936605789461",
+      "cover": "/research/app-hooks/tt-7692450936605789461.webp"
      },
      {
       "id": "tt-7689852789278641428",
@@ -6614,7 +6938,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 25,
       "page": "https://darkugc.com/video/tt-7689852789278641428",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7689852789278641428"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7689852789278641428",
+      "cover": "/research/app-hooks/tt-7689852789278641428.webp"
      },
      {
       "id": "tt-7697040486112103700",
@@ -6626,7 +6951,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 5,
       "page": "https://darkugc.com/video/tt-7697040486112103700",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7697040486112103700"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7697040486112103700",
+      "cover": "/research/app-hooks/tt-7697040486112103700.webp"
      },
      {
       "id": "tt-7696500324462415124",
@@ -6638,7 +6964,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 7,
       "page": "https://darkugc.com/video/tt-7696500324462415124",
-      "post": "https://www.tiktok.com/@alessio.hackss/video/7696500324462415124"
+      "post": "https://www.tiktok.com/@alessio.hackss/video/7696500324462415124",
+      "cover": "/research/app-hooks/tt-7696500324462415124.webp"
      }
     ]
    },
@@ -6658,7 +6985,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 18,
       "page": "https://darkugc.com/video/tt-7692247377331113229",
-      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7692247377331113229"
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7692247377331113229",
+      "cover": "/research/app-hooks/tt-7692247377331113229.webp"
      },
      {
       "id": "tt-7687790690419363086",
@@ -6670,7 +6998,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 30,
       "page": "https://darkugc.com/video/tt-7687790690419363086",
-      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7687790690419363086"
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7687790690419363086",
+      "cover": "/research/app-hooks/tt-7687790690419363086.webp"
      },
      {
       "id": "tt-7688077391939308813",
@@ -6682,7 +7011,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 29,
       "page": "https://darkugc.com/video/tt-7688077391939308813",
-      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7688077391939308813"
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7688077391939308813",
+      "cover": "/research/app-hooks/tt-7688077391939308813.webp"
      },
      {
       "id": "tt-7689104212499729677",
@@ -6694,7 +7024,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 27,
       "page": "https://darkugc.com/video/tt-7689104212499729677",
-      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7689104212499729677"
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7689104212499729677",
+      "cover": "/research/app-hooks/tt-7689104212499729677.webp"
      },
      {
       "id": "tt-7688155499258301710",
@@ -6706,7 +7037,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 29,
       "page": "https://darkugc.com/video/tt-7688155499258301710",
-      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7688155499258301710"
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7688155499258301710",
+      "cover": "/research/app-hooks/tt-7688155499258301710.webp"
      },
      {
       "id": "tt-7688439721986428174",
@@ -6718,7 +7050,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 28,
       "page": "https://darkugc.com/video/tt-7688439721986428174",
-      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7688439721986428174"
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7688439721986428174",
+      "cover": "/research/app-hooks/tt-7688439721986428174.webp"
      },
      {
       "id": "tt-7691140269374229774",
@@ -6730,7 +7063,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 21,
       "page": "https://darkugc.com/video/tt-7691140269374229774",
-      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7691140269374229774"
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7691140269374229774",
+      "cover": "/research/app-hooks/tt-7691140269374229774.webp"
      },
      {
       "id": "tt-7693638019013774605",
@@ -6742,7 +7076,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 14,
       "page": "https://darkugc.com/video/tt-7693638019013774605",
-      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7693638019013774605"
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7693638019013774605",
+      "cover": "/research/app-hooks/tt-7693638019013774605.webp"
      },
      {
       "id": "tt-7685475775545429262",
@@ -6754,7 +7089,8 @@
       "measuredAt": "2026-10-21",
       "ageDays": 36,
       "page": "https://darkugc.com/video/tt-7685475775545429262",
-      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7685475775545429262"
+      "post": "https://www.tiktok.com/@jacksonsgotflights/video/7685475775545429262",
+      "cover": "/research/app-hooks/tt-7685475775545429262.webp"
      }
     ]
    },
@@ -6774,7 +7110,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 53,
       "page": "https://darkugc.com/video/tt-7680996264984579341",
-      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7680996264984579341"
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7680996264984579341",
+      "cover": "/research/app-hooks/tt-7680996264984579341.webp"
      },
      {
       "id": "tt-7679584167264374030",
@@ -6786,7 +7123,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 57,
       "page": "https://darkugc.com/video/tt-7679584167264374030",
-      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7679584167264374030"
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7679584167264374030",
+      "cover": "/research/app-hooks/tt-7679584167264374030.webp"
      },
      {
       "id": "tt-7680730621173419277",
@@ -6798,7 +7136,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 54,
       "page": "https://darkugc.com/video/tt-7680730621173419277",
-      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7680730621173419277"
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7680730621173419277",
+      "cover": "/research/app-hooks/tt-7680730621173419277.webp"
      },
      {
       "id": "tt-7678803213952371981",
@@ -6810,7 +7149,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 59,
       "page": "https://darkugc.com/video/tt-7678803213952371981",
-      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7678803213952371981"
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7678803213952371981",
+      "cover": "/research/app-hooks/tt-7678803213952371981.webp"
      },
      {
       "id": "tt-7679559120923413774",
@@ -6822,7 +7162,8 @@
       "measuredAt": "2026-10-26",
       "ageDays": 57,
       "page": "https://darkugc.com/video/tt-7679559120923413774",
-      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7679559120923413774"
+      "post": "https://www.tiktok.com/@nickistrunk.cooks/video/7679559120923413774",
+      "cover": "/research/app-hooks/tt-7679559120923413774.webp"
      }
     ]
    }
