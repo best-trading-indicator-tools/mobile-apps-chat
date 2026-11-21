@@ -76,11 +76,15 @@ export function lessonNotes(lesson: Lesson): Note[] {
   const order: string[] = [];
   const texts = [lesson.intro, ...lesson.sections.flatMap(s => s.p), lesson.takeaway];
   for (const t of texts) for (const m of t.matchAll(MARK)) if (!order.includes(m[1])) order.push(m[1]);
-  return order.map((key, i) => {
+  const cited = order.map(key => {
     const source = lesson.sources[key];
     if (!source) throw new Error(`Course lesson cites an undefined source: ${key}`);
-    return { n: i + 1, key, ...resolve(source) };
+    return { key, source };
   });
+  // Pictures carry no caption under them: their credit lives here, with the other sources.
+  const shown = new Set(cited.flatMap(c => c.source.kind === 'visual' ? [c.source.url] : []));
+  const pictures = lesson.sections.flatMap(s => s.fig && 'visual' in s.fig && !shown.has(s.fig.visual) ? [{ key: 'fig-' + s.fig.visual, source: { kind: 'visual', url: s.fig.visual } as LessonSource }] : []);
+  return [...cited, ...pictures].map(({ key, source }, i) => ({ n: i + 1, key, ...resolve(source) }));
 }
 
 export function stepLessonText(id: string) {

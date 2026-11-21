@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import type { ChartId } from '@/lib/course-lessons';
 import { benchFacts, lessonVisual, topHooks } from '@/lib/course-lessons-server';
 import { paywallGalleryData } from '@/lib/seo/paywall-library';
@@ -15,7 +14,7 @@ function PriceMedians() {
   const rows = benchFacts().map(f => /median US (\w+) price \$([\d.]+) \(\$([\d.]+)–\$([\d.]+), 90th percentile \$([\d.]+)\)/.exec(f)).filter(m => m !== null)
     .map(m => ({ plan: m![1], median: +m![2], lo: +m![3], hi: +m![4], p90: +m![5] }));
   return <figure className="course-visual course-chart">
-    <figcaption>What Health & Fitness apps charge in the US</figcaption>
+    <figcaption>What Health & Fitness apps charge in the US <span className="course-fig-key"><i className="is-dot" />median <i className="is-band" />middle half</span></figcaption>
     <div className="course-price-rows">{rows.map(r => {
       const pct = (v: number) => `${(v / r.p90) * 100}%`;
       return <div key={r.plan} className="course-price-row">
@@ -27,7 +26,6 @@ function PriceMedians() {
         </span>
       </div>;
     })}</div>
-    <p>Bar: middle half of iOS paywalls. Dot: median. Right edge: 90th percentile. Adapty 2026 iOS benchmark.</p>
   </figure>;
 }
 
@@ -47,7 +45,6 @@ function PaywallMix() {
       <div className="course-stack" aria-hidden="true">{b.parts.map(([k, v], i) => <span key={k} className={`s${i}`} style={{ width: `${v}%` }}>{v >= 25 ? <><b>{k}</b> {v}%</> : null}</span>)}</div>
       <p className="course-stack-legend">{b.parts.map(([k, v], i) => <span key={k}><i className={`s${i}`} />{k} {v}%</span>)}</p>
     </div>)}</div>
-    <p>Share of iOS paywalls, Adapty 2026 benchmark. “Other” on preselection includes lifetime plans.</p>
   </figure>;
 }
 
@@ -60,7 +57,6 @@ function PaywallGallery() {
       <img src={c.image} alt={`${c.app} paywall`} width={c.width} height={c.height} loading="lazy" decoding="async" />
       <strong>{c.app}</strong><small>{c.revenue.replace(/, Adapty estimate$/, '')}</small>
     </li>)}</ul>
-    <p>Revenue: Adapty estimates. <Link href="/paywalls/health-fitness">More paywalls in this category</Link>.</p>
   </figure>;
 }
 
@@ -69,11 +65,10 @@ function OnboardingDropoff() {
   const rows: [string, number][] = [['Screen 1', d.firstScreen], ['Screen 2', d.screen2], ['Screen 3', d.screen3]];
   const max = d.firstScreen;
   return <figure className="course-visual course-chart">
-    <figcaption>Share of onboarding sessions that end on each screen</figcaption>
+    <figcaption>Median share of onboarding sessions that end on each screen</figcaption>
     <div className="course-hbars">{rows.map(([k, v], i) => <div key={k} className="course-hbar-row">
       <span>{k}</span><span className="course-hbar"><span className={i === 0 ? 'is-key' : ''} style={{ width: `${(v / max) * 100}%` }} /></span><b>{v}%</b>
     </div>)}</div>
-    <p>Median across apps with onboardings built in Adapty. Later screens: {d.later}. Adapty, State of Onboarding 2026.</p>
   </figure>;
 }
 
@@ -90,7 +85,6 @@ function OnboardingLength() {
         <td><span className="course-cell-bar is-alt"><span style={{ width: `${(r.revenuePerOpen / maxRev) * 100}%` }} /></span>${r.revenuePerOpen.toFixed(2)}</td>
       </tr>)}</tbody>
     </table>
-    <p>Medians by length bucket across different apps; not proof that adding screens raises revenue. Adapty, State of Onboarding 2026.</p>
   </figure>;
 }
 
@@ -103,7 +97,6 @@ function DuolingoFilmstrip() {
       <img src={x.image} alt={`Duolingo screen ${x.screen}: ${x.caption}`} width={f.width} height={f.height} loading="lazy" decoding="async" />
       <span><b>{x.screen}</b>{x.caption}</span>
     </li>)}</ol>
-    <p>{f.screensToFirstLesson} screens to the first lesson, no account asked first. One web session captured {f.capturedAt}; the iOS app may differ.</p>
   </figure>;
 }
 
@@ -116,7 +109,6 @@ function StoreShowcase() {
       <strong>{s.name}</strong><small>{s.note}</small>
     </li>)}</ol>
     <dl>{ANATOMY.map(a => <div key={a.label}><dt>{a.label}</dt><dd><b>{a.you}</b><span>{a.peers}</span></dd></div>)}</dl>
-    <p>Measured by the <Link href="/tools/app-store-roast">App Store Roast</Link> from Apple’s public data, November 2026.</p>
   </figure>;
 }
 
@@ -131,10 +123,8 @@ function HookWall() {
       <span className="course-hook-views">{views(h.views)} views</span>
       <q>{h.hook}</q><small>{h.brand} · {h.platform}</small>
     </li>)}</ul>
-    <p>Views measured {hookRef()}. Compare your own hook with them in the <Link href="/tools/hook-roast">Hook Roast</Link>.</p>
   </figure>;
 }
-const hookRef = () => topHooks(1)[0]?.measuredAt ?? '';
 
 function RetentionCurve() {
   const rows = retentionRef.sources['adjust-2024'].rows;
@@ -144,7 +134,7 @@ function RetentionCurve() {
   const x = (d: number) => L + (Math.log(d) / Math.log(30)) * (W - L - R);
   const y = (v: number) => T + (1 - v / maxY) * (H - T - B);
   return <figure className="course-visual course-chart">
-    <figcaption>Median share of users who come back on day N</figcaption>
+    <figcaption>Median share of users who come back on day N <span className="course-fig-key"><i className="is-all" />All apps <i className="is-ios" />iOS</span></figcaption>
     <svg viewBox={`0 0 ${W} ${H}`} className="course-curve" role="img" aria-label={series.map(s => `${s.label}: ${days.map(d => `day ${d} ${(rows[s.key] as unknown as Record<string, number>)['d' + d]}%`).join(', ')}`).join('; ')}>
       {[0, 10, 20, 30].map(v => <g key={v}><line x1={L} x2={W - R} y1={y(v)} y2={y(v)} className="course-grid" /><text x={L - 8} y={y(v) + 4} textAnchor="end">{v}%</text></g>)}
       {days.map(d => <text key={d} x={x(d)} y={H - 10} textAnchor="middle">Day {d}</text>)}
@@ -156,7 +146,6 @@ function RetentionCurve() {
         </g>;
       })}
     </svg>
-    <p><span className="course-key is-all" /> All apps <span className="course-key is-ios" /> iOS. Day-N (classic) retention, Adjust, published April 2024, period not stated.</p>
   </figure>;
 }
 
@@ -167,7 +156,6 @@ export function LessonFigure({ chart, visual }: { chart?: ChartId; visual?: stri
     return <figure className="course-visual course-image">
       {/* eslint-disable-next-line @next/next/no-img-element -- attributed research visual */}
       <img src={v.url} alt={v.title} loading="lazy" decoding="async" />
-      <figcaption><strong>{v.title}</strong>{v.caption}</figcaption>
     </figure>;
   }
   switch (chart) {

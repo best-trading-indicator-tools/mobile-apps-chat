@@ -14,7 +14,6 @@ export function IdeaReceipts({ max = 5, compact = false }: { max?: number; compa
         <span className="course-receipt-bar"><span className={r!.kind === 'reported' ? 'is-reported' : ''} style={{ width: `${10 + (Math.log10(r!.monthly) - lo) / (hi - lo) * 90}%` }}>{r!.amount}</span></span></>;
       return <li key={i.slug}>{compact ? <span className="course-receipt-row">{row}</span> : <Link href={`/ideas/${i.slug}`} className="course-receipt-row">{row}</Link>}</li>;
     })}</ol>
-    {!compact && <p>Orange: reported by the founder. Grey: Adapty estimate. Log scale, dated sources on <Link href="/ideas">each idea</Link>.</p>}
   </figure>;
 }
 
@@ -29,7 +28,6 @@ export function FirstSessionFlow({ compact = false }: { compact?: boolean }) {
   return <figure className="course-visual course-flow">
     <figcaption>The first session, from install to day 1</figcaption>
     <ol>{nodes.map((n, i) => <li key={n.k} className={i === 2 ? 'is-key' : ''}><strong>{n.k}</strong>{!compact && <span>{n.d}</span>}</li>)}</ol>
-    {!compact && <p>Diagram of the lesson, not a measurement.</p>}
   </figure>;
 }
 

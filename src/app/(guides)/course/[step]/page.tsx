@@ -57,7 +57,7 @@ export default async function CourseStepPage({ params }: PageProps<'/course/[ste
       <StepVisual id={step.id} tool={tools[0]} />
     </div>
 
-    {text && <LessonView lesson={text.lesson} notes={text.notes} />}
+    {text && <LessonView lesson={text.lesson} notes={text.notes} skip={tools[0] ? undefined : step.id === 'idea' ? 'ideas-receipts' : step.id === 'first-session' ? 'first-session-flow' : undefined} />}
 
     <section className="course-section" aria-labelledby="do">
       <h2 id="do">Do this on your app</h2>
