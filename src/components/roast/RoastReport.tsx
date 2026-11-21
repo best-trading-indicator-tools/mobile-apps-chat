@@ -83,7 +83,7 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
       <div className="roast-score-row">
         <ScoreRing score={result.score} />
         <div className="roast-score-copy">
-          <p className="roast-verdict">“{result.verdict}”</p>
+          <p className="roast-verdict">{/^["“]/.test(result.verdict) ? result.verdict : `“${result.verdict}”`}</p>
           <dl className="roast-parts">
             <div><dt>Measured against {result.peerSet.count} top {result.kind === 'hook' ? 'hooks' : 'apps'}</dt><dd><span style={{ width: `${result.scoreParts.evidence}%` }} />{result.scoreParts.evidence}</dd></div>
             <div><dt>Review of your {result.kind === 'app-store' ? 'listing' : result.kind === 'hook' ? 'hook' : 'screens'}</dt><dd><span style={{ width: `${result.scoreParts.review}%` }} />{result.scoreParts.review}</dd></div>

@@ -2,7 +2,7 @@ import 'server-only';
 import { randomUUID } from 'node:crypto';
 import { reserveToolRoast } from '../free-roast';
 import { arr, chatBrief, cleanCommon, cleanSections, guardRoast, obj, ROAST_STYLE, str } from './clean';
-import { factsForPrompt, numberFacts } from './verify';
+import { factsForPrompt, numberFacts, splitSentences } from './verify';
 import { callCost, estimateTokens, roastJson, roastModel } from './llm';
 import { formatCount, sauceScore } from './score';
 import { roastMentors, roastSources, sourcesForPrompt } from './sources';
@@ -91,7 +91,7 @@ Return JSON:
 "rewrites":[{"text":"<a rewritten hook, max 18 words, same app and promise>","ref":"H1","pattern":"<the pattern borrowed, max 6 words>"},{"text":"…","ref":"H2","pattern":"…"},{"text":"…","ref":"H3","pattern":"…"}],
 "actions":{"fixNow":"<do today>","testNext":"<one test: post two hooks on the same video, metric to watch>","ignore":"<a tempting change that won't matter yet>"},
 "chatQuestion":"<the one question to ask the mentors next, first person>"}
-${twins.length ? 'This exact line already went viral (see the facts): the user may be testing a known hook or roasting their own video. Judge the words on their merits and say so; never call it a copy.\n' : ''}Write every number as digits.
+${twins.length ? 'This exact line already went viral (see the facts): the user may be testing a known hook or roasting their own video. Judge the words on their merits and say so; never call it a copy.\n' : ''}Write every number as digits. Never write an id (s1, H1, F1) inside a sentence: ids go only in the sources and ref fields. Do not start the verdict with a quotation mark.
 Rewrites: three different patterns, each modelled on a reference hook you name by id; never copy a reference word for word; no hashtags; no view promises.`;
   const reserved = await reserveToolRoast(request, callCost(model, estimateTokens(ROAST_STYLE + prompt, 0), MAX_OUTPUT));
   if (reserved !== 'ok') return reserved === 'used'
@@ -102,7 +102,11 @@ Rewrites: three different patterns, each modelled on a reference hook you name b
   const type: HookType = (HOOK_TYPES as readonly string[]).includes(str(raw.type, 20)) ? str(raw.type, 20) as HookType : 'claim';
   const ids = new Set(sources.map(s => s.id));
   const guarded = guardRoast(cleanCommon(raw), cleanSections(raw.sections, SECTIONS, ids), facts, { sizes: true });
-  const { common, sections } = guarded;
+  // Source or reference ids belong in the citation chips: a sentence that names one ("s2's warning") is dropped.
+  const bare = (t: string) => splitSentences(t).filter(x => !/\b[sHF]\d{1,2}\b/.test(x.replace(/“[^”]*”|"[^"]*"/g, ' '))).join('').trim();
+  const common = { ...guarded.common, verdict: bare(guarded.common.verdict), leak: { issue: bare(guarded.common.leak.issue), why: bare(guarded.common.leak.why), fix: bare(guarded.common.leak.fix) },
+    actions: { fixNow: bare(guarded.common.actions.fixNow), testNext: bare(guarded.common.actions.testNext), ignore: bare(guarded.common.actions.ignore) } };
+  const sections = guarded.sections.map(x => ({ ...x, roast: bare(x.roast), fix: bare(x.fix) })).filter(x => x.roast);
   if (guarded.removed.length) console.info('sauce_roast_guard', { kind: 'hook', removed: guarded.removed.length });
   if (sections.length < 3) return { error: 'The roast came back incomplete. Try again in a minute.', status: 502 };
 
