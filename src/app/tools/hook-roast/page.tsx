@@ -28,7 +28,7 @@ export default function Page() {
   const intro = <>
     <p className="roast-kicker">Free tool · Hook Roast</p>
     <h1 className="hk-title">Your hook,<br /><em>next to the ones that hit 1M.</em></h1>
-    <p className="hk-stats"><b>{hooks.length}</b> app hooks<i>•</i><b>{viewsLabel(median(hooks.map(h => h.views)) ?? 0)}</b> median views<i>•</i><b>{apps}</b> apps<i>•</i>read {short(HOOK_BASE.checkedAt)}</p>
+    <p className="hk-stats"><b>{hooks.length}</b> app hooks<i>•</i><b>{viewsLabel(median(hooks.map(h => h.views)) ?? 0)}</b> median views<i>•</i><b>{apps}</b> apps</p>
   </>;
   return <main className="roast-page hk-page">
     <JsonLd nodes={[

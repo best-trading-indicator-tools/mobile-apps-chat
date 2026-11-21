@@ -43,7 +43,7 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
   const tabs = useMemo(() => [{ id: MONTH, label: '1M+ this month', count: month.length, image: wall.find(h => h.id === month[0])?.image ?? '' }, ...categories], [categories, month, wall]);
   const hooks = useMemo(() => shown === MONTH ? month.map(id => wall.find(h => h.id === id)!).filter(Boolean) : wall.filter(h => h.category === shown), [shown, month, wall]);
   // The fan: the user's hook in the middle, the best hooks of the shown tab around it.
-  const fan = hooks.slice(0, 6);
+  const fan = hooks.slice(0, 4);
 
   // Like a channel guide: the tabs advance on their own until the visitor picks one.
   useEffect(() => {
@@ -103,10 +103,11 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
         </div>
         <div className="hk-stage" aria-hidden="true">
           <div className="hk-fan" key={shown}>
-            {fan.slice(0, 3).reverse().map((h, i) => <Frame key={h.id} h={h} className={`hk-fan-l${3 - i}`} decorative />)}
-            <figure className="hk-you"><span>{preview || 'Your hook goes here'}</span><figcaption>You</figcaption></figure>
-            {fan.slice(3, 6).map((h, i) => <Frame key={h.id} h={h} className={`hk-fan-r${i + 1}`} decorative />)}
+            {[fan[2], fan[0]].filter(Boolean).map((h, i) => <Frame key={h.id} h={h} className={`hk-fan-l${2 - i}`} decorative />)}
+            <figure className="hk-you"><span>{preview || 'Type your hook: it shows up here'}</span><figcaption>Your hook</figcaption></figure>
+            {[fan[1], fan[3]].filter(Boolean).map((h, i) => <Frame key={h.id} h={h} className={`hk-fan-r${i + 1}`} decorative />)}
           </div>
+          <p className="hk-fan-caption">Your hook next to the 4 most-viewed <b>{shown === MONTH ? 'app hooks this month' : `${activeLabel} hooks`}</b></p>
         </div>
       </div>
       <div className="hk-tabs" role="tablist" aria-label="Viral hooks by category">

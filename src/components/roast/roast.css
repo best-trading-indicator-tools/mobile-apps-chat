@@ -279,7 +279,7 @@
 /* Hook Roast page: a hero panel with your hook in the middle of a fan of viral videos,
    a category row that changes the fan, then a wall of real videos. Opaque surfaces only. */
 .hk-hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:28px;background:linear-gradient(180deg,#111117 0%,#0b0b0f 100%);padding:34px 34px 22px;box-shadow:0 30px 80px -40px #000}
-.hk-hero-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:12px;align-items:center}
+.hk-hero-main{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:12px;align-items:center}
 .hk-copy{position:relative;z-index:2}
 .hk-title{font-size:clamp(38px,4.3vw,58px);line-height:1.02;letter-spacing:-.035em;font-weight:650;margin:0 0 14px}
 .hk-title em{font-family:var(--font-instrument-serif),serif;font-weight:400;font-style:italic;color:#ffb08f;letter-spacing:-.01em}
@@ -352,3 +352,29 @@ a.hk-card:focus-visible{outline:2px solid #ffb08f;outline-offset:2px}
 .roast-hooks .roast-hook-card{flex:0 0 168px;scroll-snap-align:start}
 @media (max-width:900px){.hk-fan .hk-views,.hk-fan .hk-app{display:none}}
 @media (max-width:640px){.roast-hooks .roast-hook-card{flex-basis:150px}}
+
+/* Fan v2: five cards that barely overlap, so every hook stays readable, and a caption that says what it is */
+.hk-stage{height:460px}
+.hk-fan{inset:0 0 34px}
+.hk-fan>*,.hk-fan>.hk-card{width:150px;left:50%}
+.hk-fan-l1{--t:translate(-50%,-50%) translateX(-172px) rotateY(12deg) scale(.92)}
+.hk-fan-r1{--t:translate(-50%,-50%) translateX(172px) rotateY(-12deg) scale(.92)}
+.hk-fan-l2{--t:translate(-50%,-50%) translateX(-300px) rotateY(20deg) scale(.8)}
+.hk-fan-r2{--t:translate(-50%,-50%) translateX(300px) rotateY(-20deg) scale(.8)}
+.hk-fan-l2 img,.hk-fan-r2 img{filter:none}
+.hk-fan .hk-app{display:none}
+.hk-you{width:184px!important}
+.hk-you span{font-size:16px}
+.hk-you figcaption{font-size:11px}
+.hk-fan-caption{position:absolute;left:0;right:0;bottom:0;margin:0;text-align:center;font-size:14px;color:#a8a29e}
+.hk-fan-caption b{color:#f5f5f4;font-weight:600}
+@media (max-width:1180px){.hk-fan{transform:scale(.84)}}
+@media (max-width:900px){.hk-stage{height:360px}.hk-fan{transform:scale(.8)}}
+@media (max-width:640px){.hk-stage{height:300px}.hk-fan{transform:scale(.62)}.hk-fan-caption{font-size:13px}}
+.hk-fan-l2{--t:translate(-50%,-50%) translateX(-258px) rotateY(20deg) scale(.74)}
+.hk-fan-r2{--t:translate(-50%,-50%) translateX(258px) rotateY(-20deg) scale(.74)}
+.hk-title{font-size:clamp(36px,3.7vw,52px)}
+.hk-fan{transform:scale(.9)}
+@media (max-width:1180px){.hk-fan{transform:scale(.8)}}
+@media (max-width:900px){.hk-fan{transform:scale(.8)}}
+@media (max-width:640px){.hk-fan{transform:scale(.62)}}
