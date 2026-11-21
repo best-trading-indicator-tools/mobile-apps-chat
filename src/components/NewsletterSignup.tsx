@@ -70,7 +70,7 @@ export function NewsletterSignup({ placement, preview = [], compact = false }: {
       <div className="p-6 sm:p-8">
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Every Tuesday and Friday</p>
         <h2 id={'newsletter-' + placement} className="mt-3 text-2xl font-semibold leading-tight tracking-tight">The sauce from founders who print, twice a week.</h2>
-        <p className="mt-3 leading-7 text-muted">3 moves from Pieter Levels, Marc Lou, Jason Fried and the other mentors, straight from their own posts and podcasts: their real numbers, how they did it, its source and one thing to try that week.</p>
+        <p className="mt-3 leading-7 text-muted">Each issue, 3 moves from a different set of founders who print, straight from their own posts and podcasts: their real numbers, how they did it, and one thing to try that week.</p>
         <div className="mt-5">{form}</div>
         {status === 'error' && <p role="alert" className="mt-2 text-sm text-[#ffb08a]">{message}</p>}
         {!done && status !== 'error' && <p className="mt-2 text-sm text-dim">Free. Unsubscribe in one click.</p>}

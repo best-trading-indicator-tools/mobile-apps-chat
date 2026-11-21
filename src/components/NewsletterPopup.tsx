@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
+import roster from '../../content/roster.json';
 import { Avatar } from './Avatar';
 import { NEWSLETTER_ENDPOINT, useNewsletterSignup } from './NewsletterSignup';
 import { canOfferNewsletter, noteNewsletterPopupShown, snoozeNewsletterPopup } from './newsletter-store';
@@ -18,11 +19,20 @@ const DELAY_MS = 15_000;
 const SCROLL_SHARE = 0.35;
 const MOBILE_SCROLL_SHARE = 0.5;
 const MOBILE_QUERY = '(max-width: 639px)';
-const MENTORS = [
-  { slug: 'marc-louvion', name: 'Marc Lou' },
-  { slug: 'pieter-levels', name: 'Pieter Levels' },
-  { slug: 'jason-fried', name: 'Jason Fried' },
-];
+// Every issue features a different set of founders, so the card shows three random ones
+// from the roster (founders only, not the expert personas or David himself).
+const FOUNDERS = roster.filter(persona => persona.kind !== 'expert' && persona.slug !== 'david-attias')
+  .map(persona => ({ slug: persona.slug, name: persona.name }));
+const FOUNDER_COUNT = Math.floor(FOUNDERS.length / 10) * 10;
+
+function pickFounders(count: number) {
+  const pool = [...FOUNDERS];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  return pool.slice(0, count);
+}
 
 function quietPath(pathname: string) {
   return QUIET_PREFIXES.some(prefix => pathname === prefix || pathname.startsWith(prefix + '/'));
@@ -34,6 +44,7 @@ export function NewsletterPopup() {
   const [visible, setVisible] = useState(false);
   // Phones start collapsed to a one-line bar.
   const [collapsed, setCollapsed] = useState(false);
+  const [faces, setFaces] = useState(FOUNDERS.slice(0, 3));
   const inputRef = useRef<HTMLInputElement>(null);
   const shownRef = useRef(false);
   const { email, setEmail, status, message, submit, done } = useNewsletterSignup('popup');
@@ -55,6 +66,7 @@ export function NewsletterPopup() {
       cleanup();
       noteNewsletterPopupShown();
       setCollapsed(mobile);
+      setFaces(pickFounders(3));
       setOpen(true);
       requestAnimationFrame(() => requestAnimationFrame(() => setVisible(true)));
     };
@@ -95,9 +107,9 @@ export function NewsletterPopup() {
   const motion = `transition duration-200 ease-out motion-reduce:transition-none ${visible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'}`;
 
   if (collapsed && !done) return <section aria-label="Newsletter"
-    className={`fixed inset-x-3 bottom-3 z-40 flex items-center gap-3 rounded-2xl border border-line-strong bg-panel/95 py-2 pl-3 pr-1.5 shadow-[0_16px_40px_-12px_rgba(0,0,0,0.75)] backdrop-blur-md ${motion}`}>
+    className={`fixed inset-x-3 bottom-3 z-40 flex items-center gap-3 rounded-2xl border border-line-strong bg-panel py-2 pl-3 pr-1.5 shadow-[0_16px_40px_-12px_rgba(0,0,0,0.75)] ${motion}`}>
     <div className="flex shrink-0 -space-x-2">
-      {MENTORS.slice(0, 2).map(mentor => <Avatar key={mentor.slug} src={`/avatars/${mentor.slug}.jpg`} name={mentor.name} size={26} className="ring-2 ring-panel" />)}
+      {faces.slice(0, 2).map(mentor => <Avatar key={mentor.slug} src={`/avatars/${mentor.slug}.jpg`} name={mentor.name} size={26} className="ring-2 ring-panel" />)}
     </div>
     <button type="button" onClick={expand} className="min-w-0 flex-1 text-left">
       <span className="block truncate text-sm font-semibold text-text">Steal founder moves</span>
@@ -110,7 +122,7 @@ export function NewsletterPopup() {
   </section>;
 
   return <section role="dialog" aria-modal="false" aria-labelledby="newsletter-popup-title"
-    className={`fixed inset-x-3 bottom-3 z-40 rounded-2xl border border-line-strong bg-panel/95 p-5 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.75)] backdrop-blur-md sm:inset-x-auto sm:bottom-5 sm:right-5 sm:w-[380px] ${motion}`}>
+    className={`fixed inset-x-3 bottom-3 z-40 rounded-2xl border border-line-strong bg-panel p-5 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.75)] sm:inset-x-auto sm:bottom-5 sm:right-5 sm:w-[380px] ${motion}`}>
     <div aria-hidden="true" className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-sauce/70 to-transparent" />
     <button type="button" onClick={close} aria-label="Close"
       className="absolute right-3 top-3 flex size-8 items-center justify-center rounded-full text-dim transition-colors hover:bg-panel-strong hover:text-text">
@@ -119,7 +131,7 @@ export function NewsletterPopup() {
 
     <div className="flex items-center gap-3 pr-8">
       <div className="flex -space-x-2">
-        {MENTORS.map(mentor => <Avatar key={mentor.slug} src={`/avatars/${mentor.slug}.jpg`} name={mentor.name} size={30} className="ring-2 ring-panel" />)}
+        {faces.map(mentor => <Avatar key={mentor.slug} src={`/avatars/${mentor.slug}.jpg`} name={mentor.name} size={30} className="ring-2 ring-panel" />)}
       </div>
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">The Sauce · Tue &amp; Fri</p>
     </div>
@@ -132,7 +144,7 @@ export function NewsletterPopup() {
         </div>
       : <>
           <h2 id="newsletter-popup-title" className="mt-4 text-lg font-semibold leading-snug tracking-tight">Steal the moves of founders who print.</h2>
-          <p className="mt-1.5 text-[0.95rem] leading-6 text-muted">3 real moves from Marc Lou, Pieter Levels, Jason Fried and co: their numbers, how they did it, and one thing to try this week. A 2-minute read.</p>
+          <p className="mt-1.5 text-[0.95rem] leading-6 text-muted">Each issue, 3 real moves from a different set of founders, picked from {FOUNDER_COUNT}+ who print: their numbers, how they did it, and one thing to try this week. A 2-minute read.</p>
           <form action={NEWSLETTER_ENDPOINT} method="post" onSubmit={submit} className="mt-4 flex flex-col gap-2">
             <label className="sr-only" htmlFor="newsletter-email-popup">Email address</label>
             <input ref={inputRef} id="newsletter-email-popup" type="email" name="email" required autoComplete="email" placeholder="you@company.com" value={email} onChange={event => setEmail(event.target.value)}
