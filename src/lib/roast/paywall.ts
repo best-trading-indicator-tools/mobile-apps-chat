@@ -14,7 +14,8 @@ import { roastMentors, roastSources, sourcesForPrompt } from './sources';
 import type { RoastComparison, RoastError, RoastLocale, RoastLocalization, RoastPeer, RoastResult } from './types';
 import { bigMacFor, creditsFor, currencyOf, LANGUAGE_NAME, LOCALIZATION_EVIDENCE, paywallLocale, planAmount, regionOfCurrency, storeLocalization, toUsd } from './localization';
 import { loadStorefronts } from './storefronts';
-import { strictRoast } from './strict';
+import { fillEmpty, strictRoast } from './strict';
+import { capHouseCitations, houseRuleSources, PAYWALL_HOUSE_RULES, PAYWALL_RULES_NOTE } from './house-rules';
 import { cleanGuidelineRisks, guidelinesForPrompt, PAYWALL_GUIDELINES } from './guidelines';
 
 export const PAYWALL_MAX_STEPS = 5;
@@ -231,7 +232,11 @@ export async function roastPaywall(input: { images: ImageAttachment[]; images2?:
   // The library can contain the very app being roasted: never benchmark it against itself.
   const peers = paywallsForNiche(niche.id).filter(a => !self || a.app.toLowerCase().replace(/[^a-z0-9]/g, '') !== self).slice(0, 24);
   const top = peers.slice(0, 8);
-  const sources = roastSources(`paywall ${niche.label} free trial yearly plan pricing preselected plan social proof call to action conversion${second.length ? ' localization local price country' : ''}`, ['adapty', 'alex-slater', 'jack-friks', 'david-attias', 'connor-burd']);
+  const retrieved = roastSources(`paywall ${niche.label} free trial yearly plan pricing preselected plan social proof call to action conversion${second.length ? ' localization local price country' : ''}`, ['adapty', 'alex-slater', 'jack-friks', 'david-attias', 'connor-burd']);
+  const sources = [...retrieved, ...houseRuleSources(retrieved.length, PAYWALL_HOUSE_RULES)];
+  // With an App Store link, the ratings count tells the model whether his new-app rules apply.
+  const fronts = await store;
+  const homeRatings = fronts && link ? fronts.fronts.find(f => f.country === link!.country)?.ratings : undefined;
   const steps = input.images.length;
   const facts = numberFacts([...peerCountLines(peers, niche.id === 'saas' ? 'SaaS pricing pages' : `${niche.label} paywalls`), ...(niche.id === 'saas' ? [] : paywallBenchmarkFacts(niche.id))]);
   const peerLines = top.map((a, i) => `${i + 1}. ${a.app} (${a.revenueEstimate ? `≈${a.revenueEstimate}` : 'founder-reported revenue'}): headline “${a.observed.headline ?? '—'}”; ${paywallFacts(a).join(', ')}; button “${a.observed.ctaText ?? '—'}”`).join('\n');
@@ -251,6 +256,8 @@ APPLE GUIDELINES you may flag, only with something visible on the screens (else 
 
 MENTOR AND RESEARCH NOTES (cite by id):
 ${sourcesForPrompt(sources)}
+
+${PAYWALL_RULES_NOTE}${homeRatings !== undefined ? `\nThis app has ${homeRatings.toLocaleString('en-US')} ratings in its home App Store${homeRatings < 1000 ? ': treat it as a new, small app' : ': it is not a new app'}.` : ''}
 
 Return JSON:
 {"steps":[{"step":1,"summary":"<what this step does, max 14 words>"}],
@@ -278,11 +285,12 @@ ${second.length ? `"locale2":${OBSERVED_SCHEMA},\n` : ''}"verdict":"<one savage-
   const gaps = (local?.facts ?? []).flatMap(f => [...f.matchAll(/(\d+)% (?:above|below)/g)].map(m => Number(m[1])));
   const strict = strictRoast(guarded.common, guarded.sections, facts);
   const g = (t: string) => checkPriceGaps(strict.text(t), gaps);
-  const common = { ...guarded.common, verdict: g(guarded.common.verdict), leak: { issue: g(guarded.common.leak.issue), why: g(guarded.common.leak.why), fix: g(guarded.common.leak.fix) },
+  const checked = { ...guarded.common, verdict: g(guarded.common.verdict), leak: { issue: g(guarded.common.leak.issue), why: g(guarded.common.leak.why), fix: g(guarded.common.leak.fix) },
     actions: { fixNow: g(guarded.common.actions.fixNow), testNext: g(guarded.common.actions.testNext), ignore: g(guarded.common.actions.ignore) } };
-  const sections = guarded.sections.map(x => ({ ...x, roast: g(x.roast), fix: g(x.fix) })).filter(x => x.roast);
+  const sections = capHouseCitations(guarded.sections.map(x => ({ ...x, roast: g(x.roast), fix: g(x.fix) })).map(x => x.roast ? x : { ...x, roast: x.fix, fix: '' }).filter(x => x.roast), sources);
   if (guarded.removed.length) console.info('sauce_roast_guard', { kind: 'paywall', removed: guarded.removed.length });
   if (sections.length < 3) return { error: 'The roast came back incomplete. Try again in a minute.', status: 502 };
+  const common = fillEmpty(checked, sections);
   const comparisons = paywallComparisons(you, peers);
   const { score, parts } = sauceScore(comparisons, sections);
   const closest = closestPaywalls(you, peers);
@@ -292,7 +300,6 @@ ${second.length ? `"locale2":${OBSERVED_SCHEMA},\n` : ''}"verdict":"<one savage-
   const credit = paywallSource(niche.id);
   const cited = sections.flatMap(s => s.sources);
   const name = input.app || 'my paywall';
-  const fronts = await store;
   const storePrices = fronts && link ? storeLocalization(link.country, fronts.fronts, fronts.appLangs, today).localization : null;
   const guidelines = cleanGuidelineRisks(raw.guidelines, PAYWALL_GUIDELINES).map(g => ({ ...g, evidence: stripSourceTags(scrubClaims(g.evidence, facts).text), fix: stripSourceTags(scrubClaims(g.fix, facts).text) })).filter(g => g.evidence);
   return {

@@ -1,0 +1,979 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-21",
+  "author": {
+    "slug": "david-attias",
+    "name": "David Attias"
+  },
+  "purpose": "The App Store page feedback David Attias repeats in his live “Roast My App” sessions for Adapty, used as a checklist by the free App Store Roast.",
+  "method": "Discovery: Grok in the author’s Chrome on 21 Nov 2026 (X replays and the “Roast My App” YouTube channel) plus the 4 Nov 2026 X inventory. Transcripts: the 4 Nov local automatic transcripts of 17 X app-roast sessions and YouTube auto-captions of 3 further episodes. One model call per transcript listed the host’s App Store page feedback; an item was kept only when its quote was found word for word in the transcript (392 items). Items were grouped into the rules below by keyword patterns; “sessions” counts the distinct sessions with at least one item in the group.",
+  "sessions": 20,
+  "items": 392,
+  "limits": [
+    "Automatic transcripts without speaker labels: app makers also speak, and a few items may be theirs.",
+    "Session counts come from pattern grouping of paraphrased items; treat them as approximate.",
+    "Up to nine more YouTube videos (episodes 3, 5, 7, 8 and 9, the 8 July and 20 July sessions, a four-app roast and a short Stripe roast) could not be read on 21 Nov 2026: YouTube rate-limited caption downloads. Some may be sessions already counted from X. Marketing-only sessions are excluded.",
+    "These are a practitioner’s repeated judgments, not measured conversion effects. His reasons that state platform behavior as fact (for example that Apple indexes screenshot text, or that a preview video always lifts downloads) are left out.",
+    "Full transcripts stay in the author’s local archive; only rules, counts and public session links are published."
+  ],
+  "rules": [
+    {
+      "id": "readable",
+      "section": "screenshots",
+      "rule": "Screenshot text must read on a phone and in search results: big bold captions, strong contrast, no light-on-light and no small grey subtitles.",
+      "sessions": 17,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-03-05",
+          "title": "Roast My App — three apps, March 5",
+          "url": "https://x.com/david_attisaas/status/2029617946159411203"
+        },
+        {
+          "date": "2026-03-24",
+          "title": "Roast My Apps — episode 4",
+          "url": "https://x.com/david_attisaas/status/2036490475792900256"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Roast My App — episode 6",
+          "url": "https://x.com/david_attisaas/status/2041136339580514340"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "Roast my Apps (Episode 10)",
+          "url": "https://www.youtube.com/watch?v=9JSu1XLJxrM"
+        },
+        {
+          "date": "2026-05-11",
+          "title": "Roast My App — three apps, May replay",
+          "url": "https://x.com/david_attisaas/status/2053888129635864626"
+        },
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-05-26",
+          "title": "Roast My App — May 26",
+          "url": "https://x.com/david_attisaas/status/2059232827229511799"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast My App — June 15",
+          "url": "https://x.com/david_attisaas/status/2066854049589457220"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast my app (Episode 13)",
+          "url": "https://www.youtube.com/watch?v=KATbhplQkpI"
+        },
+        {
+          "date": "2026-07-01",
+          "title": "Roast My App — July replay",
+          "url": "https://x.com/david_attisaas/status/2072369642614460667"
+        },
+        {
+          "date": "2026-07-13",
+          "title": "Roast My App — July 13",
+          "url": "https://x.com/david_attisaas/status/2076983231077851291"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-09-03",
+          "title": "Roast My App — four apps, September replay",
+          "url": "https://x.com/david_attisaas/status/2095461047863767477"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Roast My App and marketing — September 14",
+          "url": "https://x.com/david_attisaas/status/2099899544397816110"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Roast My App — October 19",
+          "url": "https://x.com/david_attisaas/status/2112835030481313940"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Roast My App / Marketing — November 2",
+          "url": "https://x.com/david_attisaas/status/2117904936826552419"
+        }
+      ]
+    },
+    {
+      "id": "icon",
+      "section": "icon",
+      "rule": "The icon should say the niche at a glance, be distinctive, not resemble another brand’s and not look cheap or auto-generated.",
+      "sessions": 14,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-02-19",
+          "title": "Roasting apps in public — February 19",
+          "url": "https://x.com/david_attisaas/status/2024494934267744419"
+        },
+        {
+          "date": "2026-03-05",
+          "title": "Roast My App — three apps, March 5",
+          "url": "https://x.com/david_attisaas/status/2029617946159411203"
+        },
+        {
+          "date": "2026-03-24",
+          "title": "Roast My Apps — episode 4",
+          "url": "https://x.com/david_attisaas/status/2036490475792900256"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "Roast my Apps (Episode 10)",
+          "url": "https://www.youtube.com/watch?v=9JSu1XLJxrM"
+        },
+        {
+          "date": "2026-05-11",
+          "title": "Roast My App — three apps, May replay",
+          "url": "https://x.com/david_attisaas/status/2053888129635864626"
+        },
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-05-26",
+          "title": "Roast My App — May 26",
+          "url": "https://x.com/david_attisaas/status/2059232827229511799"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast my app (Episode 13)",
+          "url": "https://www.youtube.com/watch?v=KATbhplQkpI"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Roast My App and marketing — September 14",
+          "url": "https://x.com/david_attisaas/status/2099899544397816110"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Roast My App — October 19",
+          "url": "https://x.com/david_attisaas/status/2112835030481313940"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Roast My App / Marketing — November 2",
+          "url": "https://x.com/david_attisaas/status/2117904936826552419"
+        }
+      ]
+    },
+    {
+      "id": "localize",
+      "section": "listing",
+      "rule": "Localize screenshots, title, price and preview video for the markets you sell in, and make the app available there.",
+      "sessions": 13,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-03-05",
+          "title": "Roast My App — three apps, March 5",
+          "url": "https://x.com/david_attisaas/status/2029617946159411203"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "Roast my Apps (Episode 10)",
+          "url": "https://www.youtube.com/watch?v=9JSu1XLJxrM"
+        },
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-05-22",
+          "title": "Roast My App (Episode 12)",
+          "url": "https://www.youtube.com/watch?v=VV5jIdwFBMM"
+        },
+        {
+          "date": "2026-05-26",
+          "title": "Roast My App — May 26",
+          "url": "https://x.com/david_attisaas/status/2059232827229511799"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast My App — June 15",
+          "url": "https://x.com/david_attisaas/status/2066854049589457220"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast my app (Episode 13)",
+          "url": "https://www.youtube.com/watch?v=KATbhplQkpI"
+        },
+        {
+          "date": "2026-07-01",
+          "title": "Roast My App — July replay",
+          "url": "https://x.com/david_attisaas/status/2072369642614460667"
+        },
+        {
+          "date": "2026-07-13",
+          "title": "Roast My App — July 13",
+          "url": "https://x.com/david_attisaas/status/2076983231077851291"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-09-03",
+          "title": "Roast My App — four apps, September replay",
+          "url": "https://x.com/david_attisaas/status/2095461047863767477"
+        }
+      ]
+    },
+    {
+      "id": "preview-video",
+      "section": "screenshots",
+      "rule": "Add a 10 to 15 second animated app preview that shows three or four features at most.",
+      "sessions": 12,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-05-22",
+          "title": "Roast My App (Episode 12)",
+          "url": "https://www.youtube.com/watch?v=VV5jIdwFBMM"
+        },
+        {
+          "date": "2026-05-26",
+          "title": "Roast My App — May 26",
+          "url": "https://x.com/david_attisaas/status/2059232827229511799"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast My App — June 15",
+          "url": "https://x.com/david_attisaas/status/2066854049589457220"
+        },
+        {
+          "date": "2026-07-01",
+          "title": "Roast My App — July replay",
+          "url": "https://x.com/david_attisaas/status/2072369642614460667"
+        },
+        {
+          "date": "2026-07-13",
+          "title": "Roast My App — July 13",
+          "url": "https://x.com/david_attisaas/status/2076983231077851291"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Roast My App and marketing — September 14",
+          "url": "https://x.com/david_attisaas/status/2099899544397816110"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Roast My App — October 19",
+          "url": "https://x.com/david_attisaas/status/2112835030481313940"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Roast My App / Marketing — November 2",
+          "url": "https://x.com/david_attisaas/status/2117904936826552419"
+        }
+      ]
+    },
+    {
+      "id": "one-title",
+      "section": "screenshots",
+      "rule": "One big title per screenshot that states the outcome for the user, not the feature; cut the rest of the text.",
+      "sessions": 11,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-02-19",
+          "title": "Roasting apps in public — February 19",
+          "url": "https://x.com/david_attisaas/status/2024494934267744419"
+        },
+        {
+          "date": "2026-03-05",
+          "title": "Roast My App — three apps, March 5",
+          "url": "https://x.com/david_attisaas/status/2029617946159411203"
+        },
+        {
+          "date": "2026-03-24",
+          "title": "Roast My Apps — episode 4",
+          "url": "https://x.com/david_attisaas/status/2036490475792900256"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "Roast my Apps (Episode 10)",
+          "url": "https://www.youtube.com/watch?v=9JSu1XLJxrM"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast My App — June 15",
+          "url": "https://x.com/david_attisaas/status/2066854049589457220"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Roast My App and marketing — September 14",
+          "url": "https://x.com/david_attisaas/status/2099899544397816110"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Roast My App — October 19",
+          "url": "https://x.com/david_attisaas/status/2112835030481313940"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Roast My App / Marketing — November 2",
+          "url": "https://x.com/david_attisaas/status/2117904936826552419"
+        }
+      ]
+    },
+    {
+      "id": "ten-slots",
+      "section": "screenshots",
+      "rule": "Use all ten screenshot slots, one benefit per screen, and vary them.",
+      "sessions": 11,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-03-05",
+          "title": "Roast My App — three apps, March 5",
+          "url": "https://x.com/david_attisaas/status/2029617946159411203"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "Roast my Apps (Episode 10)",
+          "url": "https://www.youtube.com/watch?v=9JSu1XLJxrM"
+        },
+        {
+          "date": "2026-05-11",
+          "title": "Roast My App — three apps, May replay",
+          "url": "https://x.com/david_attisaas/status/2053888129635864626"
+        },
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-05-22",
+          "title": "Roast My App (Episode 12)",
+          "url": "https://www.youtube.com/watch?v=VV5jIdwFBMM"
+        },
+        {
+          "date": "2026-05-26",
+          "title": "Roast My App — May 26",
+          "url": "https://x.com/david_attisaas/status/2059232827229511799"
+        },
+        {
+          "date": "2026-07-01",
+          "title": "Roast My App — July replay",
+          "url": "https://x.com/david_attisaas/status/2072369642614460667"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Roast My App and marketing — September 14",
+          "url": "https://x.com/david_attisaas/status/2099899544397816110"
+        }
+      ]
+    },
+    {
+      "id": "no-repeat",
+      "section": "title",
+      "rule": "Never repeat a keyword between the title and the subtitle: the repeat wastes characters that could carry another keyword.",
+      "sessions": 11,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-02-19",
+          "title": "Roasting apps in public — February 19",
+          "url": "https://x.com/david_attisaas/status/2024494934267744419"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Roast My App — episode 6",
+          "url": "https://x.com/david_attisaas/status/2041136339580514340"
+        },
+        {
+          "date": "2026-05-11",
+          "title": "Roast My App — three apps, May replay",
+          "url": "https://x.com/david_attisaas/status/2053888129635864626"
+        },
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-05-22",
+          "title": "Roast My App (Episode 12)",
+          "url": "https://www.youtube.com/watch?v=VV5jIdwFBMM"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast My App — June 15",
+          "url": "https://x.com/david_attisaas/status/2066854049589457220"
+        },
+        {
+          "date": "2026-07-13",
+          "title": "Roast My App — July 13",
+          "url": "https://x.com/david_attisaas/status/2076983231077851291"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-09-03",
+          "title": "Roast My App — four apps, September replay",
+          "url": "https://x.com/david_attisaas/status/2095461047863767477"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Roast My App and marketing — September 14",
+          "url": "https://x.com/david_attisaas/status/2099899544397816110"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "section": "listing",
+      "rule": "Price for where the app is: a new, unknown app asking 80 to 100 dollars a year is too much (40 to 60 fits), and a price too low to live on is also a mistake.",
+      "sessions": 11,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-03-05",
+          "title": "Roast My App — three apps, March 5",
+          "url": "https://x.com/david_attisaas/status/2029617946159411203"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Roast My App — episode 6",
+          "url": "https://x.com/david_attisaas/status/2041136339580514340"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "Roast my Apps (Episode 10)",
+          "url": "https://www.youtube.com/watch?v=9JSu1XLJxrM"
+        },
+        {
+          "date": "2026-05-11",
+          "title": "Roast My App — three apps, May replay",
+          "url": "https://x.com/david_attisaas/status/2053888129635864626"
+        },
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-05-22",
+          "title": "Roast My App (Episode 12)",
+          "url": "https://www.youtube.com/watch?v=VV5jIdwFBMM"
+        },
+        {
+          "date": "2026-05-26",
+          "title": "Roast My App — May 26",
+          "url": "https://x.com/david_attisaas/status/2059232827229511799"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast My App — June 15",
+          "url": "https://x.com/david_attisaas/status/2066854049589457220"
+        },
+        {
+          "date": "2026-07-01",
+          "title": "Roast My App — July replay",
+          "url": "https://x.com/david_attisaas/status/2072369642614460667"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        }
+      ]
+    },
+    {
+      "id": "first-claim",
+      "section": "screenshots",
+      "rule": "Screenshot 1 carries the app name, one bold claim and proof (stars, ratings count or downloads); a feature label is not a claim.",
+      "sessions": 10,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-03-05",
+          "title": "Roast My App — three apps, March 5",
+          "url": "https://x.com/david_attisaas/status/2029617946159411203"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Roast My App — episode 6",
+          "url": "https://x.com/david_attisaas/status/2041136339580514340"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast My App — June 15",
+          "url": "https://x.com/david_attisaas/status/2066854049589457220"
+        },
+        {
+          "date": "2026-07-13",
+          "title": "Roast My App — July 13",
+          "url": "https://x.com/david_attisaas/status/2076983231077851291"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-09-03",
+          "title": "Roast My App — four apps, September replay",
+          "url": "https://x.com/david_attisaas/status/2095461047863767477"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Roast My App and marketing — September 14",
+          "url": "https://x.com/david_attisaas/status/2099899544397816110"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Roast My App — October 19",
+          "url": "https://x.com/david_attisaas/status/2112835030481313940"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Roast My App / Marketing — November 2",
+          "url": "https://x.com/david_attisaas/status/2117904936826552419"
+        }
+      ]
+    },
+    {
+      "id": "premium",
+      "section": "screenshots",
+      "rule": "Make the set look premium: real photos or real-looking people instead of emoji, flat icons or slides that look like a PowerPoint.",
+      "sessions": 10,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-02-19",
+          "title": "Roasting apps in public — February 19",
+          "url": "https://x.com/david_attisaas/status/2024494934267744419"
+        },
+        {
+          "date": "2026-03-24",
+          "title": "Roast My Apps — episode 4",
+          "url": "https://x.com/david_attisaas/status/2036490475792900256"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Roast My App — episode 6",
+          "url": "https://x.com/david_attisaas/status/2041136339580514340"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "Roast my Apps (Episode 10)",
+          "url": "https://www.youtube.com/watch?v=9JSu1XLJxrM"
+        },
+        {
+          "date": "2026-05-26",
+          "title": "Roast My App — May 26",
+          "url": "https://x.com/david_attisaas/status/2059232827229511799"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast My App — June 15",
+          "url": "https://x.com/david_attisaas/status/2066854049589457220"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Roast My App — October 19",
+          "url": "https://x.com/david_attisaas/status/2112835030481313940"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Roast My App / Marketing — November 2",
+          "url": "https://x.com/david_attisaas/status/2117904936826552419"
+        }
+      ]
+    },
+    {
+      "id": "title-shape",
+      "section": "title",
+      "rule": "Title = a distinctive brand name people can find after hearing it, then one or two keywords; the other keywords go in the subtitle.",
+      "sessions": 10,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-03-05",
+          "title": "Roast My App — three apps, March 5",
+          "url": "https://x.com/david_attisaas/status/2029617946159411203"
+        },
+        {
+          "date": "2026-03-24",
+          "title": "Roast My Apps — episode 4",
+          "url": "https://x.com/david_attisaas/status/2036490475792900256"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Roast My App — episode 6",
+          "url": "https://x.com/david_attisaas/status/2041136339580514340"
+        },
+        {
+          "date": "2026-05-11",
+          "title": "Roast My App — three apps, May replay",
+          "url": "https://x.com/david_attisaas/status/2053888129635864626"
+        },
+        {
+          "date": "2026-05-22",
+          "title": "Roast My App (Episode 12)",
+          "url": "https://www.youtube.com/watch?v=VV5jIdwFBMM"
+        },
+        {
+          "date": "2026-07-13",
+          "title": "Roast My App — July 13",
+          "url": "https://x.com/david_attisaas/status/2076983231077851291"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-09-03",
+          "title": "Roast My App — four apps, September replay",
+          "url": "https://x.com/david_attisaas/status/2095461047863767477"
+        }
+      ]
+    },
+    {
+      "id": "clean-copy",
+      "section": "listing",
+      "rule": "No typos, grammar mistakes, em dashes or all-lowercase text anywhere on the page.",
+      "sessions": 7,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-04-06",
+          "title": "Roast My App — episode 6",
+          "url": "https://x.com/david_attisaas/status/2041136339580514340"
+        },
+        {
+          "date": "2026-05-11",
+          "title": "Roast My App — three apps, May replay",
+          "url": "https://x.com/david_attisaas/status/2053888129635864626"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-08-21",
+          "title": "Roast My App — four apps, August 21 replay",
+          "url": "https://x.com/david_attisaas/status/2090743462589305199"
+        },
+        {
+          "date": "2026-09-03",
+          "title": "Roast My App — four apps, September replay",
+          "url": "https://x.com/david_attisaas/status/2095461047863767477"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Roast My App / Marketing — November 2",
+          "url": "https://x.com/david_attisaas/status/2117904936826552419"
+        }
+      ]
+    },
+    {
+      "id": "keywords",
+      "section": "title",
+      "rule": "Target keywords people actually search and a new app can win; avoid crowded terms and other apps’ brand names.",
+      "sessions": 6,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-02-19",
+          "title": "Roasting apps in public — February 19",
+          "url": "https://x.com/david_attisaas/status/2024494934267744419"
+        },
+        {
+          "date": "2026-03-24",
+          "title": "Roast My Apps — episode 4",
+          "url": "https://x.com/david_attisaas/status/2036490475792900256"
+        },
+        {
+          "date": "2026-05-11",
+          "title": "Roast My App — three apps, May replay",
+          "url": "https://x.com/david_attisaas/status/2053888129635864626"
+        },
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-09-03",
+          "title": "Roast My App — four apps, September replay",
+          "url": "https://x.com/david_attisaas/status/2095461047863767477"
+        }
+      ]
+    },
+    {
+      "id": "ratings",
+      "section": "proof",
+      "rule": "A handful of ratings reads as “not successful yet”: ask for a rating in onboarding, right after the user got value.",
+      "sessions": 6,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-03-05",
+          "title": "Roast My App — three apps, March 5",
+          "url": "https://x.com/david_attisaas/status/2029617946159411203"
+        },
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-05-26",
+          "title": "Roast My App — May 26",
+          "url": "https://x.com/david_attisaas/status/2059232827229511799"
+        },
+        {
+          "date": "2026-07-01",
+          "title": "Roast My App — July replay",
+          "url": "https://x.com/david_attisaas/status/2072369642614460667"
+        },
+        {
+          "date": "2026-08-18",
+          "title": "Roast My App — five apps, August 18 replay",
+          "url": "https://x.com/david_attisaas/status/2089761491864244644"
+        },
+        {
+          "date": "2026-09-03",
+          "title": "Roast My App — four apps, September replay",
+          "url": "https://x.com/david_attisaas/status/2095461047863767477"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "section": "proof",
+      "rule": "Do not claim what the page cannot back: “free” when it is paid, users when you mean downloads, ratings you do not have.",
+      "sessions": 5,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-03-24",
+          "title": "Roast My Apps — episode 4",
+          "url": "https://x.com/david_attisaas/status/2036490475792900256"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Roast My App — episode 6",
+          "url": "https://x.com/david_attisaas/status/2041136339580514340"
+        },
+        {
+          "date": "2026-05-22",
+          "title": "Roast My App (Episode 12)",
+          "url": "https://www.youtube.com/watch?v=VV5jIdwFBMM"
+        },
+        {
+          "date": "2026-06-15",
+          "title": "Roast My App — June 15",
+          "url": "https://x.com/david_attisaas/status/2066854049589457220"
+        },
+        {
+          "date": "2026-09-03",
+          "title": "Roast My App — four apps, September replay",
+          "url": "https://x.com/david_attisaas/status/2095461047863767477"
+        }
+      ]
+    },
+    {
+      "id": "phone-frame",
+      "section": "screenshots",
+      "rule": "Make the phone frame big and straight so the app inside it is legible.",
+      "sessions": 4,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-07-30",
+          "title": "Roast My App — July 30, recording 2",
+          "url": "https://x.com/david_attisaas/status/2082779234301599871"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Roast My App and marketing — September 14",
+          "url": "https://x.com/david_attisaas/status/2099899544397816110"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Roast My App — October 19",
+          "url": "https://x.com/david_attisaas/status/2112835030481313940"
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Roast My App / Marketing — November 2",
+          "url": "https://x.com/david_attisaas/status/2117904936826552419"
+        }
+      ]
+    },
+    {
+      "id": "age-rating",
+      "section": "listing",
+      "rule": "The age rating should fit the audience: not 4+ for an adult or finance product, not 16+ for a harmless utility.",
+      "sessions": 3,
+      "of": 20,
+      "sources": [
+        {
+          "date": "2026-05-21",
+          "title": "Roast My App — May 21",
+          "url": "https://x.com/david_attisaas/status/2057749306153508921"
+        },
+        {
+          "date": "2026-07-01",
+          "title": "Roast My App — July replay",
+          "url": "https://x.com/david_attisaas/status/2072369642614460667"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Roast My App — October 19",
+          "url": "https://x.com/david_attisaas/status/2112835030481313940"
+        }
+      ]
+    }
+  ]
+}

@@ -628,6 +628,32 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `get_roast_checklist`
+
+Return the feedback David Attias repeats when he reviews apps live in his recorded “Roast My App” sessions, as a checklist for an App Store page or a paywall: each rule, how many of the 20 analyzed sessions carry it, and public session links. The website App Store Roast and Paywall Roast apply the same rules. A practitioner’s judgments for new, small apps, not measured lifts; the result says which rules go against top-app patterns. Static data; no model calls.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "type": "string",
+      "enum": [
+        "app-store",
+        "paywall"
+      ]
+    }
+  },
+  "required": [
+    "kind"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `get_apple_section`
 
 Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.

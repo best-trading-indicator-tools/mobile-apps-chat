@@ -1,12 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { affordability, currencyOf, detectLanguage, matchIap, parseIaps, parsePrice, planAmount, PRICING, storeLocalization, toUsd, type Storefront } from '../src/lib/roast/localization';
-import { checkBareCounts, checkBigNumbers, dropBareFactIds, numbersIn } from '../src/lib/roast/strict';
+import { checkBareCounts, checkBigNumbers, checkSpelledCounts, dropBareFactIds, fillEmpty, noEmDash, numbersIn } from '../src/lib/roast/strict';
+import { applicableRules, capHouseCitations, HOUSE_RULES, HOUSE_RULES_META, houseRuleSources, PAYWALL_HOUSE_RULES, PAYWALL_RULES_META, repeatedKeywords } from '../src/lib/roast/house-rules';
 import { cleanGuidelineRisks, metadataRules, STORE_GUIDELINES } from '../src/lib/roast/guidelines';
 import { checkPriceGaps, mainPlan, paywallLocalization, priceFacts, readLocale, cleanObserved } from '../src/lib/roast/paywall';
-import { headlineType, keywordPhrases } from '../src/lib/roast/app-store';
+import { headlineType, keywordPhrases, overLimit } from '../src/lib/roast/app-store';
 import { cleanReviewInsights, feedReviews, findQuote, pageReviews, reviewFacts, reviewsForPrompt, reviewStats, starCounts, type Review } from '../src/lib/roast/reviews';
-import { parseCorrections } from '../src/lib/roast/second-pass';
+import { contradiction, dropContradictions } from '../src/lib/roast/contradictions';
 import { regionalPriceMedian } from '../src/lib/paywall-reference';
 import { numberFacts } from '../src/lib/roast/verify';
 
@@ -194,16 +195,25 @@ test('where to localize first: what is missing, most existing ratings first', ()
   assert.ok(facts.some(f => f.startsWith('Storefronts still to localize, most existing ratings first: Spain (17,320 ratings; missing screenshots)')));
 });
 
-test('second pass keeps only corrections for known lines, with a reason, that change something', () => {
-  const lines = [{ id: 'verdict', text: 'An English subtitle in a French store.' }, { id: 'title.roast', text: 'Fine.' }];
-  const fixes = parseCorrections({ wrong: [
-    { id: 'verdict', why: 'Subtitle is “Analyse de produits”, French', fixed: 'A French subtitle that names no outcome.' },
-    { id: 'title.roast', why: '', fixed: 'Changed without a reason.' },
-    { id: 'nope', why: 'unknown line', fixed: 'x' },
-    { id: 'title.roast', why: 'same text returned', fixed: 'Fine.' },
-  ] }, lines);
-  assert.deepEqual([...fixes.entries()], [['verdict', 'A French subtitle that names no outcome.']]);
-  assert.equal(parseCorrections('not json', lines).size, 0);
+test('statements the listing facts prove false are dropped, and nothing else', () => {
+  const fr = 'Yuka scanne les produits alimentaires et cosmétiques pour décrypter leur composition et évaluer leur impact sur la santé. Pour chaque produit, vous obtenez une note et une fiche détaillée avec les additifs.';
+  const yuka = { name: 'Yuka - Scan de produits', subtitle: 'Analyse de produits', description: fr, hasDescriptor: true, hasVideo: false, ratings: 296265, screenshots: 10, daysSinceUpdate: 9 };
+  // The three errors seen live on 21 Nov 2026.
+  assert.ok(contradiction('Keyword-first title, then an English subtitle in a French store.', yuka));
+  assert.ok(contradiction('The title is the brand only; the subtitle does the keyword work alone.', yuka));
+  assert.ok(contradiction('It was last updated over a year ago and it shows.', yuka));
+  assert.ok(contradiction('The listing looks abandoned.', yuka));
+  assert.ok(contradiction('Only six screenshots for an app this big.', yuka));
+  assert.ok(contradiction('A handful of ratings will not sell this.', yuka));
+  // True or unprovable lines are left alone.
+  for (const ok of ['296K ratings at 4.7★ and none of it is on screen one.', 'Screenshot 1 labels a feature instead of the outcome.', '0 of the top 8 open screenshot 1 with a brand-only caption.',
+    'No preview video; test a 10 to 15 second one.', 'Every screenshot is in English.', 'Subtitle “Scan Food in English” would repeat the title.', 'The subtitle repeats “produits” for no reason.']) assert.equal(contradiction(ok, yuka), null, ok);
+  // An English subtitle on a French page is a fact, not an error, when the subtitle really is English.
+  assert.equal(contradiction('An English subtitle in a French store.', { ...yuka, subtitle: 'Check What’s in Your Products' }), null);
+  assert.equal(contradiction('No preview video anywhere.', { ...yuka, hasVideo: true }) !== null, true);
+  const out = dropContradictions('The title is the brand only. Put the ratings on screenshot 1.', yuka);
+  assert.equal(out.text, 'Put the ratings on screenshot 1.');
+  assert.equal(out.removed.length, 1);
 });
 
 test('caption types collapse to four stable ones', () => {
@@ -213,4 +223,57 @@ test('caption types collapse to four stable ones', () => {
   assert.equal(headlineType('social-proof', 'App of the Year'), 'social-proof');
   assert.equal(headlineType('benefit', ''), 'none');
   assert.equal(headlineType('none', 'x'), 'none');
+  // Name and subtitle proposals must fit Apple's 30 characters.
+  assert.equal(overLimit('Title “Yuka: scan de produits”, subtitle “Analysez alimentaire et cosmétique”.'), true);
+  assert.equal(overLimit('Keep the name; subtitle “Snap a Meal, Count Macros”.'), false);
+});
+
+test('roast-session checklist: every rule has public session links and a plausible count', () => {
+  assert.ok(HOUSE_RULES.length >= 12);
+  assert.equal(HOUSE_RULES_META.sessions, 20);
+  for (const r of HOUSE_RULES) {
+    assert.ok(r.sessions >= 1 && r.sessions <= r.of, r.id);
+    assert.equal(r.sessions, r.sources.length, r.id);
+    assert.ok(r.sources.every(s => /^https:\/\/(x\.com\/david_attisaas\/status\/\d+|www\.youtube\.com\/watch\?v=[\w-]+)$/.test(s.url) && /^2026-\d\d-\d\d$/.test(s.date)), r.id);
+    assert.ok(!/index/i.test(r.rule), 'no platform-behavior claim in a rule');
+  }
+  // Rules the listing already follows are not offered; the rest become sources numbered after the retrieved notes.
+  const all = { repeatsKeyword: true, screenshots: 5, hasVideo: false, ratings: 12, toLocalize: 3, lowercaseName: false, emDashes: 0 };
+  const done = { repeatsKeyword: false, screenshots: 10, hasVideo: true, ratings: 50000, toLocalize: 0, lowercaseName: false, emDashes: 0 };
+  assert.equal(applicableRules(all).length, HOUSE_RULES.length);
+  assert.deepEqual(HOUSE_RULES.filter(r => !applicableRules(done).includes(r)).map(r => r.id).sort(), ['localize', 'no-repeat', 'preview-video', 'ratings', 'ten-slots']);
+  const sources = houseRuleSources(9, applicableRules(done));
+  assert.equal(sources[0].id, 's10');
+  assert.ok(sources.every(s => s.who === 'David Attias' && s.mentor === 'david-attias' && s.summary.includes('recorded sessions')));
+});
+
+test('repeated title keywords, em dashes and spelled-out counts are caught by code', () => {
+  assert.deepEqual(repeatedKeywords('Fit Coach', 'Coach Fitness'), ['coach']);
+  assert.deepEqual(repeatedKeywords('Yuka - Scan de produits', 'Analyse de produits'), ['produits']);
+  assert.deepEqual(repeatedKeywords('Cal AI - Calorie Tracker', 'Food & Macro Counter'), []);
+  assert.deepEqual(repeatedKeywords('Duolingo: Learn Languages', 'Spanish, French, Chess & Math'), []);
+  assert.equal(noEmDash('Adding a preview video—only 1 of top 8 use one.'), 'Adding a preview video, only 1 of top 8 use one.');
+  assert.equal(noEmDash('Slots 2–4 are fine — keep them.'), 'Slots 2-4 are fine, keep them.');
+  const facts = numberFacts(['1 of the top 8 grossing apps have an app preview video.']);
+  assert.equal(checkSpelledCounts('Three of eight top apps have one. One of the top eight has a video. Ship it.', facts), 'One of the top eight has a video. Ship it.');
+  assert.equal(checkSpelledCounts('None of them hide the offer.', facts), 'None of them hide the offer.');
+});
+
+test('paywall checklist: sourced rules, nothing deceptive, one session rule per section, no empty boxes', () => {
+  assert.ok(PAYWALL_HOUSE_RULES.length >= 12);
+  assert.equal(PAYWALL_RULES_META.sessions, 20);
+  for (const r of PAYWALL_HOUSE_RULES) {
+    assert.ok(r.sessions >= 1 && r.sessions <= r.of && r.sessions === r.sources.length, r.id);
+    assert.ok(r.sources.every(s => /^https:\/\/(x\.com\/david_attisaas\/status\/\d+|www\.youtube\.com\/watch\?v=[\w-]+)$/.test(s.url)), r.id);
+    assert.ok(!/fake|invent|apple (forbids|requires|does not allow)/i.test(r.rule), r.id);
+  }
+  assert.ok(PAYWALL_RULES_META.limits.some(l => /invent reviews/.test(l)));
+  const all = [{ id: 's1', title: 'Alex Slater: test plans on ARPU' }, { id: 's10', title: 'Roast My App sessions: Show two plans at most' }, { id: 's11', title: 'Roast My App sessions: If you keep a trial' }];
+  assert.deepEqual(capHouseCitations([{ sources: ['s10', 's11', 's1'] }], all)[0].sources, ['s10', 's1']);
+  const filled = fillEmpty({ verdict: '', leak: { issue: 'No trial.', why: '', fix: 'Add a 3-day trial on yearly.' }, actions: { fixNow: '', testNext: '', ignore: 'Icons.' } },
+    [{ score: 7, roast: 'Fine.', fix: 'Keep.' }, { score: 2, roast: 'No proof anywhere.', fix: 'Add reviews.' }]);
+  assert.equal(filled.verdict, 'No proof anywhere.');
+  assert.equal(filled.actions.fixNow, 'Add a 3-day trial on yearly.');
+  assert.ok(filled.actions.testNext.length > 10);
+  assert.equal(filled.actions.ignore, 'Icons.');
 });

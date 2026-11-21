@@ -50,12 +50,33 @@ export function numbersIn(text: string): number[] {
   return [...units, ...plain].filter(n => Number.isFinite(n) && n >= 1000);
 }
 
+/** Em and en dashes used as punctuation become commas: they read as machine-written. Number ranges keep a hyphen. */
+export const noEmDash = (t: string) => t.replace(/(\d)\s?[–—]\s?(\d)/g, '$1-$2').replace(/\s*—\s*/g, ', ').replace(/\s+–\s+/g, ', ').replace(/,\s*,/g, ',').replace(/,\s*([.!?])/g, '$1');
+
+const NUMBER_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+const WORD_COUNT = new RegExp(`\\b(none|no|${NUMBER_WORDS.join('|')}|\\d+)\\s+of\\s+(?:the\\s+)?(?:top\\s+)?(${NUMBER_WORDS.join('|')}|\\d+)\\b`, 'gi');
+const toNumber = (w: string) => /^\d+$/.test(w) ? Number(w) : w.toLowerCase() === 'none' || w.toLowerCase() === 'no' ? 0 : NUMBER_WORDS.indexOf(w.toLowerCase());
+/** "Three of eight top apps have one" must be an "X of Y" some fact states, like its digit form. Digit pairs are the shared guard's job. */
+export function checkSpelledCounts(text: string, facts: Fact[]): string {
+  if (!text) return text;
+  const pairs = new Set(facts.flatMap(f => [...f.text.matchAll(/\b(\d+)\s+of\s+(?:the\s+)?(?:top\s+)?(\d+)/gi)].map(m => `${m[1]}/${m[2]}`)));
+  return splitSentences(text).filter(s => [...s.replace(/“[^”]*”|"[^"]*"/g, ' ').matchAll(WORD_COUNT)].every(m => (/^\d+$/.test(m[1]) && /^\d+$/.test(m[2])) || pairs.has(`${toNumber(m[1])}/${toNumber(m[2])}`))).join('').trim();
+}
+
+/** Lines the guards emptied are refilled from lines that passed them: the weakest section speaks for the verdict, the leak's fix for "fix now". */
+export function fillEmpty<C extends { verdict: string; leak: { issue: string; why: string; fix: string }; actions: { fixNow: string; testNext: string; ignore: string } }>(common: C, sections: { score: number; roast: string; fix: string }[]): C {
+  const weakest = [...sections].sort((a, b) => a.score - b.score)[0];
+  const fixNow = common.actions.fixNow || common.leak.fix || weakest?.fix || '';
+  return { ...common, verdict: common.verdict || weakest?.roast || '', leak: common.leak.issue ? common.leak : { issue: weakest?.roast ?? '', why: '', fix: weakest?.fix ?? '' },
+    actions: { fixNow, testNext: common.actions.testNext || 'Test that fix against the current version and watch the conversion rate.', ignore: common.actions.ignore || 'Everything below the first screen until that fix is live.' } };
+}
+
 /** Both checks on every field a roast shows. */
 export function strictRoast<C extends { verdict: string; leak: { issue: string; why: string; fix: string }; actions: { fixNow: string; testNext: string; ignore: string } }, S extends { roast: string; fix: string }>(common: C, sections: S[], facts: Fact[], numbers?: number[]) {
-  const g = (t: string) => { const x = checkBareCounts(dropBareFactIds(t), facts); return numbers ? checkBigNumbers(x, numbers) : x; };
+  const g = (t: string) => { const x = checkSpelledCounts(checkBareCounts(dropBareFactIds(noEmDash(t)), facts), facts); return numbers ? checkBigNumbers(x, numbers) : x; };
   return {
     common: { ...common, verdict: g(common.verdict), leak: { issue: g(common.leak.issue), why: g(common.leak.why), fix: g(common.leak.fix) }, actions: { fixNow: g(common.actions.fixNow), testNext: g(common.actions.testNext), ignore: g(common.actions.ignore) } },
-    sections: sections.map(s => ({ ...s, roast: g(s.roast), fix: g(s.fix) })).filter(s => s.roast),
+    sections: sections.map(s => ({ ...s, roast: g(s.roast), fix: g(s.fix) })).map(s => s.roast ? s : { ...s, roast: s.fix, fix: '' }).filter(s => s.roast),
     text: g,
   };
 }
