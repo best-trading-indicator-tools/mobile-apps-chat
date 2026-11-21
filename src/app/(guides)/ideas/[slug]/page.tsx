@@ -141,7 +141,7 @@ export default async function IdeaPage({ params }: PageProps<'/ideas/[slug]'>) {
         <div><p className="font-mono text-4xl font-semibold tabular-nums">{idea.viral.totalViews}</p><p className="mt-1 text-sm text-muted">views on {idea.viral.videos} creator videos in 90 days</p></div>
         <div className="text-sm leading-6 text-[#d8d7d5]">
           <p>Top video: <a href={idea.viral.top.url} {...ext} className="font-medium text-sauce underline underline-offset-4">{idea.viral.top.views} views for {shortName(idea.viral.top.brand)} ↗</a> · {idea.viral.top.format} · {idea.viral.top.platform}, {displayDay(idea.viral.top.posted)}.</p>
-          <p className="mt-1 text-xs text-dim">DarkUGC library, to {displayDay(IDEA_SOURCES.viral.checkedAt)}. Brands searched: {idea.viral.brands.join(', ')}. A curated library, not all of TikTok and Instagram.</p>
+          <p className="mt-1 text-xs text-dim">Tracked creator videos, to {displayDay(IDEA_SOURCES.viral.checkedAt)}. Apps searched: {idea.viral.brands.join(', ')}. A curated set, not all of TikTok and Instagram.</p>
         </div>
       </div>}
     </section>

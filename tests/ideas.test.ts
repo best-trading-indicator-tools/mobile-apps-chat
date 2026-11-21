@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import evidence from '../content/research/app-ideas-evidence.json';
 import library from '../content/research/adapty-paywall-library.json';
 import { IDEAS } from '../src/lib/ideas/catalog';
-import { APP_IDEAS, ideaRoastPrompt, parseEstimate } from '../src/lib/ideas';
+import { APP_IDEAS, IDEA_SOURCES, ideaCard, ideaRoastPrompt, ideaSummary, originalPost, parseEstimate } from '../src/lib/ideas';
 import { buildIdeaPrompt } from '../src/lib/ideas/prompt';
 import { REVENUE_ROWS } from '../src/lib/seo/revenue-index';
 import { PERSONA_ROSTER } from '../src/lib/founders';
@@ -87,4 +87,12 @@ test('Adapty estimates parse to monthly dollars', () => {
   assert.equal(parseEstimate('$800K/month'), 800_000);
   assert.equal(parseEstimate('$1000K/month'), 1_000_000);
   assert.equal(parseEstimate(undefined), null);
+});
+
+test('ideas never name or link the creator-video library; top videos open the original post', () => {
+  assert.equal(originalPost('https://darkugc.com/video/tt-123', 'someone'), 'https://www.tiktok.com/@someone/video/123');
+  assert.equal(originalPost('https://darkugc.com/video/ig-Ab_c-1', 'someone'), 'https://www.instagram.com/reel/Ab_c-1/');
+  const shown = JSON.stringify([IDEA_SOURCES, APP_IDEAS, APP_IDEAS.map(ideaSummary), APP_IDEAS.map(ideaCard), APP_IDEAS.map(i => ideaRoastPrompt(i, 'my angle'))]);
+  assert.doesNotMatch(shown, /darkugc/i);
+  for (const idea of APP_IDEAS) if (idea.viral?.videos) assert.match(idea.viral.top.url, /^https:\/\/www\.(tiktok\.com\/@[\w.]+\/video\/\d+|instagram\.com\/reel\/[\w-]+\/)$/, idea.slug);
 });

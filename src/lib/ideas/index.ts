@@ -24,14 +24,23 @@ type Note = { title: string; url: string; author?: string; publishedAt: string }
 
 const STORE = evidence.apps as unknown as Record<string, StoreApp>;
 const ADAPTY = library.apps as unknown as AdaptyApp[];
-const VIRAL = darkugc.spaces as unknown as Record<string, ViralSpace>;
+/** Dave's rule (21 Nov 2026): the creator-video library is never named or linked to visitors, who would leave to
+ * try it. Its video page becomes the original TikTok or Instagram post; the stored snapshot keeps the provenance. */
+export function originalPost(url: string, creator: string): string {
+  const id = /\/video\/(tt|ig)-([\w-]+)$/.exec(url);
+  if (!id) return '';
+  return id[1] === 'tt' ? `https://www.tiktok.com/@${creator}/video/${id[2]}` : `https://www.instagram.com/reel/${id[2]}/`;
+}
+const VIRAL = Object.fromEntries(Object.entries(darkugc.spaces as unknown as Record<string, ViralSpace>)
+  .map(([key, space]) => [key, { ...space, top: { ...space.top, url: originalPost(space.top.url, space.top.creator) } }])) as Record<string, ViralSpace>;
 const NOTES = (takeaway.documents as unknown as Note[]).filter(n => !/revenuecat|superwall/i.test(`${n.author ?? ''} ${n.url} ${n.title}`));
 const CHAT = new Set(PERSONA_ROSTER.map(f => f.slug));
 
 export const IDEA_SOURCES = {
   store: { name: 'Apple App Store', url: evidence.url, checkedAt: evidence.checkedAt, method: evidence.method, limits: evidence.limits },
   adapty: { name: 'Adapty Paywall Library', url: library.url, checkedAt: library.checkedAt, limits: library.limits },
-  viral: { name: 'DarkUGC', url: darkugc.url, checkedAt: darkugc.checkedAt, method: darkugc.method, limits: darkugc.limits },
+  viral: { name: 'Creator-video library', checkedAt: darkugc.checkedAt,
+    limits: 'Creator-video counts come from a curated library of small-creator videos for apps, not every post on TikTok or Instagram. Views are counted when each video was last recorded. An app with no tracked videos is not evidence of no content. Views measure attention, not installs or revenue.' },
   news: { name: 'The Mobile Takeaway', url: takeaway.url },
   revenue: { name: 'Sauce Revenue Index', url: '/revenue-index' },
 };
@@ -154,7 +163,7 @@ function buildIdea(def: IdeaDefinition) {
   if (estimates.length) add(`Adapty estimates ${estimates.slice(0, 3).map(e => `${e.app} at ${e.revenue}`).join(', ')} (checked ${library.checkedAt}).`, 'Adapty Paywall Library', estimates[0].sourcePage);
   for (const a of charted.slice(0, 3)) add(`${shortName(a.name)} ranks ${[a.topGrossing && `#${a.topGrossing} Top Grossing`, a.topFree && `#${a.topFree} Top Free`].filter(Boolean).join(' and ')} in ${a.genre}, US App Store, ${evidence.checkedAt}.`, 'Apple App Store charts', a.url);
   if (ratings) add(`The ${store.length} App Store apps measured here have ${ratings.toLocaleString('en-US')} ratings between them (${evidence.checkedAt}).`, 'Apple App Store', store[0].url);
-  if (viral && viral.videos) add(`DarkUGC logged ${viral.videos} creator videos for ${shortName(viral.top.brand)}${viral.brands.length > 1 ? ' and similar apps' : ''} in the 90 days to ${darkugc.checkedAt}, ${viral.totalViews} views in total; the top one reached ${viral.top.views}.`, 'DarkUGC', viral.top.url);
+  if (viral && viral.videos) add(`${viral.videos} creator videos were tracked for ${shortName(viral.top.brand)}${viral.brands.length > 1 ? ' and similar apps' : ''} in the 90 days to ${darkugc.checkedAt}, ${viral.totalViews} views in total; the top one reached ${viral.top.views}.`, 'Creator-video library', viral.top.url);
   const topTheme = voice.themes[0];
   if (topTheme && topTheme.count >= 3 && topTheme.apps >= 2) add(`${topTheme.count} of the ${voice.low} one- and two-star reviews shown on these App Store pages mention ${topTheme.label}.`, 'Apple App Store reviews', topTheme.example?.url ?? store[0].url);
   if (price) add(`${price.yearlyPreselected ? `${price.yearlyPreselected} of ${price.total} top paywalls in this space preselect a yearly plan` : `None of the ${price.total} top paywalls in this space preselect a yearly plan`} and ${price.trial} of ${price.total} mention a free trial (Adapty screenshots, ${library.checkedAt}).`, 'Adapty Paywall Library', library.url);

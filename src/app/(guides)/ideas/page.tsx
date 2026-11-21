@@ -64,7 +64,7 @@ export default function IdeasPage() {
         {[
           ['Who makes money', <>Founder-reported revenue from the <Link href="/revenue-index" className="underline underline-offset-2">Sauce Revenue Index</Link>, and Adapty’s revenue estimates for top apps ({displayDay(IDEA_SOURCES.adapty.checkedAt)}).</>],
           ['Demand today', <>Rank in Apple’s US Top Grossing and Top Free charts for each app’s category, and its ratings count ({displayDay(IDEAS_CHECKED)}).</>],
-          ['Creator videos', <>Videos tracked by <a href={IDEA_SOURCES.viral.url} target="_blank" rel="noopener" className="underline underline-offset-2">DarkUGC</a> in the 90 days to {displayDay(IDEA_SOURCES.viral.checkedAt)}. Attention, not installs.</>],
+          ['Creator videos', <>Creator videos tracked for these apps in the 90 days to {displayDay(IDEA_SOURCES.viral.checkedAt)}. Attention, not installs.</>],
           ['What users complain about', <>One- and two-star reviews Apple shows on each app’s page, grouped by keyword. A small selection, not a survey.</>],
         ].map(([k, v]) => <div key={String(k)} className="rounded-2xl border border-line p-4"><dt className="text-sm font-semibold">{k}</dt><dd className="mt-1.5 text-sm leading-6 text-muted">{v}</dd></div>)}
       </dl>

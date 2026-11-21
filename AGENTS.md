@@ -22,7 +22,7 @@
 
 - RevenueCat (18 November 2026, Dave's rule): keep every RevenueCat-sourced note, link and credit in the stored library, but answers never mention RevenueCat. `src/lib/publisher-filter.ts` rewrites what chat, voice calls, MCP tools and the search index see (`src/lib/library-data.ts`, shared notes, product cases), and the prompt says never to name it. New chat-facing data loads must go through that filter. Public pages keep the raw data.
 
-- Hook Roast (21 November 2026, Dave's rule): never name or link DarkUGC on user-facing Hook Roast surfaces (the `/tools/hook-roast` page and report, `get_viral_hooks`, the portable skill, roast prompts): visitors would leave to try it. Hook cards link the original TikTok or Instagram post. The provenance (video pages, method, limits) stays in `content/research/app-hook-reference.json`; `tests/hook-roast.test.ts` checks that shown data carries no such name or link.
+- Hook Roast and /ideas (21 November 2026, Dave's rule): never name or link DarkUGC on their user-facing surfaces (the `/tools/hook-roast` page and report, the `/ideas` pages and their facts, `get_viral_hooks`, `find_app_ideas`, the portable skill, roast prompts): visitors would leave to try it. Video links open the original TikTok or Instagram post. The provenance (video pages, method, limits) stays in `content/research/app-hook-reference.json` and `content/research/app-ideas-darkugc-*.json`; `tests/hook-roast.test.ts` and `tests/ideas.test.ts` check that shown data carries no such name or link.
 
 ## Do everything from A to Z
 
