@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useEffect, useRef } from 'react';
 import { updateCourse, useCourse } from './progress';
 
-export type StepRef = { id: string; n: number; short: string; title: string; roasts: string[] };
+export type StepRef = { id: string; n: number; short: string; title: string; roasts: string[]; goal?: string };
 const ROAST_NAME: Record<string, string> = { 'app-store': 'App Store Roast', paywall: 'Paywall Roast', hook: 'Hook Roast', onboarding: 'Onboarding Roast', retention: 'Retention Doctor' };
 
 function lastScore(roasts: string[], scores: Record<string, { score: number; at: string }>) {
@@ -57,39 +57,61 @@ export function StepRail({ steps, current }: { steps: StepRef[]; current: string
   </nav>;
 }
 
-/** The step's moves as a checklist, the checkpoint and "Mark step done". */
-export function StepActions({ step, moves, done, next }: { step: StepRef; moves: string[]; done: string; next: StepRef | null }) {
+/** The step's moves as a checklist, each with the control that does it, then the checkpoint. */
+export function StepActions({ step, moves, actions, done, next, total }: { step: StepRef; moves: string[]; actions: ({ href: string; label: string } | null)[]; done: string; next: StepRef | null; total: number }) {
   const { progress, scores } = useCourse();
   const ticked = new Set(progress.moves[step.id] ?? []);
   const finished = !!progress.done[step.id];
+  const doneCount = Object.keys(progress.done).length;
   const score = lastScore(step.roasts, scores);
+  const roastAction = actions.find(a => a && /roast|doctor/.test(a.href));
   const toggle = (i: number) => updateCourse(p => {
     const set = new Set(p.moves[step.id] ?? []);
     if (set.has(i)) set.delete(i); else set.add(i);
     return { ...p, moves: { ...p.moves, [step.id]: [...set].sort() } };
   });
-  const mark = () => updateCourse(p => {
+  const mark = (on: boolean) => updateCourse(p => {
     const doneMap = { ...p.done };
-    if (doneMap[step.id]) delete doneMap[step.id]; else doneMap[step.id] = new Date().toISOString();
-    return { ...p, done: doneMap };
+    if (on) doneMap[step.id] = new Date().toISOString(); else delete doneMap[step.id];
+    // Finishing a step ticks its moves, so the checklist agrees with the checkpoint.
+    return { done: doneMap, moves: on ? { ...p.moves, [step.id]: moves.map((_, k) => k) } : p.moves };
   });
   return <div className="course-actions">
-    <ol className="course-moves">{moves.map((m, i) => <li key={i}>
-      <label className={ticked.has(i) ? 'is-ticked' : ''}>
-        <input type="checkbox" checked={ticked.has(i)} onChange={() => toggle(i)} />
-        <span className="course-move-n" aria-hidden="true">{ticked.has(i) ? '✓' : i + 1}</span>
-        <span>{m}</span>
-      </label>
-    </li>)}</ol>
-    {score && <p className="course-score">Your last {ROAST_NAME[score.kind] ?? 'score'}: <strong>{score.score}/100</strong> <span>· {new Date(score.at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</span></p>}
-    <div className={`course-check ${finished ? 'is-done' : ''}`}>
-      <p><span>Done when</span>{done}</p>
-      <div className="course-check-row">
-        <button type="button" className={finished ? 'course-secondary' : 'course-primary'} onClick={mark} aria-pressed={finished}>{finished ? '✓ Step done' : 'Mark step done'}</button>
-        {next && <Link href={`/course/${next.id}`} className={finished ? 'course-primary' : 'course-secondary'}>Next: {next.short} <span aria-hidden="true">→</span></Link>}
-        {!next && finished && <Link href="/workspace" className="course-primary">Open your workspace <span aria-hidden="true">→</span></Link>}
-      </div>
-    </div>
+    <ol className="course-moves">{moves.map((m, i) => {
+      const a = actions[i];
+      return <li key={i} className={ticked.has(i) ? 'is-ticked' : ''}>
+        <label>
+          <input type="checkbox" checked={ticked.has(i)} onChange={() => toggle(i)} />
+          <span className="course-move-n" aria-hidden="true">{ticked.has(i) ? '✓' : i + 1}</span>
+          <span>{m}</span>
+        </label>
+        {a && <Link href={a.href} className="course-move-go">{a.label} <span aria-hidden="true">→</span></Link>}
+      </li>;
+    })}</ol>
+    {score && <p className="course-score">Your last {ROAST_NAME[score.kind] ?? 'score'}: <strong>{score.score}/100</strong> <span>· {new Date(score.at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</span>
+      {roastAction && <> · <Link href={roastAction.href}>Roast again to see if it moved</Link></>}</p>}
+    {finished
+      ? <div className="course-check is-done" role="status">
+          <p className="course-done-line"><span className="course-done-badge" aria-hidden="true">✓</span>Step {step.n} done · {doneCount} of {total} steps finished</p>
+          <span className="course-done-bar" aria-hidden="true"><span style={{ width: `${(doneCount / total) * 100}%` }} /></span>
+          {next
+            ? <div className="course-next">
+                <p><span>Next: step {next.n}</span><strong>{next.title}</strong>{next.goal && <em>{next.goal}</em>}</p>
+                <Link href={`/course/${next.id}`} className="course-primary">Start step {next.n} <span aria-hidden="true">→</span></Link>
+              </div>
+            : <div className="course-next">
+                <p><span>That was the last step</span><strong>Keep your tests and results in one place</strong></p>
+                <Link href="/workspace" className="course-primary">Open your workspace <span aria-hidden="true">→</span></Link>
+              </div>}
+          <button type="button" className="course-link-button" onClick={() => mark(false)}>Mark as not done</button>
+        </div>
+      : <div className="course-check">
+          <p><span>Done when</span>{done}</p>
+          <div className="course-check-row">
+            <button type="button" className="course-primary" onClick={() => mark(true)}>Mark step done</button>
+            {next && <Link href={`/course/${next.id}`} className="course-secondary">Skip to {next.short} <span aria-hidden="true">→</span></Link>}
+          </div>
+        </div>}
   </div>;
 }
 

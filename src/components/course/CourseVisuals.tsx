@@ -36,7 +36,7 @@ export function ToolVisual({ tool }: { tool: GrowthTool }) {
   return <Link href={`/tools/${tool.slug}`} className="course-visual course-tool">
     {/* eslint-disable-next-line @next/next/no-img-element -- static tool art */}
     <img src={`/tool-art/${tool.slug}.png`} alt={tool.alt} width={1200} height={750} />
-    <span className="course-tool-row"><span><strong>{tool.name}</strong><small>{tool.short}</small></span><span className="course-tool-go">Run it on your app →</span></span>
+    <span className="course-tool-row"><span><strong>{tool.name}</strong><small>{tool.short}</small></span></span>
   </Link>;
 }
 

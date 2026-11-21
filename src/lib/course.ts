@@ -12,6 +12,8 @@ export type CourseStep = {
   goal: string;
   why: string;
   moves: string[];
+  /** What each move opens: a tool slug (shown only once released) or a Sauce path; null for a move done in your own app. */
+  actions: (string | null)[];
   done: string;
   /** Tool slugs in order of use; only released ones are shown. */
   tools: string[];
@@ -37,6 +39,7 @@ export const COURSE_STEPS: CourseStep[] = [
       'Read what users complain about in the leading apps of each one.',
       'Write your angle in one sentence: who it is for and what you do better.',
     ],
+    actions: ['/ideas', '/ideas', null],
     done: 'You can name the idea, two apps that earn in it and the complaint you fix.',
     tools: [], links: [
       { href: '/ideas', label: 'App ideas with receipts', note: 'Who already earns, how they rank, what users hate' },
@@ -55,6 +58,7 @@ export const COURSE_STEPS: CourseStep[] = [
       'If your app runs AI, check what a heavy user costs against the price.',
       'See what you keep after Apple or Google takes its cut.',
     ],
+    actions: ['subscription-pricing', 'ai-app-profit', 'app-store-fees'],
     done: 'You have one price per plan and know your margin on each.',
     tools: ['subscription-pricing', 'ai-app-profit', 'app-store-fees'], links: [
       { href: '/benchmarks', label: 'Benchmarks', note: 'Prices, conversion and LTV by category' },
@@ -72,6 +76,7 @@ export const COURSE_STEPS: CourseStep[] = [
       'Ask for permissions and sign-up after the first result wherever you can.',
       'End the first session with a reason to return tomorrow: a plan, a streak or a result to check.',
     ],
+    actions: ['onboarding-roast', null, null],
     done: 'You know your D1 retention and how many screens stand before the first result.',
     tools: ['onboarding-roast'], links: [
       { href: '/templates', label: 'Templates', note: 'Onboarding and paywall briefs' },
@@ -89,6 +94,7 @@ export const COURSE_STEPS: CourseStep[] = [
       'Fix the biggest leak first, then test one change at a time.',
       'Work out how many trials a month your MRR goal needs.',
     ],
+    actions: ['paywall-roast', null, 'trial-to-paid'],
     done: 'Your paywall is scored, one fix is shipped and one test is planned.',
     tools: ['paywall-roast', 'trial-to-paid'], links: [
       { href: '/paywalls', label: 'Paywall examples', note: 'Real paywalls from top-earning apps' },
@@ -106,6 +112,7 @@ export const COURSE_STEPS: CourseStep[] = [
       'Rewrite the title, subtitle and first screenshot from the result.',
       'Localize first in the countries where you already have ratings.',
     ],
+    actions: ['app-store-roast', null, null],
     done: 'Your listing is scored and the first screenshot is rewritten.',
     tools: ['app-store-roast'], links: [
       { href: '/playbooks/seo-and-aso', label: 'SEO, GEO & ASO playbook', note: 'Get found on the App Store and in AI answers' },
@@ -123,6 +130,7 @@ export const COURSE_STEPS: CourseStep[] = [
       'Forecast what your content plan could earn in MRR.',
       'Before paying a creator, find the deal that breaks even.',
     ],
+    actions: ['hook-roast', 'views-to-mrr', 'creator-deal'],
     done: 'Three hooks scored, one posted, and a creator offer you can afford.',
     tools: ['hook-roast', 'views-to-mrr', 'creator-deal', 'influencer-profit'], links: [
       { href: '/playbooks/ugc', label: 'UGC & creators playbook', note: 'Hooks, briefs and creator deals' },
@@ -140,6 +148,7 @@ export const COURSE_STEPS: CourseStep[] = [
       'Turn your monthly churn into customer lifetime and revenue per subscriber.',
       'Save one retention test in your workspace and check it a week later.',
     ],
+    actions: ['retention-doctor', 'churn-to-lifetime', '/workspace'],
     done: 'You know where users drop off and have one retention test running.',
     tools: ['retention-doctor', 'churn-to-lifetime', 'ltv'], links: [
       { href: '/playbooks/subscriptions', label: 'Subscriptions & retention playbook', note: 'Churn, renewals, refunds and LTV' },
@@ -157,6 +166,7 @@ export const COURSE_STEPS: CourseStep[] = [
       'Model when a campaign earns its money back.',
       'Test creatives on a small budget before raising it.',
     ],
+    actions: ['ltv', 'ads-to-payback', null],
     done: 'You know your payback month and the customer value it rests on.',
     tools: ['ads-to-payback', 'ltv'], links: [
       { href: '/playbooks/paid-acquisition', label: 'Paid acquisition playbook', note: 'Meta Ads, Apple Ads and ROAS' },

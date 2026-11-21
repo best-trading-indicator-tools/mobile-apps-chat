@@ -97,3 +97,18 @@ export function courseTool(stepId?: string) {
     next: COURSE_STEPS[n] ? { id: COURSE_STEPS[n].id, title: COURSE_STEPS[n].title } : undefined,
   };
 }
+
+const PAGE_ACTIONS: Record<string, string> = { '/ideas': 'Browse ideas with receipts', '/workspace': 'Open your workspace' };
+export type StepAction = { href: string; label: string } | null;
+
+/** The control behind each move: a released tool or a Sauce page. Unreleased tools leave the move without a button. */
+export function stepActions(step: CourseStep, today?: string): StepAction[] {
+  const released = publicGrowthTools(today);
+  return step.moves.map((_, i) => {
+    const a = step.actions[i];
+    if (!a) return null;
+    if (a.startsWith('/')) return { href: a, label: PAGE_ACTIONS[a] ?? 'Open' };
+    const tool = released.find(t => t.slug === a);
+    return tool ? { href: `/tools/${tool.slug}`, label: `Open ${tool.name}` } : null;
+  });
+}

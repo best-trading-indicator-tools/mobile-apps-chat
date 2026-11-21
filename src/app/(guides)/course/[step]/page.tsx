@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { connection } from 'next/server';
 import { COURSE_STEPS, courseStep } from '@/lib/course';
-import { stepLesson, stepTools } from '@/lib/course-server';
+import { stepActions, stepLesson, stepTools } from '@/lib/course-server';
 import { stepLessonText } from '@/lib/course-lessons-server';
 import { TRACKS } from '@/lib/growth-iq/tracks';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
@@ -34,8 +34,12 @@ export default async function CourseStepPage({ params }: PageProps<'/course/[ste
   const step = courseStep((await params).step);
   if (!step) notFound();
   const i = COURSE_STEPS.indexOf(step), n = i + 1;
-  const refs: StepRef[] = COURSE_STEPS.map((s, k) => ({ id: s.id, n: k + 1, short: s.short, title: s.title, roasts: s.roasts }));
+  const refs: StepRef[] = COURSE_STEPS.map((s, k) => ({ id: s.id, n: k + 1, short: s.short, title: s.title, roasts: s.roasts, goal: s.goal }));
+  const actions = stepActions(step);
+  const first = actions.find(a => a !== null);
   const tools = stepTools(step);
+  // Tools already behind a move are not offered again as cards.
+  const moreTools = tools.slice(1).filter(t => !actions.some(a => a?.href === `/tools/${t.slug}`));
   const { mentors } = stepLesson(step);
   const text = stepLessonText(step.id);
   const prev = refs[i - 1] ?? null, next = refs[i + 1] ?? null;
@@ -53,6 +57,10 @@ export default async function CourseStepPage({ params }: PageProps<'/course/[ste
         <p className="course-eyebrow">Step {n} of {refs.length} · {step.short}</p>
         <h1>{step.title}</h1>
         <p className="course-lede">{step.goal}</p>
+        <div className="course-hero-actions">
+          {first && <Link href={first.href} className="course-primary">{first.label} <span aria-hidden="true">→</span></Link>}
+          <a href="#lesson" className={first ? 'course-secondary' : 'course-primary'}>Read the lesson <span aria-hidden="true">↓</span></a>
+        </div>
       </header>
       <StepVisual id={step.id} tool={tools[0]} />
     </div>
@@ -61,12 +69,12 @@ export default async function CourseStepPage({ params }: PageProps<'/course/[ste
 
     <section className="course-section" aria-labelledby="do">
       <h2 id="do">Do this on your app</h2>
-      <StepActions step={refs[i]} moves={step.moves} done={step.done} next={next} />
+      <StepActions step={refs[i]} moves={step.moves} actions={actions} done={step.done} next={next} total={refs.length} />
     </section>
 
-    {(tools.length > 1 || step.links.length > 0) && <section className="course-section" aria-labelledby="tools">
-      <h2 id="tools">Tools and pages for this step</h2>
-      {tools.length > 1 && <ToolArtCards tools={tools.slice(1)} />}
+    {(moreTools.length > 0 || step.links.length > 0) && <section className="course-section" aria-labelledby="tools">
+      <h2 id="tools">{moreTools.length ? 'More tools and pages for this step' : 'Go deeper'}</h2>
+      {moreTools.length > 0 && <ToolArtCards tools={moreTools} />}
       <ul className="course-links">{step.links.map(l => <li key={l.href}><Link href={l.href}><strong>{l.label}</strong><span>{l.note}</span></Link></li>)}</ul>
     </section>}
 

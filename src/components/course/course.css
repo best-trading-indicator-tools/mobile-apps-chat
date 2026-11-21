@@ -303,3 +303,34 @@ a.course-note-label:hover{color:var(--sauce)}
 .course-fig-key i.is-ios{width:14px;height:0;border-top:2px dashed #8a8f98}
 .course-image{background:#f4f4f1}
 .course-visual>ol:last-child,.course-visual>ul:last-child,.course-visual>div:last-child,.course-visual>dl:last-child,.course-visual>svg:last-child,.course-visual>table:last-child{margin-bottom:8px}
+
+/* Moves: the card is the row, the checkbox and the control that does the move sit side by side */
+.course-moves li{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:center;border:1px solid var(--c-edge);background:var(--c-card);border-radius:14px;padding:12px 14px;transition:border-color .15s,background .15s}
+@media (min-width:720px){.course-moves li{grid-template-columns:minmax(0,1fr) auto;padding:12px 14px 12px 16px}}
+.course-moves li:hover{border-color:#4a4d55}
+.course-moves li label{border:0;background:none;padding:0;border-radius:0}
+.course-moves li.is-ticked{background:#111a14;border-color:#2f5a3c}
+.course-moves li.is-ticked .course-move-n{background:#1f6b3a;border-color:#1f6b3a;color:#eafff0}
+.course-moves li.is-ticked label>span:last-child{color:#bfc8c1}
+.course-move-go{justify-self:start;display:inline-flex;align-items:center;gap:6px;border:1px solid #3a3d44;background:#1b1c21;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600;color:var(--text);white-space:nowrap;transition:border-color .15s,background .15s}
+@media (min-width:720px){.course-move-go{justify-self:end}}
+.course-move-go:hover{border-color:var(--sauce);background:#201510}
+.course-move-go:focus-visible{outline:2px solid #ffb08f;outline-offset:2px}
+@media (max-width:719px){.course-move-go{margin-left:40px}}
+.course-score a{color:var(--sauce);text-decoration:underline;text-underline-offset:3px}
+
+.course-hero-actions{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+
+/* The moment a step is finished */
+.course-done-line{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:600;color:var(--text)}
+.course-done-badge{display:grid;place-items:center;width:26px;height:26px;border-radius:999px;background:#1f6b3a;color:#eafff0;font-size:14px;animation:course-pop .35s cubic-bezier(.2,.75,.2,1) both}
+@keyframes course-pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.course-done-bar{display:block;margin-top:12px;height:6px;border-radius:999px;background:#202227;overflow:hidden}
+.course-done-bar span{display:block;height:100%;background:var(--sauce);border-radius:999px;transition:width .6s cubic-bezier(.2,.75,.2,1)}
+.course-next{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid #24262b;padding-top:16px}
+.course-next p{min-width:0;flex:1 1 18rem}
+.course-next span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.course-next strong{display:block;margin-top:4px;font-size:18px;color:var(--text)}
+.course-next em{display:block;margin-top:2px;font-style:normal;font-size:14px;line-height:1.5;color:var(--muted)}
+.course-check .course-link-button{margin-top:14px;font-size:13px}
+@media (prefers-reduced-motion:reduce){.course-done-badge{animation:none}.course-done-bar span{transition:none}}
