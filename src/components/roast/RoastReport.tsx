@@ -188,11 +188,13 @@ const views = (n: number) => n >= 1e6 ? `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)}M
 const appName = (brand: string) => brand.split(/\s[-–—:]\s|:\s/)[0];
 /** A viral hook as its real first frame (the line is on screen), views underneath; the user's hook as text. */
 function HookTile({ card, mine }: { card: HookCard; mine?: boolean }) {
+  if (!mine && card.image) return <a className="hk-card roast-hook-card" href={card.url} target="_blank" rel="noopener noreferrer" aria-label={`“${card.hook}”, ${views(card.views)} views, ${appName(card.brand)} (opens DarkUGC)`}>
+    {/* eslint-disable-next-line @next/next/no-img-element -- stored first frame of the video */}
+    <img src={card.image} alt="" width={270} height={480} loading="lazy" />
+    <span className="hk-views">{views(card.views)}</span><span className="hk-app">{appName(card.brand)}</span>
+  </a>;
   return <figure className={`roast-hook-tile${mine ? ' roast-hook-you' : ''}`}>
-    {mine || !card.image ? <span className="roast-hook-caption">{card.hook}</span>
-      : <a href={card.url} target="_blank" rel="noopener noreferrer" aria-label={`“${card.hook}”, ${views(card.views)} views (opens DarkUGC)`}>
-        {/* eslint-disable-next-line @next/next/no-img-element -- stored first frame of the video */}
-        <img className="roast-hook-frame" src={card.image} alt={card.hook} width={270} height={480} loading="lazy" /></a>}
+    <span className="roast-hook-caption">{card.hook}</span>
     <figcaption>{mine ? 'You' : <><span><b>{views(card.views)}</b> views</span><small>{appName(card.brand)}</small></>}</figcaption>
   </figure>;
 }
