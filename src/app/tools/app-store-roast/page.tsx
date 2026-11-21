@@ -1,0 +1,58 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { AppStoreRoast } from '@/components/roast/AppStoreRoast';
+import { roastRoster } from '@/lib/roast/roster';
+import { JsonLd } from '@/components/seo/JsonLd';
+import { breadcrumbs, ORIGIN } from '@/lib/seo/site';
+import '@/components/roast/roast.css';
+
+const title = 'App Store Roast: Free ASO Review Against Top-Grossing Apps';
+const description = 'Paste your App Store link. Sauce compares your title, screenshots, ratings and updates with today’s top-grossing apps in your category, then AI founders roast what to fix first.';
+export const metadata: Metadata = { title, description, alternates: { canonical: '/tools/app-store-roast' }, openGraph: { title, description, url: '/tools/app-store-roast', images: [{ url: '/tool-art/app-store-roast.png', width: 1200, height: 750, alt: 'An App Store listing scored against the top-grossing apps of its category.' }] } };
+
+// Measured on 21 November 2026: Cal AI against the US top-grossing Health & Fitness chart.
+const ANATOMY = [
+  { label: 'Title + subtitle', you: '44 of 60 characters', peers: 'leaders use 53' },
+  { label: 'Screenshot 1', you: 'Logo, no claim', peers: '5 of 8 lead with a benefit' },
+  { label: 'Ratings', you: '377K · 4.8★', peers: 'median 450K · 4.8★' },
+  { label: 'Last update', you: '2 days ago', peers: 'median 2 days' },
+];
+
+export default function Page() {
+  return <main className="roast-page">
+    <JsonLd nodes={[
+      { '@type': 'WebApplication', name: 'App Store Roast', description, url: ORIGIN + '/tools/app-store-roast', applicationCategory: 'BusinessApplication', operatingSystem: 'Web browser', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
+      breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Tools', path: '/tools' }, { name: 'App Store Roast', path: '/tools/app-store-roast' }]),
+    ]} />
+    <section className="roast-intro roast-intro-split">
+      <div className="roast-intro-copy">
+        <p className="roast-kicker">Free tool · App Store Roast</p>
+        <h1>Your App Store page,<br /><em>next to the ones that win.</em></h1>
+        <p className="roast-lede">Paste your link. We pull today’s top-grossing apps in your category, measure you against them, then AI versions of founders who ship apps roast what to fix first.</p>
+      </div>
+      <figure className="roast-anatomy roast-aside" aria-label="Example: what the roast measures">
+        <div className="roast-anatomy-phone" aria-hidden="true">
+          <div className="roast-anatomy-head"><i /><div><b /><s /></div></div>
+          <div className="roast-anatomy-shots"><i /><i /><i /></div>
+          <div className="roast-anatomy-lines"><s /><s /><s /></div>
+        </div>
+        <ol>{ANATOMY.map((a, i) => <li key={a.label} style={{ animationDelay: `${300 + i * 140}ms` }}><span>{a.label}</span><b>{a.you}</b><small>{a.peers}</small></li>)}</ol>
+        <figcaption>Real example: Cal AI vs the US top-grossing Health &amp; Fitness apps, 21 Nov 2026.</figcaption>
+      </figure>
+      <AppStoreRoast roster={roastRoster()} />
+    </section>
+    <section className="roast-method">
+      <div><p className="roast-kicker">How the Sauce Score works</p><h2>Half measured, half roasted.</h2></div>
+      <div className="roast-method-steps">
+        <p><b>1 · Measured.</b> Your listing against the top-grossing apps of your category in your store, read from Apple today: characters used, keyword in the title, screenshots, video, ratings, update rhythm and how screenshot 1 opens.</p>
+        <p><b>2 · Roasted.</b> An AI reads your screenshots and writes the review from notes by founders and ASO practitioners in the Sauce library, cited beside each point.</p>
+        <p><b>3 · Your next step.</b> One leak to fix today, one test to run, and the mentors to argue with in chat. Re-roast after you ship to see the score move.</p>
+      </div>
+    </section>
+    <section className="roast-reading"><h2>Go further</h2>
+      <p><Link href="/tools/paywall-roast">Roast your paywall next</Link></p>
+      <p><Link href="/paywalls">Paywalls of top-earning apps, by niche</Link></p>
+      <p><Link href="/tools/app-store-fees">What you keep after App Store fees</Link></p>
+    </section>
+  </main>;
+}

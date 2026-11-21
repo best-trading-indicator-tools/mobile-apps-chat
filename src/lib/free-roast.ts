@@ -12,8 +12,10 @@ export const FREE_MAX_OUTPUT_TOKENS = 2500;
 const INPUT_RATE = 2000, OUTPUT_RATE = 10000;
 export const FREE_DAILY_CAP = 5_000_000_000; // $5/day across all visitors
 const MAX_VISITORS = 2000;
+export const TOOL_ROASTS_PER_DAY = 5;
 
-type FreeLedger = { version: 1; day: string; spent: number; roasts: number; visitors: Record<string, number> };
+// `tools` counts the free App Store and paywall roasts (src/lib/roast), which share this daily cap.
+type FreeLedger = { version: 1; day: string; spent: number; roasts: number; visitors: Record<string, number>; tools?: Record<string, number> };
 export type FreeStore = {
   read: (path: string, signal: AbortSignal) => Promise<{ value: unknown; etag: string } | null>;
   write: (path: string, value: FreeLedger, etag: string | undefined, signal: AbortSignal) => Promise<boolean>;
@@ -53,26 +55,44 @@ function validLedger(value: unknown, day: string): value is FreeLedger {
   const x = value as FreeLedger | null;
   return !!x && x.version === 1 && x.day === day && Number.isSafeInteger(x.spent) && x.spent >= 0 && Number.isSafeInteger(x.roasts)
     && x.roasts >= 0 && !!x.visitors && typeof x.visitors === 'object' && !Array.isArray(x.visitors) && Object.keys(x.visitors).length <= MAX_VISITORS
-    && Object.values(x.visitors).every(count => Number.isSafeInteger(count) && count >= 0 && count <= FREE_REPLIES_PER_DAY);
+    && Object.values(x.visitors).every(count => Number.isSafeInteger(count) && count >= 0 && count <= FREE_REPLIES_PER_DAY)
+    && (x.tools === undefined || (!!x.tools && typeof x.tools === 'object' && !Array.isArray(x.tools) && Object.keys(x.tools).length <= MAX_VISITORS
+      && Object.values(x.tools).every(count => Number.isSafeInteger(count) && count >= 0 && count <= TOOL_ROASTS_PER_DAY)));
 }
 
 /** Reserves the worst-case cost of one free reply. Bots, repeat visitors, storage errors and a spent cap all fail closed. */
 export async function reserveFreeRoast(request: Request, inputTokens: number, store = blobStore, now = Date.now(), bots = browserCheck): Promise<FreeRoastResult> {
   if (!freeRoastKey() || !Number.isSafeInteger(inputTokens) || inputTokens <= 0 || inputTokens > 200_000) return 'unavailable';
+  return reserve(request, freeRoastCost(inputTokens), 'visitors', FREE_REPLIES_PER_DAY, store, now, bots);
+}
+
+/**
+ * Reserves one free App Store or paywall roast: its own per-visitor count, the same daily
+ * dollar cap as the free chat reply. `cost` is the worst case in integer nanodollars.
+ */
+export async function reserveToolRoast(request: Request, cost: number, store = blobStore, now = Date.now(), bots = browserCheck): Promise<FreeRoastResult> {
+  if (!Number.isSafeInteger(cost) || cost <= 0 || cost > FREE_DAILY_CAP / 10) return 'unavailable';
+  // Local development without Blob storage has no ledger to write; production always has one.
+  if (process.env.NODE_ENV === 'development' && !process.env.BLOB_READ_WRITE_TOKEN) return 'ok';
+  return reserve(request, cost, 'tools', TOOL_ROASTS_PER_DAY, store, now, bots);
+}
+
+async function reserve(request: Request, cost: number, counter: 'visitors' | 'tools', limit: number, store: FreeStore, now: number, bots: typeof browserCheck): Promise<FreeRoastResult> {
   const day = budgetDay(now);
   const visitor = visitorId(request.headers, day);
   if (!visitor) return 'unavailable';
   try {
     const bot = await bots.verify();
     if (!bot.isHuman || bot.isBot || bot.isVerifiedBot || bot.bypassed) return 'unavailable';
-    const path = `free-roast/v1/${day}.json`, signal = AbortSignal.timeout(6000), cost = freeRoastCost(inputTokens);
+    const path = `free-roast/v1/${day}.json`, signal = AbortSignal.timeout(6000);
     for (let attempt = 0; attempt < 4; attempt++) {
       const current = await store.read(path, signal);
       if (current && !validLedger(current.value, day)) return 'unavailable';
       const ledger: FreeLedger = current ? current.value as FreeLedger : { version: 1, day, spent: 0, roasts: 0, visitors: {} };
-      if ((ledger.visitors[visitor] || 0) >= FREE_REPLIES_PER_DAY) return 'used';
-      if (ledger.spent + cost > FREE_DAILY_CAP || Object.keys(ledger.visitors).length >= MAX_VISITORS) return 'unavailable';
-      const next = { ...ledger, spent: ledger.spent + cost, roasts: ledger.roasts + 1, visitors: { ...ledger.visitors, [visitor]: (ledger.visitors[visitor] || 0) + 1 } };
+      const counts = ledger[counter] ?? {};
+      if ((counts[visitor] || 0) >= limit) return 'used';
+      if (ledger.spent + cost > FREE_DAILY_CAP || Object.keys(counts).length >= MAX_VISITORS) return 'unavailable';
+      const next = { ...ledger, spent: ledger.spent + cost, roasts: ledger.roasts + 1, [counter]: { ...counts, [visitor]: (counts[visitor] || 0) + 1 } };
       if (await store.write(path, next, current?.etag, signal)) return 'ok';
     }
   } catch { /* fail closed */ }

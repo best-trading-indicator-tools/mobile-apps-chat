@@ -39,3 +39,48 @@ ${JSON.stringify(reference).replace(/</g, "\\u003c")}
 </paywall_reference_data>
 ${founder.specialty === "subscriptions" ? "For the Subscriptions Expert, the restrictions above apply only to this secondary State of Paywalls background. Continue citing your own State of In-App Subscriptions 2026 report when relevant. Its methodology corrections and subscription analysis procedure take priority over this background; never combine the two reports' populations or switch into the Paywall Roaster role." : founder.specialty === "onboarding" ? "For the Onboarding Roaster, the restrictions above apply only to this secondary State of Paywalls background. Continue citing your own State of Onboarding 2026 report when relevant. Its denominators (onboarding opens, users, sessions) differ from paywall viewers; never combine the two reports' populations or switch into the Paywall Roaster role." : ""}\n`;
 }
+
+/** Benchmark categories in the 2026 report, by Sauce paywall-library niche. Others use All categories. */
+const BENCHMARK_CATEGORY: Record<string, string> = { education: 'Education', entertainment: 'Entertainment', 'graphics-design': 'Graphics & Design',
+  'health-fitness': 'Health & Fitness', lifestyle: 'Lifestyle', 'photo-video': 'Photo & Video', productivity: 'Productivity', utilities: 'Utilities' };
+
+/** Header and one category row of the first Markdown table after `heading` (and after `after`, if given). */
+function tableRow(heading: string, category: string, after?: string): { head: string[]; row: string[] } | null {
+  const skill = PERSONAS.adapty;
+  let from = skill.indexOf(heading);
+  if (from < 0) return null;
+  if (after) { from = skill.indexOf(after, from); if (from < 0) return null; }
+  const lines = skill.slice(from).split('\n');
+  const start = lines.findIndex(l => l.startsWith('|'));
+  if (start < 0) return null;
+  const cells = (l: string) => l.split('|').slice(1, -1).map(c => c.trim());
+  const head = cells(lines[start]);
+  for (const line of lines.slice(start + 2)) {
+    if (!line.startsWith('|')) break;
+    const row = cells(line);
+    if (row[0] === category) return { head, row };
+  }
+  return null;
+}
+
+/**
+ * Short, exact 2026 iOS benchmark facts for one niche, read from the report tables by code
+ * (the model misreads large tables). Every number here is copied, never computed.
+ */
+export function paywallBenchmarkFacts(niche: string): string[] {
+  const cat = BENCHMARK_CATEGORY[niche];
+  const label = cat ?? 'All categories';
+  const facts: string[] = [];
+  for (const plan of ['Weekly', 'Monthly', 'Annual']) {
+    const t = tableRow('### D. Median full subscription price, USD', label, `**${plan}**`) ?? tableRow('### D. Median full subscription price, USD', 'All categories', `**${plan}**`);
+    const us = t?.row[t.head.indexOf('US')];
+    if (us) facts.push(`2026 iOS benchmark, ${t!.row[0]}: median US ${plan.toLowerCase()} price ${us.replace(/; p90/, ', 90th percentile')}.`);
+  }
+  const h = tableRow('### H. Number of plan lengths on the main paywall', label);
+  if (h) facts.push(`2026 iOS benchmark, ${h.row[0]}: ${h.row[1]}% of paywalls show 1 plan length, ${h.row[2]}% show 2, ${h.row[3]}% show 3, ${h.row[4]}% show 4 or more.`);
+  const i = tableRow('### I. Pre-selected plan', label);
+  if (i) facts.push(`2026 iOS benchmark, ${i.row[0]}: pre-selected plan is ${i.head.slice(1).map((k, n) => `${k.toLowerCase()} on ${i.row[n + 1]}%`).join(', ')} of paywalls.`);
+  const k = tableRow('### K. Trial length', cat ?? 'Overall');
+  if (k) facts.push(`2026 iOS benchmark, ${k.row[0]}: ${k.row[1]}% of trial starts are 1–3-day trials, ${k.row[2]}% are 4–7-day trials, ${k.row[3]}% are 8+ days.`);
+  return facts;
+}

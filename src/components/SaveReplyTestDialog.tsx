@@ -8,8 +8,8 @@ import { openAppProfiles, useAppProfiles } from './app-profile-store';
 import { trapDialogFocus } from './dialog-focus';
 import styles from './SaveReplyTestDialog.module.css';
 
-export function SaveReplyTestDialog({ initial, contextId, mentor, team, onClose }: {
-  initial: Partial<AppMemory>; contextId?: string; mentor: string; team?: string[]; onClose: () => void;
+export function SaveReplyTestDialog({ initial, contextId, mentor, team, origin, onClose }: {
+  initial: Partial<AppMemory>; contextId?: string; mentor: string; team?: string[]; origin?: string; onClose: () => void;
 }) {
   const { profiles, defaultId } = useAppProfiles(), dialog = useRef<HTMLDialogElement>(null);
   const [productId, setProductId] = useState<string | null>(() => profiles.find(p=>p.id===contextId)?.id || defaultId || (profiles.length===1 ? profiles[0].id : null));
@@ -24,7 +24,7 @@ export function SaveReplyTestDialog({ initial, contextId, mentor, team, onClose 
     </div>}
   </div>;
   return <dialog ref={dialog} aria-label={saved?'Test saved':'Save this test'} className={styles.dialog} onKeyDown={trapDialogFocus} onCancel={e=>{e.preventDefault();onClose();}}>
-    <header><div><h2>{saved?'Test saved':'Save this test'}</h2><p>From {mentor}’s reply</p></div><button type="button" aria-label="Close test" onClick={onClose}>×</button></header>
+    <header><div><h2>{saved?'Test saved':'Save this test'}</h2><p>{origin ?? `From ${mentor}’s reply`}</p></div><button type="button" aria-label="Close test" onClick={onClose}>×</button></header>
     {saved ? <div className={styles.success}><strong>{saved.title}</strong>
       {saved.checkIns && ('error' in saved.checkIns
         ? <p role="alert" className={styles.checkinError}>Test saved, but check-ins aren’t on: {saved.checkIns.error} Turn them on from Workspace → Mentor check-ins.</p>
