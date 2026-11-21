@@ -68,7 +68,7 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
   const test: Partial<AppMemory> = {
     kind: 'experiment', status: 'planned', title: result.leak.issue.slice(0, 140) || `Fix from the ${tool}`,
     detail: [result.leak.fix, result.actions.testNext && `Test next: ${result.actions.testNext}`].filter(Boolean).join('\n\n').slice(0, 1800),
-    metric: result.kind === 'app-store' ? 'Product page conversion rate (App Store Connect)' : result.kind === 'hook' ? '3-second hold rate and views per post, same video, two hooks' : 'Paywall view → trial start or purchase',
+    metric: result.kind === 'app-store' ? 'Product page conversion rate (App Store Connect)' : result.kind === 'onboarding' ? 'Day-1 return rate of new users (guardrail: onboarding completion)' : result.kind === 'hook' ? '3-second hold rate and views per post, same video, two hooks' : 'Paywall view → trial start or purchase',
     baseline: `Sauce Score ${result.score}/100 on ${result.checkedAt.slice(0, 10)}`, evidence: result.verdict.slice(0, 600),
   };
 
@@ -118,14 +118,14 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
     <RoastExtrasBlock result={result} />
 
     {(shots.length > 0 || result.peers.length > 0) && <section className="roast-wall">
-      <div className="roast-section-head"><div><p className="roast-kicker">Side by side</p><h3>{result.kind === 'app-store' ? 'Your screenshots, then the leaders’ first screenshot' : 'Your paywall, then the ones making money'}</h3></div></div>
+      <div className="roast-section-head"><div><p className="roast-kicker">Side by side</p><h3>{result.kind === 'app-store' ? 'Your screenshots, then the leaders’ first screenshot' : result.kind === 'onboarding' ? 'Your first session, then Duolingo’s' : 'Your paywall, then the ones making money'}</h3></div></div>
       <div className="roast-strip">
         {shots.map((s, i) => {
           const slot = result.slots.find(x => x.slot === i + 1);
           return <figure key={s.src + i} className="roast-shot roast-mine">
             {/* eslint-disable-next-line @next/next/no-img-element -- user's own screens */}
             <img src={s.src} alt={s.label} loading="lazy" />
-            <figcaption><b>{s.label}</b>{slot && result.kind === 'app-store' && <em className={`roast-slot roast-slot-${slot.verdict}`}>{slot.verdict}</em>}{slot && <span>{slot.reason}</span>}</figcaption>
+            <figcaption><b>{s.label}</b>{slot && result.kind === 'app-store' && <em className={`roast-slot roast-slot-${slot.verdict}`}>{slot.verdict}</em>}{slot && result.kind === 'onboarding' && slot.headline && <em className="roast-slot">{slot.headline}</em>}{slot && <span>{slot.reason}</span>}</figcaption>
           </figure>;
         })}
         {shots.length > 0 && result.peers.length > 0 && <div className="roast-divider" aria-hidden="true"><span>Top apps</span></div>}
@@ -181,8 +181,8 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
   </article>;
 }
 
-const TOOL: Record<RoastResult['kind'], string> = { 'app-store': 'App Store Roast', paywall: 'Paywall Roast', hook: 'Hook Roast' };
-const SLUG: Record<RoastResult['kind'], string> = { 'app-store': 'app-store-roast', paywall: 'paywall-roast', hook: 'hook-roast' };
+const TOOL: Record<RoastResult['kind'], string> = { 'app-store': 'App Store Roast', paywall: 'Paywall Roast', hook: 'Hook Roast', onboarding: 'Onboarding Roast' };
+const SLUG: Record<RoastResult['kind'], string> = { 'app-store': 'app-store-roast', paywall: 'paywall-roast', hook: 'hook-roast', onboarding: 'onboarding-roast' };
 const views = (n: number) => n >= 1e6 ? `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : String(n);
 
 const appName = (brand: string) => brand.split(/\s[-–—:]\s|:\s/)[0];
@@ -243,6 +243,7 @@ function HookSection({ report }: { report: NonNullable<RoastResult['hook']> }) {
 const STAGES: Record<RoastResult['kind'], string[]> = {
   'app-store': ['Reading your listing', 'Pulling today’s top grossing apps in your category', 'Reading their first screenshots', 'Comparing you, line by line', 'Writing the roast'],
   hook: ['Reading your hook', 'Lining it up with the most-viewed app hooks in your category', 'Finding the closest viral hooks', 'Writing the roast and three rewrites'],
+  onboarding: ['Reading your screens in order', 'Finding the first real value and every ask before it', 'Lining it up with the top 50 apps in your category', 'Writing the roast'],
   paywall: ['Reading every step of your paywall', 'Lining it up with the top earners in your category', 'Checking prices, trials and defaults against 2026 benchmarks', 'Writing the roast'],
 };
 export function RoastProgress({ kind }: { kind: RoastResult['kind'] }) {

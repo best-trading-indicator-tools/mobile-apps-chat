@@ -1,0 +1,844 @@
+{
+ "id": "onboarding-reference-2026-11",
+ "title": "Onboarding reference set: what top apps put in the first session",
+ "checkedAt": "2026-11-21",
+ "sources": {
+  "adapty": {
+   "title": "State of Onboarding 2026",
+   "publisher": "Adapty",
+   "url": "https://adapty.io/state-of-onboarding/",
+   "reportUrl": "https://adapty.io/state-of-onboarding/report/",
+   "published": "2026-11-16",
+   "checkedAt": "2026-11-19",
+   "provenance": "content/research/adapty-onboarding-provenance.json",
+   "tables": {
+    "J": "What top apps put in the onboarding: ScreensDesign library, top 50 US App Store apps per category (share of apps, %). Design patterns, not performance.",
+    "I": "Personalization in the same top apps (%).",
+    "E": "Screens in each app's most-used onboarding built with Adapty (median, p25–p75, p90) and outcomes by length bucket.",
+    "F": "Share of onboarding sessions ending on each screen.",
+    "A": "Completion per onboarding open by category."
+   }
+  },
+  "screensdesign": {
+   "title": "ScreensDesign showcase",
+   "url": "https://screensdesign.com/showcase",
+   "checkedAt": "2026-11-21",
+   "method": "Public showcase pages read as text on 2026-11-21: for the eight highest-revenue listed apps in each of the seven categories, the page fields \"Onboarding steps\", \"Paywall type\" and \"Monthly revenue\" were copied as shown. Revenue is ScreensDesign's estimate."
+  },
+  "duolingo": {
+   "title": "Duolingo web onboarding, captured by Sauce",
+   "url": "https://www.duolingo.com/",
+   "capturedAt": "2026-11-21",
+   "method": "Sauce walked the public web onboarding (\"Get started\", Spanish, site language English) in a desktop Chrome window and saved each screen. The browser notification prompt was declined. Five screens are published, cropped to the central content column; no cleanup or retouching."
+  }
+ },
+ "categories": [
+  {
+   "id": "health-fitness",
+   "label": "Health & Fitness",
+   "topApps": 50,
+   "adaptyScreens": {
+    "median": 12,
+    "p25p75": "6–27",
+    "p90": 32
+   },
+   "completionPerOpen": 65.1,
+   "personalizes": 88,
+   "stepsMedian": 19,
+   "stepsP25P75": "11–26",
+   "quizQuestionsMedian": 7,
+   "quiz": 86,
+   "planScreen": 70,
+   "featureCarousel": 64,
+   "socialProof": 66,
+   "testimonials": 62,
+   "signUp": 84,
+   "notificationWarmUp": 68,
+   "trackingWarmUp": 6,
+   "ratingWarmUp": 36,
+   "hdyhau": 42,
+   "healthData": 70,
+   "trialTimeline": 32,
+   "twoPlusPaywalls": 12,
+   "welcomeAfterPurchase": 56
+  },
+  {
+   "id": "education",
+   "label": "Education",
+   "topApps": 50,
+   "adaptyScreens": {
+    "median": 9,
+    "p25p75": "5–25",
+    "p90": 55
+   },
+   "completionPerOpen": 67.0,
+   "personalizes": 80,
+   "stepsMedian": 13,
+   "stepsP25P75": "11–18",
+   "quizQuestionsMedian": 5,
+   "quiz": 78,
+   "planScreen": 68,
+   "featureCarousel": 50,
+   "socialProof": 64,
+   "testimonials": 54,
+   "signUp": 74,
+   "notificationWarmUp": 60,
+   "trackingWarmUp": 6,
+   "ratingWarmUp": 26,
+   "hdyhau": 34,
+   "healthData": 0,
+   "trialTimeline": 50,
+   "twoPlusPaywalls": 4,
+   "welcomeAfterPurchase": 54
+  },
+  {
+   "id": "lifestyle",
+   "label": "Lifestyle",
+   "topApps": 50,
+   "adaptyScreens": {
+    "median": 8,
+    "p25p75": "6–11",
+    "p90": 16
+   },
+   "completionPerOpen": 77.2,
+   "personalizes": 73,
+   "stepsMedian": 10,
+   "stepsP25P75": "7–15",
+   "quizQuestionsMedian": 2,
+   "quiz": 67,
+   "planScreen": 41,
+   "featureCarousel": 53,
+   "socialProof": 49,
+   "testimonials": 43,
+   "signUp": 49,
+   "notificationWarmUp": 39,
+   "trackingWarmUp": 14,
+   "ratingWarmUp": 45,
+   "hdyhau": 12,
+   "healthData": 12,
+   "trialTimeline": 14,
+   "twoPlusPaywalls": 8,
+   "welcomeAfterPurchase": 49
+  },
+  {
+   "id": "entertainment",
+   "label": "Entertainment",
+   "topApps": 50,
+   "adaptyScreens": {
+    "median": 8,
+    "p25p75": "3–14",
+    "p90": 65
+   },
+   "completionPerOpen": 66.3,
+   "personalizes": 40,
+   "stepsMedian": 6,
+   "stepsP25P75": "4–8",
+   "quizQuestionsMedian": 0,
+   "quiz": 30,
+   "planScreen": 20,
+   "featureCarousel": 34,
+   "socialProof": 12,
+   "testimonials": 12,
+   "signUp": 16,
+   "notificationWarmUp": 24,
+   "trackingWarmUp": 6,
+   "ratingWarmUp": 44,
+   "hdyhau": 2,
+   "healthData": 0,
+   "trialTimeline": 14,
+   "twoPlusPaywalls": 8,
+   "welcomeAfterPurchase": 54
+  },
+  {
+   "id": "photo-video",
+   "label": "Photo & Video",
+   "topApps": 50,
+   "adaptyScreens": {
+    "median": 5,
+    "p25p75": "3–5",
+    "p90": 10
+   },
+   "completionPerOpen": 84.4,
+   "personalizes": 40,
+   "stepsMedian": 7,
+   "stepsP25P75": "5–9",
+   "quizQuestionsMedian": 0,
+   "quiz": 30,
+   "planScreen": 22,
+   "featureCarousel": 60,
+   "socialProof": 26,
+   "testimonials": 12,
+   "signUp": 40,
+   "notificationWarmUp": 16,
+   "trackingWarmUp": 6,
+   "ratingWarmUp": 26,
+   "hdyhau": 12,
+   "healthData": 0,
+   "trialTimeline": 16,
+   "twoPlusPaywalls": 12,
+   "welcomeAfterPurchase": 56
+  },
+  {
+   "id": "productivity",
+   "label": "Productivity",
+   "topApps": 50,
+   "adaptyScreens": {
+    "median": 4,
+    "p25p75": "3–9",
+    "p90": 20
+   },
+   "completionPerOpen": 82.6,
+   "personalizes": 30,
+   "stepsMedian": 8,
+   "stepsP25P75": "6–9",
+   "quizQuestionsMedian": 0,
+   "quiz": 26,
+   "planScreen": 14,
+   "featureCarousel": 60,
+   "socialProof": 50,
+   "testimonials": 28,
+   "signUp": 54,
+   "notificationWarmUp": 34,
+   "trackingWarmUp": 14,
+   "ratingWarmUp": 44,
+   "hdyhau": 8,
+   "healthData": 0,
+   "trialTimeline": 18,
+   "twoPlusPaywalls": 8,
+   "welcomeAfterPurchase": 56
+  },
+  {
+   "id": "utilities",
+   "label": "Utilities",
+   "topApps": 50,
+   "adaptyScreens": {
+    "median": 4,
+    "p25p75": "2–5",
+    "p90": 8
+   },
+   "completionPerOpen": 89.8,
+   "personalizes": 10,
+   "stepsMedian": 5,
+   "stepsP25P75": "4–8",
+   "quizQuestionsMedian": 0,
+   "quiz": 6,
+   "planScreen": 6,
+   "featureCarousel": 56,
+   "socialProof": 22,
+   "testimonials": 10,
+   "signUp": 20,
+   "notificationWarmUp": 30,
+   "trackingWarmUp": 12,
+   "ratingWarmUp": 36,
+   "hdyhau": 0,
+   "healthData": 0,
+   "trialTimeline": 10,
+   "twoPlusPaywalls": 4,
+   "welcomeAfterPurchase": 40
+  },
+  {
+   "id": "all",
+   "label": "All 7 categories",
+   "topApps": 350,
+   "adaptyScreens": {
+    "median": 5,
+    "p25p75": "3–9",
+    "p90": 20
+   },
+   "completionPerOpen": 79.4,
+   "personalizes": 52,
+   "stepsMedian": 8,
+   "stepsP25P75": "6–13",
+   "quizQuestionsMedian": 0,
+   "quiz": 46,
+   "planScreen": 34,
+   "featureCarousel": 54,
+   "socialProof": 41,
+   "testimonials": 32,
+   "signUp": 48,
+   "notificationWarmUp": 39,
+   "trackingWarmUp": 9,
+   "ratingWarmUp": 37,
+   "hdyhau": 16,
+   "healthData": 12,
+   "trialTimeline": 22,
+   "twoPlusPaywalls": 8,
+   "welcomeAfterPurchase": 52
+  }
+ ],
+ "paywallPosition": {
+  "checked": 20,
+  "end": 14,
+  "midFlow": 3,
+  "firstThreeScreens": 1,
+  "notInRecording": 2,
+  "afterPlanReady": 2,
+  "source": "Adapty State of Onboarding 2026, 3.3 (20 top apps checked screen by screen)",
+  "url": "https://adapty.io/state-of-onboarding/report/#p33"
+ },
+ "dropoff": {
+  "firstScreen": 10.2,
+  "screen2": 1.8,
+  "screen3": 1.5,
+  "later": "1.2% down to 0.5% per screen",
+  "url": "https://adapty.io/state-of-onboarding/report/#p13"
+ },
+ "lengthBuckets": [
+  {
+   "screens": "1–5",
+   "completion": 89.7,
+   "trialStarts": 4.95,
+   "paid": 1.2,
+   "revenuePerOpen": 0.36,
+   "trialToPaid": 19.7,
+   "cancelled24h": 59.8
+  },
+  {
+   "screens": "6–10",
+   "completion": 74.7,
+   "trialStarts": 3.71,
+   "paid": 1.6,
+   "revenuePerOpen": 0.48,
+   "trialToPaid": 25.3,
+   "cancelled24h": 54.2
+  },
+  {
+   "screens": "11–20",
+   "completion": 68.0,
+   "trialStarts": 2.13,
+   "paid": 1.47,
+   "revenuePerOpen": 0.33,
+   "trialToPaid": 30.0,
+   "cancelled24h": 35.7
+  },
+  {
+   "screens": "21+",
+   "completion": 62.8,
+   "trialStarts": 2.84,
+   "paid": 2.33,
+   "revenuePerOpen": 1.39,
+   "trialToPaid": 30.4,
+   "cancelled24h": 41.2
+  }
+ ],
+ "quizWithoutPlayback": 33,
+ "finishers": {
+  "trialStart": 5.47,
+  "trialStartEarlyLeavers": 0.24,
+  "paid": 2.0,
+  "paidEarlyLeavers": 0.09,
+  "url": "https://adapty.io/state-of-onboarding/report/#p41"
+ },
+ "apps": [
+  {
+   "app": "Strava: Run, Bike, Walk",
+   "category": "health-fitness",
+   "onboardingSteps": 18,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 18000000,
+   "url": "https://screensdesign.com/showcase/strava-run-bike-hike"
+  },
+  {
+   "app": "MyFitnessPal: Calorie Counter",
+   "category": "health-fitness",
+   "onboardingSteps": 19,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 11000000,
+   "url": "https://screensdesign.com/showcase/myfitnesspal-calorie-counter"
+  },
+  {
+   "app": "Flo Cycle & Period Tracker",
+   "category": "health-fitness",
+   "onboardingSteps": 55,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 9000000,
+   "url": "https://screensdesign.com/showcase/flo-period-pregnancy-tracker"
+  },
+  {
+   "app": "AI Calorie Tracker by Yazio",
+   "category": "health-fitness",
+   "onboardingSteps": 78,
+   "paywall": "No free trial, soft paywall",
+   "revenueEstimate": 2750000,
+   "url": "https://screensdesign.com/showcase/yazio-calorie-counter-diet"
+  },
+  {
+   "app": "Runna: Running Training Plans",
+   "category": "health-fitness",
+   "onboardingSteps": 26,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 4000000,
+   "url": "https://screensdesign.com/showcase/runna-running-training-plans"
+  },
+  {
+   "app": "MacroFactor: Macro Tracker",
+   "category": "health-fitness",
+   "onboardingSteps": 23,
+   "paywall": "Free trial, hard paywall",
+   "revenueEstimate": 2000000,
+   "url": "https://screensdesign.com/showcase/macrofactor-macro-tracker"
+  },
+  {
+   "app": "Cal AI - Calorie Tracker",
+   "category": "health-fitness",
+   "onboardingSteps": 28,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 2000000,
+   "url": "https://screensdesign.com/showcase/cal-ai-calorie-tracker"
+  },
+  {
+   "app": "Clue Period & Cycle Tracker",
+   "category": "health-fitness",
+   "onboardingSteps": 15,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 850000,
+   "url": "https://screensdesign.com/showcase/clue-period-cycle-tracker"
+  },
+  {
+   "app": "Quizlet: More than Flashcards",
+   "category": "education",
+   "onboardingSteps": 9,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 4100000,
+   "url": "https://screensdesign.com/showcase/quizlet-study-with-flashcards"
+  },
+  {
+   "app": "Speak English with Loora AI",
+   "category": "education",
+   "onboardingSteps": 22,
+   "paywall": "No free trial, soft paywall",
+   "revenueEstimate": 800000,
+   "url": "https://screensdesign.com/showcase/speak-english-with-loora-ai"
+  },
+  {
+   "app": "Keiki Learning games for Kids",
+   "category": "education",
+   "onboardingSteps": 24,
+   "paywall": "Free trial, hard paywall",
+   "revenueEstimate": 1000000,
+   "url": "https://screensdesign.com/showcase/keiki-learning-games-for-kids"
+  },
+  {
+   "app": "Learn to Read - Reading.com",
+   "category": "education",
+   "onboardingSteps": 36,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 900000,
+   "url": "https://screensdesign.com/showcase/learn-to-read-readingcom"
+  },
+  {
+   "app": "Epic - Kids' Books & Reading",
+   "category": "education",
+   "onboardingSteps": 5,
+   "paywall": "Free trial, hard paywall",
+   "revenueEstimate": 800000,
+   "url": "https://screensdesign.com/showcase/epic-kids-books-reading"
+  },
+  {
+   "app": "Blinkist: Book Summaries Daily",
+   "category": "education",
+   "onboardingSteps": 8,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 2250000,
+   "url": "https://screensdesign.com/showcase/blinkist-book-summaries-daily"
+  },
+  {
+   "app": "Bible Chat: Daily Devotional",
+   "category": "education",
+   "onboardingSteps": 20,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 450000,
+   "url": "https://screensdesign.com/showcase/bible-chat-daily-devotional"
+  },
+  {
+   "app": "Deepstash: Smarter Every Day!",
+   "category": "education",
+   "onboardingSteps": 24,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 150000,
+   "url": "https://screensdesign.com/showcase/deepstash-smarter-every-day"
+  },
+  {
+   "app": "PictureThis - Plant Identifier",
+   "category": "lifestyle",
+   "onboardingSteps": 6,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 9000000,
+   "url": "https://screensdesign.com/showcase/picturethis-plant-identifier"
+  },
+  {
+   "app": "LADDER Strength Training Plans",
+   "category": "lifestyle",
+   "onboardingSteps": 4,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 2750000,
+   "url": "https://screensdesign.com/showcase/ladder-strength-training-plans"
+  },
+  {
+   "app": "Peloton: Fitness & Workouts",
+   "category": "lifestyle",
+   "onboardingSteps": 15,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 3750000,
+   "url": "https://screensdesign.com/showcase/peloton-fitness-workouts"
+  },
+  {
+   "app": "Calm",
+   "category": "lifestyle",
+   "onboardingSteps": 3,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 3000000,
+   "url": "https://screensdesign.com/showcase/calm"
+  },
+  {
+   "app": "CHAI: Social AI Platform- Chat",
+   "category": "lifestyle",
+   "onboardingSteps": 3,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 750000,
+   "url": "https://screensdesign.com/showcase/chai-social-ai-platform-chat"
+  },
+  {
+   "app": "Meetup: Social Events & Groups",
+   "category": "lifestyle",
+   "onboardingSteps": 14,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 1750000,
+   "url": "https://screensdesign.com/showcase/meetup-social-events-groups"
+  },
+  {
+   "app": "Scroll The Bible",
+   "category": "lifestyle",
+   "onboardingSteps": 6,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 1750000,
+   "url": "https://screensdesign.com/showcase/scroll-the-bible"
+  },
+  {
+   "app": "Insight Timer: Meditate, Sleep",
+   "category": "lifestyle",
+   "onboardingSteps": 25,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 750000,
+   "url": "https://screensdesign.com/showcase/insight-timermeditate-sleep"
+  },
+  {
+   "app": "YouTube Music",
+   "category": "entertainment",
+   "onboardingSteps": 1,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 25000000,
+   "url": "https://screensdesign.com/showcase/youtube-music"
+  },
+  {
+   "app": "NFL",
+   "category": "entertainment",
+   "onboardingSteps": 6,
+   "paywall": "No paywall",
+   "revenueEstimate": 3250000,
+   "url": "https://screensdesign.com/showcase/nfl"
+  },
+  {
+   "app": "FaceApp: Perfect Face Editor",
+   "category": "entertainment",
+   "onboardingSteps": 1,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 14000000,
+   "url": "https://screensdesign.com/showcase/faceapp-perfect-face-editor"
+  },
+  {
+   "app": "Deezer: Music Player, Podcast",
+   "category": "entertainment",
+   "onboardingSteps": 4,
+   "paywall": "Free trial, hard paywall",
+   "revenueEstimate": 6000000,
+   "url": "https://screensdesign.com/showcase/deezer-music-player-podcast"
+  },
+  {
+   "app": "Suno - AI Songs, Music, Lyrics",
+   "category": "entertainment",
+   "onboardingSteps": 3,
+   "paywall": "No free trial, soft paywall",
+   "revenueEstimate": 5250000,
+   "url": "https://screensdesign.com/showcase/suno-ai-songs"
+  },
+  {
+   "app": "DAZN: Stream Live Sports",
+   "category": "entertainment",
+   "onboardingSteps": 3,
+   "paywall": "No paywall",
+   "revenueEstimate": 3000000,
+   "url": "https://screensdesign.com/showcase/dazn-stream-live-sports"
+  },
+  {
+   "app": "ESPN: Live Sports & Scores",
+   "category": "entertainment",
+   "onboardingSteps": 6,
+   "paywall": "No paywall",
+   "revenueEstimate": 8000000,
+   "url": "https://screensdesign.com/showcase/espn-live-sports-scores"
+  },
+  {
+   "app": "Patreon",
+   "category": "entertainment",
+   "onboardingSteps": 4,
+   "paywall": "No free trial, soft paywall",
+   "revenueEstimate": 2000000,
+   "url": "https://screensdesign.com/showcase/patreon"
+  },
+  {
+   "app": "Canva: AI Video & Photo Editor",
+   "category": "photo-video",
+   "onboardingSteps": 8,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 29000000,
+   "url": "https://screensdesign.com/showcase/canva-ai-photo-video-editor"
+  },
+  {
+   "app": "Meitu- AI Photo & Video Editor",
+   "category": "photo-video",
+   "onboardingSteps": 1,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 9000000,
+   "url": "https://screensdesign.com/showcase/meitu-photo-video-editor"
+  },
+  {
+   "app": "Cleanup: Phone Storage Cleaner",
+   "category": "photo-video",
+   "onboardingSteps": 2,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 11000000,
+   "url": "https://screensdesign.com/showcase/cleanup-phone-storage-cleaner"
+  },
+  {
+   "app": "Facetune: Video & Photo Editor",
+   "category": "photo-video",
+   "onboardingSteps": 12,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 10000000,
+   "url": "https://screensdesign.com/showcase/facetune-video-photo-editor"
+  },
+  {
+   "app": "Picsart AI Photo Editor, Video",
+   "category": "photo-video",
+   "onboardingSteps": 4,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 6000000,
+   "url": "https://screensdesign.com/showcase/picsart-ai-video-photo-editor"
+  },
+  {
+   "app": "Lightroom Photo & Video Editor",
+   "category": "photo-video",
+   "onboardingSteps": 1,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 5000000,
+   "url": "https://screensdesign.com/showcase/lightroom-photo-video-editor"
+  },
+  {
+   "app": "SCRL: Photo Collage Maker",
+   "category": "photo-video",
+   "onboardingSteps": 14,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 4350000,
+   "url": "https://screensdesign.com/showcase/scrl-photo-collage-maker"
+  },
+  {
+   "app": "Airbrush: Face Photo Editor",
+   "category": "photo-video",
+   "onboardingSteps": 1,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 3000000,
+   "url": "https://screensdesign.com/showcase/airbrush-face-photo-editor"
+  },
+  {
+   "app": "ClassDojo",
+   "category": "productivity",
+   "onboardingSteps": 11,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 6000000,
+   "url": "https://screensdesign.com/showcase/classdojo"
+  },
+  {
+   "app": "Headspace: Sleep & Meditation",
+   "category": "productivity",
+   "onboardingSteps": 11,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 2000000,
+   "url": "https://screensdesign.com/showcase/headspace-meditation-sleep"
+  },
+  {
+   "app": "Ancestry: Family History & DNA",
+   "category": "productivity",
+   "onboardingSteps": 5,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 2250000,
+   "url": "https://screensdesign.com/showcase/ancestry-family-history-dna"
+  },
+  {
+   "app": "Translator GO: AI Translate",
+   "category": "productivity",
+   "onboardingSteps": 8,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 1250000,
+   "url": "https://screensdesign.com/showcase/translator-go-ai-translate"
+  },
+  {
+   "app": "AI Chat -Ask Chatbot Assistant",
+   "category": "productivity",
+   "onboardingSteps": 4,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 750000,
+   "url": "https://screensdesign.com/showcase/ai-chat-ask-chatbot-assistant"
+  },
+  {
+   "app": "Gauth: AI Study Companion",
+   "category": "productivity",
+   "onboardingSteps": 8,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 600000,
+   "url": "https://screensdesign.com/showcase/gauth-ai-study-companion"
+  },
+  {
+   "app": "iTranslate Translator",
+   "category": "productivity",
+   "onboardingSteps": 10,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 1000000,
+   "url": "https://screensdesign.com/showcase/itranslate-translator"
+  },
+  {
+   "app": "Live Translator - AI Translate",
+   "category": "productivity",
+   "onboardingSteps": 20,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 600000,
+   "url": "https://screensdesign.com/showcase/live-translator-ai-translate"
+  },
+  {
+   "app": "ChatGPT",
+   "category": "utilities",
+   "onboardingSteps": 1,
+   "paywall": "No free trial, soft paywall",
+   "revenueEstimate": 218000000,
+   "url": "https://screensdesign.com/showcase/chatgpt"
+  },
+  {
+   "app": "Dropbox: Cloud Storage Backup",
+   "category": "utilities",
+   "onboardingSteps": 9,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 14000000,
+   "url": "https://screensdesign.com/showcase/dropbox-cloud-storage-backup"
+  },
+  {
+   "app": "NordVPN: VPN Fast & Secure",
+   "category": "utilities",
+   "onboardingSteps": 7,
+   "paywall": "No free trial, soft paywall",
+   "revenueEstimate": 9000000,
+   "url": "https://screensdesign.com/showcase/nordvpn-vpn-fast-secure"
+  },
+  {
+   "app": "Perplexity - AI Search & Chat",
+   "category": "utilities",
+   "onboardingSteps": 4,
+   "paywall": "No free trial, soft paywall",
+   "revenueEstimate": 7000000,
+   "url": "https://screensdesign.com/showcase/perplexity-ask-anything"
+  },
+  {
+   "app": "Plaud: AI Notetaker",
+   "category": "utilities",
+   "onboardingSteps": 9,
+   "paywall": "No free trial, soft paywall",
+   "revenueEstimate": 1750000,
+   "url": "https://screensdesign.com/showcase/plaud-ai-voice-recorder"
+  },
+  {
+   "app": "WeTransfer: Transfer Files",
+   "category": "utilities",
+   "onboardingSteps": 5,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 3250000,
+   "url": "https://screensdesign.com/showcase/wetransfer-transfer-files"
+  },
+  {
+   "app": "Google Gemini",
+   "category": "utilities",
+   "onboardingSteps": 2,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 350000,
+   "url": "https://screensdesign.com/showcase/google-gemini"
+  },
+  {
+   "app": "VPN - Super Unlimited Proxy",
+   "category": "utilities",
+   "onboardingSteps": 1,
+   "paywall": "Free trial, soft paywall",
+   "revenueEstimate": 3250000,
+   "url": "https://screensdesign.com/showcase/vpn-super-unlimited-proxy"
+  }
+ ],
+ "filmstrip": {
+  "app": "Duolingo",
+  "surface": "web onboarding (duolingo.com, Get started)",
+  "capturedAt": "2026-11-21",
+  "url": "https://www.duolingo.com/",
+  "screensToFirstLesson": 13,
+  "signUpBeforeFirstLesson": false,
+  "flow": [
+   "Pick a course (Spanish)",
+   "Mascot greeting",
+   "Mascot greeting",
+   "How did you hear about us?",
+   "Why are you learning Spanish?",
+   "How much Spanish do you know?",
+   "What you can achieve",
+   "Daily learning goal (5–20 min/day)",
+   "Reminder warm-up, then the browser notification prompt",
+   "Start from scratch or find my level",
+   "Motivation message",
+   "\"Designed to be fun like a game\"",
+   "First lesson exercise"
+  ],
+  "frames": [
+   {
+    "image": "/research/onboarding-reference/duolingo-web-1.webp",
+    "screen": 1,
+    "caption": "Pick a course",
+    "sha256": "f8ba153c550f294e6eeb60efdac60c4392476261625f84224999b101bb67c7cf"
+   },
+   {
+    "image": "/research/onboarding-reference/duolingo-web-2.webp",
+    "screen": 5,
+    "caption": "Asks why",
+    "sha256": "33c5675983e55fd21416ac30a1511d3a5f9cc782f77425eb21dac35d81be180e"
+   },
+   {
+    "image": "/research/onboarding-reference/duolingo-web-3.webp",
+    "screen": 8,
+    "caption": "Sets a daily goal",
+    "sha256": "f57644acfa84ffaffad40d021d27be4b4c6240e62899bf5cef213651ab4eb325"
+   },
+   {
+    "image": "/research/onboarding-reference/duolingo-web-4.webp",
+    "screen": 9,
+    "caption": "Explains reminders, then asks",
+    "sha256": "4c17746852d4f66d076e7e9abf0711e80709671f35ebb805a486310b9d11661e"
+   },
+   {
+    "image": "/research/onboarding-reference/duolingo-web-5.webp",
+    "screen": 13,
+    "caption": "First lesson, no account yet",
+    "sha256": "151dbf261de60f8dc1ecccaccd80fdc063301a45177b52a4d02f24144aec789d"
+   }
+  ],
+  "width": 720,
+  "height": 503
+ },
+ "d1": {
+  "benchmark": null,
+  "note": "The Sauce library holds no day-1 retention benchmark for subscription apps. AppsFlyer Q3 2026 D1/D7 rows cover paid-media gaming cohorts only and are not used here. Adapty measures onboarding completion and 30-day conversion, not next-day return."
+ },
+ "limits": "Table J and I describe what the top 50 US App Store apps per category show (ScreensDesign recordings): design patterns, not evidence that a pattern raises retention or revenue. Table E screen counts come from flows built with Adapty and use a different library than Table J step counts. ScreensDesign step counts and revenue are that site's own figures, not audited. The Duolingo capture is one web session on one date; the iOS app and other variants may differ. No measurement here observes day-1 or day-30 retention."
+}

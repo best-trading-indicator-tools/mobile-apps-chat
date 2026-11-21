@@ -1,0 +1,29 @@
+/* Onboarding Roast: a real top app's first session, one captured screen at a time, on its 13-screen rail. */
+.ob-stage{margin:0;display:grid;gap:14px;width:100%;max-width:560px}
+.ob-screen{position:relative;border-radius:16px;overflow:hidden;border:1px solid #3a3a40;background:#fff;box-shadow:0 22px 48px rgba(0,0,0,.5)}
+.ob-screen img{display:block;width:100%;height:auto;aspect-ratio:720/503;object-fit:cover;object-position:top;animation:ob-in .45s cubic-bezier(.2,.7,.2,1) both}
+.ob-frame-tag{position:absolute;left:12px;bottom:12px;display:flex;gap:8px;align-items:center;max-width:calc(100% - 24px);background:#111114;color:#f5f5f4;border:1px solid #2e2e33;border-radius:9px;padding:6px 11px 6px 6px;font-size:14px;font-weight:600;line-height:1.2}
+.ob-frame-tag b{display:grid;place-items:center;min-width:24px;height:24px;border-radius:6px;background:#26262b;color:#e7e5e4;font-size:13px}
+.ob-frame-tag.is-value{border-color:#ff8a57}.ob-frame-tag.is-value b{background:#ff8a57;color:#140a05}
+.ob-rail{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;align-items:end}
+.ob-tick{height:8px;border-radius:3px;background:#2a2a2f;animation:ob-tick .4s ease-out both}
+button.ob-pick{height:34px;border:1px solid #34343a;background:#18181c;color:#d6d3d1;border-radius:8px;padding:0 0 6px;font:600 12px/1 inherit;cursor:pointer;position:relative;display:grid;place-items:center;transition:border-color .15s,background .15s,transform .15s}
+button.ob-pick::after{content:"";position:absolute;left:5px;right:5px;bottom:4px;height:4px;border-radius:2px;background:var(--mark,#5a5a62)}
+button.ob-pick:hover{border-color:#6b6b74;transform:translateY(-1px)}
+button.ob-pick[aria-pressed=true]{border-color:#f5f5f4;background:#232328;color:#fff}
+button.ob-pick:focus-visible{outline:2px solid #ff8a57;outline-offset:2px}
+.ob-q{--mark:#a8a29e}.ob-ask{--mark:#fcd34d}.ob-value{--mark:#ff8a57}
+span.ob-q{background:#a8a29e}span.ob-ask{background:#fcd34d}span.ob-value{background:#ff8a57}
+.ob-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0;font-size:13px;color:#a8a29e}
+.ob-legend span{background:none!important;display:inline-flex;align-items:center;gap:6px}
+.ob-legend span::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--mark)}
+.ob-stage-caption{display:grid;gap:4px;font-size:14px;color:#a8a29e;line-height:1.45}
+.ob-stage-caption b{color:#f5f5f4;font-size:16px}
+@keyframes ob-in{from{transform:scale(.985) translateY(6px)}to{transform:none}}
+@keyframes ob-tick{from{transform:scaleY(.2)}to{transform:none}}
+@media (max-width:640px){.ob-rail{gap:3px}button.ob-pick{height:32px;font-size:12px}.ob-frame-tag{font-size:13px;left:8px;bottom:8px}}
+@media (prefers-reduced-motion:reduce){.ob-screen img,.ob-tick{animation:none}button.ob-pick{transition:none}}
+/* Report: Duolingo's captured web screens are landscape; keep them whole beside the user's portrait screens. */
+.roast-shot:has(img[src*="/onboarding-reference/"]){flex-basis:300px}
+.roast-shot img[src*="/onboarding-reference/"]{width:300px;height:auto;aspect-ratio:720/503;object-fit:cover;background:#fff}
+@media (max-width:640px){.roast-shot:has(img[src*="/onboarding-reference/"]){flex-basis:240px}.roast-shot img[src*="/onboarding-reference/"]{width:240px}}

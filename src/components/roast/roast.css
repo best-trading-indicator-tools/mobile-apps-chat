@@ -34,6 +34,7 @@
 .roast-drop.is-dragging{border-color:#ff8a57;background:#1a1210}
 .roast-drop-empty{display:grid;gap:6px;width:100%;background:transparent;border:0;color:var(--text);padding:26px 12px;cursor:pointer;text-align:center}
 .roast-drop-empty strong{font-size:17px}.roast-drop-empty span{font-size:14px;color:var(--muted)}
+.roast-form>*{min-width:0}
 .roast-steps{list-style:none;margin:0;padding:0;display:flex;gap:12px;overflow-x:auto;padding-bottom:4px}
 .roast-steps li{position:relative;flex:0 0 112px}
 .roast-steps img{width:112px;height:200px;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line-strong);display:block;background:#000}

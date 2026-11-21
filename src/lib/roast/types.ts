@@ -1,5 +1,5 @@
 // Shared by the free App Store and Paywall roasts (server pipelines and their pages).
-export type RoastKind = 'app-store' | 'paywall' | 'hook';
+export type RoastKind = 'app-store' | 'paywall' | 'hook' | 'onboarding';
 export type RoastSourceRef = { id: string; title: string; url: string; who: string; date?: string };
 /** One criterion measured against the reference set. `score` is 0–10; `info` rows are not scored.
  * Numeric rows are ahead/even/behind; yes/no patterns match, split or differ from the top apps. */

@@ -628,6 +628,35 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `get_onboarding_benchmarks`
+
+Return the dated Onboarding Roast reference set for a category: the share of the top 50 US App Store apps that show each onboarding element (quiz and median questions, plan screen, social proof, sign-up, notification and tracking warm-ups, feature carousel, trial timeline), median steps, where 20 top apps put their first paywall, first-screen drop-off and completion by flow length (Adapty, State of Onboarding 2026, ScreensDesign library), named top apps with their onboarding step counts and paywall type, and Duolingo’s web onboarding screen by screen. Use it to review the user’s first session (day-1 retention) in the host; quote shares as returned. Patterns, not proof; no day-1 retention benchmark. Omit category to list categories. Static data; no model calls.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "health-fitness",
+        "education",
+        "lifestyle",
+        "entertainment",
+        "photo-video",
+        "productivity",
+        "utilities",
+        "all"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
+```
+
 ### `get_roast_checklist`
 
 Return the feedback David Attias repeats when he reviews apps live in his recorded “Roast My App” sessions, as a checklist for an App Store page or a paywall: each rule, how many of the 20 analyzed sessions carry it, and public session links. The website App Store Roast and Paywall Roast apply the same rules. A practitioner’s judgments for new, small apps, not measured lifts; the result says which rules go against top-app patterns. Static data; no model calls.
