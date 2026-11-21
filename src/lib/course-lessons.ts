@@ -6,12 +6,26 @@ export type LessonSource =
   | { kind: 'decision'; mentor: string; q: string }
   | { kind: 'house'; house: 'app-store' | 'paywall'; id: string }
   | { kind: 'data'; id: DataId }
-  | { kind: 'visual'; url: string };
+  | { kind: 'visual'; url: string }
+  /** A reviewed research note from content/research/{marketing,product-design,ep-marketing}-knowledge.json, by id. */
+  | { kind: 'note'; id: string }
+  /** A document from a mentor's indexed library (src/data/knowledge.generated.ts), by mentor slug and document id. */
+  | { kind: 'doc'; mentor: string; id: string };
 export type DataId = 'ideas' | 'paywall-bench' | 'paywall-library' | 'onboarding' | 'duolingo' | 'retention' | 'hooks' | 'store';
 export type ChartId = 'ideas-receipts' | 'price-medians' | 'onboarding-dropoff' | 'onboarding-length' | 'duolingo-filmstrip' | 'paywall-gallery' | 'paywall-mix' | 'store-showcase' | 'hook-wall' | 'retention-curve' | 'first-session-flow';
 export type LessonFigure = { chart: ChartId } | { visual: string };
 export type LessonSection = { h: string; p: string[]; fig?: LessonFigure };
 export type Lesson = { intro: string; sections: LessonSection[]; takeaway: string; sources: Record<string, LessonSource> };
+
+/** One multiple-choice question. `answer` is the index of the right option; `why` explains it and cites [key]. */
+export type QuizQuestion = { q: string; options: string[]; answer: number; why: string };
+/**
+ * A chapter of a step: a Lesson whose sections are its sub-chapters, plus the quiz that unlocks the next chapter.
+ * Every number in the text, the options or the explanations must appear in a source the same paragraph cites.
+ */
+export type Chapter = Lesson & { id: string; title: string; summary: string; minutes: number; quiz: QuizQuestion[] };
+export const QUIZ_PASS = 0.8;
+export const quizPassMark = (n: number) => Math.ceil(n * QUIZ_PASS);
 
 const d = (mentor: string, q: string): LessonSource => ({ kind: 'decision', mentor, q });
 const data = (id: DataId): LessonSource => ({ kind: 'data', id });

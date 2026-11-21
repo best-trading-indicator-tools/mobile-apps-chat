@@ -12,6 +12,13 @@ import { LESSONS, type Lesson, type LessonSource, type DataId } from './course-l
 import onboardingRef from '../../content/research/onboarding-reference-2026-11.json';
 import retentionRef from '../../content/research/retention-benchmarks.json';
 import hookRef from '../../content/research/app-hook-reference.json';
+import marketingNotes from '../../content/research/marketing-knowledge.json';
+import designNotes from '../../content/research/product-design-knowledge.json';
+import epNotes from '../../content/research/ep-marketing-knowledge.json';
+import { KNOWLEDGE } from '@/data/knowledge.generated';
+
+type ResearchNote = { id: string; title: string; author?: string; url: string; publishedAt?: string; summary?: string; application?: string; limits?: string | string[]; coverage?: string };
+const NOTES = new Map<string, ResearchNote>(([...marketingNotes, ...designNotes, ...epNotes.documents] as ResearchNote[]).map(n => [n.id, n]));
 
 export type Note = { n: number; key: string; label: string; detail?: string; url: string; internal: boolean; text: string; chat?: string };
 export type CatalogVisual = { url: string; title: string; caption: string; publisher: string; basis: string; sourceUrl: string };
@@ -61,6 +68,18 @@ function resolve(source: LessonSource): Omit<Note, 'n' | 'key'> {
     const latest = rule.sources.at(-1);
     return { label: 'David Attias, recorded live app roasts', detail: `in ${rule.sessions} of ${rule.of} sessions${latest ? `; latest: ${latest.title}` : ''}`, url: latest?.url ?? '', internal: false, text: `${rule.rule} ${rule.sessions} of ${rule.of}` };
   }
+  if (source.kind === 'note') {
+    const note = NOTES.get(source.id);
+    if (!note) throw new Error(`Course lesson cites a missing research note: ${source.id}`);
+    const limits = Array.isArray(note.limits) ? note.limits.join(' ') : note.limits ?? '';
+    return { label: note.author?.split(/[(,]/)[0].trim() || note.title, detail: note.title, url: note.url, internal: false, text: `${note.title} ${note.summary ?? ''} ${note.application ?? ''} ${limits}` };
+  }
+  if (source.kind === 'doc') {
+    const doc = KNOWLEDGE[source.mentor]?.find(x => x.id === source.id);
+    const founder = FOUNDERS.find(f => f.slug === source.mentor);
+    if (!doc || !founder) throw new Error(`Course lesson cites a missing library document: ${source.mentor} / ${source.id}`);
+    return { label: founder.name, chat: founder.slug, detail: doc.title, url: doc.url, internal: false, text: `${doc.title} ${doc.summary} ${doc.excerpt ?? ''}` };
+  }
   if (source.kind === 'visual') {
     const v = VISUALS.get(source.url);
     if (!v) throw new Error(`Course lesson cites a missing visual: ${source.url}`);
@@ -72,9 +91,9 @@ function resolve(source: LessonSource): Omit<Note, 'n' | 'key'> {
 const MARK = /\[([a-z0-9-]+)\]/g;
 
 /** Notes numbered in order of first citation across the intro, sections and takeaway. */
-export function lessonNotes(lesson: Lesson): Note[] {
+export function lessonNotes(lesson: Lesson & { quiz?: { why: string }[] }): Note[] {
   const order: string[] = [];
-  const texts = [lesson.intro, ...lesson.sections.flatMap(s => s.p), lesson.takeaway];
+  const texts = [lesson.intro, ...lesson.sections.flatMap(s => s.p), lesson.takeaway, ...(lesson.quiz ?? []).map(q => q.why)];
   for (const t of texts) for (const m of t.matchAll(MARK)) if (!order.includes(m[1])) order.push(m[1]);
   const cited = order.map(key => {
     const source = lesson.sources[key];

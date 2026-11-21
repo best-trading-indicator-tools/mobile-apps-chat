@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { connection } from 'next/server';
 import { COURSE_STEPS } from '@/lib/course';
-import { LESSONS } from '@/lib/course-lessons';
-import { stepLesson, stepTools } from '@/lib/course-server';
+import { stepChapters } from '@/lib/course-chapters';
+import { courseMap, stepLesson, stepTools } from '@/lib/course-server';
 import { TRACKS } from '@/lib/growth-iq/tracks';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
@@ -21,6 +21,7 @@ export const instant = false;
 export default async function CoursePage() {
   await connection();
   const steps = COURSE_STEPS.map((s, i) => ({ s, n: i + 1, tools: stepTools(s), lesson: stepLesson(s) }));
+  const map = courseMap();
   const refs: StepRef[] = steps.map(({ s, n }) => ({ id: s.id, n, short: s.short, title: s.title, roasts: s.roasts }));
   const voices = [...new Map(steps.flatMap(x => x.lesson.decisions.map(d => [d.founder.slug, d.founder] as const))).values()];
   return <main className="course-page mx-auto max-w-6xl px-5 pb-20 pt-9 sm:px-8">
@@ -36,8 +37,8 @@ export default async function CoursePage() {
       <header>
         <p className="course-eyebrow">The Sauce course · free</p>
         <h1>From idea to revenue,<br /><span className="font-serif font-normal italic sauce-text">one step at a time.</span></h1>
-        <p className="course-lede">Eight steps, in the order founders face them. Each one is a short lesson from the founders behind Sauce, a free tool to run on your own app, and a check before you move on.</p>
-        <CourseResume steps={refs} />
+        <p className="course-lede">Eight steps, in the order founders face them. Each step is a set of illustrated chapters drawn from what the founders behind Sauce have shared, a free tool to run on your own app, and a quiz after every chapter before you move on.</p>
+        <CourseResume map={map} />
       </header>
       <figure className="course-voices" aria-label="Founders whose sourced advice teaches the course">
         <p>Taught from the sourced decisions of</p>
@@ -49,13 +50,13 @@ export default async function CoursePage() {
     <ol className="course-path">{steps.map(({ s, n, tools }) => <li key={s.id} className="course-path-row" style={{ animationDelay: `${n * 70}ms` }}>
       <span className="course-path-n" aria-hidden="true">{n}</span>
       <div className="course-path-body">
-        <p className="course-path-kicker">Step {n} · {s.short} <StepBadge step={refs[n - 1]} /></p>
+        <p className="course-path-kicker">Step {n} · {s.short} <StepBadge map={map} step={refs[n - 1]} /></p>
         <h2><Link href={`/course/${s.id}`}>{s.title}</Link></h2>
         <p className="course-path-goal">{s.goal}</p>
         <ul className="course-chips">
           {tools.map(t => <li key={t.slug}><Link href={`/tools/${t.slug}`}>{t.name}</Link></li>)}
           {s.quiz && <li><Link href={`/growth-iq/${s.quiz}`}>Quiz · {TRACKS[s.quiz].name}</Link></li>}
-          {LESSONS[s.id] && <li className="course-chip-quiet">Lesson · {LESSONS[s.id].sections.length} parts, illustrated</li>}
+          <li className="course-chip-quiet">{stepChapters(s.id).length} chapters · {stepChapters(s.id).reduce((m, c) => m + c.minutes, 0)} min · a quiz each</li>
         </ul>
       </div>
       <Link href={`/course/${s.id}`} className="course-path-visual" tabIndex={-1} aria-hidden="true">

@@ -1,0 +1,477 @@
+import type { Chapter, DataId, LessonSource } from '../course-lessons';
+
+// Step "organic": get your first users without ads. Six chapters, each ending on a quiz.
+// Every number in a paragraph, a right answer or a `why` appears in a source that the same text cites.
+
+const d = (mentor: string, q: string): LessonSource => ({ kind: 'decision', mentor, q });
+const note = (id: string): LessonSource => ({ kind: 'note', id });
+const visual = (url: string): LessonSource => ({ kind: 'visual', url });
+const data = (id: DataId): LessonSource => ({ kind: 'data', id });
+
+export const chapters: Chapter[] = [
+  {
+    id: 'hooks-first-seconds',
+    title: 'Hooks: win the first seconds',
+    summary: 'Why the opening decides a video’s fate, how to write a hook that is clear, surprising and true, and how to test hooks instead of guessing.',
+    minutes: 9,
+    intro: 'Every short video is judged twice: first by a stranger’s thumb in the feed, then by whether your app keeps the promise. This chapter is about the first judgment. The opening line, the first frame and the question you plant in the first seconds decide whether anyone ever sees your product [hook-curve][ernesto-hooks].',
+    sections: [
+      {
+        h: 'Why the opening decides the rest',
+        p: [
+          'Matt Epstein draws two retention curves: a strong hook keeps most viewers past the opening, a weak one loses them almost at once, and the gap never closes afterwards. The curves are a concept, not measured data, but the lesson holds: the title, the thumbnail and the first visuals must quickly deliver the promise that made someone stop [hook-curve][epstein-hook].',
+          'On TikTok, yanme argues that every new video gets a small cold-start test whatever the size of the account, which he estimates at up to about 300 views, and that only videos that hold this first audience are pushed further. The figure is his back-of-envelope estimate, not TikTok data, yet it explains why a slow opening wastes the post [yanme-cold].',
+          'Ayo O’s reverse engineering of the TikTok app points the same way: he reports on-device predictions for skipping, finishing and liking, and fresh recommendations when a skip is predicted. Treat it as his claim, not as official ranking weights. The practical test stays the same: a clear opening, a video that makes sense on mute and a payoff that really arrives [ayo].',
+        ],
+        fig: { visual: '/research/founder-visuals/matt-strong-weak-hook.webp' },
+      },
+      {
+        h: 'Name the subject, then add a surprise you can deliver',
+        p: [
+          'Ernesto Lopez’s writing skill lists four ways a hook fails: the introduction comes too late, the words need decoding, the topic has nothing to do with what the viewer needs, or the promise is clear but dull. His fix is to name the subject immediately, then add a truthful contrast, question or surprising detail, and to draft five openings before choosing one [ernesto-hooks].',
+          'The first frame has to work with the sound off: open on a meaningful action or result, keep one focal point and use short hook text. His target of clarity in under two seconds and about eight words of on-screen text are production habits, not laws. David Attias holds the feature you show to the same bar: one real interaction whose payoff a stranger understands in under two seconds [ernesto-hooks][attias-aha].',
+          'Briar Cochran explains why words like “disgustingly” or “lethal” stop people: they are unexpected in a category where most titles are plain, and they signal an extreme. His condition is the part most creators skip: you have to deliver. Promise “insanely lethal tactics” for a morning routine, then say drink water, and you have spent the viewer’s trust [briar-words].',
+          'Look at how the most-viewed app videos of recent weeks open: a reaction (“WHAT is my Husband’s alarm”), a call-out to one group (“All medical students, ATTENTION”), a bare list of names. None of them opens on the app’s name. Read them before you write your own [hooks].',
+        ],
+        fig: { chart: 'hook-wall' },
+      },
+      {
+        h: 'Hook the right viewer, not every viewer',
+        p: [
+          'Victor Guo’s rule: a hook that pulls the wrong audience produces views that mean nothing. For a video meant to convert, he calls out only qualified users in the first line (“if you’ve used ChatGPT in the past seven days, you need to watch this”) and adds a low-risk promise, such as how fast it is to set up. Broad awareness videos get contrast, a twist and stakes instead [victor-hook].',
+          'Julia Pintar asks the same of app UGC: make the intended viewer and their situation recognizable in the opening words, so the right person feels the video was made for them, then tie that sense of belonging to a benefit the product really delivers [julia-belong].',
+          'Personal-brand accounts show how strong a recognizable type of person can be. In Martin Wang’s log of one creator’s 100 Reels, 21 opened with “There’s a rare breed of person who is both…” followed by a virtue and a lovable flaw, and they took 60.3% of all views. It is one account, and the hook is tangled with a series, so test the idea on your own audience instead of trusting the number [martin-rare].',
+        ],
+        fig: { visual: '/research/martin-wang-creative-mode/hook-patterns-share-of-views.webp' },
+      },
+      {
+        h: 'Keep them after the hook',
+        p: [
+          'For every hook, Briar Cochran wants two answers written down: what is the viewer asking themselves after the first three seconds, and when do you answer it? Curiosity is a withheld payoff, but forced curiosity (“wait to the end for the best one”) burns trust, and the detour between question and answer has to be real context, not filler [briar-loop].',
+          'He also says many videos lose viewers around the 40% mark and puts a re-hook there, such as “But here’s the part that took me too long to figure out”. Ernesto Lopez’s pack suggests a fresh reason to keep watching every 5–8 seconds. Both are style targets: open your own retention graph, find where it bends, and place a new question there that the next part really answers [briar-rehook][ernesto-retention].',
+          'A better hook rate is not automatically a better business. In Adapty’s Q3 2026 Meta data, apps in the middle third for hook rate (about 28%) had the cheapest day-7 payers at $45, while the top third (about 34%) paid $58. Paid ads are another channel, but the lesson carries over: judge a hook by who it brings in, not only by how many people stop [meta-hooks].',
+        ],
+        fig: { visual: '/research/adapty-meta-q3-2026/hooks.webp' },
+      },
+      {
+        h: 'Test hooks instead of guessing',
+        p: [
+          'Jonny UGC’s system takes luck out of the comparison: every creator films the same small set of hooks for a week, so ten creators produce 60 videos and each hook gets about ten data points. A hook that flops for ten different creators is dead. Then he freezes the winning hook and tests new bodies, demos and calls to action behind it [jonny].',
+          'Alexis Hedley starts from App Store reviews: find the top three problems in “I downloaded this because…” reviews, break down five winning videos in that space (the opening line, the first three seconds, when the product appears) and film three versions of the best format with new hooks, judged on downloads rather than views [alexis-research].',
+          'With fewer creators, change one thing at a time. When posts stall, Dawson Gibbs keeps the creator, the offer and the demo fixed and changes only the first two seconds, then compares where viewers leave and what they do in the app. Zach Rance borrows the audience’s own words: the most-liked comment under an outlier video in your niche often makes your next hook [dawson-stall][zach-comment].',
+          'Experts disagree on how tightly to script hooks. Hector Serrano, who runs creators for paid ads at Wispr Flow, says mandated hooks demotivate creators and that look-alike ads tire faster; Jonny’s fixed hook set is a method for organic hook discovery. Fix the hooks while you are still learning what works, and give experienced creators more room once you know [hector-briefs][jonny].',
+        ],
+      },
+    ],
+    takeaway: 'Name the subject in the first frame, hook the viewer you want rather than everyone, deliver what the hook promises, and test several hooks on the same body before you decide.',
+    sources: {
+      'hook-curve': visual('/research/founder-visuals/matt-strong-weak-hook.webp'), 'epstein-hook': note('matt-epstein-video-hook-visuals'),
+      'yanme-cold': note('yanme-tiktok-cold-start-more-posts'), ayo: note('ayo-tiktok-reverse-engineering-2026-11-03'),
+      'ernesto-hooks': note('ernesto-viral-video-skills-hooks'), 'ernesto-retention': note('ernesto-viral-video-skills-retention'),
+      'attias-aha': d('david-attias', 'What makes a feature worth showing'), 'briar-words': note('briar-cochran-unexpected-extreme-words-in-hooks-deliver-on-them'),
+      hooks: data('hooks'), 'victor-hook': note('victor-guo-content-goals-hook-structure-execution-2026-11-17'),
+      'julia-belong': d('julia-pintar', 'How can our UGC opening make'), 'martin-rare': note('martin-wang-rare-breed-hook-virtue-plus-flaw'),
+      'briar-loop': note('briar-cochran-curiosity-open-loops-and-bridging-to-an-offer'), 'briar-rehook': note('briar-cochran-rehook-at-the-40-percent-mark'),
+      'meta-hooks': note('adapty-meta-q3-hooks'), jonny: note('jonny-scales-ugc-hook-testing-system-2026-11-17'),
+      'alexis-research': note('alexis-hedley-ugc-research-process-parrot-2026-11-20'), 'dawson-stall': d('dawson-gibbs', 'My creators’ videos keep stalling'),
+      'zach-comment': note('zach-rance-outlier-top-comment-as-hook'), 'hector-briefs': note('hector-serrano-open-briefs-creative-diversity'),
+    },
+    quiz: [
+      { q: 'According to Victor Guo, what is wrong with a hook that pulls in everyone for a video meant to convert?', options: ['It is too expensive to film', 'Its views mean little, because most viewers are not potential users', 'Platforms penalize broad hooks', 'It makes the video too long'], answer: 1, why: 'A hook that pulls the wrong audience produces views that mean nothing; for conversion, call out qualified users in the first line [victor-hook].' },
+      { q: 'What condition does Briar Cochran set for using an unexpected, extreme word in a hook?', options: ['It must be a trending word', 'It must only appear in the caption', 'The video has to deliver on it', 'It must come after the first re-hook'], answer: 2, why: 'The wording interrupts the scroll, but you have to deliver: ordinary tips behind an extreme promise spend the viewer’s trust [briar-words].' },
+      { q: 'Your reel loses viewers about halfway through. What do Briar Cochran and Ernesto Lopez suggest?', options: ['Cut the video at the halfway point', 'Repeat the opening hook at the end', 'Add louder music', 'Place a re-hook where the curve bends, with a question the next part answers'], answer: 3, why: 'Briar puts a re-hook where retention drops, often near the 40% mark; Ernesto treats the middle as a series of fresh reasons to keep watching [briar-rehook][ernesto-retention].' },
+      { q: 'In Adapty’s Q3 2026 Meta data, which hook-rate third had the cheapest day-7 payers?', options: ['The middle third', 'The top third', 'The bottom third', 'All three cost the same'], answer: 0, why: 'The middle third (about 28% hook rate) paid $45 per day-7 payer, against $58 for the top third: hook rate alone does not predict payer cost [meta-hooks].' },
+      { q: 'Why does Jonny UGC have every creator film every hook during the first week?', options: ['Platforms reward identical videos', 'Each hook gets several data points, so creator differences stop deciding the result', 'It saves filming time', 'Creators prefer not to write hooks'], answer: 1, why: 'With ten creators on the same hooks, each hook gets about ten data points, so a hook that flops for all of them is dead whoever filmed it [jonny].' },
+      { q: 'What should the first frame of an app video do, according to Ernesto Lopez?', options: ['Show the app logo', 'Show the App Store page', 'Communicate on mute, opening on a meaningful action or result', 'Stay dark to build suspense'], answer: 2, why: 'The visual opening should work on mute: a meaningful action or result, one focal point and short readable hook text [ernesto-hooks].' },
+    ],
+  },
+
+  {
+    id: 'formats-that-work',
+    title: 'Video formats that work for apps',
+    summary: 'Talking heads, slideshows, product demos and founder-led videos: what each is good for, and how to borrow a format without copying it.',
+    minutes: 10,
+    intro: 'You do not need to invent a format. A handful of them carry most app videos: a person with a problem talking to camera, a cheap slideshow, a demo where the product is the show, and the founder speaking for themselves. Pick the one that fits your product and budget, then make it yours [kwon-screen][victor-formats].',
+    sections: [
+      {
+        h: 'A person with a problem: talking head and UGC',
+        p: [
+          'Daniel Kwon, who reports three viral app exits, still calls the talking head the highest-expected-value format and says to start there. In an earlier video he cited a third-party study of 4.5M TikToks in which talking-head videos converted best and the type of creator mattered about twice as much as the format [kwon-screen][kwon-smf].',
+          'Julia Pintar describes the same shift at Playkit: away from very high volume, long text and vague product reveals, toward stronger creators, tighter briefs and lightly edited talking videos with a clear next action. Lower reach, she says, can still convert better. Andrew Shin’s food-brand campaign was 99% talking head with a spoken product mention; he says text-on-screen videos can go bigger, but conversion drops once a video stops being about the product [julia-state][andrew-paleo].',
+          'Julia’s SHOW structure gives every talking video a spine: a specific problem in the first 3 seconds, how the product answers it, the outcome in the creator’s life, and where to get it [julia-show].',
+        ],
+        fig: { visual: '/research/julia-pintar-ugc-101/state-of-ugc.webp' },
+      },
+      {
+        h: 'Slideshows and carousels: cheap, fast, testable',
+        p: [
+          'Photo slideshows cost almost nothing to make, which is why solo founders post them in volume. Matheus Gobbi reports 100M+ organic TikTok views from carousels and 150K mostly organic downloads for his fitness app (self-reported). His hook template is a list of 5–7 things that lead to a result, written in the first person, about a real situation rather than a feature, with a second line in parentheses [matheus].',
+          'Inside his carousels the app appears around slide 4 as a real screenshot in use, the turning point of the story, never as an App Store page, and the last slide carries no pitch. yanme’s cheapest winner cost $0.12: a remixed image, a staged chat that sets up the problem, another image, then the punchline. Label a staged chat as a dramatization: it must never pass for a real customer message [matheus][yanme-slides].',
+          'Where to show the app is contested. endy, a solo golf-app founder, keeps it on the last slide as part of the story and reports that two mid-carousel calls to action dropped one post from about 2K to 500 views; Matheus places it mid-story; Julia Pintar’s Where step tells talking UGC to say exactly where to get the app. Test the placement on your own posts instead of picking a side [endy][matheus][julia-where].',
+          'Carousels earn views cheaply but convert at low rates: Matheus cites practitioners who estimate about one download for every two thousand views. So he optimizes each post for views and judges a format by its total downloads, not post by post [matheus].',
+        ],
+        fig: { visual: '/research/matheus-gobbi-carousel-distribution/tiktok-results-two-accounts.webp' },
+      },
+      {
+        h: 'Make the product the content',
+        p: [
+          'The strongest app videos show the product doing something a stranger wants to try. David Attias looks for a visible input-to-result transformation that feels personal and takes little effort, and he prototypes that demonstration and tests hooks on it before building the full feature [attias-silent].',
+          'Daniel Kwon puts it as a rule of thumb: the more visual the product’s mechanism, the more the product becomes the content. Short Form Savages points to a creator whose product itself supplied the entertainment and the payoff: film one distinctive action in your own app with a visible outcome [kwon-smf][ninaroamy].',
+          'Matt Gittleson’s check works the other way: could you remove the product without changing the story? If yes, the video can go viral and still bring no business. And do not over-polish: Hector Serrano says some of the ugliest long vertical screen recordings were among Wispr Flow’s best-performing paid ads [gittleson][hector-briefs].',
+        ],
+        fig: { visual: '/research/viral-feature-examples/brickit-bricks-to-build.webp' },
+      },
+      {
+        h: 'Founder-led: you, a phone and an opinion',
+        p: [
+          'If you have no creators yet, start with yourself. Zach Rance’s low-effort format: talk to the front camera for about 45 seconds, put a text hook above your head and auto captions below your chin, and post. The low effort is in production, not in the idea: the topic must be one people care about, the script simple and the opinion clear [zach-yap].',
+          'What you talk about matters more than polish. Martin Wang logged one creator’s 100 most recent Reels: the 48 that described a recognizable type of person took 95.4% of the views, while tips and pep talks barely registered. He says the format suits a person talking to camera, not product, shop or faceless accounts [martin-mirror].',
+          'Max Hirsch made his first creatives himself because he could not afford an agency, studied how people watched them, then scaled the winners. Filming the first videos yourself teaches you what to brief creators on later [max].',
+        ],
+        fig: { visual: '/research/martin-wang-creative-mode/pillars-share-of-reels-vs-views.webp' },
+      },
+      {
+        h: 'Borrow why a format works, not its surface',
+        p: [
+          'Victor Guo describes three routes: execute an existing format better for its audience, bring a proven structure into a new niche (his $1 versus $1 million engineer video), or scale a working format through many creators. Formats decay as others copy them, so keep discovering new ones and retire those that fade [victor-formats].',
+          'Martin Wang warns that most people flop when they copy a viral format, because they copy its text and clips. Write one sentence on why it held attention and why people sent it, keep only that, and tell your own story with your own footage, crediting the creator who inspired you [martin-copy].',
+          'Platforms enforce originality. Instagram recommends the original instead of identical copies, and accounts that repeatedly repost without material changes drop out of recommendations; borders, watermarks or a caption credit alone do not make a post original [ig-original].',
+          'AI does not change this. David Attias’s September 2026 guidance qualifies his older volume-first enthusiasm: build distribution around a distinctive angle, real expertise or charisma, not hundreds of generic AI videos. Hector Serrano uses AI for research and variants but keeps a human on the final asset viewers see [attias-generic][hector-ai].',
+        ],
+        fig: { visual: '/research/victor-guo-viral-formats/format-saturation.webp' },
+      },
+    ],
+    takeaway: 'Start with a person talking or a cheap slideshow, make the product’s visible result the payoff, and copy the reason a format works, never its footage.',
+    sources: {
+      'kwon-screen': note('daniel-kwon-first-screen-story-hunt-2026-11-20'), 'kwon-smf': note('daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18'),
+      'victor-formats': note('victor-guo-viral-formats-2026-11-03'), 'julia-state': note('julia-ugc-101-state-of-ugc-source'),
+      'andrew-paleo': note('andrew-shin-santa-cruz-paleo-ugc-campaign-2026-11-17'), 'julia-show': d('julia-pintar', 'What structure should every UGC video'),
+      matheus: note('matheus-gobbi-carousel-distribution-system-2026-11-18'), 'yanme-slides': note('yanme-twelve-cent-ai-slideshow-format'),
+      endy: note('endy-golf-app-organic-funnel-2026-11-19'), 'julia-where': d('julia-pintar', 'Should my UGC video tell people where'),
+      'attias-silent': d('david-attias', 'How do I choose a feature that can sell'), ninaroamy: note('shortformsavage-2011649363446239448'),
+      gittleson: d('matt-gittleson', 'Our video is entertaining'), 'hector-briefs': note('hector-serrano-open-briefs-creative-diversity'),
+      'zach-yap': note('zach-rance-low-effort-yap-format-text-hook-captions'), 'martin-mirror': note('martin-wang-videos-about-a-type-of-person-mirror-content'),
+      max: d('max-hirsch', 'I cannot afford a creator agency'), 'martin-copy': note('martin-wang-copy-the-reason-a-format-went-viral'),
+      'ig-original': note('instagram-originality-recommendations-visuals-2024-2026'), 'attias-generic': d('david-attias', 'Should I produce hundreds of cheap generic AI'),
+      'hector-ai': note('hector-serrano-ai-final-creative'),
+    },
+    quiz: [
+      { q: 'Which format does Daniel Kwon still call the highest-expected-value place to start?', options: ['Faceless slideshow', 'Animated explainer', 'Talking head', 'Screen recording with music'], answer: 2, why: 'He says talking head is still the highest-EV format, so start there [kwon-screen].' },
+      { q: 'What is Matt Gittleson’s test of whether a video can bring business?', options: ['Could the product be removed without changing the story?', 'Did it pass 100K views?', 'Was it filmed by a paid creator?', 'Did it use a trending sound?'], answer: 0, why: 'If the product could be removed without changing the story, the video can go viral and still produce no business result [gittleson].' },
+      { q: 'In Matheus Gobbi’s carousels, where does the app appear?', options: ['On the first slide, as the hook', 'On the last slide, as an App Store page', 'Only in the bio', 'Around slide 4, as a real screenshot in use'], answer: 3, why: 'The app enters around slide 4 as a real in-use screenshot, the turning point of the story, never as the App Store page [matheus].' },
+      { q: 'Why, according to Martin Wang, do most people flop when they copy a viral format?', options: ['They post at the wrong time', 'They copy its surface text and clips instead of why it worked', 'They use a different platform', 'Their accounts are too new'], answer: 1, why: 'Copying the surface does not carry the reason it went viral; keep the reason and tell your own story [martin-copy].' },
+      { q: 'What does Julia Pintar’s SHOW structure open with?', options: ['The app’s name', 'A discount code', 'A specific problem in the first 3 seconds', 'A question about the viewer’s day'], answer: 2, why: 'SHOW starts with a specific problem in the first 3 seconds, then how the product answers it, the outcome, and where to get it [julia-show].' },
+    ],
+  },
+
+  {
+    id: 'creators',
+    title: 'Find, brief and pay creators',
+    summary: 'When to bring in creators, how to find ones who look like your buyer, what to say when you reach out, what to put in a brief and how to pay.',
+    minutes: 10,
+    intro: 'Creators multiply what you already know works. They cannot discover it for you, and a roster you cannot coach turns into a stream of weak videos. Learn the channel, start with a few creators who resemble your buyer, and write the rules down before the first post [slater-hire][julia-pilot].',
+    sections: [
+      {
+        h: 'Make it work yourself, then start small',
+        p: [
+          'Alex Slater’s rule is not to hire for a role until you have cracked it yourself: do the work alongside the first hire until it produces results, then hand it over gradually. Joseph Choi gives zero-revenue founders the same warning about agencies: learn the channel first, and judge a format by conversion and repeatability as well as reach [slater-hire][joseph-agency].',
+          'Julia Pintar suggests testing UGC for roughly three months with one or two closely supported creators before paying an agency: prepare and test in week one, find useful outliers in week two, tighten the product connection in weeks three and four, and check repeatability in month two. Her target is three to five repeatable formats that convert [julia-pilot].',
+          'Nicole’s answer to a founder tempted to recruit twenty creators at once: learn a format you can demonstrate and teach it to a small first group, because a bigger roster only scales a process you already understand [nicole].',
+        ],
+        fig: { visual: '/research/julia-pintar-ugc-101/ninety-day-plan.webp' },
+      },
+      {
+        h: 'Find creators who look like your buyer',
+        p: [
+          'Julia Pintar checks three gates before recruiting: can a creator credibly resemble the target customer, will that customer recognize the problem immediately, and can the product show its value quickly? Fix the weakest gate first; more creators will not rescue a message nobody recognizes [julia-fit].',
+          'Connor McLaren starts from what your customer watches and which communities they trust, then checks each creator’s audience and conversions. Dawson Gibbs searches with the words gym customers use, reviews the creators already talking to them, and gives finalists the same short brief to compare fit, execution and whether they can repeat the work [mclaren][dawson-audition].',
+          'Hector Serrano recruited Wispr Flow’s first creators by hand: search Instagram for “UGC creator” plus niche terms, browse their follower and following lists, and send about 150–250 personal DMs over a week, expecting five or six strong creators. Praktika’s Adam Turaev looked for creators with small followings but views far above them, and reached them before they knew their value [hector-recruit][praktika].',
+          'If your app has no audience yet, Aaron Paul’s playbook says to film a few posts yourself, then recruit a handful of people you can coach directly; each starts a dedicated niche account and discloses the partnership [aaron-recruit].',
+        ],
+        fig: { visual: '/research/julia-pintar-ugc-101/creator-sourcing.webp' },
+      },
+      {
+        h: 'Reach out with something concrete',
+        p: [
+          'Julia Pintar’s outreach message says who you are and what the program is, gives a specific reason the creator fits, states the pay and offers a short call. Promise development opportunities only if you can actually provide them [julia-outreach].',
+          'Connor Burd emails one concrete idea tied to a question that keeps coming up in the creator’s comments, and with Casper he brought a few Figma concepts the creator could picture explaining. David Attias’s October 2026 advice, which replaces his older shame-based outreach, points the same way: create value for the creator before you pitch, then make the fit and the next step easy [burd][attias-outreach].',
+          'Big numbers on a creator’s last video can mislead. Connor Burd paid for a sponsored post from a creator whose previous video had 8.3M views, and his post got a tiny fraction of that. Look at the usual range of their recent sponsored videos, ask what the audience did next, and give the first test a trackable path to the store [burd-big].',
+        ],
+        fig: { visual: '/research/julia-pintar-ugc-101/creator-outreach.webp' },
+      },
+      {
+        h: 'Brief clearly, then give room',
+        p: [
+          'Julia Pintar’s brief has five parts: on-screen text, the spoken hook, talking points, what must and must not appear, and visual references, which can come from outside your niche. When submissions miss, check the brief before blaming the creator: someone with no product context should understand what to make [julia-brief].',
+          'Before committing to a creator, run a paid trial that tests natural delivery, how they respond to feedback and how well they work the product in. Choose on repeatable execution, not on one viral outlier [julia-trial].',
+          'Experts disagree on how tight a brief should be. Hector Serrano leaves vetted creators, mostly fans of the product making paid ads, free to experiment, and says ten-page briefs with mandated hooks demotivate them; Julia’s five-part brief treats loose briefs as a risk for creators without product context. A middle path: firm guardrails (true claims, disclosure, the product shown) and more creative freedom once a creator knows the product [hector-briefs][julia-brief].',
+          'Once videos flow, give one person the feedback loop: review the hook, text, demo and product claims before posting, celebrate useful work, explain the reason for each edit, and decide each week whether to coach, move or offboard a creator [julia-ops].',
+        ],
+        fig: { visual: '/research/julia-pintar-ugc-101/creator-brief.webp' },
+      },
+      {
+        h: 'Pay: a base, a bonus and rules in writing',
+        p: [
+          'Julia Pintar prefers a guaranteed flat amount plus bonuses, paid weekly; her dated slide shows a $175–275 weekly base. She has moved bonuses away from pure views toward engagement, downloads and exceptional creative work [julia-pay].',
+          'Others gate pay on views. Andrew Shin pays $50 per video only above a view threshold within 14 days, and says strong creators now expect $50 plus $2-3 CPM, up from $25 plus $1 CPM a year earlier. Nick Lawton describes $30–$50 per approved video, often after a view minimum, and Aaron Paul budgets $30–40 per approved post with about $150 extra at 50K views [andrew-mgmt][nick][aaron-pay].',
+          'For paid usage, Hector Serrano pays creators a share of the ad spend behind their videos with a monthly floor, his “smart retainer”, so new creators stay engaged until commissions carry them. Alex Slater keeps organic posting, sales attribution and paid-ad usage rights as separate terms. Whatever you choose, write down the rate, the measurement window, what happens on a shortfall and who may run the video as an ad [hector-pay][slater-rights].',
+          'To tie bonuses to sales, Dawson Gibbs gives each creator a distinct code or link and agrees in advance how unattributed sales and refunds will be handled. A code cannot isolate a video’s incremental effect, but it is better evidence than views alone [dawson-pay].',
+        ],
+        fig: { visual: '/research/julia-pintar-ugc-101/creator-pay.webp' },
+      },
+    ],
+    takeaway: 'Learn the channel yourself, recruit a few creators who resemble your buyer, brief them clearly, and put pay, rights and targets in writing before the first post.',
+    sources: {
+      'slater-hire': d('alex-slater', 'Should I hire someone to run influencers'), 'joseph-agency': d('joseph-choi', 'Should a zero-revenue founder'),
+      'julia-pilot': note('julia-ugc-101-ninety-day-plan-source'), nicole: d('nicole', 'Should I recruit twenty creators'),
+      'julia-fit': note('julia-ugc-101-ugc-fit-source'), mclaren: d('connor-mclaren', 'How do I find creators'),
+      'dawson-audition': d('dawson-gibbs', 'How would you recruit and audition'), 'hector-recruit': note('hector-serrano-creator-recruiting'),
+      praktika: note('subscription-playbook-praktika-creator-program'), 'aaron-recruit': d('aaron-paul', 'How do I recruit my first UGC creators'),
+      'julia-outreach': note('julia-ugc-101-creator-outreach-source'), burd: d('connor-burd', 'How did you pitch Casper'),
+      'attias-outreach': d('david-attias', 'What should my influencer partnership outreach'), 'burd-big': d('connor-burd', 'An influencer'),
+      'julia-brief': note('julia-ugc-101-creator-brief-source'), 'julia-trial': d('julia-pintar', 'What should a paid creator trial'),
+      'hector-briefs': note('hector-serrano-open-briefs-creative-diversity'), 'julia-ops': note('julia-ugc-101-weekly-operations-source'),
+      'julia-pay': note('julia-ugc-101-creator-pay-source'), 'andrew-mgmt': note('andrew-shin-ugc-creator-management-2026-11-17'),
+      nick: note('nick-lawton-sideshift-ugc-creator-pay'), 'aaron-pay': d('aaron-paul', 'What base pay and bonus'),
+      'hector-pay': note('hector-serrano-creator-pay-smart-retainer'), 'slater-rights': d('alex-slater', 'Did QUITTR give influencers'),
+      'dawson-pay': d('dawson-gibbs', 'One creator brought sales'),
+    },
+    quiz: [
+      { q: 'Before hiring a large creator roster or an agency, what does Julia Pintar suggest?', options: ['Recruit twenty creators at once to find outliers', 'Validate with one or two closely supported creators', 'Hire an agency for the first month', 'Buy one post from a big influencer'], answer: 1, why: 'She validates the channel with one or two closely supported creators over roughly three months before scaling or hiring an agency [julia-pilot].' },
+      { q: 'Which of these are Julia Pintar’s three gates for deciding whether UGC fits an app?', options: ['Follower count, engagement rate, posting frequency', 'Budget, agency, paid ads', 'The creator resembles the customer, the problem is recognized at once, the value shows quickly', 'Trending sound, hashtag, posting time'], answer: 2, why: 'She checks creator fit, an immediately recognizable problem and a product that demonstrates its value quickly, and fixes the weakest gate first [julia-fit].' },
+      { q: 'A creator’s last video had 8.3M views. What does Connor Burd advise before paying for one sponsored post?', options: ['Check the usual range of their recent sponsored videos and make the test trackable', 'Pay immediately before the price rises', 'Ask for equity instead of paying', 'Pay per follower rather than per video'], answer: 0, why: 'His own sponsored post did far worse than the creator’s 8.3M-view video; look at recent sponsored results and give the test a trackable path to the store [burd-big].' },
+      { q: 'Hector Serrano and Julia Pintar disagree about briefs. Which statement is accurate?', options: ['Both require mandated hooks', 'Both say briefs are unnecessary', 'Julia forbids visual references from other niches', 'Hector leaves experienced product-fan creators free for paid ads, while Julia’s structured brief protects creators without product context'], answer: 3, why: 'Hector says ten-page briefs with mandated hooks demotivate vetted creators; Julia’s five-part brief treats loose briefs as a risk for creators without product context [hector-briefs].' },
+      { q: 'How does Dawson Gibbs connect creator bonuses to sales?', options: ['A distinct code or link per creator, with rules for unattributed sales agreed in advance', 'Bonuses on views only', 'A share of total company revenue for every creator', 'No bonuses at all'], answer: 0, why: 'Each creator gets a distinct code or link, and the handling of unattributed sales and refunds is agreed before the campaign [dawson-pay].' },
+    ],
+  },
+
+  {
+    id: 'volume-cadence-accounts',
+    title: 'Volume, posting cadence and new accounts',
+    summary: 'How much to post, why volume helps on TikTok and where it stops helping, how to warm up new accounts, and what to do when a video hits.',
+    minutes: 10,
+    intro: 'Organic video is a numbers game, but not the one most people play. Volume buys you more tests; it does not make a weak video good or fix a leaky funnel. This chapter covers how often to post, how to start new accounts, how to read low views and how to repeat a winner [yanme-cold][yanme-volume].',
+    sections: [
+      {
+        h: 'Why volume matters',
+        p: [
+          'TikTok gives every new video a cold-start test, whether the account has no followers or millions. yanme’s version: “every post is a free lottery ticket. a better hook is good, but 40 more tickets is better”. More distinct posts mean more chances that one finds its audience [yanme-cold].',
+          'Victor Guo’s illustration makes the arithmetic plain: one video with a 90% hit rate gives 0.9 expected hits, while 100 videos at 10% give 10. The rates are made up to show the logic, not benchmarks; judge a content program by its whole portfolio and its cost, not by its hit rate [victor-formats].',
+          'Real campaigns are that skewed. Holly Frick reports that at Playkit 209 videos, 0.3% of the total, made 64.6% of 755M views. The job is to find outliers fast, not to make every video a hit [holly].',
+        ],
+        fig: { visual: '/research/victor-guo-viral-formats/creator-scale.webp' },
+      },
+      {
+        h: 'Volume does not fix a weak video or a weak funnel',
+        p: [
+          'yanme’s own numbers show the limit. Posting AI slideshows from five old iPhones took his app from 40 new users a day to thousands, yet he called his conversion “terrible” and added “not a recommendation btw!” about volume covering sins. Track new users, trial starts, payers and revenue side by side, and look at the paywall or onboarding when users grow much faster than payers [yanme-volume].',
+          'Jonny UGC puts it bluntly: posting volume alone gives you 30 videos at 200 views. Julia Pintar checks community fit, creative time and coaching before raising output, and David Attias’s September 2026 guidance qualifies his older volume-first advice: build around a distinctive angle, and judge qualified reach and installs, not output count [jonny][julia-output][attias-generic].',
+          'Practitioners also disagree on what organic can do. Desmond Ho treats organic video as a way to validate product-market fit, with paid ads taking over to scale; Hannah Parvaz cites a fitness app that passed a million installs from TikTok photo carousels before any ads. Keep both views, and let your own installs and payers per thousand organic views decide [organic-debate].',
+        ],
+      },
+      {
+        h: 'A cadence you can hold',
+        p: [
+          'yanme recommends no more than 3 posts per account per day, with diminishing returns after 3, and has never had success past 5 accounts on one phone. Matheus Gobbi runs 5 posts a day per account; nobody has compared the two head to head. For a first app, start well below either ceiling, with one or two original posts a day, and raise the cadence only while views and installs per post hold [yanme-cadence][matheus].',
+          'On Instagram, Trial Reels show a reel to non-followers first. Zach Rance records about ten a day and shares the winners to his page. Instagram’s own help page says to create a new reel for each trial, and Adam Mosseri said in November 2026 that posting the same video with tiny tweaks many times is an abuse of the system. Creators who track trials post one a day at a fixed hour and decide at 48 hours [zach-trials][ig-trials][trial-spacing].',
+          'Not everyone favors high cadence: Briar Cochran ranks posting three times a day “to out-volume the algorithm” in his lowest tier, because it tires your audience. The common ground is that every post must be a genuinely new video, not a variant of the last one [zach-trials].',
+          'Jack Hopkins’ advice for YouTube applies anywhere: pick a cadence you can treat as non-negotiable and make each video slightly better than the last, leaning toward volume while you are small so you learn faster [jack-cadence].',
+        ],
+        fig: { visual: '/research/instagram-mosseri/trial-reels-posting-flow.webp' },
+      },
+      {
+        h: 'New accounts and the shadowban myth',
+        p: [
+          'Most operators warm up a new account before posting. Alexis Hedley’s routine: no posts for the first days, scroll the niche, like, comment and follow a little, then one broad niche video, then one campaign video a day. Karol Zdebel checks readiness by sampling the For You feed: after three to five days, roughly 70–80% of it was about his viewer’s problem. yanme says three days has worked for him. No warm-up schedule is a platform rule [alexis-shadow][karol-warm][yanme-cadence].',
+          'When a post dies, do not jump to “shadowban”. Alexis expects 200+ views per video in 24 hours and calls most suppression recoverable; she appeals only when all three signs appear: For You traffic near zero on every new video, no Add to Story button, and Promote rejected instantly. Karol says to look for an actual notice on the post in the app, and to appeal it if it is wrong [alexis-shadow][karol-notice].',
+          'David Attias’s answer to a TikTok that dies at 200 views: check eligibility and traffic sources, then the opening and the payoff, and compare several original videos before blaming the account. Matheus Gobbi reads a carousel’s views the same way: under 300 points to the account, 300 to 1K to the content, and from 5K up the hook is working [attias-shadow][matheus].',
+          'Plan around your median, not your best post. Karol Zdebel reports a TikTok first-post median of 574 views against a mean more than twenty times higher, pulled up by a few outliers. Budget around the middle of your own results [karol-median].',
+        ],
+        fig: { visual: '/research/matheus-gobbi-carousel-distribution/how-to-read-carousel-views.webp' },
+      },
+      {
+        h: 'When something hits, repeat it the right way',
+        p: [
+          'When a video does about 10x your average, Briar Cochran says to space it out: return to the topic once a week with a new format or hook, rather than posting ten versions at once, which tires the audience and stops you learning what else works [briar-outlier].',
+          'Aaron Paul films a second version within 24 hours with the same hook and a new situation, then tests the structure with another creator; he wants 2–3 breakouts across at least two creators before expanding. Daniel Kwon counts a piece as proven only once it has won twice, and in his 20 Nov 2026 update he locks two pieces of a video and swaps one, instead of making all 27 hook, body and payoff combinations he described two days earlier [aaron-scale][kwon-screen][kwon-smf].',
+          'Zach Rance’s spider-web method is the safer way to multiply a winner: list the subtopics of the winning topic and make a new video for each. Remaking the same video with only music or text changed is riskier: Instagram may read it as the same content [zach-remake].',
+          'Set stop rules in advance too. Holly Frick calls a format proven after 5 separate 100K+ videos and cuts the 3 lowest-view creators every week; Alexis Hedley judges a new account after 10–15 videos and drops it if none passed 1K. Aaron Paul’s three-month check: if the team posted consistently, nothing cleared 100K, formats did not improve and installs did not move, stop or reposition [holly][alexis-shadow][aaron-stop].',
+        ],
+        fig: { visual: '/research/daniel-kwon-story-market-fit/lock-two-swap-one.webp' },
+      },
+    ],
+    takeaway: 'Post often enough to buy real tests at a cadence you can hold, read low views with checks rather than shadowban myths, and repeat winners with new videos, never copies.',
+    sources: {
+      'yanme-cold': note('yanme-tiktok-cold-start-more-posts'), 'yanme-volume': note('yanme-slideshow-volume-new-users-vs-payers'),
+      'victor-formats': note('victor-guo-viral-formats-2026-11-03'), holly: note('holly-frick-ugc-campaign-rules-2026-11-19'),
+      jonny: note('jonny-scales-ugc-hook-testing-system-2026-11-17'), 'julia-output': d('julia-pintar', 'Our creators publish constantly'),
+      'attias-generic': d('david-attias', 'Should I produce hundreds of cheap generic AI'), 'organic-debate': note('growth-gems-organic-validation-vs-organic-scale'),
+      'yanme-cadence': note('yanme-tiktok-cadence-accounts-warmup'), matheus: note('matheus-gobbi-carousel-distribution-system-2026-11-18'),
+      'zach-trials': note('zach-rance-ten-trial-reels-a-day-move-winners'), 'ig-trials': note('instagram-trial-reels-help-2026-11-19'),
+      'trial-spacing': note('instagram-trial-reels-spacing-judging-2026-11'), 'jack-cadence': d('jack-hopkins', 'Should I post one polished YouTube video'),
+      'alexis-shadow': note('alexis-hedley-shadowban-check-kill-rules-2026-11-20'), 'karol-warm': d('karol-zdebel', 'How do I know when a fresh TikTok account'),
+      'karol-notice': d('karol-zdebel', 'My TikTok post got zero views'), 'attias-shadow': d('david-attias', 'My TikTok dies at 200 views'),
+      'karol-median': d('karol-zdebel', 'What is a typical first post on TikTok'), 'briar-outlier': note('briar-cochran-space-out-an-outlier-and-vary-the-format'),
+      'aaron-scale': d('aaron-paul', 'One of our UGC videos hit 50K views'), 'kwon-screen': note('daniel-kwon-first-screen-story-hunt-2026-11-20'),
+      'kwon-smf': note('daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18'), 'zach-remake': note('zach-rance-remake-winners-three-versions-spider-web'),
+      'aaron-stop': d('aaron-paul', 'After three months of UGC'),
+    },
+    quiz: [
+      { q: 'Why does yanme call every TikTok post “a free lottery ticket”?', options: ['TikTok pays creators per post', 'Every new video gets a cold-start test whatever the account size', 'Followers see every post', 'Old posts are pushed again every week'], answer: 1, why: 'TikTok gives every new video cold-start traffic whether the account has no followers or millions, so more distinct posts mean more chances [yanme-cold].' },
+      { q: 'yanme’s new users grew fast while paid conversion stayed weak. What does that teach?', options: ['More posts always raise conversion', 'Slideshows never convert', 'Stop posting entirely', 'Volume buys tests, but the paywall and onboarding still decide who pays'], answer: 3, why: 'Treat volume as a way to buy more tests, not a fix for the funnel; when users grow much faster than payers, look at the paywall or onboarding [yanme-volume].' },
+      { q: 'Your new TikTok account gets about 200 views per post. What should you do first?', options: ['Check eligibility, traffic sources and the opening before blaming a shadowban', 'Delete the account and buy a new phone', 'Post ten times a day', 'Buy views to restart it'], answer: 0, why: 'Low views alone do not establish a shadowban: check eligibility and traffic, then the hook and payoff, across several original videos [attias-shadow].' },
+      { q: 'What does Instagram’s help page say about Trial Reels?', options: ['Post the same reel with different text overlays', 'Trials change how your standard reels rank', 'Create a new reel for each trial; reused content may get limited reach', 'Trials are shown only to followers'], answer: 2, why: 'Instagram says to create a new reel for each trial, and that a trial may get limited reach if it repeats content you already shared [ig-trials].' },
+      { q: 'A video does about 10x your average. What does Briar Cochran recommend?', options: ['Post ten versions the same day', 'Return to the topic weekly with a new format or hook', 'Stop posting so it keeps spreading', 'Repost the same file on the same account'], answer: 1, why: 'Space the outlier out: hit the topic again about once a week with a new format or hook, so you do not tire the audience [briar-outlier].' },
+      { q: 'When does Holly Frick call a format proven?', options: ['After one video above 1M views', 'After 30 days of posting', 'When the creator likes it', 'After 5 separate videos above 100K views'], answer: 3, why: 'A format is proven after 5 separate 100K+ videos; then she makes 3 versions of each [holly].' },
+    ],
+  },
+
+  {
+    id: 'reddit-x-launches',
+    title: 'Build in public: Reddit, X and launches',
+    summary: 'How to post your app on Reddit without being banned, how to write a launch post on X, and how to catch a traffic spike with a waitlist or preorder.',
+    minutes: 9,
+    intro: 'Communities and launch posts reach people short videos miss: people already discussing the problem, and builders who follow launches. Both punish anything that smells like a disguised ad, and both produce spikes that fade. Be open about what you built, show the real product and have somewhere to send the traffic [neves-disclose][touchgrass].',
+    sections: [
+      {
+        h: 'Reddit: say you built it',
+        p: [
+          'Matt Neves tried hiding his app behind a question in a baseball community. The moderators removed it under the community’s self-promotion rule 9.00, and the top reply was “So this is an ad”. Pretending is worse than pitching: say “I built this” in the first line, and what it does [neves-disclose].',
+          'The Reddit guide built from his experience adds: read each community’s rules and sidebar first, use its tester thread, flair or promotion day where one exists, and message the moderators when the rules don’t settle it. A missing self-promotion rule is not permission [reddit-rules].',
+          'A brand-new account looks like spam to filters. Spend a couple of weeks commenting helpfully where your users are before your first post. Reddit does not disclose the karma or account age communities require, so treat any specific number you hear as unknown [reddit-karma].',
+        ],
+        fig: { visual: '/research/agenticmatt-reddit-app-users/removed-post.webp' },
+      },
+      {
+        h: 'Ask for testers, show the app, talk one to one',
+        p: [
+          'After the removal, Matt asked a fantasy-baseball community for testers instead of customers: what he built, why, and one question, “what would make this genuinely useful?”. The first reply asked to test it. Keep access free for testers, with an extended trial or a code if you have a hard paywall, and answer every comment [neves-testers].',
+          'His text-only post got 3 upvotes and 8 comments; a later post with a real screenshot of the app doing its job got 26 upvotes and 27 comments. Other things changed between the two, so it is not a clean test, but show the moment the app does its job, never a logo or a mockup [neves-screenshot].',
+          'He then messaged people who had commented about the problem: one personal message each, no link, a few a day, and his own site link only after they said yes. Reddit treats unexpected mass messages as spam. When you do share a link, use one page on your own site with both store links, never a link shortener [neves-dm][reddit-links].',
+          'Even a thread with few upvotes keeps working: answer every question fully, naming the problem in the words people search with, because modest threads can keep being found through Google and AI answers [reddit-answer].',
+        ],
+        fig: { visual: '/research/agenticmatt-reddit-app-users/text-vs-screenshot.webp' },
+      },
+      {
+        h: 'Communities are research before they are a channel',
+        p: [
+          'The App Mafia course reads forums for the context behind a trend: what people struggle with, what they have already tried and what they ask for. Collect repeated problems and failed workarounds, then check them with real users, because a vocal community is not the whole market [appmafia].',
+          'Alex Slater’s broad Product Hunt launch brought no customers; demand came from a niche community that had the problem, then from creator promotions. Nikita Bier makes the same point for social apps: test the core interaction inside one community where people already know each other, so an empty network does not hide the value [slater-launch][bier].',
+          'Sometimes the community finds you. Box Box, a free F1 widget app, got its first wave from a fan’s TikTok of about 1M views, then shipped lock-screen widgets on iOS 16 launch day during a share-your-lock-screen trend, while fans asked what the unnamed widget was [boxbox].',
+        ],
+      },
+      {
+        h: 'Launch posts on X',
+        p: [
+          'Matt Epstein’s fix for a launch video that explains features and stops nobody: lead with a true, relevant claim and show its strongest proof early, connected to a conversation your audience already understands. A founder talking over static screenshots is weaker than a storyboard of the product’s actual transformation [epstein-concept][epstein-founder].',
+          'Andrey, whose studio storyboards launch videos, opens on a controversial claim your buyer would fight for or on a bold product promise, then runs problem, solution, payoff and trust, and cuts the interface into single-element shots instead of a whole dashboard. He also warns against attacking an established competitor by name [andrey].',
+          'Do not benchmark against funded launches’ view counts. Across the 100 most-viewed X launch videos of 2026 the median was 0.073% likes per view, and many top-ranked launches had like rates so low they read as mostly bought reach. Judge your launch by likes, reposts and bookmarks per view, and by signups [ayman].',
+          'Small launches can still travel. Rhys Kentish’s one-sentence tweet over a screen recording of Touch Grass reached about 1.5M impressions while the app was still in preorder, and he posts in the European morning so the US wakes up to it. Victor Guo adds that on X the caption is the hook, so lead with credibility [touchgrass][victor-hook].',
+        ],
+        fig: { visual: '/research/andrey-chernyshuk-launch-storyboards/aside-storyboard-snippets.webp' },
+      },
+      {
+        h: 'Catch the spike, then keep it',
+        p: [
+          'An Nayal argues that starting UGC on launch day means launching to an empty chart. Start weeks before and send viewers to a waitlist, an iOS pre-order or Google Play pre-registration; one of his agency’s edtech clients reports 3M views and 20K pre-registrations before launch [nayal].',
+          'Rhys Kentish opened App Store preorders the same day his prototype took off on Reddit and Hacker News, with no paywall blocking sharing, so the launch notification reached the people who had come by. The host of his interview adds that a preorder page catches traffic that clones would otherwise take [touchgrass].',
+          'A spike is not a business. Touch Grass was easy to delete, so Rhys is rebuilding for retention rather than chasing another spike. Roy Lee treats a viral launch whose users leave after one session as an activation problem, and David Im found that launches drawing attention and investors did not prove product-market fit [touchgrass][roy][david-im].',
+        ],
+      },
+    ],
+    takeaway: 'On Reddit, disclose, ask for testers and talk one to one; on X, lead with a true claim and judge by engagement per view; and have a waitlist or preorder page ready before the spike.',
+    sources: {
+      'neves-disclose': note('agenticmatt-reddit-disclose'), 'reddit-rules': d('reddit-app-marketer', 'This subreddit has no self-promotion rule'),
+      'reddit-karma': d('reddit-app-marketer', 'My Reddit account is brand new'), 'neves-testers': note('agenticmatt-reddit-feedback-not-downloads'),
+      'neves-screenshot': note('agenticmatt-reddit-screenshot'), 'neves-dm': note('agenticmatt-reddit-dm-commenters'),
+      'reddit-links': d('reddit-app-marketer', 'Should I put my App Store link'), 'reddit-answer': d('reddit-app-marketer', 'My Reddit thread about my app only'),
+      appmafia: note('appmafia-1-1-2-reddit-and-x'), 'slater-launch': d('alex-slater', 'Product Hunt brought no customers'),
+      bier: d('nikita-bier', 'Should I launch my social app'), boxbox: note('subscription-playbook-box-box-widget-app'),
+      'epstein-concept': d('matt-epstein', 'Our launch video explains features'), 'epstein-founder': d('matt-epstein', 'Should our launch video be a founder'),
+      andrey: note('andrey-chernyshuk-launch-video-storyboards-2026-11-17'), ayman: note('x-launch-top100-2026-paid-views-like-rate'),
+      touchgrass: note('subscription-playbook-touch-grass-launch'), 'victor-hook': note('victor-guo-content-goals-hook-structure-execution-2026-11-17'),
+      nayal: note('an-nayal-pre-launch-ugc-waitlist-2026-11-20'), roy: d('roy-lee', 'Our launch went viral'),
+      'david-im': d('david-im', 'Our launches get attention'),
+    },
+    quiz: [
+      { q: 'Matt Neves hid his app behind a question in a Reddit community. What happened?', options: ['It went viral', 'The post was removed and the top reply called it an ad', 'It brought many testers', 'Nothing at all'], answer: 1, why: 'The post was removed under the community’s self-promotion rule and the top reply was “So this is an ad”; say you built it instead [neves-disclose].' },
+      { q: 'Your app has no users yet. What should your first Reddit post ask for?', options: ['Downloads', 'Upvotes', 'App Store reviews', 'Testers and one concrete feedback question'], answer: 3, why: 'Ask the community that has the problem for testers, keep it free for them, end with one real question and reply to every comment [neves-testers].' },
+      { q: 'Across the 100 most-viewed X launch videos of 2026, what was the median like rate?', options: ['0.073% likes per view', 'About 1% likes per view', 'About 5% likes per view', 'Exactly the same as on TikTok'], answer: 0, why: 'Sauce’s comparison found a median of 0.073% likes per view, with many top-ranked launches looking like bought reach; judge launches by engagement per view [ayman].' },
+      { q: 'How should you contact Reddit users who discussed the problem your app solves?', options: ['A bulk message with your App Store link', 'A link shortener so you can track clicks', 'One personal message each, no link, and the link only after they ask', 'A daily follow-up until they reply'], answer: 2, why: 'Message only people who discussed the problem, one personal message each without a link, a few a day, and send the link only after they say yes [neves-dm].' },
+      { q: 'Why does An Nayal start UGC before an app launches?', options: ['So viewers fill a waitlist or pre-registration and launch day is not empty', 'Because creators are cheaper before launch', 'To skip App Review', 'Because platforms boost unreleased apps'], answer: 0, why: 'Starting at launch means launching to an empty chart; videos before launch point viewers to a waitlist, pre-order or pre-registration [nayal].' },
+    ],
+  },
+
+  {
+    id: 'views-to-users',
+    title: 'From views to users: measure what matters',
+    summary: 'Set the goal before the video, check that your first screen keeps the hook’s promise, read intent in comments, connect views to installs and feed winners to paid.',
+    minutes: 9,
+    intro: 'Views are the easiest number to see and the easiest to misread. A video can reach millions and bring nobody, or reach a few thousand of the right people and fill your trial list. This chapter is about tracing the path from a view to an install to a payer, and deciding with that [victor-goals][kwon-screen].',
+    sections: [
+      {
+        h: 'Choose the goal before the video',
+        p: [
+          'Victor Guo starts every video with three questions: who are you trying to reach, what should they do, and how will you measure success? Every video trades reach (how many see it) against depth (how much each viewer does or feels). Views are one metric, and often not the one that matters [victor-goals].',
+          'He judges each goal on its own number: views for an awareness video, signups or installs per thousand views for a conversion video, relevant follows and saves for an authority video. His awareness challenge drew 2.7M+ views on a fresh Instagram account; his conversion video, aimed only at power users, was judged on signups, which he admits organic posts make hard to attribute [victor-goals].',
+          'Martin Wang sees the same split in personal brands: wide content earns the reach, and occasional results posts that offer a free resource turn it into leads. Viewers and buyers are different people, so count reach posts on sends and non-follower reach, and conversion posts on sign-ups and sales [martin-funnel].',
+        ],
+        fig: { visual: '/research/victor-guo-content-goals/reach-vs-depth.webp' },
+      },
+      {
+        h: 'Two jobs: the feed and your first screen',
+        p: [
+          'Daniel Kwon says most UGC fails after the view. A video has two jobs: in the feed, a promise that keeps a stranger watching; then your app’s first screen has to keep that promise, or you get views with no users [kwon-screen].',
+          'His first-screen check: can a new user reach the proof moment in their first session? If not, find a promise the product can keep, or change the product rather than the script, and cut hooks the payoff cannot show. He then reads each piece by its own number: the hook by the share still watching after 2–3 seconds, the body by the share reaching the payoff, the payoff by the share who install or act [kwon-screen].',
+          'Joseph Choi follows the promised outcome from the video through the store page, onboarding, trial and payment, because users drop wherever the story breaks. Matt Gittleson’s test still applies: if the product could be removed without changing the story, the views will not turn into users [joseph-continuity][gittleson].',
+        ],
+        fig: { visual: '/research/daniel-kwon-story-market-fit/views-vs-users-two-screens.webp' },
+      },
+      {
+        h: 'Read intent in the comments',
+        p: [
+          'Holly Frick ranks videos by purchase-intent comments, not views: 40K views with 100 “what app is this?” comments beats 250K views with none. One self-care carousel got millions of views and barely moved downloads, while a creator talking into a mic got 200K and downloads rose [holly].',
+          'Julia Pintar separates product and download questions from generic reactions and uses them to choose the next video, then checks installs, activation and payment separately. Comments and shares show intent; they are not purchases [julia-intent].',
+          'Be careful with comment-keyword posts (“comment a word to get the link”). The mechanic inflates comment counts by design, and a comment is not a lead; Adam Mosseri calls these posts an engagement hack that works “right now”. Rob Hallam’s meme with millions of views and no SaaS customers is the reminder that the audience’s intent matters more than reach [martin-funnel][rob].',
+        ],
+      },
+      {
+        h: 'Connect views to installs',
+        p: [
+          'Alexis Hedley matches view spikes to attribution over 72 hours and reads the gaps: views but no store visits means fix the video; visits but no conversions means fix onboarding. Julia Pintar’s troubleshooting runs in the same order: audience fit and product clarity, then discoverability and store conversion, then activation and full acquisition cost [alexis-shadow][julia-troubleshoot].',
+          'Without clean attribution, line up each post with downloads in the same market and time window, and ask new users how they found you, as Mauro Botanes does. Alex of Content Rewards estimates installs per thousand views by subtracting a plausible baseline from a download spike, and treats the result as directional only [mauro][alexx-clip].',
+          'Much organic traffic arrives through search. endy, a solo golf-app founder, reports that 80% of his downloads came from App Store search by people who saw his videos, with about 10% of store impressions becoming downloads, about 75% of downloads reaching the paywall and about 7% of those paying. Track the same rates for your own app [endy].',
+          'A video test measures interest, not value. Gabriel A. notes that a TikTok mockup can reveal interest in the hook but says nothing about onboarding, repeat use or value a week later; validate those with real users completing the core action and coming back [gabriel].',
+        ],
+        fig: { visual: '/research/julia-pintar-ugc-101/funnel-troubleshooting.webp' },
+      },
+      {
+        h: 'Turn organic winners into paid ads',
+        p: [
+          'Thomas Petit thinks keeping organic UGC only for organic reach wastes most of its potential: route the best organic and creator videos into paid testing, with usage rights agreed in the creator deal. For an app’s first $5K of ad spend, he suggests finding the hook that catches organically on TikTok, then putting money behind it on Meta [petit-paid][angle-lab].',
+          'Ernesto Lopez links the channels in one loop: creator experiments find hooks, influencer posts test reach, paid campaigns test conversion, and strong messages flow back into onboarding. Organic winners still need paid validation [ernesto-channels].',
+          'Whether organic alone can scale your app is unsettled: Desmond Ho saw it as a validation tool, while Hannah Parvaz cites an app that passed a million installs before any ads. Settle it with your own data: installs and paying users per thousand organic views over a month [organic-debate].',
+        ],
+      },
+    ],
+    takeaway: 'Write the goal and its metric before the video, make sure your first screen keeps the hook’s promise, rank videos by intent and installs rather than views, and move proven organic winners into paid.',
+    sources: {
+      'victor-goals': note('victor-guo-content-goals-2026-11-17'), 'kwon-screen': note('daniel-kwon-first-screen-story-hunt-2026-11-20'),
+      'martin-funnel': note('martin-wang-reach-reels-versus-lead-reels-funnel'), 'joseph-continuity': d('joseph-choi', 'Our video performs well'),
+      gittleson: d('matt-gittleson', 'Our video is entertaining'), holly: note('holly-frick-ugc-campaign-rules-2026-11-19'),
+      'julia-intent': d('julia-pintar', 'Our UGC gets shares and questions'), rob: d('rob-hallam', 'A meme got millions'),
+      'alexis-shadow': note('alexis-hedley-shadowban-check-kill-rules-2026-11-20'), 'julia-troubleshoot': d('julia-pintar', 'Our UGC gets product interest'),
+      mauro: d('mauro-botanes', 'Our gym creators got a spike'), 'alexx-clip': d('alexxgrowth', 'A clip got a million views'),
+      endy: note('endy-golf-app-organic-funnel-2026-11-19'), gabriel: note('gabriel-app-tiktok-validation'),
+      'petit-paid': note('thomas-petit-x-organic-ugc-as-paid-creative'), 'angle-lab': note('growth-gems-organic-tiktok-as-angle-lab-before-paid'),
+      'ernesto-channels': d('ernesto-lopez', 'Should organic creators, influencers'), 'organic-debate': note('growth-gems-organic-validation-vs-organic-scale'),
+    },
+    quiz: [
+      { q: 'What does Victor Guo decide before making a video?', options: ['Which trending sound to use', 'How long the video should be', 'Which platform pays creators most', 'Who to reach, what they should do and how success is measured'], answer: 3, why: 'He answers who you are trying to reach, what they should do and how you will measure success, then judges each video on its own metric [victor-goals].' },
+      { q: 'What are the two jobs of a UGC video, according to Daniel Kwon?', options: ['Hold a stranger in the feed, then have your first screen keep the promise', 'Get likes, then get followers', 'Go viral, then get press', 'Rank in search, then get reviews'], answer: 0, why: 'The feed needs a promise that keeps a stranger watching; your app’s first screen must keep it, or you get views with no users [kwon-screen].' },
+      { q: 'Which video does Holly Frick rank higher?', options: ['250K views with no product questions', '40K views with 100 “what app is this?” comments', 'Whichever has more likes', 'Whichever has more shares'], answer: 1, why: 'She ranks by purchase-intent comments: 40K views with 100 “what app is this?” comments beats 250K views with none [holly].' },
+      { q: 'Views arrive but almost nobody visits your store page. According to Alexis Hedley, what do you fix?', options: ['Onboarding', 'The paywall price', 'The video', 'Nothing; wait a week'], answer: 2, why: 'Views but no visits means fix the video; visits but no conversions means fix onboarding [alexis-shadow].' },
+      { q: 'What does Thomas Petit suggest doing with organic winners?', options: ['Delete them after a week', 'Run them as paid creative, with usage rights agreed in the creator deal', 'Repost them on new accounts', 'Keep them strictly organic'], answer: 1, why: 'He says keeping viral UGC only for organic reach wastes most of its potential: route the best videos into paid testing, with usage rights in the creator deal [petit-paid].' },
+    ],
+  },
+];

@@ -8,7 +8,8 @@ import type { GrowthTool } from './growth-tools';
 import type { MentorDecision } from './seo/founder-profile';
 import type { Founder } from './founders';
 import { HOUSE_RULES, PAYWALL_HOUSE_RULES } from './roast/house-rules';
-import { stepLessonText } from './course-lessons-server';
+import { lessonNotes } from './course-lessons-server';
+import { stepChapters } from './course-chapters';
 
 export type StepLesson = { decisions: (MentorDecision & { founder: Founder })[]; mentors: Founder[] };
 
@@ -77,22 +78,25 @@ export function courseTool(stepId?: string) {
   };
   const n = COURSE_STEPS.indexOf(step) + 1;
   const { decisions } = stepLesson(step);
-  const written = stepLessonText(step.id);
-  const num = (t: string) => written ? t.replace(/\[([a-z0-9-]+)\]/g, (_, k: string) => `[${written.notes.find(x => x.key === k)?.n ?? ''}]`) : t;
+  const chapters = stepChapters(step.id).map((c, k) => {
+    const notes = lessonNotes(c);
+    const num = (t: string) => t.replace(/\[([a-z0-9-]+)\]/g, (_, key: string) => `[${notes.find(x => x.key === key)?.n ?? ''}]`);
+    return {
+      chapter: k + 1, id: c.id, title: c.title, summary: c.summary, minutes: c.minutes, url: `${ORIGIN}/course/${step.id}/${c.id}`,
+      intro: num(c.intro), sections: c.sections.map(x => ({ heading: x.h, text: x.p.map(num) })), takeaway: num(c.takeaway),
+      quiz: c.quiz.map(q => ({ question: q.q, options: q.options, answer: q.options[q.answer], why: num(q.why) })),
+      notes: notes.map(n => ({ n: n.n, source: n.label, detail: n.detail, url: n.internal ? ORIGIN + n.url : n.url })),
+    };
+  });
   return {
     step: n, of: COURSE_STEPS.length, id: step.id, title: step.title, url: `${ORIGIN}/course/${step.id}`,
     goal: step.goal, why: step.why, moves: step.moves, doneWhen: step.done,
     tools: stepTools(step).map(t => ({ name: t.name, url: `${ORIGIN}/tools/${t.slug}`, purpose: t.short })),
     pages: step.links.map(l => ({ title: l.label, url: ORIGIN + l.href, purpose: l.note })),
-    lesson: written ? {
-      intro: num(written.lesson.intro),
-      sections: written.lesson.sections.map(x => ({ heading: x.h, text: x.p.map(num) })),
-      takeaway: num(written.lesson.takeaway),
-      notes: written.notes.map(n => ({ n: n.n, source: n.label, detail: n.detail, url: n.internal ? ORIGIN + n.url : n.url })),
-    } : undefined,
+    chapters,
     moreDecisions: decisions.map(d => ({ mentor: d.founder.name, question: d.question, guidance: d.guidance, limit: d.answerBoundary, source: d.sourceTitle, sourceUrl: d.sourceUrl })),
     liveRoastRules: stepHouseRules(step).map(r => ({ rule: r.rule, sessions: `${r.sessions} of ${r.of}`, latestSession: r.latest?.url, note: 'One practitioner’s repeated judgment for new apps, not a measured lift.' })),
-    quiz: step.quiz ? `${ORIGIN}/growth-iq/${step.quiz}` : undefined,
+    growthIq: step.quiz ? `${ORIGIN}/growth-iq/${step.quiz}` : undefined,
     mentorDraft: step.prompt,
     next: COURSE_STEPS[n] ? { id: COURSE_STEPS[n].id, title: COURSE_STEPS[n].title } : undefined,
   };
@@ -111,4 +115,9 @@ export function stepActions(step: CourseStep, today?: string): StepAction[] {
     const tool = released.find(t => t.slug === a);
     return tool ? { href: `/tools/${tool.slug}`, label: `Open ${tool.name}` } : null;
   });
+}
+
+/** Steps and chapter ids in order: what the browser needs to work out which chapter is open. */
+export function courseMap() {
+  return COURSE_STEPS.map((s, i) => ({ id: s.id, n: i + 1, short: s.short, title: s.title, chapters: stepChapters(s.id).map(c => ({ id: c.id, title: c.title })) }));
 }

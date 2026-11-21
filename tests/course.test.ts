@@ -65,11 +65,11 @@ test('the MCP course tool returns the outline and a full step', () => {
   const outline = courseTool() as { steps: { id: string; url: string }[] };
   assert.equal(outline.steps.length, 8);
   assert.match(outline.steps[0].url, /\/course\/idea$/);
-  const step = courseTool('paywall') as { moves: string[]; lesson: { sections: { text: string[] }[]; notes: { url: string }[] }; tools: { url: string }[]; next?: { id: string } };
+  const step = courseTool('paywall') as { moves: string[]; chapters: { sections: { text: string[] }[]; notes: { url: string }[]; quiz: unknown[] }[]; tools: { url: string }[]; next?: { id: string } };
   assert.equal(step.moves.length, 3);
-  assert.ok(step.lesson.sections.length >= 3);
-  assert.match(step.lesson.sections[0].text.join(' '), /\[\d+\]/);
-  assert.ok(step.lesson.notes.every(n => /^https:\/\//.test(n.url)));
+  assert.ok(step.chapters.length >= 1 && step.chapters[0].sections.length >= 3 && step.chapters[0].quiz.length >= 4);
+  assert.match(step.chapters[0].sections[0].text.join(' '), /\[\d+\]/);
+  assert.ok(step.chapters[0].notes.every(n => /^https:\/\//.test(n.url)));
   assert.ok(step.tools.some(t => t.url.endsWith('/tools/paywall-roast')));
   assert.equal(step.next?.id, 'app-store');
 });

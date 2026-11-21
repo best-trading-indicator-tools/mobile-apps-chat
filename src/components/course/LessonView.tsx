@@ -23,7 +23,7 @@ function Cited({ text, notes }: { text: string; notes: Note[] }) {
 export function LessonView({ lesson, notes, skip }: { lesson: Lesson; notes: Note[]; skip?: ChartId }) {
   return <article className="course-lesson" id="lesson">
     <p className="course-lesson-intro"><Cited text={lesson.intro} notes={notes} /></p>
-    {lesson.sections.map(x => x.fig && 'chart' in x.fig && x.fig.chart === skip ? { ...x, fig: undefined } : x).map((s, i) => <section key={s.h} className={`course-lesson-section ${s.fig ? (s.fig && 'chart' in s.fig && WIDE.has(s.fig.chart) ? 'is-wide' : 'has-fig') : ''} ${i % 2 ? 'is-flip' : ''}`}>
+    {lesson.sections.map(x => x.fig && 'chart' in x.fig && x.fig.chart === skip ? { ...x, fig: undefined } : x).map((s, i) => <section key={s.h} id={`part-${i + 1}`} className={`course-lesson-section ${s.fig ? (s.fig && 'chart' in s.fig && WIDE.has(s.fig.chart) ? 'is-wide' : 'has-fig') : ''} ${i % 2 ? 'is-flip' : ''}`}>
       <div className="course-lesson-text">
         <h2>{s.h}</h2>
         {s.p.map((p, k) => <p key={k}><Cited text={p} notes={notes} /></p>)}
