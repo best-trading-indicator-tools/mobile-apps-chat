@@ -45,7 +45,8 @@
 /* Comparison: same question, same model, different context. */
 .compare { margin-top: 56px; }
 .compareHead { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
-.subtitle { margin-top: 12px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.08; letter-spacing: -.04em; font-weight: 550; }
+.compareLede { margin-top: 14px; max-width: 600px; color: var(--soft); font-size: 16px; line-height: 1.6; }
+.subtitle { max-width: 680px; margin-top: 12px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.08; letter-spacing: -.04em; font-weight: 550; }
 .question { max-width: 380px; padding: 14px 16px; border-radius: 12px 12px 3px 12px; background: #eceef1; color: #1d2026; font-size: 15px; line-height: 1.5; }
 .question span { display: block; margin-bottom: 4px; font: 12px var(--font-geist-mono), monospace; letter-spacing: .04em; text-transform: uppercase; color: #5a5f69; }
 
@@ -96,7 +97,8 @@
 .board[data-revealed="true"] tbody tr:nth-child(4) { animation-delay: .21s; }
 .board[data-revealed="true"] tbody tr:nth-child(5) { animation-delay: .28s; }
 .board[data-revealed="true"] tbody tr:nth-child(6) { animation-delay: .35s; }
-.board[data-revealed="true"] .markSauce { animation: pop .45s var(--ease) both; animation-delay: .35s; }
+.board[data-revealed="true"] tbody tr:nth-child(7) { animation-delay: .42s; }
+.board[data-revealed="true"] .markSauce { animation: pop .45s var(--ease) both; animation-delay: .4s; }
 @keyframes pop { from { transform: scale(.4); opacity: 0; } to { transform: none; opacity: 1; } }
 
 .vsLinks { margin-top: 12px; font-size: 13px; color: var(--soft); }

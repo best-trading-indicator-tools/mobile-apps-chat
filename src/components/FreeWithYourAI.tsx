@@ -20,11 +20,12 @@ const ACCESS = [
 
 // [topic, alone, Sauce lead (bright), Sauce rest]
 const ROWS: [string, string, string, string][] = [
-  ["Where the advice comes from", "Its training, plus whatever a web search turns up", "Curated posts, interviews and talks", ` behind ${PERSONA_ROSTER.length} founders and experts, with links you can open`],
+  ["Who answers", "A generic assistant doing its impression of a founder", "The founder you pick,", " answering from their own posts, interviews and talks. @mention several into one chat or call"],
+  ["Where the advice comes from", "Its training data: an average of everything on the internet", `What ${PERSONA_ROSTER.length} founders and experts actually said,`, " gathered from X, YouTube, podcasts and articles"],
+  ["Can you check it?", "Hard to tell a real quote from a made-up one", "Sources under the reply,", " linking to the post or video where they said it"],
   ["Your app", "Whatever you put in projects or memory", "Your store listing or brief,", " saved once and picked in any mentor chat"],
   ["When founders disagree", "One blended answer, unless you prompt for personas", "Each founder’s most recent dated statement wins;", " disagreements stay visible"],
   ["App Store rules", "Its training, or a web search if it runs one", "Apple’s official guidelines,", " checked for replies about your app"],
-  ["Perspectives", "One voice", "@mention several mentors", " into one chat or call"],
   ["After the answer", "A chat history", "Track this test in Workspace,", " then review the results with your mentors"],
 ];
 
@@ -76,7 +77,8 @@ export function FreeWithYourAI() {
         <div className={styles.compareHead}>
           <div>
             <p className={styles.eyebrow}>Why not just ask ChatGPT?</p>
-            <h3 id="compare-title" className={styles.subtitle}>Same model. <span className={styles.serif}>Far more to work with.</span></h3>
+            <h3 id="compare-title" className={styles.subtitle}>ChatGPT guesses what founders would say. <span className={styles.serif}>Sauce answers with what they actually said.</span></h3>
+            <p className={styles.compareLede}>Each mentor is built from one founder’s own posts, podcasts, interviews and talks, collected from across the internet. Same model underneath; the difference is what it answers from.</p>
           </div>
           <p className={styles.question}><span>Same question, asked both ways</span>“My app gets installs, but almost nobody starts a trial. What should I change?”</p>
         </div>
