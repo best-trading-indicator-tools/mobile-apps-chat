@@ -13,7 +13,7 @@ export const metadata: Metadata = { title, description, alternates: { canonical:
 // Measured on 21 November 2026: Cal AI against the US top-grossing Health & Fitness chart.
 const ANATOMY = [
   { label: 'Title + subtitle', you: '44 of 60 characters', peers: 'leaders use 53' },
-  { label: 'Screenshot 1', you: 'Logo, no claim', peers: '5 of 8 lead with a benefit' },
+  { label: 'Keyword in the title', you: 'Yes: “Calorie Tracker”', peers: '13 of 19 leaders do it' },
   { label: 'Ratings', you: '377K · 4.8★', peers: 'median 450K · 4.8★' },
   { label: 'Last update', you: '2 days ago', peers: 'median 2 days' },
 ];
