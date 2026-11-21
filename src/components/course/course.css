@@ -293,3 +293,4 @@ a.course-note-label:hover{color:var(--sauce)}
 .course-stack-legend i{display:inline-block;width:9px;height:9px;margin-right:5px;border-radius:2px}
 .course-stack-legend i.s0{background:var(--sauce)}.course-stack-legend i.s1{background:#c46a3c}.course-stack-legend i.s2{background:#7d5442}.course-stack-legend i.s3{background:#4a3d38}
 @media (max-width:560px){.course-gallery ul,.course-store ol,.course-hooks ul{grid-template-columns:repeat(2,minmax(0,1fr))}.course-store strong,.course-gallery strong{overflow-wrap:anywhere}}
+.course-gallery img{aspect-ratio:720/1408;object-fit:cover;object-position:top}
