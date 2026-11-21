@@ -18,11 +18,14 @@ const ACCESS = [
   },
 ];
 
+// Founders whose latest public revenue claim is at least $100K a month.
+const BIG_EARNERS = PERSONA_ROSTER.filter(f => f.kind !== "expert" && (f.mrr?.monthly ?? 0) >= 100_000).length;
+
 // [topic, alone, Sauce lead (bright), Sauce rest]
 const ROWS: [string, string, string, string][] = [
-  ["Who answers", "A generic assistant doing its impression of a founder", "The founder you pick,", " answering from their own posts, interviews and talks. @mention several into one chat or call"],
-  ["Where the advice comes from", "Its training data: an average of everything on the internet", `What ${PERSONA_ROSTER.length} founders and experts actually said,`, " gathered from X, YouTube, podcasts and articles"],
-  ["Can you check it?", "Hard to tell a real quote from a made-up one", "Sources under the reply,", " linking to the post or video where they said it"],
+  ["Who answers", "One general assistant", "The founder you pick,", " answering from their own posts, interviews and talks. @mention several into one chat or call"],
+  ["Where the advice comes from", "Everything it learned, good advice and bad mixed together", "What worked for founders making real money:", ` ${BIG_EARNERS} report over $100K a month, gathered from X, YouTube, podcasts and articles`],
+  ["Can you check it?", "When it searches the web and cites a page", "Sources under the reply,", " linking to the post or video where they said it"],
   ["Your app", "Whatever you put in projects or memory", "Your store listing or brief,", " saved once and picked in any mentor chat"],
   ["When founders disagree", "One blended answer, unless you prompt for personas", "Each founder’s most recent dated statement wins;", " disagreements stay visible"],
   ["App Store rules", "Its training, or a web search if it runs one", "Apple’s official guidelines,", " checked for replies about your app"],
@@ -77,8 +80,8 @@ export function FreeWithYourAI() {
         <div className={styles.compareHead}>
           <div>
             <p className={styles.eyebrow}>Why not just ask ChatGPT?</p>
-            <h3 id="compare-title" className={styles.subtitle}>ChatGPT guesses what founders would say. <span className={styles.serif}>Sauce answers with what they actually said.</span></h3>
-            <p className={styles.compareLede}>Each mentor is built from one founder’s own posts, podcasts, interviews and talks, collected from across the internet. Same model underneath; the difference is what it answers from.</p>
+            <h3 id="compare-title" className={styles.subtitle}>Same model. <span className={styles.serif}>Shortlisted from founders making real money.</span></h3>
+            <p className={styles.compareLede}>Sauce keeps what founders actually did and said, and answers from that. {BIG_EARNERS} of its mentors report over $100K a month in revenue; others built Airbnb, Duolingo or Shopify. Answers link back to the post or video they come from.</p>
           </div>
           <p className={styles.question}><span>Same question, asked both ways</span>“My app gets installs, but almost nobody starts a trial. What should I change?”</p>
         </div>
