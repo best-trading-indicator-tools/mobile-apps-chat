@@ -15,6 +15,7 @@ export const NAV_GROUPS: NavGroup[] = [
   },
   {
     id: 'learn', label: 'Learn', links: [
+      { href: '/course', label: 'Course: idea to revenue', note: 'Eight steps, a free tool for each' },
       { href: '/ideas', label: 'App ideas', note: 'Ideas with receipts: who already earns there' },
       { href: '/questions', label: 'Questions', note: 'Short sourced answers to maker questions' },
       { href: '/templates', label: 'Templates', note: 'Paywall, onboarding, ads and UGC briefs' },
@@ -42,6 +43,9 @@ export const NAV_GROUPS: NavGroup[] = [
 ];
 
 export const TOOLS_GROUP_LABEL = 'Tools';
+
+/** The course is the path through everything else, so it gets its own top-level link. */
+export const COURSE_LINK: NavLink = { href: '/course', label: 'Course', note: 'From idea to revenue in eight steps' };
 
 export const FOOTER_EXTRA: NavGroup[] = [
   {

@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { SauceLogo } from '@/components/SauceLogo';
 import { GROWTH_TOOLS, type GrowthTool } from '@/lib/growth-tools';
-import { NAV_GROUPS, TOOLS_GROUP_LABEL, type NavGroup, type NavLink } from '@/lib/site-nav';
+import { COURSE_LINK, NAV_GROUPS, TOOLS_GROUP_LABEL, type NavGroup, type NavLink } from '@/lib/site-nav';
 
 type Props = {
   /** Same-page anchors: shown first in the Mentors menu, or as their own menu when pageLabel is set. */
@@ -107,6 +107,8 @@ export function SiteHeader({ pageLinks = [], pageLabel, actions, width = 'max-w-
     <nav aria-label="Main" className={`mx-auto flex ${width} items-center justify-between gap-3 px-4 py-3 sm:px-6`}>
       <Link href="/" aria-label="GimmeTheSauce home" className="shrink-0"><SauceLogo compact eager /></Link>
       <div className="hidden items-center gap-1 lg:flex">
+        <Link href={COURSE_LINK.href} aria-current={isActive(pathname, COURSE_LINK.href) ? 'page' : undefined}
+          className={`inline-flex min-h-10 items-center rounded-full px-3 py-2 text-sm hover:bg-panel-strong hover:text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce ${isActive(pathname, COURSE_LINK.href) ? 'text-text' : 'text-muted'}`}>{COURSE_LINK.label}</Link>
         {groups.map(group => <DesktopMenu key={group.id} group={group} pathname={pathname} openId={openId} setOpenId={setOpenId} />)}
       </div>
       <div className="flex items-center gap-2">
@@ -132,6 +134,9 @@ export function SiteHeader({ pageLinks = [], pageLabel, actions, width = 'max-w-
       <div className="mx-auto max-w-2xl px-4 pb-10 pt-4 sm:px-6">
         {!onStart && <Link href="/start" onClick={() => setMobileOpen(false)} className="flex min-h-12 items-center justify-center rounded-full bg-sauce px-5 font-semibold text-bg">Find your mentor ↗</Link>}
         {actions && <div className="mt-3 flex flex-wrap items-center gap-2" onClick={() => setMobileOpen(false)}>{actions}</div>}
+        <Link href={COURSE_LINK.href} onClick={() => setMobileOpen(false)} className="mt-3 flex min-h-12 items-center justify-between rounded-2xl border border-line bg-panel px-4 py-3 hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-sauce">
+          <span><span className="block font-semibold">{COURSE_LINK.label}</span><span className="block text-xs text-muted">{COURSE_LINK.note}</span></span><span aria-hidden="true" className="text-sauce">→</span>
+        </Link>
         <div className="mt-6 grid gap-6 sm:grid-cols-2">
           {groups.map(group => <section key={group.id} aria-labelledby={panelId + group.id}>
             <h2 id={panelId + group.id} className="px-3 text-xs font-semibold uppercase tracking-[0.16em] text-dim">{group.label}</h2>

@@ -24,6 +24,8 @@ import { sponsoredFooter, SPONSOR_FOOTER_POLICY } from './sponsor';
 import { viralHooks, HOOK_CATEGORY_IDS } from '../roast/hook-tool';
 import { localPricingCheck, LOCAL_PRICING_NICHES } from '../roast/localization-tool';
 import { roastChecklist } from '../roast/checklist-tool';
+import { courseTool } from '../course-server';
+import { COURSE_IDS } from '../course';
 import { INTEGRATION_INSTRUCTIONS, listSchema, personaSchema, sourcesSchema, guidanceSchema, sectionSchema,
   appleSection, personaContext, searchSources, reviewGuidance } from './context';
 
@@ -88,6 +90,9 @@ export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
   get_roast_checklist: tool('Get the roast checklist from recorded live app roasts', 'Return the feedback David Attias repeats when he reviews apps live in his recorded “Roast My App” sessions, as a checklist for an App Store page or a paywall: each rule, how many of the 20 analyzed sessions carry it, and public session links. The website App Store Roast and Paywall Roast apply the same rules. A practitioner’s judgments for new, small apps, not measured lifts; the result says which rules go against top-app patterns. Static data; no model calls.', z.object({
     kind: z.enum(['app-store', 'paywall']),
   }).strict(), ({ kind }) => roastChecklist(kind)),
+  get_course: tool('Follow the step-by-step growth course', 'Return the Sauce course “From idea to revenue”: eight steps in the order founders face them (idea, price, first session, paywall, App Store page, organic growth, retention, paid ads). Without a step, the outline with links; with a step id, its goal, the moves to make on the user’s app, the checkpoint, the free tools and pages for it, the founders’ sourced decisions that teach it (with source links and limits), any live-roast rules, the Growth IQ quiz and a mentor draft. Use it when a maker asks where to start or what to do next. Static data; no model calls.', z.object({
+    step: z.enum(COURSE_IDS as [string, ...string[]]).optional(),
+  }).strict(), ({ step }) => courseTool(step)),
   get_apple_section: tool('Read one Apple guideline in full', 'Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.', sectionSchema, appleSection, true),
 };
 

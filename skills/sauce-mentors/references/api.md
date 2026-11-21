@@ -654,6 +654,35 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `get_course`
+
+Return the Sauce course “From idea to revenue”: eight steps in the order founders face them (idea, price, first session, paywall, App Store page, organic growth, retention, paid ads). Without a step, the outline with links; with a step id, its goal, the moves to make on the user’s app, the checkpoint, the free tools and pages for it, the founders’ sourced decisions that teach it (with source links and limits), any live-roast rules, the Growth IQ quiz and a mentor draft. Use it when a maker asks where to start or what to do next. Static data; no model calls.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "step": {
+      "type": "string",
+      "enum": [
+        "idea",
+        "price",
+        "first-session",
+        "paywall",
+        "app-store",
+        "organic",
+        "retention",
+        "paid"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
+```
+
 ### `get_apple_section`
 
 Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.
