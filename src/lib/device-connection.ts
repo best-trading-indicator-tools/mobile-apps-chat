@@ -59,3 +59,11 @@ export async function deviceMentorReply(device: DeviceConnection, body: string, 
   events.push({ type: 'done' });
   return new Response(events.map(event => JSON.stringify(event) + '\n').join(''), { headers: { 'Content-Type': 'application/x-ndjson' } });
 }
+
+/** A free-tool roast on the visitor's paired plan: the site's prompt and images in, the agent's raw JSON text out. */
+export async function deviceRoastReply(device: DeviceConnection, prompt: { system: string; text: string; images: import('./chat-types').ImageAttachment[] }, signal: AbortSignal, request = fetch): Promise<string> {
+  if (prompt.images.length && !device.capabilities?.images) throw new Error(device.capabilities ? 'This paired model does not accept images.' : 'Update Sauce Connect in Settings and pair again to send pictures and video.');
+  const result = await devicePost('/reply', { provider: device.provider, prompt: prompt.system, question: prompt.text, ...(prompt.images.length ? { images: prompt.images } : {}), webMode: 'off' }, signal, device.token, request, device.client);
+  if (typeof result.text !== 'string' || !result.text.trim()) throw new Error('Your agent returned an empty reply.');
+  return result.text;
+}

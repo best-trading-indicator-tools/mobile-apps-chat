@@ -1,7 +1,7 @@
 import { MAX_VIDEO_BYTES, MAX_VIDEO_SECONDS, MAX_VIDEO_FRAME_BYTES, videoSampleTimes, videoTime, type PreparedVideo } from './video-types';
 import type { ImageAttachment } from './chat-types';
 
-function waitForVideo(video: HTMLVideoElement, event: 'loadeddata' | 'seeked', signal: AbortSignal, action: () => void) {
+export function waitForVideo(video: HTMLVideoElement, event: 'loadeddata' | 'seeked', signal: AbortSignal, action: () => void) {
   return new Promise<void>((resolve, reject) => {
     const finish = (error?: Error) => { clearTimeout(timer); video.removeEventListener(event, done); video.removeEventListener('error', failed); signal.removeEventListener('abort', cancelled); if (error) reject(error); else resolve(); };
     const done = () => finish();

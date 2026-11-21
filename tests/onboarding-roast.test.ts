@@ -145,6 +145,10 @@ test('counts about the user’s own flow must match what code counted', () => {
   const sizes = flowFactNumbers(onboardingCategory('education')!);
   assert.equal(checkFlowCounts('Six questions, and only the goal changes anything.', m, sizes), '');
   assert.equal(checkFlowCounts('Five questions before a single word.', m, sizes), 'Five questions before a single word.');
+  // The category median (5 questions in Education) may be quoted only about the top apps.
+  const seven = measureOnboarding(read([['question'], ['question'], ['question'], ['question'], ['question'], ['question'], ['question'], ['core-action', 'none', true]]));
+  assert.equal(checkFlowCounts('Five questions, and none changes anything.', seven, sizes), '');
+  assert.equal(checkFlowCounts('Top Education apps ask a median of five questions.', seven, sizes), 'Top Education apps ask a median of five questions.');
   assert.equal(checkFlowCounts('Seven screens before the first lesson. Move it to screen 3.', m, sizes), 'Seven screens before the first lesson. Move it to screen 3.');
   assert.equal(checkFlowCounts('Cut screen 11. Keep the goal.', m, sizes), 'Keep the goal.');
   // Sizes a fact states may be quoted; proposed copy in quotes is not checked.

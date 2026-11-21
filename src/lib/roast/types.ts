@@ -37,7 +37,7 @@ export type RoastResult = {
   /** Hook Roast only. */
   hook?: HookReport;
 } & RoastExtras;
-export type RoastError = { error: string; status: number };
+export type RoastError = { error: string; status: number; code?: 'free-limit' };
 
 /** One market in the localization strip (App Store storefront, or a paywall locale read from screenshots). */
 export type RoastLocale = {

@@ -5,11 +5,15 @@ import type { ImageAttachment } from '@/lib/chat-types';
 import type { RoastResult } from '@/lib/roast/types';
 import { prepareImage } from '@/lib/images';
 import { trackToolAction } from '@/lib/datafast-browser';
+import { videoScreens } from '@/lib/screen-frames';
+import { videoTime } from '@/lib/video-types';
 import { recordRoast, RoastProgress, RoastReport, type HistoryRow, type RoastMentor } from './RoastReport';
+import { fitImages, OwnAiInvite, postRoast, type RoastVia } from './OwnAi';
 
 export type FilmFrame = { image: string; screen: number; caption: string };
 export type Film = { frames: FilmFrame[]; total: number; width: number; height: number; capturedAt: string; url: string };
-const MAX = 8, TYPES = ['image/png', 'image/jpeg', 'image/webp'];
+const MAX = 24, TYPES = ['image/png', 'image/jpeg', 'image/webp'];
+const isVideo = (f: File) => f.type.startsWith('video/') || /\.(mp4|mov|m4v|webm)$/i.test(f.name);
 /** Marks on the 13-screen rail: what each captured screen does. */
 const MARK: Record<number, string> = { 4: 'q', 5: 'q', 6: 'q', 8: 'q', 9: 'ask', 13: 'value' };
 
@@ -26,6 +30,12 @@ export function OnboardingRoast({ roster, categories, film }: { roster: RoastMen
   const [sent, setSent] = useState<ImageAttachment[]>([]);
   const [previous, setPrevious] = useState<HistoryRow | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
+  // Screens cut from a recording keep their time; the duration tells the roast they came from a video.
+  const [times, setTimes] = useState<Record<string, number>>({});
+  const [recording, setRecording] = useState<{ duration: number; checked: number; name: string } | null>(null);
+  const [reading, setReading] = useState<number | null>(null);
+  const [limit, setLimit] = useState<'used' | 'paused' | null>(null);
+  const [via, setVia] = useState<RoastVia>('free');
   // The captured screens play once in order (under five seconds) and stop on the first lesson; a click takes over.
   const last = film.frames.length - 1;
   const [shown, setShown] = useState(0);
@@ -40,34 +50,51 @@ export function OnboardingRoast({ roster, categories, film }: { roster: RoastMen
   const frame = film.frames[shown];
 
   async function add(files: File[]) {
+    const video = files.find(isVideo);
+    if (video) { await addVideo(video); return; }
     const pictures = files.filter(f => TYPES.includes(f.type));
-    if (!pictures.length) { if (files.length) setError('Add PNG, JPEG or WebP screenshots.'); return; }
+    if (!pictures.length) { if (files.length) setError('Add PNG, JPEG or WebP screenshots, or an MP4 or MOV screen recording.'); return; }
     const room = MAX - images.length;
-    if (room <= 0) { setError(`Up to ${MAX} screenshots. Keep the ones before and around the paywall.`); return; }
+    if (room <= 0) { setError(`Up to ${MAX} screens. Keep the ones from launch to the paywall or first result.`); return; }
     setPreparing(true); setError('');
     try {
       const ready = await Promise.all(pictures.slice(0, room).map(f => prepareImage(f, { maxBytes: 340_000 })));
       setImages(current => [...current, ...ready].slice(0, MAX));
-      if (pictures.length > room) setError(`Up to ${MAX} screenshots: the extra ones were left out.`);
+      if (pictures.length > room) setError(`Up to ${MAX} screens: the extra ones were left out.`);
     } catch (e) { setError((e as Error).message); }
     finally { setPreparing(false); }
+  }
+  /** A screen recording becomes its distinct screens, read frame by frame in this browser. */
+  async function addVideo(file: File) {
+    setPreparing(true); setError(''); setReading(0);
+    try {
+      const out = await videoScreens(file, AbortSignal.timeout(180_000), setReading, MAX);
+      setImages(out.screens);
+      setTimes(Object.fromEntries(out.screens.map((s, i) => [s.id, out.times[i]])));
+      setRecording({ duration: out.duration, checked: out.checked, name: file.name });
+    } catch (e) { setError((e as Error).name === 'TimeoutError' ? 'Reading this recording took too long. Trim it to the onboarding and try again.' : (e as Error).message); }
+    finally { setPreparing(false); setReading(null); }
   }
   const move = (i: number, by: number) => setImages(list => { const next = [...list]; const j = i + by; if (j < 0 || j >= next.length) return list; [next[i], next[j]] = [next[j], next[i]]; return next; });
   function drop(e: DragEvent) { e.preventDefault(); setDragging(false); void add([...e.dataTransfer.files]); }
   function paste(e: ClipboardEvent) { const files = [...e.clipboardData.files]; if (files.some(f => TYPES.includes(f.type))) { e.preventDefault(); void add(files); } }
 
-  async function roast(event: FormEvent) {
-    event.preventDefault();
-    if (!images.length) { setError('Add your onboarding screenshots, in the order users see them.'); return; }
+  async function roast(event?: FormEvent, how: RoastVia = via) {
+    event?.preventDefault();
+    if (!images.length) { setError('Add your onboarding screenshots or a screen recording, in the order users see them.'); return; }
     if (!category) { setError('Choose your app’s category so we compare you with the right apps.'); document.getElementById('roast-category')?.focus(); return; }
     setBusy(true); setError(''); setResult(null);
     trackToolAction('tool_interacted', 'onboarding-roast');
     try {
-      const res = await fetch('/api/roast/onboarding', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ images: images.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), category, app, note }) });
-      const data = await res.json().catch(() => ({ error: 'The roast failed this time. Try again in a minute.' }));
-      if (!res.ok) throw new Error(data.error || 'The roast failed this time. Try again in a minute.');
-      const r = data as RoastResult;
+      const fitted = await fitImages(images);
+      const fromVideo = recording && images.every(i => times[i.id] !== undefined) ? { duration: recording.duration, times: images.map(i => times[i.id]) } : undefined;
+      const { ok, status, data } = await postRoast('/api/roast/onboarding', { images: fitted.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), category, app, note, ...(fromVideo ? { video: fromVideo } : {}) }, how);
+      if (!ok) {
+        if (data.code === 'free-limit') { setLimit(status === 429 ? 'used' : 'paused'); return; }
+        throw new Error(typeof data.error === 'string' ? data.error : 'The roast failed this time. Try again in a minute.');
+      }
+      const r = data as unknown as RoastResult;
+      setVia(how); setLimit(null);
       setPrevious(recordRoast(r, `${category}:${app.trim().toLowerCase() || 'onboarding'}`));
       setSent(images); setResult(r);
     } catch (e) { setError((e as Error).message); }
@@ -97,23 +124,24 @@ export function OnboardingRoast({ roster, categories, film }: { roster: RoastMen
       <div className={`roast-drop ${dragging ? 'is-dragging' : ''}`}
         onDragOver={e => { if ([...e.dataTransfer.items].some(i => i.kind === 'file')) { e.preventDefault(); setDragging(true); } }}
         onDragLeave={e => { if (!e.currentTarget.contains(e.relatedTarget as Node)) setDragging(false); }} onDrop={drop}>
-        <input ref={fileInput} type="file" accept="image/png,image/jpeg,image/webp" multiple hidden onChange={e => { void add([...(e.target.files ?? [])]); e.target.value = ''; }} />
+        <input ref={fileInput} type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,.mov,.m4v" multiple hidden onChange={e => { void add([...(e.target.files ?? [])]); e.target.value = ''; }} />
         {images.length === 0
           ? <button type="button" className="roast-drop-empty" onClick={() => fileInput.current?.click()} disabled={busy}>
-              <strong>Add your first-session screens</strong><span>Click, paste or drop · up to {MAX}, in order, from launch to the paywall or first result</span></button>
+              <strong>Add your first-session screens</strong><span>Screenshots in order (up to {MAX}), or one screen recording: we cut it into screens, frame by frame</span></button>
           : <ol className="roast-steps">{images.map((img, i) => <li key={img.id}>
               {/* eslint-disable-next-line @next/next/no-img-element -- local preview */}
               <img src={img.dataUrl} alt={`Screen ${i + 1}`} />
-              <span className="roast-step-label">Screen {i + 1}</span>
+              <span className="roast-step-label">{times[img.id] !== undefined ? `${i + 1} · ${videoTime(times[img.id]).replace(/\.\d$/, '')}` : `Screen ${i + 1}`}</span>
               <div className="roast-step-tools">
                 <button type="button" aria-label={`Move screen ${i + 1} earlier`} disabled={i === 0 || busy} onClick={() => move(i, -1)}>←</button>
-                <button type="button" aria-label={`Remove screen ${i + 1}`} disabled={busy} onClick={() => setImages(list => list.filter(x => x.id !== img.id))}>×</button>
+                <button type="button" aria-label={`Remove screen ${i + 1}`} disabled={busy} onClick={() => { setImages(list => list.filter(x => x.id !== img.id)); if (images.length === 1) setRecording(null); }}>×</button>
                 <button type="button" aria-label={`Move screen ${i + 1} later`} disabled={i === images.length - 1 || busy} onClick={() => move(i, 1)}>→</button>
               </div>
             </li>)}
             {images.length < MAX && <li><button type="button" className="roast-step-add" onClick={() => fileInput.current?.click()} disabled={busy}>+ Add screen {images.length + 1}</button></li>}
           </ol>}
-        {preparing && <p className="roast-hint">Preparing screenshots…</p>}
+        {preparing && <p className="roast-hint" role="status">{reading !== null ? `Reading your recording frame by frame… ${reading}%` : 'Preparing screenshots…'}</p>}
+        {recording && !preparing && <p className="roast-hint">{images.length} screens found in {Math.round(recording.duration)} s of {recording.name} ({recording.checked} frames compared). Remove repeats or reorder before roasting.</p>}
       </div>
       <div className="roast-fields">
         <label><span>Category</span>
@@ -129,9 +157,10 @@ export function OnboardingRoast({ roster, categories, film }: { roster: RoastMen
       </div>
       {error && <p className="roast-error" role="alert">{error}</p>}
     </form>
+    {limit && !busy && <OwnAiInvite reason={limit} needs="images" busy={busy} onRun={how => void roast(undefined, how)} />}
     {busy && <RoastProgress kind="onboarding" />}
     {result && <RoastReport result={result} roster={roster} previous={previous} images={sent}
       shots={sent.map((img, i) => ({ src: img.dataUrl, label: `Screen ${i + 1}` }))}
-      onAgain={() => { setResult(null); setImages([]); window.scrollTo({ top: 0, behavior: 'smooth' }); }} />}
+      onAgain={() => { setResult(null); setImages([]); setTimes({}); setRecording(null); window.scrollTo({ top: 0, behavior: 'smooth' }); }} />}
   </>;
 }

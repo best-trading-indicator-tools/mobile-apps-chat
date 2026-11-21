@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from 're
 import type { RoastResult } from '@/lib/roast/types';
 import { trackToolAction } from '@/lib/datafast-browser';
 import { recordRoast, RoastProgress, RoastReport, type HistoryRow, type RoastMentor } from './RoastReport';
+import { OwnAiInvite, postRoast, type RoastVia } from './OwnAi';
 
 /** One stored viral hook: its first frame already shows the line. */
 /** `post` is the original TikTok or Instagram post: cards never link to the library the views were read from. */
@@ -40,6 +41,9 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
   const [error, setError] = useState('');
   const [result, setResult] = useState<RoastResult | null>(null);
   const [previous, setPrevious] = useState<HistoryRow | null>(null);
+  // Free roasts used up: the same roast on the visitor's own AI (OwnAi.tsx); later roasts keep that choice.
+  const [limit, setLimit] = useState<'used' | 'paused' | null>(null);
+  const [via, setVia] = useState<RoastVia>('free');
 
   const tabs = useMemo(() => [{ id: MONTH, label: '1M+ this month', count: month.length, image: wall.find(h => h.id === month[0])?.image ?? '' }, ...categories], [categories, month, wall]);
   const hooks = useMemo(() => shown === MONTH ? month.map(id => wall.find(h => h.id === id)!).filter(Boolean) : wall.filter(h => h.category === shown), [shown, month, wall]);
@@ -58,17 +62,20 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
     if (id !== MONTH) { setCategory(id); setError(''); }
   }
 
-  async function roast(event?: FormEvent, value = { hook, category, app, about }) {
+  async function roast(event?: FormEvent, value = { hook, category, app, about }, how: RoastVia = via) {
     event?.preventDefault();
     if (value.hook.trim().split(/\s+/).length < 2) { setError('Paste the first line or two of your video, or a TikTok link.'); document.getElementById('roast-hook')?.focus(); return; }
     if (!value.category) { setError('Choose your app’s category so we compare you with the right hooks.'); document.getElementById('roast-niche')?.focus(); return; }
     setBusy(true); setError(''); setResult(null); setCycling(false);
     trackToolAction('tool_interacted', 'hook-roast');
     try {
-      const res = await fetch('/api/roast/hook', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(value) });
-      const data = await res.json().catch(() => ({ error: 'The roast failed this time. Try again in a minute.' }));
-      if (!res.ok) throw new Error(data.error || 'The roast failed this time. Try again in a minute.');
-      const r = data as RoastResult;
+      const { ok, status, data } = await postRoast('/api/roast/hook', value, how);
+      if (!ok) {
+        if (data.code === 'free-limit') { setLimit(status === 429 ? 'used' : 'paused'); return; }
+        throw new Error(typeof data.error === 'string' ? data.error : 'The roast failed this time. Try again in a minute.');
+      }
+      const r = data as unknown as RoastResult;
+      setVia(how); setLimit(null);
       setPrevious(recordRoast(r, `${value.category}:${(r.hook?.text ?? value.hook).trim().toLowerCase().slice(0, 80)}`));
       setResult(r);
     } catch (e) { setError((e as Error).message); }
@@ -121,6 +128,7 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
       </div>
     </section>
 
+    {limit && !busy && <OwnAiInvite reason={limit} needs="text" busy={busy} onRun={how => void roast(undefined, { hook, category, app, about }, how)} />}
     {busy && <RoastProgress kind="hook" />}
     {result && <RoastReport result={result} roster={roster} previous={previous} shots={[]}
       onAgain={() => { setResult(null); setHook(''); requestAnimationFrame(() => { document.getElementById('roast-hook')?.focus(); window.scrollTo({ top: 0, behavior: 'smooth' }); }); }} />}

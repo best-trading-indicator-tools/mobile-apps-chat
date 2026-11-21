@@ -6,13 +6,12 @@ import type { ImageAttachment } from '../chat-types';
 import { parseStoreUrl, type StoreListing } from '../app-profile';
 import { boundedFetch, parseAppleListing } from '../store-import';
 import { applePageMedia } from '../store-page-media';
-import { reserveToolRoast } from '../free-roast';
 import { freeAllowanceDay } from '../free-allowance';
 import { arr, bool, chatBrief, cleanCommon, cleanSections, cleanSlots, guardRoast, num, obj, ROAST_STYLE, str } from './clean';
 import { factsForPrompt, numberFacts, scrubClaims } from './verify';
 import { stripSourceTags } from './clean';
 import { median } from './score';
-import { callCost, estimateTokens, roastJson, roastModel, type RoastModel } from './llm';
+import { callCost, estimateTokens, FREE_RUN, limitError, reserveRun, roastCall, roastJson, type RoastModel, type RoastRun } from './llm';
 import { daysSince, formatCount, hasDescriptor, infoRow, patternRow, rankRow, sauceScore, towardMedianRow } from './score';
 import { roastMentors, roastSources, sourcesForPrompt } from './sources';
 import type { RoastComparison, RoastError, RoastPeer, RoastResult, RoastReviews } from './types';
@@ -111,7 +110,7 @@ async function lookup(ids: string[], country: string, signal: AbortSignal): Prom
   return arr(obj(JSON.parse(decode(r))).results).map(obj).filter(a => a.kind === 'software');
 }
 
-async function loadPeers(country: string, genre: number, genreName: string, model: RoastModel, signal: AbortSignal): Promise<{ cache: PeerCache; cost: number; read: () => Promise<PeerCache> }> {
+async function loadPeers(country: string, genre: number, genreName: string, model: RoastModel | null, signal: AbortSignal): Promise<{ cache: PeerCache; cost: number; read: () => Promise<PeerCache> }> {
   const day = freeAllowanceDay(), path = cachePath(country, genre, day);
   const cached = await readCache(path);
   if (cached?.read) return { cache: cached, cost: 0, read: async () => cached };
@@ -230,12 +229,12 @@ async function keywordRanks(me: StoreFacts, country: string, signal: AbortSignal
 export const keywordRows = (ranks: KeywordRank[]): RoastComparison[] => ranks.map((k, i) => infoRow(`kw-${i}`, `Search rank: “${k.term}”`, k.rank ? `#${k.rank}` : 'Not in top 25', k.rank === 1 ? `next: ${k.next || '—'}` : k.first ? `#1 ${k.first}` : '—'));
 export const keywordFacts = (ranks: KeywordRank[], country: string) => ranks.map(k => `In ${country.toUpperCase()} App Store search for “${k.term}”, the app ${k.rank ? `ranks #${k.rank} of 25` : 'is not in the top 25'}${k.rank === 1 ? '' : k.first ? ` (first result: ${k.first})` : ''}.`);
 
-export async function roastAppStore(url: string, request: Request, signal: AbortSignal): Promise<RoastResult | RoastError> {
+export async function roastAppStore(url: string, request: Request, signal: AbortSignal, run: RoastRun = FREE_RUN()): Promise<RoastResult | RoastError> {
   let link;
   try { link = parseStoreUrl(url); } catch (e) { return { error: (e as Error).message, status: 400 }; }
   if (link.platform !== 'apple') return { error: 'Paste an App Store link (apps.apple.com). Google Play is not supported yet.', status: 400 };
-  const model = roastModel();
-  if (!model) return { error: 'The App Store roast is resting right now. Try again later or ask the mentors in chat.', status: 503 };
+  const model = run.model;
+  if (run.mode === 'free' && !model) return { error: 'The App Store roast is resting right now. Try again later or ask the mentors in chat.', status: 503 };
   const timed = AbortSignal.any([signal, AbortSignal.timeout(40_000)]);
   const [lookupRes, pageRes] = await Promise.allSettled([lookup([link.appId], link.country, timed), boundedFetch(`https://apps.apple.com/${link.country}/app/id${link.appId}`, timed, 'listing').then(decode)]);
   const app = lookupRes.status === 'fulfilled' ? lookupRes.value.find(a => String(a.trackId) === link.appId) : undefined;
@@ -323,10 +322,8 @@ ${promptReviews.length ? `"reviews":{"complaints":[{"theme":"<what unhappy users
 ` : ''}"actions":{"fixNow":"<do today>","testNext":"<one product page or custom product page test, with the metric>","ignore":"<a tempting change that won't matter yet; never the preview video or the number of screenshots>"},
 "chatQuestion":"<the one question to ask the mentors next, first person>"}`;
   const cost = peerLoad.cost + (storeRes?.cost ?? 0) + callCost(model, estimateTokens(ROAST_STYLE + prompt(peers0), shotUrls.length + 1), MAX_OUTPUT);
-  const reserved = await reserveToolRoast(request, cost);
-  if (reserved !== 'ok') return reserved === 'used'
-    ? { error: 'You’ve used today’s free roasts. Come back tomorrow, or keep going with the mentors in chat.', status: 429 }
-    : { error: 'Free roasts are paused for today. Ask the mentors in chat instead, they can read your listing.', status: 503 };
+  const reserved = await reserveRun(run, request, cost);
+  if (reserved !== 'ok') return limitError(reserved);
 
   const [peerCache, shotImages, iconImage] = await Promise.all([peerLoad.read().catch(() => peerLoad.cache), Promise.all(shotUrls.map((u, i) => fetchShot(u, timed, i + 1))),
     me.icon ? fetchShot(me.icon, timed, 0).then(x => x && { ...x, id: 'icon', name: 'App icon' }) : Promise.resolve(null)]);
@@ -334,7 +331,7 @@ ${promptReviews.length ? `"reviews":{"complaints":[{"theme":"<what unhappy users
   const images = [...shotImages, iconImage];
   const peers = peerCache.peers.filter(p => p.id !== me.id);
   const [rawOut, frontsRead] = await Promise.all([
-    roastJson(model, { system: ROAST_STYLE, text: prompt(peers), images: images.filter((x): x is ImageAttachment => !!x), maxOutputTokens: MAX_OUTPUT, signal: timed }),
+    roastCall(run, { system: ROAST_STYLE, text: prompt(peers), images: images.filter((x): x is ImageAttachment => !!x), maxOutputTokens: MAX_OUTPUT, signal: timed }),
     storeRes ? storeRes.read().catch(() => storeRes.fronts) : Promise.resolve(null),
   ]);
   const raw = obj(rawOut);

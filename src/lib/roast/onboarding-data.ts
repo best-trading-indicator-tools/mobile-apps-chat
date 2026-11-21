@@ -16,7 +16,7 @@ export const onboardingCategory = (id: string) => data.categories.find(c => c.id
 /** The named top apps of a category (ScreensDesign showcase), highest estimated revenue first. */
 export const onboardingApps = (id: string) => data.apps.filter(a => id === 'all' || a.category === id).sort((a, b) => b.revenueEstimate - a.revenueEstimate);
 
-export const ONBOARDING_MAX_SCREENS = 8;
+export const ONBOARDING_MAX_SCREENS = 24;
 export const SCREEN_KINDS = ['welcome', 'promise', 'feature-carousel', 'question', 'plan-ready', 'playback', 'social-proof', 'permission-warmup', 'permission-prompt', 'sign-up', 'paywall', 'core-action', 'result', 'tutorial', 'rating-prompt', 'other'] as const;
 export const ASKS = ['none', 'notifications', 'tracking', 'health', 'location', 'camera', 'photos', 'microphone', 'contacts', 'account', 'rating'] as const;
 export const DAY_TWO = ['none', 'streak', 'daily-goal', 'reminder', 'schedule', 'progress', 'content', 'other'] as const;
@@ -168,7 +168,9 @@ export function checkFlowCounts(text: string, m: OnboardingMeasures, factNumbers
     const counts = [...plain.matchAll(COUNTED)].every(x => {
       const n = toNumber(x[1]);
       if (n < 0) return true;
-      return /^question/i.test(x[2]) ? n === m.questions || factNumbers.includes(n) : screens.has(n);
+      // A count of questions is the user's own unless the sentence is about the top apps or their median.
+      const aboutPeers = /\b(median|top|typical|leaders?|most apps)\b/i.test(plain);
+      return /^question/i.test(x[2]) ? n === m.questions || (aboutPeers && factNumbers.includes(n)) : screens.has(n);
     });
     return counts && [...plain.matchAll(SCREEN_N)].every(x => { const n = Number(x[1]); return (n >= 1 && n <= m.screens) || factNumbers.includes(n); });
   }).join('').trim();
