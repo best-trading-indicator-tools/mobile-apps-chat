@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-21",
+  "label": "shared general knowledge / paid acquisition / TikTok Spark Ads, first TikTok campaign, testing and scaling campaigns (Carl of Open Book and Will on X)",
+  "requestedBy": "Dave, while reviewing the course step “Scale with paid ads”: Mau Baron has more Spark Ads experience than David Attias; check the Spark Ads advice of “Will Elfe” on X and “Openbook Carl” with Grok in Chrome. Dave’s ranking: on Spark Ads, Mau Baron’s experience outweighs David Attias’s heuristic.",
+  "authors": [
+    {
+      "name": "Carl",
+      "handle": "@carlmonkft",
+      "displayName": "Open Book",
+      "profile": "https://x.com/carlmonkft",
+      "description": "Indie B2C app founder; bio “TikTok Ads & UGC Only”."
+    },
+    {
+      "name": "Will",
+      "handle": "@willbakerships",
+      "profile": "https://x.com/willbakerships",
+      "description": "App founder and marketer (marketing at Postiz). Identified as Dave’s “Will Elfe”: his avatar is an elf-like character, Dave follows him with post notifications on, and Grok found no other app founder by that name."
+    }
+  ],
+  "discovery": "Grok (Expert) in Dave’s Chrome, conversation https://grok.com/c/39bdcb61-754c-4ff5-b83b-6eb81f2487a3, two questions on November 21, 2026. Grok found Carl’s handle and posts; it found no “Will Elfe” and proposed @willbakerships. Every claim was then checked on the original X posts in Chrome and through the public FxTwitter mirror; Grok text was not used as a quotation. X searches: from:carlmonkft spark (Aug 10 to Oct 22 posts), from:willbakerships (spark OR tiktok ads).",
+  "coverage": "Original posts and Carl’s June 20 X Article read in full. Starter Story’s Aug 16 clip post read as text; its video was not watched. Replies to the posts were not read.",
+  "notes": [
+    "carl-open-book-tiktok-ads-guide-2026-06-20",
+    "carl-open-book-spark-vs-native-2026-08-10",
+    "carl-open-book-ugc-over-ads-2026-09",
+    "will-bakerships-paid-ads-testing-scaling-2026-10-26"
+  ],
+  "posts": [
+    {
+      "url": "https://x.com/carlmonkft/status/2068370936449949707",
+      "date": "2026-06-20",
+      "what": "X Article: A guide on TikTok ads ($0 to $5,000 MRR in 41 days)"
+    },
+    {
+      "url": "https://x.com/carlmonkft/status/2076248890454515953",
+      "date": "2026-07-12",
+      "what": "$1,000 to $5,000 MRR in 12 days; quotes the guide"
+    },
+    {
+      "url": "https://x.com/carlmonkft/status/2086868410864906454",
+      "date": "2026-08-10",
+      "what": "Spark Ads are always better than native TikTok ads"
+    },
+    {
+      "url": "https://x.com/carlmonkft/status/2099368646589980852",
+      "date": "2026-09-14",
+      "what": "Spark Ads on 6 viral videos had little success; parent post: UGC focus, $30 a day, ROAS about 1.7"
+    },
+    {
+      "url": "https://x.com/carlmonkft/status/2099662986814132270",
+      "date": "2026-09-15",
+      "what": "Spark Ads flopped; creator pay $10 per video above 1,000 views"
+    },
+    {
+      "url": "https://x.com/carlmonkft/status/2100518466730017068",
+      "date": "2026-09-17",
+      "what": "Test a viral post for 3 days as a Spark Ad"
+    },
+    {
+      "url": "https://x.com/carlmonkft/status/2103429573098492004",
+      "date": "2026-09-25",
+      "what": "“Post everyday, spark the winners” is bad advice"
+    },
+    {
+      "url": "https://x.com/carlmonkft/status/2104121837101908161",
+      "date": "2026-09-27",
+      "what": "Claim ownership of creator accounts in the contract"
+    },
+    {
+      "url": "https://x.com/carlmonkft/status/2113264214857121916",
+      "date": "2026-10-22",
+      "what": "TikTok Promote is the scammy one, Spark is fine"
+    },
+    {
+      "url": "https://x.com/willbakerships/status/2114605768024772926",
+      "date": "2026-10-26",
+      "what": "Paid ads testing and scaling process"
+    },
+    {
+      "url": "https://x.com/starter_story/status/2088830272200671736",
+      "date": "2026-08-16",
+      "what": "Starter Story quoting Will: native TikTok ads, scale 20% every three days"
+    }
+  ],
+  "comparison": [
+    {
+      "claim": "Spark Ads beat regular TikTok ads",
+      "verdict": "complementary",
+      "closest": [
+        "growth-gems-tiktok-and-google-app-ads (TikTok France representative)",
+        "mau-baron c72bb1c19f3a76f1",
+        "david-attias live-2026-10-22-android-churn-ads (Ads Manager, not Promote)"
+      ]
+    },
+    {
+      "claim": "Which videos to spark",
+      "verdict": "context-dependent difference",
+      "detail": "Mau Baron (October 2026) sparks every video because organic views do not predict ad results; Carl (September 2026) saw Spark Ads on 6 viral UGC videos flop and calls “spark the winners” bad advice on its own; David Attias (October 22, 2026 live) promotes videos that beat the account average in their first hours. Mau and Carl agree that organic virality and ad performance differ. Per Dave, Mau’s experience outweighs David’s heuristic.",
+      "nextStep": "For an app with a steady video supply: for four weeks, spark every new video in one broad campaign and, in a second campaign with the same daily budget, only videos that beat the account average in their first two hours; compare cost per paying user at day 7 and the share of spend on each group’s winners. Keep a refund-rate guardrail. If the all-videos campaign finds winners among low-view posts at a lower payer cost, keep Mau’s rule."
+    },
+    {
+      "claim": "How fast to scale a winner",
+      "verdict": "context-dependent difference",
+      "detail": "Carl: +20% a day until returns drop (June 2026). Will: 20% every three days (August 2026), then separate scaling campaigns at $400-500 a day (October 2026). Mau Baron: 15-20% a week. Gessica Bicego: changes of roughly plus or minus 20%. Budgets and account sizes differ; none is a controlled test.",
+      "nextStep": "Apply one step size per account, logging day-7 payer cost before and after each step; slow down when payer cost rises more than the step size."
+    },
+    {
+      "claim": "Kill rules",
+      "verdict": "complementary",
+      "closest": [
+        "mau-baron c72bb1c19f3a76f1 (below 1.5x ROAS)",
+        "subscription-playbook-paid-channel-fix-pause-kill"
+      ]
+    },
+    {
+      "claim": "Creator rights",
+      "verdict": "complementary",
+      "closest": [
+        "appmafia-4-3-1-different-channels",
+        "alex-slater paid-ad usage rights decision"
+      ]
+    },
+    {
+      "claim": "Carl’s June guide versus his September posts",
+      "verdict": "same author, later position wins",
+      "detail": "June: TikTok ads praised as stable and predictable. September 14 and 25: ads cut to $30 a day at ROAS about 1.7, UGC first. The June guide is kept with its date as history."
+    }
+  ],
+  "assets": [
+    {
+      "visualId": "spark-ads-x-tiktok-ad-authorization",
+      "sourcePost": "https://x.com/carlmonkft/status/2086868410864906454",
+      "originalFile": "https://pbs.twimg.com/media/HPYLwJcWcAArLZ_.jpg?name=orig",
+      "originalSha256": "479e53751abbdf7835e0cf5ccc4d3e6be8578fc14862bb421ed5d2ca793fe30a",
+      "path": "public/research/spark-ads-x-2026/tiktok-ad-authorization.webp",
+      "width": 945,
+      "height": 2048,
+      "savedSha256": "3f805e0bedc81830ddb64c022587b378f63d5c76d77937b60a1dac3fbcf3821c",
+      "decodedPixelsSha256": "25cf892d70d8cddaae2497268b9f98bb90245db63cbe8305217565483b1f07de",
+      "transformation": "Original X media file (name=orig) decoded and losslessly encoded to WebP (cwebp -lossless -exact); decoded pixel equality checked. No crop or resize.",
+      "visualReview": "Inspected: complete TikTok settings screen with Carl’s red arrows; no person shown.",
+      "reviewed": true
+    },
+    {
+      "visualId": "spark-ads-x-will-paid-ads-j-curve",
+      "sourcePost": "https://x.com/willbakerships/status/2114605768024772926",
+      "originalFile": "https://pbs.twimg.com/media/HViWZ7AaEAAYjwZ.jpg?name=orig",
+      "originalSha256": "07d6298bd32f193a3fdfd29b26e013946980966228bef8f9d2f1325be0f66142",
+      "path": "public/research/spark-ads-x-2026/will-paid-ads-j-curve.webp",
+      "width": 2736,
+      "height": 1536,
+      "savedSha256": "b2dad362facb6da8784e02fc5ac584a2c336394af3a0e2429c40887709b3779a",
+      "decodedPixelsSha256": "a827f955600509a55f510884bc7c178afc9c269a36a9969d119c29a0fc8d2855",
+      "transformation": "Original X media file (name=orig) decoded and losslessly encoded to WebP (cwebp -lossless -exact); decoded pixel equality checked. No crop or resize.",
+      "visualReview": "Inspected: complete concept chart ($0 line, time axis, winners found); no values; no person.",
+      "reviewed": true
+    }
+  ],
+  "excluded": [
+    "Carl’s Aug 10 screenshots of two other creators’ TikTok videos (identifiable people; the numbers are in the note text).",
+    "Carl’s comment-seeding and alt-account fake praise tactic (June 20 guide and Sep 17 reply): deceptive engagement against platform rules; described in the note limits only, never coached.",
+    "Carl’s Sep 25 attached images and video (personal content from his failed first app, not decision evidence)."
+  ]
+}

@@ -1,7 +1,113 @@
 {
   "reviewedAt": "2026-11-21",
-  "count": 274,
+  "count": 276,
   "notes": [
+    {
+      "id": "carl-open-book-spark-vs-native-2026-08-10",
+      "title": "Carl (Open Book): why Spark Ads beat native TikTok ads, and how to get the Spark code",
+      "author": "Carl (@carlmonkft, “Open Book” on X), indie B2C app founder who runs TikTok ads and UGC",
+      "url": "https://x.com/carlmonkft/status/2086868410864906454",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-08-10",
+      "checkedAt": "2026-11-21",
+      "topics": [
+        "spark ads",
+        "native tiktok ads",
+        "ad authorization",
+        "spark code",
+        "tiktok promote",
+        "carl",
+        "open book"
+      ],
+      "activationTopics": [
+        "spark",
+        "tiktok promote",
+        "ad authorization"
+      ],
+      "activationPhrases": [
+        "carlmonkft",
+        "open book"
+      ],
+      "coverage": "X posts read in full on 2026-11-21 in Dave’s Chrome and via FxTwitter; found with Grok, not quoted from it.",
+      "summary": "August 10, 2026: Carl argues Spark Ads beat native TikTok ads: they can lift the post’s organic reach, feel native, and show organic comments as social proof. Get the code in the post’s Ad settings > Ad authorization and add it in Ads Manager; on October 22 Carl called the in-app Promote boost the scammy one. Example: 500,000 paid and 900,000 organic views on a video stuck at 15,000 organic views before sparking.",
+      "application": "Sauce synthesis: run creator or brand-account posts as Spark Ads from Ads Manager rather than the in-app Promote boost or a separate uploaded ad, and judge them on paid conversions, not on the blended view count.",
+      "limits": "Opinion plus one self-reported example, not a controlled test or TikTok documentation.",
+      "visuals": [
+        {
+          "id": "spark-ads-x-tiktok-ad-authorization",
+          "title": "TikTok’s ad authorization screen: where a Spark Ads video code comes from",
+          "url": "https://gimmethesauce.com/research/spark-ads-x-2026/tiktok-ad-authorization.webp",
+          "sourceUrl": "https://x.com/carlmonkft/status/2086868410864906454",
+          "basis": "product-example",
+          "topics": [
+            "spark ads",
+            "ad authorization",
+            "spark code"
+          ],
+          "caption": "TikTok screen shared by Carl (@carlmonkft), Aug 10, 2026: Ad authorization on for 365 days and the video code to give the advertiser for a Spark Ad. Red arrows are Carl’s.",
+          "publisher": "Carl (Open Book)",
+          "speaker": "Carl (Open Book)",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "decision": "Get a Spark code for an organic post before adding it as a creative in Ads Manager.",
+          "credit": "Carl (@carlmonkft) on X, Aug 10, 2026 · TikTok app screen"
+        }
+      ]
+    },
+    {
+      "id": "will-bakerships-paid-ads-testing-scaling-2026-10-26",
+      "title": "Will (@willbakerships): testing and scaling campaigns on Meta and TikTok, and native-feeling TikTok ads",
+      "author": "Will (@willbakerships), app founder and marketer (marketing at Postiz)",
+      "url": "https://x.com/willbakerships/status/2114605768024772926",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-26",
+      "checkedAt": "2026-11-21",
+      "topics": [
+        "paid ads",
+        "testing campaign",
+        "scaling campaign",
+        "creative testing",
+        "scale rule",
+        "will",
+        "willbakerships"
+      ],
+      "activationTopics": [
+        "scaling campaign"
+      ],
+      "activationPhrases": [
+        "willbakerships",
+        "will baker"
+      ],
+      "coverage": "X posts read in full on 2026-11-21 in Dave’s Chrome and via FxTwitter; found with Grok, not quoted from it.",
+      "summary": "October 26, 2026: Will’s paid ads process for Meta or TikTok: 8-12 ads in one ad group at $200 a day; a reasonable CPA marks a winner, confirmed over 7 days; winners move to a scaling campaign at $400-500 a day while a $100-a-day campaign keeps testing; retire winners whose CPA decays. Expect losses until winners appear. Earlier (Starter Story, August 16, 2026): TikTok ads should feel native, and a winner scales 20% every three days.",
+      "application": "Sauce synthesis: separate a testing campaign from a scaling campaign, confirm a winner over a week before promoting it, and budget the loss period before the first winner.",
+      "limits": "Self-reported; no CPA, LTV or totals disclosed; not Spark-specific. The October process is the current one.",
+      "visuals": [
+        {
+          "id": "spark-ads-x-will-paid-ads-j-curve",
+          "title": "Will: paid ads lose money until winners are found",
+          "url": "https://gimmethesauce.com/research/spark-ads-x-2026/will-paid-ads-j-curve.webp",
+          "sourceUrl": "https://x.com/willbakerships/status/2114605768024772926",
+          "basis": "conceptual",
+          "topics": [
+            "paid ads",
+            "creative testing",
+            "winning ads",
+            "ad spend",
+            "payback"
+          ],
+          "caption": "Will (@willbakerships), Oct 26, 2026: hand-drawn concept curve, profit below $0 while testing ads, rising after winners are found. No data.",
+          "publisher": "Will (@willbakerships)",
+          "speaker": "Will (@willbakerships)",
+          "stage": "acquisition",
+          "kind": "diagram",
+          "decision": "Budget the loss period of creative testing before starting paid ads.",
+          "credit": "Will (@willbakerships) on X, Oct 26, 2026"
+        }
+      ]
+    },
     {
       "id": "victor-guo-viral-formats-2026-11-03",
       "title": "Victor Guo on finding and scaling viral content formats for SaaS and apps",

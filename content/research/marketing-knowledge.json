@@ -1,5 +1,175 @@
 [
   {
+    "id": "carl-open-book-tiktok-ads-guide-2026-06-20",
+    "title": "Carl (Open Book): a first TikTok Spark Ads setup for a B2C app, with kill and scale rules",
+    "author": "Carl (@carlmonkft, “Open Book” on X), indie B2C app founder who runs TikTok ads and UGC",
+    "url": "https://x.com/carlmonkft/status/2068370936449949707",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-06-20",
+    "checkedAt": "2026-11-21",
+    "topics": [
+      "tiktok ads",
+      "spark ads",
+      "first tiktok campaign",
+      "kill rule",
+      "scale rule",
+      "mmp",
+      "carl",
+      "open book"
+    ],
+    "activationTopics": [
+      "spark",
+      "tiktok campaign"
+    ],
+    "activationPhrases": [
+      "carlmonkft",
+      "open book",
+      "carl"
+    ],
+    "coverage": "X posts read in full on 2026-11-21 in Dave’s Chrome and via FxTwitter; found with Grok, not quoted from it.",
+    "summary": "June 20, 2026 guide: Carl says TikTok ads took a B2C app from $0 to $5,000 MRR in 41 days at a 40% margin. MMP first (Carl lost the first $1,000 without one). 1 campaign, 1 ad group, App Installs with a purchase or subscription event, $50 a day, US only, TikTok placement only; at least 6 ads (three formats, one variation each) posted on a separate account and added by Spark code. After 2 days, keep ads with CPA below LTV and raise spend 20% a day; stop with no results after 2 days or $100; kill any ad above 2x target CPA with no conversion.",
+    "application": "Sauce synthesis: for a first TikTok test, wire purchase events through an MMP, run a handful of distinct formats as Spark Ads in one ad group, and write the kill rule (spend versus target CPA) and the scale rule down before launch. Do not copy his comment seeding.",
+    "limits": "Self-reported, one app. Its comment seeding and fake praise from alt accounts are not coached by Sauce. Carl’s September 2026 posts move most effort to UGC.",
+    "visuals": []
+  },
+  {
+    "id": "carl-open-book-spark-vs-native-2026-08-10",
+    "title": "Carl (Open Book): why Spark Ads beat native TikTok ads, and how to get the Spark code",
+    "author": "Carl (@carlmonkft, “Open Book” on X), indie B2C app founder who runs TikTok ads and UGC",
+    "url": "https://x.com/carlmonkft/status/2086868410864906454",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-08-10",
+    "checkedAt": "2026-11-21",
+    "topics": [
+      "spark ads",
+      "native tiktok ads",
+      "ad authorization",
+      "spark code",
+      "tiktok promote",
+      "carl",
+      "open book"
+    ],
+    "activationTopics": [
+      "spark",
+      "tiktok promote",
+      "ad authorization"
+    ],
+    "activationPhrases": [
+      "carlmonkft",
+      "open book"
+    ],
+    "coverage": "X posts read in full on 2026-11-21 in Dave’s Chrome and via FxTwitter; found with Grok, not quoted from it.",
+    "summary": "August 10, 2026: Carl argues Spark Ads beat native TikTok ads: they can lift the post’s organic reach, feel native, and show organic comments as social proof. Get the code in the post’s Ad settings > Ad authorization and add it in Ads Manager; on October 22 Carl called the in-app Promote boost the scammy one. Example: 500,000 paid and 900,000 organic views on a video stuck at 15,000 organic views before sparking.",
+    "application": "Sauce synthesis: run creator or brand-account posts as Spark Ads from Ads Manager rather than the in-app Promote boost or a separate uploaded ad, and judge them on paid conversions, not on the blended view count.",
+    "limits": "Opinion plus one self-reported example, not a controlled test or TikTok documentation.",
+    "visuals": [
+      {
+        "id": "spark-ads-x-tiktok-ad-authorization",
+        "title": "TikTok’s ad authorization screen: where a Spark Ads video code comes from",
+        "url": "https://gimmethesauce.com/research/spark-ads-x-2026/tiktok-ad-authorization.webp",
+        "sourceUrl": "https://x.com/carlmonkft/status/2086868410864906454",
+        "basis": "product-example",
+        "topics": [
+          "spark ads",
+          "ad authorization",
+          "spark code"
+        ],
+        "caption": "TikTok screen shared by Carl (@carlmonkft), Aug 10, 2026: Ad authorization on for 365 days and the video code to give the advertiser for a Spark Ad. Red arrows are Carl’s.",
+        "publisher": "Carl (Open Book)",
+        "speaker": "Carl (Open Book)",
+        "stage": "acquisition",
+        "kind": "product screenshot",
+        "decision": "Get a Spark code for an organic post before adding it as a creative in Ads Manager.",
+        "credit": "Carl (@carlmonkft) on X, Aug 10, 2026 · TikTok app screen"
+      }
+    ]
+  },
+  {
+    "id": "carl-open-book-ugc-over-ads-2026-09",
+    "title": "Carl (Open Book), September 2026: Spark Ads on viral UGC flopped, ads cut to $30 a day, UGC first",
+    "author": "Carl (@carlmonkft, “Open Book” on X), indie B2C app founder who runs TikTok ads and UGC",
+    "url": "https://x.com/carlmonkft/status/2099368646589980852",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-09-14",
+    "checkedAt": "2026-11-21",
+    "topics": [
+      "spark ads",
+      "viral video",
+      "spark the winners",
+      "creator account ownership",
+      "carl",
+      "open book"
+    ],
+    "activationTopics": [
+      "spark"
+    ],
+    "activationPhrases": [
+      "carlmonkft",
+      "open book"
+    ],
+    "coverage": "X posts read in full on 2026-11-21 in Dave’s Chrome and via FxTwitter; found with Grok, not quoted from it.",
+    "summary": "September 2026 posts by Carl: Spark Ads on 6 viral videos had little success; TikTok ads cut to $30 a day at a ROAS around 1.7 and declining, most effort moved to UGC (Sep 14). “Just post everyday, spark the winners” is bad advice on its own; use organic for the first 500-1,000 downloads and judge download-to-paid within about 2 weeks (Sep 25). Claim ownership of creator accounts in the contract so their videos are easy to Spark later (Sep 27).",
+    "application": "Sauce synthesis: a video that went viral organically is not automatically a good ad; test it as a Spark Ad on a capped budget and judge it on paid conversion. Put Spark authorization or account ownership in creator contracts.",
+    "limits": "Self-reported, one app; Carl’s current position, qualifying the June guide. Mau Baron also finds organic views do not predict ad results.",
+    "visuals": []
+  },
+  {
+    "id": "will-bakerships-paid-ads-testing-scaling-2026-10-26",
+    "title": "Will (@willbakerships): testing and scaling campaigns on Meta and TikTok, and native-feeling TikTok ads",
+    "author": "Will (@willbakerships), app founder and marketer (marketing at Postiz)",
+    "url": "https://x.com/willbakerships/status/2114605768024772926",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-10-26",
+    "checkedAt": "2026-11-21",
+    "topics": [
+      "paid ads",
+      "testing campaign",
+      "scaling campaign",
+      "creative testing",
+      "scale rule",
+      "will",
+      "willbakerships"
+    ],
+    "activationTopics": [
+      "scaling campaign"
+    ],
+    "activationPhrases": [
+      "willbakerships",
+      "will baker"
+    ],
+    "coverage": "X posts read in full on 2026-11-21 in Dave’s Chrome and via FxTwitter; found with Grok, not quoted from it.",
+    "summary": "October 26, 2026: Will’s paid ads process for Meta or TikTok: 8-12 ads in one ad group at $200 a day; a reasonable CPA marks a winner, confirmed over 7 days; winners move to a scaling campaign at $400-500 a day while a $100-a-day campaign keeps testing; retire winners whose CPA decays. Expect losses until winners appear. Earlier (Starter Story, August 16, 2026): TikTok ads should feel native, and a winner scales 20% every three days.",
+    "application": "Sauce synthesis: separate a testing campaign from a scaling campaign, confirm a winner over a week before promoting it, and budget the loss period before the first winner.",
+    "limits": "Self-reported; no CPA, LTV or totals disclosed; not Spark-specific. The October process is the current one.",
+    "visuals": [
+      {
+        "id": "spark-ads-x-will-paid-ads-j-curve",
+        "title": "Will: paid ads lose money until winners are found",
+        "url": "https://gimmethesauce.com/research/spark-ads-x-2026/will-paid-ads-j-curve.webp",
+        "sourceUrl": "https://x.com/willbakerships/status/2114605768024772926",
+        "basis": "conceptual",
+        "topics": [
+          "paid ads",
+          "creative testing",
+          "winning ads",
+          "ad spend",
+          "payback"
+        ],
+        "caption": "Will (@willbakerships), Oct 26, 2026: hand-drawn concept curve, profit below $0 while testing ads, rising after winners are found. No data.",
+        "publisher": "Will (@willbakerships)",
+        "speaker": "Will (@willbakerships)",
+        "stage": "acquisition",
+        "kind": "diagram",
+        "decision": "Budget the loss period of creative testing before starting paid ads.",
+        "credit": "Will (@willbakerships) on X, Oct 26, 2026"
+      }
+    ]
+  },
+  {
     "id": "victor-guo-viral-formats-2026-11-03",
     "title": "Victor Guo on finding and scaling viral content formats for SaaS and apps",
     "author": "Victor Guo (@victorgu0), describing his work at Composio and an AI sports website",
