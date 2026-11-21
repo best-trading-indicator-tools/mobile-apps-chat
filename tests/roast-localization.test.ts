@@ -1,10 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { affordability, currencyOf, detectLanguage, matchIap, parseIaps, parsePrice, planAmount, PRICING, storeLocalization, toUsd, type Storefront } from '../src/lib/roast/localization';
-import { checkBareCounts, checkBigNumbers, dropBareFactIds } from '../src/lib/roast/strict';
+import { checkBareCounts, checkBigNumbers, dropBareFactIds, numbersIn } from '../src/lib/roast/strict';
 import { cleanGuidelineRisks, metadataRules, STORE_GUIDELINES } from '../src/lib/roast/guidelines';
 import { checkPriceGaps, mainPlan, paywallLocalization, priceFacts, readLocale, cleanObserved } from '../src/lib/roast/paywall';
-import { keywordPhrases } from '../src/lib/roast/app-store';
+import { headlineType, keywordPhrases } from '../src/lib/roast/app-store';
+import { cleanReviewInsights, feedReviews, findQuote, pageReviews, reviewFacts, reviewsForPrompt, reviewStats, starCounts, type Review } from '../src/lib/roast/reviews';
+import { parseCorrections } from '../src/lib/roast/second-pass';
 import { regionalPriceMedian } from '../src/lib/paywall-reference';
 import { numberFacts } from '../src/lib/roast/verify';
 
@@ -117,6 +119,9 @@ test('strict checks drop invented counts, big numbers, price gaps and bare fact 
   assert.equal(checkBigNumbers('Add “296,265 ratings” to slide 1.', [296265]), 'Add “296,265 ratings” to slide 1.');
   assert.equal(checkBigNumbers('226K ratings and no caption. 296K ratings hide. 0.3M fans.', [296265]), '296K ratings hide. 0.3M fans.');
   assert.equal(checkBigNumbers('5.6M ratings.', [5609493]), '5.6M ratings.');
+  // The listing's own claims may be quoted back.
+  assert.deepEqual(numbersIn('◆ 90 MILLIONS D’UTILISATEURS ◆ plus de 1,200 recettes'), [90e6, 1200]);
+  assert.equal(checkBigNumbers('296K ratings and 90M users, none on screen one.', [296265, ...numbersIn('90 MILLIONS D’UTILISATEURS')]), '296K ratings and 90M users, none on screen one.');
   assert.equal(checkPriceGaps('Your yearly is 66% above the median. Fix the button.', [82]), 'Fix the button.');
   assert.equal(checkPriceGaps('Your yearly is 82% above the median.', [82]), 'Your yearly is 82% above the median.');
 });
@@ -129,12 +134,83 @@ test('guidelines: measured metadata rules, and mislabeled AI flags are dropped',
     { id: '2.3.3', evidence: 'Slide 3 is a stock casino photo, not the app in use.', fix: 'Replace it with the app.' },
     { id: '9.9', evidence: 'Something else entirely here.', fix: 'x' },
   ], STORE_GUIDELINES);
-  assert.equal(risks.length, 1);
-  assert.match(risks[0].evidence, /casino/);
-  assert.match(risks[0].url, /#2\.3\.3$/);
+  // The price-notice flag filed under 2.3.3 is moved to 2.3.2; the unknown id is dropped.
+  assert.deepEqual(risks.map(r => r.id), ['2.3.2', '2.3.3']);
+  assert.match(risks[1].evidence, /casino/);
+  assert.match(risks[1].url, /#2\.3\.3$/);
+  const relabeled = cleanGuidelineRisks([{ id: '2.3.3', evidence: 'Screenshots show ratings but no subscription or per-scan pricing.', fix: 'State the price in a caption.' }], STORE_GUIDELINES);
+  assert.equal(relabeled[0].id, '2.3.2');
 });
 
 test('keyword phrases come from the title descriptor and subtitle', () => {
   assert.deepEqual(keywordPhrases('Cal AI - Calorie Tracker', 'Food & Macro Counter'), ['calorie tracker', 'macro counter']);
   assert.deepEqual(keywordPhrases('Umax', 'Get your ratings'), ['get your ratings']);
+});
+
+test('reviews: stars are counted by code and every quote must be word for word in a review', () => {
+  const html = `<script type="application/json" id="serialized-server-data">${JSON.stringify([{ data: { shelf: { items: [
+    { review: { id: '1', rating: '1', title: 'Scam', contents: 'I HAVE TO INVITE 3 FRIENDS JUST TO SEE MY RATINGS, total waste.', date: '2026-11-11T10:00:00.000Z' } },
+    { review: { id: '2', rating: 5, title: 'Love it', contents: 'It gives great advice on things you need to work on every day.', date: '2026-07-20T10:00:00.000Z' } },
+    { review: { id: '1', rating: '1', title: 'Scam', contents: 'duplicate of the first', date: '2026-11-11T10:00:00.000Z' } },
+  ] }, ratingCounts: [43268, 2730.0000001, 1201, 557, 4012] } }])}</script>`;
+  const stars = starCounts(html)!;
+  assert.deepEqual(stars, [43268, 2730, 1201, 557, 4012]);
+  const page = pageReviews(html);
+  assert.equal(page.length, 2);
+  assert.equal(page[0].date, '2026-11-11');
+  const recent: Review[] = feedReviews({ feed: { entry: Array.from({ length: 12 }, (_, i) => ({ id: { label: `r${i}` }, 'im:rating': { label: i < 9 ? '1' : '5' }, title: { label: 't' }, content: { label: 'Paid for image that never generated at all' }, updated: { label: `2026-10-${10 + i}T00:00:00-07:00` } })) } });
+  const stats = reviewStats(stars, [...page, ...recent]);
+  assert.equal(stats.total, 51768);
+  assert.deepEqual(stats.low, { count: 4569, share: 8.8 });
+  assert.deepEqual(stats.recent, { total: 12, low: 9, from: '2026-10-10', to: '2026-10-21' });
+  assert.ok(reviewFacts(stats, [11.2, 3, 20]).some(f => f.startsWith('9 of the 12 most recent written reviews are 1–2★')));
+  const list = reviewsForPrompt([...page, ...recent]);
+  assert.ok(list[0].stars <= 3);
+  // The quote is searched in the named review first, then in any; an invented quote drops the complaint.
+  assert.equal(findQuote('i have to invite 3 friends', list, 0)?.id, list.find(r => r.id === '1')!.id);
+  const clean = cleanReviewInsights({ complaints: [
+    { theme: 'Invite gate', review: 'R1', quote: 'I HAVE TO INVITE 3 FRIENDS JUST TO SEE MY RATINGS', fix: 'Give one free scan.' },
+    { theme: 'Crashes', review: 'R2', quote: 'the app crashes every single time', fix: 'Fix it.' },
+    { theme: 'Praise is not a complaint', review: 'R9', quote: 'gives great advice on things you need', fix: 'x' },
+  ], praise: { review: 'R3', quote: 'gives great advice on things you need to work on' }, caption: 'Advice on what to fix' }, list);
+  assert.deepEqual(clean.complaints.map(c => c.theme), ['Invite gate']);
+  assert.equal(clean.complaints[0].stars, 1);
+  assert.equal(clean.praise?.stars, 5);
+  assert.equal(clean.caption, 'Advice on what to fix');
+  assert.equal(starCounts('<html></html>'), null);
+});
+
+test('where to localize first: what is missing, most existing ratings first', () => {
+  const en = 'Track your meals with the best app for you and your goals. '.repeat(3), es = 'Controla tus comidas con la mejor app para ti y tus objetivos, más fácil que nunca para los que quieren. '.repeat(2);
+  const fronts: Storefront[] = [
+    { country: 'us', available: true, description: en, shot: 'https://x/a/1.png/392x696bb.png', ratings: 300000 },
+    { country: 'fr', available: true, description: en, shot: 'https://x/b/1.png/392x696bb.png', shotLang: 'fr', ratings: 12144 },
+    { country: 'es', available: true, description: es, shot: 'https://x/a/1.png/300x0w.jpg', ratings: 17320 },
+    { country: 'de', available: true, description: en, shot: 'https://x/a/1.png/300x0w.jpg', ratings: 10380 },
+    { country: 'jp', available: true, description: en, shot: 'https://x/a/1.png/300x0w.jpg' },
+  ];
+  const { localization, facts } = storeLocalization('us', fronts, [], '2026-11-21');
+  assert.deepEqual(localization.priority?.map(p => [p.country, p.missing]), [['es', 'screenshots'], ['fr', 'description'], ['de', 'both']]);
+  assert.ok(facts.some(f => f.startsWith('Storefronts still to localize, most existing ratings first: Spain (17,320 ratings; missing screenshots)')));
+});
+
+test('second pass keeps only corrections for known lines, with a reason, that change something', () => {
+  const lines = [{ id: 'verdict', text: 'An English subtitle in a French store.' }, { id: 'title.roast', text: 'Fine.' }];
+  const fixes = parseCorrections({ wrong: [
+    { id: 'verdict', why: 'Subtitle is “Analyse de produits”, French', fixed: 'A French subtitle that names no outcome.' },
+    { id: 'title.roast', why: '', fixed: 'Changed without a reason.' },
+    { id: 'nope', why: 'unknown line', fixed: 'x' },
+    { id: 'title.roast', why: 'same text returned', fixed: 'Fine.' },
+  ] }, lines);
+  assert.deepEqual([...fixes.entries()], [['verdict', 'A French subtitle that names no outcome.']]);
+  assert.equal(parseCorrections('not json', lines).size, 0);
+});
+
+test('caption types collapse to four stable ones', () => {
+  assert.equal(headlineType('benefit', 'Predict your next period'), 'message');
+  assert.equal(headlineType('feature', 'Routines that evolve'), 'message');
+  assert.equal(headlineType('claim', 'The #1 app'), 'message');
+  assert.equal(headlineType('social-proof', 'App of the Year'), 'social-proof');
+  assert.equal(headlineType('benefit', ''), 'none');
+  assert.equal(headlineType('none', 'x'), 'none');
 });

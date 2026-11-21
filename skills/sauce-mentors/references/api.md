@@ -590,7 +590,7 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
 ### `check_local_pricing`
 
-For an App Store link: each of 8 storefronts (US, UK, France, Germany, Spain, Brazil, Japan, South Korea) with listing language, whether screenshot 1 differs from home, ratings, and the same in-app purchase priced in local currency, in USD and in local Big Macs against the US. For a paywall category: the dated 2026 median weekly, monthly and annual subscription prices by region (US, Europe, APAC, LATAM, MEA). Also returns what the Sauce knowledge base supports about localizing paywalls and prices, with its limits. Fetches public Apple pages; no model calls.
+For an App Store link: each of 8 storefronts (US, UK, France, Germany, Spain, Brazil, Japan, South Korea) with listing language, whether screenshot 1 differs from home, ratings, the same in-app purchase priced in local currency, in USD and in local Big Macs against the US, and which storefronts to localize first (most existing ratings first). For a paywall category: the dated 2026 median weekly, monthly and annual subscription prices by region (US, Europe, APAC, LATAM, MEA). Also returns what the Sauce knowledge base supports about localizing paywalls and prices, with its limits. Fetches public Apple pages; no model calls.
 
 Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 

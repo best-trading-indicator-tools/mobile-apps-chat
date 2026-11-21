@@ -1,4 +1,4 @@
-import type { RoastGuideline, RoastLocale, RoastLocalization, RoastResult } from '@/lib/roast/types';
+import type { RoastGuideline, RoastLocale, RoastLocalization, RoastResult, RoastReviews } from '@/lib/roast/types';
 import './localization.css';
 
 const LANG: Record<string, string> = { en: 'English', fr: 'French', de: 'German', es: 'Spanish', pt: 'Portuguese', it: 'Italian', ja: 'Japanese', ko: 'Korean', zh: 'Chinese', ru: 'Russian', ar: 'Arabic', tr: 'Turkish', nl: 'Dutch', pl: 'Polish', hi: 'Hindi' };
@@ -52,6 +52,10 @@ export function LocalizationStrip({ data }: { data: RoastLocalization }) {
   return <section className="loc" aria-labelledby={id}>
     <div className="roast-section-head"><div><p className="roast-kicker">{paywall ? 'Language and local price' : 'Beyond your home store'}</p><h3 id={id}>{data.title}</h3></div></div>
     {data.summary.length > 0 && <p className="loc-summary">{data.summary.map(s => <span key={s}>{s}</span>)}</p>}
+    {data.priority?.length ? <div className="loc-first"><b>Localize first</b>
+      <ol>{data.priority.slice(0, 3).map(p => <li key={p.country}><span aria-hidden="true">{p.flag}</span> {p.name} <small>{compact(p.ratings)} ratings · needs {p.missing === 'both' ? 'description + screenshots' : p.missing}</small></li>)}</ol>
+      <small>Ranked by the ratings you already have there.</small>
+    </div> : null}
     <ul className="loc-grid">{data.rows.map(r => <Market key={r.country + r.name} r={r} paywall={paywall} />)}</ul>
     <p className="roast-credit">{data.anchor ? `Prices: ${data.anchor}. ` : ''}“Big Macs” = the price divided by a local Big Mac: above 1.25× the US count, locals pay more in real terms. {data.credits.map((c, i) => <span key={c.url + i}>{i ? ' · ' : 'Sources: '}<a href={c.url} target="_blank" rel="noopener noreferrer">{c.label}</a></span>)}.</p>
     {data.evidence?.length ? <details className="loc-evidence"><summary>Does localizing pay? What the evidence says</summary>
@@ -72,11 +76,38 @@ export function GuidelineList({ items, date }: { items: RoastGuideline[]; date?:
   </section>;
 }
 
+const STAR_LABEL = ['5★', '4★', '3★', '2★', '1★'];
+export function ReviewsBlock({ data }: { data: RoastReviews }) {
+  const max = data.stars ? Math.max(...data.stars, 1) : 1;
+  return <section className="loc rev" aria-labelledby="rev-title">
+    <div className="roast-section-head"><div><p className="roast-kicker">From your reviews</p><h3 id="rev-title">What users say</h3></div></div>
+    <div className="rev-grid">
+      <div className="rev-stars">
+        {data.stars && <ol aria-label="Ratings by stars">{data.stars.map((n, i) => <li key={STAR_LABEL[i]} className={i >= 3 ? 'rev-low' : ''}>
+          <span>{STAR_LABEL[i]}</span><i><b style={{ width: `${Math.max(1.5, n / max * 100)}%` }} /></i><em>{data.total ? (n / data.total * 100).toFixed(n / data.total < 0.1 ? 1 : 0) : 0}%</em>
+        </li>)}</ol>}
+        {data.low && <p><strong>{data.low.share}%</strong> of {compact(data.total)} ratings are 1–2★{data.peerLow !== undefined ? <> · top apps’ median {data.peerLow}%</> : null}</p>}
+        {data.recent && <p className={data.recent.low / data.recent.total >= 0.3 ? 'rev-alert' : ''}><strong>{data.recent.low} of the {data.recent.total}</strong> most recent written reviews are 1–2★ <small>({data.recent.from} to {data.recent.to})</small></p>}
+      </div>
+      <div className="rev-themes">
+        {data.complaints.length > 0 ? <ul>{data.complaints.map(c => <li key={c.theme + c.quote}>
+          <b>{c.theme}</b>
+          <blockquote>“{c.quote}” <small>{c.stars}★{c.date ? ` · ${c.date}` : ''}</small></blockquote>
+          {c.fix && <p className="roast-do"><span aria-hidden="true">→</span>{c.fix}</p>}
+        </li>)}</ul> : <p className="rev-none">{data.sample ? `No complaint to quote: the ${data.sample} reviews Apple shows are 4–5★, or no theme could be tied to exact words.` : 'Apple showed no written review for this app.'}</p>}
+        {data.praise && <p className="rev-praise"><b>Their words</b> “{data.praise.quote}”{data.caption ? <> <span aria-hidden="true">→</span> caption idea: <strong>{data.caption}</strong></> : null}</p>}
+      </div>
+    </div>
+    <p className="roast-credit">Stars are Apple’s own counts. Themes are named by AI from the {data.sample} reviews Apple shows; each quote is checked word for word against the review. Written reviews lean more negative than ratings.</p>
+  </section>;
+}
+
 /** Optional blocks after the comparison table; renders nothing for results without them. */
 export function RoastExtrasBlock({ result }: { result: RoastResult }) {
   return <>
     {result.localization && result.localization.rows.length > 0 && <LocalizationStrip data={result.localization} />}
     {result.storePrices && result.storePrices.rows.length > 0 && <LocalizationStrip data={result.storePrices} />}
+    {result.reviews && (result.reviews.stars || result.reviews.sample > 0) && <ReviewsBlock data={result.reviews} />}
     {result.guidelines && result.guidelines.length > 0 && <GuidelineList items={result.guidelines} />}
   </>;
 }

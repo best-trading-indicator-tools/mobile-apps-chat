@@ -51,8 +51,10 @@ export function cleanGuidelineRisks(raw: unknown, list: Record<string, string>, 
   const seen = new Set(already.map(g => g.id));
   const out = [...already];
   for (const r of arr(raw).map(obj)) {
-    const id = str(r.id, 12).replace(/^Guideline\s*/i, '');
     const evidence = str(r.evidence, 140), fix = str(r.fix, 140);
+    let id = str(r.id, 12).replace(/^Guideline\s*/i, '');
+    // A missing price or subscription notice is 2.3.2 (purchases must be clear), not 2.3.3 (screenshots show the app in use).
+    if (id === '2.3.3' && list['2.3.2'] && /subscri|pric|purchase|paid|premium/i.test(evidence)) id = '2.3.2';
     // A "keep it" flag is a pass, not a risk.
     if (!list[id] || seen.has(id) || evidence.length < 8 || !fix || /^(keep|no change|none|nothing)\b/i.test(fix) || (TOPIC[id] && !TOPIC[id].test(evidence))) continue;
     seen.add(id);

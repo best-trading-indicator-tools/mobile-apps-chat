@@ -196,6 +196,12 @@ export function storeLocalization(home: string, fronts: Storefront[], appLangs: 
     ...priced.map(r => `${r.name}: in-app purchase “${r.price!.item}” costs ${r.price!.local} (≈ $${r.price!.usd.toFixed(2)}; ${r.price!.usPrice} in the US), ${r.price!.bigMacs} local Big Macs vs ${r.price!.usBigMacs} in the US: ${r.price!.parity}× the US burden${r.price!.verdict === 'pricier' ? ', pricier for local wallets' : r.price!.verdict === 'cheaper' ? ', cheaper for local wallets' : ', close to parity'}.`),
   ].filter(Boolean);
   const pricier = priced.filter(r => r.price!.verdict === 'pricier').map(r => r.name);
+  // Where to localize first: what each non-English storefront still lacks, most existing ratings first.
+  const priority = foreign.map(r => {
+    const noDesc = r.listing === 'untranslated', noShots = r.shots === 'same' || (r.shots === 'own' && !!r.shotLang && r.shotLang !== r.lang);
+    return noDesc || noShots ? { country: r.country, name: r.name, flag: r.flag, ratings: r.ratings ?? 0, missing: noDesc && noShots ? 'both' as const : noDesc ? 'description' as const : 'screenshots' as const } : null;
+  }).filter((p): p is NonNullable<typeof p> => !!p && p.ratings > 0).sort((a, b) => b.ratings - a.ratings).slice(0, 4);
+  if (priority.length) facts.push(`Storefronts still to localize, most existing ratings first: ${priority.map(p => `${p.name} (${p.ratings.toLocaleString('en-US')} ratings; missing ${p.missing === 'both' ? 'description and screenshots' : p.missing})`).join(', ')}.`);
   const summary = [
     foreign.length ? `${translated.length}/${foreign.length} descriptions translated` : '',
     shotRows.some(r => r.shotLang) ? `${shotRows.filter(r => r.shots === 'translated').length}/${shotRows.length} screenshot sets translated` : '',
@@ -205,7 +211,7 @@ export function storeLocalization(home: string, fronts: Storefront[], appLangs: 
   return {
     facts,
     localization: { kind: 'store', title: 'Localization and local prices', rows, summary, anchor: names.size ? `the same in-app purchase in each store (${[...names].map(n => `“${n}”`).join(', ')}), against its US price` : undefined, checkedAt,
-      credits: creditsFor(priced.length > 0) },
+      credits: creditsFor(priced.length > 0), ...(priority.length ? { priority } : {}) },
   };
 }
 

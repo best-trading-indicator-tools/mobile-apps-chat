@@ -42,6 +42,14 @@ export function checkBigNumbers(text: string, allowed: number[]): string {
   })).join('').trim();
 }
 
+const WORD_UNIT: Record<string, number> = { k: 1e3, thousand: 1e3, mille: 1e3, m: 1e6, million: 1e6, millions: 1e6, mio: 1e6, billion: 1e9, milliard: 1e9, milliards: 1e9 };
+/** Large numbers a text states itself ("90 MILLIONS D'UTILISATEURS", "1,200 recipes"): the listing's own claims may be quoted back. */
+export function numbersIn(text: string): number[] {
+  const units = [...text.matchAll(/(\d+(?:[.,]\d+)?)\s?(k|m|mio|thousand|mille|millions?|billion|milliards?)\b/gi)].map(m => Number(m[1].replace(',', '.')) * WORD_UNIT[m[2].toLowerCase()]);
+  const plain = [...text.matchAll(BIG)].map(m => Number(m[0].replace(/\D/g, '')));
+  return [...units, ...plain].filter(n => Number.isFinite(n) && n >= 1000);
+}
+
 /** Both checks on every field a roast shows. */
 export function strictRoast<C extends { verdict: string; leak: { issue: string; why: string; fix: string }; actions: { fixNow: string; testNext: string; ignore: string } }, S extends { roast: string; fix: string }>(common: C, sections: S[], facts: Fact[], numbers?: number[]) {
   const g = (t: string) => { const x = checkBareCounts(dropBareFactIds(t), facts); return numbers ? checkBigNumbers(x, numbers) : x; };

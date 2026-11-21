@@ -54,8 +54,21 @@ export type RoastLocale = {
     median?: { region: string; value: number; label: string; gap: number } };
 };
 export type RoastLocalization = { kind: 'store' | 'paywall'; title: string; rows: RoastLocale[]; summary: string[]; anchor?: string; checkedAt: string;
+  /** Non-English storefronts still to localize, most existing ratings first. */
+  priority?: { country: string; name: string; flag: string; ratings: number; missing: 'description' | 'screenshots' | 'both' }[];
   credits: { label: string; url: string }[]; evidence?: { text: string; who: string; url?: string }[] };
 /** An Apple App Review Guideline the visible listing or paywall may break. */
 export type RoastGuideline = { id: string; title: string; evidence: string; fix: string; url: string; source: 'rule' | 'review' };
 /** Optional extras (added Nov 2026). Older clients ignore them. */
-export type RoastExtras = { localization?: RoastLocalization; storePrices?: RoastLocalization; guidelines?: RoastGuideline[] };
+/** What users say: stars counted by code, complaint themes named by AI with a verbatim quote each. */
+export type RoastReviews = {
+  /** Ratings by stars, 5★ first. */
+  stars?: number[]; total: number; low?: { count: number; share: number }; peerLow?: number;
+  /** The most recent written reviews, when Apple's feed answers. */
+  recent?: { total: number; low: number; from: string; to: string };
+  sample: number;
+  complaints: { theme: string; quote: string; stars: number; date: string; fix: string }[];
+  praise?: { quote: string; stars: number; date: string }; caption?: string;
+  checkedAt: string;
+};
+export type RoastExtras = { localization?: RoastLocalization; storePrices?: RoastLocalization; guidelines?: RoastGuideline[]; reviews?: RoastReviews };

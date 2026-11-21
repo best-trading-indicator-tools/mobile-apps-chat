@@ -32,7 +32,7 @@ export async function localPricingCheck(input: { url?: string; niche?: string },
     if (link.platform !== 'apple') throw new Error('Only App Store links (apps.apple.com) can be checked across storefronts.');
     const s = await loadStorefronts(link.appId, link.country, null, AbortSignal.any([signal ?? new AbortController().signal, AbortSignal.timeout(25_000)]), { shots: false });
     const { localization, facts } = storeLocalization(link.country, s.fronts, s.appLangs, new Date().toISOString());
-    out.app = { rows: localization.rows.map(r => { const row: Partial<typeof r> = { ...r }; delete row.flag; return row; }), summary: localization.summary, facts, priceItem: localization.anchor ?? 'no unambiguous in-app purchase to compare', appLanguages: s.appLangs, sources: creditsFor(true) };
+    out.app = { rows: localization.rows.map(r => { const row: Partial<typeof r> = { ...r }; delete row.flag; return row; }), summary: localization.summary, localizeFirst: localization.priority ?? [], facts, priceItem: localization.anchor ?? 'no unambiguous in-app purchase to compare', appLanguages: s.appLangs, sources: creditsFor(true) };
   }
   if (!input.url && !input.niche) out.hint = 'Pass an App Store url, a paywall category (niche), or both.';
   return out;
