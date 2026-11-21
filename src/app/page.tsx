@@ -170,6 +170,11 @@ export default function Home() {
           </div>
           <span className="shrink-0 rounded-full bg-[#38281e] px-5 py-3 text-sm font-medium text-orange-200">Talk pricing with Marc ↗</span>
         </Link>
+        <Link href="/chat/adapty-subscriptions" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#59456b] transition hover:border-[#8b72aa]">
+          <Avatar src="/avatars/adapty.svg" name="Adapty Subscriptions Expert" size={60} accent="#a78bfa" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Adapty Subscriptions Expert · Pricing, LTV & retention</p><h2 className="mt-2 text-2xl font-semibold">Make sense of your subscription numbers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Compare your pricing, trial funnel and retention with the State of In-App Subscriptions 2026 report. Bring your metrics to explore acquisition payback and decide what to test next.</p></div>
+          <span className="shrink-0 rounded-full bg-[#2b253f] px-5 py-3 text-sm font-medium text-violet-200">Talk subscriptions ↗</span>
+        </Link>
         <Link id="pieter-levels" href="/chat/pieter-levels" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#36556b] transition hover:border-[#5e8ca7]">
           <Avatar src="/avatars/pieter-levels.jpg" name="Pieter Levels" size={60} accent="#38bdf8" ring />
           <div className="flex-1">
@@ -187,6 +192,11 @@ export default function Home() {
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Bring a creator pitch or a short demo. Choose the moment worth showing, draft the opening hook and decide how you’ll measure installs from the video.</p>
           </div>
           <span className="shrink-0 rounded-full bg-[#3a251e] px-5 py-3 text-sm font-medium text-orange-200">Plan a creator test with Zach ↗</span>
+        </Link>
+        <Link href="/chat/adapty?mode=roast" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#59456b] transition hover:border-[#8b72aa]">
+          <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard, what to keep and changes worth testing—if the evidence calls for them.</p></div>
+          <span className="shrink-0 rounded-full bg-[#2b253f] px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
         </Link>
         <Link href="/chat/ilias-ism" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#355963] transition hover:border-[#4c8795]">
           <Avatar src="/avatars/ilias-ism.jpg" name="Ilias Ism" size={60} accent="#22d3ee" ring />
@@ -244,6 +254,11 @@ export default function Home() {
           </div>
           <span className="shrink-0 rounded-full bg-[#1b293d] px-5 py-3 text-sm font-medium text-sky-200">Chat or call Mauro ↗</span>
         </Link>
+        <Link href="/chat/adapty-onboarding?mode=roast" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#59456b] transition hover:border-[#8b72aa]">
+          <Avatar src="/avatars/adapty.svg" name="Adapty Onboarding Roaster" size={60} accent="#a78bfa" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Adapty Onboarding Roaster · Completion, drop-off & tests</p><h2 className="mt-2 text-2xl font-semibold">Find where your onboarding loses people.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload every onboarding screen or bring your completion and drop-off numbers. Compare them with the State of Onboarding 2026 benchmarks for your category and pick the first test.</p></div>
+          <span className="shrink-0 rounded-full bg-[#2b253f] px-5 py-3 text-sm font-medium text-violet-200">Roast my onboarding ↗</span>
+        </Link>
         <Link href="/chat/matt-epstein" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#5d492f] transition hover:border-[#987442]">
           <Avatar src="/avatars/matt-epstein.jpg" name="Matt Epstein" size={60} accent="#fbbf24" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload a launch video or product pictures for feedback on the hook, story, demo and call to action. Find out what to keep, what to change and why.</p></div>
@@ -253,21 +268,6 @@ export default function Home() {
           <Avatar src="/avatars/rob-hallam.png" name="Rob Hallam" size={60} accent="#60a5fa" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-blue-300">Rob Hallam · X growth & virality</p><h2 className="mt-2 text-2xl font-semibold">Earn attention. Give people a reason to follow.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Sharpen your posts, hooks, replies and launch stories. Upload X profile screenshots or a founder video for feedback, and learn how to turn reach into relevant followers and customers.</p></div>
           <span className="shrink-0 rounded-full bg-[#1b293d] px-5 py-3 text-sm font-medium text-blue-200">Talk X with Rob ↗</span>
-        </Link>
-        <Link href="/chat/adapty?mode=roast" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#59456b] transition hover:border-[#8b72aa]">
-          <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard, what to keep and changes worth testing—if the evidence calls for them.</p></div>
-          <span className="shrink-0 rounded-full bg-[#2b253f] px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
-        </Link>
-        <Link href="/chat/adapty-subscriptions" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-line transition hover:bg-panel-strong">
-          <Avatar src="/avatars/adapty.svg" name="Adapty Subscriptions Expert" size={60} accent="#a78bfa" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-muted">Adapty Subscriptions Expert · Pricing, LTV & retention</p><h2 className="mt-2 text-2xl font-semibold">Make sense of your subscription numbers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Compare your pricing, trial funnel and retention with the State of In-App Subscriptions 2026 report. Bring your metrics to explore acquisition payback and decide what to test next.</p></div>
-          <span className="shrink-0 rounded-full bg-panel px-5 py-3 text-sm font-medium">Talk subscriptions ↗</span>
-        </Link>
-        <Link href="/chat/adapty-onboarding?mode=roast" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-line transition hover:bg-panel-strong">
-          <Avatar src="/avatars/adapty.svg" name="Adapty Onboarding Roaster" size={60} accent="#a78bfa" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-muted">Adapty Onboarding Roaster · Completion, drop-off & tests</p><h2 className="mt-2 text-2xl font-semibold">Find where your onboarding loses people.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload every onboarding screen or bring your completion and drop-off numbers. Compare them with the State of Onboarding 2026 benchmarks for your category and pick the first test.</p></div>
-          <span className="shrink-0 rounded-full bg-panel px-5 py-3 text-sm font-medium">Roast my onboarding ↗</span>
         </Link>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {RANKED.filter(f => ["vahe-baghdasaryan", "tibo-maker", "pieter-levels", "lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
