@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Avatar } from "./Avatar";
-import { Fragment } from "react";
+import { Fragment, type CSSProperties } from "react";
 import { LandingMotion } from "./LandingMotion";
 import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
 import styles from "./FreeWithYourAI.module.css";
@@ -18,17 +18,22 @@ const ACCESS = [
   },
 ];
 
-const ROWS: [string, string, string][] = [
-  ["Where the advice comes from", "Its training, plus whatever a web search turns up", `Curated posts, interviews and talks behind ${PERSONA_ROSTER.length} founders and experts, with links you can open`],
-  ["Your app", "Whatever you put in projects or memory", "Your store listing or brief, saved once and picked in any mentor chat"],
-  ["When founders disagree", "One blended answer, unless you prompt for personas", "Each founder’s most recent dated statement wins; disagreements stay visible"],
-  ["App Store rules", "Its training, or a web search if it runs one", "Apple’s official guidelines, checked for replies about your app"],
-  ["Perspectives", "One voice", "@mention several mentors into one chat or call"],
-  ["After the answer", "A chat history", "Track this test in Workspace, then review the results with your mentors"],
+// [topic, alone, Sauce lead (bright), Sauce rest]
+const ROWS: [string, string, string, string][] = [
+  ["Where the advice comes from", "Its training, plus whatever a web search turns up", "Curated posts, interviews and talks", ` behind ${PERSONA_ROSTER.length} founders and experts, with links you can open`],
+  ["Your app", "Whatever you put in projects or memory", "Your store listing or brief,", " saved once and picked in any mentor chat"],
+  ["When founders disagree", "One blended answer, unless you prompt for personas", "Each founder’s most recent dated statement wins;", " disagreements stay visible"],
+  ["App Store rules", "Its training, or a web search if it runs one", "Apple’s official guidelines,", " checked for replies about your app"],
+  ["Perspectives", "One voice", "@mention several mentors", " into one chat or call"],
+  ["After the answer", "A chat history", "Track this test in Workspace,", " then review the results with your mentors"],
 ];
+
+const Dash = () => <svg className={styles.markAlone} viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.25" /><path d="M5.5 8h5" /></svg>;
+const Check = () => <svg className={styles.markSauce} viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" /><path d="m4.9 8.3 2.1 2.1 4.2-4.6" /></svg>;
 
 export function FreeWithYourAI() {
   const mentor = getFounder("zach-yadegari");
+  const faces = PERSONA_ROSTER.filter(f => f.kind !== "expert" && f.specialty !== "app-review").slice(0, 5);
   return (
     <section id="free" aria-labelledby="free-title" className={`relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-24 sm:px-6 ${styles.section}`}>
       <div className={styles.head}>
@@ -75,18 +80,34 @@ export function FreeWithYourAI() {
           </div>
           <p className={styles.question}><span>Same question, asked both ways</span>“My app gets installs, but almost nobody starts a trial. What should I change?”</p>
         </div>
-        <table className={styles.table}>
-          <thead>
-            <tr><th scope="col"><span className="sr-only">What changes</span></th><th scope="col">ChatGPT, Claude or Grok alone</th><th scope="col" className={styles.sauceCol}>The same model in Sauce</th></tr>
-          </thead>
-          <tbody>
-            {ROWS.map(([topic, alone, sauce]) => <tr key={topic}>
-              <th scope="row">{topic}</th>
-              <td data-label="Alone">{alone}</td>
-              <td data-label="In Sauce" className={styles.sauceCol}>{sauce}</td>
-            </tr>)}
-          </tbody>
-        </table>
+        <LandingMotion className={styles.board}>
+          <table className={styles.table}>
+            <thead>
+              <tr>
+                <th scope="col"><span className="sr-only">What changes</span></th>
+                <th scope="col" className={styles.aloneHead}>
+                  <span className={styles.colKicker}>Alone</span>
+                  <span className={styles.colName}>ChatGPT, Claude or Grok</span>
+                </th>
+                <th scope="col" className={styles.sauceHead}>
+                  <span className={styles.faces} aria-hidden="true">
+                    {faces.map((f, i) => <span key={f.slug} className={styles.face} style={{ "--i": i } as CSSProperties}><Avatar src={f.avatar} name="" size={28} /></span>)}
+                    <span className={styles.faceMore}>+{PERSONA_ROSTER.length - faces.length}</span>
+                  </span>
+                  <span className={styles.colKicker}>In Sauce</span>
+                  <span className={styles.colName}>The same model, with {PERSONA_ROSTER.length} founders behind it</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {ROWS.map(([topic, alone, lead, rest]) => <tr key={topic}>
+                <th scope="row">{topic}</th>
+                <td data-label="Alone" className={styles.alone}><div className={styles.cell}><Dash /><span>{alone}</span></div></td>
+                <td data-label="In Sauce" className={styles.sauce}><div className={styles.cell}><Check /><span><b>{lead}</b>{rest}</span></div></td>
+              </tr>)}
+            </tbody>
+          </table>
+        </LandingMotion>
         <p className={styles.vsLinks}>Detailed comparisons: <Link href="/vs/chatgpt">ChatGPT</Link> · <Link href="/vs/claude">Claude</Link> · <Link href="/vs/grok">Grok</Link></p>
         <div className={styles.actions}>
           <Link href="/start" className={styles.primary}>Ask a mentor for free <span aria-hidden="true">↗</span></Link>
