@@ -116,7 +116,7 @@ export function twinStats(account: TwinAccount): TwinStats | null {
   for (const p of posts) groups.set(lineKey(p.hook), [...(groups.get(lineKey(p.hook)) ?? []), p]);
   const lines: TwinLine[] = [...groups.values()].map(ps => {
     const v = ps.map(p => p.views), top = [...ps].sort((a, b) => b.views - a.views)[0];
-    return { hook: top.hook, posts: ps.length, views: median(v) ?? 0, min: Math.min(...v), max: Math.max(...v), url: top.page, image: top.cover };
+    return { hook: top.hook, posts: ps.length, views: median(v) ?? 0, min: Math.min(...v), max: Math.max(...v), url: top.post, image: top.cover };
   });
   if (lines.length < 2) return null;
   const sorted = [...lines].sort((a, b) => b.views - a.views || a.hook.localeCompare(b.hook));

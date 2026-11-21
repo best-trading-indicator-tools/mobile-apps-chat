@@ -104,3 +104,12 @@ test('multiples are checked like view counts in the hook guard', () => {
   assert.equal(scrubClaims('Swapping the noun was worth 24× [F1].', facts, { sizes: true }).removed.length, 0);
   assert.equal(scrubClaims('Swapping the noun was worth 50x [F1].', facts, { sizes: true }).removed.length, 1);
 });
+
+test('user-facing hook data never names or links the library the views were read from', async () => {
+  const { viralHooks } = await import('../src/lib/roast/hook-tool');
+  const { card } = await import('../src/lib/roast/hook');
+  const { hooksFor, allTwins } = await import('../src/lib/roast/hook-data');
+  const shown = JSON.stringify([viralHooks(), ...HOOK_CATEGORIES.map(c => viralHooks(c.id, undefined, 40)), HOOK_CATEGORIES.flatMap(c => hooksFor(c.id).map(card)), allTwins().map(t => [t.best, t.worst])]);
+  assert.doesNotMatch(shown, /darkugc/i);
+  for (const h of HOOK_CATEGORIES.flatMap(c => hooksFor(c.id).map(card))) assert.match(h.url, /^https:\/\/www\.(tiktok|instagram)\.com\//);
+});

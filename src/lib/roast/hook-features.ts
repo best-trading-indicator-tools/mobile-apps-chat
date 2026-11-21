@@ -20,7 +20,7 @@ export const HOOK_TYPE_GUIDE: Record<HookType, string> = {
   demo: 'shows a result, before/after, prank or demo first',
 };
 
-/** DarkUGC's free-text hook types folded into the nine types above. */
+/** The source library's free-text hook types folded into the nine types above. */
 export function normalizeHookType(raw: string): HookType {
   const t = raw.toLowerCase();
   if (/pov/.test(t)) return 'pov';

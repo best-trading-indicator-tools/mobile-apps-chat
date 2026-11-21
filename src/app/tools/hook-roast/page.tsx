@@ -18,7 +18,7 @@ const SAFE = (h: { hook: string }) => !/fuck|shit|bitch/i.test(h.hook);
 
 export default function Page() {
   const hooks = allHooks();
-  const wall: WallHook[] = hooks.filter(h => h.cover).map(h => ({ id: h.id, hook: h.hook, views: h.views, viewsLabel: viewsLabel(h.views), app: appName(h.brand), platform: h.platform, page: h.page, image: h.cover!, category: h.category }));
+  const wall: WallHook[] = hooks.filter(h => h.cover).map(h => ({ id: h.id, hook: h.hook, views: h.views, viewsLabel: viewsLabel(h.views), app: appName(h.brand), platform: h.platform, post: h.post, image: h.cover!, category: h.category }));
   // The month tab leads with English, clean hooks so the hero reads at a glance; every hook stays in the category tabs.
   const recent = recentHooks(30, 1_000_000).filter(h => h.cover);
   const month = [...recent.filter(h => h.language === 'English' && SAFE(h)), ...recent.filter(h => !(h.language === 'English' && SAFE(h)))].map(h => h.id);
@@ -39,7 +39,7 @@ export default function Page() {
     <section className="roast-method">
       <div><p className="roast-kicker">How the Sauce Score works</p><h2>Judged against proof, not taste.</h2></div>
       <div className="roast-method-steps">
-        <p><b>1 · Measured.</b> Counted like the most-viewed app hooks of your category. Views from DarkUGC, read {short(HOOK_BASE.checkedAt)}.</p>
+        <p><b>1 · Measured.</b> Counted like the most-viewed app hooks of your category. Each video’s views were read on {short(HOOK_BASE.checkedAt)}.</p>
         <p><b>2 · Roasted.</b> Founders’ notes from the Sauce library, cited. Only numbers we computed.</p>
         <p><b>3 · Rewritten.</b> Three hooks, each modelled on a real viral one you can watch.</p>
       </div>

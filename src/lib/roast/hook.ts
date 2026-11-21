@@ -20,7 +20,9 @@ const SECTIONS = [
 ];
 const MAX_OUTPUT = 1800;
 
-export const card = (h: TypedHook): HookCard => ({ hook: h.hook, brand: h.brand, views: h.views, platform: h.platform, postedAt: h.postedAt, url: h.page, type: HOOK_TYPE_LABEL[h.type], evidence: 'measured', image: h.cover });
+// Dave's rule (21 Nov 2026): user-facing hook cards link the original TikTok or Instagram post and never name or link the
+// library the views were read from; that provenance stays in content/research/app-hook-reference.json.
+export const card = (h: TypedHook): HookCard => ({ hook: h.hook, brand: h.brand, views: h.views, platform: h.platform, postedAt: h.postedAt, url: h.post, type: HOOK_TYPE_LABEL[h.type], evidence: 'measured', image: h.cover });
 
 const VIDEO_URL = /^https?:\/\/(?:www\.|vm\.|vt\.|m\.)?(tiktok\.com|instagram\.com)\/\S+$/i;
 const postKey = (url: string) => /\/(?:video|reel|reels|p)\/([\w-]+)/.exec(url)?.[1] ?? null;
@@ -78,7 +80,7 @@ HOOK (the first line or two of the video${resolved.source === 'caption' ? '; rea
 FIRST classify the hook into exactly one type, using the same labels as the reference set:
 ${HOOK_TYPES.map(t => `- ${t}: ${HOOK_TYPE_GUIDE[t]}`).join('\n')}
 
-REFERENCE HOOKS: real ${label} app hooks with measured views (DarkUGC, posted ${HOOK_BASE.window.from} to ${HOOK_BASE.window.to}). Cite them by id (H1…) in rewrites:
+REFERENCE HOOKS: real ${label} app hooks with measured views (posted ${HOOK_BASE.window.from} to ${HOOK_BASE.window.to}). Cite them by id (H1…) in rewrites:
 ${refs.map(r => `${r.id}. “${r.h.hook}” — ${r.h.brand}, ${HOOK_TYPE_LABEL[r.h.type]}`).join('\n')}
 
 NUMBERED FACTS. The only numbers about other hooks, views or the category you may state, each tagged with its id:
@@ -137,7 +139,7 @@ Rewrites: three different patterns, each modelled on a reference hook you name b
   const brands = new Set(peers.map(h => h.brand)).size;
   return {
     kind: 'hook', id: randomUUID(), score, scoreParts: parts, ...common, sections, comparisons, slots: [], peers: [],
-    peerSet: { label: `Top ${peers.length} ${label} app hooks (${brands} apps)`, count: peers.length, credit: `DarkUGC, app UGC videos posted ${HOOK_BASE.window.from} to ${HOOK_BASE.window.to}, exact views read from each video page`, url: 'https://darkugc.com', checkedAt: HOOK_BASE.checkedAt },
+    peerSet: { label: `Top ${peers.length} ${label} app hooks (${brands} apps)`, count: peers.length, credit: `Measured views of app creator videos posted on TikTok and Instagram from ${HOOK_BASE.window.from} to ${HOOK_BASE.window.to}`, url: 'https://gimmethesauce.com/tools/hook-roast', checkedAt: HOOK_BASE.checkedAt },
     sources: sources.filter(s => cited.includes(s.id)).map(({ id, title, url, who, date }) => ({ id, title, url, who, date })),
     mentors: roastMentors(cited, sources, ['julia-pintar', 'joseph-choi', 'ilias-ism']),
     subject: { name: input.app || 'Your hook', detail: `${categoryLabel(category.id)} · ${features.words} words` },

@@ -6,7 +6,8 @@ import { trackToolAction } from '@/lib/datafast-browser';
 import { recordRoast, RoastProgress, RoastReport, type HistoryRow, type RoastMentor } from './RoastReport';
 
 /** One stored viral hook: its first frame already shows the line. */
-export type WallHook = { id: string; hook: string; views: number; viewsLabel: string; app: string; platform: string; page: string; image: string; category: string };
+/** `post` is the original TikTok or Instagram post: cards never link to the library the views were read from. */
+export type WallHook = { id: string; hook: string; views: number; viewsLabel: string; app: string; platform: string; post: string; image: string; category: string };
 export type WallCategory = { id: string; label: string; count: number; image: string };
 const MAX = 280;
 const MONTH = 'month';
@@ -18,7 +19,7 @@ const EXAMPLES = [
 ];
 
 function Frame({ h, className = '', eager = false }: { h: WallHook; className?: string; eager?: boolean }) {
-  return <a className={`hk-card ${className}`} href={h.page} target="_blank" rel="noopener noreferrer" aria-label={`“${h.hook}”, ${h.viewsLabel} views, ${h.app} (opens DarkUGC)`}>
+  return <a className={`hk-card ${className}`} href={h.post} target="_blank" rel="noopener noreferrer" aria-label={`“${h.hook}”, ${h.viewsLabel} views, ${h.app} (opens the video on ${h.platform})`}>
     {/* eslint-disable-next-line @next/next/no-img-element -- stored first frame of the video */}
     <img src={h.image} alt="" width={270} height={480} loading={eager ? 'eager' : 'lazy'} />
     <span className="hk-views"><EyeIcon />{h.viewsLabel}</span>

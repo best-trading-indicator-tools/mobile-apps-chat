@@ -22,6 +22,8 @@
 
 - RevenueCat (18 November 2026, Dave's rule): keep every RevenueCat-sourced note, link and credit in the stored library, but answers never mention RevenueCat. `src/lib/publisher-filter.ts` rewrites what chat, voice calls, MCP tools and the search index see (`src/lib/library-data.ts`, shared notes, product cases), and the prompt says never to name it. New chat-facing data loads must go through that filter. Public pages keep the raw data.
 
+- Hook Roast (21 November 2026, Dave's rule): never name or link DarkUGC on user-facing Hook Roast surfaces (the `/tools/hook-roast` page and report, `get_viral_hooks`, the portable skill, roast prompts): visitors would leave to try it. Hook cards link the original TikTok or Instagram post. The provenance (video pages, method, limits) stays in `content/research/app-hook-reference.json`; `tests/hook-roast.test.ts` checks that shown data carries no such name or link.
+
 ## Do everything from A to Z
 
 - Dave gave a standing green light: when he asks for something, do the whole job end to end and never hand him steps to do. If this session lacks access (his Mac, `~/.codex/prompts`, his logged-in Chrome, a blocked site), use Remote Control to his computer or message his other Claude sessions (Claude Desktop, Claude Code on his Mac) with a full brief, or any connected tool. Stop only for spending beyond the existing caps, credentials only he can type, or destructive actions, and then say exactly what is blocked. The same rule is in `docs/sauce-knowledge-master-prompt.txt` and `docs/sauce-testing-master-prompt.txt`.
