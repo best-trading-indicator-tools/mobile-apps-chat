@@ -26,7 +26,9 @@ if (previousFile && historyStatus !== 'first_run' && historyStatus !== 'unavaila
 }
 const benchmark = JSON.parse(execFileSync(process.execPath,
   ['--conditions=react-server', '--import', 'tsx', fileURLToPath(new URL('./knowledge-health/benchmark.mts', import.meta.url))], {
-    encoding: 'utf8', timeout: 120_000, maxBuffer: 2 * 1024 * 1024,
+    // A hang guard, not a speed threshold: the measured times are judged in assess(). The full
+    // benchmark took about 150 s locally on 21 November with 82 mentors and ~4,000 passages.
+    encoding: 'utf8', timeout: 360_000, maxBuffer: 2 * 1024 * 1024,
     env: { PATH: process.env.PATH, TMPDIR: process.env.TMPDIR, NODE_ENV: 'production', SAUCE_KNOWLEDGE_HEALTH: 'disabled' },
   }));
 const current = snapshotSchema.parse({ at: new Date().toISOString(),

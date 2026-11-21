@@ -154,7 +154,7 @@ export function subscriptionCases(scenario) {
   scenario('subscription 7 - three included replies to an explicitly submitted paired draft',async s=>{
     await s.chat(); const url=s.page.url();
     for (let i=1;i<=3;i++) await s.send('Workout tracker question '+i, 'Included reply '+i+'.');
-    await s.page.getByText(/You’ve used today’s free replies/).waitFor();
+    await s.page.getByText(/Keep going with your ChatGPT, Claude or Grok plan, or your API key/).waitFor();
     const draft='Jesse, which retention event should we measure next?';
     await s.composer.fill(draft); await s.button('Send').click();
     await s.page.getByRole('dialog').waitFor(); await s.pair();
