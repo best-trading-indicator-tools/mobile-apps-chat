@@ -1,0 +1,87 @@
+{
+  "day": "2026-11-20",
+  "askedAt": "2026-11-21T06:02:00Z",
+  "grok": "answered",
+  "note": "Grok on X (Auto) thought for about 1.5 minutes and returned 9 posts; no follow-up needed (9 >= 5). All 9 verified through the FxTwitter mirror as real status URLs by the named authors, created on 2026-11-20 UTC (the handle-based mirror path returned 404 for all; the handle-less /status/<id> path worked). Grok called the day's volume of high-engagement tactical posts limited.",
+  "candidates": [
+    {
+      "url": "https://x.com/alexishedley_/status/2123793560545706439",
+      "author": "@alexishedley_",
+      "verdict": "filed",
+      "reason": "Master thread indexing Playkit's UGC posts. Filed Alexis's own linked posts not yet in the library (Nov 3 research process with the Parrot case, Aug 10 30-day setup, Aug 25 anti-shadowban checks, Oct 29 kill-or-keep rules) as two notes with two visuals. The 0.3%/64.6%/5 x 100K points duplicate Holly Frick's note and were not repeated; linked Julia Pintar posts already filed. Paid creator comment bounty not imported (undisclosed endorsement). Warm-up context-dependent with David Attias and yanme; test proposed. Conflict of interest: sells UGC services.",
+      "gate": "results:Parrot 52M+ views, 90K downloads, $1.33 CPI (Nov 3 post); Playkit 1.5B views, 14M downloads (this thread), self-reported",
+      "noteIds": [
+        "alexis-hedley-ugc-research-process-parrot-2026-11-20",
+        "alexis-hedley-shadowban-check-kill-rules-2026-11-20"
+      ]
+    },
+    {
+      "url": "https://x.com/PhilipPages/status/2123879438916243887",
+      "author": "@PhilipPages",
+      "verdict": "filed",
+      "reason": "Channel-by-channel breakdown of a bootstrapped B2B SaaS: LinkedIn organic best, boost organic winners on LinkedIn/X, Facebook ads zero qualified leads, outbound deprioritized, SEO supplementary, Stripe App Store minor, moving from sales-led to self-serve. Context-dependent with Saurav (SalesRobot), whose outbound worked; test proposed.",
+      "gate": "revenue:$1M ARR for Redux (this post), self-reported",
+      "noteIds": [
+        "philip-pages-redux-b2b-saas-channels-1m-arr-2026-11-20"
+      ]
+    },
+    {
+      "url": "https://x.com/consumerxai/status/2123801301465333968",
+      "author": "@consumerxai",
+      "verdict": "filed",
+      "reason": "X article on pre-launch UGC pointing to a waitlist or Play pre-registration, with angle/hook/format planning and daily kill thresholds. First pre-launch UGC note in the library; no conflict found. Low engagement (221 views) but concrete and new. Ends in a service pitch.",
+      "gate": "results:Flamme 50M+ organic views, 200K+ users on $0 paid; client edtech 3M views and 20K pre-registrations (this article), self-reported",
+      "noteIds": [
+        "an-nayal-pre-launch-ugc-waitlist-2026-11-20"
+      ]
+    },
+    {
+      "url": "https://x.com/jonnyscales/status/2123822947143967162",
+      "author": "@jonnyscales",
+      "verdict": "duplicate",
+      "reason": "A folder tree of UGC program functions with no new numbers or rules; covered by Julia Pintar's UGC 101 notes (https://x.com/juliapintar/status/2118746247960084835) and Jonny's earlier hook-testing note (https://x.com/jonnyscales/status/2122696886683341247).",
+      "gate": "results:$8.5M ARR added for client apps (earlier article, already logged Nov 17)",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/treg_ai/status/2123733950308974993",
+      "author": "@treg_ai",
+      "verdict": "rejected",
+      "reason": "no own results: product launch for a competitor-ad research skill (pure product promo).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/JustinasRoland0/status/2123734453239554402",
+      "author": "@JustinasRoland0",
+      "verdict": "rejected",
+      "reason": "no own results: count of Setapp's Meta ads pulled with the tool above; another company's ads and a tool mention.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/sushilwtf/status/2123829094853099904",
+      "author": "@sushilwtf",
+      "verdict": "rejected",
+      "reason": "no own results: one-line claim about another company's attribution API revenue.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/polarbeargrowth/status/2123637401964957792",
+      "author": "@polarbeargrowth",
+      "verdict": "rejected",
+      "reason": "no own results: aggregator restating a web-to-app funnel idea (h/t another author).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/jakecastilloooo/status/2123835262585192944",
+      "author": "@jakecastilloooo",
+      "verdict": "rejected",
+      "reason": "Removal request of November 4, 2026; not extended.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}

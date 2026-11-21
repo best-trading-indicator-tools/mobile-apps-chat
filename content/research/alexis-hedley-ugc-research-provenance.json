@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-21",
+ "label": "shared general knowledge / UGC / research process, account restrictions and kill rules",
+ "requestedBy": "Daily Grok marketing intake for 2026-11-20 (docs/grok-marketing-daily.md).",
+ "author": {
+  "name": "Alexis Hedley",
+  "handle": "@alexishedley_",
+  "profile": "https://x.com/alexishedley_",
+  "description": "Head of Campaigns at Playkit (UGC agency); building ugctrackr.com."
+ },
+ "coverage": "Master thread https://x.com/alexishedley_/status/2123793560545706439 (Nov 20, 2026) and the linked posts 2117617839867642220, 2086814832444182759, 2092269481296867545 and 2115830155113365927 read via the FxTwitter mirror. Not saved: the anti-shadowban post's image (a creator's TikTok grid with third-party faces).",
+ "notes": [
+  "alexis-hedley-ugc-research-process-parrot-2026-11-20",
+  "alexis-hedley-shadowban-check-kill-rules-2026-11-20"
+ ],
+ "assets": [
+  {
+   "visualId": "alexis-hedley-parrot-campaign-results",
+   "sourcePost": "https://x.com/alexishedley_/status/2117617839867642220",
+   "originalFile": "https://pbs.twimg.com/media/HWNKM6wXgAAiTdF.jpg?name=orig",
+   "originalSha256": "7439015bd9352cc7f242c355d3364f28899472d509a3dcb044b72c6467d98c98",
+   "path": "public/research/alexis-hedley-ugc-research/parrot-campaign-results.webp",
+   "width": 1120,
+   "height": 410,
+   "savedSha256": "8359f7ee51a61822a5f3d92bf567b18ee00bf17da4984908c713fe4c7e2b2275",
+   "decodedPixelsSha256": "09093e28dcb42b449c9918dece3358a70b6615d99726d5ce12e3207d213b9e1c",
+   "transformation": "Original 1120x1650 JPEG cropped to the top 410 px (app header and the five stats) to drop six creator video thumbnails (third-party faces). Losslessly encoded to WebP; decoded pixels verified identical to the crop. No AI cleanup.",
+   "visualReview": "Inspected after saving: Parrot header and all five stats (10 creators, 120 day campaign, 52M+ views, 90k downloads, $1.33 CPI) legible; no faces.",
+   "reviewed": true
+  },
+  {
+   "visualId": "alexis-hedley-playkit-daily-views-dashboard",
+   "sourcePost": "https://x.com/alexishedley_/status/2123793560545706439",
+   "originalFile": "https://pbs.twimg.com/media/HXk6_E4W4AE8aTy.jpg?name=orig",
+   "originalSha256": "7030a57485a30b187d37eeb4e0622ff8daa69a770a4c6cf7a124c3f29acb8120",
+   "path": "public/research/alexis-hedley-ugc-research/playkit-daily-views-dashboard.webp",
+   "width": 2220,
+   "height": 1578,
+   "savedSha256": "9cb954488438d3a081676d7fa01cd967c6d526d947ed0bb686713fc41c9bf013",
+   "decodedPixelsSha256": "4b702ff9d87a0724a06178c1f166d08feef9fa025b51769630a0005baddaf73f",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+   "visualReview": "Inspected: totals (28,063 videos, 329,756,555 views, likes, shares, saves, 8.61% engagement, 11,834 average views), the Daily Views Aggregate axis and Jan to Nov dates legible; no faces or webcam.",
+   "reviewed": true
+  }
+ ]
+}

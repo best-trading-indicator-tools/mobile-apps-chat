@@ -24662,5 +24662,254 @@
     "application": "Sauce synthesis: For a founder: one Story set per day or two, built as hook, open loop, one useful tip, and a reply or keyword ask; polls as a cheap way to learn what the audience uses. Measure replies and DMs per Story view, not views alone.",
     "limits": "His routine and self-reported counts, no conversion data. Adam Mosseri (November 17, 2026) calls \"comment a word and I'll DM you\" \"a little bit of an engagement hack. I don't love it, but it definitely does work right now\", so expect it to work only until Instagram changes it. Complementary: Martin Wang's reach Reels versus occasional lead Reels with a keyword, Briar Cochran's bridge from a problem loop to an offer. Zach sells content services and coaching: his bio says he manages 40+ personal brands, many Reels end with a comment keyword for his DM funnel, and he promotes a course waitlist, a free \"Yap College\" community and earlier a realtor social-media service. Shared third-party research, not the selected mentor's experience.",
     "visuals": []
+  },
+  {
+    "id": "alexis-hedley-ugc-research-process-parrot-2026-11-20",
+    "title": "Alexis Hedley (Playkit): research UGC videos from App Store reviews to 3 hook versions (Parrot: 52M+ views, 90K downloads, $1.33 CPI) and set up a UGC program in 30 days",
+    "author": "Alexis Hedley (@alexishedley_), Head of Campaigns at Playkit (UGC agency for consumer apps)",
+    "url": "https://x.com/alexishedley_/status/2117617839867642220",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-03",
+    "checkedAt": "2026-11-21",
+    "topics": [
+      "ugc research",
+      "ugc videos",
+      "what to film",
+      "research",
+      "app store reviews",
+      "star feature",
+      "video breakdown",
+      "hook versions",
+      "ugc program",
+      "first month",
+      "set up",
+      "zero creators",
+      "recruit creators",
+      "paid trial",
+      "alexis hedley",
+      "playkit",
+      "parrot",
+      "cpi"
+    ],
+    "activationTopics": [
+      "hedley",
+      "parrot",
+      "reviews",
+      "star",
+      "marketplaces"
+    ],
+    "activationPhrases": [
+      "star feature",
+      "research what ugc",
+      "research ugc",
+      "ugc research",
+      "before we film",
+      "zero creators",
+      "ugc program",
+      "first ugc program",
+      "app store reviews"
+    ],
+    "coverage": "Nov 20, 2026 master thread (https://x.com/alexishedley_/status/2123793560545706439) and its linked Alexis posts of Nov 3 (research, Parrot card) and Aug 10, 2026 (https://x.com/alexishedley_/status/2086814832444182759, 30-day playbook), read via FxTwitter on 2026-11-21. Linked Julia Pintar and Holly Frick posts are already filed.",
+    "summary": "Results (self-reported): Playkit claims 1.5B views and 14M downloads for consumer apps in 24 months; Parrot (language app): 10 creators, 120 days, 52M+ views, 90K downloads, $1.33 CPI. Research before filming: 1) mine App Store reviews (\"I downloaded this because...\") for the top 3 problems and check onboarding data for the features new users use; pick one problem and its feature. 2) Search that problem on TikTok and save organically engaging videos. 3) Three folders: direct competitors, products sharing your star feature in other categories (Parrot swipes, so TikTok itself), unrelated viral videos. 4) Break down 5 winners: opening line, first 3 seconds on screen, the problem or feeling, when the product appears. 5) Film 3 versions of the best format with new hooks; track views, comments, downloads. Biggest mistake: researching only your category. 30-day setup: list everything tried, flops included; 2-3 star features; one goal (\"1,000 views and 1,000 downloads over a million views and nothing\"); lock formats before week one, e.g. 10 creators, 15 videos a week, ~70% talking video; briefs with on-screen text, verbal hook, talking points, a reference; recruit by posting on TikTok that you are hiring, not marketplaces; a paid trial week recreating proven formats; keep creators close with updates and shoutouts.",
+    "application": "Sauce synthesis: pull 3 problems from reviews, build the 3-folder reference set, break down 5 winners and test one format with 3 hooks, judged on downloads. Proposals, not measured results.",
+    "limits": "Self-reported agency results, no attribution method shown; Alexis sells UGC services (Playkit), a conflict of interest. Complementary to Julia Pintar (https://x.com/juliapintar/status/2118746247960084835), Victor Guo (https://x.com/victorgu0/status/2117693795076854052) and Daniel Kwon (https://x.com/dantioxidants/status/2123137893246107976); context-dependent with Holly Frick's weekly mix (https://x.com/hollyfrick_/status/2123431173107954079), same agency. Proposed test: creators recruited from your own TikTok post vs a marketplace, metric share still posting after the trial week. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "alexis-hedley-parrot-campaign-results",
+        "title": "Playkit case card: Parrot, 10 creators, 120 days, 52M+ views, 90K downloads, $1.33 CPI",
+        "url": "https://gimmethesauce.com/research/alexis-hedley-ugc-research/parrot-campaign-results.webp",
+        "basis": "self-reported",
+        "topics": [
+          "ugc results",
+          "cost per install",
+          "parrot",
+          "language learning app"
+        ],
+        "caption": "Alexis Hedley (Playkit): Parrot, 10 creators, 120 days, 52M+ views, 90K downloads, $1.33 CPI. Agency-reported; creator thumbnails cropped out.",
+        "publisher": "Alexis Hedley",
+        "speaker": "Alexis Hedley",
+        "stage": "acquisition",
+        "kind": "case-result",
+        "metrics": [
+          "52M+ views",
+          "90K downloads",
+          "$1.33 CPI"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alexis-hedley-shadowban-check-kill-rules-2026-11-20",
+    "title": "Alexis Hedley (Playkit): is it a shadowban? The 3-check test, account warm-up, and when to kill a UGC creator account",
+    "author": "Alexis Hedley (@alexishedley_), Head of Campaigns at Playkit (UGC agency for consumer apps)",
+    "url": "https://x.com/alexishedley_/status/2092269481296867545",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-08-25",
+    "checkedAt": "2026-11-21",
+    "topics": [
+      "shadowban",
+      "shadowbanned",
+      "tiktok restriction",
+      "no views",
+      "new tiktok account",
+      "warm-up",
+      "kill",
+      "creator account",
+      "ugc accounts",
+      "views",
+      "attribution",
+      "alexis hedley",
+      "playkit"
+    ],
+    "activationTopics": [
+      "hedley",
+      "shadowban",
+      "shadowbanned",
+      "restriction",
+      "restricted",
+      "warmup"
+    ],
+    "activationPhrases": [
+      "add to story",
+      "for you feed traffic",
+      "abnormal interaction",
+      "kill a ugc",
+      "creator account",
+      "warm up",
+      "is it a shadowban"
+    ],
+    "coverage": "From the Nov 20, 2026 master thread (https://x.com/alexishedley_/status/2123793560545706439): the Aug 25, 2026 anti-shadowban post and the Oct 29, 2026 rules (https://x.com/alexishedley_/status/2115830155113365927), read via FxTwitter on 2026-11-21; its 0.3% and 5 x 100K points are already in Holly Frick's note.",
+    "summary": "Scale (self-reported): 100+ creators on new accounts daily; the dashboard shows 28,063 videos and 329.8M views this year. Expect 200+ views per video in 24 h; a recent violation or a brand-new account is not a shadowban. Alexis says 9 in 10 \"shadowbans\" are recoverable suppression; a hidden account restriction (\"Abnormal Interaction Behaviors\", since about March 2026) needs Support. 3-check test: For You traffic ~0% on all new videos, no \"Add to Story\" button, Promote rejected instantly; all three = appeal. Otherwise fix: posting too soon, a flagged caption keyword, copyrighted audio, the same edit across accounts, 3-5 posts a day on a new account. Warm-up: one new account per creator per app; days 1-3 no posts, scroll the niche 1-2 h, 20-30 likes, 3-5 real comments, 5-10 follows, confirm email, 2FA; days 3-4 one broad niche video, then one campaign video a day. Kill or keep: 10-15 videos per account; comments or 5-10K views = keep; no video over 1K views = kill. Over 10K views, ask: which pain hit, right audience, did product context hurt reach. Match view spikes to attribution over 72 h. Views but no visits = fix the UGC; visits but no conversions = fix onboarding.",
+    "application": "Sauce synthesis: run the 3 checks before calling a shadowban, warm new accounts, judge each after 10-15 videos. Alexis's thresholds, not platform rules.",
+    "limits": "Self-reported agency practice; the restriction label and the 3 checks are Alexis's observations, not TikTok documentation. Not imported: Playkit's paid creator comment bounty from personal accounts, an undisclosed endorsement the library excludes (Julia Pintar, https://x.com/juliapintar/status/2118746247960084835). Context-dependent warm-up: David Attias calls a fixed warm-up a heuristic (https://x.com/david_attisaas/status/2093595254633140694); yanme says 3 days worked (https://x.com/wbyanme/status/2109562886037364920). Proposed test: no warm-up vs 3-day warm-up, metric median views of the first 5 posts. Alexis sells UGC services. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "alexis-hedley-playkit-daily-views-dashboard",
+        "title": "Playkit campaign dashboard: 28,063 videos, 329.8M views, daily views Jan to Nov",
+        "url": "https://gimmethesauce.com/research/alexis-hedley-ugc-research/playkit-daily-views-dashboard.webp",
+        "basis": "self-reported",
+        "topics": [
+          "ugc results",
+          "daily views",
+          "ugc volume",
+          "viral spikes"
+        ],
+        "caption": "Alexis Hedley (Playkit): tracker screenshot, 28,063 videos, 329,756,555 views, 11,834 average, daily views January to November. Agency-reported, apps unnamed.",
+        "publisher": "Alexis Hedley",
+        "speaker": "Alexis Hedley",
+        "stage": "acquisition",
+        "kind": "dashboard",
+        "metrics": [
+          "28,063 videos",
+          "329.8M views",
+          "11,834 average views"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "an-nayal-pre-launch-ugc-waitlist-2026-11-20",
+    "title": "An Nayal (Agniverse): start UGC before your app launches, pointing to a waitlist or pre-registration (edtech: 3M views, 20K pre-registrations)",
+    "author": "An Nayal (@consumerxai), co-founder of Agniverse Media (pre-launch UGC); built the app Flamme (sold to Arya)",
+    "url": "https://x.com/consumerxai/status/2123801301465333968",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-20",
+    "checkedAt": "2026-11-21",
+    "topics": [
+      "pre-launch",
+      "before launch",
+      "launch",
+      "launches",
+      "live",
+      "ugc",
+      "waitlist",
+      "pre-registration",
+      "formats",
+      "demo",
+      "store",
+      "creators",
+      "an nayal",
+      "flamme"
+    ],
+    "activationTopics": [
+      "prelaunch",
+      "waitlist",
+      "preregistration",
+      "nayal",
+      "flamme"
+    ],
+    "activationPhrases": [
+      "pre launch",
+      "before launch",
+      "before it s live",
+      "before the app is live",
+      "before my app is live",
+      "app launches in",
+      "before my app launches",
+      "nothing to demo",
+      "before my app is in the store",
+      "pre registration",
+      "pre order",
+      "build a waitlist"
+    ],
+    "coverage": "Full X article read via FxTwitter on 2026-11-21; its images are a cover and a promo banner, not saved.",
+    "summary": "Results (self-reported): their own app Flamme reached 50M+ organic views and 200K+ users on $0 paid and was sold; unnamed clients: edtech 3M views and 20K pre-registrations before launch, health 9M views with D30 retention up 9 points, travel 22M views. Starting UGC at launch means launching to an empty chart; start before and send viewers to a waitlist or pre-registration. Why: strong first days help ranking, hooks are tested before launch, comments show who wants it. Plan angle (who, what situation), hooks, formats; on Flamme the angle long-distance couples, hook \"my partner doesn't reply in the morning\", shot as talking head, demo, slideshow and text video. With nothing to demo, slideshows and text-heavy videos need nothing from the app; brief creators on the problem and tease the fix. Destination: Google Play pre-registration, iOS pre-order or a one-field waitlist. Post the first hooks yourself from a fresh account before paying anyone. Plan: 2 angles x 3-5 hooks, 3-5 creators posting daily for two weeks, 5-10 videos per hook; judge daily: under 1,000 views retire, 1,000-5,000 change, past 5,000-10,000 add creators. Reply to comments; email each sign-up \"what made you sign up?\"; creators post again on launch day as the waitlist gets the link. Measure pre-registrations, launch-day installs, D30.",
+    "application": "Sauce synthesis: weeks before launch, open a waitlist or pre-registration and test hooks there. Proposals, not measured results.",
+    "limits": "Self-reported, clients unnamed, no waitlist-to-install data; the article ends in an Agniverse pitch. Complementary to Matt Epstein's pre-launch research (https://x.com/mattepstein/status/2066664675542999369) and Tibo's waitlist (https://www.tmaker.io/blog/0-to-15-000/mo-in-36-hours); thresholds fit Alexis Hedley's under-1K kill rule (https://x.com/alexishedley_/status/2115830155113365927). No conflict found. Proposed test: waitlist sign-ups to launch-week installs and D30 vs organic installs. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "philip-pages-redux-b2b-saas-channels-1m-arr-2026-11-20",
+    "title": "Philip Pages (Redux): bootstrapped B2B SaaS to $1M ARR, LinkedIn organic then boost winners, Facebook ads zero qualified leads, outbound deprioritized, moving to self-serve",
+    "author": "Philip Pages (@PhilipPages), founder of Redux Payments (failed-payment recovery for Stripe Billing)",
+    "url": "https://x.com/PhilipPages/status/2123879438916243887",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-20",
+    "checkedAt": "2026-11-21",
+    "topics": [
+      "b2b saas",
+      "bootstrapped",
+      "founder",
+      "linkedin",
+      "linkedin content",
+      "linkedin ads",
+      "facebook ads",
+      "boost posts",
+      "outbound",
+      "seo",
+      "self-serve",
+      "sales-led",
+      "philip pages",
+      "redux"
+    ],
+    "activationTopics": [
+      "redux",
+      "linkedin",
+      "outbound",
+      "boost",
+      "boosting",
+      "sdr",
+      "sdrs",
+      "selfie",
+      "selfies"
+    ],
+    "activationPhrases": [
+      "linkedin content",
+      "linkedin ads",
+      "facebook ads for b2b",
+      "b2b saas",
+      "stripe app store",
+      "sales-led",
+      "self-serve"
+    ],
+    "coverage": "Full post read via FxTwitter on 2026-11-21; no images.",
+    "summary": "Philip reports bootstrapping Redux to $1M ARR (self-reported) with 350+ LinkedIn posts, a 3-person outbound team and ads on 3 platforms. LinkedIn organic: best channel; 3.7M impressions, helped close \"9 figure brands\"; best posts revealed the blind spot and answered the objection \"isn't Stripe already doing this?\"; a trust game where selfies work. Outbound: 1 researcher (Stripe Billing users are hard to find) and 2 SDRs on LinkedIn, email and calls; not enough, now deprioritized. Paid: on LinkedIn and X, boost posts that already won organically (\"organic helped find the winners, paid boosted\"), solid; Facebook ads to a qualification call brought zero qualified leads, read as a get-rich-quick offer, so closed. SEO/AEO: low volume, supplementary; bottom-of-funnel, \"Best X\" and competitor comparisons. Stripe App Store: some customers, not like Shopify's. Next: more founder content on X and LinkedIn with open ARR; the big mistake was pure sales-led (every user booked a call); they shipped self-serve so signups see recoverable revenue and go live without sales, demos optional.",
+    "application": "Sauce synthesis: for a B2B SaaS, find winning founder posts that answer the main objection, then boost those; treat broad Facebook funnels as unproven for this buyer; let users see value before a call. Proposals.",
+    "limits": "Self-reported, one B2B SaaS with an enterprise buyer; no per-channel CAC. Context-dependent with Saurav (SalesRobot), whose outbound worked for an SMB tool (https://x.com/saguppa/status/2123302757562294383): it depends on how findable the buyer is. Complementary to Thomas Petit on paid behind proven organic (https://x.com/Thomasbcn/status/2117314082155925790) and Rob Hoffman on comparison pages (https://www.youtube.com/watch?v=mPeQxVCunPU). Proposed test: boost the top 3 organic LinkedIn posts vs new ad creative at equal spend for 4 weeks, metric qualified meetings per $1,000. Not a Sauce mentor's own experience.",
+    "visuals": []
   }
 ]

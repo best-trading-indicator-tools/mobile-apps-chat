@@ -3106,6 +3106,70 @@
         "question": "How should I use Instagram Stories to get leads?",
         "guidance": "Zach Rance: four frames posted together (ICP callout or hot take, open loop, value, comment-keyword call to action), and daily audience polls to lift Story views.",
         "answerBoundary": "His routine; Mosseri calls comment-keyword DMs an engagement hack that works for now."
+      },
+      {
+        "sourceId": "alexis-hedley-ugc-research-process-parrot-2026-11-20",
+        "sourceUrl": "https://x.com/alexishedley_/status/2117617839867642220",
+        "sourceTitle": "Alexis Hedley (Playkit): TikTok UGC research from App Store reviews to 3 hook versions (Parrot: 52M+ views, 90K downloads, $1.33 CPI) and a 30-day program setup",
+        "question": "How should I research what UGC videos to make for my app before we film anything?",
+        "guidance": "Use Alexis Hedley's process: pull the top 3 problems from App Store reviews and onboarding data, search that problem on TikTok, save videos in 3 folders (direct competitors, products sharing your star feature in other categories, unrelated viral videos), break down 5 winners (opening line, first 3 seconds, problem, when the product appears), then film 3 hook versions of the best format.",
+        "answerBoundary": "Agency process, self-reported Parrot result (52M+ views, 90K downloads, $1.33 CPI); Alexis sells UGC services."
+      },
+      {
+        "sourceId": "alexis-hedley-ugc-research-process-parrot-2026-11-20",
+        "sourceUrl": "https://x.com/alexishedley_/status/2117617839867642220",
+        "sourceTitle": "Alexis Hedley (Playkit): TikTok UGC research from App Store reviews to 3 hook versions (Parrot: 52M+ views, 90K downloads, $1.33 CPI) and a 30-day program setup",
+        "question": "We have zero creators. How do we set up a UGC program in the first month?",
+        "guidance": "Give Alexis Hedley's 30-day setup: pick 2-3 star features and one goal, lock formats before week one (e.g. 10 creators, 15 videos a week, about 70% talking video), write briefs with on-screen text, verbal hook, talking points and a reference, recruit by posting on TikTok that you're hiring rather than marketplaces, and run a paid trial week recreating proven formats.",
+        "answerBoundary": "Alexis Hedley's agency preferences, not tested benchmarks."
+      },
+      {
+        "sourceId": "alexis-hedley-shadowban-check-kill-rules-2026-11-20",
+        "sourceUrl": "https://x.com/alexishedley_/status/2092269481296867545",
+        "sourceTitle": "Alexis Hedley (Playkit): the 3-check test for a real TikTok restriction, warm-up, and kill-or-keep rules for UGC accounts",
+        "question": "My new TikTok account gets almost no views. Is it shadowbanned?",
+        "guidance": "Use Alexis Hedley's checks: expect 200+ views in 24 hours; a real account restriction shows all three of ~0% For You traffic on new videos, no Add to Story button, and Promote rejected instantly (appeal through Support); otherwise work the fixable list (posting too soon, flagged caption keyword, copyrighted audio, duplicate edits, 3-5 posts a day on a new account) and warm the account up.",
+        "answerBoundary": "Alexis Hedley's observations, not TikTok documentation; self-reported agency practice."
+      },
+      {
+        "sourceId": "alexis-hedley-shadowban-check-kill-rules-2026-11-20",
+        "sourceUrl": "https://x.com/alexishedley_/status/2092269481296867545",
+        "sourceTitle": "Alexis Hedley (Playkit): the 3-check test for a real TikTok restriction, warm-up, and kill-or-keep rules for UGC accounts",
+        "question": "When should we kill a UGC creator account that isn't getting views?",
+        "guidance": "Cite Alexis Hedley: give each account 10-15 videos across formats; comments or 5-10K views means keep going; if no video on the account clears 1,000 views, kill it. Ask four questions of every video over 10K and match view spikes to attribution over 72 hours.",
+        "answerBoundary": "Agency thresholds from Playkit, self-reported, not platform rules."
+      },
+      {
+        "sourceId": "an-nayal-pre-launch-ugc-waitlist-2026-11-20",
+        "sourceUrl": "https://x.com/consumerxai/status/2123801301465333968",
+        "sourceTitle": "An Nayal (Agniverse): pre-launch UGC to a waitlist or Play pre-registration (edtech: 3M views, 20K pre-registrations before launch)",
+        "question": "My app launches in six weeks. Should we start UGC before it's live?",
+        "guidance": "Use An Nayal's pre-launch playbook: point creator videos to a one-field waitlist or Google Play pre-registration (iOS pre-order), plan angle, hooks and formats, test 2 angles x 3-5 hooks with 3-5 creators posting daily for two weeks, retire hooks under 1,000 views, change those at 1,000-5,000, scale past 5,000-10,000, and have creators post again on launch day. An Nayal's edtech client got 3M views and 20K pre-registrations.",
+        "answerBoundary": "Self-reported, client unnamed, no waitlist-to-install data; An Nayal sells the service."
+      },
+      {
+        "sourceId": "an-nayal-pre-launch-ugc-waitlist-2026-11-20",
+        "sourceUrl": "https://x.com/consumerxai/status/2123801301465333968",
+        "sourceTitle": "An Nayal (Agniverse): pre-launch UGC to a waitlist or Play pre-registration (edtech: 3M views, 20K pre-registrations before launch)",
+        "question": "What UGC formats work before my app is in the store, when there's nothing to demo?",
+        "guidance": "Cite An Nayal: slideshows and text-heavy videos need nothing from the app; brief creators on the problem and tease the fix; measure pre-registrations, then launch-day installs and 30-day retention.",
+        "answerBoundary": "One agency's pre-launch practice, self-reported; no install data."
+      },
+      {
+        "sourceId": "philip-pages-redux-b2b-saas-channels-1m-arr-2026-11-20",
+        "sourceUrl": "https://x.com/PhilipPages/status/2123879438916243887",
+        "sourceTitle": "Philip Pages (Redux): bootstrapped B2B SaaS to $1M ARR, LinkedIn organic then boost winners, Facebook ads zero qualified leads, outbound deprioritized, moving to self-serve",
+        "question": "Should my B2B SaaS run Facebook ads or LinkedIn ads?",
+        "guidance": "Cite Philip Pages (Redux, $1M ARR self-reported): Facebook ads to a qualification funnel brought zero qualified leads (mainstream feeds read it as get-rich-quick), while LinkedIn and X worked when they boosted organic posts that had already won.",
+        "answerBoundary": "One B2B SaaS with an enterprise payments buyer; no CAC numbers."
+      },
+      {
+        "sourceId": "philip-pages-redux-b2b-saas-channels-1m-arr-2026-11-20",
+        "sourceUrl": "https://x.com/PhilipPages/status/2123879438916243887",
+        "sourceTitle": "Philip Pages (Redux): bootstrapped B2B SaaS to $1M ARR, LinkedIn organic then boost winners, Facebook ads zero qualified leads, outbound deprioritized, moving to self-serve",
+        "question": "What kind of LinkedIn content works for a bootstrapped B2B SaaS founder?",
+        "guidance": "Cite Philip Pages: 350+ posts, 3.7M impressions; the best posts revealed the blind spot and answered the main objection (\"isn't Stripe already doing this?\"); it's a trust game and selfies work; then boost the winners with paid.",
+        "answerBoundary": "Self-reported by a single B2B SaaS company; no per-channel CAC."
       }
     ]
   },

@@ -35,7 +35,7 @@ cp /Users/dave/sauce/.env.local "$WT/.env.local"   # DeepSeek key for the answer
 
 For every URL Grok gave:
 
-1. Keep it only if it is a real status URL with a 19-digit ID, published on `DAY` or within the 48 hours before it, by the author Grok named. Check the date through the FxTwitter mirror (`https://api.fxtwitter.com/<handle>/status/<id>`). Drop Grok links, profile pages, aggregators and screenshots of other people's posts.
+1. Keep it only if it is a real status URL with a 19-digit ID, published on `DAY` or within the 48 hours before it, by the author Grok named. Check the date through the FxTwitter mirror (`https://api.fxtwitter.com/<handle>/status/<id>`). If that path returns 404 for fresh posts, use the handle-less path `https://api.fxtwitter.com/status/<id>` (and `https://api.fxtwitter.com/2/conversation/<id>` for a whole thread); on November 21, 2026 the handle path failed for every post from the day before while these worked. Drop Grok links, profile pages, aggregators and screenshots of other people's posts.
 2. Drop duplicates. Remove a candidate whose canonical URL, or a quoted original, is already in `content/research/marketing-knowledge.json`, `content/founders/*/library.json`, `content/research/source-inbox.json`, `content/research/product-cases.json` or an earlier `docs/grok-marketing-leads/*.json`. Matching a title is not enough; compare URLs and status IDs.
 3. Apply Dave's author gate (November 17, updated November 18, 2026): only mentors and people who report results of their own count. Keep a post only if one of these holds:
    - **Mentor:** the author is on the roster (`content/roster.json`, by X handle or name).

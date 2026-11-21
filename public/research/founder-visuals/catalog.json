@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-20",
-  "count": 272,
+  "reviewedAt": "2026-11-21",
+  "count": 274,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -12626,6 +12626,152 @@
           "stage": "acquisition",
           "kind": "framework",
           "decision": "Find the words and sentences to cut before posting a talking-head video."
+        }
+      ]
+    },
+    {
+      "id": "alexis-hedley-ugc-research-process-parrot-2026-11-20",
+      "title": "Alexis Hedley (Playkit): research UGC videos from App Store reviews to 3 hook versions (Parrot: 52M+ views, 90K downloads, $1.33 CPI) and set up a UGC program in 30 days",
+      "author": "Alexis Hedley (@alexishedley_), Head of Campaigns at Playkit (UGC agency for consumer apps)",
+      "url": "https://x.com/alexishedley_/status/2117617839867642220",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-03",
+      "checkedAt": "2026-11-21",
+      "topics": [
+        "ugc research",
+        "ugc videos",
+        "what to film",
+        "research",
+        "app store reviews",
+        "star feature",
+        "video breakdown",
+        "hook versions",
+        "ugc program",
+        "first month",
+        "set up",
+        "zero creators",
+        "recruit creators",
+        "paid trial",
+        "alexis hedley",
+        "playkit",
+        "parrot",
+        "cpi"
+      ],
+      "activationTopics": [
+        "hedley",
+        "parrot",
+        "reviews",
+        "star",
+        "marketplaces"
+      ],
+      "activationPhrases": [
+        "star feature",
+        "research what ugc",
+        "research ugc",
+        "ugc research",
+        "before we film",
+        "zero creators",
+        "ugc program",
+        "first ugc program",
+        "app store reviews"
+      ],
+      "coverage": "Nov 20, 2026 master thread (https://x.com/alexishedley_/status/2123793560545706439) and its linked Alexis posts of Nov 3 (research, Parrot card) and Aug 10, 2026 (https://x.com/alexishedley_/status/2086814832444182759, 30-day playbook), read via FxTwitter on 2026-11-21. Linked Julia Pintar and Holly Frick posts are already filed.",
+      "summary": "Results (self-reported): Playkit claims 1.5B views and 14M downloads for consumer apps in 24 months; Parrot (language app): 10 creators, 120 days, 52M+ views, 90K downloads, $1.33 CPI. Research before filming: 1) mine App Store reviews (\"I downloaded this because...\") for the top 3 problems and check onboarding data for the features new users use; pick one problem and its feature. 2) Search that problem on TikTok and save organically engaging videos. 3) Three folders: direct competitors, products sharing your star feature in other categories (Parrot swipes, so TikTok itself), unrelated viral videos. 4) Break down 5 winners: opening line, first 3 seconds on screen, the problem or feeling, when the product appears. 5) Film 3 versions of the best format with new hooks; track views, comments, downloads. Biggest mistake: researching only your category. 30-day setup: list everything tried, flops included; 2-3 star features; one goal (\"1,000 views and 1,000 downloads over a million views and nothing\"); lock formats before week one, e.g. 10 creators, 15 videos a week, ~70% talking video; briefs with on-screen text, verbal hook, talking points, a reference; recruit by posting on TikTok that you are hiring, not marketplaces; a paid trial week recreating proven formats; keep creators close with updates and shoutouts.",
+      "application": "Sauce synthesis: pull 3 problems from reviews, build the 3-folder reference set, break down 5 winners and test one format with 3 hooks, judged on downloads. Proposals, not measured results.",
+      "limits": "Self-reported agency results, no attribution method shown; Alexis sells UGC services (Playkit), a conflict of interest. Complementary to Julia Pintar (https://x.com/juliapintar/status/2118746247960084835), Victor Guo (https://x.com/victorgu0/status/2117693795076854052) and Daniel Kwon (https://x.com/dantioxidants/status/2123137893246107976); context-dependent with Holly Frick's weekly mix (https://x.com/hollyfrick_/status/2123431173107954079), same agency. Proposed test: creators recruited from your own TikTok post vs a marketplace, metric share still posting after the trial week. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "alexis-hedley-parrot-campaign-results",
+          "title": "Playkit case card: Parrot, 10 creators, 120 days, 52M+ views, 90K downloads, $1.33 CPI",
+          "url": "https://gimmethesauce.com/research/alexis-hedley-ugc-research/parrot-campaign-results.webp",
+          "basis": "self-reported",
+          "topics": [
+            "ugc results",
+            "cost per install",
+            "parrot",
+            "language learning app"
+          ],
+          "caption": "Alexis Hedley (Playkit): Parrot, 10 creators, 120 days, 52M+ views, 90K downloads, $1.33 CPI. Agency-reported; creator thumbnails cropped out.",
+          "publisher": "Alexis Hedley",
+          "speaker": "Alexis Hedley",
+          "stage": "acquisition",
+          "kind": "case-result",
+          "metrics": [
+            "52M+ views",
+            "90K downloads",
+            "$1.33 CPI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alexis-hedley-shadowban-check-kill-rules-2026-11-20",
+      "title": "Alexis Hedley (Playkit): is it a shadowban? The 3-check test, account warm-up, and when to kill a UGC creator account",
+      "author": "Alexis Hedley (@alexishedley_), Head of Campaigns at Playkit (UGC agency for consumer apps)",
+      "url": "https://x.com/alexishedley_/status/2092269481296867545",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-08-25",
+      "checkedAt": "2026-11-21",
+      "topics": [
+        "shadowban",
+        "shadowbanned",
+        "tiktok restriction",
+        "no views",
+        "new tiktok account",
+        "warm-up",
+        "kill",
+        "creator account",
+        "ugc accounts",
+        "views",
+        "attribution",
+        "alexis hedley",
+        "playkit"
+      ],
+      "activationTopics": [
+        "hedley",
+        "shadowban",
+        "shadowbanned",
+        "restriction",
+        "restricted",
+        "warmup"
+      ],
+      "activationPhrases": [
+        "add to story",
+        "for you feed traffic",
+        "abnormal interaction",
+        "kill a ugc",
+        "creator account",
+        "warm up",
+        "is it a shadowban"
+      ],
+      "coverage": "From the Nov 20, 2026 master thread (https://x.com/alexishedley_/status/2123793560545706439): the Aug 25, 2026 anti-shadowban post and the Oct 29, 2026 rules (https://x.com/alexishedley_/status/2115830155113365927), read via FxTwitter on 2026-11-21; its 0.3% and 5 x 100K points are already in Holly Frick's note.",
+      "summary": "Scale (self-reported): 100+ creators on new accounts daily; the dashboard shows 28,063 videos and 329.8M views this year. Expect 200+ views per video in 24 h; a recent violation or a brand-new account is not a shadowban. Alexis says 9 in 10 \"shadowbans\" are recoverable suppression; a hidden account restriction (\"Abnormal Interaction Behaviors\", since about March 2026) needs Support. 3-check test: For You traffic ~0% on all new videos, no \"Add to Story\" button, Promote rejected instantly; all three = appeal. Otherwise fix: posting too soon, a flagged caption keyword, copyrighted audio, the same edit across accounts, 3-5 posts a day on a new account. Warm-up: one new account per creator per app; days 1-3 no posts, scroll the niche 1-2 h, 20-30 likes, 3-5 real comments, 5-10 follows, confirm email, 2FA; days 3-4 one broad niche video, then one campaign video a day. Kill or keep: 10-15 videos per account; comments or 5-10K views = keep; no video over 1K views = kill. Over 10K views, ask: which pain hit, right audience, did product context hurt reach. Match view spikes to attribution over 72 h. Views but no visits = fix the UGC; visits but no conversions = fix onboarding.",
+      "application": "Sauce synthesis: run the 3 checks before calling a shadowban, warm new accounts, judge each after 10-15 videos. Alexis's thresholds, not platform rules.",
+      "limits": "Self-reported agency practice; the restriction label and the 3 checks are Alexis's observations, not TikTok documentation. Not imported: Playkit's paid creator comment bounty from personal accounts, an undisclosed endorsement the library excludes (Julia Pintar, https://x.com/juliapintar/status/2118746247960084835). Context-dependent warm-up: David Attias calls a fixed warm-up a heuristic (https://x.com/david_attisaas/status/2093595254633140694); yanme says 3 days worked (https://x.com/wbyanme/status/2109562886037364920). Proposed test: no warm-up vs 3-day warm-up, metric median views of the first 5 posts. Alexis sells UGC services. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "alexis-hedley-playkit-daily-views-dashboard",
+          "title": "Playkit campaign dashboard: 28,063 videos, 329.8M views, daily views Jan to Nov",
+          "url": "https://gimmethesauce.com/research/alexis-hedley-ugc-research/playkit-daily-views-dashboard.webp",
+          "basis": "self-reported",
+          "topics": [
+            "ugc results",
+            "daily views",
+            "ugc volume",
+            "viral spikes"
+          ],
+          "caption": "Alexis Hedley (Playkit): tracker screenshot, 28,063 videos, 329,756,555 views, 11,834 average, daily views January to November. Agency-reported, apps unnamed.",
+          "publisher": "Alexis Hedley",
+          "speaker": "Alexis Hedley",
+          "stage": "acquisition",
+          "kind": "dashboard",
+          "metrics": [
+            "28,063 videos",
+            "329.8M views",
+            "11,834 average views"
+          ]
         }
       ]
     },
