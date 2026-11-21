@@ -290,7 +290,7 @@
 .hk-primary:hover{background:#ff7d45}.hk-primary:disabled{opacity:.6;cursor:progress}.hk-primary:focus-visible{outline:2px solid #ffb08f;outline-offset:2px}
 
 /* The fan */
-.hk-stage{position:relative;height:440px;min-width:0}
+.hk-stage{position:relative;z-index:1;height:440px;min-width:0;overflow:hidden;margin-left:8px}
 .hk-fan{position:absolute;inset:0;perspective:1300px}
 .hk-fan>*,.hk-fan>.hk-card{position:absolute;left:54%;top:50%;width:176px;margin:0;transform-origin:center;animation:hk-deal .65s cubic-bezier(.2,.75,.2,1) both}
 .hk-fan .hk-card{box-shadow:0 18px 40px -18px #000}
