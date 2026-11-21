@@ -138,12 +138,15 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
 
     <section className="roast-sections">
       <div className="roast-section-head"><div><p className="roast-kicker">The roast</p><h3>Line by line</h3></div></div>
-      <div className="roast-cards">{result.sections.map(s => <div key={s.id} className="roast-card">
-        <div className="roast-card-top"><h4>{s.title}</h4><b className={`roast-mini roast-${tone(s.score * 10)}`}>{s.score}<small>/10</small></b></div>
-        <p>{s.roast}</p>
-        {s.fix && <p className="roast-fix"><span>Fix</span>{s.fix}</p>}
-        {s.sources.length > 0 && <p className="roast-cites">{s.sources.map(id => sourceById.get(id)).filter(Boolean).map(src => <a key={src!.id} href={src!.url} target="_blank" rel="noopener noreferrer" title={src!.title}>{src!.who}</a>)}</p>}
-      </div>)}</div>
+      <ol className="roast-lines">{result.sections.map(s => <li key={s.id} className={`roast-line roast-${tone(s.score * 10)}`}>
+        <div className="roast-line-score" aria-label={`${s.score} out of 10`}><b>{s.score}</b><i style={{ width: `${s.score * 10}%` }} /></div>
+        <div className="roast-line-body">
+          <h4>{s.title}</h4>
+          <p className="roast-punch">{s.roast}</p>
+          {s.fix && <p className="roast-do"><span aria-hidden="true">→</span>{s.fix}</p>}
+          {s.sources.length > 0 && <p className="roast-via">via {s.sources.map(id => sourceById.get(id)).filter((src, i, all) => !!src && all.findIndex(x => x?.who === src.who) === i).map((src, i) => <span key={src!.id}>{i ? ', ' : ''}<a href={src!.url} target="_blank" rel="noopener noreferrer" title={src!.title}>{src!.who}</a></span>)}</p>}
+        </div>
+      </li>)}</ol>
     </section>
 
     <section className="roast-actions" aria-label="What to do next">

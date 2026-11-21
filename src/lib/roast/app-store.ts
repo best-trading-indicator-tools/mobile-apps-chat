@@ -203,10 +203,10 @@ MENTOR AND RESEARCH NOTES (cite by id):
 ${sourcesForPrompt(sources)}
 
 Return JSON:
-{"slots":[{"slot":1,"headline":"<caption exactly as written, empty if none>","type":"benefit|feature|brand|social-proof|none","proof":bool,"verdict":"keep|tweak|replace","reason":"<why, and the replacement caption if tweak/replace>"}],
-"verdict":"<one savage-but-fair sentence about this listing>",
+{"slots":[{"slot":1,"headline":"<caption exactly as written, empty if none>","type":"benefit|feature|brand|social-proof|none","proof":bool,"verdict":"keep|tweak|replace","reason":"<max 18 words: why, plus the new caption if tweak/replace>"}],
+"verdict":"<one savage-but-fair sentence, max 20 words>",
 "leak":{"issue":"<the single biggest reason browsers don't download>","why":"<grounded in the reference set>","fix":"<exact change, with new copy>"},
-"sections":[${SECTIONS.map(s => `{"id":"${s.id}","score":0-10,"roast":"<1-2 sentences>","fix":"<1 concrete change${s.id === 'title' ? ', with a rewritten title and subtitle within 30 characters each' : ''}>","sources":["s1"]}`).join(',')}],
+"sections":[${SECTIONS.map(s => `{"id":"${s.id}","score":0-10,"roast":"<one punchline, max 15 words>","fix":"<one change, max 20 words${s.id === 'title' ? ', with a rewritten title and subtitle within 30 characters each' : ''}>","sources":["s1"]}`).join(',')}],
 "actions":{"fixNow":"<do today>","testNext":"<one product page or custom product page test, with the metric>","ignore":"<a tempting change that won't matter yet>"},
 "chatQuestion":"<the one question to ask the mentors next, first person>"}`;
   const cost = peerLoad.cost + callCost(model, estimateTokens(ROAST_STYLE + prompt(peers0), shotUrls.length), MAX_OUTPUT);

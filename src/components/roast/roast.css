@@ -4,6 +4,7 @@
 .roast-intro{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;align-items:start}
 .roast-intro-split{grid-template-columns:minmax(0,1fr) minmax(0,560px);grid-template-areas:"copy aside" "form aside";gap:0 56px;align-items:start}
 .roast-intro-split>.roast-intro-copy{grid-area:copy}
+.roast-intro.roast-intro-split h1{font-size:clamp(36px,3.9vw,52px)}
 .roast-intro-split>.roast-form{grid-area:form}
 .roast-intro-split>.roast-aside{grid-area:aside;align-self:center}
 .roast-intro-split>.roast-progress,.roast-intro-split>.roast-report{grid-column:1/-1}
@@ -59,18 +60,6 @@
 @keyframes roast-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
 /* App Store anatomy example */
-.roast-anatomy{margin:0;background:#111115;border:1px solid var(--line);border-radius:22px;padding:22px;display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center}
-.roast-anatomy-phone{background:#0b0b0e;border:1px solid var(--line-strong);border-radius:22px;padding:14px 10px;height:290px;display:grid;grid-template-rows:auto 1fr auto;gap:10px}
-.roast-anatomy-head{display:flex;gap:8px;align-items:center}.roast-anatomy-head i{width:34px;height:34px;border-radius:9px;background:#ff6a2b}
-.roast-anatomy-head div{display:grid;gap:5px;flex:1}.roast-anatomy-head b,.roast-anatomy-head s,.roast-anatomy-lines s{display:block;height:7px;border-radius:4px;background:#3a3a44;text-decoration:none}
-.roast-anatomy-head b{width:85%;background:#d6d3d1}.roast-anatomy-head s{width:60%}
-.roast-anatomy-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.roast-anatomy-shots i{border-radius:7px;background:#24242b;border:1px solid #34343f}
-.roast-anatomy-shots i:first-child{background:#2c1a12;border-color:#ff8a57}
-.roast-anatomy-lines{display:grid;gap:5px}.roast-anatomy-lines s:nth-child(2){width:80%}.roast-anatomy-lines s:nth-child(3){width:55%}
-.roast-anatomy ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.roast-anatomy li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 12px;background:#17171c;border:1px solid var(--line);border-radius:12px;animation:roast-rise .6s cubic-bezier(.2,.7,.2,1) both}
-.roast-anatomy li span{font-size:13px;color:var(--muted)}.roast-anatomy li b{font-size:15px;grid-row:2}.roast-anatomy li small{grid-row:1/3;grid-column:2;align-self:center;font-size:13px;color:#c9c6c3;text-align:right}
-.roast-anatomy figcaption{grid-column:1/-1;font-size:13px;color:var(--dim)}
 
 /* Progress */
 .roast-progress{max-width:760px;margin:26px 0 0;background:#111115;border:1px solid var(--line);border-radius:16px;padding:20px 22px}
@@ -110,7 +99,7 @@
 .roast-leak h3{font-size:22px;line-height:1.3;margin:0 0 16px;letter-spacing:-.01em}
 .roast-leak-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .roast-leak-grid>div{background:#111115;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-.roast-leak h4,.roast-card h4{margin:0 0 6px;font-size:13px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.roast-leak h4{margin:0 0 6px;font-size:13px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
 .roast-leak p{margin:0;font-size:15px;line-height:1.55;color:#e7e5e4}
 .roast-leak-fix{border-color:#5b3423!important}.roast-leak-fix h4{color:#ffb08f}
 
@@ -141,17 +130,6 @@
 .roast-divider{flex:0 0 34px;display:grid;place-items:center;border-left:1px dashed var(--line-strong)}
 .roast-divider span{writing-mode:vertical-rl;transform:rotate(180deg);font:600 12px var(--font-geist-mono),monospace;color:var(--dim);letter-spacing:.12em;text-transform:uppercase}
 
-.roast-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.roast-card{background:#141418;border:1px solid var(--line);border-radius:14px;padding:18px}
-.roast-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
-.roast-mini{font:700 20px var(--font-geist-mono),monospace}.roast-mini small{font-size:12px;color:var(--dim);font-weight:500}
-.roast-mini.roast-good{color:#86efac}.roast-mini.roast-mid{color:#fcd34d}.roast-mini.roast-low{color:#ff9b85}
-.roast-card>p{margin:0 0 10px;font-size:15px;line-height:1.55;color:#e7e5e4}
-.roast-fix{background:#101014;border:1px solid #2a2a31;border-radius:10px;padding:10px 12px;color:#d6d3d1!important}
-.roast-fix span{display:block;font:600 12px var(--font-geist-mono),monospace;color:#ffb08f;text-transform:uppercase;letter-spacing:.08em;margin-bottom:3px}
-.roast-cites{display:flex;flex-wrap:wrap;gap:6px;margin:0!important}
-.roast-cites a{font-size:13px;color:#c9c6c3;border:1px solid var(--line);border-radius:999px;padding:3px 10px;text-decoration:none}
-.roast-cites a:hover{color:#fff;border-color:var(--line-strong)}
 
 .roast-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .roast-actions>div{background:#121216;border:1px solid var(--line);border-radius:16px;padding:18px}
@@ -192,10 +170,9 @@
   .roast-paywall-stage{gap:10px}.roast-phone,.roast-phone img,.roast-phone>span{width:104px}.roast-phone img,.roast-phone>span{height:208px;border-radius:14px}
   .roast-phone-you,.roast-phone-you img,.roast-phone-you>span{width:118px}.roast-phone-you img,.roast-phone-you>span{height:236px}
   .roast-phone-2{display:none}
-  .roast-anatomy{grid-template-columns:1fr;padding:16px}.roast-anatomy-phone{display:none}
   .roast-score-row{grid-template-columns:1fr;gap:18px;justify-items:start}
   .roast-parts div{grid-template-columns:1fr}
-  .roast-leak-grid,.roast-cards{grid-template-columns:1fr}
+  .roast-leak-grid{grid-template-columns:1fr}
   .roast-compare,.roast-wall,.roast-sections,.roast-hero-card,.roast-leak{padding:18px}
   .roast-table>div{grid-template-columns:1fr 1fr;gap:4px 12px;padding:12px 14px}
   .roast-table>div>span:first-child{grid-column:1/-1;font-weight:600;color:#e7e5e4}
@@ -204,9 +181,33 @@
   .roast-shot{flex-basis:150px}.roast-shot img{width:150px;height:267px}
 }
 @media (prefers-reduced-motion:reduce){
-  .roast-phone,.roast-anatomy li{animation:none}
+  .roast-phone{animation:none}
   .roast-ring-value{transition:none}
   .roast-progress li.now span{animation:none;background:#ff8a57}
 }
 .roast-reading h2{font-size:20px;margin:0 0 10px}.roast-reading p{margin:6px 0}
 .roast-reading a{color:#ffb08f;font-size:16px;text-decoration:none}.roast-reading a:hover{text-decoration:underline}
+
+/* Line by line: one punchline and one fix per row, no boxes inside boxes */
+.roast-lines{list-style:none;margin:0;padding:0;display:grid}
+.roast-line{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:18px 4px;border-top:1px solid #24242b}
+.roast-line:first-child{border-top:0;padding-top:4px}
+.roast-line-score{display:grid;gap:6px;align-content:start;padding-top:2px}
+.roast-line-score b{font:700 28px/1 var(--font-geist-mono),monospace}
+.roast-line-score i{display:block;height:4px;border-radius:2px;background:currentColor;max-width:100%}
+.roast-line.roast-good .roast-line-score{color:#86efac}.roast-line.roast-mid .roast-line-score{color:#fcd34d}.roast-line.roast-low .roast-line-score{color:#ff9b85}
+.roast-line h4{margin:0 0 4px;font:600 12px var(--font-geist-mono),monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}
+.roast-punch{margin:0 0 8px;font-size:19px;line-height:1.4;color:#f5f5f4;font-weight:500;letter-spacing:-.01em}
+.roast-do{margin:0;display:flex;gap:8px;font-size:15px;line-height:1.5;color:#ffd3b5}
+.roast-do span{color:#ff8a57;font-weight:700}
+.roast-via{margin:8px 0 0;font-size:13px;color:var(--dim)}.roast-via a{color:#a8a29e;text-decoration:none;border-bottom:1px solid #3a3a44}.roast-via a:hover{color:#fff}
+@media (max-width:640px){.roast-line{grid-template-columns:44px 1fr;gap:12px}.roast-line-score b{font-size:22px}.roast-punch{font-size:17px}}
+
+/* App Store hero: real first screenshots, then the measured rows */
+.roast-store-stage{margin:0;display:grid;gap:16px}
+.roast-phone-caption{display:grid;gap:2px;font-size:13px;color:#e7e5e4;margin:8px 0 0}.roast-phone-caption small{color:var(--dim);font-size:12px}
+.roast-measures{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.roast-measures li{display:grid;gap:2px;padding:10px 12px;background:#121216;border:1px solid var(--line);border-radius:12px;animation:roast-rise .6s cubic-bezier(.2,.7,.2,1) both}
+.roast-measures span{font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}.roast-measures b{font-size:15px}.roast-measures small{font-size:13px;color:#a8a29e}
+.roast-store-stage figcaption{font-size:13px;color:var(--dim)}
+@media (prefers-reduced-motion:reduce){.roast-measures li{animation:none}}

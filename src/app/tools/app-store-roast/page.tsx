@@ -18,6 +18,14 @@ const ANATOMY = [
   { label: 'Last update', you: '2 days ago', peers: 'median 2 days' },
 ];
 
+const SHOT = (path: string) => `https://is1-ssl.mzstatic.com/image/thumb/${path}/392x0w.jpg`;
+const STAGE = [
+  { name: 'Cal AI', note: 'the app roasted', image: SHOT('PurpleSource221/v4/12/f9/10/12f91008-6760-b4a7-788a-c15aa265442e/1.png') },
+  { name: 'MyFitnessPal', note: '#1 top grossing', image: SHOT('PurpleSource211/v4/4e/ca/6c/4eca6c37-086d-caeb-ebe3-d83f7de5bae7/MFP_iOS_US_6.5_Screen_1.jpg') },
+  { name: 'LADDER', note: '#2 top grossing', image: SHOT('PurpleSource211/v4/18/84/1a/18841a05-d51e-ffbc-acbf-f077cf57215c/1st__1242_x_2688px.jpg') },
+  { name: 'Flo', note: '#3 top grossing', image: SHOT('PurpleSource221/v4/88/b7/34/88b7345d-5521-5ba0-a3bf-bc96ba564333/EN_2-25_PP_9g_68-V17_1_1242x2688.jpg') },
+];
+
 export default function Page() {
   return <main className="roast-page">
     <JsonLd nodes={[
@@ -30,14 +38,16 @@ export default function Page() {
         <h1>Your App Store page,<br /><em>next to the ones that win.</em></h1>
         <p className="roast-lede">Paste your link. We pull today’s top-grossing apps in your category, measure you against them, then AI versions of founders who ship apps roast what to fix first.</p>
       </div>
-      <figure className="roast-anatomy roast-aside" aria-label="Example: what the roast measures">
-        <div className="roast-anatomy-phone" aria-hidden="true">
-          <div className="roast-anatomy-head"><i /><div><b /><s /></div></div>
-          <div className="roast-anatomy-shots"><i /><i /><i /></div>
-          <div className="roast-anatomy-lines"><s /><s /><s /></div>
+      <figure className="roast-store-stage roast-aside" aria-label="Example: Cal AI's first screenshot next to the top 3 grossing Health & Fitness apps">
+        <div className="roast-paywall-stage">
+          {STAGE.map((p, i) => <div key={p.name} className={`roast-phone ${i ? `roast-phone-${i - 1}` : 'roast-phone-you'}`}>
+            {/* eslint-disable-next-line @next/next/no-img-element -- public App Store screenshots */}
+            <img src={p.image} alt="" width={392} height={848} loading={i ? 'lazy' : 'eager'} />
+            <p className="roast-phone-caption">{p.name}<small>{p.note}</small></p>
+          </div>)}
         </div>
-        <ol>{ANATOMY.map((a, i) => <li key={a.label} style={{ animationDelay: `${300 + i * 140}ms` }}><span>{a.label}</span><b>{a.you}</b><small>{a.peers}</small></li>)}</ol>
-        <figcaption>Real example: Cal AI vs the US top-grossing Health &amp; Fitness apps, 21 Nov 2026.</figcaption>
+        <ol className="roast-measures">{ANATOMY.map((a, i) => <li key={a.label} style={{ animationDelay: `${300 + i * 120}ms` }}><span>{a.label}</span><b>{a.you}</b><small>{a.peers}</small></li>)}</ol>
+        <figcaption>Real example: Cal AI vs the US top-grossing Health &amp; Fitness apps, 21 Nov 2026. Screenshots from the App Store.</figcaption>
       </figure>
       <AppStoreRoast roster={roastRoster()} />
     </section>

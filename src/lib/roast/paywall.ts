@@ -154,11 +154,11 @@ MENTOR AND RESEARCH NOTES (cite by id):
 ${sourcesForPrompt(sources)}
 
 Return JSON:
-{"steps":[{"step":1,"summary":"<what this step does, 1 sentence>"}],
+{"steps":[{"step":1,"summary":"<what this step does, max 14 words>"}],
 "observed":{"headline":string|null,"plans":[{"label":string|null,"price":string|null,"period":"week|month|year|lifetime|other|unknown","preselected":bool,"badge":string|null}],"trialMentioned":bool,"trialDays":number|null,"trialToggle":bool,"socialProof":bool,"featureList":bool,"comparisonTable":bool,"closeButtonVisible":bool,"ctaText":string|null,"discountShown":bool,"billingTermsVisible":bool,"restoreVisible":bool},
-"verdict":"<one savage-but-fair sentence about this paywall>",
+"verdict":"<one savage-but-fair sentence, max 20 words>",
 "leak":{"issue":"<the single biggest conversion leak>","why":"<why, grounded in the reference set or benchmark>","fix":"<exact change: new copy, default plan, layout>"},
-"sections":[${SECTIONS.map(s => `{"id":"${s.id}","score":0-10,"roast":"<1-2 sentences>","fix":"<1 concrete change${s.id === 'value' || s.id === 'cta' ? ', with replacement copy' : ''}>","sources":["s1"]}`).join(',')}],
+"sections":[${SECTIONS.map(s => `{"id":"${s.id}","score":0-10,"roast":"<one punchline, max 15 words>","fix":"<one change, max 20 words${s.id === 'value' || s.id === 'cta' ? ', with replacement copy' : ''}>","sources":["s1"]}`).join(',')}],
 "actions":{"fixNow":"<do today>","testNext":"<one A/B test with the metric to watch>","ignore":"<a tempting change that won't matter yet>"},
 "chatQuestion":"<the one question to ask the mentors next, first person>"}`;
   const inputTokens = estimateTokens(ROAST_STYLE + text, steps);
@@ -184,7 +184,7 @@ Return JSON:
   const name = input.app || 'my paywall';
   return {
     kind: 'paywall', id: randomUUID(), score, scoreParts: parts, ...common,
-    sections, comparisons, slots: arr(raw.steps).map(obj).slice(0, steps).map((s, i) => ({ slot: i + 1, headline: '', verdict: 'tweak' as const, reason: str(s.summary, 260) })).filter(s => s.reason),
+    sections, comparisons, slots: arr(raw.steps).map(obj).slice(0, steps).map((s, i) => ({ slot: i + 1, headline: '', verdict: 'tweak' as const, reason: str(s.summary, 120) })).filter(s => s.reason),
     peers: peerCards, peerSet: { label: `Top ${peers.length} ${niche.id === 'saas' ? 'SaaS pricing pages' : `${niche.label} paywalls`}, by revenue`, count: peers.length, credit: credit.credit, url: credit.url, checkedAt: credit.checkedAt },
     sources: sources.filter(s => cited.includes(s.id)).map(({ id, title, url, who, date }) => ({ id, title, url, who, date })),
     mentors: roastMentors(cited, sources, ['adapty', 'alex-slater', 'david-attias']),
