@@ -237,7 +237,7 @@ Return JSON:
   return {
     kind: 'app-store', id: randomUUID(), score, scoreParts: parts, ...common, sections, comparisons,
     slots: cleanSlots(raw.slots, shotUrls.length).map(slot => ({ ...slot, reason: stripSourceTags(scrubClaims(slot.reason, storeFacts).text) })).filter(slot => slot.reason),
-    peers: cards, peerSet: { label: `Top ${peers.length} grossing ${genreName} apps, ${link.country.toUpperCase()} store`, count: peers.length, credit: 'Apple’s public top grossing chart and store listings, read today.', url: `https://apps.apple.com/${link.country}/charts/iphone`, checkedAt: peerCache.day },
+    peers: cards, peerSet: { label: `Top ${peers.length} grossing ${genreName} apps, ${link.country.toUpperCase()} store`, count: peers.length, credit: 'Apple’s public top grossing chart and store listings, read today; how each screenshot 1 opens is read by AI once a day', url: `https://apps.apple.com/${link.country}/charts/iphone`, checkedAt: peerCache.day },
     sources: sources.filter(s => cited.includes(s.id)).map(({ id, title, url, who, date }) => ({ id, title, url, who, date })),
     mentors: roastMentors(cited, sources, ['adam-lyttle', 'david-attias', 'connor-burd']),
     subject: { name: me.name, detail: `${genreName}${me.subtitle ? ` · ${me.subtitle}` : ''}`, icon: me.icon, url: me.url },
