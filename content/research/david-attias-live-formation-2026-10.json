@@ -1,0 +1,121 @@
+{
+  "checkedAt": "2026-11-21",
+  "slug": "david-attias",
+  "label": "David Attias persona / his own paid live trainings, October 2026 / idea validation, viral design and sharing, App Store screenshots, four-hour MVP",
+  "scope": "Three French live trainings David Attias gave in the paid Cash App Elite community on Skool (private group run by One Digital; classroom “Lives et Rediffusions” › “Live Formation”), selected by David. They are his teaching opinions, his own figures and, for Adapty, an employee's statements; they are not measured experiments. Applies to consumer subscription apps sold through organic short-form video, mostly in the US market, built by small or first-time makers.",
+  "method": {
+    "access": "David's signed-in Chrome, November 21, 2026. Each lesson's video is a Loom recording; its transcript was read through Loom's own FetchVideoTranscript (the platform's automatic transcript). No audio or video was downloaded and no Whisper pass was needed.",
+    "transcriptLanguage": "fr",
+    "speakerDiarization": false,
+    "review": "All three transcripts were read in full; notes cite the timestamp ranges they paraphrase. Brand and tool names are frequently misheard by Loom (Cal AI, Quittr, Mobbin, Adapty, Hyrox) and were normalized only where the context is unambiguous. Participants' questions are mixed in; only David's answers are attributed to him.",
+    "notSeen": ["the slides and screen share (onboarding walkthroughs, Google Trends charts, app pages)", "the attached PDFs: “Live - Concept & Marketing - October 15.pdf”, “Design d'une app viral.pdf” (17 pages, includes his prompts), “Coder son MVP en 4h max.pdf”", "the final minutes after each transcript ends"],
+    "rawTranscripts": "Kept out of git and out of public files (paid content): /Users/dave/Documents/ChatGPT/character AI but for mobile app makers/output/transcribe/david-live-formation-2026-10/ with START-HERE.txt.",
+    "privateLinks": "The Skool lesson and Loom links are members-only and are not published; library notes link to Sauce's own summary page."
+  },
+  "records": [
+    {
+      "title": "Valider ton idée avant de développer",
+      "loomTitle": "Évaluer un concept d'App",
+      "sessionDate": "2026-10-15",
+      "publishedAt": "2026-10-15",
+      "dateBasis": "Attached recap titled “Récap Live 15 Octobre 2026”; lesson created 2026-10-15.",
+      "videoSeconds": 3388,
+      "transcriptEndsAt": "48:33",
+      "transcriptSha256": "13459c518131eb707a580fd3801af72afdc84feed1716ea4ce7edc8bf7558ab5",
+      "noteIds": ["live-2026-10-15-demand-signals", "live-2026-10-15-competitors-reviews", "live-2026-10-15-magic-feature-copy-stack"]
+    },
+    {
+      "title": "Comment faire un design viral ?",
+      "sessionDate": null,
+      "publishedAt": "2026-10-23",
+      "dateBasis": "Lesson posted 2026-10-23; David calls the concepts live “last week”, so the session was held about October 22.",
+      "videoSeconds": 4181,
+      "transcriptEndsAt": "64:00",
+      "transcriptSha256": "63f96c8f03e154c1b002e707efb2b31a6613c9b8c8a295eeda041f279d6b741f",
+      "noteIds": ["live-2026-10-22-identity-sharing", "live-2026-10-22-design-references-colors", "live-2026-10-22-store-screenshot-copy", "live-2026-10-22-android-churn-ads"]
+    },
+    {
+      "title": "Coder une App en 4H, c'est possible",
+      "sessionDate": null,
+      "publishedAt": "2026-10-30",
+      "dateBasis": "Lesson posted 2026-10-30; the transcript recaps the two previous lives.",
+      "videoSeconds": 2942,
+      "transcriptEndsAt": "38:46 (mid-sentence; about ten minutes of video not covered)",
+      "transcriptSha256": "1df8275524ddfeb960c75ac39d5b94c1292722c64e6b59118a8d4f98a8c8d678",
+      "noteIds": ["live-2026-10-30-four-hour-mvp", "live-2026-10-30-copy-flowbuilder-asc"]
+    }
+  ],
+  "comparison": [
+    {
+      "claim": "For a first app, make a copy as close as possible of a viral app that earns (October 15); option A, copy a proven app under your own name (October 30).",
+      "verdict": "direct conflict within David's own statements; recency rule applied",
+      "closest": ["https://x.com/david_attisaas/status/2079989602832499042 (July 22, 2026 post calling his one-to-one STOPPR UI copy a mistake, plus his November 7, 2026 first-person clarification to Sauce)"],
+      "resolution": "The November 7, 2026 clarification is the newest dated statement and stays current: use the reference app's revenue as a demand signal, build original copy, colors, imagery and flows plus a distinctive feature, and do not build a close copy in public. The October 15 and October 30 “copy as close as possible” lines are kept as history, marked possibly outdated. Parts of the October lives already point the same way: the October 22 STOPPR color lesson (copying a men's app's black palette hurt conversion with women) and the October 30 option C, which he prefers because it is less likely to be flagged as a copy.",
+      "nextStep": "For one new app in a proven niche, build two onboarding variants from the same reference structure: one reusing the reference's copy and look, one with original copy, colors and imagery. Compare onboarding completion and paywall conversion over the same traffic, with App Review acceptance (guideline 4.3 spam and copycat rejections) as the guardrail. Equal conversion with fewer review problems would confirm the November 7 position."
+    },
+    {
+      "claim": "Meta wants at least 50 conversion events per day to learn (October 22 Q&A).",
+      "verdict": "direct conflict within David's own statements; recency rule applied",
+      "closest": ["David's November 19, 2026 live (persona section “Course live, 19 November 2026”): purchases or trials once you can reach about 50 a week", "https://x.com/Thomasbcn/status/2121716920454127751 (Thomas Petit: about 10 optimization events a day, 100+ conversions before starting paid)"],
+      "resolution": "The November 19 figure (about 50 a week) is newer and matches Meta's own learning-phase guidance of about 50 optimization events per week per ad set; the October 22 “per day” line is kept as history, possibly misspoken. Thomas Petit's higher bar is a different author's view and stays a separate, preserved disagreement.",
+      "nextStep": "Check Meta's current Business Help Center wording on the learning phase before quoting a number, and use the advertiser's own events per ad set per week."
+    },
+    {
+      "claim": "Build in React Native with Expo rather than Swift, native Android or Flutter (October 15 and 30).",
+      "verdict": "context-dependent difference with another author",
+      "closest": ["https://x.com/joshmohrer/status/2118796026349846726 and https://wave.co/updates/wave-goes-native (Josh Mohrer, November 6, 2026: Wave AI rebuilt in Swift and Kotlin after React Native cost performance on long recordings, large libraries and older phones)", "https://medium.com/@guillemrossalvador/from-idea-to-launch-129447a4541e (Guillem Ros built Hevy's first app in React Native)"],
+      "resolution": "React Native with Expo fits David's goal: a fast cross-platform MVP with over-the-air fixes. Native code fits heavy media, performance-critical or deeply native features (long recordings, Screen Time blocking, which a member raised and David could not answer). Neither author measured the other's case.",
+      "nextStep": "Before choosing, list the native APIs and performance-critical paths the viral feature needs; prototype that one path in React Native and fall back to native only if it fails on an older phone."
+    },
+    {
+      "claim": "People share what expresses their identity; design one visual, shareable result (October 22).",
+      "verdict": "duplicate of existing evidence, now with a dated recorded source",
+      "closest": ["Module 2 of David's course (owner-supplied): identity, accomplishment and asking a friend's opinion as sharing motives", "https://x.com/david_attisaas/status/2111479347425296476 (sound-off feature prompt: filter 5, a reason to share)"],
+      "resolution": "Reused: the persona already holds this principle; the live adds Spotify Wrapped, the private-niche exception and the gym-buddy card example."
+    },
+    {
+      "claim": "Screenshot copy should sell the outcome, and the first three screenshots must explain the app (October 22).",
+      "verdict": "complementary",
+      "closest": ["content/research/david-attias-store-roast-rules.json (recurring rules from his recorded roasts: readable screenshots, one clear first claim)", "persona principle: connect the feature to the personal outcome the user wants (September 14 roast)"],
+      "resolution": "Adds his three rewrite examples and the search-page three-screenshot check. No conflict found in the material checked."
+    },
+    {
+      "claim": "Promote organic winners as TikTok Spark Ads within their first one or two hours (October 22).",
+      "verdict": "complementary, with a context-dependent trigger",
+      "closest": ["https://x.com/maubaron/status/2113025482392314181 (Mau Baron, October 21, 2026: post organically first, then spark the winners)", "https://www.youtube.com/watch?v=zDxGZSVrOMA (Mau Baron, May 2026: Spark Ads on organic videos near 50K views)"],
+      "resolution": "Both promote proven organic videos. David triggers on early velocity against the account's own average; Mau's earlier interview waited for about 50K views. Different thresholds, same mechanism.",
+      "nextStep": "On one account, spark half of the qualifying winners at the two-hour signal and half after they pass a fixed view count; compare cost per trial over two weeks."
+    },
+    {
+      "claim": "Study apps earning $100,000 a month through Mobbin or Screens Design and their MCP (October 22 and 30).",
+      "verdict": "complementary",
+      "closest": ["https://www.youtube.com/watch?v=FvY8RZHTwTU&t=2252s (Alex Slater, November 14, 2026: Mobbin references, premium monochrome design)"],
+      "resolution": "No conflict found in the material checked."
+    },
+    {
+      "claim": "Onboarding length depends on the niche (long for health and sport, short for AI photo or video and utilities); no trial or freemium for a new app (October 30).",
+      "verdict": "duplicate and complementary",
+      "closest": ["persona anchor: distinguish an emotional health journey from a quick utility when deciding onboarding length (STOPPR interviews)", "persona principle: weak new MVP, hard paywall without a default trial (November 4 and 17, 2026)", "Adapty State of Onboarding 2026 notes in shared knowledge (onboarding drop-off and length buckets)"],
+      "resolution": "Consistent with his newer scoped weak-MVP stance; the October 22 suggestion to add a trial on Android for a member's app with existing demand is a context-dependent exception (lower-spending audience, an app with traction)."
+    },
+    {
+      "claim": "A copy-style MVP can be built and submitted in four hours (October 30).",
+      "verdict": "context-dependent",
+      "closest": ["persona rule: estimate scope conditionally; do not promise a one-week build regardless of complexity", "Module 3 of David's course: build the core feature first, test on a real phone"],
+      "resolution": "The four-hour target applies to his MVP scope (onboarding, paywall, one viral feature, profile page) built from a reference with AI threads. Native permissions, review and harder features change it. Sauce keeps estimates conditional."
+    },
+    {
+      "claim": "Google Trends shows several million monthly searches; 100,000-view videos confirm a niche; competitors earning $100,000 a month (October 15).",
+      "verdict": "Sauce evidence boundary, not a conflict",
+      "closest": ["persona Module 1 rule: Google Trends is relative interest, not monthly search volume; competitor revenue tools give estimates"],
+      "resolution": "The volume he reads comes from a figure displayed beside the Trends chart (probably a browser extension; tool not named in the transcript). Thresholds are his heuristics."
+    }
+  ],
+  "limits": [
+    "Automatic Loom transcripts without speaker labels: names, tools and numbers can be misheard; participants' questions are mixed in.",
+    "Slides, screen share and attached PDFs were not seen; the final minutes of each video are not in the transcript.",
+    "All revenue, price, timing and conversion figures are David's own statements, not audited. Vendor prices (Mobbin, Screens Design, Adapty) are his October 2026 quotes.",
+    "David is an Adapty employee; his Adapty recommendations are not independent.",
+    "Member names, member apps' details beyond the teaching point, and the private Skool and Loom links are not published."
+  ]
+}

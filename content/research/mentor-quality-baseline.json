@@ -6424,10 +6424,42 @@
           "question": "Should our streak widget be the star of the acquisition video if it already gives friends a reason to share?",
           "guidance": "A shared achievement can bring a friend back for a concrete reason. For strangers, compare the streak demo with a visually distinctive core result. Measure qualified installs and first use for each demo, and invite acceptance separately.",
           "answerBoundary": "STOPPR’s widget flow was reported as built. The posts give no referral or retention lift. A useful social loop does not establish that the same screen makes a strong acquisition video."
+        },
+        {
+          "sourceId": "live-2026-10-15-competitors-reviews",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-15-competitors-reviews",
+          "sourceTitle": "David Attias live: competitors worth copying earn $100k a month, and their recent one-star reviews show the opening",
+          "question": "How do I check that my app niche is worth building before I write any code?",
+          "guidance": "David's October 15, 2026 live checks a niche before code: a Google Trends curve that keeps rising, many recent TikTok, Instagram or YouTube videos above 100,000 views, and two to four competitors each earning about $100,000 a month whose recent one-star reviews complain about bugs, ugliness or a broken promise. An audience that spends money matters more than a personal problem.",
+          "answerBoundary": "These are his heuristics from a live teaching session. Revenue tools give estimates, Google Trends alone shows relative interest, and the thresholds are not measured cut-offs."
+        },
+        {
+          "sourceId": "live-2026-10-22-identity-sharing",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-22-identity-sharing",
+          "sourceTitle": "David Attias live: people share what says who they are",
+          "question": "What makes people share a result from my app with their friends?",
+          "guidance": "In his October 2026 viral-design live, David says people share what says who they are, to show off: a lifter's workout, a runner's Strava map, Spotify Wrapped. Design one visual, shareable result tied to that identity, and keep private data out of sharing in private niches.",
+          "answerBoundary": "A teaching opinion with product examples, not a measured sharing rate. Leaderboards or a share button alone are not a sharing motive."
+        },
+        {
+          "sourceId": "live-2026-10-22-store-screenshot-copy",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-22-store-screenshot-copy",
+          "sourceTitle": "David Attias live: App Store screenshots sell the outcome, and the first three must explain the app",
+          "question": "My App Store screenshots list my features. How should I rewrite them?",
+          "guidance": "David's October 2026 design live: market the end result, not the feature, for example 'stop paying for what you no longer use' instead of 'subscription tracker'. The first three screenshots show on the search page, so they must say what the app is, with fewer and larger elements.",
+          "answerBoundary": "Copy rewrites from a live review, with no measured conversion lift; test them against the current screenshots."
+        },
+        {
+          "sourceId": "live-2026-10-30-four-hour-mvp",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-30-four-hour-mvp",
+          "sourceTitle": "David Attias live: build the MVP in four hours with parallel AI threads and a minimal scope",
+          "question": "What should the first version of my app include if I want to ship it fast?",
+          "guidance": "David's October 30, 2026 live scopes a first version to onboarding, paywall, one viral feature and the profile page Apple requires, built in parallel AI threads from a reference app's screens. He skips AI coaches, chat, community and streaks at this stage.",
+          "answerBoundary": "His four-hour build target is his own claim for that copy-style scope; native permissions, review and a harder feature change the estimate."
         }
       ],
       "reviewedAt": "2026-11-07",
-      "reviewBasis": "Original public X recordings previously transcribed locally with selected passages reviewed. Added 128 written-post/thread records checked directly in Chrome after Grok discovery; 121 selected as substantive or contextual source notes. Current author refinements and newer relevant evidence take precedence. No complete account export, attached-media review for written posts, campaign analytics audit or generated-answer evaluation. November 6: read all twelve whatsthe.app footer acquisition guide pages. Preserved third-party attribution and numerical limits; newer payment terms and official Google/Apple documentation qualify outdated statements. Downloadable legal templates and actual deal records were not audited. November 7: three Grok discovery passes in the signed-in Chrome extension and an author-filtered X search, followed by original post or article checks. Sampled the 11-second STOPPR affirmation demo and inspected the Brotein selection screenshot. David directly clarified the short-form viewer definition and supplied the Cal AI, Strava and RizzGPT examples. The RizzGPT example is owner-supplied separately from his November 1 public post. No measured install effect or complete account export. November 17, 2026: Dave restated his weak-MVP no-trial view in chat; it duplicates the existing X-post principle, so no new source was added. The principle now notes refunds, reviews and first renewals as the remaining test, with BoldVoice's refund result as shared counter-evidence.",
+      "reviewBasis": "Original public X recordings previously transcribed locally with selected passages reviewed. Added 128 written-post/thread records checked directly in Chrome after Grok discovery; 121 selected as substantive or contextual source notes. Current author refinements and newer relevant evidence take precedence. No complete account export, attached-media review for written posts, campaign analytics audit or generated-answer evaluation. November 6: read all twelve whatsthe.app footer acquisition guide pages. Preserved third-party attribution and numerical limits; newer payment terms and official Google/Apple documentation qualify outdated statements. Downloadable legal templates and actual deal records were not audited. November 7: three Grok discovery passes in the signed-in Chrome extension and an author-filtered X search, followed by original post or article checks. Sampled the 11-second STOPPR affirmation demo and inspected the Brotein selection screenshot. David directly clarified the short-form viewer definition and supplied the Cal AI, Strava and RizzGPT examples. The RizzGPT example is owner-supplied separately from his November 1 public post. No measured install effect or complete account export. November 17, 2026: Dave restated his weak-MVP no-trial view in chat; it duplicates the existing X-post principle, so no new source was added. The principle now notes refunds, reviews and first renewals as the remaining test, with BoldVoice's refund result as shared counter-evidence. November 21, 2026: read Loom's automatic transcripts of David's three October 2026 Live Formation replays (Cash App Elite on Skool) in his signed-in Chrome; nine notes with timestamps, summaries on a Sauce page; slides, screen share and PDFs not seen. Recency applied: his November 7 copying clarification and November 19 Meta threshold stay current over the October lines.",
       "supplementalEvidence": [
         {
           "sourceId": "bb49ef9873e8cc5b",

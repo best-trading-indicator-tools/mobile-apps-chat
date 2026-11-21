@@ -3025,6 +3025,198 @@
         "partnerships",
         "acquisitions"
       ]
+    },
+    {
+      "id": "live-2026-10-15-demand-signals",
+      "url": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-15-demand-signals",
+      "title": "David Attias live: validate a niche with rising search, viral videos and an audience that pays",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his October 15, 2026 French live “Valider ton idée avant de développer” for the Cash App Elite community on Skool, David says members’ app concepts usually start from their own problem but skip one question: does the audience have money and spend it (03:39–04:03)? His checks, in order. (1) Google Trends for the keywords tied to the idea, judged now rather than in the past: he wants a curve that keeps rising and, from the search-volume figure he reads beside the chart, several million monthly searches. Ask Claude or ChatGPT for the five main search terms in the target country instead of inventing them (08:03–11:23, 33:25–33:41). His STOPPR sugar terms were in the hundreds of thousands, which he calls weak; quitting alcohol was close to 1 million (10:00–10:31). (2) TikTok, Instagram and YouTube: many videos above 100,000 views while scrolling is a good sign, several million a very good one. TikTok desktop search works; check Instagram on a phone. Those creators are future promotion partners (11:33–15:33). He guesses that in about 80% of cases an app’s audience is on Instagram, TikTok, YouTube and sometimes Snapchat, calling the number a guess (15:45–16:07). (3) Reddit and X as secondary checks and a source of feature ideas, also found in comments under viral videos. He advises against organic marketing on Reddit, where he says posts get banned 80% of the time (16:29–17:33). Learning a subject where people are rich and spend beats staying with a personal problem nobody pays for (18:41–18:55). Worked example: Hyrox (transcribed “Aerox”) has a rising multi-million search curve and big YouTube videos, yet every app he found earned under $5,000 a month, so he rejects it as a niche to copy (10:51–11:08, 19:45–21:35). Heuristics from a live teaching session, not measured cut-offs.\nCoverage: Loom’s automatic French transcript of the replay, read in full on November 21, 2026 (transcript ends at 48:33 of a 56:28 video; no speaker labels; brand names often misheard). Slides, screen share and the attached PDF were not seen. Paid community live: Sauce summary only, no transcript published.",
+      "checkedAt": "2026-11-21",
+      "publishedAt": "2026-10-15",
+      "topics": [
+        "app idea validation",
+        "niche research",
+        "Google Trends",
+        "viral videos",
+        "TikTok search",
+        "audience purchasing power",
+        "Reddit",
+        "Hyrox",
+        "STOPPR"
+      ]
+    },
+    {
+      "id": "live-2026-10-15-competitors-reviews",
+      "url": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-15-competitors-reviews",
+      "title": "David Attias live: competitors worth copying earn $100k a month, and their recent one-star reviews show the opening",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Same October 15, 2026 live (18:55–24:41, 33:57–34:42). David says viral competitors in a niche are a very good sign, against business-school instinct. He estimates their revenue with Sensor Tower (free) and confirms with AppKittie, a paid app-intelligence site (heard as “AppKity”); web-to-app revenue is invisible to these estimates. His bar: two to four apps in the niche each making at least $100,000 a month, several million dollars a year. $10,000 a month he calls poor; among fitness references he cites one near $6 million a month and another near $50,000 (his figures, not checked). Then read competitors’ recent one-star App Store reviews: complaints that the app is buggy, ugly, useless or breaks its promise, from an app that still earns well, mean a wide-open opening (“un boulevard”); complaints that it is not free do not count. Competitors running ads right now is another sign the niche pays. Be able to state your difference in one sentence. His opening claim: any app can reach $20,000 a month with brute-force marketing on as many TikTok, Instagram, YouTube Shorts, Snapchat, Pinterest, Reddit and X accounts as possible; a better idea only makes it faster (01:48–02:54, 28:31–28:47). His own first app, STOPPR, peaked at $14,000 a month (01:16–01:26). Heuristics and self-reported figures, not audited.\nCoverage: Loom’s automatic French transcript of the replay, read in full on November 21, 2026 (transcript ends at 48:33 of a 56:28 video; no speaker labels; brand names often misheard). Slides, screen share and the attached PDF were not seen. Paid community live: Sauce summary only, no transcript published.",
+      "checkedAt": "2026-11-21",
+      "publishedAt": "2026-10-15",
+      "topics": [
+        "competitor analysis",
+        "app idea validation",
+        "Sensor Tower",
+        "app revenue estimates",
+        "one-star reviews",
+        "market gap",
+        "competitor ads",
+        "$20k a month"
+      ]
+    },
+    {
+      "id": "live-2026-10-15-magic-feature-copy-stack",
+      "url": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-15-magic-feature-copy-stack",
+      "title": "David Attias live: a magic visual feature, a close copy for a first app, React Native with Expo",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "October 15, 2026 live (06:18–07:31, 25:01–26:52, 28:47–36:36, 38:43–40:39, 44:51–48:01). Because building an app is now technically easy, David says a good niche is no longer enough: the app needs a “magic” differentiating feature that a short video shows so clearly that viewers react even if the creator says nothing. Text and chat features do not qualify; it must be visual and beautiful. His examples: Locket’s partner widget, Cal AI’s meal-photo scan, Umax’s face rating with improvement tips, Strava’s route map and friend leaderboard. The first app in a market gains most; copiers can still perform early in a trend. Run his viral-feature prompt in a paid Claude or ChatGPT plan on the smartest mode. He also wants daily repeat use, saying Apple and Google track time spent per user. For a first or second app, or a maker without a viral app yet, he recommended here a copy as close as possible of a viral app that already earns (possibly outdated: his newer November 7, 2026 clarification says to study such an app for demand and structure but make the copy, colors, imagery and flows original, and not to build a close copy in public); he says vibe coders fail at marketing because they arrive late in a trend with no differentiating feature and a tired audience. Stack: React Native plus Expo rather than Swift, native Android or Flutter, so over-the-air (OTA) updates skip App Store review; a remote paywall and onboarding tool (he works for Adapty) for the same reason. He calls slideshows the most scalable marketing format because Claude Code or ChatGPT can automate them across many accounts. He codes with ChatGPT Codex in Cursor and says $100 a month of Codex covers several apps. In Q&A, for a sleep app whose user scans their face on waking, he suggests a tired-sounding voice that gently roasts the user, for a Gen Z audience. Teaching opinions, not tests.\nCoverage: Loom’s automatic French transcript of the replay, read in full on November 21, 2026 (transcript ends at 48:33 of a 56:28 video; no speaker labels; brand names often misheard). Slides, screen share and the attached PDF were not seen. Paid community live: Sauce summary only, no transcript published.",
+      "checkedAt": "2026-11-21",
+      "publishedAt": "2026-10-15",
+      "topics": [
+        "viral feature",
+        "differentiation",
+        "copy a viral app",
+        "first app",
+        "React Native",
+        "Expo",
+        "OTA updates",
+        "remote paywall",
+        "slideshows",
+        "Codex"
+      ]
+    },
+    {
+      "id": "live-2026-10-22-identity-sharing",
+      "url": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-22-identity-sharing",
+      "title": "David Attias live: people share what says who they are",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In “Comment faire un design viral ?”, the live held the week after October 15 and posted on October 23, 2026, David defines a viral screen as one a user wants to show parents, partner or friends because it is beautiful or cool, and says design and a viral feature must be analyzed together (03:08–03:37). People do not share to help the poster; they share because they identify with the action shown, to show off: a lifter shares a workout tracker to tell friends he is someone who trains (03:37–04:56, 27:13–27:21). Examples: Cal AI’s meal scan, Strava’s map and shareable run, Spotify Wrapped’s year-in-music slideshow, shared because people are proud of their taste (10:30–10:50, 17:19–18:55). Leaderboards, communities and AI chats are now overdone; those apps broke through with a new, beautiful feature (18:39–19:08). His “bonus 1” prompt (app name, what it does, target, platform, current features, prices, technical stack; deadlines and budget no longer matter with AI) returns three shareable, visual feature ideas. Not every suggestion is good, but he says at least some of about five you try will be very good (19:27–21:34). What goes viral is mostly what gets shared, not what gets likes or comments, so it must be visual (41:55–42:12). For private niches such as a religion app, do not make private information shareable; look at what the top-earning apps in that niche do instead (a voice chat, quotes, positive affirmations) and add that constraint to the prompt (39:47–41:29). In a member review he praised FIFA-style muscle cards scored on gym performance and suggested a gym-buddy mode where friends hold each other’s card and get notified when one skips the gym (48:17–51:53). Teaching opinions, no measured sharing rates.\nCoverage: Loom’s automatic French transcript of the replay, read in full on November 21, 2026 (transcript ends at 64:00 of a 1:09:41 video; no speaker labels; brand names often misheard). Slides, screen share and the attached PDF were not seen. Paid community live: Sauce summary only, no transcript published.",
+      "checkedAt": "2026-11-21",
+      "publishedAt": "2026-10-23",
+      "topics": [
+        "viral design",
+        "sharing",
+        "identity",
+        "shareable result",
+        "Spotify Wrapped",
+        "Strava",
+        "Cal AI",
+        "viral feature prompt",
+        "private niches"
+      ]
+    },
+    {
+      "id": "live-2026-10-22-design-references-colors",
+      "url": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-22-design-references-colors",
+      "title": "David Attias live: learn taste from apps earning $100k a month, then fix colors and the first onboarding screen",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Same design live, posted October 23, 2026 (05:18–17:00, 24:31–28:12, 31:44–34:31). David’s way to raise design taste: study apps making at least $100,000 a month in your niche; he says he has no example of such an app that looks vibe coded (blocks inside blocks, all purple, small text). For their onboarding, paywall and post-onboarding screens he names Mobbin (about 45 for three months, so about 15 a month billed quarterly) and Screens Design (about 39 for a single month), so for 6 more Mobbin gives two extra months, his quotes; both have an MCP: connect one to Claude, filter by category and revenue, and ask what those apps do that yours does not, for example a mandatory sign-up before the paywall, a weak font, small text on screens 2, 3 or 5, too much text per screen. Also give Claude your app’s code and an App Store Connect API key so it can relate screens to revenue. Download and buy the leaders’ apps to see their animations. Cal AI tested its onboarding for months while earning several million a month, which is why studying a proven onboarding helps, even though Cal AI asks questions he would cut. First onboarding screen: a 10 to 12-second video showing what the app does, the same video as the App Store preview. Colors: 2 or 3 contrasting colors at most. Cal AI is white and black, white being neutral for an audience with many women; a black primary reads male in his view. His STOPPR for women first copied the black and gray of the men’s app it imitated, and he says conversion was very poor until a pink and white redesign. Sleep apps can stay dark because white light hurts at night. If you are not copying a proven design, give Claude a design brief (palette, typography, spacing, buttons, icons, images, maximum sentences per screen). His opinions and prices as quoted; no conversion figures.\nCoverage: Loom’s automatic French transcript of the replay, read in full on November 21, 2026 (transcript ends at 64:00 of a 1:09:41 video; no speaker labels; brand names often misheard). Slides, screen share and the attached PDF were not seen. Paid community live: Sauce summary only, no transcript published.",
+      "checkedAt": "2026-11-21",
+      "publishedAt": "2026-10-23",
+      "topics": [
+        "app design",
+        "design references",
+        "Mobbin",
+        "Screens Design",
+        "MCP",
+        "onboarding design",
+        "first onboarding screen",
+        "colors",
+        "audience fit",
+        "STOPPR redesign"
+      ]
+    },
+    {
+      "id": "live-2026-10-22-store-screenshot-copy",
+      "url": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-22-store-screenshot-copy",
+      "title": "David Attias live: App Store screenshots sell the outcome, and the first three must explain the app",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Same design live, posted October 23, 2026 (28:29–30:52, 42:57–49:36). The mistake David roasts most in screenshot copy is listing features. People want a painful problem solved, so market the end result. His three rewrites: not “subscription tracker” but “stop paying for what you no longer use”; not “meal planner” but an answer to “what do we eat tonight?”; not an AI room-decoration app but “see the result before buying the furniture”. Give these examples and your screenshots to Claude and ask it to rewrite every line that sounds like a feature; shrink the text or ask for fewer words when it does not fit. He thinks ChatGPT or Claude image generation is now good enough for store screenshots without Canva or Adobe tools. In a member review: on the App Store search page only the first three screenshots show, so small inner cards are unreadable (use fewer, bigger elements); if those three do not say what the app is, a muscle-tracking app reads as a card game; a before/after needs a visibly different “before” (the member showed nearly the same body at scores 69 and 84); headlines like “from bronze to elite” or “rare cards” mean nothing to someone who does not know the app yet. Opinions from a live review; no measured lift.\nCoverage: Loom’s automatic French transcript of the replay, read in full on November 21, 2026 (transcript ends at 64:00 of a 1:09:41 video; no speaker labels; brand names often misheard). Slides, screen share and the attached PDF were not seen. Paid community live: Sauce summary only, no transcript published.",
+      "checkedAt": "2026-11-21",
+      "publishedAt": "2026-10-23",
+      "topics": [
+        "App Store screenshots",
+        "ASO",
+        "screenshot copy",
+        "benefits not features",
+        "outcome copy",
+        "search results",
+        "before and after",
+        "AI image generation"
+      ]
+    },
+    {
+      "id": "live-2026-10-22-android-churn-ads",
+      "url": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-22-android-churn-ads",
+      "title": "David Attias live Q&A: Android pricing, sanity-checking churn, Meta’s learning threshold and TikTok Spark Ads",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Q&A at the end of the same design live, posted October 23, 2026 (35:20–39:32, 52:46–64:00). Android: for an iOS app with Android demand, price lower (he would not be surprised by about 50% less, a guess) and add a trial, because he finds Android users, especially French ones, spend less; but a new viral video would likely earn more than an Android port, so let Claude port the app while you keep posting. An app blocker needing Apple’s native APIs may be harder outside Swift; he did not know. Churn: a member’s AI agent reported 2.39% monthly churn; David called that exceptional, said dashboards typically show 10% to 40% and monthly subscribers often leave within about three weeks, so it was probably a daily figure. Keep a critical mind with AI numbers, even though code from the newest models now compiles almost without errors. Meta: in this live he says Meta wants at least 50 conversion events (trials or purchases) per day to learn (possibly outdated: his November 19, 2026 live says about 50 a week, which matches Meta's learning-phase guidance), so entry budgets are higher; with fewer, the learning phase lasts longer. Start with an install objective and switch to conversions once users reach the paywall and something like 4% to 6% convert; optimizing for conversions with a poor conversion rate teaches Meta the wrong users. TikTok: when an organic video beats the account’s average in its first one or two hours, he promotes the same video as a Spark Ad from a TikTok Ads Manager account (not the in-app Promote boost), with age, gender, device and country filters and a call-to-action button to the App Store or a web paywall. Paid ads give faster market feedback to someone who cannot yet make videos go viral. Live answers, not campaign results.\nCoverage: Loom’s automatic French transcript of the replay, read in full on November 21, 2026 (transcript ends at 64:00 of a 1:09:41 video; no speaker labels; brand names often misheard). Slides, screen share and the attached PDF were not seen. Paid community live: Sauce summary only, no transcript published.",
+      "checkedAt": "2026-11-21",
+      "publishedAt": "2026-10-23",
+      "topics": [
+        "Android pricing",
+        "free trial on Android",
+        "churn",
+        "AI numbers",
+        "Meta ads learning phase",
+        "conversion events",
+        "campaign objective",
+        "TikTok Spark Ads",
+        "paid ads"
+      ]
+    },
+    {
+      "id": "live-2026-10-30-four-hour-mvp",
+      "url": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-30-four-hour-mvp",
+      "title": "David Attias live: build the MVP in four hours with parallel AI threads and a minimal scope",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In “Coder une App en 4H, c’est possible”, posted October 30, 2026, David says a copy of any app (a MyFitnessPal-style MVP with at least one viral feature) can be built and submitted to App Store Connect in under four hours; weeks of building should no longer happen (00:01–00:55). A $100-a-month ChatGPT or Claude plan is enough for several apps a month; two years ago, he says, he spent several thousand dollars a month with Cursor (01:11–01:53). Workflow, all in the Claude or ChatGPT desktop app: one project per app, with parallel threads for the onboarding, the paywall, the viral feature and Xcode configuration. Give the reference app’s onboarding screenshots (from Mobbin or Screens Design) and a screen recording of its animations, name the original and what to change (name, colors), and use the highest reasoning setting. Expect it to run 30 to 60 minutes and land about 80% to 90% right, then test every button and animation on the simulator, or ask the AI to automate those tests (01:53–05:21, 07:48–09:00, 34:57–35:23, 37:42–38:46). Scope: onboarding, paywall and the viral feature after the paywall, plus a profile page because Apple requires it; no AI coach, AI chat, community, streaks or day counters at this stage (“les gens s’en foutent”) (09:33–10:10). Stack: React Native over Swift, native Android or Flutter, with Expo for over-the-air updates; native changes such as camera or microphone permissions still need a new App Store review (05:21–07:26). He admits four hours may be ambitious for others. His claims; no timed build was shown in the transcript.\nCoverage: Loom’s automatic French transcript of the replay, read in full on November 21, 2026 (transcript ends at 38:46 of a 49:02 video; no speaker labels; brand names often misheard). Slides, screen share and the attached PDF were not seen. Paid community live: Sauce summary only, no transcript published.",
+      "checkedAt": "2026-11-21",
+      "publishedAt": "2026-10-30",
+      "topics": [
+        "MVP",
+        "first version",
+        "vibe coding",
+        "Claude projects",
+        "ChatGPT",
+        "parallel threads",
+        "MVP scope",
+        "React Native",
+        "Expo",
+        "build time"
+      ]
+    },
+    {
+      "id": "live-2026-10-30-copy-flowbuilder-asc",
+      "url": "https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-30-copy-flowbuilder-asc",
+      "title": "David Attias live: copy a proven app or generate the flow from a reference base, automate App Store Connect, then roast your paywall",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Same live, posted October 30, 2026 (09:33–34:16). Three ways to build. A: copy an app that already works, which he recommends for everyone: ask Claude, connected to Mobbin or Screens Design through MCP, for the apps in your niche earning more than $100,000 a month, pick one and copy it under your own name (possibly outdated on how close to copy: his November 7, 2026 clarification asks for original copy, colors, imagery and flows). B: a unique design (“YOLO”), which he strongly discourages unless you already have apps making money, because design is taste acquired by exposure, not intelligence. C: his preferred route as an Adapty employee: Adapty’s Flow Builder, through its MCP or skill, generates a full onboarding and paywall inspired by the best earners among the apps in Adapty’s base (he says 30,000 apps), a mix of A and B that is less likely to be flagged as a copy. He states Adapty is free up to $5,000 of monthly revenue, then takes 1%, and describes its web attribution, analytics, refund handling and A/B tests, useful once you have a few hundred trials a day. App Store Connect: the free asc CLI (asccli.sh) lets Claude create the app, subscriptions, screenshots, keywords and price and screenshot localization once you create API keys; a member reported Claude set up every product and uploaded the build in 30 minutes. Second pass: roast your own paywall with the skill attached to Adapty’s State of Paywalls report and your onboarding with its State of In-App Subscriptions report. Onboarding length depends on the niche: long for health and sport, short for AI photo or video apps and utilities such as calculators and PDF scanners; a first version of 10 to 15 screens is fine. If users finish onboarding and do not pay, either the onboarding or the paywall did not convince. He advises against a trial or freemium for a new app. Vendor statements from an Adapty employee; prices and features need checking on Adapty’s site.\nCoverage: Loom’s automatic French transcript of the replay, read in full on November 21, 2026 (transcript ends at 38:46 of a 49:02 video; no speaker labels; brand names often misheard). Slides, screen share and the attached PDF were not seen. Paid community live: Sauce summary only, no transcript published.",
+      "checkedAt": "2026-11-21",
+      "publishedAt": "2026-10-30",
+      "topics": [
+        "copy an app",
+        "unique design",
+        "Adapty Flow Builder",
+        "MCP",
+        "asc CLI",
+        "App Store Connect automation",
+        "localization",
+        "paywall roast",
+        "onboarding length",
+        "free trial",
+        "freemium"
+      ]
     }
   ]
 }
