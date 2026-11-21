@@ -1,7 +1,7 @@
 // Normalizes model JSON into the shapes the page renders. Anything missing becomes empty, never invented.
 import type { RoastSection, RoastSlot } from './types';
 import { clamp10 } from './score';
-import { scrubClaims, type Fact } from './verify';
+import { scrubClaims, type Fact, type GuardOptions } from './verify';
 
 type Obj = Record<string, unknown>;
 export const obj = (v: unknown): Obj => v && typeof v === 'object' && !Array.isArray(v) ? v as Obj : {};
@@ -64,14 +64,14 @@ Numbers: any sentence that states a share, a percentage or a count about other a
 Scores are 0–10 integers judged against the reference set: 9–10 matches or beats the best apps shown, 5–6 is average, 0–3 is a clear leak.`;
 
 /** Inline source ids ("[s1]") belong in the citation chips, not in the sentence. */
-export const stripSourceTags = (t: string) => t.replace(/\s*\[s\d{1,2}(?:,\s*s\d{1,2})*\]/g, '').replace(/\s+([.,;:!?])/g, '$1').trim();
+export const stripSourceTags = (t: string) => t.replace(/\s*\[[sH]\d{1,2}(?:,\s*[sH]\d{1,2})*\]/g, '').replace(/\s+([.,;:!?])/g, '$1').trim();
 
 /** Applies the fact guard to every sentence the page shows; sections left empty are dropped. */
 export function guardRoast<T extends { verdict: string; leak: { issue: string; why: string; fix: string }; actions: { fixNow: string; testNext: string; ignore: string } }>(
-  common: T, sections: RoastSection[], facts: Fact[],
+  common: T, sections: RoastSection[], facts: Fact[], opts: GuardOptions = {},
 ): { common: T; sections: RoastSection[]; removed: string[] } {
   const removed: string[] = [];
-  const g = (t: string) => { const r = scrubClaims(t, facts); removed.push(...r.removed); return stripSourceTags(r.text); };
+  const g = (t: string) => { const r = scrubClaims(t, facts, opts); removed.push(...r.removed); return stripSourceTags(r.text); };
   const out = { ...common, verdict: g(common.verdict), leak: { issue: g(common.leak.issue), why: g(common.leak.why), fix: g(common.leak.fix) },
     actions: { fixNow: g(common.actions.fixNow), testNext: g(common.actions.testNext), ignore: g(common.actions.ignore) } };
   const kept = sections.map(s => ({ ...s, roast: g(s.roast), fix: g(s.fix) })).filter(s => s.roast);

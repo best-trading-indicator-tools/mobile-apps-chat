@@ -538,6 +538,56 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `get_viral_hooks`
+
+Return the dated Hook Roast reference base: the most-viewed TikTok and Reels app hooks of a category (exact opening line, measured views, app, platform, post date, link), how many of them use each hook type, the website Hook Roast link, and separately labeled practitioner claims from X and newsletter-reported hooks. Compare the user’s hook in the host with these; quote counts as returned, never compute a new share. Omit category to list categories. Public data only; no model calls.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "education",
+        "creative-tools",
+        "social",
+        "relationships",
+        "health-fitness",
+        "productivity",
+        "spirituality",
+        "finance",
+        "entertainment",
+        "business",
+        "food-drink",
+        "shopping",
+        "travel",
+        "fashion-beauty",
+        "utilities",
+        "developer-tools"
+      ]
+    },
+    "query": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "limit": {
+      "default": 12,
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 40
+    }
+  },
+  "required": [
+    "limit"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `get_apple_section`
 
 Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.

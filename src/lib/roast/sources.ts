@@ -26,7 +26,7 @@ export function roastSources(query: string, prefer: string[], limit = 9): RoastS
   }).slice(0, limit - 2);
   const shared = retrieveMarketingKnowledge(query, 6000).slice(0, 2);
   const out: RoastSource[] = mentorDocs.map(d => ({ id: '', title: d.title, url: d.url, who: getFounder(d.slug)?.name ?? d.slug, date: d.publishedAt, summary: clip(d.summary || d.excerpt || '', 420), mentor: CHAT.has(d.slug) ? d.slug : undefined }));
-  for (const d of shared) out.push({ id: '', title: d.title, url: d.url, who: clip(String((d as { author?: string }).author || 'Shared research').split(/[;(]/)[0].trim(), 60), date: d.publishedAt, summary: clip(d.summary || '', 420) });
+  for (const d of shared) out.push({ id: '', title: d.title, url: d.url, who: clip(String((d as { author?: string }).author || 'Shared research').split(/[;(]|\s[—–-]\s/)[0].trim(), 60), date: d.publishedAt, summary: clip(d.summary || '', 420) });
   // Withheld-publisher notes have no public link and must not be attributed: never cite them here.
   return out.filter(s => /^https:\/\//.test(s.url)).map((s, i) => ({ ...s, id: `s${i + 1}` }));
 }

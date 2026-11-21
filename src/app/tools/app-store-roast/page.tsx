@@ -61,6 +61,7 @@ export default function Page() {
     </section>
     <section className="roast-reading"><h2>Go further</h2>
       <p><Link href="/tools/paywall-roast">Roast your paywall next</Link></p>
+      <p><Link href="/tools/hook-roast">Roast your TikTok hook</Link></p>
       <p><Link href="/paywalls">Paywalls of top-earning apps, by niche</Link></p>
       <p><Link href="/tools/app-store-fees">What you keep after App Store fees</Link></p>
     </section>

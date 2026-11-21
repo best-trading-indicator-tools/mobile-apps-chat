@@ -211,3 +211,36 @@
 .roast-measures span{font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}.roast-measures b{font-size:15px}.roast-measures small{font-size:13px;color:#a8a29e}
 .roast-store-stage figcaption{font-size:13px;color:var(--dim)}
 @media (prefers-reduced-motion:reduce){.roast-measures li{animation:none}}
+
+/* Hook Roast: hooks as 9:16 tiles with the line set like an on-screen caption */
+.roast-hook-stage{display:flex;gap:12px;align-items:flex-end;margin:0;overflow:hidden;padding:4px 0}
+.roast-hook-tile{margin:0;flex:0 0 122px;display:grid;gap:8px;animation:roast-rise .7s cubic-bezier(.2,.7,.2,1) both}
+.roast-hook-caption{display:flex;align-items:center;justify-content:center;text-align:center;height:236px;padding:14px 9px;border-radius:18px;border:1px solid var(--line-strong);background:#0b0b0e;color:#fff;font-weight:700;font-size:14px;line-height:1.3;overflow:hidden;overflow-wrap:anywhere;letter-spacing:-.005em;text-shadow:0 1px 0 #000}
+.roast-hook-tile figcaption{display:grid;gap:2px;font-size:13px;color:#d6d3d1}.roast-hook-tile figcaption b{font:700 16px var(--font-geist-mono),monospace;color:var(--text)}
+.roast-hook-tile figcaption small{font-size:12px;color:var(--dim)}
+.roast-hook-tile figcaption a{color:#d6d3d1;text-decoration:none}.roast-hook-tile figcaption a:hover b{color:#ffb08f}
+.roast-hook-you{flex-basis:150px}.roast-hook-you .roast-hook-caption{height:290px;border:1.5px dashed #ff8a57;color:#ffd3b5;font-size:16px}
+.roast-hook-you figcaption{color:#ffb08f;font-weight:600}
+.roast-hooks .roast-strip{align-items:flex-start}
+.roast-hooks .roast-hook-tile{flex-basis:168px;animation:none}.roast-hooks .roast-hook-caption{height:250px;font-size:15px}
+.roast-hooks .roast-hook-you{flex-basis:188px}.roast-hooks .roast-hook-you .roast-hook-caption{height:250px}
+.roast-hook-input{width:100%;resize:vertical;min-height:92px;background:#111115;border:1px solid var(--line-strong);border-radius:14px;color:var(--text);font:500 17px/1.45 inherit;padding:14px 16px}
+.roast-hook-input:focus{outline:0;border-color:#ff8a57;box-shadow:0 0 0 3px #3a1f13}
+.roast-count{float:right;font:500 12px var(--font-geist-mono),monospace;color:var(--dim)}
+.roast-subhead{font-size:18px;margin:24px 0 10px;letter-spacing:-.01em}
+.roast-rewrites{list-style:none;margin:0;padding:0;display:grid}
+.roast-rewrites li{display:grid;gap:4px;padding:12px 2px;border-top:1px solid #24242b}
+.roast-rewrites li:first-child{border-top:0}
+.roast-rewrites p{margin:0;font-size:18px;line-height:1.4;font-weight:600;color:#f5f5f4}
+.roast-rewrites span{font-size:13px;color:var(--dim)}.roast-rewrites a{color:#ffb08f;text-decoration:none}.roast-rewrites a:hover{text-decoration:underline}
+.roast-claims{margin-top:18px;font-size:14px}.roast-claims summary{cursor:pointer;color:#d6d3d1;font-weight:600}
+.roast-claims ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.roast-claims li{display:grid;gap:2px}
+.roast-claims q{color:#e7e5e4}.roast-claims span{color:var(--dim);font-size:13px}.roast-claims a{color:#a8a29e}
+@media (max-width:640px){
+  .roast-hook-stage{gap:10px}.roast-hook-tile{flex-basis:98px}.roast-hook-caption{height:190px;font-size:12px;padding:10px 7px}
+  .roast-hook-you{flex-basis:118px}.roast-hook-you .roast-hook-caption{height:214px;font-size:14px}
+  .roast-hook-stage .roast-phone-2{display:none}
+  .roast-hooks .roast-hook-tile{flex-basis:150px}.roast-hooks .roast-hook-you{flex-basis:160px}.roast-hooks .roast-hook-caption{height:220px;font-size:14px}
+  .roast-rewrites p{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.roast-hook-tile{animation:none}}

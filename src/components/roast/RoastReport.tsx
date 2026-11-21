@@ -6,7 +6,7 @@ import type { ImageAttachment } from '@/lib/chat-types';
 import type { AppMemory } from '@/lib/app-memory';
 import { stashTeamRoast, teamRoastUrl } from '@/lib/roast-entry';
 import { trackToolAction } from '@/lib/datafast-browser';
-import type { RoastComparison, RoastResult } from '@/lib/roast/types';
+import type { HookCard, RoastComparison, RoastResult } from '@/lib/roast/types';
 import { SaveReplyTestDialog } from '@/components/SaveReplyTestDialog';
 import { Avatar } from '@/components/Avatar';
 
@@ -52,8 +52,8 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
   const top = useRef<HTMLElement>(null);
   useEffect(() => { top.current?.focus({ preventScroll: true }); top.current?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }, [result.id]);
   const mentors = result.mentors.map(slug => roster.find(m => m.slug === slug)).filter((m): m is RoastMentor => !!m);
-  const tool = result.kind === 'app-store' ? 'App Store Roast' : 'Paywall Roast';
-  const slug = result.kind === 'app-store' ? 'app-store-roast' : 'paywall-roast';
+  const tool = TOOL[result.kind];
+  const slug = SLUG[result.kind];
   const scored = result.comparisons.filter(c => c.verdict !== 'info');
   const info = result.comparisons.filter(c => c.verdict === 'info');
   const delta = previous ? result.score - previous.score : null;
@@ -67,7 +67,7 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
   const test: Partial<AppMemory> = {
     kind: 'experiment', status: 'planned', title: result.leak.issue.slice(0, 140) || `Fix from the ${tool}`,
     detail: [result.leak.fix, result.actions.testNext && `Test next: ${result.actions.testNext}`].filter(Boolean).join('\n\n').slice(0, 1800),
-    metric: result.kind === 'app-store' ? 'Product page conversion rate (App Store Connect)' : 'Paywall view → trial start or purchase',
+    metric: result.kind === 'app-store' ? 'Product page conversion rate (App Store Connect)' : result.kind === 'hook' ? '3-second hold rate and views per post, same video, two hooks' : 'Paywall view → trial start or purchase',
     baseline: `Sauce Score ${result.score}/100 on ${result.checkedAt.slice(0, 10)}`, evidence: result.verdict.slice(0, 600),
   };
 
@@ -85,8 +85,8 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
         <div className="roast-score-copy">
           <p className="roast-verdict">“{result.verdict}”</p>
           <dl className="roast-parts">
-            <div><dt>Measured against {result.peerSet.count} top apps</dt><dd><span style={{ width: `${result.scoreParts.evidence}%` }} />{result.scoreParts.evidence}</dd></div>
-            <div><dt>Review of your {result.kind === 'app-store' ? 'listing' : 'screens'}</dt><dd><span style={{ width: `${result.scoreParts.review}%` }} />{result.scoreParts.review}</dd></div>
+            <div><dt>Measured against {result.peerSet.count} top {result.kind === 'hook' ? 'hooks' : 'apps'}</dt><dd><span style={{ width: `${result.scoreParts.evidence}%` }} />{result.scoreParts.evidence}</dd></div>
+            <div><dt>Review of your {result.kind === 'app-store' ? 'listing' : result.kind === 'hook' ? 'hook' : 'screens'}</dt><dd><span style={{ width: `${result.scoreParts.review}%` }} />{result.scoreParts.review}</dd></div>
           </dl>
           {previous && delta !== null && <p className={`roast-delta ${delta >= 0 ? 'up' : 'down'}`}>{delta >= 0 ? '▲' : '▼'} {Math.abs(delta)} since your last roast ({previous.score} on {previous.at.slice(0, 10)})</p>}
         </div>
@@ -96,7 +96,7 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
     {result.leak.issue && <section className="roast-leak">
       <p className="roast-kicker">Biggest leak</p>
       <h3>{result.leak.issue}</h3>
-      <div className="roast-leak-grid"><div><h4>Why it costs you</h4><p>{result.leak.why}</p></div><div className="roast-leak-fix"><h4>Do this</h4><p>{result.leak.fix}</p></div></div>
+      <div className="roast-leak-grid">{result.leak.why && <div><h4>Why it costs you</h4><p>{result.leak.why}</p></div>}<div className="roast-leak-fix"><h4>Do this</h4><p>{result.leak.fix}</p></div></div>
     </section>}
 
     <section className="roast-compare">
@@ -135,6 +135,8 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
         </figure>)}
       </div>
     </section>}
+
+    {result.hook && <HookSection report={result.hook} />}
 
     <section className="roast-sections">
       <div className="roast-section-head"><div><p className="roast-kicker">The roast</p><h3>Line by line</h3></div></div>
@@ -176,8 +178,43 @@ export function RoastReport({ result, roster, shots, images, previous, onAgain }
   </article>;
 }
 
+const TOOL: Record<RoastResult['kind'], string> = { 'app-store': 'App Store Roast', paywall: 'Paywall Roast', hook: 'Hook Roast' };
+const SLUG: Record<RoastResult['kind'], string> = { 'app-store': 'app-store-roast', paywall: 'paywall-roast', hook: 'hook-roast' };
+const views = (n: number) => n >= 1e6 ? `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : String(n);
+
+function HookTile({ card, mine }: { card: HookCard; mine?: boolean }) {
+  return <figure className={`roast-hook-tile${mine ? ' roast-hook-you' : ''}`}>
+    <span className="roast-hook-caption">{card.hook}</span>
+    <figcaption>{mine ? 'You' : <><a href={card.url} target="_blank" rel="noopener noreferrer"><b>{views(card.views)}</b> views</a><small>{card.brand} · {card.type}</small></>}</figcaption>
+  </figure>;
+}
+
+/** Hook Roast: the user's hook beside the closest viral hooks, then three rewrites tied to a real hook. */
+function HookSection({ report }: { report: NonNullable<RoastResult['hook']> }) {
+  return <section className="roast-wall roast-hooks">
+    <div className="roast-section-head"><div><p className="roast-kicker">Side by side</p><h3>Your hook, then the closest hooks that went viral</h3></div></div>
+    {report.source === 'caption' && <p className="roast-credit">Read from the TikTok caption. Paste the spoken first line for a sharper roast.</p>}
+    <div className="roast-strip">
+      <HookTile mine card={{ hook: report.text, brand: '', views: 0, platform: '', postedAt: '', url: '', type: report.type, evidence: 'measured' }} />
+      <div className="roast-divider" aria-hidden="true"><span>Viral</span></div>
+      {report.closest.map(c => <HookTile key={c.url} card={c} />)}
+    </div>
+    {report.rewrites.length > 0 && <>
+      <h3 className="roast-subhead">Three rewrites</h3>
+      <ol className="roast-rewrites">{report.rewrites.map(r => <li key={r.text}>
+        <p>“{r.text}”</p>
+        <span>{r.pattern}{r.ref && <> · from <a href={r.ref.url} target="_blank" rel="noopener noreferrer">{r.ref.brand.split(/\s[-–—:]\s|:\s/)[0]}, {views(r.ref.views)} views</a></>}</span>
+      </li>)}</ol>
+    </>}
+    {report.claims.length > 0 && <details className="roast-claims"><summary>Hooks practitioners shared on X this month (their numbers, not measured)</summary>
+      <ul>{report.claims.map(c => <li key={c.url + c.hook}><q>{c.hook}</q><span>{c.brand} · {views(c.views)} views per <a href={c.url} target="_blank" rel="noopener noreferrer">{c.who}</a></span></li>)}</ul>
+    </details>}
+  </section>;
+}
+
 const STAGES: Record<RoastResult['kind'], string[]> = {
   'app-store': ['Reading your listing', 'Pulling today’s top grossing apps in your category', 'Reading their first screenshots', 'Comparing you, line by line', 'Writing the roast'],
+  hook: ['Reading your hook', 'Lining it up with the most-viewed app hooks in your category', 'Finding the closest viral hooks', 'Writing the roast and three rewrites'],
   paywall: ['Reading every step of your paywall', 'Lining it up with the top earners in your category', 'Checking prices, trials and defaults against 2026 benchmarks', 'Writing the roast'],
 };
 export function RoastProgress({ kind }: { kind: RoastResult['kind'] }) {
