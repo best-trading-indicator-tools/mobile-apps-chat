@@ -1,0 +1,2595 @@
+{
+ "id": "app-ideas-evidence",
+ "title": "App Store snapshot behind the Sauce ideas page",
+ "publisher": "Apple App Store (public US listings, charts and review pages)",
+ "url": "https://apps.apple.com/us/charts/iphone",
+ "checkedAt": "2026-11-21",
+ "method": "Listings from the iTunes Lookup API; ranks from Apple’s public US Top Free and Top Grossing RSS feeds (top 100) for each app’s primary category; reviews are the ones Apple shows on each app’s public App Store page on the day of the snapshot. Copied by scripts/research/ideas-evidence.mts, no model involved.",
+ "limits": "One day’s ranks, US store only, top 100 per chart. The reviews Apple shows on a page are a small selection, not a sample of all reviews. Ratings counts measure how many people rated, not active users or revenue.",
+ "charts": {
+  "6000": {
+   "name": "Business",
+   "updated": "2026-11-20T23:43:19-07:00"
+  },
+  "6002": {
+   "name": "Utilities",
+   "updated": "2026-11-20T23:40:29-07:00"
+  },
+  "6003": {
+   "name": "Travel",
+   "updated": "2026-11-20T23:43:25-07:00"
+  },
+  "6005": {
+   "name": "Social Networking",
+   "updated": "2026-11-20T23:43:28-07:00"
+  },
+  "6006": {
+   "name": "Reference",
+   "updated": "2026-11-20T23:43:05-07:00"
+  },
+  "6007": {
+   "name": "Productivity",
+   "updated": "2026-11-20T23:43:14-07:00"
+  },
+  "6011": {
+   "name": "Music",
+   "updated": "2026-11-20T23:43:24-07:00"
+  },
+  "6012": {
+   "name": "Lifestyle",
+   "updated": "2026-11-20T23:40:36-07:00"
+  },
+  "6013": {
+   "name": "Health & Fitness",
+   "updated": "2026-11-20T23:43:01-07:00"
+  },
+  "6015": {
+   "name": "Finance",
+   "updated": "2026-11-20T23:43:30-07:00"
+  },
+  "6017": {
+   "name": "Education",
+   "updated": "2026-11-20T23:43:10-07:00"
+  },
+  "6018": {
+   "name": "Book",
+   "updated": "2026-11-20T23:43:08-07:00"
+  },
+  "6023": {
+   "name": "Food & Drink",
+   "updated": "2026-11-20T23:43:16-07:00"
+  },
+  "6027": {
+   "name": "Graphics & Design",
+   "updated": "2026-11-20T23:43:21-07:00"
+  }
+ },
+ "apps": {
+  "297368629": {
+   "id": "297368629",
+   "name": "Lose It! – Calorie Counter",
+   "seller": "FitNow, Inc.",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.77,
+   "ratingCount": 785406,
+   "released": "2008-11-21",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id297368629",
+   "icon": "/ideas/icons/297368629.jpg",
+   "topFree": 94,
+   "topGrossing": 19,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "4": 4,
+     "5": 6
+    },
+    "low": []
+   }
+  },
+  "341232718": {
+   "id": "341232718",
+   "name": "MyFitnessPal: Calorie Counter",
+   "seller": "MyFitnessPal, Inc.",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.71,
+   "ratingCount": 2396324,
+   "released": "2009-12-08",
+   "updated": "2026-11-17",
+   "url": "https://apps.apple.com/us/app/id341232718",
+   "icon": "/ideas/icons/341232718.jpg",
+   "topFree": 19,
+   "topGrossing": 1,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "3": 1,
+     "4": 3,
+     "5": 6
+    },
+    "low": []
+   }
+  },
+  "375990038": {
+   "id": "375990038",
+   "name": "Meetup: Social Events & Groups",
+   "seller": "Meetup LLC",
+   "genre": "Social Networking",
+   "genreId": "6005",
+   "rating": 4.72,
+   "ratingCount": 272682,
+   "released": "2010-06-13",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id375990038",
+   "icon": "/ideas/icons/375990038.jpg",
+   "topFree": 45,
+   "topGrossing": 15,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "2": 1,
+     "3": 1,
+     "4": 2,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "7784846182",
+      "rating": 1,
+      "date": "2021-09-08",
+      "title": "New app is unusable",
+      "text": "For what it's worth I find the newly launched app very challenging to navigate and pretty much unusable. The old app worked great and things were where you expected them to be. This new app has me adding myself to groups without knowing it because I mistakenly touch the wrong place on the screen. I can't find things when I'm looking for them. I can barely find how to message. I click into my group looking for a list of upcoming events but only see details of the next event. Additionally, I find myself clicking things multiple times to get links to respond. Also, we still can't upload multiple photos at once which was my number one peeve with your old app. Definitely not a fan of this new app"
+     },
+     {
+      "id": "8841252177",
+      "rating": 2,
+      "date": "2022-07-05",
+      "title": "Ummm, wow…",
+      "text": "I downloaded the app because the website is so broken. It froze when trying to log in. I had to close the tab and start over. Then it wouldn’t load my profile picture correctly, it kept putting it sideways, no matter how many times I told it to rotate it. Then, when browsing for a group, the page wouldn’t display correctly and stopped responding to clicks. So, after fighting the broken website I came to the App Store to grab the app, only to find that they don’t have one for iPad, so I get a tiny iPhone app on my iPad, making it that much more difficult to work with, but at least it let me properly upload a profile picture… the second time I tried. The first time it glitched on me and remove"
+     },
+     {
+      "id": "11070445823",
+      "rating": 1,
+      "date": "2024-03-21",
+      "title": "Group organizers get away with sexual harassment!!",
+      "text": "I have a friend that’s been getting sexually harassed by an organizer of a group in Nashville TN. This organizer has been sexually harassing a member of the group after being turned down. He has spread rumors and lies about her at all of the meet up events as well as telling her people don’t want her around. He has threatened to get her deported using another members job (unknown to the other member) to scare her out of events, told her another organizer (who states in writing this claim is false) wanted to kick her out, and purposely removes her (and only her) from events when she is one of the first 10 to RSVP (with a set limit of 50+). He has also claimed meet up is threatening to get the"
+     }
+    ]
+   }
+  },
+  "527588389": {
+   "id": "527588389",
+   "name": "GuitarTuna: Tune & Play Guitar",
+   "seller": "Yousician Ltd",
+   "genre": "Music",
+   "genreId": "6011",
+   "rating": 4.78,
+   "ratingCount": 149728,
+   "released": "2012-11-02",
+   "updated": "2026-11-17",
+   "url": "https://apps.apple.com/us/app/id527588389",
+   "icon": "/ideas/icons/527588389.jpg",
+   "topFree": 24,
+   "topGrossing": 13,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 4,
+     "2": 1,
+     "4": 4,
+     "5": 1
+    },
+    "low": [
+     {
+      "id": "9577950852",
+      "rating": 2,
+      "date": "2023-02-03",
+      "title": "Used to be a good app",
+      "text": "This app used to be a good tuner but now it’s bloated with useless features and a subscription. This is the problem with these types of developers, can’t leave well enough alone. They think they are doing a great thing by bloating the software and adding a subscription. Could you imagine paying a subscription to a tuning device bought at the music store? I want a comprehensive tuner, not games and play along lessons.  Split the app in two. A separate tuner and a subscription based teaching app. If I remember correctly, it was a small fee to pay for a different kind of tuning like drop D. I would be happy just to pay a small fee for a particular tuning and be able to keep that. A subscription"
+     },
+     {
+      "id": "11178534841",
+      "rating": 1,
+      "date": "2024-04-19",
+      "title": "Overly capitalized and bloated",
+      "text": "It’s a guitar tuner app. You use it to tune your guitar. You’d think that would be enough as it is but no, they have to blow it up with frankly laughable amounts of bloatware, useless features, and paywalls. Like seriously, who’s the genius who thought it would be cool to lock tunings behind a subscription paywall? Not just a paywall - a subscription one. They literally want you to pay a recurring fee for the privilege of tuning your guitar to some tunings. Or to use the chromatic tuning mode like if you wanted to check your intonation for example. \n\nAnd the bloatware, holy smokes. Devs, it’s a tuning app. Leave it at that and just make a separate app for everything that’s not related to tun"
+     },
+     {
+      "id": "8902761056",
+      "rating": 1,
+      "date": "2022-07-23",
+      "title": "Completely RUINED a great app",
+      "text": "I’m sure that I’m not alone when I say that I downloaded this app (years ago, mind you) because I needed a guitar tuner. The app filled that need. It was great—open app, app opens (immediately) directly to tuner, the tuner worked, and the app stayed out of your way—perfect. Unfortunately, the dev has now introduced a bunch of features that have made the app slower and intrusive. Now, the app opens to a loading screen. You sit and wait. When the tuner finally comes up and you can start tuning—Hey! You know what’d be great!? If a modal (popup) window overlaid the screen (and the tuner, which is dimmed due to this) prompting the user to use one of the new features! You know—the features that th"
+     },
+     {
+      "id": "6690348436",
+      "rating": 1,
+      "date": "2020-11-27",
+      "title": "Was good until...",
+      "text": "I’ve been using this app since I first started playing guitar. My cousins Ukulele needed to be tuned so I used this app to tune it. Keep in mind I don’t know much about ukulele’s besides the fact that it’s a small guitar with 4 strings. I began tuning it and as I always do, I put it into manual mode so that the app knows exactly which string I’m tuning. I begin tuning a string and it comes up as -993, which is very odd for any instrument to be that out of tune. So I figured there might be a problem with my life proof case since it fully concealed my phone. I take off my life proof case, play the string again, and the same number pops up. So I begin tightening the string and the number isn’t "
+     },
+     {
+      "id": "9479122109",
+      "rating": 1,
+      "date": "2023-01-06",
+      "title": "Worst tuner app on the market",
+      "text": "I've used GuitarTuna for about a year. Let me tell you the one good thing it does. You tap on the string you want to tune (in the app), and tune your guitar until the little icon on the pitch graph has a checkmark. It then makes a \"brrring!\" sound. You do this for every string until you are done. Yay, now you're guitar is tuned, right? Problem #1: the tuner keeps going \"brring!\" even if you tune it past the right pitch. This makes precise tuning VERY very annoying. Because it'll keep going \"brring!\" over and over and over again until you want to scream. Problem #2: The auto feature. It brings me feelings of rage and excruciating frustration. It's supposed to make it to where you don't have t"
+     }
+    ]
+   }
+  },
+  "540236748": {
+   "id": "540236748",
+   "name": "Invoice2go: Easy Invoice Maker",
+   "seller": "Invoice2Go, LLC",
+   "genre": "Business",
+   "genreId": "6000",
+   "rating": 4.85,
+   "ratingCount": 56102,
+   "released": "2012-08-07",
+   "updated": "2026-11-05",
+   "url": "https://apps.apple.com/us/app/id540236748",
+   "icon": "/ideas/icons/540236748.jpg",
+   "topFree": null,
+   "topGrossing": 16,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 3,
+     "2": 1,
+     "3": 2,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "11323524040",
+      "rating": 2,
+      "date": "2024-05-30",
+      "title": "It may be time to go…",
+      "text": "At this point, my hands are tied.  I finished a bunch of small jobs in the last two weeks and needed to get them billed out.  My business is small.  I typically have 1-2 service calls a day.  I am a sole proprietor and only employee.  I started using Invoice2Go many years ago when users were able to purchase the application (one-time).  Then, one day after an Apple update, the app disappeared.  You had switched to a cloud based platform in order to capitalize on annual fees and removed my ability to use the old software.  I understand the requirement to see continued revenue from those who continue to use your product.  Especially since you need to continue to update your software.  My probl"
+     },
+     {
+      "id": "10396192098",
+      "rating": 1,
+      "date": "2023-09-22",
+      "title": "Change of Stripe for cc processing looses functionality",
+      "text": "With the loss of Stripe, you can no longer issue credit card, refunds or partial refund without emailing invoice to go to do that. I tried two months ago and it never was done. This is gonna be a big time loss of time and will take more time to keep track of what is being done especially if you have to refund a partial payment. My customers are already frustrated that I was not able to refund a payment in any kind of timely manner since I was going back-and-forth with email trying to get that done.\n\n I have also noticed with the new processing it takes an extra day and if it’s over a weekend a couple extra days for the money to go into your account I did set up ACH and linked it to my checki"
+     },
+     {
+      "id": "10512532242",
+      "rating": 1,
+      "date": "2023-10-25",
+      "title": "Save yourself a LOT of headache and DON’T use this company",
+      "text": "*Edited to add* per their ‘developer response’ we reached out to their support email and we’re told “Unfortunately, we are unable to provide further information in regards to this decision.” Literally use any other invoice platform. Their customer service is trash and they won’t even provide a reason why after they delete ALL of your invoices and information. \n\nWe’ve been using Invoice2Go for about 6 months and randomly received an email asking for a LOT of information (all of our business documents, bank statements, pictures of our IDs and passports, even selfies - honestly I thought it was a crazy spam email at first) with a very short timeline to send or ‘your account will be disabled unt"
+     },
+     {
+      "id": "6750369334",
+      "rating": 1,
+      "date": "2020-12-13",
+      "title": "They are alienating customers",
+      "text": "Invoice2go was a great program many years ago. then they did the big update, causing many headaches. Then the keep doing “updates” that change functionality but not for the better. If they just left it alone, it would have been good. And they also keep jacking the price up. It is now costing more than ever, with less and less usable features.\nEdit 4-30: I read your response and at this point it does no good. You guys are quick to answer negative reviews but not quick to solve problems. Talking to support does no good. I have emailed support 3-4 times about issues that effect the usability and functionality of your product. These problems were non-existent before the update. The response I ha"
+     }
+    ]
+   }
+  },
+  "694831622": {
+   "id": "694831622",
+   "name": "Invoice Simple: Invoice Maker",
+   "seller": "Zenvoice Inc.",
+   "genre": "Business",
+   "genreId": "6000",
+   "rating": 4.87,
+   "ratingCount": 122847,
+   "released": "2013-09-18",
+   "updated": "2026-11-18",
+   "url": "https://apps.apple.com/us/app/id694831622",
+   "icon": "/ideas/icons/694831622.jpg",
+   "topFree": null,
+   "topGrossing": 9,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 4,
+     "4": 2,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "8390012047",
+      "rating": 1,
+      "date": "2022-02-24",
+      "title": "Sudden price changes??",
+      "text": "Update!\nI just received an email stating that they had made a mistake in changing my subscription price. They stated that they had restored my mobile app subscription, although I have not tried to use it since I just received the correction email. I always want to be fair about anything I write about any company, so if they do reinstate what I thought I had been paying for all along as their mobile app for $5.99 per month, I will be very happy to update my review. \n\nI have used this app since May 2019 on my iPhone. Suddenly yesterday I was trying to send an invoice and received a screen telling me to upgrade in order to send my invoices. I have always paid the mobile app price of $5.99 per m"
+     },
+     {
+      "id": "7742588368",
+      "rating": 1,
+      "date": "2021-08-28",
+      "title": "Bait and switch",
+      "text": "The app and features are great. And I’d have no issue paying for it accept 1 major thing, when you download the app there is no sign up. Just start putting in customers info and creating invoices on jobs. Sounds great right? Except at some point you will open the app and not have access to any of the invoices you’ve created unless you sign up right then and there. So let’s say you create an invoice for a job. Your customer pays a deposit and there is a balance due. You finish  the job and go to get paid. But guess what information you don’t have access to when you open this invoice app? Nothing. You will not have access to the customers information, balance due, job details, nothing. You als"
+     },
+     {
+      "id": "11808120122",
+      "rating": 1,
+      "date": "2024-10-07",
+      "title": "App started off great until recently. Will cost you money.",
+      "text": "We’ve had this app for almost 5 years. They were great until this past year. They’ve been starting to make updates that are causing bugs and glitches that can cost a business a lot of money. They recently integrated Stripe into their payment system and they have a feature that lets you pass the processing fees on to the customer. The settings are straightforward and you can switch that feature on or off. We always keep it on because we generally push customers to use other forms of payment that don’t includes fees, but if there’s no other way, they can pay through this app. Recently we had a customer make a payment over $1,000 and there was a hiccup between Invoice and Stripe. They deducted "
+     },
+     {
+      "id": "11101020295",
+      "rating": 1,
+      "date": "2024-03-30",
+      "title": "Very disappointed",
+      "text": "I’ve had this app for 2 years now and have been paying for their premium subscription. Since I signed up they raised their monthly pricing and recently came out with some new features and templates. I am currently paying the same price that I started with however they do not provide me with the new features or templates. They want me to pay the new price so I can get all the new features. This is a complete fraud. They told me I was grandfathered in with my original price however I don’t get any new features or updates. You would think being a long term and loyal customer the company would prioritize your service and help you out. I’ve reached out and spoke with customer care and the manager"
+     }
+    ]
+   }
+  },
+  "959883039": {
+   "id": "959883039",
+   "name": "Yousician: Learn & Play Guitar",
+   "seller": "Yousician Ltd",
+   "genre": "Education",
+   "genreId": "6017",
+   "rating": 4.6,
+   "ratingCount": 139499,
+   "released": "2015-02-26",
+   "updated": "2026-11-09",
+   "url": "https://apps.apple.com/us/app/id959883039",
+   "icon": "/ideas/icons/959883039.jpg",
+   "topFree": 90,
+   "topGrossing": 72,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "2": 1,
+     "3": 3,
+     "4": 1,
+     "5": 5
+    },
+    "low": [
+     {
+      "id": "7282356647",
+      "rating": 2,
+      "date": "2021-04-30",
+      "title": "Really takes a dive after a few weeks",
+      "text": "So I was having a lot of fun learning through this app, and even bought a one year subscription. I’ve already played guitar so the beginning learning stages felt really over simplified but I figured it would even out. It seems when they’re trying to teach you a new concept the song your playing will get harder aswell. I don’t think this works well because while I’m trying to learn how to do a 3 string power chord I can’t focus on learning it when the next song is 4 levels above where I was last time. Basically my complaint is that it doesn’t smoothly transition and they don’t give you easier song to try and learn completely new techniques. It seems a bit backwards and has really capped off m"
+     }
+    ]
+   }
+  },
+  "974683711": {
+   "id": "974683711",
+   "name": "Recipe Keeper",
+   "seller": "Tudorspan Limited",
+   "genre": "Food & Drink",
+   "genreId": "6023",
+   "rating": 4.84,
+   "ratingCount": 31527,
+   "released": "2015-04-02",
+   "updated": "2026-04-09",
+   "url": "https://apps.apple.com/us/app/id974683711",
+   "icon": "/ideas/icons/974683711.jpg",
+   "topFree": null,
+   "topGrossing": 27,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "3": 1,
+     "5": 9
+    },
+    "low": []
+   }
+  },
+  "1020357408": {
+   "id": "1020357408",
+   "name": "flowkey – Learn to Play Piano",
+   "seller": "flowkey GmbH",
+   "genre": "Education",
+   "genreId": "6017",
+   "rating": 4.71,
+   "ratingCount": 66274,
+   "released": "2015-08-21",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id1020357408",
+   "icon": "/ideas/icons/1020357408.jpg",
+   "topFree": null,
+   "topGrossing": 81,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "3": 4,
+     "4": 1,
+     "5": 5
+    },
+    "low": []
+   }
+  },
+  "1041517543": {
+   "id": "1041517543",
+   "name": "Fitbod: Workout & Gym Planner",
+   "seller": "Fitbod Inc.",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.81,
+   "ratingCount": 290587,
+   "released": "2015-09-26",
+   "updated": "2026-11-20",
+   "url": "https://apps.apple.com/us/app/id1041517543",
+   "icon": "/ideas/icons/1041517543.jpg",
+   "topFree": 36,
+   "topGrossing": 18,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "3": 1,
+     "4": 1,
+     "5": 8
+    },
+    "low": []
+   }
+  },
+  "1064020872": {
+   "id": "1064020872",
+   "name": "Foodvisor - AI Calorie Counter",
+   "seller": "Foodvisor",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.6,
+   "ratingCount": 18566,
+   "released": "2016-02-12",
+   "updated": "2026-11-18",
+   "url": "https://apps.apple.com/us/app/id1064020872",
+   "icon": "/ideas/icons/1064020872.jpg",
+   "topFree": null,
+   "topGrossing": 78,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "3": 3,
+     "4": 1,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "9563813079",
+      "rating": 1,
+      "date": "2023-01-30",
+      "title": "Stole $90 from me and won’t give it back",
+      "text": "So I did the trial period and I loved that it let you choose how much you paid for the experience! They say that everyone should have access to health information regardless of their budget. I thought “wow how noble. Finally an app that actually cares about the user and not just the money “ WRONG. After the trial was up I deleted my account because I already had multiple apps like it that I use for free. In the app I went to the account menu and selected delete account. It then asked me if I was sure because it would delete all my data. I was sure. THAT SAME DAY I got a charge on my account for $90!!!!!!! I figured that it was an automatic withdrawal and contacted them about it. And for the "
+     },
+     {
+      "id": "12921252250",
+      "rating": 1,
+      "date": "2025-07-22",
+      "title": "Angry",
+      "text": "Thank you for your 10 month later response, but still no refund? How hard is it?\n\nI cancelled my free trial the day I signed up for it as I realized that a free app I had worked just the same for my needs. That was in September 2024. Just this past week or so \n(December) I started getting notifications to log my food . I found that although it shows that I had cancelled my free trial it also showed separately that I had paid $90 for a years subscription. Neither Foodvisor nor the Apple report a problem function has responded to my refund request. I have tried multiple ways with no success and eventually decided to use the Apple scam and fraud process to log my complaint as there was no respo"
+     }
+    ]
+   }
+  },
+  "1083804886": {
+   "id": "1083804886",
+   "name": "ELSA Speak - English Learning",
+   "seller": "ELSA, Corp.",
+   "genre": "Education",
+   "genreId": "6017",
+   "rating": 4.75,
+   "ratingCount": 114994,
+   "released": "2016-03-08",
+   "updated": "2026-11-20",
+   "url": "https://apps.apple.com/us/app/id1083804886",
+   "icon": "/ideas/icons/1083804886.jpg",
+   "topFree": null,
+   "topGrossing": 93,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "2": 1,
+     "3": 1,
+     "4": 2,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "8618395284",
+      "rating": 2,
+      "date": "2022-04-29",
+      "title": "Price Scam - don’t pay subscription",
+      "text": "To be honest, the accuracy of the app doesn’t work as what they advertise (sometimes u just need to pretend to read like an elementary school student rather than a native adult), but what really frustrated me was their subscription price inconsistency.\n\nI bought yearly subscription in app by $117, but when I checked my account at apple, there is a $40 yearly subscription choice. So I paid like 3 times to get a subscription which is a joke. I tried to switch myself to $40 which works but also cancelled my previous $117 subscription — so I paid total $157. What’s worse, they also provide $98 for “lifetime” subscription, which is cheaper than in app purchase to upgrade your Pro subscription. Wh"
+     },
+     {
+      "id": "5307727279",
+      "rating": 1,
+      "date": "2019-12-23",
+      "title": "Automatic double charging and bad customer service",
+      "text": "I bought Elsa and paid for one year subscription  (75 dollars) via Apple Pay. A few days later, Elsa system automatically charged me 25 dollars for three-month subcription and switched my subscription status from Annual Membership to Quaterly Membership. It was so annoying because I myself made the choice of one year subscription when I paid for it at first. When I contacted Elsa customer service, a Vietnamese staff (admin of Elsa fanpage) said that it was a mistake and they would refund me within 7-10 days via Paypal.  However, they changed their minds quickly and threw me a form to ask for refund directly from Apple Pay. Another Customer Service staff also said they were not sure if Apple "
+     },
+     {
+      "id": "12393715422",
+      "rating": 1,
+      "date": "2025-03-07",
+      "title": "Paid App Plagued by Bugs, Ads, and Terrible Voice Detection",
+      "text": "This app started with promise, but quickly devolved into a frustrating experience that feels like a complete rip-off. The core functionality, voice detection, is shockingly unreliable. Even in a perfectly quiet, closed room, with absolutely no background noise, the app frequently fails to register my voice. This critical flaw makes the app's primary purpose practically useless.\nWorse, despite paying for the 'premium' version, I'm constantly bombarded with ads to pay for the app again. It's incredibly annoying and feels like a blatant disregard for paying customers. The app also has a tendency to force close unexpectedly, interrupting my workflow and adding to the frustration.\nFurthermore, th"
+     }
+    ]
+   }
+  },
+  "1194582243": {
+   "id": "1194582243",
+   "name": "Cleaner Kit - Clean Up Storage",
+   "seller": "BP Mobile LLC",
+   "genre": "Utilities",
+   "genreId": "6002",
+   "rating": 4.44,
+   "ratingCount": 355384,
+   "released": "2017-01-26",
+   "updated": "2026-11-11",
+   "url": "https://apps.apple.com/us/app/id1194582243",
+   "icon": "/ideas/icons/1194582243.jpg",
+   "topFree": 99,
+   "topGrossing": 13,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 5,
+     "2": 1,
+     "4": 1,
+     "5": 3
+    },
+    "low": [
+     {
+      "id": "5192667279",
+      "rating": 1,
+      "date": "2019-11-24",
+      "title": "VERY DISAPPOINTING",
+      "text": "I just tried this app under the 3-day free trial period. I launched the clean up and waited about 3-5 minutes with my phone in my hand because the app advised me not to leave the screen during the process.  So after the duplicates were found, I was going through the list to make sure wanted photos were not selected for removal. The first problem I noticed is that the app chose the same photo several times with the copies selected. In other words, a photo of the Golden Gate Bridge with 2 copies of the same shot selected for removal. Then a few pics down, there’s the exact same shot with several copies selected for removal. Why aren’t all of the extra copies grouped with the one original one? "
+     },
+     {
+      "id": "8578034503",
+      "rating": 1,
+      "date": "2022-04-17",
+      "title": "Please Help!!!",
+      "text": "I downloaded this app yesterday and used it to begin the cleanup by starting with eliminating/ merging duplicate entries in my phone contacts. That seemed easy enough. It completely screwed up my phone book. It merged many entries that were for completely different people, eliminating one of them in the process. It eliminated my own entry and merged it into my husband’s entry, despite the fact that we only have our home phone number in common. It took many entries from different people at the same firm and combined them, eliminating one of the people’s contact so I can’t even find them. These completely wrong changes in my contacts then caused changes in all emails associated with that elimi"
+     },
+     {
+      "id": "10957175714",
+      "rating": 1,
+      "date": "2024-02-19",
+      "title": "No customer service! They pretend to be helpful, though",
+      "text": "This is not working as it once did…. I have reached out to customer suppprt multiple times and can’t get a response. This thing deleted some of my contacts too! A few weeks after I posted this, the developer responded that they return all emails… not true. I am still waiting for a response and resolution to my problem.. this app messed with contacts.. dropped names from numbers or even complete contacts… the backup feature will not work.. what a fiasco! So, after about 2 weeks since I wrote asking for help, they responded back to me with sone boiler plate instructions… I tried and it did not fix… I wrote them back stating such and am waiting now again 2 weeks with no response… comically, the"
+     },
+     {
+      "id": "9317305054",
+      "rating": 2,
+      "date": "2022-11-22",
+      "title": "Time and money wasted",
+      "text": "I take lots of photos and videos, so my storage is almost full. I thought this app would quickly help me clean up my storage to make more room for more memories. The idea is good, but the delivery is poor. I have so many cherished photos and videos that I have to go through them one by one so that something important doesn’t accidentally get deleted. I’ll spend 20 minutes reviewing 100 photos and then click the “delete” button, but the app glitches and it won’t delete them. This causes me to have to start the whole process of reviewing photos over again. And when you finally get it to delete something, after every step, there’s a message congratulating you on making more storage. This is a s"
+     },
+     {
+      "id": "10162717631",
+      "rating": 1,
+      "date": "2023-07-20",
+      "title": "Charge after charge",
+      "text": "I downloaded this on a whim because I was thinking it might be nice to clean up and organize my electronics a little bit and I thought it was free except for in-app purchases. Since I got it one month ago for free, I have gotten charged $4.99 five separate times (it’s $4.99/week and it hides this fact the best if can! Very much deceptive advertising! I know that I haven’t used it to it’s full potential because I’m not super computer saavy, but I got a few multiple contacts merged, which was useful, but I’ve otherwise had no use  it. I have been paying for it though, Enid I realized today after my fifth auto payment processed. Two out of the five times, I was charged twice in one day!  and I "
+     },
+     {
+      "id": "7519582349",
+      "rating": 1,
+      "date": "2021-06-29",
+      "title": "Really!? Please move on and don’t waste your time here.",
+      "text": "Intrusive crap! They say free then inundate you with weekly or yearly fees that you hopefully will forget about after the trial. Harass you with and absurd amount of ads and within seconds, then ask you to rate the app. How about ZERO. After you try and actually “use“ the app in the free section just to get a feel for it now it locks up and will not allow you to go any further without actually purchasing something. Here now I’ll rate the app, junk, complete CRAP. I’ll go onto something free and try and delete things myself rather than feel like I’m put into some kind of moron trap and forced to buy something. It’s not that I don’t mind purchasing something obviously I’m using Apple products,"
+     }
+    ]
+   }
+  },
+  "1276437113": {
+   "id": "1276437113",
+   "name": "Otter Transcribe Voice Notes",
+   "seller": "Otter.ai, Inc.",
+   "genre": "Productivity",
+   "genreId": "6007",
+   "rating": 4.8,
+   "ratingCount": 90257,
+   "released": "2018-02-17",
+   "updated": "2026-11-13",
+   "url": "https://apps.apple.com/us/app/id1276437113",
+   "icon": "/ideas/icons/1276437113.jpg",
+   "topFree": 77,
+   "topGrossing": 19,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "4": 3,
+     "5": 5
+    },
+    "low": [
+     {
+      "id": "14727289102",
+      "rating": 1,
+      "date": "2026-10-29",
+      "title": "Works but beware",
+      "text": "I loved this app it works well and I was happy to pat for the upgraded plan. Then they charged me twice in 24 hours when I signed up. I should have known there were going to be problems when I looked up how to request a refund for the one I clearly could not use and found you can not. There policy is “Sorry for the inconvenience. Double charging can happen if you buy a Web subscription before your App Store/Google Play subscription expires-there's no refund or prorated credit in that case. To avoid this, cancel in Apple/Google and wait for expiration, then purchase via Web. You can also review receipts in your Otter account billing/payment history.” Problem is I didn’t sign up twice so I dis"
+     },
+     {
+      "id": "12140156571",
+      "rating": 1,
+      "date": "2025-01-03",
+      "title": "Unhappy years long customer",
+      "text": "So I have been with otter ai for at least 5-6 years.  I really loved what the product used to be. First things were free, then they charged $50 per year. Then they charged $100 per year. Then recently they charged over $100 with around 50% less minutes for use each month.  So now, I run out of minutes about 1-2 weeks at the beginning of each month. Which is sad, since I knew and used the product for so long and it was great.  Now, it is too costly for what it is.  You can’t get any live customer support. Always emails back and forth that takes weeks and never really answered my questions or fixed my issues. The reliability of the transcripts aren’t all that great for paying $100+ dollars per"
+     }
+    ]
+   }
+  },
+  "1286609883": {
+   "id": "1286609883",
+   "name": "Speak: Language Learning",
+   "seller": "Speakeasy Labs, Inc",
+   "genre": "Education",
+   "genreId": "6017",
+   "rating": 4.83,
+   "ratingCount": 67459,
+   "released": "2017-12-22",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id1286609883",
+   "icon": "/ideas/icons/1286609883.jpg",
+   "topFree": 24,
+   "topGrossing": 12,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 1,
+     "3": 1,
+     "4": 1,
+     "5": 7
+    },
+    "low": [
+     {
+      "id": "13587595727",
+      "rating": 1,
+      "date": "2026-01-03",
+      "title": "Yikes!",
+      "text": "This app complains how much better it is in Duolingo, but quite frankly, it is not at all much better and why you act because first of all to start off you’re only getting topic between 10 languages and I was only wanting to pick a German, but obviously I couldn’t pick that so I went to Spanish and guess what happened when I clicked Spanish already asking me like 38 questions about whatever when I’m just trying to know\nWhy they think there’s so much better than Duolingo well, maybe before you even get ahead of yourself maybe at least have the same amount of languages they have and even not that but Duolingo teaches music, math, and quite frankly everything else that you wouldn’t be able to d"
+     }
+    ]
+   }
+  },
+  "1314873764": {
+   "id": "1314873764",
+   "name": "Invoice Maker ▸ Estimate App",
+   "seller": "GetPaid Inc.",
+   "genre": "Business",
+   "genreId": "6000",
+   "rating": 4.83,
+   "ratingCount": 37229,
+   "released": "2017-12-08",
+   "updated": "2026-11-16",
+   "url": "https://apps.apple.com/us/app/id1314873764",
+   "icon": "/ideas/icons/1314873764.jpg",
+   "topFree": null,
+   "topGrossing": 13,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 1,
+     "3": 2,
+     "4": 3,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "14200315233",
+      "rating": 1,
+      "date": "2026-06-19",
+      "title": "Misleading",
+      "text": "The actual app does nothing what the ad shows it doing. The ONLY way a different price would have shown up for a job is if the user had made a custom item and saved it. Then compared it to a new job. There is no database available in this app that lists available repairs or products. It would ALL have to be custom created by the user of the app. \n This app is nothing more than an invoice creator or custom estimate tool. Can do the same with any other free app that is properly advertised as a simple invoice/estimate tool. Do not fall for the lies in this company’s false advertising. And yes I did get the premium version to see and possibly use all of the features. I was utterly disappointed w"
+     }
+    ]
+   }
+  },
+  "1458862350": {
+   "id": "1458862350",
+   "name": "Hevy - Workout Tracker Gym Log",
+   "seller": "Hevy Studios S.L.",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.92,
+   "ratingCount": 104850,
+   "released": "2019-07-01",
+   "updated": "2026-11-20",
+   "url": "https://apps.apple.com/us/app/id1458862350",
+   "icon": "/ideas/icons/1458862350.jpg",
+   "topFree": 30,
+   "topGrossing": 32,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "4": 1,
+     "5": 9
+    },
+    "low": []
+   }
+  },
+  "1476695335": {
+   "id": "1476695335",
+   "name": "Simply Guitar - Learn Guitar",
+   "seller": "Simply Ltd",
+   "genre": "Education",
+   "genreId": "6017",
+   "rating": 4.72,
+   "ratingCount": 402956,
+   "released": "2020-01-26",
+   "updated": "2026-10-18",
+   "url": "https://apps.apple.com/us/app/id1476695335",
+   "icon": "/ideas/icons/1476695335.jpg",
+   "topFree": 58,
+   "topGrossing": 42,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "2": 1,
+     "3": 3,
+     "4": 1,
+     "5": 5
+    },
+    "low": [
+     {
+      "id": "9673216463",
+      "rating": 2,
+      "date": "2023-03-03",
+      "title": "App cannot detect the guitar even at full volume, and the tuner is unreliable, do not use the tuner.",
+      "text": "1. Awful at detecting the E and A strings, even at full volume. For instance, the guitar tab said to play 5th string 2nd fret, which is b. I played this and the app would not detect it forcing me to rewind to try again. This happened multiple times and I gave up to try again the next day. \n\n2. The tuner does not work, it is completely inaccurate. I forces you to tune your guitar at one point, I just cheated for that because it would not detect the low E string properly, saying “too high”. Once you get to this point, please use a piano or keyboard and play the notes there to bypass this, it will still say too high or low but eventually it will work. luckily as a musician I have my own RELIABL"
+     }
+    ]
+   }
+  },
+  "1502936453": {
+   "id": "1502936453",
+   "name": "LADDER Strength Training Plans",
+   "seller": "Ladder Technologies, Inc.",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.95,
+   "ratingCount": 225496,
+   "released": "2020-06-23",
+   "updated": "2026-11-16",
+   "url": "https://apps.apple.com/us/app/id1502936453",
+   "icon": "/ideas/icons/1502936453.jpg",
+   "topFree": 7,
+   "topGrossing": 2,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "5": 10
+    },
+    "low": []
+   }
+  },
+  "1510944943": {
+   "id": "1510944943",
+   "name": "Cleanup: Phone Storage Cleaner",
+   "seller": "DEEP FLOW SOFTWARE SERVICES - FZCO",
+   "genre": "Utilities",
+   "genreId": "6002",
+   "rating": 4.65,
+   "ratingCount": 768133,
+   "released": "2020-12-05",
+   "updated": "2026-11-16",
+   "url": "https://apps.apple.com/us/app/id1510944943",
+   "icon": "/ideas/icons/1510944943.jpg",
+   "topFree": 3,
+   "topGrossing": 1,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "2": 2,
+     "3": 1,
+     "4": 2,
+     "5": 3
+    },
+    "low": [
+     {
+      "id": "14504315489",
+      "rating": 2,
+      "date": "2026-09-03",
+      "title": "App crashes every 30 seconds",
+      "text": "With the app crashing every 30 seconds it’s nearly impossible to get anything done. It would only get one more star though. It’s not very smart - while reviewing similar videos it suggests a soccer game and last nights dinner - these are not similar. My biggest complaint is that it suggests to delete 20,000 similar images but you couldn’t possibly review that many at a time. They need to batch them into smaller groups. I’d like to see an option to select your group size. Reviewing 20 photos at a time, or 100, is much more reasonable. Once people trust the suggestions more they can delete 1000’s at a time maybe. I had to manually select each photo to delete because the only other option is to"
+     },
+     {
+      "id": "14457522685",
+      "rating": 1,
+      "date": "2026-08-22",
+      "title": "“Old people”?",
+      "text": "You mean the people who literally invented the tech you used to develop your app? The tech you used to alienate their generation in your thoughtless, and oh SO typical little ad? I’m surprised you didn’t just say “boomers”. Seriously, what is the matter with you? Old people. Seriously?? \n\nI hail from GenX so I was raised by Baby Boomers. My generation had record stores, book stores, MTV when it actually was MTV. We experienced the world rather than a computer generated imitation of A world. We tuned into 89X before it was 89X and was a show on 88.7 that played  music that could not be heard anywhere else except that station after 7:00 or college radio when we could get a full signal. Bands l"
+     },
+     {
+      "id": "13072224436",
+      "rating": 2,
+      "date": "2025-08-28",
+      "title": "Didn't work for me",
+      "text": "I have only tried a few of this sort of app and they have been a could take it or leave it, non-game changer experience for me. This is my first time downloading one on iPhone. Good rating with lots of downloads. My picture library has become overwhelming so I decided to give it a try. Used it 2 days ago and didn't check my library at the time. I just checked it and all the photos I know I deleted were still there. There shows an update for the app today but that doesn't explain 2 days ago when I downloaded and used it to delete these photos. Proper permissions granted. I'm not logged fully into iCloud. Just the App Store and media apps. But that shouldn't matter either. \nSo I don't know if "
+     },
+     {
+      "id": "12676446118",
+      "rating": 1,
+      "date": "2025-05-20",
+      "title": "I have to do all the work!",
+      "text": "Input hard to app be said I had ro free some space for the latest update. ‘Similar’ documents are not similar at all they are different pages of a document and the app wants to delete 12 of the 13 pages.  I have to go through and decide which ones to keep as the cleaner has ‘chosen’ many to delete saying they are duplicates. Most of them are not. Same clothing different poses and smiles and drinks, etc. also, I just spent 43 minutes going through the 826 photos the program said were duplicates. As I got half way through-the program went black and it took me BACK to the beginning where it said ‘let’s go’.  This has happened 4x!   There are several flaws with this app.  BE CAREFUL not to allow"
+     }
+    ]
+   }
+  },
+  "1527861145": {
+   "id": "1527861145",
+   "name": "Iron Will: Quit your addiction",
+   "seller": "Cuong Nguyen Van",
+   "genre": "Lifestyle",
+   "genreId": "6012",
+   "rating": 4.81,
+   "ratingCount": 1215,
+   "released": "2020-09-03",
+   "updated": "2026-11-11",
+   "url": "https://apps.apple.com/us/app/id1527861145",
+   "icon": "/ideas/icons/1527861145.jpg",
+   "topFree": null,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "3": 2,
+     "4": 1,
+     "5": 7
+    },
+    "low": []
+   }
+  },
+  "1553503471": {
+   "id": "1553503471",
+   "name": "MacroFactor: Macro Tracker",
+   "seller": "Stronger By Science Technologies LLC",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.84,
+   "ratingCount": 24212,
+   "released": "2021-09-15",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id1553503471",
+   "icon": "/ideas/icons/1553503471.jpg",
+   "topFree": 74,
+   "topGrossing": 12,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "3": 2,
+     "4": 1,
+     "5": 7
+    },
+    "low": []
+   }
+  },
+  "1567841142": {
+   "id": "1567841142",
+   "name": "BoldVoice: Accent Training",
+   "seller": "Wellocution Inc.",
+   "genre": "Education",
+   "genreId": "6017",
+   "rating": 4.81,
+   "ratingCount": 54198,
+   "released": "2021-06-17",
+   "updated": "2026-11-20",
+   "url": "https://apps.apple.com/us/app/id1567841142",
+   "icon": "/ideas/icons/1567841142.jpg",
+   "topFree": null,
+   "topGrossing": 96,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 1,
+     "5": 9
+    },
+    "low": [
+     {
+      "id": "14306143465",
+      "rating": 1,
+      "date": "2026-07-15",
+      "title": "Bug",
+      "text": "I like this app but set 1 star to attract more attention from developers. I already wrote them that there was a bug and they responded with some excuse that says they will not change anything. The bug is: When I am using airpods, I can hear all sounds in aipods, but when I talk, my recorded sound is recorded from phone’s microphone and not airpod’s microphone! So in loud environment the recording is extremely weak if the phone is in your hand or hanging on some support, but when I talk straight to phone’s microphone even when airpods are connected, then sounds is recorded clearly. I also tried to use cable headphones with USB-C adapter. In that case the sound is recorded correctly from headp"
+     }
+    ]
+   }
+  },
+  "1575903244": {
+   "id": "1575903244",
+   "name": "Clean Up Phone Storage: CleanX",
+   "seller": "TAPSUITE YAZILIM HIZMETLERI ANONIM SIRKETI",
+   "genre": "Utilities",
+   "genreId": "6002",
+   "rating": 4.55,
+   "ratingCount": 30478,
+   "released": "2021-08-27",
+   "updated": "2026-11-06",
+   "url": "https://apps.apple.com/us/app/id1575903244",
+   "icon": "/ideas/icons/1575903244.jpg",
+   "topFree": 40,
+   "topGrossing": 18,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 4,
+     "2": 1,
+     "5": 5
+    },
+    "low": [
+     {
+      "id": "14608626982",
+      "rating": 1,
+      "date": "2026-09-29",
+      "title": "Keeps crashing",
+      "text": "This is by far the worst app I’ve ever used in my life. I’m brand new to iPhone and needed to cleanup approx 500GB worth of my storage and every time I open this app by the time it’s about to get done scanning so I can start selecting stuff to delete the app crashes then when it opens again it’s gotta start all over. It takes 35 min by the time it crashes this is ridiculous. Honestly I’m glad I didn’t have to pay for this app first because $10/wk by far this app isn’t worth the time it has taken just to keep scanning. I downloaded this app approx 2pm EST it’s now 530pm and I’m still stuck with a full storage. All I want to do is delete the stuff that’s backed up to my iCloud account so I don"
+     },
+     {
+      "id": "13092040398",
+      "rating": 2,
+      "date": "2025-09-03",
+      "title": "Not that good",
+      "text": "This product does not really work as it’s stated as it should be every time I hit email. It seems to only scan for Google. I have yahoo and iCloud and I don’t see anything where clean X is taken care of those spam and emails and everything support for this product also, it’s not very good. It took three times to send a message and now currently I really want to end my subscription and get my money back because this product is not doing what it says. It’s supposed to be doing same thing contacts I have to go through each contact and click delete instead of being able to select all and just wipe them out. I have over 1000 contacts that are duplicatesand it’ll take forever to delete all of. It "
+     },
+     {
+      "id": "14657124825",
+      "rating": 1,
+      "date": "2026-10-12",
+      "title": "Highly intrusive service",
+      "text": "I don't share the enthusiastic reviews for this app. The way it structures items for cleaning is very bizarre. But that’s not even the main issue.\nIf you ever decide to cancel your subscription, doing so is no easy task. The app will try to charge your card by any means necessary. Even though I cancelled my subscription well in advance, it still tried to pull money. Luckily, I didn't have enough funds left in my account for subscriptions. They simply ran out.\nPerhaps the developer can explain to me why, despite cancelling my subscription in my account beforehand, I am still seeing attempted charges?\nThis is a violation of my consumer rights"
+     },
+     {
+      "id": "14797803441",
+      "rating": 1,
+      "date": "2026-11-16",
+      "title": "Waste of time and money.",
+      "text": "Seriously save yourself time, stress and anger by not downloading this app. \n\nI’d like to think that is my iPhone the one that’s not working properly if not then this app is a joke. \n\nIt crashes literally every single time I open it and I try to do any of the features. You must connect to a google account to “clean” your email account. I DONT UNDERSTAND why if I’m dealing with iOS. Even when you connect to google account it doesn’t do anything keeps asking you to connect to a google account even after you’ve done it and giving app permissions."
+     },
+     {
+      "id": "14603350974",
+      "rating": 1,
+      "date": "2026-09-28",
+      "title": "Waste of time",
+      "text": "I don’t appreciate my time wasted. It ask you in the beginning if you would like to do a free child and I said no. I’ve begun to use the app it let me go through tons of photos. I sat there for about 25 to 30 minutes. I don’t like that, if I already clicked no why would you give me the illusion of being able to use your services and waste all that time only to make me sign up to delete the actual photos. It’s very schemey and gives the illusion that the user has a choice when they do not."
+     }
+    ]
+   }
+  },
+  "1583884012": {
+   "id": "1583884012",
+   "name": "Swipewipe: Photo Cleaner",
+   "seller": "MWM",
+   "genre": "Utilities",
+   "genreId": "6002",
+   "rating": 4.69,
+   "ratingCount": 103089,
+   "released": "2022-03-05",
+   "updated": "2026-11-16",
+   "url": "https://apps.apple.com/us/app/id1583884012",
+   "icon": "/ideas/icons/1583884012.jpg",
+   "topFree": 50,
+   "topGrossing": 9,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 1,
+     "2": 1,
+     "3": 1,
+     "4": 4,
+     "5": 3
+    },
+    "low": [
+     {
+      "id": "13803463274",
+      "rating": 2,
+      "date": "2026-03-01",
+      "title": "Eh",
+      "text": "Seems like a good idea in hindsight, but it’s the money thirsting where they really get you. I like the idea of the app and being able to choose what photos to keep and delete instead of going through your camera roll is an awesome idea, but I wish it wasn’t such a money grab. For 10 dollars a week I would rather go through my camera roll and just delete photos. Maybe if it was cheaper or ten dollars for a month or something better like that I would pay, because the app is really cool and a good idea, but paying that much is just not defendable just to delete photos, when there’s a much bigger second option. Besides that, I wouldn’t pay 10 dollars a week for a glitchy app. I go to a month an"
+     },
+     {
+      "id": "14701647514",
+      "rating": 1,
+      "date": "2026-10-23",
+      "title": "Deleted THOUSANDS of photos without my permission, TWICE",
+      "text": "I've used this app for years now. A year or two ago, I noticed a TON of my photos were missing from my camera roll that I had never deleted myself. There were thousands of photos in my recently deleted, but a lot were already gone forever because it had been over 30 days. I gave the app another chance because I thought maybe it was a mistake that I made and not the app, and that it wouldn't happen again. It worked fine until today when I tried to find any pictures of myself from 2023, and couldn't find ANY in August and September even though I knew I took a lot of selfies at that time. SO many pictures and videos of me and my friends from years ago are gone. So much documentation from my fir"
+     }
+    ]
+   }
+  },
+  "1593779280": {
+   "id": "1593779280",
+   "name": "ReciMe: Recipes & Meal Planner",
+   "seller": "ReciMe Pty Ltd",
+   "genre": "Food & Drink",
+   "genreId": "6023",
+   "rating": 4.79,
+   "ratingCount": 340547,
+   "released": "2021-11-12",
+   "updated": "2026-11-20",
+   "url": "https://apps.apple.com/us/app/id1593779280",
+   "icon": "/ideas/icons/1593779280.jpg",
+   "topFree": 19,
+   "topGrossing": 1,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "4": 1,
+     "5": 9
+    },
+    "low": []
+   }
+  },
+  "1606911248": {
+   "id": "1606911248",
+   "name": "Invoice Maker - Invoice Fly",
+   "seller": "Labhouse Mobile SL",
+   "genre": "Business",
+   "genreId": "6000",
+   "rating": 4.75,
+   "ratingCount": 111942,
+   "released": "2022-02-10",
+   "updated": "2026-11-16",
+   "url": "https://apps.apple.com/us/app/id1606911248",
+   "icon": "/ideas/icons/1606911248.jpg",
+   "topFree": 60,
+   "topGrossing": 7,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 3,
+     "3": 1,
+     "4": 2,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "11089579866",
+      "rating": 1,
+      "date": "2024-03-27",
+      "title": "Trash app",
+      "text": "Ran my first transaction with this app that went well. But when it came time for payout it’s been two days the app clearly show my money in the top left hand corner but the rep tried to put the issue on Stripe. First they said with new stripe members it takes 7-10 business days to get your money then any payments after that 24 hours. \nWell I’m not a new member and I showed previous transactions on top of that no money has been transferred to Stripe as of yet so I guess in that lie they meant to say they hold the money 7-10 days so if you collect two part payments you can not get neither payment until they Invoice fly transfer it to stripe then you have wait for stripe to process the payment "
+     },
+     {
+      "id": "14374372727",
+      "rating": 1,
+      "date": "2026-08-01",
+      "title": "This app won’t save us from ourselves",
+      "text": "Are there any good designers left in the world? I’m a first time user who spent hours crunching numbers on 2-page invoice between doing loads of laundry. Was choosing template & finishing touches when phone battery took a dump. Low battery alarm didn’t go off because I accidentally muted with slider in upper left corner of my old iPhone. I gave this 1-star because of course I lost everything. How difficult would it be for system to auto-save thus keep this horrible situation from happening? Also not happy because it was advertised as free & then after download we figure out that it’s only a free 3-day trial. Appears to be a nice app but it made me really angry that they want money but force "
+     },
+     {
+      "id": "13820269180",
+      "rating": 1,
+      "date": "2026-03-06",
+      "title": "Headline Does not update",
+      "text": "Overall, very happy with the app, but the biggest problem that we are having is when an estimate is converted over to an invoice it does not match the headline. For example, if I do an estimate for a Tesla charger and then I invoice that Tesla charger whatever invoice I did prior or previously is the headline that is put on the invoice and it causes great confusion with the customers making them think they got something different than what was installed, and you have to manually change it all the time and it is very time-consuming and frustrating when you have multiple invoices to keep track of for multiple customers that is the only reason I would give it one star. Time is money."
+     }
+    ]
+   }
+  },
+  "1624474919": {
+   "id": "1624474919",
+   "name": "Visible: Pacing for illness",
+   "seller": "Visible Health Inc.",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.77,
+   "ratingCount": 3756,
+   "released": "2022-08-29",
+   "updated": "2026-11-04",
+   "url": "https://apps.apple.com/us/app/id1624474919",
+   "icon": "/ideas/icons/1624474919.jpg",
+   "topFree": null,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "4": 2,
+     "5": 8
+    },
+    "low": []
+   }
+  },
+  "1624701477": {
+   "id": "1624701477",
+   "name": "Praktika – AI Language Tutor",
+   "seller": "Praktika.ai Company",
+   "genre": "Education",
+   "genreId": "6017",
+   "rating": 4.75,
+   "ratingCount": 169506,
+   "released": "2022-05-25",
+   "updated": "2026-11-16",
+   "url": "https://apps.apple.com/us/app/id1624701477",
+   "icon": "/ideas/icons/1624701477.jpg",
+   "topFree": 39,
+   "topGrossing": 41,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 3,
+     "2": 1,
+     "3": 1,
+     "4": 1,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "13380496556",
+      "rating": 1,
+      "date": "2025-11-10",
+      "title": "100% negative experience",
+      "text": "I subscribed to this app as a premium user just over one week ago. I paid for a full year. I received an email promptly with the subject line “Your Subscription Is Ready - Activate Now” at the email address that I used to subscribe. I clicked on the link and attempted to log in. I received the message that there is no account associated with that email address. I attempted to contact help by responding to the confirmation email as it instructed. I received an automated message indicating that a ticket had been opened. But I hear nothing more. I reached out again several times. I reached out again via email and through the app itself twice. No response. I sent a message through the app’s webs"
+     },
+     {
+      "id": "13295912193",
+      "rating": 1,
+      "date": "2025-10-21",
+      "title": "Please respond to me issue reports",
+      "text": "I don’t want to leave a negative review, but please respond to my attempts to contact you. I think your app has potential, I don’t want to give it a bad review. But it has flaws at this point and you have charged me for something that you are not offering. I could not use the majority of my trial due to technological issues of my personalized plans not loading, the assessment determining my level of Korean did not assess at all, and your lessons - which I could only try for a limited time due to the tech issues - are not well-designed lessons. Your development team originally talked to me but stopped when I asked for a refund. They said you are using “comprehensible input”as one approach, bu"
+     },
+     {
+      "id": "14569191926",
+      "rating": 2,
+      "date": "2026-09-19",
+      "title": "Definitely needs major improvements, but it is a decent idea. The advertisement was a bit misleading",
+      "text": "The app itself is pretty decent, but the speech recognition is frustrating. When I speak a full sentence, it usually understands me pretty well. But when I’m practicing a single short word, especially smaller/common words, it will sometimes just refuse to recognize what I’m saying no matter how many times I repeat it or how clearly I speak. Then I’m forced to type the answer just to get past the lesson, which defeats the whole purpose of using the speaking exercises.\n\nThe advertising also made it sound like the app would actively correct your pronunciation if you pronounced something incorrectly. In my experience, it mostly just tells you how to pronounce the word and then checks what you en"
+     },
+     {
+      "id": "13373182091",
+      "rating": 1,
+      "date": "2025-11-08",
+      "title": "Only for advanced speakers",
+      "text": "It was pretty bad. I'm level B1 in Korean and I wasn't able to do any activities or live chats or lessons or practices with the AI agent because even though I selected to prompt me in English, if I respond in Korean, it starts switching to Korean automatically at like a C2 level and it's impossible to understand for my level. I tried this on another language that I'm fluent in and it was still very difficult. So I don't think it's very intelligent and AI isn't quite there to be able to do things like this yet, maybe in five to ten years, but right now this app was very disappointing and did not match the level of reviews that it's gotten. Unless you're very advanced in your language, you're "
+     }
+    ]
+   }
+  },
+  "6480417616": {
+   "id": "6480417616",
+   "name": "Cal AI - Calorie Tracker",
+   "seller": "Viral Development LLC",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.8,
+   "ratingCount": 376651,
+   "released": "2024-04-08",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id6480417616",
+   "icon": "/ideas/icons/6480417616.jpg",
+   "topFree": 15,
+   "topGrossing": 11,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 1,
+     "2": 1,
+     "3": 3,
+     "4": 3,
+     "5": 2
+    },
+    "low": [
+     {
+      "id": "13905183533",
+      "rating": 1,
+      "date": "2026-03-31",
+      "title": "BEWARE SCAMMING COMPANY OWNED BY 19 YEAR OLD. Year subscription bought and service shuts off random",
+      "text": "I puchased the one member yearly subscription which i initially liked it was accurate and worked well for 2 months. Then, i purchased the family plan year plan to help my grandparents and girlfriend out.  It worked kind  but was difficult to get set up and was intermittently logging them out and id have to send another link to get them set up.  Then nov 25, the scans and ai cal features started being way off.  I started referencing and it just wasnt the right macros or calories on any of the picture or prompted food inputs.  Even big chain resturaunt calories and macros were way out of date and off. This is where the nightmare started.  December 2025 the family plan stops working as it used "
+     },
+     {
+      "id": "14025342921",
+      "rating": 2,
+      "date": "2026-05-03",
+      "title": "More bugs than features",
+      "text": "I’ll start with the positives; the layout is nice and clean (compared to MyFitnessPal which is a disaster of too much stuff), their customer service/support team is super responsive so you know they are getting your feedback. However, I only know this because I’ve had to email them a dozen times. The idea is great but terribly flawed. It’s another attempt at full reliance on “AI” with zero checks and balances. When scanning a food by label or barcode, it gets the macros and calories correct about 50% of the time - sometimes it doesn’t even get the food right. That does not give me a lot of confidence on how often it’s gonna be right from a photo of a meal. It’s got a very weird way of counti"
+     }
+    ]
+   }
+  },
+  "6741046019": {
+   "id": "6741046019",
+   "name": "Unchaind: Overcome Lust",
+   "seller": "Rocapine",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.83,
+   "ratingCount": 50075,
+   "released": "2025-02-05",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id6741046019",
+   "icon": "/ideas/icons/6741046019.jpg",
+   "topFree": 95,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 6,
+     "2": 2,
+     "4": 1,
+     "5": 1
+    },
+    "low": [
+     {
+      "id": "14726599216",
+      "rating": 1,
+      "date": "2026-10-29",
+      "title": "Unchained",
+      "text": "Look I love what you guys are doing here and that you want to help, but if you truly wanted to help you wouldn’t make people pay you for that. Yes you guys need to make a living and maybe this is your only way to do so, but you guys are basically capitalizing off of people’s sadness, regret, shame, and so much more. If you truly wanted to help people who are dealing with temptation, pornography, lust, stuff like that, you wouldn’t make them pay you to do so. And I know it’s like a commitment thing because if you pay might as well make it worth your while, but I’m 15. How am I supposed to explain to my parents that I struggle with lust and temptation and I need to pay a random app on my phone"
+     },
+     {
+      "id": "12909462613",
+      "rating": 1,
+      "date": "2025-07-19",
+      "title": "I’m upset",
+      "text": "I got really excited going into this hoping I could get away from problems I’m facing. Just to find out you need to pay to get closer to god. It’s a joke true faith is priceless and if you need a subscription to get away from sin it’s fake and a joke. This is an app dedicated to keeping you from sin but has one of the deadliest sins of all. Greed. Don’t fall for it, it’s a money trap promising false realities. It may have helped many other people but with a price and that’s wrong. It should not cost money to build a stronger relationship with god. This app is a joke and I do not recommend. \nCOMMENT: just went through and read a bunch of other reviews and they have copy and pasted responses t"
+     },
+     {
+      "id": "14595876142",
+      "rating": 1,
+      "date": "2026-09-26",
+      "title": "Unreasonably difficult to cancel",
+      "text": "I wanted to cancel the subscription, I found that I didn’t have enough money to pay for it long term. However when I tried to cancel the only path at the time was through customer service email. I emailed them several times and got no response, I found another email address and sent several to them as well with no response. I wasn’t until a month later that I found a way to cancel through the most inconvenient way possible. After two months of trying to cancel, I managed to do it, but still have not heard from customer service! This is unreasonable horrible customer service and I do not recommend spending money on a company that won’t take care of their customers."
+     },
+     {
+      "id": "14131970462",
+      "rating": 2,
+      "date": "2026-06-01",
+      "title": "it costing money is odd.",
+      "text": "why does this cost money? i’m not trying to be like that but many people who can’t pay for this are dealing with lust. u guys said it urself that you weren’t suspose to overcome and deal with lust alone, but when you can’t pay for it that’s another story? and that if you “Want a stronger relationship with god” then you should pay for the unchained thingy. who says i can’t get a stronger relationship with god because i don’t got the unchained subscription? the bible is free, why can’t this be? i know u obviously need to make money but i feel as if ur trying to get money out of it instead of actually wanting people to stop their lust addictions. i’m not trying to be that type of person but thi"
+     },
+     {
+      "id": "14556448224",
+      "rating": 1,
+      "date": "2026-09-16",
+      "title": "App interface not working",
+      "text": "This is now the second review I have had to leave because I have received absolutely no response from the development team.\n\nI have sent three separate emails regarding this issue and have yet to receive a single response. The app’s interface remains completely unresponsive, which means I am unable to use the app or even cancel my subscription through the app as I should be able to.\n\nAt this point, I am extremely frustrated that I have had to resort to leaving a public review simply to get someone’s attention. I paid for a subscription to a service that I can no longer use, and I should not have to repeatedly contact support with no response.\n\nPlease cancel my subscription immediately. I do "
+     },
+     {
+      "id": "14663722062",
+      "rating": 2,
+      "date": "2026-10-14",
+      "title": "Won’t let you cancel subscription",
+      "text": "I think this app is awesome for what it says it’s trying to do, and it really helps to use it and talk to people who are going through the same thing, but I couldn’t keep paying for it because I have other expenses to worry about. However when I went to try and find how to cancel the subscription there is no easy way through the app, you could go to their help page but it doesn’t actually send the email to you. I have also emailed them with no word back on how to fix this issue"
+     },
+     {
+      "id": "14594213819",
+      "rating": 1,
+      "date": "2026-09-26",
+      "title": "Mathew 21:12-13",
+      "text": "Listen I’ve been a Christian all of my life and just started struggling with this but nothing makes me more mad than people using God for money. If they really believed that the Lord could set you free from lust, they wouldn’t put a price on it. Read in the Bible about how Jesus flipped the table of the people selling sacrifices in the church and he hit them with whips. Go and read Matthew chapter 21 verse 12. The people in the Bible did the same thing selling in the church to people who needed to make sacrifices, and Jesus was mad. If they really believed that they could help people out they wouldn’t put a price on it. It is ridiculous that people. Are trying to make money off these things "
+     },
+     {
+      "id": "14663253670",
+      "rating": 1,
+      "date": "2026-10-13",
+      "title": "Don’t let you cancel subscription",
+      "text": "I bought it and never used it, I tried to cancel it but there was a whole week when I was trying to cancel my subscription where I couldn’t even get into the app cause it kicked me out every time. By the time it was fixed I was charged another $40 (for something I never used). I have reached out multiple times receiving no response. Their link to the subscription portal doesn’t work, and it doesn’t send an email when it says it will. They sent no receipt and I have no way of knowing where I originally purchased this. It’s not in any of my email history or any app history. They’re just draining my bank account."
+     }
+    ]
+   }
+  },
+  "6740759484": {
+   "id": "6740759484",
+   "name": "Overcomer - Defeat Lust",
+   "seller": "Overcomer App LLC",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.76,
+   "ratingCount": 10514,
+   "released": "2025-02-02",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id6740759484",
+   "icon": "/ideas/icons/6740759484.jpg",
+   "topFree": null,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 3,
+     "2": 1,
+     "3": 2,
+     "4": 1,
+     "5": 3
+    },
+    "low": [
+     {
+      "id": "13726805658",
+      "rating": 1,
+      "date": "2026-02-08",
+      "title": "Horrible app",
+      "text": "This app doesn’t work right. If you fail and have to start your streak over, the app will restart back to zero which it should but as soon as you go out and enter back into app, it restates to however many days you’ve had the app! It doesn’t keep track it just counts days even if you don’t enter anything! The streak should start over if you tell it you’ve relapsed! Also, the question don’t even make sense. It asked if you watched porn today. If you say yes (or no) it will ask about your urges. Then it will give you a multiple choice question. The question is something like “did you experience any strong urges” the three option are “yes but I resisted” “mild urges only” and “ no urges at all”"
+     },
+     {
+      "id": "13345352457",
+      "rating": 2,
+      "date": "2025-11-02",
+      "title": "Why pay?",
+      "text": "I downloaded this app thinking that I had finally found something that could help me quit. I did this because of the hype for this app and everyone saying it’s good. So I did, I entered all the info, and did all the starting screen stuff. When I completed it it said choose a monthly plan or something. I mean are you kidding me? Can we get anything for free these days? The app says it wants to help people, what about ones without money? Do we just not care about them now? I don’t see why we should be having to pay for this. \nThis also shows that the developers clearly do not care about people, they just want money.\n\nMy advice: don’t download this app, unless you got money. \nThere are other wa"
+     },
+     {
+      "id": "13000943709",
+      "rating": 1,
+      "date": "2025-08-11",
+      "title": "needs money",
+      "text": "this app seems promising and saw some pretty good reviews. so i downloaded it hoping it was the solution. started off asking for some questions such as my mental health. ok? i guess it makes sense, porn can make your mental health bad. now it starts talking about “quit now with overcomer.” ok i get it, like you didn’t mention it 50 times. now it gave me a screen for a plan or free trial. ok, normal, i’ve seen this with many apps that offer this. i saw the x. no matter how many times i clicked on it, it wouldn’t go away. please take my advice for this, if you don’t have money for an app, don’t download this. i don’t get why these developers are making us pay for something that i and many peop"
+     },
+     {
+      "id": "14488557850",
+      "rating": 1,
+      "date": "2026-08-30",
+      "title": "It’s an okay subscription based app but almost feels lazy in a lot of aspects",
+      "text": "App feels generic and lack of content for what you pay for. I would say the older layout was way better but that still lacked content aswell. \n\nHere’s some examples:\n\n-Resources tab is limited and is filled common knowledge with some google searching.\n\n-Protection tab doesn’t work well in limiting access (just use Covenant eyes)\n\n-panic room is very generic and severely lacks content. The “game” to distract you is literally dodging pornsites basically informing you what options you have to access it. Just not well thought off. Prayer and community could be expanded on. \n\nFinally only being able to check in once a day and not have an exact time relapse timer instead just doesn’t make since fo"
+     }
+    ]
+   }
+  },
+  "6471026798": {
+   "id": "6471026798",
+   "name": "Umax - Become Hot",
+   "seller": "Improvement Tech LLC",
+   "genre": "Lifestyle",
+   "genreId": "6012",
+   "rating": 4.56,
+   "ratingCount": 51768,
+   "released": "2023-11-29",
+   "updated": "2024-06-28",
+   "url": "https://apps.apple.com/us/app/id6471026798",
+   "icon": "/ideas/icons/6471026798.jpg",
+   "topFree": null,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 7,
+     "2": 1,
+     "3": 1,
+     "5": 1
+    },
+    "low": [
+     {
+      "id": "10914333676",
+      "rating": 1,
+      "date": "2024-02-08",
+      "title": "Advertising for app and app quality",
+      "text": "Advertisement for this app just seems to straight up insult people, call them ugly, and then recommend their own app. But for the app itself it’s completely inaccurate and lazy work. easy to bug out and crash. and when the app actually works it just pops up random numbers i submitted the same picture 3 times and almost every time a different number trying to get me to buy products they don’t sell. \n\nHere’s what i think this app is about: \nI think the products they try to tell you to buy wants to get your clicks on the link because they make money over the fact you bought the product from the link you clicked. A little like drop shipping. Wait no EXACTLY like drop shipping. So please please p"
+     },
+     {
+      "id": "10961719522",
+      "rating": 1,
+      "date": "2024-02-21",
+      "title": "Terrible App Experience",
+      "text": "I recently downloaded umax with high hopes, but unfortunately, it turned out to be a complete disappointment. Where do I even begin? First off, the interface is clunky and outdated, making navigation a headache. It feels like I’ve been transported back to the early 2000s.\n\nBut wait, it gets worse. The app constantly crashes, leaving me frustrated and unable to complete even the simplest tasks. And don’t even get me started on the customer support – nonexistent would be an understatement. I tried reaching out for help with a technical issue, but it was like shouting into the void.\n\nTo top it all off, the promised features barely work, if at all. I might as well have flushed my time and data d"
+     },
+     {
+      "id": "13056042164",
+      "rating": 1,
+      "date": "2025-08-24",
+      "title": "Honest Review",
+      "text": "This app is terrible, I just spent 5 dollars and it doesn’t even scan me. I waited several hours for the scan to process, even sat on the app waiting because it was going up by 1 every 10 minutes if I was doing something else on my phone. By the time I had finally reached 91% it completely froze and would not go up anymore for over 5 minutes. So I refreshed the app and it restarted all over again. I have since gone to bed and kept the app open all night long and it is at a whopping 37% after the last 10 hours. Biggest waste of $5 I’ve ever made, this is the equivalent of taking my $5 bill and tossing it in the toilet. I will be requesting a refund from Apple."
+     },
+     {
+      "id": "13917802563",
+      "rating": 1,
+      "date": "2026-04-03",
+      "title": "Don’t waste your money",
+      "text": "Unfortunately, my experience with this app has been very poor. It has not worked correctly since I first purchased it, and I have not received any of the results or support it advertises.\n\nI reached out to customer support, but the assistance provided was limited to basic troubleshooting steps like restarting the app or checking my internet connection. When those didn’t work, I was advised to create a new account, which would require paying again.\n\nWhile I understand not all technical issues are easily resolved, I expected a more effective solution. Based on my experience, I would not recommend this app."
+     },
+     {
+      "id": "12543164779",
+      "rating": 1,
+      "date": "2025-04-14",
+      "title": "Deceptive about pricing, app isn’t even functional.",
+      "text": "This app is such a joke. You have to pay 3.99 a week, but get this! You only get one scan. You have to pay an additional 3.99 for each scan if you want more than one scan a week. So you better make sure that the photos that you take are absolutely perfect because you won’t get a redo. Not to mention the worst of it all, I can’t even get a single scan. It loads to 91% and won’t load past that. I shouldn’t have to hassle with contacting support on some thing that I paid money for. Don’t charge money for something that isn’t functional simple, as that…absolutely predatory."
+     },
+     {
+      "id": "12525210731",
+      "rating": 1,
+      "date": "2025-04-10",
+      "title": "Bugged and",
+      "text": "I don’t like leaving reviews unless something is actually wrong with the app but this one truly deserves a 1 star review. Its super buggy and doesn’t even give you the ratings anymore. I paid the one time fee just so I could see my ratings but it never loads after you upload your pictures. They even ask you to pay for more if you want access to more stuff which doesn’t make sense if you’ve paid the subscription already. Its clear that the devs of this app are just following the trend and looking for a cash crab rather than actually helping people. Don’t bother downloading this. Complete waste of time."
+     },
+     {
+      "id": "11111196193",
+      "rating": 2,
+      "date": "2024-04-01",
+      "title": "Too expensive for services offered.",
+      "text": "16$ a month charge was wild but thought I’d try it out. The app does give you tips on what you should be doing to improve yourself daily but to pay that much it should come with a much detailed routine instead of a few tips a day. I thought the face scans would be a daily thing but you can only do them once a week unless you want to pay an extra charge. They offer another face scan to see your 10/10 self but costs 6.99$ to do. Good for some but you can easily find this information in more detail for free on the internet."
+     },
+     {
+      "id": "10855654038",
+      "rating": 1,
+      "date": "2024-01-23",
+      "title": "Inaccurate",
+      "text": "I was given high scores overall. 84 potential. The analysis is what I had a problem with. I have extremely narrow eyes (like Asians) and was analyzed as “round eyes”. I checked the pictures I uploaded and my eyes did not appear round at all. I have tested my face shape multiple times and have matched up as “diamond” or “triangle/heart”. This app analyzed me as “square”. Again, upon looking at the picture, it just doesn’t seem accurate. I am also diagnosed with rosacea on my skin, am quite pale and have bruises under my eyes and yet received a score of “81” under “skin”. To my knowledge and experience looking at other results, 81 is very high. Again, this doesn’t seem accurate at all…"
+     }
+    ]
+   }
+  },
+  "6474518292": {
+   "id": "6474518292",
+   "name": "LooksMax AI",
+   "seller": "Mnkybrain Labs, Inc.",
+   "genre": "Lifestyle",
+   "genreId": "6012",
+   "rating": 4.52,
+   "ratingCount": 42847,
+   "released": "2023-12-27",
+   "updated": "2024-04-04",
+   "url": "https://apps.apple.com/us/app/id6474518292",
+   "icon": "/ideas/icons/6474518292.jpg",
+   "topFree": null,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "2": 2,
+     "4": 2,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "13335666389",
+      "rating": 1,
+      "date": "2025-10-30",
+      "title": "Bad. Stay away.",
+      "text": "Every single thing you need to pay for it’s very it’s not good at all and you should not get this app because it’s just very bad you have to pay for everything and you if you’re a little kid just like or like if you’re not teenage things and if you have like, just see if you know you what you look like what you wanna look like What kind of style you like and like everything everything on there, bro it’s like you you have to you have to you have to like just pay for it you know and if like you’re just like me and you’re just like a teenager can you have money on your account? This app is not good for you. Just don’t get it and it’s very bad."
+     },
+     {
+      "id": "11682394795",
+      "rating": 2,
+      "date": "2024-09-02",
+      "title": "Not worth it",
+      "text": "It will tell you most of what you need to know for 4$ a week?! Like what it would be worth it if it was 4$ a month. It gives good advice but a lot of it is a money scheme like 5$ for a ai pictures of different hair styles that disappear when you close the app? So a waste of 5$ or 4$ a week but you can only check your rate every once in a while unless you spend more money for boosts? Like most of it is super ridiculous and inconvenient but again I did get some “fair” advice"
+     },
+     {
+      "id": "14009713755",
+      "rating": 2,
+      "date": "2026-04-29",
+      "title": "Unusable",
+      "text": "I downloaded the app to try the AI Hairstyles feature and paid for the service, but it never worked. After uploading my image, it stayed stuck on the message saying, ‘Processing may take up to 10 minutes,’ and never progressed. I left it on that screen for over 30 minutes, and nothing happened. I’m disappointed because I paid for a service that I wasn’t able to use."
+     },
+     {
+      "id": "13249393537",
+      "rating": 1,
+      "date": "2025-10-10",
+      "title": "BEWARE: Fraudulent Billing",
+      "text": "I wish I could give this app zero stars. I subscribed for a short period, but the nightmare began when I tried to cancel. There's no option to cancel within the app itself, which is a huge red flag. I sent multiple emails to their support team, but they completely ignored me.\n\nDespite my cancellation confirmation, I was forced to open a case with my bank to dispute the fraudulent charges. This app is a scam, stay far away! They make it impossible to cancel and then steal your money."
+     }
+    ]
+   }
+  },
+  "6753061455": {
+   "id": "6753061455",
+   "name": "PSL - Looksmax & Ascend",
+   "seller": "IQ Labs LLC",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.69,
+   "ratingCount": 12726,
+   "released": "2025-11-08",
+   "updated": "2026-11-16",
+   "url": "https://apps.apple.com/us/app/id6753061455",
+   "icon": "/ideas/icons/6753061455.jpg",
+   "topFree": null,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 3,
+     "2": 1,
+     "4": 1,
+     "5": 5
+    },
+    "low": [
+     {
+      "id": "14291125197",
+      "rating": 1,
+      "date": "2026-07-11",
+      "title": "Complete waste. Don’t use",
+      "text": "The 1 good thing about the app is that it gives you somewhat detailed ratings on different aspects of your face and a pretty well written summary and areas of improvement. The rest of the advice on how increase looks is all AI generated and is something you could get from a free ChatGPT prompt. \n\nThis app is nearly all 10-15 year olds posting their childish faces asking for rates. It’s utterly ridiculous their parents let them use this app. Kids that haven’t gone through puberty, and some who haven’t even started are asking for looksmaxxing tips. \n\nYou see these posts in the community section where comments on such posts are AI monitored so God forbid you tell some 12 year old to get off the"
+     },
+     {
+      "id": "14217317020",
+      "rating": 1,
+      "date": "2026-06-23",
+      "title": "Pay wall to unlock results, you can’t click off of it.",
+      "text": "I downloaded this because I was curious, but I guess curiosity killed the cat because you can’t get your results without paying money, and when I tried to click off of the screen, it wouldn’t let me so I had to close the app. They should at least make the first scan free and then make you pay for the rest if they’re gonna make you pay. Never downloading again."
+     },
+     {
+      "id": "14694239972",
+      "rating": 1,
+      "date": "2026-10-21",
+      "title": "Glitchy and app support non-existence",
+      "text": "This app worked well at first, but it quickly turned into a headache. I’ve been locked out and unable to access my routines for days. Even as a paying premium subscriber, customer service completely ignores multiple emails. Don't bother looking for help on their Instagram (just ads) or Discord either. Save yourself the frustration and subscription fe"
+     },
+     {
+      "id": "14446842711",
+      "rating": 2,
+      "date": "2026-08-19",
+      "title": "Scam",
+      "text": "It won’t generate any images and takes a week to do each scan you have to pay more money if you want to scan your face daily. It does give you a pretty accurate scan, however, I would not recommend"
+     }
+    ]
+   }
+  },
+  "6757769125": {
+   "id": "6757769125",
+   "name": "AbMaxx: Become Shredded",
+   "seller": "Nextgen Labs LLC",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.74,
+   "ratingCount": 2420,
+   "released": "2026-02-09",
+   "updated": "2026-11-20",
+   "url": "https://apps.apple.com/us/app/id6757769125",
+   "icon": "/ideas/icons/6757769125.jpg",
+   "topFree": null,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "2": 1,
+     "4": 1,
+     "5": 6
+    },
+    "low": [
+     {
+      "id": "14565054074",
+      "rating": 1,
+      "date": "2026-09-18",
+      "title": "Serving size needs more flexibility",
+      "text": "just got the app and started using it today. After paying for it, I noticed that every time I enter a food, it seems to assume that I’m eating the entire product. There doesn’t seem to be an option to adjust the serving size, such as entering half of the food or only part of a protein shake. I also can’t find an option to enter the amount in ounces. This makes it difficult to accurately track what I’m actually eating. I would really love to see an option to customize the serving size and enter measurements in ounces."
+     },
+     {
+      "id": "14794046493",
+      "rating": 2,
+      "date": "2026-11-15",
+      "title": "Very inconsistent",
+      "text": "“Analysis” varies +/- 10 points week to week and waiting a whole week for a retake makes the whole score seem arbitrary. More frustrating than helpful. Add a feature for users to retake  photos if their score drops 5+ points from the previous week"
+     },
+     {
+      "id": "14415786462",
+      "rating": 1,
+      "date": "2026-08-11",
+      "title": "It’s a scam. Says 90% and it’s not",
+      "text": "Wanted to get something to work on my abs. Looked interesting. Played around with the app into and asks you to pay. If you don’t buy right away, an offer pops up and says it’s 90%. That’s a lie. First price was $35 for a year. 90% off would be $3.50. They wanted $20. Can’t believe Apple lets this BS happen. Lost all trust on the app."
+     }
+    ]
+   }
+  },
+  "6474446718": {
+   "id": "6474446718",
+   "name": "Symmetry: Gym Workout Tracker",
+   "seller": "SymmetryClub LLC",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.81,
+   "ratingCount": 7056,
+   "released": "2025-06-05",
+   "updated": "2026-11-20",
+   "url": "https://apps.apple.com/us/app/id6474446718",
+   "icon": "/ideas/icons/6474446718.jpg",
+   "topFree": null,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 1,
+     "3": 1,
+     "4": 1,
+     "5": 7
+    },
+    "low": [
+     {
+      "id": "14665506401",
+      "rating": 1,
+      "date": "2026-10-14",
+      "title": "Thumbs down",
+      "text": "Unless you are perfectly fit without any physical issues in the body, this app is not appropriate. I’ve had 2 knee surgeries and an SI joint instability, this app, unlike others does not accommodate the limitations. It would be helpful if it did. Unfortunately I’m stuck paying a yearly fee for something I’ve already cancelled."
+     }
+    ]
+   }
+  },
+  "6448849666": {
+   "id": "6448849666",
+   "name": "Bible Chat: Daily Devotional",
+   "seller": "Book Vitals Inc.",
+   "genre": "Reference",
+   "genreId": "6006",
+   "rating": 4.92,
+   "ratingCount": 376244,
+   "released": "2023-05-11",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id6448849666",
+   "icon": "/ideas/icons/6448849666.jpg",
+   "topFree": 1,
+   "topGrossing": 1,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "3": 1,
+     "5": 9
+    },
+    "low": []
+   }
+  },
+  "6756558351": {
+   "id": "6756558351",
+   "name": "Scroll The Bible",
+   "seller": "JCBSN LLC",
+   "genre": "Book",
+   "genreId": "6018",
+   "rating": 4.83,
+   "ratingCount": 21331,
+   "released": "2025-12-17",
+   "updated": "2026-11-18",
+   "url": "https://apps.apple.com/us/app/id6756558351",
+   "icon": "/ideas/icons/6756558351.jpg",
+   "topFree": 3,
+   "topGrossing": 4,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 1,
+     "2": 1,
+     "3": 1,
+     "5": 7
+    },
+    "low": [
+     {
+      "id": "14373307615",
+      "rating": 1,
+      "date": "2026-08-01",
+      "title": "DO NOT DOWNLOAD THIS APP",
+      "text": "I downloaded the app, hoping to could offer more ways for me to engage in reading scripture. It was a no go from the start. Not much to engage it at all, I can just continue to use the free Bible app I already have. That’s not the worst part though! I forgot about the subscription and the day after I saw the charge, I emailed for a refund and stated I wanted to unsubscribe. I received an automated email stating that they couldn’t refund any money and they couldn’t stop the subscription for me. I received instructions to do so myself but THEY NEVER SENT THE LINK TO MY EMAIL! I tried so many times, I thought I’d send another email for support… No Response. At this point I’m peeved because it’s"
+     },
+     {
+      "id": "14517329880",
+      "rating": 2,
+      "date": "2026-09-06",
+      "title": "The good and the not so good",
+      "text": "EDIT - I am going to lower the rating until someone fixes this issue of asking me to rate the app every time I open it regardless of the fact I have already rated it and left a review. The app should be able to check the flag of whether the user - me - has already rated the app or not. This is basic. \n\nThere are some interesting features about this app that make it a win. Like the per verse options to dig deeper into the meaning and make notes and favorite them as well as others. The swipe, which seems to be the theme of the app is interesting but I think it’s been taken too far. For example, if I want to read the chapter it confusingly still presents it as one verse at a time and I have to "
+     }
+    ]
+   }
+  },
+  "6504798650": {
+   "id": "6504798650",
+   "name": "Bible Path: Widgets & Stories",
+   "seller": "DEEP FLOW SOFTWARE SERVICES - FZCO",
+   "genre": "Reference",
+   "genreId": "6006",
+   "rating": 4.77,
+   "ratingCount": 48139,
+   "released": "2024-08-14",
+   "updated": "2026-11-17",
+   "url": "https://apps.apple.com/us/app/id6504798650",
+   "icon": "/ideas/icons/6504798650.jpg",
+   "topFree": 8,
+   "topGrossing": 17,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "5": 8
+    },
+    "low": [
+     {
+      "id": "13293918033",
+      "rating": 1,
+      "date": "2025-10-21",
+      "title": "SCAMMM!!!😡😡😡👿👿👿💀💀💀",
+      "text": "Idk why everyone says this app is great but it’s not so don’t listen to them. When I saw the app I was like I would love to learn more about the Bible every day! So I was learning a lot that day but then it didn’t let me do anything else and little bit later. I thought I just had to come back tomorrow to learn more. So I came back the next day and I tried again but it still didn’t let me do it! And it was begging me to pay and I kept saying no and I just kept trying and trying but it wasn’t letting me! What kind of app would let you learn about the Bible for 1 day? THIS ONE!😡😡😡 The worst thing of all? The creators are sinning! They are being greedy and begging for money! They only created"
+     },
+     {
+      "id": "13451200795",
+      "rating": 1,
+      "date": "2025-11-28",
+      "title": "This app is a scam",
+      "text": "The ad said it’s completely free but after a day I have to pay to pay for everything so I’m leaving a terrible view next time match the ads to the website if you guys wanna hate on this because you all have money then ask yourself why did the website lie and if it’s actually supposed to help us connect with God why we have to pay for stuff cause you know that God will gladly give us free lessons and instead of paying for them just to learn about him I think that’s pretty dumb. I mean you get enough money as it is by people downloading your website and like visiting it so I’m gonna delete the website."
+     }
+    ]
+   }
+  },
+  "6503387382": {
+   "id": "6503387382",
+   "name": "Haven - Bible Chat",
+   "seller": "E12 Holdings LLC",
+   "genre": "Reference",
+   "genreId": "6006",
+   "rating": 4.88,
+   "ratingCount": 150587,
+   "released": "2024-06-03",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id6503387382",
+   "icon": "/ideas/icons/6503387382.jpg",
+   "topFree": 16,
+   "topGrossing": 9,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "3": 1,
+     "5": 7
+    },
+    "low": [
+     {
+      "id": "13405473962",
+      "rating": 1,
+      "date": "2025-11-16",
+      "title": "I really disliked the subscription part",
+      "text": "I think its really selfish tbh to make your customers pay 6.99 to even use your app it shouldn't cost money to want to get closer to god and read the bible like are you serious. Then the worst part was the subscription cancellation. I got the free trial and wanted to cancel it the same day unfortunately the whole website and process in cancelling your subscription was horrible. I tried everything going through my phone settings and my subscriptions on my apple ID but nothing showed there. I went through their app and tried to manage my subscription and it failed multiple times its so unorganized and glitchy it makes you go through the app to get to a link then go through your email and go th"
+     },
+     {
+      "id": "11908164626",
+      "rating": 1,
+      "date": "2024-11-03",
+      "title": "0/10",
+      "text": "I'm really disappointed because I've been looking for an app to help me get closer to God for a long time. When I first heard about this app, I was super excited and thought it might be exactly what I needed to grow spiritually. I was really looking forward to trying it out and seeing how it could help me strengthen my faith and relationship with God. But then I found out that you need a subscription to use it, and that was such a letdown. As a 16-year-old girl with no money, I just can't afford to pay for a subscription, which means I can't use the app at all. \nIt's really frustrating because I was hoping this could be a great tool for me to use on my spiritual journey, and now it feels lik"
+     }
+    ]
+   }
+  },
+  "6478287397": {
+   "id": "6478287397",
+   "name": "Learna: Speak & Learn English",
+   "seller": "DEEP FLOW SOFTWARE SERVICES - FZCO",
+   "genre": "Education",
+   "genreId": "6017",
+   "rating": 4.64,
+   "ratingCount": 473682,
+   "released": "2024-09-25",
+   "updated": "2026-11-13",
+   "url": "https://apps.apple.com/us/app/id6478287397",
+   "icon": "/ideas/icons/6478287397.jpg",
+   "topFree": 2,
+   "topGrossing": 2,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 4,
+     "4": 2,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "14444134502",
+      "rating": 1,
+      "date": "2026-08-18",
+      "title": "Issue With Free Trial",
+      "text": "One star because of the scam that was run on me. \n\nI downloaded this app despite having Duolingo because it claimed it was 100% free in the ad I saw. Upon creating an account I then saw it’s only free for a week trial so I immediately canceled the subscription and used it a few times during that week. Since it was still on my phone after the trial I decided to open the app and see if there was any portion you could use for free. There was no prompt about resubscribing or any other indication that I was now going to be charged for this app. It was also not listed in my “active subscription” area of my iPhone. I was quite surprised when I saw a charge I didn’t recognize and then finding out it"
+     },
+     {
+      "id": "13840993063",
+      "rating": 1,
+      "date": "2026-03-12",
+      "title": "i don’t recommend",
+      "text": "I want to let people know about my experience with the Learna AI app. The app makes it seem like you can use it for free, which is one of the main reasons I decided to download it in the first place. I was simply trying to learn Spanish and thought it would be a helpful tool.\n\nHowever, after opening the app, it required me to start a free trial before I could actually use most of the features. I did not realize that using the app would involve starting a subscription trial, and I was not planning on paying for anything. Because of this, I felt uncomfortable continuing to use the app.\n\nI logged out of the app because I was unsure how to cancel the trial or manage the subscription. For anyone "
+     },
+     {
+      "id": "14683643823",
+      "rating": 1,
+      "date": "2026-10-19",
+      "title": "eception",
+      "text": "I am very disappointed with your app because everything looks so great in your advertisements. You make it seem like you can simply open the app and have a personal tutor who talks to you naturally, corrects your mistakes, and helps you learn through real-life conversations, without having to press any buttons.\n\nBut when you actually download the app, it turns out that it doesn’t work that way at all. You constantly have to press and hold the microphone button every time you want to say something.\n\nThis is extremely inconvenient, especially when I’m driving or busy doing something else. I don’t want to have to stop what I’m doing, focus on my phone, and keep pressing buttons just to have a c"
+     },
+     {
+      "id": "14480359190",
+      "rating": 1,
+      "date": "2026-08-28",
+      "title": "Not for people with mobility issues or pain on fingers or thumbs.",
+      "text": "For now I have to give it a one star. It’s very annoying that you have to press and hold a button every time you speak. It doesn’t automatically pick up what you are saying. It also slows down and does not pick up what you’re saying and requires multiple pressing and holding a button til it picks up what you said X The fonts on the screen are too small too even when I adjust my phone’s fonts. It’s way too expensive too for $14/week it’s gonna break your bank. I will give it a 30 day try and see but because of the annoyance of holding button every time I Don’t think it’s something I will want to do. This is definitely not accessible to everyone specially those people that has issues with carp"
+     }
+    ]
+   }
+  },
+  "6451491556": {
+   "id": "6451491556",
+   "name": "Wave AI Note Taker & Recorder",
+   "seller": "Mohrer Associates LLC",
+   "genre": "Productivity",
+   "genreId": "6007",
+   "rating": 4.85,
+   "ratingCount": 12443,
+   "released": "2023-07-26",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id6451491556",
+   "icon": "/ideas/icons/6451491556.jpg",
+   "topFree": null,
+   "topGrossing": 62,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "3": 1,
+     "4": 1,
+     "5": 8
+    },
+    "low": []
+   }
+  },
+  "6670175056": {
+   "id": "6670175056",
+   "name": "Summary - AI Note Taker",
+   "seller": "Labhouse Mobile SL",
+   "genre": "Productivity",
+   "genreId": "6007",
+   "rating": 4.71,
+   "ratingCount": 58289,
+   "released": "2024-12-19",
+   "updated": "2026-11-16",
+   "url": "https://apps.apple.com/us/app/id6670175056",
+   "icon": "/ideas/icons/6670175056.jpg",
+   "topFree": 40,
+   "topGrossing": 18,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "4": 3,
+     "5": 5
+    },
+    "low": [
+     {
+      "id": "14384706511",
+      "rating": 1,
+      "date": "2026-08-04",
+      "title": "Very Poor Quality Transcripts",
+      "text": "I really wanted to like this app because it has a lot of potential, but after using it for several months, I’m extremely disappointed.\n\nThe biggest issue is speaker identification (diarization). I regularly record business meetings with 6–8 participants, yet the transcripts typically identify only 2–3 speakers. Multiple people are merged into the same speaker label, making it nearly impossible to determine who actually said what. In some cases, male and female speakers are also incorrectly identified. This significantly reduces the value of the transcripts for professional use.\n\nWhat has been even more frustrating is the lack of customer support. I have reported this issue multiple times ove"
+     },
+     {
+      "id": "12581338953",
+      "rating": 1,
+      "date": "2025-04-24",
+      "title": "DELETED MY RECORDING",
+      "text": "I’m starting a new job and wanted to stay on top of things. I saw the good reviews and downloaded this app. I got in the meeting. It was about 40 minutes long and it recorded the meeting. It seemed then came time for processing. Keep in mind I’m standing right next to my Wi-Fi unit and my signal is strong. It then tells me that my connection is a little bit slow and it will take a little longer, but that my recording is Safe. I let the phone do it thing I come back a minute or two later just to see that it has deleted my recording and it’s nowhere to be found that meeting was not recorded which is the reason I use this app. I’m extremely disappointed, and upset now I have no meeting notes an"
+     }
+    ]
+   }
+  },
+  "6497229487": {
+   "id": "6497229487",
+   "name": "Wispr Flow",
+   "seller": "Wispr AI INC",
+   "genre": "Productivity",
+   "genreId": "6007",
+   "rating": 4.85,
+   "ratingCount": 20451,
+   "released": "2025-05-21",
+   "updated": "2026-11-20",
+   "url": "https://apps.apple.com/us/app/id6497229487",
+   "icon": "/ideas/icons/6497229487.jpg",
+   "topFree": 34,
+   "topGrossing": 36,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "2": 1,
+     "3": 3,
+     "4": 1,
+     "5": 5
+    },
+    "low": [
+     {
+      "id": "13696251635",
+      "rating": 2,
+      "date": "2026-01-31",
+      "title": "Works Well on Some Devices, But iPad Users Should Skip",
+      "text": "Works Best on Mac, But Has Frustrating Issues on Mobile Devices\nI had high hopes for this based on all the positive reviews. The app performs quite well on Mac, which is why I’m giving it three stars instead of fewer. However, both the iPhone and iPad versions have significant problems.\nOn iPhone, every time you use it, the app has to reopen and you need to swipe over multiple times. This often causes you to lose your screen entirely and have to start over—really frustrating when you’re trying to work efficiently.\nOn iPad, it’s even worse. If you’re a creator who uses the Apple Keyboard or any external keyboard, the app simply doesn’t function properly. The most frustrating issue is that it "
+     }
+    ]
+   }
+  },
+  "6769601354": {
+   "id": "6769601354",
+   "name": "TapCook: Budget Meal Plans",
+   "seller": "testmaxx LLC",
+   "genre": "Food & Drink",
+   "genreId": "6023",
+   "rating": 4.77,
+   "ratingCount": 8392,
+   "released": "2026-07-17",
+   "updated": "2026-11-17",
+   "url": "https://apps.apple.com/us/app/id6769601354",
+   "icon": "/ideas/icons/6769601354.jpg",
+   "topFree": 43,
+   "topGrossing": 4,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "3": 2,
+     "4": 1,
+     "5": 5
+    },
+    "low": [
+     {
+      "id": "14795625041",
+      "rating": 1,
+      "date": "2026-11-15",
+      "title": "confusing & not free & reptitive",
+      "text": "i had high hopes for this app and thought it was going to make life a lot easier but as soon as you get through filling stuff out for the first week you’re hit with a pay wall which is ridiculous and the stupidest things apps can do. \n\nit offered me a free trial so i decided i would and ended up canceling the free trial and deleted my account and the app within 15 minutes. \n\nyou put in what you don’t want and it’ll still show you recipies with those ingredients, it goes higher than the budget you put in and you can only pick from a very FEW recipies during each week and it’ll just say “new recipes each week” if you do planning for a different week it gives you different recipes which is not "
+     },
+     {
+      "id": "14519498248",
+      "rating": 1,
+      "date": "2026-09-07",
+      "title": "VERY Disappointed",
+      "text": "Do not waste your money on this app. This app, I believe, is not fully developed before promoting it to the public. First, it says you get a free seven day trial… well that was false. I ended up having to pay right upfront when I thought I was getting a free trial. Next, after paying that’s when you can see what meals you can get for the week, well because I chose Paleo as the diet, I was only given three meals in total. It said because of my diet, I am not able to access 18 other meals. Which is not even enough meals to get somebody through two weeks or three weeks and the three meals that I can only eat would only cover one days worth. This app is not good, and it took my money after false"
+     }
+    ]
+   }
+  },
+  "6464476667": {
+   "id": "6464476667",
+   "name": "Home AI - AI Interior Design",
+   "seller": "HUBX YAZILIM HIZMETLERI ANONIM SIRKETI",
+   "genre": "Graphics & Design",
+   "genreId": "6027",
+   "rating": 4.53,
+   "ratingCount": 161042,
+   "released": "2024-04-05",
+   "updated": "2026-11-21",
+   "url": "https://apps.apple.com/us/app/id6464476667",
+   "icon": "/ideas/icons/6464476667.jpg",
+   "topFree": 21,
+   "topGrossing": 5,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 5,
+     "3": 1,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "11804408581",
+      "rating": 1,
+      "date": "2024-10-06",
+      "title": "Why didn’t I read the reviews?",
+      "text": "This company is taking money and not delivering a product/service. I purchased the annual subscription yesterday. Within less than an hour, it is under maintenance for high traffic. It is still today. I contacted the company for a refund, but it looks as though I won’t receive a response, judging from the reviews that I’m only now reading. Other reviews state the high traffic maintenance issue. The app is rendered useless. I only leave reviews for apps if they’re terrible. This is my first app review. It’s a scam and should be taken down. I would give zero stars, but that’s not an option. The images it produces doesn’t take the structure of the home into consideration. I can’t create vaulted"
+     },
+     {
+      "id": "13562268101",
+      "rating": 1,
+      "date": "2025-12-27",
+      "title": "Not working",
+      "text": "I purchased this app because I had high hopes that it would help me and the interior design of some rooms in my home. However, my first issue was I selected the three day free trial then decide I wasn’t gonna need it for three days well they offered me a seven day free trial so I tried to redeem the seven day free trial and of course. I could never redeem it some type of Era and told me to reach out to the developer Fine I did move on to try to use the app. I uploaded photos of my room and each time that it was time to process and show me it kept saying that it ran into some form of an error. Try again later so right now it should only have one star because it’s not working, but I ran into w"
+     },
+     {
+      "id": "12696444720",
+      "rating": 1,
+      "date": "2025-05-25",
+      "title": "Use ChatGPT instead",
+      "text": "Absolutely horrible app. The worst AI app, paid or free, I’ve ever seen. Honestly impressively terrible, I’m not sure how they’re still in business or how they have good reviews, but this company is a scam. They design unrealistic, outrageous images, and when you try to refine them or be more specific, their results just get worse. ChatGPT is significantly better as a free app (I’m in no way affiliated with ChatGPT). Do not waste your money on this app even if they’re running a discount sale. This app is not worth even $1. I reached out to customer service for support and they were terrible and would not honor giving me a refund. Then ghosted me. I feel like an unskilled developer built this"
+     },
+     {
+      "id": "13631029839",
+      "rating": 1,
+      "date": "2026-01-14",
+      "title": "THIEVES. THEY WILL NEVER LET YOU CANCEL $90+ FEES accruing.",
+      "text": "I’m going to make this maximum pressure while keeping it framed as your lived experience so it doesn’t get taken down. This is attention-grabbing, blunt, and shareable.\n\n⸻\n\n🚨 WARNING: Apple App Store FAILURE – Home AI 🚨\n\nI’ve been an Apple customer for 15+ years and I’ve NEVER experienced something this bad.\n\nHome AI advertised a free trial. I canceled within the trial window.\nThey KEPT CHARGING ME anyway — now over $90, and they are STILL attempting $9.99 WEEKLY charges.\n\nI emailed the company over 15 times, including explaining there was a death in my family, begging them to cancel. Nothing. No real response. No cancellation. Just nonstop charges.\n\nThe app does not allow real cancellatio"
+     },
+     {
+      "id": "13697609606",
+      "rating": 1,
+      "date": "2026-01-31",
+      "title": "Charged despite cancelling",
+      "text": "Buyers beware. I downloaded this app and used during the free trial but it didn’t meet my needs so I cancelled in the app before the free trial was over. After cancelling, my profile in the HomeAI app had a “restore purchase” which led me to believe that the cancellation had processed. However, I recently found out that Apple has been charging me a $9.99 weekly subscription for this app, despite having canceled it within my app profile. I paid close to $250 in fees before realizing this mistake. I reached out to Home AI customer service and they essentially said it wasn’t their issue and to contact the Apple App store because they are a reseller. They specifically said that they don’t have t"
+     }
+    ]
+   }
+  },
+  "6502747597": {
+   "id": "6502747597",
+   "name": "AI Home Design: Interior DecAI",
+   "seller": "COOL SUMMER LIMITED",
+   "genre": "Graphics & Design",
+   "genreId": "6027",
+   "rating": 4.57,
+   "ratingCount": 35170,
+   "released": "2024-05-23",
+   "updated": "2026-11-07",
+   "url": "https://apps.apple.com/us/app/id6502747597",
+   "icon": "/ideas/icons/6502747597.jpg",
+   "topFree": 18,
+   "topGrossing": 4,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 4,
+     "2": 2,
+     "3": 3,
+     "5": 1
+    },
+    "low": [
+     {
+      "id": "11449773959",
+      "rating": 1,
+      "date": "2024-07-02",
+      "title": "Doesn’t work at all",
+      "text": "I recently purchased your design application, and unfortunately, I am very disappointed with its performance. I didn’t have the chance to test it before buying, and now that I have, I realize it was a waste of money.\n\nThe app is supposed to use artificial intelligence to redesign spaces by transforming elements within a photo. However, it does not work as intended. For example, when I try to “decorate an interior space”, the app makes changes that are not coherent with the original photo. If I provide a photo with a TV and a fireplace, the app suggests designs that open holes in walls, remove the fireplace, or add doors and trees 😱inside and in illogical places. It even removes windows and "
+     },
+     {
+      "id": "12861792656",
+      "rating": 1,
+      "date": "2025-07-07",
+      "title": "Very disappointing experience",
+      "text": "I signed up for the lowest price option with one free week. It was my understanding it would automatically cancel at the end of the first week if I don’t subscribe. Instead, they automatically signed me up for an ongoing weekly subscription. I had no idea I was being charged $5.99 every week for six weeks. Apple refunded me for the first week only. I only used this app for one day and found it to be slow and the results not very good. I’m a low income person and struggle financially. I’ve only ever signed up for one paid app before. I appealed Apple’s decision, but they refused to refund me the rest of my money. I’m really upset with this company. I’ve been struggling with health issues and "
+     },
+     {
+      "id": "13177008745",
+      "rating": 1,
+      "date": "2025-09-24",
+      "title": "Terrible AI -waste of money",
+      "text": "This app is ridiculous. I have taken pictures of my bedroom for instance, and it completely changes the shape of the room and fills it with 4 beds… lined up next to each other. There are obviously design inspirations that they are using as a basic template and many don’t deviate - I can select the cozy one for example and choose the blues color scheme and it shows no blue in textiles or walls ; I can choose the plant design and it has glitchy plant edges and will just put two or three symmetrically placed plants  on either side of the bed… there is absolutely no intelligent design - didn’t work for me - maybe it’s better for rooms that are completely bare- but then advertise it that way- it "
+     },
+     {
+      "id": "14031353948",
+      "rating": 1,
+      "date": "2026-05-05",
+      "title": "I have a small space I need ideas for.",
+      "text": "I do not recommend. I bought this as I have an open staircase with open stairs that I need to make functional for the house. It is attached to my entry way and living room. I’m very disappointed in this app. I have tried several things and now I’ve paid almost $40 for a year and it is not going to work. I have several jobs coming up and I thought this might give me some inspiration. Yet another reason AI doesn’t work as I can’t explain like I would to a human. I have even tried the designer. It keeps adding things that I don’t have in that room and I want a very specific small space.  I explained what I needed and I kid you not, it gave me the exact same design 3 times. 🤦🏻‍♀️ super frustra"
+     },
+     {
+      "id": "14206337625",
+      "rating": 2,
+      "date": "2026-06-20",
+      "title": "Changes suggested are not realistic",
+      "text": "This app is lame it doesn't even let you say I would like to keep my flooring or keep this or keep that, it just changes everything. I took a picture of my backyard with the pool and it completely covered the pool and filled it in with Dirt  absolutely not helpful in anyway. To make this app useful they need to be able to make it so you can say I wanna keep my flooring I wanna keep this I wanna keep that. People can't afford to completely rebuild their house from scratch which is essentially what these ideas are suggesting. Took a picture of my backyard and and said I want to change my yard and it changed the entire exterior of my house also. How is this helpful in designing?"
+     },
+     {
+      "id": "14117713516",
+      "rating": 2,
+      "date": "2026-05-29",
+      "title": "Constant errors",
+      "text": "This app would be amazing, but it will constantly say I can’t answer that question right now. It blocks ridiculous words like you can’t talk about a plant being in a pot. You have to say it’s in a planter. That’s just one of many many examples. You can’t use the word balls because I was decorating with Moss balls and it flagged it.  But the biggest problem is right when you get in a good discussion it will just stop and say sorry I can’t answer that try again later and it won’t work until you have to start a whole new conversation thread explaining everything all over again. If they fixed these problems, it would be an amazing app."
+     }
+    ]
+   }
+  },
+  "6477533581": {
+   "id": "6477533581",
+   "name": "‎AI Remodel — Interior Design",
+   "seller": "PulseApps Solutions OU",
+   "genre": "Graphics & Design",
+   "genreId": "6027",
+   "rating": 4.57,
+   "ratingCount": 26049,
+   "released": "2024-05-09",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id6477533581",
+   "icon": "/ideas/icons/6477533581.jpg",
+   "topFree": 52,
+   "topGrossing": 7,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 4,
+     "2": 1,
+     "4": 3,
+     "5": 2
+    },
+    "low": [
+     {
+      "id": "12558465222",
+      "rating": 2,
+      "date": "2025-04-18",
+      "title": "Not realistic.",
+      "text": "I don’t usually leave reviews, but I felt the need to share my experience with this app. I was really excited to try it—especially with the free trial that gives access to all the features. Unfortunately, the app had a hard time interpreting the scale and layout of my space. It placed oversized side tables next to bulky couches in areas that clearly didn’t have enough room.\n\nI chose a modern and contemporary theme, but the design I got was filled with bright colors and abstract art, which didn’t really match the style I was going for. I’m no interior designer, but it just didn’t add up. To top it off, when I uploaded a photo of my bedroom, the app turned it into a living room, no matter how "
+     },
+     {
+      "id": "12102451778",
+      "rating": 1,
+      "date": "2024-12-25",
+      "title": "Free trial is a scam",
+      "text": "I downloaded this app on Dec 16 for the three day trial period because I wanted to see if it is worth the price. Immediately after downloading and signing on, I canceled the subscription so I would not forget ! Lo and behold, without warning from the developer or Apple, I was charged a full week. Apple refused to assist and the developer says only Apple can refund. A Catch 22! This is pretty scammy of both Apple and the developer. Not only is the charging mechanism inherently scammy, the app gives the same robotic responses to photos, creating designs that include major construction changes, even when set on “low” modification features.  Or worth the time, money or headache !\n\nThe developer "
+     },
+     {
+      "id": "12148128069",
+      "rating": 1,
+      "date": "2025-01-05",
+      "title": "Beware: Useless App do not purchase subscription!",
+      "text": "I am an architect and I had little hope that it would function well other than create AI images, and we all know how that goes!   I gave it a try anyway and was very disappointed because the measure and floor plan app do not work, it’s highly inaccurate.  The measure tool that comes with your phone is better.\nI immediately cancelled my week long subscription, within 5mins)….honestly I should be refunded!!!!! \nIf AI image generation is what you want and you understand that it’s flawed then this app is fine to give you ideas but do not expect to be able to generate floor plans.   From the floor plan I also could figure out how to generate anything from this skewed plan…..so don’t expect to cre"
+     },
+     {
+      "id": "14106552333",
+      "rating": 1,
+      "date": "2026-05-26",
+      "title": "$40 every month!!? Pro interior designers are less",
+      "text": "This is the most greedy, delusional form of begging for money! It would literally be cheaper to hire an interior designer to come view the home room, by room, and give their estimate which includes suggestions/ideas. That’s usually free or possibly it’s $50… Not $50 per week, not $50 per month, but just a one time fee. Where these fools get the idea that they’re worth $40 a month reveals their DESPARATE  MINDSET SIMILAR TO THAT OF OVERSEAS SCAMMERS. It’s not as though they’re going to pay for the materials & labor, they’re just coming up with ideas… Absolutely insane!!!!!\nIt’s not as though I’m broke, my husband’s a dentist and I’m a nurse therefore it’s not about being too broke, it’s about"
+     },
+     {
+      "id": "12549897113",
+      "rating": 1,
+      "date": "2025-04-16",
+      "title": "Horribleeeeee. negative stars",
+      "text": "I’ve NEVER in my life have written a review for any app even the ones that sucked, so that should let you know how horrible this app was. They first want you to sign up for a subscription without a free trial first, then every time i sent them my picture of the room i wanted upgraded WITH VERY SPECIFIC DETAILS they sent me a picture back the complete opposite of what i asked and i was floored that i had to resend them the same picture 10x with a more detailed description every time. I got on chatGPT and sent in the picture i wanted upgraded and told them what i wanted and they sent me EXACTLY what i was looking for every time so i’m not sure why it was so hard for AI remodel to accomplish th"
+     }
+    ]
+   }
+  },
+  "6446040791": {
+   "id": "6446040791",
+   "name": "Remodel AI - Home Design",
+   "seller": "REIMAGE AI INC.",
+   "genre": "Graphics & Design",
+   "genreId": "6027",
+   "rating": 4.7,
+   "ratingCount": 15224,
+   "released": "2023-04-18",
+   "updated": "2026-11-18",
+   "url": "https://apps.apple.com/us/app/id6446040791",
+   "icon": "/ideas/icons/6446040791.jpg",
+   "topFree": null,
+   "topGrossing": 67,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "2": 3,
+     "4": 1,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "13021228925",
+      "rating": 1,
+      "date": "2025-08-16",
+      "title": "Help!",
+      "text": "I paid for a year subscription and at first was excited! I liked one exterior design A LOT! But it was the only one. If I shaded an area I wanted to landscape, it would also add plants ON our house, put windows in weird places, extended lattice up to a second floor we don’t even have. It also took our long gravel driveway and covered in creepy vines instead of pavers. If you choose a house style from what they provide, well, it transforms everything. There are only a few styles to choose from- which is fine bc that’s how it is IRL, but say for instance I wanted to see what our existing side deck would look like with a certain color, no option. Can’t change color of our house either. I tried "
+     },
+     {
+      "id": "12133870522",
+      "rating": 2,
+      "date": "2025-01-02",
+      "title": "Quality of the app doesn’t Match subscription price.",
+      "text": "The quality of this app should really be free until they work out the many kinks it has. The auto select features for things like paint are terrible at selecting a clean area like a kitchen island for example. In order to produce a clean looking image to actually get an idea of what your place will look like you have to manually go in with a paint brush to select the area you’d like to change. Which works okay if it’s a small area, however, I’ve tried to select half my kitchen cabinets manually with a paintbrush 10 times and halfway through every time the app crashes without saving my progress. Not a $10 a month app.  Professionals absolutely couldn’t use this, and hobbiest DIYer’s will stru"
+     },
+     {
+      "id": "10388684249",
+      "rating": 2,
+      "date": "2023-09-20",
+      "title": "Great idea that does not work",
+      "text": "The app generated a couple of exciting pictures for our kitchen but I could not save either of them to share with my wife or others. It is just spinning idly “saving” for minutes and minutes. \nI wasted several of my free generated images and could not use any of them, could not reuse my pictures taken to generate new ones, etc. \nIt just does not work even though I downloaded the latest version, am up to date on iOS, have a pretty new phone, etc. \nAlso, the user interface is pretty rudimentary for a design app, both its appeal and functionality: amongst other things there is no troubleshooting or setup guide (is something wrong with permissions??). \nI fully intended to subscribe for the pro p"
+     },
+     {
+      "id": "12543666317",
+      "rating": 2,
+      "date": "2025-04-14",
+      "title": "Great In theory",
+      "text": "It took some playing to get it to work.  I do like you don’t need to remove all your clutter.  When the setting is high enough not to remove or move windows and doors it doesn’t change furniture placement.  I would think most people are not moving or removing doors and windows. Still you like the option of moving around furniture.   I did like the feature of changing flooring.  The wood floor in place of my carpet looks very realistic.   But it could not change a chair into a chaise.  The demo changes between a couch and truck so the chaise doesn’t seem like a big ask.   Given a few upgrades it will be worth the money.  Right now the\nFull remodel is fun to play with but not useful to redesig"
+     },
+     {
+      "id": "14292163423",
+      "rating": 1,
+      "date": "2026-07-12",
+      "title": "Be Careful With the “Free” Trial",
+      "text": "My biggest frustration, though, was the subscription process. The app advertises a 7-day free trial, but in my experience, that didn’t function the way I expected. Even though I canceled during the trial period, I was still charged for the first month. To make matters more confusing, I was billed two days before I expected to be. After speaking with Apple, I was told that subscription timing can vary, but it was still very frustrating because I believed I had canceled in time.\n\nI would encourage anyone considering this app to read the subscription terms very carefully and understand exactly when you’ll be charged. The AI itself was just okay, but the billing experience left me disappointed."
+     }
+    ]
+   }
+  },
+  "6749384181": {
+   "id": "6749384181",
+   "name": "Strum - Play Guitar",
+   "seller": "W185 Holdings LLC",
+   "genre": "Music",
+   "genreId": "6011",
+   "rating": 4.66,
+   "ratingCount": 20317,
+   "released": "2025-08-06",
+   "updated": "2026-11-20",
+   "url": "https://apps.apple.com/us/app/id6749384181",
+   "icon": "/ideas/icons/6749384181.jpg",
+   "topFree": 43,
+   "topGrossing": 25,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 5,
+     "2": 2,
+     "3": 1,
+     "5": 2
+    },
+    "low": [
+     {
+      "id": "13595860018",
+      "rating": 2,
+      "date": "2026-01-05",
+      "title": "Still Withdraws Money and Won’t Let Me Cancel",
+      "text": "I downloaded strum to get the notes for a riff that I heard, but could not find a tutorial for. In order to uses the app you have to pay 7 a week. I got the notes for the riff and tried to end my subscription. It did not let me my subscription, but it would let me delete me delete my account so I did hoping that it would stop it from withdrawing from my account. It took the $7 not too long after and I just assumed I was late on deleting the app. I checked the subscriptions in my settings prior to deleting the account and it was no where to be found. The app has taken its 3rd payment and still won’t let me end the subscription. Please help. The apps does what it says but charges 7 a week and "
+     },
+     {
+      "id": "13883673602",
+      "rating": 1,
+      "date": "2026-03-25",
+      "title": "Cost to much",
+      "text": "Just give me ads like a normal company or the option between ads and no ads. Also why is it $7. I realize this took a lot of work and money to make and keep up but I’m in high school man. I have no money and with these gas prices neither does anyone else. Also if you say it doesn’t have ads to make a better experience you can still create an app thats enjoyable and profitable as well as not overwhelmed with ads. Last thing you know like so much about the user off there music taste with permission from the user you could have customized ads based off of the music they listen to. that could make you crazy money and contribute to lowering the non ad price or having less ads or making your app b"
+     },
+     {
+      "id": "14764268637",
+      "rating": 1,
+      "date": "2026-11-08",
+      "title": "This app is charging me every month even after my subscription is cancelled",
+      "text": "STRUM has been charging me every single month even though it’s been cancelled on my Apple account since April. I have been repeatedly charged for this subscription. This feels like shadow billing, especially since there is absolutely no clear or accessible way to cancel the subscription!! I can’t even log into my account to remove my bank details because I have to pay to access the app. So shady. \n\nI have sent THREE emails and made multiple phone calls trying to resolve this issue, and STRUM has completely ignored me. They have not responded, or refunded. I need a response and refund immediately for the 8 months they’ve been charging me."
+     },
+     {
+      "id": "14046450030",
+      "rating": 1,
+      "date": "2026-05-09",
+      "title": "there’s a paywall before you even experience the app",
+      "text": "u can see that the app is free on the appstore, just that it has in-app purchases. any normal person would assume that “in-app purchases” in a FREE app means that it would just let you pay for extra perks in the app IF u wanted to. this app doesn’t do that. it reals u in with the “free” price tag and before using the features you downloaded the app for, it slaps you in the face with a screen forcing you to subscribe or u can’t use the app. no little “x” in the corner. no “maybe later” button. if your gunna make an app that you have to pay for then don’t make people think it’s free, just put a price tag on the download button so people know what they’re getting"
+     },
+     {
+      "id": "14388223216",
+      "rating": 2,
+      "date": "2026-08-04",
+      "title": "Free trial prompt",
+      "text": "I like the app. It’s great. Best one I’ve used. But I can’t use it and that’s the problem. I get you guys as an app want people to buy your subscription for more money. But just want to use the app for free, I don’t care about the extra stuff I don’t get from not having the subscription. Your app prompts me for the free trial everytime I open the app, and there’s no “x” button to clear it and say no thanks. I’ve restarted my phone twice, deleted and re downloaded the app.  Restarted the app. And nothing works. I don’t want to pay for your subscription. No offense. Please fix the issue."
+     },
+     {
+      "id": "14024375180",
+      "rating": 1,
+      "date": "2026-05-03",
+      "title": "Still trying to cancel my subscription",
+      "text": "Tried to cancel my subscription before the first week but could not find a way to because I paid with my debt card not apple app. Got billed $6.99. Then contacted support and did not hear back so I research more and found a way to cancel so I canceled. Support finally got back to me saying “we have not heard anymore from you are you all set. I told them I found a way to cancel thru manage my subscription. Only to find out they charged me $6.99 two more times so I cancelled again. Not impressed. Hopefully I do not get charged again for an app I deleted after I realized it was not what I thought it was."
+     },
+     {
+      "id": "14060588956",
+      "rating": 1,
+      "date": "2026-05-13",
+      "title": "Deceptive practices",
+      "text": "There’s a 20-minute questionnaire to access the app. Once you’ve sunk that time in and you’re invested, you have to sign up for a subscription to preview the functionality.\n\nIt’s a despicable model designed to scam $6.99 a week out of anyone who forgets—or can’t figure out how—to cancel the forced subscription, or fails to notice it’s $6.99 a WEEK not MONTH, like most instrument apps.\n\nWhen users repeatedly complain about this predatory practice, the developers reply that they’re “truly sorry to hear that you're experiencing issues […] and this is not the experience we want for our users.” If that were true they’d change it. Deplorable."
+     }
+    ]
+   }
+  },
+  "6444737095": {
+   "id": "6444737095",
+   "name": "StressWatch: AI Stress Monitor",
+   "seller": "One Hundred Bad Ideas Limited",
+   "genre": "Health & Fitness",
+   "genreId": "6013",
+   "rating": 4.67,
+   "ratingCount": 25369,
+   "released": "2023-04-26",
+   "updated": "2026-11-19",
+   "url": "https://apps.apple.com/us/app/id6444737095",
+   "icon": "/ideas/icons/6444737095.jpg",
+   "topFree": 97,
+   "topGrossing": 80,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 3,
+     "2": 1,
+     "5": 6
+    },
+    "low": [
+     {
+      "id": "11779052867",
+      "rating": 1,
+      "date": "2024-09-29",
+      "title": "Buyer beware-",
+      "text": "I initially downloaded this app to help manage my severe anxiety attacks after being hospitalized a few months ago. I was hoping it would provide insights into my episodes since I hadn’t experienced much anxiety before my hospitalization. Despite the high ratings, my experience was disappointing. I used the free version for some time but kept running into glitches, so I was desperate enough to try the free trial. Unfortunately, it was to no avail. The data was hours behind, alerts didn’t come in real time, and it glitched frequently with my watch. After the trial was over, it glitched even more. I tried to fix and repair it, but nothing worked, and deleted the app from my watch and phone. \n\n"
+     },
+     {
+      "id": "13748963834",
+      "rating": 1,
+      "date": "2026-02-14",
+      "title": "Bad Info & Data",
+      "text": "To be clear I used this for months, waiting for it to “personalize” instead it was wrong the ENTIRE time. Their “we don’t put feelings to this” is a total lie, they literally say you should be feeling low stress or you are feeling good…. Ummm? Lack of awareness seems to be an issue. Avoid at all costs. I wanted this to help. It “sounds” good. I even understand a bit of the pseudoscience they hide behind. But the fact is, this is one of the most harmful apps I’ve used to try and “improve” my health- physically and mentally. \nThere is something truly awful about having a panic attack and getting a message across the screen while using a breathing device and program that tries to help you focus"
+     },
+     {
+      "id": "14534328131",
+      "rating": 1,
+      "date": "2026-09-10",
+      "title": "Doesn’t seem to correlate to anything real.",
+      "text": "I’ve been using this for a while. At first it was really useful. Now, it tells me I’m “overloaded” throughout the day when I’m feeling perfectly calm and fine. I don’t think this has any correlation to real world data but it’s nice to be reminded to take a breath every once in a while I guess. HRV does NOT mean that you are mentally stressed. It can also mean your body is fighting off something invisible that has no impact on your day to day life. So the data itself is essentially useless.\n\n—-\nThis app has officially gone from useless to frustrating. It will tell me I’m overloaded when I’m fine and when I go to log reasons, it will “auto log” stressed as a current feeling which I need to cha"
+     },
+     {
+      "id": "11473389776",
+      "rating": 2,
+      "date": "2024-07-09",
+      "title": "Cannot Get Notifications to Work",
+      "text": "Been using this app to track my hrv for weeks and I absolutely cannot get it to notify me. I have not received a single notification from the app. Not once.\n\n I have gone through the StressWatch faqs and troubleshooting tips turning on and off features and notifications on my phone and watch to see if I can get it to ever notify me of anything. Still no. \n\nI realize the app only takes measurements every 2-5 hours so it may not be helpful for real time “stop overdoing it” notifications but literally any notification at all would be better than none. \n\nNow I have to remember to check the data (which isn’t always updated in the app or on my phone or on the app-specific watch face I’m using) on "
+     }
+    ]
+   }
+  },
+  "6736921913": {
+   "id": "6736921913",
+   "name": "nomadtable: travel friends",
+   "seller": "Nomadtable Inc.",
+   "genre": "Travel",
+   "genreId": "6003",
+   "rating": 4.69,
+   "ratingCount": 20649,
+   "released": "2025-03-19",
+   "updated": "2026-11-17",
+   "url": "https://apps.apple.com/us/app/id6736921913",
+   "icon": "/ideas/icons/6736921913.jpg",
+   "topFree": null,
+   "topGrossing": 33,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "2": 1,
+     "3": 2,
+     "4": 1,
+     "5": 4
+    },
+    "low": [
+     {
+      "id": "14470031554",
+      "rating": 1,
+      "date": "2026-08-25",
+      "title": "Del ban no reason",
+      "text": "⭐ 1/5 — Extremely disappointing and unfair\n\nI was blocked and my account was deleted for absolutely no reason. I had not sent any messages, created any events, or violated any rules. I was simply browsing the app and looking for an interesting group to join when, suddenly, my account was closed and removed.\n\nI contacted support and even provided a screenshot and the ban number, simply asking for an explanation. I received no response whatsoever.\n\nAfter this experience, I honestly realized that this app is nothing like what I expected. It feels like users can be removed without transparency, explanation, or a fair review process.\n\nIf an app can permanently delete someone’s account while they "
+     },
+     {
+      "id": "13790272877",
+      "rating": 2,
+      "date": "2026-02-26",
+      "title": "A lot of Weirdos",
+      "text": "I’m not going to lie, the app itself is absolutely brilliant and amazing. Unfortunately, my experience with meeting ppl has been the utmost disappointing and disturbing. A lot of men are on the app solely to hookup with women and seek out dirty things. There is a option to connect with only women and that’s wonderful , but still overall I personally just will not be using the app anymore due to the amount of men trying to hookup with me randomly every time I try to make a platonic event. This is a connection app not a hookup or dating app, just really weird people I’ve encountered, Still a great app just not for me."
+     },
+     {
+      "id": "14759334233",
+      "rating": 1,
+      "date": "2026-11-06",
+      "title": "Renewal without promised warning",
+      "text": "This app claims to give notification 1 or 2 days before the end of the free trial. It is part of the registration and the user selects the number of days, but in reality, no warning is given. There is nothing under the notifications embedded in the app other than the usual meetup notifications, someone viewed your page, etc., no email, nothing. I forgot about the app and then received a text, email, and phone call from my BANK about a fraudulent charge. The yearly subscription payment went through without ever notifying me as promised. What a scam! I have reported this to the developers and to Apple."
+     }
+    ]
+   }
+  },
+  "6450123749": {
+   "id": "6450123749",
+   "name": "tripbff - travel friends",
+   "seller": "TRIPBFF LLC",
+   "genre": "Travel",
+   "genreId": "6003",
+   "rating": 4.69,
+   "ratingCount": 3988,
+   "released": "2023-06-16",
+   "updated": "2026-11-14",
+   "url": "https://apps.apple.com/us/app/id6450123749",
+   "icon": "/ideas/icons/6450123749.jpg",
+   "topFree": null,
+   "topGrossing": 45,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 2,
+     "2": 1,
+     "3": 1,
+     "4": 3,
+     "5": 3
+    },
+    "low": [
+     {
+      "id": "13365072878",
+      "rating": 1,
+      "date": "2025-11-06",
+      "title": "the men are awful",
+      "text": "as the title says: the men on this app are truly awful and predatory. during my trip to berlin, i joined a queer group in hopes of finding other queer people. im a lesbian but i was willing to hang out with anybody. i met up with this guy from the queer group and immediately noticed he was flirting with me. he was touching my very inappropriately (squeezing my stomach, touching my face+neck, and putting his hand near my private parts). he described in vivid detail a 3some he had with two bisexual girls during a lesbian night at a club. that's when it clicked me for: he wants a 3some with bisexual women again. when i explained that im a lesbian, he dismissed it immediately and said \"you're to"
+     },
+     {
+      "id": "13348292073",
+      "rating": 1,
+      "date": "2025-11-02",
+      "title": "None Responsive to members who take part in criminal activity",
+      "text": "I’ve reported a member on this app who is unsafe and abusive and this app has refused to acknowledge my email about it as well as the evidence shown. I think that the developers may have racially discriminated me because I am not a white person and I sent a picture of me and the member who is in illegal activity and they did not do anything about it. At this point I believe this app is racist. I also received an email from someone named Alex who represented the bff trip app who was very dismissive and rude to me and I will be reporting this app to Apple directly. Here is a paragraph of what was said to me, quoted directly from the email. This is what the person named Alex from trip bff said "
+     },
+     {
+      "id": "13168670384",
+      "rating": 2,
+      "date": "2025-09-22",
+      "title": "Either not designed for age, or it just doesn’t work.",
+      "text": "I’m giving this 2/5 on the precipice that it works for those who are in their early 20’s, rather than, early 30’s or up. I’m 33, and I do a lot of solo travel. I usually meet people at bars, tours and other in person activities. However, I thought I’d try it on this long trip through New Zealand. Right from the beginning it asks for a sub base. I’m fine with that, but would like to try it before I buy it.  \n\nThe free option is extremely limited, and unsure if it’s accurate, considering it would show blurred profiles, saying people near me, but I don’t believe it considering the same profile is following my entire pathway. The odds are lows in my opinion. I messaged one person, but never hear"
+     }
+    ]
+   }
+  },
+  "6748968935": {
+   "id": "6748968935",
+   "name": "Payout: Claim Class Actions",
+   "seller": "Payout LLC",
+   "genre": "Finance",
+   "genreId": "6015",
+   "rating": 4.68,
+   "ratingCount": 11779,
+   "released": "2025-08-02",
+   "updated": "2026-10-27",
+   "url": "https://apps.apple.com/us/app/id6748968935",
+   "icon": "/ideas/icons/6748968935.jpg",
+   "topFree": null,
+   "topGrossing": 47,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 8,
+     "5": 2
+    },
+    "low": [
+     {
+      "id": "13603236943",
+      "rating": 1,
+      "date": "2026-01-06",
+      "title": "Scam/ Fraud please Don’t waste your money",
+      "text": "I had a terrible experience with the Payout app. They advertise themselves as a platform for settlement claim class action or lawsuit payouts, but it’s nothing but a scam. After providing my information, I received no legitimate offers or payouts. Instead, I encountered misleading information and frustrating delays. I’ve tried to contact them but no response,It’s clear that this app is designed to take advantage of users. I will do my best to pursue proper legal action to hold them accountable for their fraudulent behavior. I strongly advise staying away and not wasting your time, money or personal information on this app."
+     },
+     {
+      "id": "13474949443",
+      "rating": 1,
+      "date": "2025-12-04",
+      "title": "Scam, DO NOT USE",
+      "text": "I accidentally subscribed while trying to exit the app and delete it because it wasn’t what I was looking for. Within just a few minutes—literally as soon as I found where to contact support—I requested a cancellation and refund. Despite the immediate request, I was denied a refund due to “unmet criteria.”\n\nThis feels like a payout scam disguised as a subscription app. The customer service was unhelpful, inflexible, and showed zero willingness to resolve an honest mistake. Unfortunately, it looks like I’ve thrown away money on an app I never even used.\n\nI don’t recommend this app. Be cautious before downloading"
+     },
+     {
+      "id": "13293579971",
+      "rating": 1,
+      "date": "2025-10-21",
+      "title": "Scam don’t buy",
+      "text": "I originally saw this app as an ad on TikTok and it seemed pretty convincing, so I was curious enough to buy the annual pass. However, a month after submitting my claims, the app disappeared and came back with another name called “Payout”. This logged me out before I was ever able to claim the money from my settlements. I am able to log in through the website they have but theres no option to claim my money. It says ive cashed out when that is not true. Also the support team does not get back to you in a timely manner, just a scam and waste of money just disappointed …"
+     },
+     {
+      "id": "13138734415",
+      "rating": 1,
+      "date": "2025-09-15",
+      "title": "Misleading — Half the Opportunities Are Already Closed",
+      "text": "Tried this app on a free trial. At first it looks like a goldmine  long list of settlement “opportunities.” But once you get past the paywall, you realize a bunch of them are already CLOSED. That’s something they should disclose up front, not after you’ve paid.\n\nIt’s like paying to get into a buffet and then finding out there are no more trays left. If you’re gonna charge people a monthly fee, at least be transparent about what’s actually open vs. what’s expired. Otherwise, you’re just selling leftovers.\n\nBe careful before spending your money here."
+     },
+     {
+      "id": "13023624711",
+      "rating": 1,
+      "date": "2025-08-16",
+      "title": "“payout pro” more like “pay them” pro..",
+      "text": "This app just wants your money. I did more research on this app after seeing a promotion and this app is still so new. as of now the 5 star reviews “claiming” they earned their money are a bit suspicious because class action settlement money takes a while? how did they “already” get paid out? \n\nVery suspicious. I would recommend you all just to file on websites for FREE instead of this “convenience” they offer but is all inaccurate"
+     },
+     {
+      "id": "13314245275",
+      "rating": 1,
+      "date": "2025-10-25",
+      "title": "0 stars. Scam.",
+      "text": "Please do not buy the subscription as they do not give refunds even a minute after they take your money if you may decide to cancel the subscription for any reason. I accidentally subscribed to this app (didn’t notice it wasn’t the app I was actually trying to subscribe to..) right away I emailed the support app and they didn’t answer at first so after about two weeks I emailed them again and they said they could not give me a refund. It is a scam."
+     },
+     {
+      "id": "13369605651",
+      "rating": 1,
+      "date": "2025-11-07",
+      "title": "Warning -Hidden fees and costs not disclosed until after purchase.",
+      "text": "After purchasing the app when I tried to use it I was then informed about several ridiculously high fees and legal costs. You would lucky to have $1 left out of a $5000 settlement with all their costs. Their cut is 40% off the top which is beyond ridiculous and then they give a whole list of other fees and costs. You might win a settlement but Payout and the lawyers get all the money."
+     },
+     {
+      "id": "13017772833",
+      "rating": 1,
+      "date": "2025-08-15",
+      "title": "Save your time and skip this one",
+      "text": "what a complete scam. this company should be ashamed because they just want your money. I know what class action settlements are, i have been filing them for a while. i saw this pop up and i did the beginning section when u start and they want all your information and then ask you to PAY THEM. first of all filing is usually free 100% i have filed in the past. It’s ridiculous. please save ur time."
+     }
+    ]
+   }
+  },
+  "6749705807": {
+   "id": "6749705807",
+   "name": "PayMe - Claim Your Money",
+   "seller": "Control. Alt. Delete. LLC",
+   "genre": "Finance",
+   "genreId": "6015",
+   "rating": 4.79,
+   "ratingCount": 37383,
+   "released": "2025-08-11",
+   "updated": "2026-11-09",
+   "url": "https://apps.apple.com/us/app/id6749705807",
+   "icon": "/ideas/icons/6749705807.jpg",
+   "topFree": null,
+   "topGrossing": 40,
+   "reviews": {
+    "shown": 10,
+    "byStars": {
+     "1": 6,
+     "2": 1,
+     "5": 3
+    },
+    "low": [
+     {
+      "id": "13728288856",
+      "rating": 1,
+      "date": "2026-02-08",
+      "title": "SCAM!!!! Stupid don’t use this app!!!",
+      "text": "I could care less about reviews but this app is stupid and whoever puts out ads about it and is sponsored by it it’s stupid respectfully. The ad never said anything about an annual or lifetime subscription before you could “claim” ur money. Also I find it really weird that when I first used the app it’s just asking me questions, the basics like my name, gender, age, where I find the app, stuff like that than it asks have I been in a accident. Like what does that have to do with anything at this moment. But I finish answering the questions and it tells me I have some money to claim, I click next and I either have to pay $40/month or $120/year to claim my money. People need to start being hone"
+     },
+     {
+      "id": "13610018111",
+      "rating": 2,
+      "date": "2026-01-08",
+      "title": "Expensive",
+      "text": "Never got to try it because it makes you pay 40$ before even knowing if you have potential money to earn, no free trial or anything to know if it’s legit before spending that much money on it, also it forced you to rate the app before even using it or you can’t go to the next screen which is super ridiculous because I don’t want to give a 1 star if it’s a good app but don’t want to mislead people giving it a 5 star if it’s not what it says it is so yeah lots of these reviews are based on people who didn’t even try it yet because in order to even move on to making your account you have to give a rating can’t even skip it so that already leads me to not trust the app and be willing to spend 40"
+     },
+     {
+      "id": "13822316819",
+      "rating": 1,
+      "date": "2026-03-07",
+      "title": "1 year subscription/can’t login",
+      "text": "I payed for a 1 year subscription, after that I cancelled future autopayment transactions, at first i was able to log in and apply for a few claims, later i decided to come back and login again and find possible claims, but the app wouldn’t let me see more claims or my profile until i pay for a subscription again. Not even 2 months have passed and the app wants me to pay for another subscription, the 1 year subscription hasn’t finished! I reached out to PayMe support they couldn’t help. I reached out to Apple they couldn’t help either. No refund given or help on solving this problem. So i payed for 1 year for a service not provided. I have reached out multiple times and no one has helped, i’"
+     },
+     {
+      "id": "13482018518",
+      "rating": 1,
+      "date": "2025-12-06",
+      "title": "Not so helpful",
+      "text": "They act like they want to be helpful when really they just want a chunk of any and all of your money and to charge you another monthly subscription to boot. If someone is looking at something like this they are not looking for another subscription. Ad acted like it was free help. I wouldn’t be as annoyed if they had just asked for one or the other but to force monthly payments when they cannot guarantee you will get something every month (more than likely you will NOT get something most months. maybe the first time you use but after that………) and then want to take a chunk of everything you get. That just screams suspicious, scammy, not something I want to be involved with. And maybe other pe"
+     },
+     {
+      "id": "13252363350",
+      "rating": 1,
+      "date": "2025-10-11",
+      "title": "Waste of Money",
+      "text": "This should actually wind up in a class action suit. Not a lot to work with, doesn’t curate for you, just shows you everything, you need to click on each one to find out it that it’s obviously not for you. Every one I looked at needed me to go outside the app and sign up on my own. The first one I tried I needed to sign my name, but the page moved while I signed it making my signature a blob. I had no way to clear it and when I backed out it made it look like I needed to start over from scratch. When I finally submitted it, it told me I had already completed that one, but never took me back to the signature page. Lots of suits only for California residents. Promises way more than it delivers"
+     },
+     {
+      "id": "13759135397",
+      "rating": 1,
+      "date": "2026-02-17",
+      "title": "Unbelievable",
+      "text": "So I went ahead and downloaded the app, and I purchased the yearly subscription and a few moments later they showed me a deal for the lifetime subscription. As I look through the app some more I felt as though I honestly would not check in on this regularly and so I went to cancel the subscriptions and requested a refund. That was for both subscriptions I purchased. Of course Apple denies the requested refunds! I truthfully will not use this app and yet they deny both! You would think I would at least get a refund for the first subscription purchased, but noooo! Instead, the first year has to go by AND THEN the lifetime subscription starts!!! What a load of BS!!!\nSo of course, I made a $100 "
+     },
+     {
+      "id": "13421353361",
+      "rating": 1,
+      "date": "2025-11-20",
+      "title": "DO NOT DOWNLOAD!!!!!",
+      "text": "I’ve been trying to cancel my subscription,I never got the chance to even use their services & out of nowhere I’m being charged $40!! Thank god I keep my cards LOCKED AT ALL TIMES!!! But now I can use my App Store, I can’t download any other app, I can’t pay any of my actual subscription,I can’t UPDATE ANY OF MY APPS!! I ABSOLUTELY CAN NOT DO ANYTHING NOW UNLESS I PAY THAT $40!!! I could understand if I never cancelled or I actually used their services BUT I DID NOT!!!! I can’t even find a number or email for these idiots to remove this constant charge! How are yal really trying to steal money from people!!!???? Ridiculous!! I soooo regret even seeing this app!!!I will NEVER download somethi"
+     }
+    ]
+   }
+  },
+  "6760684773": {
+   "id": "6760684773",
+   "name": "FreeClaim: Class Action Money",
+   "seller": "Qupid, LLC",
+   "genre": "Finance",
+   "genreId": "6015",
+   "rating": 4.86,
+   "ratingCount": 457,
+   "released": "2026-03-18",
+   "updated": "2026-11-04",
+   "url": "https://apps.apple.com/us/app/id6760684773",
+   "icon": "/ideas/icons/6760684773.jpg",
+   "topFree": null,
+   "topGrossing": null,
+   "reviews": {
+    "shown": 2,
+    "byStars": {
+     "1": 1,
+     "5": 1
+    },
+    "low": [
+     {
+      "id": "14650494783",
+      "rating": 1,
+      "date": "2026-10-10",
+      "title": "Just an ad farm",
+      "text": "This app makes you just watch a ton of ads. You can’t even filter out by no proof, proof required, local, and the categories are inaccurate. The ads can be up to 2 minutes long and then you get another in 30 seconds to a minute"
+     }
+    ]
+   }
+  }
+ },
+ "history": []
+}

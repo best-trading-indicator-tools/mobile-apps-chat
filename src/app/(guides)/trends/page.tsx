@@ -23,6 +23,7 @@ export default function TrendsPage() {
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Trends · week of {displayDay(t.from)} to {displayDay(t.to)}</p>
       <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">What app builders <span className="font-serif font-normal italic sauce-text">are watching.</span></h1>
       <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">{t.notesThisWeek} news items and video summaries this week, grouped by theme and compared with the four weeks before. Updated every weekday.</p>
+      <p className="mt-3 text-sm text-muted">Looking for what to build? <Link href="/ideas" className="text-sauce underline underline-offset-4">App ideas with receipts</Link>: who already earns in each space and how its apps rank today.</p>
     </header>
 
     <TrendsView t={t} archived={false} />

@@ -492,6 +492,52 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `find_app_ideas`
+
+Return app ideas where apps already make money, each with numbered facts built by code from dated sources: founder-reported revenue (Sauce Revenue Index), Adapty revenue estimates, today’s US App Store Top Grossing/Top Free ranks and ratings, creator-video counts (DarkUGC), recurring complaints in the one- and two-star reviews Apple shows, plus a sourced first move from a mentor. Filter by a short query or category. Cite only the returned facts and their dates; never add revenue, download or rank numbers of your own.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "health-fitness",
+        "lifestyle",
+        "faith",
+        "education",
+        "music",
+        "productivity",
+        "utilities",
+        "business",
+        "finance",
+        "food-drink",
+        "design",
+        "travel"
+      ]
+    },
+    "limit": {
+      "default": 5,
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15
+    }
+  },
+  "required": [
+    "limit"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `get_apple_section`
 
 Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.

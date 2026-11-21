@@ -17,6 +17,7 @@ import { MCP_CLIENTS } from '@/lib/seo/mcp-clients';
 import { GALLERY_NICHES } from '@/lib/seo/paywall-library';
 import { TRACK_IDS } from '@/lib/growth-iq/tracks';
 import { trendWeeks } from '@/lib/seo/trends';
+import { APP_IDEAS, IDEAS_CHECKED } from '@/lib/ideas';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const origin = 'https://gimmethesauce.com';
@@ -42,6 +43,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...MCP_CLIENTS.map(c => ({ url: `${origin}/connect/${c.id}` })),
     ...GALLERY_NICHES.map(n => ({ url: `${origin}/paywalls/${n.id}`, lastModified: '2026-11-16' })),
     ...TRACK_IDS.map(t => ({ url: `${origin}/growth-iq/${t}`, lastModified: '2026-11-16' })),
+    ...APP_IDEAS.map(i => ({ url: `${origin}/ideas/${i.slug}`, lastModified: IDEAS_CHECKED })),
     ...trendWeeks().map(w => ({ url: `${origin}/trends/${w.slug}`, lastModified: w.to })),
     ...(isReleasedToolPath('/tools/subscription-pricing') ? CATEGORIES.map(c => ({ url: `${origin}/tools/subscription-pricing/${categorySlug(c)}` })) : []),
   ];

@@ -1,0 +1,51 @@
+{
+  "id": "app-ideas-darkugc-2026-11-21",
+  "title": "Creator videos promoting apps in each idea's space (DarkUGC library)",
+  "publisher": "DarkUGC",
+  "url": "https://darkugc.com/",
+  "checkedAt": "2026-11-21",
+  "method": "One DarkUGC query_library call per space on November 21, 2026, filtered by the listed brand names and to videos posted in the last 90 days (on or after August 24, 2026). Counts and view totals are copied as DarkUGC returned them (rounded by DarkUGC). The top video is the most viewed example DarkUGC returned.",
+  "limits": "DarkUGC tracks a curated library of small-creator UGC videos for apps, not every post on TikTok or Instagram. Views are counted when DarkUGC last recorded each video. A brand with no tracked videos is not evidence of no content. Views measure attention, not installs or revenue.",
+  "spaces": {
+    "cal-ai": {
+      "brands": ["Cal AI - Calorie Tracker", "Cal AI"],
+      "videos": 17, "totalViews": "5M", "medianViews": "102K", "videosOver1m": 1, "creators": 1,
+      "top": { "brand": "Cal AI - Calorie Tracker", "creator": "jameslikestohelp", "platform": "Instagram", "views": "2.8M", "posted": "2026-09-03", "format": "Acted sketch", "url": "https://darkugc.com/video/ig-Dczrgt5SVK3" }
+    },
+    "gym": {
+      "brands": ["Lyfta: Gym Workout Tracker Log", "Lyfta", "Ladder", "Stronger"],
+      "videos": 17, "totalViews": "9.1M", "medianViews": "332K", "videosOver1m": 3, "creators": 6,
+      "top": { "brand": "Stronger", "creator": "kass.lifts", "platform": "TikTok", "views": "2.5M", "posted": "2026-09-09", "format": "Problem → app answer", "url": "https://darkugc.com/video/tt-7683586686642687253" }
+    },
+    "bible": {
+      "brands": ["Scroll The Bible", "Bible Chat", "Bible BFF", "Amen", "Bibly"],
+      "videos": 53, "totalViews": "17M", "medianViews": "181K", "videosOver1m": 3, "creators": 12,
+      "top": { "brand": "Bible Chat", "creator": "charlotte.biblechat", "platform": "TikTok", "views": "2M", "posted": "2026-09-08", "format": "Tips & lessons", "url": "https://darkugc.com/video/tt-7683276616742604054" }
+    },
+    "speaking": {
+      "brands": ["Praktika", "Speak", "Stimuler", "Wellspoken"],
+      "videos": 31, "totalViews": "13M", "medianViews": "100K", "videosOver1m": 3, "creators": 13,
+      "top": { "brand": "Praktika", "creator": "learningenglishwithimane", "platform": "Instagram", "views": "3.5M", "posted": "2026-09-10", "format": "App talks back", "url": "https://darkugc.com/video/ig-DdGwKNyJ2NZ" }
+    },
+    "notes": {
+      "brands": ["Summary - AI Note Taker", "Minutes AI", "Playbacks: AI Note Taker", "TLDL", "Freenotes®: AI Notes Taking App"],
+      "videos": 110, "totalViews": "46M", "medianViews": "163K", "videosOver1m": 9, "creators": 34,
+      "top": { "brand": "Summary - AI Note Taker", "creator": "productivitywork", "platform": "TikTok", "views": "4.7M", "posted": "2026-09-17", "format": "Confrontation with proof", "url": "https://darkugc.com/video/tt-7686531408206056717" }
+    },
+    "recipes": {
+      "brands": ["TapCook", "ReciMe", "Mise", "Osta: Save & Share Recipes", "RecipeVault", "Share & Save Recipes ReciBites App"],
+      "videos": 83, "totalViews": "47M", "medianViews": "275K", "videosOver1m": 11, "creators": 37,
+      "top": { "brand": "Share & Save Recipes ReciBites App", "creator": "sayantika.cooks", "platform": "Instagram", "views": "9.1M", "posted": "2026-10-10", "format": "Problem → app answer", "url": "https://darkugc.com/video/ig-DeTj-86tSsh" }
+    },
+    "travel": {
+      "brands": ["nomadtable: travel friends", "nomadtable", "tripbff"],
+      "videos": 29, "totalViews": "5.1M", "medianViews": "132K", "videosOver1m": 0, "creators": 9,
+      "top": { "brand": "nomadtable: travel friends", "creator": "shashatravelz", "platform": "Instagram", "views": "691K", "posted": "2026-09-14", "format": "Explainer + screen", "url": "https://darkugc.com/video/ig-DdRglB3pQdF" }
+    },
+    "settlements": {
+      "brands": ["Settlemate", "Claim", "Settle"],
+      "videos": 35, "totalViews": "8.8M", "medianViews": "99K", "videosOver1m": 2, "creators": 9,
+      "top": { "brand": "Settlemate", "creator": "heyitsjay75", "platform": "Instagram", "views": "1.5M", "posted": "2026-08-30", "format": "Tips & lessons", "url": "https://darkugc.com/video/ig-DcrTmOryxGe" }
+    }
+  }
+}
