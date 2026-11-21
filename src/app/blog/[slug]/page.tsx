@@ -67,7 +67,6 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
       </header>
       <figure className="mt-7">
         <BlogCover image={post.image} alt={post.imageAlt} eager />
-        <figcaption className="mt-3 text-sm leading-6 text-muted">{post.imageCaption}</figcaption>
       </figure>
       <div className="mt-8 space-y-5 text-[1.075rem] leading-8 text-[#d8d7d5] [&_h2]:pt-5 [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:tracking-tight [&_h2]:text-text [&_a]:text-sauce [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-text [&_ol]:list-decimal [&_ul]:list-disc [&_li]:ms-6 [&_li]:mb-2 [&_code]:text-[0.9em] [&_pre]:overflow-x-auto [&_pre]:rounded-lg [&_pre]:bg-panel [&_pre]:p-4 [&_th]:text-left [&_th]:text-text [&_th]:p-2 [&_td]:p-2 [&_tr]:border-b [&_tr]:border-line">
         <Markdown remarkPlugins={[remarkGfm]} components={{

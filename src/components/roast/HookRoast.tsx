@@ -112,9 +112,6 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
           <div className="hk-fan" key={shown}>
             {FAN.map(([slot, i]) => fan[i] && <Frame key={fan[i].id} h={fan[i]} className={`hk-fan-${slot}`} eager />)}
           </div>
-          <p className="hk-fan-caption">{shown === MONTH
-            ? <>The <b>most-viewed app hooks</b> of the last 30 days.</>
-            : <>The <b>most-viewed {activeLabel} hooks</b>. Yours is scored against all {hooks.length}.</>}</p>
         </div>
       </div>
       <div className="hk-tabs" role="tablist" aria-label="Viral hooks by category">

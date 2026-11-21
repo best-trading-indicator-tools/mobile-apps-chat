@@ -101,7 +101,6 @@ export function OnboardingRoast({ roster, categories, film }: { roster: RoastMen
     finally { setBusy(false); }
   }
 
-  const captured = new Date(`${film.capturedAt}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
   return <>
     <figure className="ob-stage roast-aside">
       <div className="ob-screen">
@@ -118,7 +117,6 @@ export function OnboardingRoast({ roster, categories, film }: { roster: RoastMen
         })}
       </div>
       <p className="ob-legend" aria-hidden="true"><span className="ob-q">Question</span><span className="ob-ask">Permission ask</span><span className="ob-value">First value</span></p>
-      <figcaption className="ob-stage-caption"><b>{film.total} screens to the first lesson. No account yet.</b><span>Duolingo’s real web onboarding, captured {captured}. Yours goes on the same rail.</span></figcaption>
     </figure>
     <form className="roast-form" onSubmit={roast} onPaste={paste} aria-busy={busy}>
       <div className={`roast-drop ${dragging ? 'is-dragging' : ''}`}

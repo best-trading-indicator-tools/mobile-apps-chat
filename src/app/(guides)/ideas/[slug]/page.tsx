@@ -98,7 +98,6 @@ export default async function IdeaPage({ params }: PageProps<'/ideas/[slug]'>) {
         <a href={screen.sourcePage} {...ext} className="block overflow-hidden rounded-[1.4rem] border border-line-strong bg-black">
           <Image src={screen.image} alt={`${screen.app} paywall screenshot`} width={screen.width} height={screen.height} sizes="240px" className="h-auto w-full" />
         </a>
-        <figcaption className="mt-2 text-xs leading-5 text-dim">{screen.app}’s paywall, the top earner here by Adapty’s estimate. Screenshot: Adapty Paywall Library.</figcaption>
       </figure>}
     </section>
 

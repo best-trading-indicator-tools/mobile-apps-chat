@@ -43,7 +43,6 @@ export default async function CoursePage() {
       <figure className="course-voices" aria-label="Founders whose sourced advice teaches the course">
         <p>Taught from the sourced decisions of</p>
         <ul>{voices.slice(0, 18).map(f => <li key={f.slug} title={f.name}><Link href={`/chat/${f.slug}`}><Avatar src={f.avatar} name={f.name} size={44} accent={f.accent} eager /></Link></li>)}</ul>
-        <p className="course-voices-note">{voices.length} founders and specialists. Every lesson links each point to its public source.</p>
       </figure>
     </div>
 

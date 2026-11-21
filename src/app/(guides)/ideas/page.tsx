@@ -48,7 +48,6 @@ export default function IdeasPage() {
             </span>
           </Link>
         </li>)}</ol>
-        <p className="mt-4 text-xs leading-5 text-dim">Log scale. A founder’s own figure leads when there is one, else Adapty’s largest estimate. Founder figures come from the <Link href="/revenue-index" className="underline underline-offset-2">Sauce Revenue Index</Link> with their own dates; some are past figures or portfolio totals, labeled on each idea. Estimates: <a href={IDEA_SOURCES.adapty.url} target="_blank" rel="noopener" className="underline underline-offset-2">Adapty</a>, {displayDay(IDEA_SOURCES.adapty.checkedAt)}.</p>
       </figure>
     </div>
 
