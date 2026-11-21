@@ -3,13 +3,15 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { connection } from 'next/server';
 import { COURSE_STEPS, courseStep } from '@/lib/course';
-import { stepHouseRules, stepLesson, stepTools } from '@/lib/course-server';
+import { stepLesson, stepTools } from '@/lib/course-server';
+import { stepLessonText } from '@/lib/course-lessons-server';
 import { TRACKS } from '@/lib/growth-iq/tracks';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
-import { Breadcrumb, DecisionCards, MentorAction } from '@/components/seo/PageParts';
+import { Breadcrumb, MentorAction } from '@/components/seo/PageParts';
 import { ToolArtCards } from '@/components/seo/PageVisuals';
-import { StepActions, StepRail, type StepRef } from '@/components/course/CourseClient';
+import { OpenNotesOnHash, StepActions, StepRail, type StepRef } from '@/components/course/CourseClient';
+import { LessonNotes, LessonView } from '@/components/course/LessonView';
 import { StepVisual } from '@/components/course/CourseVisuals';
 import '@/components/course/course.css';
 
@@ -34,8 +36,8 @@ export default async function CourseStepPage({ params }: PageProps<'/course/[ste
   const i = COURSE_STEPS.indexOf(step), n = i + 1;
   const refs: StepRef[] = COURSE_STEPS.map((s, k) => ({ id: s.id, n: k + 1, short: s.short, title: s.title, roasts: s.roasts }));
   const tools = stepTools(step);
-  const { decisions, mentors } = stepLesson(step);
-  const rules = stepHouseRules(step);
+  const { mentors } = stepLesson(step);
+  const text = stepLessonText(step.id);
   const prev = refs[i - 1] ?? null, next = refs[i + 1] ?? null;
   const people = mentors.filter(m => m.kind !== 'expert');
   return <main className="course-page mx-auto max-w-6xl px-5 pb-20 pt-9 sm:px-8">
@@ -51,29 +53,16 @@ export default async function CourseStepPage({ params }: PageProps<'/course/[ste
         <p className="course-eyebrow">Step {n} of {refs.length} · {step.short}</p>
         <h1>{step.title}</h1>
         <p className="course-lede">{step.goal}</p>
-        <p className="course-why-line">{step.why}</p>
       </header>
       <StepVisual id={step.id} tool={tools[0]} />
     </div>
+
+    {text && <LessonView lesson={text.lesson} notes={text.notes} />}
 
     <section className="course-section" aria-labelledby="do">
       <h2 id="do">Do this on your app</h2>
       <StepActions step={refs[i]} moves={step.moves} done={step.done} next={next} />
     </section>
-
-    {(decisions.length > 0 || rules.length > 0) && <section className="course-section" aria-labelledby="lesson">
-      <h2 id="lesson">What the founders say</h2>
-      <p className="course-note">Editorial summaries of public material, grouped by the question a maker asks. Each links to its source and states its limits; none proves a result for your app.</p>
-      {rules.length > 0 && <div className="course-house">
-        <p className="course-house-title">What David Attias repeats when he roasts apps live</p>
-        <ul>{rules.map(r => <li key={r.id}>
-          <p>{r.rule}</p>
-          <p className="course-house-meta">In {r.sessions} of {r.of} recorded sessions{r.latest && <> · latest: <a href={r.latest.url} target="_blank" rel="noopener">{r.latest.title} ↗</a></>}</p>
-        </li>)}</ul>
-        <p className="course-house-limit">One practitioner’s repeated judgment for new, small apps, counted from automatic transcripts. Not a measured lift.</p>
-      </div>}
-      <DecisionCards decisions={decisions} />
-    </section>}
 
     {(tools.length > 1 || step.links.length > 0) && <section className="course-section" aria-labelledby="tools">
       <h2 id="tools">Tools and pages for this step</h2>
@@ -93,6 +82,9 @@ export default async function CourseStepPage({ params }: PageProps<'/course/[ste
     <MentorAction mentors={people.length ? people : mentors} heading={`Ask the mentors about ${step.short.toLowerCase()}`}
       body="Fill in the draft with your numbers. The mentors answer from their documented playbooks and say where their experience doesn’t fit yours."
       label={`Ask ${(people[0] ?? mentors[0])?.name ?? 'a mentor'} about step ${n}`} title={`Course step ${n}: ${step.short}`} prompt={step.prompt} />
+
+    {text && <LessonNotes notes={text.notes} />}
+    <OpenNotesOnHash />
 
     <nav className="course-pager" aria-label="Previous and next step">
       {prev ? <Link href={`/course/${prev.id}`}><small>← Step {prev.n}</small>{prev.title}</Link> : <Link href="/course"><small>← Course</small>All eight steps</Link>}

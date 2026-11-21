@@ -8,6 +8,7 @@ import type { GrowthTool } from './growth-tools';
 import type { MentorDecision } from './seo/founder-profile';
 import type { Founder } from './founders';
 import { HOUSE_RULES, PAYWALL_HOUSE_RULES } from './roast/house-rules';
+import { stepLessonText } from './course-lessons-server';
 
 export type StepLesson = { decisions: (MentorDecision & { founder: Founder })[]; mentors: Founder[] };
 
@@ -76,12 +77,20 @@ export function courseTool(stepId?: string) {
   };
   const n = COURSE_STEPS.indexOf(step) + 1;
   const { decisions } = stepLesson(step);
+  const written = stepLessonText(step.id);
+  const num = (t: string) => written ? t.replace(/\[([a-z0-9-]+)\]/g, (_, k: string) => `[${written.notes.find(x => x.key === k)?.n ?? ''}]`) : t;
   return {
     step: n, of: COURSE_STEPS.length, id: step.id, title: step.title, url: `${ORIGIN}/course/${step.id}`,
     goal: step.goal, why: step.why, moves: step.moves, doneWhen: step.done,
     tools: stepTools(step).map(t => ({ name: t.name, url: `${ORIGIN}/tools/${t.slug}`, purpose: t.short })),
     pages: step.links.map(l => ({ title: l.label, url: ORIGIN + l.href, purpose: l.note })),
-    lesson: decisions.map(d => ({ mentor: d.founder.name, question: d.question, guidance: d.guidance, limit: d.answerBoundary, source: d.sourceTitle, sourceUrl: d.sourceUrl })),
+    lesson: written ? {
+      intro: num(written.lesson.intro),
+      sections: written.lesson.sections.map(x => ({ heading: x.h, text: x.p.map(num) })),
+      takeaway: num(written.lesson.takeaway),
+      notes: written.notes.map(n => ({ n: n.n, source: n.label, detail: n.detail, url: n.internal ? ORIGIN + n.url : n.url })),
+    } : undefined,
+    moreDecisions: decisions.map(d => ({ mentor: d.founder.name, question: d.question, guidance: d.guidance, limit: d.answerBoundary, source: d.sourceTitle, sourceUrl: d.sourceUrl })),
     liveRoastRules: stepHouseRules(step).map(r => ({ rule: r.rule, sessions: `${r.sessions} of ${r.of}`, latestSession: r.latest?.url, note: 'One practitioner’s repeated judgment for new apps, not a measured lift.' })),
     quiz: step.quiz ? `${ORIGIN}/growth-iq/${step.quiz}` : undefined,
     mentorDraft: step.prompt,

@@ -92,3 +92,18 @@ export function StepActions({ step, moves, done, next }: { step: StepRef; moves:
     </div>
   </div>;
 }
+
+/** Opens the folded sources when a note number in the lesson is followed. */
+export function OpenNotesOnHash() {
+  useEffect(() => {
+    const open = () => {
+      if (!location.hash.startsWith('#note-')) return;
+      const details = document.getElementById('sources') as HTMLDetailsElement | null;
+      if (details && !details.open) { details.open = true; document.getElementById(location.hash.slice(1))?.scrollIntoView({ block: 'center' }); }
+    };
+    open();
+    window.addEventListener('hashchange', open);
+    return () => window.removeEventListener('hashchange', open);
+  }, []);
+  return null;
+}

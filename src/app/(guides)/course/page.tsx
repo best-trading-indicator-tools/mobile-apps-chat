@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { connection } from 'next/server';
 import { COURSE_STEPS } from '@/lib/course';
+import { LESSONS } from '@/lib/course-lessons';
 import { stepLesson, stepTools } from '@/lib/course-server';
 import { TRACKS } from '@/lib/growth-iq/tracks';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
@@ -45,7 +46,7 @@ export default async function CoursePage() {
       </figure>
     </div>
 
-    <ol className="course-path">{steps.map(({ s, n, tools, lesson }) => <li key={s.id} className="course-path-row" style={{ animationDelay: `${n * 70}ms` }}>
+    <ol className="course-path">{steps.map(({ s, n, tools }) => <li key={s.id} className="course-path-row" style={{ animationDelay: `${n * 70}ms` }}>
       <span className="course-path-n" aria-hidden="true">{n}</span>
       <div className="course-path-body">
         <p className="course-path-kicker">Step {n} · {s.short} <StepBadge step={refs[n - 1]} /></p>
@@ -54,7 +55,7 @@ export default async function CoursePage() {
         <ul className="course-chips">
           {tools.map(t => <li key={t.slug}><Link href={`/tools/${t.slug}`}>{t.name}</Link></li>)}
           {s.quiz && <li><Link href={`/growth-iq/${s.quiz}`}>Quiz · {TRACKS[s.quiz].name}</Link></li>}
-          <li className="course-chip-quiet">{lesson.decisions.length} sourced lessons</li>
+          {LESSONS[s.id] && <li className="course-chip-quiet">Lesson · {LESSONS[s.id].sections.length} parts, illustrated</li>}
         </ul>
       </div>
       <Link href={`/course/${s.id}`} className="course-path-visual" tabIndex={-1} aria-hidden="true">
