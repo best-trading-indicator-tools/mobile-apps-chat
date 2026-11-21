@@ -152,12 +152,16 @@
 @media (hover: hover) { .change:hover { color: #f4f2ed; } }
 .picker { scroll-margin: 120px; }
 
-/* "Add screenshots" says what to add, with paste and drop as alternatives. */
-.attachRow { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; margin-top: 12px; color: #a4a2a0; font-size: 13.5px; line-height: 1.45; }
-.attach { display: inline-flex; flex: none; align-items: center; gap: 8px; min-height: 36px; padding: 0 13px; border: 1px dashed #4a4c54; border-radius: 10px; background: #1a1b1f; color: #f4f2ed; font-size: 14px; font-weight: 500; }
+/* One drop zone: the action and what to add read as a single control. */
+.attach { display: flex; align-items: center; gap: 12px; width: 100%; margin-top: 12px; padding: 11px 14px; border: 1px dashed #4a4c54; border-radius: 12px; background: #1a1b1f; color: #d9d7d2; text-align: left; transition: border-color 140ms ease; }
+.attach svg { flex: none; color: #ff945e; }
+.attachText { min-width: 0; }
+.attachText b { display: block; color: #f4f2ed; font-size: 14px; font-weight: 500; line-height: 1.4; }
+.attachText span { display: block; margin-top: 2px; color: #a4a2a0; font-size: 13px; }
 .attach:disabled { opacity: .45; }
 .attach:focus-visible { outline: 2px solid var(--sauce); outline-offset: 2px; }
 @media (hover: hover) { .attach:not(:disabled):hover { border-color: #f35a20; } }
+@media (prefers-reduced-motion: reduce) { .attach { transition: none; } }
 
 /* Change mentors: an inline picker inside the box, so the choice lands where it is used. */
 .change { display: block; margin-top: 2px; color: #ff945e; font-size: 13.5px; text-decoration: underline; text-underline-offset: 3px; }
@@ -194,6 +198,5 @@
 @media (max-width: 639px) {
   .options { grid-template-columns: minmax(0, 1fr); max-height: 260px; }
   .panelHead { align-items: flex-start; }
-  .attachRow span { flex-basis: 100%; }
 }
 @media (max-width: 639px) { .panelHead p span { display: block; margin-top: 2px; } }

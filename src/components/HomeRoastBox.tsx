@@ -190,13 +190,13 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
           <input ref={filePicker} type="file" accept={IMAGE_TYPES.join(',')} multiple hidden
             onChange={event => { void addImages([...(event.target.files ?? [])]); event.target.value = ''; }} />
         </div>
-        <div className={styles.attachRow}>
-          <button type="button" className={styles.attach} disabled={images.length >= TEAM_ROAST_MAX_IMAGES || preparing} onClick={() => filePicker.current?.click()}>
-            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2" stroke="currentColor" strokeWidth="1.5" /><circle cx="7.5" cy="8.5" r="1.5" fill="currentColor" /><path d="m3 14 4.5-4 3.5 3 2.5-2 3.5 3" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" /></svg>
-            Add screenshots
-          </button>
-          <span>of your app, paywall, onboarding, App Store page or an ad. Up to {TEAM_ROAST_MAX_IMAGES}; you can also paste or drop them.</span>
-        </div>
+        <button type="button" className={styles.attach} disabled={images.length >= TEAM_ROAST_MAX_IMAGES || preparing} onClick={() => filePicker.current?.click()}>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2" stroke="currentColor" strokeWidth="1.5" /><circle cx="7.5" cy="8.5" r="1.5" fill="currentColor" /><path d="m3 14 4.5-4 3.5 3 2.5-2 3.5 3" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" /></svg>
+          <span className={styles.attachText}>
+            <b>Add screenshots of your app, paywall, onboarding, App Store page or an ad</b>
+            <span>Up to {TEAM_ROAST_MAX_IMAGES} · click, paste or drop them here</span>
+          </span>
+        </button>
         {hint && <p className={styles.hint} role="alert">{hint}</p>}
         {pickerOpen && <div className={styles.panel} role="group" aria-labelledby="home-roast-panel-title"
           onKeyDown={event => { if (event.key === 'Escape') { event.stopPropagation(); closePicker(); } }}>
