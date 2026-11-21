@@ -322,9 +322,9 @@ export const chapters: Chapter[] = [
   {
     id: 'apple-ads',
     title: 'Apple Ads: paying for search intent',
-    summary: 'Setup, campaign structure, breakeven bids, placements and scaling, from Thomas Petit’s playbook.',
-    minutes: 8,
-    intro: 'Apple Ads sell the top of App Store search results to people already looking for an app like yours. AppsFlyer’s 2026 index ranks it first among ad networks for iOS non-gaming apps, which AppsFlyer attributes to search intent [pi]. Most of this chapter comes from Thomas Petit and from an unofficial 2026 playbook, not written or endorsed by him, that synthesizes his public Apple Ads work since 2016 [before].',
+    summary: 'Setup, campaign structure, breakeven bids, benchmarks by country and niche, placements, matched pages and paywalls, and scaling, from Thomas Petit’s playbook and Adapty’s 2026 data.',
+    minutes: 12,
+    intro: 'Apple Ads sell the top of App Store search results to people already looking for an app like yours. AppsFlyer’s 2026 index ranks it first among ad networks for iOS non-gaming apps, which AppsFlyer attributes to search intent [pi]. Most of this chapter comes from Thomas Petit and from an unofficial 2026 playbook, not written or endorsed by him, that synthesizes his public Apple Ads work since 2016 [before]. The benchmarks come from Adapty’s 2026 report on 2025 data from more than 8K apps [asa-channel].',
     sections: [
       {
         h: 'Before the first dollar',
@@ -352,6 +352,24 @@ export const chapters: Chapter[] = [
         ],
       },
       {
+        h: 'What normal costs look like',
+        p: [
+          'Adapty’s 2026 report on 2025 Apple Ads data from more than 8K apps gives reference points. Installs from Apple Ads start a trial at 3.66% against 1.45% for other paid channels, and become paying at 1.92% against 0.91%, about twice as often; Adapty credits search intent [asa-channel].',
+          'Cost depends on where you advertise and what you sell. A tap costs $1.576 in the US against $0.109 in Algeria, and the median cost per download across 90 countries is $0.51 [asa-cost]. By niche, a download costs $10.34 in Exam Preparation and $0.34 for a Screen Recorder, a 30x spread across 59 niches [asa-niche].',
+          'Kevser Imirogullari, Head of Growth at FlipaClip, reads a head-term cost per tap as what competitors’ LTV can afford: if several of them outbid you for months, study their pricing and packaging before you touch bids [asa-niche]. These are observational medians from a vendor that sells Apple Ads tools, not audited targets, so use them to spot outliers and still decide on your own breakeven [asa-cost].',
+        ],
+        fig: { visual: '/research/adapty-apple-ads-2026/niche-cpa.webp' },
+      },
+      {
+        h: 'Which countries to bid in',
+        p: [
+          'Expensive markets are not the most efficient. In Adapty’s data, $1K of Apple Ads spend bought 15 paying subscribers in the US and 19 in the UK, against 65 to 76 in Paraguay, Costa Rica, Guatemala, Indonesia and Brazil [asa-countries].',
+          'The cheapest downloads are not the answer either: a download in Nepal cost $0.21, yet a paying subscriber there cost $362.55, against $15.36 in Brazil. Year-1 LTV of Apple Ads users has a median of $26.04, with the US at $48.25, so compare each country’s cost per paying subscriber with its LTV after Apple’s fee [asa-countries].',
+          'This fits Thomas Petit’s structure: one campaign per country, the main country alone, never high-price and low-price countries bundled together [structure]. Ivan Sparrow, quoted in the report, runs a separate campaign even for countries under 5 million people [asa-countries]. Two cautions: the storefront country is not always where the user lives [readdoc], and payer counts ignore lower local prices, so judge revenue, not counts [asa-countries].',
+        ],
+        fig: { visual: '/research/adapty-apple-ads-2026/subscribers-per-1000.webp' },
+      },
+      {
         h: 'Placements and reading results',
         p: [
           'Thomas ranks placements for performance: search results on generic and competitor terms first, the product-page ad at the bottom of a listing next (very low volume but high-quality users), and the Today tab last, an icon-only brand play bought by giants. Apple’s second search slot, in position three, brings fewer but stickier users he calls explorers [tiers].',
@@ -367,10 +385,25 @@ export const chapters: Chapter[] = [
           'The App Mafia course frames the same split: a branded campaign defends visibility while a generic campaign reaches new searchers, and neither should be assumed profitable from downloads alone. Keep the two groups distinguishable and evaluate payer value by group [appmafia].',
         ],
       },
+      {
+        h: 'Match the page and the paywall to the keyword',
+        p: [
+          'Thomas’s last scaling step, custom product pages matched to intent, has numbers in Adapty’s data. Ad groups with a custom product page saw 10.90% tap-through instead of 9.72% and 70.05% conversion instead of 63.91%, about 23% more downloads per impression. It is a comparison across apps, not a controlled test, and Thomas compares custom pages with each other or before and after, never with the default page [asa-cpp].',
+          'Match the paywall too. Within the same apps, users who saw a paywall matched to their keyword’s intent started trials 41.5% more often and converted from trial to paid 24.2% more often, and Adapty reports the ROAS gain still growing at day 92. The groups were not shown to be randomized, and Adapty sells this feature [asa-paywall].',
+          'Nicole Weiss of Brass Finch learned why both belong together: her first intent-based custom pages lifted conversion 20% but cut trials 20%, because users still hit a one-size paywall, until the in-app experience kept the page’s promise [asa-cpp]. Group keywords into a few intents, give each a page and a paywall, and judge them on trials and payers per tap.',
+        ],
+        fig: { visual: '/research/adapty-apple-ads-2026/paywall-uplift.webp' },
+      },
     ],
-    takeaway: 'Wire attribution and know your breakeven before you bid, keep brand apart from non-brand, stay on search results, and count tap-through installs only.',
+    takeaway: 'Wire attribution and know your breakeven before you bid, keep brand apart from non-brand, stay on search results, count tap-through installs only, pick countries on cost per paying subscriber, and match the page and the paywall to the keyword.',
     sources: {
       pi: note('appsflyer-pi-2026-ios-non-gaming'),
+      'asa-channel': note('adapty-apple-ads-2026-vs-other-paid'),
+      'asa-cost': note('adapty-apple-ads-2026-country-costs'),
+      'asa-niche': note('adapty-apple-ads-2026-niche-costs'),
+      'asa-countries': note('adapty-apple-ads-2026-country-payers'),
+      'asa-cpp': note('adapty-apple-ads-2026-custom-product-pages'),
+      'asa-paywall': note('adapty-apple-ads-2026-keyword-paywalls'),
       before: doc('thomas-petit', 'thomas-asa-before-spend'),
       start: d('thomas-petit', 'I\'m about to start Apple Search Ads'),
       sources: note('thomas-petit-x-ios-install-sources'),
@@ -388,11 +421,11 @@ export const chapters: Chapter[] = [
       appmafia: note('appmafia-4-3-7-apple-search-ads'),
     },
     quiz: [
-      { q: 'Which Apple Ads option does Thomas Petit never use?', options: ['Advanced', 'Exact match', 'Basic, because it hides the search terms', 'A Discovery campaign'], answer: 2, why: 'He uses Advanced, never Basic, because Basic hides search terms [start].' },
+      { q: 'In Adapty’s 2025 data, how many paying subscribers did $1K of Apple Ads spend buy in the US and in Brazil?', options: ['About 65 in the US and 15 in Brazil', 'About 15 in the US and 65 in Brazil', 'The same number in both', 'About 100 in each'], answer: 1, why: 'The US gave 15 paying subscribers per $1K and Brazil 65; five Tier 2-3 markets gave 65 to 76 [asa-countries].' },
       { q: 'Where do Broad and Search Match belong in his structure?', options: ['Only in a low-bid Discovery campaign', 'In the Brand campaign', 'In every campaign', 'Nowhere: they are always off'], answer: 0, why: 'Brand, Competitor and Generic run on Exact match, plus one low-bid Discovery campaign with Broad and Search Match, with every Exact keyword as a negative there [structure].' },
       { q: 'You hold 80% first-slot impression share on a profitable keyword. What does the rule of thumb suggest?', options: ['Double the bid', 'Pause the keyword', 'Switch it to Maximize Conversions', 'Test a bid about 20% lower for a week'], answer: 3, why: 'At 80% or more first-slot impression share, test a bid about 20% lower for a week [bids].' },
       { q: 'Why report brand and non-brand Apple Ads separately?', options: ['Most brand installs would have happened anyway', 'Apple requires it', 'Brand keywords are never worth bidding on', 'Non-brand installs cannot be attributed'], answer: 0, why: 'Brand installs are mostly not incremental, so never blend them into non-brand results [brand].' },
-      { q: 'What does Maximize Conversions optimize for?', options: ['Paying subscribers', 'Installs, without seeing trials or revenue', 'Revenue per tap', 'Organic keyword rank'], answer: 1, why: 'It is Search Match with an average target CPA that optimizes installs and cannot see trials or revenue [maxconv].' },
+      { q: 'Nicole Weiss’s custom product pages lifted conversion, yet trials fell. What fixed it?', options: ['Raising bids', 'Making the in-app paywall keep the page’s promise', 'Switching to Search Match', 'Dropping the custom pages'], answer: 1, why: 'Her pages lifted conversion 20% but cut trials 20% until the in-app experience matched the page [asa-cpp].' },
       { q: 'Where should a performance budget on Apple Ads go first?', options: ['The Today tab', 'Search results on generic and competitor terms', 'The Search tab', 'Product-page ads only'], answer: 1, why: 'His tier list ranks search results on generic and competitor terms highest and the Today tab lowest [tiers].' },
     ],
   },

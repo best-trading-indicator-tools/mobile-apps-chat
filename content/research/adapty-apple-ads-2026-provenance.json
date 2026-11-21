@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "label": "shared general knowledge / paid acquisition / Apple Ads benchmarks by channel, country, niche, custom product page and paywall",
+  "requestedBy": "Dave, November 21, 2026: add Adapty's Apple Ads report to Sauce knowledge and to the Apple Ads chapter of the paid course step.",
+  "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf",
+  "landingPage": "https://adapty.io/apple-ads-for-subscription-apps/",
+  "sourceTitle": "Apple Ads for subscription apps 2026",
+  "author": "Adapty",
+  "checkedAt": "2026-11-21",
+  "reportPeriod": "2025-01-01 to 2025-12-31",
+  "pdfCreated": "2026-06-10",
+  "publicationDateNote": "The PDF metadata gives June 10, 2026; a ppc.land write-up is dated July 7, 2026. Adapty's exact release date was not confirmed.",
+  "pages": 40,
+  "sourceSha256": "ad98f7739a199ff1f73bb0602b7fe8e488ff1644ba7908118c20408deced818e",
+  "reviewScope": "All 40 pages read (extracted text plus rendered images of every chart page, including image-only pages 33 and 37). Charts transcribed into 8 topic notes with page citations. Promotional product pages (14, 23, 31, 40) and the case-study page (18) are not saved as images; the case study is cited as vendor-reported.",
+  "methodology": "Ad-group-level data from 8,000+ apps running Apple Ads through Adapty's Apple Ads Manager in 2025; 1M+ ad groups, 90 countries, 59 sub-niches. Niches need 2+ apps, 200,000+ impressions, 1,000+ downloads and $10,000+ annual spend per app. Medians and percentiles; CPA = spend ÷ downloads. Tailored-paywall uplift compares users who saw default vs keyword-matched paywalls within the same apps.",
+  "quotedPractitioners": [
+    "Mykola Martynovets, Apple Ads Manager Lead, Adapty (page 5)",
+    "Ivan Sparrow, app founder and marketer (page 13)",
+    "Nicole Weiss, founder, Brass Finch (page 22)",
+    "Kevser Imirogullari, Head of Growth, FlipaClip (page 38)"
+  ],
+  "limits": "Vendor report promoting Adapty's own Apple Ads Manager, paywall and analytics products. Observational, not audited or causal; app subsets per chart are not always stated. Internal inconsistencies: (1) all-app install-to-paid 1.92% (p7) vs 9.50-17.72% for top countries (p8) and 3.19-7.80% for US categories (p9), not reconciled; (2) p8 text says the lift is single digits in Iceland while its chart shows +188%; (3) p29 draws a $0.32 median on the CPA axis while p25 states $0.51 and p30 calls $0.32 the median CPT; (4) pp26-27 call France's $1.11 a CPT while p28 gives France's CPT as $0.747 and p29 its CPA as $1.11; (5) the p18 case study says profitable in 60 days, its quote says three months. Third-party error noted: ppc.land reported Brazil at 76 paying subscribers per $1,000; the report says 65.",
+  "notes": [
+    "adapty-apple-ads-2026-vs-other-paid",
+    "adapty-apple-ads-2026-country-payers",
+    "adapty-apple-ads-2026-country-costs",
+    "adapty-apple-ads-2026-country-intent",
+    "adapty-apple-ads-2026-niche-costs",
+    "adapty-apple-ads-2026-niche-conversion",
+    "adapty-apple-ads-2026-custom-product-pages",
+    "adapty-apple-ads-2026-keyword-paywalls"
+  ],
+  "comparison": [
+    {
+      "claim": "Apple Ads users convert better than other paid channels",
+      "verdict": "complementary",
+      "closest": [
+        "appsflyer-pi-2026-ios-non-gaming (AppsFlyer ranks Apple Ads first for iOS non-gaming, crediting search intent)",
+        "thomas-petit-x-ios-install-sources (search is not 65% of installs)"
+      ],
+      "detail": "Same direction from a different dataset and metric (payer conversion vs network power ranking). No conflict found in the material checked."
+    },
+    {
+      "claim": "Which countries to target",
+      "verdict": "complementary, with a context-dependent difference",
+      "closest": [
+        "thomas-petit thomas-asa-structure (one campaign per country or bundle of similar small countries; never bundle high- and low-price countries)",
+        "thomas-petit thomas-asa-before-spend (unit economics by country after fees and VAT)",
+        "thomas-petit thomas-asa-reading-results (storefront country is not the user's real country)",
+        "adapty-meta-q3-country-roas (Meta Q3 2026: Brazil 50% and US 33% D7 ROAS)",
+        "growth-gems-international-pricing-and-localization (tiered prices; localized paywalls convert 27% better)"
+      ],
+      "detail": "Ivan Sparrow's one-campaign-per-country practice matches Thomas Petit's structure. Adapty's Apple Ads data ranks Brazil among the cheapest payers while its Meta Q3 2026 data put Brazil's D7 ROAS at 50%: different channel, period and metric (cost per payer vs 7-day gross ROAS), so both can hold.",
+      "nextStep": "For an app that monetizes in Tier 2-3 markets: run one Apple Ads campaign each in Brazil and one other top-five market for four weeks at a fixed daily budget beside the main country; compare cost per paying subscriber and D30 revenue per payer with the main country, using the user's real country where the analytics tool provides it. Keep a refund-rate guardrail. If revenue per $1 beats the main country, scale the market."
+    },
+    {
+      "claim": "Custom product pages lift taps and downloads",
+      "verdict": "context-dependent difference (measurement method)",
+      "closest": [
+        "thomas-petit thomas-asa-reading-results (compare non-brand CPPs with each other or before/after on tap-through, never directly with the default page)",
+        "thomas-petit d8b00e245dc4dfce and thomas-asa-brand-defense-screenshots (brand CPP screenshots 4-6 feed the organic slot)",
+        "growth-gems-aso-comprehension-ratings-and-custom-pages (custom pages to match campaigns)"
+      ],
+      "detail": "Both recommend intent-matched CPPs. Adapty compares ad groups with vs without CPPs across apps; Thomas warns against comparing a CPP directly with the default page.",
+      "nextStep": "Within one app, split a keyword cluster's traffic between two intent CPPs (or before and after one) for two weeks and pick on trial starts and payers per tap, not tap-to-download conversion, as both sources imply."
+    },
+    {
+      "claim": "Match the paywall to keyword intent",
+      "verdict": "complementary",
+      "closest": [
+        "growth-gems-international-pricing-and-localization (Adapty's Kirill Potekhin: localized paywalls convert 27% better)",
+        "thomas-petit My Apple Ads spend has plateaued (improve relevance with intent-matched custom product pages)"
+      ],
+      "detail": "No source in the library argues against source-matched paywalls; the evidence is vendor-only and not shown to be randomized.",
+      "nextStep": "For one keyword cluster, A/B test a matched paywall against the default for 30 days with random assignment; decide on payers per install and D30 ROAS, with refund rate as guardrail."
+    }
+  ],
+  "assets": [
+    {
+      "visualId": "adapty-apple-ads-2026-vs-other-paid",
+      "sourceId": "adapty-apple-ads-2026-vs-other-paid",
+      "sourcePage": 7,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=7",
+      "path": "public/research/adapty-apple-ads-2026/vs-other-paid.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "b04b2b06b9fd1c6ff3a6c78e9d8a3b8f29113dfeba2938ffce1f124bbb163b2f",
+      "decodedPixelsSha256": "e33f9a11d03ed195e38fbd46c37dc580a85d9d8712ca4c3365e44b01e58147ed",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-country-install-to-paid",
+      "sourceId": "adapty-apple-ads-2026-vs-other-paid",
+      "sourcePage": 8,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=8",
+      "path": "public/research/adapty-apple-ads-2026/country-install-to-paid.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "38032629964e54842052c69d5b7a45f0741d4efd89c8cf78d6704b12ec952168",
+      "decodedPixelsSha256": "2c2eaea414fa91956aeaf3810c29f304b3e0fd161c22c36ec308c95a78b6cbd9",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-us-categories",
+      "sourceId": "adapty-apple-ads-2026-vs-other-paid",
+      "sourcePage": 9,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=9",
+      "path": "public/research/adapty-apple-ads-2026/us-categories.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "065861d5351f90fd3066038f92a151dde8d4e6c4a31f56257748f855b11ba853",
+      "decodedPixelsSha256": "1aae5694bdf5f172739ae7bbd7feaee5dc0370f15afd92708194f1be473de9f8",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-country-ltv",
+      "sourceId": "adapty-apple-ads-2026-country-payers",
+      "sourcePage": 10,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=10",
+      "path": "public/research/adapty-apple-ads-2026/country-ltv.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "da33dc6e798a7243c4f1c9c9e11b23f8657c21788a6886d944bfd3a8c97040b2",
+      "decodedPixelsSha256": "3101db059541bbdb92360bd1a6d79689d9c191b9aa8b4e05c084b04524b147b8",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-cost-per-subscriber-map",
+      "sourceId": "adapty-apple-ads-2026-country-payers",
+      "sourcePage": 11,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=11",
+      "path": "public/research/adapty-apple-ads-2026/cost-per-subscriber-map.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "fe56397701d30cfeb728b8d52285b87fe64c3879f4804d13e98101b6e524aaba",
+      "decodedPixelsSha256": "c3f1533c0947f6e71fa6cee907e606b1094a8ef727161497fa3b0eb48de3a432",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-subscribers-per-1000",
+      "sourceId": "adapty-apple-ads-2026-country-payers",
+      "sourcePage": 12,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=12",
+      "path": "public/research/adapty-apple-ads-2026/subscribers-per-1000.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "c2d4a68956d1eed5dbe58d6a4c7431ba6f2db4de160276434c20428c5035c149",
+      "decodedPixelsSha256": "9ef709e5a5ac0f093040c0f44d1301769beb3c5bbcc956acc56200395874b8ca",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-paywall-uplift",
+      "sourceId": "adapty-apple-ads-2026-keyword-paywalls",
+      "sourcePage": 16,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=16",
+      "path": "public/research/adapty-apple-ads-2026/paywall-uplift.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "03d4f699a2af0f2bf5948123ccfef360466f1be8dd4dbebae52eafdd3e594d15",
+      "decodedPixelsSha256": "32243bb1796e282c79a58560f87f15539520781f58d15bf29f532132856844c1",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-paywall-roas-uplift",
+      "sourceId": "adapty-apple-ads-2026-keyword-paywalls",
+      "sourcePage": 17,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=17",
+      "path": "public/research/adapty-apple-ads-2026/paywall-roas-uplift.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "deab17aed38624b46831bc97398e0deb43f17391f493eb80e70a4be0c4834ff9",
+      "decodedPixelsSha256": "e22473e5f4e5340069862a5dc697f1c7a270dcad75caf024b35d0afb6e372bd8",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-cpp-ttr-cr",
+      "sourceId": "adapty-apple-ads-2026-custom-product-pages",
+      "sourcePage": 20,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=20",
+      "path": "public/research/adapty-apple-ads-2026/cpp-ttr-cr.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "b41ab7948227c3e7f6bbd77bc02a1e85f104db6d1067af376a4822827a3a560f",
+      "decodedPixelsSha256": "16c4f1fc82646d9bba11544f9076f1f355dc269bde4a8f0a09f067f0e96a280b",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-cpp-downloads",
+      "sourceId": "adapty-apple-ads-2026-custom-product-pages",
+      "sourcePage": 21,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=21",
+      "path": "public/research/adapty-apple-ads-2026/cpp-downloads.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "7d872da68a80150ede0d1075e6203801d280010c31b86ace380f97f12b3cfafa",
+      "decodedPixelsSha256": "25c2e0b9e6dbaca446398d94b5777e61a3f5f4fe3a4e73542406d67b2e2d88fd",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-country-cpa-map",
+      "sourceId": "adapty-apple-ads-2026-country-costs",
+      "sourcePage": 25,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=25",
+      "path": "public/research/adapty-apple-ads-2026/country-cpa-map.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "5979a4946d43eb61a5cdd5a24c579194bfe9c81a6aed2557ee50248e713519a0",
+      "decodedPixelsSha256": "41f98cede338dff9b644204fbd6dd4d3d7e8d252eda754f1cdcab8f447df48c2",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-country-ttr",
+      "sourceId": "adapty-apple-ads-2026-country-intent",
+      "sourcePage": 26,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=26",
+      "path": "public/research/adapty-apple-ads-2026/country-ttr.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "cda3c1a3da16fc8c2acf2340dfe8fd164806803a40a5f876b33546b4837ee321",
+      "decodedPixelsSha256": "03c39bc1cabaac531633dc1da828999a1c83f2884fa9be73463b4675a188a8ca",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-country-cr",
+      "sourceId": "adapty-apple-ads-2026-country-intent",
+      "sourcePage": 27,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=27",
+      "path": "public/research/adapty-apple-ads-2026/country-cr.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "2bc00b4816984c096372b42b467b3d7b2e9528673f46d34bf9f8467af109743a",
+      "decodedPixelsSha256": "d1a5b109ef0a97879eae62cd457a3971653d58f662fa1d0f18f89659cb08ef73",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-country-cpt",
+      "sourceId": "adapty-apple-ads-2026-country-costs",
+      "sourcePage": 28,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=28",
+      "path": "public/research/adapty-apple-ads-2026/country-cpt.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "44884b7e3d8c76cf9cd0dfb1e4b1c4e571d8a1b8968d716464450e766d54e5ba",
+      "decodedPixelsSha256": "6882667a15d995fad47e916c6395f6fbccebbec51575b85f7455848236314655",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-expensive-markets",
+      "sourceId": "adapty-apple-ads-2026-country-costs",
+      "sourcePage": 29,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=29",
+      "path": "public/research/adapty-apple-ads-2026/expensive-markets.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "466a7f44c2ac965295dfac8c4d22a9fbad412b3662f4a0db8da4acb064767088",
+      "decodedPixelsSha256": "71c3c1ee4e845543eb2819c9127072822d35e80d28bb295d9a9aad3001e2e5a7",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-country-quadrants",
+      "sourceId": "adapty-apple-ads-2026-country-intent",
+      "sourcePage": 30,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=30",
+      "path": "public/research/adapty-apple-ads-2026/country-quadrants.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "e40f7d7e3e61b07cdfd400a607da7bd1b20c2ca8d8e9c997f98608613378c32d",
+      "decodedPixelsSha256": "27835dc8e6f66f04b6b31621556ea704cd3a5f5958ae1053fb44d2c35eb98f88",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-niche-cr",
+      "sourceId": "adapty-apple-ads-2026-niche-conversion",
+      "sourcePage": 33,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=33",
+      "path": "public/research/adapty-apple-ads-2026/niche-cr.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "a669d255aa6b313ecb7de09a270907ef7461b18f3f18d12771721547c91660dd",
+      "decodedPixelsSha256": "0d199feca58b0d898fffb8730cee278d8621e4b7993b951f155338c1059687d3",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-niche-ttr",
+      "sourceId": "adapty-apple-ads-2026-niche-conversion",
+      "sourcePage": 34,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=34",
+      "path": "public/research/adapty-apple-ads-2026/niche-ttr.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "982b8bfc79b39282c106cd1b2f961f67a57f68f9746d3075c99d24459e936164",
+      "decodedPixelsSha256": "0d0da86f5d4a6a3412089527b0ce5cbd17165ca4034cabe0034bba5a0532e326",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-niche-cpt",
+      "sourceId": "adapty-apple-ads-2026-niche-costs",
+      "sourcePage": 35,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=35",
+      "path": "public/research/adapty-apple-ads-2026/niche-cpt.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "6c155513f55f237aacd1155126821a7f449d4af298b121b04b7c56394f449206",
+      "decodedPixelsSha256": "75ff7a105a59143a8103a0f0ac19df4fd9f8f104fd9b83c4b9e44e1e00cfbe33",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-niche-cpa",
+      "sourceId": "adapty-apple-ads-2026-niche-costs",
+      "sourcePage": 36,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=36",
+      "path": "public/research/adapty-apple-ads-2026/niche-cpa.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "39dd18e0af795fd9b57e8c6062a24ba2ef6c4aa45407b16fe1eae8b98fc06450",
+      "decodedPixelsSha256": "c3399298d9ce37c38dc14a424542077799f896875892b1af8ccde06f4fdd5bc9",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-apple-ads-2026-niche-quadrants",
+      "sourceId": "adapty-apple-ads-2026-niche-conversion",
+      "sourcePage": 37,
+      "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=37",
+      "path": "public/research/adapty-apple-ads-2026/niche-quadrants.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "659bfb0e000f49184d647c043d8f2b507d00894ab0e275c0dee4b78efc974d6b",
+      "decodedPixelsSha256": "1655a513edc159b9c5eb197bbee9870418432ce5bcfa001d8a5dc3bd73e8ba42",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 72 DPI (the page is 1920 × 1080 pt), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG render. No crop, content edits or AI cleanup.",
+      "review": "Complete saved page visually inspected: chart title, every label and value, legend, page number and Adapty credit legible; no clipped content, presenter panel or promotional banner."
+    }
+  ],
+  "excluded": [
+    "Pages 1, 6, 15, 19, 24, 32 (cover and section dividers)",
+    "Pages 13, 22, 38 (quote pages; quotes are transcribed and attributed in notes)",
+    "Pages 14, 23, 31, 40 (Adapty product promotion)",
+    "Page 18 (vendor case study; figures cited as vendor-reported, image not saved)",
+    "Page 39 (takeaways duplicating saved charts)",
+    "Pages 2-4 (methodology, categories, glossary; recorded in this file)",
+    "Page 5 (executive summary text; its figures are transcribed in the notes)"
+  ]
+}

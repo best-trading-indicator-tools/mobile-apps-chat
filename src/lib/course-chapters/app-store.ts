@@ -300,6 +300,7 @@ export const chapters: Chapter[] = [
         p: [
           'Custom product pages on iOS, and custom store listings on Google Play, let you match a page to a campaign or a need. Lauren Park reports that Headspace’s sleep listing on Google Play lifted organic conversion 26%, and Ekaterina Gamsriegler reuses what Mimo learns on paid custom pages for its organic listing [gg-aso].',
           'Vahe Baghdasaryan pairs specific-intent keywords with matching custom product pages and follows them through onboarding and the paywall [vahe]. Thomas Petit’s scaling order ends with the same step: improve relevance with a better page and custom pages matched to intent, which raises the tap-through rate and lowers the cost per tap [petit-scaling].',
+          'Adapty’s 2025 Apple Ads data puts a size on it: ad groups with a custom product page got about 23% more downloads per impression, from a higher tap-through and a higher conversion. It compares apps that built pages with apps that did not, so it is not a controlled test, and Nicole Weiss of Brass Finch warns that her first matching pages cut trials 20% until the paywall kept the page’s promise [asa-cpp].',
           'Creator traffic deserves the same care. Connor Burd describes link-in-bio, keyword-triggered messages and custom product pages for the traffic a creator sent; his estimate of roughly 35K website clicks counts clicks, not installs or subscribers [burd-superwall].',
         ],
         fig: { visual: '/research/podcast-visuals/andy-audacy-message-match.webp' },
@@ -316,6 +317,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Localize first where buyers already pay, adapt prices and examples to each market, and send each ad or keyword theme to a page that repeats its promise.',
     sources: {
+      'asa-cpp': note('adapty-apple-ads-2026-custom-product-pages'),
       'house-localize': house('localize'),
       'petit-scaling': doc('thomas-petit', 'thomas-asa-incrementality-scaling'),
       'gg-intl': note('growth-gems-international-pricing-and-localization'),

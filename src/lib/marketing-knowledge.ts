@@ -225,7 +225,11 @@ function answerVisualScore(visual: MarketingVisual, question: string) {
 export function selectAnswerVisuals(query: KnowledgeQuery, usedUrls: string[] = []) {
   const question = resolvedKnowledgeQuery(query).focus;
   const metaAds = isMetaAdsQuestion(question);
+  const phraseText = ' ' + question.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + ' ';
+  // A note gated by phrases only (empty activationTopics) keeps its images behind the same phrases.
+  const phraseGated = (document: MarketingKnowledgeDocument) => document.activationTopics?.length === 0 && Boolean(document.activationPhrases?.length);
   return visualRows.filter(row => hasMetaScope(row.document) ? metaAds : scopeAllows(row.document, question))
+    .filter(row => !phraseGated(row.document) || row.document.activationPhrases!.some(phrase => phraseText.includes(' ' + phrase.toLowerCase() + ' ')))
     .map(row => ({ ...row, score: answerVisualScore(row.visual, question) }))
     .filter(row => row.score > 0 && !usedUrls.includes(row.visual.url))
     .sort((a, b) => b.score - a.score || a.visual.id.localeCompare(b.visual.id)).slice(0, 2)
