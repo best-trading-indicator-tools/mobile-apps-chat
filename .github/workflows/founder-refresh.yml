@@ -23,13 +23,15 @@ on:
         type: boolean
         default: false
 
-# Both jobs share the same durable $20 ledger. Serialize source publication too.
+# Both jobs share the same durable ledger ($20 by default; David may raise it
+# with the RESEARCH_MONTHLY_CAP_USD repository variable). Serialize publication too.
 concurrency:
   group: founder-refresh-main
   cancel-in-progress: false
 permissions:
   contents: write
   actions: write
+  issues: write
 
 jobs:
   refresh:
@@ -62,6 +64,7 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           SAUCE_RESEARCH_API_KEY: ${{ secrets.SAUCE_RESEARCH_API_KEY }}
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+          RESEARCH_MONTHLY_CAP_USD: ${{ vars.RESEARCH_MONTHLY_CAP_USD }}
           FOUNDER: ${{ inputs.founder }}
           INBOX_ONLY: ${{ inputs.inbox_only }}
           MODE: ${{ inputs.mode || (github.event.schedule == '17 9 1 * *' && 'revenue' || 'knowledge') }}
@@ -98,3 +101,34 @@ jobs:
           path: output/founder-refresh/
           if-no-files-found: ignore
           retention-days: 90
+      # The cap stopped the scan: tell David at once (GitHub emails the mention),
+      # then mark the run failed so the weekly success email waits for the
+      # relaunch. A relaunch in the same week resumes from the checkpoints.
+      - name: Alert the owner when the budget deferred founders
+        if: always() && steps.research.outputs.deferred && steps.research.outputs.deferred != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          report=output/founder-refresh/report.json
+          {
+            echo "@best-trading-indicator-tools ⚠️ Budget recherche atteint : **$(jq '.deferred.people | length' "$report") mentors non traités** cette semaine ($(jq -r .cycle "$report"))."
+            echo
+            echo "Dépensé ce mois-ci : **\$$(jq -r '.spendUSD | . * 100 | round / 100' "$report")** sur un plafond de **\$$(jq -r .capUSD "$report")**. Mentors déjà publiés : $(jq '.changed | length' "$report")."
+            echo
+            echo "Non traités : $(jq -r '.deferred.people | join(", ")' "$report")"
+            echo
+            echo "Pour continuer : monte le plafond puis relance (la relance reprend où le run s'est arrêté, rien n'est racheté) :"
+            echo '```'
+            echo "gh variable set RESEARCH_MONTHLY_CAP_USD --body 30 -R $GH_REPO"
+            echo "gh workflow run founder-refresh.yml --ref main -f mode=knowledge -R $GH_REPO"
+            echo '```'
+            echo
+            echo "[Run]($RUN_URL)"
+          } > alert.md
+          gh api --method POST "repos/$GH_REPO/issues/1/comments" -F body=@alert.md --jq .html_url
+          echo "::error::Research budget reached: founders deferred. Raise RESEARCH_MONTHLY_CAP_USD and relaunch."
+          exit 1

@@ -3,7 +3,17 @@ import { createHash } from 'node:crypto';
 import { setTimeout as delay } from 'node:timers/promises';
 
 // This ledger is separate from the embedding ledger. Integer nanodollars.
-export const CAP = 20_000_000_000;
+// Default cap. David may raise it live with the RESEARCH_MONTHLY_CAP_USD
+// repository variable (never raised automatically); MAX_CAP rejects typos.
+export const CAP = 20_000_000_000, MAX_CAP = 200_000_000_000;
+export function monthlyCap(env: Record<string, string | undefined> = process.env) {
+  const raw = env.RESEARCH_MONTHLY_CAP_USD?.trim();
+  if (!raw) return CAP;
+  if (!/^\d+(\.\d{1,2})?$/.test(raw)) throw new Error('RESEARCH_MONTHLY_CAP_USD must be a dollar amount such as 30');
+  const cap = Math.round(Number(raw) * 1e9);
+  if (cap < CAP || cap > MAX_CAP) throw new Error(`RESEARCH_MONTHLY_CAP_USD must be between $${CAP / 1e9} and $${MAX_CAP / 1e9}`);
+  return cap;
+}
 export class BudgetExhausted extends Error {}
 // The request was answered and settled earlier, but its reply was rejected, so no result was saved.
 export class SettledWithoutResult extends Error {}
@@ -51,11 +61,11 @@ function validate(value: unknown, month: string): Ledger {
   const v = value as Ledger;
   if (!v || v.version !== 1 || v.month !== month || !v.charges || Array.isArray(v.charges) || Object.keys(v.charges).length > 2000) throw new Error('Invalid research ledger');
   for (const [id, c] of Object.entries(v.charges)) {
-    if (!/^[a-f0-9]{64}$/.test(id) || !c || !Number.isSafeInteger(c.reserved) || c.reserved <= 0 || c.reserved > CAP
+    if (!/^[a-f0-9]{64}$/.test(id) || !c || !Number.isSafeInteger(c.reserved) || c.reserved <= 0 || c.reserved > MAX_CAP
       || !['reserved', 'settled'].includes(c.status) || (c.actual !== undefined && (!Number.isSafeInteger(c.actual) || c.actual < 0 || c.actual > c.reserved))
       || (c.status === 'settled' && c.actual === undefined)) throw new Error('Invalid research charge');
   }
-  if (spent(v) > CAP) throw new Error('Research ledger exceeds cap');
+  if (spent(v) > MAX_CAP) throw new Error('Research ledger exceeds cap');
   return v;
 }
 export const spent = (ledger: Ledger) => Object.values(ledger.charges).reduce((sum, c) => sum + (c.status === 'settled' ? c.actual! : c.reserved), 0);
@@ -84,12 +94,13 @@ export async function ledger(store: Store, month = monthAt()) {
   return { current, value: current ? validate(current.value, month) : { version: 1 as const, month, charges: {} } };
 }
 export async function reserve(store: Store, id: string, kind: string, amount: number, month = monthAt()) {
-  if (!/^[a-f0-9]{64}$/.test(id) || !Number.isSafeInteger(amount) || amount <= 0 || amount > CAP) throw new Error('Invalid reservation');
+  const cap = monthlyCap();
+  if (!/^[a-f0-9]{64}$/.test(id) || !Number.isSafeInteger(amount) || amount <= 0 || amount > cap) throw new Error('Invalid reservation');
   for (let i = 0; i < 5; i++) {
     const { current, value } = await ledger(store, month);
     if (value.charges[id]?.status === 'settled') throw new SettledWithoutResult('Reply was rejected earlier this cycle; no automatic paid retry');
     if (value.charges[id]) throw new Error('Request already reserved without a recoverable result; no automatic paid retry');
-    if (spent(value) + amount > CAP) throw new BudgetExhausted(`Monthly $${CAP / 1e9} research cap reached; remaining work is deferred`);
+    if (spent(value) + amount > cap) throw new BudgetExhausted(`Monthly $${cap / 1e9} research cap reached; remaining work is deferred`);
     value.charges[id] = { reserved: amount, status: 'reserved', kind };
     if (await store.write(`research-budget/v1/${month}.json`, value, current?.etag)) return;
   }

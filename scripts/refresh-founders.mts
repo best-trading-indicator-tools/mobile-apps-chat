@@ -2,7 +2,7 @@ import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
-import { blobStore, assertPrices, ledger, spent, CAP, digest, BudgetExhausted } from './research/budget.mjs';
+import { blobStore, assertPrices, ledger, spent, monthlyCap, digest, BudgetExhausted } from './research/budget.mjs';
 import { canonical, fetchPage, type Page } from './research/sources.mjs';
 import { discoverySchema, extractionSchema, verificationSchema, REASON_LIMIT, LIMITS, realPeople, checkedDocument, quotedSourceWords, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
 import { createResearchClient, ResearchReplyRejected } from './research/provider.mjs';
@@ -118,7 +118,7 @@ export async function main() {
   const roster = only ? allPeople.filter(p => p.slug === only) : allPeople;
   const inboxOnly = args.includes('--inbox-only');
   if (inboxOnly && !only) throw new Error('Inbox-only requires a named founder');
-  if (args.includes('--plan')) { console.log(JSON.stringify({ mode, people: roster.map(p => p.slug), monthlyCapUSD: CAP / 1e9, paidCalls: 0 }, null, 2)); return; }
+  if (args.includes('--plan')) { console.log(JSON.stringify({ mode, people: roster.map(p => p.slug), monthlyCapUSD: monthlyCap() / 1e9, paidCalls: 0 }, null, 2)); return; }
   if (process.env.GITHUB_ACTIONS !== 'true' || process.env.GITHUB_REF !== 'refs/heads/main') throw new Error('Paid research runs only in GitHub Actions on main');
   // DeepSeek runs research; the OpenAI key is only needed for video transcription.
   for (const name of ['DEEPSEEK_API_KEY', 'BLOB_READ_WRITE_TOKEN', ...(mode === 'knowledge' ? ['SAUCE_RESEARCH_API_KEY'] : [])]) if (!process.env[name]) throw new Error(`Missing ${name}`);
@@ -126,7 +126,7 @@ export async function main() {
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
   const cycle = mode === 'smoke' ? `smoke-${process.env.GITHUB_RUN_ID}` : cycleAt(mode);
   const transcribe = createTranscriber(blobStore);
-  const call = createResearchClient(blobStore, cycle, mode), report: { targeted?: boolean; mode: string; cycle: string; people: PersonResult[]; changed: string[]; errors: string[]; spendUSD?: number; spendBeforeUSD?: number; incrementalSpendUSD?: number; hubs?: Check[]; grok?: { asked: number; total: number; missing: string[] }; deferred?: { reason: string; people: string[] } } = { mode, cycle, people: [], changed: [], errors: [], ...(only ? { targeted: true } : {}) };
+  const call = createResearchClient(blobStore, cycle, mode), report: { targeted?: boolean; mode: string; cycle: string; people: PersonResult[]; changed: string[]; errors: string[]; spendUSD?: number; capUSD?: number; spendBeforeUSD?: number; incrementalSpendUSD?: number; hubs?: Check[]; grok?: { asked: number; total: number; missing: string[] }; deferred?: { reason: string; people: string[] } } = { mode, cycle, people: [], changed: [], errors: [], ...(only ? { targeted: true } : {}) };
   try {
     await assertPrices();
     if (mode === 'knowledge') await assertTranscriptionPrice();
@@ -266,14 +266,14 @@ Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best e
     } else { report.errors.push(e instanceof Error ? e.message : 'Research stopped'); process.exitCode = 1; }
   }
   finally {
-    try { report.spendUSD = spent((await ledger(blobStore)).value) / 1e9;
+    try { report.spendUSD = spent((await ledger(blobStore)).value) / 1e9; report.capUSD = monthlyCap() / 1e9;
       if (report.spendBeforeUSD !== undefined) report.incrementalSpendUSD = Math.max(0, report.spendUSD - report.spendBeforeUSD); } catch { report.errors.push('Budget ledger could not be inspected'); process.exitCode = 1; }
     await save('output/founder-refresh/report.json', report);
     if (report.changed.length && !report.errors.length) await save(`content/research/automated-${mode}-${today}.json`, report);
     const grokCoverage = report.grok ? `Grok answered individual news queries for ${report.grok.asked}/${report.grok.total} founders. Missing asks are listed separately from source verification.\n\n` : '';
-    const summary = `## Founder ${mode} refresh\n\n${grokCoverage}Checked ${report.people.length}/${mode === 'smoke' ? 0 : roster.length} people; changed ${report.changed.length}.\n\nShared monthly AI/search/transcription usage (conservative, including unresolved reservations): $${report.spendUSD?.toFixed(4) ?? 'unknown'} / $${CAP / 1e9}. GitHub/Blob and embedding costs are separate.\n\n${report.errors.length ? 'Stopped: ' + report.errors.join('; ') : mode === 'smoke' ? 'Provider search, public source reading, extraction and durable cache recovery passed. No content changed.' : 'Detailed coverage, source gaps and held candidates are in the research report artifact. Source inspection is not a generated-answer quality evaluation.'}\n${report.deferred ? `\nBudget stopped the scan. ${report.deferred.people.length} people deferred; this was not complete roster coverage.\n` : ''}`;
+    const summary = `## Founder ${mode} refresh\n\n${grokCoverage}Checked ${report.people.length}/${mode === 'smoke' ? 0 : roster.length} people; changed ${report.changed.length}.\n\nShared monthly AI/search/transcription usage (conservative, including unresolved reservations): $${report.spendUSD?.toFixed(4) ?? 'unknown'} / $${report.capUSD ?? 'unknown'}. GitHub/Blob and embedding costs are separate.\n\n${report.errors.length ? 'Stopped: ' + report.errors.join('; ') : mode === 'smoke' ? 'Provider search, public source reading, extraction and durable cache recovery passed. No content changed.' : 'Detailed coverage, source gaps and held candidates are in the research report artifact. Source inspection is not a generated-answer quality evaluation.'}\n${report.deferred ? `\nBudget stopped the scan. ${report.deferred.people.length} people deferred; this was not complete roster coverage.\n` : ''}`;
     if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary);
-    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `changed=${report.changed.length > 0 && report.errors.length === 0}\n`);
+    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `changed=${report.changed.length > 0 && report.errors.length === 0}\ndeferred=${report.deferred?.people.length || 0}\n`);
     console.log(summary);
   }
 }

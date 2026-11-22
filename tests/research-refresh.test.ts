@@ -4,7 +4,7 @@ import { discoverWatchedBlog, pendingBlogUrls } from '../scripts/research/blog-w
 import { grokQuestion, parseGrokWeek, pendingGrokUrls } from '../scripts/research/grok-news.mjs';
 import assert from 'node:assert/strict';
 import { BlobError } from '@vercel/blob';
-import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
+import { CAP, monthlyCap, BudgetExhausted, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
 import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap } from '../scripts/research/sources.mjs';
 import { verificationSchema, extractionSchema, discoverySchema, LIMITS, SCOPE_LIMIT, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
@@ -84,6 +84,23 @@ test('shared budget cannot be overspent by concurrent revenue and knowledge rese
   assert.ok(results.filter(r => r.status === 'fulfilled').length <= 10);
   assert.ok(spent((await ledger(store, '2026-11')).value) <= CAP);
   await assert.rejects(reserve(store, digest('overspend'), 'knowledge', CAP, '2026-11'), /cap/);
+});
+test('David can raise the research cap live with a repository variable; typos and lower caps are refused', async () => {
+  assert.equal(monthlyCap({}), CAP);
+  assert.equal(monthlyCap({ RESEARCH_MONTHLY_CAP_USD: '30' }), 30_000_000_000);
+  assert.equal(monthlyCap({ RESEARCH_MONTHLY_CAP_USD: ' 27.50 ' }), 27_500_000_000);
+  for (const bad of ['10', '3000', '30$', 'abc', '-5']) assert.throws(() => monthlyCap({ RESEARCH_MONTHLY_CAP_USD: bad }), /RESEARCH_MONTHLY_CAP_USD/);
+  // A deferred month resumes once the cap is raised: the same ledger now accepts more.
+  const store = memoryStore(), previous = process.env.RESEARCH_MONTHLY_CAP_USD;
+  await reserve(store, digest('spent so far'), 'knowledge', CAP - 1_000_000_000, '2026-11');
+  await assert.rejects(reserve(store, digest('next founder'), 'knowledge', 2_000_000_000, '2026-11'), BudgetExhausted);
+  try {
+    process.env.RESEARCH_MONTHLY_CAP_USD = '30';
+    await reserve(store, digest('next founder'), 'knowledge', 2_000_000_000, '2026-11');
+    assert.equal(spent((await ledger(store, '2026-11')).value), CAP + 1_000_000_000);
+  } finally { if (previous === undefined) delete process.env.RESEARCH_MONTHLY_CAP_USD; else process.env.RESEARCH_MONTHLY_CAP_USD = previous; }
+  // Lowering the variable later never invalidates the stored ledger.
+  assert.equal(spent((await ledger(store, '2026-11')).value), CAP + 1_000_000_000);
 });
 test('failed and ambiguous requests retain reservations; restart does not buy the same call twice', async () => {
   const store = memoryStore(), id = digest('request');
