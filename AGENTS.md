@@ -84,7 +84,7 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 
 - Use only public products or fictional examples in launch materials. Keep David’s stealth projects, including their names, visuals and saved chat context, out of every frame and post. Feature AI mentors the X audience recognizes, such as Marc Louvion (ShipFast), Pieter Levels (Photo AI) or Blake Anderson (Cal AI). Avoid Rahul Vohra and Jesse Venticinque as launch examples.
 - Describe chat sharing as sending a link to colleagues or friends, like sharing a ChatGPT, Grok or Claude conversation.
-- Keep X launch copy lowercase, concise and easy to scan. Use the approved closing line: “Distilled sauce that is actually working to revenuemaxx”.
+- Keep X launch copy all lowercase with no capital letter anywhere (not even "i"), one sentence per line, concise and easy to scan, with a hook a stranger understands on the first read (David, 22 November 2026). Use the approved closing line, lowercase too: “distilled sauce that is actually working to revenuemaxx”.
 
 ## Interface styling
 
