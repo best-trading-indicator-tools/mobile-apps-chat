@@ -43,6 +43,7 @@ export const RECOGNITION_ORDER = [
   "rob-hoffman",
   "adam-mosseri",
   "james-smith",
+  "sam-gaudet",
   "mauro-botanes",
   "jacob-rodri",
   "david-attias",

@@ -9581,6 +9581,84 @@
           "answerBoundary": "In the same apps Meta users completed 10.7 points more often than organic users as a median per-app gap; it is not a forecast for one campaign and TikTok or Google ads are not broken out."
         }
       ]
+    },
+    {
+      "slug": "sam-gaudet",
+      "reviewedAt": "2026-11-22",
+      "reviewBasis": "Read the English YouTube automatic captions of 25 Sam Gaudet videos (@sam.gaudet, May to November 2026) about personal brand, short-form and YouTube content, ideation, scripting, AI, monetization and creative direction; 18 were read in full and 7 in part, as each note states. Two life-advice videos and his product and template pitches were not used as evidence.",
+      "gaps": [
+        "Follower counts, view totals, Martell Media revenue and his own growth are self-reported; no analytics, YouTube Studio or revenue data was checked.",
+        "His evidence is one large business-and-AI creator (Dan Martell) with a funded media team plus his own Instagram; transfer to apps and SaaS founders without a team is untested.",
+        "Seven of the 25 videos were read only in part (key points), so their full arguments are covered by his longer videos instead.",
+        "His Trial Reels and duplicate-detection workarounds (October 2026) conflict with Instagram's originality rules and Adam Mosseri's November 2026 statements; platform mechanics are his interpretation.",
+        "His positions shift over 2026 (AI scripting, one platform versus everywhere, 60 versus 90 days between reposts); the newest dated statement wins and older ones are marked possibly outdated."
+      ],
+      "decisions": [
+        {
+          "sourceId": "sam-gaudet-personal-brand-system-training-2026",
+          "question": "How do I pick video topics that get views but still bring me the right followers?",
+          "guidance": "Treat an idea as a topic, an angle and a format. Pick topics with demand (people already talk about it), fit with your buyers and your own interest; find them in your own calls and best posts and in outliers, videos that did 2-4 times a channel's usual views in the last six months, ideally on smaller accounts. Borrow the topic, angle and format, never the words, then add your own story. Choose the angle you believe that will travel (meetings are a waste of time beats are meetings useful), and turn one strong topic into several videos by pairing it with different angles and formats such as rankings, tier lists or don't vs do.",
+          "answerBoundary": "These are Sam Gaudet's methods from Dan Martell's channels and his own account; the view counts he cites are self-reported, and his list of formats that perform is his 2026 observation, not platform data.",
+          "sourceUrl": "https://www.youtube.com/watch?v=XiCGdzwJ-jc",
+          "sourceTitle": "Sam Gaudet: the full personal brand system: four P's, topic-angle-format ideation, outlines, delivery, production, distribution and four metrics (2026)"
+        },
+        {
+          "sourceId": "sam-gaudet-yap-method-heit-2026",
+          "question": "How should I structure a 30 to 60 second talking-head video?",
+          "guidance": "Use his hook, explain, illustrate, teach structure. Hook: say what the video is about, give a contrarian take and open a loop. Explain why it matters to the viewer. Illustrate with one story, example or analogy that links the new idea to something they know. Teach one simple thing they can do, not seven steps. Put one or two lines of on-screen text (about five to ten words) up top, speak from an outline rather than a script, talk to one person as 'you', keep a calm tone and end sentences on a falling note.",
+          "answerBoundary": "This is Sam Gaudet's own framework for educational talking-head videos; his follower and view results with it are self-reported and were not compared with other structures.",
+          "sourceUrl": "https://www.youtube.com/watch?v=sT4LGSOSMHc",
+          "sourceTitle": "Sam Gaudet: the yap method: topic, angle and format, his hook-explain-illustrate-teach framework and the extras (text hook, setting, calm delivery) (2026)"
+        },
+        {
+          "sourceId": "sam-gaudet-youtube-four-cs-2026",
+          "question": "My YouTube videos get very few views. What should I fix first?",
+          "guidance": "Fix the click before the edit. Choose a topic with proven demand, write a title aimed at one emotion (a hope, a dream, a fear or a blocker) and make a thumbnail with a big face showing that emotion, three to five words that don't repeat the title and one supporting visual. In the first 30 seconds confirm the promise, give your proof and show a road map. Build each section as point, explain, illustrate, lesson, make each point a little longer than the last and cut anything that doesn't serve the promise. Put your free-resource call to action about 30% in, as the first description link, and recommend one next video.",
+          "answerBoundary": "These are Sam Gaudet's rules from Dan Martell's channel; the subscriber growth, retention percentages and opt-in gains he quotes are self-reported, not YouTube data.",
+          "sourceUrl": "https://www.youtube.com/watch?v=zd-lg-54Ffo",
+          "sourceTitle": "Sam Gaudet: YouTube's four C's: click (topic, title, thumbnail), capture, consume and convert (2026)"
+        },
+        {
+          "sourceId": "sam-gaudet-ai-content-10-80-10-2026",
+          "question": "Can I use AI to write my scripts without sounding like a robot?",
+          "guidance": "Yes, if you stop asking it for ideas and train it. Give it your own material (call transcripts, notes, past posts) plus examples of what performs in your niche, and ask for the overlap. Let it do most of the drafting, then give specific feedback on why a draft is weak. Write down your voice rules, banned words and phrases and your structure, ideally by having it study transcripts of your best videos, and make it check its draft against those rules before you see it. Ask for novel, non-obvious, concrete examples and terms defined plainly, and still deliver it yourself on camera.",
+          "answerBoundary": "This is Sam Gaudet's position as of 14 November 2026; it replaces his August 2026 advice to write most scripts by hand. His July 2026 warning that audiences reject AI-avatar videos has not been revisited, and no performance data for AI-drafted versus hand-written scripts was shown.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Bo-khXYeKLQ",
+          "sourceTitle": "Sam Gaudet: make good content with AI: feed it your own data, the 10-80-10 split, train it to write like you and hold the standard (2026)"
+        },
+        {
+          "sourceId": "sam-gaudet-more-followers-than-you-deserve-2026",
+          "question": "I'm starting a personal brand from zero. Which platform, how often, and what about my old videos?",
+          "guidance": "Pick one primary platform, Instagram or YouTube, and put everything into it until it works before adding others. Choose a cadence you can keep for a year (one post a day is a good start) and never miss two days in a row. Show the proof you have, or start a documented mission that builds it. Point a camera at things you already do (calls, talks, events) instead of inventing content. Repeat your best ideas: repost your own winners about every 90 days, re-edit them or reshoot the same idea somewhere new.",
+          "answerBoundary": "This is Sam Gaudet's position as of 22 November 2026; earlier in 2026 he advised posting across platforms and reposting after 60 days. His growth figures are self-reported. Reposting your own videos is different from evasion edits to beat duplicate detection, which Instagram treats as abuse.",
+          "sourceUrl": "https://www.youtube.com/watch?v=9aHU9JjttGg",
+          "sourceTitle": "Sam Gaudet: 10 principles for more followers than you deserve: one platform first, repost every 90 days, a cadence you can keep (2026)"
+        },
+        {
+          "sourceId": "sam-gaudet-zero-to-ten-million-system-2026",
+          "question": "What should my personal brand stand for, and what should I post about?",
+          "guidance": "Write down one promise (what people always get from you), your proof (why they should listen, and a mission that adds more) and three to five perspectives you would defend that most people in your field don't say. Then map three or four content buckets that prove that position, and post only inside them. Make every video understandable to a stranger but useful to your buyers: open with a broad problem and finish with something specific for them. Track views, followers, leads and revenue, not views alone.",
+          "answerBoundary": "These are Sam Gaudet's frameworks from Dan Martell's growth (business and AI content for owners); the follower milestones are self-reported and the method was not tested on apps or SaaS products.",
+          "sourceUrl": "https://www.youtube.com/watch?v=is1dB9Zmld8",
+          "sourceTitle": "Sam Gaudet: the system from 0 to 10 million followers: positioning, the 5M model, leading a team and standards (2026)"
+        },
+        {
+          "sourceId": "sam-gaudet-make-1m-with-content-2026",
+          "question": "I have an audience. How do I make real money from my content?",
+          "guidance": "Move up the money ladder: platform pay and brand deals pay least, your own product pays most because you own the customer. Make the offer concrete: a clear outcome, a timeline, a guarantee, a named method of your own and honest scarcity. Make content for buyers by speaking to their short-term hopes, long-term dreams, fears and blockers. Move followers to email or SMS with a lead magnet. Give for months, then sell in a few big moments such as a challenge, a webinar or a launch, not in every post.",
+          "answerBoundary": "These are Sam Gaudet's rules; the revenue maths, Martell Media's eight-figure revenue and the launch and challenge results he cites (including third parties) are reported, not verified.",
+          "sourceUrl": "https://www.youtube.com/watch?v=zLl0ZNjRA-g",
+          "sourceTitle": "Sam Gaudet: make $1M with content: the money ladder, the 10-out-of-10 offer, content for buyers, own the audience, sell in big moments (2026)"
+        },
+        {
+          "sourceId": "sam-gaudet-creative-director-guide-2026",
+          "question": "When should I hire a content manager or creative director, and how do I get good work from editors?",
+          "guidance": "Start with a video editor and an assistant, then hire one person who owns the whole content engine as soon as you can, ideally within the first year. Hire for hunger over polish, give a test project, and run it with daily numbers, a weekly scorecard meeting and a monthly content review. Give editors feedback as principles, not preferences (for example, show what you say on screen), and write them down as checklists. Direct the person on camera with questions instead of a teleprompter.",
+          "answerBoundary": "This comes from Sam Gaudet's own career as Dan Martell's creative director with a 17-person team; it fits a founder with budget for a team, and his results are self-reported.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Ehw45tso0-g",
+          "sourceTitle": "Sam Gaudet: how to become a creative director: the ladder, five skills, the 5M process and directing talent with questions (2026)"
+        }
+      ]
     }
   ]
 }

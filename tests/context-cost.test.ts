@@ -55,7 +55,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // (main was at 41,255). No section budget was raised.
   // 41,700 (November 19, 2026): the Adapty Onboarding Roaster directory line adds about 150 characters
   // (main was at 41,406). No section budget was raised.
-  assert.ok(a.persona.length < 41700);
+  // 41,900 (November 22, 2026): Sam Gaudet's directory line adds about 170 characters
+  // (main was at 41,556). No section budget was raised.
+  assert.ok(a.persona.length < 41900);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the

@@ -1,0 +1,75 @@
+{
+  "checkedOn": "2026-11-22",
+  "slug": "sam-gaudet",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=9aHU9JjttGg&t=374",
+    "title": "How to Get WAY More Followers Than You Deserve",
+    "channel": "Sam Gaudet (@sam.gaudet)",
+    "publishedAt": "2026-11-22",
+    "track": "Original English audio of a solo face-to-camera video on his own channel; no other speaker in the selected interval, with a light music bed under the voice.",
+    "startSeconds": 374.6,
+    "endSeconds": 397.25
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "e985c84b77872f50daf7154e3006fa98d462dcc89ce47410d6e3c3f4a93dfbec",
+    "sourceSha256": "2b2c6ce2288d5238bbc3bede47bc1f0bbbc1ebd0c8e82a012603993953a63d09",
+    "sampleRate": 16000,
+    "durationSeconds": 22.649,
+    "clippedSamples": 0,
+    "peak": 0.95,
+    "musicScores": [
+      0.0081,
+      0.0058
+    ],
+    "rawMusicScores": [
+      0.399,
+      0.5451
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the raw cut and of the cleaned reference.",
+    "cleanup": "HTDemucs vocals plus DNS64 speech denoise via npm run voice:prepare -- --speech-denoise. HTDemucs alone left music scores of 0.354 and 0.324 (rejected candidate a3c7633af9985789ad2495f94bce8c256d7aac1e2031fa9c9b80b2d0beea71a6).",
+    "transcribedText": "Most people use complex language in their content to sound smart. But the truth is, it actually reduces the comprehension of your audience and does the opposite. Makes you look kind of stupid because people don't understand the terms that you're saying. And this is the challenge that I ran into when I first started building the Amartel's personal brand. And he was using a lot of complex terms because he came from the software space. He built and exited three software companies, was an extremely successful entrepreneur.",
+    "storedTranscript": "Most people use complex language in their content to sound smart, but the truth is it actually reduces the comprehension of your audience and does the opposite. Makes you look kind of stupid because people don't understand the terms that you're saying. And this is the challenge that I ran into when I first started building Dan Martell's personal brand. And he was using a lot of complex terms because he came from the software space. He built and exited three software companies, was an extremely successful entrepreneur.",
+    "transcriber": "faster-whisper large-v3, local, language en. The stored transcript writes 'Dan Martell's' where Whisper heard 'the Amartel's'.",
+    "boundaries": "Starts 0.04 s before “Most” (374.64 s), after “grader.” ends at 373.86 s; ends 0.15 s after “entrepreneur.” (397.10 s), before “He” (397.38 s).",
+    "ending": {
+      "lastWord": "entrepreneur.",
+      "medianHz": 108.6,
+      "last400msMeanSemitones": -0.92,
+      "last3FramesSemitones": -1.8,
+      "limit": "Automated Praat estimate: slightly falling (under the 1.5-semitone mean used for a clearly falling end). No listening approval."
+    }
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "rejected HTDemucs-only candidate",
+      "textBytes": 147,
+      "sha256": "d1d48f6b9680842041d031d6d5d2bac65cb2ccda2cde6b875534d7dae84b8f82",
+      "durationSeconds": 7.613,
+      "clippedSamples": 0,
+      "musicScore": 0.0037,
+      "discarded": true
+    },
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 147,
+      "sha256": "0aa935aaae6a121ef1797c3e4d7be1357b785b63097c1817db6cf5481b97730e",
+      "durationSeconds": 7.474,
+      "clippedSamples": 0,
+      "musicScore": 0.003,
+      "retranscription": "Stop asking AI for video ideas. Give it your own calls and your best posts. Find the overlap with what already works and say it in your own words.",
+      "match": "Exact after normalizing case and punctuation."
+    }
+  ],
+  "limits": "English only: Sam speaks English, and French references are only for French mentors. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness or listening approval. The preview was sent to David for listening.",
+  "cost": {
+    "fishRequests": 2,
+    "textBytes": 294,
+    "estimatedUsd": 0,
+    "note": "Both requests used the explicitly free S2.1 Pro Free model with the Fish key David supplied (kept in the git-ignored .env.local). The first reply used the HTDemucs-only candidate and was discarded with it."
+  }
+}

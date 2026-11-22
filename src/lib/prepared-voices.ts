@@ -10,6 +10,19 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "sam-gaudet": {
+    "audio": "/voices/sam-gaudet.wav",
+    "source": "https://www.youtube.com/watch?v=9aHU9JjttGg&t=374",
+    "title": "Sam Gaudet \u00b7 speak so everyone understands",
+    "interval": "6:14.60\u20136:37.25",
+    "transcript": "Most people use complex language in their content to sound smart, but the truth is it actually reduces the comprehension of your audience and does the opposite. Makes you look kind of stupid because people don't understand the terms that you're saying. And this is the challenge that I ran into when I first started building Dan Martell's personal brand. And he was using a lot of complex terms because he came from the software space. He built and exited three software companies, was an extremely successful entrepreneur.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-22",
+      "audioSha256": "e985c84b77872f50daf7154e3006fa98d462dcc89ce47410d6e3c3f4a93dfbec",
+      "speechDenoiser": "dns64"
+    }
+  },
   "james-smith": {
     "audio": "/voices/james-smith.wav",
     "source": "https://www.youtube.com/watch?v=Iy3ftQ_MuAM&t=7",

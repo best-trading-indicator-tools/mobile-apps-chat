@@ -50917,5 +50917,771 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "sam-gaudet",
+    "kind": "expert",
+    "name": "Sam Gaudet",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@sam.gaudet"
+    },
+    "headline": "Personal brand · content systems & creative direction",
+    "accent": "#e4572e",
+    "avatar": "/avatars/sam-gaudet.jpg",
+    "bio": "Independent AI mentor based on Sam Gaudet (@sam.gaudet), creative director of Dan Martell's personal brand, who joined Dan as a 16-year-old video editor and says he has grown that audience past 10 million followers with a 17-person media team, while growing his own Instagram from zero on an iPhone. Pick topics, angles and formats that travel, script short and long videos that hold attention, use AI without sounding like a robot, and build the content engine and team behind a personal brand.",
+    "apps": [
+      {
+        "name": "Martell Media",
+        "note": "Dan Martell's media company, where he is creative director"
+      },
+      {
+        "name": "Topic Finder",
+        "note": "His outlier-research tool for content ideas (topicfinder.ai)"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Follower counts, views, Martell Media revenue and his own growth come from his videos. None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Personal brand",
+      "Short-form video",
+      "YouTube",
+      "Instagram",
+      "Content systems",
+      "AI scripting",
+      "Creative direction",
+      "World-building"
+    ],
+    "starters": [
+      "How do I pick video topics that get views but still bring me the right followers?",
+      "How should I structure a 30 to 60 second talking-head video?",
+      "My YouTube videos get very few views. What should I fix first?",
+      "Can I use AI to write my scripts without sounding like a robot?",
+      "I'm starting a personal brand from zero. Which platform, how often, and what about my old videos?",
+      "What should my personal brand stand for, and what should I post about?"
+    ],
+    "sources": [
+      {
+        "title": "Sam Gaudet: 10 principles for more followers than you deserve: one platform first, repost every 90 days, a cadence you can keep (2026)",
+        "url": "https://www.youtube.com/watch?v=9aHU9JjttGg",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: make good content with AI: feed it your own data, the 10-80-10 split, train it to write like you and hold the standard (2026)",
+        "url": "https://www.youtube.com/watch?v=Bo-khXYeKLQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: world-building for a personal brand in seven levels: origin, characters, elements, language, enemy, engine and doors (2026)",
+        "url": "https://www.youtube.com/watch?v=Es67Nu4_J6U",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: the system from 0 to 10 million followers: positioning, the 5M model, leading a team and standards (2026)",
+        "url": "https://www.youtube.com/watch?v=is1dB9Zmld8",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: 15 brutal content truths: CCN fit over niching, topic is the 80/20, post less, owned media, give it away (2026)",
+        "url": "https://www.youtube.com/watch?v=pIDwdSjXbI8",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: the full personal brand system: four P's, topic-angle-format ideation, outlines, delivery, production, distribution and four metrics (2026)",
+        "url": "https://www.youtube.com/watch?v=XiCGdzwJ-jc",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: Trial Reels in late 2026: the double post and editing old winners to avoid duplicate detection (his claims, 2026)",
+        "url": "https://www.youtube.com/watch?v=HsjzE1qFuqk",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: how to get very good at content: interest media, topic-angle-format, the 4N filter, progressive density, the web and conversational delivery (2026)",
+        "url": "https://www.youtube.com/watch?v=fb91XHK2YxY",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: build a personal brand from zero: known and paid for, three to five contrarian takes, one platform, shared language and the three team phases (2026)",
+        "url": "https://www.youtube.com/watch?v=l2Lgyo3ymhw",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: storytelling: context plus conflict equals curiosity, only essential context, thoughts and emotions, and a falling, slower delivery (2026)",
+        "url": "https://www.youtube.com/watch?v=cODzICftfI8",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: make $1M with content: the money ladder, the 10-out-of-10 offer, content for buyers, own the audience, sell in big moments (2026)",
+        "url": "https://www.youtube.com/watch?v=zLl0ZNjRA-g",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: 1 million followers with little time: the lake method, the content flow, time blocks and Musk's five steps (2026)",
+        "url": "https://www.youtube.com/watch?v=qapgPaT6zn4",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: how to become a creative director: the ladder, five skills, the 5M process and directing talent with questions (2026)",
+        "url": "https://www.youtube.com/watch?v=Ehw45tso0-g",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: six months to grow: content for strangers, model winners, volume, double down, packaging over production, don't sell too early (2026)",
+        "url": "https://www.youtube.com/watch?v=5tSCm2yAP1Q",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: 12 principles of a cult-like personal brand: characters, associations, language, a common enemy, losses, scarce access (2026)",
+        "url": "https://www.youtube.com/watch?v=LDUD2gjYKEY",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: what he learned from top creators: go hard when it gets easy, one topic for decades, copy a strategy that fits you (2026)",
+        "url": "https://www.youtube.com/watch?v=xHtP0-ToljE",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: 16 brutal truths for 2026: the algorithm isn't suppressing you, make content for strangers, asymmetric pacing (2026)",
+        "url": "https://www.youtube.com/watch?v=s_OZ0uB_HY4",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: five shifts in social media: interest media, proof over promise, CEO brands, AI resistance and topic-first ideation (2026)",
+        "url": "https://www.youtube.com/watch?v=Kf-e289QUdk",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: the yap method: topic, angle and format, his hook-explain-illustrate-teach framework and the extras (text hook, setting, calm delivery) (2026)",
+        "url": "https://www.youtube.com/watch?v=sT4LGSOSMHc",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: 7 strategies for 1M followers: package clearly, nail the hook, novel ideas, frameworks, produce with purpose, distribute, analyze (2026)",
+        "url": "https://www.youtube.com/watch?v=UEuhI1Lb2YA",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: what 4 billion views taught him about influence: reputation, relationships, resources, reach, resemblance, reasonability (2026)",
+        "url": "https://www.youtube.com/watch?v=qHLnCDWJmbA",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: 50 content hacks: signaling vs labeling, the three C's of a hook, avoid CUB, follow the sacred timeline, assign channel owners (2026)",
+        "url": "https://www.youtube.com/watch?v=fxU6X269J1Q",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: five levels of building a personal brand, from solo creator to a media team that separates ideation, production and marketing (2026)",
+        "url": "https://www.youtube.com/watch?v=WaGtpBZwy3M",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: YouTube's four C's: click (topic, title, thumbnail), capture, consume and convert (2026)",
+        "url": "https://www.youtube.com/watch?v=zd-lg-54Ffo",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: how he built Dan Martell's personal brand: from 16-year-old editor to creative director, and seven lessons (2026)",
+        "url": "https://www.youtube.com/watch?v=pPB5FCQMry8",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet: 10 principles to grow fast: be worth following, identity over information, the stranger test, conviction beats charisma, volume (2026)",
+        "url": "https://www.youtube.com/watch?v=IzYas676yAc",
+        "type": "youtube"
+      },
+      {
+        "title": "Sam Gaudet on YouTube (@sam.gaudet)",
+        "url": "https://www.youtube.com/@sam.gaudet",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "sam-gaudet-more-followers-than-you-deserve-2026",
+        "title": "Sam Gaudet: 10 principles for more followers than you deserve: one platform first, repost every 90 days, a cadence you can keep (2026)",
+        "url": "https://www.youtube.com/watch?v=9aHU9JjttGg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "personal brand",
+          "Instagram",
+          "one primary platform",
+          "reposting",
+          "repurposing",
+          "content containers",
+          "plain language",
+          "posting cadence",
+          "consistency",
+          "AI ideation",
+          "ai"
+        ]
+      },
+      {
+        "id": "sam-gaudet-ai-content-10-80-10-2026",
+        "title": "Sam Gaudet: make good content with AI: feed it your own data, the 10-80-10 split, train it to write like you and hold the standard (2026)",
+        "url": "https://www.youtube.com/watch?v=Bo-khXYeKLQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "AI content",
+          "AI scripting",
+          "Claude",
+          "system prompt",
+          "voice rules",
+          "banned words",
+          "10-80-10 rule",
+          "AI agents",
+          "content ideation",
+          "feedback",
+          "ai"
+        ]
+      },
+      {
+        "id": "sam-gaudet-worldbuilding-seven-levels-2026",
+        "title": "Sam Gaudet: world-building for a personal brand in seven levels: origin, characters, elements, language, enemy, engine and doors (2026)",
+        "url": "https://www.youtube.com/watch?v=Es67Nu4_J6U",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "world-building",
+          "personal brand",
+          "origin story",
+          "character diamond",
+          "supporting characters",
+          "frameworks",
+          "common enemy",
+          "awareness levels",
+          "brand language",
+          "repeatable formats",
+          "experiment",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "sam-gaudet-zero-to-ten-million-system-2026",
+        "title": "Sam Gaudet: the system from 0 to 10 million followers: positioning, the 5M model, leading a team and standards (2026)",
+        "url": "https://www.youtube.com/watch?v=is1dB9Zmld8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "personal brand",
+          "positioning",
+          "promise proof perspective",
+          "content buckets",
+          "5M model",
+          "metrics",
+          "scorecard",
+          "media team",
+          "creative direction",
+          "principles over preferences",
+          "reposting",
+          "brand",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "sam-gaudet-fifteen-brutal-content-truths-2026",
+        "title": "Sam Gaudet: 15 brutal content truths: CCN fit over niching, topic is the 80/20, post less, owned media, give it away (2026)",
+        "url": "https://www.youtube.com/watch?v=pIDwdSjXbI8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "content strategy",
+          "CCN fit",
+          "topic selection",
+          "posting frequency",
+          "platform-specific content",
+          "character diamond",
+          "owned media",
+          "email list",
+          "give away for free",
+          "clear over clever",
+          "reputation"
+        ]
+      },
+      {
+        "id": "sam-gaudet-personal-brand-system-training-2026",
+        "title": "Sam Gaudet: the full personal brand system: four P's, topic-angle-format ideation, outlines, delivery, production, distribution and four metrics (2026)",
+        "url": "https://www.youtube.com/watch?v=XiCGdzwJ-jc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "personal brand",
+          "positioning",
+          "content ideation",
+          "topic angle format",
+          "short-form formats",
+          "scripting",
+          "outlines",
+          "asymmetric pacing",
+          "unique mechanisms",
+          "road mapping",
+          "delivery",
+          "production",
+          "lake method",
+          "trial reels",
+          "metrics",
+          "distribution",
+          "revenue"
+        ]
+      },
+      {
+        "id": "sam-gaudet-trial-reels-double-post-repost-2026",
+        "title": "Sam Gaudet: Trial Reels in late 2026: the double post and editing old winners to avoid duplicate detection (his claims, 2026)",
+        "url": "https://www.youtube.com/watch?v=HsjzE1qFuqk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-10-10",
+        "topics": [
+          "Trial Reels",
+          "Instagram",
+          "reposting",
+          "duplicate content detection",
+          "distribution",
+          "originality"
+        ]
+      },
+      {
+        "id": "sam-gaudet-disgustingly-good-at-content-2026",
+        "title": "Sam Gaudet: how to get very good at content: interest media, topic-angle-format, the 4N filter, progressive density, the web and conversational delivery (2026)",
+        "url": "https://www.youtube.com/watch?v=fb91XHK2YxY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-10-03",
+        "topics": [
+          "content creation",
+          "interest media",
+          "topic validation",
+          "gamified formats",
+          "contrarian takes",
+          "CCN fit",
+          "progressive density",
+          "monetize later",
+          "owned audience",
+          "shareability",
+          "common enemy",
+          "community",
+          "delivery",
+          "asymmetric pacing"
+        ]
+      },
+      {
+        "id": "sam-gaudet-build-personal-brand-from-zero-2026",
+        "title": "Sam Gaudet: build a personal brand from zero: known and paid for, three to five contrarian takes, one platform, shared language and the three team phases (2026)",
+        "url": "https://www.youtube.com/watch?v=l2Lgyo3ymhw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-09-25",
+        "topics": [
+          "personal brand",
+          "positioning",
+          "contrarian takes",
+          "primary platform",
+          "posting frequency",
+          "model then modify",
+          "proof stacking",
+          "movement marketing",
+          "shared language",
+          "CCN fit",
+          "personal brand team",
+          "creative director",
+          "principles over preferences",
+          "ai",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "sam-gaudet-storytelling-context-conflict-2026",
+        "title": "Sam Gaudet: storytelling: context plus conflict equals curiosity, only essential context, thoughts and emotions, and a falling, slower delivery (2026)",
+        "url": "https://www.youtube.com/watch?v=cODzICftfI8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-09-13",
+        "topics": [
+          "storytelling",
+          "delivery",
+          "public speaking",
+          "hooks",
+          "tone",
+          "upspeak",
+          "pauses",
+          "emotion"
+        ]
+      },
+      {
+        "id": "sam-gaudet-make-1m-with-content-2026",
+        "title": "Sam Gaudet: make $1M with content: the money ladder, the 10-out-of-10 offer, content for buyers, own the audience, sell in big moments (2026)",
+        "url": "https://www.youtube.com/watch?v=zLl0ZNjRA-g",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-09-06",
+        "topics": [
+          "monetization",
+          "offers",
+          "money ladder",
+          "brand deals",
+          "own products",
+          "ideal customer profile",
+          "hopes dreams fears blockers",
+          "owned audience",
+          "lead magnets",
+          "launch",
+          "webinar",
+          "challenge",
+          "revenue",
+          "brand",
+          "ugc",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "sam-gaudet-million-followers-little-time-2026",
+        "title": "Sam Gaudet: 1 million followers with little time: the lake method, the content flow, time blocks and Musk's five steps (2026)",
+        "url": "https://www.youtube.com/watch?v=qapgPaT6zn4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-08-30",
+        "topics": [
+          "time management",
+          "content workflow",
+          "lake method",
+          "scripting",
+          "triple P framework",
+          "point explain illustrate lesson",
+          "batching",
+          "trial reels",
+          "reposting",
+          "iPhone",
+          "editing",
+          "volume",
+          "ai",
+          "distribution"
+        ]
+      },
+      {
+        "id": "sam-gaudet-creative-director-guide-2026",
+        "title": "Sam Gaudet: how to become a creative director: the ladder, five skills, the 5M process and directing talent with questions (2026)",
+        "url": "https://www.youtube.com/watch?v=Ehw45tso0-g",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-08-21",
+        "topics": [
+          "creative director",
+          "content manager",
+          "media team",
+          "hiring",
+          "project management",
+          "data analytics",
+          "leadership",
+          "content buckets",
+          "outliers",
+          "directing talent",
+          "reporting cadence",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "sam-gaudet-six-months-to-blow-up-2026",
+        "title": "Sam Gaudet: six months to grow: content for strangers, model winners, volume, double down, packaging over production, don't sell too early (2026)",
+        "url": "https://www.youtube.com/watch?v=5tSCm2yAP1Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-08-11",
+        "topics": [
+          "personal brand",
+          "CCN fit",
+          "packaging",
+          "hopes dreams fears blockers",
+          "volume",
+          "doubling down",
+          "monetize later",
+          "brand"
+        ]
+      },
+      {
+        "id": "sam-gaudet-cult-like-personal-brand-2026",
+        "title": "Sam Gaudet: 12 principles of a cult-like personal brand: characters, associations, language, a common enemy, losses, scarce access (2026)",
+        "url": "https://www.youtube.com/watch?v=LDUD2gjYKEY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-08-02",
+        "topics": [
+          "personal brand",
+          "community",
+          "brand language",
+          "common enemy",
+          "vulnerability",
+          "scarcity",
+          "recognition",
+          "show don't tell",
+          "shareability",
+          "brand"
+        ]
+      },
+      {
+        "id": "sam-gaudet-lessons-from-top-creators-2026",
+        "title": "Sam Gaudet: what he learned from top creators: go hard when it gets easy, one topic for decades, copy a strategy that fits you (2026)",
+        "url": "https://www.youtube.com/watch?v=xHtP0-ToljE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-07-27",
+        "topics": [
+          "personal brand",
+          "creator strategy",
+          "focus",
+          "consistency",
+          "creator"
+        ]
+      },
+      {
+        "id": "sam-gaudet-sixteen-brutal-truths-2026",
+        "title": "Sam Gaudet: 16 brutal truths for 2026: the algorithm isn't suppressing you, make content for strangers, asymmetric pacing (2026)",
+        "url": "https://www.youtube.com/watch?v=s_OZ0uB_HY4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-07-19",
+        "topics": [
+          "personal brand",
+          "algorithm",
+          "shadowban",
+          "strangers",
+          "shareability",
+          "asymmetric pacing",
+          "retention"
+        ]
+      },
+      {
+        "id": "sam-gaudet-new-era-of-social-media-2026",
+        "title": "Sam Gaudet: five shifts in social media: interest media, proof over promise, CEO brands, AI resistance and topic-first ideation (2026)",
+        "url": "https://www.youtube.com/watch?v=Kf-e289QUdk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-07-12",
+        "topics": [
+          "interest media",
+          "proof",
+          "CEO brand",
+          "company brand",
+          "AI avatars",
+          "AI content",
+          "topic-based ideation",
+          "outliers",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "sam-gaudet-yap-method-heit-2026",
+        "title": "Sam Gaudet: the yap method: topic, angle and format, his hook-explain-illustrate-teach framework and the extras (text hook, setting, calm delivery) (2026)",
+        "url": "https://www.youtube.com/watch?v=sT4LGSOSMHc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-07-05",
+        "topics": [
+          "talking head",
+          "yap videos",
+          "short-form",
+          "HEIT framework",
+          "hooks",
+          "topic angle format",
+          "text hook",
+          "delivery",
+          "on-screen text",
+          "iPhone"
+        ]
+      },
+      {
+        "id": "sam-gaudet-seven-strategies-million-followers-2026",
+        "title": "Sam Gaudet: 7 strategies for 1M followers: package clearly, nail the hook, novel ideas, frameworks, produce with purpose, distribute, analyze (2026)",
+        "url": "https://www.youtube.com/watch?v=UEuhI1Lb2YA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-06-28",
+        "topics": [
+          "packaging",
+          "hooks",
+          "frameworks",
+          "production",
+          "distribution",
+          "analytics"
+        ]
+      },
+      {
+        "id": "sam-gaudet-four-billion-views-influence-2026",
+        "title": "Sam Gaudet: what 4 billion views taught him about influence: reputation, relationships, resources, reach, resemblance, reasonability (2026)",
+        "url": "https://www.youtube.com/watch?v=qHLnCDWJmbA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-06-14",
+        "topics": [
+          "influence",
+          "reputation",
+          "trust",
+          "calls to action"
+        ]
+      },
+      {
+        "id": "sam-gaudet-fifty-content-hacks-2026",
+        "title": "Sam Gaudet: 50 content hacks: signaling vs labeling, the three C's of a hook, avoid CUB, follow the sacred timeline, assign channel owners (2026)",
+        "url": "https://www.youtube.com/watch?v=fxU6X269J1Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-06-07",
+        "topics": [
+          "content tactics",
+          "hooks",
+          "copywriting",
+          "signaling",
+          "old way vs new way",
+          "self-articulated words",
+          "promise proof plan",
+          "unique mechanisms",
+          "AI writing",
+          "batching",
+          "reposting",
+          "sacred timeline",
+          "channel owners",
+          "collaborations",
+          "Facebook",
+          "brand",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "sam-gaudet-five-levels-personal-brand-2026",
+        "title": "Sam Gaudet: five levels of building a personal brand, from solo creator to a media team that separates ideation, production and marketing (2026)",
+        "url": "https://www.youtube.com/watch?v=WaGtpBZwy3M",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-06-01",
+        "topics": [
+          "personal brand",
+          "media team",
+          "content manager",
+          "ideation",
+          "production",
+          "scaling",
+          "creator",
+          "distribution"
+        ]
+      },
+      {
+        "id": "sam-gaudet-youtube-four-cs-2026",
+        "title": "Sam Gaudet: YouTube's four C's: click (topic, title, thumbnail), capture, consume and convert (2026)",
+        "url": "https://www.youtube.com/watch?v=zd-lg-54Ffo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-05-24",
+        "topics": [
+          "YouTube",
+          "titles",
+          "thumbnails",
+          "outliers",
+          "topic research",
+          "hooks",
+          "retention",
+          "asymmetric pacing",
+          "sacred timeline",
+          "calls to action",
+          "lead magnets",
+          "end screens"
+        ]
+      },
+      {
+        "id": "sam-gaudet-building-dan-martell-brand-story-2026",
+        "title": "Sam Gaudet: how he built Dan Martell's personal brand: from 16-year-old editor to creative director, and seven lessons (2026)",
+        "url": "https://www.youtube.com/watch?v=pPB5FCQMry8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-05-17",
+        "topics": [
+          "career",
+          "creative director",
+          "Dan Martell",
+          "hiring",
+          "reputation",
+          "focus",
+          "delegation",
+          "media team"
+        ]
+      },
+      {
+        "id": "sam-gaudet-ten-principles-grow-fast-2026",
+        "title": "Sam Gaudet: 10 principles to grow fast: be worth following, identity over information, the stranger test, conviction beats charisma, volume (2026)",
+        "url": "https://www.youtube.com/watch?v=IzYas676yAc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-05-10",
+        "topics": [
+          "personal brand",
+          "identity",
+          "transformation",
+          "stranger test",
+          "conviction",
+          "familiarity",
+          "volume",
+          "brand"
+        ]
+      },
+      {
+        "id": "sam-gaudet-channel",
+        "title": "Sam Gaudet on YouTube (@sam.gaudet)",
+        "url": "https://www.youtube.com/@sam.gaudet",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-22",
+        "topics": [
+          "personal brand",
+          "content creation",
+          "creative direction",
+          "Instagram",
+          "YouTube",
+          "brand",
+          "ai",
+          "revenue"
+        ]
+      }
+    ]
   }
 ];

@@ -227,3 +227,18 @@ test('Reddit questions route to the Reddit App Marketer', () => {
   }
   assert.notEqual(detectProblemTopics('How do I get my first 100 users?')[0]?.id, 'reddit');
 });
+
+test('content system, scripting, AI script and creative director questions route to Sam Gaudet', () => {
+  for (const problem of ['For my personal brand, how do I pick the topic, angle and format of each video?', 'I want to build a personal brand but my AI-written scripts sound like a robot.', 'When should I hire a creative director or content manager for my personal brand?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'personal-brand', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'sam-gaudet', problem);
+    }
+  }
+  const youtube = recommendMentors({ problem: 'My YouTube channel gets views but my titles and thumbnails do not get clicks.', topicId: 'youtube', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+  assert.deepEqual(youtube.map(m => m.slug), ['sam-gaudet', 'sean-cannell']);
+  const general = recommendMentors({ problem: 'How do I build a personal brand as a solo founder?', topicId: 'personal-brand', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+  assert.deepEqual(general.map(m => m.slug), ['jack-hopkins', 'mubbu', 'james-smith']);
+});

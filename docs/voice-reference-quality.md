@@ -150,3 +150,7 @@ James’s call reference is the original English audio of [his solo video on why
 ## Reddit App Marketer, 19 November 2026
 
 The Reddit App Marketer is a source-built expert, not a real person, so it has no prepared reference: calls use the clearly labelled generic AI voice (`GENERIC_VOICE`, "Generic AI voice"). Matt Neves's voice from the reel was deliberately not cloned: the persona is not Matt and must not sound like Matt. `tests/prepared-voices.test.ts` checks the generic fallback.
+
+## Sam Gaudet, 22 November 2026
+
+Sam's default call reference is the original English audio of [his solo video on getting more followers](https://www.youtube.com/watch?v=9aHU9JjttGg&t=374), 6:14.60–6:37.25, where he explains why complex language loses viewers. It is his own channel and he is the only speaker. The video has a light music bed: HTDemucs alone left AudioSet music scores of 0.35, so the published 22.65-second mono 16 kHz reference adds DNS64 (scores 0.008 and 0.006). Whisper large-v3 recovered the full first and last sentences, there are no clipped samples, and the ending is slightly falling. One English Fish S2.1 Pro Free reply retranscribed exactly (147 bytes, music 0.003, no clipping, $0); a second reply from the rejected HTDemucs-only cut was discarded. Both call languages use this English reference. The [voice check record](sam-gaudet-voice-checks-2026-11-22.json) has the source, hashes and measurements. These are automated checks, not human listening approval.

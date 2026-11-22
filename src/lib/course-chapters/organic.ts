@@ -228,6 +228,7 @@ export const chapters: Chapter[] = [
           'What you talk about matters more than polish. Martin Wang logged one creator’s 100 most recent Reels: the 48 that described a recognizable type of person took 95.4% of the views, while tips and pep talks barely registered. He says the format suits a person talking to camera, not product, shop or faceless accounts [martin-mirror].',
           'Max Hirsch made his first creatives himself because he could not afford an agency, studied how people watched them, then scaled the winners. Filming the first videos yourself teaches you what to brief creators on later [max].',
           'Make it something only you could post. Jack Hopkins’ test: if someone else could read your script and it still made sense, it is too generic. Tell each video as a story (why the viewer should care, what you want, what stands in the way, what changed), say how you learned each lesson before giving it, state your real opinion and turn three or four recurring things from your work into segments people come back for. His method comes from a coaching business and his view counts are self-reported, so treat it as a way to write, not a reach forecast [jack-story].',
+          'Sam Gaudet, creative director of Dan Martell’s channels, structures every talking-head video the same way: a hook (say what it is about, give a contrarian take, open a loop), explain why it matters to the viewer, illustrate with one story, example or analogy, and teach one simple thing rather than seven steps. He keeps one or two lines of text on screen, about five to ten words, speaks from an outline instead of reading a script and keeps a calm tone. His follower numbers are self-reported [sam-heit].',
         ],
         fig: { visual: '/research/martin-wang-creative-mode/pillars-share-of-reels-vs-views.webp' },
       },
@@ -244,6 +245,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Start with a person talking or a cheap slideshow, make the product’s visible result the payoff, and copy the reason a format works, never its footage.',
     sources: {
+      'sam-heit': doc('sam-gaudet', 'sam-gaudet-yap-method-heit-2026'),
       'david-magic': { kind: 'doc', mentor: 'david-attias', id: 'live-2026-10-15-magic-feature-copy-stack' },
       'kwon-screen': note('daniel-kwon-first-screen-story-hunt-2026-11-20'), 'kwon-smf': note('daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18'),
       'victor-formats': note('victor-guo-viral-formats-2026-11-03'), 'julia-state': note('julia-ugc-101-state-of-ugc-source'),
@@ -403,6 +405,7 @@ export const chapters: Chapter[] = [
           'When a video does about 10x your average, Briar Cochran says to space it out: return to the topic once a week with a new format or hook, rather than posting ten versions at once, which tires the audience and stops you learning what else works [briar-outlier].',
           'Aaron Paul films a second version within 24 hours with the same hook and a new situation, then tests the structure with another creator; he wants 2–3 breakouts across at least two creators before expanding. Daniel Kwon counts a piece as proven only once it has won twice, and in his 20 Nov 2026 update he locks two pieces of a video and swaps one, instead of making all 27 hook, body and payoff combinations he described two days earlier [aaron-scale][kwon-screen][kwon-smf].',
           'Zach Rance’s spider-web method is the safer way to multiply a winner: list the subtopics of the winning topic and make a new video for each. Remaking the same video with only music or text changed is riskier: Instagram may read it as the same content [zach-remake].',
+          'Sam Gaudet reposts his own winners about every 90 days, re-edits them or reshoots the same idea somewhere new (his 22 November 2026 advice). In October 2026 he also suggested speeding up, flipping or re-texting old videos so Instagram would not detect the duplicate; Adam Mosseri said on 17 November 2026 that a video differing only by its text overlay is read as the same video, so skip those edits and reshoot the idea instead [sam-repeat][sam-trials].',
           'Set stop rules in advance too. Holly Frick calls a format proven after 5 separate 100K+ videos and cuts the 3 lowest-view creators every week; Alexis Hedley judges a new account after 10–15 videos and drops it if none passed 1K. Aaron Paul’s three-month check: if the team posted consistently, nothing cleared 100K, formats did not improve and installs did not move, stop or reposition [holly][alexis-shadow][aaron-stop].',
         ],
         fig: { visual: '/research/daniel-kwon-story-market-fit/lock-two-swap-one.webp' },
@@ -410,6 +413,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Post often enough to buy real tests at a cadence you can hold, read low views with checks rather than shadowban myths, and repeat winners with new videos, never copies.',
     sources: {
+      'sam-repeat': doc('sam-gaudet', 'sam-gaudet-more-followers-than-you-deserve-2026'), 'sam-trials': doc('sam-gaudet', 'sam-gaudet-trial-reels-double-post-repost-2026'),
       'yanme-cold': note('yanme-tiktok-cold-start-more-posts'), 'yanme-volume': note('yanme-slideshow-volume-new-users-vs-payers'),
       'victor-formats': note('victor-guo-viral-formats-2026-11-03'), holly: note('holly-frick-ugc-campaign-rules-2026-11-19'),
       jonny: note('jonny-scales-ugc-hook-testing-system-2026-11-17'), 'julia-output': d('julia-pintar', 'Our creators publish constantly'),

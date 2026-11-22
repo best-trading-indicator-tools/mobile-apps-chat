@@ -690,5 +690,17 @@
     "headline": "Personal brand · content, leads & money",
     "accent": "#2f6fe4",
     "avatar": "/avatars/james-smith.jpg"
+  },
+  {
+    "slug": "sam-gaudet",
+    "kind": "expert",
+    "name": "Sam Gaudet",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@sam.gaudet"
+    },
+    "headline": "Personal brand · content systems & creative direction",
+    "accent": "#e4572e",
+    "avatar": "/avatars/sam-gaudet.jpg"
   }
 ]

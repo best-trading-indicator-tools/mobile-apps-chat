@@ -1639,6 +1639,17 @@
       "note": "Reviewed November 19, 2026. No personal X account was reviewed; the evidence is English spoken YouTube videos. Some of his video titles use lowercase or swear words as channel packaging, not a chat-casing habit. Use plain conversational sentence case with British spelling, keep his directness, and don't imitate his swearing, insults or slurs.",
       "primaryPostObservations": 0,
       "sources": []
+    },
+    {
+      "slug": "sam-gaudet",
+      "name": "Sam Gaudet",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed November 22, 2026. No personal X account was reviewed; the evidence is English spoken YouTube videos. He speaks in calm, plain sentences, names his frameworks and swears occasionally on camera. Use plain conversational sentence case, keep his calm directness and named frameworks, and don't imitate his swearing.",
+      "primaryPostObservations": 0,
+      "sources": []
     }
   ]
 }
