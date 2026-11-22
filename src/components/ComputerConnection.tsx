@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { getSettings, openSettings, setPendingDisconnect, useSettings, writeSettings } from './settings-store';
 import { ChoicePicker } from './ChoicePicker';
 import { NoDownloadHelp } from './NoDownloadHelp';
+import { CopyConnection } from './CopyConnection';
 import { pairDevice, disconnectDevice } from '@/lib/device-connection';
 import { isProvider, type ProviderId } from '@/lib/provider-catalog';
 
@@ -26,7 +27,8 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
   const [working, setWorking] = useState(false), [error, setError] = useState('');
   const [revoking, setRevoking] = useState(false);
   const [help, setHelp] = useState(false);
-  const [mac, setMac] = useState(false);
+  const [mac, setMac] = useState(false), [windows, setWindows] = useState(false);
+  const runDownloaded = windows ? 'node $HOME\\Downloads\\sauce-connect.mjs' : 'node ~/Downloads/sauce-connect.mjs';
   // Only a notarized release is ever offered for download.
   const [download, setDownload] = useState(false);
   const action = useRef<AbortController | null>(null);
@@ -61,6 +63,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
     // single-use proof once, before it can be saved in browser history or copied.
     const timer = window.setTimeout(() => {
       setMac(isMac);
+      setWindows(/Windows/.test(navigator.userAgent));
       if (location.pathname !== '/connect') return;
       const nonce = /^#connect-mac=([0-9a-f]{64})$/.exec(location.hash)?.[1];
       const provider = new URLSearchParams(location.search).get('assistant');
@@ -107,16 +110,30 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
       {mac && download && working && <p role="status" className="mt-2 text-xs text-muted">Approve the pairing request in Sauce Connect on this Mac.</p>}
       {mac && <p className="mt-2 text-xs text-muted">{download
         ? 'Apple silicon · macOS 14 or later. Open the app, choose your assistant and approve the connection.'
-        : 'The Mac app isn’t available yet. Use Terminal setup below.'}</p>}
+        : 'The Mac app isn’t available yet. Connect from Terminal instead, it takes a minute.'}</p>}
       <details className="mt-4 text-sm text-muted" open={!mac || !download || undefined}>
-        <summary className="w-fit cursor-pointer font-medium text-text">{mac ? 'Terminal setup' : 'Set up Sauce Connect'}</summary>
-        <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed">
-          <li><a href={info.install} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Set up {info.app}</a>. {info.setup}</li>
-          <li>With <a href="https://nodejs.org/en/download" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Node.js 22+</a> installed, run this in Terminal and leave it open.<code className="mt-2 block select-all break-all rounded-lg border border-line bg-bg px-3 py-2 font-mono text-sm text-text">{connectCommand}</code>
-            <span className="mt-2 block text-xs">On Windows, <a href="/downloads/sauce-connect.mjs" download="sauce-connect.mjs" className="underline underline-offset-4">download the connector</a> and run <code>node sauce-connect.mjs</code> in that folder.</span></li>
+        <summary className="w-fit cursor-pointer font-medium text-text">{mac && download ? 'Terminal setup' : 'Connect in 3 steps'}</summary>
+        <ol className="mt-4 space-y-5">
+          <Step n={1} title={`Sign in to ${info.app}`}>
+            <p>{info.setup} <a href={info.install} target="_blank" rel="noreferrer" className="whitespace-nowrap text-text underline underline-offset-4">Install {info.app} ↗</a></p>
+          </Step>
+          <Step n={2} title="Start Sauce Connect">
+            <p>Needs <a href="https://nodejs.org/en/download" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Node.js 22+</a>. {windows ? 'Download the connector, then run it in PowerShell.' : 'Paste this in Terminal and leave the window open.'}</p>
+            {!windows && <div className="mt-2.5 flex items-center gap-2 rounded-xl border border-line-strong bg-bg p-1.5 pl-3">
+              <code className="min-w-0 flex-1 self-center break-all py-1 font-mono text-[13px] leading-relaxed text-text">{connectCommand}</code>
+              <CopyConnection text={connectCommand} label="Copy" />
+            </div>}
+            <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+              <a href="/downloads/sauce-connect.mjs" download="sauce-connect.mjs" className={`inline-flex min-h-10 items-center rounded-full border border-line-strong px-4 text-xs font-medium text-text hover:border-sauce hover:text-sauce ${windows ? 'bg-panel-strong' : 'bg-panel'}`}>Download sauce-connect.mjs ↓</a>
+              <span className="text-xs">{windows ? 'Then run' : 'Or download it and run'} <code className="break-all text-text">{runDownloaded}</code></span>
+            </div>
+          </Step>
+          <Step n={3} title={`Pair ${info.app}`}>
+            <p>Sauce Connect asks you to approve this browser: type <kbd className="rounded border border-line-strong bg-bg px-1.5 font-mono text-xs text-text">y</kbd> and press Return.</p>
+            <button type="button" disabled={working} onClick={() => void connect(selected)} className="mt-3 rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white disabled:opacity-60">{working ? 'Waiting for approval…' : 'Pair ' + info.app}</button>
+            {working && <p role="status" className="mt-2 text-xs text-muted">Type y in the Sauce Connect window. Allow local network access if your browser asks.</p>}
+          </Step>
         </ol>
-      <button type="button" disabled={working} onClick={() => void connect(selected)} className="mt-4 rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white disabled:opacity-60">{working ? 'Connecting…' : 'Pair ' + info.app}</button>
-      {working && <p role="status" className="mt-2 text-xs text-muted">Allow local network access if your browser asks. Check Sauce Connect for a pairing request.</p>}
       </details>
       <p className="mt-3 text-xs leading-relaxed text-muted">Use a desktop browser on the same computer. Each reply uses a draft and a review. Compatible agents can review pictures and sampled video frames and search the web using your account. Fish Audio handles call audio separately.</p>
       <details className="mt-4 border-t border-line pt-3" open={help} onToggle={e => setHelp(e.currentTarget.open)}>
@@ -126,4 +143,11 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
     </>}
     {error && <p role="alert" className="mt-2 text-sm text-red-200">{error}</p>}
   </section>;
+}
+
+function Step({ n, title, children }: { n: number; title: string; children: React.ReactNode }) {
+  return <li className="grid grid-cols-[28px_1fr] gap-x-3 text-sm leading-relaxed text-muted">
+    <span aria-hidden className="mt-px flex size-7 items-center justify-center rounded-full border border-line-strong bg-bg font-mono text-xs text-sauce">{n}</span>
+    <div className="min-w-0"><p className="font-medium text-text">{title}</p><div className="mt-1">{children}</div></div>
+  </li>;
 }
