@@ -14,7 +14,7 @@ import { canOfferNewsletter, noteNewsletterPopupShown, snoozeNewsletterPopup } f
 // 6 weeks and 4 months after each close, and never again once the visitor has joined.
 // It stays away from the product itself (chats, calls, workspace, sign-in) and never opens
 // over another dialog.
-const QUIET_PREFIXES = ['/chat', '/voice', '/workspace', '/auth', '/oauth', '/connect', '/checkin', '/mcp', '/share', '/start', '/web-lookup-check'];
+const QUIET_PREFIXES = ['/newsletter', '/chat', '/voice', '/workspace', '/auth', '/oauth', '/connect', '/checkin', '/mcp', '/share', '/start', '/web-lookup-check'];
 const DELAY_MS = 15_000;
 const SCROLL_SHARE = 0.35;
 const MOBILE_SCROLL_SHARE = 0.5;

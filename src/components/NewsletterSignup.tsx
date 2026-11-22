@@ -42,7 +42,7 @@ export function useNewsletterSignup(placement: NewsletterPlacement) {
   return { email, setEmail, status, message, submit, done: status === 'confirm' || status === 'joined' };
 }
 
-export function NewsletterSignup({ placement, preview = [], compact = false }: { placement: 'article' | 'blog_index'; preview?: Preview[]; compact?: boolean }) {
+export function NewsletterSignup({ placement, preview = [], compact = false }: { placement: Exclude<NewsletterPlacement, 'popup'>; preview?: Preview[]; compact?: boolean }) {
   const { email, setEmail, status, message, submit } = useNewsletterSignup(placement);
 
   const done = status === 'confirm' || status === 'joined';

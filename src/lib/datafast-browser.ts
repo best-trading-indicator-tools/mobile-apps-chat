@@ -32,7 +32,7 @@ export function trackEngagementGoal(goal: EngagementGoal, persona: string, entry
     .catch(() => { /* Analytics must not interrupt a chat. */ });
 }
 
-export type NewsletterPlacement = 'article' | 'blog_index' | 'popup';
+export type NewsletterPlacement = 'article' | 'blog_index' | 'popup' | 'newsletter_page';
 
 export function trackNewsletterSignup(placement: NewsletterPlacement) {
   // Placement only: never the email address.

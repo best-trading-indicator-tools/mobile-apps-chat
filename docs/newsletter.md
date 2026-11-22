@@ -1,6 +1,6 @@
 # GimmeTheSauce newsletter
 
-The newsletter runs on MailCheap (Starter plan, 20,000 emails and 10,000 subscribers a month), driven from Claude through the `mailcheap` MCP server. Newsletter slug: `gimmethesauce`. Public archive: https://gimmethesauce.mailcheap.ai/. Sender name: GimmeTheSauce (David, 21 November 2026: the brand, not his name), address `david@news.gimmethesauce.com`.
+The newsletter runs on MailCheap (Starter plan, 20,000 emails and 10,000 subscribers a month), driven from Claude through the `mailcheap` MCP server. Newsletter slug: `gimmethesauce`. Share link for signups: https://gimmethesauce.com/newsletter (`src/app/newsletter/page.tsx`: the form plus a shortened issue #1; the corner popup stays off that page). MailCheap's hosted subdomain returns 404, so never share it. Sender name: GimmeTheSauce (David, 21 November 2026: the brand, not his name), address `david@news.gimmethesauce.com`.
 
 ## Hard rule
 
