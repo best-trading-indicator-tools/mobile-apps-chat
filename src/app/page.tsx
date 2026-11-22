@@ -41,7 +41,7 @@ const HOME_FAQ = [
   },
   {
     question: "Can I use my existing AI subscription without an API key?",
-    answer: "Yes, if your plan includes a supported assistant. Sign in to Codex for ChatGPT, Claude Code for Claude, or Grok CLI for Grok, on your computer. Open gimmethesauce.com/connect, choose “Use your own AI” and pick your assistant. Run the command shown in Terminal and leave it open, then click Pair and approve the request in Terminal. Your plan’s usage limits apply.",
+    answer: "Yes, if your plan includes a supported assistant. Sign in to Codex for ChatGPT, Claude Code for Claude, or Grok CLI for Grok, on your computer. Open gimmethesauce.com/connect, choose “Use your AI plan” and pick your assistant. Follow the four steps: install and sign in to the assistant, run the Sauce Connect command in Terminal and leave it open, then click Pair and approve the request in Terminal. Your plan’s usage limits apply.",
     link: { href: "/connect#computer", label: "Connect your assistant" },
   },
   {

@@ -17,7 +17,7 @@ export function ConnectDemoVideo({ compact = false }: { compact?: boolean }) {
       <img src={POSTER} alt="" className="size-full object-cover" />
       <span className="absolute inset-0 m-auto flex size-8 items-center justify-center rounded-full sauce-bg transition-transform duration-200 group-hover:scale-110"><PlayIcon className="ml-0.5 size-4 fill-white" /></span>
     </span>
-    <span className="min-w-0"><span className="block text-sm font-medium text-text">Watch the 20-second demo</span><span className="mt-0.5 block text-xs text-muted">See the 3 steps done with Claude Code.</span></span>
+    <span className="min-w-0"><span className="block text-sm font-medium text-text">Watch the 20-second demo</span><span className="mt-0.5 block text-xs text-muted">See Claude Code paired from Terminal.</span></span>
   </button>;
   return <Player autoStart={compact} />;
 }

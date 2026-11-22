@@ -61,7 +61,7 @@ export function WorkspaceConnections() {
     </div>
     <Link className={styles.computer} href="/connect#computer">
       <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="3" width="15" height="11" rx="2" /><path d="M7 17h6m-3-3v3" /></svg>
-      Use your own AI inside Sauce <span aria-hidden="true">↗</span>
+      Use your AI plan inside Sauce <span aria-hidden="true">↗</span>
     </Link>
   </details>;
 }
