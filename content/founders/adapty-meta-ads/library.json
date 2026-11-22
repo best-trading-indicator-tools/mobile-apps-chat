@@ -418,6 +418,38 @@
         "demographics",
         "ad costs"
       ]
+    },
+    {
+      "id": "adapty-attribution-sales-deck-2026-11",
+      "url": "https://adapty.io/attribution/",
+      "title": "Adapty Attribution sales deck (November 2026): subscription ROAS per creative, predicted payback, qualified-trial and predicted-LTV signals, flows matched to the creative",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Adapty’s four-page sales deck for its Adapty Attribution product, supplied to Sauce on November 22, 2026, read in full; its claims match Adapty’s public attribution and case-study pages (adapty.io/attribution, adapty.io/case-studies/welmi). Vendor promotional material: every dashboard in it shows demo data, and customer results are self-reported. Pitch: find the ads that bring profitable subscribers with Meta, TikTok and Google Ads, in three steps. Measure: connect ad spend with trials, paying subscribers, renewals and revenue, and see subscription ROAS per campaign and per creative, to know which campaigns deserve more budget. Predict: “don’t wait 3 months”, a predicted-ROAS curve per campaign from an early cohort (actual to day 3, predicted to day 90 with a confidence band, a projected payback day), so a campaign is marked scale or cut while still running. Optimize: stop sending ad networks every trial and send qualified trials, those still not cancelled 24 hours after starting, and send a predicted LTV as the conversion value instead of the first payment (demo: $84.20 predicted against a $9.99 first payment); Adapty’s public page shows a funnel of 18% of installs starting a trial, 12% still active at 24 hours and 7% paying, and says networks should train on the trials that stick. Personalize: show each user the onboarding and paywall that match the ad network and creative that brought them (for example a weight-loss flow and a yearly plan with a 7-day trial for a TikTok weight-loss UGC creative). Setup: no new SDK for existing Adapty customers, spend and revenue in one dashboard, can run side by side with an existing MMP, one onboarding call, and an Attribution CLI to ask your own AI which campaigns to scale. Customer claims: Welmi (Health and Fitness) went from $60K to over $200K MRR in 3 months at half the attribution cost (the public case study dates it August to November 2025 and gives $0.04 per install with Adjust against $0.02 with Adapty at similar volume, a co-founder’s figures); Appsolut, $3M ARR, whose founder says all its paid traffic runs through Adapty Attribution and that one call set it up (not found on Adapty’s public pages). Limits: a sales deck, not a study; the MRR growth is not shown to be caused by the attribution change; predictions are forecasts, not realized revenue; the 24-hour cutoff is Adapty’s default, not a tested optimum for every app.",
+      "checkedAt": "2026-11-22",
+      "publishedAt": "2026-11-22",
+      "topics": [
+        "Adapty Attribution",
+        "attribution",
+        "subscription ROAS",
+        "ROAS per creative",
+        "predicted ROAS",
+        "payback prediction",
+        "qualified trial",
+        "trial cutoff",
+        "predicted LTV",
+        "conversion value",
+        "value optimization",
+        "ad network signals",
+        "Meta",
+        "TikTok",
+        "Google Ads",
+        "MMP",
+        "personalized onboarding by creative",
+        "Welmi",
+        "Appsolut",
+        "case study"
+      ]
     }
   ]
 }

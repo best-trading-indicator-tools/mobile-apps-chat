@@ -35,6 +35,7 @@ For campaign tests, define a primary payer/revenue metric, a meaningful budget a
 
 - Treat concentrated delivery as a reason to evaluate a portfolio of distinct creative hypotheses while measuring actual payer economics. The report defines a winner by spend, not profit; its 81% spend share is an observation, not a budget-allocation rule. Source: [Creative winners and spend concentration, page 11](https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=11).
 
+- Adapty’s attribution pitch is to send ad networks qualified trials, those still not cancelled 24 hours after starting, with a predicted LTV as the conversion value instead of the first payment, so networks train on the trials that stick. Check first that you have enough daily events for the narrower signal, and confirm predicted value against matured cohorts. This is vendor sales material with demo data; the 24-hour cutoff is a default, not a tested optimum for every app, and predicted LTV is a forecast, not realized revenue. [Adapty Attribution sales deck (November 2026): subscription ROAS per creative, predicted payback, qualified-trial and predicted-LTV signals, flows matched to the creative](https://adapty.io/attribution/)
 <!-- mentor-quality-baseline:end -->
 
 ## Overall Meta ads benchmarks

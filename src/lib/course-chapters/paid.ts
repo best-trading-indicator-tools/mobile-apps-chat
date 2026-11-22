@@ -104,6 +104,7 @@ export const chapters: Chapter[] = [
         p: [
           'Ad dashboards stop at clicks, installs and cost; what matters happens later, in the app. Airbridge illustrates it with invented example data: a discount ad at $0.70 per install brings 6 subscribers while a founder story ad at $2.10 per install brings 38, at about the same spend. Per subscriber that is roughly $356 against $56: the most expensive install was the cheapest subscriber [airbridge].',
           'The example is a vendor’s sales pitch, but the habit holds: rank ads and campaigns by cost per trial and cost per paying subscriber on matured cohorts, and keep spend per ad comparable before you judge [airbridge]. Hannah Parvaz anchors on the blended number: $200K of spend that brings 4K new payers is a $50 CAC, whatever each platform claims [hannah].',
+          'Matured cohorts are slow, so attribution tools now forecast them. Adapty’s sales material shows a predicted ROAS curve per campaign from its first days, with a confidence band and a projected payback day, to scale or cut a campaign while it still runs [adapty-attr]. Use a forecast like that to cut clear losers early, then confirm the winners on matured cohorts: a prediction is not revenue.',
         ],
         fig: { visual: '/research/airbridge-ad-truth/dashboard-vs-in-app-example.webp' },
       },
@@ -119,6 +120,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Check that purchases reach each platform, learn how far its reports usually drift, and judge ads on paying customers and blended CAC rather than on what a dashboard claims.',
     sources: {
+      'adapty-attr': doc('adapty-meta-ads', 'adapty-attribution-sales-deck-2026-11'),
       robby: d('robby-frank', 'My Stripe sales'),
       george: doc('george-lampropoulos', '479f5c8064aeff7b'),
       tracking: d('max-crakanthorp', 'My SaaS Google Ads trial conversion'),
@@ -173,6 +175,7 @@ export const chapters: Chapter[] = [
           'When trials are plentiful but noisy, Marcus Burke optimizes for trials still active after a cutoff. For one client 15% of cancellations happened within 10 minutes and 30% by hour 10, so those became the cutoffs. He also warns that paywall changes can shrink the signal: when the product team pushed users into the yearly trial, campaigns optimizing for weekly or monthly purchases lost data [signal].',
           'Custom signals come later. Gessica Bicego places sophisticated signal engineering after product-market fit and established spend, starting with trials or qualified trials [gsignal]. On November 6, 2026 Thomas Petit credited her for correcting him: without the basics and a strong creative pipeline, sophisticated signals will most likely make things worse [tsignal].',
           'If trials and direct purchases share one event, maximizing conversions counts them equally and can favor cheap, low-quality trials. Gessica’s proposed fix is a value signal that combines actual purchase proceeds with the expected proceeds of each trial, which needs calibration before you trust it [optimization].',
+          'Attribution tools now package both ideas. Adapty’s November 2026 sales material for its attribution product sends a trial to Meta, TikTok or Google only once it is still active 24 hours after starting, and passes a predicted lifetime value as the conversion value instead of the first payment. It is the vendor’s own description with demo data: the 24-hour cutoff is a default, not a tested optimum for your app, so check it against your own cancellation timing as Marcus Burke did [adapty-attr].',
         ],
         fig: { visual: '/research/gessica-meta-2026/mixed-event-value-signal.webp' },
       },
@@ -197,6 +200,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Benchmark against your own category, optimize for the deepest event you can feed about ten times a day, keep the account as simple as your budget, and test countries before moving money.',
     sources: {
+      'adapty-attr': doc('adapty-meta-ads', 'adapty-attribution-sales-deck-2026-11'),
       base: note('adapty-meta-q3-baseline'),
       cat: note('adapty-meta-q3-categories'),
       events: note('adapty-meta-q3-events'),

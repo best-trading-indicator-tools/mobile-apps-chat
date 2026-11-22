@@ -43345,6 +43345,44 @@ export const FOUNDERS: Founder[] = [
           "ad costs",
           "revenue"
         ]
+      },
+      {
+        "id": "adapty-attribution-sales-deck-2026-11",
+        "title": "Adapty Attribution sales deck (November 2026): subscription ROAS per creative, predicted payback, qualified-trial and predicted-LTV signals, flows matched to the creative",
+        "url": "https://adapty.io/attribution/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "Adapty Attribution",
+          "attribution",
+          "subscription ROAS",
+          "ROAS per creative",
+          "predicted ROAS",
+          "payback prediction",
+          "qualified trial",
+          "trial cutoff",
+          "predicted LTV",
+          "conversion value",
+          "value optimization",
+          "ad network signals",
+          "Meta",
+          "TikTok",
+          "Google Ads",
+          "MMP",
+          "personalized onboarding by creative",
+          "Welmi",
+          "Appsolut",
+          "case study",
+          "product",
+          "ads",
+          "revenue",
+          "onboarding",
+          "paywall",
+          "ugc",
+          "ai"
+        ]
       }
     ]
   },
