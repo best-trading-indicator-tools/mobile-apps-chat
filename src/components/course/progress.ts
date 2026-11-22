@@ -64,6 +64,10 @@ export function updateCourse(change: (p: CourseProgress) => CourseProgress) {
 /** The course map the client needs to work out locks: every step with its chapter ids, in order. */
 export type CourseMap = { id: string; n: number; short: string; title: string; chapters: { id: string; title: string }[] }[];
 
+// On localhost (`next dev`) every step and chapter is open, so the course can be read without taking the quizzes.
+// Production builds and tests keep the locks.
+const ALL_OPEN = process.env.NODE_ENV === 'development';
+
 export const chapterPassed = (p: CourseProgress, step: string, chapter: string) => !!p.quizzes[quizKey(step, chapter)]?.passed;
 export const stepFinished = (p: CourseProgress, map: CourseMap, step: string) => {
   const s = map.find(x => x.id === step);
@@ -75,7 +79,7 @@ export const stepFinished = (p: CourseProgress, map: CourseMap, step: string) =>
  */
 export const stepOpen = (p: CourseProgress, map: CourseMap, step: string) => {
   const i = map.findIndex(x => x.id === step);
-  if (i <= 0 || map.slice(0, i).every(s => stepFinished(p, map, s.id))) return true;
+  if (ALL_OPEN || i <= 0 || map.slice(0, i).every(s => stepFinished(p, map, s.id))) return true;
   return map.slice(i).some(s => s.chapters.some(c => chapterPassed(p, s.id, c.id)));
 };
 /**
@@ -84,6 +88,7 @@ export const stepOpen = (p: CourseProgress, map: CourseMap, step: string) => {
  */
 export const chapterOpen = (p: CourseProgress, map: CourseMap, step: string, chapter: string) => {
   const s = map.find(x => x.id === step);
+  if (ALL_OPEN) return true;
   if (!s || !stepOpen(p, map, step)) return false;
   const i = s.chapters.findIndex(c => c.id === chapter);
   return i <= 0 || s.chapters.slice(i - 1).some(c => chapterPassed(p, step, c.id));
