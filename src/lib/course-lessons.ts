@@ -12,7 +12,7 @@ export type LessonSource =
   /** A document from a mentor's indexed library (src/data/knowledge.generated.ts), by mentor slug and document id. */
   | { kind: 'doc'; mentor: string; id: string };
 export type DataId = 'ideas' | 'paywall-bench' | 'paywall-library' | 'onboarding' | 'duolingo' | 'retention' | 'hooks' | 'store';
-export type ChartId = 'ideas-receipts' | 'price-medians' | 'onboarding-dropoff' | 'onboarding-length' | 'duolingo-filmstrip' | 'paywall-gallery' | 'paywall-mix' | 'store-showcase' | 'hook-wall' | 'retention-curve' | 'first-session-flow';
+export type ChartId = 'ideas-receipts' | 'price-medians' | 'onboarding-dropoff' | 'onboarding-length' | 'duolingo-filmstrip' | 'paywall-gallery' | 'paywall-mix' | 'store-showcase' | 'hook-wall' | 'retention-curve' | 'first-session-flow' | 'ai-citations' | 'search-page';
 export type LessonFigure = { chart: ChartId } | { visual: string };
 export type LessonSection = { h: string; p: string[]; fig?: LessonFigure };
 export type Lesson = { intro: string; sections: LessonSection[]; takeaway: string; sources: Record<string, LessonSource> };

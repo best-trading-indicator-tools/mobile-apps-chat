@@ -219,6 +219,7 @@ a.course-receipt-row:hover .course-receipt-name{color:var(--text)}
 .course-hbars{padding:20px 20px 10px;display:grid;gap:12px}
 .course-hbar-row{display:grid;grid-template-columns:5rem 1fr 3.5rem;gap:12px;align-items:center;font-size:14px;color:var(--muted)}
 .course-hbar-row b{font:650 14px var(--font-mono);color:var(--text);text-align:right}
+.course-hbars.is-wide-label .course-hbar-row{grid-template-columns:9.5rem 1fr 2rem}
 .course-hbar{height:24px;background:#202227;border-radius:6px;overflow:hidden}
 .course-hbar span{display:block;height:100%;background:#6b4a3a;border-radius:6px;animation:course-bar .8s cubic-bezier(.2,.75,.2,1) both;transform-origin:left}
 .course-hbar span.is-key{background:var(--sauce)}

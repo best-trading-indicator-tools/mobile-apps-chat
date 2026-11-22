@@ -1,6 +1,6 @@
 import type { Chapter, DataId, LessonSource } from '../course-lessons';
 
-// Step "organic": get your first users without ads. Seven chapters, each ending on a quiz.
+// Step "organic": get your first users without ads. Eight chapters, each ending on a quiz.
 // Every number in a paragraph, a right answer or a `why` appears in a source that the same text cites.
 
 const d = (mentor: string, q: string): LessonSource => ({ kind: 'decision', mentor, q });
@@ -436,8 +436,8 @@ export const chapters: Chapter[] = [
 
   {
     id: 'reddit-x-launches',
-    title: 'Build in public: Reddit, X and launches',
-    summary: 'How to post your app on Reddit without being banned, how to write a launch post on X, and how to catch a traffic spike with a waitlist or preorder.',
+    title: 'Build in public: Reddit, X, LinkedIn and launches',
+    summary: 'How to post your app on Reddit without being banned, how to post as the founder on X and LinkedIn, how to write a launch post, and how to catch a traffic spike with a waitlist or preorder.',
     minutes: 9,
     intro: 'Communities and launch posts reach people short videos miss: people already discussing the problem, and builders who follow launches. Both punish anything that smells like a disguised ad, and both produce spikes that fade. Be open about what you built, show the real product and have somewhere to send the traffic [neves-disclose][touchgrass].',
     sections: [
@@ -479,6 +479,14 @@ export const chapters: Chapter[] = [
         fig: { visual: '/research/andrey-chernyshuk-launch-storyboards/aside-storyboard-snippets.webp' },
       },
       {
+        h: 'Post as the founder, on X and LinkedIn',
+        p: [
+          'A launch post travels further when people already know who is posting. Mubbu’s weekly mix for a small founder account is roughly a third authority posts (a specific result or proof), a third technical posts (step-by-step value) and a third story posts (the decisions and failures behind the product); he warns that technical posts alone are forgettable, because results are a commodity. Under 500 followers he spends much of his time replying and messaging people in his niche [mubbu-system].',
+          'To become the founder people think of first, he picks eight to ten core ideas and repeats them until people associate them with him, opens each post with the payoff rather than the setup, and plans next week from the posts people bookmarked [mubbu-quoted]. He tests ideas on X, then reuses the winners on LinkedIn after about 30 days [mubbu-system].',
+          'James Smith adds two rules from his own accounts. Post every video everywhere your buyers might be, LinkedIn included, and repost your proven ones about a month apart, because most followers never saw them [smith-everywhere]. And don’t expect followers to buy from promotional posts: only about 1-3% of an audience want to buy at any time, so solve problems in public and send people to a list you control, such as an email list or a waitlist [smith-email].',
+        ],
+      },
+      {
         h: 'Catch the spike, then keep it',
         p: [
           'An Nayal argues that starting UGC on launch day means launching to an empty chart. Start weeks before and send viewers to a waitlist, an iOS pre-order or Google Play pre-registration; one of his agency’s edtech clients reports 3M views and 20K pre-registrations before launch [nayal].',
@@ -487,7 +495,7 @@ export const chapters: Chapter[] = [
         ],
       },
     ],
-    takeaway: 'On Reddit, disclose, ask for testers and talk one to one; on X, lead with a true claim and judge by engagement per view; and have a waitlist or preorder page ready before the spike.',
+    takeaway: 'On Reddit, disclose, ask for testers and talk one to one; on X and LinkedIn, post as the founder and repeat a few ideas until they are yours; lead launch posts with a true claim and judge them by engagement per view; and have a waitlist or preorder page ready before the spike.',
     sources: {
       'neves-disclose': note('agenticmatt-reddit-disclose'), 'reddit-rules': d('reddit-app-marketer', 'This subreddit has no self-promotion rule'),
       'reddit-karma': d('reddit-app-marketer', 'My Reddit account is brand new'), 'neves-testers': note('agenticmatt-reddit-feedback-not-downloads'),
@@ -500,6 +508,8 @@ export const chapters: Chapter[] = [
       touchgrass: note('subscription-playbook-touch-grass-launch'), 'victor-hook': note('victor-guo-content-goals-hook-structure-execution-2026-11-17'),
       nayal: note('an-nayal-pre-launch-ugc-waitlist-2026-11-20'), roy: d('roy-lee', 'Our launch went viral'),
       'david-im': d('david-im', 'Our launches get attention'),
+      'mubbu-system': doc('mubbu', 'mubbu-150k-tiny-brand-2024'), 'mubbu-quoted': doc('mubbu', 'mubbu-most-quoted-founder-2026'),
+      'smith-everywhere': doc('james-smith', 'james-smith-post-everywhere-repost-2026'), 'smith-email': doc('james-smith', 'james-smith-dont-sell-on-social-2026'),
     },
     quiz: [
       { q: 'Matt Neves hid his app behind a question in a Reddit community. What happened?', options: ['It went viral', 'The post was removed and the top reply called it an ad', 'It brought many testers', 'Nothing at all'], answer: 1, why: 'The post was removed under the community’s self-promotion rule and the top reply was “So this is an ad”; say you built it instead [neves-disclose].' },
@@ -507,6 +517,89 @@ export const chapters: Chapter[] = [
       { q: 'Across the 100 most-viewed X launch videos of 2026, what was the median like rate?', options: ['0.073% likes per view', 'About 1% likes per view', 'About 5% likes per view', 'Exactly the same as on TikTok'], answer: 0, why: 'Sauce’s comparison found a median of 0.073% likes per view, with many top-ranked launches looking like bought reach; judge launches by engagement per view [ayman].' },
       { q: 'How should you contact Reddit users who discussed the problem your app solves?', options: ['A bulk message with your App Store link', 'A link shortener so you can track clicks', 'One personal message each, no link, and the link only after they ask', 'A daily follow-up until they reply'], answer: 2, why: 'Message only people who discussed the problem, one personal message each without a link, a few a day, and send the link only after they say yes [neves-dm].' },
       { q: 'Why does An Nayal start UGC before an app launches?', options: ['So viewers fill a waitlist or pre-registration and launch day is not empty', 'Because creators are cheaper before launch', 'To skip App Review', 'Because platforms boost unreleased apps'], answer: 0, why: 'Starting at launch means launching to an empty chart; videos before launch point viewers to a waitlist, pre-order or pre-registration [nayal].' },
+      { q: 'How does Mubbu split the posts of a small founder account?', options: ['Only product announcements', 'Roughly equal thirds of authority, technical and story posts', 'Only step-by-step technical threads', 'Only memes and trends'], answer: 1, why: 'He sorts posts into authority, technical and story in roughly equal shares, and warns that technical posts alone are forgettable [mubbu-system].' },
+    ],
+  },
+
+  {
+    id: 'search-and-ai-answers',
+    title: 'Get found on Google and in ChatGPT answers',
+    summary: 'Why people now ask Google and ChatGPT which app to pick, the few pages that win those answers, what makes a page worth citing, and how a new app gets in before its website has any authority.',
+    minutes: 10,
+    intro: 'Someone about to choose an app types “best calorie tracker app” into Google, or asks ChatGPT. That traffic is small next to TikTok, but it arrives at the moment of choice. Rob Hoffman, whose agency works on search for software companies, says buyers have moved to AI Overviews and assistants, which send less traffic that converts better. He quotes Ahrefs: AI search was about 0.5% of its traffic but 12.1% of its signups, a third-party figure he did not audit [hoffman-course]. His clients sell software and services, not consumer apps, so treat his method as a playbook to test, not a forecast for your app.',
+    sections: [
+      {
+        h: 'Who answers the question now',
+        p: [
+          'When someone asks Google a buying question, the AI Overview at the top often answers before any link. Ilias Ism counted the sources it cited for one software search: of twelve, only one was a product’s own homepage. The rest, as his post lists them, were six “best tools” lists, three YouTube tutorials, one Reddit thread and one LinkedIn post [ilias-citations]. It is one query, so read it as an illustration, not a rule.',
+          'The lesson for an app: your homepage alone is rarely the answer. You need to appear in the pages assistants already quote, and to publish pages good enough to be quoted yourself. Ilias treats being mentioned by an assistant, and described correctly, as a separate outcome from ranking in Google, earned with clear explanations and legitimate citations rather than keyword stuffing [ilias-mentions].',
+          'Reddit is part of this. A modest thread that answers every question fully, in the words people search with, can keep being found through Google and AI answers long after it stops getting upvotes [reddit-answer]. The previous chapter covers how to post there without being banned.',
+        ],
+        fig: { chart: 'ai-citations' },
+      },
+      {
+        h: 'Build the pages buyers read just before they choose',
+        p: [
+          'Rob’s biggest warning is against informational posts, the “what is” and “how to” articles that students and researchers read. He builds 5–20 pages for people about to decide: alternatives to a competitor, one competitor against another with you added as a third option, an honest review of a competitor, “best” plus a category or use case, and how to switch from a competitor [hoffman-course]. For an app, that reads “MyFitnessPal alternatives”, “Cal AI vs MyFitnessPal” or “best calorie tracker for vegans”, each on its own page.',
+          'Nobody searches for a new app’s name yet, so it borrows the demand of known competitors. Pick the ones whose users are frustrated by something you fix: the one- and two-star reviews you read in the idea step give you the angle [hoffman-rivals]. Rob’s rule for these pages is honesty: show real prices and limits, say where the competitor is the better choice, and state that the page is written by the app’s maker [hoffman-rivals][hoffman-teardown].',
+          'Every page should end inside your product. Noam Auerbach’s SEO pages at Enhancv, a résumé builder, carried one call to action, “use this template”, which opened the product already filled with the page’s example and skipped much of the onboarding; he reports up to about 40% more revenue, a self-reported figure [indig]. Jon Yongfook’s free tools brought his product search traffic and links, but visitors who need one free result may never subscribe, so follow them through to payment before you build more [yongfook].',
+        ],
+      },
+      {
+        h: 'What makes a page worth citing',
+        p: [
+          'Rob’s checklist comes from pages he says rank in Google and get cited by ChatGPT: answer the question within the first 40 words, use the questions people ask as subheadings, add a comparison table with exact prices and a “best for” line per option, name a real author linked to their LinkedIn or X, and show when the page was published and last updated [hoffman-steps][hoffman-teardown]. Close with five to eight short FAQs phrased the way people ask ChatGPT, and refresh the page regularly [hoffman-teardown].',
+          'The part AI cannot fake is information gain: something no other page has. Rob lists screenshots from actually using the products, your own anonymised usage data, quoted reviews with links and short studies with a stated method, and says a page that only summarises what already ranks gives Google no reason to rank it [hoffman-gain]. Ilias Ism lets AI draft, but only after a person picks the search intent and outlines the page, then adds real experience, screenshots and references and checks the facts [ilias-drafts].',
+          'eric, the solo founder of the gratitude app GraceUp, shows what happens otherwise. His AI blog published one article a day in 6 languages, about 150 on a new domain; after November 8 its daily Google impressions fell from 100-150 to 0-10, and three months brought 53 clicks [graceup]. These are one small app’s self-reported numbers, but they match Rob’s warning.',
+          'Last, make the page readable by machines. Keep prices, reviews and what the app does in the page’s text rather than loaded by a script, say plainly what the app is and who it is for, and check that your robots.txt lets in the assistants you want [hoffman-agents]. Ilias separates search crawlers from the ones that collect training data: a blanket block can stop assistants from fetching your page for a user and break link previews [ilias-bots].',
+        ],
+        fig: { chart: 'search-page' },
+      },
+      {
+        h: 'No authority yet: publish where answers already look',
+        p: [
+          'A new website takes weeks or months to rank for anything competitive [hoffman-buyers]. Meanwhile, Rob publishes the same answer on sites assistants already trust: a rewritten article on the company’s LinkedIn page, titled as the buyer’s question and reposted by the founder, and a simple YouTube video with the exact search as its title and accurate captions uploaded, because crawlers read transcripts [hoffman-borrow][hoffman-youtube].',
+          'He quotes a study, from a publisher he does not name, that gives YouTube about a 22% share of mentions in Google’s AI Overviews, and notes that many cited videos are stock footage with an AI voice, so a plain human video can beat them [hoffman-youtube]. For an app, that can be a screen recording of the app solving the exact problem in the title. The pages he says ranked within 24–48 hours are his own examples, not a forecast [hoffman-buyers].',
+          'Publish a few pages and improve them rather than many weak ones. Rob expects about three of five pieces to rank, and checks on day three what the pages above his have that his lack [hoffman-48].',
+        ],
+      },
+      {
+        h: 'Measure installs, not visits',
+        p: [
+          'Google Search Console shows which searches display and click your pages [hoffman-course]. For assistants, Ilias tracks a fixed set of buyer questions across several AI tools over time, recording whether you are mentioned, which competitors are, and which pages are cited. One question asked once proves little, because answers change with the wording, the model and the run [ilias-prompts].',
+          'Then follow the visitor to the result that pays. Rob expects 2–5% of visitors to bottom-of-funnel pages to start a free plan or trial for self-serve software, and reads less as a sign that the offer or the funnel is broken [hoffman-buyers]. His sources give no benchmark for apps, so set your own: count App Store taps, installs and trials from each page, and keep the pages that bring payers.',
+        ],
+      },
+    ],
+    takeaway: 'Build a handful of honest pages for the searches people make just before choosing an app, give each one something no other page has and one button into your app, publish the same answer on LinkedIn and YouTube while your site is new, and judge it by installs and payers, not visits.',
+    sources: {
+      'hoffman-course': doc('rob-hoffman', 'rob-hoffman-seo-ai-search-course-2026'),
+      'hoffman-buyers': doc('rob-hoffman', 'rob-hoffman-rank-google-buyers-2026'),
+      'hoffman-rivals': doc('rob-hoffman', 'rob-hoffman-competitor-keywords-2026'),
+      'hoffman-teardown': doc('rob-hoffman', 'rob-hoffman-alternatives-page-teardown-2026'),
+      'hoffman-steps': doc('rob-hoffman', 'rob-hoffman-ai-search-2026-steps'),
+      'hoffman-gain': doc('rob-hoffman', 'rob-hoffman-information-gain-guide-2026'),
+      'hoffman-agents': doc('rob-hoffman', 'rob-hoffman-meta-muse-agents-2026'),
+      'hoffman-48': doc('rob-hoffman', 'rob-hoffman-rank-48-hours-2026'),
+      'hoffman-youtube': doc('rob-hoffman', 'rob-hoffman-youtube-ai-citations-2026'),
+      'hoffman-borrow': d('rob-hoffman', 'Our website has low domain authority'),
+      'ilias-citations': doc('ilias-ism', 'ee508a30974af5f4'),
+      'ilias-mentions': doc('ilias-ism', 'b6143b98f38b01f6'),
+      'ilias-prompts': doc('ilias-ism', '947428831947dfb6'),
+      'ilias-drafts': doc('ilias-ism', '9233d2e848eac3d5'),
+      'ilias-bots': doc('ilias-ism', 'e4c1aa80613f9c50'),
+      'reddit-answer': d('reddit-app-marketer', 'My Reddit thread about my app only'),
+      indig: note('growth-gems-seo-for-app-companies'),
+      yongfook: doc('jon-yongfook', 'yongfook-free-tools'),
+      graceup: note('eric-cosulea-graceup-lab-notes-day-46-2026-11-21'),
+    },
+    quiz: [
+      { q: 'You launch a calorie tracker. Which page does Rob Hoffman’s method build first?', options: ['A long “what is a calorie deficit” guide', 'An honest “MyFitnessPal alternatives” page that includes your app', 'A homepage that repeats “calorie app” as often as possible', 'Fifty AI-written articles, one a day'], answer: 1, why: 'He skips informational posts and builds the pages buyers read just before choosing, starting with alternatives to a known competitor [hoffman-course][hoffman-rivals].' },
+      { q: 'In Ilias Ism’s count of what Google’s AI Overview cited for one buyer search, what made up the largest share?', options: ['Product homepages', 'News articles', '“Best tools” list articles', 'Wikipedia pages'], answer: 2, why: 'Six of the twelve citations were “best tools” lists; only one was a product homepage [ilias-citations].' },
+      { q: 'Why does a new app write pages about its competitors rather than about itself?', options: ['Nobody searches for a new app’s name yet, so it borrows known competitors’ demand', 'Google bans pages that name your own app', 'Pages about competitors don’t need to be honest', 'Pages about your own app never rank'], answer: 0, why: 'A new brand has no search volume for its own versus searches, so it attaches to a known competitor’s demand [hoffman-rivals].' },
+      { q: 'Which of these is information gain?', options: ['Rewording the top three results', 'Reordering points that already rank', 'Screenshots and data from actually using the apps you compare', 'An AI summary of other reviews'], answer: 2, why: 'Rob counts first-party data, screenshots from using the products, quoted reviews and short studies; paraphrasing and reordering what ranks do not count [hoffman-gain].' },
+      { q: 'What happened to GraceUp’s AI blog of one article a day?', options: ['It became the app’s best channel', 'Its daily Google impressions fell to almost nothing', 'ChatGPT cited it every day', 'It doubled installs'], answer: 1, why: 'eric reports daily impressions falling from 100-150 to 0-10 after November 8, and 53 clicks in three months [graceup].' },
+      { q: 'How do you check whether ChatGPT recommends your app?', options: ['Ask it once and screenshot the answer', 'Track the same buyer questions across several assistants over time', 'Count your website visits', 'Ask a friend to ask it'], answer: 1, why: 'Answers vary with wording, model and run, so Ilias tracks a fixed set of questions across several AI tools over time, recording mentions, competitors and cited pages [ilias-prompts].' },
     ],
   },
 

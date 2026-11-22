@@ -4,7 +4,7 @@ import { paywallGalleryData } from '@/lib/seo/paywall-library';
 import { ANATOMY, STAGE } from '@/lib/roast/app-store-showcase';
 import onboardingRef from '../../../content/research/onboarding-reference-2026-11.json';
 import retentionRef from '../../../content/research/retention-benchmarks.json';
-import { FirstSessionFlow, IdeaReceipts } from './CourseVisuals';
+import { FirstSessionFlow, IdeaReceipts, SearchPage } from './CourseVisuals';
 
 // Every chart reads the same data the cited source note points to; captions say what the numbers are.
 
@@ -149,6 +149,19 @@ function RetentionCurve() {
   </figure>;
 }
 
+// Ilias Ism's count of the sources Google's AI Overview cited for one buyer query, as listed in his
+// November 2026 X post (library document ilias-ism/ee508a30974af5f4). One query on one day: an illustration.
+const AI_CITATIONS: [string, number][] = [['“Best tools” lists', 6], ['YouTube videos', 3], ['Reddit thread', 1], ['LinkedIn post', 1], ['Product homepage', 1]];
+function AiCitations() {
+  const max = Math.max(...AI_CITATIONS.map(([, v]) => v));
+  return <figure className="course-visual course-chart">
+    <figcaption>What Google’s AI Overview cited for one buyer search, 12 sources</figcaption>
+    <div className="course-hbars is-wide-label">{AI_CITATIONS.map(([k, v], i) => <div key={k} className="course-hbar-row">
+      <span>{k}</span><span className="course-hbar"><span className={i === 0 ? 'is-key' : ''} style={{ width: `${(v / max) * 100}%` }} /></span><b>{v}</b>
+    </div>)}</div>
+  </figure>;
+}
+
 export function LessonFigure({ chart, visual }: { chart?: ChartId; visual?: string }) {
   if (visual) {
     const v = lessonVisual(visual);
@@ -170,6 +183,8 @@ export function LessonFigure({ chart, visual }: { chart?: ChartId; visual?: stri
     case 'store-showcase': return <StoreShowcase />;
     case 'hook-wall': return <HookWall />;
     case 'retention-curve': return <RetentionCurve />;
+    case 'ai-citations': return <AiCitations />;
+    case 'search-page': return <SearchPage />;
     default: return null;
   }
 }

@@ -31,6 +31,22 @@ export function FirstSessionFlow({ compact = false }: { compact?: boolean }) {
   </figure>;
 }
 
+/** The parts of a page buyers, Google and AI assistants can use, top to bottom, ending in the app. */
+export function SearchPage() {
+  const parts = [
+    { k: 'The buyer’s question as the title', d: '“Best calorie tracker app for vegans”, with the author and the date it was last updated.' },
+    { k: 'The answer first', d: 'A short, direct answer at the top, before any introduction.' },
+    { k: 'A comparison table', d: 'Real prices, trial, limits and a “best for” line for every app, yours included and labelled as yours.' },
+    { k: 'Something only you have', d: 'Screenshots from using each app, your own numbers, quoted reviews.' },
+    { k: 'Questions as people ask them', d: 'Short answers to what buyers type into ChatGPT.' },
+    { k: 'One button into your app', d: 'The App Store page, or the app already open on the page’s example.' },
+  ];
+  return <figure className="course-visual course-flow">
+    <figcaption>A page that answers a buyer’s search, top to bottom</figcaption>
+    <ol>{parts.map((n, i) => <li key={n.k} className={i === parts.length - 1 ? 'is-key' : ''}><strong>{n.k}</strong><span>{n.d}</span></li>)}</ol>
+  </figure>;
+}
+
 /** The step's main tool, with its own art, as the thing to do now. */
 export function ToolVisual({ tool }: { tool: GrowthTool }) {
   return <Link href={`/tools/${tool.slug}`} className="course-visual course-tool">

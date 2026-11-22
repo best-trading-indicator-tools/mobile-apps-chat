@@ -211,6 +211,13 @@ export const chapters: Chapter[] = [
         fig: { visual: '/research/podcast-visuals/joseph-content-market-fit.webp' },
       },
       {
+        h: 'Or start building your own audience now',
+        p: [
+          'Borrowing an audience is faster; building your own as the founder compounds, but slowly. James Smith started posting daily on Facebook in April 2014 and, two years later, had about three thousand followers and no online clients; the growth came after that, and he says nobody skips the years of repetitions. His rule is to pay in a little every day, about 45 minutes, and to start an email list early, because email is a channel you control [smith-slow].',
+          'Mubbu treats X as the place to test ideas, then moves the winners to LinkedIn after about 30 days, and on to YouTube and email [mubbu-system]. For an app founder, that means posting what you learn while you build, so the people who share the problem already know you on launch day. The organic step shows how to write those posts.',
+        ],
+      },
+      {
         h: 'Plan the channel with the product',
         p: [
           'Practitioners collected by Growth Gems agree that you prove the product before you spend, and add that the channel must be planned from the start. Gabe Kwakyi warns that pushing marketing money into a weak product kills it faster. Jack Shukman says The Way focused on product first and only started growth work after three or four months of strong feedback and retention. Another speaker adds that finding cheap, scalable installs is part of product-market fit and should be thought through from the start [gems-product].',
@@ -239,6 +246,8 @@ export const chapters: Chapter[] = [
       'am-idea': note('appmafia-1-0-1-idea-vs-execution'),
       'ep-niche': note('ep-signal-monetization-offers--which-niche-should-i-pick-to-actually-make-money-in-2026'),
       'anada-int': doc('anada-lakra', '2b2ee8bd0826d679'),
+      'smith-slow': doc('james-smith', 'james-smith-first-2k-month-2026'),
+      'mubbu-system': doc('mubbu', 'mubbu-150k-tiny-brand-2024'),
     },
     quiz: [
       {
@@ -270,6 +279,12 @@ export const chapters: Chapter[] = [
         options: ['It fixes the product through feedback', 'It kills the product faster', 'It always pays back within a year', 'It has no effect either way'],
         answer: 1,
         why: 'He warns that pushing marketing money into a weak product kills it faster, while a product with good conversion, retention and ratings scales [gems-product].',
+      },
+      {
+        q: 'James Smith posted daily on Facebook from April 2014. Where was he two years later?',
+        options: ['A full-time online business', 'About three thousand followers and no online clients', 'A million followers', 'A book deal'],
+        answer: 1,
+        why: 'He shows about three thousand followers and zero online clients two years after he started; the growth came later, so start early and keep posting [smith-slow].',
       },
     ],
   },
@@ -382,7 +397,7 @@ export const chapters: Chapter[] = [
   {
     id: 'first-version',
     title: 'Scope a first version you can ship in days',
-    summary: 'One painful job, one feature that carries your marketing, a structure borrowed from apps that earn, and a finish people will pay for.',
+    summary: 'One painful job, one feature that carries your marketing, the measurements to ship with it, a structure borrowed from apps that earn, and a finish people will pay for.',
     minutes: 7,
     intro: 'Your first version has one job: to put the core promise in front of real users fast enough that you learn before your motivation or money runs out. Founders in the Sauce library disagree on details, but they converge on the same shape: one feature, built in days, that actually works and looks worth paying for.',
     sections: [
@@ -400,6 +415,14 @@ export const chapters: Chapter[] = [
           'Alex Slater builds the bare core feature in two or three days, adds a simple onboarding and launches, instead of polishing for months without users. He sets early goals by downloads (1, 10, 100) rather than revenue [slater-mvp].',
           'He also draws a line: do not release something that does not actually work, or paying users feel scammed and leave bad reviews [slater-mvp]. Luis von Ahn’s version of the same balance: pick one small user outcome, make that path work well, and ship a test with a clear success measure before adding scope [luis].',
           'Anada Lakra adds that launching an imperfect first version is how you learn from real users, and that product-market fit is gradual, shown by both revenue and usage, not by your own familiarity with the problem [anada-pmf].',
+        ],
+      },
+      {
+        h: 'Ship it with its measurements',
+        p: [
+          'Tracking belongs in the first version, not in a later project: every step after this one, from your first downloads to the paywall and retention, asks you to read numbers. David Attias tracked each screen of STOPPR’s roughly 40-screen onboarding in Mixpanel, so he could see where people left, and added a referral-code screen to tell which influencer brought each sale [david-stoppr].',
+          'Product analytics tells you where people go and where they stop. Alex Slater uses PostHog to chart campaign views against signups, and daily signup cohorts against the revenue they bring later, because a cohort that loses money today can turn profitable as it keeps paying [slater-cohorts]. Mixpanel and PostHog do the same core job: pick one, and from day one send the same few events: install, each onboarding screen, the first real result, paywall shown, trial started and purchase.',
+          'Subscriptions need their own source of truth, because trials, renewals, refunds and cancellations happen in the store, not in your app. David uses Adapty for this. In his October 30, 2026 live he described it as free up to $5K of monthly revenue, then 1%, with web attribution, analytics, refund handling and A/B tests, useful once you have a few hundred trials a day [david-flow]. Prices change, so check its current pricing before you plan around that figure.',
         ],
       },
       {
@@ -429,6 +452,8 @@ export const chapters: Chapter[] = [
     sources: {
       'david-mvp': doc('david-attias', 'live-2026-10-30-four-hour-mvp'),
       'david-flow': doc('david-attias', 'live-2026-10-30-copy-flowbuilder-asc'),
+      'david-stoppr': doc('david-attias', 'f5e5ce6768e5782c'),
+      'slater-cohorts': doc('alex-slater', 'slater-blueprint-ops-finance'),
       'david-copy': d('david-attias', 'I want to clone a successful app'),
       'lino-d': d('lino-leighton', 'How should I choose the first feature'),
       lino: doc('lino-leighton', 'f96b78ae6d456203'),
@@ -468,10 +493,10 @@ export const chapters: Chapter[] = [
         why: 'He reports copied winners such as a trial-reminder paywall and a trial toggle did not work at Loóna or Flo: borrow the idea, not the solution [flo].',
       },
       {
-        q: 'How does Alex Slater set his early goals?',
-        options: ['By downloads, such as 1, 10, then 100', 'By monthly revenue', 'By number of features', 'By follower count'],
-        answer: 0,
-        why: 'He sets early goals by downloads (1, 10, 100…) rather than revenue [slater-mvp].',
+        q: 'What should a first version already send to your analytics?',
+        options: ['Nothing until the app has real traction', 'Only the number of downloads', 'A few events from day one: each onboarding screen, the first result, paywall shown, trial and purchase', 'Every tap, without deciding what to read'],
+        answer: 2,
+        why: 'David tracked each onboarding screen of STOPPR in Mixpanel, and Alex Slater follows signup cohorts to the revenue they bring in PostHog: decide a few events and send them from day one [david-stoppr][slater-cohorts].',
       },
       {
         q: 'What does David Attias leave out of a first version?',
