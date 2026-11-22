@@ -4,6 +4,7 @@ import { datafastSite, isDatafastHost } from './lib/datafast';
 import calendar from './data/blog-calendar.generated.json';
 import { publicationDay } from './lib/blog-calendar';
 import { isReleasedToolPath } from './lib/tool-calendar';
+import newsletter from '../content/newsletter/issues.json';
 
 export function proxy(request: NextRequest, event: NextFetchEvent) {
   const { hostname, origin, pathname } = request.nextUrl;
@@ -37,6 +38,13 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
         status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex' },
       });
     }
+  }
+  // A newsletter issue is public from its send time; before that (or for unknown numbers) answer 404 here,
+  // since a page-level notFound() would stream a 200 shell.
+  const issue = /^\/newsletter\/([^/]+)\/?$/.exec(pathname);
+  if (issue && !newsletter.issues.some(item => String(item.number) === issue[1] && item.sentAt && Date.parse(item.sentAt) <= Date.now())) {
+    const body = '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Issue unavailable · GimmeTheSauce</title><main style="max-width:42rem;margin:12vh auto;padding:1.5rem;font:1.15rem/1.6 system-ui"><h1>Issue unavailable</h1><a href="/newsletter" style="color:#ff964a">See past issues and subscribe →</a></main></html>';
+    return new NextResponse(body, { status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex' } });
   }
   return NextResponse.next();
 }

@@ -2,7 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import archive from '../content/newsletter/issues.json';
+import { NextRequest } from 'next/server';
 import { issueWebHtml, sentIssues } from '../src/lib/newsletter-issues';
+import { proxy } from '../src/proxy';
 
 const file = (number: number) => `content/newsletter/issues/${String(number).padStart(3, '0')}.html`;
 
@@ -33,4 +35,16 @@ test('every archived issue has a safe body that links only to GimmeTheSauce', ()
     for (const [, href] of html.matchAll(/href="([^"]*)"/g)) assert.match(href, /^\//, `issue ${issue.number} links off-site: ${href}`);
     assert.doesNotMatch(html, /darkugc|revenuecat/i);
   }
+});
+
+test('unsent or unknown issue URLs get a real 404 before Next streams a page', () => {
+  const visit = (path: string) => proxy(new NextRequest('https://localhost' + path), { waitUntil() {} } as never);
+  const unsent = archive.issues.filter(issue => !sentIssues().some(sent => sent.number === issue.number));
+  for (const path of ['/newsletter/999', '/newsletter/abc', ...unsent.map(issue => '/newsletter/' + issue.number)]) {
+    const response = visit(path);
+    assert.equal(response.status, 404, path);
+    assert.equal(response.headers.get('cache-control'), 'private, no-store');
+  }
+  for (const issue of sentIssues()) assert.equal(visit('/newsletter/' + issue.number).headers.get('x-middleware-next'), '1');
+  assert.equal(visit('/newsletter').headers.get('x-middleware-next'), '1');
 });
