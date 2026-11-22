@@ -17,7 +17,7 @@ export function ConnectDemoVideo({ compact = false }: { compact?: boolean }) {
       <img src={POSTER} alt="" className="size-full object-cover" />
       <span className="absolute inset-0 m-auto flex size-8 items-center justify-center rounded-full sauce-bg transition-transform duration-200 group-hover:scale-110"><PlayIcon className="ml-0.5 size-4 fill-white" /></span>
     </span>
-    <span className="min-w-0"><span className="block text-sm font-medium text-text">Watch the 20-second demo</span><span className="mt-0.5 block text-xs text-muted">See Claude Code paired from Terminal.</span></span>
+    <span className="min-w-0"><span className="block text-sm font-medium text-text">Watch the 23-second demo</span><span className="mt-0.5 block text-xs text-muted">See Claude Code paired from Terminal.</span></span>
   </button>;
   return <Player autoStart={compact} />;
 }
@@ -41,7 +41,7 @@ function Player({ autoStart }: { autoStart: boolean }) {
         <svg aria-hidden viewBox="0 0 16 16" className="size-4 fill-sauce"><path d="M2 3.5A1.5 1.5 0 0 1 3.5 2h9A1.5 1.5 0 0 1 14 3.5v9a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 12.5v-9Zm4.5 1.8v5.4c0 .4.4.6.7.4l4.2-2.7a.5.5 0 0 0 0-.8L7.2 4.9a.5.5 0 0 0-.7.4Z" /></svg>
         Demo video
       </span>
-      <span className="font-mono text-[11px] uppercase tracking-wider text-dim">0:20 · Claude Code</span>
+      <span className="font-mono text-[11px] uppercase tracking-wider text-dim">0:23 · Claude Code</span>
     </figcaption>
     <div className="relative bg-black">
       <video ref={video} className="block aspect-[4/5] w-full" src={SRC} poster={POSTER}
@@ -54,7 +54,7 @@ function Player({ autoStart }: { autoStart: boolean }) {
             ? <svg aria-hidden viewBox="0 0 24 24" className="size-8 fill-none stroke-white stroke-[2.4]"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5" strokeLinecap="round" strokeLinejoin="round" /></svg>
             : <PlayIcon className="ml-1 size-8 fill-white" />}
         </span>
-        <span className="rounded-full border border-line-strong bg-bg px-4 py-2 text-sm font-medium text-text">{state === 'ended' ? 'Watch again' : 'Watch the 20-second demo'}</span>
+        <span className="rounded-full border border-line-strong bg-bg px-4 py-2 text-sm font-medium text-text">{state === 'ended' ? 'Watch again' : 'Watch the 23-second demo'}</span>
       </button>}
     </div>
     <div aria-hidden className="h-1 bg-bg"><div className="h-full sauce-bg" style={{ width: `${(progress * 100).toFixed(1)}%` }} /></div>
