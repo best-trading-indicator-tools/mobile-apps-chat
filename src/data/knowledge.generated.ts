@@ -12279,6 +12279,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "paid ads",
         "fitness apps"
       ]
+    },
+    {
+      "id": "e9c9460d4000f8e0",
+      "url": "https://x.com/MaxHirsch13/status/2124143088725885362",
+      "title": "Max Hirsch: cap what a UGC creator earns per video at $500 (retainer, CPM and bonuses together)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Hirsch asks app founders to cap the CPM pay of their UGC creators. He says he had just talked to an app founder who paid a creator $5,000 for one video, and gives his ceiling: \"$500 is the absolute MOST a creator should make for a video between retainer, cpm, and bonuses\". Practical reading: write a per-video maximum into every creator deal so one viral video cannot produce an open-ended bill. He gives no data behind the $500 figure, no view count for the $5,000 video and no return on it, so this is his rule of thumb as an app founder who pays creators, not a measured benchmark. Other operators in the shared library use lower caps: Michael Dawn opens a clipping campaign at $2 per 1,000 views with a $200 cap per video, then drops to $1 and $100 (https://x.com/michaelonx_/status/2122225408963928095); Andrew Shin describes base deals of $50 per video plus $2-3 CPM and a target under $4 CPM (https://x.com/andrewcshin7/status/2122768141805932621). These fit under Max's ceiling; no conflict found. Earlier, on Sept 29, 2026, Max mocked \"$100 retainer videos\" and preferred founder-led UGC (https://x.com/MaxHirsch13/status/2104927896699543864); that is about who films, not about pay caps.\nCoverage: Full post text read via FxTwitter on 2026-11-22 (text only, no thread, no media). Limits: Opinion with one second-hand anecdote; the $5,000 payment is another founder's, unverified. No category, country or view-volume context for the $500 cap.",
+      "checkedAt": "2026-11-22",
+      "publishedAt": "2026-11-21",
+      "topics": [
+        "ugc creators",
+        "creator pay",
+        "cpm cap",
+        "retainer",
+        "creator bonuses",
+        "creator program",
+        "app marketing"
+      ]
     }
   ],
   "adapty": [],
@@ -35372,6 +35391,37 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "At 3:47 Jack discusses reliability. At 4:54 he recommends practising a specific craft on a schedule. At 6:32 he frames networking as getting to know people. At 14:10 he describes asking enough questions to understand a buyer's problem before offering a solution.",
       "publishedAt": "2026-05-11",
       "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "jack-cool-brand-2026",
+      "title": "Jack’s storytelling, world-building and posting schedule for a memorable personal brand (2026)",
+      "url": "https://www.youtube.com/watch?v=RuVi_2jgMAc",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "personal brand",
+        "storytelling",
+        "story structure",
+        "hook",
+        "conflict",
+        "educational content",
+        "point of view",
+        "recurring segments",
+        "world building",
+        "music",
+        "aesthetic",
+        "visual identity",
+        "character design",
+        "posting schedule",
+        "content mix",
+        "Instagram stories",
+        "carousels",
+        "YouTube"
+      ],
+      "summary": "At 0:22–1:45 Jack says people care about the story and how you help them before they care about you, and that story needs conflict, so start documenting before you have the result. At 1:45–2:20 he separates the macro story (the whole brand as your transformation over time) from micro stories (one challenge per video). At 2:37–4:51 he gives a video structure: why should I care (hook), who you are, what you want, what stands in the way, a struggle that gets worse, the defining moment, the transformation and the payoff. At 5:05–6:27 he recommends filming as much of an ordinary day as you can and finding the story afterwards, filling gaps with voiceover and short pieces to camera. At 7:34–8:43 his teaching structure is a promise, proof, then a plan in which every step carries your own short story before the lesson: if someone else could read your script and it still made sense, it is too generic. At 8:45–11:17 he builds taste through music (listen to about 100 tracks and tag each with one emotion, then score videos with that library) and an aesthetic copied from references and made your own. At 11:20–12:58 he recommends turning three or four things already in your life into recurring segments, phrases or characters that viewers come back for, citing Casey Neistat and Logan Paul. At 12:58–15:30 he says personal transformation is the source of content and that you should state your real point of view, accepting that some people will dislike it, because a smaller loyal audience is worth more than a large indifferent one. At 15:33–16:51 he recommends three YouTube videos a week, one reel a day, one carousel a week and four to ten stories a day, split about 25% lifestyle, 25% viral concepts with your own spin, 25% opinions and 25% education. His 100 million views and 600,000 views per whiteboard video are self-reported. The closing promotion for his free course and coaching (16:51 onward) was not used as evidence.",
+      "publishedAt": "2026-11-21",
+      "checkedAt": "2026-11-22",
+      "principle": true
     },
     {
       "id": "jack-channel",

@@ -14903,6 +14903,26 @@ export const FOUNDERS: Founder[] = [
           "hiring",
           "ugc"
         ]
+      },
+      {
+        "id": "e9c9460d4000f8e0",
+        "title": "Max Hirsch: cap what a UGC creator earns per video at $500 (retainer, CPM and bonuses together)",
+        "url": "https://x.com/MaxHirsch13/status/2124143088725885362",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-11-21",
+        "topics": [
+          "ugc creators",
+          "creator pay",
+          "cpm cap",
+          "retainer",
+          "creator bonuses",
+          "creator program",
+          "app marketing",
+          "ugc",
+          "creator"
+        ]
       }
     ]
   },
@@ -44277,7 +44297,8 @@ export const FOUNDERS: Founder[] = [
       "How do I turn a small audience into my first paying customers?",
       "I work 12-hour days on my startup and I’m burning out. How would you redesign my week?",
       "How should I set goals for the rest of the year without burning out?",
-      "What could I post every day about building my app when nothing exciting is happening?"
+      "What could I post every day about building my app when nothing exciting is happening?",
+      "My founder content feels generic. How do I make my brand something people actually remember?"
     ],
     "sources": [
       {
@@ -44378,6 +44399,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Jack’s skill stack: agency, craft, marketing and sales (2026)",
         "url": "https://www.youtube.com/watch?v=tctAFUSpmUU",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s storytelling, world-building and posting schedule for a memorable personal brand (2026)",
+        "url": "https://www.youtube.com/watch?v=RuVi_2jgMAc",
         "type": "youtube"
       },
       {
@@ -44754,6 +44780,36 @@ export const FOUNDERS: Founder[] = [
           "marketing",
           "sales",
           "AI and personal brand"
+        ]
+      },
+      {
+        "id": "jack-cool-brand-2026",
+        "title": "Jack’s storytelling, world-building and posting schedule for a memorable personal brand (2026)",
+        "url": "https://www.youtube.com/watch?v=RuVi_2jgMAc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-22",
+        "publishedAt": "2026-11-21",
+        "topics": [
+          "personal brand",
+          "storytelling",
+          "story structure",
+          "hook",
+          "conflict",
+          "educational content",
+          "point of view",
+          "recurring segments",
+          "world building",
+          "music",
+          "aesthetic",
+          "visual identity",
+          "character design",
+          "posting schedule",
+          "content mix",
+          "Instagram stories",
+          "carousels",
+          "YouTube",
+          "brand"
         ]
       },
       {

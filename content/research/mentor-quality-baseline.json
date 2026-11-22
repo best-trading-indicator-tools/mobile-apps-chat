@@ -8796,10 +8796,10 @@
     {
       "slug": "jack-hopkins",
       "reviewedAt": "2026-11-07",
-      "reviewBasis": "Read the YouTube automatic captions of 20 Jack Hopkins videos (March 2023 to September 2026) on personal branding, content production, offers, productivity and life planning. Promotional segments for his paid programs and sections on dating, health and supplements were not used as evidence.",
+      "reviewBasis": "Read the YouTube automatic captions of 21 Jack Hopkins videos (March 2023 to November 2026) on personal branding, content production, offers, productivity and life planning. Promotional segments for his paid programs and sections on dating, health and supplements were not used as evidence.",
       "gaps": [
         "Income and audience figures come from his own videos; no independent financial or analytics records were checked.",
-        "Only 20 of about 430 long-form uploads were reviewed; podcasts, Instagram posts and paid course material were not.",
+        "Only 21 of about 430 long-form uploads were reviewed; podcasts, Instagram posts and paid course material were not.",
         "Automatic captions can mishear names and numbers, so notes paraphrase rather than quote.",
         "His examples come from a coaching and info-product business; transfer to app or SaaS acquisition is untested."
       ],
@@ -8843,6 +8843,14 @@
           "answerBoundary": "Jack describes this as his own way of avoiding boom and bust cycles. The figures he uses in the video are illustrations, not a forecast.",
           "sourceUrl": "https://www.youtube.com/watch?v=ypoc7rtNTuQ",
           "sourceTitle": "Jack’s method for planning the rest of the year (2026)"
+        },
+        {
+          "sourceId": "jack-cool-brand-2026",
+          "question": "My founder content feels generic. How do I make my brand something people actually remember?",
+          "guidance": "Tell each video as a story: why the viewer should care, who you are, what you want, what stands in the way and what changed. When you teach, tell how you learned each lesson so nobody else could post your script. State your real opinion, and turn three or four recurring things from your work into segments people come back for.",
+          "answerBoundary": "This is Jack’s creator method from a coaching and info-product business. His view counts are self-reported, and his posting schedule is a recommendation, not a tested minimum for an app or SaaS founder.",
+          "sourceUrl": "https://www.youtube.com/watch?v=RuVi_2jgMAc",
+          "sourceTitle": "Jack’s storytelling, world-building and posting schedule for a memorable personal brand (2026)"
         }
       ],
       "supplementalEvidence": [

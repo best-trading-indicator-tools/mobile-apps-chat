@@ -227,6 +227,7 @@ export const chapters: Chapter[] = [
           'If you have no creators yet, start with yourself. Zach Rance’s low-effort format: talk to the front camera for about 45 seconds, put a text hook above your head and auto captions below your chin, and post. The low effort is in production, not in the idea: the topic must be one people care about, the script simple and the opinion clear [zach-yap].',
           'What you talk about matters more than polish. Martin Wang logged one creator’s 100 most recent Reels: the 48 that described a recognizable type of person took 95.4% of the views, while tips and pep talks barely registered. He says the format suits a person talking to camera, not product, shop or faceless accounts [martin-mirror].',
           'Max Hirsch made his first creatives himself because he could not afford an agency, studied how people watched them, then scaled the winners. Filming the first videos yourself teaches you what to brief creators on later [max].',
+          'Make it something only you could post. Jack Hopkins’ test: if someone else could read your script and it still made sense, it is too generic. Tell each video as a story (why the viewer should care, what you want, what stands in the way, what changed), say how you learned each lesson before giving it, state your real opinion and turn three or four recurring things from your work into segments people come back for. His method comes from a coaching business and his view counts are self-reported, so treat it as a way to write, not a reach forecast [jack-story].',
         ],
         fig: { visual: '/research/martin-wang-creative-mode/pillars-share-of-reels-vs-views.webp' },
       },
@@ -254,7 +255,7 @@ export const chapters: Chapter[] = [
       'zach-yap': note('zach-rance-low-effort-yap-format-text-hook-captions'), 'martin-mirror': note('martin-wang-videos-about-a-type-of-person-mirror-content'),
       max: d('max-hirsch', 'I cannot afford a creator agency'), 'martin-copy': note('martin-wang-copy-the-reason-a-format-went-viral'),
       'ig-original': note('instagram-originality-recommendations-visuals-2024-2026'), 'attias-generic': d('david-attias', 'Should I produce hundreds of cheap generic AI'),
-      'hector-ai': note('hector-serrano-ai-final-creative'),
+      'hector-ai': note('hector-serrano-ai-final-creative'), 'jack-story': d('jack-hopkins', 'My founder content feels generic'),
     },
     quiz: [
       { q: 'Which format does Daniel Kwon still call the highest-expected-value place to start?', options: ['Faceless slideshow', 'Animated explainer', 'Talking head', 'Screen recording with music'], answer: 2, why: 'He says talking head is still the highest-EV format, so start there [kwon-screen].' },
