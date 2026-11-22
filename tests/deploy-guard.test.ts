@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { knowledgeOwned, knowledgePaths, leaveToKnowledgeIndex } from '../scripts/deploy-guard.mjs';
+import { knowledgeOwned, knowledgePaths, leaveToKnowledgeIndex, neutralOnly } from '../scripts/deploy-guard.mjs';
 
 test('push deploys leave knowledge-only pushes to the scheduled index and deploy everything else', () => {
   const paths = knowledgePaths(readFileSync('scripts/knowledge-paths.json', 'utf8'));
@@ -20,6 +20,14 @@ test('push deploys leave knowledge-only pushes to the scheduled index and deploy
   // Unreadable path lists never block a deploy.
   assert.deepEqual(knowledgePaths('not json'), []);
   assert.equal(leaveToKnowledgeIndex(['content/founders/x/persona.md'], []), false);
+});
+
+test('only docs and tests count as a change that never deploys', () => {
+  assert.equal(neutralOnly(['docs/editorial-performance.md']), true);
+  assert.equal(neutralOnly(['docs/a.md', 'tests/b.test.ts', 'README.md', 'AGENTS.md']), true);
+  assert.equal(neutralOnly(['docs/a.md', 'src/app/page.tsx']), false);
+  assert.equal(neutralOnly(['content/founders/x/persona.md']), false);
+  assert.equal(neutralOnly([]), false);
 });
 
 test('the knowledge path list matches the derived files the index commits', () => {

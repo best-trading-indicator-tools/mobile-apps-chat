@@ -24,6 +24,7 @@ function fixture(t: TestContext, scenario = '') {
     VERCEL_TOKEN: 'test-deployment-secret', VERCEL_PROJECT_ID: 'test-project', VERCEL_ORG_ID: 'test-org',
     TEST_SCENARIO: scenario, TEST_CALLS: calls, TEST_REAL_GIT: realGit, TEST_SEED: seed,
     TEST_ADVANCE: join(root, 'advance.cjs'),
+    TEST_ADVANCE_FILE: scenario.endsWith('-docs') ? 'docs/daily-review.md' : '',
   };
   const git = (cwd: string, ...args: string[]) => execFileSync(realGit, args, { cwd, env, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
   mkdirSync(seed); mkdirSync(bin);
@@ -43,8 +44,10 @@ function fixture(t: TestContext, scenario = '') {
     const { writeFileSync } = require('node:fs');
     const { execFileSync } = require('node:child_process');
     const git = (...args) => execFileSync(process.env.TEST_REAL_GIT, args, { cwd: process.env.TEST_SEED, stdio: 'pipe' });
-    writeFileSync(process.env.TEST_SEED + '/newer.txt', 'Newer main revision');
-    git('add', 'newer.txt'); git('commit', '-m', 'Concurrent main update'); git('push', 'origin', 'main');
+    const file = process.env.TEST_ADVANCE_FILE || 'newer.txt';
+    require('node:fs').mkdirSync(require('node:path').dirname(process.env.TEST_SEED + '/' + file), { recursive: true });
+    writeFileSync(process.env.TEST_SEED + '/' + file, 'Newer main revision');
+    git('add', file); git('commit', '-m', 'Concurrent main update'); git('push', 'origin', 'main');
   `);
   writeFileSync(join(bin, 'git'), `#!/usr/bin/env node
     const { spawnSync, execFileSync } = require('node:child_process');
@@ -63,7 +66,7 @@ function fixture(t: TestContext, scenario = '') {
     if (process.env.TEST_SCENARIO === 'deploy-failure') {
       console.error('Deployment rejected ' + process.env.VERCEL_TOKEN); process.exit(1);
     }
-    if (process.env.TEST_SCENARIO === 'deploy-race') execFileSync(process.execPath, [process.env.TEST_ADVANCE]);
+    if (process.env.TEST_SCENARIO === 'deploy-race' || process.env.TEST_SCENARIO === 'deploy-race-docs') execFileSync(process.execPath, [process.env.TEST_ADVANCE]);
     console.log(JSON.stringify({ id: 'test-deployment', url: 'https://test-deployment.vercel.app', readyState: 'READY' }));
   `, { mode: 0o755 });
   const network = join(root, 'network.mjs');
@@ -114,6 +117,23 @@ test('a newer main during deployment prevents promotion and reports supersession
   assert.equal(f.calls(), 'deploy\n');
   assert.equal(f.output(), 'status=superseded\npublished=false\n');
   assert.match(f.summary(), /during deployment/);
+});
+
+test('a docs-only commit on main during deployment still promotes this revision', t => {
+  const f = fixture(t, 'deploy-race-docs');
+  const result = f.run();
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(f.calls(), 'deploy\npromote\n');
+  assert.equal(f.output(), 'status=published\npublished=true\n');
+});
+
+test('a docs-only newer main before a blog deployment still deploys this checkout', t => {
+  const f = fixture(t, 'advance-docs');
+  f.advance();
+  const result = f.run();
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(f.calls(), 'deploy\npromote\n');
+  assert.equal(f.output(), 'status=published\npublished=true\n');
 });
 
 test('a concurrent push rejects the derived commit without overwriting newer main or deploying', t => {

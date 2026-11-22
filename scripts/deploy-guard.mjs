@@ -23,6 +23,11 @@ export function knowledgeOwned(changed, paths) {
 // blog-edition.yml's paths-ignore: these never need a deploy on their own.
 const NEUTRAL = ['docs/**', 'tests/**', 'README.md', 'AGENTS.md'];
 
+// True when every changed file is docs or tests: such a change never deploys by itself.
+export function neutralOnly(changed) {
+  return changed.length > 0 && changed.every(file => NEUTRAL.some(pattern => matchesGlob(file, pattern)));
+}
+
 export function leaveToKnowledgeIndex(changed, paths) {
   const owned = knowledgeOwned(changed, paths);
   const rest = changed.filter(file => !owned.includes(file) && !NEUTRAL.some(pattern => matchesGlob(file, pattern)));

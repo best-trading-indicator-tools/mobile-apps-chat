@@ -2,6 +2,7 @@
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { appendFile } from 'node:fs/promises';
+import { neutralOnly } from './deploy-guard.mjs';
 const exec = promisify(execFile);
 if (process.env.GITHUB_ACTIONS !== 'true' || process.env.GITHUB_REF !== 'refs/heads/main') throw new Error('CI publishing is restricted to main.');
 for (const name of ['VERCEL_TOKEN', 'VERCEL_PROJECT_ID', 'VERCEL_ORG_ID']) if (!process.env[name]) throw new Error(`Missing ${name}`);
@@ -24,11 +25,23 @@ class SupersededPublication extends Error {
     this.current = current;
   }
 }
-async function assertCurrent(stage) {
+// A newer main that only adds docs or tests never deploys on its own push, so skipping for it
+// would leave this revision unpublished (22 November 2026: /newsletter stayed a 404 that way).
+// Such a gap still counts as current: the site built from this revision is identical.
+async function neutralGap(revision, current) {
+  try {
+    if (await git('rev-parse', '--is-shallow-repository') === 'true') await git('fetch', '--deepen=200', 'origin', 'main');
+    await git('merge-base', '--is-ancestor', revision, current);
+    return neutralOnly((await git('diff', '--name-only', revision, current)).split('\n').filter(Boolean));
+  } catch {
+    return false;
+  }
+}
+async function assertCurrent(stage, allowNeutral = true) {
   await git('fetch', 'origin', 'main');
   const revision = await git('rev-parse', 'HEAD');
   const current = await git('rev-parse', 'origin/main');
-  if (revision !== current) {
+  if (revision !== current && !(allowNeutral && await neutralGap(revision, current))) {
     throw new SupersededPublication(stage, revision, current);
   }
 }
@@ -37,9 +50,10 @@ async function output(status) {
 }
 
 async function publish() {
-  await assertCurrent('before publication');
   // Blog editions use the same current-main check and guarded promotion.
   const siteOnly = process.argv.includes('--site-only');
+  // Knowledge runs push derived files on top of HEAD next, so they need main exactly.
+  await assertCurrent('before publication', siteOnly);
   if (!siteOnly) {
     await git('add', 'content/search/index.json', 'src/data/founders.generated.ts', 'src/data/personas.generated.ts', 'src/data/knowledge.generated.ts');
     if (await git('diff', '--cached', '--name-only')) {
