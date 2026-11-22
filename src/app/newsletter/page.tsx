@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Avatar } from '@/components/Avatar';
 import { NewsletterSignup } from '@/components/NewsletterSignup';
+import { connection } from 'next/server';
+import { displayIssueDate, sentIssues } from '@/lib/newsletter-issues';
 
 // The link David shares for the newsletter: one form, and a real issue to show what lands.
 // The sample is issue #1 (docs/newsletter-issue-template.html), shortened.
@@ -27,7 +29,12 @@ const PROMISES = [
   ['1 thing to try', 'that week, in under an hour'],
 ];
 
-export default function Newsletter() {
+// Past issues appear at their send time, so read the clock per request.
+export const instant = false;
+
+export default async function Newsletter() {
+  await connection();
+  const issues = sentIssues();
   const [first, ...rest] = MOVES;
   return <main className="mx-auto max-w-6xl px-5 pb-20 pt-10 sm:px-8 sm:pt-16">
     <div className="grid items-start gap-12 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
@@ -79,6 +86,22 @@ export default function Newsletter() {
         </div>
       </figure>
     </div>
+    {issues.length > 0 && <section aria-labelledby="past-issues" className="mt-20 border-t border-line pt-10">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+        <h2 id="past-issues" className="text-2xl font-semibold tracking-tight">Past issues</h2>
+        <p className="text-sm text-muted">Read any issue on the web</p>
+      </div>
+      <ol className="mt-5 divide-y divide-line border-y border-line">{issues.map(issue => <li key={issue.number}>
+        <Link href={'/newsletter/' + issue.number} className="group grid gap-x-6 gap-y-2 py-5 sm:grid-cols-[9rem_1fr_auto] sm:items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce">
+          <span className="text-sm text-muted">#{issue.number} · <time dateTime={issue.sentAt!}>{displayIssueDate(issue.sentAt!)}</time></span>
+          <span className="min-w-0">
+            <span className="block text-lg font-semibold leading-snug tracking-tight group-hover:text-sauce">{issue.subject}</span>
+            <span className="mt-1 block text-[0.95rem] leading-6 text-muted">{issue.summary}</span>
+          </span>
+          <span className="flex -space-x-2">{issue.mentors.slice(0, 3).map(slug => <Avatar key={slug} src={`/avatars/${slug}.jpg`} name={slug} size={28} className="ring-2 ring-bg" />)}</span>
+        </Link>
+      </li>)}</ol>
+    </section>}
     <p className="mt-12 max-w-2xl text-sm leading-6 text-dim">Numbers are the founders&apos; own, from their public posts and podcasts. Each move links to an AI mentor built from that founder&apos;s public material, not the founder.</p>
   </main>;
 }

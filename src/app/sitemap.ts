@@ -20,6 +20,7 @@ import { COURSE_IDS } from '@/lib/course';
 import { CHAPTERS } from '@/lib/course-chapters';
 import { trendWeeks } from '@/lib/seo/trends';
 import { APP_IDEAS, IDEAS_CHECKED } from '@/lib/ideas';
+import { sentIssues } from '@/lib/newsletter-issues';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const origin = 'https://gimmethesauce.com';
@@ -33,6 +34,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...paths.filter(path => isReleasedToolPath(path)).map(page),
     ...published.map(post => ({ url: origin + '/blog/' + post.slug, lastModified: post.updated || post.date, images: [origin + post.image.src] })),
     ...articleTopics(published).map(topic => ({ url: origin + '/blog/topics/' + topic.slug, lastModified: topic.articles.map(post => post.updated || post.date).sort().at(-1) })),
+    ...sentIssues().map(issue => ({ url: `${origin}/newsletter/${issue.number}`, lastModified: issue.sentAt! })),
     ...GLOSSARY.map(term => ({ url: `${origin}/glossary/${term.slug}` })),
     ...PLAYBOOKS.map(playbook => ({ url: `${origin}/playbooks/${playbook.slug}` })),
     ...APP_ENTITIES.map(app => ({ url: `${origin}/apps/${app.slug}` })),
