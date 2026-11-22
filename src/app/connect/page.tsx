@@ -4,6 +4,7 @@ import { SiteFooter } from '@/components/site/SiteFooter';
 import Link from 'next/link';
 import { ProviderConnectionSetup } from '@/components/ProviderConnectionSetup';
 import { CopyConnection } from '@/components/CopyConnection';
+import { ConnectDemoVideo } from '@/components/ConnectDemoVideo';
 import { AssistantSetup } from '@/components/AssistantSetup';
 import { ConnectionPromptLibrary, DataPromptList } from '@/components/ConnectionPromptLibrary';
 import { APP_CONTEXT_TEMPLATE, DATA_SOURCES, PROMPT_CATEGORIES, PROMPT_EXAMPLES } from '@/lib/integrations/prompt-examples';
@@ -30,7 +31,10 @@ export default function ConnectPage() {
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted"><span>↗ Shared research library</span><span>✓ No Sauce API key</span><span>◎ Your choice of model</span></div>
       </div>
 
-      <div id="computer" className="mb-6 max-w-2xl scroll-mt-8"><ProviderConnectionSetup /></div>
+      <div id="computer" className="mb-6 grid scroll-mt-8 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,440px)] lg:gap-10">
+        <ProviderConnectionSetup />
+        <div className="mx-auto w-full max-w-[440px] lg:sticky lg:top-6 lg:mt-12"><ConnectDemoVideo /></div>
+      </div>
       <div className="grid gap-5 md:grid-cols-2">
         <section id="ai-app" aria-labelledby="mcp-heading" className="rounded-3xl border border-[#684632] bg-panel p-6 sm:p-7">
           <div className="flex items-center justify-between"><span className="font-mono text-xs text-dim">01 / CONNECT</span><span className="rounded-full bg-sauce-soft px-3 py-1 text-[10px] uppercase tracking-wider text-sauce">MCP</span></div>
