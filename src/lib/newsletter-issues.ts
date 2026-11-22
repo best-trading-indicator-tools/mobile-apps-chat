@@ -41,6 +41,11 @@ export function issueHtml(issue: NewsletterIssue) {
   return issueWebHtml(readFileSync(file, 'utf8'));
 }
 
+// The issue /newsletter shows in full: the latest sent one, or issue #1 before any send.
+export function showcaseIssue(now = Date.now()) {
+  return sentIssues(now)[0] ?? ISSUES.find(issue => issue.number === 1)!;
+}
+
 export function displayIssueDate(sentAt: string) {
   return new Intl.DateTimeFormat('en', { dateStyle: 'long', timeZone: 'Europe/Paris' }).format(new Date(sentAt));
 }

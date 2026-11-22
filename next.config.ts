@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
     ] }];
   },
   cacheComponents: true,
-  outputFileTracingIncludes: { '/chat/*/opengraph-image': ['./public/avatars/*'], '/api/chat': ['./content/search/index.json'], '/api/voice/speak': ['./public/voices/*.wav'], '/api/voice/stream': ['./public/voices/*.wav'], '/voice': ['./public/voices/*.wav'], '/newsletter/[issue]': ['./content/newsletter/issues/*.html'] },
+  outputFileTracingIncludes: { '/chat/*/opengraph-image': ['./public/avatars/*'], '/api/chat': ['./content/search/index.json'], '/api/voice/speak': ['./public/voices/*.wav'], '/api/voice/stream': ['./public/voices/*.wav'], '/voice': ['./public/voices/*.wav'], '/newsletter': ['./content/newsletter/issues/*.html'], '/newsletter/[issue]': ['./content/newsletter/issues/*.html'] },
   partialPrefetching: true,
   turbopack: {
     rules: {

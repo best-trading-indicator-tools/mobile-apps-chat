@@ -42,7 +42,7 @@ export function useNewsletterSignup(placement: NewsletterPlacement) {
   return { email, setEmail, status, message, submit, done: status === 'confirm' || status === 'joined' };
 }
 
-export function NewsletterSignup({ placement, preview = [], compact = false }: { placement: Exclude<NewsletterPlacement, 'popup'>; preview?: Preview[]; compact?: boolean }) {
+export function NewsletterSignup({ placement, preview = [], compact = false, formId = placement }: { placement: Exclude<NewsletterPlacement, 'popup'>; preview?: Preview[]; compact?: boolean; formId?: string }) {
   const { email, setEmail, status, message, submit } = useNewsletterSignup(placement);
 
   const done = status === 'confirm' || status === 'joined';
@@ -51,8 +51,8 @@ export function NewsletterSignup({ placement, preview = [], compact = false }: {
         {status === 'confirm' ? <>Check your inbox and click <strong>Confirm</strong>. The next issue lands on Tuesday or Friday.</> : <>You’re in. The next issue lands on Tuesday or Friday.</>}
       </p>
     : <form action={NEWSLETTER_ENDPOINT} method="post" onSubmit={submit} className="flex flex-col gap-2.5 sm:flex-row">
-        <label className="sr-only" htmlFor={'newsletter-email-' + placement}>Email address</label>
-        <input id={'newsletter-email-' + placement} type="email" name="email" required autoComplete="email" placeholder="you@company.com" value={email} onChange={event => setEmail(event.target.value)}
+        <label className="sr-only" htmlFor={'newsletter-email-' + formId}>Email address</label>
+        <input id={'newsletter-email-' + formId} type="email" name="email" required autoComplete="email" placeholder="you@company.com" value={email} onChange={event => setEmail(event.target.value)}
           className="min-h-12 min-w-0 flex-1 rounded-xl border border-line-strong bg-bg px-4 text-base text-text placeholder:text-dim focus:border-sauce focus:outline-none" />
         <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] h-px w-px opacity-0" />
         <button type="submit" disabled={status === 'sending'} className="min-h-12 shrink-0 rounded-xl bg-sauce px-5 text-sm font-semibold text-bg transition-colors duration-150 hover:bg-[#ff824d] disabled:opacity-60">

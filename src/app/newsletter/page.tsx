@@ -3,10 +3,11 @@ import Link from 'next/link';
 import { Avatar } from '@/components/Avatar';
 import { NewsletterSignup } from '@/components/NewsletterSignup';
 import { connection } from 'next/server';
-import { displayIssueDate, sentIssues } from '@/lib/newsletter-issues';
+import { NewsletterIssueBody } from '@/components/NewsletterIssueBody';
+import { displayIssueDate, issueHtml, sentIssues, showcaseIssue } from '@/lib/newsletter-issues';
 
-// The link David shares for the newsletter: one form, and a real issue to show what lands.
-// The sample is issue #1 (docs/newsletter-issue-template.html), shortened.
+// The link David shares for the newsletter: the form, and one real issue in full (David,
+// 22 November 2026: a shortened sample gave too little context to want more).
 
 const title = 'The Sauce: founder moves, twice a week';
 const description = 'Free newsletter. Each Tuesday and Friday, 3 real moves from founders who print: their numbers, how they did it, and one thing to try this week.';
@@ -16,12 +17,6 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', siteName: 'GimmeTheSauce', title, description, url: '/newsletter' },
   twitter: { card: 'summary_large_image', title, description },
 };
-
-const MOVES = [
-  { slug: 'marc-louvion', name: 'Marc Lou', title: 'Ship the simplest paid version of what users already ask for' },
-  { slug: 'pieter-levels', name: 'Pieter Levels', title: '20,000 paying customers on about $300 a month' },
-  { slug: 'jason-fried', name: 'Jason Fried', title: 'Most decisions take five minutes' },
-];
 
 const PROMISES = [
   ['3 moves', 'from a different set of founders each issue'],
@@ -35,10 +30,10 @@ export const instant = false;
 export default async function Newsletter() {
   await connection();
   const issues = sentIssues();
-  const [first, ...rest] = MOVES;
+  const showcase = showcaseIssue();
   return <main className="mx-auto max-w-6xl px-5 pb-20 pt-10 sm:px-8 sm:pt-16">
-    <div className="grid items-start gap-12 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
-      <div className="min-w-0 lg:pt-6">
+    <div className="grid items-start gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+      <div className="min-w-0 lg:sticky lg:top-24 lg:pt-6">
         <p className="text-sm font-semibold text-sauce"><Link href="/" className="hover:underline">GimmeTheSauce</Link> / Newsletter</p>
         <h1 className="mt-4 text-5xl font-semibold leading-[1.02] tracking-tight sm:text-6xl">Steal the moves of founders who <span className="font-serif font-normal italic">print.</span></h1>
         <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">A free 2-minute email. Each issue, 3 moves from founders making real money with apps and SaaS: what they did, the numbers behind it, and what to try this week.</p>
@@ -51,40 +46,16 @@ export default async function Newsletter() {
         </dl>
       </div>
 
-      <figure aria-label="Sample issue" className="relative min-w-0">
-        <figcaption className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-dim">Sample issue, shortened</figcaption>
-        <div className="overflow-hidden rounded-2xl border border-line-strong bg-[#fbfaf8] text-[#111111] shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)]">
-          <div className="p-6 sm:p-8">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#d9480f]">The Sauce · Issue #1</p>
-            <p className="mt-4 text-[0.95rem] leading-6 text-[#3f3f46]">Marc Lou sorted 10,646 startups by last month&apos;s revenue: 5,845 made $0. This issue is about getting out of that bucket.</p>
-
-            <div className="mt-6 flex items-center gap-3">
-              <Avatar src={`/avatars/${first.slug}.jpg`} name={first.name} size={40} />
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#71717a]">Move 1 · {first.name}</p>
-            </div>
-            <h2 className="mt-3 text-xl font-semibold leading-snug tracking-tight">{first.title}</h2>
-            <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-[0.95rem] leading-6 text-[#3f3f46]">
-              <li><strong className="text-[#111111]">Launch tiny.</strong> On day one it was just a revenue leaderboard.</li>
-              <li><strong className="text-[#111111]">Charge early.</strong> Sponsor slots, with prices raised as demand grew.</li>
-              <li><strong className="text-[#111111]">Listen for the request.</strong> A user asked to sell; a month later, sales shipped.</li>
-            </ol>
-            <div className="mt-4 rounded-xl bg-[#fff1ea] px-4 py-3 text-[0.95rem] leading-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#d9480f]">Try this week</p>
-              <p className="mt-1 text-[#3f3f46]">List the last 5 things users asked for. Ship the one they would pay for as a price and a contact button.</p>
-            </div>
-            <p className="mt-4 inline-block rounded-[10px] bg-[#d9480f] px-4 py-2.5 text-sm font-semibold text-white">Ask Marc Lou&apos;s AI mentor what to charge for →</p>
-          </div>
-          <ul className="border-t border-[#e7e5e4]">
-            {rest.map((move, index) => <li key={move.slug} className="flex items-center gap-3 border-b border-[#e7e5e4] px-6 py-4 last:border-b-0 sm:px-8">
-              <Avatar src={`/avatars/${move.slug}.jpg`} name={move.name} size={32} />
-              <div className="min-w-0">
-                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#71717a]">Move {index + 2} · {move.name}</p>
-                <p className="text-[0.95rem] font-semibold leading-snug">{move.title}</p>
-              </div>
-            </li>)}
-          </ul>
+      <section aria-labelledby="full-issue" className="min-w-0">
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-dim">{showcase.sentAt ? 'Latest issue, in full' : 'Issue #1, in full'}</p>
+        <h2 id="full-issue" className="mt-2 text-2xl font-semibold leading-snug tracking-tight">{showcase.subject}</h2>
+        <NewsletterIssueBody html={issueHtml(showcase)} className="mt-5 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.9)]" />
+        <div className="mt-8 rounded-2xl border border-line-strong bg-panel p-6">
+          <p className="text-lg font-semibold tracking-tight">Want the next one?</p>
+          <p className="mt-1 text-muted">Same format, new founders, every Tuesday and Friday.</p>
+          <div className="mt-4"><NewsletterSignup placement="newsletter_page" formId="newsletter_page_bottom" compact /></div>
         </div>
-      </figure>
+      </section>
     </div>
     {issues.length > 0 && <section aria-labelledby="past-issues" className="mt-20 border-t border-line pt-10">
       <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
