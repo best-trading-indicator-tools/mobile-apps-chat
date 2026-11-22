@@ -162,6 +162,47 @@ function AiCitations() {
   </figure>;
 }
 
+// David Attias’s scoring of the three attribution signals, from his November 22, 2026 deck
+// (library document david-attias/deck-2026-11-22-attribution-signals).
+const SIGNALS: { k: string; d: string; s: [number, number, number] }[] = [
+  { k: 'A link per account', d: 'People who click', s: [3, 1, 3] },
+  { k: 'A keyword or code per account', d: 'People who type it', s: [3, 2, 2] },
+  { k: '“How did you hear about us?”', d: 'Everyone who installs', s: [1, 3, 3] },
+];
+const Dots = ({ n, label }: { n: number; label: string }) => <span className="course-dots" aria-label={`${label}: ${n} of 3`}>{[0, 1, 2].map(i => <i key={i} className={i < n ? 'is-on' : ''} />)}</span>;
+function AttributionSignals() {
+  return <figure className="course-visual course-chart">
+    <figcaption>Three signals, each with a blind spot</figcaption>
+    <table className="course-table course-signal-table">
+      <thead><tr><th>Signal</th><th>Precise</th><th>Covers</th><th>Easy</th></tr></thead>
+      <tbody>{SIGNALS.map(r => <tr key={r.k}>
+        <td><strong>{r.k}</strong><small>{r.d}</small></td>
+        <td><Dots n={r.s[0]} label="Precision" /></td><td><Dots n={r.s[1]} label="Coverage" /></td><td><Dots n={r.s[2]} label="Ease" /></td>
+      </tr>)}</tbody>
+    </table>
+  </figure>;
+}
+
+// David’s made-up weekly table from the same deck: one row per account, every Monday.
+const ACCOUNTS = [
+  { k: 'Account A', views: '1.2M', installs: 310, subs: 9, revenue: 72 },
+  { k: 'Account B', views: '240K', installs: 280, subs: 31, revenue: 248 },
+  { k: 'Account C', views: '800K', installs: 120, subs: 4, revenue: 32 },
+  { k: 'Account D', views: '90K', installs: 60, subs: 6, revenue: 48 },
+];
+function AccountTable() {
+  const max = Math.max(...ACCOUNTS.map(a => a.revenue));
+  return <figure className="course-visual course-chart">
+    <figcaption>One row per account, every Monday <span className="course-fig-key">made-up example</span></figcaption>
+    <table className="course-table course-account-table">
+      <thead><tr><th>Account</th><th>Views</th><th>Installs</th><th>Subscribers</th><th>Revenue</th></tr></thead>
+      <tbody>{ACCOUNTS.map(a => <tr key={a.k} className={a.revenue === max ? 'is-key' : ''}>
+        <td>{a.k}</td><td>{a.views}</td><td>{a.installs}</td><td>{a.subs}</td><td>${a.revenue}</td>
+      </tr>)}</tbody>
+    </table>
+  </figure>;
+}
+
 export function LessonFigure({ chart, visual }: { chart?: ChartId; visual?: string }) {
   if (visual) {
     const v = lessonVisual(visual);
@@ -185,6 +226,8 @@ export function LessonFigure({ chart, visual }: { chart?: ChartId; visual?: stri
     case 'retention-curve': return <RetentionCurve />;
     case 'ai-citations': return <AiCitations />;
     case 'search-page': return <SearchPage />;
+    case 'attribution-signals': return <AttributionSignals />;
+    case 'account-table': return <AccountTable />;
     default: return null;
   }
 }

@@ -6592,6 +6592,30 @@
           "question": "What should the first version of my app include if I want to ship it fast?",
           "guidance": "David's October 30, 2026 live scopes a first version to onboarding, paywall, one viral feature and the profile page Apple requires, built in parallel AI threads from a reference app's screens. He skips AI coaches, chat, community and streaks at this stage.",
           "answerBoundary": "His four-hour build target is his own claim for that copy-style scope; native permissions, review and a harder feature change the estimate."
+        },
+        {
+          "sourceId": "deck-2026-11-22-attribution-accounts",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-attribution-2026-11/source-notes.html#deck-2026-11-22-attribution-accounts",
+          "sourceTitle": "David Attias deck: follow one account name from the video to the revenue, a weekly table per account and a dashboard per influencer",
+          "question": "I run several TikTok and Instagram accounts for my app with no ads. How do I know which account brings paying users?",
+          "guidance": "David's November 22, 2026 deck crosses three signals because ATT and SKAN can't see organic posts: a free App Store campaign link per account (only the ct= token changes), a keyword or code per account (ManyChat DM on Instagram, keyword by DM on TikTok), and a “How did you hear about us?” onboarding question. One account name follows the person from the video to the install in App Store Connect and the revenue in Adapty, read in a weekly table of views, installs, subscribers and revenue per account.",
+          "answerBoundary": "Each signal has a blind spot: many viewers search the store instead of clicking, Apple shows a campaign only from 5 first-time downloads, and the question gives the channel, not the video. His per-account table is a made-up example, and David works at Adapty."
+        },
+        {
+          "sourceId": "deck-2026-11-22-attribution-accounts",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-attribution-2026-11/source-notes.html#deck-2026-11-22-attribution-accounts",
+          "sourceTitle": "David Attias deck: follow one account name from the video to the revenue, a weekly table per account and a dashboard per influencer",
+          "question": "How can I show each influencer the installs and sales their posts bring, without giving them access to all my data?",
+          "guidance": "Give each influencer their own link or code and one dashboard that shows only their numbers: a public Mixpanel or PostHog board filtered on their link (free, ready in an hour; a PostHog public link is visible to anyone who has it, so add a password on Mixpanel), an affiliate tool such as Insert Affiliate connected to Adapty for clicks, sales and commissions, or a weekly Adapty export filtered on their link. For a few influencers the board or the export, for a real program the affiliate tool.",
+          "answerBoundary": "These are David's recommended setups from his November 2026 deck, not a measured comparison; David works at Adapty, and tool features and prices change."
+        },
+        {
+          "sourceId": "deck-2026-11-22-attribution-tools",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-attribution-2026-11/source-notes.html#deck-2026-11-22-attribution-tools",
+          "sourceTitle": "David Attias deck: attribution tools (Adapty, AppsFlyer, Adjust) versus analytics tools (Mixpanel, PostHog), with free tiers read in November 2026",
+          "question": "Do I need AppsFlyer or Adjust, or is Mixpanel enough to know where my subscribers come from?",
+          "guidance": "David separates attribution (where the subscriber came from: Adapty, AppsFlyer, Adjust) from analytics (what they do in the app: Mixpanel, PostHog); analytics receives attribution rather than replacing it. For organic growth and subscriptions he says Adapty is enough; with heavy ads on several networks, AppsFlyer or Adjust. Free tiers he listed in November 2026: Adapty under $5,000 of tracked revenue a month, AppsFlyer 12,000 conversions in the first year then $0.07 each, Adjust 1,500 attributions a month for 12 months.",
+          "answerBoundary": "David works at Adapty, so his Adapty verdict is an employee's. Prices were read in November 2026 and change often; Mixpanel's free plan is described differently across sources."
         }
       ],
       "reviewedAt": "2026-11-07",

@@ -1,0 +1,167 @@
+{
+  "checkedAt": "2026-11-22",
+  "slug": "david-attias",
+  "label": "David Attias persona / his own teaching deck for mentored app makers, November 2026 / app attribution without ads: ATT and SKAN limits, campaign links, keywords, onboarding question, per-account table, attribution versus analytics tools, web-to-app and app-to-web",
+  "scope": "A 31-slide French deck David presented on November 22, 2026 in a Cash App live for a group of app makers he mentors, supplied by David as a PDF. Teaching opinions, his made-up example and figures he cites from vendors; for Adapty, an employee's statements. Applies to consumer subscription apps growing through organic short-form accounts and creators, mostly on the US App Store.",
+  "method": {
+    "access": "PDF supplied by David in Claude Code on November 22, 2026 (attribution-pour-apps.pdf, 31 pages); every slide read.",
+    "pdfSha256": "021ed1af62f30fe3649dfc14c3061a69418c831961c25d924bc7b811fca46410",
+    "notSeen": [
+      "the live's spoken commentary and the group's questions"
+    ],
+    "privateFile": "The deck is not published; library notes link to Sauce's own summary page.",
+    "visuals": "No slide was added to the shared visual library: the slides are French teaching slides from a private session. The course redraws two of them in English (the three-signal scoring and the made-up per-account table)."
+  },
+  "records": [
+    {
+      "title": "Attribution pour apps · savoir d'où vient chaque abonné",
+      "sessionDate": "2026-11-22",
+      "publishedAt": "2026-11-22",
+      "slides": 31,
+      "noteIds": [
+        "deck-2026-11-22-attribution-why",
+        "deck-2026-11-22-attribution-signals",
+        "deck-2026-11-22-attribution-accounts",
+        "deck-2026-11-22-attribution-tools",
+        "deck-2026-11-22-web-to-app"
+      ]
+    }
+  ],
+  "sourceChecks": [
+    {
+      "claim": "About 35% of users shown the ATT prompt accept (Adjust, Q2 2025).",
+      "status": "confirmed",
+      "source": "https://www.adjust.com/blog/att-opt-in-rates-2025",
+      "note": "Rate measured over users shown the prompt; other vendors report different rates with different denominators (Singular lower, AppsFlyer about 40%)."
+    },
+    {
+      "claim": "About 75% of installs have no known source (organic or unattributed, US and Europe, Adapty 2025).",
+      "status": "not found",
+      "source": "https://adapty.io/state-of-in-app-subscriptions-report/",
+      "note": "Not located in Adapty's published 2025 or 2026 reports; kept out of the course and labelled unverified in the note."
+    },
+    {
+      "claim": "App Store campaign links: free, only ct= changes per campaign, shown from 5 downloads.",
+      "status": "confirmed",
+      "source": "https://developer.apple.com/help/app-store-connect/view-app-analytics/manage-campaigns",
+      "note": "Apple: at least five first-time downloads and at least 24 hours after launch; the provider token pt= stays the same."
+    },
+    {
+      "claim": "TikTok clickable bio link from 1,000 followers or with a business account.",
+      "status": "partly confirmed",
+      "source": "https://buffer.com/resources/how-to-put-a-link-in-tiktok-bio",
+      "note": "1,000 followers for personal accounts is consistent across sources; whether a business account alone unlocks it conflicts (some sources require business verification)."
+    },
+    {
+      "claim": "85-95% answer 'How did you hear about us?' when asked at signup (SegmentStream 2026).",
+      "status": "confirmed as a vendor figure",
+      "source": "https://segmentstream.com/measurement-engine/self-reported-reattribution",
+      "note": "Vendor page, updated March 2026; 50-60% after purchase."
+    },
+    {
+      "claim": "AppsFlyer 12,000 free conversions in the first year then $0.07; Adjust 1,500 attributions a month for 12 months.",
+      "status": "confirmed",
+      "source": "https://www.appsflyer.com/pricing/",
+      "note": "AppsFlyer plan pages and third-party comparisons (https://www.airbridge.io/tips/mobile-attribution-pricing-plans-contract-terms); prices change often."
+    },
+    {
+      "claim": "Mixpanel and PostHog: 1M free events a month.",
+      "status": "PostHog confirmed, Mixpanel conflicting",
+      "source": "https://posthog.com/blog/posthog-vs-mixpanel",
+      "note": "Mixpanel's free plan is described by events in some sources and by monthly tracked users in others."
+    },
+    {
+      "claim": "App-to-web: US only, 0% to Apple today, Apple asks 15% (proposed August 2026: 15%, or 5% for small developers), a judge decides.",
+      "status": "confirmed by secondary reporting",
+      "source": "https://tiun.io/blog/ios-external-payments-us-cost-2026",
+      "note": "Apple's 10-K (https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000026/aapl-20260926.htm) confirms the Supreme Court review; the August proposal's rates come from secondary sources, not the docket."
+    },
+    {
+      "claim": "Adapty 'Web paywalls on iOS, one year in': +53%, about 4 times, -9%.",
+      "status": "confirmed for +53% and -9%",
+      "source": "https://adapty.io/blog/app-to-web-paywalls-ios-one-year-data/",
+      "note": "Published May 6, 2026; three apps, vendor data. The about-4-times placement result was not seen in the excerpt read."
+    }
+  ],
+  "comparison": [
+    {
+      "claim": "Cross creator links, timing, an onboarding question and format knowledge to attribute creators.",
+      "verdict": "complementary",
+      "closest": [
+        "Michael Que, https://x.com/michaelque22/status/2018438283999445483"
+      ],
+      "resolution": "Same triangulation; Michael adds that the mix is a learning tool, not causal measurement. The course chapter cites both."
+    },
+    {
+      "claim": "Ask 'How did you hear about us?' in onboarding.",
+      "verdict": "complementary",
+      "closest": [
+        "Jake Mor, https://x.com/jakemor/status/2113086135115104742",
+        "Mauro Botanes in the course's views-to-users chapter"
+      ],
+      "resolution": "Jake adds that the answer segments payers (friends pay twice as much in his meta-analysis)."
+    },
+    {
+      "claim": "Apple Ads attribution needs no ATT consent.",
+      "verdict": "complementary",
+      "closest": [
+        "Thomas Petit Apple Ads playbook skill, before any spend"
+      ],
+      "resolution": "The deck's SKAN limits apply to ad networks; Apple Ads' own attribution is the exception on iOS."
+    },
+    {
+      "claim": "Adapty pricing: free under $5,000 of tracked revenue a month, then billed per attributed install (deck) versus free up to $5,000 of monthly revenue then 1% (October 30 live).",
+      "verdict": "context-dependent",
+      "closest": [
+        "live-2026-10-30-copy-flowbuilder-asc"
+      ],
+      "resolution": "The deck prices Adapty Attribution; the October live described Adapty's subscription platform. Both are dated vendor statements from an employee; check Adapty's pricing page.",
+      "nextStep": "Check https://adapty.io/pricing/ for both products and date the figures in the notes."
+    },
+    {
+      "claim": "Comment keyword to DM the link.",
+      "verdict": "consistent with his own earlier statement",
+      "closest": [
+        "persona Module 5 conversion path (comment SALON)"
+      ],
+      "resolution": "No change; the deck adds one keyword per account and the TikTok DM variant."
+    },
+    {
+      "claim": "US link-out rules and web checkout economics.",
+      "verdict": "complementary and newer",
+      "closest": [
+        "Jake Mor's June 2026 summary of Apple's US rules (course paywall step)",
+        "Alex Slater's Reset Stripe test"
+      ],
+      "resolution": "The deck adds the November 2026 commission state and Adapty's three-app review; the paywall chapter now carries both."
+    }
+  ],
+  "course": [
+    {
+      "noteId": "deck-2026-11-22-attribution-why",
+      "outcome": "new chapter",
+      "where": "organic step, 'Attribution: know which account brings payers', section 'Why the store can’t tell you'"
+    },
+    {
+      "noteId": "deck-2026-11-22-attribution-signals",
+      "outcome": "new chapter",
+      "where": "same chapter, 'Cross three signals' and its scoring figure"
+    },
+    {
+      "noteId": "deck-2026-11-22-attribution-accounts",
+      "outcome": "new chapter",
+      "where": "same chapter, 'One name from the video to the revenue', the order to add tools, and creator dashboards"
+    },
+    {
+      "noteId": "deck-2026-11-22-attribution-tools",
+      "outcome": "new chapter",
+      "where": "same chapter, 'Attribution tools, analytics tools, and when to add them'"
+    },
+    {
+      "noteId": "deck-2026-11-22-web-to-app",
+      "outcome": "chapter updated",
+      "where": "paywall step, 'Web-to-app and app-to-web': US commission state as of November 2026 and Adapty's three-app review"
+    }
+  ],
+  "limits": "Teaching deck, not an experiment. The per-account table is made up. Vendor figures are the vendors'; tool prices and store rules are dated November 2026. David works at Adapty."
+}

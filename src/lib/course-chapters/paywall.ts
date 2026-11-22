@@ -502,9 +502,10 @@ export const chapters: Chapter[] = [
       {
         h: 'App-to-web: a link on your paywall',
         p: [
-          'In the United States, Jake Mor summarized Apple’s position in June 2026: you may link out to a web checkout for any reason, but in addition to in-app purchase, not instead of it. The link must open Safari rather than an in-app browser, apart from case-by-case exceptions, and the paywall must still offer the in-app option rather than bury it in settings [app2web].',
+          'In the United States, Jake Mor summarized Apple’s position in June 2026: you may link out to a web checkout for any reason, but in addition to in-app purchase, not instead of it. The link must open Safari rather than an in-app browser, apart from case-by-case exceptions, and the paywall must still offer the in-app option rather than bury it in settings [app2web]. As of November 2026 Apple takes no commission on these US link-outs: in August 2026 it proposed up to 15%, or 5% for small developers, and a judge will decide [david-web].',
           'The EU works differently. Since 1 October 2026, apps on EU storefronts can add a web link-out or another in-app checkout beside Apple’s, with Apple’s option at least as prominent. Commissions drop but do not vanish: 26% or 15% through Apple, 15% or 10% for a web link-out, and your choice holds for 12 months across all EU storefronts [eu].',
           'The math cuts both ways. Alex Slater reports a Reset test that sent buyers to Stripe, at about 3% in fees: it converted less than Apple’s purchase but earned almost double the revenue per user [web-checkout]. The EU worked example, with 5% provider fees and 5% fewer purchases, has Apple winning three of four comparisons, so small apps on the 15% rate probably should not bother unless they need pricing Apple does not support [eu].',
+          'Adapty’s one-year review of US web paywalls shows why to test rather than copy: three apps, three verdicts. One app on the 30% tier earned +53% revenue per user with an offer rethought for the web; another, on the 15% tier, lost 9% with the same prices as in the app and a smaller basket per buyer, and stopped the test. David Attias presented it to his mentees as something to test on your own numbers [david-web].',
           'Rules move fast. Store rules on external purchase links vary by country and change often [w2a], and AppMagic reports that in 2026 third-party app stores became directly downloadable from Google Play in the US [platforms]. Check the current terms for each storefront before you ship a link; the flow still has to pass App Review [eu].',
         ],
       },
@@ -519,6 +520,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Build a web funnel when your product needs explaining, add a paywall link-out where the storefront allows it and the math works, and judge both on net revenue after fees, refunds and the buyers lost between payment and login.',
     sources: {
+      'david-web': { kind: 'doc', mentor: 'david-attias', id: 'deck-2026-11-22-web-to-app' },
       journeys: note('thomas-petit-x-app-journey-matrix'),
       app2web: doc('jake-mor', '62593317e57c3816'),
       gessica: note('gessica-meta-2026-campaign-types'),

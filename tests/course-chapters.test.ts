@@ -5,7 +5,7 @@ import { CHAPTERS } from '../src/lib/course-chapters';
 import type { Chapter } from '../src/lib/course-lessons';
 import { lessonNotes, lessonVisual } from '../src/lib/course-lessons-server';
 
-const CHARTS = new Set(['ideas-receipts', 'price-medians', 'onboarding-dropoff', 'onboarding-length', 'duolingo-filmstrip', 'paywall-gallery', 'paywall-mix', 'store-showcase', 'hook-wall', 'retention-curve', 'first-session-flow', 'ai-citations', 'search-page']);
+const CHARTS = new Set(['ideas-receipts', 'price-medians', 'onboarding-dropoff', 'onboarding-length', 'duolingo-filmstrip', 'paywall-gallery', 'paywall-mix', 'store-showcase', 'hook-wall', 'retention-curve', 'first-session-flow', 'ai-citations', 'search-page', 'attribution-signals', 'account-table']);
 const MARK = /\[([a-z0-9-]+)\]/g;
 // Day labels (D1, day 7) are names, not claims; every other number must be in a cited source.
 const numbers = (text: string) => text.replace(MARK, '').replace(/\b(?:D|day[- ]?)\d+\b/gi, '').match(/\d+(?:[.,]\d+)?/g)?.map(n => n.replace(',', '')) ?? [];

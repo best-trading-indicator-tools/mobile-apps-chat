@@ -1,6 +1,6 @@
 import type { Chapter, DataId, LessonSource } from '../course-lessons';
 
-// Step "organic": get your first users without ads. Eight chapters, each ending on a quiz.
+// Step "organic": get your first users without ads. Nine chapters, each ending on a quiz.
 // Every number in a paragraph, a right answer or a `why` appears in a source that the same text cites.
 
 const d = (mentor: string, q: string): LessonSource => ({ kind: 'decision', mentor, q });
@@ -673,6 +673,75 @@ export const chapters: Chapter[] = [
       { q: 'Which video does Holly Frick rank higher?', options: ['250K views with no product questions', '40K views with 100 “what app is this?” comments', 'Whichever has more likes', 'Whichever has more shares'], answer: 1, why: 'She ranks by purchase-intent comments: 40K views with 100 “what app is this?” comments beats 250K views with none [holly].' },
       { q: 'Views arrive but almost nobody visits your store page. According to Alexis Hedley, what do you fix?', options: ['Onboarding', 'The paywall price', 'The video', 'Nothing; wait a week'], answer: 2, why: 'Views but no visits means fix the video; visits but no conversions means fix onboarding [alexis-shadow].' },
       { q: 'What does Thomas Petit suggest doing with organic winners?', options: ['Delete them after a week', 'Run them as paid creative, with usage rights agreed in the creator deal', 'Repost them on new accounts', 'Keep them strictly organic'], answer: 1, why: 'He says keeping viral UGC only for organic reach wastes most of its potential: route the best videos into paid testing, with usage rights in the creator deal [petit-paid].' },
+    ],
+  },
+  {
+    id: 'attribution-signals',
+    title: 'Attribution: know which account brings payers',
+    summary: 'Why most installs reach you without a source, the three signals you cross to find it anyway, one account name that follows a viewer from the video to the revenue, the tools to add and when, and how to show each creator their own numbers.',
+    minutes: 10,
+    intro: 'You post from several accounts, and creators post for you. A few of those videos bring paying users, most do not, and the App Store will not tell you which. Attribution is the work of linking four screens: the video, the install, the subscriber and the revenue. David Attias’s November 2026 method for apps that grow without ads crosses three imperfect signals and follows one account name all the way to the money [david-why].',
+    sections: [
+      {
+        h: 'Why the store can’t tell you',
+        p: [
+          'Since App Tracking Transparency, an app must ask “Allow tracking?” before it can follow someone outside the app, and a user who has switched tracking off in Settings never even sees the request. Adjust measured about 35% of users accepting in Q2 2025, among those shown the prompt: roughly 1 in 3, and the other two become invisible to ad tracking [david-why].',
+          'Apple’s replacement, SKAN (SKAdNetwork, now being replaced by AdAttributionKit), is late, anonymous and limited to ads. Its data arrives 24 to 48 hours later at best, only as campaign totals, and an organic post never counts, so accounts that post without ads are invisible to it [david-why]. Apple Ads is the exception on iOS: its own attribution is free, works by keyword and needs no tracking consent, as long as the app actually sends the token [petit-asa].',
+        ],
+      },
+      {
+        h: 'Cross three signals',
+        p: [
+          'Signal one is a link per account. An App Store campaign link is free to create in App Store Connect, and only its campaign token changes from one account to the next, such as ct=tiktok_12. Apple shows a campaign once it has at least 5 first-time downloads, and not before 24 hours after launch. On Android, the same idea uses a Google Play link with UTM parameters [david-signals].',
+          'The trap: many viewers never click. They search the store for your app’s name, and that install arrives without a source. On TikTok, a clickable bio link also needs a thousand followers on a personal account; whether a business account alone unlocks it varies by source and market, so check your own profile [david-signals].',
+          'Signal two is a keyword per account. On Instagram, a ManyChat comment keyword sends the link by DM; on TikTok, ask people to send the keyword by DM, because a comment does not trigger one. Give each account its own word, SALON on one and DECO on another, or a code typed in the app, which also counts the people who went through the store [david-signals]. Michael Que combines the same kinds of signals for creators and warns that the mix is a learning tool, not causal measurement [que].',
+          'Signal three is the onboarding question “How did you hear about us?”. Asked at signup, it is answered by 85–95% of people by SegmentStream’s own figure, but it names the channel, not the video, so ask it in the first session [david-signals]. The answers can also show who pays: in Jake Mor’s analysis of hundreds of apps, users who came through a friend paid twice as much [jake].',
+        ],
+        fig: { chart: 'attribution-signals' },
+      },
+      {
+        h: 'One name from the video to the revenue',
+        p: [
+          'The signals only add up if one name follows the person. David carries the same account name, “compte_12” in his French deck, from the video’s publishing tool to the campaign link or keyword, then to the install in App Store Connect and the revenue in Adapty [david-accounts].',
+          'Then fill one table per account every Monday: views, installs, subscribers and revenue. In David’s made-up example, account B has 5 times fewer views than account A but 3 times more revenue, with 31 subscribers against 9 [david-accounts]. Judged on views, you would have copied account A.',
+          'Read the gaps in that table the way Alexis Hedley does: views but no store visits means fix the video; visits but no conversions means fix the onboarding [alexis-shadow].',
+        ],
+        fig: { chart: 'account-table' },
+      },
+      {
+        h: 'Attribution tools, analytics tools, and when to add them',
+        p: [
+          'Two families of tools answer two questions. Attribution tools such as Adapty, AppsFlyer and Adjust answer where a subscriber came from, linking a click or a link to an install and then to revenue. Analytics tools such as Mixpanel and PostHog answer what people do in the app. Analytics does not replace attribution, it receives it: web UTMs are picked up on their own, and the app’s source comes from Adapty or an MMP, a mobile measurement partner such as AppsFlyer or Adjust [david-tools].',
+          'David’s comparison, read in November 2026: Adapty is free under $5,000 of tracked revenue a month, then billed per attributed install; AppsFlyer gives 12,000 free conversions in the first year, then $0.07 each; Adjust gives 1,500 attributions a month free for 12 months, then quotes a price. His verdict: for organic growth and subscriptions, Adapty is enough; with heavy ads on several networks, AppsFlyer or Adjust [david-tools]. David works at Adapty, and prices change often, so check each pricing page.',
+          'Add them in order. From day one, at no cost: a link per account and the onboarding question. Once you run several accounts: a keyword per account and Adapty’s attribution, which ties each link to revenue. Once you buy ads: a web-to-app funnel, where every visitor’s source is known, and an MMP only when you spend on several ad networks [david-accounts]. The paywall step’s web-to-app chapter covers that funnel.',
+        ],
+      },
+      {
+        h: 'Show each creator their own numbers',
+        p: [
+          'Creators keep posting for you when they can see what their posts bring. David gives each one a dashboard that shows only their numbers, built from their own link or code and the data in Adapty, which they can open whenever they want [david-accounts].',
+          'He shares it in one of three ways: a public Mixpanel or PostHog board filtered on their link, free and ready in an hour (anyone with a PostHog public link sees the board, so on Mixpanel add a password); an affiliate tool such as Insert Affiliate, connected to Adapty, where they see clicks, sales and commissions; or a weekly Adapty export filtered on their link, sent every Monday. For a few creators, the board or the export; for a real program, the affiliate tool [david-accounts].',
+        ],
+      },
+    ],
+    takeaway: 'Give every account its own link and keyword, ask every new user how they found you, carry one account name from the video to the revenue, and judge accounts each Monday by subscribers and revenue, not by views.',
+    sources: {
+      'david-why': doc('david-attias', 'deck-2026-11-22-attribution-why'),
+      'david-signals': doc('david-attias', 'deck-2026-11-22-attribution-signals'),
+      'david-accounts': doc('david-attias', 'deck-2026-11-22-attribution-accounts'),
+      'david-tools': doc('david-attias', 'deck-2026-11-22-attribution-tools'),
+      'petit-asa': doc('thomas-petit', 'thomas-asa-before-spend'),
+      que: doc('michael-que', '5894b49131e8d710'),
+      jake: doc('jake-mor', 'de4c56ebb15f9ba2'),
+      'alexis-shadow': note('alexis-hedley-shadowban-check-kill-rules-2026-11-20'),
+    },
+    quiz: [
+      { q: 'Why can’t SKAN tell you which of your organic accounts brings installs?', options: ['It only counts installs that come from ads', 'It needs a thousand followers', 'It only works on Android', 'It reports every user by name'], answer: 0, why: 'SKAN data is late, anonymous and limited to ads: an organic post never counts [david-why].' },
+      { q: 'Among iOS users who see the tracking request, about how many accept?', options: ['About 1 in 3', 'Nearly all of them', 'About 1 in 10', 'Exactly half'], answer: 0, why: 'Adjust measured about 35% accepting in Q2 2025, among users shown the prompt [david-why].' },
+      { q: 'What changes between the App Store campaign links of two of your accounts?', options: ['The app ID', 'Only the campaign token, such as ct=tiktok_12', 'The developer account', 'Nothing: one link serves every account'], answer: 1, why: 'The link is the same for every account except its campaign token [david-signals].' },
+      { q: 'What does the “How did you hear about us?” question miss?', options: ['The channel', 'The exact video', 'Most new users', 'Users who searched the store'], answer: 1, why: 'Most people answer it when it is asked at signup, but it names the channel, not the video [david-signals].' },
+      { q: 'In David’s example, account B had 5 times fewer views than account A. What else was true?', options: ['It brought 3 times more revenue', 'It had no subscribers', 'It brought the same revenue', 'It had more installs and more revenue'], answer: 0, why: 'Account B brought 31 subscribers against 9 and 3 times the revenue: rank accounts on revenue, not views [david-accounts].' },
+      { q: 'When does David add an MMP such as AppsFlyer or Adjust?', options: ['From day one', 'As soon as you run several accounts', 'When you spend on several ad networks', 'Never'], answer: 2, why: 'Links and the question come first, then keywords and Adapty’s attribution with several accounts, and an MMP only with ads on several networks [david-accounts].' },
     ],
   },
 ];

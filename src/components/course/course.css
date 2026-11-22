@@ -228,6 +228,14 @@ a.course-receipt-row:hover .course-receipt-name{color:var(--text)}
 .course-table th{text-align:left;font-weight:500;color:var(--dim);font-size:12px;padding:0 0 8px}
 .course-table td{padding:8px 0;border-top:1px solid #24262b;color:#e4e2df;font-variant-numeric:tabular-nums;white-space:nowrap}
 .course-table td:first-child{width:22%}
+.course-signal-table td{white-space:normal;vertical-align:middle}
+.course-signal-table td:first-child{width:46%}
+.course-signal-table td strong{display:block;font-size:14px;font-weight:600;color:var(--text)}
+.course-signal-table td small{display:block;font-size:12px;color:var(--dim)}
+.course-dots{display:inline-flex;gap:5px}
+.course-dots i{width:10px;height:10px;border-radius:999px;background:#2b2e34}
+.course-dots i.is-on{background:var(--sauce)}
+.course-account-table tr.is-key td{color:var(--sauce);font-weight:650}
 .course-cell-bar{display:inline-block;vertical-align:middle;width:56%;height:8px;margin-right:10px;background:#202227;border-radius:999px;overflow:hidden}
 .course-cell-bar span{display:block;height:100%;background:#8a8f98;border-radius:999px}
 .course-cell-bar.is-alt span{background:var(--sauce)}
