@@ -11,7 +11,7 @@ import { ConnectionMethodChoice, type ConnectionMethod } from './ConnectionMetho
 const field = 'mt-2 w-full rounded-xl border border-line-strong bg-bg px-3 py-3 text-sm text-text outline-none focus:border-text';
 const primary = 'mt-5 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900 disabled:opacity-40';
 
-export function ProviderConnectionSetup({ onContinue }: { onContinue?: () => void }) {
+export function ProviderConnectionSetup({ onContinue, demo = true }: { onContinue?: () => void; demo?: boolean }) {
   const router = useRouter();
   const finish = onContinue ?? (() => router.push('/directory#mentors'));
   const nextLabel = onContinue ? 'Continue to Fish Audio →' : 'Choose a mentor →';
@@ -48,7 +48,7 @@ export function ProviderConnectionSetup({ onContinue }: { onContinue?: () => voi
     <h3 className="text-2xl font-medium tracking-tight">{onContinue ? 'How should your mentor reply?' : 'Chat on Sauce'}</h3>
     <ConnectionMethodChoice value={method} onChange={chooseMethod} />
     {method === 'computer' ? <div className="mt-4">
-      <ComputerConnection onReady={onContinue} onUseKey={() => chooseMethod('api')} />
+      <ComputerConnection onReady={onContinue} onUseKey={() => chooseMethod('api')} demo={demo} />
       {settings.device && <button type="button" onClick={finish} className={primary}>{nextLabel}</button>}
     </div> : <div className="mt-5">
       <p className="mb-1.5 text-xs text-muted">API provider</p>

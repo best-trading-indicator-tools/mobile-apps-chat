@@ -32,7 +32,7 @@ export default function ConnectPage() {
       </div>
 
       <div id="computer" className="mb-6 grid scroll-mt-8 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,440px)] lg:gap-10">
-        <ProviderConnectionSetup />
+        <ProviderConnectionSetup demo={false} />
         <div className="mx-auto w-full max-w-[440px] lg:sticky lg:top-6 lg:mt-12"><ConnectDemoVideo /></div>
       </div>
       <div className="grid gap-5 md:grid-cols-2">

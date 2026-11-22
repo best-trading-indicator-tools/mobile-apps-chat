@@ -5,6 +5,7 @@ import { getSettings, openSettings, setPendingDisconnect, useSettings, writeSett
 import { ChoicePicker } from './ChoicePicker';
 import { NoDownloadHelp } from './NoDownloadHelp';
 import { CopyConnection } from './CopyConnection';
+import { ConnectDemoVideo } from './ConnectDemoVideo';
 import { pairDevice, disconnectDevice } from '@/lib/device-connection';
 import { isProvider, type ProviderId } from '@/lib/provider-catalog';
 
@@ -21,7 +22,7 @@ export const ASSISTANTS = {
 
 const choices = (Object.keys(ASSISTANTS) as ProviderId[]).map(id => ({ id, label: ASSISTANTS[id].name, detail: ASSISTANTS[id].app }));
 
-export function ComputerConnection({ onReady, onUseKey = () => openSettings({ method: 'api' }), mentor }: { onReady?: () => void; onUseKey?: () => void; mentor?: string }) {
+export function ComputerConnection({ onReady, onUseKey = () => openSettings({ method: 'api' }), mentor, demo = true }: { onReady?: () => void; onUseKey?: () => void; mentor?: string; demo?: boolean }) {
   const settings = useSettings();
   const [selected, setSelected] = useState<ProviderId>(settings.device?.provider ?? settings.provider ?? 'openai');
   const [working, setWorking] = useState(false), [error, setError] = useState('');
@@ -113,8 +114,9 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
         : 'The Mac app isn’t available yet. Connect from Terminal instead, it takes a minute.'}</p>}
       <details className="mt-4 text-sm text-muted" open={!mac || !download || undefined}>
         <summary className="w-fit cursor-pointer font-medium text-text">{mac && download ? 'Terminal setup' : 'Connect in 3 steps'}</summary>
+        {demo && <div className="mt-4"><ConnectDemoVideo compact /></div>}
         <ol className="mt-4 space-y-5">
-          <Step n={1} title={`Sign in to ${info.app}`}>
+          <Step n={1} title={selected === 'deepseek' ? `Set up ${info.app}` : `Sign in to ${info.app}`}>
             <p>{info.setup} <a href={info.install} target="_blank" rel="noreferrer" className="whitespace-nowrap text-text underline underline-offset-4">Install {info.app} ↗</a></p>
           </Step>
           <Step n={2} title="Start Sauce Connect">
