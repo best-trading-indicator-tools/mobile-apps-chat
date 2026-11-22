@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-22",
+ "label": "shared general knowledge / acquisition / early-stage channel tests and install cost by country",
+ "requestedBy": "Daily Grok marketing intake for 2026-11-21 (docs/grok-marketing-daily.md).",
+ "author": {
+  "name": "eric",
+  "handle": "@ericcosulea",
+  "profile": "https://x.com/ericcosulea",
+  "description": "Solo founder of GraceUp (graceup.app), a gratitude app; builds in public."
+ },
+ "coverage": "Post https://x.com/ericcosulea/status/2124202287170277608 (Nov 21, 2026) and its 7 images read via the FxTwitter mirror. Saved: Meta Ads Manager campaigns table and Apple Ads campaigns table. Not saved: revenue widget, two Search Console charts, Instagram and TikTok analytics screens (their figures are in the note text).",
+ "notes": [
+  "eric-cosulea-graceup-lab-notes-day-46-2026-11-21"
+ ],
+ "assets": [
+  {
+   "visualId": "eric-cosulea-meta-install-cost-by-country",
+   "sourcePost": "https://x.com/ericcosulea/status/2124202287170277608",
+   "originalFile": "https://pbs.twimg.com/media/HXqtbGNbkAAec4z.jpg?name=orig",
+   "originalSha256": "065daea354d219700c47521466aa95622f645dfa886dc256c4476a2b5cf39052",
+   "path": "public/research/eric-cosulea-graceup-lab-notes/meta-ads-install-cost-by-country.webp",
+   "width": 2000,
+   "height": 626,
+   "savedSha256": "348ad06895fc9ba5798321aa593cc56344c0561b71353181ce63cff3b51fc59f",
+   "decodedPixelsSha256": "a110440798a9ddaae475b8e055556998d4a8c881a6aae70fbf783dae658f435a",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+   "visualReview": "Inspected: four campaign names, delivery, 1-day click attribution, results (16, 4, 45, 98 app installs), cost per install ($0.56, $2.69, $0.60, $0.19), amounts spent and the Nov 14-21, 2026 range legible; no faces or webcam.",
+   "reviewed": true
+  },
+  {
+   "visualId": "eric-cosulea-apple-ads-campaigns-by-tier",
+   "sourcePost": "https://x.com/ericcosulea/status/2124202287170277608",
+   "originalFile": "https://pbs.twimg.com/media/HXqtdT0aYAAJ1rX.jpg?name=orig",
+   "originalSha256": "831deea0e1ddc2774013742d93bcbcf07f7f2de8dde2273d38e7bdf7a83e283f",
+   "path": "public/research/eric-cosulea-graceup-lab-notes/apple-ads-campaigns-by-tier.webp",
+   "width": 2950,
+   "height": 918,
+   "savedSha256": "503f1640b378fbe44fc8501a0e39e761ff518398d8a4ca104d4aac3144278a60",
+   "decodedPixelsSha256": "c10a2e17588b9252acb6a8001c9557ac6ceee9fb74432eb165eedd3dd4006928",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+   "visualReview": "Inspected: four campaigns with spend, average CPA, CPT, CPM, impressions, taps, installs and TTR, plus totals ($103.32, $2.40, 43 installs) and the Last 12 weeks range legible; no faces or webcam.",
+   "reviewed": true
+  }
+ ]
+}

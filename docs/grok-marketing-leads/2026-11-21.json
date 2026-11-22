@@ -1,0 +1,110 @@
+{
+  "day": "2026-11-21",
+  "askedAt": "2026-11-22T06:02:00Z",
+  "grok": "answered",
+  "note": "Grok on X (Auto) thought for about 1.5 minutes and returned 12 posts; no follow-up needed (12 >= 5). All 12 verified through the handle-less FxTwitter path as real status URLs by the named authors. Ten were created on 2026-11-21 Paris time; two (@nicholanlawton, @adrian_partain) were created on 2026-11-22 at 03:01 and 04:03 Paris time, just after the day, and are given a verdict here so tomorrow's run does not re-read them.",
+  "candidates": [
+    {
+      "url": "https://x.com/ericcosulea/status/2124202287170277608",
+      "author": "@ericcosulea",
+      "verdict": "filed",
+      "reason": "Day-46 lab notes of a gratitude app with real figures per channel: first 13 payers, Meta installs $0.19-0.60 in the Philippines vs $2.69 in US/UK/CA/AU with almost no Filipino payers, an equal-exposure organic hook x scene grid, Apple Ads by tier, an AI blog that collapsed after Nov 8, press outreach with 0 articles. Two visuals saved (Meta and Apple Ads tables). Complementary to Adapty's Q3 2026 Meta country quadrants and Thomas Petit; no conflict found. Very small scale, labeled as such; test proposed.",
+      "gate": "results:$372 revenue, 13 paying users, 1,383 users, 612K Instagram and 331K TikTok views, $65 Meta spend for 163 installs (this post and its screenshots), self-reported",
+      "noteIds": [
+        "eric-cosulea-graceup-lab-notes-day-46-2026-11-21"
+      ]
+    },
+    {
+      "url": "https://x.com/MaxHirsch13/status/2124143088725885362",
+      "author": "@MaxHirsch13",
+      "verdict": "filed",
+      "reason": "Roster mentor. Rule of thumb: cap a UGC creator's total pay per video (retainer, CPM, bonuses) at $500; anecdote of a founder who paid $5,000 for one video. Filed in Max Hirsch's own library, credited to him. No conflict found: Michael Dawn ($200 then $100 cap per video) and Andrew Shin ($50 plus $2-3 CPM) sit under his ceiling. Opinion, no data behind the figure.",
+      "gate": "mentor:max-hirsch",
+      "noteIds": [
+        "e9c9460d4000f8e0"
+      ]
+    },
+    {
+      "url": "https://x.com/kisacaOzzy/status/2124208359540973657",
+      "author": "@kisacaOzzy",
+      "verdict": "filed",
+      "reason": "New iOS app with no free trial: one free real result, then the paywall; 500 downloads and 12 subscriptions in the first 6 hours, all organic Instagram. First note on a single free use in place of a trial. Context-dependent with Gabriel A. and the hard-paywall-plus-trial default; filed as an early signal with a proposed test, not as proof. App unnamed, 6 hours of data, no control.",
+      "gate": "results:500 downloads and 12 subscriptions in 6 hours (this post), self-reported",
+      "noteIds": [
+        "tarik-one-free-use-instead-of-trial-2026-11-21"
+      ]
+    },
+    {
+      "url": "https://x.com/xburak/status/2124018459382087685",
+      "author": "@xburak",
+      "verdict": "rejected",
+      "reason": "no own results. Most viral post of the day (87K views, 700 bookmarks): never put login or sign-up before onboarding and the paywall; if needed, show it after the user subscribed. Advice with no figure or case of the author's own; Burak (DevRel at Adapty) is not on the roster by handle or name. Reported to Dave: the library has no shared note on login placement before the paywall, so this is a gap worth filling from a source with data.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/xburak/status/2124142285805998264",
+      "author": "@xburak",
+      "verdict": "rejected",
+      "reason": "no own results. Tip: book a free appointment with Apple's App Review team to check a paywall or onboarding flow against the guidelines. Useful pointer but no result of the author's own, and not on the roster.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/julscales/status/2124102960288288832",
+      "author": "@julscales",
+      "verdict": "duplicate",
+      "reason": "Own result ($3,200 MRR on a first app) but five one-line principles (problem over features, go where attention is, TikTok slideshows over ads when broke, post daily, ship ugly) that the library already covers, e.g. endy-golf-app-organic-funnel-2026-11-19 and Max Hirsch's Starter Story interview. No format, account or number detail. Second appearance after the 2026-11-18 lead; follow for a breakdown.",
+      "gate": "results:$3,200 MRR on first app (this post), self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/callumhyman24/status/2124051610418446452",
+      "author": "@callumhyman24",
+      "verdict": "lead",
+      "reason": "Long opinion on where SaaS marketing goes: IRL stunts over AI-floodable UGC, and sponsoring streamers directly ($10K-20K a month each for a permanent on-stream banner) so every clip carries the brand. Own results are stated (1B+ views for tech clients) but the streamer idea is a client request with no outcome yet, and the rest is prediction. Keep as a lead until a campaign result exists. Conflict of interest: runs a content agency.",
+      "gate": "results:1B+ views for tech companies (this post and bio), self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/asaio87/status/2124213854334804160",
+      "author": "@asaio87",
+      "verdict": "lead",
+      "reason": "15-part thread on running 20-50 social accounts split by sub-niche with AI-drafted posts, weekly batching, UTM per account and a 7-day review loop. The only result shown is impressions on his own SEO posts on X (189K, 72K, 66K), not from the multi-account system he describes, and no leads or revenue. Conflict of interest: he builds the scheduler he recommends (SchedPilot). Not filed.",
+      "gate": "results:X impressions on his own posts (screenshot in this thread), unrelated to the system described",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Suprva02/status/2124159365355815081",
+      "author": "@Suprva02",
+      "verdict": "rejected",
+      "reason": "no own results. B2B outbound tactic (find a competitor's customers through their embed script on publicwww, then enrich emails). Client logos in the bio are not results; ends in a service pitch.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/AmenaiSabuwala/status/2124176447590031678",
+      "author": "@AmenaiSabuwala",
+      "verdict": "rejected",
+      "reason": "no own results. 13-second design mockup video of onboarding screens (plan then paywall) by a design studio founder; no app, no figure.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/nicholanlawton/status/2124322441724035089",
+      "author": "@nicholanlawton",
+      "verdict": "duplicate",
+      "reason": "Posted 2026-11-22 03:01 Paris, just after the day. Founders should film their own UGC before running a creator campaign. Same position as Max Hirsch's Starter Story interview (https://starterstory.com/stories/i-make-13k-month-from-this-simple-app) and his Sept 29 post already in his library; no new figure. Conflict of interest: founder of SideShift, which he pitches in the post.",
+      "gate": "results:SideShift 1.9M users and 3,000+ active customers (bio), self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/adrian_partain/status/2124337891958829530",
+      "author": "@adrian_partain",
+      "verdict": "duplicate",
+      "reason": "Posted 2026-11-22 04:03 Paris, just after the day. Ten one-line reasons to prefer a hard paywall over freemium ('5x worse conversion rates' with no data shown). Repeats growth-gems-start-with-hard-paywall-and-trial and growth-gems-when-a-hard-paywall-fits; the conditions are better covered by gabriel-app-trial-cohorts. Follow him: he posts Pep AI's onboarding tests.",
+      "gate": "results:Pep AI $750K revenue and 200K+ downloads (bio), self-reported",
+      "noteIds": []
+    }
+  ]
+}

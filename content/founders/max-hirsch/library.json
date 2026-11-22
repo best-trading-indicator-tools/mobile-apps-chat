@@ -1664,6 +1664,25 @@
         "paid ads",
         "fitness apps"
       ]
+    },
+    {
+      "id": "e9c9460d4000f8e0",
+      "url": "https://x.com/MaxHirsch13/status/2124143088725885362",
+      "title": "Max Hirsch: cap what a UGC creator earns per video at $500 (retainer, CPM and bonuses together)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Hirsch asks app founders to cap the CPM pay of their UGC creators. He says he had just talked to an app founder who paid a creator $5,000 for one video, and gives his ceiling: \"$500 is the absolute MOST a creator should make for a video between retainer, cpm, and bonuses\". Practical reading: write a per-video maximum into every creator deal so one viral video cannot produce an open-ended bill. He gives no data behind the $500 figure, no view count for the $5,000 video and no return on it, so this is his rule of thumb as an app founder who pays creators, not a measured benchmark. Other operators in the shared library use lower caps: Michael Dawn opens a clipping campaign at $2 per 1,000 views with a $200 cap per video, then drops to $1 and $100 (https://x.com/michaelonx_/status/2122225408963928095); Andrew Shin describes base deals of $50 per video plus $2-3 CPM and a target under $4 CPM (https://x.com/andrewcshin7/status/2122768141805932621). These fit under Max's ceiling; no conflict found. Earlier, on Sept 29, 2026, Max mocked \"$100 retainer videos\" and preferred founder-led UGC (https://x.com/MaxHirsch13/status/2104927896699543864); that is about who films, not about pay caps.\nCoverage: Full post text read via FxTwitter on 2026-11-22 (text only, no thread, no media). Limits: Opinion with one second-hand anecdote; the $5,000 payment is another founder's, unverified. No category, country or view-volume context for the $500 cap.",
+      "checkedAt": "2026-11-22",
+      "publishedAt": "2026-11-21",
+      "topics": [
+        "ugc creators",
+        "creator pay",
+        "cpm cap",
+        "retainer",
+        "creator bonuses",
+        "creator program",
+        "app marketing"
+      ]
     }
   ]
 }

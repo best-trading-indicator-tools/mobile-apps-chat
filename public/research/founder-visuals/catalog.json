@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-21",
-  "count": 297,
+  "reviewedAt": "2026-11-22",
+  "count": 299,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -13706,6 +13706,108 @@
             "28,063 videos",
             "329.8M views",
             "11,834 average views"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eric-cosulea-graceup-lab-notes-day-46-2026-11-21",
+      "title": "eric (GraceUp): day-46 lab notes of a gratitude app, first 13 payers, Meta installs $0.19-0.60 in the Philippines vs $2.69 in US/UK/CA/AU, organic hook grid, AI blog collapse",
+      "author": "eric (@ericcosulea), solo founder of GraceUp (gratitude app)",
+      "url": "https://x.com/ericcosulea/status/2124202287170277608",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-21",
+      "checkedAt": "2026-11-22",
+      "topics": [
+        "build in public",
+        "lab notes",
+        "first paying users",
+        "gratitude app",
+        "meta ads",
+        "cost per install",
+        "philippines",
+        "cheap installs",
+        "country targeting",
+        "apple ads",
+        "organic test",
+        "hook test",
+        "daily vlog",
+        "ai blog",
+        "seo",
+        "yearly plan",
+        "affiliate program",
+        "eric cosulea",
+        "graceup"
+      ],
+      "activationTopics": [
+        "graceup",
+        "cosulea",
+        "philippines",
+        "filipino",
+        "gratitude",
+        "vlog",
+        "vlogs"
+      ],
+      "activationPhrases": [
+        "cheap installs",
+        "cheap countries",
+        "cheap country",
+        "cost per install by country",
+        "installs but nobody pays",
+        "tier 3 countries",
+        "first paying users",
+        "ai blog",
+        "hook style",
+        "which hook works"
+      ],
+      "coverage": "Full long post and its 7 screenshots read via FxTwitter on 2026-11-22. Saved: the Meta campaigns table and the Apple Ads table. Not saved: revenue widget, Search Console charts, Instagram and TikTok analytics (figures are in the summary).",
+      "summary": "Self-reported, day 46 of marketing GraceUp toward $5,000/mo, one hypothesis at a time. Money: first payer Nov 6; 13 paying, 22 in trial (12 cancelled), about 1 in 3 trials pays; $372 gross, MRR $46 because almost all pick yearly; yearly raised from $29.99 to $39.99 after checking similar apps. Users: 1,383 (was 412), ~330 daily, about 4 in 10 return next day, half Romanian. Best channel: a daily vlog in Romanian from Da Nang, day 24, 612K views on Instagram and 331K on TikTok. Meta ads, $65 spent, 163 installs: Philippines $0.19-0.60 per install, US/UK/CA/AU $2.69 (turned off); 3 ad texts on one video performed the same; \"filipinos install for cheap but almost none of them pay\". Organic test: archived 66 slideshows; 25 videos in 13 days, 2 a day, each mixing an app scene, a hook style (POV, question, confession, quote, \"better than X\") and a life clip, every combination shown equally; winners go to paid. Apple Ads: $103 for 43 installs ($2.40 each; T3 competitors $1.46, US $5.74-6.03). An AI blog (1 article a day, 6 languages, ~150 on a new domain) fell from 100-150 daily Google impressions to 0-10 after Nov 8; 3 months: 1.52K impressions, 53 clicks. Press: 61 emails, 0 articles. Affiliates: 50% of every payment, 4 creators.",
+      "application": "Sauce synthesis: judge a country on payers per dollar, not install cost; use cheap countries to pick the winning video, then rerun it where people pay; build an equal-exposure hook x scene grid before paying for reach. Proposals.",
+      "limits": "Self-reported, one app at very small scale (13 payers, $65 of Meta spend, 4 US installs); nothing here is a benchmark. Complementary to Adapty's Q3 2026 Meta report, which puts the Philippines in the cheap-but-slow group and the US in expensive-and-slow (https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=27), and to Thomas Petit on paid behind proven organic (https://x.com/Thomasbcn/status/2117314082155925790). Proposed test: the winning video in Portugal or Spain vs the Philippines at equal spend for 2 weeks, metric trial starts and payers per $100. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "eric-cosulea-meta-install-cost-by-country",
+          "title": "GraceUp Meta campaigns, Nov 14-21, 2026: $0.19-0.60 per install in the Philippines vs $2.69 in US/UK/CA/AU",
+          "url": "https://gimmethesauce.com/research/eric-cosulea-graceup-lab-notes/meta-ads-install-cost-by-country.webp",
+          "basis": "self-reported",
+          "topics": [
+            "meta ads",
+            "cost per install",
+            "philippines",
+            "country targeting"
+          ],
+          "caption": "eric (GraceUp): Meta Ads Manager, four install campaigns. PH round C texts $0.19 (98 installs), PH round B $0.56, PH/MY/ZA $0.60, US/UK/CA/AU $2.69 (4 installs). Tiny spend; installs, not payers.",
+          "publisher": "eric (@ericcosulea)",
+          "speaker": "eric",
+          "stage": "acquisition",
+          "kind": "case-result",
+          "metrics": [
+            "$0.19 per install",
+            "$2.69 per install",
+            "$65 spent"
+          ]
+        },
+        {
+          "id": "eric-cosulea-apple-ads-campaigns-by-tier",
+          "title": "GraceUp Apple Ads, last 12 weeks: $103.32 for 43 installs, T3 competitors $1.46 vs US $5.74-6.03",
+          "url": "https://gimmethesauce.com/research/eric-cosulea-graceup-lab-notes/apple-ads-campaigns-by-tier.webp",
+          "basis": "self-reported",
+          "topics": [
+            "apple ads",
+            "cost per install",
+            "competitor keywords",
+            "country tiers"
+          ],
+          "caption": "eric (GraceUp): Apple Ads campaigns. T3 competitors $1.46 per install (33), T2 $4.55, US competitors $6.03, US discovery $5.74; total $103.32, 43 installs, $2.40 average. Free credit; no payer data.",
+          "publisher": "eric (@ericcosulea)",
+          "speaker": "eric",
+          "stage": "acquisition",
+          "kind": "case-result",
+          "metrics": [
+            "$2.40 average CPA",
+            "$1.46 T3",
+            "$6.03 US"
           ]
         }
       ]

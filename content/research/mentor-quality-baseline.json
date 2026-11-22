@@ -3266,6 +3266,46 @@
         "question": "Should my paywall change depending on the Apple Ads keyword the user searched?",
         "guidance": "Cite Adapty's 2026 Apple Ads report: within the same apps, keyword-matched paywalls lifted install-to-trial 41.5% and trial-to-paid 24.2% (1.76 paying users per 100 installs instead of 1), and ROAS uplift grew from +48.4% at day 0 to +82.5% at day 92. Group keywords into a few intents, give each a matching paywall, and measure on payers and ROAS at day 30 or later.",
         "answerBoundary": "Not stated as randomized and users from different keywords differ; the AI video case study is vendor-selected and unaudited; Adapty sells this feature."
+      },
+      {
+        "sourceId": "eric-cosulea-graceup-lab-notes-day-46-2026-11-21",
+        "sourceUrl": "https://x.com/ericcosulea/status/2124202287170277608",
+        "sourceTitle": "eric (GraceUp): day-46 lab notes of a gratitude app, first 13 payers, Meta installs $0.19-0.60 in the Philippines vs $2.69 in US/UK/CA/AU, organic hook grid, AI blog collapse",
+        "question": "Meta installs are super cheap in the Philippines. Should I move my ad budget to cheap countries?",
+        "guidance": "Cite eric (GraceUp, self-reported): the Philippines cost $0.19-0.60 per install against $2.69 in US/UK/CA/AU, but almost none of those users paid. Judge a country on payers per dollar, use cheap countries to find the winning video, then rerun it in a country where people pay.",
+        "answerBoundary": "One small app, $65 of spend and 4 US installs; not a benchmark."
+      },
+      {
+        "sourceId": "eric-cosulea-graceup-lab-notes-day-46-2026-11-21",
+        "sourceUrl": "https://x.com/ericcosulea/status/2124202287170277608",
+        "sourceTitle": "eric (GraceUp): day-46 lab notes of a gratitude app, first 13 payers, Meta installs $0.19-0.60 in the Philippines vs $2.69 in US/UK/CA/AU, organic hook grid, AI blog collapse",
+        "question": "How do I test which hook style works for my app's short videos before paying for ads?",
+        "guidance": "Cite eric (GraceUp): 25 videos in 13 days, 2 a day, each mixing an app scene, a hook style (POV, question, confession, quote, \"better than X\") and a personal clip, with every combination shown the same number of times; the winners then go to paid ads.",
+        "answerBoundary": "He has not published which combination won; a method, not a result."
+      },
+      {
+        "sourceId": "eric-cosulea-graceup-lab-notes-day-46-2026-11-21",
+        "sourceUrl": "https://x.com/ericcosulea/status/2124202287170277608",
+        "sourceTitle": "eric (GraceUp): day-46 lab notes of a gratitude app, first 13 payers, Meta installs $0.19-0.60 in the Philippines vs $2.69 in US/UK/CA/AU, organic hook grid, AI blog collapse",
+        "question": "Is an AI blog that publishes one article a day worth it for a brand new app?",
+        "guidance": "Cite eric (GraceUp): his AI blog (1 article a day in 6 languages, about 150 on a new domain) reached 100-150 Google impressions a day, then fell to 0-10 after Nov 8, 2026; three months gave 1.52K impressions and 53 clicks. He keeps it for AI search. Treat it as a minor side bet.",
+        "answerBoundary": "One new domain; his explanation (a Google update) is a guess."
+      },
+      {
+        "sourceId": "tarik-one-free-use-instead-of-trial-2026-11-21",
+        "sourceUrl": "https://x.com/kisacaOzzy/status/2124208359540973657",
+        "sourceTitle": "Tarık (@kisacaOzzy): one free real result instead of a free trial, then the paywall (500 downloads, 12 subscriptions in the first 6 hours)",
+        "question": "Should I give one free use instead of a free trial in my AI photo app?",
+        "guidance": "Cite Tarık (@kisacaOzzy, self-reported): no free trial, one free real result, then the paywall; 500 downloads and 12 subscriptions in the first 6 hours from organic Instagram. Present it as an early signal worth testing against a trial when one use shows the whole value, measured on paid subscriptions and refunds at day 30.",
+        "answerBoundary": "Six hours, one unnamed app, no control group; not proof it beats a trial."
+      },
+      {
+        "sourceId": "tarik-one-free-use-instead-of-trial-2026-11-21",
+        "sourceUrl": "https://x.com/kisacaOzzy/status/2124208359540973657",
+        "sourceTitle": "Tarık (@kisacaOzzy): one free real result instead of a free trial, then the paywall (500 downloads, 12 subscriptions in the first 6 hours)",
+        "question": "Has anyone launched an app without a free trial but with a first result free before the paywall?",
+        "guidance": "Cite Tarık (@kisacaOzzy): every user gets 1 free use, then the paywall; he reports 500 downloads and 12 subscriptions in 6 hours, all organic from Instagram, and likes that people decide after seeing the result, not when a timer ends.",
+        "answerBoundary": "Self-reported and very early; no price, renewal or refund data."
       }
     ]
   },
