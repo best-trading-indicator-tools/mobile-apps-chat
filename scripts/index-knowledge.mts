@@ -15,11 +15,15 @@ const atomicSave = async (target: URL, value: SearchIndex) => {
   const temporary = new URL(`./index-${process.pid}.tmp`, target);
   await writeFile(temporary, JSON.stringify(value)); await rename(temporary, target);
 };
-if (process.argv.includes('--status')) {
+// Numbers only: the month's embedding reservations against the cap. A free ledger read.
+const budgetStatus = async () => {
   const state = await blobBudgetStore.read(ledgerPath(Date.now()));
   const value = state?.value as { reserved?: number; calls?: number } | undefined;
-  console.log(JSON.stringify({ month: ledgerPath(Date.now()), reservedUSD: (value?.reserved || 0) / 1e9,
-    capUSD: MONTHLY_CAP / 1e9, calls: value?.calls || 0, rateValidUntil: new Date(PRICE_VALID_UNTIL).toISOString() }, null, 2));
+  return { month: ledgerPath(Date.now()), reservedUSD: (value?.reserved || 0) / 1e9,
+    capUSD: MONTHLY_CAP / 1e9, calls: value?.calls || 0, rateValidUntil: new Date(PRICE_VALID_UNTIL).toISOString() };
+};
+if (process.argv.includes('--status')) {
+  console.log(JSON.stringify(await budgetStatus(), null, 2));
 } else {
   const old = JSON.parse(await readFile(path, 'utf8')) as SearchIndex;
   const entries = [...Object.keys(PERSONAS).flatMap(slug => personaPassages(slug, PERSONAS[slug], KNOWLEDGE[slug] || [])), ...sharedKnowledgePassages()];
@@ -37,6 +41,9 @@ if (process.argv.includes('--status')) {
     console.log(JSON.stringify({ ...report, successfulEmbeddingUSD: result.billedTokens * NANODOLLARS_PER_TOKEN / 1e9 }, null, 2));
     if (!result.complete) {
       console.error('Indexing incomplete: budget, credentials, provider, storage or oversized passages need attention. Existing index retained on a failed batch. Chat uses keyword fallback for missing passages.');
+      // Show the ledger so a stopped run tells a reached cap or expired rate from a provider failure.
+      try { console.error(`Embedding budget after the stop: ${JSON.stringify(await budgetStatus())}`); }
+      catch { console.error('Embedding budget ledger could not be read (storage).'); }
       process.exitCode = 1;
     }
   }
