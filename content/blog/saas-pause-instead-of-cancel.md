@@ -2,6 +2,7 @@
 title: "Should your SaaS let customers pause instead of cancel?"
 summary: "Offer a pause to people who expect to come back, and count it as neither saved nor lost until it ends. In a hypothetical month, 12 of 40 people on the cancel page pause; 7 later resume and pay. Watch whether people who would have kept paying start pausing too."
 date: '2026-11-18'
+updated: '2026-11-23'
 audience: SaaS makers
 topic: Subscription pauses
 section: subscriptions
@@ -47,6 +48,6 @@ Keep failed payments out of this flow. A customer whose card failed isn’t choo
 
 ## Start with one reason
 
-Use your cancellation reasons to decide who sees the pause. Offer it to people who choose “I’ll be back later” or similar, not to everyone who says the product is too expensive. If price is the most common reason, [changing what existing subscribers pay](/blog/stripe-new-price-existing-subscribers) is a separate decision. Keep durations short: one and three months are enough to learn from. Show the resume date and what happens to their data during the pause.
+Use your cancellation reasons to decide who sees the pause. Offer it to people who choose “I’ll be back later” or similar, not to everyone who says the product is too expensive. If price is the most common reason, [changing what existing subscribers pay](/blog/stripe-new-price-existing-subscribers) is a separate decision. If you offer a discount instead, [decide how long the Stripe coupon lasts](/blog/stripe-coupon-duration) before you promise it. Keep durations short: one and three months are enough to learn from. Show the resume date and what happens to their data during the pause.
 
 Bring your cancellation reasons and counts to [Jason Fried’s AI mentor to decide who should see a pause](/chat/jason-fried). Use counts, not customer names.

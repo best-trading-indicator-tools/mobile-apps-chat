@@ -2,7 +2,7 @@
 title: "App Store conversion rate or product page views: which number tells you what to fix?"
 summary: "Apple’s conversion rate divides downloads by impressions, so it mixes your search listing with your product page. Add the share of impressions that open the page. In a hypothetical Search week, conversion rises from 7.5% to 8.6% while page opens stay near 12%."
 date: '2026-11-19'
-updated: '2026-11-19'
+updated: '2026-11-23'
 audience: App makers
 topic: Store conversion
 section: acquisition
@@ -41,7 +41,7 @@ Conversion rose by 1.1 points, but slightly fewer people opened the page. The ex
 
 | What you see | Where to look |
 | --- | --- |
-| Conversion falls and the page open rate falls | What shows before the page: icon, name, subtitle, first screenshots, or search terms bringing the wrong audience |
+| Conversion falls and the page open rate falls | What shows before the page: icon, name, subtitle, first screenshots, or [search terms bringing the wrong audience](/blog/app-store-keyword-field) |
 | Conversion falls, page open rate holds | The page: the rest of the screenshots, the preview video, ratings and the description |
 | Both hold, but downloads fall | Fewer impressions: rankings, featuring, campaigns or [in-app events](/blog/app-store-in-app-events) |
 
