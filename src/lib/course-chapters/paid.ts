@@ -175,7 +175,7 @@ export const chapters: Chapter[] = [
           'When trials are plentiful but noisy, Marcus Burke optimizes for trials still active after a cutoff. For one client 15% of cancellations happened within 10 minutes and 30% by hour 10, so those became the cutoffs. He also warns that paywall changes can shrink the signal: when the product team pushed users into the yearly trial, campaigns optimizing for weekly or monthly purchases lost data [signal].',
           'Custom signals come later. Gessica Bicego places sophisticated signal engineering after product-market fit and established spend, starting with trials or qualified trials [gsignal]. On November 6, 2026 Thomas Petit credited her for correcting him: without the basics and a strong creative pipeline, sophisticated signals will most likely make things worse [tsignal].',
           'If trials and direct purchases share one event, maximizing conversions counts them equally and can favor cheap, low-quality trials. Gessica’s proposed fix is a value signal that combines actual purchase proceeds with the expected proceeds of each trial, which needs calibration before you trust it [optimization].',
-          'Attribution tools now package both ideas. Adapty’s November 2026 sales material for its attribution product sends a trial to Meta, TikTok or Google only once it is still active 24 hours after starting, and passes a predicted lifetime value as the conversion value instead of the first payment. It is the vendor’s own description with demo data: the 24-hour cutoff is a default, not a tested optimum for your app, so check it against your own cancellation timing as Marcus Burke did [adapty-attr].',
+          'Attribution tools now package both ideas. Adapty’s November 2026 sales material for its attribution product sends a trial to Meta, TikTok or Google only once it is still active 24 hours after starting, and passes a predicted lifetime value as the conversion value instead of the first payment. It is the vendor’s own description with demo data: the 24-hour cutoff is a default, not a tested optimum for your app, so check it against your own cancellation timing as Marcus Burke did [adapty-attr]. Adapty’s later Google Search playbook says the same: set the window anywhere from 1 to 24 hours from your own cancellation data, and treat a trial valued at a share of the price as a rule, not an LTV prediction [gs-qt].',
         ],
         fig: { visual: '/research/gessica-meta-2026/mixed-event-value-signal.webp' },
       },
@@ -201,6 +201,7 @@ export const chapters: Chapter[] = [
     takeaway: 'Benchmark against your own category, optimize for the deepest event you can feed about ten times a day, keep the account as simple as your budget, and test countries before moving money.',
     sources: {
       'adapty-attr': doc('adapty-meta-ads', 'adapty-attribution-sales-deck-2026-11'),
+      'gs-qt': note('adapty-google-search-2026-qualified-trials-revenue-override'),
       base: note('adapty-meta-q3-baseline'),
       cat: note('adapty-meta-q3-categories'),
       events: note('adapty-meta-q3-events'),
@@ -437,8 +438,8 @@ export const chapters: Chapter[] = [
   {
     id: 'scale-and-diversify',
     title: 'Scaling budgets and adding networks',
-    summary: 'Raise spend in steps, hedge against one platform, run TikTok Spark Ads, add networks and decide when to cut one.',
-    minutes: 8,
+    summary: 'Raise spend in steps, hedge against one platform, add Google Search, run TikTok Spark Ads, add networks and decide when to cut one.',
+    minutes: 10,
     intro: 'Once one channel pays back, the questions change: how fast to raise the budget, how much to depend on one platform, and which network to add next. Scaling exposes everything a small test hid, from creative fatigue to a single account ban [vech].',
     sections: [
       {
@@ -466,6 +467,16 @@ export const chapters: Chapter[] = [
           'Google App Campaigns give no keyword choice, and brand searches can inflate their results. Lucas Moscon, whose company sells the tracking links this needs, describes enhanced app campaigns: web campaigns that redirect to the store, unlocking keyword-level Search and YouTube Shorts placements, starting with brand defense and aiming for about 10 primary conversions per campaign per day [eac]. On Google iOS campaigns, Ashley Black adds that without substantial video you limit reach [tg].',
         ],
         fig: { visual: '/research/appsflyer-performance-index-2026/ios-non-gaming.webp' },
+      },
+      {
+        h: 'Google Search for an iOS app',
+        p: [
+          'A standard Google Search campaign can send people straight to your App Store page, which gives you the keyword control App Campaigns lack. Adapty’s 2026 playbook, written to sell its attribution product, argues that the gain is not better traffic but seeing what each search costs per paying subscriber. In its worked example, a keyword with $12 trials that convert 25% costs $48 per paid subscriber, while one with $18 trials that convert 50% costs $36. Adapty keeps App Campaigns for reach and adds Search for demand capture [gs-why].',
+          'Three things surprise first-timers. Search cannot target iOS, only device types, so an iPhone app pays for some Android clicks: exclude desktop, say “iPhone” in the ad and read the search terms [gs-setup]. The two vendors in the library wire the click differently: Adapty points the final URL at the App Store listing and keeps its tracking template in a separate field [gs-setup], while Lucas Moscon’s final URL is a tracking link that redirects to the store [eac]. And keep one event in the bidding goal: with trial started and trial converted both counted, one user counts twice [gs-signal].',
+          'Structure it like Apple Ads: brand apart from non-brand, a narrow keyword set on exact and phrase match, negatives reviewed as ongoing work, and broad match only once tracking and a quality signal exist [gs-structure]. The sources differ on brand. Lucas Moscon launches a brand-defense campaign first [eac], while Adapty treats brand conversions as demand you may already own: in its example brand costs $9 per paid subscriber, non-brand $31, and the blended account shows $16 [gs-structure]. Run brand if you like, but never count it as new acquisition.',
+          'When results fall as the budget rises, Adapty’s reading is that you have run out of efficient demand: compare the impression share lost to budget with the share lost to rank, and look at what the next subscriber costs rather than the average [gs-scale]. None of these figures is measured: every chart in the playbook is an illustration, from a company that sells the tracking this setup needs [gs-why].',
+        ],
+        fig: { visual: '/research/adapty-google-search-2026/brand-vs-non-brand-cost.webp' },
       },
       {
         h: 'TikTok Spark Ads: how to run them',
@@ -523,6 +534,11 @@ export const chapters: Chapter[] = [
       will: note('will-bakerships-paid-ads-testing-scaling-2026-10-26'),
       vargas: note('subscription-playbook-paid-channel-fix-pause-kill'),
       eac: note('subscription-playbook-google-enhanced-app-campaigns'),
+      'gs-why': note('adapty-google-search-2026-search-vs-app-campaigns'),
+      'gs-setup': note('adapty-google-search-2026-store-flow-and-tracking'),
+      'gs-signal': note('adapty-google-search-2026-bidding-signal'),
+      'gs-structure': note('adapty-google-search-2026-structure-keywords'),
+      'gs-scale': note('adapty-google-search-2026-measure-diagnose-scale'),
       cpm: note('thomas-petit-x-meta-cpm-vs-cac-2026'),
       brandperf: note('growth-gems-brand-and-performance-together'),
     },
@@ -531,7 +547,7 @@ export const chapters: Chapter[] = [
       { q: 'Your iOS subscription app runs only on Meta and you want a second network. How do you test it?', options: ['Move half the budget to the top-ranked network', 'Test one higher-ranked alternative with a fixed budget, a payer-cost metric and a refund or retention guardrail', 'Launch every network at once', 'Wait until Meta stops working'], answer: 1, why: 'Test one higher-ranked alternative such as Apple Ads, Google Ads or TikTok with a fixed budget, a payer-cost metric and a guardrail [next].' },
       { q: 'Meta CPMs rose while first-time CAC fell in Northbeam’s data. What does that teach you?', options: ['A CPM change alone is not a verdict on a channel', 'Rising CPM always means losses', 'CAC is meaningless', 'Always buy the cheapest CPM'], answer: 0, why: 'Indexed to their 2025 averages, CPM was up about 28% while first-time CAC fell about 33% and ROAS rose about 34% [cpm].' },
       { q: 'A UGC video went viral organically. What do Mau Baron’s and Carl’s results say about running it as a Spark Ad?', options: ['It is sure to be a winning ad', 'Organic views do not predict ad results: test it on paid conversions', 'Never spark a viral video', 'Only spark it if it has 1M views'], answer: 1, why: 'Carl’s Spark Ads on 6 viral videos had little success [carl-ugc], and one of Mau’s best ads had only 300 organic views [mau].' },
-      { q: 'In Mau Baron’s TikTok Spark Ads system, when does a creative get switched off?', options: ['When organic views stay under 300', 'Below 1.5x ROAS', 'After one week, whatever its results', 'Never: TikTok decides'], answer: 1, why: 'He switches off any creative below 1.5x ROAS, a self-reported operating rule; one of his best ads had only 300 organic views, so organic views are not the test [mau].' },
+      { q: 'You run a Google Search campaign for an iPhone-only app. Why do some clicks come from Android users?', options: ['The tracking link is broken', 'Search campaigns target device types, not operating systems', 'Google ignores exact match', 'App Campaigns are stealing the budget'], answer: 1, why: 'Search campaigns let you target device categories only, so exclude desktop, say “iPhone” in the ad and read the search terms [gs-setup].' },
       { q: 'What risk did Alex Vech’s growth on Meta alone expose?', options: ['Platform concentration: repeated Meta bans', 'Running too many networks', 'CPMs that were too low', 'Trials that were too long'], answer: 0, why: 'After six to eight Meta bans he sold, partly to escape platform risk [vech]; budget for concentration risk alongside your winners [vechd].' },
     ],
   },

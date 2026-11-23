@@ -72,7 +72,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // main was at 80,112. No section budget was raised.
   // 80,600 (November 19, 2026): the Adapty Onboarding Roaster directory line (about 150 characters);
   // main was at 80,263. No section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 80600);
+  // 80,800 (November 23, 2026): the Adapty Meta Ads persona became Adapty Ads and its directory
+  // line now mentions Google Search (38 characters); main was at 80,582. No section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 80800);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });

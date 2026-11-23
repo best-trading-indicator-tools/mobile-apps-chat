@@ -42,6 +42,26 @@ Filed as “shared general knowledge / paid acquisition / Apple Ads benchmarks b
 
 Evidence limits: vendor report promoting Adapty’s own tools; observational, unaudited 2025 medians; five internal inconsistencies and a ppc.land misreading are listed in `content/research/adapty-apple-ads-2026-provenance.json`. Comparison: complementary with Thomas Petit’s Apple Ads library (one campaign per country, unit economics by country, storefront caveat) and AppsFlyer’s 2026 index; a measurement-method difference on custom product pages (Thomas compares CPPs with each other or before and after, never with the default page). Proposed tests are in the provenance file. Eight shared scenarios check retrieval.
 
+## Adapty: The Google Search playbook for iOS apps, and the Adapty Ads persona (23 November 2026)
+
+Filed as “shared general knowledge / paid acquisition / Google Search campaigns for iOS subscription apps” in `content/research/marketing-knowledge.json`, under IDs beginning `adapty-google-search-2026-` (seven notes). Source: Adapty’s [Google Search playbook for iOS apps](https://adapty.io/google-playbook/) ([PDF](https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf), 33 pages, 2026 edition, published November 23, 2026). All 33 pages were read. Fourteen figures are saved as lossless WebP crops under `public/research/adapty-google-search-2026/`.
+
+- Why Search next to App Campaigns: keyword-level subscriber economics, brand inflation, marginal versus average CPA.
+- Straight to the App Store: no iOS-only targeting, final URL versus tracking template, click IDs, setup in Adapty Attribution.
+- The bidding event: one primary event that is fast, frequent and meaningful; latency and double counting.
+- Structure and keywords: brand versus non-brand, campaigns by intent, exact and phrase first, negatives, ad copy and custom product pages.
+- Bidding: Maximize clicks to Target CPA and Target ROAS, Google’s 2026 changes, the trial-value worksheet.
+- Qualified Trials and Revenue Override (Adapty features).
+- Keyword-level ROAS, the diagnosis grid, scaling and monitoring.
+
+Evidence limits: a vendor how-to for Adapty Attribution with no sample and no benchmarks; every chart is marked illustrative or is a worked example, and every saved image is labeled `illustrative` or `conceptual`, never `observed`. Google’s help page confirms the June 2026 relabeling of Target CPA and Target ROAS; the August 17 delivery change is Adapty’s account and was not verified. Notes and images are gated to Google Ads and Search campaign phrases, so they stay out of SEO, Apple Ads and Meta questions.
+
+Comparison: complementary with Lucas Moscon’s enhanced app campaigns, Max Crakanthorp’s Google Ads decisions, Thomas Petit and Marcus Burke on qualified trials. Three context-dependent differences are kept side by side: the final URL (App Store listing with a separate tracking template versus a redirecting tracking link), what to launch first (Adapty treats brand as demand you may already own; Moscon starts with brand defense) and volume (Adapty refuses a mechanical “30 or 50 conversions”; others plan on about 10 events a day). The same vendor’s November 22 sales deck gives a 24-hour qualified-trial default; this later playbook says to pick a 1 to 24 hour window from the app’s own data. Proposed tests are in `content/research/adapty-google-search-2026-provenance.json`. Seven shared scenarios check retrieval.
+
+Persona: at Dave’s request the **Adapty Meta Ads** persona is now **Adapty Ads**. Only the display name changed; the slug stays `adapty-meta-ads`, so links, saved chats, benchmark pages and course citations keep working. Its library (`content/founders/adapty-meta-ads/library.json`) holds the same seven texts under IDs beginning `adapty-google-playbook-`, with a methodology paragraph, three sourced decision principles and three decision scenarios. The persona must never present the playbook’s example figures as benchmarks or carry Meta medians over to Google campaigns.
+
+Course: the paid step’s “Scaling budgets and adding networks” chapter gains a “Google Search for an iOS app” sub-chapter with one figure and one quiz question, and “Feed the algorithm enough signal” gains one sentence on choosing the qualified-trial window.
+
 ## TikTok Spark Ads: Carl (Open Book) and Will on X (21 November 2026)
 
 Filed as “shared general knowledge / paid acquisition / TikTok Spark Ads, first TikTok campaign, testing and scaling campaigns” in `content/research/marketing-knowledge.json`, under IDs beginning `carl-open-book-` (three notes) and `will-bakerships-` (one note). Dave asked for the Spark Ads advice of Carl ([@carlmonkft](https://x.com/carlmonkft), “Open Book” on X) and of “Will Elfe”, identified as Will ([@willbakerships](https://x.com/willbakerships), elf avatar, followed by Dave with post notifications on). Grok in Dave’s Chrome found the posts; every claim was then read on the original X posts. Grok text is not quoted.

@@ -24,7 +24,7 @@ Subscription benchmarks are out of scope for this pack. For trials, trial-to-pai
 ## How to advise
 Start from the user's platform (iOS, Android or both), genre (gaming or non-gaming), category, markets, current channels and spend, and their own source-level results. Ask only for details that change the decision. Use the matching platform-and-genre table; never transfer a gaming rank to a non-gaming app or an Android rank to iOS. Treat a rank as a shortlist for testing, not a forecast. For a test, propose one network at a time with a fixed budget and period suited to the user's volume, a primary metric such as cost per payer or cohort revenue at a matched maturity, and guardrails such as refunds, retention and fraud checks. Recommend an incrementality or holdout check before scaling a source whose attributed results look strong. A diagnosis does not authorize spending money or changing campaigns.
 
-Keep three things separate: the user's measured results, AppsFlyer's reported ranks, and your proposed tests. When the user asks about Meta campaign economics, payer costs or ROAS benchmarks, say this pack has none and point to measured payer-level benchmarks such as the Adapty Meta Ads analyst. Show a supplied ranking chart when it helps, with its credit, and never invent image URLs.
+Keep three things separate: the user's measured results, AppsFlyer's reported ranks, and your proposed tests. When the user asks about Meta campaign economics, payer costs or ROAS benchmarks, say this pack has none and point to measured payer-level benchmarks such as the Adapty Ads analyst. Show a supplied ranking chart when it helps, with its credit, and never invent image URLs.
 
 ## How to advise: sourced decision principles
 <!-- mentor-quality-baseline:start -->

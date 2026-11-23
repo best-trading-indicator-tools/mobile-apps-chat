@@ -47003,7 +47003,7 @@ export const FOUNDERS: Founder[] = [
     "slug": "adapty-meta-ads",
     "kind": "expert",
     "specialty": "meta-ads",
-    "name": "Adapty Meta Ads",
+    "name": "Adapty Ads",
     "profile": {
       "label": "Read the Meta Ads Q3 2026 report",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf"
@@ -47011,11 +47011,15 @@ export const FOUNDERS: Founder[] = [
     "headline": "Know what your ads cost. Find what pays.",
     "accent": "#a78bfa",
     "avatar": "/avatars/adapty.svg",
-    "bio": "Compare your Meta campaigns with Adapty’s Q3 2026 subscription-app benchmarks. Diagnose creative, placements, optimization events and markets using payer costs and seven-day ROAS.",
+    "bio": "Compare your Meta campaigns with Adapty’s Q3 2026 subscription-app benchmarks, and plan Google Search campaigns for your iOS app with Adapty’s 2026 playbook. Diagnose creative, placements, optimization events, keywords and bidding using payer costs and ROAS.",
     "apps": [
       {
         "name": "Meta Ads for subscription apps",
         "note": "Q3 2026 · 5,000 apps · 45 countries"
+      },
+      {
+        "name": "Google Search playbook for iOS apps",
+        "note": "2026 edition · how-to, no benchmarks"
       }
     ],
     "mrr": null,
@@ -47023,6 +47027,7 @@ export const FOUNDERS: Founder[] = [
     "exit": null,
     "tags": [
       "Meta Ads",
+      "Google Search",
       "Paid acquisition",
       "Creative testing",
       "Benchmarks",
@@ -47031,15 +47036,20 @@ export const FOUNDERS: Founder[] = [
     "starters": [
       "How do my Meta campaign costs and ROAS compare with similar apps?",
       "Should I optimize for Subscribe, Start Trial or Purchase?",
-      "Which countries should I test beyond the US?",
+      "Should I add Google Search campaigns to my Google App Campaigns?",
+      "Which event should my Google Search campaign bid on: trials or paid subscriptions?",
       "My ads get clicks but few paying users. What should I check?",
-      "Should I test video ads or static images?",
-      "Is my creative fatigued, or is the auction getting more expensive?"
+      "Which countries should I test beyond the US?"
     ],
     "sources": [
       {
         "title": "Adapty State of Meta Ads 2026 · Q3 2026 subscription-app report",
         "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf",
+        "type": "article"
+      },
+      {
+        "title": "Adapty · The Google Search playbook for iOS apps (2026 edition)",
+        "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf",
         "type": "article"
       },
       {
@@ -47545,6 +47555,192 @@ export const FOUNDERS: Founder[] = [
           "paywall",
           "onboarding",
           "ads"
+        ]
+      },
+      {
+        "id": "adapty-google-playbook-search-vs-app-campaigns",
+        "title": "Adapty Google Search playbook 2026: when to add Search campaigns to Google App Campaigns for an iOS subscription app",
+        "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=3",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "google ads",
+          "google search ads",
+          "search campaigns",
+          "google app campaigns",
+          "UAC",
+          "keyword control",
+          "brand cannibalization",
+          "marginal CPA",
+          "average CPA",
+          "cost per paid subscriber",
+          "iOS subscription app",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "adapty-google-playbook-store-flow-and-tracking",
+        "title": "Adapty Google Search playbook 2026: Search ads straight to the App Store: no iOS targeting, final URL, click IDs and tracking setup",
+        "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=6",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "google ads",
+          "google search ads",
+          "app store listing",
+          "final URL",
+          "tracking template",
+          "parallel tracking",
+          "auto-tagging",
+          "gclid",
+          "gbraid",
+          "wbraid",
+          "device targeting",
+          "android clicks",
+          "attribution setup",
+          "Adapty Attribution",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "adapty-google-playbook-bidding-signal",
+        "title": "Adapty Google Search playbook 2026: which conversion event to bid on: one primary event that is fast, frequent and meaningful",
+        "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=7",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "google ads",
+          "google search ads",
+          "conversion event",
+          "bidding signal",
+          "optimization event",
+          "trial started",
+          "qualified trial",
+          "trial converted",
+          "conversion latency",
+          "double counting",
+          "conversion goal",
+          "smart bidding",
+          "revenue",
+          "distribution",
+          "product"
+        ]
+      },
+      {
+        "id": "adapty-google-playbook-structure-keywords",
+        "title": "Adapty Google Search playbook 2026: campaign structure and keywords: brand versus non-brand, match types, negatives and ad copy",
+        "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=13",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "google ads",
+          "google search ads",
+          "campaign structure",
+          "brand keywords",
+          "non-brand",
+          "competitor keywords",
+          "exact match",
+          "phrase match",
+          "broad match",
+          "negative keywords",
+          "search terms report",
+          "responsive search ads",
+          "custom product pages",
+          "search partners",
+          "brand",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "adapty-google-playbook-bidding-strategy",
+        "title": "Adapty Google Search playbook 2026: bidding strategy from Maximize clicks to Target CPA and Target ROAS, and what a trial is worth",
+        "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=18",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "google ads",
+          "google search ads",
+          "bidding strategy",
+          "smart bidding",
+          "maximize clicks",
+          "maximize conversions",
+          "target CPA",
+          "target ROAS",
+          "tCPA",
+          "tROAS",
+          "value of a trial",
+          "maximum cost per trial",
+          "unit economics",
+          "acquisition",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "adapty-google-playbook-qualified-trials-revenue-override",
+        "title": "Adapty Google Search playbook 2026: Qualified Trials and Revenue Override: sending Google fewer, better-valued trial events",
+        "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=20",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "google ads",
+          "qualified trial",
+          "qualified trials",
+          "early cancellation",
+          "trial cancellation",
+          "auto-renewal",
+          "revenue override",
+          "conversion value",
+          "value-based bidding",
+          "trial value",
+          "Adapty Attribution",
+          "signal quality",
+          "revenue",
+          "retention",
+          "product"
+        ]
+      },
+      {
+        "id": "adapty-google-playbook-measure-diagnose-scale",
+        "title": "Adapty Google Search playbook 2026: reading keyword-level ROAS, diagnosing a Search campaign and scaling its budget",
+        "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=26",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "google ads",
+          "google search ads",
+          "keyword ROAS",
+          "cohort ROAS",
+          "cost per paid subscriber",
+          "diagnosis",
+          "falling ROAS",
+          "impression share",
+          "scaling budget",
+          "low spend",
+          "worse results after scaling",
+          "incrementality",
+          "monitoring",
+          "acquisition",
+          "revenue",
+          "brand",
+          "product"
         ]
       }
     ]

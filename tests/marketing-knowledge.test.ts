@@ -50,6 +50,7 @@ import alexisHedleyProvenance from '../content/research/alexis-hedley-ugc-resear
 import ericCosuleaProvenance from '../content/research/eric-cosulea-graceup-lab-notes-provenance.json';
 import sparkAdsXProvenance from '../content/research/spark-ads-x-2026-11-21-provenance.json';
 import adaptyAppleAdsProvenance from '../content/research/adapty-apple-ads-2026-provenance.json';
+import adaptyGoogleSearchProvenance from '../content/research/adapty-google-search-2026-provenance.json';
 
 const sources = [...sourceRecords, ...designKnowledge] as MarketingKnowledgeDocument[];
 
@@ -574,7 +575,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + kwonFirstScreenProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length + alexisHedleyProvenance.assets.length + ericCosuleaProvenance.assets.length + sparkAdsXProvenance.assets.length + adaptyAppleAdsProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + kwonFirstScreenProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length + alexisHedleyProvenance.assets.length + ericCosuleaProvenance.assets.length + sparkAdsXProvenance.assets.length + adaptyAppleAdsProvenance.assets.length + adaptyGoogleSearchProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -1310,6 +1311,37 @@ test('Adapty Apple Ads 2026 notes answer their scenarios, stay out of unrelated 
     assert.match(note.limits, /Vendor report/);
   }
   for (const asset of adaptyAppleAdsProvenance.assets) {
+    const visual = sources.flatMap(n => n.visuals).find(v => v.id === asset.visualId)!;
+    assert.ok(visual, asset.visualId);
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
+});
+
+test('Adapty Google Search playbook notes answer their scenarios, stay behind Google phrases and keep their figures intact', async () => {
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => adaptyGoogleSearchProvenance.notes.includes(d.sourceId));
+  assert.equal(scenarios.length, 7);
+  for (const scenario of scenarios) assert.ok(retrieveMarketingKnowledge(scenario.question).some(n => n.id === scenario.sourceId), scenario.question);
+  const mine = (id: string) => id.startsWith('adapty-google-search-2026-');
+  // SEO, Apple Ads and Meta questions must not pull in the Google Search playbook or its images.
+  for (const question of ['How do I rank my SaaS on Google search with SEO?', 'What cost per tap should I expect on Apple Search Ads?', 'Should I optimize Meta ads for Subscribe or Start Trial?', 'Is my Apple Ads target CPA too loose?', 'How should I structure my paywall?']) {
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => mine(n.id)), question);
+    assert.ok(!selectAnswerVisuals(query(question)).some(v => mine(v.id)), question);
+  }
+  assert.ok(selectAnswerVisuals(query('Google Ads brand vs non-brand cost per subscriber chart')).some(v => v.id === 'adapty-google-search-2026-brand-vs-non-brand-cost'));
+  for (const id of adaptyGoogleSearchProvenance.notes) {
+    const note = sources.find(n => n.id === id)!;
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.match(note.limits, /^Vendor playbook: .*No measured benchmarks/);
+    assert.deepEqual(note.activationTopics, []);
+    // A how-to with example figures: no image may be labeled as observed data.
+    for (const visual of note.visuals) assert.ok(['illustrative', 'conceptual'].includes(visual.basis), visual.id);
+  }
+  assert.equal(adaptyGoogleSearchProvenance.assets.length, 14);
+  for (const asset of adaptyGoogleSearchProvenance.assets) {
     const visual = sources.flatMap(n => n.visuals).find(v => v.id === asset.visualId)!;
     assert.ok(visual, asset.visualId);
     const bytes = await readFile(join(process.cwd(), asset.path));

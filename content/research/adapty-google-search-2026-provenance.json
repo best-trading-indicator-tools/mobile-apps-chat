@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "label": "shared general knowledge / paid acquisition / Google Search campaigns for iOS subscription apps",
+  "requestedBy": "Dave, November 23, 2026: shared the PDF, chose shared knowledge credited to Adapty with the good images saved, then asked to rename the Adapty Meta Ads persona to Adapty Ads and add the playbook there too.",
+  "placementDecision": "Filed twice, like the Meta report. (1) Shared general knowledge, seven notes with the 14 figures, so every mentor can use it. (2) The Adapty Ads persona (slug adapty-meta-ads, renamed from Adapty Meta Ads the same day): the same seven texts in content/founders/adapty-meta-ads/library.json under IDs beginning adapty-google-playbook-, a methodology paragraph, three sourced decision principles and three decision scenarios. No separate Google or Attribution persona: the playbook has no measured data to benchmark against.",
+  "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf",
+  "landingPage": "https://adapty.io/google-playbook/",
+  "sourceTitle": "The Google Search playbook for iOS apps (2026 edition)",
+  "author": "Adapty",
+  "publishedAt": "2026-11-23",
+  "publicationDateNote": "The landing page’s article:published_time is 2026-11-23T12:00:00+00:00. The PDF has no metadata date and names no individual author.",
+  "checkedAt": "2026-11-23",
+  "pages": 33,
+  "sourceSha256": "fffdfdc5730a42518a2d29fe399aa1aa47afdbfdcd4ddfb2afd2216961fffc0f",
+  "reviewScope": "All 33 PDF pages read as rendered images and as extracted text. Seven topic notes with PDF page citations (physical page numbers, cover = 1; the printed page number is one lower). Fourteen figures saved. The landing page was opened only for its title and publication date.",
+  "methodology": "None: a how-to guide, not a data report. It states no sample, period or app count. Every chart is marked “Illustrative data” or is a worked arithmetic example.",
+  "externalChecks": [
+    {
+      "claim": "Since June 2026 Target CPA and Target ROAS show as standalone bidding strategies with unchanged behavior",
+      "result": "Confirmed on Google Ads Help, “Changes to how Smart Bidding strategies are organized for Search campaigns” (https://support.google.com/google-ads/answer/10353027), read November 23, 2026."
+    },
+    {
+      "claim": "Since August 17, 2026 budget-limited Search campaigns on these strategies deliver closer to their targets",
+      "result": "Not verified: Google’s page points to a separate “Changes to target based bid strategies” article that was not read. Notes attribute the claim to Adapty."
+    }
+  ],
+  "limits": "Vendor playbook promoting Adapty Attribution; about a third is setup instruction for that product (PDF pages 9 to 12, 20 to 23, 29 and the page 32 checklist). No measured results, benchmarks or case studies. iOS subscription apps sent straight to the App Store only; nothing on Android, web funnels, games, Demand Gen or YouTube. The Qualified Trials chart assumes trials cancelled in the window never convert.",
+  "notes": [
+    "adapty-google-search-2026-search-vs-app-campaigns",
+    "adapty-google-search-2026-store-flow-and-tracking",
+    "adapty-google-search-2026-bidding-signal",
+    "adapty-google-search-2026-structure-keywords",
+    "adapty-google-search-2026-bidding-strategy",
+    "adapty-google-search-2026-qualified-trials-revenue-override",
+    "adapty-google-search-2026-measure-diagnose-scale"
+  ],
+  "comparison": [
+    {
+      "claim": "Standard Search campaigns that send the user to the App Store, with in-app events sent back against the click ID",
+      "verdict": "complementary, with a context-dependent difference on mechanics",
+      "closest": [
+        "subscription-playbook-google-enhanced-app-campaigns (Lucas Moscon, October 16, 2026)",
+        "thomas-petit-x-app-journey-matrix (Thomas Petit, November 3, 2026: “redirect” journeys)"
+      ],
+      "detail": "Same campaign type and the same reasons (keyword control, brand inflation in App Campaigns). Moscon’s final URL is a tracking link that redirects to the store and needs a Google-certified link provider; Adapty says the Final URL must be the App Store listing, with its tracking template in the separate field (parallel tracking) and no redirect chain. Both authors sell the tooling they describe. Thomas Petit lists compliance and initial setup as the weak points of redirect campaigns.",
+      "nextStep": "Before choosing a provider, confirm with it in writing which URL Google reviews as the destination, then run one live click on an iPhone and check the click ID, the install and a trial in both the provider and Google Ads."
+    },
+    {
+      "claim": "Brand versus non-brand",
+      "verdict": "complementary, with a context-dependent difference on what to launch first",
+      "closest": [
+        "subscription-playbook-google-enhanced-app-campaigns (Moscon: brand-defense search first)",
+        "max-crakanthorp decisions on branded ROAS and campaign purpose",
+        "thomas-asa-incrementality-scaling (Thomas Petit, Apple Ads brand incrementality)"
+      ],
+      "detail": "Everyone separates brand from non-brand. Moscon starts with brand defense because it is the quickest campaign to judge; Adapty and Thomas Petit treat brand conversions as demand that may already be owned. These fit together when brand is run but never counted as new acquisition.",
+      "nextStep": "For an app with real brand search volume: pause the brand campaign in one country for two weeks and compare total installs from brand terms (paid plus organic) with the previous two weeks. Keep bidding on brand only if the total drops by more than the campaign cost justifies."
+    },
+    {
+      "claim": "How much conversion volume a campaign needs",
+      "verdict": "context-dependent difference",
+      "closest": [
+        "subscription-playbook-google-enhanced-app-campaigns (about 10 primary conversions per campaign per day, judgement from 50)",
+        "growth-gems-meta-signal-volume-and-qualified-trials (Thomas Petit: about 10 events a day)",
+        "subscription-playbook-paid-channel-fix-pause-kill (David Vargas: about 10 a day or 50 a week)"
+      ],
+      "detail": "Adapty calls “wait for 30 or 50 conversions” a planning benchmark, not a rule, and gives no number of its own. The others give about 10 a day as a working floor. No direct conflict: Adapty refuses a mechanical threshold but still asks for an event that is frequent enough.",
+      "nextStep": "Use about 10 events a day as the planning floor when choosing the event; if a campaign sits well below it for two weeks, move one step up the funnel (for example from trial converted to qualified trial) rather than waiting."
+    },
+    {
+      "claim": "Qualified trials and trial values as bidding signals",
+      "verdict": "complementary; the same vendor’s later document is more cautious than its sales deck",
+      "closest": [
+        "adapty-attribution-sales-deck-2026-11 (Adapty Meta Ads library, November 22, 2026)",
+        "growth-gems-optimize-ads-beyond-trial-start (Thomas Petit, 2019 and 2021)",
+        "growth-gems-meta-signal-volume-and-qualified-trials (Marcus Burke cutoffs)",
+        "gessica-meta-2026-signal-engineering (Gessica Bicego)"
+      ],
+      "detail": "The November 22 sales deck presents a 24-hour cutoff with predicted LTV as the conversion value. This November 23 playbook says to choose a 1 to 24 hour window from the app’s own cancellation data and describes Revenue Override as a percentage-of-price rule, explicitly not an LTV prediction. The two describe different settings (predicted LTV versus a fixed percentage), so this is not a reversal; where they differ on the window, the playbook is the later and more specific statement. Thomas Petit’s warning that optimizing Google for raw trials finds cancellers supports the idea; Gessica Bicego places custom signals after product-market fit and spend.",
+      "nextStep": "Check your own data first, as Marcus Burke did: if under about 10% of trials cancel in the first hours, a qualification window removes little and only delays the signal."
+    },
+    {
+      "claim": "Custom Product Pages per keyword group",
+      "verdict": "complementary",
+      "closest": [
+        "adapty-apple-ads-2026-custom-product-pages",
+        "thomas-asa-incrementality-scaling"
+      ],
+      "detail": "Same recommendation as on Apple Ads, here without any figure. No conflict found in the material checked."
+    },
+    {
+      "claim": "Marginal versus average cost when scaling",
+      "verdict": "complementary",
+      "closest": [
+        "max-crakanthorp “When should I scale Google Ads” decision",
+        "subscription-playbook-paid-channel-fix-pause-kill"
+      ],
+      "detail": "Adapty’s impression-share and marginal-cost reading fits Max Crakanthorp’s rule to raise spend only when budget is the real constraint. No conflict found in the material checked."
+    }
+  ],
+  "course": {
+    "outcome": "Sub-chapter added to the paid step, chapter “Scaling budgets and adding networks”: “Google Search for an iOS app”, with one figure and one quiz question. The other notes’ points are folded into that sub-chapter; the Qualified Trials note adds one sentence to “Feed the algorithm enough signal”.",
+    "whyNotAChapter": "No measured figures to teach from; a full chapter needs sourced numbers."
+  },
+  "assets": [
+    {
+      "visualId": "adapty-google-search-2026-marginal-vs-average-cpa",
+      "sourceId": "adapty-google-search-2026-search-vs-app-campaigns",
+      "sourcePage": 4,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=4",
+      "path": "public/research/adapty-google-search-2026/marginal-vs-average-cpa.webp",
+      "width": 1400,
+      "height": 748,
+      "savedSha256": "18951a0ce4440168fd59dab7adb7b37d41b170e4a602fa9899797ae3ad32a2e5",
+      "decodedPixelsSha256": "ea2f2d3376b01a5c4809c590584216531faf14d1afc4d717c5ef96a9f1c079db",
+      "transformation": "PDF page 4 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 128, 1400 × 748 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-cheap-trial-vs-paid-subscriber",
+      "sourceId": "adapty-google-search-2026-search-vs-app-campaigns",
+      "sourcePage": 4,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=4",
+      "path": "public/research/adapty-google-search-2026/cheap-trial-vs-paid-subscriber.webp",
+      "width": 1400,
+      "height": 656,
+      "savedSha256": "ddd5861b6c7fdb3e25eef038091d455eaa73ff81d7ed09729f907e6bbbf4e244",
+      "decodedPixelsSha256": "1186b4b58a9ebfe8404f0d5fdce981169ca44b4ac218ffa8eb337c8acb639ea6",
+      "transformation": "PDF page 4 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 1012, 1400 × 656 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-app-campaigns-vs-search-campaigns",
+      "sourceId": "adapty-google-search-2026-search-vs-app-campaigns",
+      "sourcePage": 5,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=5",
+      "path": "public/research/adapty-google-search-2026/app-campaigns-vs-search-campaigns.webp",
+      "width": 1400,
+      "height": 756,
+      "savedSha256": "2f950eec849a664eb6b0ddfd30ddac5f87bbb4d410fb12ca910e7c59ad3117ad",
+      "decodedPixelsSha256": "d774976a4e9b9eafae3d0654a0ca0fc8e4d37c35846a63854210d3d788a65694",
+      "transformation": "PDF page 5 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 124, 1400 × 756 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-bidding-signals-table",
+      "sourceId": "adapty-google-search-2026-bidding-signal",
+      "sourcePage": 7,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=7",
+      "path": "public/research/adapty-google-search-2026/bidding-signals-table.webp",
+      "width": 1400,
+      "height": 792,
+      "savedSha256": "90a26e89314092b676dacf6cc0f7e3311b7c0692c884448d4fb9e2849323909a",
+      "decodedPixelsSha256": "97618b9c0c2f651a7a3ec61ed541b88267259709765bc64909ef7b7f1134fe2c",
+      "transformation": "PDF page 7 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 680, 1400 × 792 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-conversion-latency",
+      "sourceId": "adapty-google-search-2026-bidding-signal",
+      "sourcePage": 8,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=8",
+      "path": "public/research/adapty-google-search-2026/conversion-latency.webp",
+      "width": 1400,
+      "height": 584,
+      "savedSha256": "a27e3454e49ee6a2631812a9debceb3ed1091e592d504d3406be3cc45520ebc5",
+      "decodedPixelsSha256": "9b98e853dca37ee590a1f2e0e4833b12e7c2d3d49b639c419121043db6892af5",
+      "transformation": "PDF page 8 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 304, 1400 × 584 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-brand-vs-non-brand-cost",
+      "sourceId": "adapty-google-search-2026-structure-keywords",
+      "sourcePage": 13,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=13",
+      "path": "public/research/adapty-google-search-2026/brand-vs-non-brand-cost.webp",
+      "width": 1400,
+      "height": 508,
+      "savedSha256": "422a3e6eae770ead72193ffbcfb4055a4786eef0a1508137be2360e422a9b497",
+      "decodedPixelsSha256": "67a18a89b774bc6ab30063db853d795bfff8c86574e04a3a3d1c9759c09854ea",
+      "transformation": "PDF page 13 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 748, 1400 × 508 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-non-brand-campaigns-by-intent",
+      "sourceId": "adapty-google-search-2026-structure-keywords",
+      "sourcePage": 13,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=13",
+      "path": "public/research/adapty-google-search-2026/non-brand-campaigns-by-intent.webp",
+      "width": 1400,
+      "height": 484,
+      "savedSha256": "437024b350ab8da460bfcd377b7158760c055310201a1923b5813e477e94546b",
+      "decodedPixelsSha256": "22e73f54e452782a823ea98a8c6e916ba78cd14fcf8b3112ff76e8810d9d2bd4",
+      "transformation": "PDF page 13 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 1272, 1400 × 484 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-bidding-strategy-ladder",
+      "sourceId": "adapty-google-search-2026-bidding-strategy",
+      "sourcePage": 18,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=18",
+      "path": "public/research/adapty-google-search-2026/bidding-strategy-ladder.webp",
+      "width": 1400,
+      "height": 252,
+      "savedSha256": "372de9f0b82b13fa1a747fa175aa26a477f63a7693baeafb14531d2ab9442f30",
+      "decodedPixelsSha256": "2b40a60f2c2d8b37a61b5132260de979c79efd71b2f4f7ceb8179d01ac839047",
+      "transformation": "PDF page 18 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 472, 1400 × 252 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-loose-target-cpa",
+      "sourceId": "adapty-google-search-2026-bidding-strategy",
+      "sourcePage": 19,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=19",
+      "path": "public/research/adapty-google-search-2026/loose-target-cpa.webp",
+      "width": 1400,
+      "height": 688,
+      "savedSha256": "75121f731a337e73f68139b2821de2072038b748062463b42bea353976db5c6b",
+      "decodedPixelsSha256": "64b9fde2d7060eaa6e1aa8adc9d0f820b23f5e942006ececf71192ee94bb499d",
+      "transformation": "PDF page 19 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 128, 1400 × 688 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-what-is-a-trial-worth",
+      "sourceId": "adapty-google-search-2026-bidding-strategy",
+      "sourcePage": 24,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=24",
+      "path": "public/research/adapty-google-search-2026/what-is-a-trial-worth.webp",
+      "width": 1400,
+      "height": 684,
+      "savedSha256": "5af85063092601505116071bed1cdc0596b5e7654d5dfd1529eaebefbbfd9988",
+      "decodedPixelsSha256": "343ec7498983dd72dd41e229ddaf2d1617e5793e2a8b35f1c0a53f3f3387c72f",
+      "transformation": "PDF page 24 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 748, 1400 × 684 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-qualified-trial-window",
+      "sourceId": "adapty-google-search-2026-qualified-trials-revenue-override",
+      "sourcePage": 20,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=20",
+      "path": "public/research/adapty-google-search-2026/qualified-trial-window.webp",
+      "width": 1400,
+      "height": 648,
+      "savedSha256": "784fb69371e7bb1bc4a7f9af4c4febd071e15f1733da7eeab1438c7814441081",
+      "decodedPixelsSha256": "97c38acb73f6fe48143156a5db7eecc55ea1c4fc6636743d39aae70cc007f179",
+      "transformation": "PDF page 20 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 1428, 1400 × 648 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-keyword-a-vs-b",
+      "sourceId": "adapty-google-search-2026-measure-diagnose-scale",
+      "sourcePage": 26,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=26",
+      "path": "public/research/adapty-google-search-2026/keyword-a-vs-b.webp",
+      "width": 1400,
+      "height": 628,
+      "savedSha256": "91ee74c34e8a531f7ddea16a96426c23311e9f68ce59338da77238398779b27a",
+      "decodedPixelsSha256": "59a845c1d9587ff7074991fa65cc15f11fccc3f747952aa62598d69a9fe326f9",
+      "transformation": "PDF page 26 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 740, 1400 × 628 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-bottleneck-grid",
+      "sourceId": "adapty-google-search-2026-measure-diagnose-scale",
+      "sourcePage": 28,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=28",
+      "path": "public/research/adapty-google-search-2026/bottleneck-grid.webp",
+      "width": 1400,
+      "height": 1240,
+      "savedSha256": "86e59ef7f2424a9fef528a0958b4630faf9ab89e38870ee1bef973dde5ef611f",
+      "decodedPixelsSha256": "030da2a4f74ef20c52ba1425daf824fa87c0af746c5223a7a547eb00ad1912b9",
+      "transformation": "PDF page 28 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 472, 1400 × 1240 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    },
+    {
+      "visualId": "adapty-google-search-2026-monitoring-cadence",
+      "sourceId": "adapty-google-search-2026-measure-diagnose-scale",
+      "sourcePage": 31,
+      "sourceUrl": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf#page=31",
+      "path": "public/research/adapty-google-search-2026/monitoring-cadence.webp",
+      "width": 1400,
+      "height": 568,
+      "savedSha256": "acd9d7bde96edc19dbd48f0bad01a815aa27a93995c6372789687ed65a6291d8",
+      "decodedPixelsSha256": "3414709f3003358c499116ca280bf4d9acb7a73c1ca95ae47e6240b876241fd9",
+      "transformation": "PDF page 31 rasterized with pdftocairo at 200 DPI and cropped at render time to the figure (x 128, y 344, 1400 × 568 px), losslessly encoded to WebP (cwebp -lossless -exact). Decoded pixels verified identical to the PNG crop. No redrawing, content edits or AI cleanup.",
+      "review": "Saved crop visually inspected: the whole figure with its title, every label, value, legend and any “Illustrative data” note is legible; no clipped content, body text, presenter panel or promotional banner."
+    }
+  ],
+  "excluded": [
+    "PDF page 1 (cover) and page 2 summary grid (text repeated in the notes)",
+    "PDF pages 9 to 11: Adapty and Google Ads interface screenshots (product UI, not evidence)",
+    "PDF page 6 funnel strip and page 20 four-step flow (too thin to stand alone)",
+    "PDF page 21 revenue-setting screenshot and page 25 revenue-setting bar chart (product settings; values transcribed in the note)",
+    "PDF page 32 pre-launch checklist (half of it is Adapty setup steps)",
+    "PDF page 33 promotional banner and reference links"
+  ],
+  "personaNotes": [
+    "adapty-google-playbook-search-vs-app-campaigns",
+    "adapty-google-playbook-store-flow-and-tracking",
+    "adapty-google-playbook-bidding-signal",
+    "adapty-google-playbook-structure-keywords",
+    "adapty-google-playbook-bidding-strategy",
+    "adapty-google-playbook-qualified-trials-revenue-override",
+    "adapty-google-playbook-measure-diagnose-scale"
+  ]
+}
