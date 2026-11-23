@@ -16,6 +16,9 @@ export function validVector(value: unknown): value is number[] {
 // so a failed index run says whether the budget, credentials or provider stopped it.
 export let lastEmbedFailure: string | null = null;
 const fail = (reason: string) => { lastEmbedFailure = reason; return null; };
+// Scripts (.mts) import this file through CommonJS interop, where a named `let` export is a
+// copy taken at import time and stays null. Read the code through this function instead.
+export const embedFailure = () => lastEmbedFailure;
 export async function embed(inputs: number[][], options: { key?: string; signal?: AbortSignal; reserve?: (tokens: number) => Promise<boolean>; request?: typeof fetch } = {}): Promise<number[][] | null> {
   const key = options.key || process.env.SAUCE_EMBEDDING_API_KEY;
   if (!key) return fail('missing-key');
