@@ -73,11 +73,15 @@ test('product-design offers respect topic changes, active teams, declined and du
   assert.ok(!showProductDesignAction([design, { ...reply('retry'), replyStatus: 'error' }], []));
 });
 
-test('Tim has 25 distinct attributed videos, three shared source images and a labeled voice', async () => {
+test('Tim has 25 reviewed videos, distinct refresh additions, three shared source images and a labeled voice', async () => {
   const notes = KNOWLEDGE['tim-gabe'];
-  assert.equal(notes.length, 25);
-  assert.equal(new Set(notes.map(n => n.url)).size, 25);
-  assert.ok(notes.every(n => n.type === 'youtube' && n.evidence === 'verified' && n.summary && /\d+:\d{2}/.test(n.summary)));
+  // The 25 videos reviewed on 7 November 2026 keep their timestamped summaries. The weekly refresh
+  // adds his new uploads (two on 23 November 2026) as verified notes without timestamps.
+  const reviewed = notes.filter(n => n.checkedAt === '2026-11-07');
+  assert.equal(reviewed.length, 25);
+  assert.ok(reviewed.every(n => /\d+:\d{2}/.test(n.summary)));
+  assert.equal(new Set(notes.map(n => n.url)).size, notes.length);
+  assert.ok(notes.every(n => n.type === 'youtube' && n.evidence === 'verified' && n.summary));
   const shared = sharedMarketingDocuments().find(n => n.id === 'tim-gabe-product-design-trust')!;
   assert.deepEqual(shared.visuals.map(v => v.timestampSeconds), [170, 528, 537]);
   assert.ok(shared.visuals.every(v => v.sourceUrl === shared.url + '&t=' + v.timestampSeconds));
