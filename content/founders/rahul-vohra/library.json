@@ -82,6 +82,26 @@
         "Knowledge Base",
         "Product update"
       ]
+    },
+    {
+      "id": "6f5c7c06e56e1188",
+      "url": "https://youtube.com/watch?v=cHOnmpUNA1o",
+      "title": "Will AI Agents Take Over Your Inbox?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Interview-style video with Rahul Vohra, founder of Superhuman, on AI handling email. Vohra says Superhuman's email agent, aimed at people who won't switch apps, auto-archives, auto-labels (respond, FYI, waiting), auto-drafts in the user's tone and style (also tailored per recipient), and auto-reminds followed-up threads. He notes the agent has not sent mail without explicit user permission and frames capability and control as a tradeoff. A separate product, Superhuman Go, connects to other tools to add context; Superhuman's MCP server lets users run it through ChatGPT or Claude, with 30–40% of new users arriving that way and many never installing the app. Practical takeaway: avoid elaborate manual filing systems, favoring search and archiving; Vohra calls complicated processes unlikely to stick. Claims of users saving 4 hours weekly and reaching the inbox twice as fast are his, not independently verified. Limit: transcript lacks speaker labels and may garbled names/numbers.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 27-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed and speakers are not labeled, so attributions rest on the surrounding Q&A flow. Transcript may be automatic captions and mishear names/numbers. No frames or audio were inspected. Savings figures (e.g., 4 hours weekly) are founder claims, not independently verified. MCP-derived new-user range (30–40%) is approximate and not dated. No revenue, pricing, or user-count figures reported. Video was captured at Web Summit; background noise reportedly affects audio.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "AI email assistant",
+        "Superhuman Mail",
+        "auto-drafting",
+        "inbox triage",
+        "MCP integration",
+        "ChatGPT and Claude",
+        "Inbox Zero",
+        "agent identities"
+      ]
     }
   ]
 }

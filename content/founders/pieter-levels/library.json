@@ -567,6 +567,26 @@
         "workflow automation",
         "mass moderation"
       ]
+    },
+    {
+      "id": "23e443527f40a001",
+      "url": "https://youtube.com/watch?v=B6FxojoTHCc",
+      "title": "What's left to do when AI can build everything?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a self-shot walk-and-talk video on his own channel, Pieter Levels argues AI has now reached programmers themselves, framing the shift as Schumpeterian creative destruction in which large AI labs expand into verticals that existing small businesses occupy. He says many friends' businesses and his own are stagnant or shrinking, and that AI lowers the barrier so everyone can ship, intensifying competition. Asked what moats remain, he names community, audience and content, and notes enterprise B2B lags a few years. He reports making Nomad List free as nomads.com, gaining roughly 3,000 signups monthly versus about 200 when paid, so it no longer earns; remaining income is sponsorship plus a $1 anti-spam membership fee, described as a few thousand, not a lot. He says the ease of generation removes the sense of achievement, compares it to GTA cheat codes, and says he is turning to content partly because audience is a moat.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 14-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions are YouTube's transcript panel (uploader or automatic), untimed and unlabeled; speakers are not distinguished, so some lines may be friend Antonio rather than Levels. No audio or frames were inspected; only the supplied transcript text was reviewed, not the full video visually. Nomad List signup figures (~3,000/month vs ~200) and \"a few thousand\" income are spoken approximations with no currency, period month or metric stated, so no revenue object is given. The $1 anti-spam membership charge is a price, not a revenue figure. Video description and chapter labels are not spoken audio and were not treated as quotes.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-10-31",
+      "topics": [
+        "AI competition",
+        "creative destruction",
+        "moats",
+        "audience and content",
+        "Nomad List pricing",
+        "bootstrapper identity",
+        "enterprise B2B lag",
+        "video content"
+      ]
     }
   ]
 }

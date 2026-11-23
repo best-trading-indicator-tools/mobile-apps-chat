@@ -12384,6 +12384,21 @@ export const FOUNDERS: Founder[] = [
         "title": "Adam Lyttle: API access proved difficult, so the project drifted from the original vision to a new link",
         "url": "https://x.com/adamlyttleapps/status/2122905674644599258",
         "type": "x"
+      },
+      {
+        "title": "ASO in 2026 happens off the App Store",
+        "url": "https://youtube.com/watch?v=7zoNHV035wo",
+        "type": "youtube"
+      },
+      {
+        "title": "$0 → $600MRR in 6 weeks (this is how)",
+        "url": "https://youtube.com/watch?v=BF9dO06C8wQ",
+        "type": "youtube"
+      },
+      {
+        "title": "You need an app store backup plan",
+        "url": "https://youtube.com/watch?v=F0CfKsyNERY",
+        "type": "youtube"
       }
     ],
     "mentoring": {
@@ -12922,6 +12937,76 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue",
           "experiment"
+        ]
+      },
+      {
+        "id": "c8ebb58687e6b9d2",
+        "title": "ASO in 2026 happens off the App Store",
+        "url": "https://youtube.com/watch?v=7zoNHV035wo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "App Store optimization",
+          "Download velocity",
+          "SEO for apps",
+          "External traffic",
+          "Short-form video",
+          "Ad exchanges",
+          "Community marketing",
+          "seo",
+          "ai",
+          "ads",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a6305919f10f335f",
+        "title": "$0 → $600MRR in 6 weeks (this is how)",
+        "url": "https://youtube.com/watch?v=BF9dO06C8wQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-10-30",
+        "topics": [
+          "free web version",
+          "SEO",
+          "word of mouth",
+          "teacher resources",
+          "app marketing",
+          "untested hypothesis",
+          "experiment",
+          "ads",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "bd57fc6d2ef7d6dd",
+        "title": "You need an app store backup plan",
+        "url": "https://youtube.com/watch?v=F0CfKsyNERY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "backup plan",
+          "app portfolio risk",
+          "failed agency",
+          "skills transfer",
+          "local ads",
+          "AI consulting",
+          "personal brand",
+          "existential fear",
+          "seo",
+          "ads",
+          "retention",
+          "distribution",
+          "ai",
+          "brand",
+          "revenue"
         ]
       }
     ]
@@ -16732,6 +16817,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Marc Lou: hackathon project crossed $1,000",
         "url": "https://x.com/marclou/status/2124039685420814497",
         "type": "x"
+      },
+      {
+        "title": "I launched my 43rd startup in Dubai",
+        "url": "https://youtube.com/watch?v=6g6cHbZNk2U",
+        "type": "youtube"
+      },
+      {
+        "title": "I've made $3M with my 36 startups",
+        "url": "https://youtube.com/watch?v=RveQCVgxyjs",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -17550,6 +17645,52 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "first sales",
           "product"
+        ]
+      },
+      {
+        "id": "372e6e841c81e4e5",
+        "title": "I launched my 43rd startup in Dubai",
+        "url": "https://youtube.com/watch?v=6g6cHbZNk2U",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "MailCheap",
+          "open source email",
+          "AI agents",
+          "DataFast comparison",
+          "TrustMRR",
+          "startup marketplace",
+          "pricing",
+          "deliverability metrics",
+          "revenue",
+          "ai",
+          "acquisition",
+          "product"
+        ]
+      },
+      {
+        "id": "5cb0223f19bc8c8b",
+        "title": "I've made $3M with my 36 startups",
+        "url": "https://youtube.com/watch?v=RveQCVgxyjs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "monthly revenue",
+          "solo entrepreneurship",
+          "DataFast MRR",
+          "churn",
+          "TrustMRR",
+          "AI competition",
+          "experiments",
+          "startup portfolio",
+          "revenue",
+          "experiment",
+          "product",
+          "ai"
         ]
       }
     ]
@@ -18385,6 +18526,11 @@ export const FOUNDERS: Founder[] = [
         "title": "pptx-rs: Pure-Rust PowerPoint (.pptx) Engine vs pptxgenjs Benchmarks",
         "url": "https://genppt.com/blog/pptx-rs-rust-powerpoint-engine",
         "type": "article"
+      },
+      {
+        "title": "The Backlinks Worth Paying $2,000 For (w/ Ilias ISM)",
+        "url": "https://youtube.com/watch?v=5NRS4ibsMKg",
+        "type": "youtube"
       }
     ],
     "tools": {
@@ -19082,6 +19228,29 @@ export const FOUNDERS: Founder[] = [
           "GenPPT",
           "pricing",
           "revenue"
+        ]
+      },
+      {
+        "id": "e5dfce034612e617",
+        "title": "The Backlinks Worth Paying $2,000 For (w/ Ilias ISM)",
+        "url": "https://youtube.com/watch?v=5NRS4ibsMKg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "link building",
+          "backlink valuation",
+          "competitor research",
+          "outreach",
+          "UGC creators",
+          "SaaS acquisition",
+          "SEO strategy",
+          "ai",
+          "product",
+          "revenue",
+          "acquisition",
+          "creator"
         ]
       }
     ]
@@ -27107,6 +27276,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Levelsio post: pasting a browser-agent blocking prompt that downloads a plain-text username list",
         "url": "https://x.com/levelsio/status/2123389610713616557",
         "type": "x"
+      },
+      {
+        "title": "What's left to do when AI can build everything?",
+        "url": "https://youtube.com/watch?v=B6FxojoTHCc",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -27725,6 +27899,27 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "revenue"
         ]
+      },
+      {
+        "id": "23e443527f40a001",
+        "title": "What's left to do when AI can build everything?",
+        "url": "https://youtube.com/watch?v=B6FxojoTHCc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-10-31",
+        "topics": [
+          "AI competition",
+          "creative destruction",
+          "moats",
+          "audience and content",
+          "Nomad List pricing",
+          "bootstrapper identity",
+          "enterprise B2B lag",
+          "video content",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },
@@ -28174,6 +28369,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Rob Hallam on scrapping a vlog and treating the first attempts as practice",
         "url": "https://x.com/robj3d3/status/2123850866528809465",
         "type": "x"
+      },
+      {
+        "title": "Why I'm betting on attention to hit $100k/month",
+        "url": "https://youtube.com/watch?v=Kyd3RTRnlKw",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -28699,6 +28899,28 @@ export const FOUNDERS: Founder[] = [
           "practice and repetition",
           "showing up",
           "revenue"
+        ]
+      },
+      {
+        "id": "579b1a6ccfc44507",
+        "title": "Why I'm betting on attention to hit $100k/month",
+        "url": "https://youtube.com/watch?v=Kyd3RTRnlKw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "attention economy",
+          "SuperX revenue",
+          "co-founder split",
+          "software supply glut",
+          "Levels' moats",
+          "Chiang Mai meetups",
+          "take-home vs revenue",
+          "$100K goal",
+          "revenue",
+          "ai",
+          "acquisition"
         ]
       }
     ]
@@ -30730,6 +30952,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Joseph Choi: creators paid $600–900/mo base for daily posts plus performance milestones",
         "url": "https://x.com/JosephKChoi/status/2123485523297886306",
         "type": "x"
+      },
+      {
+        "title": "I Studied 100+ Profitable Apps, Here’s What Actually Works",
+        "url": "https://youtube.com/watch?v=2sLUhYP6a6k",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -31167,6 +31394,29 @@ export const FOUNDERS: Founder[] = [
           "creator strategy",
           "creator",
           "brand"
+        ]
+      },
+      {
+        "id": "dc47b4471d31352d",
+        "title": "I Studied 100+ Profitable Apps, Here’s What Actually Works",
+        "url": "https://youtube.com/watch?v=2sLUhYP6a6k",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "app idea validation",
+          "waitlist content",
+          "passion vs pain apps",
+          "niche positioning",
+          "killer feature",
+          "UGC targeting",
+          "subscription pricing",
+          "organic-to-paid ads",
+          "launch",
+          "ai",
+          "pricing",
+          "revenue"
         ]
       }
     ]
@@ -38506,6 +38756,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Dawson Gibbs defines UGC breakout and viral video thresholds and iteration plan",
         "url": "https://x.com/evodawson/status/2123529729357836369",
         "type": "x"
+      },
+      {
+        "title": "We Took 4 Completely Different Apps Viral. Here’s the Playbook for Each.",
+        "url": "https://youtube.com/watch?v=Q-p1qEdqoGw",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -38960,6 +39215,29 @@ export const FOUNDERS: Founder[] = [
           "content iteration",
           "reposting cadence",
           "outlier strategy"
+        ]
+      },
+      {
+        "id": "806c49c23a03073a",
+        "title": "We Took 4 Completely Different Apps Viral. Here’s the Playbook for Each.",
+        "url": "https://youtube.com/watch?v=Q-p1qEdqoGw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-04",
+        "topics": [
+          "UGC for apps",
+          "creator ICP selection",
+          "churn",
+          "authority hooks",
+          "AB testing formats",
+          "dupe.com",
+          "Cal AI",
+          "travel apps",
+          "creator",
+          "ai",
+          "product",
+          "revenue"
         ]
       }
     ]
@@ -42977,6 +43255,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Luis explains making learning competitive with social media",
         "url": "https://www.ted.com/talks/luis_von_ahn_how_to_make_learning_as_addictive_as_social_media",
         "type": "article"
+      },
+      {
+        "title": "Duolingo CEO on Why AI Won't Kill Language Learning",
+        "url": "https://youtube.com/watch?v=86cGAYGesnE",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -43025,6 +43308,27 @@ export const FOUNDERS: Founder[] = [
           "retention",
           "consumer apps",
           "product"
+        ]
+      },
+      {
+        "id": "fff9f7c2cc366f5d",
+        "title": "Duolingo CEO on Why AI Won't Kill Language Learning",
+        "url": "https://youtube.com/watch?v=86cGAYGesnE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Duolingo growth",
+          "daily active users vs subscribers",
+          "subscription conversion tests",
+          "open-weight AI models",
+          "AI cost reduction",
+          "video call feature",
+          "motivation and gamification",
+          "model selection advice",
+          "revenue",
+          "ai"
         ]
       }
     ]
@@ -43087,6 +43391,11 @@ export const FOUNDERS: Founder[] = [
         "title": "X post on Superhuman Personalization controls and Knowledge Base",
         "url": "https://x.com/rahulvohra/status/2117787888234684563",
         "type": "x"
+      },
+      {
+        "title": "Will AI Agents Take Over Your Inbox?",
+        "url": "https://youtube.com/watch?v=cHOnmpUNA1o",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -43171,6 +43480,29 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "pricing"
         ]
+      },
+      {
+        "id": "6f5c7c06e56e1188",
+        "title": "Will AI Agents Take Over Your Inbox?",
+        "url": "https://youtube.com/watch?v=cHOnmpUNA1o",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "AI email assistant",
+          "Superhuman Mail",
+          "auto-drafting",
+          "inbox triage",
+          "MCP integration",
+          "ChatGPT and Claude",
+          "Inbox Zero",
+          "agent identities",
+          "ai",
+          "product",
+          "revenue",
+          "pricing"
+        ]
       }
     ]
   },
@@ -43247,6 +43579,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Brian Chesky: founder CEOs function as chief product officer, holding product knowledge and reinvention authority",
         "url": "https://x.com/bchesky/status/2124660300075225464",
         "type": "x"
+      },
+      {
+        "title": "Airbnb CEO Brian Chesky: “I Was a Great Founder and a Terrible CEO”",
+        "url": "https://youtube.com/watch?v=ZYf-DfxJg1c",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -43383,6 +43720,26 @@ export const FOUNDERS: Founder[] = [
           "product",
           "experiment"
         ]
+      },
+      {
+        "id": "2676d48ee8f5756e",
+        "title": "Airbnb CEO Brian Chesky: “I Was a Great Founder and a Terrible CEO”",
+        "url": "https://youtube.com/watch?v=ZYf-DfxJg1c",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "founder mode",
+          "hands-on leadership",
+          "delegation",
+          "executive hiring",
+          "skip-level management",
+          "conflict avoidance",
+          "COVID crisis",
+          "loneliness",
+          "revenue"
+        ]
       }
     ]
   },
@@ -43479,6 +43836,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Jason Fried: connecting Basecamp to AI assistants via hosted MCP server",
         "url": "https://x.com/serxzsz/status/2120574611905757503",
         "type": "x"
+      },
+      {
+        "title": "How to connect Basecamp to Grok (via official plugin)",
+        "url": "https://youtube.com/watch?v=JP6PC_oCUtU",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -43693,6 +44055,27 @@ export const FOUNDERS: Founder[] = [
           "setup",
           "ai"
         ]
+      },
+      {
+        "id": "24d8b906a068afe5",
+        "title": "How to connect Basecamp to Grok (via official plugin)",
+        "url": "https://youtube.com/watch?v=JP6PC_oCUtU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-13",
+        "topics": [
+          "Basecamp",
+          "Grok integration",
+          "MCP connector",
+          "permissions",
+          "AI assistants",
+          "project setup",
+          "disconnecting apps",
+          "ai",
+          "ads",
+          "revenue"
+        ]
       }
     ]
   },
@@ -43799,6 +44182,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Dharmesh Shah: Notes From the HubSpot Refounding, Day 10",
         "url": "https://x.com/dharmesh/status/2124642352002117733",
         "type": "x"
+      },
+      {
+        "title": "Why HubSpot’s Co-Founder Is Betting Against the SaaSpocalypse (a16z, Dharmesh Shah interview)",
+        "url": "https://youtube.com/watch?v=s4lXP9IuHjk",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -44041,6 +44429,27 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "3db43276df1a15eb",
+        "title": "Why HubSpot’s Co-Founder Is Betting Against the SaaSpocalypse (a16z, Dharmesh Shah interview)",
+        "url": "https://youtube.com/watch?v=s4lXP9IuHjk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-10",
+        "topics": [
+          "idea selection",
+          "narrow market",
+          "CRM history",
+          "distribution",
+          "platform ecosystems",
+          "AI as infrastructure",
+          "startup within a startup",
+          "uSpot",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -44162,6 +44571,21 @@ export const FOUNDERS: Founder[] = [
         "title": "Guillermo Rauch on \"stealth model\" free-inference offers as possible data exfiltration",
         "url": "https://x.com/rauchg/status/2124595496849445079",
         "type": "x"
+      },
+      {
+        "title": "Vercel CEO Guillermo Rauch: More Software Is Being Built Than Ever Before | TomorrowX Summit",
+        "url": "https://youtube.com/watch?v=Ed1V9Xz89Ic",
+        "type": "youtube"
+      },
+      {
+        "title": "Guillermo Rauch (Vercel) at the 2026 Cerebral Valley AI Summit",
+        "url": "https://youtube.com/watch?v=F-C5Ll0v1u4",
+        "type": "youtube"
+      },
+      {
+        "title": "Vercel CEO: How 1 Person + AI Agents Could Build a $1T Company | Guillermo Rauch",
+        "url": "https://youtube.com/watch?v=W9YfKZaK7KI",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -44471,6 +44895,69 @@ export const FOUNDERS: Founder[] = [
           "AI provider trust",
           "retention"
         ]
+      },
+      {
+        "id": "0cb3902916894f1a",
+        "title": "Vercel CEO Guillermo Rauch: More Software Is Being Built Than Ever Before | TomorrowX Summit",
+        "url": "https://youtube.com/watch?v=Ed1V9Xz89Ic",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "Vercel",
+          "coding agents",
+          "agentic economy",
+          "deployments",
+          "security review agent",
+          "business growth",
+          "going public",
+          "AI expectations",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "dc8e4626f9a330e6",
+        "title": "Guillermo Rauch (Vercel) at the 2026 Cerebral Valley AI Summit",
+        "url": "https://youtube.com/watch?v=F-C5Ll0v1u4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "open-weight models",
+          "model routing",
+          "AI Gateway",
+          "MCP",
+          "agent security",
+          "coding agents",
+          "intelligence stack",
+          "ai",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "3d87c4d2981d8d43",
+        "title": "Vercel CEO: How 1 Person + AI Agents Could Build a $1T Company | Guillermo Rauch",
+        "url": "https://youtube.com/watch?v=W9YfKZaK7KI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "competing with incumbents",
+          "e-commerce beachhead",
+          "trust as output",
+          "agent-native tooling",
+          "verification and evaluation loops",
+          "testing strategy",
+          "capital allocation",
+          "design craft",
+          "brand",
+          "revenue"
+        ]
       }
     ]
   },
@@ -44562,6 +45049,11 @@ export const FOUNDERS: Founder[] = [
         "title": "wrapvm: a desktop VM for agents (README on tobi/wrapvm)",
         "url": "https://github.com/tobi/wrapvm",
         "type": "article"
+      },
+      {
+        "title": "Shopify CEO on why using AI isn’t optional (Sources with Alex Heath)",
+        "url": "https://youtube.com/watch?v=r9SHzCW9zxo",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -44754,6 +45246,29 @@ export const FOUNDERS: Founder[] = [
           "container images",
           "developer tooling",
           "Shopify founder projects",
+          "revenue"
+        ]
+      },
+      {
+        "id": "39692b3976a4f3ec",
+        "title": "Shopify CEO on why using AI isn’t optional (Sources with Alex Heath)",
+        "url": "https://youtube.com/watch?v=r9SHzCW9zxo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "agentic commerce",
+          "Shopify vs Amazon",
+          "AI adoption mandates",
+          "founder decision-making",
+          "local AI agents",
+          "entrepreneurship",
+          "sci-fi optimism",
+          "advertising in agent era",
+          "ads",
+          "ai",
+          "hiring",
           "revenue"
         ]
       }
@@ -46550,6 +47065,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Andrew Gazdecki: founders over-negotiate small software costs while under-preparing for acquisition talks",
         "url": "https://x.com/agazdecki/status/2124508457776853276",
         "type": "x"
+      },
+      {
+        "title": "How to Prepare Your Business for an Exit",
+        "url": "https://youtube.com/watch?v=K2U08MwamME",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -46994,6 +47514,28 @@ export const FOUNDERS: Founder[] = [
           "vendor contracts",
           "prioritization",
           "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "bdeeac37162555ce",
+        "title": "How to Prepare Your Business for an Exit",
+        "url": "https://youtube.com/watch?v=K2U08MwamME",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-13",
+        "topics": [
+          "exit planning",
+          "founder dependency",
+          "valuation multiples",
+          "customer concentration",
+          "due diligence",
+          "data room",
+          "pricing changes",
+          "bootstrapped exit",
+          "acquisition",
+          "retention",
           "revenue"
         ]
       }
@@ -48916,6 +49458,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Sean Cannell on turning buyer questions into searchable YouTube comparisons",
         "url": "https://www.youtube.com/watch?v=nnjVrqd0t4I",
         "type": "youtube"
+      },
+      {
+        "title": "This YouTube Strategy Is Stupidly Effective",
+        "url": "https://youtube.com/watch?v=i5bIhDNuT9Q",
+        "type": "youtube"
+      },
+      {
+        "title": "Before You Start a Christian YouTube Channel, Watch This",
+        "url": "https://youtube.com/watch?v=wvCEyy3odI8",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -48998,6 +49550,47 @@ export const FOUNDERS: Founder[] = [
           "AI citations",
           "case study",
           "ai"
+        ]
+      },
+      {
+        "id": "26ff1d71e234b693",
+        "title": "This YouTube Strategy Is Stupidly Effective",
+        "url": "https://youtube.com/watch?v=i5bIhDNuT9Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "YouTube titles",
+          "video formats",
+          "creator case studies",
+          "audience retention",
+          "client stories",
+          "content experiments",
+          "creator",
+          "experiment",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "48494f16e45fe33e",
+        "title": "Before You Start a Christian YouTube Channel, Watch This",
+        "url": "https://youtube.com/watch?v=wvCEyy3odI8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "Christian YouTube channels",
+          "godly vs selfish ambition",
+          "audience attention",
+          "AI guardrails",
+          "monetization timing",
+          "long-term patience",
+          "ai",
+          "revenue",
+          "product"
         ]
       }
     ]
@@ -49160,6 +49753,26 @@ export const FOUNDERS: Founder[] = [
         "title": "controlling my sex life, motivation, movie & book of the week. (RAW TALK)",
         "url": "https://onewayticketjackhopkins.buzzsprout.com/2343400/episodes/20012527-controlling-my-sex-life-motivation-movie-book-of-the-week-raw-talk",
         "type": "article"
+      },
+      {
+        "title": "life is better when you disappear for a while",
+        "url": "https://youtube.com/watch?v=XJNerC5fZVI",
+        "type": "youtube"
+      },
+      {
+        "title": "lifemaxxing (stud edition)",
+        "url": "https://youtube.com/watch?v=EJz4YH5rB7Q",
+        "type": "youtube"
+      },
+      {
+        "title": "become that chill guy.",
+        "url": "https://youtube.com/watch?v=b2pam_VLZMw",
+        "type": "youtube"
+      },
+      {
+        "title": "you will never be ready. (raw Talk)",
+        "url": "https://youtube.com/watch?v=rmMnM6Julw8",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -49582,6 +50195,86 @@ export const FOUNDERS: Founder[] = [
           "motivation",
           "lifestyle"
         ]
+      },
+      {
+        "id": "72346843b1cc62f8",
+        "title": "life is better when you disappear for a while",
+        "url": "https://youtube.com/watch?v=XJNerC5fZVI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "desert camping",
+          "UAE",
+          "motorcycle trip",
+          "improvisation",
+          "failed campsite",
+          "beach camping",
+          "personal brand promotion",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "292884beda7ad0d8",
+        "title": "lifemaxxing (stud edition)",
+        "url": "https://youtube.com/watch?v=EJz4YH5rB7Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "adventure with friends",
+          "prayer and faith",
+          "tattoos and identity",
+          "physique and six-pack",
+          "self-experimentation",
+          "combat sports",
+          "business and friendships",
+          "motorcycles and risk management",
+          "revenue",
+          "pricing",
+          "product"
+        ]
+      },
+      {
+        "id": "e1da2d7ccca9301e",
+        "title": "become that chill guy.",
+        "url": "https://youtube.com/watch?v=b2pam_VLZMw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "wanting versus needing",
+          "emotional regulation",
+          "outcome detachment",
+          "wealth mindset",
+          "mentorship",
+          "decision-making",
+          "personal development",
+          "revenue"
+        ]
+      },
+      {
+        "id": "d343f72a62efc137",
+        "title": "you will never be ready. (raw Talk)",
+        "url": "https://youtube.com/watch?v=rmMnM6Julw8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "taking risks",
+          "starting before ready",
+          "content creation",
+          "DJ first performance",
+          "perfectionism",
+          "learning by doing",
+          "revenue",
+          "pricing"
+        ]
       }
     ]
   },
@@ -49746,6 +50439,16 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "How Tinder’s Design Hacked Society",
         "url": "https://www.youtube.com/watch?v=4yKtlOWClhA",
+        "type": "youtube"
+      },
+      {
+        "title": "How Top 1% Products Redesign Without Losing Loyal Users",
+        "url": "https://youtube.com/watch?v=2-iLtNCwo3w",
+        "type": "youtube"
+      },
+      {
+        "title": "How Top 1% Products Are Designed for the AI Age",
+        "url": "https://youtube.com/watch?v=2luSynpYbZQ",
         "type": "youtube"
       }
     ],
@@ -50163,6 +50866,49 @@ export const FOUNDERS: Founder[] = [
           "matching",
           "success feedback",
           "contextual upgrade"
+        ]
+      },
+      {
+        "id": "9ef81d75e932bf9a",
+        "title": "How Top 1% Products Redesign Without Losing Loyal Users",
+        "url": "https://youtube.com/watch?v=2-iLtNCwo3w",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "product redesign",
+          "expertise tax",
+          "power users",
+          "navigation",
+          "phased rollout",
+          "user testing",
+          "Sonos",
+          "JetBrains",
+          "product",
+          "revenue",
+          "launch"
+        ]
+      },
+      {
+        "id": "c351f4c475b4377a",
+        "title": "How Top 1% Products Are Designed for the AI Age",
+        "url": "https://youtube.com/watch?v=2luSynpYbZQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "AI product design",
+          "chat box placement",
+          "human approval of AI output",
+          "Legora",
+          "Harvey",
+          "Abridge",
+          "Amplitude",
+          "grant research software",
+          "ai",
+          "revenue"
         ]
       }
     ]
@@ -51342,6 +52088,26 @@ export const FOUNDERS: Founder[] = [
         "title": "Antoine Bouganne on YouTube (@AntoineBouganne)",
         "url": "https://www.youtube.com/@AntoineBouganne",
         "type": "youtube"
+      },
+      {
+        "title": "GTA 6 sort pendant la meilleure époque pour vivre de la création de contenu",
+        "url": "https://youtube.com/watch?v=S1mBMyxyfOU",
+        "type": "youtube"
+      },
+      {
+        "title": "J’ai passé 525 heures sur Claude… mais combien ça m’a vraiment rapporté ?",
+        "url": "https://youtube.com/watch?v=ujyKXBN96IM",
+        "type": "youtube"
+      },
+      {
+        "title": "Le syndrome de \"tout faire à moitié\"",
+        "url": "https://youtube.com/watch?v=I45V2sP5ZCQ",
+        "type": "youtube"
+      },
+      {
+        "title": "La meilleure période pour gagner de l'argent sur internet ?",
+        "url": "https://youtube.com/watch?v=oYKnddGirEs",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -51818,6 +52584,91 @@ export const FOUNDERS: Founder[] = [
           "personal brand",
           "creator",
           "ai"
+        ]
+      },
+      {
+        "id": "6adfc6bf98f0edce",
+        "title": "GTA 6 sort pendant la meilleure époque pour vivre de la création de contenu",
+        "url": "https://youtube.com/watch?v=S1mBMyxyfOU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "creator monetisation",
+          "AI editing workflow",
+          "Claude for montage",
+          "YouTube RPM",
+          "TikTok RPM",
+          "short-form publishing",
+          "discipline and gaming",
+          "skills products",
+          "ai",
+          "revenue",
+          "experiment"
+        ]
+      },
+      {
+        "id": "8a16734972b5539d",
+        "title": "J’ai passé 525 heures sur Claude… mais combien ça m’a vraiment rapporté ?",
+        "url": "https://youtube.com/watch?v=ujyKXBN96IM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "Claude-assisted video editing",
+          "YouTube ad revenue estimates",
+          "Brand partnerships",
+          "TikTok monetisation",
+          "Attribution limits",
+          "AI workflow tradeoffs",
+          "revenue",
+          "brand",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "0e5a3a231990418e",
+        "title": "Le syndrome de \"tout faire à moitié\"",
+        "url": "https://youtube.com/watch?v=I45V2sP5ZCQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "niche focus",
+          "shiny object syndrome",
+          "content monetisation",
+          "TikTok RPM",
+          "YouTube monetisation threshold",
+          "brand partnerships",
+          "creator coaching",
+          "AI tools",
+          "ai",
+          "revenue",
+          "creator"
+        ]
+      },
+      {
+        "id": "870e7b5a00b50834",
+        "title": "La meilleure période pour gagner de l'argent sur internet ?",
+        "url": "https://youtube.com/watch?v=oYKnddGirEs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "creator monetisation",
+          "TikTok RPM",
+          "YouTube revenue",
+          "brand partnerships",
+          "conversion rates",
+          "content creation business",
+          "France entrepreneurship",
+          "creator",
+          "revenue"
         ]
       }
     ]
@@ -55192,6 +56043,11 @@ export const FOUNDERS: Founder[] = [
         "title": "James Smith on YouTube (@JamesSmithBusiness)",
         "url": "https://www.youtube.com/@JamesSmithBusiness",
         "type": "youtube"
+      },
+      {
+        "title": "How I Built A $120,000,000 Energy Drink Brand",
+        "url": "https://youtube.com/watch?v=RhmZig1Y7Nc",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -55767,6 +56623,29 @@ export const FOUNDERS: Founder[] = [
           "online coaching",
           "brand",
           "product"
+        ]
+      },
+      {
+        "id": "aec39be291ea9fe4",
+        "title": "How I Built A $120,000,000 Energy Drink Brand",
+        "url": "https://youtube.com/watch?v=RhmZig1Y7Nc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-23",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "Neutonic",
+          "beverage retail distribution",
+          "fundraising valuation",
+          "product launch failure",
+          "pouches",
+          "business mentorship",
+          "personal brand",
+          "jiu-jitsu investing",
+          "launch",
+          "distribution",
+          "ads",
+          "revenue"
         ]
       }
     ]

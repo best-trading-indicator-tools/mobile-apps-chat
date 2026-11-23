@@ -625,6 +625,25 @@
         "open source tooling",
         "GenPPT"
       ]
+    },
+    {
+      "id": "e5dfce034612e617",
+      "url": "https://youtube.com/watch?v=5NRS4ibsMKg",
+      "title": "The Backlinks Worth Paying $2,000 For (w/ Ilias ISM)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In an interview on The Edward Show, Ilias Ism describes his link-building approach: judge a link by the page rather than domain rating, and pay heavily for the 10–20 ranking result for a valuable keyword, because ranking pages bring referral clicks and are picked up by AI answers. His scale filters are roughly 500–1,000+ monthly organic visits to the domain, some domain rating, relevant top pages and no obvious link-farm signals. He builds prospect lists by intersecting competitors' backlinks with the sites ranking for target keywords, then emails short, direct requests offering payment, an affiliate deal or credits. He also describes studying the pages that send competitors referral traffic, then writing similar pages elsewhere that link back. He triple the MRR of an acquired presentation SaaS and paid five creators roughly $500/month each, but says the short-form video returns were only okayish and needed a better-converting product.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 81-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Revenue figure is relative ('tripled the MRR'), no absolute USD amount or measurement month, so revenue is null. Captions are unlabeled and automatic/uploader captions cannot be distinguished; some names and numbers may be misheard. No video frames or audio were inspected; only the transcript panel was read. The $2,000 figure is framing in the title/description, not a verified transaction. Acquisition price was explicitly withheld by the guest. Some creator results are described as only 'okayish', not as proven wins.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-10-27",
+      "topics": [
+        "link building",
+        "backlink valuation",
+        "competitor research",
+        "outreach",
+        "UGC creators",
+        "SaaS acquisition",
+        "SEO strategy"
+      ]
     }
   ]
 }

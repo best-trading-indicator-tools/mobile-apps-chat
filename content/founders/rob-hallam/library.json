@@ -523,6 +523,26 @@
         "practice and repetition",
         "showing up"
       ]
+    },
+    {
+      "id": "579b1a6ccfc44507",
+      "url": "https://youtube.com/watch?v=Kyd3RTRnlKw",
+      "title": "Why I'm betting on attention to hit $100k/month",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this video Rob Hallam says SuperX, his X-growth tool, brings in over $20,000 a month, and that across all his apps he is doing about $30K a month revenue, roughly $10–15K take-home. He says he clears only about $5–6K a month from SuperX after the co-founder split and costs, and that its growth depends mainly on how much he posts. He argues AI has oversupplied software while attention has a fixed supply of viewers, so tools that sell acquisition should fare better. He cites Levels' moats—of six he says he lacks capital and regulatory; audience, network effects and in-person community all read as attention—so he plans to double down on in-person meetups, content, SuperX and a new project in that space. Goal: $100K/month within six months. Revenue figures come from captions only, and the month of measurement is not stated.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 13-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Evidence comes only from YouTube captions, whose uploader vs automatic origin is unknown and which may mishear numbers and names. Speakers are not labeled in the transcript; self-referential first person is attributed to the uploader chart but not independently confirmed. No frames or audio were inspected. The measurement month for the $30K and $20K figures is not stated. Revenue split across products is not broken down beyond \"a few other bits.\" Cited third-party figures ($400K/month for Postiz, ~$800K for a conference) are the speaker's claims, not verified. The $100K/month goal is aspirational, not achieved revenue.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "attention economy",
+        "SuperX revenue",
+        "co-founder split",
+        "software supply glut",
+        "Levels' moats",
+        "Chiang Mai meetups",
+        "take-home vs revenue",
+        "$100K goal"
+      ]
     }
   ]
 }

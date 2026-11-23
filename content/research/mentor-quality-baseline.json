@@ -4620,6 +4620,24 @@
           "sourceUrl": "https://x.com/adamlyttleapps/status/2122905674644599258",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "c8ebb58687e6b9d2",
+          "sourceUrl": "https://youtube.com/watch?v=7zoNHV035wo",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "a6305919f10f335f",
+          "sourceUrl": "https://youtube.com/watch?v=BF9dO06C8wQ",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "bd57fc6d2ef7d6dd",
+          "sourceUrl": "https://youtube.com/watch?v=F0CfKsyNERY",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -5056,6 +5074,18 @@
           "sourceUrl": "https://x.com/marclou/status/2124039685420814497",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "372e6e841c81e4e5",
+          "sourceUrl": "https://youtube.com/watch?v=6g6cHbZNk2U",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5cb0223f19bc8c8b",
+          "sourceUrl": "https://youtube.com/watch?v=RveQCVgxyjs",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -5305,6 +5335,12 @@
         {
           "sourceId": "b3cf7cb32cfa531a",
           "sourceUrl": "https://genppt.com/blog/pptx-rs-rust-powerpoint-engine",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "e5dfce034612e617",
+          "sourceUrl": "https://youtube.com/watch?v=5NRS4ibsMKg",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
@@ -6542,6 +6578,12 @@
           "sourceUrl": "https://x.com/levelsio/status/2123389610713616557",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "23e443527f40a001",
+          "sourceUrl": "https://youtube.com/watch?v=B6FxojoTHCc",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -6654,6 +6696,12 @@
         {
           "sourceId": "a865b50bd05d67e1",
           "sourceUrl": "https://x.com/robj3d3/status/2123850866528809465",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "579b1a6ccfc44507",
+          "sourceUrl": "https://youtube.com/watch?v=Kyd3RTRnlKw",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
@@ -6975,6 +7023,12 @@
         {
           "sourceId": "ff26a332078bbba5",
           "sourceUrl": "https://x.com/JosephKChoi/status/2123485523297886306",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "dc47b4471d31352d",
+          "sourceUrl": "https://youtube.com/watch?v=2sLUhYP6a6k",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
@@ -7990,6 +8044,12 @@
           "sourceUrl": "https://x.com/evodawson/status/2123529729357836369",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "806c49c23a03073a",
+          "sourceUrl": "https://youtube.com/watch?v=Q-p1qEdqoGw",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -8739,6 +8799,14 @@
           "sourceUrl": "https://www.ted.com/talks/luis_von_ahn_how_to_make_learning_as_addictive_as_social_media",
           "sourceTitle": "Luis explains making learning competitive with social media"
         }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "fff9f7c2cc366f5d",
+          "sourceUrl": "https://youtube.com/watch?v=86cGAYGesnE",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
       ]
     },
     {
@@ -8785,6 +8853,12 @@
           "sourceId": "b3a353539c043d84",
           "sourceUrl": "https://x.com/rahulvohra/status/2117787888234684563",
           "checkedAt": "2026-11-16",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6f5c7c06e56e1188",
+          "sourceUrl": "https://youtube.com/watch?v=cHOnmpUNA1o",
+          "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -8850,6 +8924,12 @@
         {
           "sourceId": "2d91aff0caa2ed0e",
           "sourceUrl": "https://x.com/bchesky/status/2124660300075225464",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "2676d48ee8f5756e",
+          "sourceUrl": "https://youtube.com/watch?v=ZYf-DfxJg1c",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
@@ -8940,6 +9020,12 @@
         {
           "sourceId": "0faed830f5b384ec",
           "sourceUrl": "https://x.com/serxzsz/status/2120574611905757503",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "24d8b906a068afe5",
+          "sourceUrl": "https://youtube.com/watch?v=JP6PC_oCUtU",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
@@ -9042,6 +9128,12 @@
         {
           "sourceId": "a4cfe24ec32d938e",
           "sourceUrl": "https://x.com/dharmesh/status/2124642352002117733",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3db43276df1a15eb",
+          "sourceUrl": "https://youtube.com/watch?v=s4lXP9IuHjk",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
@@ -9164,6 +9256,24 @@
           "sourceUrl": "https://x.com/rauchg/status/2124595496849445079",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "0cb3902916894f1a",
+          "sourceUrl": "https://youtube.com/watch?v=Ed1V9Xz89Ic",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "dc8e4626f9a330e6",
+          "sourceUrl": "https://youtube.com/watch?v=F-C5Ll0v1u4",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3d87c4d2981d8d43",
+          "sourceUrl": "https://youtube.com/watch?v=W9YfKZaK7KI",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -9247,6 +9357,12 @@
           "sourceId": "ac1b5b6cdcc9dd44",
           "sourceUrl": "https://github.com/tobi/wrapvm",
           "checkedAt": "2026-11-16",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "39692b3976a4f3ec",
+          "sourceUrl": "https://youtube.com/watch?v=r9SHzCW9zxo",
+          "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -9571,6 +9687,12 @@
         {
           "sourceId": "25e2b94c67d9d908",
           "sourceUrl": "https://x.com/agazdecki/status/2124508457776853276",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "bdeeac37162555ce",
+          "sourceUrl": "https://youtube.com/watch?v=K2U08MwamME",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
@@ -9973,6 +10095,20 @@
           "guidance": "Pick one buying decision, demonstrate the tradeoff with first-hand evidence, then give the buyer’s follow-up questions their own named chapters.",
           "answerBoundary": "Sean proposes a discoverability experiment. Model mentions and linked citations can change between runs, and neither is a qualified lead."
         }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "26ff1d71e234b693",
+          "sourceUrl": "https://youtube.com/watch?v=i5bIhDNuT9Q",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "48494f16e45fe33e",
+          "sourceUrl": "https://youtube.com/watch?v=wvCEyy3odI8",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
       ]
     },
     {
@@ -10041,6 +10177,30 @@
           "sourceUrl": "https://onewayticketjackhopkins.buzzsprout.com/2343400/episodes/20012527-controlling-my-sex-life-motivation-movie-book-of-the-week-raw-talk",
           "checkedAt": "2026-11-09",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "72346843b1cc62f8",
+          "sourceUrl": "https://youtube.com/watch?v=XJNerC5fZVI",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "292884beda7ad0d8",
+          "sourceUrl": "https://youtube.com/watch?v=EJz4YH5rB7Q",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "e1da2d7ccca9301e",
+          "sourceUrl": "https://youtube.com/watch?v=b2pam_VLZMw",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d343f72a62efc137",
+          "sourceUrl": "https://youtube.com/watch?v=rmMnM6Julw8",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -10093,6 +10253,20 @@
           "answerBoundary": "Spotify is an outside product example. Tim’s interpretation does not establish referral conversion or a growth forecast.",
           "sourceUrl": "https://www.youtube.com/watch?v=Tpg0pxKHrCA",
           "sourceTitle": "Viral Design Tricks from Spotify (Founder Playbook)"
+        }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "9ef81d75e932bf9a",
+          "sourceUrl": "https://youtube.com/watch?v=2-iLtNCwo3w",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "c351f4c475b4377a",
+          "sourceUrl": "https://youtube.com/watch?v=2luSynpYbZQ",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -10502,6 +10676,32 @@
           "sourceUrl": "https://www.youtube.com/watch?v=XpvgnYLWbcU",
           "sourceTitle": "Antoine Bouganne tests Claude's medium, high, extra and max effort for editing a short (2026)"
         }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "6adfc6bf98f0edce",
+          "sourceUrl": "https://youtube.com/watch?v=S1mBMyxyfOU",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "8a16734972b5539d",
+          "sourceUrl": "https://youtube.com/watch?v=ujyKXBN96IM",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "0e5a3a231990418e",
+          "sourceUrl": "https://youtube.com/watch?v=I45V2sP5ZCQ",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "870e7b5a00b50834",
+          "sourceUrl": "https://youtube.com/watch?v=oYKnddGirEs",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
       ]
     },
     {
@@ -10737,6 +10937,14 @@
           "answerBoundary": "His James Smith Academy user numbers and revenue, and the $10,000 tier that sold out, are self-reported; the right price still depends on your capacity, costs and buyers.",
           "sourceUrl": "https://www.youtube.com/watch?v=SbQdcCzNDeA",
           "sourceTitle": "James Smith: why charging less (and monthly) can beat high-ticket coaching (2026)"
+        }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "aec39be291ea9fe4",
+          "sourceUrl": "https://youtube.com/watch?v=RhmZig1Y7Nc",
+          "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },

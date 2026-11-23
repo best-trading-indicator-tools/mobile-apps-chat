@@ -10481,6 +10481,63 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "product scope",
         "failed assumption"
       ]
+    },
+    {
+      "id": "c8ebb58687e6b9d2",
+      "url": "https://youtube.com/watch?v=7zoNHV035wo",
+      "title": "ASO in 2026 happens off the App Store",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Adam Lyttle argues that in 2026 App Store rankings are driven mainly by sustained downloads coming from outside the App Store, with store metadata secondary. He describes his own approach: build SEO-targeted websites around the phrases parents and teachers search, then send visitors to the App Store listing. He reports his times-tables game (captions render the name inconsistently) rose from position 67 to 14 for a multiplication keyword in seven days, and that a Spanish-learning app reached position three for a related keyword. He frames this as download velocity spread over time rather than one viral spike, and warns SEO is slow and may show no results for months or years. Other external channels he mentions: consistent short-form video over roughly 100 days treated as a learning process rather than bulk AI-generated scheduling, paid social ads, ad-exchange placements, and answering questions on Quora and Reddit. He recommends spending a day on SEO as a near-zero-cost start.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 13-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Surveyed the YouTube transcript panel only; no audio or frames inspected, so captions may mishear names and numbers. Speakers are not labeled in the captions; attribution to Lyttle rests on the uploader and first-person narration. No frames or audio checked; on-screen labels and visual examples unverified. Keyword positions and 53-point increase are self-reported and unverified. App names are garbled in captions, so product identity cannot be confirmed. No revenue figure for a specific period is stated; only a lifetime $2 million claim appears, which lacks a metric or month. No evidence on audience size, conversion rates or whether SEO traffic caused the ranking changes.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "App Store optimization",
+        "Download velocity",
+        "SEO for apps",
+        "External traffic",
+        "Short-form video",
+        "Ad exchanges",
+        "Community marketing"
+      ]
+    },
+    {
+      "id": "a6305919f10f335f",
+      "url": "https://youtube.com/watch?v=BF9dO06C8wQ",
+      "title": "$0 → $600MRR in 6 weeks (this is how)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Adam Lyttle describes a growth experiment for his times-tables game (rendered variously in captions as 'Matalie'/'Matley'): he published a fully playable, free browser version of the whole app rather than writing keyword blog posts, using Claude Code to convert the app one-to-one. The site surrounds the game with resources aimed at parents and teachers (times-table sections, worksheets, guides) with the domain printed on handouts, so value comes first and the app is embedded second. He frames the goal as being seen as a resource and making something worth sharing, so word of mouth can turn one acquired user into referrals, reducing dependence on ads. He explicitly calls the cannibalization question untested, says he found no similar model, and concedes it probably won't work for every app. Suggested action: try a free web version and adjacent resources, remove it if it fails.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 11-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions are untimed and speaker labels are absent; attribution to Lyttle rests on uploader identity and first-person narration. App name is rendered inconsistently ('Matalie', 'Matley', 'Mathlegame.com'); exact product/domain spelling unconfirmed. No frames or audio reviewed, so on-screen examples and numbers were not verified. Revenue is a spoken lower-bound claim without a stated measurement date; period set to video publication month. No evidence of actual cannibalization or referral metrics; the mechanism is described as a theory. Transcript ends mid-sentence, so closing remarks may be missing.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-10-30",
+      "topics": [
+        "free web version",
+        "SEO",
+        "word of mouth",
+        "teacher resources",
+        "app marketing",
+        "untested hypothesis"
+      ]
+    },
+    {
+      "id": "bd57fc6d2ef7d6dd",
+      "url": "https://youtube.com/watch?v=F0CfKsyNERY",
+      "title": "You need an app store backup plan",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Lyttle argues indie developers should build a fallback that does not depend on the App Store. His example is his own history: a web-design agency that collapsed when clients moved to cheaper site builders, leaving him over $200,000 in debt after personal guarantees and payday loans. He transferred his marketing and SEO skills to a low-tech lawn-mowing business, using Facebook ads aimed at local residents, a findable website, marketplace apps, and a promise to underpromise, overdeliver, and pursue retention and referrals. Applied to apps, he recommends not treating multi-platform distribution, a SaaS, or a Chrome extension as the backup, since those markets face similar saturation and crackdowns. Instead, he suggests leveraging transferable AI-automation and consulting skills with non-tech businesses, or building a personal brand; he concedes speaking and mowing are not for everyone. He also warns that fear of account termination or AI is paralyzing.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 11-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript untimed and speakers unlabeled; single speaker assumed from uploader but not verified. Automatic or uploader captions may mishear names and numbers, including the $200,000 debt figure. No audio or video frames were inspected. The $200,000 is personal debt from a prior web-design agency, not app revenue, so no revenue figure is recorded. Advice is opinion and anecdote; no backup-plan revenue or success data supplied. Description text is not spoken audio and was used only for context.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "backup plan",
+        "app portfolio risk",
+        "failed agency",
+        "skills transfer",
+        "local ads",
+        "AI consulting",
+        "personal brand",
+        "existential fear"
+      ]
     }
   ],
   "george-lampropoulos": [
@@ -14292,6 +14349,46 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "revenue",
         "first sales"
       ]
+    },
+    {
+      "id": "372e6e841c81e4e5",
+      "url": "https://youtube.com/watch?v=6g6cHbZNk2U",
+      "title": "I launched my 43rd startup in Dubai",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this uploader-attributed video, Marc Louvion explains he built MailCheap as a cheap replacement for a newsletter service whose price rose toward roughly $4,000 per year; he sends to about 50,000 readers around once a month. He open-sourced the project after interest on X, then built a hosted version when people asked not to self-host. He cites 27 customers and an early revenue figure he calls not huge, but notes it grew faster to $600 than DataFast did to $1,000 in three months, using that as a reminder that software starts slowly and charts stay flat before bending. He also describes building the interface with AI coding agents, making deliverability metrics public, and an offer where an AI agent can access every action without using the UI. He mentions a $1 million acquisition completed on TrustMRR, an earlier revenue-based leaderboard he turned into a marketplace, while withholding the startup's details. Captions may mishear names and numbers, speakers are unlabeled, and no frames or audio were inspected.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 13-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions are untimed, speakers are not labeled and may be uploader or automatic; product names and figures can be misheard. No video frames or audio were inspected; claims rest on transcript text only. The $1M TrustMRR acquisition amount and details come from speech that cannot be independently verified here. The 'more than 2K MR' figure's month is not explicit in the page; only the publish date is given. The description's $3K MRR claim is not spoken audio and is not used as revenue evidence. Early figures of $600 and 27 customers are approximate, undated and attributed only by context. Audience size and prior DataFast comparisons are founder recollections, not audited metrics.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-19",
+      "topics": [
+        "MailCheap",
+        "open source email",
+        "AI agents",
+        "DataFast comparison",
+        "TrustMRR",
+        "startup marketplace",
+        "pricing",
+        "deliverability metrics"
+      ]
+    },
+    {
+      "id": "5cb0223f19bc8c8b",
+      "url": "https://youtube.com/watch?v=RveQCVgxyjs",
+      "title": "I've made $3M with my 36 startups",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On his own channel Marc Louvion shares a September 2026 revenue update: $217,000 across 16 income sources at a stated 90% profit margin, which he calls his best month as a solo entrepreneur. He attributes part of the month to an experiment he calls a \"high rock\" (caption uncertain) that nearly doubled typical revenue, and reports TrustMRR at $53,000 and DataFast at about $30K MRR and $31,000 for the month. Lifetime startups total is put at roughly $3M, mostly earned recently, and he claims a portfolio above $1M/year. On DataFast he says the product took about four months to reach $1K MRR, now grows roughly $1K MRR monthly, and churn sits around 6–7%. His stated response to AI competition is to build things AI can't easily replicate (e.g., TrustMRR's verification) and add trend-driven features such as AI visibility and AI bot traffic, with results not yet shown. He also describes a free experiment: private TrustMRR chat groups sorted by verified revenue band, with an unvalidated game-like extension.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 12-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed, unlabeled by speaker and may be uploader or automatic captions; no frames or audio were inspected. Caption spellings such as \"high rock,\" \"Dataf Fastas,\" \"Trust MR\" and \"Hierros\" are ambiguous and were not corrected against audio. All revenue and growth figures are self-reported; no bank records, dashboards or third-party verification. The transcript does not clearly separate the $3M lifetime total from the $1M/year portfolio claim or clarify what the \"high rock\" experiment was. No month is stated for the ~30K MRR or $1M/year figures, so only the September 2026 monthly total is captured as revenue. The chat-group and game ideas are described as unvalidated experiments with unknown outcomes.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-02",
+      "topics": [
+        "monthly revenue",
+        "solo entrepreneurship",
+        "DataFast MRR",
+        "churn",
+        "TrustMRR",
+        "AI competition",
+        "experiments",
+        "startup portfolio"
+      ]
     }
   ],
   "mau-baron": [
@@ -15424,6 +15521,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "AI coding agents",
         "open source tooling",
         "GenPPT"
+      ]
+    },
+    {
+      "id": "e5dfce034612e617",
+      "url": "https://youtube.com/watch?v=5NRS4ibsMKg",
+      "title": "The Backlinks Worth Paying $2,000 For (w/ Ilias ISM)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In an interview on The Edward Show, Ilias Ism describes his link-building approach: judge a link by the page rather than domain rating, and pay heavily for the 10–20 ranking result for a valuable keyword, because ranking pages bring referral clicks and are picked up by AI answers. His scale filters are roughly 500–1,000+ monthly organic visits to the domain, some domain rating, relevant top pages and no obvious link-farm signals. He builds prospect lists by intersecting competitors' backlinks with the sites ranking for target keywords, then emails short, direct requests offering payment, an affiliate deal or credits. He also describes studying the pages that send competitors referral traffic, then writing similar pages elsewhere that link back. He triple the MRR of an acquired presentation SaaS and paid five creators roughly $500/month each, but says the short-form video returns were only okayish and needed a better-converting product.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 81-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Revenue figure is relative ('tripled the MRR'), no absolute USD amount or measurement month, so revenue is null. Captions are unlabeled and automatic/uploader captions cannot be distinguished; some names and numbers may be misheard. No video frames or audio were inspected; only the transcript panel was read. The $2,000 figure is framing in the title/description, not a verified transaction. Acquisition price was explicitly withheld by the guest. Some creator results are described as only 'okayish', not as proven wins.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-10-27",
+      "topics": [
+        "link building",
+        "backlink valuation",
+        "competitor research",
+        "outreach",
+        "UGC creators",
+        "SaaS acquisition",
+        "SEO strategy"
       ]
     }
   ],
@@ -22049,6 +22165,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "workflow automation",
         "mass moderation"
       ]
+    },
+    {
+      "id": "23e443527f40a001",
+      "url": "https://youtube.com/watch?v=B6FxojoTHCc",
+      "title": "What's left to do when AI can build everything?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a self-shot walk-and-talk video on his own channel, Pieter Levels argues AI has now reached programmers themselves, framing the shift as Schumpeterian creative destruction in which large AI labs expand into verticals that existing small businesses occupy. He says many friends' businesses and his own are stagnant or shrinking, and that AI lowers the barrier so everyone can ship, intensifying competition. Asked what moats remain, he names community, audience and content, and notes enterprise B2B lags a few years. He reports making Nomad List free as nomads.com, gaining roughly 3,000 signups monthly versus about 200 when paid, so it no longer earns; remaining income is sponsorship plus a $1 anti-spam membership fee, described as a few thousand, not a lot. He says the ease of generation removes the sense of achievement, compares it to GTA cheat codes, and says he is turning to content partly because audience is a moat.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 14-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions are YouTube's transcript panel (uploader or automatic), untimed and unlabeled; speakers are not distinguished, so some lines may be friend Antonio rather than Levels. No audio or frames were inspected; only the supplied transcript text was reviewed, not the full video visually. Nomad List signup figures (~3,000/month vs ~200) and \"a few thousand\" income are spoken approximations with no currency, period month or metric stated, so no revenue object is given. The $1 anti-spam membership charge is a price, not a revenue figure. Video description and chapter labels are not spoken audio and were not treated as quotes.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-10-31",
+      "topics": [
+        "AI competition",
+        "creative destruction",
+        "moats",
+        "audience and content",
+        "Nomad List pricing",
+        "bootstrapper identity",
+        "enterprise B2B lag",
+        "video content"
+      ]
     }
   ],
   "apple-reviewer": [
@@ -22767,6 +22903,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "failed experiment",
         "practice and repetition",
         "showing up"
+      ]
+    },
+    {
+      "id": "579b1a6ccfc44507",
+      "url": "https://youtube.com/watch?v=Kyd3RTRnlKw",
+      "title": "Why I'm betting on attention to hit $100k/month",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this video Rob Hallam says SuperX, his X-growth tool, brings in over $20,000 a month, and that across all his apps he is doing about $30K a month revenue, roughly $10–15K take-home. He says he clears only about $5–6K a month from SuperX after the co-founder split and costs, and that its growth depends mainly on how much he posts. He argues AI has oversupplied software while attention has a fixed supply of viewers, so tools that sell acquisition should fare better. He cites Levels' moats—of six he says he lacks capital and regulatory; audience, network effects and in-person community all read as attention—so he plans to double down on in-person meetups, content, SuperX and a new project in that space. Goal: $100K/month within six months. Revenue figures come from captions only, and the month of measurement is not stated.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 13-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Evidence comes only from YouTube captions, whose uploader vs automatic origin is unknown and which may mishear numbers and names. Speakers are not labeled in the transcript; self-referential first person is attributed to the uploader chart but not independently confirmed. No frames or audio were inspected. The measurement month for the $30K and $20K figures is not stated. Revenue split across products is not broken down beyond \"a few other bits.\" Cited third-party figures ($400K/month for Postiz, ~$800K for a conference) are the speaker's claims, not verified. The $100K/month goal is aspirational, not achieved revenue.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "attention economy",
+        "SuperX revenue",
+        "co-founder split",
+        "software supply glut",
+        "Levels' moats",
+        "Chiang Mai meetups",
+        "take-home vs revenue",
+        "$100K goal"
       ]
     }
   ],
@@ -24467,6 +24623,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "performance milestones",
         "CPM",
         "creator strategy"
+      ]
+    },
+    {
+      "id": "dc47b4471d31352d",
+      "url": "https://youtube.com/watch?v=2sLUhYP6a6k",
+      "title": "I Studied 100+ Profitable Apps, Here’s What Actually Works",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Joseph Choi, hosting Superwall's channel and credited as host/producer, walks through app-growth lessons drawn from founders he says he has advised. He shares examples rather than his own products: a founder's 15-second TikTok about an unbuilt list-sharing app reportedly drew 350,000 views and 4,000 waitlist signups before launch, which he frames as testing whether an idea has an audience before building. He contrasts \"pain\" apps with \"passion\" apps using a cat-themed Pomodoro timer, and argues niche down within a proven category, citing a height-focused looks-maxing app. He advises identifying one easily shown \"killer feature,\" treating creative targeting as audience selection (an AI editing app's 3M views reached likely non-payers, prompting repositioning), and using weekly pricing mainly as an anchor for annual plans since weekly subscribers often cancel early. He ends by promoting a free Zoom session. Figures are founder-reported, captions are unlabeled and auto-generated, and no frames were inspected.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 14-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is automatic/uploader captions with no speaker labels; attribution to Choi relies on the description crediting him as host. No audio or frames were inspected, so on-screen numbers and visuals are unconfirmed. All app revenue and view figures are founder-reported anecdotes relayed by Choi, not audited data. The $6.5M ARR figure conflates multiple client apps and lacks a precise measurement period. Caption mishearings are visible (e.g., \"weightless\" for waitlist, \"UMAX\" for Umax), so names and numbers may be distorted. The video ends with promotion of a free Zoom session, which is excluded from the evidence. The 4,000 signups and 350,000 views are Lily's results as described by Choi, not independently verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-14",
+      "topics": [
+        "app idea validation",
+        "waitlist content",
+        "passion vs pain apps",
+        "niche positioning",
+        "killer feature",
+        "UGC targeting",
+        "subscription pricing",
+        "organic-to-paid ads"
       ]
     }
   ],
@@ -30907,6 +31083,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "reposting cadence",
         "outlier strategy"
       ]
+    },
+    {
+      "id": "806c49c23a03073a",
+      "url": "https://youtube.com/watch?v=Q-p1qEdqoGw",
+      "title": "We Took 4 Completely Different Apps Viral. Here’s the Playbook for Each.",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Dawson, EVO's founder/CEO, co-hosts a first Beyond Views session and walks through four app campaigns with Brad. For SPM Market, a small-business marketplace, the early get-rich-quick angle drawn Gen Z creators produced users but roughly 40–50% churn; they replaced the roster with older creators and repositioned hooks around experienced business buyers. He argues impulse-style hooks suit some shopping niches but not high-intent purchases like travel, where authority personas (e.g., ex-flight attendant) and listicle tips earn follows while a boring app stays off-screen. Dawson says their dupe.com example, where a creator relays her interior-designer mother's tip, reached over 5 million views for that format; he credits the organic, no-edit feel and niche keyword callout. He states winning formats emerge from testing: he says such videos took hundreds of posts, and long-text posts were used to test hooks before converting winners into talking-head formats. He also claims Cal AI's viral photo/AI feature drove discovery, while product quality kept users.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 40-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: YouTube captions are untimed and speakers are unlabeled; misheard names and numbers are possible, and no audio or frames were inspected. The revenue and views mentions (e.g., billions of views, millions of dollars for brands) are aggregate, unaudited claims without explicit currency, metric or measurement period. The cited 40–50% churn is approximately stated for SPM Market and is not independently verified. The 5 million view figure for the dupe.com format is a speaker claim not corroborated by platform data. No month-specific revenue figure with explicit USD currency and scope is provided, so no revenue record was extracted. Some on-screen examples referenced in the episode are not visible in the supplied transcript.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-04",
+      "topics": [
+        "UGC for apps",
+        "creator ICP selection",
+        "churn",
+        "authority hooks",
+        "AB testing formats",
+        "dupe.com",
+        "Cal AI",
+        "travel apps"
+      ]
     }
   ],
   "mauro-botanes": [
@@ -33991,6 +34187,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "checkedAt": "2026-11-04",
       "principle": true
+    },
+    {
+      "id": "fff9f7c2cc366f5d",
+      "url": "https://youtube.com/watch?v=86cGAYGesnE",
+      "title": "Duolingo CEO on Why AI Won't Kill Language Learning",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a Yahoo Finance interview, Luis von Ahn attributed Duolingo's roughly 29% year-over-year daily-active-user growth to making the app more engaging and retentive, while paying subscribers grew about 14%. He said the company deliberately prioritized audience growth this year and will focus on revenue next year to narrow the gap; he named tests such as a low first-purchase price to convert non-spenders and longer free trials, but framed these as things to try rather than proven results. On AI costs, he said Duolingo moved the video-call conversation practice largely to open-weight models, cutting per-call cost from about 30 cents to under a cent without perceived quality loss for that use, and he expects most AI usage, including content generation, to run on open models soon. He advises testing open versus frontier models per use case, noting frontier models still lead for coding. He argued Duolingo's edge is motivation rather than teaching alone, and dismissed chatbot/translation replacement fears.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 11-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript came from YouTube's caption panel with speakers unlabeled; attribution to von Ahn rests on the interview context and description. Captions can mishear names and numbers (e.g., 'Dualingo', 'Jensen Wong'); figures like 29%, 14%, 65 million and 30 cents were not independently verified. No frames or audio were inspected; on-screen context unconfirmed. The 30-cents-to-under-a-cent figure is a per-call cost statement from the interview, not an audited metric, and cost savings depend on use case. Growth and conversion test plans are forward-looking intentions, not demonstrated results. No revenue figures with metric, currency and measurement period were given, so revenue is null.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-12",
+      "topics": [
+        "Duolingo growth",
+        "daily active users vs subscribers",
+        "subscription conversion tests",
+        "open-weight AI models",
+        "AI cost reduction",
+        "video call feature",
+        "motivation and gamification",
+        "model selection advice"
+      ]
     }
   ],
   "rahul-vohra": [
@@ -34077,6 +34293,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Personalization",
         "Knowledge Base",
         "Product update"
+      ]
+    },
+    {
+      "id": "6f5c7c06e56e1188",
+      "url": "https://youtube.com/watch?v=cHOnmpUNA1o",
+      "title": "Will AI Agents Take Over Your Inbox?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Interview-style video with Rahul Vohra, founder of Superhuman, on AI handling email. Vohra says Superhuman's email agent, aimed at people who won't switch apps, auto-archives, auto-labels (respond, FYI, waiting), auto-drafts in the user's tone and style (also tailored per recipient), and auto-reminds followed-up threads. He notes the agent has not sent mail without explicit user permission and frames capability and control as a tradeoff. A separate product, Superhuman Go, connects to other tools to add context; Superhuman's MCP server lets users run it through ChatGPT or Claude, with 30–40% of new users arriving that way and many never installing the app. Practical takeaway: avoid elaborate manual filing systems, favoring search and archiving; Vohra calls complicated processes unlikely to stick. Claims of users saving 4 hours weekly and reaching the inbox twice as fast are his, not independently verified. Limit: transcript lacks speaker labels and may garbled names/numbers.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 27-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed and speakers are not labeled, so attributions rest on the surrounding Q&A flow. Transcript may be automatic captions and mishear names/numbers. No frames or audio were inspected. Savings figures (e.g., 4 hours weekly) are founder claims, not independently verified. MCP-derived new-user range (30–40%) is approximate and not dated. No revenue, pricing, or user-count figures reported. Video was captured at Web Summit; background noise reportedly affects audio.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "AI email assistant",
+        "Superhuman Mail",
+        "auto-drafting",
+        "inbox triage",
+        "MCP integration",
+        "ChatGPT and Claude",
+        "Inbox Zero",
+        "agent identities"
       ]
     }
   ],
@@ -34213,6 +34449,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "product knowledge",
         "CEO succession",
         "company leadership"
+      ]
+    },
+    {
+      "id": "2676d48ee8f5756e",
+      "url": "https://youtube.com/watch?v=ZYf-DfxJg1c",
+      "title": "Airbnb CEO Brian Chesky: “I Was a Great Founder and a Terrible CEO”",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this How I Built This interview with Guy Raz, Chesky frames himself as a natural founder but initially a poor CEO. As a young CEO he deferred to older, big-company executives against his own intuition, avoided conflict, did reports' jobs for them, and said yes too often, producing a chaotic, sprawling company. He describes studying Steve Jobs during COVID (when Airbnb lost most of its business) and concluding he should be hands-on: cut projects, simplify, know details, and skip levels for information, gathering a project's full chain of command in one room and ruling only occasionally. He distinguishes empowerment from autonomy: direction stays aligned, and he stays in the details until standards become muscle memory. To surface disagreement he asks others' views first or argues the counter-position. His stated limits: detail-level involvement isn't permanent, many executives left, and holding the line was justified by crisis results, not proven ahead of time. He also recounts post-IPO loneliness and reconnecting with old friends.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 66-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed and speakers are not labeled; attribution of lines to Chesky versus Raz relies on context and can be imperfect. Captions may mishear names and numbers (e.g., company names, dates). No frames or audio were inspected; only the transcript panel was read, not a human-reviewed transcript. No revenue figure with metric, scope and measurement month is stated, so revenue is null. The $100 billion figure refers to Airbnb's IPO-day valuation, not revenue, and is not treated as revenue. Errors or omissions in the automatic/uploader captions cannot be verified against the source.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-02",
+      "topics": [
+        "founder mode",
+        "hands-on leadership",
+        "delegation",
+        "executive hiring",
+        "skip-level management",
+        "conflict avoidance",
+        "COVID crisis",
+        "loneliness"
       ]
     }
   ],
@@ -34421,6 +34677,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "AI assistants",
         "integrations",
         "setup"
+      ]
+    },
+    {
+      "id": "24d8b906a068afe5",
+      "url": "https://youtube.com/watch?v=JP6PC_oCUtU",
+      "title": "How to connect Basecamp to Grok (via official plugin)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Official 37signals tutorial showing how to link Basecamp to Grok through Basecamp's MCP link: in Grok's plugin sidebar, create a custom connector named Basecamp and paste the server URL from basecamp.com/ai. The narrator chooses between full access, which can read and change items and delete only on request, and read-only lookup. A test prompt about the user's assignments confirmed the connection; a longer prompt generated an Instagram-ads project with a how-to doc, ordered to-do lists, due dates reflected in the schedule, and weekly milestones ahead of a December 15 deadline. To undo it, revoke Grok under Basecamp's Connected Apps, then also disconnect the plugin in Grok. The narrator used a personal Grok account and notes enterprise admins may need to authorize it.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 4-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: YouTube transcript panel is untimed and does not label speakers; the narrator is not confirmed to be Jason Fried. Only transcript text was supplied; no frames or audio were inspected. Automatic captions can mishear names and numbers. The final sentence of the transcript is truncated. No revenue figures appear in the source. Safety/security statements are narrator assertions, not independently tested.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "Basecamp",
+        "Grok integration",
+        "MCP connector",
+        "permissions",
+        "AI assistants",
+        "project setup",
+        "disconnecting apps"
       ]
     }
   ],
@@ -34655,6 +34930,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Brian Halligan",
         "company reinvention",
         "social media updates"
+      ]
+    },
+    {
+      "id": "3db43276df1a15eb",
+      "url": "https://youtube.com/watch?v=s4lXP9IuHjk",
+      "title": "Why HubSpot’s Co-Founder Is Betting Against the SaaSpocalypse (a16z, Dharmesh Shah interview)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In an a16z interview with Joe Schmidt, HubSpot co-founder and CTO Dharmesh Shah argues the opportunity set for software is expanding as models slide toward being infrastructure. He recalls the pre-IPO customer CRM survey: roughly 60% used no CRM at all, so HubSpot shipped a free CRM aimed at the customers who had not adopted one, choosing the adjacent category as a second product. On picking ideas, he says rigorous spreadsheets rarely settle it; testing quickly and keeping iteration and learning costs low matters more, though distribution has arguably gotten harder. He advises founders to narrow the early market and solve the whole customer problem rather than chase a huge TAM first, citing HubSpot's broad marketing suite as deliberately united to counter fragmentation. To stay off the labs' path, he offers a test: avoid ideas where appending \"yet\" still applies, and weigh whether the lab company, not just its product, could enter. HubSpot Next runs projects like uSpot as a startup within a startup, absorbing learnings when they mature.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 59-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel is untimed and speaker labels are absent; attributions may be imperfect. Captions may mishear names and numbers; no audio or frames were inspected. Revenue references to HubSpot are approximate and conversational, with no clear metric or measurement period. New-company-formation and one-person-company figures were quoted from memory and not verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-10",
+      "topics": [
+        "idea selection",
+        "narrow market",
+        "CRM history",
+        "distribution",
+        "platform ecosystems",
+        "AI as infrastructure",
+        "startup within a startup",
+        "uSpot"
       ]
     }
   ],
@@ -34955,6 +35250,65 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "data exfiltration risk",
         "AI provider trust"
       ]
+    },
+    {
+      "id": "0cb3902916894f1a",
+      "url": "https://youtube.com/watch?v=Ed1V9Xz89Ic",
+      "title": "Vercel CEO Guillermo Rauch: More Software Is Being Built Than Ever Before | TomorrowX Summit",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this hosted on-stage interview with Glenn Solomon of Notable Capital, Guillermo Rauch describes Vercel as a platform meant to remove cloud infrastructure setup, citing roughly 1.25 billion deployments per four months versus a billion reached over its first decade. He argues coding agents widen who can ship software and calls for companies to build their own agents, saying a young founder should start with the agent that builds the company. He frames security as fighting bad tokens with good tokens, citing a Vercel security review agent that surfaced vulnerabilities, and describes software written by hand as partly a liability. On business, he says Vercel reached about $700 million annualized revenue with 180% year-over-year growth and nearly 600,000 customers, from about $6 million when Notable invested. His stated ambition is to capture every pixel and every token, and he wants to build a public company. He mentions Open Evidence helping doctors as an example of AI benefit.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 20-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Automatic or uploader captions, speakers unlabeled; name and number mishearing is possible (e.g., 'Verscell', 'Wenos'). No audio or frames inspected, so speaker attribution rests on the host introducing Rauch and conversational context. Revenue figure is self-reported and approximate; measurement month not explicit. Host quotes The Information's earlier $600M report, which is third-party and not verified here. Deployment and customer counts are spoken claims without disclosed methodology.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-18",
+      "topics": [
+        "Vercel",
+        "coding agents",
+        "agentic economy",
+        "deployments",
+        "security review agent",
+        "business growth",
+        "going public",
+        "AI expectations"
+      ]
+    },
+    {
+      "id": "dc8e4626f9a330e6",
+      "url": "https://youtube.com/watch?v=F-C5Ll0v1u4",
+      "title": "Guillermo Rauch (Vercel) at the 2026 Cerebral Valley AI Summit",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this untimed, unlabeled Newcomer AI Summits transcript, Vercel's Guillermo Rauch argues companies should \"own your intelligence stack\": pick your models, harness and runtime rather than renting someone else's AI. He says enterprises name cost, cybersecurity, data ownership and zero data retention as concerns, and suggests mixing small, fine-tuned and open-weight models with proprietary ones. A common pattern he describes is a frontier model planning while cheaper near-frontier models do bulk work. He says Vercel launched open-source harnesses and that decision models (a name rendered as \"Jev\") reportedly lead AI Gateway requests. He shares internal uses: warehouse data questions via a coding agent, fraud mitigation, and a security-review agent for always-on detection and code review. He urges exposing company data through MCP and building delegated identity into agent protocols.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 19-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed and does not label speakers; attribution to Rauch rests on the uploader, title and a brief interviewer address. Automatic or uploader captions not distinguished; names and numbers are likely misheard (e.g., \"Verscell\", \"Jev\", \"Fable 5.5 ultra\", \"DeepSack\"). No frames or audio inspected, so on-screen data and exact claims were not verified. Description text is uploader-written, not spoken audio, and was not treated as evidence. AI Gateway request-share and customer-breach anecdotes are unaudited claims. No revenue figures stated, so revenue is null.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "open-weight models",
+        "model routing",
+        "AI Gateway",
+        "MCP",
+        "agent security",
+        "coding agents",
+        "intelligence stack"
+      ]
+    },
+    {
+      "id": "3d87c4d2981d8d43",
+      "url": "https://youtube.com/watch?v=W9YfKZaK7KI",
+      "title": "Vercel CEO: How 1 Person + AI Agents Could Build a $1T Company | Guillermo Rauch",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Guillermo Rauch describes how Vercel first pitched itself broadly as cloud infrastructure, which he calls naive; the narrower e-commerce story worked better because faster storefronts map directly to money, and that became a beachhead from which he describes concentric expansion and natural adjacencies. His stated craft stance is that design, documentation and a polished README are trust-building habits, and he argues trust and brand are outputs rather than inputs, sampled from many small interactions. On agents, he says Vercel now leans toward verification and evaluation loops rather than framework work, preferring boundary-level tests over huge volumes of generated unit tests. He reports deleting tools that don't expose data or capabilities to agents (no MCP or usable APIs), and he emphasizes that humans retain capital-allocation judgment over token spend. He also describes a company Slack channel named Scream for internal developer experience and a house fire as his darkest personal moment.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 56-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: YouTube caption text supplied was untimed and speakers not labeled; the uploader's captions and automatic captions are not distinguished, so host questions and Guillermo's answers were inferred from context. No video frames or audio were inspected; names and numbers may be misheard by captions (e.g., 'Vercel' rendered as 'Versel'/'sales'). The video description was treated as non-spoken metadata, not as statements Guillermo made. No revenue figures with currency, metric and month were present, so revenue is null. Some anecdotes (house fire, investments in autonomous companies) are personal recollections with few verifiable details. The Delphi host's claims about his own company's migration and results are the host's statements, not Guillermo's.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-10-29",
+      "topics": [
+        "competing with incumbents",
+        "e-commerce beachhead",
+        "trust as output",
+        "agent-native tooling",
+        "verification and evaluation loops",
+        "testing strategy",
+        "capital allocation",
+        "design craft"
+      ]
     }
   ],
   "tobi-lutke": [
@@ -35144,6 +35498,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "container images",
         "developer tooling",
         "Shopify founder projects"
+      ]
+    },
+    {
+      "id": "39692b3976a4f3ec",
+      "url": "https://youtube.com/watch?v=r9SHzCW9zxo",
+      "title": "Shopify CEO on why using AI isn’t optional (Sources with Alex Heath)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a Sources interview with Alex Heath, Tobi Lütke contrasts Shopify's approach to agents with Amazon blocking Meta's Muse. He frames the split as a long-standing difference between Shopify's merchant/independence philosophy and Amazon's department-store aggregation plus a large ads business; Shopify avoids a traditional marketplace, he says, and tries to serve merchants rather than pick buyers over sellers. On AI shopping, he reports agent purchases growing from a low base, with high order values often project-based (for example, assembling a home gym or a weekend 3D-printing project), and warns percentages are absurd because the base is tiny. He says the agent era is early: an agent might reorder filament when empty. He describes memo-driven reflexive AI use, a performance-review question about AI use, and hiring filters favoring AI users, while arguing founders can force decisions committees would block. He describes his home GPU 'rack cellar' and an always-on local agent used for research, briefings and health-style analysis.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 84-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel has no speaker labels, so attribution of lines to Lütke rests on the guest role and topic continuity, not explicit attributions. Automatic captions may mishear names ('Toby', 'Grockbot', 'Instinct') and numbers; no audio was reviewed. No frames were inspected, so only transcribed speech is evidence; the 3% take-rate figure is Heath's characterization, not a verified Shopify number. Video description and chapters were not spoken audio and were not treated as claims. No explicit revenue figure with currency, metric and measurement month appears, so revenue is null. Transcript is untimed, so specific timestamps for claims cannot be verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "agentic commerce",
+        "Shopify vs Amazon",
+        "AI adoption mandates",
+        "founder decision-making",
+        "local AI agents",
+        "entrepreneurship",
+        "sci-fi optimism",
+        "advertising in agent era"
       ]
     }
   ],
@@ -36875,6 +37249,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "vendor contracts",
         "prioritization"
       ]
+    },
+    {
+      "id": "bdeeac37162555ce",
+      "url": "https://youtube.com/watch?v=K2U08MwamME",
+      "title": "How to Prepare Your Business for an Exit",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In an Acquire.com webinar, Andrew Gazdecki recommends planning an exit 18–24 months out by first writing the listing you could produce today, then listing what you want it to say in two years; the gap becomes the action plan. He suggests getting a baseline valuation, separating personal and business spending, and mapping every role that depends on the founder, with a vacation test (one week, then two weeks, then 30 days, then advisor mode) used to expose and delegate what breaks. Buyers discount four concentrations: customers, acquisition channel, platform and people; his fixes are broadening the customer mix, launching a second channel, documenting a platform fallback and cross-training. He also advises getting assets such as domains, app-store accounts and trademarks into the company name, tracking six retention and sales datasets, and leaving tested but unharvested growth levers for the buyer. A worked comparison shows the same business at a 2.5x multiple selling for $1M versus $1.68M with preparation.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 45-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Speaker labels are absent from the caption panel; attribution to Andrew Gazdecki rests on the description naming him as presenter and on self-introduction in the text. Captions are uploader or automatic and not distinguished; names and numbers may be misheard (for example 'Business Apps' for Bizness Apps, 'Adbacks' for add-backs). No audio or frames were inspected, so on-screen slides and any unlabeled guest speech were not verified. The $1M versus $1.68M and 2.5x figures are a hypothetical illustration, not verified company results. The claim of 'about 10 million revenue' for Bizness Apps lacks an explicit measurement month and is a spoken recollection, so revenue is not extracted. The final 2026 closing carries an apparent copy-paste error in the eight-quarter roadmap (repeated Q2), suggesting caption imperfection. Description metrics (500,000 buyers, $1B closed) are company marketing, not independently verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "exit planning",
+        "founder dependency",
+        "valuation multiples",
+        "customer concentration",
+        "due diligence",
+        "data room",
+        "pricing changes",
+        "bootstrapped exit"
+      ]
     }
   ],
   "adapty-meta-ads": [
@@ -38590,6 +38984,42 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "In his solo lesson, Sean suggests prompting several assistants with the same buyer question in a fresh conversation, recording the businesses they mention and repeating the check later (02:27–08:15). At 11:14–13:55 he turns that research into a video brief: choose a real purchase decision, such as two alternatives or the cost of a service, and answer with first-hand evidence. His example compares two neighborhoods for a buyer in Vail. At 20:55–25:02 he explains how to deliver the title’s promise first, then answer the buyer’s follow-up questions in clearly named chapters. In his example, these cover condo fees, rental restrictions and hidden ownership costs. The answers make the video useful even if an AI tool never cites it. A mention, a linked citation and a customer inquiry are different outcomes. No causal visibility lift was demonstrated. Coverage: selected timestamped original English captions, chapter list and Sean’s spoken sign-off in the 27:40 lesson.",
       "principle": true
+    },
+    {
+      "id": "26ff1d71e234b693",
+      "url": "https://youtube.com/watch?v=i5bIhDNuT9Q",
+      "title": "This YouTube Strategy Is Stupidly Effective",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Sean Cannell teaches four title-and-format patterns for YouTube videos, drawn from his coaching clients' channels. He treats plain how-to videos as saturated and low-curiosity, though still usable if sharpened with a specific audience and outcome, citing a senior-golf client's hybrid-swing video. His preferred shift is \"how I,\" which frames the creator's own experience and results, including failed experiments, since personal stories aren't replicable. The \"how they\" format borrows another person's story or client result, building curiosity and business proof. His bonus format, \"I tried,\" asks viewers to test something and document it, removing the need for established expertise; he cites a client's side-hustle experiment that produced booked sales calls within days. He cautions that a strong title only earns the click, and retention still determines whether YouTube promotes the video. He also promotes a paid workshop, which is not part of the free teaching.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 28-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed with no speaker labels; attribution to Sean Cannell rests on his sign-off and the uploader/description, not on labeled captions. No frames or audio were inspected, so on-screen thumbnails and examples described in the episode were not verified. Client performance figures (views, subscribers, leads, revenue) are spoken claims from Sean, not audited data. Captions can mishear names and numbers; exact figures and client names may be inaccurate. Substantial portions of the episode promote a paid workshop, limiting independent teaching content. Only one video was supplied; no cross-checking against other episodes.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "YouTube titles",
+        "video formats",
+        "creator case studies",
+        "audience retention",
+        "client stories",
+        "content experiments"
+      ]
+    },
+    {
+      "id": "48494f16e45fe33e",
+      "url": "https://youtube.com/watch?v=wvCEyy3odI8",
+      "title": "Before You Start a Christian YouTube Channel, Watch This",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "This is a Think Media Podcast interview in which Sean Cannell questions Ruslan KD, author of Godly Ambition; the lessons belong to the guest, so Sean is not the teacher of this episode. Ruslan's main test is a long-horizon question: if building the ministry would take seven to ten years, would you still start? That reframes impatience as a sign of self-focused ambition. He also treats respect for viewers' attention as a practice: skip long self-introductions and deliver the promise made by the title quickly. On AI, he draws a limit rather than a system — do not rely on chatbots for theology; use Bible-study tools that give citations. He describes using AI as a helper to draft slides and rough-cut video, followed by manual cleanup. On money, he says AadSense alone is erratic and asks whether someone is willing to grind for years without income; he suggests testing demand before launching merchandise, for instance by wearing it and watching comments or a waitlist.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 35-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions do not label speakers; attribution relies on Sean's introduction and his interviewer questions plus the guest's self-references. The lesson content comes from guest Ruslan KD, not Sean Cannell; this belongs in shared YouTube knowledge. Only the transcript panel was reviewed; no audio or frames were inspected, and the uploader vs automatic caption source is unknown. Names and numbers may be misheard by captions. Several revenue-like figures concern a guest's anecdote about a lineman, not a verified company metric, so no revenue is extracted. No product philosophy or measured outcome can be attributed to Sean from this episode.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "Christian YouTube channels",
+        "godly vs selfish ambition",
+        "audience attention",
+        "AI guardrails",
+        "monetization timing",
+        "long-term patience"
+      ]
     }
   ],
   "jack-hopkins": [
@@ -39029,6 +39459,82 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "motivation",
         "lifestyle"
       ]
+    },
+    {
+      "id": "72346843b1cc62f8",
+      "url": "https://youtube.com/watch?v=XJNerC5fZVI",
+      "title": "life is better when you disappear for a while",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Jack Hopkins and Max take an impromptu desert camping trip, riding a Harley across the UAE toward the coast on a Sunday night with no tents and little equipment. Their first campsite plan failed: the chosen spot was a building site and a roadside patch was rocky and unappealing, so they drove on to look for the beach access they had glimpsed. They ultimately camped on the sand near Fujairah (spelled 'Fgera' in the captions), roughly two hours outside Dubai, a spot they had never visited despite living in the country about two and a half years. They boiled water for coffee, noted the bike was left near bins on the sand, and rode home through the mountains the next morning. A mid-video ad promotes free course-format videos, live coaching and a giveaway, which is promotion rather than demonstrated advice. The practical takeaway is the scouting lesson: when the first campsite falls through, use sightings of other vehicles to find an alternate access route, then verify conditions before committing. The transcript gives no evidence on costs, results or repeatability.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 18-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel is uploader or automatic captions; speakers and names are not labeled and cannot be fully verified. No video frames or audio were inspected; on-screen labels and locations were not confirmed. The transcript contains song lyrics and cross-talk that limit clarity of some passages. Place name 'Fgera' is taken from possibly misheard captions and was not independently verified. Promotional claims about free videos, coaching and a giveaway are marketing, not evidence of outcomes. No revenue, pricing or business-result figures are stated beyond the giveaway mention.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-19",
+      "topics": [
+        "desert camping",
+        "UAE",
+        "motorcycle trip",
+        "improvisation",
+        "failed campsite",
+        "beach camping",
+        "personal brand promotion"
+      ]
+    },
+    {
+      "id": "292884beda7ad0d8",
+      "url": "https://youtube.com/watch?v=EJz4YH5rB7Q",
+      "title": "lifemaxxing (stud edition)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this first-person list video, Jack Hopkins names ten things men in their twenties should do: take one risky adventure a year with friends rather than luxury trips; build a prayer or faith practice; get tattoos if they express identity; train to a clearly defined six-pack; study how their own body and mind react to food, alcohol, caffeine and nicotine; compete in a combat sport at least once; go all-in on a business vision while also building character and friendships; date and accept breakups as experience; spend 30 days alone in a foreign country and document it; and buy a motorcycle. He frames the video as a roadmap, citing his own move from a job to Thailand at 22 to build a YouTube channel, and his father's encouragement. He treats motorcycle risk explicitly, advising a smaller bike, gear, risk management and maintenance rather than racing. The close promotes his paid program, described as teaching this material.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 15-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is uploader or automatic captions, not distinguished; names and numbers may be misheard. Speakers are not labeled in captions; guest speech or clips cannot be ruled out. No frames or audio were inspected; only the transcript panel text was reviewed. No revenue, pricing, or customer numbers are stated, so no revenue figure can be extracted. The transcript is untimed, so claims cannot be matched precisely to description chapters. The closing program mention names no product or price and is treated as promotion, not evidence.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-12",
+      "topics": [
+        "adventure with friends",
+        "prayer and faith",
+        "tattoos and identity",
+        "physique and six-pack",
+        "self-experimentation",
+        "combat sports",
+        "business and friendships",
+        "motorcycles and risk management"
+      ]
+    },
+    {
+      "id": "e1da2d7ccca9301e",
+      "url": "https://youtube.com/watch?v=b2pam_VLZMw",
+      "title": "become that chill guy.",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Jack Hopkins answers a viewer-style objection about wanting more money while staying unattached to outcomes. He separates wanting from needing: commit fully, yet accept losing, citing his first DJ gig, which felt doable only because he accepted possibly embarrassing himself. He treats emotions as data: sit with an unwanted feeling for about three minutes without acting or judging, and it can turn into motivation and control — e.g., resist double-texting someone who did not reply. He also describes reconstructing his worldview through mentors, books and travel, recalling that a $150-a-month online coaching plan once seemed unbelievable, and now says he has spent $20,000 on online mentorship. He argues good decisions matter more than hours worked, giving a bricklayer employed by others as an example of hard work without outsized wealth.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 18-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: YouTube transcript panel only: uploader and automatic captions were not distinguished, and captions can mishear names and numbers. No frames or audio were inspected, and speakers are not labeled. The $150/$200 coaching-plan and $20,000 mentorship figures are personal spending or price recollections, not company revenue. The transcript is untimed and no human review was performed.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "wanting versus needing",
+        "emotional regulation",
+        "outcome detachment",
+        "wealth mindset",
+        "mentorship",
+        "decision-making",
+        "personal development"
+      ]
+    },
+    {
+      "id": "d343f72a62efc137",
+      "url": "https://youtube.com/watch?v=rmMnM6Julw8",
+      "title": "you will never be ready. (raw Talk)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a short talk on his own channel, Jack Hopkins recounts accepting a yacht DJ booking on roughly two days' notice despite never having played a set for an audience and lacking a prepared USB. A month earlier he had declined a similar request, saying he would be ready for the next one; he frames this as trying to follow the advice he gives about content. His stated method is to strip the pressure off and simply start, treating a poor first attempt as something to improve rather than a failure. He also describes wanting to make videos but getting stuck because his skill did not match his vision, which blocked output entirely. He cites Max, apparently present in the conversation, on a handwritten board idea that trying yields win-or-lose while not trying is a guaranteed loss. His stated limit: he expected the first set to be worse than a seasoned DJ's, since established performers are on thousands of repetitions. Practical action: commit to the feared task and film it rather than waiting to feel ready.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 5-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed and does not label speakers, so exchanges with a second person (possibly Max) cannot be separated reliably from Jack's words. Captions are uploader or automatic, not distinguished; names and numbers may be misheard. No frames or audio were inspected; only the transcript panel text was supplied. No revenue, pricing or business metrics appear in the text. Outcome of the DJ set is not recorded; the preparation window and set length rest on captions only. Description links are promotional and not spoken content.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "taking risks",
+        "starting before ready",
+        "content creation",
+        "DJ first performance",
+        "perfectionism",
+        "learning by doing"
+      ]
     }
   ],
   "tim-gabe": [
@@ -39463,6 +39969,46 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "At 5:39 Tim contrasts setup work with getting to Tinder’s basic interaction. Around 8:40 he considers why the match itself deserves meaningful feedback. At 10:48 he discusses offering paid features when someone already understands the core action. His interpretation of Tinder is not a firsthand redesign or a causal growth study.",
       "publishedAt": "2025-11-28",
       "checkedAt": "2026-11-07"
+    },
+    {
+      "id": "9ef81d75e932bf9a",
+      "url": "https://youtube.com/watch?v=2-iLtNCwo3w",
+      "title": "How Top 1% Products Redesign Without Losing Loyal Users",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Tim Gabe, who runs the Zipzap design studio and previously worked in product at Spotify, argues that redesigns should protect the daily jobs of longtime users. He calls the relearning cost the 'expertise tax.' He cites Sonos's 2024 app relaunch, which dropped sleep timers, queue editing and playlist editing and which he says the finance chief linked to at least $100M of lost revenue. Asana and QuickBooks drew complaints from veteran users after navigation changes. By contrast, JetBrains made its new UI opt-in for existing users for about two years with settings to restore familiar layouts, and he says it reported 87% adoption by July 2024. He shares Zipzap work on Dolomite (navigation restructured and tested with power users before launch) and GameBlazers (a home screen built from reorderable widgets named after existing screens). His recommendations: quantify revenue at risk from customers of two-plus years, map daily jobs, speed them up without forced relearning, ease any required relearning, and phase the rollout.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 10-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Only the YouTube transcript panel was supplied; no frames, audio or human review, and speakers are not labeled (though the description attributes the narration to Tim Gabe). Captions may mishear names and numbers; Sonos's $100M lost-revenue figure is Gabe's retelling of the finance chief's statement, not a first-party Sonos source here. JetBrains' 87% adoption figure and the Sonos figures are secondhand within the video, without links to original sources. Dolomite and GameBlazers examples are presented by the studio owner; user satisfaction claims are not independently verified. The video is partly promotional for Zipzap consulting calls; descriptions of services are marketing. No revenue metric with a measurement month is stated for Zipzap or Tim Gabe, so revenue is null.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-18",
+      "topics": [
+        "product redesign",
+        "expertise tax",
+        "power users",
+        "navigation",
+        "phased rollout",
+        "user testing",
+        "Sonos",
+        "JetBrains"
+      ]
+    },
+    {
+      "id": "c351f4c475b4377a",
+      "url": "https://youtube.com/watch?v=2luSynpYbZQ",
+      "title": "How Top 1% Products Are Designed for the AI Age",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Tim Gabe, who runs the Zipzap design studio, argues that AI products shouldn't replace screens with a chat box; instead the screens take on new jobs. He frames three decisions: what the AI's answer becomes, what a person approves, and where chat belongs. Examples he shares include Legora's tabular review, which turns answers into a grid with one cell per question, each cited to source, making comparison easier than reading paragraphs; Harvey building a grid after finding that prompt-engineering steps detracted from Vault's usefulness for lawyers; Abridge drafting visit notes but tying each section back to the visit transcript so a doctor can verify before signing; and Amplitude testing its agent in five spots, where an empty central chat box lost to placement inside the chart-building workflow. He also describes a Zipzap client redesign for grant researchers, where planning sections first and adding eligibility and mock-review checks addressed a founder's complaint that output was a black box.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 9-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Automatic or uploader captions, untimed and not speaker-labeled; names and numbers may be misheard (e.g., garbled Legora figures). No frames or audio inspected; on-screen evidence not verified. Revenue figures in the talk concern Legora, a company Gabe does not run, and are unreliable as stated; no usable founding revenue. Company examples (Harvey, Abridge, Amplitude) are secondhand summaries, not primary documentation. Client grant-research story is anonymized and unverified beyond the video.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-11",
+      "topics": [
+        "AI product design",
+        "chat box placement",
+        "human approval of AI output",
+        "Legora",
+        "Harvey",
+        "Abridge",
+        "Amplitude",
+        "grant research software"
+      ]
     }
   ],
   "connor-burd": [
@@ -40658,6 +41204,83 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "French creator channel with about 105,000 subscribers and 667 long-form videos at review time. Since 2017 he has documented e-commerce, course selling, TikTok Creator Rewards experiments, a badminton creator business and AI-assisted editing. Only the 23 videos in this library were read, all French automatic captions.",
       "checkedAt": "2026-11-16"
+    },
+    {
+      "id": "6adfc6bf98f0edce",
+      "url": "https://youtube.com/watch?v=S1mBMyxyfOU",
+      "title": "GTA 6 sort pendant la meilleure époque pour vivre de la création de contenu",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Antoine Bouganne argues creators should keep publishing during the AI-driven opportunity window rather than stop for GTA 6. His concrete tactic: do two to three hours of filming each morning (minimum 30–60 minutes) and hand footage to Claude for editing, then play. He personally reports using Claude for montage on his main channel and his badminton channel, plus sending reference videos and asking it to mimic their editing style. He shares other creators' examples as examples, not his own results: web redesign pitches at €300–400 per site, a skills library at $12,000 MRR, and editing tools. He urges caution on reselling short AI 'skill' conversations as scams, saying only genuinely hard-won skills warrant charging. He cites his own RPM figures (€172 on ~29k views; TikTok €1.57, €1.28, €1.73) as illustrative, and frames the mix as discipline plus protected real-life moments.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 18-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed and speakers are not labeled; uploader vs automatic captions not distinguished. Transcript may mishear numbers, names and currencies (e.g., '8000 balles' vs '8000 €'). No audio or frames inspected; OCR/on-screen claims unverified. Figures cited (€172, €12,000 MRR, $50,000) are for other creators' products or illustrative, not attributable as Bouganne's own revenue; no month-specific metric for his own business. Video is opinion/commentary rather than a documented experiment; no failed experiments described beyond disliking automated resale models.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-18",
+      "topics": [
+        "creator monetisation",
+        "AI editing workflow",
+        "Claude for montage",
+        "YouTube RPM",
+        "TikTok RPM",
+        "short-form publishing",
+        "discipline and gaming",
+        "skills products"
+      ]
+    },
+    {
+      "id": "8a16734972b5539d",
+      "url": "https://youtube.com/watch?v=ujyKXBN96IM",
+      "title": "J’ai passé 525 heures sur Claude… mais combien ça m’a vraiment rapporté ?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Bouganne walks through his own accounting of what Claude-assisted editing has produced since roughly September, using estimates rather than audited books. He reports averaging about €80 per long YouTube video and publishing about three extra long videos a month for around two and a half months, which he totals at roughly €560 for the badminton channel. He adds about €300 for his marketing channel, calling that a rough figure, for about €860 in YouTube ad revenue. For brand deals he counts a €10,000 contract plus roughly three placements at about €3,000 each arriving before year-end, rounding to €20,000. He deliberately enters zero for TikTok monetisation because he hasn't been posting short-form consistently, and zero for product and coaching sales because he can't trace them. He also gives the counter-limit: Claude fails at debriefing his own viral TikToks, and he says the tool didn't remove the work, only shifted his time toward coaching and filming.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 28-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Only YouTube's transcript panel was supplied; no audio or frames were inspected, and speakers are not labeled in the captions. Captions are uploader or automatic and may mishear names and numbers; figures are not verified against screenshots. Revenue figures are the creator's mental estimates (\"à la louche\") over an imprecise period from September, not monthly measured revenue with a stated month. The €560 and €860 totals are derived sums for YouTube ad revenue only, not a monthly metric, so no revenue object is asserted. Partner figures (€10,000 plus about three €3,000 placements) are pending contracts, not collected revenue. Product, coaching and Badak Media sales are deliberately left uncounted as hard to trace.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "Claude-assisted video editing",
+        "YouTube ad revenue estimates",
+        "Brand partnerships",
+        "TikTok monetisation",
+        "Attribution limits",
+        "AI workflow tradeoffs"
+      ]
+    },
+    {
+      "id": "0e5a3a231990418e",
+      "url": "https://youtube.com/watch?v=I45V2sP5ZCQ",
+      "title": "Le syndrome de \"tout faire à moitié\"",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this 21-minute monologue, Bouganne argues that scattered niche-hopping — the \"shiny object\" problem — keeps creators from compounding results. He demonstrates on screen with his Antoine Badack badminton channel: a video with roughly 328,000 views earned about €254 at a €1.56 RPM, which he says he filmed in about 20 minutes. He also shows TikTok payout screens he reads as roughly €1,400 and €1,100 for August and September while publishing few videos. His stated approach: pick one theme and publish steadily for weeks or months before judging results, rather than counting on monetisation from the start; YouTube monetisation begins at 10,000 subscribers, so learn to earn views first. He treats AI tools as accelerators once the theme is proven, not substitutes for the fundamentals. He notes brands like Yonex support his channel, and cites piano creators with years of consistent output as examples he examined, not as his own results. Some figures are read aloud from screens and may be misheard in captions.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 21-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed, unlabeled and may be automatic; speaker attribution to Bouganne relies on the single-uploader monologue format. No frames or audio inspected; on-screen payout figures and account names were not visually confirmed. Revenue figures are read aloud from screens, misheard numbers are possible, and measurement months for the €254 video are not stated. Currency for the August/September payout figures is not explicit in the text, so no revenue object was built from them. Piano creator examples and their metrics are Bouganne's on-screen observations, not independently verified results. Video description links are promotional and were not verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "niche focus",
+        "shiny object syndrome",
+        "content monetisation",
+        "TikTok RPM",
+        "YouTube monetisation threshold",
+        "brand partnerships",
+        "creator coaching",
+        "AI tools"
+      ]
+    },
+    {
+      "id": "870e7b5a00b50834",
+      "url": "https://youtube.com/watch?v=oYKnddGirEs",
+      "title": "La meilleure période pour gagner de l'argent sur internet ?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Antoine Bouganne argues that opportunities to earn from content creation exist despite pessimistic talk about France, and presents his own channel as an illustration. He says he shares results in a Google Doc with his group-live participants, showing TikTok payouts he describes as roughly tens or hundreds of euros per video. He distinguishes reposted third-party clips, which he says earned only about 34 centimes, from his original content, which he puts at about 1.73 € in RPM. He describes YouTube as paying him about 600 € monthly and TikTok monetisation as adding 1,000–2,000, and claims YouTube converts 21% versus 16% for TikTok and Instagram. He says he sets partnership rates in the thousands of euros across short and long formats, and that event talks have paid thousands. He warns that poor treatment of partners or clients shortens a creator's run to around six months, and says early videos may earn nothing before these small revenues accumulate.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 19-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is automatic or uploader captions with no speaker labels and possible misheard numbers; not a human review. No frames or audio were inspected; on-screen Google Doc figures cannot be verified. The 600 € YouTube figure and 1,000–2,000 TikTok range are approximate spoken recollections, not audited monthly revenue. The 1.73 € RPM and 34 centimes are platform pay-rate figures, not revenue totals or MRR. Partnership and speaking fees are described as 'thousands' without amounts or periods. Conversion figures (21% vs 16%) come from his own unshown internal tracking. Currency is stated verbally in euros; no measurement month or exact accounting period is specified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-02",
+      "topics": [
+        "creator monetisation",
+        "TikTok RPM",
+        "YouTube revenue",
+        "brand partnerships",
+        "conversion rates",
+        "content creation business",
+        "France entrepreneurship"
+      ]
     }
   ],
   "rob-hoffman": [
@@ -44108,6 +44731,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Business channel of James Smith, a British former personal trainer turned online coach, author and co-founder of the drink brand Neutonic, about 62,900 subscribers at review time. Its description says he helps small businesses get more clients using social media. It mixes solo videos, live-event Q&As and long live coaching calls; he also runs a larger brand channel about fitness and products. 28 videos from December 2025 to November 2026 were read through English automatic captions (some only in part, as each note says); live coaching calls, lifestyle videos (cars, warehouse), the announcements about closing his academy and mentorship, and product pitches were not used. His follower counts elsewhere (about 1.4M Instagram, 1.8M TikTok, 1.1M Facebook, about 500,000 on the brand YouTube channel) are self-reported.",
       "checkedAt": "2026-11-19"
+    },
+    {
+      "id": "aec39be291ea9fe4",
+      "url": "https://youtube.com/watch?v=RhmZig1Y7Nc",
+      "title": "How I Built A $120,000,000 Energy Drink Brand",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "A third-party interviewer's day with James Smith, published on The Numbers Game channel; captions are unlabeled, so quotes here are attributed to Smith only where his speech is identifiable. Smith says he runs four main businesses around education: a fitness app, books, a business mentorship doing roughly $2.5 million a year, and co-founded Neutonic, from which he says he earns nothing yet. He describes Neutonic's early failure: $100,000 of cans written off over taste, storage and destruction costs, while the launch was marked sold out; he frames the missed sales and valuation multiple as the larger loss. He recounts funding rounds of about $4 million, then $6 million at a $60 million valuation, and says a Series A at $120 million was in final paperwork, not closed. Distribution was over 2,000 UK stores and about 600 gyms, with plans toward roughly 10,000 doors. A pouch line, sold online with ads, did about $300,000 in its first month. Practical takeaway: he treats other SKUs as cash to fund beverage retail placement, an unproven plan rather than a result.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 24-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Uploader is a third-party interview channel, not Smith's own channel; captions do not label speakers. Full transcript supplied was automatic/unaligned and can mishear names, numbers and currency. No frames or audio were inspected; quotes rely on caption text only. The $2.5 million mentorship figure and $300,000 pouch figure are self-reported and unverified. The $120 million valuation was described as pending paperwork, not a closed round. The $100,000 write-off is captioned with '$', while the video description says '£100K'; currency is inconsistent. No explicit calendar month is given for the pouch revenue.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-09",
+      "topics": [
+        "Neutonic",
+        "beverage retail distribution",
+        "fundraising valuation",
+        "product launch failure",
+        "pouches",
+        "business mentorship",
+        "personal brand",
+        "jiu-jitsu investing"
+      ]
     }
   ],
   "sam-gaudet": [

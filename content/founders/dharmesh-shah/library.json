@@ -229,6 +229,26 @@
         "company reinvention",
         "social media updates"
       ]
+    },
+    {
+      "id": "3db43276df1a15eb",
+      "url": "https://youtube.com/watch?v=s4lXP9IuHjk",
+      "title": "Why HubSpot’s Co-Founder Is Betting Against the SaaSpocalypse (a16z, Dharmesh Shah interview)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In an a16z interview with Joe Schmidt, HubSpot co-founder and CTO Dharmesh Shah argues the opportunity set for software is expanding as models slide toward being infrastructure. He recalls the pre-IPO customer CRM survey: roughly 60% used no CRM at all, so HubSpot shipped a free CRM aimed at the customers who had not adopted one, choosing the adjacent category as a second product. On picking ideas, he says rigorous spreadsheets rarely settle it; testing quickly and keeping iteration and learning costs low matters more, though distribution has arguably gotten harder. He advises founders to narrow the early market and solve the whole customer problem rather than chase a huge TAM first, citing HubSpot's broad marketing suite as deliberately united to counter fragmentation. To stay off the labs' path, he offers a test: avoid ideas where appending \"yet\" still applies, and weigh whether the lab company, not just its product, could enter. HubSpot Next runs projects like uSpot as a startup within a startup, absorbing learnings when they mature.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 59-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel is untimed and speaker labels are absent; attributions may be imperfect. Captions may mishear names and numbers; no audio or frames were inspected. Revenue references to HubSpot are approximate and conversational, with no clear metric or measurement period. New-company-formation and one-person-company figures were quoted from memory and not verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-10",
+      "topics": [
+        "idea selection",
+        "narrow market",
+        "CRM history",
+        "distribution",
+        "platform ecosystems",
+        "AI as infrastructure",
+        "startup within a startup",
+        "uSpot"
+      ]
     }
   ]
 }

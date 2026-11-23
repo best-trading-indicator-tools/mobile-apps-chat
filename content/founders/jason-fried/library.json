@@ -203,6 +203,25 @@
         "integrations",
         "setup"
       ]
+    },
+    {
+      "id": "24d8b906a068afe5",
+      "url": "https://youtube.com/watch?v=JP6PC_oCUtU",
+      "title": "How to connect Basecamp to Grok (via official plugin)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Official 37signals tutorial showing how to link Basecamp to Grok through Basecamp's MCP link: in Grok's plugin sidebar, create a custom connector named Basecamp and paste the server URL from basecamp.com/ai. The narrator chooses between full access, which can read and change items and delete only on request, and read-only lookup. A test prompt about the user's assignments confirmed the connection; a longer prompt generated an Instagram-ads project with a how-to doc, ordered to-do lists, due dates reflected in the schedule, and weekly milestones ahead of a December 15 deadline. To undo it, revoke Grok under Basecamp's Connected Apps, then also disconnect the plugin in Grok. The narrator used a personal Grok account and notes enterprise admins may need to authorize it.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 4-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: YouTube transcript panel is untimed and does not label speakers; the narrator is not confirmed to be Jason Fried. Only transcript text was supplied; no frames or audio were inspected. Automatic captions can mishear names and numbers. The final sentence of the transcript is truncated. No revenue figures appear in the source. Safety/security statements are narrator assertions, not independently tested.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-13",
+      "topics": [
+        "Basecamp",
+        "Grok integration",
+        "MCP connector",
+        "permissions",
+        "AI assistants",
+        "project setup",
+        "disconnecting apps"
+      ]
     }
   ]
 }

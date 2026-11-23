@@ -185,6 +185,26 @@
         "developer tooling",
         "Shopify founder projects"
       ]
+    },
+    {
+      "id": "39692b3976a4f3ec",
+      "url": "https://youtube.com/watch?v=r9SHzCW9zxo",
+      "title": "Shopify CEO on why using AI isn’t optional (Sources with Alex Heath)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a Sources interview with Alex Heath, Tobi Lütke contrasts Shopify's approach to agents with Amazon blocking Meta's Muse. He frames the split as a long-standing difference between Shopify's merchant/independence philosophy and Amazon's department-store aggregation plus a large ads business; Shopify avoids a traditional marketplace, he says, and tries to serve merchants rather than pick buyers over sellers. On AI shopping, he reports agent purchases growing from a low base, with high order values often project-based (for example, assembling a home gym or a weekend 3D-printing project), and warns percentages are absurd because the base is tiny. He says the agent era is early: an agent might reorder filament when empty. He describes memo-driven reflexive AI use, a performance-review question about AI use, and hiring filters favoring AI users, while arguing founders can force decisions committees would block. He describes his home GPU 'rack cellar' and an always-on local agent used for research, briefings and health-style analysis.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 84-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel has no speaker labels, so attribution of lines to Lütke rests on the guest role and topic continuity, not explicit attributions. Automatic captions may mishear names ('Toby', 'Grockbot', 'Instinct') and numbers; no audio was reviewed. No frames were inspected, so only transcribed speech is evidence; the 3% take-rate figure is Heath's characterization, not a verified Shopify number. Video description and chapters were not spoken audio and were not treated as claims. No explicit revenue figure with currency, metric and measurement month appears, so revenue is null. Transcript is untimed, so specific timestamps for claims cannot be verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "agentic commerce",
+        "Shopify vs Amazon",
+        "AI adoption mandates",
+        "founder decision-making",
+        "local AI agents",
+        "entrepreneurship",
+        "sci-fi optimism",
+        "advertising in agent era"
+      ]
     }
   ]
 }

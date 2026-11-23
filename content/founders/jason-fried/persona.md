@@ -88,3 +88,11 @@ In a reply on X, Jason Fried explains that Basecamp can be connected to AI tools
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only a truncated public page text was supplied; 'Show more' content is missing. No audio or video watched; post is text-only. Permissions and security of the MCP integration are not discussed. Reply from another user is quoted only as context, not founder speech.
 
 Source: https://x.com/serxzsz/status/2120574611905757503
+
+
+### Checked source follow-up (2026-11-23)
+
+Official 37signals tutorial showing how to link Basecamp to Grok through Basecamp's MCP link: in Grok's plugin sidebar, create a custom connector named Basecamp and paste the server URL from basecamp.com/ai. The narrator chooses between full access, which can read and change items and delete only on request, and read-only lookup. A test prompt about the user's assignments confirmed the connection; a longer prompt generated an Instagram-ads project with a how-to doc, ordered to-do lists, due dates reflected in the schedule, and weekly milestones ahead of a December 15 deadline. To undo it, revoke Grok under Basecamp's Connected Apps, then also disconnect the plugin in Grok. The narrator used a personal Grok account and notes enterprise admins may need to authorize it.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 4-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: YouTube transcript panel is untimed and does not label speakers; the narrator is not confirmed to be Jason Fried. Only transcript text was supplied; no frames or audio were inspected. Automatic captions can mishear names and numbers. The final sentence of the transcript is truncated. No revenue figures appear in the source. Safety/security statements are narrator assertions, not independently tested.
+
+Source: https://youtube.com/watch?v=JP6PC_oCUtU
