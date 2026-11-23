@@ -6,6 +6,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 // Default cap. David may raise it live with the RESEARCH_MONTHLY_CAP_USD
 // repository variable (never raised automatically); MAX_CAP rejects typos.
 export const CAP = 20_000_000_000, MAX_CAP = 200_000_000_000;
+export const MAX_CHARGES = 50_000;
 export function monthlyCap(env: Record<string, string | undefined> = process.env) {
   const raw = env.RESEARCH_MONTHLY_CAP_USD?.trim();
   if (!raw) return CAP;
@@ -59,7 +60,11 @@ type Charge = { reserved: number; actual?: number; status: 'reserved' | 'settled
 export type Ledger = { version: 1; month: string; charges: Record<string, Charge> };
 function validate(value: unknown, month: string): Ledger {
   const v = value as Ledger;
-  if (!v || v.version !== 1 || v.month !== month || !v.charges || Array.isArray(v.charges) || Object.keys(v.charges).length > 2000) throw new Error('Invalid research ledger');
+  if (!v || v.version !== 1 || v.month !== month || !v.charges || Array.isArray(v.charges)) throw new Error('Invalid research ledger');
+  // A sanity bound on size, not a spending gate (the cap is). A full month of
+  // weekly knowledge runs for ~80 founders passed 2,000 calls on 23 November 2026.
+  const count = Object.keys(v.charges).length;
+  if (count > MAX_CHARGES) throw new Error(`Research ledger has ${count} charges, above ${MAX_CHARGES}`);
   for (const [id, c] of Object.entries(v.charges)) {
     if (!/^[a-f0-9]{64}$/.test(id) || !c || !Number.isSafeInteger(c.reserved) || c.reserved <= 0 || c.reserved > MAX_CAP
       || !['reserved', 'settled'].includes(c.status) || (c.actual !== undefined && (!Number.isSafeInteger(c.actual) || c.actual < 0 || c.actual > c.reserved))

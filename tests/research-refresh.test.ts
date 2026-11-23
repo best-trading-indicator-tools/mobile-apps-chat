@@ -4,7 +4,7 @@ import { discoverWatchedBlog, pendingBlogUrls } from '../scripts/research/blog-w
 import { grokQuestion, parseGrokWeek, pendingGrokUrls } from '../scripts/research/grok-news.mjs';
 import assert from 'node:assert/strict';
 import { BlobError } from '@vercel/blob';
-import { CAP, monthlyCap, BudgetExhausted, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
+import { CAP, MAX_CHARGES, monthlyCap, BudgetExhausted, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
 import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap } from '../scripts/research/sources.mjs';
 import { verificationSchema, extractionSchema, discoverySchema, LIMITS, SCOPE_LIMIT, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
@@ -84,6 +84,17 @@ test('shared budget cannot be overspent by concurrent revenue and knowledge rese
   assert.ok(results.filter(r => r.status === 'fulfilled').length <= 10);
   assert.ok(spent((await ledger(store, '2026-11')).value) <= CAP);
   await assert.rejects(reserve(store, digest('overspend'), 'knowledge', CAP, '2026-11'), /cap/);
+});
+test('a month with more than 2,000 small charges stays readable; the cap still gates spending', async () => {
+  // 23 November 2026: the November ledger passed 2,000 calls mid-run and the refresh stopped.
+  const store = memoryStore(), charges: Record<string, unknown> = {};
+  for (let i = 0; i < 2500; i++) charges[digest(`old-${i}`)] = { reserved: 1_000_000, actual: 100_000, status: 'settled', kind: 'knowledge' };
+  await store.write('research-budget/v1/2026-11.json', { version: 1, month: '2026-11', charges });
+  await reserve(store, digest('next'), 'knowledge', 1_000_000, '2026-11');
+  assert.equal(Object.keys((await ledger(store, '2026-11')).value.charges).length, 2501);
+  for (let i = 2500; i <= MAX_CHARGES; i++) charges[digest(`old-${i}`)] = { reserved: 1, actual: 0, status: 'settled', kind: 'knowledge' };
+  assert.ok(await store.write('research-budget/v1/2026-11.json', { version: 1, month: '2026-11', charges }, (await store.read('research-budget/v1/2026-11.json'))!.etag));
+  await assert.rejects(ledger(store, '2026-11'), /charges, above/);
 });
 test('David can raise the research cap live with a repository variable; typos and lower caps are refused', async () => {
   assert.equal(monthlyCap({}), CAP);
