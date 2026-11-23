@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-11-23",
+  "slug": "david-attias",
+  "label": "David Attias persona / his own call with an iPhone-farm operator, November 2026 / account farming: ways to post at scale and their cost, accounts per phone, ban isolation, iPhone versus Android, shadowban signals and cadence, outliers, Instagram versus TikTok",
+  "scope": "AI meeting notes of a call David held on November 23, 2026 with Gia Vedo, an operator running a self-hosted iPhone farm for TikTok and Instagram accounts. Operator reports and opinions, not measured experiments. Applies to makers running several organic short-form accounts for an app, mostly TikTok, with November 2026 prices.",
+  "method": {
+    "access": "Granola share link supplied by David in Claude Code on November 23, 2026; the note body was read in full in David's Chrome (the page renders client-side, so a plain fetch returned only its title).",
+    "privateFile": "The Granola link is private and is not published; library notes link to Sauce's own summary page public/research/david-attias-farm-call-2026-11-23/source-notes.html.",
+    "notSeen": [
+      "the call transcript and recording (the share exposed only Granola's AI notes)"
+    ],
+    "excluded": [
+      "Everything about the GhostFarm product itself (its gesture library, V1 and V2 versions, AI screen reading, pricing and routine files), at David's request: he asked for the farming knowledge only.",
+      "Detection-evasion and ban-evasion steps: factory reset to clear device signals, undetectable automation methods sold on Telegram, and the offer of a decrypted TikTok app to inspect its signals.",
+      "Internal next steps (getting a supplier link, a follow-up DM, a debrief with David's employer)."
+    ],
+    "names": "The operator is named by first name only (Gia) on public pages; another operator (\"Rok\") and a Discord member are not named. Granola writes Jack Friks as \"Jack Frakes\".",
+    "visuals": "No image: the source is text meeting notes."
+  },
+  "records": [
+    {
+      "title": "GhostForm TikTok automation and account farming strategy with Gia Vedo (Granola AI notes)",
+      "sessionDate": "2026-11-23",
+      "publishedAt": "2026-11-23",
+      "noteIds": [
+        "call-2026-11-23-farm-options",
+        "call-2026-11-23-accounts-per-phone",
+        "call-2026-11-23-shadowban-signals",
+        "call-2026-11-23-instagram-vs-tiktok"
+      ]
+    }
+  ],
+  "sourceChecks": [
+    {
+      "claim": "Pamba costs about $150 per account per phone.",
+      "status": "outdated",
+      "source": "https://x.com/karolzdeb/status/2120060565062287387",
+      "note": "Pamba's cofounder Karol Zdebel gave $100 per month per account on November 10, 2026, replacing the $150 bundle he posted on September 21, 2026 (https://x.com/karolzdeb/status/2102161722962595889); David's November 19 live also says about $100. The note gives the newer price."
+    },
+    {
+      "claim": "Talktopus costs $60 per account.",
+      "status": "not checked",
+      "note": "No Talktopus source in the library; kept as a dated quote from the call."
+    },
+    {
+      "claim": "TikTok allows up to 8 accounts per device.",
+      "status": "consistent",
+      "source": "https://x.com/wbyanme/status/2109562886037364920",
+      "note": "yanme gives the same 8-account limit."
+    },
+    {
+      "claim": "Apple's DeviceCheck flag survives a device reset.",
+      "status": "consistent",
+      "source": "https://developer.apple.com/documentation/devicecheck",
+      "note": "DeviceCheck's two per-device bits are stored by Apple and persist across resets; how TikTok uses them is not public (yanme says the same)."
+    }
+  ],
+  "comparison": [
+    {
+      "claim": "About 5 TikTok accounts per phone; shadowbans from 6.",
+      "verdict": "complementary",
+      "closest": [
+        "yanme, https://x.com/wbyanme/status/2109562886037364920"
+      ],
+      "resolution": "yanme also caps at 5 (\"never had success past 5\"), out of 8 allowed."
+    },
+    {
+      "claim": "One account per phone is unnecessary because bans stay per account.",
+      "verdict": "context-dependent",
+      "closest": [
+        "Karol Zdebel, two accounts per phone, https://x.com/karolzdeb/status/2102092164905992681",
+        "David Attias Module 5 option A, one used iPhone per account (content/founders/david-attias/persona.md)"
+      ],
+      "resolution": "Gia trades some risk for cost; Pamba and Module 5 trade cost for isolation. Neither side published ban rates by density. Proposed test: same content and warm-up, 1, 2 and 5 accounts per phone for 4 weeks; decision metric median views per post and share of accounts reaching 1,000+ views; guardrail: restriction rate per account."
+    },
+    {
+      "claim": "Posting without SIM cards gives acceptable results.",
+      "verdict": "direct conflict",
+      "closest": [
+        "Karol Zdebel, devices and SIMs are what avoids bans, https://x.com/karolzdeb/status/2118956412139442401",
+        "David Attias Module 5 and November 19 live, one SIM or eSIM per phone"
+      ],
+      "resolution": "Both positions kept with their sources. No matched comparison exists. Proposed test: two cohorts of new accounts on the same phones model, Wi-Fi only versus a local SIM, same content and cadence for 4 weeks; metric For You share and median views; guardrail: restriction rate. A clear gap for SIM phones would settle it for that market."
+    },
+    {
+      "claim": "Zero views is a ban; a 300-700 plateau is For You ineligibility, often early and recoverable.",
+      "verdict": "complementary",
+      "closest": [
+        "Alexis Hedley 3-check test, https://x.com/alexishedley_/status/2092269481296867545",
+        "David Attias, fix the hook before blaming a shadowban, https://x.com/david_attisaas/status/2093352403827638364"
+      ],
+      "resolution": "Same direction: low views are not proof of a ban; check For You traffic and the content first."
+    },
+    {
+      "claim": "10 posts a day per account gave zero views; 5 a day restored reach.",
+      "verdict": "complementary",
+      "closest": [
+        "yanme, at most 3 posts per account per day, https://x.com/wbyanme/status/2109562886037364920",
+        "Alexis Hedley, 3-5 posts a day on a new account is a cause of suppression"
+      ],
+      "resolution": "All point to a per-account cadence ceiling; yanme's 3 is lower than the 5 here. Proposed test: 2, 3 and 5 posts a day on matched accounts for 3 weeks, metric views per post and total views per account."
+    },
+    {
+      "claim": "API-posted videos never produced a viral outlier; go back to manual when reach drops.",
+      "verdict": "context-dependent / unresolved",
+      "closest": [
+        "yanme, schedulers cut reach, https://x.com/wbyanme/status/2109562886037364920",
+        "Jack Friks, scale with Post Bridge once a format works, https://x.com/jackfriks/status/2103886779590025508"
+      ],
+      "resolution": "The relayed Jack Friks advice (manual first, then API) is secondhand and fits his own order (crack a format, then scale with a scheduler). The library's existing proposed matched reach test (same content, manual versus scheduler) still decides it."
+    },
+    {
+      "claim": "iPhones carry a higher trust score than Android; Android gets shadowbanned more.",
+      "verdict": "complementary",
+      "closest": [
+        "David Attias November 19 live, iPhones rather than Android (his own reason: iPhone content shown to iPhone users, unverified)",
+        "yanme on Android cloud phones and high shadowban rates"
+      ],
+      "resolution": "Different reasons, same choice; no measured comparison."
+    },
+    {
+      "claim": "Instagram's algorithm responds well to A/B tuning and trial reels perform well.",
+      "verdict": "context-dependent",
+      "closest": [
+        "Adam Mosseri, November 2026: Trial Reels are not an A/B testing tool (content/founders/adam-mosseri/persona.md)"
+      ],
+      "resolution": "Compatible when each trial is a genuinely different take; near-identical variants are treated as abuse. The note says so."
+    },
+    {
+      "claim": "Only outliers matter: 70-80% of views come from one giga-viral post.",
+      "verdict": "complementary",
+      "closest": [
+        "Briar Cochran on outliers, Zach Rance on 5x-10x outliers (shared knowledge)"
+      ],
+      "resolution": "Consistent with the library's outlier-driven format work."
+    }
+  ],
+  "course": [
+    {
+      "noteId": "call-2026-11-23-farm-options",
+      "outcome": "new sub-chapter",
+      "where": "organic step, chapter 'Volume, posting cadence and new accounts', new section 'Several accounts: phones, accounts per phone and cost' (ways to post at scale, API versus manual, cost with Karol Zdebel's $100 price)"
+    },
+    {
+      "noteId": "call-2026-11-23-accounts-per-phone",
+      "outcome": "new sub-chapter",
+      "where": "same section: 5 accounts per phone, 8 allowed, bans per account, iPhone versus Android"
+    },
+    {
+      "noteId": "call-2026-11-23-shadowban-signals",
+      "outcome": "chapter updated",
+      "where": "same chapter, 'New accounts and the shadowban myth': zero views versus the 300-700 plateau, and 10 versus 5 posts a day"
+    },
+    {
+      "noteId": "call-2026-11-23-instagram-vs-tiktok",
+      "outcome": "left out",
+      "where": "Too weakly evidenced to teach: one secondhand 5M-view report and an impression; the course already teaches Mosseri's Trial Reels rules in 'A cadence you can hold'."
+    }
+  ],
+  "limits": "AI meeting notes, not a transcript. Every operating figure is one operator's report; no dashboards were shown. Prices are November 2026 quotes. Sauce does not import detection-evasion or ban-evasion steps, and platform rules on inauthentic behaviour apply."
+}

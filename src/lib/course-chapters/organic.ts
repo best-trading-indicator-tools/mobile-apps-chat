@@ -358,8 +358,8 @@ export const chapters: Chapter[] = [
   {
     id: 'volume-cadence-accounts',
     title: 'Volume, posting cadence and new accounts',
-    summary: 'How much to post, why volume helps on TikTok and where it stops helping, how to warm up new accounts, and what to do when a video hits.',
-    minutes: 10,
+    summary: 'How much to post, why volume helps on TikTok and where it stops helping, how to warm up new accounts, how to run several accounts on phones, and what to do when a video hits.',
+    minutes: 12,
     intro: 'Organic video is a numbers game, but not the one most people play. Volume buys you more tests; it does not make a weak video good or fix a leaky funnel. This chapter covers how often to post, how to start new accounts, how to read low views and how to repeat a winner [yanme-cold][yanme-volume].',
     sections: [
       {
@@ -396,8 +396,18 @@ export const chapters: Chapter[] = [
           'When a post dies, do not jump to “shadowban”. Alexis expects 200+ views per video in 24 hours and calls most suppression recoverable; she appeals only when all three signs appear: For You traffic near zero on every new video, no Add to Story button, and Promote rejected instantly. Karol says to look for an actual notice on the post in the app, and to appeal it if it is wrong [alexis-shadow][karol-notice].',
           'David Attias’s answer to a TikTok that dies at 200 views: check eligibility and traffic sources, then the opening and the payoff, and compare several original videos before blaming the account. Matheus Gobbi reads a carousel’s views the same way: under 300 points to the account, 300 to 1K to the content, and from 5K up the hook is working [attias-shadow][matheus].',
           'Plan around your median, not your best post. Karol Zdebel reports a TikTok first-post median of 574 views against a mean more than twenty times higher, pulled up by a few outliers. Budget around the middle of your own results [karol-median].',
+          'An operator David Attias interviewed in November 2026, who runs a self-hosted iPhone farm, reads zero views as a ban and a plateau at 300 to 700 views as videos not eligible for the For You feed, which is common early and often broken by steady posting and good engagement. Posting too much can cause it: another operator got zero views at 10 videos a day per account, and 300 to 700 again after dropping to 5 [farm-shadow].',
         ],
         fig: { visual: '/research/matheus-gobbi-carousel-distribution/how-to-read-carousel-views.webp' },
+      },
+      {
+        h: 'Several accounts: phones, accounts per phone and cost',
+        p: [
+          'Once a format works, more accounts buy more tests. In the same November 2026 call, the operator listed four ways to post at scale: automation software on your own phones, managed services that run the phones and accounts for you, robotic arms that tap real phones, and API schedulers. API posts kept views above zero but never gave that operator a viral outlier, and the advice relayed from Jack Friks was to post manually first and go back to manual when reach drops [farm-call].',
+          'Cost usually decides between renting and building. Pamba’s cofounder Karol Zdebel prices its managed accounts at $100 per account per month in November 2026 [karol-price]. A self-hosted farm costs phones and setup time up front, but the operator calls it significantly cheaper per account over time, and after the call David recommended a self-hosted iPhone farm over a managed service to lower the cost per account [farm-call].',
+          'How many accounts to put on one phone is disputed. The operator runs 5 TikTok accounts per phone: TikTok allows up to 8, and shadowbans appeared at 6. A ban stayed on its account instead of spreading to the phone unless automation was detected at the device level, so Pamba’s one account per phone is a safety choice, not a rule. yanme also caps at 5. Nobody has published ban rates by accounts per phone, so start low and add accounts only while reach holds [farm-phone][yanme-cadence].',
+          'iPhone or Android: the operator finds Android easier to scale but more often shadowbanned, and warns that over-farming on Android can tie a brand name to reduced reach for good. These are one operator’s reports, not a measured comparison, and platform rules on inauthentic behaviour still apply [farm-phone].',
+        ],
       },
       {
         h: 'When something hits, repeat it the right way',
@@ -423,7 +433,9 @@ export const chapters: Chapter[] = [
       'trial-spacing': note('instagram-trial-reels-spacing-judging-2026-11'), 'jack-cadence': d('jack-hopkins', 'Should I post one polished YouTube video'),
       'alexis-shadow': note('alexis-hedley-shadowban-check-kill-rules-2026-11-20'), 'karol-warm': d('karol-zdebel', 'How do I know when a fresh TikTok account'),
       'karol-notice': d('karol-zdebel', 'My TikTok post got zero views'), 'attias-shadow': d('david-attias', 'My TikTok dies at 200 views'),
-      'karol-median': d('karol-zdebel', 'What is a typical first post on TikTok'), 'briar-outlier': note('briar-cochran-space-out-an-outlier-and-vary-the-format'),
+      'karol-median': d('karol-zdebel', 'What is a typical first post on TikTok'),
+      'farm-call': doc('david-attias', 'call-2026-11-23-farm-options'), 'farm-phone': doc('david-attias', 'call-2026-11-23-accounts-per-phone'),
+      'farm-shadow': doc('david-attias', 'call-2026-11-23-shadowban-signals'), 'karol-price': doc('karol-zdebel', '95e3c136d43f5767'), 'briar-outlier': note('briar-cochran-space-out-an-outlier-and-vary-the-format'),
       'aaron-scale': d('aaron-paul', 'One of our UGC videos hit 50K views'), 'kwon-screen': note('daniel-kwon-first-screen-story-hunt-2026-11-20'),
       'kwon-smf': note('daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18'), 'zach-remake': note('zach-rance-remake-winners-three-versions-spider-web'),
       'aaron-stop': d('aaron-paul', 'After three months of UGC'),

@@ -7410,6 +7410,30 @@
           "question": "Do I need AppsFlyer or Adjust, or is Mixpanel enough to know where my subscribers come from?",
           "guidance": "David separates attribution (where the subscriber came from: Adapty, AppsFlyer, Adjust) from analytics (what they do in the app: Mixpanel, PostHog); analytics receives attribution rather than replacing it. For organic growth and subscriptions he says Adapty is enough; with heavy ads on several networks, AppsFlyer or Adjust. Free tiers he listed in November 2026: Adapty under $5,000 of tracked revenue a month, AppsFlyer 12,000 conversions in the first year then $0.07 each, Adjust 1,500 attributions a month for 12 months.",
           "answerBoundary": "David works at Adapty, so his Adapty verdict is an employee's. Prices were read in November 2026 and change often; Mixpanel's free plan is described differently across sources."
+        },
+        {
+          "sourceId": "call-2026-11-23-accounts-per-phone",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-farm-call-2026-11-23/source-notes.html#call-2026-11-23-accounts-per-phone",
+          "sourceTitle": "David Attias call notes: five TikTok accounts per phone, bans stay per account, iPhone over Android",
+          "question": "How many TikTok accounts can I safely put on one iPhone in my phone farm?",
+          "guidance": "From David's November 23, 2026 call with an iPhone-farm operator (Gia): about 5 TikTok accounts per phone; TikTok allows 8, and at 6 the operator started seeing shadowbans. A shadowban stays on that account unless automation is detected at the device level, so a banned account can be replaced on the same phone. Other sources differ: yanme also caps at 5, Pamba runs one account per phone and Karol Zdebel two.",
+          "answerBoundary": "One operator's experience, no counts; ban isolation and device trust are inferences about a black box, and the library gives no device-reset or evasion steps."
+        },
+        {
+          "sourceId": "call-2026-11-23-shadowban-signals",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-farm-call-2026-11-23/source-notes.html#call-2026-11-23-shadowban-signals",
+          "sourceTitle": "David Attias call notes: zero views versus a 300-700 plateau, too many posts a day, and why only outliers matter",
+          "question": "My farm accounts are stuck around 300-500 views per video. Is that a shadowban?",
+          "guidance": "In David's November 23, 2026 call notes, zero views is a clear ban, while a plateau at 300 to 700 views usually means the videos are not eligible for the For You feed, not a full ban; the 300 plateau is common early and accounts can break through with consistent posting and engagement. Too many posts can cause it: 10 a day per account gave zero views, 5 a day restored 300-700. Only outliers matter, since 70-80% of views come from one giga-viral post.",
+          "answerBoundary": "Self-reported operator anecdotes, not a measured test; check eligibility and For You traffic (Alexis Hedley's 3-check test) before calling it a ban."
+        },
+        {
+          "sourceId": "call-2026-11-23-farm-options",
+          "sourceUrl": "https://gimmethesauce.com/research/david-attias-farm-call-2026-11-23/source-notes.html#call-2026-11-23-farm-options",
+          "sourceTitle": "David Attias call notes: four ways to run many TikTok accounts, what they cost, and API posting versus phones (November 2026)",
+          "question": "Should I pay a managed posting service per account or build my own iPhone farm?",
+          "guidance": "David's November 23, 2026 call notes list automation software on your own phones, managed services (quoted about $150 per account for Pamba, $60 for Talktopus; Pamba's cofounder gave $100 per account on November 10, 2026, the newer price), robotic arms, and API schedulers, which keep views above zero but never gave the operator a viral outlier. A self-hosted farm is significantly cheaper per account over time, and David concluded to recommend a self-hosted iPhone farm over a managed service.",
+          "answerBoundary": "Dated November 2026 prices; the cost advantage is the operator's estimate, and a self-built farm costs setup time and upfront hardware (David's November 19 live: about $4,100-4,500 for 20 phones the first month)."
         }
       ],
       "reviewedAt": "2026-11-07",
