@@ -1,5 +1,5 @@
 // The knowledge-update workflow calls this. Builds and chat never index content.
-import { readFile, writeFile, rename, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, rename, mkdir, appendFile } from 'node:fs/promises';
 import { PERSONAS } from '../src/lib/library-data';
 import { KNOWLEDGE } from '../src/lib/library-data';
 import { personaPassages, type SearchIndex } from '../src/lib/search/corpus';
@@ -44,6 +44,8 @@ if (process.argv.includes('--status')) {
       // Show the ledger so a stopped run tells a reached cap or expired rate from a provider failure.
       try { console.error(`Embedding budget after the stop: ${JSON.stringify(await budgetStatus())}`); }
       catch { console.error('Embedding budget ledger could not be read (storage).'); }
+      // The workflow reads this code to alert the owner when the OpenAI credit ran out.
+      if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `failure=${report.failure}\n`);
       process.exitCode = 1;
     }
   }

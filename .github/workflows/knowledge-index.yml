@@ -16,6 +16,7 @@ concurrency:
 permissions:
   contents: write
   actions: read
+  issues: write
 
 jobs:
   changes:
@@ -108,6 +109,31 @@ jobs:
           VERCEL_PROJECT_ID: ${{ vars.SAUCE_VERCEL_PROJECT_ID }}
           VERCEL_ORG_ID: ${{ vars.SAUCE_VERCEL_ORG_ID }}
         run: node scripts/publish-knowledge.mjs
+      # The OpenAI balance ran out: only David can activate his API credit (his rule,
+      # 23 November 2026: remind him every time). GitHub emails the mention; the index is
+      # rerun once by hand after he confirms, never in a loop.
+      - name: Alert the owner when the OpenAI credit ran out
+        if: always() && (contains(steps.index.outputs.failure, 'credit_balance_exhausted') || contains(steps.index.outputs.failure, 'insufficient_quota'))
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          {
+            echo "@best-trading-indicator-tools ⚠️ Crédit API OpenAI épuisé : l'index sémantique de Sauce est bloqué. Les nouveaux passages restent en recherche par mots-clés en attendant."
+            echo
+            echo "Active ton crédit API (avantage de l'abonnement ChatGPT) ici : https://platform.openai.com/settings/organization/billing/credit-grants?with_org=org-hXjvRKUj33Ow6fW0ScMn8v6V"
+            echo
+            echo "Ensuite, dis-le à Claude ou relance l'index une seule fois :"
+            echo '```'
+            echo "gh workflow run knowledge-index.yml --ref main -R $GH_REPO"
+            echo '```'
+            echo
+            echo "[Run]($RUN_URL)"
+          } > "$RUNNER_TEMP/alert.md"
+          gh api --method POST "repos/$GH_REPO/issues/1/comments" -F body=@"$RUNNER_TEMP/alert.md" --jq .html_url
       - name: Report indexing failure while leaving keyword search available
         if: always() && steps.index.outcome == 'failure'
         run: |
