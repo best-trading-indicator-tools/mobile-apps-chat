@@ -48,3 +48,11 @@ An Airbnb newsroom post announces that co-founder and CEO Brian Chesky is person
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date appears in the supplied page text. The page is an Airbnb newsroom announcement; Chesky's quoted remarks are limited to the highlighted statement. No audio or video was watched and no independent verification of the donation or project outcomes is provided. The $100 million and project figures are a personal charitable gift, not company revenue or financial performance.
 
 Source: https://news.airbnb.com/co-founder-and-ceo-brian-chesky-donates-historic-100m-gift-to-sf-parks
+
+
+### Checked source follow-up (2026-11-23)
+
+Brian Chesky says founder CEOs are hard to replace because they effectively also serve as chief product officer. In his framing, they know how the product was built, can hold the whole product in mind, and possess the vision and authority to reinvent it. He begins to describe what happens when such a founder leaves and the CEO role is filled, but the supplied post text is truncated before that point. The post offers Chesky's general opinion about the founder-CEO role rather than a specific tactic, failed experiment or measured outcome; no product example, process or limit on the claim is provided in the visible text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the post is truncated mid-sentence after the point about the CEO role being filled. Linked articles, media, threads and replies were not read, so context for the advice is unavailable. No concrete product example, process, metric, failed experiment or time horizon is stated in the visible text. The date shown (November 23, 2026) is taken from the supplied post metadata.
+
+Source: https://x.com/bchesky/status/2124660300075225464

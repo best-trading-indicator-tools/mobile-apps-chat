@@ -76,3 +76,59 @@ Andrew Gazdecki argues that founders typically invest years in building their bu
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; content is truncated after the phrase about what buyers look for. Linked webinar materials, media, threads and replies were not read. No specific buyer criteria, steps, tactics or examples are given in the available text. No revenue, valuation or outcome figures appear. No evidence of the webinar's content, attendance or results.
 
 Source: https://x.com/agazdecki/status/2117962586935476477
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post, Andrew Gazdecki describes a business he says was built by helping restaurants earn more from food they already prepare. He states the business generates $2.8M a year and over $665K in annual owner earnings. The mechanism he names is that the founders help restaurants launch delivery-only food brands. The post is truncated, so details on how the brands are created or operated are not visible. The figures are third-party businesses Gazdecki describes, not his own revenue or verified results, and no measurement month or source for the numbers is given.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; it is truncated at the end. Linked article, images and replies were not read. Neither revenue figure has a stated measurement month or source, so the required month cannot be established. The $2.8M and $665K figures describe another business. They are not verified as Acquire.com or Gazdecki results. No decision, tactic or failure from Gazdecki is stated beyond the founders' model of helping restaurants launch delivery-only brands.
+
+Source: https://x.com/agazdecki/status/2123882644387828153
+
+
+### Checked source follow-up (2026-11-23)
+
+Andrew Gazdecki describes an unnamed self-improvement subscription app that, per his post, generates more than $1M a year in revenue, is growing 163%, and launched in May 2025. He says its founders built a subscription app helping people improve habits, careers, relationships and daily routines. The figure is stated in a dollar sense but without saying whether it is current annualized revenue or trailing twelve-month revenue, and the post gives no measurement month, company name, source or verification. No tactics, decisions or methods are described beyond the product category and subscription model. Gazdecki is relaying an example found on X, not reporting his own results; the linked image and rest of the post were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the attached image, links, threads and replies were not read. The app and founders are unnamed, so the revenue cannot be independently attributed or verified. No measurement month or period basis is given, so the amount is treated as a lower bound of annual revenue. The growth rate of 163% has no stated comparison period or metric definition. Currency is inferred from the dollar sign rather than an explicit USD label. This is a third-party example Gazdecki shared, not evidence about his own products.
+
+Source: https://x.com/agazdecki/status/2124610249919434984
+
+
+### Checked source follow-up (2026-11-23)
+
+Andrew Gazdecki wrote on X about two founders behind an AI SaaS that helps scientists turn plain-English descriptions into scientific illustrations. Per his post, the business makes nearly $470K a year in owner earnings and the founders work only 3–5 hours a week combined. He does not name the company, give a measurement month, define how owner earnings were calculated, or say whether the figure is annualized or trailing. The visible text is truncated mid-sentence, so the product explanation and any supporting details are incomplete. No operating tactics, pricing, failed experiments or caveats about the method are stated in the available text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it is truncated and linked media/articles were not read. The featured company is not named, so the revenue figure cannot be independently verified. No measurement month or definition of 'owner earnings' is given. No details on tactics, pricing or failures are provided in the visible text.
+
+Source: https://x.com/agazdecki/status/2124223236607266980
+
+
+### Checked source follow-up (2026-11-23)
+
+In this X post, Andrew Gazdecki argues that delaying a sale can be costly. He describes an unnamed founder with a SaaS business that has $1.5M in revenue and $600K in profit who receives a $3M acquisition offer. The post does not state whether that founder accepted or declined the offer, nor what later happened; the text shown is truncated after the ellipsis. The excerpt therefore presents an illustrative scenario about timing an exit rather than a documented outcome or recommendation. No steps, negotiation tactics or deal terms are given in the visible portion.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public X post text was read; the thread, linked media and replies were not accessed. The excerpt is truncated after an ellipsis, so the conclusion of the founder's argument is unknown. The business is unnamed and illustrative; no actual $3M offer or outcome is documented. The revenue metric is stated only as 'revenue' without an explicit annual or monthly period, so it is read as annual. Video content was inaccessible, so no visual or spoken evidence was reviewed.
+
+Source: https://x.com/agazdecki/status/2122310908663795830
+
+
+### Checked source follow-up (2026-11-23)
+
+Andrew Gazdecki's X post frames a $2M acquisition offer against the memory of nearly going bankrupt three years earlier. He sets up a hypothetical SaaS scenario: an operator with $8K in the bank, payroll due Friday, and the biggest customer just canceled, sitting with doubts. The embedded text is truncated mid-sentence, so the intended lesson, the company involved and whether the offer was accepted are not shown. No tactics, steps, frameworks or outcomes are stated in the available text; it is a narrative hook rather than practical guidance. The $2M is an acquisition offer, not revenue, GMV, ARR or a completed deal.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the truncated embedded post text was available; linked article, media, thread and replies were not read. Post text cuts off mid-sentence, so the full setup and any stated lesson or outcome are missing. The $2M figure is an acquisition offer, not company revenue or a completed transaction. No company name, date of the offer, or acceptance status is given in the visible text. The bank balance and payroll scenario are clearly hypothetical, not reported facts.
+
+Source: https://x.com/agazdecki/status/2123036955680358668
+
+
+### Checked source follow-up (2026-11-23)
+
+Andrew Gazdecki argues on X that the costliest asset a founder can hold may be a startup they will not let go of even though running it makes them miserable. He says he has met founders running businesses earning $300K, $500K or $1M a year in profit who have run the same company for years. The post is cut off after that, so his broader argument and any advice are unavailable. The profit figures describe unnamed founders' businesses he says he met, not his own company's revenue, and no measurement period, currency label or business names are given. Practical takeaway supported by the visible text: a profitable business can still be a personal burden when the founder stays out of obligation rather than willingness.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Embedded X post text is truncated mid-thought, so the full argument and any conclusions are unavailable. The quoted profit figures ($300K, $500K, $1M) refer to unnamed founders' businesses Gazdecki says he met, not to his own companies or a named product. No currency label, measurement month, metric definition or business names are given, so the figures cannot support a revenue record. No linked article, media, thread or replies were read. Video metadata was inaccessible; nothing beyond post text was examined.
+
+Source: https://x.com/agazdecki/status/2123763964144419124
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Andrew Gazdecki contrasts how founders bargain over small operating expenses with how they handle acquisition negotiations. He claims some spend more time negotiating a $500 software contract than a $5M acquisition offer. As examples of misplaced effort, he cites spending three days seeking a 20% CRM discount, arguing with a contractor over an extra $1,000, and comparing five hosting options. The practical takeaway he implies is to redirect negotiation effort toward high-stakes acquisition discussions rather than minor vendor costs. The excerpt read is truncated mid-list and contains no specific acquisition tactics, steps, outcomes, failed experiments, or numerical revenue, so only the contrast itself is supported.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was read; the post appears truncated mid-list. Linked articles, media, threads and replies were not read. Original video metadata was inaccessible; no video was watched. No revenue figures, acquisition tactics or outcomes are provided. The $5M is a hypothetical acquisition-offer figure, not revenue. Examples are general illustrations, not a documented founder case study.
+
+Source: https://x.com/agazdecki/status/2124508457776853276

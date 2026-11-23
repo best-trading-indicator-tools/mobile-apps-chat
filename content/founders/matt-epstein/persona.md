@@ -133,3 +133,35 @@ In a public X post, Matt Epstein shares ten predictions for the tech ecosystem i
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; it is truncated after item 2 of 10. Linked articles, media, threads and replies were not read. No revenue, metrics or measured outcomes are stated. Predictions are forward-looking and unverified.
 
 Source: https://x.com/mattepstein/status/2119599046788587614
+
+
+### Checked source follow-up (2026-11-23)
+
+Matt Epstein posted that he is building something new with Harry Gestetner and the Shown Media team, and is inviting people who have built or run a real show, podcast, or short-form media brand to see the build early and give honest feedback, via a comment or direct message. The post is a recruitment and feedback request with no product details, no stated results, no pricing or revenue, and no explained method; the only named identifiers are Gestetner, Shown Media, and the three media categories he targets for early access.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; any linked article, media, thread, or replies were not read. The post is truncated to a single message plus an attached media link. No product features, timeline, pricing, traction, or revenue are disclosed. The date shown (November 22, 2026) is taken as the post date; its accuracy was not independently verified.
+
+Source: https://x.com/mattepstein/status/2124613589822542056
+
+
+### Checked source follow-up (2026-11-23)
+
+In this post Matt Epstein says he closed $13M in revenue over the past 12 months by using X as an enterprise sales funnel, and says he hasn't seen another company do it. He frames the method around understanding X's ranking algorithm, arguing posts are not ranked in a vacuum. The post is cut off at that point, and the linked article, thread and media were not read. No product scope is named beyond 'the business,' and no tactics, steps or failure cases are given in the visible text, so the specifics of the funnel cannot be evaluated from this evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; it is truncated mid-sentence and the linked article, media and thread were not read. The business or product behind the $13M is not named. Revenue is self-reported with no supporting detail or third-party verification. No concrete tactics, steps or failed experiments appear in the visible portion. No measurement month is derived from a crawl date; the period is the 12 months before the explicit post date.
+
+Source: https://x.com/mattepstein/status/2123786595723522423
+
+
+### Checked source follow-up (2026-11-23)
+
+On X, Matt Epstein advises founders to open an office as soon as they can afford it. The post is only one sentence, accompanied by media the coverage did not inspect. It does not explain the budget threshold for 'afford,' the type or lease terms of the office, which companies or stages the advice targets, or any results from doing so. It also gives no examples, costs, counterexamples or steps for choosing a space. The actionable guidance is limited to timing: once affordability is reached, treating office space as an early priority rather than deferring it. Because the media and replies were not read, any specifics about the office or supporting reasoning cannot be attributed to Epstein from this evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked media, replies and threads were not read. The post is a single sentence without reasoning, examples, costs or outcomes. No definition of 'afford' or company stage is given. No revenue or financial metrics are stated. The stated date (November 2026) is later than typical crawl times; it is reported as shown on the page.
+
+Source: https://x.com/mattepstein/status/2124171972259266747
+
+
+### Checked source follow-up (2026-11-23)
+
+Matt Epstein, posting from his own X account, shared a short note about birthdays at Shown Media and described the occasion as being what company culture is about. The post attaches an image or video preview but no substantive tactic, process, metric or stated decision. It is essentially a culture remark rather than launch advice, so nothing concrete about how birthdays are run, who organizes them or what effect they have can be extracted. The only supported takeaway is that Epstein publicly frames shared team rituals like birthdays as culture, with no operational guidance attached.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Transcription provider failed or timed out; reservation retained; no automatic paid retry; only the post text was read. Limits: Only the embedded post text was read; the attached media was not viewed. Media transcription failed, so any spoken content in the attachment is unknown. Replies and threads were not read. No operational details, numbers or decisions are stated in the post text.
+
+Source: https://x.com/mattepstein/status/2123473814457659477

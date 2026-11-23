@@ -537,6 +537,45 @@
       "evidence": "curated",
       "checkedAt": "2026-11-06",
       "publishedAt": "2025-02-10"
+    },
+    {
+      "id": "f5a8e194dee2d0f6",
+      "url": "https://x.com/connormclarenn/status/2123905160938496249",
+      "title": "X post: \"why we shut quittr down\" — 2M downloads, bootstrapped start in 2024",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "First-party X post by Connor McLaren (@connormclarenn), signed \"mac\", titled \"why we shut quittr down.\" He states Quittr reached 2M downloads \"and it still didn't make it.\" He says the app was started in 2024 with a few thousand dollars and no outside investors for the stated purpose of helping men quit porn, that the team was young, and that it grew faster than anything he had been part of. He cites 33,000+ ratings. The visible text is truncated by X before he explains the actual reasons for the shutdown, so no causal explanation or framework for the failure can be attributed from this excerpt. No revenue figure, currency, metric or measurement period is stated, so revenue is null. Practical takeaway: high download and rating counts are not evidence of business viability, but the post's stated reasons are not visible and cannot be summarized here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; the post is truncated mid-thought, so the reasons for shutting down Quittr were not read. Linked articles, media, threads and replies were not read. No revenue, currency, metric or measurement month is stated, so no revenue figure can be extracted. The 2M downloads and 33,000+ ratings are self-reported and were not independently verified; neither is a revenue metric. The \"few thousand dollars\" starting capital is an approximate, unattributed-to-date figure and is not revenue. The quoted date (November 20, 2026) is the post's displayed date; the year's future-looking nature was not independently verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "Quittr",
+        "shutdown",
+        "bootstrapping",
+        "no outside investors",
+        "downloads",
+        "app ratings",
+        "habit/behavior app"
+      ]
+    },
+    {
+      "id": "ce81a3536dd461b0",
+      "url": "https://ownthemoment.app/why-quittr-shut-down",
+      "title": "Why Quittr Shut Down",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a first-person post co-authored by Connor McLaren and Peter Adair as former Quittr co-founders, they say Quittr was removed from the App Store and reached about 2 million downloads in 18 months. They attribute the shutdown to growth outpacing the company's foundation, disagreements over how it was run, and decisions they could not support involving product build and customer billing. They also state that the guilt-and-shame approach was the wrong method, and that copycat apps followed. The practical takeaway they give: rather than relying on willpower and shame, Moment aims to offer private, proactive support at the moment an urge hits. They note Moment is a separate company and app, Quittr data does not transfer, and Quittr billing questions go through Apple. A US 18+ free-year promo is offered.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page is bylined to Connor McLaren and Peter Adair together, so individual sentences cannot be reliably attributed to Connor alone. The page is hosted by OTM App LLC and promotes Moment, a successor product, so it is not neutral. Download figures are stated without source, measurement method or defined period start. No revenue, pricing, retention, churn or conversion numbers are given. No audio or video was reviewed; the linked launch film was not watched. The publication date shown is in the future relative to normal crawl expectations and was reported as given on the page.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "Quittr shutdown",
+        "co-founder disagreement",
+        "guilt-and-shame approach",
+        "habit-change product design",
+        "app downloads",
+        "customer billing",
+        "Moment launch",
+        "product transition"
+      ]
     }
   ]
 }

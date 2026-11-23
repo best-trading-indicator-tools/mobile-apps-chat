@@ -108,6 +108,41 @@
         "staged rollout",
         "built in public"
       ]
+    },
+    {
+      "id": "21db03b73cb290d3",
+      "url": "https://octopusventures.com/founder-stories/harry-leeming-and-luke-martin-fuller-co-founders-visible",
+      "title": "Shining a Light On Invisible Illnesses: Harry Leeming and Luke Martin-Fuller | Octopus Ventures",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Octopus Ventures' founder story profiles Visible co-founders Harry Leeming and Luke Martin-Fuller, whose wearable platform adapts fitness-tracker logic to energy-limiting chronic conditions, helping users pace themselves and track energy and symptoms, with an option to share data with researchers studying causes and treatments. In the attributed quote, Luke Martin-Fuller recalls that when they first spoke with Octopus they had little beyond a vision for using wearables in chronic health management; the investor helped kick-start earliest company development, build a team and secure enough financial firepower to put something in people's hands. Octopus states it first invested at pre-seed in 2022. The page does not detail specific product tactics, failed experiments or metrics.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched; only extracted public page text was reviewed. The page is written by the investor, Octopus Ventures, not by the founders; only the short quote is directly attributed to Luke Martin-Fuller. No publication date is shown on the page. No revenue, user or traction figures are disclosed. Product mechanics are described at a high level only; no specific tactics or failed experiments are detailed. Pre-seed and 2022 refer to Octopus's investment, not to Visible's revenue.",
+      "checkedAt": "2026-11-23",
+      "topics": [
+        "wearables",
+        "chronic illness",
+        "pacing",
+        "pre-seed funding",
+        "health tech",
+        "data sharing with researchers"
+      ]
+    },
+    {
+      "id": "8eb0e45e39213779",
+      "url": "https://linkedin.com/posts/luke-martin-fuller_were-hiring-director-of-clinical-affairs-activity-7369364335892000773-OifO",
+      "title": "LinkedIn post: hiring a US Director of Clinical Affairs & Research at Visible",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Luke Martin-Fuller posted a hiring announcement for Visible, seeking a doctoral-level clinician and researcher to serve as US Director of Clinical Affairs & Research. He framed the company's mission as getting Visible into the hands of as many people as possible who could benefit, citing growing interest from healthcare providers and researchers supporting people with complex chronic health conditions. The listed responsibilities are building Visible's clinical evidence base, strengthening and expanding research and provider partnerships, and defining clinical strategy at a fast-growing early-stage company, working alongside named clinical advisors Jenna Carl, PhD and Dr. Kate Bentley. He linked the application in the comments. Practical takeaway for founders: this is a concrete example of hiring a senior clinical/research lead specifically to own the evidence base and provider/research partnerships, which matters when selling into healthcare providers. Limits: the post gives no details on timing, compensation, prior failed searches, or results of the open role; commenters' praise is third-party, not the founder's claims.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date is shown; only a relative '1y' label appears. Post is a hiring announcement with no revenue, metrics, or experimental results. Comment content is from third parties and not treated as founder evidence. Application link was in comments; role details beyond the post were not fetched.",
+      "checkedAt": "2026-11-23",
+      "topics": [
+        "hiring",
+        "clinical research",
+        "healthcare partnerships",
+        "clinical evidence",
+        "Visible",
+        "digital therapeutics",
+        "company mission"
+      ]
     }
   ]
 }

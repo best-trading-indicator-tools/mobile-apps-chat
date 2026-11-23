@@ -375,6 +375,43 @@
         "Nike event example",
         "user-generated content"
       ]
+    },
+    {
+      "id": "a300dd48d88d56bd",
+      "url": "https://x.com/jakewilliammo/status/2122523607460917555",
+      "title": "Jake Motyl - How I was able to sign Nike and BodyArmor in my first 6 months of business",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a 91-second selfie video, Jake Motyl explains how he landed Nike and BodyArmor deals in his first six months with no case studies: he picked a niche with strong product-market fit where nobody else sold the service, claiming he was the only one selling sorority activations. He describes this combination as a \"blue ocean\" and predicts competitors will eventually enter, undercut prices and erode margin, calling that inevitable. He says the fit was partly luck and partly skill, and that it took several tries: he first ran sorority micro-influencers, then repackaged that niche into sorority activations, which brands responded to. He frames the narrow niche as a \"Trojan horse\" to get in the door with large companies, after which the resulting case studies (he cites over 70 million views) became the basis for building the company toward his stated goal of the largest campus marketing agency. Practical takeaway: narrow to an underserved niche to win first logos, then use those results to expand. Limits: a short promotional narrative with no client names, contract details or verified view counts.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8.2s, 16.5s, 24.7s, 32.9s, 41.1s, 49.4s, 57.6s, 65.8s, 74s, 82.3s, 90.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Revenue/views figures (70 million views) are marketing-performance claims, not revenue, and are unverified. Speaker identity rests on the uploader handle and first-person framing; audio is auto-transcribed and not diarized. No client names, contract values or dates beyond 'first six months' are given. Sampled frames are mostly selfie video with unreadable OCR; no on-screen evidence supports the claims. Only 91 seconds; no detailed steps or failed-experiment specifics beyond the micro-influencer pivot. Publication date is taken from the supplied page metadata, not independently verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "niche selection",
+        "product-market fit",
+        "blue ocean strategy",
+        "first customers",
+        "case studies",
+        "campus marketing",
+        "sorority activations",
+        "competition"
+      ]
+    },
+    {
+      "id": "d4342918be4e32ca",
+      "url": "https://x.com/jakewilliammo/status/2124678818380001601",
+      "title": "Jake Motyl - Last thanksgiving, I had to tell my grandma that I quit my finance jo...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Uploader Jake Motyl's post contrasts a conventional path (high GPA, investment-banking job) with his decision to leave finance and make TikTok videos. The accompanying video is very short and its audio contains only a brief exclamation; sampled frames show a group of young women in pink and red athletic wear holding beverage bottles, photographed by someone holding a phone. The post text frames campus/sorority-style content as what he chose to pursue, but the video itself provides no stated tactics, metrics or outcomes, so the practical detail is limited to the stated career pivot toward filming campus content. No recommendation, framework or result is supported by the supplied material.\nCoverage: Full audio automatically transcribed; 2 frames sampled at 0s, 2.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Video audio is a 2.6-second automatic transcript with one exclamation; no substantive speech captured. Speakers are not diarized and OCR of frames is garbled; on-screen claims cannot be confirmed. The post text is a truncated description, not a full written account. Only two frames were sampled; this is not a complete visual review. No revenue, metrics, tactics or outcomes are stated.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "career pivot",
+        "finance to content",
+        "TikTok",
+        "campus/sorority content",
+        "social video"
+      ]
     }
   ]
 }

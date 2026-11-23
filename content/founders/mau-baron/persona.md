@@ -109,3 +109,19 @@ A stylized, self-narrated X video by Mau Baron dramatizes Prayer Lock's growth s
 Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 10.2s, 20.5s, 30.7s, 41s, 51.2s, 61.5s, 71.7s, 82s, 92.2s, 102.5s, 112.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript, not human-verified; speakers not diarized and no on-screen labels confirm identity. Video is an animated dramatization; numbers and dialogue are dialogue, not audited figures. No month is given for the 20K, 40K or 150K figures, so revenue period cannot be anchored. OCR of frames yielded almost no usable text; visual content was not fully reviewed. The $40,000 is depicted as a co-founder investment offer, not revenue.
 
 Source: https://x.com/maubaron/status/2118092531774693781
+
+
+### Checked source follow-up (2026-11-23)
+
+Mau Baron posted on X claiming that people are making $20k per month purely from stick figures made with Claude, and told readers who are serious about making money online to spend five minutes reading the linked material. The post states no product decision, method, workflow or verification behind the figure. It names no operator, product, metric definition or measurement period, and the linked article was not read. Treat the amount as an unnamed third-party claim, not as Baron's own revenue or a documented tactic; no actionable business steps can be extracted from the visible text alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked article and any media or thread were not read. The $20k/month figure refers to unnamed other people, not Mau Baron or a named product, and has no product, metric, or month definition. No method, workflow, example, or verification for the earnings claim appears in the visible text. The post date (November 18, 2026) is taken as shown but appears unusual relative to typical crawl dates.
+
+Source: https://x.com/maubaron/status/2123047536642642046
+
+
+### Checked source follow-up (2026-11-23)
+
+Mau Baron argues on his own X account that personal brands put you where business can start through a direct message, saying he had only a few hundred followers when someone named Ernesto contacted him, and urges readers to begin building a personal brand now. The post is short promotional content with a link and gives no action steps beyond starting a personal brand. It does not name the company started, state its revenue or how the DM partnership worked, or explain growth tactics. The follower count and contact are his own account of a DM-initiated business relationship; the post supplies no proof, timeline or outcome. Taken at face value, it suggests publishing publicly and maintaining accessible direct messages can surface inbound partner contacts, but that is a thin, unverified basis for a repeatable method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is very short promotional content with a link; the linked article, media and replies were not read. No revenue, company name or outcome is given for the DM-started business. Follower count and contact are self-reported with no supporting detail. Date appears as shown on the post but may reflect display formatting; not independently verified. No actionable tactics or steps are provided beyond an encouragement to start a personal brand.
+
+Source: https://x.com/maubaron/status/2124611163724067135

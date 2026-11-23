@@ -94,3 +94,19 @@ In a short post framed as a '2027 version' list, Robby Frank states three tactic
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked material, media and replies were not read. The $700K/month claim is unaudited and undated and does not name the companies or metric. The post is a compact list of tips without examples, failed experiments or measurement detail. No evidence is offered for the $50/day ad minimum or the first-sale trigger.
 
 Source: https://x.com/RobbyFrank/status/2118460654021435488
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Robby Frank argues this is an exceptional era for entrepreneurship. He describes running a portfolio of companies generating roughly $750,000 per month, which he says is about 90% operated by AI agents, and adds that substantial wealth and success remain available. The post gives no product breakdown, measurement period definition, cost structure or operating details behind those figures; it is a brief motivational commentary rather than a tactical guide. The only traction detail is the stated monthly portfolio revenue and the self-reported AI-agent operating share; the practical takeaway is his claim that AI agents can carry most of the operating load of multiple businesses, though the post does not explain how or offer verification.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text may be truncated; the full thread and replies were not read. Revenue is an approximate combined portfolio figure with no defined measurement month or product breakdown. No supporting methodology for the 90% AI-agent operating claim was provided. The post is motivational commentary rather than a tactical or verified operating account. No linked media or articles were reviewed.
+
+Source: https://x.com/RobbyFrank/status/2123684097386061992
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Robby Frank says Google Search traffic has been "absolutely booming" for his business "lately" and adds that he is glad it is working for the person he is replying to. The post is paired with an image whose contents were not read. It contains no figures, no named product among his listed apps, no measurement period, no method, and no explanation of what changed or why. There is no stated tactic, decision, failed experiment or recommendation, so nothing actionable can be drawn beyond the observation that organic Google Search was, per the author, growing strongly at the time of writing.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; the attached image and any linked material were not read. The post is not attributed to a specific product among his apps (1Lookup, VoiceDrop, EmailChaser, Momentum Labs, Prymatica). No numbers, dates of measurement or traffic data are given. The post may be truncated and replies/thread content were not read. No method, tactic or causal explanation is stated, so no actionable framework can be extracted.
+
+Source: https://x.com/RobbyFrank/status/2124588838571970927

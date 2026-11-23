@@ -31,3 +31,19 @@ When asked about ASO, distinguish making the screenshots convert from acquiring 
 
 ## Source coverage
 Reviewed the original text of 14 Connor X posts and replies discovered through two Grok searches in Chrome, Starter Story’s publisher transcript, selected passages in Superwall’s English automatic captions, and Sub Club’s published summary and chapter markers. Also checked Connor’s site, the Alex is Building host post and RevenueCat’s contest report. Original X dates use UTC. Portrait from Connor’s public X profile. Sub Club had no exportable transcript. Its chapter descriptions and the Alex is Building host post are labeled as publisher coverage. Revenue and campaign performance are dated founder reports. No private dashboards, deal contracts or controlled creative experiments were reviewed. Mog AI’s store artwork is documented on Connor’s own site. No verified first-person X campaign result for Mog AI was found.
+
+
+### Checked source follow-up (2026-11-23)
+
+In this first-party X post, Connor announces a new, unnamed product aimed at people who want to sell their apps. The only information given is the target audience and a call to action: readers who fit that description should send him a direct message. The post does not identify the product by name, describe how it works, give pricing or launch timing, or state any results. It is not a description of Payout or Mog AI; it appears to be a separate, unreleased offering. Context on what type of selling it supports—app businesses, code assets or store listings—is absent, so the post cannot support any specific acquisition, pricing or go-to-market tactic. The evidence is limited to the embedded post text, which the coverage note says may be truncated; any linked material, media, thread or replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was provided; linked articles, media, threads and replies were not read. Post text may be truncated by the platform's embed. The new product is unnamed and not described, so no tactics or mechanics can be extracted. No revenue, user, pricing or performance figures are stated. The post does not confirm whether the product relates to Payout or Mog AI.
+
+Source: https://x.com/BusDownBonnor/status/2123809370219667948
+
+
+### Checked source follow-up (2026-11-23)
+
+A short first-party post from Connor (@BusDownBonnor) states a sequencing choice: the rollout starts with mobile, and a web version will follow afterward. The post is a single sentence and does not name the product, explain the reason for mobile-first, give a timeline for the web build, or describe any results, so it only supports a stated launch order, not a broader strategy or outcome claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a single sentence with no product name, rationale, timeline or results. Coverage was limited to the embedded post text; linked media, threads and replies were not read, so context may be missing.
+
+Source: https://x.com/BusDownBonnor/status/2123818277776298193

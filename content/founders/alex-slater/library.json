@@ -1411,6 +1411,23 @@
         "hiring",
         "capital efficiency"
       ]
+    },
+    {
+      "id": "e26ad90bd2c5d830",
+      "url": "https://x.com/aslater/status/2122332049105104981",
+      "title": "Alex Slater on filming a 6+ hour video answering app-building and scaling questions",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex Slater, co-founder of Quittr and Rift, says he receives many questions about building and scaling apps, so he spent more than six hours filming a video sharing nearly everything he has learned. He reports that within 24 hours it became his most-viewed video ever, surpassing all his vlogs, and expresses hope that it inspires viewers. The post contains no specific tactics, revenue, framework, failed experiment or product decision, and its linked video and media were not read. It is useful only as a pointer to a long-form app-building resource; the claimed viewership is self-reported and unverified here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the linked video and media were not read. The 6+ hour length and most-viewed claim are self-reported and unverified. No specific app-building or scaling tactics, steps or examples are given. No revenue, user or growth figures are stated. No date appears beyond the post timestamp of November 16, 2026.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-16",
+      "topics": [
+        "app building",
+        "app scaling",
+        "long-form video",
+        "content creation",
+        "viewership"
+      ]
     }
   ]
 }

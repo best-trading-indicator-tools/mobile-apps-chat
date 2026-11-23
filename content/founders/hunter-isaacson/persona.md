@@ -67,3 +67,19 @@ In this first-party X post, Hunter Isaacson says that four years earlier he was 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only embedded public post text was available; it appears truncated and any thread, replies or linked material were not read. No month is specified for the $200k day, so it cannot be recorded as a monthly revenue metric. No explanation of NGL's mechanics, pricing or the cause of the single-day figure is provided. The $100k figure is described as a prior annual salary for design work, not product revenue. The post is a retrospective recollection with no supporting documentation.
 
 Source: https://x.com/hunterjisaacson/status/2115806565093757360
+
+
+### Checked source follow-up (2026-11-23)
+
+In this short post attributed to NGL founder Hunter J. Isaacson, he says NGL raised no outside funding and describes it as the fourth biggest app of the decade. He characterizes consumer social as painful, comparing it to eating glass, and says he enjoys the work. The post states no revenue figures, product mechanics, growth tactics or causal explanation for NGL's ranking. It does not specify the ranking source, time window or metric behind 'biggest app', so the claim should be treated as his own characterization rather than a verified statistic.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is very brief and may be truncated; no linked material or thread was read. The '#4 biggest app of the decade' claim has no stated source, metric or time window. No revenue, funding amount or user numbers are given; 'raised nothing' only speaks to funding. Consumer social being 'like eating glass' is the author's opinion, not a tested framework.
+
+Source: https://x.com/hunterjisaacson/status/2121870773656924204
+
+
+### Checked source follow-up (2026-11-23)
+
+A post from the official Bags X account states that Anthropic is live on BagsApp and that users can launch a coin paired with $ANT while earning from every trade. The post is attributed to the brand account rather than to Hunter Isaacson personally, and the supplied text is only an embedded-post excerpt, so it does not show which individual wrote or approved it. The only concrete details are the availability of an Anthropic-related offering, the $ANT pairing, and trade-based earning; no mechanics, fees, eligibility rules, adoption data or results are provided. The embedded media was not inspected. The statement should be treated as a product announcement with no evidence yet about usage, revenue or whether the launch succeeded.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is from the Bags brand account, not an individually attributed Hunter Isaacson statement. Only the public embedded post text was supplied; linked media and threads were not read. No numeric figures, metrics, dates of results or outcomes are given beyond the post date. Revenue cannot be inferred from 'earn from every trade'. Product mechanics, fees and eligibility are unspecified.
+
+Source: https://x.com/BagsApp/status/2123502230963691838

@@ -214,3 +214,67 @@ Attributed to Nevo David on his own X account: a short post stating that he paid
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embed text was available; linked media, the teased video and replies were not read. No specifics on the creator, tools, process or outcome. No performance, ROI or reception data; the promised release is unverified. Single short promotional post; no actionable method or framework. The date shown on the post is in the future relative to typical crawl windows and was taken only as stated on the page.
 
 Source: https://x.com/wickedguro/status/2119413408982298971
+
+
+### Checked source follow-up (2026-11-23)
+
+A short first-party post from Nevo David's own X account announcing that active trials reached a new peak. He states surprise at the figure and clarifies in a parenthetical that the number is weekly rather than daily or monthly. The post itself reports no value for the trial count, no product-specific attribution beyond his account, no trial-to-paid conversion data, and no revenue figure. Consequently it offers no tactical method, pricing decision, failed experiment or measurement definition to reuse; the only usable takeaway is that he tracks weekly active trial counts as a growth signal for his product, with the actual metric value visible only in an attached image that was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text only; the attached image with the trial number was not read. No numeric trial count or revenue figure appears in the text. The product the trials belong to is not named in the post. No explicit measurement definition beyond 'weekly' is provided. Linked articles, media, threads and replies were not read.
+
+Source: https://x.com/wickedguro/status/2123145090889834800
+
+
+### Checked source follow-up (2026-11-23)
+
+Nevo David posted a brief reaction saying he had never seen so many weekly trials, describing the volume as "bananas," and attached an image. The post's public text offers no number, no product name, no explanation of what drives trial signups and no stated action. The figure referred to exists only in the unread image, so neither the trial count nor the underlying product can be verified from the supplied text. It is a reaction to an observation, not a described experiment, tactic or decision; treat any circulation of a specific trial number or attribution to Postiz as unsupported unless the image itself is examined.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public post text is available; the attached image with the actual trial figure was not read. The product or company behind the trials is not named in the text. No date-stamped month for the trial count is given beyond the post date. Trials are not revenue and no monetary figure is stated. The post is a reaction, not an explanation of cause or tactic.
+
+Source: https://x.com/wickedguro/status/2124187093014643190
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Nevo David states that he is happy with his weekly payouts, accompanying the remark with an image that was not read. The text gives no amount, currency, product, metric definition or payout period beyond the word weekly, so it cannot support a revenue figure for Postiz, Gitroom or any other venture. The only attributable content is the founder's stated satisfaction with the cadence of payouts; no technical details, tactics or decision rationale are present in the available text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; the attached image (pic.twitter.com/AXtSn0Xc7D) was not read, so any figures it contains are unknown. No amount, currency, product or metric is stated in the text, so no revenue figure can be extracted. Thread, replies and any linked material were not read. The word 'weekly' describes payout cadence, not a measurement period for revenue.
+
+Source: https://x.com/wickedguro/status/2124593536800841758
+
+
+### Checked source follow-up (2026-11-23)
+
+Nevo David answers a reader question about finding someone to write content for him. He says this was hard to answer in his first products because people who do not know how to use Postiz cannot write the article, so he needed to find many people and train them. He begins to say that in reality there is another approach, but the provided post text truncates there. The excerpt therefore documents the stated difficulty and training burden only; the alternative he hints at, any specific hiring method, and any outcome are not visible in the supplied text, and no revenue, pricing or scale figures are given. Treat the truncated ending as an evidence gap rather than assuming a recommended tactic.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text appears truncated mid-sentence at 'there…'. No linked article, thread, media or replies were read. The alternative approach he hints at is not visible. No revenue, pricing or user figures appear in the supplied text. Speaker identity rests on the attributed X author account only.
+
+Source: https://x.com/wickedguro/status/2122369693373608365
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post, Nevo David advises checking whether past collaborators remain on your projects and removing them quickly. He describes a personal project's private repo where a developer had worked, and they had not worked together for a long time. He says he suddenly saw committed code intended to steal GitHub environment variables, and he notes he was lucky not to have had them. The takeaway is a concrete access-hygiene action: audit collaborator permissions on repos, including private ones, and revoke access for people no longer working with you. The post does not explain the technical details of the code, the outcome, or which repositories were affected, and the supplied text is truncated with a link and image not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official embedded post text is available; it is truncated with a link and image that were not read. Nevo says he was lucky not to have the GitHub environment variables, implying no confirmed compromise, but details are missing. No code, commit, repo name, date of the incident, or technical detail of the theft attempt is provided. No revenue or business metrics are mentioned. No follow-up on remediation, credential rotation, or outcome is included.
+
+Source: https://x.com/wickedguro/status/2123071133314687210
+
+
+### Checked source follow-up (2026-11-23)
+
+In a post on his own X account, Postiz founder Nevo David concedes that Postiz is not the strongest product on the market and says he is trying to make it the best. He states the company competes on distribution and credibility, citing a person identified only as Rob, and claims he has marketed Postiz continuously since its launch. The posted excerpt ends mid-sentence, so the explanation that followed is unavailable. This is a positioning and effort claim, not a measured result: no metrics, tactics, channel details or revenue figures appear in the available text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the public embedded post text was available; the linked content, media, thread and replies were not read. The post is truncated mid-sentence, so supporting detail is missing. 'Rob' is referenced but not identified, and his statement was not read. No revenue, growth or other metrics are stated. No specific marketing tactics or channels are described in the available text. Original media could not be downloaded; nothing beyond the post text was verified.
+
+Source: https://x.com/wickedguro/status/2123819024689836441
+
+
+### Checked source follow-up (2026-11-23)
+
+Nevo David posted that he had recorded a video for Tuesday and that it was fully edited by Claude. He framed this as a return to informational videos and asked followers to follow and enable notifications. The post contains no product details, no revenue figures and no explanation of his editing workflow beyond the single claim that Claude did the full edit. The available coverage is the embedded post text only, so the video itself, any linked material and any replies were not reviewed, and the claim that Claude did the editing is unverified beyond the author's statement.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; the video, links and replies were not read. The post gives no specifics on how Claude performed the edit or which tasks it covered. The statement that the video was fully edited by Claude is the author's own unverified claim. No product, revenue or workflow framework is discussed in the available text.
+
+Source: https://x.com/wickedguro/status/2124145240231817677
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post from an Etihad flight, Nevo David says that after flying business class he is now traveling first class back to Thailand and finds it remarkable. He addresses founders who want to be rich and tells them to stop aiming for $10k MRR, instead framing the goal as flying first class, which he calls a life changer particularly when traveling with babies. The post is a motivational framing rather than a tactical method: it names a $10k MRR milestone only as an aim he rejects, supplies no revenue figures for his own products, and gives no steps, experiments, tradeoffs or explanation of how to reach the higher goal. The visible text is truncated mid-thought and includes an unread image, so any further argument or detail in the media is unknown.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Transcription provider failed or timed out; reservation retained; no automatic paid retry; only the post text was read. Limits: Only the embedded public post text was read; the image, thread and any linked content were not. The text is truncated ('I…'), so the full argument is unknown. The $10k MRR figure is a rejected target, not a reported revenue amount, so no revenue record can be built. No explicit claim connects the advice to the author's own products or measured outcomes. The post date is taken as displayed; no verification beyond the page text.
+
+Source: https://x.com/wickedguro/status/2123015378142130267

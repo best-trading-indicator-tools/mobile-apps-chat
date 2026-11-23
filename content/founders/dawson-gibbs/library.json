@@ -395,6 +395,62 @@
         "agency case example",
         "creator marketing"
       ]
+    },
+    {
+      "id": "d7f57a1b9ea64e8d",
+      "url": "https://x.com/evodawson/status/2124682453507785093",
+      "title": "EVO's creator tier system: rejecting applicants who can come back in 90 days",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on EVO's account, Dawson Gibbs explains that EVO's creator marketplace differs from open marketplaces because applicants are not admitted unconditionally: creators are assessed through levels, and those who don't meet the bar can reapply after 90 days. He frames this as quality assurance rather than exclusion, arguing brands should receive creators able to perform from the start. The post states no specific tiers, level criteria, review steps or measured outcomes, and the closing call to action is cut off in the available text. The concrete tactic is a reapplication waiting period layered onto tiered vetting; its limit is that no evidence is given on how levels are assigned or whether the filtering produces better campaign results.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; the attached image, linked thread and media were not viewed. The post is truncated ('Want to…'), so the final request and any further detail are unknown. No tier definitions, vetting criteria, creator volumes or performance data are provided. No revenue figures or measurement periods appear, so no revenue can be reported. The post is presented via EVO's account, though the author line attributes it to Dawson Gibbs.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "creator marketplaces",
+        "vetting",
+        "creator tiers",
+        "UGC agency",
+        "quality control",
+        "supply curation"
+      ]
+    },
+    {
+      "id": "9e387d90ffc06dec",
+      "url": "https://x.com/evodawson/status/2122874238990250247",
+      "title": "Dawson Gibbs on formatting social-app UGC around friend groups",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Dawson Gibbs, whose post identifies him as running the UGC company @evougc, explains a content approach for social apps: gear every element — captions, hooks, format and script — toward friend groups, and address the type of person who would use the product rather than the product itself. He suggests calls like asking viewers to share a video with a friend or a group, arguing small touches like this can lift conversions. He shares a \"10 things every friend group should\" list format as an example, where one numbered item happens to be the app (e.g., everyone joining to share recipes, with the worst-voted recipe paying for dinner), and notes variations such as traditions to start with friends, saying this trendy format plugs a brand in without it sticking out. He stresses getting creative with scripts so content feels organic.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 7.1s, 14.2s, 21.3s, 28.4s, 35.4s, 42.5s, 49.6s, 56.7s, 63.8s, 70.9s, 78s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Transcript is automatic and not diarized; the lower-positioned man is not explicitly labeled, and the sampled frames show the uploader account as Dawson Gibbs. Post description's \"generated millions of dollars\" is self-reported company-level revenue with no metric, currency or period; not usable as a revenue figure. No test results, conversion data, or failed experiments are described; advice is qualitative. On-screen OCR was noisy and several frames show unlabeled third-party example videos. Only 12 frames sampled and no full visual review; specific sample accounts and videos are not verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-18",
+      "topics": [
+        "friend-group targeting",
+        "UGC scripts",
+        "share prompts",
+        "list-format hooks",
+        "social apps",
+        "brand integration",
+        "conversions"
+      ]
+    },
+    {
+      "id": "8f0b409ab4e80d20",
+      "url": "https://x.com/evodawson/status/2123529729357836369",
+      "title": "Dawson Gibbs defines UGC breakout and viral video thresholds and iteration plan",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short Q&A clip posted by Dawson Gibbs, he answers Lazar Gintchin's question about what counts as a breakout video in his own standards: a video reaching 10,000 views in roughly 72 hours, which he then tightens to 24–48 hours because acting fast matters. His stated plan is to respond to such a breakout by taking the raw version, iterating on it as an edit with different text captions, and reposting two to four times a day until it stops hitting 10,000 views. He frames this as a repeatable path, noting the video might die out but that persisting more often yields a viral video, which he sets at 100,000-plus views. The post description adds definitions of outliers as 5x average views, breakouts at 10k and viral at 100k. His posted takeaway is that the game is turning outliers into breakouts, then breakouts into virals, and planning how to react afterward; those thresholds are his agency's conventions, not platform-wide standards, and the clip is automatic-speech derived with the other participant audible but unattributed beyond on-screen labels.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.2s, 10.3s, 15.5s, 20.6s, 25.8s, 30.9s, 36.1s, 41.2s, 46.4s, 51.6s, 56.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors and speakers are not diarized; Dawson's lines are inferred from his on-screen tile and the post description. Other participant speech (e.g., a question about breakout) is not attributed to Dawson. Only 12 frames sampled; not a complete visual review. The 10k/100k/5x thresholds are agency conventions, not verified platform metrics. No performance data or results shown for the reposting strategy. Post description text is not spoken audio and is treated separately.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-19",
+      "topics": [
+        "UGC",
+        "creator campaigns",
+        "breakout definition",
+        "viral threshold",
+        "content iteration",
+        "reposting cadence",
+        "outlier strategy"
+      ]
     }
   ]
 }

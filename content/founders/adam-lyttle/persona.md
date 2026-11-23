@@ -232,3 +232,19 @@ In this Starter Story episode, Adam Lyttle recounts his path from a web agency h
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only public page text was provided; no audio or video was watched and the transcript has gaps. Some dollar figures are garbled in the transcript, so amounts are treated as approximate spoken values. Parts of the page are Starter Story host narration rather than Adam Lyttle's own statements. The revenue range has no explicit measurement month, so period is left unspecified. No independent corroboration of self-reported revenue.
 
 Source: https://starterstory.com/stories/the-underdog-from-200k-in-debt-to-1m-app-maker
+
+
+### Checked source follow-up (2026-11-23)
+
+Adam Lyttle says App Store optimization is becoming less about the store itself. He reports that sending traffic to his app from outside sources — search engine optimization and referrals — has raised his App Store rankings organically. He frames this as a change from the older approach of putting target keywords in the title and subtitle and waiting, though the visible text cuts off before he finishes that sentence. Practical takeaway as he states it: treat off-store traffic channels as an input to store ranking, not only as a separate acquisition funnel. His claim is about his own app and is anecdotal; no numbers, timeframes, referral sources or before/after ranking data are shown, and the linked media and rest of the thread were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text is truncated mid-sentence; the full argument and any thread follow-ups were not read. Linked article and image were not read, so any specifics in them cannot be confirmed. No figures on traffic volume, referral sources or ranking changes are given; the ranking effect is anecdotal. Date relies on the displayed post timestamp and could not be independently verified. No product name is stated for the app involved.
+
+Source: https://x.com/adamlyttleapps/status/2122904507067851114
+
+
+### Checked source follow-up (2026-11-23)
+
+Adam Lyttle states that after looking into it, the APIs were not as easy to access as expected, and the project ended up becoming a different linked product — which he describes as a bit sideways from the original vision. The only concrete facts are the difficulty of API access and the resulting drift from the original plan; the post gives no technical details about the APIs, no explanation of what changed, and no outcome or revenue figures. Practical takeaway: when an intended integration's API access turns out to be hard, the project may pivot or drift from its original concept, so validate API access before committing to the design. The boundary is that the post does not say whether this was a deliberate decision, a failed experiment or an ongoing project.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: The post is short and does not name the original project or the new one beyond a shortened link. The linked URL was not followed, so the resulting project is unknown. No API names, technical causes or outcomes are described. No revenue or other metrics are provided. The post does not state whether the shift was a deliberate decision, a failed experiment or a temporary setback. The date is unusual (Nov 2026); it is taken as stated in the post text without verification. Only the embedded post text was available; replies and threads were not read.
+
+Source: https://x.com/adamlyttleapps/status/2122905674644599258

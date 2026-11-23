@@ -281,6 +281,96 @@
         "MCP server",
         "comparison methodology"
       ]
+    },
+    {
+      "id": "c8c11ec27f06eeff",
+      "url": "https://x.com/yongfook/status/2122569466328559988",
+      "title": "Jon Yongfook - Introducing Bannerbear Workflows",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jon Yongfook's post announces Bannerbear Workflows, which he describes as chaining 25+ media tools in any order into reusable workflows callable via API or MCP. The post's stated example: turning a static photo of an empty room into a promo video with added furniture, transitions and voiceover. The sampled clip matches that pattern: empty-room frames labeled BEFORE become furnished AFTER frames, with a listing card reading \"24 JUNIPER LANE, WESTBROOK\" and \"$1,250,000\"; a later exterior house shot is labeled DAY then twilight. The 22-second audio is a real-estate listing voiceover (four bedrooms, three bathrooms, 2,850 sq ft, price), not the founder speaking. Practical takeaway: for property marketing, start from an empty-room photo and compose furnishings, text overlays and narration into a short video. Limits: the demo only shows a furnished-room listing example, not a verified end-to-end pipeline run, pricing, latency or failure cases.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2s, 4s, 6s, 7.9s, 9.9s, 11.9s, 13.9s, 15.9s, 17.9s, 19.9s, 21.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The $1,250,000 figure is a fictional listing price spoken in the demo voiceover and shown on-screen, not Bannerbear revenue. Audio is a real-estate listing voiceover, not Jon Yongfook speaking; the post description is the only first-party founder text. Only 12 frames were sampled; the full video was not visually reviewed and OCR is noisy. The demo does not show a full workflow execution, API/MCP invocation, pricing, latency or failure cases. The 25+ tool count and workflow ordering claims come from the post description, unverified in the clip. \"DAY\" label is visible in frame OCR but the twilight counterpart label was cut off.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "Bannerbear",
+        "Workflows",
+        "media automation API",
+        "MCP",
+        "real estate video",
+        "image composition",
+        "product launch"
+      ]
+    },
+    {
+      "id": "c7eae4b88bc243be",
+      "url": "https://x.com/yongfook/status/2122571073468453276",
+      "title": "Jon Yongfook: Bannerbear now handles captions, animations, clip joining and clip splitting; plans niche tools on core API",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Bannerbear founder Jon Yongfook says the product has expanded beyond auto-generated images to captions, animations, joining video clips and splitting large clips into highlight segments. He states a future intention, not a completed move: building smaller, cheaper, niche standalone tools that run on Bannerbear's core API. The post is a product update and stated plan only; it gives no pricing, timelines, revenue, adoption numbers or results from these features, and the linked material was not read. Practical takeaway: the stated pattern is to extend one core API into adjacent media capabilities, then consider spinning out narrow, lower-cost tools on that same API — useful as a positioning signal, not as validated evidence that the niche-tool strategy works.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post is short and may be truncated. No dates, pricing, adoption, revenue or results for the new features or planned niche tools are given. The date shown (November 17, 2026) is as rendered in the supplied text and was not independently verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "Bannerbear",
+        "product roadmap",
+        "video automation",
+        "captions",
+        "API platform",
+        "niche tools",
+        "bootstrapped SaaS"
+      ]
+    },
+    {
+      "id": "4d54181472b539aa",
+      "url": "https://x.com/yongfook/status/2123610211722371513",
+      "title": "X post advising indie founders with flat $50k MRR to shift to ten smaller $5k MRR bets",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jon Yongfook, posting on his own X account, advises indie founders whose growth has flattened at $50k MRR to prepare for a different model: ten smaller bets, each at $5k MRR. The post states the suggested target amounts and the flat-growth condition but gives no explanation, timeframe, portfolio details or evidence that he has tried this himself. It should be read as a stated recommendation, not a documented result; the $50k and $5k figures describe scenarios in the advice, not reported Bannerbear revenue.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked articles, media, threads and replies were not read. The post is brief advice with no supporting data, steps or personal results. The $50k and $5k MRR figures are scenario amounts, not verified company revenue. No independent measurement month is stated for the MRR figure; the period derives from the post date. No tradeoffs, timeframe or failure conditions are discussed.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "portfolio of small bets",
+        "bootstrapped SaaS",
+        "MRR targets",
+        "growth plateau",
+        "indie founder strategy"
+      ]
+    },
+    {
+      "id": "bc5efd93127515e2",
+      "url": "https://x.com/yongfook/status/2124411309165072599",
+      "title": "Jon Yongfook argues overflowing support inboxes are a good problem; the hard part is getting people to care",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Jon Yongfook responds to what he describes as AI-generated replies to his post that raise the concern of running ten support inboxes for ten companies. He says AI does not grasp that overflowing support inboxes are a desirable problem. In his framing, the difficult part is getting anyone to care in the first place, while answering support is the easy part. The post offers an opinion and prioritization stance rather than a tested tactic, process or measurement; it contains no product details, revenue figures, experiments or steps to implement.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; linked articles, media, threads and replies were not read. The post may be truncated and provides no supporting data, examples or process. The reference to '10 companies' comes from replies he paraphrases; those replies were not read. No revenue, date-of-founding, experiment or metric evidence is present. The post is an opinion reacting to AI-generated comments; it does not demonstrate outcomes.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-22",
+      "topics": [
+        "customer support",
+        "early-stage demand",
+        "AI-generated replies",
+        "founder opinion"
+      ]
+    },
+    {
+      "id": "5996261b7008f70c",
+      "url": "https://bannerbear.com/blog/how-to-repurpose-blog-posts-into-tiktoks-reels-and-shorts-automatically-with-ai-and-bannerbear",
+      "title": "How to Repurpose Blog Posts into TikToks, Reels and Shorts Automatically with AI and Bannerbear",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tutorial authored by Josephine Loo on Bannerbear's own blog describing a workflow that turns a listicle article into an 18-second vertical video. It splits visuals from AI: Bannerbear animation templates render each scene, while an MCP-connected AI agent reads the article, picks five places, writes a headline and narration lines. Each scene runs four chained steps — animation render, voiceover generation, audio replacement, then subtitle transcription and burn-in — before a final join step. The author notes per-scene narration and subtitles are generated before joining so captions stay inside their own scene; a single whole-script voiceover could bleed into the previous photo. Suggested captions use three words per segment, Oswald font, thin black outline. The author recommends only articles and photos you own or have permission to use, crediting other authors. The same workflow can run via API for CMS auto-render or batch archives; extensions include logos, ducked background music and multilingual lines.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page is authored by Josephine Loo, not Jon Yongfook; it is first-party Bannerbear content but not founder writing. Only extracted public page text was reviewed; embedded demo videos were not watched. The published date 'November 2026' is unusually forward-dated relative to related articles; treat with caution. No revenue, pricing or business-outcome figures are stated. Tutorial reflects the author's described setup; no measured performance results are reported.",
+      "checkedAt": "2026-11-23",
+      "topics": [
+        "content repurposing",
+        "short-form video automation",
+        "Bannerbear workflows",
+        "MCP",
+        "AI voiceover",
+        "burned-in subtitles",
+        "API automation",
+        "licensing and credit"
+      ]
     }
   ]
 }

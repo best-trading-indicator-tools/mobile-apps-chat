@@ -580,6 +580,42 @@
         "Android app",
         "iOS app"
       ]
+    },
+    {
+      "id": "f53647524ec5af1c",
+      "url": "https://x.com/nikitabier/status/2122730393447334401",
+      "title": "Nikita Bier - My new puppy kept eating her poop and getting violently ill—so Claude...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Nikita Bier posted a short clip of a thermal-camera setup he says he built with Claude to stop his puppy from eating her own waste after it made her ill. The post describes a thermal camera detecting when the dog's face comes near the poop, aided by a thermal-reflective collar, then triggering an alarm. On-screen diagnostics in the sampled frames show head-to-poop and body-to-poop distances, and the rule ignores body proximity in at least one frame because it is within 2 inches, so only the head position matters. A pipeline label reads camera, computer, ESP32 radio, then collar beeps. The audio had no intelligible speech, so the described method is Bier's written framing; the dog's outcomes are not verified.\nCoverage: Full audio automatically transcribed; 4 frames sampled at 0s, 2.2s, 4.4s, 6.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Audio transcript contained no intelligible speech; post description is written text, not spoken evidence. Only 4 frames were sampled at 0s, 2.2s, 4.4s and 6.7s; not a complete visual review. OCR text is partial and may contain errors; labels like distances were read from frames but not independently verified. No evidence of evaluation metrics, failure rates or long-term results for the system. Claim that Claude helped program the system comes from Bier's own post description and is not independently verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "thermal camera",
+        "distance rules",
+        "ESP32",
+        "hardware prototyping",
+        "Claude-assisted coding",
+        "false-positive filtering"
+      ]
+    },
+    {
+      "id": "2b30b5f859921320",
+      "url": "https://x.com/nikitabier/status/2124613622588707018",
+      "title": "Nikita Bier: single-thread-of-the-economy comment on forgotten subscription cancellations and idle cash",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Nikita Bier describes consumer inertia as a load-bearing part of the global economy: people fail to cancel auto-renewing subscriptions and leave cash in low-yielding accounts instead of moving it to higher-yield money market accounts. He says the visible text cuts off as he begins asking what would happen if every human had an agent run that prompt for them, with the banking portion truncated. The post is a short observation, not a tactic or test; the only actionable method implied is delegating subscription cancellation and cash-yield comparisons to an agent, and its limits are unstated because the argument is incomplete in the embedded text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; the post is truncated after 'the banking…'. Linked articles, media, threads and replies were not read. No revenue, product, date-of-measurement or experiment data appears in the visible text. The claim about the economy is Bier's opinion, not a supported measurement.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-22",
+      "topics": [
+        "subscriptions",
+        "personal finance",
+        "consumer inertia",
+        "AI agents",
+        "money market accounts",
+        "business commentary"
+      ]
     }
   ]
 }

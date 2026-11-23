@@ -322,6 +322,58 @@
         "client acquisition",
         "positioning"
       ]
+    },
+    {
+      "id": "1b8e316a6ff8211e",
+      "url": "https://x.com/shamusmadan/status/2122514293102891213",
+      "title": "X post: hiring offer for a content strategist role, citing $2M ARR",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Shamus Madan posted a hiring pitch for a role centered on being active on X. The listed duties are building content strategies for CEOs of billion-dollar-plus companies, scrolling LinkedIn, X, Instagram and TikTok, and trendjacking by studying creators such as Clav and MrBeast. The post says the company scaled to $2M in ARR, but the number's metric wording and period are cut off in the visible text, so it cannot be tied to a specific measurement month. No concrete content tactics or client results are given. Practical takeaway for the hiring question: the stated bar is platform obsession plus trend research on large-account clients, not a described process or proven outcome; treat the ARR claim as an unverified single-line figure.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post is truncated mid-sentence after the ARR figure. Linked media and thread were not read; the image attached to the post was not transcribed. The ARR figure's measurement period cannot be stated, so the period field is qualified as unclear. No concrete content tactics, client names or performance numbers beyond the revenue line are present. The post is a recruitment pitch; the skills listed are requirements, not demonstrated results.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "hiring",
+        "content strategy",
+        "X/LinkedIn growth",
+        "trendjacking",
+        "ARR"
+      ]
+    },
+    {
+      "id": "fb94b794900481aa",
+      "url": "https://x.com/shamusmadan/status/2123557759236882732",
+      "title": "Shamus Madan on X: fourth angel investment this year, seeking two more within 30 days",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Shamus Madan said he had just completed his fourth angel investment of the year and wants to back two more startups within the next 30 days, inviting founders to send him a direct message. The post gives no investment thesis, check size, sector focus, selection criteria or outcomes, and the attached image was not read, so it supports only his stated pace and near-term capacity for angel deals, not any repeatable method. A concrete but narrow takeaway is that outreach to him could be timed to his stated 30-day window via DM; that window is his alone and the post offers no evidence about what kinds of companies he has funded or how he evaluates them.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the attached image, threads, replies and linked material were not read. The post states investment count and intent but no deal size, portfolio, thesis or outcomes. No revenue figure or business metric for Dealroom Media or Clock Speed appears in the post. The date shown is the post's displayed timestamp, not independently verified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-19",
+      "topics": [
+        "angel investing",
+        "founder outreach",
+        "Dealroom Media",
+        "investment pace"
+      ]
+    },
+    {
+      "id": "53040370840ae6f9",
+      "url": "https://x.com/shamusmadan/status/2124181939133252008",
+      "title": "Shamus Madan on emailing Mark Cuban at 16 and following up 8 months later about Cost Plus Drugs",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post, Shamus Madan recounts emailing Mark Cuban at age 16 to ask him onto his podcast; Cuban declined within 45 minutes, citing lack of time. Madan says he did not accept the no. Eight months later, after seeing Cuban promote his new company Cost Plus Drugs, Madan sent a one-line message offering to help get Cost Plus Drugs… The post text is truncated at that point, so the offer, Cuban's response, and any results are not visible. The only concrete tactic supported is persistence through a long gap combined with re-approaching once a relevant new venture appears. No outcome is established.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated by X; the rest of the message and any reply or outcome were not read. Linked media, threads and replies were not read. The date shown is November 21, 2026, matching the page metadata but potentially inconsistent with real-world chronology; not independently verified. No revenue, product metrics or business outcome appears in the visible text. The summary of results, if any, of the outreach cannot be established from this excerpt.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-21",
+      "topics": [
+        "cold outreach",
+        "persistence",
+        "follow-up",
+        "Mark Cuban",
+        "Cost Plus Drugs",
+        "podcast guest booking",
+        "X post"
+      ]
     }
   ]
 }

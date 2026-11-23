@@ -450,6 +450,23 @@
         "Appsolut",
         "case study"
       ]
+    },
+    {
+      "id": "287d9cb5c205bfd1",
+      "url": "https://x.com/david_attisaas/status/2123845578144497968",
+      "title": "David Attias announces a third Adapty report, State of Onboarding, alongside existing in-app subscriptions and paywall reports",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an X post dated November 20, 2026, David Attias says readers told him they valued prior Adapty reports for growing app revenue, and he links a state of in-app subscriptions report and a state of paywall report. He then announces a third report completing the collection, the State of Onboarding report, saying readers will enjoy it. The post text gives no figures, methodology, sample size, countries, findings or tactics, and it does not mention Meta Ads, ad costs or benchmarks. Any actionable content would sit behind the linked reports, which were not read. The practical takeaway is only that Adapty has published a series of subscription-app benchmark reports, including one on onboarding; the post itself supplies no ad-spend method or result to apply.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text only; linked reports were not opened, so no findings or methodology could be verified. No mention of Meta Ads, ad benchmarks, sample counts or countries in the visible text. The post appears truncated (ends mid-media embed), so further content may exist unread. No revenue figures stated; nothing to report as revenue evidence.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "Adapty reports",
+        "subscription apps",
+        "onboarding benchmarks",
+        "paywalls",
+        "app revenue"
+      ]
     }
   ]
 }

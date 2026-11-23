@@ -72,3 +72,19 @@ Jason Fried replies to a question about whether Basecamp attracts people, saying
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded single-post text was available; the question being answered and thread context are missing. No metrics, dates of measurement or methodology support the 'anecdotally' claim. Linked articles and media were not read. The statement is an opinion about product quality, not a documented tactic or experiment.
 
 Source: https://x.com/jasonfried/status/2115267294981169178
+
+
+### Checked source follow-up (2026-11-23)
+
+Jason Fried demonstrates Basecamp's new real-time multi-user editing in Messages and Docs & Files. The flow he shows: create a draft, use Copy link beneath the text field, and coworkers who open it join the document. Live collaborator avatars appear at the top; clicking a person's avatar or hovering for their name jumps to the section they are editing. He edits a sample contract table with two colleagues (Gabe and Bethany), each in a different row, while edits apply simultaneously. He also notes constraints: anyone can save the draft up to that point, but only the original creator can find the draft in their own drafts, others must return via the shared link. Posting lists all three as authors, and everyone can click Edit to rejoin later. This is a product demo, not a stated strategy or result.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 13.1s, 26.3s, 39.4s, 52.5s, 65.6s, 78.8s, 91.9s, 105s, 118.1s, 131.3s, 144.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized beyond Fried's narration and guests saying hello. No revenue, pricing, or business results are stated in the post or transcript. On-screen OCR is noisy and some frames' text is unreadable; example contract figures are demo content, not 37signals data. Only 12 frames were sampled; not a complete visual review of the video. Speech by Gabe and Bethany is not attributed to Fried as his claims.
+
+Source: https://x.com/jasonfried/status/2122720708992414071
+
+
+### Checked source follow-up (2026-11-23)
+
+In a reply on X, Jason Fried explains that Basecamp can be connected to AI tools such as ChatGPT, Claude, Grok and other assistants supporting MCP connectors. His concrete instruction is to point the connector at the hosted MCP server endpoint mcp.basecamp.com/mcp and sign in; he says the server works with any app supporting MCP connectors and links to basecamp.com/ai for setup details. The page text does not cover permissions, security, agent behavior or what data the assistant can access, so this establishes the connection mechanism only, not limits on use.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only a truncated public page text was supplied; 'Show more' content is missing. No audio or video watched; post is text-only. Permissions and security of the MCP integration are not discussed. Reply from another user is quoted only as context, not founder speech.
+
+Source: https://x.com/serxzsz/status/2120574611905757503

@@ -147,3 +147,27 @@ Rob Hallam posts a milestone update on day 509 of a stated journey toward $100k 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only official X embedded post text was available; linked article, media, thread and replies were not read. The post does not identify which product or products generate the $35k MRR. The $42k 'last month' figure is not labeled as MRR or tied to an explicit measurement month, so it was not recorded as revenue. No tactics, frameworks, failed experiments or recommendations appear in the post text. Video/media content was inaccessible, so any accompanying visual detail is unavailable.
 
 Source: https://x.com/robj3d3/status/2117333735406514612
+
+
+### Checked source follow-up (2026-11-23)
+
+Rob Hallam posted a progress update on his stated goal of growing to $100k MRR. He reports being at day 523 and at $35k MRR, which he depicts as 35% of the $100k target on a ten-block progress bar (three filled, one partial, six empty). The post also notes he flew across the country on a Monday for something, linking a URL and a photo, but the linked material was not read. No product name, tactic, decision, framework or explanation of the growth is given in the available text, so the post supports only the current MRR figure and the stated goal, not how the growth was achieved.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was available; the linked article, photo and any thread or replies were not read. No product name is given for the $35k MRR figure. Self-reported figure, not independently verified. Progress bar percentages are the author's own depiction. No tactics, decisions or frameworks are described in the available text.
+
+Source: https://x.com/robj3d3/status/2122618804643737642
+
+
+### Checked source follow-up (2026-11-23)
+
+Rob Hallam states that he quit his job, moved to Thailand and reached $20k per month, of which he says he takes home $5k. He adds that he has hit a ceiling and sets a new goal of $100k per month within six months, saying he will share the journey. The post does not identify which product or business generated the revenue, does not explain how the figures were measured, and gives no tactics or steps. The $100k figure is stated as a target, not a result, and no timeline anchor or baseline date for the six-month window appears beyond the post date.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the public post text was read; linked media, articles, threads and replies were not available. The product or business behind the revenue is not identified. No methodology or verification of the $20k and $5k figures is provided. The $100k/month target is aspirational and outside the revenue field. The post date shown (2026-11-20) is taken from the supplied page text; the six-month window is not tied to a start date. No tactics, steps or failed experiments are described.
+
+Source: https://x.com/robj3d3/status/2123788625683062786
+
+
+### Checked source follow-up (2026-11-23)
+
+Rob Hallam describes abandoning an entire vlog filmed the day before because he felt awkward, the colours were wrong and it did not feel like him. He frames that discarded attempt as practice for the version he published, and argues vlogging is a skill that improves with repetition, with the beginning being the hardest part. The practical takeaway he offers is to keep showing up rather than expecting a first attempt to be usable. This is a short motivational reflection, not a step-by-step method: no specific editing, colour-correction or filming tactics are given, and the post does not quantify how many attempts were needed before the result felt right, so the advice's applicability to other creators is asserted rather than demonstrated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The attached video could not be downloaded or viewed, so its content is unknown. No revenue, metrics or outcome data are reported. The post is a brief reflection with no step-by-step method or quantified results. The publication date appears in the post text but the environment's dates could not be independently verified.
+
+Source: https://x.com/robj3d3/status/2123850866528809465

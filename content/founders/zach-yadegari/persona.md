@@ -298,3 +298,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Renewal rates are undisclosed; additional interview excerpts need full, attributed source notes.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-23)
+
+In this short post on his own X account, Zach Yadegari says the app shown was the first app he ever made, and that he built it when he was 11. He offers no details about the app's name, function, platform, tools, users or outcome, and he states no revenue or business results. Any practical takeaway is limited to chronology: this was an early teenage build, not evidence of a tactic or method. The value of the post is biographical context only, and a reader cannot learn from it how the app was made or what was learned from it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Video frame inspection failed; no complete media note created; only the post text was read. Limits: Post text is very short; the embedded image was not inspected, so the app shown is unknown. No transcript, media note or frame inspection available; video/image content unverified. No details on the app's name, platform, tools, users or outcomes. No revenue, funding or growth figures stated. Post date reflects the supplied page's stated date; no further verification possible. Linked content, threads and replies were not read.
+
+Source: https://x.com/zach_yadegari/status/2122432097683968382

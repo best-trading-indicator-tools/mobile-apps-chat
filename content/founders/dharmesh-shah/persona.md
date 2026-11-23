@@ -72,3 +72,35 @@ In a public X post, HubSpot co-founder Dharmesh Shah says he is unsure his team 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text is truncated mid-sentence, cutting off the description of YouSpot. Linked articles, media, threads and replies were not read. No revenue, metrics, dates or outcomes are stated in the supplied text. The Highrise comparison is an expressed aspiration, not a verified product benchmark.
 
 Source: https://x.com/dharmesh/status/2119908288389132303
+
+
+### Checked source follow-up (2026-11-23)
+
+Dharmesh Shah says he is writing this post live from HubSpot HQ while he and Brian Halligan hold an all-day strategy session with the leadership team. He says the leaders had tried a new approach on Day 1 of what he calls the company's refounding the previous week, and he wants to describe that experiment. The supplied text ends at that point: it does not reveal what the experiment was, how it went, what decisions came out of the meeting, or any results, so no tactic, framework or outcome can be attributed to it. The post is useful only as a first-party signal about an in-progress HubSpot leadership reset.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied text is truncated mid-post; the experiment and any results are missing. Only the embedded post text was available; linked articles, media, threads and replies were not read. Date comes from the post footer (November 21, 2026); the in-post Day 7 reference to Wed, Nov 18 is not reconciled. No revenue or performance figures appear. No decision, framework or failed-experiment detail is explicit beyond noting an attempt.
+
+Source: https://x.com/dharmesh/status/2124013562880225328
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short X post, Dharmesh Shah shares day-four notes from what he calls the HubSpot refounding, a Sunday. He says it was quieter than the prior three days but he still interacted with Brian Halligan and other team members. He frames the product thinking as three words, with the first listed as headless; the supplied text is truncated after that, so the remaining two words and any reasoning are unknown. No metrics, outcomes, tactics or decision criteria are provided. The only actionable content is the reported cadence: he records daily notes during an intensive refounding stretch, and day four still included direct interaction with a co-founder and colleagues. Practical takeaway is to keep short daily written notes of in-progress product thinking and who you talked with. Do not infer a headless product strategy or recommendation beyond the single listed word.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; content is truncated after the first of three product words. Linked articles, media, threads and replies were not read. Handles are not display names; identity relies on the @dharmesh account attribution. No revenue, metrics, outcomes or full reasoning are present. The post date is far in the future relative to typical data; treated as explicitly stated but unverified.
+
+Source: https://x.com/dharmesh/status/2122723651795468300
+
+
+### Checked source follow-up (2026-11-23)
+
+Dharmesh Shah writes, in the sixth installment of his 'Notes From the HubSpot Refounding,' that re-founding a company is difficult because it is not obvious which parts of the past should be preserved and where a new path must be forged. He does not resolve the tension in this post, noting that he will say more. The post is substantive only on the central question of deciding what to keep versus change; any concrete criteria for making that call are cut off in the available text, so no specific tactic or framework can be attributed. No revenue figures or product claims appear.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text is truncated mid-sentence, so his full criteria for what to preserve are unavailable. No linked article or thread content was read. No revenue, metrics or product details appear in the visible text. Only a stated tension is supported; no concrete tactic or framework is visible to quote.
+
+Source: https://x.com/dharmesh/status/2123290840722194783
+
+
+### Checked source follow-up (2026-11-23)
+
+Dharmesh Shah posted a weekend update on what he calls the HubSpot Refounding, day 10. Writing from Boston in the early hours, he says he and Brian Halligan exchanged about a dozen emails that day, describing several as unusually substantial and comparing the exchange to "old times." He references readers who have been following the #HubSpotRefounding thread. The visible post contains no specific tactic, product detail, metric, decision outcome or recommendation; it is a personal progress note pointing to an ongoing series rather than substantive founder advice. The only concrete operational detail is the volume and nature of co-founder correspondence over one Saturday. The embedded text appears truncated at a link or media reference, so any framing, framework or lessons that followed were not available.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text only; post appears truncated at the link/media reference. Linked articles, media, thread replies and prior series posts were not read. No revenue, metrics or product claims are present in the visible text. The date is from the embed (November 22, 2026); the 2:30am Boston timing is the author's own description.
+
+Source: https://x.com/dharmesh/status/2124642352002117733

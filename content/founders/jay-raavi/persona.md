@@ -185,3 +185,43 @@ The uploader, jay (@jayvraavi) of NomadTable, posted a short clip with no intell
 Coverage: Full audio automatically transcribed; 6 frames sampled at 0s, 2.1s, 4.2s, 6.3s, 8.4s, 10.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; the video cannot establish any spoken claim. Only 6 frames were sampled; many visual details and any full viewing were not covered. Speaker identity is inferred from the uploader handle and account context, not diarization or explicit on-screen attribution. OCRed counts, city labels and event titles may contain errors; some text in frames is garbled. The Taiwan label on one card is ambiguous and does not clearly name a city. No revenue, growth result, or causal mechanism is stated anywhere in the post. Attendee counts are page displays, not evidence of confirmed attendance.
 
 Source: https://x.com/jayvraavi/status/2116340727441760451
+
+
+### Checked source follow-up (2026-11-23)
+
+Jay Raavi writes on his own X account that a successful friend advised him not to build a social app, or, if he did, to raise venture capital and build a team. He says he disregarded that advice and solo bootstrapped NomadTable, claiming it reached $2M ARR and more than 2M users. His stated conclusion is to trust one's own judgment over advice from others regardless of their influence. The post gives no method, timeline, product details, or verification of the figures; it is a short self-reported milestone post, and the claimed user count has no stated measurement date.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; linked media, threads and replies were not read. Revenue and user figures are self-reported and unverified; no measurement month is given for either. No methods, timeline, product details or failed experiments are described. The post is a short opinion/milestone statement, not a detailed case study.
+
+Source: https://x.com/jayvraavi/status/2123861736180564214
+
+
+### Checked source follow-up (2026-11-23)
+
+Short text post on Jay Raavi's own X account replying to engineers who say they cannot do marketing. The stated argument compares the difficulty of learning to make a 15-second TikTok clip against software-recursion skill, implying engineers can learn the lighter task. The post asserts no tactic, measured result, failed experiment, product decision or process for making short videos, so it supports only the position that short-form video is learnable by engineers, not a claim that it drives growth or that NomadTable benefited from it. The page text carries no product, pricing or revenue details.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text only; linked media, articles, threads and replies were not read. No concrete tactic, tool, metric or outcome is stated. The claim that video is easier than recursion is an analogy and is unsupported by data. Post does not mention NomadTable or confirm who the author is beyond the account handle. No revenue, pricing or business figures appear in the supplied text.
+
+Source: https://x.com/jayvraavi/status/2123144812631367863
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short X post, Jay Raavi pushes back on replies arguing you can learn recursion but not TikTok. He asserts that going viral is, for him, entirely an engineering problem, and reasons that the platform's algorithm was built by engineers rather than an unknowable system. The post frames the algorithm as something a technical builder can study and reason about. It is a stated opinion about how to approach distribution, not a documented experiment, tactic list or measured result: no specific steps, examples, failure cases or performance numbers are given. The actionable takeaway is limited to his stance that a founder treating distribution like an engineering problem may approach the algorithm analytically, but the post offers no method or evidence of outcomes, and the linked media and replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it may be truncated. Linked media, the quoted tweet and replies were not read. No specific tactics, examples, failed experiments or outcomes are described. No revenue, product or business metric information appears in the post. The post does not mention NomadTable or tie the claim to a product result. The date shown (November 19, 2026) is taken as displayed and appears anomalous.
+
+Source: https://x.com/jayvraavi/status/2123490066949382428
+
+
+### Checked source follow-up (2026-11-23)
+
+Jay Raavi argues that view counts are a vanity metric for evaluating UGC marketing. He says he has seen many UGC videos with 20K views produce more downloads than a video with 2M views. He acknowledges virality is addictive, but advises that if a video format isn't converting, it's time to move on. The practical takeaway is to judge UGC by downloads/conversions rather than views, and to abandon formats that fail to convert even if they attract attention. The post does not name a specific campaign, product, creator or video, and gives no conversion data, attribution method or threshold for deciding when to move on. The embed was truncated; linked media, threads and replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was provided; it may be truncated and linked media, threads and replies were not read. No specific product, campaign, creator or video is named, so the examples cannot be verified. No conversion or download data, attribution method, or threshold for abandoning a format is given. The post date (November 19, 2026) is as stated on the page.
+
+Source: https://x.com/jayvraavi/status/2123502235896406431
+
+
+### Checked source follow-up (2026-11-23)
+
+Short X post by Jay Raavi (@jayvraavi) whose visible text only partially survives as an embedded excerpt. The fragment says creators can still be paid by views, but should be steered toward making formats that convert well. The preceding context and any explanation are missing, so it is unclear what is paid per view, which platform or product applies, or what counts as high-converting. No tactics, metrics, results or failed experiments are stated in the visible text. Treat this only as a brief opinion fragment on compensation design; the post may be truncated and linked media, articles and replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only a public embedded excerpt of the post was available; context before the fragment and any follow-up thread are missing. Linked articles and media were not read. No product, platform, payout rate or metric is identified. No results, experiments or revenue figures are provided. Replies and quote posts, which might clarify meaning, were not reviewed.
+
+Source: https://x.com/jayvraavi/status/2123583612528583082

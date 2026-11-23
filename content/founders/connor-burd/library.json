@@ -359,6 +359,37 @@
       ],
       "summary": "Founder-maintained index pointing to Starter Story, Superwall, Sub Club, Alex is Building and the Shipaton result.",
       "checkedAt": "2026-11-08"
+    },
+    {
+      "id": "bb77423952ebd1fe",
+      "url": "https://x.com/BusDownBonnor/status/2123809370219667948",
+      "title": "Connor announces a new product for people who want to sell their apps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this first-party X post, Connor announces a new, unnamed product aimed at people who want to sell their apps. The only information given is the target audience and a call to action: readers who fit that description should send him a direct message. The post does not identify the product by name, describe how it works, give pricing or launch timing, or state any results. It is not a description of Payout or Mog AI; it appears to be a separate, unreleased offering. Context on what type of selling it supports—app businesses, code assets or store listings—is absent, so the post cannot support any specific acquisition, pricing or go-to-market tactic. The evidence is limited to the embedded post text, which the coverage note says may be truncated; any linked material, media, thread or replies were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was provided; linked articles, media, threads and replies were not read. Post text may be truncated by the platform's embed. The new product is unnamed and not described, so no tactics or mechanics can be extracted. No revenue, user, pricing or performance figures are stated. The post does not confirm whether the product relates to Payout or Mog AI.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "app selling",
+        "product launch",
+        "creator partnerships",
+        "Connor Burd"
+      ]
+    },
+    {
+      "id": "d4c9edd3eadb0f48",
+      "url": "https://x.com/BusDownBonnor/status/2123818277776298193",
+      "title": "Connor on launching mobile first, with web to follow",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "A short first-party post from Connor (@BusDownBonnor) states a sequencing choice: the rollout starts with mobile, and a web version will follow afterward. The post is a single sentence and does not name the product, explain the reason for mobile-first, give a timeline for the web build, or describe any results, so it only supports a stated launch order, not a broader strategy or outcome claim.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a single sentence with no product name, rationale, timeline or results. Coverage was limited to the embedded post text; linked media, threads and replies were not read, so context may be missing.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "mobile-first launch",
+        "web version",
+        "product rollout sequencing"
+      ]
     }
   ]
 }

@@ -283,6 +283,23 @@
         "mobile apps",
         "Tangent"
       ]
+    },
+    {
+      "id": "717eee677baa1db9",
+      "url": "https://x.com/vahebagdasar/status/2122365371105878445",
+      "title": "Post: Every Tangent customer gets a monthly success report",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Vahe Baghdasaryan, founder of Tangent (the paywall/monetization product, formerly Paywalls Design), states in this short post that every Tangent customer receives a monthly success report. He adds that for many customers the reported numbers consistently look the same, and attaches an image that was not viewable in the supplied coverage. The post does not name specific figures, products, metrics or periods, and gives no explanation of how the report is built or what it shows. Reported practical takeaway: the only stated practice is sending customers a recurring monthly report on their success; the post offers no tactic, method or evidence for what makes the report useful, and the sample numbers cannot be assessed because the media was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the attached image and any numbers in it were not read. No monetary figures, metric, scope or measurement period are stated in the text. The post is truncated coverage; threads, replies and links were not read. The claim that numbers 'always look like this' is unquantified and cannot be verified. No discussion of method, failed experiments or tradeoffs is present.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-16",
+      "topics": [
+        "customer success reports",
+        "Tangent",
+        "subscription monetization",
+        "customer communication",
+        "monthly reporting"
+      ]
     }
   ]
 }

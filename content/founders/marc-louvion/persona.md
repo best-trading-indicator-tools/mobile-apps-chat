@@ -223,3 +223,43 @@ In an official X post attributed to Marc Lou (@marclou), he says he wants to sha
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The acquisition target, buyer, price, currency and date are not stated. 'Six figures' is a vague deal-size description, not revenue, ARR or a verified transaction amount. The TrustMRR anonymity change is phrased as a possibility, not a completed decision. Only the official embedded post text was available; linked articles, media, threads and replies were not read. The post date is taken from the supplied page (November 9, 2026).
 
 Source: https://x.com/marclou/status/2119757153603105175
+
+
+### Checked source follow-up (2026-11-23)
+
+Marc Lou wrote that a product had just crossed $3K MRR. He said growth was flat for two weeks because he rejected roughly 40% of new users, following Jesse Hanley's advice that building a long-term business requires obsessing over deliverability. The post text cut off at the problem statement, so the product link, the nature of the rejection filter and the outcome of the policy are not established here. Reported facts are limited to the revenue figure, the flat-growth observation, the rough share of rejected signups and the cited advice; the post contains no further technical detail, numbers or experiment results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text is truncated at 'The problem…'; the embedded image and linked product were not read. Product identity behind the t.co link is not resolvable from the supplied text. Only one revenue snapshot; no trend data or verified billing records. The 40% rejection share is the author's own rough figure without stated methodology.
+
+Source: https://x.com/marclou/status/2123061671090639332
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Marc Lou presented a comparison of B2B and B2C startups listed on TrustMRR. He reported that of 2,494 B2B startups, 54.7% generated revenue in the prior 30 days, versus 63.6% of 4,335 B2C startups; conversely, 4.2% of B2B startups made $10k or more, versus 2.4% of B2C startups. No methodology, data window beyond "last 30 days," or source of the figures is given in the visible post text. The post contains no stated decision, framework, failed experiment or recommendation; it is a statistic summary only, and the linked image and replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the attached chart image and replies/thread were not read. No methodology, data source or exact measurement window is stated for the percentages. The $10k+ figures are not Marcus's own revenue and cannot be treated as revenue evidence. Post date (November 19, 2026) appears in the supplied text but cannot be independently verified.
+
+Source: https://x.com/marclou/status/2123382033741472170
+
+
+### Checked source follow-up (2026-11-23)
+
+Marc Lou shared a two-second clip promoting his $100K Hackathon. The visible on-screen text, which I sampled at two frames rather than fully viewing, presents a 30-day challenge: start a new business on November 16 and make the most profit to win $100,000, an iPhone Duo or a MacBook Neo. The frames also show an early-join button priced at $99, a countdown clock and pirate-themed artwork. In the post description, which he wrote rather than spoke, he states that 48 hours in, 20 builders had revenue, spread across 10 countries: seven in the US, five in India, three building mobile apps, three earning from video tools and two from personalized gifts. He does not present this as his own revenue. No intelligible audio was transcribed.
+Coverage: No audio track available; 2 frames sampled at 0s, 1.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the 2.0-second audio; the post description is the only narrative text and is author-written, not spoken. Only two frames were sampled at 0s and 1.5s; OCR is noisy and the video was not watched in full. The $100,000 is a prize, not revenue; the 20-builder revenue claim has no amounts, currency or measurement month. The $99 early-join button price is a display price, not verified revenue. Countdown and dates on screen were not reliably OCR'd and cannot be treated as confirmed facts. No source-backed tactic, failed experiment or detailed framework appears beyond the contest format.
+
+Source: https://x.com/marclou/status/2123432107359744455
+
+
+### Checked source follow-up (2026-11-23)
+
+Marc Lou announced two major updates to his $100K Hackathon, beginning with the disqualification of the top-ranked product. After reviewing the entry, he says the organizers found work had begun before November 16 and that it was a reworked version of an existing product. He states both facts violate the rule that entrants must build a completely new business. The post is truncated at this second point and the other update is not visible in the supplied text. The practical rule implied for hackathon entrants, as stated: the business must be entirely new and work must start on or after the cutoff date. No details are given on the review process, how the violation was detected, or the consequences beyond disqualification.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only embedded post text was supplied; the post is truncated at point 1 and the second update is not visible. Linked articles, media, thread replies and the hackathon rulebook were not read. The $100K figure is a hackathon name/prize label, not disclosed company revenue or MRR. No information on how the violation was detected or any appeal process. November 16 and November 20, 2026 appear in the supplied text, but the shared image and linked content were not checked.
+
+Source: https://x.com/marclou/status/2123758657540370633
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Marc Lou says the project he described as his "#1 of $100k hackathon" has crossed $1,000. The post gives no product name beyond that label, no currency symbol, no revenue metric (for example MRR or total sales), and no measurement period. It also includes an image that was not read, so the figure cannot be tied to ShipFast, DataFast, CodeFast, TrustMRR, MailCheap or another named product. The only stated facts are the hackathon rank and the $1,000 threshold crossed. Treated as a milestone announcement, it supports no conclusion about recurring revenue, timing, or what drove the number.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is brief and may be truncated; linked media and threads were not read. No product name is given beyond the hackathon label. No revenue metric, currency symbol or measurement period is stated. Attached image (pic.twitter.com/8VnzowWi0x) was not viewed. The date shown, November 21, 2026, is explicit on the page but appears future-dated relative to typical crawl dates.
+
+Source: https://x.com/marclou/status/2124039685420814497

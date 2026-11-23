@@ -148,3 +148,27 @@ Max Hirsch, founder and CEO of Maxed AI, describes a health and fitness app that
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Evidence is auto-generated transcript text only; no audio, video frames or dashboard images were watched or verified. The 28-day window dates are not stated, so the measurement period is an approximation. The page title says $13K/month while the transcript says nearly $14,000 in 28 days and $14,000–$15,000/month. Subscriber, download and ad-spend figures are founder-reported and unverified. Transcript is unpunctuated and may contain speech-recognition errors.
 
 Source: https://starterstory.com/stories/i-make-13k-month-from-this-simple-app
+
+
+### Checked source follow-up (2026-11-23)
+
+Max Hirsch urges app developers to set up a retention offer and accompanying message, noting this is now permitted in Apple's App Store Connect (abbreviated ASC in the post). He calls it "free revenue on the table" and suggests prompting an AI agent to configure an App Store retention offer for the app, including a personal note from the developer and a small discount to stay. The post is truncated at that point, so the full instructions, any concrete results, and any caveats are not visible. No numbers, products of his own, or outcomes are stated. The only supported takeaway is the suggested prompt: ask an agent to create a retention offer with a developer note and a modest stay discount; the post does not establish whether this works or produces revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; the remainder of the prompt and any linked media were not read. No revenue figures, dates of results, or product specifics are given; 'free revenue' is rhetorical, not a measured amount. Claim that retention offers are 'now allowed in ASC' is unverified against Apple documentation. Published date (November 22, 2026) appears in the future relative to typical crawl dates; it is reported as shown on the page. Single short promotional post; no evidence of outcomes or failures.
+
+Source: https://x.com/MaxHirsch13/status/2124580361334149620
+
+
+### Checked source follow-up (2026-11-23)
+
+Max Hirsch, posting from his own X account, says he made "every mistake possible" while building his app to 50k downloads and lists four items he says others can avoid: not starting with Claude Code (calling base44 and Lovable "awful"), launching the app free, later switching to freemium, and offering free trials. The post is a bullet list only; it gives no numbers beyond the 50k download milestone, no bundle IDs, no dates for each step, and no evidence of outcomes or causal results. Treat the items as his stated retrospective opinions rather than validated tactics. The post also promises a bookmarkable list, but the supplied text appears truncated, so it may not contain every mistake. Practical takeaway as stated: he recommends using Claude Code from the start and implies avoiding free launch, freemium switch and free trials, with no stated boundaries for when this applies.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied page is an embedded X post only; replies, thread continuation, linked media and articles were not read. Post appears truncated ('offering free trials…'), so the full list of mistakes is unverified. No product name, pricing figures, dates for each mistake, or outcome metrics are given. 50k downloads is a distribution milestone, not revenue, and is not used as a revenue figure. Single-author self-report without independent verification of the claims.
+
+Source: https://x.com/MaxHirsch13/status/2122555064891912242
+
+
+### Checked source follow-up (2026-11-23)
+
+In a post on his own X account, Max Hirsch claims the "CORRECT answers" for generating 15k per month and beyond are: using only Claude Code, building in Swift or Expo, using "Opus 5.5" rather than "Fable 5.2" unless wealthy, hard-paywalling the app, skipping free trials, offering only yearly subscriptions, and offering retainers for high-volume clients. The text is truncated at that last point, and the linked material was not read. The post is a list of prescribed tactics with no reported results, experiments, numbers or rationale behind them, so it does not establish that these methods produced the stated revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it is truncated mid-list. The post is prescriptive and provides no data showing the tactics actually generated $15k/mo. The linked article, media, thread and replies were not read. No rationale, timeline or product details are given for the tactics.
+
+Source: https://x.com/MaxHirsch13/status/2122751981064171798

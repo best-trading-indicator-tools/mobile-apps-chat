@@ -73,3 +73,11 @@ Thomas Petit argues that attribution for Apple Ads (ASA) should credit only user
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; it may be truncated. Linked articles, media, threads and replies were not read. The post states a position but no data, test results or measurement procedure. View-through reasoning is asserted, not demonstrated with figures.
 
 Source: https://x.com/Thomasbcn/status/2120877096256065688
+
+
+### Checked source follow-up (2026-11-23)
+
+Thomas Petit shared a short X post crediting Elena Verna for a list he describes as everyone's growth playbook in eighteen flavors. The visible portion is a satirical sequence of often-contradictory growth moves: raising prices, moving upmarket, running a big launch, hiring a Head of Growth, firing the Head of Growth, adding acquisition channels, then reversing to push tenfold on the best-performing channel. The post is truncated, so only the first portion of the list is visible; the remaining flavors were not read. No tactic, framework, experiment or result of Petit's own is stated, and no Apple Ads or bidding guidance appears. The practical takeaway is limited to awareness of these recurring growth patterns; it does not establish when any option works or that Petit recommends one.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X embedded post text only; the post is truncated and the full eighteen-item list was not read. Linked articles, media, threads and replies were not read. The list's humor is attributed to Elena Verna, not Petit's own analysis or results. No specific tactics, steps, metrics, failed experiments or guidance are stated. No revenue, pricing or Apple Ads figures are present.
+
+Source: https://x.com/Thomasbcn/status/2123566213275988031

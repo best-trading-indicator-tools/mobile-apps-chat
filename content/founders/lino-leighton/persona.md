@@ -141,3 +141,75 @@ Lino posts a marketing suggestion for mobile apps: purchase bot followers for so
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; the full argument and any follow-up are not visible. No metrics, experiment or outcome are provided to support the claim. No product or app name is mentioned in the visible text. Buying followers risks violating platform terms; this is not assessed in the post. Quote is limited to 25 words; the reasoning after the first example was not read.
 
 Source: https://x.com/LinoLeighton/status/2119990136515723703
+
+
+### Checked source follow-up (2026-11-23)
+
+In an original post on his own account, Lino Leighton says his app reached the top 200 in the Health & Fitness niche, describing it as only the beginning and sharing an image link. The post names no store, country, chart type or revenue figure, and the linked media was not inspected. The only usable takeaway is the milestone itself; no ranking method, tactic or product decision is stated, so it does not support any claim about how the placement was achieved or whether it produced revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is short and may be truncated; linked media and thread/replies were not read. No chart, store, country or category specificity given for the top 200 claim, so scope is ambiguous. Ranking is not revenue, downloads or profit and cannot support any monetary figure. No method, tactic, failed experiment or tradeoff is described. Date rests on the post's displayed timestamp.
+
+Source: https://x.com/LinoLeighton/status/2124385417873314020
+
+
+### Checked source follow-up (2026-11-23)
+
+In this post, Lino states that AbMaxx scaled to $50K per month using a single creator, Calvin, and eight ads, and that every ad came from Calvin. Lino says Calvin is now offering to work with other brands and apps, applying the same strategy and content to their audience and niche, and claims Calvin is only taking on two more brands. The post is a short promotional announcement; it gives no measurement month, no breakdown of which ads or spend performed how, and no evidence about ad performance, retention or how applicable the approach is elsewhere. Treat the figure as a claim by the founder and the creator collaboration as reported, not independently verified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; media, the linked URL, replies and threads were not read. No measurement month is stated, so the period is ambiguous and may be a run rate rather than a single month's revenue. Revenue, spend and ad-level performance details are absent; the $50K/month figure is unverified. The claim that all eight ads came from Calvin and the 'two brands' limit are founder statements with no supporting evidence. The link https://t.co/MK07gFhVLY was not opened, so any offer terms and details are unknown.
+
+Source: https://x.com/LinoLeighton/status/2123640798260396260
+
+
+### Checked source follow-up (2026-11-23)
+
+Lino argues that weak paid-ad performance is often a channel-mix problem rather than a creative problem, because paid ads are the only marketing channel. What he says worked best for him was running a clipping campaign with @contentrewards while placing his logo on every creative, so people encountering the paid ads are already familiar with the brand. He presents this as the tactic that helped him, not as a general rule. The post is cut off after 'already familiar,' so the exact mechanism of the clipping campaign, its platform, cost, results and measurement are not shown. Treat the logo-on-every-creative step as a concrete action to test in a multi-channel mix, with results unverified here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is visible; the post is truncated at 'already familiar…'. Linked media/image, thread replies and the @contentrewards account were not read. No campaign metrics, cost, timeline or measurement method are provided. The clipping example is described as what worked for Lino, without supporting data in the post. No revenue figures are stated, so no revenue evidence can be extracted.
+
+Source: https://x.com/LinoLeighton/status/2123929419324490055
+
+
+### Checked source follow-up (2026-11-23)
+
+In a first-party post on his own X account, Lino offers a mobile-app marketing tactic: end Instagram page usernames with “.app.” He says this signals to visitors that the account belongs to an app, strengthens brand recognition, and can improve conversion, arguing people should tie the brand to an actual app. The post is only a short promotional tip; it gives no measured results, no before/after figures, and no test methodology, so the conversion claim is his assertion rather than demonstrated evidence. The embedded image and any replies were not read, and the text is noted as possibly truncated, so additional context may be missing.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was provided; the attached image and linked content were not read. The post may be truncated, so the full argument is unknown. No quantitative results or methodology support the claimed conversion improvement. No information about AbMaxx is given in this post.
+
+Source: https://x.com/LinoLeighton/status/2123194401782685999
+
+
+### Checked source follow-up (2026-11-23)
+
+In an original X post attributed to Lino (@LinoLeighton), the author expresses frustration with an Android project, saying he is giving up on it, and notes that he has more Play Store reviews than revenue. The post provides no review count, revenue figure, currency, measurement period, product name or technical details about the app. It is a brief complaint rather than a breakdown of a failed experiment, so the only supported takeaway is the author's stated dissatisfaction with the mismatch between reviews and monetization; no action, tactic or diagnosis is stated. The visible text may be truncated by X's embed, and any attached image was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is short and may be truncated; no linked media, image card or replies were read. No review count or revenue figure, currency or measurement period is given, so no revenue value can be extracted. The app or product behind the Play Store listing is not named in the visible text, so it cannot be confirmed as AbMaxx. The post is a frustration statement, not a documented experiment, decision or framework.
+
+Source: https://x.com/LinoLeighton/status/2123277646305837364
+
+
+### Checked source follow-up (2026-11-23)
+
+Lino recounts that when he began building apps he considered hand-making App Store screenshots a silly use of time. He says that stance did not hold up: in hindsight he describes his own screenshots as looking terrible, pairing the admission with an attached image. The post is a short reflection on underestimating screenshot presentation quality; it gives no process, metric, revenue figure or comparison of methods, and the attached image was not reviewed. It supports treating store-listing visuals as something worth attention, not any specific tactic for producing them.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the attached image and any thread, replies or linked content were not reviewed. The post contains no specific steps, tools, metrics or before/after data on screenshots. The date November 23, 2026 appears in the supplied text but is unusual relative to typical crawl timing; it was taken as written. No revenue, customer or growth figures are stated, so none can be extracted. The self-criticism is subjective and unquantified.
+
+Source: https://x.com/LinoLeighton/status/2124720403516153856
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short X post, Lino claims Spotify earns $20 billion a year as a "Web2 app" and avoids $3 billion annually by not using App Store subscriptions. He frames "Web2App" as a growing approach, accompanied by a skull emoji and an image. The post presents these figures as assertions without citing sources, breakdowns or methodology, and does not describe how a Web2App billing flow is implemented. No concrete tactic, product example, or outcome from Lino's own app AbMaxx is offered. The claims should be treated as an unverified founder assertion rather than audited financial data about Spotify or a documented playbook for replicating the model.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Spotify's $20B and $3B figures are Lino's unsourced assertions, not audited figures or third-party estimates; no breakdown or methodology given. No explicit metric period or month for the $20B figure, so revenue is not encoded as structured evidence. No concrete tactic, step, or process for building a Web2App is described—only a high-level claim. No evidence about Lino's own app AbMaxx or its revenue appears in the post. Post is short and may be truncated; linked media and image content were not analyzed.
+
+Source: https://x.com/LinoLeighton/status/2124704371430543471
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Lino says he sets up A/B tests, leaves them running and then forgets about them. He frames this as a common experience rather than describing a method, result or fix. The post contains no product details, no testing workflow, no numbers and no stated decision beyond the observation itself, so it does not support claims about how AbMaxx handles experiments or about any outcome of running tests this way.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Single short post with no described process, tooling or results. Only the embedded public post text was available; media, threads, replies and links were not read. No revenue, metrics, dates of experiments or product details appear. The sentiment about forgetting tests is the author's personal observation, not verified data.
+
+Source: https://x.com/LinoLeighton/status/2124639651520495684
+
+
+### Checked source follow-up (2026-11-23)
+
+The AbMaxx Google Play listing is attributed to developer Lino Leighton and describes a three-step flow: the user photographs their abs, the app's AI analyzes them, and it generates a customized routine aimed at weak areas. The listing claims the AI evaluates 1,000 core data points and adapts plans over time. Progress features include visual charts, before-and-after comparisons and gamified milestones, and the page positions the app as a personalized AI abs coach rather than generic workouts. It also notes in-app purchases and recent changes: a faster plan setup screen and clearer yearly pricing on the paywall. Limits: this is marketing copy on a store listing, not verification of the claims; no founder interview, revenue figure, user count beyond the 5K+ downloads badge, or measured outcomes are provided. The page's 'Updated on' date reads Nov 17, 2026, which is implausible and not used as a publication date.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Store listing copy is promotional and states no independently verifiable results or accuracy for the AI analysis. No revenue figures appear on the page; revenue is null. The 'Updated on Nov 17, 2026' date is implausible, so publishedAt is null. Developer account is NEXTGEN LABS LLC with an AppBaller email, so Lino Leighton's direct authorship is inferred from the listed developer name. No audio, video or founder interview content was available; only extracted page text was reviewed. The '1,000 core data points' claim is unsupported marketing language, not a documented technical fact.
+
+Source: https://play.google.com/store/apps/details?id=com.rork.abmaxx

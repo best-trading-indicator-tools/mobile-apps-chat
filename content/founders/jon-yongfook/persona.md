@@ -58,3 +58,43 @@ Jon Yongfook's first-party comparison, published on Bannerbear's own blog with a
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Vendor-authored comparison with a stated Bannerbear disclosure; not independent. Figures checked on 14 November 2026 only; plans and prices noted as subject to change. CraftMyPDF was not run; no CraftMyPDF output shown. No measurement of render speed, quality, reliability or support. 'Not listed' is explicitly not proof a feature is absent. Cost table uses plan prices only, monthly billing, one format per PDF, ignoring template limits and overage. Published month only (November 2026); no exact day given. No revenue, MRR or ARR figures; pricing is customer plan cost, not company revenue.
 
 Source: https://bannerbear.com/blog/bannerbear-vs-craftmypdf
+
+
+### Checked source follow-up (2026-11-23)
+
+Jon Yongfook's post announces Bannerbear Workflows, which he describes as chaining 25+ media tools in any order into reusable workflows callable via API or MCP. The post's stated example: turning a static photo of an empty room into a promo video with added furniture, transitions and voiceover. The sampled clip matches that pattern: empty-room frames labeled BEFORE become furnished AFTER frames, with a listing card reading "24 JUNIPER LANE, WESTBROOK" and "$1,250,000"; a later exterior house shot is labeled DAY then twilight. The 22-second audio is a real-estate listing voiceover (four bedrooms, three bathrooms, 2,850 sq ft, price), not the founder speaking. Practical takeaway: for property marketing, start from an empty-room photo and compose furnishings, text overlays and narration into a short video. Limits: the demo only shows a furnished-room listing example, not a verified end-to-end pipeline run, pricing, latency or failure cases.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2s, 4s, 6s, 7.9s, 9.9s, 11.9s, 13.9s, 15.9s, 17.9s, 19.9s, 21.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The $1,250,000 figure is a fictional listing price spoken in the demo voiceover and shown on-screen, not Bannerbear revenue. Audio is a real-estate listing voiceover, not Jon Yongfook speaking; the post description is the only first-party founder text. Only 12 frames were sampled; the full video was not visually reviewed and OCR is noisy. The demo does not show a full workflow execution, API/MCP invocation, pricing, latency or failure cases. The 25+ tool count and workflow ordering claims come from the post description, unverified in the clip. "DAY" label is visible in frame OCR but the twilight counterpart label was cut off.
+
+Source: https://x.com/yongfook/status/2122569466328559988
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Bannerbear founder Jon Yongfook says the product has expanded beyond auto-generated images to captions, animations, joining video clips and splitting large clips into highlight segments. He states a future intention, not a completed move: building smaller, cheaper, niche standalone tools that run on Bannerbear's core API. The post is a product update and stated plan only; it gives no pricing, timelines, revenue, adoption numbers or results from these features, and the linked material was not read. Practical takeaway: the stated pattern is to extend one core API into adjacent media capabilities, then consider spinning out narrow, lower-cost tools on that same API — useful as a positioning signal, not as validated evidence that the niche-tool strategy works.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post is short and may be truncated. No dates, pricing, adoption, revenue or results for the new features or planned niche tools are given. The date shown (November 17, 2026) is as rendered in the supplied text and was not independently verified.
+
+Source: https://x.com/yongfook/status/2122571073468453276
+
+
+### Checked source follow-up (2026-11-23)
+
+Jon Yongfook, posting on his own X account, advises indie founders whose growth has flattened at $50k MRR to prepare for a different model: ten smaller bets, each at $5k MRR. The post states the suggested target amounts and the flat-growth condition but gives no explanation, timeframe, portfolio details or evidence that he has tried this himself. It should be read as a stated recommendation, not a documented result; the $50k and $5k figures describe scenarios in the advice, not reported Bannerbear revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked articles, media, threads and replies were not read. The post is brief advice with no supporting data, steps or personal results. The $50k and $5k MRR figures are scenario amounts, not verified company revenue. No independent measurement month is stated for the MRR figure; the period derives from the post date. No tradeoffs, timeframe or failure conditions are discussed.
+
+Source: https://x.com/yongfook/status/2123610211722371513
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Jon Yongfook responds to what he describes as AI-generated replies to his post that raise the concern of running ten support inboxes for ten companies. He says AI does not grasp that overflowing support inboxes are a desirable problem. In his framing, the difficult part is getting anyone to care in the first place, while answering support is the easy part. The post offers an opinion and prioritization stance rather than a tested tactic, process or measurement; it contains no product details, revenue figures, experiments or steps to implement.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; linked articles, media, threads and replies were not read. The post may be truncated and provides no supporting data, examples or process. The reference to '10 companies' comes from replies he paraphrases; those replies were not read. No revenue, date-of-founding, experiment or metric evidence is present. The post is an opinion reacting to AI-generated comments; it does not demonstrate outcomes.
+
+Source: https://x.com/yongfook/status/2124411309165072599
+
+
+### Checked source follow-up (2026-11-23)
+
+Tutorial authored by Josephine Loo on Bannerbear's own blog describing a workflow that turns a listicle article into an 18-second vertical video. It splits visuals from AI: Bannerbear animation templates render each scene, while an MCP-connected AI agent reads the article, picks five places, writes a headline and narration lines. Each scene runs four chained steps — animation render, voiceover generation, audio replacement, then subtitle transcription and burn-in — before a final join step. The author notes per-scene narration and subtitles are generated before joining so captions stay inside their own scene; a single whole-script voiceover could bleed into the previous photo. Suggested captions use three words per segment, Oswald font, thin black outline. The author recommends only articles and photos you own or have permission to use, crediting other authors. The same workflow can run via API for CMS auto-render or batch archives; extensions include logos, ducked background music and multilingual lines.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page is authored by Josephine Loo, not Jon Yongfook; it is first-party Bannerbear content but not founder writing. Only extracted public page text was reviewed; embedded demo videos were not watched. The published date 'November 2026' is unusually forward-dated relative to related articles; treat with caution. No revenue, pricing or business-outcome figures are stated. Tutorial reflects the author's described setup; no measured performance results are reported.
+
+Source: https://bannerbear.com/blog/how-to-repurpose-blog-posts-into-tiktoks-reels-and-shorts-automatically-with-ai-and-bannerbear

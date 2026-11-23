@@ -248,3 +248,19 @@ Pieter Levels posted a 66-second silent screen video demoing an SSH-accessible t
 Coverage: No audio track available; 12 frames sampled at 0s, 6s, 12s, 17.9s, 23.9s, 29.9s, 35.9s, 41.9s, 47.8s, 53.8s, 59.8s, 65.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed; all content comes from post description and OCR, which may err. Only 12 frames were sampled at fixed intervals; this is not a complete visual review. Speaker identity rests on the @levelsio uploader and post text, not on diarized audio. No revenue figures appear anywhere in the supplied evidence. The About-screen claims are self-reported and unverified beyond the visible text.
 
 Source: https://x.com/levelsio/status/2119410219436642480
+
+
+### Checked source follow-up (2026-11-23)
+
+Pieter Levels publishes, as a follow-through on an earlier promise, a public "𝕏 SPAMMERS LIST" of 3,728 X accounts he says continually post bot-written AI replies to farm engagement. The post states that 498 of those accounts had already been suspended by X. The visible text frames the list as something he blocked accounts over, with a partial link likely leading to the full list. The post does not describe how spam accounts were identified, what criteria or review process applied, how long the collection took, or whether the list will be updated. Only the public post text was available; any linked list, thread, media and replies were not read, so the per-account evidence behind the counts cannot be verified here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Official X public embedded post only; text may be truncated. Linked list, thread, media and replies were not read. Video/media inaccessible, so no frames or transcript were reviewed. Method for identifying the 3,728 accounts is not stated. The 498-suspension figure is self-reported and unverified. No update or maintenance plan for the list is described.
+
+Source: https://x.com/levelsio/status/2123388955143893122
+
+
+### Checked source follow-up (2026-11-23)
+
+In a post on his own X account, Pieter Levels shares a prompt meant to be pasted into an AI browser agent such as Grok Bot, Dot or Duet. The prompt tells the agent he is logged in to X in that browser and instructs it to block every X account on a linked list. The agent is told to download the file, described as plain text with one X username per line (the post text is truncated, so the list size and remaining steps are unknown). The practical action is to drive mass account blocking by pointing a logged-in browser agent at a username list rather than blocking accounts by hand. Limits: only the embedded post text was read — the linked file, media and replies were not, and no list size, rate limits, outcomes or success claims are verifiable here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official embedded X post text was read; it is truncated, so the full prompt and list size are unknown. Linked files, media, threads and replies were not read. Video/media content was inaccessible; no frames or transcripts were reviewed. No revenue or financial figures appear in the post. No outcome, success claim or failure report is stated, so effectiveness cannot be verified.
+
+Source: https://x.com/levelsio/status/2123389610713616557

@@ -139,6 +139,24 @@
         "retention"
       ],
       "publishedAt": "2026-09-17"
+    },
+    {
+      "id": "fc3f9b74f799a020",
+      "url": "https://x.com/FitbodApp/status/2124234410614513879",
+      "title": "Fitbod post on lift-level progress patterns across 14K lifters",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Official Fitbod account post sharing aggregate patterns from 14,000 Fitbod lifters on dumbbell bench. Paraphrased claims: 60% switched between the two (variants implied but not named), leg press progress came 91% from adding weight, and front plate raises came 74% from adding reps. The account concludes progress drivers depend on the lift rather than the lifter. No stated technical facts about measurement method, though the post frames these as observed shares of progress. Practical takeaway as stated: program progression by exercise rather than applying one progression style to everyone. This is company messaging attributed to the app's account, not identified as Jesse Venticinque's own words.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded post text only; linked media, threads and replies not read. Speaker is the Fitbod company account; no evidence Jesse Venticinque authored or said this. Percentages are unverified beyond the post; methodology and denominator per lift are not disclosed. Dumbbell bench figures reference an unlabeled switch between variants. Published date is unusually future-dated; treated as stated on page.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-21",
+      "topics": [
+        "progressive overload",
+        "exercise-specific programming",
+        "dumbbell bench",
+        "leg press",
+        "front plate raises",
+        "Fitbod data"
+      ]
     }
   ]
 }

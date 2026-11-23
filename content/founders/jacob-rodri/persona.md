@@ -131,3 +131,51 @@ In a 15-second post from Jacob Rodri, he shares a screen recording of the AppKit
 Coverage: Full audio automatically transcribed; 8 frames sampled at 0s, 2.1s, 4.3s, 6.4s, 8.6s, 10.7s, 12.8s, 15s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; no spoken commentary from Rodri is available. The $2M figure appears in AppKittie's UI for a third-party Bible app (attributed to Gabriel Jacobson), not Rodri's own revenue and with no measurement month. The post's $2M MRR label and the card's 'REVENUE $2M' cannot be reconciled to an explicit monthly metric; excluded as unverifiable third-party estimate. OCR of frames is imperfect; figures and labels were confirmed only against supplied frames, not a full video viewing. No methodology or conversion data is provided for the inference that the onboarding converts incredibly well. Timestamps and pricing (Starting Sep 8, 2026) come from on-screen text that may contain OCR errors.
 
 Source: https://x.com/jacobrodri_/status/2115415059732353361
+
+
+### Checked source follow-up (2026-11-23)
+
+Jacob Rodri posted a short X update stating that Turkish app studios have 40 apps and $50M ARR and just raised $75M. He framed it as Turkish app studios "making history once again" and attached a media image. The post does not name the studios, identify which company the 40 apps or $50M ARR belong to, say whether the $50M is annualized or actual annual revenue, or give a measurement period. No strategy, tactic, decision, failed experiment or operating detail is provided beyond this headline claim and promotion, so the post offers no actionable method. Any figure must be treated as an unattributed headline claim about third-party studios, not a verified metric for Rodri's own products.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the attached image, links, thread and replies were not read. The post does not identify the company or companies behind the 40 apps, $50M ARR or $75M raise. No measurement month or period for the $50M ARR is stated. The $50M ARR is a headline claim about third-party studios, not verified revenue for Jacob Rodri or AppKittie. No tactics, steps, failed experiments or tradeoffs are described.
+
+Source: https://x.com/jacobrodri_/status/2123828913839464954
+
+
+### Checked source follow-up (2026-11-23)
+
+In an official X post attributed to Jacob Rodri (@jacobrodri_), he states he has just invested $30,000 in a new physical business, with $20,000 of that spent on a single pictured box. He gives the goal as building a business that AI can't replace. The post contains no discussion of the business's name, product, category, location or economics, and no evidence of revenue or financial return. The investment figure is capital deployed, not a sale or earnings result; the AppKittie and calorie-tracker app products are not mentioned. The text was read only as the official embedded post and may be truncated; linked media, articles and replies were not reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Investment is capital deployed, not revenue or profit. Business identity, category and location are not disclosed. The post is brief and may be truncated; media and replies were not read. No outcome, launch status or return on the investment is stated. No connection to AppKittie or the calorie-tracker app is made.
+
+Source: https://x.com/jacobrodri_/status/2124543191512928388
+
+
+### Checked source follow-up (2026-11-23)
+
+Jacob Rodri describes finding an app category with what he calls one of the best revenue-to-download ratios he has seen. He states an intent, not a result: he believes he can build one in under three hours, aims to launch by the following week at the latest, and plans to run Meta ads. He sets an initial target of $1K MRR. The post names no product, gives no technical details, download figures or revenue history, and does not report that a build, launch or ad campaign actually occurred. A linked image was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked image/media was not read. The post states a $1K MRR goal, not achieved revenue, so no revenue figure is recorded. No product name, niche details, technical steps, costs or metrics are disclosed. Build-time claim (under 3 hours) and launch timing are intentions, not verified outcomes. Threads, replies and linked articles were not read; coverage may be truncated.
+
+Source: https://x.com/jacobrodri_/status/2122773895447187874
+
+
+### Checked source follow-up (2026-11-23)
+
+Jacob Rodri posted a short 15.8-second clip whose description frames it as pairing a strong app idea with a strong hook, claiming 11M views. The clip has no intelligible transcribed speech; the only authored text is the description. Sampled frames show a phone screen for TripBFF, a map-based group/travel app, with a location list in Paris and a group titled "throw baguettes at my ex" with 15 members, followed by a group chat screen. The overlay text "paris girls are you OKAY???" appears across frames. These are visual examples shown in the post, not verified user numbers or outcomes. The 11M figure is self-reported engagement for this post, not revenue, downloads or proof of product traction; it also cannot establish a repeatable tactic without spoken explanation.
+Coverage: Full audio automatically transcribed; 8 frames sampled at 0s, 2.2s, 4.4s, 6.6s, 8.8s, 11s, 13.1s, 15.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed, so the uploader's reasoning or instructions are unavailable. The 11M views is a self-reported post metric, not product revenue, downloads or validated cause. Only 8 frames were sampled; the full video and on-screen interactions were not reviewed. TripBFF appears as an example app in the clip; the relationship to Jacob Rodri's own products is unclear. OCR texts such as group titles and chat messages were not independently verified beyond supplied frames. Post description is not spoken audio and cannot establish spoken claims.
+
+Source: https://x.com/jacobrodri_/status/2123869191069667392
+
+
+### Checked source follow-up (2026-11-23)
+
+Jacob Rodri posts a short clip showing the onboarding flow of PushClock, an alarm app that requires the user to complete 15 squats before the alarm switches off. Sampled frames show the alarm screen with a "Start Squats" button, a camera view with a counted squat overlay (progresses 0/15, 3/15, 7/15, 8/15, 13/15, 14/15), and a completion screen with a check and confetti stating the alarm was turned off after 15 reps in 15 seconds. No intelligible speech was transcribed. In his own post text, Rodri argues that an app which communicates its value within the first five seconds has effectively won, and claims alarm apps reach $100k MRR easily. That figure is a general assertion not tied to a named app, period or verified data, so it cannot be treated as established revenue. The clip is an example he shared, not proof of his own app's results.
+Coverage: Full audio automatically transcribed; 10 frames sampled at 0s, 2s, 4s, 6s, 8s, 10s, 12s, 14s, 16s, 18s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; no founder commentary in audio can be evidenced. Speaker attribution rests on the uploader account and post caption; identity of any person shown or heard on camera is not confirmed. Only 10 frames were sampled from an 18.5-second video; OCR text was garbled in most frames and may contain errors. The $100k MRR remark is scoped to unnamed "alarm apps" with no period or source. PushClock appears on screen; it is not listed among the person's known products and ownership is not established. No A/B test, retention, download or conversion data supports the "first 5 seconds" claim. Post date 2026-11-18 comes from supplied metadata; it is not independently verifiable here.
+
+Source: https://x.com/jacobrodri_/status/2123154134585278570
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post attributed to Jacob Rodri (@jacobrodri_), he tells readers to study how 50 apps have gone viral on TikTok and asserts that doing so makes financial success a near certainty. The post includes a linked media card (pic.twitter.com/QH0wCUGJWM), but its contents and any app list were not read. The post itself names no specific apps, methods, metrics, revenue figures, failed experiments or step-by-step process; it offers only the general instruction to analyze viral apps on TikTok. No causal mechanism or timeframe is stated, and no evidence is given that studying these apps led to earnings. This is promotional framing rather than a documented tactic, so the only source-backed action is to review the referenced set of viral apps, with the limitation that the set, selection criteria and outcomes are unverified. The page was supplied as official X public embedded post text and may be truncated; links, media, threads and replies were not reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is very short and may be truncated; linked media and thread replies were not read. The referenced 50 apps are not named, so the list and selection criteria cannot be verified. No tactics, revenue figures, timeframe or outcome evidence are provided. Earnings claim is promotional and unsupported by data in the post. No author republication or fuller primary transcript was available.
+
+Source: https://x.com/jacobrodri_/status/2124201224627212619

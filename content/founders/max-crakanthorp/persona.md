@@ -88,3 +88,43 @@ In a post on his own X account, Max Crakanthorp argues that a business's usual G
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was captured; it is visibly truncated. The linked image and any thread replies or linked articles were not read. The '90+%' miss figure has no stated method, sample or source. No specific tactics, account structure or results are visible in the captured text. Revenue is not discussed; no revenue figure can be extracted.
 
 Source: https://x.com/lifemaximised/status/2119537034121642028
+
+
+### Checked source follow-up (2026-11-23)
+
+Max Crakanthorp published a short teaser on X for what he calls his "Claude system for building BFCM Google Ads." He says every prompt for that system appears in a separate linked post and attaches an image, but neither the linked post nor the image contents were available in this coverage. The visible text therefore establishes only that he built or uses an AI-assisted workflow for Black Friday/Cyber Monday Google Ads and points readers to the prompts; it does not show the actual prompts, the workflow steps, any test results, spend figures or performance outcomes. No specifics on setup, model configuration or when the method works are given in the captured text, and the BFCM relevance is tied to the seasonal shopping period rather than any stated result. Treat this as a pointer to unpreserved material rather than actionable evidence about his Google Ads process.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked post with the prompts and the attached image were not read. No campaign structure, prompt content, test results or performance data are visible. Threads and replies were not read, so any context in conversation is missing. The post is a teaser, so no decisions, failed experiments or tradeoffs can be attributed from it.
+
+Source: https://x.com/lifemaximised/status/2122480586749083889
+
+
+### Checked source follow-up (2026-11-23)
+
+Max Crakanthorp published a short post on his own X account offering a preview of Google and Meta audit prompts he says he created after auditing more than 1,000 Google Ads accounts. He invites readers to copy the prompts into a Claude Project. The visible post contains only the teaser text plus a link and an image card; the actual prompts, the image contents and any linked material were not available, so the specific questions, structure or methodology behind the audit cannot be described from this source. The only concrete guidance is the claimed starting point of extensive account-audit experience as the basis for the prompts, with no stated limits on when or how they should be used.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the image card, link destination, thread and replies were not read. The actual audit prompts are not included, so their content and method cannot be verified. The 1,000+ audits figure is the author's self-reported claim and is not independently verified. No date context beyond the post timestamp; no revenue or performance data is present.
+
+Source: https://x.com/lifemaximised/status/2122857349232968171
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short autobiographical X post written in greentext style, Max describes being 18, studying biomedical science full time toward becoming a doctor, socializing with university friends Thursday through Saturday, doing 5am runs, and running small dropshipping stores during lectures. The visible text is truncated mid-list by an image embed, so any later points are unknown. It contains no Google Ads tactics, no results, and no revenue figure; the dropshipping stores are described only as "little." The only supported takeaway is that he was operating small e-commerce stores alongside full-time study early on—the post gives no method, metrics or decision to act on, and the attached media was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded public post text was available; it is truncated at the image embed. Attached image/media and any thread or replies were not read. No Google Ads tactics, metrics, outcomes or revenue figures appear in the visible text. Post date (November 18, 2026) is taken from the supplied page metadata. No evidence confirms results of the dropshipping stores beyond the descriptor 'little'.
+
+Source: https://x.com/lifemaximised/status/2123125250665976197
+
+
+### Checked source follow-up (2026-11-23)
+
+Max Crakanthorp of Kraken Digital published a short promotional post urging readers to skip "2h+ of NETFLIX" and instead spend 41 minutes watching a video where he shares what he calls "MALICIOUS sauce" on preparing for or crushing Q4 Google Ads. The post is essentially a teaser: it does not contain the tactics themselves, any step-by-step framework, examples, failed experiments, tradeoffs or results. The only practical signal is the stated positioning — a compressed 41-minute format aimed at Q4 Google Ads planning rather than long-form content. Viewers would need the linked video (unread here) for the actual methods, so no action can be verified from this text alone. No revenue, client results or performance claims are made.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; the linked video and media were not watched. No tactics, frameworks, examples or results appear in the post text. Post is purely promotional; no decision or action can be sourced from it. No revenue or performance figures stated. Threads, replies and linked articles unread.
+
+Source: https://x.com/lifemaximised/status/2123251365501976745
+
+
+### Checked source follow-up (2026-11-23)
+
+Q&A interview with Max Crakanthorp, founder of Kraken Digital, published under his name on LinkedIn. He says he runs Google Ads for ecommerce brands, helping them create and scale a new profitable traffic source, and attributes his interest in the platform to its scientific, logical nature matching his science degree. He lists Google Ads, Slack, Monday, Notion, Google Calendar and Loom as tools. His stated 2025 goal is scaling his agency to more than $100k per month. On tactics, he recommends picking one thing and sticking to it, warning that chasing shiny objects leads nowhere. He calls remaining disciplined despite no visible progress his hardest challenge, and cites not starting sooner as his biggest mistake. He credits Charlie Morgan's EasyGrow course with accelerating him early on.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Revenue only appears as a personal 2025 goal, not achieved output. No publication date is shown on the page. No audio or video was watched; only page text was extracted. Answers are brief and lack concrete campaign tactics or metrics. Questioner's name appears in the URL but authorship/editorial process is unclear.
+
+Source: https://linkedin.com/pulse/interview-max-founder-kraken-digital-services-omar-reyes-hvqte

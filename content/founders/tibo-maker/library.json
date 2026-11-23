@@ -2149,6 +2149,112 @@
         "bankruptcy",
         "failed startup"
       ]
+    },
+    {
+      "id": "524e1932fdded83e",
+      "url": "https://x.com/tibo_maker/status/2122346185671184472",
+      "title": "Tibo (@tibo_maker) on X: Bazzly waitlist closed due to growth",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Tibo says access to Bazzly is closed again and that people must join a waitlist; he frames the closure as a response to what he calls insane growth and says he hopes to reopen access soon. No numbers, metrics, timeline, pricing, mechanism or customer detail are given. The post is a status update, not an explanation of tactics or a documented experiment, so it supports only the fact of a deliberate access restriction tied to demand, with explicit acknowledgment that reopening timing is uncertain and nothing on how the waitlist or capacity limits work.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media and replies were not read. No quantitative growth, usage, revenue or pricing data is stated. No explicit reopening date or criteria are given. Date is taken as shown in the supplied post text; timezone not specified.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-16",
+      "topics": [
+        "Bazzly",
+        "waitlist",
+        "product access",
+        "growth",
+        "capacity limits"
+      ]
+    },
+    {
+      "id": "2337c981d92cae5d",
+      "url": "https://x.com/tibo_maker/status/2123411710640013412",
+      "title": "Tibo rebuts criticism that Outrank will harm SEO, citing his own heavy use and results after a spam update",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tibo Maker, posting on his own X account, pushes back on critics who say his tool Outrank will damage SEO. He states he uses Outrank extensively himself, calls it a big win following the last spam update, says it genuinely helps, and notes an additional large boost in AI visibility. The post is short and promotional in tone: it offers no metrics, tactics, mechanics, or details about what the spam update changed or how SEO performance was measured. A linked image was not available to read, so any charts or data shown there are unverified. The claim rests only on the author's own assertion about his product, not on independently reported results, and no revenue or business figures are given.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Very short promotional post with no metrics, methodology or dates for the cited spam update. Linked image/media was not read, so any on-screen data is unverified. Claims are the founder's own assertions about his product, not independent evidence. Thread and replies were not read, so context and counterarguments are missing. No revenue or business figures are provided.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-19",
+      "topics": [
+        "Outrank",
+        "SEO",
+        "AI visibility",
+        "spam update",
+        "self-promotion"
+      ]
+    },
+    {
+      "id": "ccc958add4fe3583",
+      "url": "https://x.com/tibo_maker/status/2123725557460324812",
+      "title": "Tibo: SEO working “insanely well” for his products again, via listicle buying, AI visibility tracking and long-tail/AI questions",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tibo says that over roughly the previous two months SEO began working very well again across his products, including reversing a downward trend. He attributes it mainly to four actions: identifying listicles to buy, monitoring how products appear in AI answers, finding long-tail keywords, and collecting questions people pose to AI. The post is a short list rather than a walkthrough, so it names the tactics without giving concrete steps, tools, budgets or per-product results. The only stated outcome is the reversal of a downtrend; no figures are provided. Practical takeaway: when organic traffic declines, he suggests testing these four channels, with the caveat that this is his own anecdotal account covering two months and that replies, media and any linked material were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: X post text only, possibly truncated; replies, thread context, media and linked articles were not read. No metrics, time-series data or per-product breakdown supports the claimed SEO improvement. Specifics of each tactic (sources for listicles, how AI visibility or AI questions are monitored, keyword tools) are absent. No product mappings, so which of his apps benefited is unclear. Claim covers only roughly two months, so durability and long-term effect are unverified. The post ends mid-sentence, hinting at further context that was not captured.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "SEO",
+        "AI visibility",
+        "long-tail keywords",
+        "listicle buying",
+        "AI question research",
+        "product growth"
+      ]
+    },
+    {
+      "id": "708444f1c04be74b",
+      "url": "https://x.com/tibo_maker/status/2124154815110402444",
+      "title": "Tibo: Squad agents manage his Gmail inbox, flagging important mail and follow-ups",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tibo Maker states that agents built into his product Squad have taken over his Gmail inbox. According to his post, they handle long email conversations, ping him when something important comes up, and follow up on messages he would otherwise forget. He frames this as feeling like AGI. The post contains no figures, benchmarks, setup details, or independent verification, and it is his own reported experience rather than a measured outcome. Practical takeaway for someone considering an email-agent setup: route routine long threads to an automated agent and reserve human attention for flagged important items and scheduled follow-ups. The exact configuration and reliability of these agents are not described, so results may not transfer to other inboxes.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; any linked media or threads were not read. No quantitative data, benchmarks, or setup specifics are given. The claim is a self-report about the poster's own inbox. The date shown is November 21, 2026, from the embedded post metadata.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-21",
+      "topics": [
+        "email agents",
+        "inbox management",
+        "AI follow-ups",
+        "Squad",
+        "automation"
+      ]
+    },
+    {
+      "id": "61354b5fd011df1b",
+      "url": "https://x.com/tibo_maker/status/2122638477707657500",
+      "title": "Tibo: SuperX's highest value is its browser extension for desktop X users",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In his own X post, Tibo Maker argues that the most valuable part of his product SuperX is its browser extension. For people who use X on desktop, he says there is no reason not to use it, because it lets users quickly pull top value from any account and surface that account's best content. He frames the resulting speed as \"literally superpowers.\" The post is a short promotional endorsement of the extension rather than a walkthrough: it states no specific workflow steps, metrics, failed experiments or limitations, and the attached media and any linked material were not read. The practical claim is that the extension is the feature to try first if you browse X on desktop; the post offers no measured evidence for the speed or value it asserts.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Transcription provider failed or timed out; reservation retained; no automatic paid retry; only the post text was read. Limits: Only the embedded post text was read; the attached image/video and any linked material were not. Post is brief and promotional; no tactics, steps, metrics or examples are given. No measured evidence supports the claimed speed or value of the extension. Transcription of attached media failed, so its content is unknown. No revenue, pricing or user figures are stated.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "SuperX",
+        "browser extension",
+        "X/Twitter desktop",
+        "content discovery",
+        "product positioning"
+      ]
+    },
+    {
+      "id": "aecb5beb50cfe63f",
+      "url": "https://tmaker.io/blog/life-update",
+      "title": "Life update | Tibo Maker",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo Maker's own newsletter-style life update covers product and channel shifts rather than metrics. Bazzly left its waitlist so anyone can market on Reddit. Revid.ai resumed growth after what he calls a long flat stretch. UGC and X are outperforming ads for him, and he is redirecting time there; he links out to a UGC setup write-up. Outrank now hosts blogs free up to 10,000 visits per month, a change he expects to hurt Feather, since many Feather users originated from Outrank. He is building a sales team for Squad.so and Outrank for the first time and asks readers for advice. He also notes personal concern about French elections and taxes. No revenue figures, periods or measurement methods are given.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No revenue, MRR/ARR or other financial figures appear on the page. 'growing again after a long flat stretch' is qualitative with no amounts or period. The linked UGC setup write-up was not fetched, so its tactics are unavailable. Feather impact is described only as an expectation, not a measured result. Sales team effort is in progress; no outcomes or process details are given. Page text was extracted; no audio or video content was watched.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-05",
+      "topics": [
+        "Bazzly waitlist launch",
+        "Revid.ai growth",
+        "UGC and X channels",
+        "ads underperforming",
+        "Outrank free blog hosting",
+        "Feather product overlap",
+        "sales team building",
+        "France relocation concerns"
+      ]
     }
   ]
 }

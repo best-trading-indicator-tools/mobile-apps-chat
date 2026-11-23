@@ -180,3 +180,43 @@ In this X post, Oliver Brocato lays out Bustem's stated ARR trajectory: $7k ARR 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; linked articles, media and replies were not read, and the post appears truncated. The January 2027 figure ($10M ARR) is stated in a November 2026 post as forward-looking and was not yet achieved at publication. No methodology, customer counts or verification of the ARR figures is provided. The $20M figure is an explicit target, not reported revenue. Garage-to-NYC-hiring narrative is promotional framing without concrete actions.
 
 Source: https://x.com/oliverbrocato/status/2119173294301884808
+
+
+### Checked source follow-up (2026-11-23)
+
+In this post the author, posting as oliverb, presents a year-by-year revenue trajectory: zero to $200k per month in 2025, $200k to $750k per month in 2026, and an aspirational $750k to $1.5m per month for 2027. He also says the linked product is scaling to a stated $20m ARR while fully bootstrapped, though the product name is not spelled out in the visible post text and the link was not followed. He closes by saying he is recruiting founding engineers, enterprise sales reps and a content lead in New York. The figures are self-reported projections and progress markers, not verified financials; only the post text was read, with no access to linked material, media or threads.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked article, media and replies were not accessed. No measurement month is given, only year labels such as 2025 and 2026. The product behind the revenue figures is not named in the visible text. The 2027 figure is explicitly unfulfilled (a projection). The $20m ARR claim is self-reported and unverified. Post date of November 20, 2026 appears in the text; whether it reflects the current date could not be confirmed.
+
+Source: https://x.com/oliverbrocato/status/2123582347996172763
+
+
+### Checked source follow-up (2026-11-23)
+
+Oliver Brocato posted a hiring call for a bootstrapped business that reportedly grew from zero to $8m ARR in under two years. He listed open roles across engineering, BDR, AE, operations, and videographer/editor work, and required candidates to be based in NYC, directing applicants to email loren@bustem.co. The post states no product name beyond the contact address and offers no detail on the growth path, hiring process, compensation or role requirements. The $8m ARR figure is an unattributed claim in the post itself and is not broken down by month, product or measurement method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Transcription provider failed or timed out; reservation retained; no automatic paid retry; only the post text was read. Limits: Only the embedded post text was available; linked media, threads and replies were not read. Video transcription failed, so any video content is unknown. The $8m ARR figure lacks a measurement month, product attribution, currency specification and method, so no revenue record was extracted. The business is not explicitly named beyond the bustem.co email domain. No detail on the growth strategy, hiring process or role requirements.
+
+Source: https://x.com/oliverbrocato/status/2123617868705071160
+
+
+### Checked source follow-up (2026-11-23)
+
+In a first-party X post, Oliver Brocato lists goals for 2027: cutting body fat to 12%, lifting five times weekly with new personal records, growing Bustem from a pace of $8M to $20M ARR, and a content funnel producing more than 50 booked calls monthly. The $8M and $20M figures are forward-looking targets, not realized or measured revenue; no period, currency or methodology is stated. The post offers no tactics, funnel mechanics, failed experiments or reasoning behind the targets, so only the stated goals can be attributed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The $8M and $20M ARR figures are aspirational 2027 goals, not measured revenue; no period, currency or methodology is stated. The post does not specify how the content funnel works, what channels it uses or how booked calls are measured. Embedded post text only; linked articles, media, threads and replies were not read. No explanation of how Bustem plans to move from $8M to $20M ARR is given.
+
+Source: https://x.com/oliverbrocato/status/2122494679841468784
+
+
+### Checked source follow-up (2026-11-23)
+
+In this first-party X post, Oliver Brocato frames an irony around Bustem: he says the company removes counterfeits for 180 enterprise brands, and that shortly after he posted an $8M ARR milestone, roughly ten indie hackers launched copycat clones. He contrasts their claimed $2k MRR with his company's scale and dismisses them as 'ants,' saying he is not losing sleep. The post is only an excerpt — it ends mid-sentence — so the full reasoning and any follow-up are not visible. Nothing about the technical method, sales motion or how Bustem protects brands is stated. Useful takeaway limited to the observation he makes: he treats publicly announcing a revenue milestone as something that invited fast imitation, an example shared as his own experience rather than a tested tactic. No process, decision framework or measured outcome is described; treat the revenue figure as self-reported and unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated ('keep…'), so full argument and any reply context are unread. Revenue figure is self-reported with no measurement month or period stated. No linked article, media or thread was read; claims about clones and 180 brands are unverified. The 10-clone count and $2k MRR references are the author's characterizations, not audited data.
+
+Source: https://x.com/oliverbrocato/status/2124669007450214648
+
+
+### Checked source follow-up (2026-11-23)
+
+In a first-person schedule post, Oliver Brocato outlines a workday at what he calls an "$8m b2b ecom sass" in New York: an hour of heavy lifting via the Ladder app, then frying four eggs on the office electric stove while clearing Slack fires, followed by recruiting, sales pipeline reviews and founder meetings through the afternoon. The post is widely spaced out with timestamps. It reports no measurement month or metric basis for the $8M figure, does not name the product, and the coverage notes the text may be truncated after 6:00pm, so the schedule and the revenue characterization cannot be verified beyond the embedded excerpt.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; it may be truncated after the 6:00pm line. No linked media, thread or article was read. $8M has no stated metric or measurement month and no product name is given. The post is a lifestyle/schedule summary, not a detailed operational case study. The quoted revenue framing may blend sales or valuation concepts; not verified. No explicit decisions, failed experiments or frameworks are described.
+
+Source: https://x.com/oliverbrocato/status/2122435037148873133

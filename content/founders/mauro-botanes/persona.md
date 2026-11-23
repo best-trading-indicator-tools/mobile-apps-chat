@@ -68,3 +68,35 @@ Mauro Botanes says he tried T3 for a few days and that his entire organization h
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X text was available; media, linked articles, threads and replies were not read. The post text is truncated mid-sentence, so the claimed benefits are incomplete. No specific costs, metrics or implementation steps are given. No revenue or business figures appear; nothing supports a revenue estimate. Publication date (November 5, 2026) is taken from the embed and not independently verified.
 
 Source: https://x.com/Mauro_Botanes/status/2118464289887404499
+
+
+### Checked source follow-up (2026-11-23)
+
+Mauro Botanes published a short post on X saying “Spain isn’t enough” and claiming “#1 in Italy,” attaching an image that was not available in the supplied text. The post does not name Symmetry or any other product, does not specify what ranking or metric “#1” refers to, and gives no dates, figures, or method. It is first-party authorship evidence for the claim being made publicly, but not proof that the claim is true or that it relates to the fitness app.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The text does not identify which product or app the “#1 in Italy” claim refers to. The meaning and basis of “#1” (store rank, category, downloads, revenue, or other) are not stated. The attached image was not read, so any on-screen details are unverified. No dates or numbers beyond the post date appear; the claim's timing and duration are unknown. The post is a claim by the author, not independently verified evidence.
+
+Source: https://x.com/Mauro_Botanes/status/2123839714658841078
+
+
+### Checked source follow-up (2026-11-23)
+
+Mauro Botanes says his team faced the same problem and chose to self-host the open-source product analytics tool PostHog, calling it the easiest money they ever saved. His stated reasons are control and customization: they can build it their way and everything works better for them. He adds that startup grant credits make the setup not just cheaper but effectively free for them. The post gives no implementation steps, migration details, hosting costs, engineering time or measured savings, and the linked article and media were not read, so the claimed benefit is his own assertion rather than a quantified result. Practical takeaway: for a team with startup credits and engineering capacity, self-hosting open-source analytics is a cost option worth evaluating — but verify total setup and maintenance effort before relying on the savings claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked article and any media or thread replies were not read. No numeric revenue, cost, or savings figures are given, so no revenue entry can be supported. The savings and 'totally free' claims are the author's own assertions without supporting figures or methodology. No details on migration effort, hosting infrastructure, maintenance burden, or data volume. The app context (Symmetry) is inferred from the identity record; the post does not name a product.
+
+Source: https://x.com/Mauro_Botanes/status/2122902833955848368
+
+
+### Checked source follow-up (2026-11-23)
+
+Mauro Botanes, co-founder of the Symmetry fitness app, posted a first-person account of being selected as presidente de mesa for Spain's November 29 elections while he was traveling in Bali. The civic duty requires attendance, which created a schedule conflict; he frames the post as a short story about how AI helped him work through the Spanish bureaucracy. The visible embedded text is truncated mid-sentence, so the specific methods, outcome, and any tradeoffs, failed attempts, or limitations he described are not available in the supplied content. No product growth or business tactics appear in the visible portion. Practical takeaway cannot be confirmed beyond the general premise that he turned to AI tools when navigating a bureaucratic obligation from abroad.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text is truncated mid-sentence; the full thread, linked articles and replies were not read. No specific AI workflow, steps, prompts or outcome are visible in the supplied excerpt. No product growth, pricing or Symmetry business evidence appears in the visible text. Published date shown is from the embedded post metadata; the crawl date was not treated as the publication month.
+
+Source: https://x.com/Mauro_Botanes/status/2124429802547585121
+
+
+### Checked source follow-up (2026-11-23)
+
+Mauro Botanes posted a short opinion on X about pacing in business. He argues that when the business feels like it is moving faster than the founder is comfortable handling, that discomfort is itself a signal the pace is appropriate. No product, tactic, metric, or Symmetry-specific detail is given; the post is a general maxim rather than a step-by-step method, and it offers no boundary for when the advice might not apply. There is no actionable experiment or failure shared here, only a stated view about tolerating growth that outpaces personal comfort.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post is a single aphorism with no supporting data, tactics or examples. No Symmetry-specific product, growth or revenue facts appear. Date is as shown on the post; no further context confirms it.
+
+Source: https://x.com/Mauro_Botanes/status/2123425468523409422

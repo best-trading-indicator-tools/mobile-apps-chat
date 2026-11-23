@@ -323,3 +323,11 @@ In an X post dated November 3, 2026, David Attias says he expects to make more t
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked trustmrr listing, media, threads and replies were not read. Figures are the author's forward-looking projection for November 2026, not verified receipts. Several income lines (salary, real estate, courses) are explicitly undisclosed. The $70K total is a stated lower bound and the line items shown sum to it without explaining rounding or overlap. No tactics, steps or product decisions are described in the post.
 
 Source: https://x.com/david_attisaas/status/2117656046332461404
+
+
+### Checked source follow-up (2026-11-23)
+
+In a post on his own X account, David Attias shares a review-and-rejection experience: when Apple sent him a ban email, it referenced his marketing videos, so he argues the review covers marketing content as well as the app itself. His stated takeaway is that Apple does not act on a single isolated issue but weighs a pattern of bad behaviors, so enforcement arrives when problems accumulate. The practical implication he draws is to treat promotional assets as part of compliance, not just the binary. Limits: the post text shown is truncated and links to an article that was not read, so the specific violations, the app involved and any appeal outcome are unknown.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the public embedded post text was available; the thread and linked article were not read. The post is truncated with an ellipsis and a t.co link. No app name, specific guideline violations, dates of the ban email or appeal outcome are given. Original media could not be downloaded, so any attached video/images were not reviewed. The claim reflects one founder's account, not an official Apple statement.
+
+Source: https://x.com/david_attisaas/status/2124071821519757802

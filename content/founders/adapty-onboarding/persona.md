@@ -611,3 +611,19 @@ App size by monthly onboarding opens: small under 1k, mid 1k–10k, large 10k+.
 56.5% of apps used a single onboarding variation all year.
 
 What onboarding A/B tests find (tests with a clear winner at p < 0.05; relative gap between best and worst variation in the median test): completion 72.7% of tests, gap 6.6%; trial starts per open 28.1%, gap 11.3%; paid conversion per open 16.2%, gap 15.5%. The median variation collects 43 paid conversions.
+
+
+### Checked source follow-up (2026-11-23)
+
+Adapty announced that custom elements are live in its Flow Builder. The post states users can add their own native views to any flow, listing examples such as Lottie or Rive animations, charts, maps and pickers, and coding them in SwiftUI or UIKit. It says the fallback is shown until the app update ships, so flows do not break, and requires iOS SDK 4.4.0 or later; Android is described as coming next. The three sampled frames show onboarding screens that illustrate the capability: a "Welcome back!" card referencing a 4-day streak, a "Your weekly streak" ring, a swipeable "Your weight plan" chart, and a "Fitness centers near you" map with pins. These appear to be demo onboarding examples rather than reported customer results. The video has no intelligible speech and only a few frames were available, so the visual review is partial.
+Coverage: No audio track available; 3 frames sampled at 0s, 2.5s, 5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Post description is not spoken audio; no intelligible transcript exists. Only three frames sampled from a short clip; no full video review. OCR labels are partial and were cross-checked against the supplied stills only. On-screen onboarding screens appear to be demo examples, not reported user metrics. No customer results, revenue or performance data is provided. Platform coverage details rest on the text post, not demonstrated behavior.
+
+Source: https://x.com/adapty/status/2122594040361431165
+
+
+### Checked source follow-up (2026-11-23)
+
+David Attias argues that before copying a top app's onboarding, teams should check which category that app competes in, because the pattern is uneven across categories. He reports that 34% of top apps overall show a 'building your plan' screen, while health & fitness reaches 70% and utilities only 6%. His stated reason is that categories sell different things: health & fitness and education sell a plan, built through a quiz and related steps in the truncated text. Practical takeaway: benchmark onboarding against category peers rather than an overall average; the post gives no sample size, ranking method or date range and is truncated, so the underlying report should be checked before acting.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it is truncated and the linked image, thread and report were not read. No sample size, app ranking method, date range or geography is given for the percentages. The post does not establish that the screen causes conversion or retention gains. The speaker's affiliation with the referenced report is not confirmed in the supplied text.
+
+Source: https://x.com/david_attisaas/status/2124193876390883339

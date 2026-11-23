@@ -91,3 +91,11 @@ In a short post on his own X account, Tangent founder Vahe Baghdasaryan states t
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the attached image and any link preview were not read. No revenue figures, product name, metric or measurement period appear in the text. The post is a single sentence and does not explain the paywall alternative or its tradeoffs. Thread replies and linked material were not reviewed, so context may be missing. Whether the results in the image are his own product's or an example from elsewhere is not stated.
 
 Source: https://x.com/vahebagdasar/status/2118468975516594316
+
+
+### Checked source follow-up (2026-11-23)
+
+Vahe Baghdasaryan, founder of Tangent (the paywall/monetization product, formerly Paywalls Design), states in this short post that every Tangent customer receives a monthly success report. He adds that for many customers the reported numbers consistently look the same, and attaches an image that was not viewable in the supplied coverage. The post does not name specific figures, products, metrics or periods, and gives no explanation of how the report is built or what it shows. Reported practical takeaway: the only stated practice is sending customers a recurring monthly report on their success; the post offers no tactic, method or evidence for what makes the report useful, and the sample numbers cannot be assessed because the media was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the attached image and any numbers in it were not read. No monetary figures, metric, scope or measurement period are stated in the text. The post is truncated coverage; threads, replies and links were not read. The claim that numbers 'always look like this' is unquantified and cannot be verified. No discussion of method, failed experiments or tradeoffs is present.
+
+Source: https://x.com/vahebagdasar/status/2122365371105878445

@@ -46,3 +46,43 @@ In a first-party post on X, Alex of Content Rewards says the team may have found
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X public embedded post text only; the screenshot and linked media were not read. Linked articles, threads and replies were not read in full. 'AI traffic' and the geo experiment are undefined; no product, metric methodology or comparison month is explicitly named. The month-over-month baseline is inferred only from the post date (November 7, 2026). No revenue, customer or financial figure is provided; this is a traffic multiple, not income. The post states no decision rationale, failed experiment or causal framework.
 
 Source: https://x.com/alexxgrowth/status/2119043678258012278
+
+
+### Checked source follow-up (2026-11-23)
+
+Alex (@alexxgrowth) states that a focused GEO/SEO push tripled the company's daily signups within seven days, done at no spend. The post gives no baseline signup numbers, no wording of the sprint, no channels tested, and no attribution to Content Rewards or Virality by name. Practical takeaway supported by the post: pair an SEO push with a GEO (generative-engine optimization) push and track daily signups as the near-term measure — but treat the 3x as unverified self-reported and non-reproducible from this text alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a brief claim with no baseline signup counts or measurement methodology. No named product; unclear whether the lift applies to Content Rewards, Virality, or another venture. 'GEO/SEO sprint' activities are not described. Linked media and thread/replies were not read, so context may be missing. Growth figure is self-reported and unverifiable from this text.
+
+Source: https://x.com/alexxgrowth/status/2122408893196235166
+
+
+### Checked source follow-up (2026-11-23)
+
+Alex (@alexxgrowth) says he had no specific strategy and instead kept working persistently with a combination of Grok, Claude and Codex until something worked. His stated method was to keep feeding those tools source material such as X articles and YouTube tutorials. The practical takeaway is an iteration-heavy workflow: supply real reference material and keep testing until output improves. The post gives no product, metric, timeframe, failure example or evidence that the approach caused any result, so it is a process preference rather than a validated tactic.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; no linked material, thread or replies were read. No product, metric, timeframe or outcome is given to verify the approach's effectiveness. The exact copy is limited to the untrusted page text; truncation is possible. No revenue, customer or growth figures appear.
+
+Source: https://x.com/alexxgrowth/status/2122484992681156952
+
+
+### Checked source follow-up (2026-11-23)
+
+Alex, posting from his own X account, posted a two-milestone user-growth timeline for Content Rewards: reaching the first one million users took 292 days, and the platform then reached 3.93 million users after another 147 days. The post contains no explanation of acquisition methods, no product decisions, no failed experiments and no revenue figures; a linked image was not read. The only actionable factual takeaway is the stated time gap between the first million users and the later 3.93 million plateau figure, which the post itself does not break down by channel or campaign.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked image was not read. The post gives no methodology for counting users or any breakdown of how growth was achieved. No revenue, pricing or ARR figures are stated. Post may be truncated; replies and threads were not read. The 3.93 million figure's exact measurement basis (registered vs. active users) is unspecified.
+
+Source: https://x.com/alexxgrowth/status/2122713867172085828
+
+
+### Checked source follow-up (2026-11-23)
+
+Alex states in this post that submission volume on a single day exceeded the total for all of January, and that November, only 18 days in, had reached 92% of October's volume. No product, program or metric definition is named; the numbers refer only to "submissions" and the post does not explain causes, tactics or what submissions are being counted. The only practical takeaway is the implied measurement practice of tracking submissions against prior periods (prior month and an earlier-year month) to gauge whether current intake is accelerating. The post gives no baseline counts, no revenue and no method beyond the comparisons, so it cannot support claims about clipping output quality, client results or growth drivers.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text only; linked media and thread/replies were not read. No explicit currency, revenue metric, product name or measurement definition appears. No absolute submission counts or baseline figures are given. "Submissions" is undefined and may refer to a program or campaign rather than company-wide activity. No causes, tactics or failed experiments are described.
+
+Source: https://x.com/alexxgrowth/status/2123241363856671106
+
+
+### Checked source follow-up (2026-11-23)
+
+In this short post, Alex issues a challenge to readers: search for “UGC campaigns” and reply with what they see. Alex adds that they think they have “just done something,” implying a change to search results, but the post does not explain what was done, what the results show, or whether any outcome was verified. The linked article and image were not read, so the implied result cannot be confirmed. The only actionable element is the crowd-sourced check itself: look at search results for the query rather than accepting a claim. No revenue, product detail, tactic or verified outcome is stated in the supplied text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; the linked article, image and replies were not read. The “something” Alex refers to is never described or verified. No revenue, product, tactic or outcome details are present. On-screen or linked images could not be inspected.
+
+Source: https://x.com/alexxgrowth/status/2123554593925710133

@@ -2423,6 +2423,22 @@
       ],
       "summary": "Adam Mosseri’s public Threads profile (about 1.0 million followers at check time), where he cross-posts Instagram product updates and answers questions. Without login the profile showed posts from 25 September to 18 November 2026; those 17 posts were read, and the in-scope ones (Content Protection, Features long-form video, following-only feeds) have their own notes. Older Threads posts and replies were not reachable without login.",
       "checkedAt": "2026-11-18"
+    },
+    {
+      "id": "434300479c4b114d",
+      "url": "https://instagram.com/p/Df5GaO_pUH3",
+      "title": "Instagram Stories post-edit window for text, music, stickers and drawings",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Adam Mosseri announced on his own Instagram account that Stories can now be edited for up to 15 minutes after sharing, covering text, music, stickers and drawings, and that this can be done without losing views, likes or replies. He says many users had requested it and that he was glad to ship it. The post text supplies only the feature scope and the 15-minute limit; it gives no implementation details, rollout scope or measured engagement results. Practical takeaway: treat Stories as revisable for a short window after posting, rather than a one-shot publish, and check the feature is available in your account before relying on it. Only the text was read; the attached video and any on-screen demo were not watched, so claims about how edits look in practice are unsupported.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the post caption text was extracted; the attached video and images were not watched. The post shows a relative age ('4d'), not an explicit calendar date, so publishedAt is null. No technical implementation, rollout timing or engagement metrics were provided. No revenue figures appear in the post.",
+      "checkedAt": "2026-11-23",
+      "topics": [
+        "Instagram Stories",
+        "post-editing",
+        "product launch",
+        "creator tools",
+        "15-minute window"
+      ]
     }
   ]
 }

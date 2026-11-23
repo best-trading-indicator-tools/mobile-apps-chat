@@ -100,3 +100,11 @@ In an official X post, Josh Mohrer says he is adding more data on the benefits o
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked image, thread and replies were not read. No product name, method or numeric binary-size figures appear in the supplied text. The post appears to continue an earlier thread that was not provided, so context for 'the benefits' is unknown.
 
 Source: https://x.com/joshmohrer/status/2119136416248598961
+
+
+### Checked source follow-up (2026-11-23)
+
+Google Play store listing for Wave AI, published by Mohrer Associates LLC (support@wave.co, New York address), with the founder's replies to user reviews. The listing describes an AI recorder that transcribes audio, generates structured meeting notes, records VoIP calls, and syncs with Notion, OneNote, Evernote, Google Docs, Zoom, Teams and Google Meet, with multi-language support and a 'no meeting bot' note-taking option. In a developer reply, Wave clarifies a product boundary: it only records calls the user chooses, with no automatic mode. Outgoing calls should be placed from Wave's Phone tab keypad, which records without merging; merging is only needed for calls already in progress. For complaints about declining transcription accuracy, the reply recommends adding names and recurring terms to Custom Vocabulary, and emailing support with the recording title to re-run it on the latest transcription model. The listing shows 100K+ downloads and a 4.6 rating, but no revenue is disclosed.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Store listing text, not a founder-authored essay or interview; founder identity is inferred from the developer account name only. No revenue, pricing, or user figures beyond download tier and rating are disclosed. No audio/video watched; claims rest on listing copy and sample review replies. Reviewer complaints and any results described in reviews are third-party user claims, not verified founder statements. No explicit publication date for the listing body; dates appear only on individual replies.
+
+Source: https://play.google.com/store/apps/details?id=com.ma.waveapp

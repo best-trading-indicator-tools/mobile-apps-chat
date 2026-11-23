@@ -123,3 +123,35 @@ In this short post, Alex Vech responds to discussion of a possible move to "app2
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was available; linked pages and the example collection were not read. Attached image and card content were not accessible, so its examples cannot be verified. The post contains no concrete tactics, numbers or outcomes attributable to the author. The phrase "app2web" appears as a hearsay suggestion, not a stated company decision.
 
 Source: https://x.com/VechAlex/status/2116477037288505609
+
+
+### Checked source follow-up (2026-11-23)
+
+In an X post, Alex Vech shares that he is tracking GLP-1 apps, reporting third-party-style estimates: MeAgain's estimated revenue fell from $750K in July to $510K in October, and Shotsy's from $350K to $290K over the same months. He also notes that Pep AI has removed its dose calculator amid App Store calculator-removal notices, and says he wants to see more (post truncated after image). The figures are estimates of other companies' revenue, not Vech's own products, and the post gives no methodology for the estimates.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Revenue figures refer to MeAgain and Shotsy, not Alex Vech's products, so they do not qualify as evidence of his company revenue. Figures are labeled as estimates with no stated methodology, source or exact measurement dates. Post is truncated ('I’d like to see…') and the linked image and replies were not read. October amounts lack an explicit year in the text, though the post date is November 2026. Pep AI calculator removal is reported secondhand; no primary App Store notice was provided.
+
+Source: https://x.com/VechAlex/status/2122380642046394566
+
+
+### Checked source follow-up (2026-11-23)
+
+Alex Vech shared a list of apps flagged as removed, noting that some names surprised him, including CHAI, PolyBuzz, Reface and Photo Lab. He describes the set as 100 selected apps, each with monthly revenue estimates of $5K+, and breaks out 24 photo/video apps and 9 AI character chat apps. The post is a reaction to a lineup rather than a description of his own products or results. It supplies no technique, decision, method boundary or explanation of why the apps were removed. Handling the practical point: treat the $5K+ figures as third-party monthly revenue estimates attached to removed apps, not confirmed earnings. Use the list only as a screening input for market segments such as photo/video and AI character chat, and verify removal status and revenue from primary sources before acting.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; the linked image and any threads or replies were not read. The $5K+ figures are described as monthly revenue estimates for selected flagged apps; currency, measurement month and methodology are unstated. No itemized list, source for removal flags or revenue data is shown in the available text. No decision, framework, tactic or failed experiment is stated; the post is a reaction to a lineup. No revenue figure for Alex Vech's own products (Boost App Social, ScreensDesign) appears.
+
+Source: https://x.com/VechAlex/status/2123129575379247335
+
+
+### Checked source follow-up (2026-11-23)
+
+In this short X post, Alex Vech offers a heuristics for choosing what to build: rather than starting from an idea in isolation, look first at needs people already pay for. He points to a list of 25 apps launched in the previous three months, which he says span estimated revenue of roughly $15K to $210K, and names several narrow use cases such as land measurement, sermon notes and aircraft seat maps. The practical suggestion is to scan categories where money already changes hands before committing to a product. The post is promotional and truncated (ends with an instruction to save the thread before choosing); the figures are the author's own estimates for other people's apps, not his revenue, and the linked thread or any supporting list was not read, so the underlying data cannot be verified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; the linked thread, list of 25 apps and image were not read. Revenue figures ($15K–$210K) are the author's estimates for other apps, not his own revenue, so no revenue record is extracted. Post appears truncated at 'save this before choosing the…'. No dates for the referenced apps or methodology for the estimates are provided. The estimated range lacks stated currency or metric (MRR/ARR) in the visible text.
+
+Source: https://x.com/VechAlex/status/2123800023339020613
+
+
+### Checked source follow-up (2026-11-23)
+
+The official ScreensDesign X account announced that more than twenty new app-design drops had been added to the ScreensDesign library, covering both newly added apps and updated versions of apps already listed. The post names MyFitnessPal, Calm, Airbrush and Fishbrain among the featured apps and says the team is already on third versions for some of the biggest names, framing the update as expanded app history to browse. The accompanying media was not accessible, so the specific version numbers, screens or changes in each drop cannot be verified from the post text alone. No pricing, revenue, monetization results or strategic reasoning about the product are stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was read; attached image media was not accessible. No version numbers, dates per app or screenshots could be verified. The post contains no revenue, pricing or monetization claims. The X account is the ScreensDesign product account; the specific individual posting is not identified. Linked articles, replies and threads were not read.
+
+Source: https://x.com/screensdesign_/status/2123402336941088796

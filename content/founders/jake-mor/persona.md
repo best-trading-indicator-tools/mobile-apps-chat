@@ -452,3 +452,35 @@ Official Superwall account post announcing MCP v2 and CLI 2.0. The company says 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is from the Superwall company account, not identified as written by Jake Mor; relevant only to his company. Coverage is the public embedded post text only; the text is truncated mid-sentence about the CLI. Linked articles, media, threads and replies were not read. No revenue, pricing, adoption, outcome or performance claims are present. No setup instructions, limits or caveats beyond dashboard-role scoping are given.
 
 Source: https://x.com/Superwall/status/2119927262799958065
+
+
+### Checked source follow-up (2026-11-23)
+
+In a post on his own X account, Jake Mor says users can now start transcribing directly in Function without switching between apps, and credits Johan Thorell at Raycast for working out the approach. He also writes, apparently about Claude, that he feels bad the port was done so quickly and calls it brilliant. The supplied page is only the embedded post text with a thumbnail; the linked material, any thread, replies and the video were not read, so how the method was figured out, what was ported, and which workflow it replaced cannot be described from this evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded public post text was available; linked articles, the thread, replies and media were not read. The video could not be accessed, so its content and any on-screen examples are unverified. The mechanics of the transcription improvement and what was ported are not stated in the available text. The 'credit' to Johan Thorell at Raycast is a public acknowledgment, not evidence about how the method was developed.
+
+Source: https://x.com/jakemor/status/2123505600227320170
+
+
+### Checked source follow-up (2026-11-23)
+
+Jake Mor says he is building a more responsive dictation experience that displays loading states and exact transcriptions before an LLM rewrites the text. His stated approach is to optimistically surface the raw transcription early rather than waiting for the rewrite. He gives three reasons: it can feel impressive when almost nothing needs changing, it reduces perceived latency, and it improves the overall feel of the interaction. The post does not name the product, give latency numbers, describe the implementation, or report whether the approach tested better than waiting for the rewrite. Only the public post text was available; the attached image and any linked thread were not read, so the examples in the image cannot be verified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; attached image and linked content were not. The post is truncated ('makes it feel…'). No product name, metrics, or test results are provided. This reports an in-progress design, not a confirmed shipped outcome.
+
+Source: https://x.com/jakemor/status/2124564475860693109
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Superwall CEO Jake Mor announced that Superwall plans to launch free product analytics either this week or the next. The statement is a forward-looking launch window from the founder rather than confirmation that the feature shipped. No pricing details, feature scope, metrics supported, technical implementation or reasoning behind offering it free were given. Captured text is limited to the embedded post, so any linked thread, media or replies were not reviewed. Practical takeaway for anyone tracking Superwall: treat the analytics launch as expected imminently as of November 18, 2026, but verify actual availability and scope on Superwall's channels before relying on it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked content, media, threads and replies were not read. The post is a forward-looking launch window ('this week or next') and does not confirm the feature actually shipped. No details on what metrics, pricing terms beyond 'free', or technical implementation the analytics product includes. No revenue or business rationale is stated, so no financial claim can be extracted.
+
+Source: https://x.com/jakemor/status/2123031960444670005
+
+
+### Checked source follow-up (2026-11-23)
+
+Jake Mor said he shipped his company's entire analytics feature using three prompts, crediting the @boatdotdev tool, and stated he did this without running the code locally. The post is only a short public X message; it gives no detail on the prompts, the tool's mechanics, verification or testing process, or the resulting quality. It is first-party because it is his own attributed X account, but the evidence is limited to the embedded post text: the linked media/clip, thread and any replies were not read, so the 'three prompts' and 'without running locally' claims are self-reported and unverified. No revenue, framework or recommendation is stated, so none is extracted.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text on X was available; media, thread and replies were not read. The claim of shipping an entire analytics feature in three prompts is self-reported and unverified. No details on prompts, tool mechanics, testing or resulting quality. No revenue figure, date beyond the post date, or actionable framework is provided.
+
+Source: https://x.com/jakemor/status/2123893448700834001

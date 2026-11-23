@@ -223,3 +223,11 @@ This RevenueCat blog post is mostly an interview with Cal AI co-founder and COO 
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Blake Anderson is quoted only once; nearly all tactics and figures are attributed to Jake Castillo. No publication date is explicitly stated on the page. No audio or video was watched; evidence is limited to extracted page text. No revenue or price figure is attributed to Anderson beyond the 'roughly $30 a year' framing, which is an approximate price, not revenue. The page is a blog write-up of a podcast episode, not an original publisher transcript with full speaker labeling. The text notes 'Carly' as the transcript's rendering of Cal AI, indicating some transcription errors.
 
 Source: https://revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short hiring post attributed to Blake Anderson, he says he is hiring an engineer to build reinforcement-learning environments and manage deployments of many different models. He states that the operation has 12 B300 nodes serving 500k daily active users, with plans to scale through 2027, and that the role requires being in New York City or willingness to relocate. The post gives a concrete infrastructure and usage baseline for the hiring context but supplies no detail on how the nodes are configured, what workloads or products the 500k DAU belongs to, or what tactics or experiments are being tested. The coverage is limited to the public embedded post text, which may be truncated; no linked material or replies were read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the post may be truncated. No linked articles, media, threads or replies were read. The post does not name which product or company the 12 B300 nodes or 500k DAU refer to. No technical configuration, revenue, funding or performance details are provided. The 500k DAU figure is a usage metric, not revenue, and cannot be used to derive revenue.
+
+Source: https://x.com/blakeandersonw/status/2123846392204427716

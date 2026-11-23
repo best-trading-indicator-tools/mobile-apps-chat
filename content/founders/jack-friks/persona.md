@@ -247,3 +247,59 @@ In a short post on his own X account, Jack Friks says he realized he can let peo
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only public embedded post text was available; no thread, replies, media or linked article was read. The app in question is not named, so it cannot be tied to Post Bridge, Lovelee or Curiosity Quench. The lifetime old-version offer is described as a future action; no evidence it was executed. The technical claim is vague and unverified. Post date of November 6, 2026 comes from the embedded page; the year in the text does not corroborate mechanism.
 
 Source: https://x.com/jackfriks/status/2118682263709782079
+
+
+### Checked source follow-up (2026-11-23)
+
+Jack Friks announces two changes to a hackathon with a $100k prize pool: the top contestant's entry has been disqualified and the prize pool has been adjusted. He points readers to Marc's post for details and stresses that eligibility of all participants is being taken very seriously in pursuit of a fair, honest competition. The post states that the leaderboard is not… but the text is truncated at that point. The $100k figure refers to the hackathon prize pool, not revenue; no revenue, product metrics or app-level tactics are given here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated mid-sentence ('the leaderboard is not…'). Linked article by Marc, thread, replies and media were not read. The $100k figure is a hackathon prize pool, not company revenue. No product, customer or revenue details about Post Bridge, Lovelee or Curiosity Quench appear.
+
+Source: https://x.com/jackfriks/status/2123760692792549787
+
+
+### Checked source follow-up (2026-11-23)
+
+In this short X post, Jack Friks says the prize pool, which he describes as $100,000, now pays out in a way that lets more than one person win, following an update made the day before. He notes many participants are doing well, and states that profit still needs to be verified after the hackathon to confirm it is legitimate within the rules. The post contains no product detail on Post Bridge, Lovelee or Curiosity Quench, no revenue figures for his apps, and no explanation of the underlying payout structure; the attached images and thread were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; linked images, thread and any articles were not read. The $100k refers to a hackathon prize pool, not company revenue, so no revenue figure was extracted. The post does not specify how many winners share the pool or the amounts. No mention of Post Bridge, Lovelee or Curiosity Quench appears in this post. Possible date inconsistency: the post is dated November 2026.
+
+Source: https://x.com/jackfriks/status/2124225138598297990
+
+
+### Checked source follow-up (2026-11-23)
+
+In this short post Jack Friks states that leaderboard placements for a hackathon are not final until the event has ended, profits have been verified, and all reported revenue is confirmed to fall within the contest rules. Final placements, he says, will not be known until roughly a week after the hackathon closes. The post shares no figures, product details or methods; it only sets out that profit verification and rules compliance are preconditions for final standings. The practical takeaway is that hackathon rankings should be treated as provisional until organizers audit profit and revenue eligibility after the event, so results should not be relied on early.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked image and external content were not read. No revenue amount, currency, product or measurement month is stated. The specific hackathon is not named in the visible text. The verification process and rules are not detailed.
+
+Source: https://x.com/jackfriks/status/2124498195044532436
+
+
+### Checked source follow-up (2026-11-23)
+
+Jack Friks posted that a Black Friday sale is live on Post Bridge. He told existing monthly subscribers who want the deal to email support, and closed with a scheduling sign-off. The post gives no discount amount, price, sale end date, subscriber counts or revenue figures, and the linked support page and attached image were not opened, so the offer terms and visual cannot be verified. The only actionable step stated here is that monthly subscribers should contact support by email to get the deal; the post does not say that this route applies to new, annual or non-subscribed users.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was available; the attached image, replies and linked support page were not read. No discount amount, pricing, duration or revenue figures are stated in the post. No video content was accessible or watched. Sales claims are from the founder's promotional announcement and are not independently verified.
+
+Source: https://x.com/jackfriks/status/2124268897008488836
+
+
+### Checked source follow-up (2026-11-23)
+
+Jack Friks published a short post inviting readers to try something out and connect an MCP server to Claude through a one-click Claude connector. The post itself gives no product name tied to the link, no technical implementation details, no measured results and no explanation of how the connector works. It is only a call to try the setup. The actionable element is the suggested route: use the linked MCP endpoint with Claude's connector rather than a manual configuration, per the author's own framing. The post is too terse to establish what the tool does, whether it succeeded, or whether Post Bridge, Lovelee or Curiosity Quench is involved; those points would require reading the linked destination or media, which was not done.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was available; linked destinations, media, threads and replies were not read. No product is named in the post text, so it cannot be tied to Post Bridge, Lovelee or Curiosity Quench. No technical details, results, revenue or failure discussion appear in the post. The post is very short and promotional, limiting any actionable or factual extraction.
+
+Source: https://x.com/jackfriks/status/2122086695583760645
+
+
+### Checked source follow-up (2026-11-23)
+
+In a first-party post from his own X account, Jack Friks reports on day 3 of a hackathon he is promoting. He states the event has more than 4,800 builders and that someone has already reached $9,600, with 28 days remaining. He says the hackathon is free to join and points to a link below the post. The post does not specify what the $9,600 represents, whether it is revenue or a prize-related standing, which product or builder holds it, or how the leaderboard is measured. He frames the remaining time as a chance for others to overtake the current leader. No method, tactic or decision is described beyond the invitation to join.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Transcription provider failed or timed out; reservation retained; no automatic paid retry; only the post text was read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The $9,600 figure is not labeled as revenue, MRR or ARR, so it cannot be treated as revenue evidence. No product, builder or measurement period is identified for the $9,600. No measurement month is stated; the visible date is November 18, 2026. An attached image was not inspected, so any chart or detail in it is unknown. No tactics, frameworks or failed experiments are described in the post.
+
+Source: https://x.com/jackfriks/status/2123115560393179600
+
+
+### Checked source follow-up (2026-11-23)
+
+Jack Friks published a short post claiming he would show how to win $100,000 within 30 days using four steps. The supplied text contains only that claim and an attached media placeholder; the four steps themselves are not present, so no method, tactics or examples can be extracted. Because only the embedded post text was available and media/thread contents were not read, this source cannot support any specific decision, framework, experiment or revenue figure. Readers would need the underlying steps from the unread media or thread before applying anything.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Transcription provider failed or timed out; reservation retained; no automatic paid retry; only the post text was read. Limits: Only the embedded post text was read; the attached image/video and any thread or replies were not read. The four steps are not in the supplied text, so the method cannot be described or evaluated. The $100,000 figure is a stated goal of a challenge, not company revenue; it must not be treated as revenue. The posted date is taken from the page text and may not reflect timezone or actual publication edits.
+
+Source: https://x.com/jackfriks/status/2122313749193195663

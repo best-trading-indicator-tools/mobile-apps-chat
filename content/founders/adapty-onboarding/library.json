@@ -454,6 +454,61 @@
         "experiment"
       ],
       "summary": "Adapty, State of Onboarding 2026 (App Store, onboarding flows built with Adapty, Nov 2025–Oct 2026; per-app medians, ranges are p25–p75). 5.3 1 in 6 onboarding tests finds a clear winner on paid conversion. Share of tests with a clear winner: completion 72.7%, trial starts per open 28.1%, paid conversion per open 16.2%. Relative gap between the best and worst variation, median test: completion 6.6%, trial starts 11.3%, paid conversion 15.5%. Most tests are too small to prove it: the median variation collects 43 paid conversions. \"No winner\" usually means \"not enough data yet\".\n\nLimits: Clear winner = best and worst variations differ at p < 0.05. Win rates count tests, not lifts."
+    },
+    {
+      "id": "b6756ba055f0613b",
+      "url": "https://adapty.io/state-of-onboarding",
+      "title": "State of Onboarding 2026: onboarding benchmarks from Adapty's aggregated App Store data",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Adapty's first-party benchmark page reports onboarding statistics from aggregated, anonymized App Store onboardings built with Adapty, covering November 2025 to October 2026 across 5 regions and 7 categories. Stated figures: the median onboarding completes 79.4% of opens and has 5 screens; completion falls from 89.7% for 1–5 screens to 62.8% for 21+, while long flows are said to earn $1.39 per open versus $0.36 for short ones. The first screen accounts for 10.2% of session endings. The median app converts 1.75% of onboarding users to paid within 30 days at $0.37 gross revenue per open; US users complete least (70.0%) but convert most (2.06%). Trial-to-paid rises from 19.7% (1–5 screens) to roughly 30% (11+ screens). 14 of 20 top apps placed the first paywall after the last onboarding screen. Practical use Adapty suggests: add the report's Claude skill, describe your app's category, region, screen count and rates, then test a redesigned flow against the current one and compare revenue. Figures are publisher-reported and the page describes methodology only in general terms.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the public page text was extracted; the full report, charts and underlying data were not reviewed. No publication date is stated on the page; period refers to the data window (Nov 2025–Oct 2026), not a publish date. Benchmark definitions (per open vs per user) and sample sizes beyond the 10-app minimum are not detailed. Revenue-per-open and conversion figures are publisher-reported aggregates and were not independently verified. The design chapter uses ScreensDesign's library of top 50 US apps, a different sample from the Adapty data. No audio or video was watched.",
+      "checkedAt": "2026-11-23",
+      "topics": [
+        "onboarding benchmarks",
+        "completion rate",
+        "paywall placement",
+        "trial conversion",
+        "A/B testing",
+        "personalization",
+        "subscription apps"
+      ]
+    },
+    {
+      "id": "4982b038a966bde2",
+      "url": "https://x.com/adapty/status/2122594040361431165",
+      "title": "Adapty Flow Builder custom elements demo: native chart, map and streak views",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Adapty announced that custom elements are live in its Flow Builder. The post states users can add their own native views to any flow, listing examples such as Lottie or Rive animations, charts, maps and pickers, and coding them in SwiftUI or UIKit. It says the fallback is shown until the app update ships, so flows do not break, and requires iOS SDK 4.4.0 or later; Android is described as coming next. The three sampled frames show onboarding screens that illustrate the capability: a \"Welcome back!\" card referencing a 4-day streak, a \"Your weekly streak\" ring, a swipeable \"Your weight plan\" chart, and a \"Fitness centers near you\" map with pins. These appear to be demo onboarding examples rather than reported customer results. The video has no intelligible speech and only a few frames were available, so the visual review is partial.\nCoverage: No audio track available; 3 frames sampled at 0s, 2.5s, 5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Post description is not spoken audio; no intelligible transcript exists. Only three frames sampled from a short clip; no full video review. OCR labels are partial and were cross-checked against the supplied stills only. On-screen onboarding screens appear to be demo examples, not reported user metrics. No customer results, revenue or performance data is provided. Platform coverage details rest on the text post, not demonstrated behavior.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "Flow Builder",
+        "custom native views",
+        "SwiftUI",
+        "UIKit",
+        "fallback handling",
+        "iOS SDK 4.4.0",
+        "onboarding screens"
+      ]
+    },
+    {
+      "id": "515f55d6556dea55",
+      "url": "https://x.com/david_attisaas/status/2124193876390883339",
+      "title": "X post: category-specific share of top apps using a 'building your plan' onboarding screen",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias argues that before copying a top app's onboarding, teams should check which category that app competes in, because the pattern is uneven across categories. He reports that 34% of top apps overall show a 'building your plan' screen, while health & fitness reaches 70% and utilities only 6%. His stated reason is that categories sell different things: health & fitness and education sell a plan, built through a quiz and related steps in the truncated text. Practical takeaway: benchmark onboarding against category peers rather than an overall average; the post gives no sample size, ranking method or date range and is truncated, so the underlying report should be checked before acting.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it is truncated and the linked image, thread and report were not read. No sample size, app ranking method, date range or geography is given for the percentages. The post does not establish that the screen causes conversion or retention gains. The speaker's affiliation with the referenced report is not confirmed in the supplied text.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-21",
+      "topics": [
+        "onboarding",
+        "app store benchmarks",
+        "category differences",
+        "paywall and quiz flows",
+        "health & fitness",
+        "utilities"
+      ]
     }
   ]
 }

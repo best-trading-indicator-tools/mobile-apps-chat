@@ -3364,6 +3364,22 @@
         "Epic ruling",
         "web paywall test"
       ]
+    },
+    {
+      "id": "cfc60b993f06979b",
+      "url": "https://x.com/david_attisaas/status/2124071821519757802",
+      "title": "David Attias: Apple reviews marketing content, not just the app, in ban decisions",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, David Attias shares a review-and-rejection experience: when Apple sent him a ban email, it referenced his marketing videos, so he argues the review covers marketing content as well as the app itself. His stated takeaway is that Apple does not act on a single isolated issue but weighs a pattern of bad behaviors, so enforcement arrives when problems accumulate. The practical implication he draws is to treat promotional assets as part of compliance, not just the binary. Limits: the post text shown is truncated and links to an article that was not read, so the specific violations, the app involved and any appeal outcome are unknown.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the public embedded post text was available; the thread and linked article were not read. The post is truncated with an ellipsis and a t.co link. No app name, specific guideline violations, dates of the ban email or appeal outcome are given. Original media could not be downloaded, so any attached video/images were not reviewed. The claim reflects one founder's account, not an official Apple statement.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-21",
+      "topics": [
+        "App Store review",
+        "Apple enforcement",
+        "marketing content compliance",
+        "app marketing"
+      ]
     }
   ]
 }

@@ -191,3 +191,11 @@ Rork announced a new podcast, saying it flies founders out to discuss what they 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was available; the linked episode, article, media and replies were not read. The topic list in the post is truncated after a dash, so covered tactics and lessons are unknown. No revenue, pricing, monetization or growth-method details appear in the visible text. The 4M+ users figure is the promoter's description of the guest, not an independently verified metric. No video metadata or transcript was accessible, so any spoken claims could not be checked.
 
 Source: https://x.com/rork/status/2118101294292369771
+
+
+### Checked source follow-up (2026-11-23)
+
+Short first-party post from Nicole (@madebycol) saying she was "trying to push an app update out," accompanied by a short link and a video attachment. The post does not identify which app was being updated, state any release process, decision, result or outcome, or present any tactics or revenue figures. Evidence is limited to the post text; the linked page and video were not read, and the video's original metadata was inaccessible, so its content cannot be described or attributed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the linked page was not read. The attached video's metadata was inaccessible or unsupported, so its content cannot be described. The post does not name the app being updated. No release process, tactic, result, revenue or date-by-month detail is stated. No revenue figures appear, so revenue evidence is null.
+
+Source: https://x.com/madebycol/status/2122761672775389637

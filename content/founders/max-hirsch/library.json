@@ -1683,6 +1683,62 @@
         "creator program",
         "app marketing"
       ]
+    },
+    {
+      "id": "a981d8f40a0ccb5a",
+      "url": "https://x.com/MaxHirsch13/status/2124580361334149620",
+      "title": "Post urging developers to add App Store retention offers via an agent prompt",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Hirsch urges app developers to set up a retention offer and accompanying message, noting this is now permitted in Apple's App Store Connect (abbreviated ASC in the post). He calls it \"free revenue on the table\" and suggests prompting an AI agent to configure an App Store retention offer for the app, including a personal note from the developer and a small discount to stay. The post is truncated at that point, so the full instructions, any concrete results, and any caveats are not visible. No numbers, products of his own, or outcomes are stated. The only supported takeaway is the suggested prompt: ask an agent to create a retention offer with a developer note and a modest stay discount; the post does not establish whether this works or produces revenue.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; the remainder of the prompt and any linked media were not read. No revenue figures, dates of results, or product specifics are given; 'free revenue' is rhetorical, not a measured amount. Claim that retention offers are 'now allowed in ASC' is unverified against Apple documentation. Published date (November 22, 2026) appears in the future relative to typical crawl dates; it is reported as shown on the page. Single short promotional post; no evidence of outcomes or failures.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-22",
+      "topics": [
+        "App Store retention offers",
+        "App Store Connect",
+        "AI agent prompting",
+        "mobile app monetization",
+        "churn retention"
+      ]
+    },
+    {
+      "id": "5621fe47fa0a01da",
+      "url": "https://x.com/MaxHirsch13/status/2122555064891912242",
+      "title": "Max Hirsch lists app-building mistakes made on the way to 50k downloads",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Hirsch, posting from his own X account, says he made \"every mistake possible\" while building his app to 50k downloads and lists four items he says others can avoid: not starting with Claude Code (calling base44 and Lovable \"awful\"), launching the app free, later switching to freemium, and offering free trials. The post is a bullet list only; it gives no numbers beyond the 50k download milestone, no bundle IDs, no dates for each step, and no evidence of outcomes or causal results. Treat the items as his stated retrospective opinions rather than validated tactics. The post also promises a bookmarkable list, but the supplied text appears truncated, so it may not contain every mistake. Practical takeaway as stated: he recommends using Claude Code from the start and implies avoiding free launch, freemium switch and free trials, with no stated boundaries for when this applies.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied page is an embedded X post only; replies, thread continuation, linked media and articles were not read. Post appears truncated ('offering free trials…'), so the full list of mistakes is unverified. No product name, pricing figures, dates for each mistake, or outcome metrics are given. 50k downloads is a distribution milestone, not revenue, and is not used as a revenue figure. Single-author self-report without independent verification of the claims.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "app growth",
+        "downloads milestone",
+        "Claude Code",
+        "base44",
+        "Lovable",
+        "pricing",
+        "free trials",
+        "freemium"
+      ]
+    },
+    {
+      "id": "23506ca5999162ea",
+      "url": "https://x.com/MaxHirsch13/status/2122751981064171798",
+      "title": "X post listing \"correct answers\" for generating $15k/mo with apps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Max Hirsch claims the \"CORRECT answers\" for generating 15k per month and beyond are: using only Claude Code, building in Swift or Expo, using \"Opus 5.5\" rather than \"Fable 5.2\" unless wealthy, hard-paywalling the app, skipping free trials, offering only yearly subscriptions, and offering retainers for high-volume clients. The text is truncated at that last point, and the linked material was not read. The post is a list of prescribed tactics with no reported results, experiments, numbers or rationale behind them, so it does not establish that these methods produced the stated revenue.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it is truncated mid-list. The post is prescriptive and provides no data showing the tactics actually generated $15k/mo. The linked article, media, thread and replies were not read. No rationale, timeline or product details are given for the tactics.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "app monetization",
+        "hard paywall",
+        "yearly subscriptions",
+        "Claude Code",
+        "Swift",
+        "Expo",
+        "retainers"
+      ]
     }
   ]
 }

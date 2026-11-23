@@ -286,3 +286,51 @@ George Lampropoulos reports a suspected Meta ad-targeting bug: someone messaged 
 Coverage: Full audio automatically transcribed; 6 frames sampled at 0s, 2.1s, 4.2s, 6.2s, 8.3s, 10.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The 10.9-second audio is unrelated speech ('he drops his hands') and contains no product, revenue or technical detail; the substance comes from the post text and on-screen frames. The 'bug' claim is the author's assertion; no diagnostic evidence, error codes or user counts are shown. OCR of frames is partial and noisy; the ad copy and app-detail text were read from sampled stills only. No revenue, user, spend or download figures appear anywhere in the supplied material. Only 6 frames were sampled; the full video was not visually reviewed.
 
 Source: https://x.com/GeorgeLampro20/status/2118744044008603912
+
+
+### Checked source follow-up (2026-11-23)
+
+George Lampropoulos posted on his own X account stating that three apps ranked on top charts, accompanied by an image. The available text contains no app names, chart names, ranking positions, dates, revenue figures, monetization details, user numbers or technical facts. The image was not read, so which apps are shown and whether the claim refers to Wrestle AI, Brawler or Fight AI cannot be verified. This is a brief promotional milestone claim rather than a described tactic, framework or experiment; no actionable method, tradeoff or limitation is stated in the available text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official public embedded post text is available; it may be truncated. The attached image (pic.twitter.com/Lzgwmk7I37) was not viewed, so the three apps and their chart positions are unverified. No app names, chart names, ranking positions or dates are given in the text. No revenue, download, user or monetization figures are stated; revenue therefore null. No tactic, framework, failed experiment or tradeoff is described, so no decision can be extracted. The post date is taken as displayed; consistency of the page's dating could not be independently checked.
+
+Source: https://x.com/GeorgeLampro20/status/2124374273326305623
+
+
+### Checked source follow-up (2026-11-23)
+
+George Lampropoulos argues that app founders should not ignore support messages asking how to cancel or requesting a refund, treating such a message as highly valuable feedback. He frames paying $30 to possibly reduce churn by 10% as a worthwhile trade, though the tweet does not explain how to act on the feedback, what he did himself, or where the 10% figure comes from. The post is his stated opinion and a rhetorical price comparison, not a documented experiment or measured result. No product is named, so it cannot be tied specifically to Wrestle AI, Brawler or Fight AI.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; media, threads, replies and linked content were not read. The $30 cost and 10% churn figure are rhetorical illustration, not measured revenue or results. No app or product is named, so relevance to Wrestle AI, Brawler or Fight AI is not established. The post gives no concrete process for using cancellation or refund feedback.
+
+Source: https://x.com/GeorgeLampro20/status/2123728017084371126
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short public X post, George Lampropoulos argues that retention is among the most important factors in any consumer business model. He says strong retention lets a company scale while breaking even on the first purchase and outbid competitors. He names scaling — the ability to increase top-line revenue — as the second factor, but the embedded text is truncated after that point. The post is a general framework, not a report of specific results for Wrestle AI, Brawler or Fight AI; it gives no numbers, methods, experiments or product examples, so it offers no concrete retention tactic or boundary to apply.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage was limited to the public embedded post text, which is truncated after the scaling point. Linked articles, media, threads and replies were not read. No quantitative evidence, product cases, experiments or retention tactics were provided. No revenue figures appear; revenue is null.
+
+Source: https://x.com/GeorgeLampro20/status/2123522102724788311
+
+
+### Checked source follow-up (2026-11-23)
+
+George Lampropoulos writes in his own X post that AbMaxx reached $50k per month in under four months. He attributes the ad creative to Calvin Dergara, who scripted and filmed all the ads, and says Calvin applied the same playbook to his own car sweepstakes company. The post frames the results as strong and ends by teasing a call for others to take part, but it does not state the period those sales cover, so the exact revenue metric and month are unconfirmed. The practical claim is that one person handled scripting and filming across the ad set rather than splitting those roles; the post offers no budget, channel breakdown, conversion data or evidence tying the ads causally to the spending level, and the accompanying media was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The X post is short and may be truncated; linked media, threads and replies were not read. The post does not specify whether $50k/month is revenue, sales or ad spend, nor which calendar months it covers, so no revenue object is returned. No budget, channel, conversion or retention data is given to support a causal link between the ad creative and the figure. The car sweepstakes claim is Calvin's own company per the post and is not verified here. Published date appears as November 19, 2026 in the supplied page and was not independently confirmed.
+
+Source: https://x.com/GeorgeLampro20/status/2123361319407550536
+
+
+### Checked source follow-up (2026-11-23)
+
+George Lampropoulos states that he was rejected from the a16z Speedrun accelerator even though he appeared on its homepage, and that he has not raised any funding. He contrasts being used in the accelerator's marketing with not being admitted to the program, and shares an image he says shows his homepage placement. The post is a short personal anecdote with no detail on the application, the rejection reason or the products involved. It supports only the claims of rejection, homepage appearance and no dollars raised; the linked media was not reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Single short X post; embedded image not reviewed. No explanation of why the application was rejected. No mention of Wrestle AI, Brawler or Fight AI. 'Never raised a dollar' is a self-reported claim, not audited. Thread, replies and linked material not read.
+
+Source: https://x.com/GeorgeLampro20/status/2123703527789023699
+
+
+### Checked source follow-up (2026-11-23)
+
+A short first-party X post from George Lampropoulos asserts that apps are “genuinely Ecom 2.0” and shares a link plus an image. The post contains no named app, no technical detail, no tactical steps and no methodology; there is nothing actionable beyond the opinion that apps represent the next stage of e-commerce. The linked material and image were not read, so the claim cannot be evaluated from this page alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; the linked article, image, thread and replies were not examined. No named app, technical detail, tactic or metric appears in the post text. The post offers no evidence for the “Ecom 2.0” characterization. The attached image content is unknown, so any on-screen claims cannot be verified.
+
+Source: https://x.com/GeorgeLampro20/status/2123239924950356388

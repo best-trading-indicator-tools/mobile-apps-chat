@@ -112,3 +112,43 @@ In this clip posted under his own account, Tyler Denk recalls that beehiiv lost 
 Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.4s, 6.8s, 10.2s, 13.6s, 17s, 20.4s, 23.8s, 27.2s, 30.6s, 34s, 37.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Single 38-second clip; speakers are not diarized, though the account and video context attribute it to Tyler Denk. The transcript is automatic and may contain errors; OCR frames are inconsistent and were only spot-checked, not fully reviewed. The co-founder's name is not in the transcript; the post refers to 'Platty' / RIP, but the personal details are not spelled out. The $10,000/month figure is approximate, spoken, and lacks a calendar month, so it cannot be pinned to a specific period. No specific operational tactics or decision frameworks are provided in the clip.
 
 Source: https://x.com/denk_tweets/status/2118170690289537054
+
+
+### Checked source follow-up (2026-11-23)
+
+In beehiiv's fifth-anniversary post, co-founder and CEO Tyler Denk recaps the year for the company. He says beehiiv generates $50M of annualized revenue, has 130 employees, sends close to 6B emails monthly, and serves over 60,000 active users. He reports crossing $2M MRR a few weeks into the year and passing $3M MRR in November. On AI, he describes mandating company-wide adoption after trying the Claude desktop app: he set the expectation that an employee using AI in 2026 should match what five could do in 2024, kept headcount roughly flat after March, and launched an MCP that reached over 15M calls. He also lists product launches (podcasts, Community, a new editor, the beehiiv Agent) and committed to clearing the newsletter feature backlog. The post originated in his personal Big Desk Energy newsletter.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Public page text only; no audio, video, or embedded media was watched. Revenue figures are self-reported by the founder and unaudited. Post carries a future publication date (2026-11-17) relative to typical crawl times; noted as stated. Survey referenced for AI productivity is not reproduced in the supplied text. MRR milestones are given by month without exact dates beyond the November post date.
+
+Source: https://beehiiv.com/blog/the-beehiiv-story-chapter-5
+
+
+### Checked source follow-up (2026-11-23)
+
+In a 40-second beehiiv promo posted by co-founder Tyler Denk, readers can tip a creator directly from a newsletter or website; the tip lands in the creator's beehiiv wallet, and the narration says beehiiv keeps none of it. The post description adds that a private tip-jar beta launched two weeks earlier, drew over $4,000 in reader tips, and that some creators already take in more in tips than they pay beehiiv. Frames show example tip notifications (Harper $40, Ella $22, Oliver $75, Sarah's $25 note) and a wallet earnings figure. The narration's only setup instruction is to type a slash-tip command and insert it into a post. This is a product announcement, not a tested growth method; the tips total is stated only in the post text, with no period basis, and the example amounts appear to be illustrative.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.6s, 7.2s, 10.8s, 14.4s, 18s, 21.6s, 25.2s, 28.8s, 32.4s, 36s, 39.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Transcript is automatic and undiarized; speaker identity rests on the post being on Denk's account, not on voice verification. The $4,000+ figure appears only in the post description, not in the spoken audio. No explicit measurement month or per-creator breakdown for the tips total. On-screen tip amounts and wallet balances may be illustrative/anonymized. Not a full visual review; 12 frames sampled and OCR errors visible. Product benefits (0% cut, ease) are promotional claims, not independently verified.
+
+Source: https://x.com/denk_tweets/status/2123419766647820359
+
+
+### Checked source follow-up (2026-11-23)
+
+Tyler Denk, writing on beehiiv's own product blog, announces Tip Jar, a tip block added to any post via typing /tip in the editor. Readers choose an amount and can leave a note without subscribing or leaving the post; tips show in a dashboard and on a dedicated page on the beehiiv site, and beehiiv takes 0%. Denk reports trying it in his own newsletter and receiving $114 within hours, and says a two-week beta produced 260 tips, nearly $4,000, across dozens of newsletters; he attributes these to beta creators, not verified results. He shares tactics beta creators used: state what tips fund, route tips to a bigger cause, place the block right after the most useful section rather than only the footer, and email engaged readers with a send to a filtered segment. Tip Jar requires a paid plan and a beehiiv website.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only extracted page text was reviewed; no audio, video, dashboard, or linked how-to was examined. Beta figures (260 tips, nearly $4,000) are author-reported aggregates across dozens of newsletters with no per-creator breakdown or verification. The $114 figure is Denk's personal anecdote with no stated measurement month or currency detail beyond the dollar sign. Creator examples (Kaleigh Moore, Annie Mai, Milly Tamati, Matt Navarra) are described briefly, not shown as verified results. The $75M+ figure refers to cumulative creator earnings on beehiiv, not company revenue, and is excluded from revenue data.
+
+Source: https://product.beehiiv.com/p/introducing-tip-jar
+
+
+### Checked source follow-up (2026-11-23)
+
+In a post on his own X account, Tyler Denk says he appeared on the ETN Show on the preceding Monday. He lists the topics he discussed, keeping them as questions rather than conclusions: whether AI agents will kill the newsletter, and why beehiiv eliminated job titles. He adds that he does not believe every company should copy the title decision, framing it as a firm-specific choice rather than a general recommendation. The post is essentially a pointer to the episode and contains no tactics, steps, numbers or outcomes, so it cannot establish the reasoning, results or limits behind either topic. Only the public post text was read; the linked video, thread and episode were not.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the official X post text was available; linked articles, media, thread and replies were not read. The episode video could not be downloaded, so no spoken content or frames were reviewed. The post names topics without explaining the reasoning or results. No revenue, pricing or growth figures appear in the text. The beehiiv title decision is asserted but its motivation and outcomes are unverified.
+
+Source: https://x.com/denk_tweets/status/2123078050640253436
+
+
+### Checked source follow-up (2026-11-23)
+
+In a first-party post on his own X account, Tyler Denk describes his "day 28" of working through a backlog and lists three beehiiv updates. Per his account: the beehiiv agent now displays the images it generates directly in the chat; subscriber exports contain more UTM detail plus signup device, so teams can identify which ads bring readers; and there is improved control over something ticket-related, but the text is cut off and the detail cannot be determined. He presents these as product changes rather than results, and gives no metrics, adoption figures or tested outcomes. The practical use he states is narrowing subscriber acquisition to specific ad sources via exported UTM and device fields, with no stated caveats or methodology.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; the third update (ticket controls) is incomplete and a linked article/thread was not read. Attached image and link content were not inspected, so details beyond the visible text are unverified. No metrics, dates of rollout, pricing or user results are provided in the visible text. No revenue, ARR or business performance figures appear.
+
+Source: https://x.com/denk_tweets/status/2122809368051630215

@@ -320,3 +320,11 @@ Burak, an X user, claims that on Meta, targeting people aged 55+ costs about fou
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; linked image and any article were not read, so no supporting data was verified. Cost multipliers (4x, 2x) are unsourced assertions with no sample, time period, market or objective. Author is an individual X user, not a representative of Adapty or Meta. Post is unrelated to Adapty's Q3 2026 report; cannot serve as evidence for Adapty. No revenue figures present.
 
 Source: https://x.com/xburak/status/2116599854386360580
+
+
+### Checked source follow-up (2026-11-23)
+
+In an X post dated November 20, 2026, David Attias says readers told him they valued prior Adapty reports for growing app revenue, and he links a state of in-app subscriptions report and a state of paywall report. He then announces a third report completing the collection, the State of Onboarding report, saying readers will enjoy it. The post text gives no figures, methodology, sample size, countries, findings or tactics, and it does not mention Meta Ads, ad costs or benchmarks. Any actionable content would sit behind the linked reports, which were not read. The practical takeaway is only that Adapty has published a series of subscription-app benchmark reports, including one on onboarding; the post itself supplies no ad-spend method or result to apply.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text only; linked reports were not opened, so no findings or methodology could be verified. No mention of Meta Ads, ad benchmarks, sample counts or countries in the visible text. The post appears truncated (ends mid-media embed), so further content may exist unread. No revenue figures stated; nothing to report as revenue evidence.
+
+Source: https://x.com/david_attisaas/status/2123845578144497968

@@ -200,3 +200,67 @@ In a 122-second clip posted by Ilias Ism, he speaks from the audience at a Warsa
 Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 11.1s, 22.1s, 33.2s, 44.3s, 55.3s, 66.4s, 77.5s, 88.5s, 99.6s, 110.7s, 121.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript without speaker diarization; attribution to Ilias rests on his upload and the post description, though the clip shows him holding a microphone in the audience. Audio may contain transcription errors (e.g., 'CertiK' likely a mis-transcription of another tool name). Only 12 frames were sampled; not a complete visual review. The tool stack is hypothetical; no results or metrics are reported. OCR of the panel screen is partial and inconsistent across frames. Publication date comes from provided metadata; not independently verified on the page.
 
 Source: https://x.com/illyism/status/2115511486563139913
+
+
+### Checked source follow-up (2026-11-23)
+
+Ilias Ism says he spent a morning rebuilding his company's AI link-building benchmark after auditing 60,200 outreach emails that drew a 12.8% reply rate. His stated takeaway is that AI can now handle SERP prospecting, author email lookup and first-draft openers in about two minutes, which he says makes editors' inboxes roughly five times more crowded. The post cuts off mid-sentence, so the implication and any method he drew from it are not visible. Practical takeaway, limited to what he states: measure reply rate on a large audited batch before changing an outreach process, since the same automation that speeds drafting also raises inbox competition; his specific response to that crowding is not established here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the post is truncated mid-sentence and the thread, replies and linked media were not read. The 12.8% reply rate is a stated outreach metric, not revenue, so no revenue figure is extracted. No method, failed experiment or quantified outcome beyond the audit count and reply rate is visible. The post does not state whether the benchmark was for MagicSpace, LinkDR, AI SEO Tracker, GenPPT or another product.
+
+Source: https://x.com/illyism/status/2122340413277196714
+
+
+### Checked source follow-up (2026-11-23)
+
+Ilias Ism reports that he let coding agents handle SEO and ship changes across his sites for 30 days, then reviewed the numbers. He shares a 30-day git log with 3,287 commits (about 110 per day) and a net change of roughly +837k/-639k lines of code. For search, he compares the 30 days against the prior 30 days: impressions rose from 1.38M to 2.70M, a stated +96% increase. The post is truncated at "organic search…" so the organic-clicks result and any remaining metrics are unknown. No revenue, conversion or ranking figures are given, and the numbers are self-reported with no methodology for attribution. The only actionable, source-backed point is his measurement approach: pair a commit/agent-activity log with period-over-period search impression comparison, while noting the post does not establish that the agents caused the traffic change.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; it is truncated after organic search, so remaining metrics were not read. Linked articles, media, threads and replies were not read. Numbers are self-reported with no methodology or control for seasonality or other causes. The post does not establish a causal link between coding-agent activity and the impression increase. No revenue, conversion or ranking figures are provided. No baseline cost or time investment is given for the agent work.
+
+Source: https://x.com/illyism/status/2122901014613217626
+
+
+### Checked source follow-up (2026-11-23)
+
+In his own X post, Ilias Ism says he has open-sourced the SEO and AI-search stack he uses for Claude Code and Cursor. He describes it as 30 skills plus 4 live MCP servers that he says he uses every day. The listed skill bundle covers technical audits, programmatic SEO, BOFU (bottom-of-funnel) pages, directory submissions, and Ahrefs/Google Search Console workflows. The visible text is a numbered list beginning with item 1, so the remaining items and the linked repository were not read. No methodology, results, benchmarks or costs are stated, and the claim that he uses the tools daily is self-reported rather than demonstrated. Practical takeaway: the post points to a concrete toolkit for wiring SEO audits and GSC/Ahrefs data into AI coding assistants, but applicability beyond the author's own workflow is unverified from this text alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; links, media, threads and replies were not opened. The post is a numbered list truncated at item 1, so the other items and the 4 MCP servers' details are unknown. The claim of daily use is self-reported with no supporting metrics or screenshots. The published date appears oddly far in the future, so it is reported as shown rather than verified. No revenue, pricing or business figures are provided.
+
+Source: https://x.com/illyism/status/2123675279210242167
+
+
+### Checked source follow-up (2026-11-23)
+
+Ilias Ism says LinkDR has run fully automated on AI for the last two months and reports an audit of its last 68 publisher negotiations. By his figures, 47% closed below the initial quote (32 of 68), 31% accepted the AI's exact counter, 16% met in the middle and 51% declined or ghosted. The post was cut off as the supplied text reaches the start of his explanation of what the AI does, so the negotiation tactics and mechanics are missing. Practical takeaway: the share closing below the opening quote suggests automated counters can move price, but a quarter of engagements failing outright is a stated limit on automation. No revenue figure appears.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; it is truncated right where the author begins describing what the AI does. No thread, replies, linked article or media were read. The audit numbers are self-reported and unaudited; no methodology or deal values were shown. No revenue, pricing or currency figures appear, so revenue is null. Negotiation tactics and the AI's counter logic are not described in the visible text.
+
+Source: https://x.com/illyism/status/2123704013900362196
+
+
+### Checked source follow-up (2026-11-23)
+
+Ilias Ism announces pptx-rs, an MIT-licensed open-source tool for creating and editing real .pptx decks from coding agents such as Claude Code and Cursor. The demo, shown via OCR'd frames, has Claude Code build a four-slide Q4 business review deck with live Excel-backed charts and tables and instant PNG previews for agent self-correction. The tool compiles SlideDeck JSON in Rust in about 20 ms; the demo reports rendering four PNG previews in 129 ms. A comparison panel claims a 9.2x faster visual loop and 5.4x smaller pptx versus another toolchain. The embedded financial figures are illustrative demo content, not disclosed revenue. No speech was captured, so the text cannot confirm the founder's verbal claims or the exact wording of on-screen labels.
+Coverage: No audio track available; 6 frames sampled at 0s, 2.3s, 4.6s, 6.9s, 9.2s, 11.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible audio was transcribed; all content comes from post text and OCR of six sampled frames. OCR is error-prone; some on-screen labels and command text could not be confidently read. Not a complete human viewing or verification of all frames. The $24.8M and $0.8M figures in slides are illustrative demo content of an example company, not pptx-rs revenue. Performance comparisons (9.2x faster, 5.4x smaller) are on-screen claims with no independent verification. The referenced link was not fetched or reviewed.
+
+Source: https://x.com/illyism/status/2123766739213418542
+
+
+### Checked source follow-up (2026-11-23)
+
+Ilias Ism states on X that his open-source SEO skills repository surpassed 1,600 stars and that many people running it encounter the same obstacle roughly a week later. He says Claude Code and Cursor can now handle about 90% of on-page SEO work in an afternoon, listing technical audits plus schema, comparison pages, and internal links and titles as examples. The supplied post text is truncated, so the wall he describes and his remedy are not shown; the 90% figure is his own characterization, not a measured result. No practical next step beyond running the repo can be verified from this excerpt.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the post appears truncated mid-list. The "wall about a week later" is mentioned but not explained in the supplied text. The 90% figure is the author's own estimate with no supporting measurement. Linked articles, media, threads and replies were not read. No revenue, pricing or business metric appears in the text.
+
+Source: https://x.com/illyism/status/2124138979373248542
+
+
+### Checked source follow-up (2026-11-23)
+
+Ilias Ism says he gathered the top-performing viral TikTok for each of ten apps on a list so readers can see current examples of short-form video that is working. He states the ten examples together account for 194 million views and points to replies for the individual entries. The post supplies no method for how the apps or their videos were selected, no breakdown of views per app, and no evaluation of whether the videos drove installs or revenue. The examples are viral-marketing observations, not tested results from his own products.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; replies, thread entries and the linked article/media were not read. The ten apps are not named and no per-app view counts are given. The 194M figure is a combined view count for example videos, not revenue or install data. No method is stated for choosing the apps or determining which TikTok was 'top viral'. The post date shown (November 20, 2026) appears to be in the future and could not be independently verified.
+
+Source: https://x.com/illyism/status/2123797854280176119
+
+
+### Checked source follow-up (2026-11-23)
+
+On GenPPT's own blog, Ilias Ism describes writing pptx-rs, a Rust PowerPoint engine (compile, render, validate, import, mutate, schema), released under MIT after it passed engineering checks. He says it shapes every text box twice against a substitute font, embeds Excel workbooks for ten chart types, renders PNG previews about 30 ms per vector slide without LibreOffice, and caps ZIP and XML inputs for server use. Benchmarks on an Apple M5 Max report 9.2x/5.3x/3.4x faster compile-plus-preview than pptxgenjs plus LibreOffice at 4, 10 and 25 slides, and 3-6x smaller files; he concedes pptxgenjs wins warm in-process XML emit. A single-shot LLM produced valid but plainer editable layouts, so GenPPT stays visual-first and both tools combine: keep artwork as cropped plates, rebuild data as native text and charts, and compare previews to catch errors.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Figures are the author's own benchmarks on one Apple M5 Max machine and were not independently reproduced. No audio or video was watched and no full external transcript was reviewed; only the extracted page text was used. The pricing figures ($1 trial, $25/mo, $99/yr) refer to GenPPT plan pricing, not revenue, and no measurement period for revenue is given. The pricing figures ($1 trial, $25/mo, $99/yr) refer to GenPPT plan pricing, which is not revenue. Benchmark scripts are referenced but their outputs were not inspected directly. Customer prompts to the single-shot LLM test and the resulting decks were not shown in full.
+
+Source: https://genppt.com/blog/pptx-rs-rust-powerpoint-engine

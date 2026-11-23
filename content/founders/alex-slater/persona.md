@@ -299,3 +299,11 @@ In a post on his own X account, Alex Slater says his new project Rift reached 10
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; the post is truncated at 'But…'. Attached image/media, replies, thread and linked articles were not read. The $1M figure is a fundraising amount, not revenue, and is excluded from the revenue field. No MRR/ARR or other revenue metric with a measurement month is stated. 100k refers to users, not paying customers or revenue. No specific tactics, failed experiments or frameworks are described in the visible text.
 
 Source: https://x.com/aslater/status/2119289069087973508
+
+
+### Checked source follow-up (2026-11-23)
+
+Alex Slater, co-founder of Quittr and Rift, says he receives many questions about building and scaling apps, so he spent more than six hours filming a video sharing nearly everything he has learned. He reports that within 24 hours it became his most-viewed video ever, surpassing all his vlogs, and expresses hope that it inspires viewers. The post contains no specific tactics, revenue, framework, failed experiment or product decision, and its linked video and media were not read. It is useful only as a pointer to a long-form app-building resource; the claimed viewership is self-reported and unverified here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the linked video and media were not read. The 6+ hour length and most-viewed claim are self-reported and unverified. No specific app-building or scaling tactics, steps or examples are given. No revenue, user or growth figures are stated. No date appears beyond the post timestamp of November 16, 2026.
+
+Source: https://x.com/aslater/status/2122332049105104981

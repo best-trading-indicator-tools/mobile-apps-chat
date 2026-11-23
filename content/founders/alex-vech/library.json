@@ -371,6 +371,77 @@
         "example collection",
         "growth"
       ]
+    },
+    {
+      "id": "1aa43d91b6d62738",
+      "url": "https://x.com/VechAlex/status/2122380642046394566",
+      "title": "Alex Vech tracks GLP-1 app revenue declines and App Store calculator removals",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an X post, Alex Vech shares that he is tracking GLP-1 apps, reporting third-party-style estimates: MeAgain's estimated revenue fell from $750K in July to $510K in October, and Shotsy's from $350K to $290K over the same months. He also notes that Pep AI has removed its dose calculator amid App Store calculator-removal notices, and says he wants to see more (post truncated after image). The figures are estimates of other companies' revenue, not Vech's own products, and the post gives no methodology for the estimates.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Revenue figures refer to MeAgain and Shotsy, not Alex Vech's products, so they do not qualify as evidence of his company revenue. Figures are labeled as estimates with no stated methodology, source or exact measurement dates. Post is truncated ('I’d like to see…') and the linked image and replies were not read. October amounts lack an explicit year in the text, though the post date is November 2026. Pep AI calculator removal is reported secondhand; no primary App Store notice was provided.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-16",
+      "topics": [
+        "GLP-1 apps",
+        "App Store policy",
+        "revenue trends",
+        "dose calculator removal",
+        "mobile app market"
+      ]
+    },
+    {
+      "id": "f6827d41e1dfacf6",
+      "url": "https://x.com/VechAlex/status/2123129575379247335",
+      "title": "Alex Vech: 100 selected apps flagged as removed with $5K+ monthly revenue estimates",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex Vech shared a list of apps flagged as removed, noting that some names surprised him, including CHAI, PolyBuzz, Reface and Photo Lab. He describes the set as 100 selected apps, each with monthly revenue estimates of $5K+, and breaks out 24 photo/video apps and 9 AI character chat apps. The post is a reaction to a lineup rather than a description of his own products or results. It supplies no technique, decision, method boundary or explanation of why the apps were removed. Handling the practical point: treat the $5K+ figures as third-party monthly revenue estimates attached to removed apps, not confirmed earnings. Use the list only as a screening input for market segments such as photo/video and AI character chat, and verify removal status and revenue from primary sources before acting.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; the linked image and any threads or replies were not read. The $5K+ figures are described as monthly revenue estimates for selected flagged apps; currency, measurement month and methodology are unstated. No itemized list, source for removal flags or revenue data is shown in the available text. No decision, framework, tactic or failed experiment is stated; the post is a reaction to a lineup. No revenue figure for Alex Vech's own products (Boost App Social, ScreensDesign) appears.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-18",
+      "topics": [
+        "removed apps",
+        "app store removals",
+        "app revenue estimates",
+        "AI character chat apps",
+        "photo and video apps",
+        "market screening"
+      ]
+    },
+    {
+      "id": "a66d6dc05e61de90",
+      "url": "https://x.com/VechAlex/status/2123800023339020613",
+      "title": "X post: pick a build target from what people already pay for, citing 25 recent apps with estimated revenue",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short X post, Alex Vech offers a heuristics for choosing what to build: rather than starting from an idea in isolation, look first at needs people already pay for. He points to a list of 25 apps launched in the previous three months, which he says span estimated revenue of roughly $15K to $210K, and names several narrow use cases such as land measurement, sermon notes and aircraft seat maps. The practical suggestion is to scan categories where money already changes hands before committing to a product. The post is promotional and truncated (ends with an instruction to save the thread before choosing); the figures are the author's own estimates for other people's apps, not his revenue, and the linked thread or any supporting list was not read, so the underlying data cannot be verified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; the linked thread, list of 25 apps and image were not read. Revenue figures ($15K–$210K) are the author's estimates for other apps, not his own revenue, so no revenue record is extracted. Post appears truncated at 'save this before choosing the…'. No dates for the referenced apps or methodology for the estimates are provided. The estimated range lacks stated currency or metric (MRR/ARR) in the visible text.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "app ideas",
+        "idea validation",
+        "niche apps",
+        "revenue benchmarks",
+        "product selection"
+      ]
+    },
+    {
+      "id": "e6736a8efd9525c5",
+      "url": "https://x.com/screensdesign_/status/2123402336941088796",
+      "title": "ScreensDesign post announcing 20+ new app design drops, including new versions of MyFitnessPal, Calm, Airbrush and Fishbrain",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "The official ScreensDesign X account announced that more than twenty new app-design drops had been added to the ScreensDesign library, covering both newly added apps and updated versions of apps already listed. The post names MyFitnessPal, Calm, Airbrush and Fishbrain among the featured apps and says the team is already on third versions for some of the biggest names, framing the update as expanded app history to browse. The accompanying media was not accessible, so the specific version numbers, screens or changes in each drop cannot be verified from the post text alone. No pricing, revenue, monetization results or strategic reasoning about the product are stated.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was read; attached image media was not accessible. No version numbers, dates per app or screenshots could be verified. The post contains no revenue, pricing or monetization claims. The X account is the ScreensDesign product account; the specific individual posting is not identified. Linked articles, replies and threads were not read.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-19",
+      "topics": [
+        "ScreensDesign",
+        "design library update",
+        "app versions",
+        "MyFitnessPal",
+        "Calm",
+        "Fishbrain",
+        "product update"
+      ]
     }
   ]
 }

@@ -264,6 +264,22 @@
         "user growth",
         "podcast announcement"
       ]
+    },
+    {
+      "id": "94f0845bc7254695",
+      "url": "https://x.com/madebycol/status/2122761672775389637",
+      "title": "Post about pushing an app update, with a linked video",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Short first-party post from Nicole (@madebycol) saying she was \"trying to push an app update out,\" accompanied by a short link and a video attachment. The post does not identify which app was being updated, state any release process, decision, result or outcome, or present any tactics or revenue figures. Evidence is limited to the post text; the linked page and video were not read, and the video's original metadata was inaccessible, so its content cannot be described or attributed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the linked page was not read. The attached video's metadata was inaccessible or unsupported, so its content cannot be described. The post does not name the app being updated. No release process, tactic, result, revenue or date-by-month detail is stated. No revenue figures appear, so revenue evidence is null.",
+      "checkedAt": "2026-11-23",
+      "publishedAt": "2026-11-17",
+      "topics": [
+        "app updates",
+        "release process",
+        "short post",
+        "video attachment"
+      ]
     }
   ]
 }

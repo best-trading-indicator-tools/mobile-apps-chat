@@ -91,3 +91,43 @@ In a short post on his own X account, Joseph Choi says he is running a small coh
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; no linked pages, media, threads or replies were read. The post is truncated/limited to a single short statement. No curriculum, pricing, dates, cohort size or outcomes are disclosed. No revenue or growth figures are given. Published date derives solely from the page's stated timestamp.
 
 Source: https://x.com/JosephKChoi/status/2116289116925280396
+
+
+### Checked source follow-up (2026-11-23)
+
+Joseph Choi posted a short update claiming more than 8.8 million views after one month, with plans to scale to over 30 creators. He adds that, more importantly, the effort is averaging $4k in revenue per day, and points to an image (not read here) for detail. The post names no specific product or channel, gives no measurement window beyond 'per day,' and offers no method, experiment or explanation of what drove views or revenue. Treat the figure as a self-reported, single-post claim from X text alone; the cited metric is revenue rather than MRR or ARR, so it is not an established annualized subscription figure.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X post text was supplied; the linked image and any thread or replies were not read. The post does not name the product, business or channel generating the revenue. No measurement month or dates are given for the daily average, so it cannot be treated as MRR or ARR. Figures are self-reported and unverified by any third party. No specific tactic, experiment or framework is described.
+
+Source: https://x.com/JosephKChoi/status/2122760294371872844
+
+
+### Checked source follow-up (2026-11-23)
+
+Joseph Choi describes paying creators a base of $900–1,200 per month plus $1 per thousand views (CPM), and states download-to-paid conversion is roughly 8%. He says the funnel needs improvement but is already profitable in its current state. The post does not identify the app or product, the measurement period, or the number of creators, and no revenue figure is given. It is a brief tactical note on creator compensation and funnel economics, not a full case study; no experimental variants, steps or outcomes are described.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text only; linked media, threads and replies were not read. No product or app is named in the post. Profitability is asserted without figures, costs or a measurement period. No revenue amount is stated, so no revenue metric can be extracted. The $900–1,200 base and $1 CPM are payout terms, not company revenue. The 8% conversion lacks sample size and timeframe.
+
+Source: https://x.com/JosephKChoi/status/2122809386083189223
+
+
+### Checked source follow-up (2026-11-23)
+
+Joseph Choi states in a short post that creators are paid a base of 900–1,200 plus milestone bonuses below $1 CPM, and that the download-to-paid conversion is roughly 8%. He adds that the funnel could still be improved but that it is profitable now. The post gives no product name, currency, measurement period, baseline, or definition of the CPM or milestone mechanics, and does not describe which levers he would change to improve the funnel. It is presented as an assessment of an existing setup rather than a step-by-step method, so the only concrete facts are the stated pay band, the sub-$1 CPM bonus level, the approximate 8% conversion and the claim of current profitability.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media, threads and replies were not read. No product, platform or currency is named for the 900–1,200 figure. The post gives no measurement period, so the payout band and CPM cannot be tied to a specific month. The 8% download-to-paid rate is stated without a denominator window or sample size. 'Profitable now' is asserted without revenue, cost or margin figures. The post does not identify which funnel improvements were attempted or planned.
+
+Source: https://x.com/JosephKChoi/status/2122809648449196111
+
+
+### Checked source follow-up (2026-11-23)
+
+Joseph Choi describes a staged approach to creator-led content: he began with five creators in the first month to identify formats that worked, then added more than 30 creators recently to expand on those winning formats. The visible post text states the sequencing but does not name the product, the specific formats tested, the metrics used, costs, or results, so the tactic is supported only at the level of test small first, then scale spending and creator count on validated formats.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked media, threads and replies were not read. No product, metric, budget or performance outcome is specified. The post is very short, so the strategy cannot be verified or generalized.
+
+Source: https://x.com/JosephKChoi/status/2122812105338585347
+
+
+### Checked source follow-up (2026-11-23)
+
+In this X post, Joseph Choi states that creators are each paid a base of $600–900 per month for daily posting, with additional performance milestones tied to a sub-$1 CPM rate. The post frames this as a creator pay structure combining a fixed daily-posting retainer with performance-based payouts. It gives no platform, campaign, brand or creator names, no measurement window, and no detail on how milestones are calculated or verified. Only the embedded post text is available; any linked media or threads were not read, and there is no evidence the milestones were tested or that specific creators received these amounts. Treat the figures as the author's stated pay structure, not verified results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; links, media, threads and replies were not read. No platform, brand, campaign or creator names are given. No measurement period, milestone formula or verification of payouts is provided. The figures are the author's stated pay structure, not confirmed outcomes.
+
+Source: https://x.com/JosephKChoi/status/2123485523297886306

@@ -574,6 +574,52 @@
       ],
       "summary": "Channel of Sam Gaudet, creative director of Dan Martell's personal brand at Martell Media (Kelowna, British Columbia, Canada), about 9,500 subscribers at review time; description 'Content Creation | Marketing | Branding'. He says he started editing for Dan at 16, joined full time at 18 and has led Dan's audience from under 100,000 to over 10-13 million followers across platforms (the figure he quotes rose from 10 million in May to 13 million in November 2026), with a media team of 17, and that he grew his own Instagram (@sam.gaudet) from zero to about 80,000 followers in 2026 with only an iPhone. He also builds topicfinder.ai, an outlier-research tool he pitches in videos. All follower, view and revenue figures are self-reported. 28 uploads were listed; 25 videos from May to November 2026 about personal brand, content, YouTube, AI and creative direction were read through English automatic captions (18 in full, 7 in part); two life-advice videos ('I'm 23...' from 2024 and 'I'm 25...' from June 2026) were not used as evidence. Captions mis-spell his name (Gade, Godet, Gette, Gillette) and Dan's.",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "cdd5aa73f3ffd24d",
+      "url": "https://instagram.com/sam.gaudet/reel/Df2YA79SZ5u",
+      "title": "Instagram reel from sam.gaudet with a comment-to-get-link MCP setup prompt",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sam Gaudet posted an Instagram reel, co-tagged with topicfinder.ai, that asks viewers to comment \"mcp\" to receive a setup link. The captured page shows no audio, video, captions or spoken explanation, so the underlying topic, method and any results remain unknown. Visible engagement includes two replies from commenters (ofri.fuchs and the.sayyid.ammar) who each wrote \"Mcp\" plus a thank-you, consistent with people responding to the comment prompt; their identities and relationship to Gaudet are not established. Practical takeaway that can be supported: Gaudet used a keyword-comment call to action to distribute a setup link, a distribution tactic rather than a demonstrated MCP implementation. No claim about the setup's contents, accuracy or outcomes is supported by the page text.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio, video, captions or frames were supplied; only public page text was available. The reel's actual content beyond the comment prompt is unknown. The post date is shown only as relative text (\"5d\"), so no explicit calendar date could be set. Commenters' identities and whether they received a link are unverified. No performance metrics, decision rationale or technical details appear in the captured text. Engagement counts (508, 815) are unlabeled and were not interpreted.",
+      "checkedAt": "2026-11-23",
+      "topics": [
+        "MCP",
+        "comment-to-DM distribution",
+        "Instagram content",
+        "topicfinder.ai",
+        "call to action"
+      ]
+    },
+    {
+      "id": "6dfae65cc26e92ee",
+      "url": "https://instagram.com/sam.gaudet/reel/Df7eOWbSSIP",
+      "title": "Instagram reel: \"The 3 principles of Yapping\" by sam.gaudet",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sam Gaudet's Instagram reel is captioned \"The 3 principles of Yapping,\" but the captured page text contains no audio, video, transcript or on-screen text, so the three principles themselves are not available. The only substantive content is the caption and viewer comments, one of which thanks him \"for this reminder\" and another saying they implemented one piece of advice. Those comments are third-party reactions and cannot establish what was taught. No specific tactic, step, example, failed experiment, tradeoff or limitation from Gaudet is recoverable from this text, so no practical takeaway can be attributed to him here. Viewers would need the actual video or a transcript to extract the principles.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page text includes only the caption and comments; no audio, video, transcript or on-screen slides were captured. The three principles are never enumerated in the available text. Commenter praise and claims of implementing advice are third-party and not evidence of what Gaudet said. No explicit posting date, only a relative \"3d\" timestamp. Whether the audio is Gaudet's own voice is unverified; uploader identity alone does not prove speech.",
+      "checkedAt": "2026-11-23",
+      "topics": [
+        "content strategy",
+        "talking/presentation",
+        "Instagram content",
+        "personal brand"
+      ]
+    },
+    {
+      "id": "68f0f0695ec7ef44",
+      "url": "https://instagram.com/sam.gaudet/reel/DfzlmrnSJWi",
+      "title": "Instagram reel: \"How to yap & make more money\" (caption only; no video content captured)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sam Gaudet posted an Instagram reel with the caption \"How to yap & make more money\" through the @sam.gaudet account, using original audio. The captured public text does not include the reel's spoken content, any on-screen text, or a stated method, so no tactics or framework can be attributed. Commenters raised questions about a CTA, applying the approach to a faceless page, and how artists could teach without drawing only other artists; these are viewer questions, not Gaudet's answers. One commenter argued that daily posting without something worth teaching is just noise, which is commenter opinion, not Gaudet's stated position. A practical action cannot be derived from this page beyond the caption's implied topic of talking-to-camera content; the page gives no steps, examples, numbers or boundaries. No revenue or monetary figure is stated anywhere in the text.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched; only the public page text (caption, comments, counts) was extracted. The reel's actual method, examples and any numbers are absent from the captured text. No explicit publish date is shown; only a relative \"6d\" age appears, so the date is left null. Commenter questions and objections are viewer speech, not Gaudet's claims or answers. No revenue, pricing or monetary figures appear; the caption's \"make more money\" is unquantified. On-screen text and transcript were not captured, so no quotes beyond the caption can be verified.",
+      "checkedAt": "2026-11-23",
+      "topics": [
+        "talking-head content",
+        "Instagram reels",
+        "personal brand",
+        "content monetization"
+      ]
     }
   ]
 }

@@ -73,3 +73,43 @@ In a first-person post on X, Mubbu introduces himself as someone who runs founde
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded X text is truncated at 'pic.twitter.com/...', so the post after that point was not read. The $1M–$700M range describes clients' business revenue, not Mubbu's or Mogul Media's revenue, so no revenue object is recorded. The linked media/image and any thread or replies were not read. No dates appear in the visible post body beyond the post date; the year is given as 2026.
 
 Source: https://x.com/wizofecom/status/2120966774430552415
+
+
+### Checked source follow-up (2026-11-23)
+
+In a first-party hiring post, Mubbu announces that Mogul Media is recruiting content strategists. He describes the agency as ghostwriting LinkedIn and X content for founders whose businesses do $500K to $700M a year. The post lists candidate criteria, including having built a personal brand on X or having grown founder accounts, being active on X and LinkedIn, and a third point the public text cuts off. Practical takeaway for a job seeker: this is a stated role for people with demonstrated X/LinkedIn audience-building or founder-account experience, but the post gives no process, pay, application steps or evidence that the method works. The truncated post limits what can be quoted or assessed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X post text was available; it is truncated mid-list and links, media, threads and replies were not read. No pay, application process, location or hiring outcome is stated. The $500K–$700M figure describes clients' annual revenue, not Mogul Media's or Mubbu's revenue. The post date (November 22, 2026) is taken as published; no separate verification.
+
+Source: https://x.com/wizofecom/status/2124513098971127874
+
+
+### Checked source follow-up (2026-11-23)
+
+Mubbu presents a seven-part content engine for founder accounts on X and LinkedIn: (1) study phase, defining a "North Star" (name, problems solved, expertise) and building a content research library of competitors, industry leaders and affinity accounts, noting hook, topic, format and structure; (2) keyword phase, using Claude on competitors' content and uploaded sales calls to extract problem keywords, outcome keywords and industry language; (3) a "content brain" of pillars (technical value, industry opinions, building in public, business experience) each expanded with who/what/when/where/why/how questions; (4) choosing a format for each answer; (5) a Claude project that drafts roughly 80% for human voice-checking and approval; (6) a weekly "report card" tracking topic, hook, format, booked calls, reach and engagement to form hypotheses, with about half of next week's content building on winners and half testing new variants; (7) "newsjacking" industry conversations around five times weekly. He claims seven new questions weekly and a 45-minute-per-week done-for-you model.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 103.9s, 207.7s, 311.6s, 415.5s, 519.4s, 623.2s, 727.1s, 831s, 934.9s, 1038.7s, 1142.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; no human verification of the full 1143-second audio. Speakers are not diarized, though context indicates a single presenter. The "eight figures" personal brand figure lacks a currency, metric and period, so no revenue was extracted. Claimed client revenue range ($1M-$700M/year) is about clients, not Mubbu's own revenue, and is unverified. Sampled OCR frames are partial and noisy; not every frame was watched. Published date (2026-11-19) comes from the page metadata and could not be cross-checked. The embedded post shown on screen (Mubbu, Oct 4) is an example he shared, not a tested result.
+
+Source: https://x.com/wizofecom/status/2123446497547034979
+
+
+### Checked source follow-up (2026-11-23)
+
+Mubbu argues founders who make their whole personal brand about money, cars and wins ("the flexer") hurt how serious buyers perceive them, and says such people confuse engagement with revenue. He grounds this in his agency's work managing personal brands for over 60 founders on X and LinkedIn across businesses from about $500k to hundreds of millions in annual revenue. His concrete alternative: still talk about accomplishments, but break down the decisions, strategies, mistakes and lessons behind them, so readers can see how you think and come to trust your expertise before buying a high-ticket offer. Limited to a sub-two-minute single video; the client counts and revenue band are self-reported and unaudited, and no results from following the advice are shown.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8.5s, 17s, 25.5s, 33.9s, 42.4s, 50.9s, 59.4s, 67.9s, 76.4s, 84.8s, 93.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Single short video; no written source or data to verify claims. Client count (60+) and revenue band ($0.5M to hundreds of millions) are self-reported and unaudited; not company revenue evidence for Mogul Media. Automatic transcript may contain errors; speakers not diarized, though the video is first-person and uploader is the founder. OCR captions mostly garbled; only broad subtitle phrases were legible. No evidence that the recommended approach produced measurable results.
+
+Source: https://x.com/wizofecom/status/2123860831159132448
+
+
+### Checked source follow-up (2026-11-23)
+
+Mubbu argues that companies overlook a major strategic distinction between founder-led and team-led content. In the visible excerpt he states only one side: a founder's account should build authority around the person running the company, and that content strategy centers on building in public and sharing — the post is truncated at that point. Because the team-led half and the remaining points were cut off, only the founder-account positioning claim is supported. Practical takeaway as stated: assign the founder's personal account to authority-building around the company's leader rather than treating it as interchangeable with team content. The excerpt gives no concrete steps, cadence, examples or results, so the method's applicability and limits are not described.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it is truncated mid-sentence at 'sharing…'. The team-led half of the comparison and any further tactical items were not visible. Linked media/image (pic.twitter.com) was not read, so any on-screen points are unverified. No concrete numbers, examples, timelines or results appear in the visible text. No revenue figure is stated; revenue evidence is null.
+
+Source: https://x.com/wizofecom/status/2124138760304558247
+
+
+### Checked source follow-up (2026-11-23)
+
+Mubbu, posting from his own X account @wizofecom, shared a link to what he calls a masterclass on converting an X account into a million-dollar acquisition channel by 2027. The visible post text is only a promotional hook plus a shortened link; it contains no stated tactics, steps, examples, failed experiments or attribution of results. The "million-dollar" phrase describes the hoped-for size of an acquisition channel, not actual revenue, and no product, scope or measurement period is given. The linked article was not read, so its substance cannot be verified here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the linked masterclass was not read. No tactics, steps or examples appear in the visible post. The 'million-dollar' figure is an aspirational channel description, not reported revenue. Media in the post was not analyzed.
+
+Source: https://x.com/wizofecom/status/2122385829146337346

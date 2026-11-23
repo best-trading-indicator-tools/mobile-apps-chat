@@ -173,3 +173,27 @@ Ernesto Lopez shares a short demo of a Claude-based tool that he says renders th
 Coverage: Full audio automatically transcribed; 11 frames sampled at 0s, 2.1s, 4.3s, 6.4s, 8.6s, 10.7s, 12.9s, 15s, 17.2s, 19.3s, 21.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No revenue, MRR, ARR or pricing figures appear in the transcript or description. View-count claim (1.1M, 5B+ for styles) is in the post description, not spoken audio, and cannot be verified. Automatic transcript is short (21.9s) and non-diarized; speaker attribution rests on uploader context only. Only 11 frames sampled; OCR text is imperfect and not all screens confirmed. No named product or app link for Prayer Lock or a consumer app portfolio is shown in the supplied material.
 
 Source: https://x.com/ErnestoSOFTWARE/status/2119110058248126639
+
+
+### Checked source follow-up (2026-11-23)
+
+Ernesto Lopez recounts that he randomly direct-messaged @maubaron as a complete stranger; a few days later they partnered up, and shortly after they built a company he describes as generating $1.7M per year. He frames this as an example that small actions can have large consequences. The post gives no product, start date, revenue measurement period, or metric definition, and the linked media and any thread replies were not reviewed. The practical claim is limited to outreach and partnership timing as he tells it, not a replicable growth method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media, articles, threads and replies were not read. The post does not name the company or product, so the $1.7M/yr figure cannot be tied to Prayer Lock or a specific app. No measurement month or metric definition (actual annual revenue vs. annualized/run rate) is given, so period is imprecise. The 'few days' and 'shortly after' timing is the author's own narrative and unsupported by dates. No outreach tactic, message content, or partnership terms are described.
+
+Source: https://x.com/ErnestoSOFTWARE/status/2124597651765072138
+
+
+### Checked source follow-up (2026-11-23)
+
+Ernesto Lopez says he is running an experiment with 30 TikTok accounts spread across four phones to test whether shadow bans exist. He states 60 videos are posted daily, 1,800 per month, that all accounts were created on the same day with no warmup, and that they reached 150,000 views within three days. The visible post text is truncated at a claim that this proves 'my…', so his conclusion is unavailable. No results per account, cohort comparison or outcome beyond the initial view count are shown in the supplied text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available and it is truncated. Linked media, the appended image, replies and thread were not read. No per-account view counts, control group or final verdict are shown. The 150k views figure is an experiment observation, not revenue. Date shown comes from the X embed and may reflect the page's display, not independently verified posting time.
+
+Source: https://x.com/ErnestoSOFTWARE/status/2124327598519988274
+
+
+### Checked source follow-up (2026-11-23)
+
+In an X post, Ernesto Lopez claims his personal Instagram account exceeded 400,000 views in 30 days without him recording a single video. He attributes this to Heygen Avatar 6, which he says cloned his mannerisms, voice and different emotions. He adds that he handed his Heygen API key to Claude, but the visible post text ends there, so the automation workflow itself is not described. The figures are self-reported and unauthored by any independent source; the linked article and media were not read. This is a claim about his own Instagram activity, not about his B2C app portfolio or Prayer Lock.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was read; linked article, media, thread and replies were not. Post text appears truncated after the Claude mention, so the automation steps are unknown. 400k+ views is self-reported and not independently verified. No revenue, product or pricing information is provided; this is unrelated to Prayer Lock or the app portfolio. Original video/media metadata was inaccessible, so no visual or audio claims were checked.
+
+Source: https://x.com/ErnestoSOFTWARE/status/2122740899696230513

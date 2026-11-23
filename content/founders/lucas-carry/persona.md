@@ -171,3 +171,19 @@ Lucas posted a short reply stating that $1 trials usually solve the problem unde
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text only; parent tweet, replies, media and threads were not read, so the referenced problem is unknown. No product, metric, timeframe or supporting data is given for the trial claim. Published date comes from the page's displayed date.
 
 Source: https://x.com/lukecarry_/status/2119810886701613543
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short post on his own X account, Lucas names orca, t3code and conductor together and dismisses the whole group as “pure midcurvism,” a slang term rather than a defined critique. The post attaches an image that was not viewable in the supplied coverage, so it is unclear which specific tools or features the image showed. No reasons, comparisons, experiments or decisions are given, and no product of Lucas's own is described or recommended. The only practical takeaway supported by the text is that Lucas publicly groups these developer tools as low-value; readers should not treat that as a test-backed verdict, since no methodology or criteria are stated. Links, media and replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X embedded post text only; it may be truncated. The attached image was not viewable, so on-screen content is unknown. Linked articles, media, threads and replies were not read. No criteria, testing or reasoning behind the dismissal is given. No revenue, product or growth figures are stated.
+
+Source: https://x.com/lukecarry_/status/2121960586229710915
+
+
+### Checked source follow-up (2026-11-23)
+
+In a short X post, Lucas pushes back on the idea that volume makes up for quality in short-form video, rejecting the equation of 100 videos at 1,000 views with one video at 100,000 views. He argues that mass-posted TikToks get swiped away because viewers see them as low-quality, and that such videos shouldn't be expected to convert like a video that genuinely held 100,000 people to the end. The practical takeaway is that reach spread thinly across many poorly received posts is not interchangeable with concentrated attention from an engaging video; the post says nothing about specific products, tactics, metrics or measured results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it appears truncated mid-sentence. The linked media/article and any thread replies were not read. No product names, metrics, revenue figures or measured results are given. The post is an opinion; no experimental data supports the conversion comparison.
+
+Source: https://x.com/lukecarry_/status/2122595900564591017

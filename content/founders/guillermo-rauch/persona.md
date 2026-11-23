@@ -88,3 +88,43 @@ Rauch shared a browser-based simulation of a record player built with WebGL2 and
 Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8s, 16s, 24s, 32s, 39.9s, 47.9s, 55.9s, 63.9s, 71.9s, 79.9s, 87.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript returned no intelligible speech; no spoken explanation from Rauch was recovered. OCR strings from frames are noisy and partially garbled; numeric values were not confirmed against a human review. Only 12 frames were sampled; the video was not fully watched. The groove/stylus description comes from post text, not from verified audio. No revenue, business or pricing figures appear in the supplied material.
 
 Source: https://x.com/rauchg/status/2119536313712230802
+
+
+### Checked source follow-up (2026-11-23)
+
+This Vercel company blog post announces Vercel X, a six-week accelerator for AI founders at the idea and pre-seed stages, run at Vercel's San Francisco headquarters with a cohort of 40 teams. Guillermo Rauch, identified as Vercel's CEO, frames it as support for 'builders turned founders,' noting he began building at ten in Lanús and arguing that pushing for change does not require waiting for consensus. The program takes no equity, offers a pool exceeding $9M in credits from Vercel, AWS, Anthropic, OpenAI and other partners, and includes technical mentorship, weekly fireside chats, investor mentorship and a Demo Day; winning teams get Vercel Ventures funding and partner prizes. Eligibility requires being a Vercel customer, having no traditional VC accelerator or institutional seed round, and committing to six weeks in person; applications close November 29, 2026 and the program runs January 19 to March 2, 2027. Quote is Rauch's attributed statement in the post; no publish date is shown.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page shows no explicit publish date, so publishedAt is null. Guillermo Rauch is quoted via an attributed statement in a company blog post; this is not a direct founder-authored post. Coverage is extracted page text only; no video, audio or external corroboration. The $9M figure is partner credits, not revenue, and was not treated as revenue. Program dates and application deadline are future-dated (2026–2027) as written on the page.
+
+Source: https://vercel.com/blog/vercel-x
+
+
+### Checked source follow-up (2026-11-23)
+
+Vercel company post announcing its ISO/IEC 42001:2023 certification for AI management. It says the system covers infrastructure and core AI products (AI Gateway, Vercel Agent, v0, AI-based open source), and that certification followed a two-stage independent audit, valid three years with annual surveillance. Described governance practices: AI impact assessments of foreseeable benefits, harms, failures and misuse, reassessed on material change; evals for performance, safety and security before release with human review; and customer data-handling preferences such as zero data retention or training opt-out where not the plan default. The post frames continuous oversight as necessary because agents change software faster than quarterly reviews, and treats certification as reducing vendor-diligence work. Quotes come from Vercel's security CTO, not Guillermo Rauch; the page contains no founder-attributed statements.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date in supplied text; publishedAt left null. Contains no statements attributed to Guillermo Rauch; quotes are from Talha Tariq, CTO of Security. Company blog, not a founder's personal writing, so founder-specific views cannot be established. No revenue figures; certification outcome is a compliance claim, not proof of product performance. Only extracted page text was reviewed; linked certificate and audit documentation were not examined.
+
+Source: https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification
+
+
+### Checked source follow-up (2026-11-23)
+
+The post's own description — not the audio track, which has no intelligible speech — is a promotion for a six-week AI incubation program. Rauch says participants will work directly with the people building internet-scale infrastructure, devtools and agents, and that he looks forward to working with them. The sampled frames show only a rotating chrome Vercel X emblem with the label "Vercel X"; no program details, pricing, curriculum, schedule or outcome claims appear on screen or in speech. The actionable element is limited to the stated enrollment pitch and the six-week duration. Nothing about acceptance criteria, what gets built, or measured results is evidenced, so it should not be treated as a proven playbook.
+Coverage: No audio track available; 7 frames sampled at 0s, 2s, 3.9s, 5.9s, 7.9s, 9.8s, 11.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible audio was transcribed; the summary relies on the post description, not spoken remarks. Sampled frames show only a Vercel X logo; no curriculum, dates or results are visible. Publication date is taken from the supplied page metadata (2026-11-18) and was not independently verified. No revenue or financial figures are present, so no revenue extraction is possible. Coverage is limited to seven sampled frames and no human review.
+
+Source: https://x.com/rauchg/status/2123091365764727057
+
+
+### Checked source follow-up (2026-11-23)
+
+In a first-party post on his own X account, Guillermo Rauch frames ISO 42001:2023 as the "SOC2 of AI." He describes it as the first global, independently audited standard covering how companies build, evaluate, monitor and govern AI systems. He then states that shipping on and using Vercel's AI means the infrastructure is audited annually by an accredited third party. The actionable takeaway he offers to developers is a due-diligence signal: treat this certification as a checkable governance benchmark when choosing an AI infrastructure vendor, since the claim is about recurring independent audits rather than a one-time review. The post is short and promotional, so it names no specific auditor, audit scope, control list or results. The linked article, media, thread and replies were not read, and no detail beyond the quoted text is established.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded text of the X post was available; the linked article, media, thread and replies were not read. No auditor name, audit scope, controls, results or dates are given beyond the claim of annual third-party audits. The post is promotional in nature and does not evidence outcomes or independent confirmation of the certification. No revenue, pricing or financial figures appear in the source.
+
+Source: https://x.com/rauchg/status/2123869175085191298
+
+
+### Checked source follow-up (2026-11-23)
+
+Guillermo Rauch says an earlier post of his has "aged extremely well." He refers to a widely viewed tweet promoting "free" inference of a "stealth model" that is described as "ZDR" (zero data retention), and he appears to predict that tweet will be deleted. He characterizes such stealth models as mechanisms for industrial-scale data exfiltration toward nation states; the embedded excerpt is truncated after "nation state…". He therefore treats free access to unnamed models as a data-governance risk rather than a bargain, and suggests skepticism about offers whose provider and data-handling terms are hidden. The practical takeaway is to question who owns the prompts and outputs before relying on an unattributed free model, but the post gives no technical audit steps, no named providers and no evidence for the exfiltration claim beyond his assertion.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage was the public embedded post text only; the linked tweet/article, media, thread and replies were not read. The quoted passage is truncated mid-sentence at "nation state…", so the full argument is unavailable. No provider, model, measurement or supporting evidence for the exfiltration claim is given. The earlier "tweet" he references was not retrieved, so its original wording cannot be verified. The post does not present a technical framework or concrete verification steps.
+
+Source: https://x.com/rauchg/status/2124595496849445079
