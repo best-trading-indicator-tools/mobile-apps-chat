@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { MONTHLY_CAP, NANODOLLARS_PER_TOKEN, PRICE_VALID_UNTIL, reserveEmbeddingTokens, budgetMonth, ledgerPath, blobBudgetStore, type BudgetStore, type Ledger } from '../src/lib/search/budget';
-import { embed, lastEmbedFailure, embeddingTokens, EMBEDDING_MODEL, EMBEDDING_DIMENSIONS } from '../src/lib/search/embeddings';
+import { embed, embedFailure, embeddingTokens, EMBEDDING_MODEL, EMBEDDING_DIMENSIONS } from '../src/lib/search/embeddings';
 import { hybridSelect } from '../src/lib/search/hybrid';
 import { personaPassages, type Passage } from '../src/lib/search/corpus';
 import { mintSearchToken, readSearchToken, queryTokens, retrieveHybrid } from '../src/lib/search/retrieval';
@@ -65,13 +65,13 @@ test('embedding reservation uses exact token IDs and happens before the sole pro
   } });
   assert.deepEqual(result, [vector, vector]); assert.equal(calls, 1);
   await embed(input, { key: 'synthetic', reserve: async () => false, request: async () => { throw new Error('Must not call'); } });
-  assert.equal(lastEmbedFailure, 'budget-reservation-refused');
+  assert.equal(embedFailure(), 'budget-reservation-refused');
   const failed = await embed(input, { key: 'synthetic', reserve: async () => true, request: async () => { calls++; return Response.json({}, { status: 429 }); } });
   assert.equal(failed, null); assert.equal(calls, 2);
-  assert.equal(lastEmbedFailure, 'http-429');
+  assert.equal(embedFailure(), 'http-429');
   // The failure code is a short label: the provider's error code is kept, never message text or keys.
   await embed(input, { key: 'synthetic', reserve: async () => true, request: async () => Response.json({ error: { code: 'insufficient_quota', message: 'secret detail sk-xyz' } }, { status: 429 }) });
-  assert.equal(lastEmbedFailure, 'http-429-insufficient_quota');
+  assert.equal(embedFailure(), 'http-429-insufficient_quota');
 });
 test('provider failures retain reservations, and malformed vectors or unexpected usage are rejected', async () => {
   const state = memoryStore(initial());

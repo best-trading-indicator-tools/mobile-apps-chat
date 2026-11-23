@@ -14,7 +14,10 @@ export function validVector(value: unknown): value is number[] {
 }
 // Why the last embed() returned null: a short code only (never keys, text or questions),
 // so a failed index run says whether the budget, credentials or provider stopped it.
-export let lastEmbedFailure: string | null = null;
+let lastEmbedFailure: string | null = null;
+// A function, not an exported variable: an .mts script importing this CommonJS-compiled module
+// would otherwise keep the value from import time.
+export const embedFailure = () => lastEmbedFailure;
 const fail = (reason: string) => { lastEmbedFailure = reason; return null; };
 // Scripts (.mts) import this file through CommonJS interop, where a named `let` export is a
 // copy taken at import time and stays null. Read the code through this function instead.
