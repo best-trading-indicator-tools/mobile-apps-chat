@@ -128,5 +128,5 @@ export async function assertPrices(request = fetch) {
     || !/1M OUTPUT TOKENS\s*\|\s*PEAK\s*\|\s*\$1\.2\s*\|/.test(page)
     || !/CONTEXT LENGTH(?:\s*\|\s*CONTEXT LENGTH)*\s*\|\s*1M\s*\|/.test(page)
     // Search may be billed per attempt rather than per success; provider.mts already counts failed searches.
-    || !/\|\s*Search(?:\s*\(text, image\))?\s*\|\s*Per 1,000 (?:successful requests|searches)\s*\|\s*\$0\.75\s*\|/.test(page)) throw new Error('Research model/pricing changed; review required before spending');
+    || !/\|\s*Search(?:\s*API)?(?:\s*\((?:text|text, image)\))?\s*\|\s*Per 1,000 (?:successful requests|searches)\s*\|\s*\$0\.75\s*\|/.test(page)) throw new Error('Research model/pricing changed; review required before spending');
 }

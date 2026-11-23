@@ -155,6 +155,10 @@ test('official DeepSeek pricing verification requires the pinned model, peak rat
     deepseekPricing.replace('V4.1-Flash-1017', 'V4.2-Flash-0101'), deepseekPricing.replace('searches | $0.75', 'searches | $1.50'), deepseekPricing.replace('| 1M | 1M |', '| 128K | 1M |')]) {
     await assert.rejects(assertPrices(async () => new Response(changed)), /pricing changed/);
   }
+  // DeepSeek renamed the row to "Search API (text)" on 23 November 2026; the price is what matters.
+  const renamed = deepseekPricing.replace('| Search (text, image) | Per 1,000 searches | $0.75 |', '| Search API (text) | Per 1,000 successful requests | $0.75 |');
+  await assertPrices(async () => new Response(renamed));
+  await assert.rejects(assertPrices(async () => new Response(renamed.replace('requests | $0.75', 'requests | $1.50'))), /pricing changed/);
   await assert.rejects(assertPrices(async () => new Response('down', { status: 503 })), /unavailable/);
 });
 function fakeResponses(outputs: unknown[], seen: Record<string, unknown>[] = []) {
