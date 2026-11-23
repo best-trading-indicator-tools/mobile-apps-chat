@@ -2,6 +2,9 @@ import OpenAI from 'openai';
 import { createReadStream } from 'node:fs';
 import { z } from 'zod';
 import { digest, monthAt, reserve, settle, type Store } from './budget.mjs';
+// One video whose upload failed earlier: its reservation stays, it is never retried,
+// and the refresh reads the post text instead of stopping every other founder.
+export class TranscriptionUnavailable extends Error {}
 
 // Duration pricing, checked against the official model page before each run.
 export const TRANSCRIPTION_MODEL = 'gpt-transcribe';
@@ -51,10 +54,14 @@ export function createTranscriber(store: Store, send?: (file: string) => Promise
       return cached.text;
     }
     const month = monthAt();
-    await reserve(store, id, 'video-transcription', maximum, month);
+    try { await reserve(store, id, 'video-transcription', maximum, month); }
+    catch (e) {
+      if (e instanceof Error && /already reserved without a recoverable result|rejected earlier this cycle/.test(e.message)) throw new TranscriptionUnavailable('Transcription failed earlier; reservation retained; no automatic paid retry');
+      throw e;
+    }
     let response: Response;
     try { response = await request(file); }
-    catch { throw new Error('Transcription provider failed or timed out; reservation retained; no automatic paid retry'); }
+    catch { throw new TranscriptionUnavailable('Transcription provider failed or timed out; reservation retained; no automatic paid retry'); }
     if (!await store.write(`research-receipts/v1/${id}.json`, { model: TRANSCRIPTION_MODEL, requestId: response._request_id,
       usage: response.usage || null, seconds, source, audioHash, estimate: 'Duration rounded up to whole minutes; missing usage retains full reservation.' })) throw new Error('Transcription receipt collision');
     const cost = transcriptionCost(response, seconds);

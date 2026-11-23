@@ -8,7 +8,7 @@ import { request } from 'node:https';
 import { createHash } from 'node:crypto';
 import { canonical, publicAddress, type Page } from './sources.mjs';
 import { digest } from './budget.mjs';
-import { MAX_VIDEO_SECONDS, type createTranscriber } from './transcription.mjs';
+import { MAX_VIDEO_SECONDS, TranscriptionUnavailable, type createTranscriber } from './transcription.mjs';
 
 const exec = promisify(execFile);
 const MAX_BYTES = 100_000_000;
@@ -129,8 +129,10 @@ export async function readVideo(source: string, transcribe: ReturnType<typeof cr
       catch { throw new MediaUnavailable('Audio extraction failed'); }
       const bytes = await readFile(file);
       if (bytes.length > 24_000_000) throw new MediaUnavailable('Audio exceeds transcription upload limit');
-      // Paid/provider errors intentionally propagate, stopping work without retries.
-      transcript = await transcribe(canonical(source), file, createHash('sha256').update(bytes).digest('hex'), duration);
+      // Budget, pricing and usage errors propagate and stop the run. A failed upload is never
+      // retried: the video is recorded as a gap and only its post text is read.
+      try { transcript = await transcribe(canonical(source), file, createHash('sha256').update(bytes).digest('hex'), duration); }
+      catch (e) { if (e instanceof TranscriptionUnavailable) throw new MediaUnavailable(e.message); throw e; }
     }
     return videoPage(source, info, transcript, frames, hasAudio);
   } finally { await rm(dir, { recursive: true, force: true }); }

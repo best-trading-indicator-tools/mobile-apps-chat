@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { digest, ledger, spent, CAP, reserve, type Store } from '../scripts/research/budget.mjs';
-import { assertTranscriptionPrice, createTranscriber, transcriptionCost, transcriptionReservation, TRANSCRIPTION_MINUTE } from '../scripts/research/transcription.mjs';
+import { assertTranscriptionPrice, createTranscriber, TranscriptionUnavailable, transcriptionCost, transcriptionReservation, TRANSCRIPTION_MINUTE } from '../scripts/research/transcription.mjs';
 import { mediaPlatform, allowedMediaUrl, validateMediaInfo, selectFormat, frameTimes, videoPage, type MediaInfo } from '../scripts/research/media.mjs';
 import { pendingInboxUrls } from '../scripts/research/source-inbox.mjs';
 import { inspectSource } from '../scripts/refresh-founders.mjs';
@@ -71,8 +71,10 @@ test('transcription caches across runs and retains reservations on failed upload
   assert.equal(await transcribe(url, 'fake.mp3', digest('audio'), 24), 'One useful source lesson.');
   assert.equal(calls, 1); assert.equal(spent((await ledger(store)).value), TRANSCRIPTION_MINUTE);
   const failed = createTranscriber(store, async () => { calls++; throw new Error('timeout'); });
-  await assert.rejects(failed(url, 'fake.mp3', digest('different audio'), 60), /reservation retained/);
-  await assert.rejects(failed(url, 'fake.mp3', digest('different audio'), 60), /already reserved/);
+  // 23 November 2026: one timed-out upload stopped the whole founder refresh. It is now a
+  // TranscriptionUnavailable (readVideo turns it into a media gap), still never retried.
+  await assert.rejects(failed(url, 'fake.mp3', digest('different audio'), 60), (e: Error) => e instanceof TranscriptionUnavailable && /reservation retained/.test(e.message));
+  await assert.rejects(failed(url, 'fake.mp3', digest('different audio'), 60), (e: Error) => e instanceof TranscriptionUnavailable && /failed earlier/.test(e.message));
   assert.equal(calls, 2);
   assert.equal(spent((await ledger(store)).value), TRANSCRIPTION_MINUTE + transcriptionReservation(60));
 });
@@ -80,7 +82,7 @@ test('shared monthly cap stops transcription before any upload', async () => {
   const store = memoryStore(); await reserve(store, digest('other research'), 'knowledge', CAP);
   let called = false;
   const transcribe = createTranscriber(store, async () => { called = true; return { text: '' }; });
-  await assert.rejects(transcribe(url, 'fake.mp3', digest('audio'), 24), /cap/);
+  await assert.rejects(transcribe(url, 'fake.mp3', digest('audio'), 24), (e: Error) => /cap/.test(e.message) && !(e instanceof TranscriptionUnavailable));
   assert.equal(called, false);
 });
 test('explicit inbox survives prior text-only coverage and is not dependent on Grok discovery', () => {
