@@ -4,7 +4,7 @@ import { PERSONAS } from '../src/lib/library-data';
 import { KNOWLEDGE } from '../src/lib/library-data';
 import { personaPassages, type SearchIndex } from '../src/lib/search/corpus';
 import { sharedKnowledgePassages } from '../src/lib/search/shared';
-import { embed } from '../src/lib/search/embeddings';
+import { embed, lastEmbedFailure } from '../src/lib/search/embeddings';
 import { planIndex, updateIndex } from '../src/lib/search/indexing';
 import { ledgerPath, blobBudgetStore, MONTHLY_CAP, PRICE_VALID_UNTIL, NANODOLLARS_PER_TOKEN } from '../src/lib/search/budget';
 
@@ -37,7 +37,7 @@ if (process.argv.includes('--status')) {
     if (result.changed) await atomicSave(path, result.index);
     const report = { complete: result.complete, changed: result.changed, indexed: result.indexed,
       reused: result.reused, recovered: result.recovered, skipped: result.skipped, removed: result.removed,
-      pending: result.pending, billedTokens: result.billedTokens };
+      pending: result.pending, billedTokens: result.billedTokens, ...(result.complete ? {} : { failure: lastEmbedFailure || 'unknown' }) };
     console.log(JSON.stringify({ ...report, successfulEmbeddingUSD: result.billedTokens * NANODOLLARS_PER_TOKEN / 1e9 }, null, 2));
     if (!result.complete) {
       console.error('Indexing incomplete: budget, credentials, provider, storage or oversized passages need attention. Existing index retained on a failed batch. Chat uses keyword fallback for missing passages.');
