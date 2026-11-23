@@ -85,6 +85,9 @@ test('provenance records the source revision, link fix, no-visual decision and c
   assert.match(provenance.comparison.verdict, /No direct conflict/);
   assert.ok(provenance.comparison.contextDependent.every(c => c.nextStep.startsWith('Proposed test')));
   const library = JSON.parse(readFileSync(new URL('../content/founders/adapty-onboarding/library.json', import.meta.url), 'utf8'));
-  assert.equal(library.documents.length, 23);
-  assert.ok(library.documents.every((d: { url: string; evidence: string }) => d.url.startsWith('https://adapty.io/state-of-onboarding/report/#p') && d.evidence === 'verified'));
+  // The 23 report passages stay intact. The weekly founder refresh may add checked follow-up
+  // sources next to them (it did on November 23, 2026), as it does for the other report mentors.
+  const passages = library.documents.filter((d: { url: string }) => d.url.startsWith('https://adapty.io/state-of-onboarding/report/#p'));
+  assert.equal(passages.length, 23);
+  assert.ok(library.documents.every((d: { evidence: string }) => d.evidence === 'verified'));
 });

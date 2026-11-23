@@ -50,3 +50,14 @@ test('a vague follow-up ("which step…") ranks by the earlier topic, not by not
   const query = { focus: 'Which step would you change first for my app?', previous: 'How should I improve onboarding activation?', app: '' };
   assert.deepEqual(rankKnowledge([listicle, onTopic], query).map(r => r.document.id), ['8']);
 });
+
+test('a question about a ghostwriter and staying involved reaches the reviewed note tagged ghostwriting and involvement', () => {
+  // Founder refresh of November 23, 2026 (run 45156258499): five new Mubbu notes naming LinkedIn
+  // pushed his reviewed case study out of the 8,000-character note budget.
+  const anchor = note('9', 'Case study on a done-for-you founder brand', 'The founder kept a weekly call and reviewed every post after handing writing to a team.',
+    { principle: true, topics: ['ghostwriting', 'founder involvement'], publishedAt: '2025-09-20' });
+  const newer = ['Auditing X and LinkedIn for founders', 'Hiring content strategists for LinkedIn', 'LinkedIn testimonial from a B2B founder'].map((title, i) =>
+    note(`1${i}`, title, 'A post about LinkedIn and X content for founders. '.repeat(40), { topics: ['LinkedIn', 'X content'], publishedAt: '2026-11-20' }));
+  const question = 'Should I hand my X and LinkedIn to a ghostwriter, and how involved do I need to stay?';
+  assert.equal(retrieveKnowledge([...newer, anchor], question, 8000)[0].id, '9');
+});
