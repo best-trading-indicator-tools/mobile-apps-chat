@@ -12,6 +12,7 @@ import { readVideo, MediaUnavailable, mediaPlatform } from './research/media.mjs
 import { readSourceInbox, pendingInboxUrls } from './research/source-inbox.mjs';
 import { discoverWatchedBlog, hasWatchedBlog, pendingBlogUrls } from './research/blog-watches.mjs';
 import { writeState } from './research/state.mjs';
+import { readCaptionHandoffs, pendingCaptionUrls, captionFor, captionPage } from './research/youtube-captions.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const json = async <T,>(path: string) => JSON.parse(await readFile(resolve(root, path), 'utf8')) as T;
@@ -142,6 +143,8 @@ export async function main() {
       await call('read', `Is this public article readable? Return its title, with no quotation.\n${source.text}`, schema);
     } else {
       const inbox = mode === 'knowledge' ? await readSourceInbox(root, allPeople) : [];
+      // YouTube captions saved by the weekly local collector; the hosted runner cannot read YouTube itself.
+      const captions = mode === 'knowledge' ? await readCaptionHandoffs(root) : [];
       const grok = mode === 'knowledge' ? await readGrokWeek(cycle) : undefined;
       const earlierWeeks = grok ? await earlierGrokWeeks(cycle) : [];
       if (grok) {
@@ -182,7 +185,8 @@ export async function main() {
         const newGrokUrls = pendingGrokUrls(grokAnswer, earlier, history[person.slug]?.grokThrough, result?.checks || []);
         const inboxUrls = pendingInboxUrls(inbox, person.slug, result?.checks || [], history[person.slug]?.sources || []);
         const blogUrls = pendingBlogUrls(blogs.get(person.slug)?.urls || [], result?.checks || []);
-        if (!result || newGrokUrls.length || inboxUrls.length || blogUrls.length) {
+        const captionUrls = inboxOnly ? [] : pendingCaptionUrls(captions, person.slug, result?.checks || [], history[person.slug]?.sources || []);
+        if (!result || newGrokUrls.length || inboxUrls.length || blogUrls.length || captionUrls.length) {
           const dir = `content/founders/${person.slug}`, meta = await json<Meta>(`${dir}/meta.json`), library = await json<{ documents: Document[] }>(`${dir}/library.json`);
           const since = new Date(`${history[person.slug]?.lastSearch || today}T12:00:00Z`);
           since.setUTCDate(since.getUTCDate() - (history[person.slug]?.lastSearch ? 7 : mode === 'revenue' ? 45 : 14));
@@ -208,15 +212,21 @@ Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best e
           const unresolved = (history[person.slug]?.sources || []).filter(c => (['unavailable', 'needs-review'].includes(c.outcome) || !!c.mediaGap)).map(c => c.url);
           const currentRevenueSource = mode === 'revenue' && meta.mrr ? safeUrl(meta.mrr.source) : null;
           const otherUrls = result ? [] : [...new Set([...discovered, ...(currentRevenueSource ? [currentRevenueSource] : []), ...unresolved])].slice(0, 6);
-          const urls = [...new Set([...inboxUrls, ...(inboxOnly ? [] : [...blogUrls, ...newGrokUrls, ...otherUrls])])];
+          const urls = [...new Set([...inboxUrls, ...(inboxOnly ? [] : [...blogUrls, ...captionUrls, ...newGrokUrls, ...otherUrls])])];
           result ??= { slug: person.slug, checkedAt: today, priorClaim: meta.mrr, discovered: [], checks: [], gaps: found.data.gaps.slice(0, LIMITS.gaps), proposals: [] };
+          // A video the hosted reader could not open earlier this week is checked again from its captions.
+          result.checks = result.checks.filter(c => !captionUrls.includes(c.url));
           result.discovered = [...new Set([...result.discovered, ...urls])];
           if (proposed.length > discovered.length) result.gaps.push('Some proposed URLs were missing from search provenance and were discarded.');
           for (const url of urls) {
             const priorNote = mode === 'knowledge' ? library.documents.find(d => ['verified', 'curated'].includes(d.evidence) && safeUrl(d.url) === url) : undefined;
             if (priorNote && !newGrokUrls.includes(url) && !inboxUrls.includes(url) && !mediaPlatform(url)) { result.checks.push({ url, outcome: 'already-in-library' }); continue; }
             let page: Page | null = null, mediaGap: string | undefined;
-            if (mode === 'knowledge' && mediaPlatform(url)) {
+            const caption = mode === 'knowledge' ? captionFor(captions, person.slug, url) : undefined;
+            if (caption) page = captionPage(caption);
+            // YouTube serves no single downloadable file: without captions there is nothing to read.
+            else if (mode === 'knowledge' && mediaPlatform(url) === 'Youtube') mediaGap = 'YouTube video not read: no captions from the weekly local collector yet';
+            else if (mode === 'knowledge' && mediaPlatform(url)) {
               try { page = await readVideo(url, transcribe); }
               catch (e) { if (!(e instanceof MediaUnavailable)) throw e; mediaGap = e.message; }
             }
