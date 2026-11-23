@@ -116,7 +116,8 @@ collect: for (const p of order) {
       publishedAt: published, durationSeconds: info.duration, language: info.language || lang, captionKind: manualKey ? 'manual' : 'automatic',
       description: (info.description || '').slice(0, 8000), text, fetchedAt: now.toISOString() });
     await persist();
-    await sleep(4000);
+    // 29 downloads a few seconds apart got this computer blocked for hours (23 November 2026).
+    await sleep(15000);
   }
 }
 // Checked videos no longer need their captions here; keep six weeks for late relaunches.
