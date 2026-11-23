@@ -47011,11 +47011,15 @@ export const FOUNDERS: Founder[] = [
     "headline": "Know what your ads cost. Find what pays.",
     "accent": "#a78bfa",
     "avatar": "/avatars/adapty.svg",
-    "bio": "Compare your Meta campaigns with Adapty’s Q3 2026 subscription-app benchmarks, and plan Google Search campaigns for your iOS app with Adapty’s 2026 playbook. Diagnose creative, placements, optimization events, keywords and bidding using payer costs and ROAS.",
+    "bio": "Compare your Meta and Apple Ads campaigns with Adapty’s subscription-app benchmarks, and plan Google Search campaigns for your iOS app with Adapty’s 2026 playbook. Diagnose creative, placements, countries, keywords, optimization events and bidding using payer costs and ROAS.",
     "apps": [
       {
         "name": "Meta Ads for subscription apps",
         "note": "Q3 2026 · 5,000 apps · 45 countries"
+      },
+      {
+        "name": "Apple Ads for subscription apps 2026",
+        "note": "2025 data · 8,000+ apps · 90 countries"
       },
       {
         "name": "Google Search playbook for iOS apps",
@@ -47027,6 +47031,7 @@ export const FOUNDERS: Founder[] = [
     "exit": null,
     "tags": [
       "Meta Ads",
+      "Apple Ads",
       "Google Search",
       "Paid acquisition",
       "Creative testing",
@@ -47036,15 +47041,20 @@ export const FOUNDERS: Founder[] = [
     "starters": [
       "How do my Meta campaign costs and ROAS compare with similar apps?",
       "Should I optimize for Subscribe, Start Trial or Purchase?",
+      "Is my Apple Ads cost per download normal for my category and country?",
       "Should I add Google Search campaigns to my Google App Campaigns?",
       "Which event should my Google Search campaign bid on: trials or paid subscriptions?",
-      "My ads get clicks but few paying users. What should I check?",
       "Which countries should I test beyond the US?"
     ],
     "sources": [
       {
         "title": "Adapty State of Meta Ads 2026 · Q3 2026 subscription-app report",
         "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf",
+        "type": "article"
+      },
+      {
+        "title": "Adapty · Apple Ads for subscription apps 2026 (2025 data)",
+        "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf",
         "type": "article"
       },
       {
@@ -47741,6 +47751,207 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "brand",
           "product"
+        ]
+      },
+      {
+        "id": "adapty-apple-ads-report-vs-other-paid",
+        "title": "Adapty Apple Ads 2026: Apple Ads users convert to trial and paid about 2x users from other paid channels",
+        "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=7",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-21",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "apple ads",
+          "apple search ads",
+          "convert",
+          "conversion",
+          "users",
+          "install to paid",
+          "install to trial",
+          "other paid channels",
+          "meta",
+          "tiktok",
+          "channel quality",
+          "search intent",
+          "categories",
+          "ads",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-apple-ads-report-country-payers",
+        "title": "Adapty Apple Ads 2026: which countries to target: paying subscribers per $1,000 and cost per paying subscriber by country",
+        "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=12",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-21",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "apple ads",
+          "apple search ads",
+          "countries",
+          "which countries",
+          "target countries",
+          "tier 2",
+          "tier 3",
+          "international",
+          "geo",
+          "cost per paying subscriber",
+          "LTV",
+          "Brazil",
+          "ads",
+          "paywall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "adapty-apple-ads-report-country-costs",
+        "title": "Adapty Apple Ads 2026: cost per tap (CPT) and cost per download (CPA) by country, United States $2.51",
+        "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=25",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-21",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "apple ads",
+          "apple search ads",
+          "countries",
+          "CPT",
+          "cost per tap",
+          "CPA",
+          "cost per download",
+          "benchmarks",
+          "United States",
+          "US",
+          "UK",
+          "expensive",
+          "high",
+          "bids",
+          "ads",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-apple-ads-report-country-intent",
+        "title": "Adapty Apple Ads 2026: tap-through and conversion by country, and the four market quadrants",
+        "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=30",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-21",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "apple ads",
+          "apple search ads",
+          "countries",
+          "TTR",
+          "tap-through rate",
+          "conversion rate",
+          "search intent",
+          "ads",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-apple-ads-report-niche-costs",
+        "title": "Adapty Apple Ads 2026: cost per tap (CPT) and cost per download (CPA) by niche or category",
+        "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=36",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-21",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "apple ads",
+          "apple search ads",
+          "niches",
+          "niche",
+          "categories",
+          "category",
+          "CPT",
+          "cost per tap",
+          "CPA",
+          "cost per download",
+          "benchmarks",
+          "competitors",
+          "PDF reader",
+          "study",
+          "pricing",
+          "ads",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-apple-ads-report-niche-conversion",
+        "title": "Adapty Apple Ads 2026: is your conversion rate good for your category? Tap-through and conversion by niche",
+        "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=33",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-21",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "apple ads",
+          "apple search ads",
+          "category",
+          "categories",
+          "niche",
+          "niches",
+          "conversion rate",
+          "conversion",
+          "TTR",
+          "tap-through rate",
+          "benchmarks",
+          "AI apps",
+          "utilities",
+          "ai",
+          "ads",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-apple-ads-report-custom-product-pages",
+        "title": "Adapty Apple Ads 2026: custom product pages matched to the keyword, +12% taps and +23% downloads",
+        "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=20",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-21",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "apple ads",
+          "apple search ads",
+          "custom product page",
+          "custom product pages",
+          "CPP",
+          "product page",
+          "keyword intent",
+          "TTR",
+          "conversion rate",
+          "product",
+          "revenue",
+          "paywall",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "adapty-apple-ads-report-keyword-paywalls",
+        "title": "Adapty Apple Ads 2026: paywalls matched to keyword intent, +76% paying users",
+        "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=16",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-21",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "apple ads",
+          "apple search ads",
+          "paywall",
+          "keyword intent",
+          "tailored paywall",
+          "trial to paid",
+          "ROAS",
+          "custom product page",
+          "ads",
+          "ai",
+          "revenue"
         ]
       }
     ]

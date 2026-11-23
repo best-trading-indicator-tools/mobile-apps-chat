@@ -359,5 +359,16 @@
     "Page 39 (takeaways duplicating saved charts)",
     "Pages 2-4 (methodology, categories, glossary; recorded in this file)",
     "Page 5 (executive summary text; its figures are transcribed in the notes)"
-  ]
+  ],
+  "personaNotes": [
+    "adapty-apple-ads-report-vs-other-paid",
+    "adapty-apple-ads-report-country-payers",
+    "adapty-apple-ads-report-country-costs",
+    "adapty-apple-ads-report-country-intent",
+    "adapty-apple-ads-report-niche-costs",
+    "adapty-apple-ads-report-niche-conversion",
+    "adapty-apple-ads-report-custom-product-pages",
+    "adapty-apple-ads-report-keyword-paywalls"
+  ],
+  "personaPlacement": "Added to the Adapty Ads persona (slug adapty-meta-ads) at Dave’s request on November 23, 2026: the same eight texts in content/founders/adapty-meta-ads/library.json under IDs beginning adapty-apple-ads-report-, a methodology paragraph, three sourced decision principles and three decision scenarios. The shared notes and their 21 chart pages are unchanged."
 }

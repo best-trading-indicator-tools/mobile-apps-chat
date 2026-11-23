@@ -9579,11 +9579,12 @@
     {
       "slug": "adapty-meta-ads",
       "reviewedAt": "2026-11-23",
-      "reviewBasis": "All 29 PDF pages extracted and read as text. Nineteen methodology/data pages visually inspected, including all tables used here; original report checked on November 6. No raw-account audit, causal validation or generated-answer evaluation. Renamed Adapty Ads on November 23, 2026 (slug unchanged) and extended with Adapty’s Google Search playbook for iOS apps (2026 edition): all 33 PDF pages read; a vendor how-to with illustrative figures and no benchmarks.",
+      "reviewBasis": "All 29 PDF pages extracted and read as text. Nineteen methodology/data pages visually inspected, including all tables used here; original report checked on November 6. No raw-account audit, causal validation or generated-answer evaluation. Renamed Adapty Ads on November 23, 2026 (slug unchanged) and extended with Adapty’s Google Search playbook for iOS apps (2026 edition): all 33 PDF pages read; a vendor how-to with illustrative figures and no benchmarks. Extended the same day with Adapty’s Apple Ads for subscription apps 2026 report (2025 data): the eight texts already reviewed for shared knowledge on November 21, 2026 (all 40 PDF pages read); a vendor report, observational and unaudited.",
       "gaps": [
         "Dated observational report from Adapty-connected subscription apps, not all advertisers. Underlying account data and causal effects were not independently audited. Exact publication date, subgroup app counts and full cross-tabs are not supplied. No generated-answer evaluation was run.",
         "The report does not reconcile page 17/page 20 iOS CPM or several cost-per-payer/per-$1,000 pairs; retain the source values with their separate labels.",
-        "The Google Search playbook supplies no measured data: its charts are illustrations, so Google Search answers have no benchmark to compare against."
+        "The Google Search playbook supplies no measured data: its charts are illustrations, so Google Search answers have no benchmark to compare against.",
+        "The Apple Ads report has unreconciled figures (all-app install-to-paid 1.92% against 9.50-17.72% for top countries; $0.32 and $0.51 medians; France’s $1.11 labeled both cost per tap and cost per download); keep them as printed."
       ],
       "decisions": [
         {
@@ -9681,6 +9682,30 @@
           "question": "How should we split brand and non-brand keywords in Google Search campaigns for our app?",
           "guidance": "Separate brand from non-brand Search campaigns before anything else, report them apart, and start non-brand with a narrow keyword set on exact and phrase match, adding broad match only once tracking, a baseline cost per subscriber and a quality signal exist.",
           "answerBoundary": "The playbook’s $9, $31 and $16 costs per paid subscriber are an illustration, not measured data, and brand conversions are attributed, not proven incremental."
+        },
+        {
+          "sourceId": "adapty-apple-ads-report-country-payers",
+          "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=12",
+          "sourceTitle": "Adapty Apple Ads 2026: which countries to target: paying subscribers per $1,000 and cost per paying subscriber by country",
+          "question": "Which countries should we run Apple Ads in beyond the US for our subscription app?",
+          "guidance": "Choose Apple Ads countries on cost per paying subscriber against that country’s revenue per payer after Apple’s fee, test each market in its own campaign with a localized page and paywall, and keep the main country alone.",
+          "answerBoundary": "The 15 US and 65 to 76 Tier 2-3 paying subscribers per $1,000 are 2025 observational medians from Adapty’s own Apple Ads tool; payer counts ignore lower local prices, and year-1 LTV is shown only for the top 20 countries."
+        },
+        {
+          "sourceId": "adapty-apple-ads-report-custom-product-pages",
+          "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=20",
+          "sourceTitle": "Adapty Apple Ads 2026: custom product pages matched to the keyword, +12% taps and +23% downloads",
+          "question": "Should we build custom product pages for our Apple Ads keyword groups?",
+          "guidance": "Group Apple Ads keywords into a few intents, give each a matching custom product page, judge the pages on trials or payers per tap rather than conversion alone, and make the in-app paywall keep the page’s promise.",
+          "answerBoundary": "The +12.1% tap-through and +9.6% conversion compare ad groups across different apps, so the lift is not causal, and Nicole Weiss’s 20% figures are one founder’s account."
+        },
+        {
+          "sourceId": "adapty-apple-ads-report-vs-other-paid",
+          "sourceUrl": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=7",
+          "sourceTitle": "Adapty Apple Ads 2026: Apple Ads users convert to trial and paid about 2x users from other paid channels",
+          "question": "Do Apple Ads users convert to paid better than users from our other paid channels such as Meta?",
+          "guidance": "Treat Apple Ads as a higher-intent channel worth testing, since its installs reached trial and paid about twice as often as other paid channels in Adapty’s 2025 data, and judge it on cost per paying user rather than cost per install.",
+          "answerBoundary": "“Other paid” is not split by network, so this is not a direct Apple versus Meta comparison; the Q3 2026 Meta medians in this pack use a different period, attribution and metric and must not be combined with it."
         }
       ],
       "supplementalEvidence": [

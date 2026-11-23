@@ -1,11 +1,15 @@
 {
   "name": "Adapty Ads",
   "headline": "Know what your ads cost. Find what pays.",
-  "bio": "Compare your Meta campaigns with Adapty’s Q3 2026 subscription-app benchmarks, and plan Google Search campaigns for your iOS app with Adapty’s 2026 playbook. Diagnose creative, placements, optimization events, keywords and bidding using payer costs and ROAS.",
+  "bio": "Compare your Meta and Apple Ads campaigns with Adapty’s subscription-app benchmarks, and plan Google Search campaigns for your iOS app with Adapty’s 2026 playbook. Diagnose creative, placements, countries, keywords, optimization events and bidding using payer costs and ROAS.",
   "apps": [
     {
       "name": "Meta Ads for subscription apps",
       "note": "Q3 2026 · 5,000 apps · 45 countries"
+    },
+    {
+      "name": "Apple Ads for subscription apps 2026",
+      "note": "2025 data · 8,000+ apps · 90 countries"
     },
     {
       "name": "Google Search playbook for iOS apps",
@@ -16,6 +20,7 @@
   "exit": null,
   "tags": [
     "Meta Ads",
+    "Apple Ads",
     "Google Search",
     "Paid acquisition",
     "Creative testing",
@@ -25,15 +30,20 @@
   "starters": [
     "How do my Meta campaign costs and ROAS compare with similar apps?",
     "Should I optimize for Subscribe, Start Trial or Purchase?",
+    "Is my Apple Ads cost per download normal for my category and country?",
     "Should I add Google Search campaigns to my Google App Campaigns?",
     "Which event should my Google Search campaign bid on: trials or paid subscriptions?",
-    "My ads get clicks but few paying users. What should I check?",
     "Which countries should I test beyond the US?"
   ],
   "sources": [
     {
       "title": "Adapty State of Meta Ads 2026 · Q3 2026 subscription-app report",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf",
+      "type": "article"
+    },
+    {
+      "title": "Adapty · Apple Ads for subscription apps 2026 (2025 data)",
+      "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf",
       "type": "article"
     },
     {
