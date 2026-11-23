@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { realPeople } from './research/evidence.mjs';
 import { cycleAt, readGrokWeek, earlierGrokWeeks } from './research/grok-news.mjs';
 import { canonical } from './research/sources.mjs';
-import { CAPTION_DIR, MAX_CAPTION_CHARS, captionText, parseCaptionWeek, readCaptionHandoffs, type CaptionVideo } from './research/youtube-captions.mjs';
+import { CAPTION_DIR, MAX_CAPTION_CHARS, captionText, transcriptText, parseCaptionWeek, readCaptionHandoffs, type CaptionVideo } from './research/youtube-captions.mjs';
 
 const exec = promisify(execFile);
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -57,7 +57,13 @@ for (const f of (await readdir(resolve(root, 'content/research'))).filter(f => /
   for (const p of report.people) for (const c of p.checks) if (c.outcome === 'unavailable' || c.mediaGap) add(p.slug, c.url);
 }
 
-const path = `${CAPTION_DIR}/${week}.json`, dryRun = process.argv.includes('--dry-run');
+// When YouTube refuses caption downloads from this computer (it can last hours), the transcript
+// panel of the watch page still opens in the owner's browser. --list prints the videos to read
+// there; --transcripts=<file> takes what was read: { "<video id>": ["panel line", ...] }.
+const listOnly = process.argv.includes('--list'), transcriptFile = process.argv.find(a => a.startsWith('--transcripts='))?.slice(14);
+const transcripts = transcriptFile ? JSON.parse(await readFile(resolve(transcriptFile), 'utf8')) as Record<string, unknown> : null;
+const pending: { slug: string; url: string }[] = [];
+const path = `${CAPTION_DIR}/${week}.json`, dryRun = process.argv.includes('--dry-run') || listOnly;
 let existing: CaptionVideo[] = [];
 try { existing = parseCaptionWeek(await read(path), week); } catch (e) { if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e; }
 const merged = () => [...existing.filter(v => !videos.some(n => n.slug === v.slug && n.url === v.url)), ...videos];
@@ -103,8 +109,12 @@ collect: for (const p of order) {
     const tracks = manualKey ? info.subtitles![manualKey] : info.automatic_captions?.[`${lang}-orig`] || info.automatic_captions?.[lang];
     const track = tracks?.find(t => t.ext === 'json3' && t.url && new URL(t.url).hostname.endsWith('youtube.com'));
     if (!track?.url) { skip('no caption track in the video language'); continue; }
+    if (listOnly) { pending.push({ slug: p.slug, url }); continue; }
     let text: string;
-    try {
+    if (transcripts) {
+      if (!(info.id in transcripts)) { skip('transcript not read in the browser yet'); continue; }
+      try { text = transcriptText(transcripts[info.id]); } catch { skip('browser transcript could not be read'); continue; }
+    } else try {
       const body = await captions(track.url);
       if (rateLimited) break collect;
       if (!body) throw new Error('caption status');
@@ -113,9 +123,10 @@ collect: for (const p of order) {
     if (text.length < 200) { skip('captions too short'); continue; }
     if (text.length > MAX_CAPTION_CHARS) { skip('captions exceed the evidence limit; not silently truncated'); continue; }
     videos.push({ slug: p.slug, url, title: info.title.slice(0, 300), uploader: (info.uploader || info.channel || '').slice(0, 200), uploaderId: (info.uploader_id || '').slice(0, 200),
-      publishedAt: published, durationSeconds: info.duration, language: info.language || lang, captionKind: manualKey ? 'manual' : 'automatic',
+      publishedAt: published, durationSeconds: info.duration, language: info.language || lang, captionKind: transcripts ? 'transcript' : manualKey ? 'manual' : 'automatic',
       description: (info.description || '').slice(0, 8000), text, fetchedAt: now.toISOString() });
     await persist();
+    if (transcripts) continue;
     // 29 downloads a few seconds apart got this computer blocked for hours (23 November 2026).
     await sleep(15000);
   }
@@ -126,6 +137,6 @@ if (!dryRun) for (const f of (await readdir(resolve(root, CAPTION_DIR)).catch(()
 }
 const byMentor: Record<string, number> = {};
 for (const v of videos) byMentor[v.slug] = (byMentor[v.slug] || 0) + 1;
-console.log(JSON.stringify({ week, file: videos.length ? path : null, saved: videos.length, byMentor, skipped, channelsNotListed: channelGaps,
+console.log(JSON.stringify({ week, file: videos.length ? path : null, saved: videos.length, byMentor, ...(listOnly ? { pending } : {}), skipped, channelsNotListed: channelGaps,
   ...(rateLimited ? { rateLimited: 'YouTube limited caption downloads; run again later to fetch the rest.' } : {}) }, null, 2));
 if (rateLimited) process.exitCode = 2;

@@ -14,7 +14,7 @@ export const MAX_CAPTION_CHARS = 95_000;
 const video = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/), url: z.string().max(200), title: z.string().min(1).max(300),
   uploader: z.string().max(200), uploaderId: z.string().max(200), publishedAt: z.iso.date(), durationSeconds: z.number().positive().max(6 * 3600),
-  language: z.string().max(20), captionKind: z.enum(['manual', 'automatic']), description: z.string().max(8000),
+  language: z.string().max(20), captionKind: z.enum(['manual', 'automatic', 'transcript']), description: z.string().max(8000),
   text: z.string().min(200).max(MAX_CAPTION_CHARS), fetchedAt: z.iso.datetime(),
 }).strict();
 export type CaptionVideo = z.infer<typeof video>;
@@ -59,9 +59,17 @@ export function captionText(json3: unknown): string {
     .replace(/\[(?:Music|Musique|Applause|Applaudissements|Laughter|Rires)\]/gi, ' ').replace(/\s+/g, ' ').trim();
 }
 
+// The transcript panel of the watch page, read in the owner's browser when YouTube refuses
+// caption downloads from the computer: one string per line of the panel.
+export function transcriptText(lines: unknown): string {
+  if (!Array.isArray(lines) || !lines.length || lines.some(l => typeof l !== 'string')) throw new Error('Unreadable transcript');
+  return captionText({ events: (lines as string[]).map(utf8 => ({ segs: [{ utf8 }] })) });
+}
+
 export function captionPage(v: CaptionVideo): Page {
   const minutes = Math.round(v.durationSeconds / 60);
-  const kind = v.captionKind === 'manual' ? 'Uploader-provided captions' : 'YouTube automatic captions';
+  const kind = v.captionKind === 'manual' ? 'Uploader-provided captions' : v.captionKind === 'automatic' ? 'YouTube automatic captions'
+    : "YouTube's transcript panel (uploader or automatic captions, not told apart)";
   const text = `Original public video URL: ${v.url}\nUploader: ${v.uploader || 'unknown'} (${v.uploaderId || 'unknown'})\nTitle: ${v.title}\nPublished: ${v.publishedAt}\nVideo description (NOT spoken audio): ${v.description}\n\n${kind} of the complete ${minutes}-minute video (language ${v.language}; untimed, speakers not labeled, names and numbers can be misheard):\n${v.text}`;
   return { url: v.url, title: v.title, text, hash: digest({ text }), links: [],
     coverage: `${kind} of the full ${minutes}-minute video, fetched on ${v.fetchedAt.slice(0, 10)}; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review.`,

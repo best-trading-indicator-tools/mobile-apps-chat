@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { captionText, captionPage, parseCaptionWeek, pendingCaptionUrls, captionFor, MAX_CAPTION_CHARS } from '../scripts/research/youtube-captions.mjs';
+import { captionText, transcriptText, captionPage, parseCaptionWeek, pendingCaptionUrls, captionFor, MAX_CAPTION_CHARS } from '../scripts/research/youtube-captions.mjs';
 import { digest, ledger, spent, CAP, reserve, type Store } from '../scripts/research/budget.mjs';
 import { assertTranscriptionPrice, createTranscriber, TranscriptionUnavailable, transcriptionCost, transcriptionReservation, TRANSCRIPTION_MINUTE } from '../scripts/research/transcription.mjs';
 import { mediaPlatform, allowedMediaUrl, validateMediaInfo, selectFormat, frameTimes, videoPage, type MediaInfo } from '../scripts/research/media.mjs';
@@ -142,6 +142,14 @@ test('YouTube videos are read from locally collected captions, through the same 
   assert.match(page.text, /Video description \(NOT spoken audio\)/);
   assert.match(page.coverage, /no frames or audio inspected/);
   assert.equal(captionPage(parsed).hash, page.hash);
+  // 23 November 2026: YouTube refused caption downloads from the owner's computer for hours, the
+  // player's own included; the transcript panel of the watch page still opened in his browser.
+  assert.equal(transcriptText(['Pick one theme', '[Music]', ' and film. ']), 'Pick one theme and film.');
+  assert.throws(() => transcriptText([]), /Unreadable transcript/);
+  assert.throws(() => transcriptText(['fine', { utf8: 'not a line' }]), /Unreadable transcript/);
+  const [panel] = parseCaptionWeek({ week: '2026-11-23', videos: [{ ...video, captionKind: 'transcript' }] }, '2026-11-23');
+  assert.match(captionPage(panel).text, /YouTube's transcript panel \(uploader or automatic captions, not told apart\) of the complete 20-minute video/);
+  assert.match(captionPage(panel).coverage, /transcript panel.*no frames or audio inspected/);
   // The handoff is data from a private repository, still validated: YouTube watch URLs, matching week, bounded text.
   assert.throws(() => parseCaptionWeek({ week: '2026-11-16', videos: [video] }, '2026-11-23'), /week does not match/);
   assert.throws(() => parseCaptionWeek({ week: '2026-11-23', videos: [{ ...video, url: 'https://example.com/watch?v=tkXY7ViENBc' }] }, '2026-11-23'), /YouTube watch URLs only/);
