@@ -14,7 +14,7 @@
       { "aspect": "Point of view", "sauce": "Pick a founder (or a team of several) and get their documented approach, including where they disagree", "them": "One assistant voice unless you prompt for a persona" },
       { "aspect": "Product context", "sauce": "Save your app’s store listing or a product brief and reuse it in every mentor chat", "them": "Projects and memory, depending on your plan" },
       { "aspect": "Growth calculators", "sauce": "Free calculators for content revenue, ad payback, creator deals and subscription pricing", "them": "Can do math on request; no dedicated growth tools" },
-      { "aspect": "Price", "sauce": "Free, supported by sponsors; you can also use your own AI subscription or API key", "them": "Free and paid plans; see OpenAI’s current pricing" }
+      { "aspect": "Price", "sauce": "Free: runs on your own ChatGPT, Claude or Grok plan, or your own API key", "them": "Free and paid plans; see OpenAI’s current pricing" }
     ],
     "chooseThem": ["You need a general assistant for writing, coding or research beyond growth decisions", "You don’t need to know which founder or source an idea comes from"],
     "chooseSauce": ["You want advice tied to a named founder’s documented playbook, with sources", "You want several founders to challenge the same plan", "You want to keep using ChatGPT but add Sauce’s mentor research through the MCP connector or Agent Skill"]
@@ -35,7 +35,7 @@
       { "aspect": "Product context", "sauce": "Save your app’s store listing or a product brief and reuse it in every mentor chat", "them": "Memory across chats and custom instructions" },
       { "aspect": "Growth calculators", "sauce": "Free calculators for content revenue, ad payback, creator deals and subscription pricing", "them": "Can do math and write code on request; no dedicated growth tools" },
       { "aspect": "Bring Sauce in", "sauce": "A free MCP connector and Agent Skill for any compatible assistant, no sign-in", "them": "Grok’s product page lists no custom connectors; developers can use the xAI API" },
-      { "aspect": "Price", "sauce": "Free, supported by sponsors; you can also use your own AI subscription or API key", "them": "Free to try; SuperGrok adds higher limits and multi-agent mode" }
+      { "aspect": "Price", "sauce": "Free: runs on your own ChatGPT, Claude or Grok plan, or your own API key", "them": "Free to try; SuperGrok adds higher limits and multi-agent mode" }
     ],
     "chooseThem": ["You want what founders and the market are saying on X right now", "You need image or video generation, voice, or an assistant for more than growth decisions"],
     "chooseSauce": ["You want advice tied to a named founder’s documented playbook, with sources you can open", "You want several founders to challenge the same plan", "You want benchmarks and calculators built for app and SaaS growth decisions"]
@@ -56,7 +56,7 @@
       { "aspect": "Product context", "sauce": "Save your app’s store listing or a product brief and reuse it in every mentor chat", "them": "Projects (up to 5 on Free), memory and user preferences" },
       { "aspect": "Growth calculators", "sauce": "Free calculators for content revenue, ad payback, creator deals and subscription pricing", "them": "Can run code and create files on request; no dedicated growth tools" },
       { "aspect": "Bring Sauce in", "sauce": "A free MCP connector and Agent Skill for any compatible assistant, no sign-in", "them": "Custom connectors on every plan (one on Free) and Skills" },
-      { "aspect": "Price", "sauce": "Free, supported by sponsors; you can also use your own AI subscription or API key", "them": "Free, Pro, Max, Ultra, Team and Enterprise plans; see Anthropic’s current pricing" }
+      { "aspect": "Price", "sauce": "Free: runs on your own ChatGPT, Claude or Grok plan, or your own API key", "them": "Free, Pro, Max, Ultra, Team and Enterprise plans; see Anthropic’s current pricing" }
     ],
     "chooseThem": ["You need a general assistant for writing, analysis or coding beyond growth decisions", "You want one place for all your work: add Sauce to Claude as a custom connector"],
     "chooseSauce": ["You want advice tied to a named founder’s documented playbook, with sources you can open", "You want several founders to challenge the same plan", "You want to keep using Claude but add Sauce’s mentor research through a custom connector or the Agent Skill"]
@@ -77,7 +77,7 @@
       { "aspect": "Product context", "sauce": "Save your app’s store listing or a product brief and reuse it in every mentor chat", "them": "Personal context that remembers key details and past chats (not on Workspace or Education accounts)" },
       { "aspect": "Growth calculators", "sauce": "Free calculators for content revenue, ad payback, creator deals and subscription pricing", "them": "Can do math and write code on request; no dedicated growth tools" },
       { "aspect": "Bring Sauce in", "sauce": "A free MCP connector and Agent Skill for any compatible assistant, no sign-in", "them": "The Gemini app lists Google extensions, not custom connectors; Google’s Antigravity CLI supports remote MCP servers" },
-      { "aspect": "Price", "sauce": "Free, supported by sponsors; you can also use your own AI subscription or API key", "them": "Free with a Google account, plus Google AI Plus, Pro and Ultra" }
+      { "aspect": "Price", "sauce": "Free: runs on your own ChatGPT, Claude or Grok plan, or your own API key", "them": "Free with a Google account, plus Google AI Plus, Pro and Ultra" }
     ],
     "chooseThem": ["You want research that spans the web and your own Gmail, Drive and Docs", "You need a general assistant inside Google’s apps"],
     "chooseSauce": ["You want advice tied to a named founder’s documented playbook, with sources you can open", "You want several founders to challenge the same plan", "You want benchmarks and calculators built for app and SaaS growth decisions"]
@@ -113,7 +113,7 @@
     "rows": [
       { "aspect": "Who answers", "sauce": "AI personas grounded in public material from founders and specialists", "them": "Vetted human mentors on scheduled 1:1 calls, per GrowthMentor’s homepage" },
       { "aspect": "Availability", "sauce": "Instant, any time, in text or voice", "them": "Booked calls with a mentor" },
-      { "aspect": "Price", "sauce": "Free, supported by sponsors", "them": "A flat membership; see GrowthMentor’s pricing" },
+      { "aspect": "Price", "sauce": "Free: runs on your own ChatGPT, Claude or Grok plan, or your own API key", "them": "A flat membership; see GrowthMentor’s pricing" },
       { "aspect": "Accountability", "sauce": "Track tests from a reply in your workspace", "them": "An ongoing human relationship" },
       { "aspect": "Accuracy", "sauce": "AI-generated answers can be wrong; sources are shown so you can check", "them": "A person’s experience and judgment" }
     ],
@@ -133,7 +133,7 @@
       { "aspect": "Format", "sauce": "Conversations with AI mentors about your product", "them": "A searchable database of businesses and long-form founder interviews" },
       { "aspect": "Best for", "sauce": "Applying a founder’s playbook to your specific decision", "them": "Finding business ideas and reading how others built theirs" },
       { "aspect": "Revenue data", "sauce": "A Revenue Index of founders’ self-reported public figures, each linked to its source", "them": "Revenue figures it says are researched and source-checked" },
-      { "aspect": "Price", "sauce": "Free, supported by sponsors", "them": "Free to explore, per its homepage; see Starter Story for paid plans" }
+      { "aspect": "Price", "sauce": "Free: runs on your own ChatGPT, Claude or Grok plan, or your own API key", "them": "Free to explore, per its homepage; see Starter Story for paid plans" }
     ],
     "chooseThem": ["You are still choosing what business to start", "You want to read complete founder stories"],
     "chooseSauce": ["You already have a product and a specific decision to make", "You want advice applied to your own numbers and screenshots"]
