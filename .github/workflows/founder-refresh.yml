@@ -79,6 +79,12 @@ jobs:
             if [ "$INBOX_ONLY" = true ]; then args+=(--inbox-only); fi
             npm run research:refresh -- "${args[@]}"
           fi
+      # A new note can outrank a mentor's reviewed evidence. The gate stays, per mentor: that
+      # mentor's new notes are held and the others still validate and publish. No paid call.
+      - name: Hold new notes that displace a mentor's reviewed evidence
+        id: hold
+        if: steps.research.outputs.changed == 'true'
+        run: node --import tsx scripts/hold-displaced-notes.mts
       - name: Validate generated data, retrieval and all integration boundaries
         if: steps.research.outputs.changed == 'true'
         run: |
@@ -101,6 +107,36 @@ jobs:
           path: output/founder-refresh/
           if-no-files-found: ignore
           retention-days: 90
+      # Some mentors' new notes were held: the rest is published. Tell David at once, then mark
+      # the run failed so the weekly success email waits for the fix and the relaunch. Held
+      # notes are replayed from the checkpoints only during the same week.
+      - name: Alert the owner when new notes were held for a mentor
+        if: always() && steps.hold.outputs.held && steps.hold.outputs.held != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          report=output/founder-refresh/report.json
+          {
+            echo "@best-trading-indicator-tools ⚠️ Refresh des founders : les nouvelles notes de **$(jq '.held | length' "$report") mentor(s)** sont retenues, tout le reste est publié ($(jq '.changed | length' "$report") mentors mis à jour)."
+            echo
+            echo "Retenus : $(jq -r '[.held[] | "\(.slug) (\(.urls | length) notes)"] | join(", ")' "$report")"
+            echo
+            echo "Raison : ces notes passaient devant les sources relues du mentor dans la recherche. Rien n'est perdu ni racheté : elles sont rejouées depuis les points de sauvegarde, mais seulement cette semaine."
+            echo
+            echo "À faire cette semaine : dis-le à Claude, qui corrige le classement puis relance une seule fois :"
+            echo '```'
+            echo "gh workflow run founder-refresh.yml --ref main -f mode=knowledge -R $GH_REPO"
+            echo '```'
+            echo
+            echo "[Run]($RUN_URL)"
+          } > "$RUNNER_TEMP/held.md"
+          gh api --method POST "repos/$GH_REPO/issues/1/comments" -F body=@"$RUNNER_TEMP/held.md" --jq .html_url
+          echo "::error::New notes held for $(jq -r '[.held[].slug] | join(", ")' "$report"). Everything else is published; fix the ranking and relaunch this week."
+          exit 1
       # The cap stopped the scan: tell David at once (GitHub emails the mention),
       # then mark the run failed so the weekly success email waits for the
       # relaunch. A relaunch in the same week resumes from the checkpoints.

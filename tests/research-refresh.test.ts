@@ -9,6 +9,7 @@ import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap
 import { verificationSchema, extractionSchema, discoverySchema, LIMITS, SCOPE_LIMIT, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
 import { writeState } from '../scripts/research/state.mjs';
+import { mentorsToHold, restoreBaselineEntry, withHeld } from '../scripts/research/hold.mjs';
 import { createResearchClient, parseJson, ResearchReplyRejected } from '../scripts/research/provider.mjs';
 import { z } from 'zod';
 
@@ -429,4 +430,23 @@ test('late or budget-deferred Grok leads use the normal source queue once', () =
   assert.deepEqual(pendingGrokUrls(undefined, [earlier], undefined, []), [old]);
   assert.deepEqual(pendingGrokUrls(undefined, [earlier], earlier.askedAt, []), []);
   assert.deepEqual(pendingGrokUrls(current, [earlier], current.askedAt, current.urls.map(url => ({ url }))), []);
+});
+
+test('notes that displace reviewed evidence are held for that mentor only, and the rest still publishes', () => {
+  // Run 45156258499 (23 November 2026): one scenario of one mentor failed and nothing was published.
+  const failures = ['mubbu #5: website keyword retrieval missed the expected evidence', 'mubbu #5: hybrid keyword branch missed the expected evidence',
+    'untouched-mentor #2: website decision guidance missing', 'other-mentor: missing baseline review', 'Shared marketing: missing attributed evidence or exceeded budget for a question'];
+  // Only mentors this run changed can be fixed by holding their notes; other failures stay for validation.
+  assert.deepEqual(mentorsToHold(failures, ['julia-pintar', 'mubbu', 'other-mentor']), ['mubbu']);
+  assert.deepEqual(mentorsToHold([], ['mubbu']), []);
+  const committed = { entries: [{ slug: 'mubbu', supplementalEvidence: [{ sourceId: 'old' }] }, { slug: 'julia-pintar', supplementalEvidence: [] }] };
+  const current = { version: 1, entries: [{ slug: 'mubbu', supplementalEvidence: [{ sourceId: 'old' }, { sourceId: 'new' }] }, { slug: 'julia-pintar', supplementalEvidence: [{ sourceId: 'kept' }] }] };
+  const restored = restoreBaselineEntry(current, committed, 'mubbu');
+  assert.deepEqual(restored.entries, [committed.entries[0], current.entries[1]]);
+  assert.equal(restored.version, 1);
+  assert.throws(() => restoreBaselineEntry(current, committed, 'unknown'), /Missing committed/);
+  const held = [{ slug: 'mubbu', reasons: [failures[0]], urls: ['https://x.com/wizofecom/status/1'] }];
+  const report = withHeld({ mode: 'knowledge', changed: ['julia-pintar', 'mubbu'] }, held);
+  assert.deepEqual(report.changed, ['julia-pintar']);
+  assert.deepEqual(report.held, held);
 });
