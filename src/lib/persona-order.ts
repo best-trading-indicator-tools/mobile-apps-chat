@@ -36,6 +36,7 @@ export const RECOGNITION_ORDER = [
   "dawson-gibbs",
   "alexxgrowth",
   "karol-zdebel",
+  "yanme",
   "tim-gabe",
   "jack-hopkins",
   "mubbu",
