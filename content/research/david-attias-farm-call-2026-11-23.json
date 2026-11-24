@@ -14,7 +14,7 @@
       "Detection-evasion and ban-evasion steps: factory reset to clear device signals, undetectable automation methods sold on Telegram, and the offer of a decrypted TikTok app to inspect its signals.",
       "Internal next steps (getting a supplier link, a follow-up DM, a debrief with David's employer)."
     ],
-    "names": "The operator is named by first name only (Gia) on public pages; another operator (\"Rok\") and a Discord member are not named. Granola writes Jack Friks as \"Jack Frakes\".",
+    "names": "The operator is named by first name only (Gia) on public pages; another operator (\"Rok\") and a Discord member are not named. Granola writes Jack Friks as \"Jack Frakes\" and Toktopus as \"Talktopus\".",
     "visuals": "No image: the source is text meeting notes."
   },
   "records": [
@@ -38,9 +38,10 @@
       "note": "Pamba's cofounder Karol Zdebel gave $100 per month per account on November 10, 2026, replacing the $150 bundle he posted on September 21, 2026 (https://x.com/karolzdeb/status/2102161722962595889); David's November 19 live also says about $100. The note gives the newer price."
     },
     {
-      "claim": "Talktopus costs $60 per account.",
-      "status": "not checked",
-      "note": "No Talktopus source in the library; kept as a dated quote from the call."
+      "claim": "Toktopus (written \"Talktopus\" in the AI notes) costs $60 per account.",
+      "status": "consistent",
+      "note": "Toktopus is yanme's (@wbyanme) done-for-you service: $60 per account per month, batches of 5, announced November 23, 2026 (https://x.com/wbyanme/status/2124741888448336156); checked on toktopus.com on November 24, 2026.",
+      "source": "https://toktopus.com"
     },
     {
       "claim": "TikTok allows up to 8 accounts per device.",
