@@ -23718,6 +23718,38 @@ export const FOUNDERS: Founder[] = [
           "company culture",
           "revenue"
         ]
+      },
+      {
+        "id": "julia-pintar-ugc-playbook-now-2026-11-23",
+        "title": "Julia Pintar: the UGC playbook now (product-forward talking videos and skits replace long text and hook + demo; pay for downloads; 90-day plan; fixing a campaign)",
+        "url": "https://x.com/juliapintar/status/2124929749764239552",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "ugc",
+          "ugc creators",
+          "creator pay",
+          "creator bonus",
+          "product-forward ugc",
+          "talking videos",
+          "skits",
+          "long text videos",
+          "hook + demo",
+          "creator sourcing",
+          "90-day plan",
+          "fresh accounts",
+          "shadowban",
+          "campaign diagnosis",
+          "app marketing",
+          "product",
+          "creator",
+          "revenue",
+          "ads",
+          "ai",
+          "seo"
+        ]
       }
     ]
   },
