@@ -694,11 +694,12 @@ test('IKEA-effect figures match provenance and reach feature questions with thei
   assert.match(choice[0].limits, /No source measured the combination/);
 });
 
-test('yanme stays shared research: charts match provenance, notes retrieve with limits and no persona', async () => {
-  assert.equal(getFounder('yanme'), undefined);
-  assert.equal(getFounder('wbyanme'), undefined);
-  assert.ok(!Object.values(KNOWLEDGE).flat().some(note => note.id.startsWith('yanme-')));
+test('yanme shared research mirrors his persona library: charts match provenance, notes retrieve with limits', async () => {
+  // Dave made yanme a persona on November 24, 2026 (he had asked for shared knowledge only on November 14).
+  assert.equal(getFounder('yanme')?.handle, 'wbyanme');
+  const library = KNOWLEDGE.yanme || [];
   const notes = sources.filter(n => n.id.startsWith('yanme-'));
+  assert.deepEqual(library.map(n => n.url).sort(), notes.map(n => n.url).sort());
   assert.deepEqual(notes.map(n => n.id).sort(), [...yanmeProvenance.notes].sort());
   for (const note of notes) {
     assert.match(note.author, /@wbyanme/);
@@ -712,7 +713,7 @@ test('yanme stays shared research: charts match provenance, notes retrieve with 
     assert.equal(publicMediaUrl(visual.url), visual.url);
     assert.equal(new URL(visual.url).pathname, '/' + asset.path.replace(/^public\//, ''));
     assert.equal(visual.sourceUrl, asset.sourceUrl);
-    assert.equal(visual.basis, 'self-reported');
+    assert.equal(visual.basis, asset.basis.split(' ')[0]);
     const bytes = await readFile(join(process.cwd(), asset.path));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
     const metadata = await sharp(bytes).metadata();
@@ -731,6 +732,14 @@ test('yanme stays shared research: charts match provenance, notes retrieve with 
   assert.match(risk.limits, /does not advise restriction evasion or removing AI labels/);
   assert.ok(!JSON.stringify(risk).includes('Shadowrocket'));
   assert.ok(!retrieveMarketingKnowledge('How do I improve onboarding retention for my SaaS?').some(n => n.id.startsWith('yanme-')));
+  const { PERSONAS } = await import('../src/data/personas.generated');
+  const persona = PERSONAS.yanme;
+  assert.match(persona, /Do not teach Ghostfarm's product features/);
+  assert.match(persona, /Never coach proxies or VPNs/);
+  assert.ok(!/Shadowrocket|SynthID removal|BSSID/.test(persona));
+  for (const id of ['yanme-buy-accounts-vs-own-farm-vs-done-for-you', 'yanme-apple-id-limit-used-iphones', 'yanme-factory-reset-device-flags']) {
+    assert.match(notes.find(n => n.id === id)!.limits, /not adopted|does not|not part|marketing/);
+  }
 });
 
 test('Yasmin Saira cult-brand formula stays shared research with its framework slide and limits', async () => {

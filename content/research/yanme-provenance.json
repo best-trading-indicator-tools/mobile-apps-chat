@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-14",
+  "checkedAt": "2026-11-24",
   "label": "shared general knowledge / organic marketing / TikTok slideshow volume, cadence and account operations (yanme, @wbyanme)",
-  "requestedBy": "Dave: add @wbyanme's knowledge to the GimmeTheSauce knowledge bank for general organic marketing, sourced with Grok in Chrome. Dave asked that he not become a persona: shared knowledge only, no roster entry, mentor library, voice or product case.",
+  "requestedBy": "Dave: add @wbyanme's knowledge to the GimmeTheSauce knowledge bank for general organic marketing, sourced with Grok in Chrome. Dave asked that he not become a persona: shared knowledge only, no roster entry, mentor library, voice or product case. On November 24, 2026 Dave reversed that decision: \"ce mec, il partage beaucoup de sauce sur le iPhone farming… il devrait être un persona\", collected with his Chrome and Grok. yanme is now the `yanme` persona (content/founders/yanme/) for iPhone farming; these shared notes stay for every mentor and are mirrored in his library. Ghostfarm product features stay out, following David's November 23, 2026 instruction on his farm call (\"ghostfarm knowledge I don't care\").",
   "author": {
     "handle": "@wbyanme",
     "name": "yanme",
     "profile": "https://x.com/wbyanme",
-    "description": "Solo iOS app developer (unnamed AI photo/UGC-promoted app) and founder of Ghostfarm (ghostfarm.io), a $99/month tool that automates TikTok warm-up and posting on physical iPhones. About 1,366 followers on November 14, 2026.",
-    "conflictOfInterest": "Most posts promote Ghostfarm, and his claims that rival automation methods are detectable support his product. Every note records this."
+    "description": "Solo iOS app developer (unnamed consumer app; a 'Body Scan' subscription appears in one screenshot), maker of Ghostfarm (ghostfarm.io, $99/month launch price, automation on your own iPhones) and, since November 23, 2026, Toktopus (toktopus.com, done-for-you TikTok and Instagram posting at $60 per account per month, minimum 5 accounts). Says he spent a year in M&A at Goldman Sachs. About 1,437 followers on November 24, 2026. No real name, face or voice recording is public; his profile picture is a cartoon character, so the persona uses a generated initial avatar.",
+    "conflictOfInterest": "Most posts promote Ghostfarm or Toktopus, and his claims that rival automation methods are detectable support his products. Every note and the persona record this."
   },
   "discovery": {
     "tool": "Grok on grok.com, model Auto, one conversation, asked 2026-11-14T06:58:13Z",
@@ -25,40 +25,473 @@
     "yanme-tiktok-reach-drop-diagnosis-schedulers",
     "yanme-twelve-cent-ai-slideshow-format",
     "yanme-free-trial-vs-no-trial-90-day-ltv",
-    "yanme-tiktok-automation-detection-risks"
+    "yanme-tiktok-automation-detection-risks",
+    "yanme-journey-scheduler-to-iphone-farm",
+    "yanme-physical-iphones-vs-emulators-cloud-phones",
+    "yanme-buy-accounts-vs-own-farm-vs-done-for-you",
+    "yanme-apple-id-limit-used-iphones",
+    "yanme-factory-reset-device-flags",
+    "yanme-audience-geography-content-not-ip",
+    "yanme-ai-ugc-content-vs-distribution-bottleneck"
   ],
   "sources": [
-    { "url": "https://x.com/wbyanme/status/2099853586167673222", "published": "2026-09-15", "kind": "X Article, The economics of an AI UGC phone farm", "coverage": "Full text read", "notes": ["yanme-ai-ugc-phone-farm-cpm-economics"] },
-    { "url": "https://x.com/wbyanme/status/2094088105821426052", "published": "2026-08-30", "kind": "post + self-reply 2094088308225888350 + replies 2094386113259635066, 2094439428798452198", "coverage": "Thread read", "notes": ["yanme-ai-ugc-phone-farm-cpm-economics", "yanme-tiktok-cadence-accounts-warmup"] },
-    { "url": "https://x.com/wbyanme/status/2100608304703762495", "published": "2026-09-17", "kind": "post with RevenueCat New Customers screenshot + replies 2100626566741131415, 2100638641433547080", "coverage": "Thread and image read", "notes": ["yanme-slideshow-volume-new-users-vs-payers", "yanme-twelve-cent-ai-slideshow-format"] },
-    { "url": "https://x.com/wbyanme/status/2104809568001994924", "published": "2026-09-29", "kind": "quote post restating 40 to 2,500 customers/day", "coverage": "Read", "notes": ["yanme-slideshow-volume-new-users-vs-payers"] },
-    { "url": "https://x.com/wbyanme/status/2109527648053432429", "published": "2026-10-12", "kind": "post with RevenueCat revenue screenshot + reply 2109546417585107114 (80 slideshows/day)", "coverage": "Thread and images read", "notes": ["yanme-slideshow-volume-new-users-vs-payers"] },
-    { "url": "https://x.com/wbyanme/status/2110610153280246267", "published": "2026-10-15", "kind": "post, posting volume covers a lot of sins", "coverage": "Read", "notes": ["yanme-slideshow-volume-new-users-vs-payers"] },
-    { "url": "https://x.com/wbyanme/status/1999794051563016380", "published": "2025-12-13", "kind": "post, hit $10K MRR", "coverage": "Read", "notes": ["yanme-slideshow-volume-new-users-vs-payers"] },
-    { "url": "https://x.com/wbyanme/status/2112447336349946205", "published": "2026-10-20", "kind": "post, cold start lottery tickets + replies", "coverage": "Thread read", "notes": ["yanme-tiktok-cold-start-more-posts"] },
-    { "url": "https://x.com/wbyanme/status/2104849878056632637", "published": "2026-09-29", "kind": "post, cold-start arithmetic + replies including Karol Zdebel 2105012828642197728", "coverage": "Thread read", "notes": ["yanme-tiktok-cold-start-more-posts"] },
-    { "url": "https://x.com/wbyanme/status/2115510432169619909", "published": "2026-10-28", "kind": "post summarizing the 2021 NYT report on TikTok's Algo 101 document", "coverage": "Read; the NYT report itself was not reviewed", "notes": ["yanme-tiktok-cold-start-more-posts"] },
-    { "url": "https://x.com/wbyanme/status/2114695788806946960", "published": "2026-10-26", "kind": "post, $300 starting plan + replies 2114744696392360184, 2114744561520275497", "coverage": "Thread read", "notes": ["yanme-300-dollar-tiktok-format-test"] },
-    { "url": "https://x.com/wbyanme/status/2109562886037364920", "published": "2026-10-12", "kind": "reply, accounts per phone and posts per day", "coverage": "Read", "notes": ["yanme-tiktok-cadence-accounts-warmup"] },
-    { "url": "https://x.com/wbyanme/status/2114293398899421419", "published": "2026-10-25", "kind": "reply, 3-day warm-up", "coverage": "Read", "notes": ["yanme-tiktok-cadence-accounts-warmup"] },
-    { "url": "https://x.com/wbyanme/status/2099536783482703983", "published": "2026-09-14", "kind": "reply, follows not sticking on fresh accounts", "coverage": "Read", "notes": ["yanme-tiktok-cadence-accounts-warmup"] },
-    { "url": "https://x.com/wbyanme/status/2091508614150475904", "published": "2026-08-23", "kind": "reply, 3 to 5 accounts sweet spot; also 2094120255123800368, 2097948133502456024, 2082672069784064244", "coverage": "Read", "notes": ["yanme-tiktok-cadence-accounts-warmup"] },
-    { "url": "https://x.com/wbyanme/status/2114224055834595803", "published": "2026-10-25", "kind": "reply, reach-drop checklist", "coverage": "Read", "notes": ["yanme-tiktok-reach-drop-diagnosis-schedulers"] },
-    { "url": "https://x.com/wbyanme/status/2114073079274184965", "published": "2026-10-24", "kind": "post, automation myths + replies", "coverage": "Thread read", "notes": ["yanme-tiktok-reach-drop-diagnosis-schedulers", "yanme-tiktok-automation-detection-risks"] },
-    { "url": "https://x.com/wbyanme/status/2114744447225503795", "published": "2026-10-26", "kind": "reply, scheduler affected reach + 2114745784285700261 (no permanent throttle)", "coverage": "Read", "notes": ["yanme-tiktok-reach-drop-diagnosis-schedulers"] },
-    { "url": "https://x.com/wbyanme/status/2118618690501611829", "published": "2026-11-06", "kind": "quote of @anumness (Postiz shadowban) quoting @ChadAppDev", "coverage": "Read with both quoted posts", "notes": ["yanme-tiktok-reach-drop-diagnosis-schedulers"] },
-    { "url": "https://x.com/wbyanme/status/2118724187057791053", "published": "2026-11-06", "kind": "reply, your automation is detected", "coverage": "Read", "notes": ["yanme-tiktok-reach-drop-diagnosis-schedulers"] },
-    { "url": "https://x.com/wbyanme/status/2115132189138469356", "published": "2026-10-27", "kind": "post, $0.12 slideshow, answering @TheDeiinn", "coverage": "Read with the question", "notes": ["yanme-twelve-cent-ai-slideshow-format"] },
-    { "url": "https://x.com/wbyanme/status/2104462578835677561", "published": "2026-09-28", "kind": "reply, baked-in text found by TikTok search", "coverage": "Read", "notes": ["yanme-twelve-cent-ai-slideshow-format"] },
-    { "url": "https://x.com/wbyanme/status/2108781688147075077", "published": "2026-10-10", "kind": "quote of Max Hirsch + reply 2108832948795617372 (90-day LTV)", "coverage": "Read with the quoted post", "notes": ["yanme-free-trial-vs-no-trial-90-day-ltv"] },
-    { "url": "https://x.com/MaxHirsch13/status/2108767715632820379", "published": "2026-10-10", "kind": "Max Hirsch post, DO NOT OFFER A FREE TRIAL. EVER.", "coverage": "Opened and read on X", "notes": ["yanme-free-trial-vs-no-trial-90-day-ltv"] },
-    { "url": "https://x.com/wbyanme/status/2095069227778810239", "published": "2026-09-02", "kind": "post, is it detectable / does TikTok punish it", "coverage": "Thread read", "notes": ["yanme-tiktok-automation-detection-risks"] },
-    { "url": "https://x.com/wbyanme/status/2102305151877071354", "published": "2026-09-22", "kind": "post, VPN and proxy flags + replies", "coverage": "Thread read", "notes": ["yanme-tiktok-automation-detection-risks"] },
-    { "url": "https://x.com/wbyanme/status/2094702773480902695", "published": "2026-09-01", "kind": "post, WebDriverAgent signals + replies", "coverage": "Thread read", "notes": ["yanme-tiktok-automation-detection-risks"] },
-    { "url": "https://x.com/wbyanme/status/2106646798819598445", "published": "2026-10-04", "kind": "post, DeviceCheck persistence", "coverage": "Thread read", "notes": ["yanme-tiktok-automation-detection-risks"] },
-    { "url": "https://x.com/wbyanme/status/2089283619105951981", "published": "2026-08-17", "kind": "post, three AI-image detection routes", "coverage": "Read; evasion steps excluded", "notes": ["yanme-tiktok-automation-detection-risks"] },
-    { "url": "https://x.com/wbyanme/status/2118253543912267784", "published": "2026-11-05", "kind": "post, three Apple accounts created per iPhone", "coverage": "Read", "notes": ["yanme-tiktok-automation-detection-risks"] },
-    { "url": "https://x.com/wbyanme/status/2093332952826704344", "published": "2026-08-28", "kind": "reply, WDA and OTG got him banned after 1 to 2 weeks", "coverage": "Read", "notes": ["yanme-tiktok-automation-detection-risks"] }
+    {
+      "url": "https://x.com/wbyanme/status/2099853586167673222",
+      "published": "2026-09-15",
+      "kind": "X Article, The economics of an AI UGC phone farm",
+      "coverage": "Full text read",
+      "notes": [
+        "yanme-ai-ugc-phone-farm-cpm-economics"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2094088105821426052",
+      "published": "2026-08-30",
+      "kind": "post + self-reply 2094088308225888350 + replies 2094386113259635066, 2094439428798452198",
+      "coverage": "Thread read",
+      "notes": [
+        "yanme-ai-ugc-phone-farm-cpm-economics",
+        "yanme-tiktok-cadence-accounts-warmup"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2100608304703762495",
+      "published": "2026-09-17",
+      "kind": "post with RevenueCat New Customers screenshot + replies 2100626566741131415, 2100638641433547080",
+      "coverage": "Thread and image read",
+      "notes": [
+        "yanme-slideshow-volume-new-users-vs-payers",
+        "yanme-twelve-cent-ai-slideshow-format"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2104809568001994924",
+      "published": "2026-09-29",
+      "kind": "quote post restating 40 to 2,500 customers/day",
+      "coverage": "Read",
+      "notes": [
+        "yanme-slideshow-volume-new-users-vs-payers"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2109527648053432429",
+      "published": "2026-10-12",
+      "kind": "post with RevenueCat revenue screenshot + reply 2109546417585107114 (80 slideshows/day)",
+      "coverage": "Thread and images read",
+      "notes": [
+        "yanme-slideshow-volume-new-users-vs-payers"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2110610153280246267",
+      "published": "2026-10-15",
+      "kind": "post, posting volume covers a lot of sins",
+      "coverage": "Read",
+      "notes": [
+        "yanme-slideshow-volume-new-users-vs-payers"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/1999794051563016380",
+      "published": "2025-12-13",
+      "kind": "post, hit $10K MRR",
+      "coverage": "Read",
+      "notes": [
+        "yanme-slideshow-volume-new-users-vs-payers",
+        "yanme-journey-scheduler-to-iphone-farm"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2112447336349946205",
+      "published": "2026-10-20",
+      "kind": "post, cold start lottery tickets + replies",
+      "coverage": "Thread read",
+      "notes": [
+        "yanme-tiktok-cold-start-more-posts"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2104849878056632637",
+      "published": "2026-09-29",
+      "kind": "post, cold-start arithmetic + replies including Karol Zdebel 2105012828642197728",
+      "coverage": "Thread read",
+      "notes": [
+        "yanme-tiktok-cold-start-more-posts"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2115510432169619909",
+      "published": "2026-10-28",
+      "kind": "post summarizing the 2021 NYT report on TikTok's Algo 101 document",
+      "coverage": "Read; the NYT report itself was not reviewed",
+      "notes": [
+        "yanme-tiktok-cold-start-more-posts"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2114695788806946960",
+      "published": "2026-10-26",
+      "kind": "post, $300 starting plan + replies 2114744696392360184, 2114744561520275497",
+      "coverage": "Thread read",
+      "notes": [
+        "yanme-300-dollar-tiktok-format-test"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2109562886037364920",
+      "published": "2026-10-12",
+      "kind": "reply, accounts per phone and posts per day",
+      "coverage": "Read",
+      "notes": [
+        "yanme-tiktok-cadence-accounts-warmup"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2114293398899421419",
+      "published": "2026-10-25",
+      "kind": "reply, 3-day warm-up",
+      "coverage": "Read",
+      "notes": [
+        "yanme-tiktok-cadence-accounts-warmup"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2099536783482703983",
+      "published": "2026-09-14",
+      "kind": "reply, follows not sticking on fresh accounts",
+      "coverage": "Read",
+      "notes": [
+        "yanme-tiktok-cadence-accounts-warmup"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2091508614150475904",
+      "published": "2026-08-23",
+      "kind": "reply, 3 to 5 accounts sweet spot; also 2094120255123800368, 2097948133502456024, 2082672069784064244",
+      "coverage": "Read",
+      "notes": [
+        "yanme-tiktok-cadence-accounts-warmup"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2114224055834595803",
+      "published": "2026-10-25",
+      "kind": "reply, reach-drop checklist",
+      "coverage": "Read",
+      "notes": [
+        "yanme-tiktok-reach-drop-diagnosis-schedulers"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2114073079274184965",
+      "published": "2026-10-24",
+      "kind": "post, automation myths + replies",
+      "coverage": "Thread read",
+      "notes": [
+        "yanme-tiktok-reach-drop-diagnosis-schedulers",
+        "yanme-tiktok-automation-detection-risks"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2114744447225503795",
+      "published": "2026-10-26",
+      "kind": "reply, scheduler affected reach + 2114745784285700261 (no permanent throttle)",
+      "coverage": "Read",
+      "notes": [
+        "yanme-tiktok-reach-drop-diagnosis-schedulers"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2118618690501611829",
+      "published": "2026-11-06",
+      "kind": "quote of @anumness (Postiz shadowban) quoting @ChadAppDev",
+      "coverage": "Read with both quoted posts",
+      "notes": [
+        "yanme-tiktok-reach-drop-diagnosis-schedulers"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2118724187057791053",
+      "published": "2026-11-06",
+      "kind": "reply, your automation is detected",
+      "coverage": "Read",
+      "notes": [
+        "yanme-tiktok-reach-drop-diagnosis-schedulers"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2115132189138469356",
+      "published": "2026-10-27",
+      "kind": "post, $0.12 slideshow, answering @TheDeiinn",
+      "coverage": "Read with the question",
+      "notes": [
+        "yanme-twelve-cent-ai-slideshow-format"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2104462578835677561",
+      "published": "2026-09-28",
+      "kind": "reply, baked-in text found by TikTok search",
+      "coverage": "Read",
+      "notes": [
+        "yanme-twelve-cent-ai-slideshow-format"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2108781688147075077",
+      "published": "2026-10-10",
+      "kind": "quote of Max Hirsch + reply 2108832948795617372 (90-day LTV)",
+      "coverage": "Read with the quoted post",
+      "notes": [
+        "yanme-free-trial-vs-no-trial-90-day-ltv"
+      ]
+    },
+    {
+      "url": "https://x.com/MaxHirsch13/status/2108767715632820379",
+      "published": "2026-10-10",
+      "kind": "Max Hirsch post, DO NOT OFFER A FREE TRIAL. EVER.",
+      "coverage": "Opened and read on X",
+      "notes": [
+        "yanme-free-trial-vs-no-trial-90-day-ltv"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2095069227778810239",
+      "published": "2026-09-02",
+      "kind": "post, is it detectable / does TikTok punish it",
+      "coverage": "Thread read",
+      "notes": [
+        "yanme-tiktok-automation-detection-risks"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2102305151877071354",
+      "published": "2026-09-22",
+      "kind": "post, VPN and proxy flags + replies",
+      "coverage": "Thread read",
+      "notes": [
+        "yanme-tiktok-automation-detection-risks"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2094702773480902695",
+      "published": "2026-09-01",
+      "kind": "post, WebDriverAgent signals + replies",
+      "coverage": "Thread read",
+      "notes": [
+        "yanme-tiktok-automation-detection-risks"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2106646798819598445",
+      "published": "2026-10-04",
+      "kind": "post, DeviceCheck persistence",
+      "coverage": "Thread read",
+      "notes": [
+        "yanme-tiktok-automation-detection-risks",
+        "yanme-factory-reset-device-flags"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2089283619105951981",
+      "published": "2026-08-17",
+      "kind": "post, three AI-image detection routes",
+      "coverage": "Read; evasion steps excluded",
+      "notes": [
+        "yanme-tiktok-automation-detection-risks"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2118253543912267784",
+      "published": "2026-11-05",
+      "kind": "post, three Apple accounts created per iPhone",
+      "coverage": "Read",
+      "notes": [
+        "yanme-tiktok-automation-detection-risks",
+        "yanme-apple-id-limit-used-iphones"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2093332952826704344",
+      "published": "2026-08-28",
+      "kind": "reply, WDA and OTG got him banned after 1 to 2 weeks",
+      "coverage": "Read",
+      "notes": [
+        "yanme-tiktok-automation-detection-risks",
+        "yanme-physical-iphones-vs-emulators-cloud-phones"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/1867237443038253524",
+      "published": "2024-12-12",
+      "kind": "post, 30-day scheduler recap",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-journey-scheduler-to-iphone-farm"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2108783230157730095",
+      "published": "2026-10-10",
+      "kind": "post, posting became a second job",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-journey-scheduler-to-iphone-farm"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2082672069784064244",
+      "published": "2026-07-30",
+      "kind": "reply, only posting automated then",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-journey-scheduler-to-iphone-farm"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2091435060528652545",
+      "published": "2026-08-23",
+      "kind": "post, rookie mistakes when mass-posting AI UGC",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-physical-iphones-vs-emulators-cloud-phones"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2091428188849139988",
+      "published": "2026-08-23",
+      "kind": "reply, iOS versus Android cloud phones and mirroring",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-physical-iphones-vs-emulators-cloud-phones"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2082671722764132516",
+      "published": "2026-07-30",
+      "kind": "reply, multiple devices are the only way to scale",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-physical-iphones-vs-emulators-cloud-phones"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2100638641433547080",
+      "published": "2026-09-17",
+      "kind": "reply, would have 10,000 accounts without physical phones",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-physical-iphones-vs-emulators-cloud-phones"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2105945029592449109",
+      "published": "2026-10-02",
+      "kind": "post, rented accounts at about $100 per account per month",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-buy-accounts-vs-own-farm-vs-done-for-you"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2095063919824187818",
+      "published": "2026-09-02",
+      "kind": "reply, managed-for-you has a place, former TokPortal customer",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-buy-accounts-vs-own-farm-vs-done-for-you"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2124741888448336156",
+      "published": "2026-11-23",
+      "kind": "pinned post, Toktopus launch at $60 per account",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-buy-accounts-vs-own-farm-vs-done-for-you"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2107394062336860616",
+      "published": "2026-10-06",
+      "kind": "post, three new Apple accounts per device",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-apple-id-limit-used-iphones"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2110689235170988276",
+      "published": "2026-10-15",
+      "kind": "quote post, device-level bans, proceed with caution",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-factory-reset-device-flags"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2102321371300933871",
+      "published": "2026-09-22",
+      "kind": "post, older factory-reset aside (history)",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-factory-reset-device-flags"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2114745112123355252",
+      "published": "2026-10-26",
+      "kind": "post, device signals any app can read",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-factory-reset-device-flags"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2124835763888193561",
+      "published": "2026-11-23",
+      "kind": "reply, Instagram half-ignores IP location (text truncated)",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-audience-geography-content-not-ip"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2114271692658982945",
+      "published": "2026-10-25",
+      "kind": "reply with Google Trends screenshot, AI yearbook trend",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-audience-geography-content-not-ip"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2012476417351585853",
+      "published": "2026-01-17",
+      "kind": "reply, real model plus motion-transfer variations under $2",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-ai-ugc-content-vs-distribution-bottleneck"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2083819870886756569",
+      "published": "2026-08-02",
+      "kind": "post, betting against AI UGC",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-ai-ugc-content-vs-distribution-bottleneck"
+      ]
+    },
+    {
+      "url": "https://x.com/wbyanme/status/2104460092221645238",
+      "published": "2026-09-28",
+      "kind": "post, AI UGC is not the hard part",
+      "coverage": "Read in Chrome on November 24, 2026",
+      "notes": [
+        "yanme-ai-ugc-content-vs-distribution-bottleneck"
+      ]
+    }
   ],
   "assets": [
     {
@@ -90,6 +523,36 @@
       "transformation": "Original JPEG from X at name=orig, encoded with sharp as lossless WebP; decoded pixels identical to the JPEG. No crop or cleanup.",
       "review": "Inspected after saving: Revenue, Daily, Sep 1, 2025 - Jan 3.. (truncated in the original), y-axis $0 to $800, and the Jan 22-31 summary rows for revenue ($130 to $465, row average $237), transactions (9 to 22, row average 12) and ad impressions (0) legible.",
       "basis": "self-reported (author's RevenueCat screenshot, unaudited)"
+    },
+    {
+      "visualId": "wbyanme-revenue-10k-month-dec-2025",
+      "sourceId": "yanme-journey-scheduler-to-iphone-farm",
+      "sourceUrl": "https://x.com/wbyanme/status/1999794051563016380",
+      "originalUrl": "https://pbs.twimg.com/media/G8CyFrgXoAArNOG?format=jpg&name=orig",
+      "path": "public/research/wbyanme-iphone-farm/revenue-10k-month-dec-2025.webp",
+      "width": 946,
+      "height": 2048,
+      "originalSha256": "64e87f07b179e45101315b0071752c86ebc637a793321e5408fa700f58c50a49",
+      "savedSha256": "128375ed6e0f94a98887e8a377f0c0b01f96fb80967b50e56e94626300e60135",
+      "decodedPixelsSha256": "ce1307ced1fc9e98b92fa80596558e219ca384480dde44848a151ca725d163f6",
+      "transformation": "Original JPEG from X at name=orig (downloaded in David's Chrome from his August 23, 2026 quote of the December 13, 2025 post), encoded with sharp as lossless WebP; decoded pixels identical to the JPEG. No crop or cleanup.",
+      "review": "Inspected after saving: 14 November - 12 December 2025, US$10,027 Revenue, y-axis US$0 to US$600, x-axis 16 Nov to 7 Dec, and the Dec 10-12 row (US$224, 267, 503; 14, 16, 20 transactions) legible; the first table column is cut as posted. Phone status bar only; no personal data.",
+      "basis": "self-reported (author's subscription dashboard screenshot, unaudited)"
+    },
+    {
+      "visualId": "wbyanme-ai-yearbook-trend-by-region",
+      "sourceId": "yanme-audience-geography-content-not-ip",
+      "sourceUrl": "https://x.com/wbyanme/status/2114271692658982945",
+      "originalUrl": "https://pbs.twimg.com/media/HVdm5XdaEAAa1AW?format=jpg&name=orig",
+      "path": "public/research/wbyanme-iphone-farm/ai-yearbook-trend-by-region.webp",
+      "width": 1170,
+      "height": 1950,
+      "originalSha256": "3cabd2a34b27b20e90ac3b0b77d68399949b1c8b2020affe283e4cd068bc703f",
+      "savedSha256": "7e63c5a54381d42b3b5ee8b343eb5dba9bf2f0313f2ab8480de9c4e2d925811a",
+      "decodedPixelsSha256": "cbbc4ccd5030810842622d4eabd2890d00ac621f297ec708e85af4acbdb47bb9",
+      "transformation": "Original JPEG from X at name=orig, encoded with sharp as lossless WebP; decoded pixels identical to the JPEG. No crop or cleanup.",
+      "review": "Inspected after saving: Google Trends mobile view, Worldwide, Past 5 years, Interest by region map and ranked list (1 Philippines, 2 Singapore, 3 Qatar, cut at the bottom as posted). The search term is not visible in the screenshot; his reply says it is the AI high-school yearbook trend.",
+      "basis": "observed (Google Trends screenshot shared by the author)"
     }
   ],
   "notSaved": [
@@ -103,7 +566,10 @@
     "Network and location masking to look like a target country: proxies, Shadowrocket setups, upstream proxies, withholding location permission so Wi-Fi BSSID is hidden (2114973136701845632, 2102305151877071354, 2091481148606337366).",
     "Making automation undetectable, buying Apple accounts to get past the three-per-device limit, and SMS-verified bulk account creation.",
     "Privacy findings about TikTok's app (54 queried apps, unpermissioned device signals, on-device classifiers): not marketing guidance; Ayo O's note already covers comparable claims.",
-    "Product pitches for Ghostfarm and PERMASLOP.TV."
+    "Product pitches for Ghostfarm and PERMASLOP.TV.",
+    "Ghostfarm product features (V2.0 agentic routines, humanized gestures, MCP, warm-up bundle, decisions API), at David's November 23, 2026 request; Toktopus is described only by its public price and terms.",
+    "Buying Apple accounts (about $2) to get past the three-per-device creation limit.",
+    "Humanized scroll and watch-time distributions for automated warm-up (2091585776102646111, 2091467784501002745): automation-disguise detail."
   ],
   "comparison": {
     "checkedAgainst": [
@@ -146,6 +612,28 @@
         "nextStep": "On two comparable accounts (or one account in alternating weeks), post the same formats natively and through the scheduler for two weeks each. Decision metric: median views per post and installs per 1,000 views. Guardrail: stop if either arm drops to near-zero views for three consecutive posts. A consistent gap of more than a third in median views would support yanme's claim for that setup."
       }
     ],
-    "verdict": "Mostly complementary or context-dependent with the library; two direct conflicts preserved with a proposed test each. Evasion techniques were excluded rather than filed, consistent with the Sauce prompt and earlier App Mafia and Julia Pintar decisions."
-  }
+    "verdict": "Mostly complementary or context-dependent with the library; two direct conflicts preserved with a proposed test each. Evasion techniques were excluded rather than filed, consistent with the Sauce prompt and earlier App Mafia and Julia Pintar decisions.",
+    "newNotes2026-11-24": {
+      "duplicate": "None of the seven new notes repeats an existing record; the $34K MRR and 40-to-2,500 figures already in yanme-slideshow-volume-new-users-vs-payers are reused, not duplicated.",
+      "complementary": [
+        "David Attias farm call (call-2026-11-23-farm-options): the 'Talktopus, $60 per account' quoted there is yanme's Toktopus; matches yanme-buy-accounts-vs-own-farm-vs-done-for-you.",
+        "Karol Zdebel's viewer-country checks in native analytics and Lucas Carry's wrong-audience point complement yanme-audience-geography-content-not-ip.",
+        "Lucas Carry (ten warmed phones wasted without a format) complements the journey note's consistency-before-scale lesson."
+      ],
+      "contextDependent": [
+        "Build versus buy: Karol Zdebel's Pamba at $100 per account per month and his private view that self-built farms rarely scale; David Attias's $4,100-4,500 for 20 self-built iPhones and his conclusion for a self-hosted farm; yanme's $60 Toktopus and his October one-phone-of-software comparison.",
+        "Hardware: David Attias lists rented iPhones (ALI Remote) and managed services as valid routes; yanme argues physical iPhones he controls.",
+        "AI UGC: Lucas Carry prefers AI to scale existing human content; Julia Pintar found clearer product-led creator video converted better."
+      ],
+      "directConflicts": [
+        "Proxies versus real SIM cards: yanme's proxy budget against Karol Zdebel's SIM-only Pamba; neither publishes reach or ban rates by network type. Proposed evidence: a reach and restriction comparison by network type on the same content. Sauce coaches neither masking route."
+      ],
+      "recency": "Within yanme's own posts the newest dated statement wins: up to 5 accounts per phone (October 2026) over 2-4 (July-August); factory-reset caution (October 4 and 15) over the September 22 reset aside; content and ideation as the bottleneck at 80 a day (October 12) over 'content is no longer the bottleneck' (January 17) and 'AI UGC isn't the hard part' (September 28)."
+    }
+  },
+  "discovery2": {
+    "tool": "Grok on grok.com, Expert mode, one question, asked in David's Chrome on 2026-11-24",
+    "use": "Discovery only. Every X link Grok gave (10) was opened and verified; Grok was wrong that PERMASLOP.TV has no link to him, that there is no public Discord and that there are no blogs. The verbatim answer and checks were kept in the handoff (content/research/handoffs/yanme-2026-11-24/grok.md)."
+  },
+  "coverage2": "On November 24, 2026, in David's signed-in Chrome (Claude Code on his Mac): all 240 items on the posts tab (October 3, 2023 to November 23, 2026), 100 of them reopened for full threads, and 74 substantive replies from the replies tab (1,026 items scrolled, back to January 1, 2024). Media and Highlights tabs were not scrolled separately; his X videos (product demos) were not watched; no X Article beyond September 15, 2026 was seen. The raw handoff is content/research/handoffs/yanme-2026-11-24/."
 }

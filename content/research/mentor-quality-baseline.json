@@ -3490,6 +3490,62 @@
         "question": "Can I show my yearly subscription as $2 a week on the paywall, with a crossed-out 70% off price?",
         "guidance": "Cite Burak's list and Apple's guidelines: a weekly equivalent must not hide the full annual charge (3.1.2(c), with Schedule 2 on clear billing terms), and a discount must compare with a price you actually charged; a false price is grounds for removal and termination under 2.3.1(a).",
         "answerBoundary": "Guideline reading by Sauce; Apple decides case by case."
+      },
+      {
+        "sourceId": "yanme-journey-scheduler-to-iphone-farm",
+        "sourceUrl": "https://x.com/wbyanme/status/1999794051563016380",
+        "sourceTitle": "yanme (@wbyanme): from 13 scheduled posts a month to a five-iPhone farm and $10K MRR",
+        "question": "How did yanme get his app to $10K MRR with TikTok?",
+        "guidance": "Tell it in order with dates: a December 2024 scheduler month with 13 videos and 17 missed days, then five old iPhones posting AI slideshows from about September 2025, 40 to 2,500 new users a day in four months, $10K MRR in December 2025 and $34K by October 2026; the lesson is consistency before scale.",
+        "answerBoundary": "All figures are self-reported for an unnamed app, and he now sells the automation and a posting service; do not present the path as a forecast."
+      },
+      {
+        "sourceId": "yanme-physical-iphones-vs-emulators-cloud-phones",
+        "sourceUrl": "https://x.com/wbyanme/status/2091428188849139988",
+        "sourceTitle": "yanme (@wbyanme): why he posts from physical iPhones, and the setups he says got accounts shadowbanned",
+        "question": "Can I run my TikTok accounts on Android cloud phones or an emulator instead of real iPhones?",
+        "guidance": "Give yanme's view that simulators, Android cloud phones, screen mirroring and scheduling tools brought him quick shadowbans and that he uses second-hand iPhones, then suggest testing any shortcut against manual posting on real phones before scaling.",
+        "answerBoundary": "These are anecdotes from a seller of physical-iPhone automation without counts; never explain how to make automation undetectable."
+      },
+      {
+        "sourceId": "yanme-buy-accounts-vs-own-farm-vs-done-for-you",
+        "sourceUrl": "https://x.com/wbyanme/status/2105945029592449109",
+        "sourceTitle": "yanme (@wbyanme): rented accounts, your own phone farm or a done-for-you service — what each costs",
+        "question": "Should I build my own phone farm or pay a service to post on TikTok accounts for me?",
+        "guidance": "Compare cost per account per month including your own hours, then cost per install from the same content: about $100 per account for rented accounts in yanme's October 2026 estimate, his own $60 Toktopus service (minimum 5 accounts), Pamba at $100, or your own phones.",
+        "answerBoundary": "Prices are November 2026 launch prices from vendors of their own services; yanme sells Toktopus and Ghostfarm, and no source publishes reach or ban rates by route."
+      },
+      {
+        "sourceId": "yanme-apple-id-limit-used-iphones",
+        "sourceUrl": "https://x.com/wbyanme/status/2107394062336860616",
+        "sourceTitle": "yanme (@wbyanme): a used iPhone can hit Apple’s three-new-Apple-accounts limit, and that does not make the phone useless",
+        "question": "My second-hand iPhone says Could Not Create Apple ID. Is the phone useless for my TikTok setup?",
+        "guidance": "No: iOS limits how many new Apple accounts one device can create (3, per yanme), which used phones often hit; use an Apple account you already own created on another device and sign in, or contact Apple Support as the message says.",
+        "answerBoundary": "Do not suggest buying Apple accounts; this is yanme's operating tip, not Apple documentation."
+      },
+      {
+        "sourceId": "yanme-factory-reset-device-flags",
+        "sourceUrl": "https://x.com/wbyanme/status/2106646798819598445",
+        "sourceTitle": "yanme (@wbyanme): a factory reset does not give you a fresh device in an app’s eyes",
+        "question": "If my TikTok account gets banned, can I factory reset the iPhone and start fresh?",
+        "guidance": "Explain that per yanme apps can keep a small per-device flag on Apple's servers (DeviceCheck) that survives a reset, that device-level bans happen though he finds them rare, and that a mistaken ban should be appealed while a phone that carried a banned account may stay flagged.",
+        "answerBoundary": "Do not present a reset or device swap as a way around a ban; how TikTok uses these flags is unknown and his September 2026 reset aside is outdated."
+      },
+      {
+        "sourceId": "yanme-audience-geography-content-not-ip",
+        "sourceUrl": "https://x.com/wbyanme/status/2124835763888193561",
+        "sourceTitle": "yanme (@wbyanme): the content, not your IP, decides which country sees your posts — and a viral wave can come from the wrong country",
+        "question": "How do I make sure my TikTok and Instagram posts reach US users and not other countries?",
+        "guidance": "Make the content for the audience you want (language, references, prices, problems), as yanme says Instagram half-ignores IP location; check which countries carry a trend in Google Trends before riding it, and read the viewer-country split in native analytics.",
+        "answerBoundary": "Do not recommend proxies, VPNs or location masking; his AI yearbook anecdote has no revenue split."
+      },
+      {
+        "sourceId": "yanme-ai-ugc-content-vs-distribution-bottleneck",
+        "sourceUrl": "https://x.com/wbyanme/status/2104460092221645238",
+        "sourceTitle": "yanme (@wbyanme): AI UGC is cheap now; whether posting or content is the bottleneck depends on your volume",
+        "question": "Is content creation or posting the real bottleneck when you scale AI UGC on TikTok?",
+        "guidance": "Give yanme's dated positions: in January and September 2026 he said content was solved (motion-transfer variations under $2, AI UGC not the hard part) and posting at volume was the challenge, but on October 12, 2026, at 80 slideshows a day, he said content creation and ideation were his bottleneck; find your own bottleneck at your volume.",
+        "answerBoundary": "Apply the recency rule: his October 2026 statement is current; his costs are his own and no install data is given."
       }
     ]
   },
@@ -7560,7 +7616,7 @@
           "sourceUrl": "https://gimmethesauce.com/research/david-attias-farm-call-2026-11-23/source-notes.html#call-2026-11-23-farm-options",
           "sourceTitle": "David Attias call notes: four ways to run many TikTok accounts, what they cost, and API posting versus phones (November 2026)",
           "question": "Should I pay a managed posting service per account or build my own iPhone farm?",
-          "guidance": "David's November 23, 2026 call notes list automation software on your own phones, managed services (quoted about $150 per account for Pamba, $60 for Talktopus; Pamba's cofounder gave $100 per account on November 10, 2026, the newer price), robotic arms, and API schedulers, which keep views above zero but never gave the operator a viral outlier. A self-hosted farm is significantly cheaper per account over time, and David concluded to recommend a self-hosted iPhone farm over a managed service.",
+          "guidance": "David's November 23, 2026 call notes list automation software on your own phones, managed services (quoted about $150 per account for Pamba, $60 for Toktopus; Pamba's cofounder gave $100 per account on November 10, 2026, the newer price), robotic arms, and API schedulers, which keep views above zero but never gave the operator a viral outlier. A self-hosted farm is significantly cheaper per account over time, and David concluded to recommend a self-hosted iPhone farm over a managed service.",
           "answerBoundary": "Dated November 2026 prices; the cost advantage is the operator's estimate, and a self-built farm costs setup time and upfront hardware (David's November 19 live: about $4,100-4,500 for 20 phones the first month)."
         }
       ],
@@ -11307,6 +11363,84 @@
           "sourceUrl": "https://instagram.com/sam.gaudet/reel/DfzlmrnSJWi",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
+      ]
+    },
+    {
+      "slug": "yanme",
+      "reviewedAt": "2026-11-24",
+      "reviewBasis": "All 240 items on the @wbyanme X posts tab (October 2023 to November 23, 2026) and 74 substantive replies (back to January 2024) were read in David's signed-in Chrome on November 24, 2026, with 100 posts reopened for full threads; his September 15, 2026 X Article had been read in full on November 14, 2026. Grok (Expert) was used for discovery only and every link it gave was opened. The toktopus.com and ghostfarm.io pages were read only to describe his commercial interests.",
+      "gaps": [
+        "Every revenue, user and view figure is self-reported for an unnamed app; no analytics or store data was checked.",
+        "He sells Ghostfarm (automation on your own iPhones) and Toktopus (a done-for-you posting service), so his comparisons of hardware, schedulers and services carry a commercial interest; no matched reach, ban or conversion comparison exists in his posts.",
+        "His claims about what TikTok's app detects come from his own reading of its code and are not reproduced; server-side use is unknown. Detection-evasion steps in his posts are deliberately excluded.",
+        "No interview, podcast or video of him speaking was found; his X product-demo videos were not watched, and calls use a labelled generic AI voice.",
+        "His farming posts cover July to November 2026 and his numbers moved within that period (accounts per phone, the content bottleneck, factory resets); the newest dated statement wins."
+      ],
+      "decisions": [
+        {
+          "sourceId": "yanme-300-dollar-tiktok-format-test",
+          "question": "I have $300 and a new app. How should I start posting on TikTok?",
+          "guidance": "Spend a small budget on testing formats, not on scale. His plan with $300: three used iPhones at about $100 each, a few accounts on each, three days of warm-up, two posts per account per day, and after two weeks drop the formats that flop and double the ones that work. Do it all by hand first and automate only once a format works. Run it on accounts you openly run for the app, start with fewer accounts than he does, and judge formats on installs per 1,000 views rather than views.",
+          "answerBoundary": "This is his recommended plan (October 26, 2026), not a reported result: three phones, five accounts, two posts and 14 days make about 420 posts, not his 500, and he gives no conversion threshold. He sells automation, and bulk account creation, proxies and detection evasion are not part of the advice.",
+          "sourceUrl": "https://x.com/wbyanme/status/2114695788806946960",
+          "sourceTitle": "If he were starting an app from zero with $300"
+        },
+        {
+          "sourceId": "yanme-tiktok-cadence-accounts-warmup",
+          "question": "How many TikTok accounts should I run per iPhone, and how many posts a day?",
+          "guidance": "His ceilings are up to 5 TikTok accounts per iPhone (TikTok allows 8, he never had success past 5) and at most 3 posts per account per day, after which returns diminish, with about 3 days of warm-up spent browsing and liking in the niche. Start well below them: one or two accounts and one or two original posts a day each, scroll the feed before and after posting, and raise cadence only while views and installs per post hold.",
+          "answerBoundary": "These are one developer's heuristics without comparison groups, and his own numbers moved between July and October 2026; Karol Zdebel starts with 3 to 5 days of niche warming and one post per account per day, and no warm-up schedule is a platform rule.",
+          "sourceUrl": "https://x.com/wbyanme/status/2109562886037364920",
+          "sourceTitle": "Accounts per phone, posts per day and warm-up"
+        },
+        {
+          "sourceId": "yanme-ai-ugc-phone-farm-cpm-economics",
+          "question": "Is running my own phone farm cheaper than paying UGC creators?",
+          "guidance": "Use his cost-per-1,000-views arithmetic as a template, not a benchmark. His month-1 model: a $100 used iPhone, about $0.55 of content per post, 15 posts a day per phone and an assumed 1,000 views per post give $352 for 450,000 views, a $0.78 CPM falling toward cents within a year, against about $1 for paid creators. Put in your own median views, content cost, hours and tools, then carry it through to cost per install and per paying user before comparing with creators: cheap views only win if they reach buyers.",
+          "answerBoundary": "The CPMs are self-reported estimates from the seller of Ghostfarm, the 1,000-view average is an assumption and no installs or payers are tied to them; the model relies on proxies and SMS-verified accounts, which Sauce does not adopt.",
+          "sourceUrl": "https://x.com/wbyanme/status/2099853586167673222",
+          "sourceTitle": "The economics of an AI UGC phone farm"
+        },
+        {
+          "sourceId": "yanme-slideshow-volume-new-users-vs-payers",
+          "question": "My app gets lots of installs from TikTok but few people pay. Should I keep posting more?",
+          "guidance": "Volume can carry a weak funnel for a while, but measure both. He says five old iPhones took his app from 40 to 2,500 new users a day in four months with nothing else changed, and that he reached $34K MRR with a download-to-paid conversion he calls below average (\"not a recommendation btw!\"). Track new users, trial starts, payers and revenue per day side by side, and decide in advance the payer-conversion floor below which more posts are not the fix.",
+          "answerBoundary": "His \"customers\" are new users first seen, not payers; his screenshots suggest roughly one transaction per 100 new users in late January 2026, which is Sauce's reading, and every figure is self-reported for an unnamed app.",
+          "sourceUrl": "https://x.com/wbyanme/status/2109527648053432429",
+          "sourceTitle": "Revenue and conversion over the same window"
+        },
+        {
+          "sourceId": "yanme-tiktok-reach-drop-diagnosis-schedulers",
+          "question": "My TikTok views dropped to almost zero after I started using a scheduler. What happened?",
+          "guidance": "When an account's reach collapses, look for a cause before blaming randomness: more than 5 accounts on one phone, posting and leaving without scrolling, content that invites reports, obvious reposts, or a change you made just before the drop; check the last two or three posts before it. In his own experiments a social media scheduler cut reach massively and reach came back once he posted by hand again, with no permanent throttle. Reverse one change at a time, and if you want a scheduler, test it against native posting on matched accounts with the same formats.",
+          "answerBoundary": "His evidence is anecdotal and he sells an alternative to API schedulers; Jack Friks posts through Post Bridge, and no matched reach test has been published either way.",
+          "sourceUrl": "https://x.com/wbyanme/status/2114224055834595803",
+          "sourceTitle": "Diagnosing a dead account, and what a scheduler did to his reach"
+        },
+        {
+          "sourceId": "yanme-physical-iphones-vs-emulators-cloud-phones",
+          "question": "Do I need real iPhones for a phone farm, or are emulators and Android cloud phones fine?",
+          "guidance": "Treat emulators, Android cloud phones, screen mirroring, injected gestures and API schedulers as shortcuts that must prove themselves. He calls them the rookie mistakes behind fast shadowbans and very low reach, says gesture-injection setups got him banned within one to two weeks, and uses second-hand iPhones because real devices are \"the only way to scale, and actually quite cheap\". Choose hardware after you have a format worth posting, and compare any shortcut with a manual baseline on median views and installs.",
+          "answerBoundary": "These are anecdotes from the maker of a physical-iPhone tool and service, without counts or a matched comparison, and his zero-shadowban claim is unaudited.",
+          "sourceUrl": "https://x.com/wbyanme/status/2091428188849139988",
+          "sourceTitle": "Why physical iPhones, and the setups he says got shadowbanned"
+        },
+        {
+          "sourceId": "yanme-buy-accounts-vs-own-farm-vs-done-for-you",
+          "question": "Should I build my own phone farm, rent accounts or pay a done-for-you posting service?",
+          "guidance": "Compare three routes on cost per account per month including your own hours, then on cost per install from the same content: rented accounts that others post on (about $100 per account per month in his October 2026 estimate), your own phones (one phone runs several accounts, but \"scaling a decently big farm takes work and the setup can be painful\"), or a done-for-you service. A service buys time and setup; your own phones buy control and a lower marginal cost once a format works.",
+          "answerBoundary": "His November 23, 2026 Toktopus price is $60 per account per month with a five-account minimum; these are launch prices for services he runs, and Karol Zdebel's Pamba is $100 per account per month (November 10, 2026). No source publishes reach, ban or conversion data by route.",
+          "sourceUrl": "https://x.com/wbyanme/status/2105945029592449109",
+          "sourceTitle": "Rented accounts, your own farm or a done-for-you service"
+        },
+        {
+          "sourceId": "yanme-free-trial-vs-no-trial-90-day-ltv",
+          "question": "Should my app offer a free trial or not?",
+          "guidance": "Do not copy \"never offer a free trial\" or its opposite: A/B test it for your own app. In his tests \"basically every pricing configuration\" with a free trial beat the ones without on 90-day lifetime value, at least in his niche. Randomize new users once and compare revenue per assigned user at a fixed horizon, with refunds and renewals, per niche and price.",
+          "answerBoundary": "He gives no sample size, prices, niche or trial length, and 90 days can miss later renewals; Max Hirsch says never offer a trial, also without test data.",
+          "sourceUrl": "https://x.com/wbyanme/status/2108781688147075077",
+          "sourceTitle": "Free trial beat no trial on 90-day LTV in his tests"
         }
       ]
     }

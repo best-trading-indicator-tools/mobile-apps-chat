@@ -35767,7 +35767,7 @@ export const FOUNDERS: Founder[] = [
           "self-hosted farm",
           "managed posting service",
           "Pamba",
-          "Talktopus",
+          "Toktopus",
           "robotic arm",
           "phone farm cost",
           "cost per account",
@@ -42839,6 +42839,515 @@ export const FOUNDERS: Founder[] = [
           "iPhone-based account operation",
           "ai",
           "product",
+          "revenue"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "yanme",
+    "kind": "expert",
+    "name": "yanme",
+    "handle": "wbyanme",
+    "headline": "iPhone farming · organic TikTok volume",
+    "accent": "#7c4dcc",
+    "avatar": "/avatars/yanme.jpg",
+    "bio": "Independent AI mentor based on yanme (@wbyanme), a solo iOS app developer who grew his own app with AI slideshows posted from old iPhones, then built the Ghostfarm automation tool and the Toktopus posting service. Size a phone farm, pick accounts and posts per phone, work out your cost per 1,000 views and test formats by hand before you automate.",
+    "apps": [
+      {
+        "name": "His consumer app (unnamed)",
+        "note": "Grown with AI UGC slideshows from a phone farm · $10K MRR in December 2025 and $34K MRR in October 2026, both self-reported"
+      },
+      {
+        "name": "Ghostfarm",
+        "note": "His tool that automates posting on your own iPhones · disclosed interest, product features not covered"
+      },
+      {
+        "name": "Toktopus",
+        "note": "His done-for-you TikTok and Instagram posting service, launched November 23, 2026 · disclosed interest"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "He reports $10K MRR in December 2025 and $34K MRR in October 2026 for an unnamed app; the screenshots are unaudited.",
+    "exit": null,
+    "tags": [
+      "iPhone farm",
+      "Accounts per phone",
+      "Posting volume",
+      "AI UGC slideshows",
+      "Cost per 1,000 views",
+      "Reach drops",
+      "Format testing"
+    ],
+    "starters": [
+      "I have $300 and a new app. How would you start posting on TikTok?",
+      "How many accounts per iPhone and posts per day before it stops working?",
+      "Is a phone farm cheaper than paying UGC creators?",
+      "My TikTok views dropped to zero after I started using a scheduler. What happened?",
+      "Should I build my own farm, rent accounts or pay a done-for-you service?",
+      "Do I need real iPhones, or are emulators and cloud phones fine?"
+    ],
+    "sources": [
+      {
+        "title": "If he were starting an app from zero with $300",
+        "url": "https://x.com/wbyanme/status/2114695788806946960",
+        "type": "x"
+      },
+      {
+        "title": "The economics of an AI UGC phone farm (X Article)",
+        "url": "https://x.com/wbyanme/status/2099853586167673222",
+        "type": "x"
+      },
+      {
+        "title": "Five old iPhones: 40 to 2,500 new users a day in four months",
+        "url": "https://x.com/wbyanme/status/2100608304703762495",
+        "type": "x"
+      },
+      {
+        "title": "Revenue and conversion over the same window: volume covered a weak funnel",
+        "url": "https://x.com/wbyanme/status/2109527648053432429",
+        "type": "x"
+      },
+      {
+        "title": "Accounts per phone, posts per day and warm-up",
+        "url": "https://x.com/wbyanme/status/2109562886037364920",
+        "type": "x"
+      },
+      {
+        "title": "Diagnosing a dead account, and what a scheduler did to his reach",
+        "url": "https://x.com/wbyanme/status/2114224055834595803",
+        "type": "x"
+      },
+      {
+        "title": "Every new video gets cold-start traffic",
+        "url": "https://x.com/wbyanme/status/2112447336349946205",
+        "type": "x"
+      },
+      {
+        "title": "A $0.12 four-slide slideshow",
+        "url": "https://x.com/wbyanme/status/2115132189138469356",
+        "type": "x"
+      },
+      {
+        "title": "Why physical iPhones, and the setups he says got shadowbanned",
+        "url": "https://x.com/wbyanme/status/2091428188849139988",
+        "type": "x"
+      },
+      {
+        "title": "Rented accounts, your own farm or a done-for-you service",
+        "url": "https://x.com/wbyanme/status/2105945029592449109",
+        "type": "x"
+      },
+      {
+        "title": "Toktopus launch: $60 per account per month",
+        "url": "https://x.com/wbyanme/status/2124741888448336156",
+        "type": "x"
+      },
+      {
+        "title": "Content decides which country sees you, not your IP",
+        "url": "https://x.com/wbyanme/status/2124835763888193561",
+        "type": "x"
+      },
+      {
+        "title": "Free trial beat no trial on 90-day LTV in his tests",
+        "url": "https://x.com/wbyanme/status/2108781688147075077",
+        "type": "x"
+      },
+      {
+        "title": "Hit $10K MRR and quit his job",
+        "url": "https://x.com/wbyanme/status/1999794051563016380",
+        "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "yanme-audience-geography-content-not-ip",
+        "title": "The content, not your IP, decides which country sees your posts — and a viral wave can come from the wrong country",
+        "url": "https://x.com/wbyanme/status/2124835763888193561",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "audience geography",
+          "target country",
+          "US audience",
+          "Instagram location",
+          "IP address",
+          "viral trend",
+          "Philippines",
+          "AI photo app",
+          "AI yearbook trend",
+          "wrong audience",
+          "Google Trends",
+          "countries",
+          "US users",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "yanme-twelve-cent-ai-slideshow-format",
+        "title": "A $0.12 four-slide AI slideshow built around a staged chat punchline",
+        "url": "https://x.com/wbyanme/status/2115132189138469356",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-14",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "slideshow format",
+          "TikTok slideshow",
+          "AI images",
+          "cheap content",
+          "content cost",
+          "text conversation",
+          "iMessage template",
+          "punchline",
+          "Pinterest",
+          "TikTok font",
+          "baked-in text",
+          "TikTok search",
+          "OCR",
+          "ai",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "yanme-300-dollar-tiktok-format-test",
+        "title": "A $300, two-week TikTok plan that picks formats by sample size, done by hand first",
+        "url": "https://x.com/wbyanme/status/2114695788806946960",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-14",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "start marketing",
+          "starting from zero",
+          "no audience",
+          "small budget",
+          "300 dollars",
+          "two-week plan",
+          "format testing",
+          "kill formats",
+          "double winners",
+          "manual first",
+          "automate later",
+          "organic TikTok",
+          "app launch",
+          "first users"
+        ]
+      },
+      {
+        "id": "yanme-tiktok-reach-drop-diagnosis-schedulers",
+        "title": "Diagnosing a TikTok reach drop, and his claim that schedulers and automation cut reach",
+        "url": "https://x.com/wbyanme/status/2114224055834595803",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-14",
+        "publishedAt": "2026-10-25",
+        "topics": [
+          "shadowban",
+          "reach drop",
+          "zero views",
+          "views dropped",
+          "social media scheduler",
+          "API posting",
+          "Postiz",
+          "Post Bridge",
+          "post and bounce",
+          "reported content",
+          "reposts",
+          "automation detected",
+          "diagnosis"
+        ]
+      },
+      {
+        "id": "yanme-tiktok-automation-detection-risks",
+        "title": "What the TikTok app can see about automation, VPNs and AI images, and why shortcuts are fragile",
+        "url": "https://x.com/wbyanme/status/2114073079274184965",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-14",
+        "publishedAt": "2026-10-24",
+        "topics": [
+          "TikTok detection",
+          "automation risk",
+          "VPN",
+          "proxy",
+          "emulator",
+          "cloud phone",
+          "WebDriverAgent",
+          "device ban",
+          "DeviceCheck",
+          "AI-generated label",
+          "C2PA",
+          "SynthID",
+          "platform risk",
+          "account bans",
+          "ai"
+        ]
+      },
+      {
+        "id": "yanme-tiktok-cold-start-more-posts",
+        "title": "TikTok gives every new video cold-start views, so more distinct posts mean more chances",
+        "url": "https://x.com/wbyanme/status/2112447336349946205",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-14",
+        "publishedAt": "2026-10-20",
+        "topics": [
+          "cold start",
+          "For You page",
+          "follower count",
+          "TikTok algorithm",
+          "posting frequency",
+          "how often to post",
+          "more posts",
+          "hook",
+          "watch time",
+          "engagement",
+          "lottery ticket",
+          "new accounts"
+        ]
+      },
+      {
+        "id": "yanme-slideshow-volume-new-users-vs-payers",
+        "title": "Slideshow volume took an app from 40 to 2,500 new users a day while paid conversion stayed weak",
+        "url": "https://x.com/wbyanme/status/2109527648053432429",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-14",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "posting volume",
+          "slideshow volume",
+          "new users",
+          "installs",
+          "paid conversion",
+          "download to trial to paid",
+          "MRR",
+          "RevenueCat",
+          "organic TikTok",
+          "AI UGC slideshows",
+          "funnel",
+          "growth case",
+          "ai",
+          "ugc",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "yanme-tiktok-cadence-accounts-warmup",
+        "title": "His numbers for TikTok posts per day, accounts per phone and warm-up",
+        "url": "https://x.com/wbyanme/status/2109562886037364920",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-14",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "posting cadence",
+          "posts per day",
+          "accounts per phone",
+          "multiple accounts",
+          "account warm-up",
+          "warming",
+          "new TikTok account",
+          "diminishing returns",
+          "doomscroll",
+          "follows not sticking",
+          "account switching"
+        ]
+      },
+      {
+        "id": "yanme-free-trial-vs-no-trial-90-day-ltv",
+        "title": "Free-trial pricing beat no trial on 90-day LTV in his A/B tests, against Max Hirsch’s “never offer a trial”",
+        "url": "https://x.com/wbyanme/status/2108781688147075077",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-14",
+        "publishedAt": "2026-10-10",
+        "topics": [
+          "free trial",
+          "no free trial",
+          "hard paywall",
+          "pricing test",
+          "A/B test",
+          "lifetime value",
+          "LTV",
+          "90-day LTV",
+          "paywall",
+          "subscription pricing",
+          "trial vs no trial",
+          "Max Hirsch",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "yanme-apple-id-limit-used-iphones",
+        "title": "A used iPhone can hit Apple’s three-new-Apple-accounts limit, and that does not make the phone useless",
+        "url": "https://x.com/wbyanme/status/2107394062336860616",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-10-06",
+        "topics": [
+          "Apple ID",
+          "Apple Account",
+          "used iPhones",
+          "second-hand iPhone",
+          "phone farm setup",
+          "Could Not Create Apple ID",
+          "device limit"
+        ]
+      },
+      {
+        "id": "yanme-factory-reset-device-flags",
+        "title": "A factory reset does not give you a fresh device in an app’s eyes",
+        "url": "https://x.com/wbyanme/status/2106646798819598445",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-10-04",
+        "topics": [
+          "factory reset",
+          "device ban",
+          "DeviceCheck",
+          "device fingerprint",
+          "permanent ban",
+          "used iPhones",
+          "free trial abuse",
+          "device signals",
+          "account bans",
+          "brand"
+        ]
+      },
+      {
+        "id": "yanme-buy-accounts-vs-own-farm-vs-done-for-you",
+        "title": "Rented accounts, your own phone farm or a done-for-you service — what each costs",
+        "url": "https://x.com/wbyanme/status/2105945029592449109",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-10-02",
+        "topics": [
+          "phone farm cost",
+          "rented accounts",
+          "managed service",
+          "done-for-you posting",
+          "TokPortal",
+          "Toktopus",
+          "Pamba",
+          "price per account",
+          "build vs buy",
+          "setup time",
+          "launch"
+        ]
+      },
+      {
+        "id": "yanme-ai-ugc-content-vs-distribution-bottleneck",
+        "title": "AI UGC is cheap now; whether posting or content is the bottleneck depends on your volume",
+        "url": "https://x.com/wbyanme/status/2104460092221645238",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-09-28",
+        "topics": [
+          "AI UGC",
+          "bottleneck",
+          "content creation",
+          "ideation",
+          "distribution",
+          "mass posting",
+          "Kling motion transfer",
+          "real model",
+          "video variations",
+          "content cost",
+          "her75",
+          "ai",
+          "ugc",
+          "brand",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "yanme-ai-ugc-phone-farm-cpm-economics",
+        "title": "The CPM math of posting AI slideshows yourself on used iPhones",
+        "url": "https://x.com/wbyanme/status/2099853586167673222",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-14",
+        "publishedAt": "2026-09-15",
+        "topics": [
+          "CPM",
+          "cost per thousand views",
+          "AI UGC",
+          "UGC cost",
+          "canvas UGC",
+          "creator marketplace",
+          "Sideshift",
+          "slideshows",
+          "content cost",
+          "phone farm",
+          "cost per view",
+          "self-posted content",
+          "ugc",
+          "ai",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "yanme-physical-iphones-vs-emulators-cloud-phones",
+        "title": "Why he posts from physical iPhones, and the setups he says got accounts shadowbanned",
+        "url": "https://x.com/wbyanme/status/2091428188849139988",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-08-23",
+        "topics": [
+          "phone farm",
+          "physical iPhones",
+          "emulators",
+          "simulators",
+          "Android cloud phones",
+          "rented phones",
+          "screen mirroring",
+          "OTG boards",
+          "scheduling tools",
+          "shadowban",
+          "mass posting",
+          "hardware choice",
+          "used iPhone",
+          "ugc",
+          "ai"
+        ]
+      },
+      {
+        "id": "yanme-journey-scheduler-to-iphone-farm",
+        "title": "From 13 scheduled posts a month to a five-iPhone farm and $10K MRR",
+        "url": "https://x.com/wbyanme/status/1999794051563016380",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2025-12-13",
+        "topics": [
+          "founder journey",
+          "posting consistency",
+          "scheduler",
+          "Post Bridge",
+          "phone farm",
+          "old iPhones",
+          "MRR",
+          "quit job",
+          "organic TikTok",
+          "AI UGC slideshows",
+          "solo developer",
+          "ai",
+          "ugc",
           "revenue"
         ]
       }

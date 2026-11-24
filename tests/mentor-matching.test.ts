@@ -132,6 +132,17 @@ test('a mentor without the requested specialty can refer to the current roster i
   assert.equal(detectProblemTopics('How do I hire clippers for TikTok slideshows?')[0].id, 'clipping');
 });
 
+test('iPhone-farm sizing questions route to yanme, general warm-up stays with Karol Zdebel', () => {
+  for (const problem of ['How many accounts per phone should my iPhone farm run?', 'Is a phone farm with used iPhones cheaper than UGC creators? What CPM should I expect?', 'Should I automate posting with a scheduler or keep posting by hand on my phone farm?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'account-warming', problem);
+    const matches = recommendMentors({ problem, topicId: topic.id, product: 'mobile', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+    assert.equal(matches[0].slug, 'yanme', problem);
+  }
+  const general = recommendMentors({ problem: 'Who can advise on account warm-up?', topicId: 'account-warming', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+  assert.deepEqual(general.map(m => m.slug).slice(0, 2), ['karol-zdebel', 'yanme']);
+});
+
 test('personal brand questions route to Jack Hopkins', () => {
   for (const problem of ['How do I build a personal brand as a solo founder?', 'Should I start a YouTube channel to document building my app?', 'I want to grow my Instagram audience before launch, where do I start?']) {
     const topic = detectProblemTopics(problem)[0];

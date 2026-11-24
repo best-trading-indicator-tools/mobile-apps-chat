@@ -473,6 +473,15 @@
     "accent": "#5eead4"
   },
   {
+    "slug": "yanme",
+    "kind": "expert",
+    "name": "yanme",
+    "handle": "wbyanme",
+    "headline": "iPhone farming · organic TikTok volume",
+    "accent": "#7c4dcc",
+    "avatar": "/avatars/yanme.jpg"
+  },
+  {
     "slug": "tyler-denk",
     "name": "Tyler Denk",
     "handle": "denk_tweets",

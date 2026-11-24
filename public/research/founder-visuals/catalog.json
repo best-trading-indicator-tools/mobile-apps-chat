@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-24",
-  "count": 319,
+  "count": 321,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -11674,7 +11674,7 @@
     {
       "id": "yanme-slideshow-volume-new-users-vs-payers",
       "title": "yanme (@wbyanme): slideshow volume took an app from 40 to 2,500 new users a day while paid conversion stayed weak",
-      "author": "yanme (@wbyanme), solo iOS app developer and founder of Ghostfarm, an iPhone posting-automation tool",
+      "author": "yanme (@wbyanme), solo iOS app developer, maker of the Ghostfarm iPhone-automation tool and the Toktopus posting service",
       "url": "https://x.com/wbyanme/status/2109527648053432429",
       "type": "x",
       "evidence": "verified",
@@ -11772,6 +11772,173 @@
           "metrics": [
             "revenue",
             "transactions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yanme-journey-scheduler-to-iphone-farm",
+      "title": "yanme (@wbyanme): from 13 scheduled posts a month to a five-iPhone farm and $10K MRR",
+      "author": "yanme (@wbyanme), solo iOS app developer, maker of the Ghostfarm iPhone-automation tool and the Toktopus posting service",
+      "url": "https://x.com/wbyanme/status/1999794051563016380",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2025-12-13",
+      "checkedAt": "2026-11-24",
+      "topics": [
+        "founder journey",
+        "posting consistency",
+        "scheduler",
+        "Post Bridge",
+        "phone farm",
+        "old iPhones",
+        "MRR",
+        "quit job",
+        "organic TikTok",
+        "AI UGC slideshows",
+        "solo developer",
+        "yanme",
+        "wbyanme"
+      ],
+      "activationTopics": [
+        "yanme",
+        "wbyanme",
+        "journey",
+        "started",
+        "story",
+        "mrr",
+        "consistency",
+        "scheduler"
+      ],
+      "activationPhrases": [
+        "how did yanme",
+        "how did you start",
+        "his story",
+        "quit my job",
+        "10k mrr",
+        "missed days",
+        "posting consistency",
+        "second job"
+      ],
+      "coverage": "Original X posts and replies read in David's signed-in Chrome on November 24, 2026: all 240 items on the @wbyanme posts tab (October 2023 to November 23, 2026) and 74 substantive replies from the replies tab (back to January 2024), with 100 posts reopened for full text and follow-ups. Grok (Expert) was used only for discovery; every claim here was checked against the original post. Posts of December 12, 2024, July 29–30, 2026, September 17 and 29, 2026, October 10 and 12, 2026 and December 13, 2025 (with the revenue screenshot he attached, inspected at original resolution) were read.",
+      "summary": "December 12, 2024: a 30-day recap of posting a new app with a scheduler (Post Bridge): 13 videos posted, 17 days missed, 703 TikTok views, 135 on Instagram, 16 on YouTube and 4 new subscribers ($120 MRR) — “chat am i cooked”. About a year before September 2026 he put five old iPhones from a drawer to work posting AI UGC slideshows as an internal tool; on July 30, 2026 he said he had automated only the posting step (browse TikTok 3 to 5 minutes, like some videos, post from 2 accounts per phone) and did account creation and warm-up by hand. He reports going from 40 to 2,500 new customers a day in four months (“nothing about the app changed. only how many times it got posted”). December 13, 2025: “at last, finally hit 10k mrr / quit my job in late november”; the attached screenshot shows $10,027 revenue from November 14 to December 12, 2025 and 14 to 20 transactions a day on December 10–12. October 12, 2026: $34K MRR. October 10, 2026: “build an app > discover nobody knows it exists > start making tiktoks > discover posting is now your second job > spend months teaching old iphones to do that job > accidentally build another business”. He then sold the automation (Ghostfarm, public beta September 2026) and, on November 23, 2026, a done-for-you posting service (Toktopus). Earlier he says he spent a year in M&A at Goldman Sachs (May 2025 post) and built his first app about ten years ago.",
+      "limits": "Every revenue and user figure is self-reported; the app is never named and the screenshots are unaudited. The farm’s growth is not separated from content changes, seasonality or the number of accounts. He sells the tooling and service that grew out of this story. Shared third-party research, not the selected mentor’s experience or endorsement.",
+      "application": "Sauce synthesis: The lesson that transfers is consistency before scale: his first month missed more days than it posted. Before buying phones, prove you can publish every day by hand for two weeks on one or two accounts you openly run, then add volume.",
+      "visuals": [
+        {
+          "id": "wbyanme-revenue-10k-month-dec-2025",
+          "title": "Revenue over 30 days when he hit $10K MRR, November 14 to December 12, 2025 (yanme’s app)",
+          "url": "https://gimmethesauce.com/research/wbyanme-iphone-farm/revenue-10k-month-dec-2025.webp",
+          "sourceUrl": "https://x.com/wbyanme/status/1999794051563016380",
+          "basis": "self-reported",
+          "topics": [
+            "revenue",
+            "MRR",
+            "10k MRR",
+            "transactions",
+            "organic TikTok",
+            "phone farm"
+          ],
+          "caption": "yanme (@wbyanme), subscription dashboard screenshot posted December 13, 2025: $10,027 revenue from November 14 to December 12, 2025, with 14 to 20 transactions a day on December 10–12. Self-reported and unaudited; the app is unnamed.",
+          "publisher": "yanme (@wbyanme)",
+          "speaker": "yanme (@wbyanme)",
+          "stage": "monetization",
+          "kind": "chart",
+          "decision": "What an organic phone-farm app can earn",
+          "metrics": [
+            "revenue",
+            "transactions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yanme-audience-geography-content-not-ip",
+      "title": "yanme (@wbyanme): the content, not your IP, decides which country sees your posts — and a viral wave can come from the wrong country",
+      "author": "yanme (@wbyanme), solo iOS app developer, maker of the Ghostfarm iPhone-automation tool and the Toktopus posting service",
+      "url": "https://x.com/wbyanme/status/2124835763888193561",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-23",
+      "checkedAt": "2026-11-24",
+      "topics": [
+        "audience geography",
+        "target country",
+        "US audience",
+        "Instagram location",
+        "IP address",
+        "viral trend",
+        "Philippines",
+        "AI photo app",
+        "AI yearbook trend",
+        "wrong audience",
+        "Google Trends",
+        "yanme",
+        "wbyanme",
+        "countries",
+        "US users",
+        "reach the US"
+      ],
+      "activationTopics": [
+        "yanme",
+        "wbyanme",
+        "country",
+        "geography",
+        "geo",
+        "location",
+        "us",
+        "audience",
+        "philippines",
+        "viral",
+        "instagram",
+        "countries",
+        "users"
+      ],
+      "activationPhrases": [
+        "target the us",
+        "us audience",
+        "reach us users",
+        "wrong country",
+        "wrong audience",
+        "which country",
+        "from the philippines",
+        "views from india",
+        "ip location",
+        "viral but no revenue",
+        "us users",
+        "reach us users",
+        "other countries",
+        "not other countries",
+        "which countries",
+        "american users"
+      ],
+      "coverage": "Original X posts and replies read in David's signed-in Chrome on November 24, 2026: all 240 items on the @wbyanme posts tab (October 2023 to November 23, 2026) and 74 substantive replies from the replies tab (back to January 2024), with 100 posts reopened for full text and follow-ups. Grok (Expert) was used only for discovery; every claim here was checked against the original post. His reply of November 23, 2026 (its text was truncated in the timeline view) and his reply of October 25, 2026 with the Google Trends screenshot were read.",
+      "summary": "November 23, 2026, replying to someone who toggles a US mobile proxy between TikTok and Instagram: “instagram sort of famously half-ignores your IP's location / geolocation for content targeting”, and “your best bet is to make your content appealing to the audience you're trying to reach”. October 25, 2026, under a post about paying for the wrong audience: he once rode a huge viral wave with an AI photo app during the “AI highschool yearbook” trend and “all of my new users were from the philippines … the entire trend was overwhelmingly carried by the philippines, not just for me, but for all apps”. His attached Google Trends view (worldwide, past five years) ranks the Philippines first by a wide margin, ahead of Singapore and Qatar.",
+      "limits": "Two replies; the November 23 text was cut off before his list of “tricks”, which were not seen. The trend anecdote has no revenue or install split, and the platform’s targeting logic is his reading. His own operations use proxies, which Sauce does not coach. Complementary: Karol Zdebel checks viewer country in native post analytics; Lucas Carry’s point (October 25, 2026) that paying for the wrong audience is a common organic mistake. Shared third-party research, not the selected mentor’s experience or endorsement.",
+      "application": "Sauce synthesis: Write for the buyer you want: their language, references, prices and problems. Before riding a trend, check in Google Trends which countries carry it, and after posting read the viewer-country split in native analytics; a viral wave from a country that does not pay is reach, not revenue.",
+      "visuals": [
+        {
+          "id": "wbyanme-ai-yearbook-trend-by-region",
+          "title": "Where the AI yearbook trend was searched: interest by region, worldwide, past five years (Google Trends, shared by yanme)",
+          "url": "https://gimmethesauce.com/research/wbyanme-iphone-farm/ai-yearbook-trend-by-region.webp",
+          "sourceUrl": "https://x.com/wbyanme/status/2114271692658982945",
+          "basis": "observed",
+          "topics": [
+            "audience geography",
+            "viral trend",
+            "Philippines",
+            "Google Trends",
+            "AI photo app",
+            "wrong audience"
+          ],
+          "caption": "Google Trends interest by region, worldwide, past five years, posted by yanme (@wbyanme) on October 25, 2026 for the AI high-school yearbook trend: the Philippines ranks first, far ahead of Singapore and Qatar. The search term itself is not visible in the screenshot.",
+          "publisher": "Google Trends (screenshot by yanme, @wbyanme)",
+          "speaker": "yanme (@wbyanme)",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "Whether a viral trend reaches the country that pays",
+          "metrics": [
+            "search interest by region"
           ]
         }
       ]

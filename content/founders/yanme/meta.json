@@ -1,0 +1,111 @@
+{
+  "name": "yanme",
+  "headline": "iPhone farming · organic TikTok volume",
+  "bio": "Independent AI mentor based on yanme (@wbyanme), a solo iOS app developer who grew his own app with AI slideshows posted from old iPhones, then built the Ghostfarm automation tool and the Toktopus posting service. Size a phone farm, pick accounts and posts per phone, work out your cost per 1,000 views and test formats by hand before you automate.",
+  "apps": [
+    {
+      "name": "His consumer app (unnamed)",
+      "note": "Grown with AI UGC slideshows from a phone farm · $10K MRR in December 2025 and $34K MRR in October 2026, both self-reported"
+    },
+    {
+      "name": "Ghostfarm",
+      "note": "His tool that automates posting on your own iPhones · disclosed interest, product features not covered"
+    },
+    {
+      "name": "Toktopus",
+      "note": "His done-for-you TikTok and Instagram posting service, launched November 23, 2026 · disclosed interest"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "He reports $10K MRR in December 2025 and $34K MRR in October 2026 for an unnamed app; the screenshots are unaudited.",
+  "exit": null,
+  "tags": [
+    "iPhone farm",
+    "Accounts per phone",
+    "Posting volume",
+    "AI UGC slideshows",
+    "Cost per 1,000 views",
+    "Reach drops",
+    "Format testing"
+  ],
+  "starters": [
+    "I have $300 and a new app. How would you start posting on TikTok?",
+    "How many accounts per iPhone and posts per day before it stops working?",
+    "Is a phone farm cheaper than paying UGC creators?",
+    "My TikTok views dropped to zero after I started using a scheduler. What happened?",
+    "Should I build my own farm, rent accounts or pay a done-for-you service?",
+    "Do I need real iPhones, or are emulators and cloud phones fine?"
+  ],
+  "sources": [
+    {
+      "title": "If he were starting an app from zero with $300",
+      "url": "https://x.com/wbyanme/status/2114695788806946960",
+      "type": "x"
+    },
+    {
+      "title": "The economics of an AI UGC phone farm (X Article)",
+      "url": "https://x.com/wbyanme/status/2099853586167673222",
+      "type": "x"
+    },
+    {
+      "title": "Five old iPhones: 40 to 2,500 new users a day in four months",
+      "url": "https://x.com/wbyanme/status/2100608304703762495",
+      "type": "x"
+    },
+    {
+      "title": "Revenue and conversion over the same window: volume covered a weak funnel",
+      "url": "https://x.com/wbyanme/status/2109527648053432429",
+      "type": "x"
+    },
+    {
+      "title": "Accounts per phone, posts per day and warm-up",
+      "url": "https://x.com/wbyanme/status/2109562886037364920",
+      "type": "x"
+    },
+    {
+      "title": "Diagnosing a dead account, and what a scheduler did to his reach",
+      "url": "https://x.com/wbyanme/status/2114224055834595803",
+      "type": "x"
+    },
+    {
+      "title": "Every new video gets cold-start traffic",
+      "url": "https://x.com/wbyanme/status/2112447336349946205",
+      "type": "x"
+    },
+    {
+      "title": "A $0.12 four-slide slideshow",
+      "url": "https://x.com/wbyanme/status/2115132189138469356",
+      "type": "x"
+    },
+    {
+      "title": "Why physical iPhones, and the setups he says got shadowbanned",
+      "url": "https://x.com/wbyanme/status/2091428188849139988",
+      "type": "x"
+    },
+    {
+      "title": "Rented accounts, your own farm or a done-for-you service",
+      "url": "https://x.com/wbyanme/status/2105945029592449109",
+      "type": "x"
+    },
+    {
+      "title": "Toktopus launch: $60 per account per month",
+      "url": "https://x.com/wbyanme/status/2124741888448336156",
+      "type": "x"
+    },
+    {
+      "title": "Content decides which country sees you, not your IP",
+      "url": "https://x.com/wbyanme/status/2124835763888193561",
+      "type": "x"
+    },
+    {
+      "title": "Free trial beat no trial on 90-day LTV in his tests",
+      "url": "https://x.com/wbyanme/status/2108781688147075077",
+      "type": "x"
+    },
+    {
+      "title": "Hit $10K MRR and quit his job",
+      "url": "https://x.com/wbyanme/status/1999794051563016380",
+      "type": "x"
+    }
+  ]
+}
