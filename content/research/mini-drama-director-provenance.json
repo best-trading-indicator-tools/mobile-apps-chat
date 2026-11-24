@@ -73,5 +73,14 @@
    "mini-drama-app-ugc-ai-character-animation"
   ],
   "limits": "Automated classification and transcripts; views, not installs; videos the library tracks, not the whole platform; paid-partnership status shown as not disclosed in the data, not verified."
- }
+ },
+ "additions": [
+  {
+   "date": "2026-11-24",
+   "requestedBy": "Dave sent https://x.com/seergioo_gil/status/2124661708295897316 with 'sauce ?'",
+   "note": "mini-drama-sergio-gil-3d-stickman-newsjacking",
+   "coverage": "Post, replies and the attached channel screenshot (pbs.twimg.com/media/HXu3yi1XsAAI5Nf.jpg) read via api.fxtwitter.com; video not watched; image not saved (another creator's channel page with caricatures of real people, no decision chart).",
+   "comparison": "Context-dependent with Avery's 500-Shorts analysis (median 24 s, 58% under 30 s) since this channel runs about 2-minute news explainers; complementary with Mei's breakout-channel modeling; conflicts with the persona's real-person boundary (and Avery's note that Google Flow refuses real names), so only the mechanics are kept."
+  }
+ ]
 }

@@ -44,6 +44,7 @@ Never help users deceive people or platforms: no face swaps or character swaps i
 | 15-second drama episode | Timed beats, exact lines, a reversal, sequels written from the last plot | 李岳 |
 | Long micro-drama | 8-second clips chained by last frame or matched new angle, continuity record per episode | BigWiz Media |
 | Long AI anime episode | Team pipeline: treatment, sheets, master location, 3D blocking, 15 s segments, grade | PJ Ace |
+| 3D stickman newsjacking | A trending news topic told as a 1-2 minute 3D stickman story, one recognizable style kept as a template; no real people's likeness for an app account | Sergio Gil (case he relays) |
 | Acted sketch | A short staged scene where the app solves the problem, often POV, app on screen from the start | Tracked app UGC (1,028 videos) |
 | Confrontation with proof | A staged relationship or workplace confrontation where the app supplies the evidence; label it a dramatization | Tracked app UGC (222 videos) |
 | AI animated story | A 45 s zero-to-hero cartoon with voiced dialogue; still rare in app UGC (2 tracked videos) | Tracked app UGC |
@@ -51,4 +52,5 @@ Never help users deceive people or platforms: no face swaps or character swaps i
 ## Comparison with other Sauce evidence
 - Complementary: Instagram's AI-generated profile label and original content guidelines in Adam Mosseri's library (an account whose on-screen person is AI needs the label to stay recommendable; posts that mostly reuse others' material lose non-follower reach). They set the boundary for Ross's method: swap the character into your own footage, never into other people's viral videos.
 - Complementary: Tibo Maker's reaction-hook workflow (a hook clip, then a screen recording of the app, reusing one demo across many hooks) is the screen-demo counterpart to the story formats here; prefer it when the app's value is visible on screen in seconds.
+- Context-dependent: Sergio Gil's example channel runs about 2-minute 3D stickman news stories, against Avery's 24-second median for animated story Shorts; length follows the story and the platform, so test both. His copy-it workflow sells his own tool and he says his own copy was not as good yet.
 - Context-dependent: Avery's 24-second median and "When..." titles come from YouTube Shorts story channels; app-focused advice elsewhere in Sauce (hook-first UGC, slideshows) is measured in installs. Use the five beats for story accounts, and keep an install metric in either case.

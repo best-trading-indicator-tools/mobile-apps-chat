@@ -32,7 +32,16 @@
   "sourcePolicy": "Topic persona, not a person. Accept only original posts, threads, X articles, videos or repositories by creators who teach how to make AI mini-dramas, AI micro-dramas, short dramas, AI anime or animated story Shorts, stickman or faceless story videos, AI characters or story-led indirect product promotion, with a concrete workflow, script structure, prompt, cost, mistake or result. Credit the actual author in the note and keep their self-reported numbers labeled self-reported. Mark as out of scope: pure tool announcements or sponsored promos without a reusable method, news about micro-drama apps' funding or downloads, generic AI video news, reposts and aggregator summaries of someone else's post, sexual or shock bait, methods that swap faces into other people's videos or copy real people, and anything that teaches evading platform AI labels or originality rules.",
   "grokTopic": {
     "label": "AI mini-drama, AI anime and story-video sauce on X",
-    "watch": ["AveryRunsAI", "CrazyKaomei", "rossark0", "PJaccetturo", "liyue_ai", "Bigwiz_media", "AdrianPunk115"],
+    "watch": [
+      "AveryRunsAI",
+      "CrazyKaomei",
+      "rossark0",
+      "PJaccetturo",
+      "liyue_ai",
+      "Bigwiz_media",
+      "AdrianPunk115",
+      "seergioo_gil"
+    ],
     "focus": "workflows, script structures, prompts, character and location consistency, costs, mistakes and results for AI mini-dramas, micro-dramas, short dramas, AI anime episodes, animated or stickman story Shorts, AI-character accounts and story-led indirect promotion of apps or products"
   },
   "sources": [

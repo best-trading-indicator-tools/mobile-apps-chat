@@ -39827,6 +39827,32 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "faceless"
       ],
       "summary": "Format data from a third-party library of 25,713 app and brand UGC videos from small TikTok and Instagram accounts, with automated video analysis (format, story arc, transcript, product placement), queried on November 24, 2026. Only 2 of 25,713 tracked app and brand videos are classified as AI character animation, so the format is rare in app UGC so far (both from October 2026, median 692K views). The linked one (TikTok, @kareemscales, Oct 9, 2026; 1.1M views in its first 9 days at about 146K a day, from an account with 2.9K followers; hashtag of the AI video tool it was made with): a 45-second 3D-animated story with voiced dialogue and 24 cuts. His mother finds him cutting hair in his bedroom and kicks him out; he keeps working, his booking app shows 'fully booked', he opens a shop, she walks in surprised ('This is yours?' 'I was building one.'), then a real hand turns the camera to a store dashboard showing about $101K in sales. Structure: conflict in the first second, rejection, escalating montage, payoff, a real-world proof shot. The other example is an animated dog dancing, made with a pet-animation app (267K views). Limits: two videos are not a trend; views only; the sales figure is shown on screen, unverified; automated analysis, the video was not watched by Sauce. Use: an app can stand where the booking app stands here, inside the montage that shows progress."
+    },
+    {
+      "id": "mini-drama-sergio-gil-3d-stickman-newsjacking",
+      "title": "Sergio Gil: a 3D stickman Shorts channel built on trending news (4.6M views in 8 days), and why his copy-it workflow is a product pitch",
+      "url": "https://x.com/seergioo_gil/status/2124661708295897316",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "3d stickman",
+        "stickman videos",
+        "newsjacking",
+        "trending topic",
+        "trending format",
+        "youtube shorts",
+        "2-minute shorts",
+        "blender",
+        "ai 3d animation",
+        "channel template",
+        "real people",
+        "breakout channel",
+        "faceless youtube",
+        "sergio gil"
+      ],
+      "summary": "From Sergio Gil (@seergioo_gil), founder of CalliopeLabs, an AI content tool with an MCP server and rented GPU workspaces (conflict of interest: the workflow he gives is his product), X post of November 23, 2026 (23K views, 594 bookmarks at check). He points to a new 3D stickman YouTube Shorts channel, Afterhour Theory (@afterhourtheories; its owner replied under the post): 4.6M views in the past 8 days by his count; his screenshot shows 23.1K subscribers, 15 videos, and top Shorts at 3.3M, 2.2M and 1M views. His reading of why: a trending topic (news about tech CEOs and the AI race), a trending format (3D stickman animation, a niche he says one channel, Ricks Clips, dominated) and about 2-minute Shorts with storytelling and polished Blender animation. His workflow: have Claude analyze the winning Short through his MCP, write a brief and storyboard on another trending topic (his example: GTA 6), render in his GPU workspace (he claims about 14x faster than a MacBook CPU), and save it as a template to run a whole channel in that style. Coverage: post, thread replies and the channel screenshot read via the FxTwitter mirror on November 24, 2026; the 2.5-minute example video was not watched; the image was not saved (a screenshot of another creator's channel). Limits: view counts are his and a screenshot, not checked on YouTube; in the replies he says his own attempt to copy the channel was not as good yet, so the workflow is untested by his own account; no revenue, monetization or app result (one reply jokes it will get demonetized). Sauce boundary: the channel caricatures real public figures in 'affair' stories; for an app account, borrow the mechanics (trending topic, one recognizable 3D character style, story told in 1-2 minutes), not real people's likeness or claims about them."
     }
   ],
   "sean-cannell": [

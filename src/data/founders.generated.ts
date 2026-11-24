@@ -50566,6 +50566,35 @@ export const FOUNDERS: Founder[] = [
           "product",
           "ai"
         ]
+      },
+      {
+        "id": "mini-drama-sergio-gil-3d-stickman-newsjacking",
+        "title": "Sergio Gil: a 3D stickman Shorts channel built on trending news (4.6M views in 8 days), and why his copy-it workflow is a product pitch",
+        "url": "https://x.com/seergioo_gil/status/2124661708295897316",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "3d stickman",
+          "stickman videos",
+          "newsjacking",
+          "trending topic",
+          "trending format",
+          "youtube shorts",
+          "2-minute shorts",
+          "blender",
+          "ai 3d animation",
+          "channel template",
+          "real people",
+          "breakout channel",
+          "faceless youtube",
+          "sergio gil",
+          "ai",
+          "product",
+          "creator",
+          "revenue"
+        ]
       }
     ]
   },
