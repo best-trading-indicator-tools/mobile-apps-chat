@@ -54595,6 +54595,26 @@ export const FOUNDERS: Founder[] = [
         "title": "Instagram Stories post-edit window for text, music, stickers and drawings",
         "url": "https://instagram.com/p/Df5GaO_pUH3",
         "type": "article"
+      },
+      {
+        "title": "Mosseri denies Instagram listens via microphone and explains why ads seem to follow conversations",
+        "url": "https://instagram.com/mosseri/reel/DgIeXxMg_lR",
+        "type": "article"
+      },
+      {
+        "title": "Mosseri: Muse organizes saves and resurfaces them at useful moments",
+        "url": "https://instagram.com/mosseri/reel/DfpOKn4B4xp",
+        "type": "article"
+      },
+      {
+        "title": "Mosseri announces Instagram Effect Builder, a prompt-based way to create and publish effects",
+        "url": "https://instagram.com/mosseri/reel/DfhtfpMh2Hw",
+        "type": "article"
+      },
+      {
+        "title": "AMA: removing the \"friendly viewer\" floating bubbles on Instagram posts",
+        "url": "https://instagram.com/mosseri/reel/De_zru1htKe",
+        "type": "article"
       }
     ],
     "library": [
@@ -57041,6 +57061,77 @@ export const FOUNDERS: Founder[] = [
           "15-minute window",
           "revenue"
         ]
+      },
+      {
+        "id": "f6fbb89bd494fad2",
+        "title": "Mosseri denies Instagram listens via microphone and explains why ads seem to follow conversations",
+        "url": "https://instagram.com/mosseri/reel/DgIeXxMg_lR",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Instagram ads",
+          "microphone privacy claim",
+          "ad targeting",
+          "cognitive bias",
+          "attention",
+          "friends-based targeting",
+          "transparency",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "9ca0d1f77202c7c2",
+        "title": "Mosseri: Muse organizes saves and resurfaces them at useful moments",
+        "url": "https://instagram.com/mosseri/reel/DfpOKn4B4xp",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "Instagram saves",
+          "Muse",
+          "collections",
+          "content resurfacing",
+          "timing recommendations",
+          "product walkthrough"
+        ]
+      },
+      {
+        "id": "9f3fdf5cc444166d",
+        "title": "Mosseri announces Instagram Effect Builder, a prompt-based way to create and publish effects",
+        "url": "https://instagram.com/mosseri/reel/DfhtfpMh2Hw",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "topics": [
+          "Instagram effects",
+          "Effect Builder",
+          "AI-assisted creation",
+          "product launch",
+          "creator tools",
+          "revenue"
+        ]
+      },
+      {
+        "id": "cf3aef1c751f6d95",
+        "title": "AMA: removing the \"friendly viewer\" floating bubbles on Instagram posts",
+        "url": "https://instagram.com/mosseri/reel/De_zru1htKe",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "Instagram",
+          "friendly viewer",
+          "content preferences",
+          "product settings",
+          "social features",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -58036,6 +58127,36 @@ export const FOUNDERS: Founder[] = [
         "title": "Instagram reel: \"How to yap & make more money\" (caption only; no video content captured)",
         "url": "https://instagram.com/sam.gaudet/reel/DfzlmrnSJWi",
         "type": "article"
+      },
+      {
+        "title": "Video by sam.gaudet: signs of a successful personal brand",
+        "url": "https://instagram.com/sam.gaudet/reel/DgIJ0xOSzja",
+        "type": "article"
+      },
+      {
+        "title": "Why Smart People Get Less Views (and how to fix it)",
+        "url": "https://instagram.com/sam.gaudet/reel/DgF0HJRy6ln",
+        "type": "article"
+      },
+      {
+        "title": "Trial Reel Update (New Method): reusing follower-driving videos",
+        "url": "https://instagram.com/sam.gaudet/reel/DgDHmlVSTOT",
+        "type": "article"
+      },
+      {
+        "title": "How to Make Boring Content Interesting",
+        "url": "https://instagram.com/sam.gaudet/reel/DgA-33xSJ2k",
+        "type": "article"
+      },
+      {
+        "title": "Video by sam.gaudet — Information vs Identity content",
+        "url": "https://instagram.com/sam.gaudet/reel/Df-dSnsSBXh",
+        "type": "article"
+      },
+      {
+        "title": "Video by sam.gaudet: content hook topics by audience",
+        "url": "https://instagram.com/sam.gaudet/reel/Df4sETaS1m4",
+        "type": "article"
       }
     ],
     "library": [
@@ -58668,6 +58789,110 @@ export const FOUNDERS: Founder[] = [
           "content monetization",
           "revenue",
           "pricing"
+        ]
+      },
+      {
+        "id": "8a4b72934e5714ee",
+        "title": "Video by sam.gaudet: signs of a successful personal brand",
+        "url": "https://instagram.com/sam.gaudet/reel/DgIJ0xOSzja",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "personal branding",
+          "content consistency",
+          "audience engagement",
+          "differentiation",
+          "creator collaboration",
+          "long-term horizon",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "8e6e0b0e383fd1fe",
+        "title": "Why Smart People Get Less Views (and how to fix it)",
+        "url": "https://instagram.com/sam.gaudet/reel/DgF0HJRy6ln",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "content strategy",
+          "audience reach",
+          "jargon",
+          "creator growth",
+          "Dan Martell",
+          "TAM/SAM framing",
+          "distribution"
+        ]
+      },
+      {
+        "id": "18e6f8c85533f89e",
+        "title": "Trial Reel Update (New Method): reusing follower-driving videos",
+        "url": "https://instagram.com/sam.gaudet/reel/DgDHmlVSTOT",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "trial reels",
+          "Instagram growth",
+          "content recycling",
+          "follower optimization",
+          "in-app editing",
+          "duplicate content"
+        ]
+      },
+      {
+        "id": "453605ef878c51ab",
+        "title": "How to Make Boring Content Interesting",
+        "url": "https://instagram.com/sam.gaudet/reel/DgA-33xSJ2k",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-21",
+        "topics": [
+          "content framing",
+          "short-form video hooks",
+          "belief reframing",
+          "video structure",
+          "audience problems",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "cbebbe87a045f23a",
+        "title": "Video by sam.gaudet — Information vs Identity content",
+        "url": "https://instagram.com/sam.gaudet/reel/Df-dSnsSBXh",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "content strategy",
+          "social media",
+          "identity signaling",
+          "audience psychology",
+          "personal branding"
+        ]
+      },
+      {
+        "id": "884721ac2e49436c",
+        "title": "Video by sam.gaudet: content hook topics by audience",
+        "url": "https://instagram.com/sam.gaudet/reel/Df4sETaS1m4",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "content strategy",
+          "audience targeting",
+          "niching",
+          "hook topics",
+          "short-form video"
         ]
       }
     ]

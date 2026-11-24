@@ -45107,6 +45107,76 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "creator tools",
         "15-minute window"
       ]
+    },
+    {
+      "id": "f6fbb89bd494fad2",
+      "url": "https://instagram.com/mosseri/reel/DgIeXxMg_lR",
+      "title": "Mosseri denies Instagram listens via microphone and explains why ads seem to follow conversations",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In this original Instagram reel, Adam Mosseri addresses the recurring claim that Instagram listens through the phone microphone to target ads. He states the company does not do this, arguing it would violate privacy, drain battery and trigger the recording indicator. He then offers three explanations for ads appearing soon after a conversation: a previously seen ad lingers in memory; after discussing a topic people notice related ads more; and Instagram uses information about a user, their friends and similar people to target ads. He notes ads aim to be relevant to users and advertisers, says the platform does not listen via microphone, camera or other recording device, and acknowledges he will not convince everyone. Practical takeaway: attributing ad targeting to microphone surveillance reflects memory and attention effects plus interest-based targeting, not audio capture, per his account; this is the company's own assertion, not independently verified.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 7.8s, 15.7s, 23.5s, 31.4s, 39.2s, 47s, 54.9s, 62.7s, 70.5s, 78.4s, 86.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers were not diarized, though the video is a self-recorded statement by the uploader. Only 12 frames were sampled; not every frame was viewed and OCR text is partial. The claim is self-reported by Instagram's head and not independently verified. No revenue or numeric data is stated.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-24",
+      "topics": [
+        "Instagram ads",
+        "microphone privacy claim",
+        "ad targeting",
+        "cognitive bias",
+        "attention",
+        "friends-based targeting",
+        "transparency"
+      ]
+    },
+    {
+      "id": "9ca0d1f77202c7c2",
+      "url": "https://instagram.com/mosseri/reel/DfpOKn4B4xp",
+      "title": "Mosseri: Muse organizes saves and resurfaces them at useful moments",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In this Reel posted on his own account, Adam Mosseri addresses a common habit: saving Instagram posts and never revisiting them. He notes many people save a lot of content but do not curate it into collections the way he does. His suggested use of Muse is to let it group existing saves into collections, then build on that: have Muse surface a recipe from a recipes collection each weekend, offer workout ideas when you want to exercise, or suggest cocktail recipes for a party. The general action he describes is using Muse to resurface saved content at the moment it is useful; he ends by inviting viewers to try it and give feedback. He does not report measured results, describe how Muse's sorting works technically, or discuss limitations, failures or adoption data.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.7s, 11.5s, 17.2s, 23s, 28.7s, 34.4s, 40.2s, 45.9s, 51.6s, 57.4s, 63.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; no human review of full audio and speakers are not diarized. Only 12 frames sampled; OCR text is largely illegible, so on-screen demo content could not be confirmed. Promotional self-post by Instagram's head, so claims about Muse are not independent or measured. No technical explanation of how Muse organizes or recommends saves. No results, adoption figures, failures or limitations discussed. Post date is far in the future relative to typical evidence; treat scheduling metadata with caution.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-12",
+      "topics": [
+        "Instagram saves",
+        "Muse",
+        "collections",
+        "content resurfacing",
+        "timing recommendations",
+        "product walkthrough"
+      ]
+    },
+    {
+      "id": "9f3fdf5cc444166d",
+      "url": "https://instagram.com/mosseri/reel/DfhtfpMh2Hw",
+      "title": "Mosseri announces Instagram Effect Builder, a prompt-based way to create and publish effects",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In an Instagram post attributed to his own account, Adam Mosseri announced Effect Builder, a way for people to create their own Instagram effects by describing the effect they want. He says creators can test the result on different images until it looks right, then publish it so others can use it. He points readers to the link in his bio to try it and asks for feedback. The extractable guidance is a workflow: describe, iterate against varied images, then publish. It does not explain technical limits, availability, or how testing images should be chosen.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: No audio or video watched; original video metadata was inaccessible, so only the post text and visible comments were read. No revenue or usage figures were provided. The date November 9 appears without a year; the year is inferred from contextual clues and not explicit. The prompt-to-effect workflow's technical details, availability and reliability are not described. Commenters' messages and complaints are not Mosseri's statements.",
+      "checkedAt": "2026-11-24",
+      "topics": [
+        "Instagram effects",
+        "Effect Builder",
+        "AI-assisted creation",
+        "product launch",
+        "creator tools"
+      ]
+    },
+    {
+      "id": "cf3aef1c751f6d95",
+      "url": "https://instagram.com/mosseri/reel/De_zru1htKe",
+      "title": "AMA: removing the \"friendly viewer\" floating bubbles on Instagram posts",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In this short AMA reel answering a viewer's question, Adam Mosseri explains the floating bubbles that appear over photos and reels and gives two ways to remove them. He calls the feature the \"friendly viewer,\" saying its purpose is to surface what friends have liked or reposted and let people interact with friends directly, so Instagram is not just passive consumption and brings friends \"front and center.\" To hide the bubbles, users can swipe them away with a finger, or go to profile and settings, then content preferences, and turn them off there. The post is a user-facing product explanation, not advice for creators or founders on growing reach; the automatic transcript and OCR may contain errors.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.3s, 8.5s, 12.8s, 17.1s, 21.3s, 25.6s, 29.9s, 34.1s, 38.4s, 42.6s, 46.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and OCR may contain recognition errors; no human review of full audio or video. Frames were sampled, so not every moment of the video was visually confirmed. Speaker identity rests on the uploader account (@mosseri) and page context, not speaker diarization. The content is a user-facing feature explanation, not founder growth or revenue advice.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-02",
+      "topics": [
+        "Instagram",
+        "friendly viewer",
+        "content preferences",
+        "product settings",
+        "social features"
+      ]
     }
   ],
   "james-smith": [
@@ -46335,6 +46405,111 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Instagram reels",
         "personal brand",
         "content monetization"
+      ]
+    },
+    {
+      "id": "8a4b72934e5714ee",
+      "url": "https://instagram.com/sam.gaudet/reel/DgIJ0xOSzja",
+      "title": "Video by sam.gaudet: signs of a successful personal brand",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a short Instagram reel uploaded to his own account, Sam Gaudet lists criteria he says indicate a personal brand is likely to succeed, though he only reaches six before telling viewers to follow for more. His stated practices: define the outcome you want from the brand; post daily, since he calls consistency central; reply to comments and direct messages, framing reciprocity as a strong social-media tactic; share takes that separate you from competitors while still engaging and collaborating with other creators in your niche; and commit to a one-to-three-year horizon without expecting early returns. The advice is generalized, with no reported experiments, metrics or client outcomes, and the visual list format does not by itself show results.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 6.1s, 12.3s, 18.4s, 24.5s, 30.7s, 36.8s, 42.9s, 49s, 55.2s, 61.3s, 67.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automated transcript may contain errors and speakers are not diarized; attribution relies on the uploader account. Only 12 frames were sampled; the reel was not fully reviewed visually. The title promises ten signs but only six are delivered. No revenue, metrics, experiments or client outcomes are provided. OCR of on-screen list text is partial and imperfect.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-24",
+      "topics": [
+        "personal branding",
+        "content consistency",
+        "audience engagement",
+        "differentiation",
+        "creator collaboration",
+        "long-term horizon"
+      ]
+    },
+    {
+      "id": "8e6e0b0e383fd1fe",
+      "url": "https://instagram.com/sam.gaudet/reel/DgF0HJRy6ln",
+      "title": "Why Smart People Get Less Views (and how to fix it)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sam Gaudet argues that expert creators get fewer views because their content does not reach a large enough addressable audience: he borrows the marketing terms TAM and SAM to say that jargon such as MRR, NRR or CAC-to-LTV is unintelligible to most viewers, so platforms have less reason to distribute it. His proposed filter is to pick topics that a casual audience can grasp but that a core audience can still apply. He cites his own work for Dan Martell on meetings being a waste of time, claiming such framing can reach a million views while remaining relevant to business owners. A second tactic: when a complex term appears, define it immediately rather than rely on prior knowledge.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.5s, 11s, 16.6s, 22.1s, 27.6s, 33.1s, 38.6s, 44.1s, 49.7s, 55.2s, 60.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized. Only 12 frames sampled; not a full visual review. The million-views figure is an unverified claim about a Dan Martell video, not an audited metric. The TAM/SAM analogy is his framing, not a measured distribution effect. Video transcript quoted lightly; paraphrase relies on automatic captions.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "content strategy",
+        "audience reach",
+        "jargon",
+        "creator growth",
+        "Dan Martell",
+        "TAM/SAM framing"
+      ]
+    },
+    {
+      "id": "18e6f8c85533f89e",
+      "url": "https://instagram.com/sam.gaudet/reel/DgDHmlVSTOT",
+      "title": "Trial Reel Update (New Method): reusing follower-driving videos",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sam Gaudet describes a method he calls \"follower-optimized trial reels\": review the last 90 days of content, pick the videos that earned the most followers rather than the most views, and collect them in a folder to re-edit and repost as trial reels repeatedly. He argues you don't need dedicated editing software and shows adding new on-screen text inside the Instagram app before posting, so the reworked clip avoids duplicate-content detection. He claims this yields follower gains and view counts without duplicate flags, but gives no data, period, or measured results, and the duplicate-detection dodge is an unverified claim about platform behavior. Action: rank past posts by followers gained, not views, then lightly rework before re-trialing; treat the detection-evasion rationale as his assertion, not an established rule.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.2s, 8.3s, 12.5s, 16.7s, 20.8s, 25s, 29.2s, 33.3s, 37.5s, 41.7s, 45.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors and is not diarized; speaker attribution rests on the uploader account and frame context. Only 12 frames sampled; not a complete visual review of the reel. No quantitative results, dates, or measurement periods given for follower or view claims. The duplicate-content detection rationale is an unverified claim about Instagram's systems. OCR text from file lists and dashboard images is partial and unreliable. Post description labels the content a 'Trial reel method (update)' but is not spoken audio.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-22",
+      "topics": [
+        "trial reels",
+        "Instagram growth",
+        "content recycling",
+        "follower optimization",
+        "in-app editing",
+        "duplicate content"
+      ]
+    },
+    {
+      "id": "453605ef878c51ab",
+      "url": "https://instagram.com/sam.gaudet/reel/DgA-33xSJ2k",
+      "title": "How to Make Boring Content Interesting",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In this short video, Sam Gaudet argues that weak views on sound content usually stem from how the topic is framed rather than the topic itself. He shares three principles for making mundane subjects watchable: lead with a problem the audience recognizes instead of announcing the payoff; reframe a widely held belief so the real issue becomes visible; and split the material into numbered steps or sections so viewers can follow a roadmap. He notes the video is itself an example of the three principles and invites a rewatch. No experiments, metrics or product results are offered, so this is a framing heuristic rather than validated tactics; the claims about view gains are untested in the source.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.2s, 10.4s, 15.6s, 20.8s, 26s, 31.2s, 36.4s, 41.6s, 46.8s, 52s, 57.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors and speakers are not diarized; attribution rests on the uploader account and post context. Only 12 frames were sampled and OCR text is garbled in places; no full visual review. No metrics, experiments or product outcomes are cited; view-improvement claims are unverified. Revenue figures are absent, so no revenue can be extracted.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-21",
+      "topics": [
+        "content framing",
+        "short-form video hooks",
+        "belief reframing",
+        "video structure",
+        "audience problems"
+      ]
+    },
+    {
+      "id": "cbebbe87a045f23a",
+      "url": "https://instagram.com/sam.gaudet/reel/Df-dSnsSBXh",
+      "title": "Video by sam.gaudet — Information vs Identity content",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sam Gaudet contrasts information content with identity content, arguing that people engage with social videos to signal something about themselves to their audience rather than because they like the information. He cites his own post about supporters versus lookers on social media: viewers who commented, shared or reposted it, he says, wanted to signal that they value the supporters and disapprove of the lookers. The practical takeaway he states is to understand why an audience engages and build content that lets the right people signal their identity. The only visual element across sampled frames is the recurring overlay label pairing info and identity; later frames show a small inset of a prior clip and a comments panel, which are his own examples rather than verified growth results. No process, metric or failed test is described.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.4s, 6.8s, 10.2s, 13.6s, 17s, 20.4s, 23.8s, 27.2s, 30.7s, 34.1s, 37.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain wording errors and is not speaker-diarized; attribution rests on uploader identity and context. Only 12 frames were sampled; full visual viewing and human review were not performed. The reel gives no metrics, dates, view counts or measured results for the cited example. No process steps, failed experiments or tool (e.g., Topic Finder) details appear in the audio. The supporters-versus-lookers example is anecdotal and unquantified.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "content strategy",
+        "social media",
+        "identity signaling",
+        "audience psychology",
+        "personal branding"
+      ]
+    },
+    {
+      "id": "884721ac2e49436c",
+      "url": "https://instagram.com/sam.gaudet/reel/Df4sETaS1m4",
+      "title": "Video by sam.gaudet: content hook topics by audience",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a short selfie-style reel uploaded to his own Instagram account, Sam Gaudet pairs content topics with audience types. He suggests that content aimed at men should discuss objects, content for women should discuss feelings, and content for business owners should discuss money. For students he recommends discussing their dream, and for kids' content he recommends addressing their parents instead. He closes by warning that trying to make content for everyone results in reaching no one. The practical takeaway is to pick one audience and match the subject matter to what that audience cares about, as shown on screen: men/things, women/feelings, biz owners/money, students/dream, kids/parents, everyone/no one. The advice is general and asserted, not backed by data or case results; it is a brief 17.7-second clip with automatic transcription and sampled frames only.\nCoverage: Full audio automatically transcribed; 9 frames sampled at 0s, 2.2s, 4.3s, 6.5s, 8.6s, 10.8s, 12.9s, 15.1s, 17.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Audio is an automatic transcript without speaker diarization; identity is inferred from the uploader account and on-camera appearance. OCR of on-screen labels is noisy (e.g., 'yow're', 'etadents'); labels were read against supplied frames but only 9 frames were sampled. No data, examples of results, or failed experiments support the audience-topic pairings. The video was not fully watched; conclusions rely on the transcript and sampled frames.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-18",
+      "topics": [
+        "content strategy",
+        "audience targeting",
+        "niching",
+        "hook topics",
+        "short-form video"
       ]
     }
   ]

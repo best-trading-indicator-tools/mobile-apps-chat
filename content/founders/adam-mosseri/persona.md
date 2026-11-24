@@ -62,3 +62,35 @@ Adam Mosseri announced on his own Instagram account that Stories can now be edit
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the post caption text was extracted; the attached video and images were not watched. The post shows a relative age ('4d'), not an explicit calendar date, so publishedAt is null. No technical implementation, rollout timing or engagement metrics were provided. No revenue figures appear in the post.
 
 Source: https://instagram.com/p/Df5GaO_pUH3
+
+
+### Checked source follow-up (2026-11-24)
+
+In this original Instagram reel, Adam Mosseri addresses the recurring claim that Instagram listens through the phone microphone to target ads. He states the company does not do this, arguing it would violate privacy, drain battery and trigger the recording indicator. He then offers three explanations for ads appearing soon after a conversation: a previously seen ad lingers in memory; after discussing a topic people notice related ads more; and Instagram uses information about a user, their friends and similar people to target ads. He notes ads aim to be relevant to users and advertisers, says the platform does not listen via microphone, camera or other recording device, and acknowledges he will not convince everyone. Practical takeaway: attributing ad targeting to microphone surveillance reflects memory and attention effects plus interest-based targeting, not audio capture, per his account; this is the company's own assertion, not independently verified.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 7.8s, 15.7s, 23.5s, 31.4s, 39.2s, 47s, 54.9s, 62.7s, 70.5s, 78.4s, 86.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers were not diarized, though the video is a self-recorded statement by the uploader. Only 12 frames were sampled; not every frame was viewed and OCR text is partial. The claim is self-reported by Instagram's head and not independently verified. No revenue or numeric data is stated.
+
+Source: https://instagram.com/mosseri/reel/DgIeXxMg_lR
+
+
+### Checked source follow-up (2026-11-24)
+
+In this Reel posted on his own account, Adam Mosseri addresses a common habit: saving Instagram posts and never revisiting them. He notes many people save a lot of content but do not curate it into collections the way he does. His suggested use of Muse is to let it group existing saves into collections, then build on that: have Muse surface a recipe from a recipes collection each weekend, offer workout ideas when you want to exercise, or suggest cocktail recipes for a party. The general action he describes is using Muse to resurface saved content at the moment it is useful; he ends by inviting viewers to try it and give feedback. He does not report measured results, describe how Muse's sorting works technically, or discuss limitations, failures or adoption data.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.7s, 11.5s, 17.2s, 23s, 28.7s, 34.4s, 40.2s, 45.9s, 51.6s, 57.4s, 63.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; no human review of full audio and speakers are not diarized. Only 12 frames sampled; OCR text is largely illegible, so on-screen demo content could not be confirmed. Promotional self-post by Instagram's head, so claims about Muse are not independent or measured. No technical explanation of how Muse organizes or recommends saves. No results, adoption figures, failures or limitations discussed. Post date is far in the future relative to typical evidence; treat scheduling metadata with caution.
+
+Source: https://instagram.com/mosseri/reel/DfpOKn4B4xp
+
+
+### Checked source follow-up (2026-11-24)
+
+In an Instagram post attributed to his own account, Adam Mosseri announced Effect Builder, a way for people to create their own Instagram effects by describing the effect they want. He says creators can test the result on different images until it looks right, then publish it so others can use it. He points readers to the link in his bio to try it and asks for feedback. The extractable guidance is a workflow: describe, iterate against varied images, then publish. It does not explain technical limits, availability, or how testing images should be chosen.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: No audio or video watched; original video metadata was inaccessible, so only the post text and visible comments were read. No revenue or usage figures were provided. The date November 9 appears without a year; the year is inferred from contextual clues and not explicit. The prompt-to-effect workflow's technical details, availability and reliability are not described. Commenters' messages and complaints are not Mosseri's statements.
+
+Source: https://instagram.com/mosseri/reel/DfhtfpMh2Hw
+
+
+### Checked source follow-up (2026-11-24)
+
+In this short AMA reel answering a viewer's question, Adam Mosseri explains the floating bubbles that appear over photos and reels and gives two ways to remove them. He calls the feature the "friendly viewer," saying its purpose is to surface what friends have liked or reposted and let people interact with friends directly, so Instagram is not just passive consumption and brings friends "front and center." To hide the bubbles, users can swipe them away with a finger, or go to profile and settings, then content preferences, and turn them off there. The post is a user-facing product explanation, not advice for creators or founders on growing reach; the automatic transcript and OCR may contain errors.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.3s, 8.5s, 12.8s, 17.1s, 21.3s, 25.6s, 29.9s, 34.1s, 38.4s, 42.6s, 46.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and OCR may contain recognition errors; no human review of full audio or video. Frames were sampled, so not every moment of the video was visually confirmed. Speaker identity rests on the uploader account (@mosseri) and page context, not speaker diarization. The content is a user-facing feature explanation, not founder growth or revenue advice.
+
+Source: https://instagram.com/mosseri/reel/De_zru1htKe
