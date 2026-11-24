@@ -13,11 +13,13 @@ import { MAX_VIDEO_SECONDS, TranscriptionUnavailable, type createTranscriber } f
 const exec = promisify(execFile);
 const MAX_BYTES = 100_000_000;
 export class MediaUnavailable extends Error {}
+const INSTAGRAM_POST = /^(?:\/([\w.]{1,30}))?\/(reel|reels|p|tv)\/[\w-]+$/;
 export function mediaPlatform(value: string): string | null {
   const u = new URL(canonical(value));
   if (u.hostname === 'x.com' && /^\/[\w]+\/status\/\d+$/.test(u.pathname)) return 'Twitter';
   if (u.hostname === 'youtube.com' && (u.pathname === '/watch' && /^[\w-]{11}$/.test(u.searchParams.get('v') || '') || /^\/(shorts|live)\/[\w-]{11}$/.test(u.pathname))) return 'Youtube';
-  if (u.hostname === 'instagram.com' && /^\/(reel|p|tv)\/[\w-]+$/.test(u.pathname)) return 'Instagram';
+  // Instagram links carry the account in the path as often as not: /<user>/reel/<code>.
+  if (u.hostname === 'instagram.com' && INSTAGRAM_POST.test(u.pathname)) return 'Instagram';
   if (u.hostname === 'tiktok.com' && /^\/@[\w.-]+\/video\/\d+$/.test(u.pathname)) return 'TikTok';
   return null;
 }
@@ -36,11 +38,15 @@ async function command(bin: string, args: string[], timeout = 60000) {
 }
 type Format = { url?: string; protocol?: string; vcodec?: string; acodec?: string; height?: number; tbr?: number; filesize?: number; fragments?: unknown };
 export type MediaInfo = { webpage_url: string; extractor_key: string; title: string; description?: string; uploader?: string; uploader_id?: string;
-  upload_date?: string; timestamp?: number; duration: number; formats: Format[]; entries?: unknown; is_live?: boolean };
+  upload_date?: string; timestamp?: number; duration: number; formats: Format[]; entries?: unknown; is_live?: boolean; channel?: string };
 export function validateMediaInfo(value: MediaInfo, source: string, platform: string) {
+  // Instagram reels come without a declared duration: the downloaded file's probed duration is used instead.
+  const undeclared = platform === 'Instagram' && value?.duration == null;
   if (!value || value.entries || value.is_live || value.extractor_key !== platform || canonical(value.webpage_url) !== canonical(source)
-    || !Number.isFinite(value.duration) || value.duration <= 0 || value.duration > MAX_VIDEO_SECONDS || !Array.isArray(value.formats)) throw new MediaUnavailable('Media identity, duration or single-video metadata unavailable');
+    || (!undeclared && (!Number.isFinite(value.duration) || value.duration <= 0 || value.duration > MAX_VIDEO_SECONDS)) || !Array.isArray(value.formats)) throw new MediaUnavailable('Media identity, duration or single-video metadata unavailable');
   if (platform === 'Twitter' && value.uploader_id?.toLowerCase() !== new URL(source).pathname.split('/')[1].toLowerCase()) throw new MediaUnavailable('Post uploader did not match original URL');
+  const account = platform === 'Instagram' ? INSTAGRAM_POST.exec(new URL(canonical(source)).pathname)?.[1] : undefined;
+  if (account && value.channel?.toLowerCase() !== account.toLowerCase()) throw new MediaUnavailable('Post account did not match original URL');
   return value;
 }
 export function selectFormat(info: MediaInfo, platform: string) {
@@ -83,7 +89,7 @@ export function frameTimes(seconds: number) {
 export function videoPage(source: string, info: MediaInfo, audio: string, frames: { time: number; text: string; image: string }[], transcribed: boolean): Page {
   const published = info.upload_date?.match(/^\d{8}$/) ? `${info.upload_date.slice(0, 4)}-${info.upload_date.slice(4, 6)}-${info.upload_date.slice(6)}`
     : info.timestamp ? new Date(info.timestamp * 1000).toISOString().slice(0, 10) : 'unknown';
-  const text = `Original public video URL: ${source}\nUploader: ${info.uploader || 'unknown'} (@${info.uploader_id || 'unknown'})\nTitle: ${info.title}\nPublished: ${published}\nPost description (NOT spoken audio): ${(info.description || '').slice(0, 8000)}\n\nAutomatic transcript of the complete ${info.duration.toFixed(1)}-second audio (may contain errors; speakers are NOT diarized):\n${audio || '[No intelligible speech transcribed]'}\n\nSampled on-screen text (OCR may contain errors; confirm against supplied frames):\n${frames.map(f => `[Frame ${f.time}s]\n${f.text}`).join('\n\n')}`;
+  const text = `Original public video URL: ${source}\nUploader: ${info.uploader || 'unknown'} (@${(info.extractor_key === 'Instagram' && info.channel) || info.uploader_id || 'unknown'})\nTitle: ${info.title}\nPublished: ${published}\nPost description (NOT spoken audio): ${(info.description || '').slice(0, 8000)}\n\nAutomatic transcript of the complete ${info.duration.toFixed(1)}-second audio (may contain errors; speakers are NOT diarized):\n${audio || '[No intelligible speech transcribed]'}\n\nSampled on-screen text (OCR may contain errors; confirm against supplied frames):\n${frames.map(f => `[Frame ${f.time}s]\n${f.text}`).join('\n\n')}`;
   if (text.length > 100000) throw new MediaUnavailable('Video transcript exceeds evidence limit; not silently truncated');
   return { url: canonical(source), title: info.title, text, hash: digest({ text, images: frames.map(f => digest(f.image)) }), links: [],
     coverage: `${transcribed ? 'Full audio automatically transcribed' : 'No audio track available'}; ${frames.length} frames sampled at ${frames.map(f => f.time + 's').join(', ')}. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review.`,
@@ -110,7 +116,7 @@ export async function readVideo(source: string, transcribe: ReturnType<typeof cr
     try { probe = JSON.parse((await command('ffprobe', ['-v', 'error', '-show_format', '-show_streams', '-of', 'json', mediaFile])).stdout); }
     catch { throw new MediaUnavailable('Downloaded media is not readable'); }
     const duration = Number(probe.format.duration);
-    if (!Number.isFinite(duration) || duration <= 0 || duration > MAX_VIDEO_SECONDS || Math.abs(duration - info.duration) > 5) throw new MediaUnavailable('Incomplete video or duration mismatch');
+    if (!Number.isFinite(duration) || duration <= 0 || duration > MAX_VIDEO_SECONDS || (info.duration != null && Math.abs(duration - info.duration) > 5)) throw new MediaUnavailable('Incomplete video or duration mismatch');
     info.duration = duration;
     const frames: {time: number; text: string; image: string}[] = [];
     for (const time of frameTimes(duration)) {

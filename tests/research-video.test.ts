@@ -43,6 +43,20 @@ test('media metadata binds exact post and uploader, rejects live, long and multi
     assert.throws(() => validateMediaInfo({ ...info, ...patch }, url, 'Twitter'));
   }
 });
+test('Instagram reels with the account in the path are read, bound to that account, without a declared duration', () => {
+  const reel = 'https://instagram.com/sam.gaudet/reel/Df2YA79SZ5u';
+  for (const u of [reel, 'https://www.instagram.com/sam.gaudet/reel/Df2YA79SZ5u/', 'https://instagram.com/creators/p/DfpcNB0EXoE', 'https://instagram.com/reels/Df2YA79SZ5u']) assert.equal(mediaPlatform(u), 'Instagram');
+  for (const u of ['https://instagram.com/sam.gaudet', 'https://instagram.com/sam.gaudet/reels', 'https://instagram.com/a/b/reel/c', 'https://instagram.com.evil.org/sam.gaudet/reel/x']) assert.equal(mediaPlatform(u), null);
+  const ig = { webpage_url: reel, extractor_key: 'Instagram', title: 'Video by sam.gaudet', uploader: 'SAM GAUDET', uploader_id: '1548402907', channel: 'sam.gaudet',
+    duration: null as unknown as number, formats: [{ url: 'https://instagram.fnce2-1.fna.fbcdn.net/v.mp4', protocol: 'https' }] } as MediaInfo;
+  assert.equal(validateMediaInfo(ig, reel, 'Instagram'), ig);
+  assert.throws(() => validateMediaInfo({ ...ig, channel: 'someone.else' }, reel, 'Instagram'));
+  assert.throws(() => validateMediaInfo({ ...ig, duration: 1801 }, reel, 'Instagram'));
+  assert.throws(() => validateMediaInfo({ ...info, duration: null as unknown as number }, url, 'Twitter'));
+  assert.equal(selectFormat(ig, 'Instagram'), 'https://instagram.fnce2-1.fna.fbcdn.net/v.mp4');
+  const page = videoPage(reel, { ...ig, duration: 36.5 }, 'Hook first.', [{ time: 0, text: '', image: 'data:image/jpeg;base64,a' }], true);
+  assert.match(page.text, /\(@sam\.gaudet\)/);
+});
 test('video evidence keeps metadata, audio and on-screen text separate and states sampling limits', () => {
   const times = frameTimes(info.duration);
   assert.equal(times.length, 12); assert.equal(times[0], 0); assert.equal(times.at(-1), 23);
@@ -180,4 +194,22 @@ test('YouTube videos are read from locally collected captions, through the same 
   assert.deepEqual(pendingCaptionUrls([parsed], 'antoine-bouganne', [{ url: parsed.url, outcome: 'video-evidence-checked' }], []), []);
   assert.deepEqual(pendingCaptionUrls([parsed], 'antoine-bouganne', [], [{ url: parsed.url, outcome: 'needs-review' }]), []);
   assert.deepEqual(pendingCaptionUrls([parsed], 'tim-gabe', [], []), []);
+});
+test('Instagram reel handoffs accept only account reel links, dedupe by short code and retry only unreachable reels', async () => {
+  const { parseReelWeek, pendingReelUrls, reelCode, reelUrl } = await import('../scripts/research/instagram-reels.mjs');
+  assert.equal(reelUrl('sam.gaudet', 'Df2YA79SZ5u'), 'https://instagram.com/sam.gaudet/reel/Df2YA79SZ5u');
+  for (const u of ['https://www.instagram.com/reel/Df2YA79SZ5u/', 'https://instagram.com/p/Df2YA79SZ5u', 'https://instagram.com/sam.gaudet/reel/Df2YA79SZ5u']) assert.equal(reelCode(u), 'Df2YA79SZ5u');
+  assert.equal(reelCode('https://instagram.com/sam.gaudet'), null);
+  const row = { slug: 'sam-gaudet', url: 'https://www.instagram.com/sam.gaudet/reel/Df2YA79SZ5u/', account: 'sam.gaudet', publishedAt: '2026-11-17', description: 'Post', fetchedAt: '2026-11-24T08:00:00.000Z' };
+  const [parsed] = parseReelWeek({ week: '2026-11-23', reels: [row] }, '2026-11-23');
+  assert.equal(parsed.url, 'https://instagram.com/sam.gaudet/reel/Df2YA79SZ5u');
+  assert.throws(() => parseReelWeek({ week: '2026-11-23', reels: [row] }, '2026-11-16'));
+  assert.throws(() => parseReelWeek({ week: '2026-11-23', reels: [{ ...row, account: 'someone.else' }] }, '2026-11-23'));
+  assert.throws(() => parseReelWeek({ week: '2026-11-23', reels: [{ ...row, url: 'https://example.com/reel/x' }] }, '2026-11-23'));
+  assert.throws(() => parseReelWeek({ week: '2026-11-23', reels: [{ ...row, extra: 1 }] }, '2026-11-23'));
+  const reels = [parsed];
+  assert.deepEqual(pendingReelUrls(reels, 'sam-gaudet', [], []), [parsed.url]);
+  assert.deepEqual(pendingReelUrls(reels, 'adam-mosseri', [], []), []);
+  assert.deepEqual(pendingReelUrls(reels, 'sam-gaudet', [], [{ url: parsed.url, outcome: 'unavailable' }]), [parsed.url]);
+  assert.deepEqual(pendingReelUrls(reels, 'sam-gaudet', [{ url: parsed.url, outcome: 'needs-review' }], []), []);
 });
