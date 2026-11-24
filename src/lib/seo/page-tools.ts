@@ -1,7 +1,7 @@
 import 'server-only';
 import { publicGrowthTools } from '@/lib/growth-tools-server';
 import { TRACKS, type TrackId } from '@/lib/growth-iq/tracks';
-import { PLAYBOOKS, type Playbook } from './playbooks';
+import type { Playbook } from './playbooks';
 import { PLATFORMS, rulesForArticle, type Platform } from './platform-rules';
 import { TEMPLATES } from './templates';
 import { GALLERY_NICHES } from './paywall-library';
@@ -101,10 +101,4 @@ export function articleTools(article: { slug: string; section: string }, publish
 
 export function playbookScore(founder: Founder, playbook: Playbook) {
   return (founder.specialty && playbook.specialties.includes(founder.specialty) ? 5 : 0) + founder.tags.filter(tag => playbook.tags.includes(tag)).length;
-}
-
-export function mentorTools(founder: Founder): ToolCard[] {
-  const playbooks = PLAYBOOKS.map(p => ({ p, score: playbookScore(founder, p) })).filter(x => x.score > 0)
-    .sort((a, b) => b.score - a.score).slice(0, 2).map(x => x.p.slug);
-  return cards(playbooks);
 }
