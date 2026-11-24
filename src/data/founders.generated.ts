@@ -42934,8 +42934,8 @@ export const FOUNDERS: Founder[] = [
         "type": "x"
       },
       {
-        "title": "Rented accounts, your own farm or a done-for-you service",
-        "url": "https://x.com/wbyanme/status/2105945029592449109",
+        "title": "Managed services have a place: everybody picks their trade-off",
+        "url": "https://x.com/wbyanme/status/2095063919824187818",
         "type": "x"
       },
       {
@@ -43227,11 +43227,11 @@ export const FOUNDERS: Founder[] = [
       {
         "id": "yanme-buy-accounts-vs-own-farm-vs-done-for-you",
         "title": "Rented accounts, your own phone farm or a done-for-you service — what each costs",
-        "url": "https://x.com/wbyanme/status/2105945029592449109",
+        "url": "https://x.com/wbyanme/status/2095063919824187818",
         "type": "x",
         "evidence": "verified",
         "checkedAt": "2026-11-24",
-        "publishedAt": "2026-10-02",
+        "publishedAt": "2026-09-02",
         "topics": [
           "phone farm cost",
           "rented accounts",

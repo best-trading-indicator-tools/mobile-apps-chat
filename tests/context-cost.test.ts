@@ -81,7 +81,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // 85,300 (November 24, 2026): the November 23 Jacob Pegs note on the first 10 SaaS customers
   // (1c5d173) now fills this question's shared-knowledge budget (7,719 of 8,000 characters), which
   // put main at 84,916; yanme's and the Mini-Drama Director's directory lines add about 170 each. No section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 85300);
+  // 85,500 (November 24, 2026): the follow-up rule against suggesting evasion questions adds
+  // 125 characters to the mode (main was at 85,267 after the Mini-Drama Director). No section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 85500);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });

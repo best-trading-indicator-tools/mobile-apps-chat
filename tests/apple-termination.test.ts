@@ -68,4 +68,11 @@ test('saved termination replies get relevant follow-ups even when no model foote
     { role: 'assistant', content: 'Use X’s account appeal process.' },
   ], ['X growth']);
   assert.ok(social.every(q => !/Apple|unpaid proceeds|reinstatement/.test(q)));
+  // A used iPhone that cannot create an Apple Account is phone setup, not a developer termination,
+  // even when the answer mentions a banned TikTok account (yanme live check, November 24, 2026).
+  const phone = followupSuggestions([
+    { role: 'user', content: 'My second-hand iPhone says Could Not Create Apple ID. Is it useless?' },
+    { role: 'assistant', content: 'No. iOS limits new Apple accounts per device; sign in with an Apple account you already own. A phone that carried a banned account may stay flagged after a reset.' },
+  ], ['iPhone farm']);
+  assert.ok(phone.every(q => !/pending termination|unpaid proceeds|reinstatement/.test(q)), phone.join(' | '));
 });

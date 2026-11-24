@@ -22,7 +22,7 @@
         "countries",
         "US users"
       ],
-      "summary": "November 23, 2026, replying to someone who toggles a US mobile proxy between TikTok and Instagram: “instagram sort of famously half-ignores your IP's location / geolocation for content targeting”, and “your best bet is to make your content appealing to the audience you're trying to reach”. October 25, 2026, under a post about paying for the wrong audience: he once rode a huge viral wave with an AI photo app during the “AI highschool yearbook” trend and “all of my new users were from the philippines … the entire trend was overwhelmingly carried by the philippines, not just for me, but for all apps”. His attached Google Trends view (worldwide, past five years) ranks the Philippines first by a wide margin, ahead of Singapore and Qatar. Limits: Two replies; the November 23 text was cut off before his list of “tricks”, which were not seen. The trend anecdote has no revenue or install split, and the platform’s targeting logic is his reading. His own operations use proxies, which Sauce does not coach. Complementary: Karol Zdebel checks viewer country in native post analytics; Lucas Carry’s point (October 25, 2026) that paying for the wrong audience is a common organic mistake.",
+      "summary": "November 23, 2026, replying to someone who toggles a US mobile proxy between TikTok and Instagram: “instagram sort of famously half-ignores your IP's location / geolocation for content targeting”, and “your best bet is to make your content appealing to the audience you're trying to reach”. October 25, 2026, under a post about paying for the wrong audience: he once rode a huge viral wave with an AI photo app during the “AI highschool yearbook” trend and “all of my new users were from the philippines … the entire trend was overwhelmingly carried by the philippines, not just for me, but for all apps”. His attached Google Trends view (worldwide, past five years) ranks the Philippines first by a wide margin, ahead of Singapore and Qatar. Limits: Two replies; the November 23 text was cut off before his list of “tricks”, which were not seen. The trend anecdote has no revenue or install split, and the platform’s targeting logic is his reading. His own operations use proxies, which Sauce does not coach. Complementary: Karol Zdebel checks viewer country in native post analytics; Lucas Carry’s point (October 25, 2026) that paying for the wrong audience is a common organic mistake. His November 23 reply names Instagram only; do not extend it to TikTok, where the viewer-country split in native analytics is the check. The Philippines anecdote is a separate reply (https://x.com/wbyanme/status/2114271692658982945, October 25, 2026): cite it with its own link, not as the same source.",
       "publishedAt": "2026-11-23",
       "checkedAt": "2026-11-24"
     },
@@ -266,7 +266,7 @@
     {
       "id": "yanme-buy-accounts-vs-own-farm-vs-done-for-you",
       "title": "Rented accounts, your own phone farm or a done-for-you service — what each costs",
-      "url": "https://x.com/wbyanme/status/2105945029592449109",
+      "url": "https://x.com/wbyanme/status/2095063919824187818",
       "type": "x",
       "evidence": "verified",
       "topics": [
@@ -282,7 +282,7 @@
         "setup time"
       ],
       "summary": "October 2, 2026: buying social media accounts so that others post on your behalf costs “~$100 / account / month”, the price of his own automation subscription, with which one phone runs 5 accounts, so even one phone is “5x cheaper”. September 2, 2026, agreeing with a user that software still needs phones, proxies and hours of setup: “actually scaling a decently big farm takes work and the setup can be painful. solutions like tokportal that are managed-for-you obviously have a place in the market (i'm a former customer). everybody picks their trade-off”. November 23, 2026 (pinned), he launched his own done-for-you service, Toktopus: accounts created and warmed up free, posting on them “for less than $1 per post” at $60 per account per month with a minimum of 5 accounts and unlimited posts per day; an account buy-out is optional. Its site adds real iPhones (13 and later), a 3 to 14 day warm-up and free replacement of banned accounts. Limits: Prices are a seller’s launch prices from November 2026, for services he runs, so both the comparison and the “less than $1 per post” framing are marketing; no reach, ban or conversion data comes with them. His October cost argument favoured software over rented accounts; his November launch sells the rented route, so read the two as his products, not a neutral verdict. Context-dependent: Karol Zdebel’s Pamba is $100 per account per month (November 10, 2026) and he argues in-house farms are hard to run; David Attias estimates about $4,100–4,500 for 20 self-built iPhones the first month and concluded a self-hosted farm is cheaper per account over time. The “Talktopus, $60” in David’s November 23, 2026 call notes is this Toktopus price.",
-      "publishedAt": "2026-10-02",
+      "publishedAt": "2026-09-02",
       "checkedAt": "2026-11-24"
     },
     {

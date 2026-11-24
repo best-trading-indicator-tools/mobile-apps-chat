@@ -9,6 +9,9 @@ function questionKey(text: string) {
   return text.toLowerCase().replace(/[’‘]/g, "'").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 }
 
+// Sauce never coaches restriction evasion, so a suggested next question must not invite it either.
+const EVASION = /\b(?:vpns?|proxy|proxies)\b.{0,60}\b(?:force|fake|spoof|target\w*|look like|appear|pretend|bypass|get around|avoid|hide)\b|\b(?:use|set up|get|buy|which|best)\b.{0,25}\b(?:vpns?|proxy|proxies)\b|\b(?:remove|strip|hide|get rid of)\b.{0,25}\bai(?:.generated)? (?:label|tag|watermark)|\b(?:buy|purchase|bulk.create)\b.{0,20}\b(?:accounts?|apple ids?)\b|\b(?:get around|evade|bypass)\b.{0,25}\b(?:ban|shadowban|detection)\b/i;
+
 export function splitReply(raw: string): { text: string; followups: string[] } {
   const opening = /<followups\s*>/i.exec(raw);
   if (!opening) {
@@ -21,14 +24,14 @@ export function splitReply(raw: string): { text: string; followups: string[] } {
   const followups = inner.split(/\|\||[\r\n]+/).map(q => q.trim().replace(/^(?:[-*•]|\d+[.)])\s+/, "").replace(/^["“]|["”]$/g, ""))
     .filter(q => {
       const key = questionKey(q);
-      if (q.length < 5 || q.length > 159 || /[<>]/.test(q) || seen.has(key)) return false;
+      if (q.length < 5 || q.length > 159 || /[<>]/.test(q) || seen.has(key) || EVASION.test(q)) return false;
       seen.add(key); return true;
     }).slice(0, 3);
   return { text: raw.slice(0, opening.index).trimEnd(), followups };
 }
 
 const TOPICS = [
-  { context: /apple|app review|app.?store|developer|storekit|paid apps agreement/i, match: /(?:account|membership|developer).*(?:terminat|suspend|ban)|(?:terminat|suspend|ban).*(?:account|membership|developer)|reinstat|withheld (?:proceeds|payments|funds)|pending termination/i, questions: [
+  { context: /apple|app review|app.?store|developer|storekit|paid apps agreement/i, match: /(?:account|membership|developer).*(?:terminat|suspend)|(?:terminat|suspend).*(?:account|membership|developer)|(?:developer|membership).*\bban|\bban\w*.*(?:developer|membership)|reinstat|withheld (?:proceeds|payments|funds)|pending termination/i, questions: [
     "How do I tell whether this is pending termination or a final decision?", "What evidence should I include in a reinstatement request?", "How do I ask Apple about my unpaid proceeds?",
     "Can you help me interpret the cited clauses in my notice?", "How should I document the fixes and prevent recurrence?", "Which official channel applies to my account’s current status?",
   ] },
@@ -136,5 +139,6 @@ export function mentorFollowups(messages: FollowupMessage[], people: FollowupMen
 
 export const FOLLOWUP_INSTRUCTIONS = `UI response format: After EVERY answer, including the second and all later turns, append exactly one hidden suggestion block: <followups>question one||question two||question three</followups>.
 Write three short, specific questions the user could ask next about the latest answer, in the user's language and from their perspective. Do not repeat questions already asked or reset to generic starter questions. Keep each under 160 characters. This block is UI metadata outside the visible answer and its word limit; include it even after a concise follow-up. For media reviews, keep suggestions about feedback unless the user requests creative production.
+Never suggest evading platform rules (VPNs or proxies, hidden location, AI-label removal, bought accounts, ban workarounds).
 Match the verdict: after a keep-as-is answer, explore why it works or what evidence would change the judgment. Do not presume a flaw, prescribe a test or manufacture an improvement through a follow-up question.
 When onboarding is relevant and has not been shown, one question may invite a review of ordered onboarding screenshots or a video of the sequence. Match the selected persona's expertise: value before the paywall, permission/consent risks, activation friction, or whether the first experience delivers the ad/launch/landing-page promise. If the flow is already attached, suggest specific keep/change questions about that evidence instead of asking for another upload. Do not force an onboarding question into unrelated conversations.`;

@@ -126,3 +126,8 @@ test('expanded teams get a unique question for every participant even with ident
   assert.equal(new Set(suggestions.map(s => s.question)).size, 8);
   assert.deepEqual(suggestions.map(s => s.label), people.map(p => p.name));
 });
+
+test('suggested next questions never invite restriction evasion', () => {
+  const { followups } = splitReply('Make content for the audience you want.<followups>Should I use a VPN or proxy to force US targeting on TikTok?||How do I read the viewer-country split in TikTok analytics?||Can TikTok detect a VPN?||How do I remove the AI-generated label?||Where can I buy TikTok accounts?</followups>');
+  assert.deepEqual(followups, ['How do I read the viewer-country split in TikTok analytics?', 'Can TikTok detect a VPN?']);
+});
