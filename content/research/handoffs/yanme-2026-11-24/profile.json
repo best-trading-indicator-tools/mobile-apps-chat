@@ -1,0 +1,85 @@
+{
+  "handle": "wbyanme",
+  "url": "https://x.com/wbyanme",
+  "userId": "1706213808530915328",
+  "collectedAt": "2026-11-24",
+  "collectedWith": "David's signed-in Chrome (Claude in Chrome), profile page read on 24 November 2026",
+  "displayName": "yanme | $1 per tiktok post 🐙",
+  "publicRealName": null,
+  "publicRealNameNote": "No real name on the profile or in the posts collected. See grok.md for what Grok found.",
+  "bio": "We create your TikTok/IG accounts, warm up, and post for less than $1 / post: https://toktopus.com\n\nfrom the maker of https://ghostfarm.io",
+  "location": "spirit realm (joke field, not a real location)",
+  "linkInBio": "https://toktopus.com (shown as t.co/YTEAvfYH2e)",
+  "joined": "September 2023",
+  "followers": 1437,
+  "following": 241,
+  "followsDavid": true,
+  "pinnedPost": {
+    "url": "https://x.com/wbyanme/status/2124741888448336156",
+    "date": "2026-11-23T05:48:36Z",
+    "text": "Announcing https://TOKTOPUS.COM\n\nWe create your TikTok/IG accounts (free), warm up (free), and post on your accounts, for less than $1 per post\n\nThe price is $60 / account, with a minimum of 5 accounts. Unlimited posts / day\n\nThere's limited stock, so secure your launch price"
+  },
+  "avatar": {
+    "file": "avatar.jpg",
+    "source": "https://pbs.twimg.com/profile_images/1874021409950986240/hk5heG7q_400x400.jpg",
+    "warning": "Not a photo of him: it is a cartoon character still (anime-style, resembles a character from Avatar: The Legend of Korra). Likely copyrighted artwork; do not present it as his likeness. A generic or initials avatar may be safer for the persona."
+  },
+  "banner": "https://pbs.twimg.com/profile_banners/1706213808530915328/1735636593/1080x360",
+  "productsAndServices": [
+    {
+      "name": "Toktopus",
+      "url": "https://toktopus.com",
+      "what": "Done-for-you service: creates TikTok and Instagram accounts on real physical iPhones, warms them up 3 to 14 days in the client's niche (warm-up not billed), then posts the client's scheduled videos and slideshows. $60 per account per month, batches of 5 accounts, unlimited posts per day. Has a blog, docs, an API, content rules and a Discord (https://discord.gg/aqwZFtUJET).",
+      "launched": "2026-11-23 (pinned announcement)",
+      "evidence": "toktopus.com home page and blog, read 24 November 2026; pinned post",
+      "note": "This is the 'Talktopus' ($60 per account) quoted in David's 23 November farm call (content/research/david-attias-farm-call-2026-11-23.json): same service, spelled wrong by Granola."
+    },
+    {
+      "name": "Ghost Farm",
+      "url": "https://ghostfarm.io",
+      "what": "Software to automate TikTok, Instagram and YouTube Shorts on the user's own physical iPhones (no ADB/WDA/simulator, per its site), with routines, schedules, a console, an MCP server and, since V2.0 (22 November 2026), agentic routines. Started as his internal tool around September 2025; public beta about mid-September 2026. Launch prices on ghostfarm.io (24 November 2026): $99/month or $599/year, unlimited devices (list prices $199 and $1,199). In a 2 October 2026 post he compares it with buying accounts at about $100 per account per month.",
+      "evidence": "ghostfarm.io home and blog read 24 November 2026; posts listed in posts.json",
+      "caution": "David said on 23 November 2026 'ghostfarm knowledge I don't care' when adding his farm-call notes, so product details of Ghost Farm were left out of that import. Ask David before teaching Ghost Farm product features in the persona; his farming results and opinions are separate from the product pitch."
+    },
+    {
+      "name": "His own consumer app(s)",
+      "what": "Not named in any post collected. Clues: a 'Body Scan' subscription (weekly/yearly) appears in his RevenueCat transactions screenshot (images/2108781688147075077_0.jpg, 10 October 2026); he grew it with AI UGC slideshows from a 5-iPhone farm; $10k MRR in December 2025, $34k MRR in October 2026. Earlier: an AI photo app that rode the 'AI high school yearbook' trend (reply of 26 October 2026, id 2114271692658982945); his first app is about 10 years old (14 October 2026).",
+      "evidence": "posts.json; images"
+    },
+    {
+      "name": "PERMASLOP.TV",
+      "url": "https://permaslop.tv",
+      "what": "A 24/7 AI-video TV channel continued by viewer prompts, announced 28 August 2026, built on fal. Side project; site returned only a Firebase placeholder to a plain fetch on 24 November 2026.",
+      "evidence": "https://x.com/wbyanme/status/2093408907482005843"
+    },
+    {
+      "name": "tiktok on-device model demo",
+      "url": "https://ayoships.com/tools/tiktok-face (as quoted)",
+      "what": "In a quote post of 5 November 2026 he relays someone else's port of TikTok's on-device models; not clearly his own tool.",
+      "evidence": "https://x.com/wbyanme/status/2118402662333059525"
+    }
+  ],
+  "sellsCoursesOrSetups": "No course found. He sells software (Ghost Farm) and a done-for-you posting service (Toktopus); he offers setup calls on Discord to Ghost Farm users (post 2095488184604106759, 3 September 2026).",
+  "background": [
+    {
+      "claim": "Spent a year at Goldman Sachs in M&A",
+      "source": "https://x.com/wbyanme/status/1922595634504151234",
+      "date": "2025-05-14"
+    },
+    {
+      "claim": "Quit his job in late November 2025 after hitting $10k MRR",
+      "source": "https://x.com/wbyanme/status/1999794051563016380",
+      "date": "2025-12-13"
+    },
+    {
+      "claim": "First app built about 10 years ago, pre-LLM, in Objective-C",
+      "source": "https://x.com/wbyanme/status/2110345762332946574",
+      "date": "2026-10-14"
+    },
+    {
+      "claim": "Earliest post reached on the Posts tab",
+      "source": "posts.json",
+      "date": "2023-10-03"
+    }
+  ]
+}
