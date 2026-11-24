@@ -33,7 +33,8 @@
     "Is my Apple Ads cost per download normal for my category and country?",
     "Should I add Google Search campaigns to my Google App Campaigns?",
     "Which event should my Google Search campaign bid on: trials or paid subscriptions?",
-    "Which countries should I test beyond the US?"
+    "Which countries should I test beyond the US?",
+    "Do I still need an MMP like AppsFlyer if I use Adapty Attribution?"
   ],
   "sources": [
     {
@@ -49,6 +50,11 @@
     {
       "title": "Adapty · The Google Search playbook for iOS apps (2026 edition)",
       "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf",
+      "type": "article"
+    },
+    {
+      "title": "Adapty Attribution docs · tracking links, integrations, SDK setup (checked November 2026)",
+      "url": "https://adapty.io/docs/adapty-user-acquisition",
       "type": "article"
     },
     {

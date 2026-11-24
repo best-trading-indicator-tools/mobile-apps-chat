@@ -47690,7 +47690,8 @@ export const FOUNDERS: Founder[] = [
       "Is my Apple Ads cost per download normal for my category and country?",
       "Should I add Google Search campaigns to my Google App Campaigns?",
       "Which event should my Google Search campaign bid on: trials or paid subscriptions?",
-      "Which countries should I test beyond the US?"
+      "Which countries should I test beyond the US?",
+      "Do I still need an MMP like AppsFlyer if I use Adapty Attribution?"
     ],
     "sources": [
       {
@@ -47706,6 +47707,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Adapty · The Google Search playbook for iOS apps (2026 edition)",
         "url": "https://adapty.io/google-playbook/google-search-playbook-ios-apps.pdf",
+        "type": "article"
+      },
+      {
+        "title": "Adapty Attribution docs · tracking links, integrations, SDK setup (checked November 2026)",
+        "url": "https://adapty.io/docs/adapty-user-acquisition",
         "type": "article"
       },
       {
@@ -48191,6 +48197,52 @@ export const FOUNDERS: Founder[] = [
           "paywall",
           "ugc",
           "ai"
+        ]
+      },
+      {
+        "id": "adapty-attribution-mmp-setup-2026-11",
+        "title": "Adapty Attribution instead of a separate MMP (November 2026): Meta, TikTok and Google Ads spend, tracking links and One Link, Apple Search Ads, web funnels, keeping AppsFlyer or Adjust, SDK flag setup",
+        "url": "https://adapty.io/docs/adapty-user-acquisition",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "topics": [
+          "Adapty Attribution",
+          "attribution",
+          "MMP",
+          "mobile measurement partner",
+          "do I need an MMP",
+          "replace MMP",
+          "AppsFlyer",
+          "Adjust",
+          "Branch",
+          "Tenjin",
+          "tracking links",
+          "One Link",
+          "deep link",
+          "Meta Ads",
+          "TikTok Ads",
+          "Google Ads",
+          "Apple Search Ads",
+          "Apple Ads attribution",
+          "web-to-app",
+          "web funnel",
+          "FunnelFox",
+          "Stripe",
+          "Paddle",
+          "web pixel",
+          "subscription ROAS",
+          "cohort revenue",
+          "SDK setup",
+          "adaptyAttributionEnabled",
+          "SKAdNetwork",
+          "probabilistic attribution",
+          "attribution pricing",
+          "acquisition",
+          "product",
+          "ads",
+          "revenue",
+          "launch"
         ]
       },
       {

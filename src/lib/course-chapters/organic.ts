@@ -729,6 +729,7 @@ export const chapters: Chapter[] = [
         p: [
           'Two families of tools answer two questions. Attribution tools such as Adapty, AppsFlyer and Adjust answer where a subscriber came from, linking a click or a link to an install and then to revenue. Analytics tools such as Mixpanel and PostHog answer what people do in the app. Analytics does not replace attribution, it receives it: web UTMs are picked up on their own, and the app’s source comes from Adapty or an MMP, a mobile measurement partner such as AppsFlyer or Adjust [david-tools].',
           'David’s comparison, read in November 2026: Adapty is free under $5,000 of tracked revenue a month, then billed per attributed install; AppsFlyer gives 12,000 free conversions in the first year, then $0.07 each; Adjust gives 1,500 attributions a month free for 12 months, then quotes a price. His verdict: for organic growth and subscriptions, Adapty is enough; with heavy ads on several networks, AppsFlyer or Adjust [david-tools]. David works at Adapty, and prices change often, so check each pricing page.',
+          'Several networks is not on its own a reason for an MMP. Adapty’s own documentation says its attribution connects directly to Meta Ads, TikTok for Business and Google Ads and pulls in their spend, credits Apple Search Ads with no tracking link at all, and takes any other network through a custom tracking link, including One Link, a single link for both stores. Web funnels built with FunnelFox, Stripe, Paddle or its web pixel land in the same dashboard, tied to the subscription revenue Adapty already records. So if your ads stay on those networks, it can do the MMP’s job; an MMP earns its place with networks or reporting it does not cover. If you keep an MMP, its attribution can flow into Adapty, but Adapty keeps one attribution source per user, so ask how the two coexist before you compare them. This is the vendor’s own description, and its matching is probabilistic [adapty-mmp].',
           'Add them in order. From day one, at no cost: a link per account and the onboarding question. Once you run several accounts: a keyword per account and Adapty’s attribution, which ties each link to revenue. Once you buy ads: a web-to-app funnel, where every visitor’s source is known, and an MMP only when you spend on several ad networks [david-accounts]. The paywall step’s web-to-app chapter covers that funnel.',
         ],
       },
@@ -746,6 +747,7 @@ export const chapters: Chapter[] = [
       'david-signals': doc('david-attias', 'deck-2026-11-22-attribution-signals'),
       'david-accounts': doc('david-attias', 'deck-2026-11-22-attribution-accounts'),
       'david-tools': doc('david-attias', 'deck-2026-11-22-attribution-tools'),
+      'adapty-mmp': doc('adapty-meta-ads', 'adapty-attribution-mmp-setup-2026-11'),
       'petit-asa': doc('thomas-petit', 'thomas-asa-before-spend'),
       que: doc('michael-que', '5894b49131e8d710'),
       jake: doc('jake-mor', 'de4c56ebb15f9ba2'),

@@ -9724,8 +9724,8 @@
     },
     {
       "slug": "adapty-meta-ads",
-      "reviewedAt": "2026-11-23",
-      "reviewBasis": "All 29 PDF pages extracted and read as text. Nineteen methodology/data pages visually inspected, including all tables used here; original report checked on November 6. No raw-account audit, causal validation or generated-answer evaluation. Renamed Adapty Ads on November 23, 2026 (slug unchanged) and extended with Adapty’s Google Search playbook for iOS apps (2026 edition): all 33 PDF pages read; a vendor how-to with illustrative figures and no benchmarks. Extended the same day with Adapty’s Apple Ads for subscription apps 2026 report (2025 data): the eight texts already reviewed for shared knowledge on November 21, 2026 (all 40 PDF pages read); a vendor report, observational and unaudited.",
+      "reviewedAt": "2026-11-24",
+      "reviewBasis": "All 29 PDF pages extracted and read as text. Nineteen methodology/data pages visually inspected, including all tables used here; original report checked on November 6. No raw-account audit, causal validation or generated-answer evaluation. Renamed Adapty Ads on November 23, 2026 (slug unchanged) and extended with Adapty’s Google Search playbook for iOS apps (2026 edition): all 33 PDF pages read; a vendor how-to with illustrative figures and no benchmarks. Extended the same day with Adapty’s Apple Ads for subscription apps 2026 report (2025 data): the eight texts already reviewed for shared knowledge on November 21, 2026 (all 40 PDF pages read); a vendor report, observational and unaudited. Extended November 24, 2026 with Adapty’s own description of Adapty Attribution as an MMP replacement, supplied by David and checked claim by claim against adapty.io/attribution and eleven Adapty docs pages; vendor material, undated pages.",
       "gaps": [
         "Dated observational report from Adapty-connected subscription apps, not all advertisers. Underlying account data and causal effects were not independently audited. Exact publication date, subgroup app counts and full cross-tabs are not supplied. No generated-answer evaluation was run.",
         "The report does not reconcile page 17/page 20 iOS CPM or several cost-per-payer/per-$1,000 pairs; retain the source values with their separate labels.",
@@ -9804,6 +9804,14 @@
           "question": "Should I send Meta every trial start, or only trials that don't cancel right away?",
           "guidance": "Adapty’s attribution pitch is to send ad networks qualified trials, those still not cancelled 24 hours after starting, with a predicted LTV as the conversion value instead of the first payment, so networks train on the trials that stick. Check first that you have enough daily events for the narrower signal, and confirm predicted value against matured cohorts.",
           "answerBoundary": "This is vendor sales material with demo data; the 24-hour cutoff is a default, not a tested optimum for every app, and predicted LTV is a forecast, not realized revenue."
+        },
+        {
+          "sourceId": "adapty-attribution-mmp-setup-2026-11",
+          "sourceUrl": "https://adapty.io/docs/adapty-user-acquisition",
+          "sourceTitle": "Adapty Attribution instead of a separate MMP (November 2026): Meta, TikTok and Google Ads spend, tracking links and One Link, Apple Search Ads, web funnels, keeping AppsFlyer or Adjust, SDK flag setup",
+          "question": "We already use Adapty for subscriptions and run Meta and TikTok ads. Do we still need an MMP like AppsFlyer or Adjust?",
+          "guidance": "Adapty Attribution can stand in for a separate MMP when your ads run on Meta, TikTok and Google Ads (connected directly, spend pulled automatically) plus Apple Search Ads (no link needed), with tracking links for any other network and web funnels in the same dashboard, because it ties each ad to the subscription revenue Adapty already records. Turn it on with the adaptyAttributionEnabled SDK flag (SDK 4.1+). If you keep an MMP, its attribution can flow into Adapty, but confirm with Adapty how the two sources coexist before comparing them.",
+          "answerBoundary": "This is Adapty’s own product description, checked against its docs: Adapty accepts one attribution source per profile and tells AppsFlyer users to turn off other attribution integrations, refunds are confirmed only for Stripe and Paddle web purchases, matching is probabilistic, and attribution is not incrementality."
         },
         {
           "sourceId": "adapty-google-playbook-search-vs-app-campaigns",
