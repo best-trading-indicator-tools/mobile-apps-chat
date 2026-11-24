@@ -601,6 +601,19 @@
     "avatar": "/avatars/reddit-app-marketer.svg"
   },
   {
+    "slug": "mini-drama-director",
+    "name": "Mini-Drama Director",
+    "kind": "expert",
+    "specialty": "mini-drama",
+    "profile": {
+      "label": "Read Avery's 500 viral Shorts analysis",
+      "url": "https://x.com/AveryRunsAI/status/2120192621070930308"
+    },
+    "headline": "AI mini-dramas, anime and story shorts that promote your app without looking like ads.",
+    "accent": "#f43f5e",
+    "avatar": "/avatars/mini-drama-director.svg"
+  },
+  {
     "slug": "sean-cannell",
     "name": "Sean Cannell",
     "kind": "expert",

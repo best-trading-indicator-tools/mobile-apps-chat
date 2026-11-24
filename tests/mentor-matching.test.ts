@@ -239,6 +239,18 @@ test('Reddit questions route to the Reddit App Marketer', () => {
   assert.notEqual(detectProblemTopics('How do I get my first 100 users?')[0]?.id, 'reddit');
 });
 
+test('AI mini-drama, anime and story-video questions route to the Mini-Drama Director', () => {
+  for (const problem of ['How do I make AI mini-dramas to promote my app?', 'I want to start a stickman video channel for my app. Where do I begin?', 'My AI anime character changes face between clips. How do I keep it consistent?', 'Can a micro-drama series made with Seedance bring installs to my app?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'mini-drama', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'mini-drama-director', problem);
+    }
+  }
+  assert.notEqual(detectProblemTopics('How do I write better hooks for my UGC creators?')[0]?.id, 'mini-drama');
+});
+
 test('content system, scripting, AI script and creative director questions route to Sam Gaudet', () => {
   for (const problem of ['For my personal brand, how do I pick the topic, angle and format of each video?', 'I want to build a personal brand but my AI-written scripts sound like a robot.', 'When should I hire a creative director or content manager for my personal brand?']) {
     const topic = detectProblemTopics(problem)[0];

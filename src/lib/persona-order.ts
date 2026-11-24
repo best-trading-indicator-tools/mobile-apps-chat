@@ -60,6 +60,7 @@ export const RECOGNITION_ORDER = [
   "david-im",
   "rob-hallam",
   "reddit-app-marketer",
+  "mini-drama-director",
   // Specialty placement in founders.ts keeps subscription experts at the end.
   "adapty-subscriptions",
   "jesse-venticinque",

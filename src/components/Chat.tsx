@@ -837,6 +837,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
                     ? "Ask Rob about growing on X…"
                     : founder.specialty === "reddit"
                     ? "Ask about getting app users from Reddit…"
+                    : founder.specialty === "mini-drama"
+                    ? "Ask about AI mini-dramas and story videos for your app…"
                     : `Ask ${founder.name.split(" ")[0]} about your product…`
                 }
               />
@@ -892,7 +894,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
                     <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Connect your AI</button> ·{" "}
                   </>
                 )}
-                {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : founder.specialty === "reddit" ? "Independent AI · not Matt Neves · not affiliated with Reddit" : reportPublisher(founder) ? `Independent AI analyst · not affiliated with ${reportPublisher(founder)}` : `AI persona, not the real ${founder.name.split(" ")[0]}`}
+                {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : founder.specialty === "reddit" ? "Independent AI · not Matt Neves · not affiliated with Reddit" : founder.specialty === "mini-drama" ? "Independent AI · not the creators it cites · not affiliated with any AI video tool" : reportPublisher(founder) ? `Independent AI analyst · not affiliated with ${reportPublisher(founder)}` : `AI persona, not the real ${founder.name.split(" ")[0]}`}
               </p>
               {!callOpen && <SupportLink surface="chat" />}
             </div>
@@ -1147,7 +1149,7 @@ function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void 
       )}
       <SourceLibrary key={founder.slug} founder={founder} />
       <p className="text-[11px] leading-relaxed text-dim">
-        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : isAdaptyExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : founder.specialty === "mobile-ua" ? "Independent AI analyst based on AppsFlyer’s published research. Not an official AppsFlyer service or endorsement of any ad network." : founder.specialty === "reddit" ? "Independent AI expert built on Matt Neves’s public Reddit guide and reel. Not Matt Neves, and not affiliated with or endorsed by Reddit." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
+        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : isAdaptyExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : founder.specialty === "mobile-ua" ? "Independent AI analyst based on AppsFlyer’s published research. Not an official AppsFlyer service or endorsement of any ad network." : founder.specialty === "reddit" ? "Independent AI expert built on Matt Neves’s public Reddit guide and reel. Not Matt Neves, and not affiliated with or endorsed by Reddit." : founder.specialty === "mini-drama" ? "Independent AI expert built on public X posts by AI story-video creators. Not any of those creators, and not affiliated with or endorsed by the tools they name." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
       </p>
     </div>
   );

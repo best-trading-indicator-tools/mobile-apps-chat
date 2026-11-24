@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-24",
-  "count": 321,
+  "count": 323,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -15016,6 +15016,97 @@
           "kind": "checklist",
           "metrics": [],
           "decision": "What should my paywall say and show, and what should I test first?"
+        }
+      ]
+    },
+    {
+      "id": "avery-500-animated-shorts-five-beat-script-2026-11-10",
+      "title": "Avery: 500 viral animated Shorts (7.53B views) share one 5-beat, 24-second script",
+      "author": "Avery (@AveryRunsAI), creator who breaks down viral AI videos; co-author of the open-source Stickman Video Director skill",
+      "url": "https://x.com/AveryRunsAI/status/2120192621070930308",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-10",
+      "checkedAt": "2026-11-24",
+      "coverage": "Full X article text, its data table, the copy-paste Claude prompt and all four images read via the public FxTwitter mirror on Nov 24, 2026; two charts saved.",
+      "topics": [
+        "animated shorts",
+        "faceless shorts",
+        "story shorts",
+        "short script",
+        "5-beat script",
+        "cold open",
+        "loop ending",
+        "video length",
+        "titles",
+        "series",
+        "youtube shorts",
+        "ai story videos",
+        "mini-drama"
+      ],
+      "activationTopics": [
+        "animated",
+        "stickman",
+        "faceless",
+        "cartoon",
+        "mini-drama",
+        "microdrama",
+        "anime"
+      ],
+      "activationPhrases": [
+        "animated short",
+        "animated shorts",
+        "faceless shorts",
+        "faceless short",
+        "story short",
+        "story shorts",
+        "viral shorts script",
+        "stickman video",
+        "ai cartoon",
+        "ai story video",
+        "ai mini-drama",
+        "when titles"
+      ],
+      "summary": "Avery (@AveryRunsAI), X article of Nov 10, 2026: he collected 1,207 animated and story YouTube Shorts from 163 channels, removed non-stories, and kept the top 500 by views (120 channels, 7.53B views, median 7.7M). Reported: median length 24 s; 58% are 30 s or under and take 60% of views; the top Short is 12 s with 274M views; median title 6 words plus 2 hashtags, and the 16 'When...' titles have a median about 5x the set's; 77 hits came from channels under 100K subscribers; a channel's top 2 Shorts carry a median 56% of its hit views. The 5 beats: cold open mid-conflict (0-2 s), one setting and one rule that works on mute (2-6 s), the same action escalating three times (6-18 s), the snap that breaks the pattern (18-22 s), an ending that loops to second 0 (22-24 s); 40-70 spoken words, one line per beat. Plan: one character and setting, 10 scripts per batch, post daily for 30 days, then make Part 2 of the top two.",
+      "application": "Sauce synthesis for apps: for a story or character account that promotes an app, script each Short in the five beats, show the app inside the escalation or the snap rather than as an ad break, title it in six words, and judge the 30-day batch by tracked installs, not views. A proposal, not Avery's measured result.",
+      "limits": "Source context: winning YouTube Shorts only, chosen by views; no comparison with Shorts that flopped, so the beats are a pattern among winners, not a tested cause. Self-collected sample; the $30K+ earnings figure is his RPM estimate, not payouts. No TikTok or Reels data and nothing on app installs. Avery co-builds a free video skill he promotes elsewhere.",
+      "visuals": [
+        {
+          "id": "avery-500-shorts-views-by-length",
+          "title": "Share of 7.5B views by Short length (top 500 animated Shorts)",
+          "url": "https://gimmethesauce.com/research/avery-500-animated-shorts/views-by-length.webp",
+          "sourceUrl": "https://x.com/AveryRunsAI/status/2120192621070930308",
+          "basis": "self-reported",
+          "topics": [
+            "video length",
+            "animated shorts",
+            "youtube shorts"
+          ],
+          "caption": "Avery's sample of 500 winning animated YouTube Shorts: 33% of views at 0-15 s, 27% at 16-30 s, 4% beyond 90 s; median 24 s. Winners only, his own count.",
+          "credit": "Avery (@AveryRunsAI), Nov 10, 2026",
+          "publisher": "Avery (@AveryRunsAI)",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "Keep story Shorts at 15 to 30 seconds."
+        },
+        {
+          "id": "avery-500-shorts-five-beat-script",
+          "title": "The 5-beat script behind viral animated Shorts (24 seconds)",
+          "url": "https://gimmethesauce.com/research/avery-500-animated-shorts/five-beat-script.webp",
+          "sourceUrl": "https://x.com/AveryRunsAI/status/2120192621070930308",
+          "basis": "conceptual",
+          "topics": [
+            "short script",
+            "cold open",
+            "loop ending",
+            "story shorts"
+          ],
+          "caption": "Avery's timeline: cold open 0-2 s, one setting and rule 2-6 s, escalate x3 6-18 s, the snap 18-22 s, loop back to second 0 at 22-24 s. A pattern he drew from winners, not a test.",
+          "credit": "Avery (@AveryRunsAI), Nov 10, 2026",
+          "publisher": "Avery (@AveryRunsAI)",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Script story Shorts in five beats with a loop ending."
         }
       ]
     },

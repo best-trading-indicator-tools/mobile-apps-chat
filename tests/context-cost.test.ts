@@ -59,7 +59,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // (main was at 41,556). No section budget was raised.
   // 42,000 (November 24, 2026): yanme's directory line adds about 170 characters
   // (main was at 41,767). No section budget was raised.
-  assert.ok(a.persona.length < 42000);
+  // 42,200 (November 24, 2026): the Mini-Drama Director directory line adds about 170 characters
+  // on top of yanme's. No section budget was raised.
+  assert.ok(a.persona.length < 42200);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the
@@ -78,7 +80,7 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // line now mentions Apple Ads and Google Search (42 characters); main was at 80,582. No section budget was raised.
   // 85,300 (November 24, 2026): the November 23 Jacob Pegs note on the first 10 SaaS customers
   // (1c5d173) now fills this question's shared-knowledge budget (7,719 of 8,000 characters), which
-  // put main at 84,916; yanme's directory line adds about 170. No section budget was raised.
+  // put main at 84,916; yanme's and the Mini-Drama Director's directory lines add about 170 each. No section budget was raised.
   assert.ok(a.persona.length + a.context.length + a.mode.length < 85300);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));

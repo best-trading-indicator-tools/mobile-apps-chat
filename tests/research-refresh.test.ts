@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import { readFileSync } from 'node:fs';
 import { discoverWatchedBlog, pendingBlogUrls } from '../scripts/research/blog-watches.mjs';
-import { grokQuestion, parseGrokWeek, pendingGrokUrls } from '../scripts/research/grok-news.mjs';
+import { grokQuestion, grokTopicQuestion, parseGrokTopic, parseGrokWeek, pendingGrokUrls } from '../scripts/research/grok-news.mjs';
 import assert from 'node:assert/strict';
 import { BlobError } from '@vercel/blob';
 import { CAP, MAX_CHARGES, monthlyCap, BudgetExhausted, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
@@ -420,6 +420,21 @@ test('Grok weekly coverage distinguishes answered, unanswered and invalid handof
   assert.throws(() => parseGrokWeek({ week: '2026-11-02', answers: [] }, week, now));
   const question = grokQuestion({ name: 'Mau Baron', handle: 'maubaron' }, ['Prayer Lock'], answered.askedAt, new Date('2026-11-23T07:17:00Z'));
   assert.match(question, /Mau Baron \(@maubaron\).*Prayer Lock.*2026-11-08 through 2026-11-23/);
+});
+
+test('a topic persona gets a weekly Grok scan of its topic instead of one founder\'s news', () => {
+  const meta = JSON.parse(readFileSync('content/founders/mini-drama-director/meta.json', 'utf8'));
+  const topic = parseGrokTopic(meta.grokTopic)!;
+  assert.ok(topic.watch.includes('AveryRunsAI'));
+  assert.equal(parseGrokTopic(undefined), undefined);
+  assert.throws(() => parseGrokTopic({ label: 'x', watch: ['not a handle!'], focus: 'short' }));
+  const first = grokTopicQuestion(topic, undefined, new Date('2026-11-30T07:17:00Z'));
+  assert.match(first, /from 2026-11-16 through 2026-11-30/);
+  assert.match(first, /@AveryRunsAI, @CrazyKaomei/);
+  assert.match(first, /mini-dramas/);
+  assert.match(first, /x\.com\/<handle>\/status\/<id>/);
+  assert.match(first, /face swaps into other people's footage/);
+  assert.match(grokTopicQuestion(topic, '2026-11-30T07:30:00Z', new Date('2026-12-07T07:17:00Z')), /from 2026-11-29 through 2026-12-07/);
 });
 
 test('late or budget-deferred Grok leads use the normal source queue once', () => {

@@ -1,0 +1,77 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-24",
+ "label": "Mini-Drama Director persona / organic short-form / AI story videos, animated Shorts scripts; plus one shared note with two charts",
+ "requestedBy": "Dave, Nov 24, 2026: create a Gimme the Sauce persona on mini-dramas (AI anime, mini-dramas, indirect product promotion) from the X creators who share this sauce, with a weekly Grok process; example given: https://x.com/AveryRunsAI.",
+ "author": {
+  "name": "Avery",
+  "handle": "@AveryRunsAI",
+  "profile": "https://x.com/AveryRunsAI",
+  "description": "Bio: practical guides to creating viral AI videos, viral video breakdowns, AI workflows, free prompts; co-author of Stickman Video Director (bio says 7K+ GitHub stars). About 18.4K followers on Nov 24, 2026."
+ },
+ "sources": [
+  {
+   "url": "https://x.com/AveryRunsAI/status/2120192621070930308",
+   "publishedAt": "2026-11-10",
+   "title": "I analyzed 500 viral faceless Shorts ($30K+ est.) They all use the same script, and Claude can write",
+   "coverage": "X article read in full via api.fxtwitter.com on Nov 24, 2026 (60 text blocks, the data table, the Claude prompt and four images). 5.6K views and 39 bookmarks on the announcing post at check time."
+  }
+ ],
+ "personaLibrary": "content/founders/mini-drama-director/library.json (10 verified notes, IDs beginning mini-drama-)",
+ "notes": [
+  "avery-500-animated-shorts-five-beat-script-2026-11-10"
+ ],
+ "assets": [
+  {
+   "visualId": "avery-500-shorts-views-by-length",
+   "sourcePost": "https://x.com/AveryRunsAI/status/2120192621070930308",
+   "originalFile": "https://pbs.twimg.com/media/HWxm5OeXgAAt8Lk.jpg (1200x675, the article's inline image)",
+   "originalSha256": "4743c16fa62318ddca0d1d5b45e577d237d1de2ee7f1b42ca0fceefaea5df0b3",
+   "path": "public/research/avery-500-animated-shorts/views-by-length.webp",
+   "width": 1200,
+   "height": 675,
+   "savedSha256": "a1a79cd1788123775cf6a73715e79fdcc8a9459823550e7d798d28d78ac5ca69",
+   "decodedPixelsSha256": "34d390e94f9bff48b7a94616dfea4be237ebc7671774c90e8482c8af97a8f584",
+   "transformation": "None: the publisher's full image losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG.",
+   "visualReview": "Inspected: complete title, six bars with values, axis labels, the callout and the @AveryRunsAI credit; no presenter, logo-only art or banner.",
+   "reviewed": true
+  },
+  {
+   "visualId": "avery-500-shorts-five-beat-script",
+   "sourcePost": "https://x.com/AveryRunsAI/status/2120192621070930308",
+   "originalFile": "https://pbs.twimg.com/media/HWxm5OWXQAAuyuV.jpg (1200x675, the article's inline image)",
+   "originalSha256": "6f1d8692df9806123ba8a3cc902cc4f3870d5d57e9a837e8af2e2dea44393e31",
+   "path": "public/research/avery-500-animated-shorts/five-beat-script.webp",
+   "width": 1200,
+   "height": 675,
+   "savedSha256": "33ff7932c31143dd23896329bcec87c3008715a456d1568e828a8ed5871e585e",
+   "decodedPixelsSha256": "ee3ce77c542713d0c7428604d94de8b42a9a5643abb9fd88c5b6fe662d34593e",
+   "transformation": "None: the publisher's full image losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG.",
+   "visualReview": "Inspected: complete timeline 0-24 s with all five beat labels, the loop arrow and the @AveryRunsAI credit.",
+   "reviewed": true
+  }
+ ],
+ "imagesNotSaved": "The article's top-9 spreadsheet screenshot (it names other channels' Shorts; the text already carries the findings) and the Stickman guide's demo videos. No images were saved from the other nine persona sources: Ross's character-sheet images and PJ Ace's thread images are tool outputs or thumbnails, not decision charts; the rest are videos that were not watched.",
+ "excluded": "Search-engine and aggregator mirrors of these posts (aiproducthub.cn, zread.ai, skills directories) were used only to find the originals.",
+ "comparison": "No direct conflict in the material checked. Complementary: Daniel Kwon's story-market fit (hook, body, payoff) and Martin Wang's Reels breakdown on short-form structure; Instagram's AI-generated profile label and original content guidelines (Adam Mosseri library) bound Ross's AI-character method. Context-dependent: Avery's data is YouTube Shorts story channels judged on views; app-specific Sauce notes judge formats on installs.",
+ "grokProcess": "meta.json grokTopic makes scripts/weekly-grok.mts print a weekly topic scan for this persona; the Monday Grok run on Dave's Mac records its links in content/research/grok-news/<week>.json and the hosted founder refresh checks them under the persona's sourcePolicy.",
+ "videoLibraryResearch": {
+  "tool": "DarkUGC MCP (darkugc.com), queried in this session on 2026-11-24 at Dave's request (\"est-ce qu'on peut trouver aussi ces formats de mini-drama, drama avec Dark UGC MCP?\")",
+  "rule": "Per AGENTS.md, DarkUGC is kept in provenance only; persona notes link the original TikTok posts and describe the data as a third-party video library.",
+  "queries": [
+   "get_search_filters (library size 25,713)",
+   "analyze_niche format_family='Acted sketch'",
+   "analyze_niche format_family='Confrontation with proof'",
+   "search_videos format_family='AI character animation'",
+   "query_library format_family='Acted sketch' group_by=story_arc",
+   "query_library query='animated' group_by=format_family",
+   "get_video tt-7605393487021853965, tt-7653932860230962463, tt-7694513931749985550"
+  ],
+  "notes": [
+   "mini-drama-app-ugc-acted-sketch-format",
+   "mini-drama-app-ugc-confrontation-with-proof",
+   "mini-drama-app-ugc-ai-character-animation"
+  ],
+  "limits": "Automated classification and transcripts; views, not installs; videos the library tracks, not the whole platform; paid-partnership status shown as not disclosed in the data, not verified."
+ }
+}

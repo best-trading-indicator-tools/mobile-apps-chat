@@ -109,6 +109,23 @@ test('extraction and independent verifier both inspect the same original frames'
   assert.match(result.document!.summary, /Full audio automatically transcribed/);
 });
 
+test('a topic persona credits the actual author, and the verifier checks that author instead of the persona name', async () => {
+  const person = { slug: 'mini-drama-director', name: 'Mini-Drama Director' };
+  const meta = { apps: [], sources: [], revenueNote: '', mrr: null, sourcePolicy: 'Topic persona, not a person.', grokTopic: { label: 'AI mini-drama sauce', watch: ['AveryRunsAI'], focus: 'workflows for AI mini-dramas and animated story Shorts' } };
+  const page = { url: 'https://x.com/AveryRunsAI/status/2120192621070930308', title: 'Post', coverage: 'Post text', hash: '', links: [], text: 'Avery: cold open, one rule, escalate in threes, the snap, the loop.' };
+  const prompts: string[] = [];
+  const call = (async (step: string, prompt: string) => {
+    prompts.push(prompt);
+    return { data: step.includes(':extract:') ? { relevant: true, original: true, speaker: 'Avery' } : { correctPerson: false, faithful: true, originalSource: true, withinEditorialScope: true, reason: 'Author not credited.' }, sources: [] };
+  }) as ReturnType<typeof createResearchClient>;
+  const result = await inspectSource(person, meta, page, '2026-11-24', call);
+  assert.match(prompts[0], /topic persona Mini-Drama Director/);
+  assert.match(prompts[0], /never attribute their work to Mini-Drama Director/);
+  assert.doesNotMatch(prompts[0], /Extract evidence for Mini-Drama Director only/);
+  assert.match(prompts[1], /correctPerson is true only when the post's actual author is clearly identified/);
+  assert.equal(result.document, null);
+});
+
 test('a guest interview cannot enter a solo-only mentor library even when the host is identified correctly', async () => {
   const person = { slug: 'sean-cannell', name: 'Sean Cannell' };
   const meta = { apps: [], sources: [], revenueNote: '', mrr: null, sourcePolicy: 'Only Sean’s solo teaching belongs in his mentor library.' };

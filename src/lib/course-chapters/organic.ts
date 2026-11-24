@@ -182,7 +182,7 @@ export const chapters: Chapter[] = [
   {
     id: 'formats-that-work',
     title: 'Video formats that work for apps',
-    summary: 'Talking heads, slideshows, product demos and founder-led videos: what each is good for, and how to borrow a format without copying it.',
+    summary: 'Talking heads, slideshows, product demos, founder-led and AI story videos: what each is good for, and how to borrow a format without copying it.',
     minutes: 10,
     intro: 'You do not need to invent a format. A handful of them carry most app videos: a person with a problem talking to camera, a cheap slideshow, a demo where the product is the show, and the founder speaking for themselves. Pick the one that fits your product and budget, then make it yours [kwon-screen][victor-formats].',
     sections: [
@@ -233,6 +233,14 @@ export const chapters: Chapter[] = [
         fig: { visual: '/research/martin-wang-creative-mode/pillars-share-of-reels-vs-views.webp' },
       },
       {
+        h: 'AI story videos: a character, five beats, the app inside the story',
+        p: [
+          'Some apps grow through a story account instead of a person: a recurring cartoon, stickman or AI character in short episodes. Avery studied the 500 most-viewed animated YouTube Shorts he could find: the median ran 24 seconds and the scripts shared five beats. Open mid-conflict, show one setting and one rule, repeat the same action three times bigger each time, break the pattern with a snap, and end on a frame that loops back to the first second, with 40 to 70 spoken words. It is a pattern among winners, not a test, and it says nothing about installs [avery-500].',
+          'To promote an app that way, Ross suggests running the character for a week or two without the app, remaking proven formats daily with the same look, then showing the app on a phone mid-video with one campaign link per account. He reports no installs from it, so judge it on tracked installs, not followers. Swap the character only into footage you own, and on Instagram turn on the AI-generated profile label when the person on screen is AI, or the account can lose recommendations [ross-character][ig-ai-label].',
+        ],
+        fig: { visual: '/research/avery-500-animated-shorts/five-beat-script.webp' },
+      },
+      {
         h: 'Borrow why a format works, not its surface',
         p: [
           'Victor Guo describes three routes: execute an existing format better for its audience, bring a proven structure into a new niche (his $1 versus $1 million engineer video), or scale a working format through many creators. Formats decay as others copy them, so keep discovering new ones and retire those that fade [victor-formats].',
@@ -258,13 +266,15 @@ export const chapters: Chapter[] = [
       max: d('max-hirsch', 'I cannot afford a creator agency'), 'martin-copy': note('martin-wang-copy-the-reason-a-format-went-viral'),
       'ig-original': note('instagram-originality-recommendations-visuals-2024-2026'), 'attias-generic': d('david-attias', 'Should I produce hundreds of cheap generic AI'),
       'hector-ai': note('hector-serrano-ai-final-creative'), 'jack-story': d('jack-hopkins', 'My founder content feels generic'),
+      'avery-500': note('avery-500-animated-shorts-five-beat-script-2026-11-10'), 'ross-character': doc('mini-drama-director', 'mini-drama-ross-ai-character-app-promo'),
+      'ig-ai-label': doc('adam-mosseri', 'adam-mosseri-instagram-ai-generated-profile-label-2026-08'),
     },
     quiz: [
-      { q: 'Which format does Daniel Kwon still call the highest-expected-value place to start?', options: ['Faceless slideshow', 'Animated explainer', 'Talking head', 'Screen recording with music'], answer: 2, why: 'He says talking head is still the highest-EV format, so start there [kwon-screen].' },
       { q: 'What is Matt Gittleson’s test of whether a video can bring business?', options: ['Could the product be removed without changing the story?', 'Did it pass 100K views?', 'Was it filmed by a paid creator?', 'Did it use a trending sound?'], answer: 0, why: 'If the product could be removed without changing the story, the video can go viral and still produce no business result [gittleson].' },
       { q: 'In Matheus Gobbi’s carousels, where does the app appear?', options: ['On the first slide, as the hook', 'On the last slide, as an App Store page', 'Only in the bio', 'Around slide 4, as a real screenshot in use'], answer: 3, why: 'The app enters around slide 4 as a real in-use screenshot, the turning point of the story, never as the App Store page [matheus].' },
       { q: 'Why, according to Martin Wang, do most people flop when they copy a viral format?', options: ['They post at the wrong time', 'They copy its surface text and clips instead of why it worked', 'They use a different platform', 'Their accounts are too new'], answer: 1, why: 'Copying the surface does not carry the reason it went viral; keep the reason and tell your own story [martin-copy].' },
       { q: 'What does Julia Pintar’s SHOW structure open with?', options: ['The app’s name', 'A discount code', 'A specific problem in the first 3 seconds', 'A question about the viewer’s day'], answer: 2, why: 'SHOW starts with a specific problem in the first 3 seconds, then how the product answers it, the outcome, and where to get it [julia-show].' },
+      { q: 'In Avery’s study of viral animated Shorts, how does the script end?', options: ['With a call to download', 'On a frame that loops back to the first second', 'With a recap of the lesson', 'With the creator’s face'], answer: 1, why: 'The fifth beat ends on a reaction or frame that hands back to the first second, so replays feel seamless [avery-500].' },
       {
         q: 'Now that building an app is easy, what does David Attias say the app needs for short videos?',
         options: ['A visual feature viewers understand even if nobody talks', 'A longer onboarding', 'A chat feature', 'A lower price'],

@@ -3546,6 +3546,22 @@
         "question": "Is content creation or posting the real bottleneck when you scale AI UGC on TikTok?",
         "guidance": "Give yanme's dated positions: in January and September 2026 he said content was solved (motion-transfer variations under $2, AI UGC not the hard part) and posting at volume was the challenge, but on October 12, 2026, at 80 slideshows a day, he said content creation and ideation were his bottleneck; find your own bottleneck at your volume.",
         "answerBoundary": "Apply the recency rule: his October 2026 statement is current; his costs are his own and no install data is given."
+      },
+      {
+        "sourceId": "avery-500-animated-shorts-five-beat-script-2026-11-10",
+        "sourceUrl": "https://x.com/AveryRunsAI/status/2120192621070930308",
+        "sourceTitle": "Avery: 500 viral animated Shorts (7.53B views) share one 5-beat, 24-second script",
+        "question": "How long should a faceless animated Short be, and how should the script be structured?",
+        "guidance": "Cite Avery's 500-Short analysis: aim for 15 to 30 seconds and script five beats (cold open mid-conflict, one setting and rule, escalate three times, a snap, an ending that loops to the first second) with 40 to 70 spoken words.",
+        "answerBoundary": "Winners-only YouTube Shorts sample chosen by views; a pattern to test, not a proven cause, and nothing on installs."
+      },
+      {
+        "sourceId": "avery-500-animated-shorts-five-beat-script-2026-11-10",
+        "sourceUrl": "https://x.com/AveryRunsAI/status/2120192621070930308",
+        "sourceTitle": "Avery: 500 viral animated Shorts (7.53B views) share one 5-beat, 24-second script",
+        "question": "I'm posting AI cartoon story videos for my app. What titles work for animated story Shorts?",
+        "guidance": "Cite Avery: keep the title to about six words that state the cold open, for example 'When [character] [does the thing]', and name the series Part 2 once one pops.",
+        "answerBoundary": "The 'When...' median comes from 16 titles in his winners-only sample; test titles against tracked installs."
       }
     ]
   },
@@ -10276,6 +10292,82 @@
           "question": "My Reddit thread about my app only got a few upvotes. Is it still worth answering every comment for Google and ChatGPT?",
           "guidance": "Answer every question in the thread fully, naming the problem in the words users search with, because modest threads can keep being found through Google and AI answers.",
           "answerBoundary": "Search and AI-citation figures are third-party studies the guide cites; Matt cannot prove which thread made ChatGPT know the app, and outside links are reported to be nofollow."
+        }
+      ]
+    },
+    {
+      "slug": "mini-drama-director",
+      "reviewedAt": "2026-11-24",
+      "reviewBasis": "Ten X sources read in full through the public FxTwitter mirror on November 24, 2026: Avery's two X articles (500 viral animated Shorts; the Stickman Video Director guide) with their tables, prompts and images, Mei's (@CrazyKaomei) B3, B4, book-account and promo-film posts and replies, Ross's (@rossark0) Part II and Part III threads and quoted post with both prompts, PJ Ace's 14-post thread, 李岳's (@liyue_ai) two episode threads with full prompts, BigWiz Media's post plus the full public master-prompt document, and Adrian Punk's six-post skills thread. Attached videos were not watched or transcribed, skill repositories were not audited, and no generated-answer evaluation beyond the automated DeepSeek screen was run.",
+      "gaps": [
+        "No source reports app installs, signups or revenue from an AI story video; follower, subscriber and view counts describe other people's accounts, and Avery's sample contains only winning Shorts.",
+        "Attached videos were not transcribed, so on-screen methods and spoken details are not covered; tool prices, credits and free tiers are as stated on each post's date and change quickly.",
+        "Several authors have a commercial interest (their own open-source skill, an app-distribution service, an AI studio, a promoted video agent), and no independent test of the formats was found."
+      ],
+      "decisions": [
+        {
+          "sourceId": "mini-drama-avery-500-shorts-five-beats",
+          "sourceUrl": "https://x.com/AveryRunsAI/status/2120192621070930308",
+          "sourceTitle": "I analyzed 500 viral faceless Shorts",
+          "question": "Write me a script for a 24-second animated Short with a recurring character. How should it be structured?",
+          "guidance": "Write 20 to 30 second scripts in five beats: a cold open mid-conflict, one setting and one rule that works on mute, the same action escalating three times, a snap that breaks the pattern, and an ending that loops back to the first second, with 40 to 70 spoken words and a six-word \"When...\" title.",
+          "answerBoundary": "Avery's pattern comes from 500 winning YouTube Shorts only, with no comparison against Shorts that flopped and no install data, so it is a starting template to test, not a proven cause."
+        },
+        {
+          "sourceId": "mini-drama-avery-stickman-director-workflow",
+          "sourceUrl": "https://x.com/AveryRunsAI/status/2124444676937621723",
+          "sourceTitle": "How to make viral stickman videos for $0",
+          "question": "I'm making AI story videos for my app with a video generator. How do I avoid wasting credits on clips I throw away?",
+          "guidance": "Approve the story outline, storyboard and setting images before any clip is generated, test one low-resolution clip first, and reuse one reference image for any character that must stay identical; with no video credits, render a code-drawn version locally instead.",
+          "answerBoundary": "Credit costs (about 30 Google Flow credits per 10-second clip) are the authors' figures for their own open-source skill on November 22, 2026, and prices and free tiers change."
+        },
+        {
+          "sourceId": "mini-drama-ross-ai-character-app-promo",
+          "sourceUrl": "https://x.com/rossark0/status/2105744719443824876",
+          "sourceTitle": "AI character swap method",
+          "question": "Can an AI character account on Instagram promote my app? How would I start?",
+          "guidance": "Run an AI character for one to two weeks without the app, post daily in proven formats with the same look, then show the app on a phone mid-video with one tracked link per account, alongside real UGC rather than instead of it; swap the character only into footage you own and turn on Instagram's AI-generated profile label.",
+          "answerBoundary": "Ross's follower counts are for accounts he did not run that promote coins, and he reports no app install or revenue result, so treat it as a test measured in installs."
+        },
+        {
+          "sourceId": "mini-drama-bigwiz-continuity-master-prompt",
+          "sourceUrl": "https://x.com/Bigwiz_media/status/2118698644010373279",
+          "sourceTitle": "Long AI micro-dramas master prompt",
+          "question": "My AI mini-drama character changes face and the room changes between clips. How do I keep them consistent?",
+          "guidance": "Before any scene, make a character sheet for every recurring character and a master image, overhead layout and angle sheet for every location; continue a shot from the previous clip's last frame, and for a new angle generate a new starting image of the same moment and cut to it.",
+          "answerBoundary": "BigWiz Media's master prompt reports no results, costs or views, and reference-input support differs between video tools."
+        },
+        {
+          "sourceId": "mini-drama-pj-ace-anime-episode-pipeline",
+          "sourceUrl": "https://x.com/PJaccetturo/status/2045180107971805578",
+          "sourceTitle": "23-minute AI episode in 4 days",
+          "question": "I want to make a long AI anime episode, around 20 minutes. What production pipeline should I follow?",
+          "guidance": "For a long AI anime episode, split a locked script by section, build character sheets in many states and one master location rotated into several angles, block positions in simple 3D before prompting, generate 15-second segments with pauses between lines, and expect to keep about 3 or 4 takes out of 20.",
+          "answerBoundary": "This is PJ Ace's secondhand account of one five-director, vendor-linked project with no budget or audience results, so the selection rate is not a benchmark."
+        },
+        {
+          "sourceId": "mini-drama-liyue-seedance-timeline-episodes",
+          "sourceUrl": "https://x.com/liyue_ai/status/2075591488625606962",
+          "sourceTitle": "15-second Seedance drama episodes",
+          "question": "How do I prompt a single 15-second AI drama episode so the dialogue and twist land?",
+          "guidance": "Attach a portrait and three-view sheet for each character, then write a 15-second episode as timed beats (0-3, 3-6, 6-10, 10-13 and 13-15 seconds) with framing, the exact line and the emotion in each, ending on a reversal, and ask for no subtitles or on-screen text and natural lip-sync.",
+          "answerBoundary": "Li Yue shows two episodes in one costume-comedy genre with no cost, audience or revenue figures."
+        },
+        {
+          "sourceId": "mini-drama-kaomei-story-promo",
+          "sourceUrl": "https://x.com/CrazyKaomei/status/2125113587954077711",
+          "sourceTitle": "A product promo film made by a video agent",
+          "question": "Can a story video sell my product without looking like an ad? How would I make one?",
+          "guidance": "To sell through a story, make the story the content and the product part of it: give the video agent your product copy, selling points and real footage, borrow the pacing of a viral video in your niche, make two or three versions, and measure clicks or sales, not views.",
+          "answerBoundary": "Mei's promo film and book-selling account report no views, clicks or sales, and the agent she used is promoted in the same thread."
+        },
+        {
+          "sourceId": "mini-drama-kaomei-breakout-channel-styles",
+          "sourceUrl": "https://x.com/CrazyKaomei/status/2119617667623776480",
+          "sourceTitle": "B4 survival style",
+          "question": "I'm starting an AI stickman story channel for my app. How do I choose its visual style, topics and title pattern?",
+          "guidance": "Pick a channel in your niche that is breaking out now, turn its look, topics and title pattern into one fixed style, and end each video with an A-or-B choice question that invites comments.",
+          "answerBoundary": "Channel growth figures are Mei's report about other people's channels and the choice ending is her proposal, not a measured lift; model the format, never copy characters, footage or names."
         }
       ]
     },

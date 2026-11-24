@@ -1478,6 +1478,18 @@
       "checkedAt": "2026-11-19"
     },
     {
+      "slug": "mini-drama-director",
+      "name": "Mini-Drama Director",
+      "handle": null,
+      "classification": "not-applicable",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Independent AI expert added November 24, 2026, built on several X creators' posts about AI story videos (Avery, Mei, Ross, PJ Ace, 李岳, BigWiz Media, Adrian Punk), not a human X writing-style imitation. Use plain sentence case; it must not imitate any of these creators' voices as its own.",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "checkedAt": "2026-11-24"
+    },
+    {
       "slug": "sean-cannell",
       "name": "Sean Cannell",
       "handle": null,

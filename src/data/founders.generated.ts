@@ -50123,6 +50123,453 @@ export const FOUNDERS: Founder[] = [
     ]
   },
   {
+    "slug": "mini-drama-director",
+    "kind": "expert",
+    "specialty": "mini-drama",
+    "name": "Mini-Drama Director",
+    "profile": {
+      "label": "Read Avery's 500 viral Shorts analysis",
+      "url": "https://x.com/AveryRunsAI/status/2120192621070930308"
+    },
+    "headline": "AI mini-dramas, anime and story shorts that promote your app without looking like ads.",
+    "accent": "#f43f5e",
+    "avatar": "/avatars/mini-drama-director.svg",
+    "bio": "An independent AI built on what creators share on X about AI story videos: Avery (@AveryRunsAI) and Mei (@CrazyKaomei) on viral animated Shorts and the open-source Stickman Video Director skill, Ross (@rossark0) on AI-character accounts that promote apps, PJ Ace (@PJaccetturo) on a 23-minute AI anime episode, 李岳 (@liyue_ai) on 15-second Seedance drama episodes, BigWiz Media on continuity prompts and Adrian Punk (@AdrianPunk115) on short-drama agent skills. Script the story, keep characters and places consistent, place the product inside the story and measure installs. Not any of these creators, and not affiliated with or endorsed by the tools they name. A weekly Grok scan of X proposes new sources; only checked sources are added.",
+    "apps": [
+      {
+        "name": "AI story videos for app makers",
+        "note": "X creators' workflows · Apr–Nov 2026 · scripts, continuity, characters, indirect promo"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Not a founder persona; no revenue figure applies.",
+    "exit": null,
+    "tags": [
+      "Mini-dramas",
+      "AI video",
+      "AI anime",
+      "Stickman videos",
+      "Story-led promotion",
+      "AI characters",
+      "Seedance",
+      "Faceless Shorts"
+    ],
+    "starters": [
+      "Write a 24-second animated Short script for a recurring character, with my app shown naturally.",
+      "How do I keep the same AI character and location across every clip of a mini-drama?",
+      "Can an AI character account promote my app? Plan the first four weeks.",
+      "Stickman, anime or realistic drama: which style fits my app's audience?",
+      "My AI story videos get views but no installs. What should I change?",
+      "How much does one AI mini-drama episode cost to make, and how do I avoid wasting credits?"
+    ],
+    "sources": [
+      {
+        "title": "Avery (@AveryRunsAI): I analyzed 500 viral faceless Shorts; they all use the same script",
+        "url": "https://x.com/AveryRunsAI/status/2120192621070930308",
+        "type": "x"
+      },
+      {
+        "title": "Avery (@AveryRunsAI): How to make viral stickman videos for YouTube for $0",
+        "url": "https://x.com/AveryRunsAI/status/2124444676937621723",
+        "type": "x"
+      },
+      {
+        "title": "Mei (@CrazyKaomei): B4 survival style modeled on a breakout YouTube channel",
+        "url": "https://x.com/CrazyKaomei/status/2119617667623776480",
+        "type": "x"
+      },
+      {
+        "title": "Mei (@CrazyKaomei): a product promo film made by a video agent",
+        "url": "https://x.com/CrazyKaomei/status/2125113587954077711",
+        "type": "x"
+      },
+      {
+        "title": "Ross (@rossark0): AI character swap method for promoting apps",
+        "url": "https://x.com/rossark0/status/2105744719443824876",
+        "type": "x"
+      },
+      {
+        "title": "Ross (@rossark0): the wise stranger format",
+        "url": "https://x.com/rossark0/status/2105100751156474185",
+        "type": "x"
+      },
+      {
+        "title": "PJ Ace (@PJaccetturo): how a 23-minute AI anime episode was made in 4 days",
+        "url": "https://x.com/PJaccetturo/status/2045180107971805578",
+        "type": "x"
+      },
+      {
+        "title": "李岳 (@liyue_ai): 15-second Seedance 2.0 drama episodes with second-by-second prompts",
+        "url": "https://x.com/liyue_ai/status/2075591488625606962",
+        "type": "x"
+      },
+      {
+        "title": "BigWiz Media (@Bigwiz_media): long AI micro-dramas with consistent characters (master prompt)",
+        "url": "https://x.com/Bigwiz_media/status/2118698644010373279",
+        "type": "x"
+      },
+      {
+        "title": "Adrian Punk (@AdrianPunk115): five open-source short-drama skills",
+        "url": "https://x.com/AdrianPunk115/status/2124744336655147379",
+        "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "mini-drama-avery-500-shorts-five-beats",
+        "title": "Avery: 500 viral animated Shorts share one 5-beat script (cold open, one rule, escalate x3, snap, loop)",
+        "url": "https://x.com/AveryRunsAI/status/2120192621070930308",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-10",
+        "topics": [
+          "animated shorts",
+          "faceless shorts",
+          "story shorts",
+          "short script",
+          "5-beat script",
+          "cold open",
+          "escalate in threes",
+          "loop ending",
+          "replays",
+          "video length",
+          "titles",
+          "when titles",
+          "series part 2",
+          "recurring character",
+          "youtube shorts",
+          "mini-drama script",
+          "avery"
+        ]
+      },
+      {
+        "id": "mini-drama-avery-stickman-director-workflow",
+        "title": "Avery: making stickman story videos with an agent skill (model engine vs code engine, approve before generating, $0 route)",
+        "url": "https://x.com/AveryRunsAI/status/2124444676937621723",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "stickman videos",
+          "stickman video director",
+          "agent skill",
+          "claude code",
+          "codex",
+          "google flow",
+          "ai video workflow",
+          "video credits",
+          "approval gate",
+          "storyboard",
+          "character reference image",
+          "elevenlabs",
+          "free ai video",
+          "animation styles",
+          "faceless youtube",
+          "avery",
+          "crazykaomei",
+          "ai",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "mini-drama-kaomei-breakout-channel-styles",
+        "title": "Mei (@CrazyKaomei): build a style on a breakout channel's format, then add an A-or-B choice ending",
+        "url": "https://x.com/CrazyKaomei/status/2119617667623776480",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "stickman videos",
+          "breakout channel",
+          "format cloning",
+          "survival stories",
+          "retro tv style",
+          "rules horror",
+          "interactive ending",
+          "a or b choice",
+          "comments",
+          "long-tail views",
+          "youtube shorts",
+          "faceless youtube",
+          "crazykaomei",
+          "mei"
+        ]
+      },
+      {
+        "id": "mini-drama-kaomei-story-promo",
+        "title": "Mei (@CrazyKaomei): story videos as indirect product promotion (a book-selling account, a product promo film)",
+        "url": "https://x.com/CrazyKaomei/status/2125113587954077711",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "indirect promotion",
+          "product promo video",
+          "promo film",
+          "story-led promotion",
+          "video agent",
+          "stickman videos",
+          "book selling",
+          "product placement",
+          "tool costs",
+          "outsourcing vs tools",
+          "crazykaomei",
+          "mei",
+          "product"
+        ]
+      },
+      {
+        "id": "mini-drama-ross-ai-character-app-promo",
+        "title": "Ross (@rossark0): an AI-character account to promote an app (warm up, daily volume, the app on the phone mid-video)",
+        "url": "https://x.com/rossark0/status/2105744719443824876",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-10-01",
+        "topics": [
+          "ai character",
+          "ai influencer",
+          "character account",
+          "character sheet",
+          "app promotion",
+          "indirect promotion",
+          "product placement",
+          "warm-up",
+          "theme page",
+          "campaign link",
+          "instagram",
+          "higgsfield",
+          "face swap",
+          "ai-generated profile label",
+          "rossark0",
+          "distribution",
+          "ai",
+          "ugc",
+          "revenue"
+        ]
+      },
+      {
+        "id": "mini-drama-ross-wise-stranger",
+        "title": "Ross (@rossark0): the wise stranger format (night walk, one honest line about the problem, app name in the caption)",
+        "url": "https://x.com/rossark0/status/2105100751156474185",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-09-30",
+        "topics": [
+          "wise stranger format",
+          "faceless video",
+          "one-line hook",
+          "indirect promotion",
+          "app name in caption",
+          "ai video",
+          "night walk",
+          "emotional hook",
+          "organic tiktok",
+          "rossark0",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "mini-drama-pj-ace-anime-episode-pipeline",
+        "title": "PJ Ace: how five directors made a 23-minute AI anime episode in 4 days (character sheets, master location, Blender blocking, 15-second segments)",
+        "url": "https://x.com/PJaccetturo/status/2045180107971805578",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-04-17",
+        "topics": [
+          "ai anime",
+          "anime episode",
+          "long-form ai video",
+          "character sheet",
+          "master location",
+          "camera angles",
+          "blender blocking",
+          "claude prompts",
+          "seedance",
+          "15-second segments",
+          "lip sync",
+          "dialogue pacing",
+          "voice consistency",
+          "color grading",
+          "higgsfield",
+          "pj ace",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "mini-drama-liyue-seedance-timeline-episodes",
+        "title": "李岳 (@liyue_ai): 15-second Seedance drama episodes written second by second, with character sheets and a sequel that continues the plot",
+        "url": "https://x.com/liyue_ai/status/2075591488625606962",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-07-10",
+        "topics": [
+          "short drama",
+          "seedance",
+          "15-second episode",
+          "timeline prompt",
+          "character sheet",
+          "three-view reference",
+          "dialogue",
+          "twist",
+          "episode 2",
+          "series continuity",
+          "costume drama",
+          "vertical 9:16",
+          "prompt writing",
+          "liyue",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "mini-drama-bigwiz-continuity-master-prompt",
+        "title": "BigWiz Media: a master prompt for long AI micro-dramas (character and location sheets first, last-frame continuation or matched new angle)",
+        "url": "https://x.com/Bigwiz_media/status/2118698644010373279",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "micro-drama",
+          "long ai drama",
+          "continuity",
+          "last-frame method",
+          "matched cut",
+          "character sheet",
+          "location layout",
+          "camera angles",
+          "shot variety",
+          "dialogue timing",
+          "voice continuity",
+          "8-second clips",
+          "google flow",
+          "capcut",
+          "master prompt",
+          "bigwiz media",
+          "ai"
+        ]
+      },
+      {
+        "id": "mini-drama-adrian-punk-drama-skills",
+        "title": "Adrian Punk: five open-source agent skills for a short-drama pipeline (write, track assets, split shots, write video prompts, edit)",
+        "url": "https://x.com/AdrianPunk115/status/2124744336655147379",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "short drama",
+          "agent skills",
+          "drama pipeline",
+          "script writing",
+          "continuity",
+          "props tracking",
+          "storyboard",
+          "shot list",
+          "timestamps",
+          "video prompts",
+          "seedance",
+          "edit list",
+          "open source",
+          "adrian punk",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "mini-drama-app-ugc-acted-sketch-format",
+        "title": "Acted sketches in app UGC: a short staged scene where the app solves the problem (1,028 tracked videos, median 270K views)",
+        "url": "https://www.tiktok.com/@girlatworkk/video/7605393487021853965",
+        "type": "article",
+        "evidence": "secondary",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-02-11",
+        "topics": [
+          "acted sketch",
+          "skit",
+          "mini-drama",
+          "story arc",
+          "problem-solution",
+          "pov",
+          "app ugc",
+          "tiktok",
+          "instagram",
+          "native product integration",
+          "live-action drama",
+          "video length",
+          "brand",
+          "ugc",
+          "product",
+          "creator",
+          "ai"
+        ]
+      },
+      {
+        "id": "mini-drama-app-ugc-confrontation-with-proof",
+        "title": "Confrontation with proof: staged relationship or workplace drama where the app supplies the evidence (222 tracked videos, median 255K)",
+        "url": "https://www.tiktok.com/@callahanjake/video/7653932860230962463",
+        "type": "article",
+        "evidence": "secondary",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-06-21",
+        "topics": [
+          "confrontation",
+          "drama",
+          "relationship drama",
+          "cheating",
+          "workplace drama",
+          "proof reveal",
+          "mini-drama",
+          "app ugc",
+          "tiktok",
+          "dramatization",
+          "native product integration",
+          "brand",
+          "ugc",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "mini-drama-app-ugc-ai-character-animation",
+        "title": "AI character animation in app UGC: a 45-second animated zero-to-hero story (1.1M views in 9 days), a format still rare",
+        "url": "https://www.tiktok.com/@kareemscales/video/7694513931749985550",
+        "type": "article",
+        "evidence": "secondary",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "ai character animation",
+          "ai animated story",
+          "animated short",
+          "zero to hero",
+          "story arc",
+          "mini-drama",
+          "ai video",
+          "tiktok",
+          "app ugc",
+          "higgsfield",
+          "faceless",
+          "brand",
+          "ugc",
+          "product",
+          "ai"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "sean-cannell",
     "kind": "expert",
     "specialty": "youtube",
