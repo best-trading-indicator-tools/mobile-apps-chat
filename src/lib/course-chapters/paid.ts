@@ -263,6 +263,7 @@ export const chapters: Chapter[] = [
         p: [
           'George Lampropoulos starts with four genuinely different concepts and three to five variations of each: lessons, rankings, reveals or skits that earn the product demonstration [george]. Sometimes the plainest version wins: he reports a simple screen recording of a useful feature as one of his stronger ads [demo].',
           'Felix Boudreau maps ads on two axes, the angle (for Pok Pok: a calm travel tool, a non-addictive tool, an educational tool) and the format (UGC, Notes app, text wall), then fills the untested cells. BetterMe tests AI-generated visual hooks in front of one proven body video, a modular way to test many hooks [grid].',
+          'Jamil Rashid, a creative strategist for large ecommerce advertisers, builds the same grid from one hero mechanism: the root cause your product fixes, spun into 10 to 20 angles, each a new pocket of buyers, instead of testing a new mechanism every week [mechanism]. Formats also wear out across a whole market: a format works, everyone copies it, results fade and you need the next one. He checks what is spending in your niche and in other niches you can borrow from first, such as the drama ads that followed Pixar-style story ads in ecommerce [formatcycle].',
           'Hector Serrano of Wispr Flow says Meta groups ads that are more than about 60% similar, so lookalikes fatigue faster; he leaves vetted creators free to experiment and found that some of the ugliest long screen recordings performed best. That is his account, not Meta documentation, and Julia Pintar treats loose briefs as a risk for creators without product context [hector].',
           'AI makes production cheap, but output volume alone is not evidence of profitable acquisition. Patrick Stuart-Constant ties production volume to first-party results, human creative judgment and product economics [patrick].',
         ],
@@ -301,6 +302,8 @@ export const chapters: Chapter[] = [
       demo: doc('george-lampropoulos', 'e0a663e0cb40e3c4'),
       grid: note('growth-gems-ad-creative-formats-and-benchmarks'),
       hector: note('hector-serrano-open-briefs-creative-diversity'),
+      mechanism: note('jamil-rashid-hero-unique-mechanism-angles-2026-11-22'),
+      formatcycle: note('jamil-rashid-format-fatigue-research-engine-2026-11-22'),
       patrick: d('patrick-stuart-constant', 'We can generate unlimited creatives'),
       hooks: note('adapty-meta-q3-hooks'),
       hookd: d('adapty-meta-ads', 'Our hook rate improved'),
@@ -447,7 +450,7 @@ export const chapters: Chapter[] = [
         p: [
           'Max Crakanthorp scales in stages: validated economics and tracking first, a short KPI scorecard, a few prioritized changes, and more spend only when results meet the business target and budget is the real constraint [maxscale]. Gessica Bicego discourages needless edits to working campaigns and prefers budget changes of roughly plus or minus 20%, about twice a week on small accounts [manage].',
           'To scale winners, Manson Chen moves them into an evergreen campaign with cost or bid caps and a very high daily budget, so the cost goal limits spend rather than the budget; lowest-cost bidding holds costs less well as budgets rise [structure].',
-          'More spend needs more creative. Gessica plans the creative pipeline before raising spend, because a bigger budget needs enough capacity to replace fading winners [capacity]. And watch who you are buying now: when conversion falls as spend grows, Jake Mor checks whether the audience changed [mor].',
+          'More spend needs more creative. Gessica plans the creative pipeline before raising spend, because a bigger budget needs enough capacity to replace fading winners [capacity]. Jamil Rashid adds a cheaper lever from ecommerce: Resilia treated YouTube as equally important to Meta, because winners can be repurposed there to raise spend without more production [jamilyt]. And watch who you are buying now: when conversion falls as spend grows, Jake Mor checks whether the audience changed [mor].',
         ],
         fig: { visual: '/research/gessica-meta-2026/creative-capacity-spend.webp' },
       },
@@ -516,6 +519,7 @@ export const chapters: Chapter[] = [
       manage: note('gessica-meta-2026-campaign-management'),
       structure: note('growth-gems-meta-campaign-structure-and-diversification'),
       capacity: note('gessica-meta-2026-creative-capacity'),
+      jamilyt: note('jamil-rashid-resilia-scaling-volume-channels-offers-2026-11-17'),
       mor: d('jake-mor', 'Our paywall used to work'),
       vechd: d('alex-vech', 'Ads work but depend'),
       georgescale: doc('george-lampropoulos', 'fb6e71fb7a25cc1b'),

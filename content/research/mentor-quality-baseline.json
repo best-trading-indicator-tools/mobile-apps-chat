@@ -3402,6 +3402,46 @@
         "question": "I'm a solo SaaS founder and never know what to post. How do I turn what I build each week into content?",
         "guidance": "Cite Jacob Pegs (Swipefast): keep a folder of \"receipts\" (marketing, sales, building, life) and turn one into a post by answering what was happening, what I tried, what happened and what I'd change, e.g. his domain rating going from 6 to 18 after backlinks.",
         "answerBoundary": "His content habit; no data on which receipts brought customers."
+      },
+      {
+        "sourceId": "jamil-rashid-hero-unique-mechanism-angles-2026-11-22",
+        "sourceUrl": "https://x.com/jamilrashidd/status/2124537956710949194",
+        "sourceTitle": "Jamil Rashid: one hero unique mechanism, spun into 10 to 20 angles, with proof, rather than testing new mechanisms",
+        "question": "My app has one ad that works. Should I test a completely new message or new angles on the same idea?",
+        "guidance": "Jamil Rashid advises keeping one hero mechanism (the root cause your product fixes, with logical or clinical proof) and spinning it into 10 to 20 angles, each a new pocket of buyers, rather than testing new mechanisms; for an app that means new problems or situations the same core feature solves.",
+        "answerBoundary": "His advice comes from DTC ecommerce supplements and his own client work, with no test data; the mechanism must be true and shown in the app."
+      },
+      {
+        "sourceId": "jamil-rashid-format-fatigue-research-engine-2026-11-22",
+        "sourceUrl": "https://x.com/jamilrashidd/status/2124537956710949194",
+        "sourceTitle": "Jamil Rashid: format fatigue (format works, everyone copies it, results fade, find the next format), and matching niche, avatar and format",
+        "question": "Everyone in my niche is running animated Pixar-style ads now. Should I copy that format for my app ads?",
+        "guidance": "Jamil Rashid describes a format cycle (format works, everyone copies, results fade, find the next) and says drama ads followed the Pixar-style story ads; check what is spending in your own niche and avatar and borrow formats other niches proved before yours saturates, then judge on payer cost.",
+        "answerBoundary": "His format timeline and audience observations are unmeasured and come from DTC ecommerce; characters must be original or licensed."
+      },
+      {
+        "sourceId": "jamil-rashid-creative-team-pipeline-daily-updates-2026-11-22",
+        "sourceUrl": "https://x.com/jamilrashidd/status/2124537956710949194",
+        "sourceTitle": "Jamil Rashid: creative team structure (lead strategist, strategists, 3 editors each, lead editor, ops), a ClickUp pipeline and daily updates",
+        "question": "How should I structure my ad creative team and workflow as I hire editors?",
+        "guidance": "Jamil Rashid uses a lead strategist who owns direction (incentivised on the strategists' results), strategists with about 3 editors each, a lead editor for quality and AI tools, an ops person running the pipeline (brief, edit, review, revisions, approved) and daily start- and end-of-day updates.",
+        "answerBoundary": "This is his agency model, not a benchmark; small app teams can copy the pipeline and updates without the org chart."
+      },
+      {
+        "sourceId": "jamil-rashid-resilia-scaling-volume-channels-offers-2026-11-17",
+        "sourceUrl": "https://x.com/jamilrashidd/status/2122698656700588133",
+        "sourceTitle": "Jamil Rashid: what a top DTC advertiser (Resilia) does differently: creative volume, format innovation, A+ talent, YouTube repurposing and offers",
+        "question": "How many ads per week do big advertisers launch, and should I put my winning Meta ads on YouTube too?",
+        "guidance": "Jamil Rashid reports Resilia could launch 500+ ads a week and that YouTube was as important as Meta because winners can be repurposed there to raise spend without more production (one of his ads spent $3M on YouTube); size your own volume to your budget.",
+        "answerBoundary": "All figures are self-reported by one ecommerce strategist; volume is not shown to cause returns."
+      },
+      {
+        "sourceId": "jamil-rashid-creative-research-engine-2026-11-22",
+        "sourceUrl": "https://x.com/jamilrashidd/status/2124537956710949194",
+        "sourceTitle": "Jamil Rashid: a weekly creative research engine: ad-spy explore feeds for newly scaling brands and formats, and organic posts as the source of ad concepts",
+        "question": "Where should I look every week for new ad concepts for my app?",
+        "guidance": "Jamil Rashid browses an ad-spy explore feed for newly scaling brands and formats (filtering to active video ads) and takes concepts and hooks from organic posts, reporting organic-sourced ads that spent over $500K on Meta; re-produce the concept for your own product and judge it on payer cost.",
+        "answerBoundary": "His figures are self-reported from DTC ecommerce; the tool choice is his preference; copy concepts, not footage."
       }
     ]
   },

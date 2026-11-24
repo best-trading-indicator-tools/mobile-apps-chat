@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-24",
+  "label": "shared general knowledge / paid ads / DTC ecommerce creative systems: creative volume, hero mechanism and angles, creative team and pipeline, format fatigue and research (attributed, no persona)",
+  "requestedBy": "Dave, Nov 24 2026: \"for gimmethesauce ads sauce\" with both post links; \"We can attribute this sauce to that guy but let's not create a persona\"; asked whether it is ecom-only or also applies to SaaS/apps.",
+  "author": {
+    "name": "Jamil Rashid",
+    "handle": "@jamilrashidd",
+    "profile": "https://x.com/jamilrashidd",
+    "description": "Self-described former top creative strategist at Resilia (DTC ecommerce, 2026, $15M+ spend); former JP Morgan investment banker; runs a creative agency for ecommerce and telehealth brands. All self-reported."
+  },
+  "sources": [
+    {
+      "url": "https://x.com/jamilrashidd/status/2122698656700588133",
+      "publishedAt": "2026-11-17",
+      "title": "I was the #1 Creative Strategist at Resilia this year with $15m+ in ad spend",
+      "coverage": "Full post text read in Dave's Chrome on Nov 24, 2026 (about 104.8K views, 1.5K bookmarks at check time)."
+    },
+    {
+      "url": "https://x.com/jamilrashidd/status/2124537956710949194",
+      "publishedAt": "2026-11-22",
+      "title": "here's the full creative systems I've built for 9 figure DTC brands (18:38 Miro-board video)",
+      "coverage": "Post read in Chrome; the 18:38 video downloaded with yt-dlp, transcribed locally with faster-whisper small.en (VAD on) and the transcript read in full; a 30-second contact sheet and full-resolution frames of every board section inspected. The transcript renders Resilia as \"Resilio\" and Meta as \"metal\" in places."
+    }
+  ],
+  "scope": "DTC ecommerce and telehealth (physical products, supplements) on Meta and YouTube. Applies to apps for creative strategy (mechanism, angles, format cycle, research, pipeline); not for AOV, offers or refunds, which app stores control, and volume and team size must be scaled to an app budget.",
+  "notes": [
+    "jamil-rashid-resilia-scaling-volume-channels-offers-2026-11-17",
+    "jamil-rashid-hero-unique-mechanism-angles-2026-11-22",
+    "jamil-rashid-creative-team-pipeline-daily-updates-2026-11-22",
+    "jamil-rashid-format-fatigue-research-engine-2026-11-22",
+    "jamil-rashid-creative-research-engine-2026-11-22"
+  ],
+  "assets": [
+    {
+      "visualId": "jamil-rashid-hero-unique-mechanism-map",
+      "sourcePost": "https://x.com/jamilrashidd/status/2124537956710949194",
+      "timestampSeconds": 85,
+      "originalFile": "frame at 85 s of the original 1280x720 X video (yt-dlp http-2176 download, PNG via ffmpeg)",
+      "originalSha256": "8a78e5bd127ff176f1225289bd124cd50bcefa42108c7ef2e56d2f1e58ecf42a",
+      "path": "public/research/jamil-rashid-creative-system/hero-unique-mechanism.webp",
+      "width": 800,
+      "height": 427,
+      "savedSha256": "b443b6fc7192ce032c2ff6ecc08b42c1b9513732c808addea8e91874d2f19208",
+      "decodedPixelsSha256": "c46cea09b86c4895ece4e01b5e0c5319fab2e17822068e148c74f07d49f60fdd",
+      "transformation": "Crop x 133-932, y 255-681 of the frame; the title row (overlapped by the webcam bubble) and the floating Miro prompt bar are outside the crop, except a few white pixels of that bar at the bottom right edge. Losslessly encoded to WebP; decoded pixels verified identical to the crop. No AI cleanup.",
+      "visualReview": "Inspected after saving: the complete diagram text retained; the presenter webcam bubble, browser chrome and Miro toolbars are outside the crop; no logos, author photo or promotional banner.",
+      "reviewed": true
+    },
+    {
+      "visualId": "jamil-rashid-creative-team-structure",
+      "sourcePost": "https://x.com/jamilrashidd/status/2124537956710949194",
+      "timestampSeconds": 209,
+      "originalFile": "frame at 209 s of the original 1280x720 X video (yt-dlp http-2176 download, PNG via ffmpeg)",
+      "originalSha256": "2ac5fce4c53ff0cb67f49e4167034b1d925956c8b1111848575bfced7c61a59c",
+      "path": "public/research/jamil-rashid-creative-system/creative-team-structure.webp",
+      "width": 710,
+      "height": 355,
+      "savedSha256": "669d20044ff05e3139672f371dc011fdc8cf331f210d9f3085a47b20f8f4aad3",
+      "decodedPixelsSha256": "1f4c6e64e9f391aed9b9578417f4b2f9e0849a8ed7e2776a88e0fb6314d78f3d",
+      "transformation": "Crop x 340-1049, y 235-589 of the frame; the section title (behind the webcam bubble) and the Miro text toolbar are outside the crop. The selection handles around the top box are in the original. Losslessly encoded to WebP; decoded pixels verified identical. No AI cleanup.",
+      "visualReview": "Inspected after saving: the complete diagram text retained; the presenter webcam bubble, browser chrome and Miro toolbars are outside the crop; no logos, author photo or promotional banner.",
+      "reviewed": true
+    },
+    {
+      "visualId": "jamil-rashid-format-fatigue-cycle",
+      "sourcePost": "https://x.com/jamilrashidd/status/2124537956710949194",
+      "timestampSeconds": 659,
+      "originalFile": "frame at 659 s of the original 1280x720 X video (yt-dlp http-2176 download, PNG via ffmpeg)",
+      "originalSha256": "722958df4a06f44502f4db0779c4d461d8459d29afcf2ca96ef655711108ca8f",
+      "path": "public/research/jamil-rashid-creative-system/format-fatigue-cycle.webp",
+      "width": 740,
+      "height": 310,
+      "savedSha256": "fb313df349fc3b7049db52d37db8d82c5818fbc13e5a599a0a7c7bfddb79a02b",
+      "decodedPixelsSha256": "e55e4d2266ef99f7625002cceb46de2a624cef7ea4177d5129b055bc0d096b35",
+      "transformation": "Two crops stacked vertically: x 170-909, y 240-344 (subtitle and format cycle) above x 170-519, y 375-579 (niche, avatar, format and in-market check), padded right with the board background RGB 251,254,251. Excluded: the title (behind the webcam bubble) and four empty \"[Drop: Resilia format]\" placeholders he did not fill in. Losslessly encoded to WebP; decoded pixels verified identical to the composite. No AI cleanup.",
+      "visualReview": "Inspected after saving: the complete diagram text retained; the presenter webcam bubble, browser chrome and Miro toolbars are outside the crop; no logos, author photo or promotional banner.",
+      "reviewed": true
+    }
+  ],
+  "imagesNotSaved": "Pipeline and daily-update sections show his ClickUp and Slack workspaces with names and client details (not saved). TrendTrack and Instagram screens show other brands' ads and creators (third-party content, not saved). The \"Do this week\" card ends on a promotional banner for his service (not saved; its three points are in the format-fatigue note).",
+  "excluded": "His agency pitch (audit, implementation, \"only five brands this month\", $100K+/month spend qualifier) and the \"follow me\" calls. The intensity section is kept only as his reported description of Resilia, not as advice. Health-claim angles for supplements (weight loss, brain fog, energy) are named only as his example; Sauce coaches only true, demonstrable mechanisms.",
+  "comparison": {
+    "verdict": "Not imported before: no \"Jamil\", \"Rashid\", \"Resilia\" or either status id on main abcc11f. No direct conflict found in the material checked. Complementary on mechanism, angles and research; context-dependent on volume and on organic-to-paid.",
+    "duplicate": [],
+    "complementary": [
+      "Derick Carneiro, Nov 19 2026 (derick-carneiro-cold-ads-mechanism-ladder, https://x.com/DerickCarneiro_/status/2123414633935520052): the same unique-mechanism idea, broken into a ladder; Jamil adds the \"one mechanism, 10-20 angles\" rule and the advice to stop testing new mechanisms once one works.",
+      "Felix Boudreau via Growth Gems (growth-gems-ad-creative-formats-and-benchmarks, https://www.youtube.com/watch?v=9P6XRxYWNxs&t=775s): angle x format grid; Jamil's mechanism, angle, format, avatar system is the same matrix.",
+      "Growth Gems (growth-gems-creative-iteration-vs-new-concepts): Marco Lange warns against 80% of tests being one concept with the competitor swapped. Jamil keeps one mechanism but varies angles and formats, which is what Marco asks for; not a conflict.",
+      "App Mafia 4.3.4 creative fatigue (appmafia-4-3-4-creative-fatigue) and Hector Serrano (Meta groups ads more than ~60% similar): fatigue at the ad level; Jamil adds fatigue at the market-format level.",
+      "Ashley Black via Growth Gems (growth-gems-tiktok-and-google-app-ads) and Lucas Moscon's enhanced app campaigns: video matters on Google and YouTube; Jamil's $3M YouTube ad supports reusing winners there.",
+      "Marcus Burke's research pools (marcus-meta-workflows-2026-audience-research) and Thomas Petit's TikTok-as-angle-lab (growth-gems-organic-tiktok-as-angle-lab-before-paid): research and organic as the source of paid concepts."
+    ],
+    "contextDependent": [
+      "Volume: Jamil reports 500+ ads a week at Resilia and says you need more than you think; Matej Lancaric's table shared by Thomas Petit (thomas-petit-x-creative-volume-by-budget, https://x.com/Thomasbcn/status/2122606268867047861) gives 3 creatives a week at $500/day to 20+ at $10K+/day, and AppsFlyer notes volume rose with AI use without showing it caused returns. Size output to spend; Jamil's number applies to a nine-figure advertiser.",
+      "Organic to paid: Jamil reports organic-sourced concepts spending over $500K on Meta; Zach Yadegari found subtle organic influencer integrations did not translate into paid ads and commissioned paid-native material. The difference is what is borrowed: Jamil borrows the concept and hook and re-produces it as an ad; Zach tried running the organic integration itself."
+    ],
+    "proposedTest": "For an app with one proven ad: keep the mechanism and the hero format, and in one testing campaign compare 3 new angles of the same mechanism against 1 new mechanism, equal budget per concept for 7 days. Decision metric: cost per trial-to-paid (or cost per D7 payer). Guardrail: refund or cancellation rate within 7 days, so a misleading angle does not win. If the new mechanism beats every angle by more than 30% on payer cost, Jamil's \"stick to one mechanism\" does not hold for that app yet."
+  },
+  "appApplicability": "Answer to Dave's question: the source is DTC ecommerce, but most of it transfers to apps and SaaS. Transfers: the mechanism and angles method, the format-fatigue cycle and in-market check (app advertisers on Meta and TikTok face the same saturation; animated story and drama formats are already used for app growth), weekly research, organic-to-paid concepts, repurposing winners to YouTube/Google App Campaigns, and the pipeline with daily updates. Does not transfer directly: AOV and offer testing (apps test plan mix, annual price, trial length and paywall offers instead), 500+ ads a week and $15K-$20K strategists (nine-figure budgets), and health-claim mechanisms."
+}

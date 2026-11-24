@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-24",
-  "count": 315,
+  "count": 318,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -14562,6 +14562,215 @@
             "136K profile visits",
             "2.7K bio link taps"
           ]
+        }
+      ]
+    },
+    {
+      "id": "jamil-rashid-hero-unique-mechanism-angles-2026-11-22",
+      "title": "Jamil Rashid: one hero unique mechanism, spun into 10 to 20 angles, with proof, rather than testing new mechanisms",
+      "author": "Jamil Rashid (@jamilrashidd), creative strategist; reports being the top creative strategist at the DTC brand Resilia in 2026 and now runs a creative agency for ecommerce and telehealth brands",
+      "url": "https://x.com/jamilrashidd/status/2124537956710949194",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-22",
+      "checkedAt": "2026-11-24",
+      "coverage": "Full 18:38 Miro-board video attached to the Nov 22, 2026 X post, downloaded and transcribed locally (faster-whisper small.en) on Nov 24, 2026; transcript read in full and board frames inspected. This note covers 00:57-03:00.",
+      "topics": [
+        "unique mechanism",
+        "hero mechanism",
+        "ad angles",
+        "angles",
+        "root cause",
+        "proof in ads",
+        "creative strategy",
+        "messaging",
+        "usp",
+        "concept testing"
+      ],
+      "activationTopics": [
+        "mechanism",
+        "angles",
+        "angle",
+        "messaging",
+        "creative",
+        "ads"
+      ],
+      "activationPhrases": [
+        "unique mechanism",
+        "hero mechanism",
+        "ad angles",
+        "how many angles",
+        "new angles",
+        "find angles",
+        "root cause",
+        "what should my ads say",
+        "messaging for ads",
+        "test new mechanisms",
+        "one mechanism"
+      ],
+      "summary": "In his Nov 22, 2026 video (01:00-03:00), Jamil Rashid calls the hero unique mechanism the root of everything: the root cause behind every problem the buyer has, and how the product fixes it. His board: every angle traces back to one root cause and the product fixes that root cause; 1 mechanism unlocks 10 to 20 angles; each angle is a new pocket of buyers; a novel mechanism is a light-bulb moment; proof means clinical or logical backing; the USP is how your product fixes the mechanism. Where he sees smaller brands go wrong is testing new mechanisms in the hope one scales; the brands he saw do well stuck to one and scaled it hard, spinning it into angles (for Resilia: weight loss, brain fog, energy) and sometimes several angles in one ad, all relayed back to the mechanism. He warns that a mechanism must make logical sense to the buyer, because US audiences have seen so many ads, and that some brands' mechanisms are AI-written filler.",
+      "application": "Sauce synthesis for apps: write the one-sentence reason your app works when others did not (the mechanism), list the 10-20 problems or situations it solves (the angles), and test angles before inventing a new mechanism. Example: a language app whose mechanism is \"speaking practice with instant correction\" can run angles for travel, a partner's family, a job interview and an exam. The mechanism must be true and demonstrable in the app: show it on screen rather than asserting it.",
+      "limits": "Source context: DTC ecommerce and telehealth brands (Resilia, Lymphoria, Rosabella) selling physical products on Meta and YouTube, not apps. Opinion from his own client work; no test data. His examples are health supplements, where mechanism claims carry legal and honesty risk: Sauce only coaches mechanisms that are true and shown in the product. \"Don't test new mechanisms\" is his advice once one works; it is not evidence that a first mechanism is right. The video ends with a pitch for his agency's audit service.",
+      "visuals": [
+        {
+          "id": "jamil-rashid-hero-unique-mechanism-map",
+          "title": "The hero unique mechanism: 5 angles, one root cause, proof and USP",
+          "url": "https://gimmethesauce.com/research/jamil-rashid-creative-system/hero-unique-mechanism.webp",
+          "timestampSeconds": 85,
+          "basis": "conceptual",
+          "topics": [
+            "unique mechanism",
+            "angles",
+            "root cause",
+            "proof",
+            "usp"
+          ],
+          "caption": "Jamil Rashid's board: every angle traces back to one root cause, the product fixes it, proof backs it; one mechanism unlocks 10 to 20 angles. A teaching diagram, not data.",
+          "publisher": "Jamil Rashid",
+          "speaker": "Jamil Rashid",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "jamil-rashid-creative-team-pipeline-daily-updates-2026-11-22",
+      "title": "Jamil Rashid: creative team structure (lead strategist, strategists, 3 editors each, lead editor, ops), a ClickUp pipeline and daily updates",
+      "author": "Jamil Rashid (@jamilrashidd), creative strategist; reports being the top creative strategist at the DTC brand Resilia in 2026 and now runs a creative agency for ecommerce and telehealth brands",
+      "url": "https://x.com/jamilrashidd/status/2124537956710949194",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-22",
+      "checkedAt": "2026-11-24",
+      "coverage": "Full 18:38 video attached to the Nov 22, 2026 X post, transcribed locally and read; board frames inspected. This note covers 03:00-10:26 and the closing list at 17:32.",
+      "topics": [
+        "creative team structure",
+        "creative strategist",
+        "video editors",
+        "lead editor",
+        "creative pipeline",
+        "clickup",
+        "daily updates",
+        "creative operations",
+        "hiring editors",
+        "ai video editing",
+        "creative production workflow"
+      ],
+      "activationTopics": [
+        "team",
+        "editors",
+        "strategist",
+        "pipeline",
+        "workflow",
+        "production",
+        "hiring"
+      ],
+      "activationPhrases": [
+        "creative team",
+        "team structure",
+        "how many editors",
+        "hire editors",
+        "creative strategist",
+        "creative workflow",
+        "creative pipeline",
+        "ad production process",
+        "manage editors",
+        "clickup",
+        "daily updates",
+        "scale creative production"
+      ],
+      "summary": "Jamil Rashid (Nov 22, 2026 video, 03:00-10:26) describes the team structure he has seen at large brands and runs in his agency. A lead strategist or CMO owns quality and direction, ideally with equity, profit share or a small percentage of the spend of the strategists he coaches, so he is paid to help them crack winners. Under him, creative strategists split by funnel stage or by product; each has about 3 editors (his ratio: 1 strategist to about 3 editors, hire editors to match briefs). A lead editor does quality control and keeps up with AI production tools, because models changed constantly in 2026 and failures were often the wrong model or tool rather than bad editing. An ops manager or assistant runs the pipeline, assigns briefs by editor capacity, payroll and deadlines, and reports who is underperforming or deserves a bonus. The pipeline (ClickUp in his case): brief in progress, brief complete, assigned to editor, in progress, ready for review, needs revisions, final asset approved, then delivered and uploaded. He argues for building this before you are at scale, rather than running on Telegram or Slack, so new strategists and editors slot in and KPIs can be tracked. Daily updates on Slack: an ops summary for the lead (what is stuck in the pipeline or in revisions), editors' start-of-day and end-of-day posts, and strategists' updates (briefs uploaded, ideation, monthly target); he sends edits back three to five times when quality requires it. His summary: systems don't make winners, good creative does, but systems let you make more of it.",
+      "application": "Sauce synthesis for apps: a solo maker or small team does not need the org chart, but the pipeline stages (brief, edit, review, revisions, approved, launched) and a daily one-line update per editor or freelancer are cheap to copy in a Notion or Trello board. Add the lead-editor role as one person who owns AI tool choice and quality. Grow toward 1 strategist to about 3 editors only when spend justifies more output.",
+      "limits": "Source context: DTC ecommerce and telehealth brands (Resilia, Lymphoria, Rosabella) selling physical products on Meta and YouTube, not apps. His own agency practice and observation of large brands; no comparison showing this structure beats another. The 1:3 ratio, the incentive design and the example editor pay (about $2K a month) are his figures, not benchmarks. ClickUp and Slack are his tool choices, not requirements. The video promotes his paid creative audit and implementation service.",
+      "visuals": [
+        {
+          "id": "jamil-rashid-creative-team-structure",
+          "title": "Creative team structure: lead strategist, 3 strategists with 3 editors each, lead editor, ops",
+          "url": "https://gimmethesauce.com/research/jamil-rashid-creative-system/creative-team-structure.webp",
+          "timestampSeconds": 209,
+          "basis": "conceptual",
+          "topics": [
+            "creative team structure",
+            "creative strategist",
+            "editors",
+            "lead editor",
+            "ops manager"
+          ],
+          "caption": "Jamil Rashid's board: strategy leads, editors follow, ops keeps the machine running; ratio of 1 strategist to about 3 editors. His agency's model, not a measured benchmark.",
+          "publisher": "Jamil Rashid",
+          "speaker": "Jamil Rashid",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "jamil-rashid-format-fatigue-research-engine-2026-11-22",
+      "title": "Jamil Rashid: format fatigue (format works, everyone copies it, results fade, find the next format), and matching niche, avatar and format",
+      "author": "Jamil Rashid (@jamilrashidd), creative strategist; reports being the top creative strategist at the DTC brand Resilia in 2026 and now runs a creative agency for ecommerce and telehealth brands",
+      "url": "https://x.com/jamilrashidd/status/2124537956710949194",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-22",
+      "checkedAt": "2026-11-24",
+      "coverage": "Full 18:38 video attached to the Nov 22, 2026 X post, transcribed locally and read; board frames inspected. This note covers 10:26-13:27, plus the innovation section of his Nov 17 post (https://x.com/jamilrashidd/status/2122698656700588133).",
+      "topics": [
+        "format fatigue",
+        "ad formats",
+        "drama ads",
+        "pixar ads",
+        "animated ads",
+        "ai avatar ads",
+        "trend cycle",
+        "saturated ad format",
+        "borrow formats from other niches"
+      ],
+      "activationTopics": [
+        "fatigue",
+        "drama",
+        "animated",
+        "pixar"
+      ],
+      "activationPhrases": [
+        "format fatigue",
+        "creative fatigue",
+        "which ad format",
+        "what format is working",
+        "drama ads",
+        "pixar ads",
+        "pixar-style ads",
+        "animated ads",
+        "ai avatar ads",
+        "next big format",
+        "ad formats working now",
+        "everyone is running",
+        "copy that format"
+      ],
+      "summary": "Jamil Rashid (Nov 22, 2026 video, 10:26-13:27) describes a format cycle: a format works, everyone copies it, results fade, find the next format, repeat. His sequence for DTC ads: cartoon skeletons and cartoon doctors, then Pixar-style song ads and AI avatars, then long (up to about 10-minute) emotional Pixar-style story ads, and now drama ads, which he says the brands cracking them are scaling hard. Formats fatigue because big brands show them for months on millions of dollars; in his Nov 17 post he says what X calls the current scaler is 1-2 months behind. Fit depends on niche and avatar: supplements is the most brutal niche, while in easier niches a format that feels late can still be untested; he says women watch drama and Pixar-style mini-movie ads more than men. His board: know what format your niche and avatar respond to right now, and run an in-market check of what is spending in your niche and in other niches you can bring over first. He keeps a list of working formats and combines mechanism, angle and format per avatar.",
+      "application": "Sauce synthesis for apps, from Jamil Rashid's format cycle: before copying a format everyone in your category runs, check how long it has been running there; once your category is saturated, look for a format that is spending in other niches but untested in yours, and check who watches it (the avatar). Copy the structure, never another creator's footage, characters or IP. Test the borrowed format against your current winner on cost per payer, not on views.",
+      "limits": "Source context: DTC ecommerce and telehealth brands (Resilia, Lymphoria, Rosabella) selling physical products on Meta and YouTube, not apps. The format timeline, the gender preference and the 1-2 month lag are his observations, not measured data, and come from ecommerce, not apps. He did not fill in the Resilia examples on his board. Animated or AI characters must be original or licensed; drama ads must not deceive viewers about who is speaking or what the product does. The video promotes his paid creative audit.",
+      "visuals": [
+        {
+          "id": "jamil-rashid-format-fatigue-cycle",
+          "title": "Format fatigue: format works, everyone copies it, results fade, find the next format",
+          "url": "https://gimmethesauce.com/research/jamil-rashid-creative-system/format-fatigue-cycle.webp",
+          "timestampSeconds": 659,
+          "basis": "conceptual",
+          "topics": [
+            "format fatigue",
+            "ad formats",
+            "niche",
+            "avatar",
+            "in-market check"
+          ],
+          "caption": "Jamil Rashid's board: the format cycle, matching niche, avatar and format, and an in-market check of what spends in your niche and in others you can bring over first. A teaching diagram, not data.",
+          "publisher": "Jamil Rashid",
+          "speaker": "Jamil Rashid",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": []
         }
       ]
     },
