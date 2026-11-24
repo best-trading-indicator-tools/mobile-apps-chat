@@ -3,7 +3,7 @@ import actions from "./HeroActions.module.css";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
-import { formatMonthlyRevenue, getFounder, personaExpertise, RANKED, PERSONA_ROSTER, type Founder } from "@/lib/founders";
+import { EXPERTS, formatMonthlyRevenue, getFounder, personaExpertise, RANKED, PERSONA_ROSTER, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { UploadShowcase } from "@/components/UploadShowcase";
 import { WhySauce } from "@/components/WhySauce";
@@ -100,6 +100,8 @@ const MODE_SAMPLES: Record<ModeId, string> = {
 export default function Home() {
   const podium = RANKED.slice(0, 3);
   const rest = RANKED.slice(3);
+  // Specialists have no revenue claim, so the leaderboard leaves them out; the strip below points to them.
+  const specialists = PERSONA_ROSTER.filter(f => f.kind === "expert");
   const featuredFounders = PERSONA_ROSTER.filter(founder => founder.kind !== "expert" && founder.slug !== "aaron-paul").slice(0, 24);
   return (
     <div className="relative overflow-x-clip">
@@ -269,7 +271,7 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-blue-300">Rob Hallam · X growth & virality</p><h2 className="mt-2 text-2xl font-semibold">Earn attention. Give people a reason to follow.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Sharpen your posts, hooks, replies and launch stories. Upload X profile screenshots or a founder video for feedback, and learn how to turn reach into relevant followers and customers.</p></div>
           <span className="shrink-0 rounded-full bg-[#1b293d] px-5 py-3 text-sm font-medium text-blue-200">Talk X with Rob ↗</span>
         </Link>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {RANKED.filter(f => ["vahe-baghdasaryan", "tibo-maker", "pieter-levels", "lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
             <Link key={f.slug} href={`/chat/${f.slug}`} className="surface-panel flex items-center gap-4 rounded-2xl p-5 transition hover:bg-panel-strong">
               <Avatar src={f.avatar} name={f.name} size={40} />
@@ -310,16 +312,31 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           {podium.map((f, i) => (
             <PodiumCard key={f.slug} founder={f} rank={i + 1} />
           ))}
         </div>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {rest.map((f, i) => (
             <FounderRow key={f.slug} founder={f} rank={i + 4} />
           ))}
         </div>
+        <Link
+          href="/directory#mentors"
+          className="group mt-4 flex flex-col gap-4 rounded-2xl border border-[#34363d] bg-[#141518] p-5 transition hover:border-[#55585f] hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce sm:flex-row sm:items-center sm:p-6"
+        >
+          <div className="flex shrink-0 -space-x-3" aria-hidden="true">
+            {specialists.slice(0, 6).map(f => (
+              <span key={f.slug} className="rounded-full ring-2 ring-[#141518]"><Avatar src={f.avatar} name={f.name} size={40} /></span>
+            ))}
+          </div>
+          <div className="min-w-0 flex-1">
+            <p className="font-medium">Plus {EXPERTS.length} specialists, not ranked by revenue</p>
+            <p className="mt-1 text-sm leading-relaxed text-dim">App Review, paywalls, onboarding, Meta Ads, UGC, launch videos, YouTube and more.</p>
+          </div>
+          <span className="shrink-0 text-sm font-semibold text-text group-hover:underline">Browse all {RANKED.length + EXPERTS.length} mentors ↗</span>
+        </Link>
       </section>
 
       <WhySauce />
