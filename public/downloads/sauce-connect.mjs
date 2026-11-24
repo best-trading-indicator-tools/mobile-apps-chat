@@ -416,8 +416,10 @@ function launchedDirectly() {
 if (launchedDirectly()) {
   if (Number(process.versions.node.split('.')[0]) < 22) { console.error('Install Node.js 22 or later.'); process.exit(1); }
   const terminal = createInterface({ input: process.stdin, output: process.stdout });
-  const server = createCompanion({ approve: async (message, signal) => /^y(?:es)?$/i.test((await terminal.question(message + ' [y/N] ', { signal })).trim()) });
+  const server = createCompanion({ approve: async (message, signal) => /^y(?:es)?$/i.test((await terminal.question(message + ' [y/N] ', { signal })).trim()),
+    // Confirm the outcome here, so the user knows the window must stay open rather than closing it.
+    onGrantChange: grant => console.log(grant ? 'Paired with ' + grant.agent.model + '. You can chat in Sauce now. Keep this terminal open while you chat or call.' : 'Disconnected from Sauce. Pair again from Sauce in your browser.') });
   server.once('error', error => { console.error(error.code === 'EADDRINUSE' ? 'Sauce Connect is already running on port 48765.' : error.message); terminal.close(); process.exitCode = 1; });
   terminal.on('SIGINT', () => process.exit(0));
-  server.listen(PORT, HOST, () => console.log('Sauce Connect is ready. Open https://gimmethesauce.com/connect#computer in this browser. Keep this terminal open. Press Ctrl+C to disconnect.'));
+  server.listen(PORT, HOST, () => console.log('Sauce Connect is ready. Go back to Sauce in your browser, on the page where you copied this command, and click Pair. Keep this terminal open. Press Ctrl+C to disconnect.'));
 }

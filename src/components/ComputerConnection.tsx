@@ -6,6 +6,7 @@ import { ChoicePicker } from './ChoicePicker';
 import { NoDownloadHelp } from './NoDownloadHelp';
 import { CopyConnection } from './CopyConnection';
 import { ConnectDemoVideo } from './ConnectDemoVideo';
+import { announcePaired } from './PairedNotice';
 import { pairDevice, disconnectDevice } from '@/lib/device-connection';
 import { isProvider, type ProviderId } from '@/lib/provider-catalog';
 
@@ -55,6 +56,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
       // The same connector atomically replaces its old grant on successful pairing.
       if (prior && prior.client === paired.client) setPendingDisconnect(prior, false);
       writeSettings({ ...getSettings(), device: paired });
+      announcePaired(paired.model);
       readyAction.current?.();
     } catch (e) { if (!controller.signal.aborted) { setError(e instanceof Error ? e.message : 'Unable to pair. Try again.'); setHelp(true); } }
     finally { action.current = null; if (!controller.signal.aborted) setWorking(false); }
