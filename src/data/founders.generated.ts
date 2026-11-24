@@ -35767,7 +35767,7 @@ export const FOUNDERS: Founder[] = [
           "self-hosted farm",
           "managed posting service",
           "Pamba",
-          "Toktopus",
+          "Talktopus",
           "robotic arm",
           "phone farm cost",
           "cost per account",
