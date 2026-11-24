@@ -20,10 +20,12 @@ export function knowledgeOwned(changed, paths) {
   return changed.filter(file => paths.some(pattern => matchesGlob(file, pattern)));
 }
 
-// blog-edition.yml's paths-ignore: these never need a deploy on their own.
-const NEUTRAL = ['docs/**', 'tests/**', 'README.md', 'AGENTS.md'];
+// blog-edition.yml's paths-ignore: these never need a deploy on their own. Besides docs and tests,
+// the research records the site never reads (the library overview, provenance files and Chrome
+// handoffs) stay out of deploys, so a knowledge push that carries them still waits for the index.
+export const NEUTRAL = ['docs/**', 'tests/**', 'README.md', 'AGENTS.md', 'content/RESEARCH_LIBRARY.md', 'content/research/*-provenance.json', 'content/research/handoffs/**'];
 
-// True when every changed file is docs or tests: such a change never deploys by itself.
+// True when every changed file is neutral (docs, tests, research records): such a change never deploys by itself.
 export function neutralOnly(changed) {
   return changed.length > 0 && changed.every(file => NEUTRAL.some(pattern => matchesGlob(file, pattern)));
 }

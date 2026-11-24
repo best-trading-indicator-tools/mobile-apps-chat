@@ -9,7 +9,7 @@ export async function voiceWaveform(audio: string, bars: number): Promise<VoiceW
   'use cache';
   cacheLife('max');
   try {
-    const wav = await readFile(path.join(process.cwd(), 'public', audio));
+    const wav = await readFile(path.join(/* turbopackIgnore: true */ process.cwd(), 'public', audio));
     let offset = 12, channels = 0, rate = 0, bits = 0, start = 0, size = 0;
     while (offset + 8 <= wav.length) {
       const id = wav.toString('ascii', offset, offset + 4), length = wav.readUInt32LE(offset + 4);

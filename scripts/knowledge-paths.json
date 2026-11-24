@@ -26,6 +26,7 @@
     "content/research/podcast-visual-*.json",
     "scripts/build-visual-library.mjs",
     "src/lib/product-cases.ts",
+    "src/lib/course-chapters/**",
     "content/search/index.json",
     "src/data/personas.generated.ts",
     "src/data/knowledge.generated.ts",

@@ -12,6 +12,9 @@ on:
       - 'tests/**'
       - 'README.md'
       - 'AGENTS.md'
+      - 'content/RESEARCH_LIBRARY.md'
+      - 'content/research/*-provenance.json'
+      - 'content/research/handoffs/**'
 permissions:
   contents: read
 concurrency:
@@ -41,7 +44,7 @@ jobs:
             # (deployed by the scheduled knowledge index) means a later push run deploys main.
             later=$(jq -r '.files[].filename' "$RUNNER_TEMP/newer.json" | python3 -c '
           import fnmatch, json, sys
-          paths = json.load(open("scripts/knowledge-paths.json"))["paths"] + ["docs/**", "tests/**", "README.md", "AGENTS.md"]
+          paths = json.load(open("scripts/knowledge-paths.json"))["paths"] + ["docs/**", "tests/**", "README.md", "AGENTS.md", "content/RESEARCH_LIBRARY.md", "content/research/*-provenance.json", "content/research/handoffs/**"]
           print(sum(not any(fnmatch.fnmatch(f, p) for p in paths) for f in sys.stdin.read().split()))')
             if [[ "$later" != 0 ]]; then
               skip=true

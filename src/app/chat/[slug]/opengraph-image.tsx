@@ -10,7 +10,7 @@ export const contentType = "image/png";
 // Read only the canonical local portrait. No remote dependency or request-supplied URL.
 async function portraitData(avatar: string) {
   "use cache";
-  const bytes = await readFile(join(process.cwd(), "public", avatar));
+  const bytes = await readFile(join(/* turbopackIgnore: true */ process.cwd(), "public", avatar));
   // A few existing .jpg assets actually contain PNG bytes (e.g. Oliver's photo).
   const mime = bytes.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]))
     ? "image/png" : extname(avatar) === ".svg" ? "image/svg+xml" : "image/jpeg";

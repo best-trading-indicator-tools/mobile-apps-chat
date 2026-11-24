@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { knowledgeOwned, knowledgePaths, leaveToKnowledgeIndex, neutralOnly } from '../scripts/deploy-guard.mjs';
+import { NEUTRAL, knowledgeOwned, knowledgePaths, leaveToKnowledgeIndex, neutralOnly } from '../scripts/deploy-guard.mjs';
 
 test('push deploys leave knowledge-only pushes to the scheduled index and deploy everything else', () => {
   const paths = knowledgePaths(readFileSync('scripts/knowledge-paths.json', 'utf8'));
@@ -28,6 +28,22 @@ test('only docs and tests count as a change that never deploys', () => {
   assert.equal(neutralOnly(['docs/a.md', 'src/app/page.tsx']), false);
   assert.equal(neutralOnly(['content/founders/x/persona.md']), false);
   assert.equal(neutralOnly([]), false);
+  // Research records the site never reads do not deploy on their own either.
+  assert.equal(neutralOnly(['content/RESEARCH_LIBRARY.md', 'content/research/max-hirsch-paywall-playbook-provenance.json', 'content/research/handoffs/yanme-2026-11-24/grok.md']), true);
+  assert.equal(neutralOnly(['content/research/marketing-knowledge.json']), false);
+});
+
+test('a knowledge push with its course chapter and research records waits for the index', () => {
+  const paths = knowledgePaths(readFileSync('scripts/knowledge-paths.json', 'utf8'));
+  assert.equal(leaveToKnowledgeIndex(['content/founders/x/library.json', 'content/RESEARCH_LIBRARY.md', 'content/research/x-provenance.json', 'src/lib/course-chapters/organic.ts'], paths), true);
+  assert.equal(leaveToKnowledgeIndex(['src/lib/course-chapters/organic.ts', 'src/app/page.tsx'], paths), false);
+});
+
+test('blog-edition.yml skips exactly the neutral paths', () => {
+  const workflow = readFileSync('.github/workflows/blog-edition.yml', 'utf8');
+  const ignored = workflow.split('paths-ignore:')[1].split('permissions:')[0].match(/- '([^']+)'/g)!.map(line => line.slice(3, -1));
+  assert.deepEqual(ignored, NEUTRAL);
+  assert.ok(workflow.includes(JSON.stringify(NEUTRAL).replaceAll(',', ', ')), 'the newer-revision step lists the same neutral paths');
 });
 
 test('the knowledge path list matches the derived files the index commits', () => {
