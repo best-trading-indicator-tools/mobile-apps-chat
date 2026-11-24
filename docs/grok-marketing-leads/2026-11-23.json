@@ -1,0 +1,86 @@
+{
+  "day": "2026-11-23",
+  "askedAt": "2026-11-24T06:03:00Z",
+  "grok": "answered",
+  "note": "Grok on X (Auto) thought for about 1 minute and returned 9 posts; no follow-up needed (9 >= 5). All 9 verified through the handle-less FxTwitter path as real status URLs by the named authors, created on 2026-11-23 (UTC 02:47-22:26, all on the 23rd Paris time). None was already in the library, mentor libraries, source inbox, product cases or earlier leads logs.",
+  "candidates": [
+    {
+      "url": "https://x.com/nicholascalez/status/2124850775109054960",
+      "author": "@nicholascalez",
+      "verdict": "filed",
+      "reason": "Full short-form operating system from an app owner: bulk filming, Claude Code + ffmpeg cutting each video into ~6 hook/length/order variants plus a TikTok cut, sound in Edits, ~180 Trial Reels/30 TikToks/15 main Reels a month scheduled in one go, winner re-uploaded fresh every second day, hook bank. Two visuals saved (ARR chart, Instagram dashboard). Complementary to Zach Rance and Instagram Help on Trial Reels; disagrees with yanme on schedulers cutting reach (test proposed). Conflict of interest: promotes Postiz with a trial link. $200k ARR and '$40k/month' not reconciled.",
+      "gate": "revenue:$200k ARR, every dollar from Instagram Trial Reels and TikTok, $0 on ads (this article and its ARR chart; bio 'App Owner $40k/m'), self-reported",
+      "noteIds": [
+        "nicholas-calez-short-form-content-system-2026-11-23"
+      ]
+    },
+    {
+      "url": "https://x.com/juliapintar/status/2124929749764239552",
+      "author": "@juliapintar",
+      "verdict": "filed",
+      "reason": "Roster mentor. Her current UGC playbook: long-text and hook + demo 'dying out', product-forward talking videos and skits now; pay flat plus download/revenue bonus, or CPM bonus only if the creator replies to 75%+ of comments; 90-day plan; fresh-account ramp (max 3 a day); campaign diagnosis. Filed in Julia Pintar's library; her Oct 29 three-format note marked possibly outdated under the recency rule. Complementary to her UGC 101 talk and Holly Frick's rules. Six infographics restate the text; not saved (mentor libraries carry no visuals).",
+      "gate": "mentor:julia-pintar",
+      "noteIds": [
+        "julia-pintar-ugc-playbook-now-2026-11-23"
+      ]
+    },
+    {
+      "url": "https://x.com/thejacobpegs/status/2124754741393588614",
+      "author": "@thejacobpegs",
+      "verdict": "filed",
+      "reason": "Solo SaaS founder: first 10 paying customers within two weeks of a paid beta, from competitor-complaint research, a waitlist and 'receipts' content; zero-audience 14-day plan. First note on getting the first 10 SaaS customers with a paid beta; complementary to Jon Yongfook (first 25 customers), Rob Hoffman (alternative pages) and David Attias (competitors' one-star reviews). His 55K LinkedIn followers and 6K list carry the result; test proposed.",
+      "gate": "revenue:€10,261 ARR (~$11K) and 10 paying customers in 2 weeks (this article and post), self-reported",
+      "noteIds": [
+        "jacob-pegs-swipefast-first-10-saas-customers-2026-11-23"
+      ]
+    },
+    {
+      "url": "https://x.com/david_attisaas/status/2124823573340528771",
+      "author": "@david_attisaas",
+      "verdict": "lead",
+      "reason": "Roster mentor (David Attias): why paid UGC creators, influencers, clippers and agencies don't scale apps (each is paid for something other than revenue) and the case for founder content or a US iPhone farm, with his own STOPPR creator costs, influencer quotes and clipping deal terms. Qualifies, but the farm part overlaps his Nov 23 call notes (call-2026-11-23-farm-options, call-2026-11-23-accounts-per-phone) and today's 3-note cap was reached by stronger revenue evidence; worth filing in his library on request.",
+      "gate": "mentor:david-attias",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/michaelonx_/status/2124696299677372692",
+      "author": "@michaelonx_",
+      "verdict": "rejected",
+      "reason": "No own results: an organic-growth framework (one audience, channel tiers, remixing, measurement, SOPs) illustrated with other companies' examples (Turbo AI); his own clipping result was filed on Nov 16.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/johnvirality/status/2124849501986750537",
+      "author": "@johnvirality",
+      "verdict": "rejected",
+      "reason": "No own results: teardown of Liftoff's public content (not his client); the dashboard payout figures are other brands' campaigns on his network.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/alexolim_/status/2124993133477794087",
+      "author": "@alexolim_",
+      "verdict": "rejected",
+      "reason": "No own results: summary of patterns of other apps above $1M/month from public data and reports; agency claims (30M users, 10+ #1 apps) are not tied to this content.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/venturetwins/status/2124963980481556930",
+      "author": "@venturetwins",
+      "verdict": "rejected",
+      "reason": "No own results: investor research on agent recommendations (11k+ agent runs with a partner); not an operator's results from their own product. Possible future lead for AI-agent distribution.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/simonecanciello/status/2124897761849966620",
+      "author": "@simonecanciello",
+      "verdict": "rejected",
+      "reason": "No own results: AI UGC workflow (3-second AI selfie hook then screen recording) with no stated views, downloads or revenue; made in collaboration with PicsArt (sponsored).",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}

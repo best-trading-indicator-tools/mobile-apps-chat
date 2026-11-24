@@ -26750,5 +26750,170 @@
     "application": "Sauce synthesis: when one use delivers the whole promise (a scan, a generation, a report) and each use costs you money, test one free result then a paywall against your current trial; judge on paid subscriptions and refunds per 1,000 installs at day 30, with cost per free use as the guardrail. A proposal, not a measured result.",
     "limits": "Self-reported, 6 hours of data from one unnamed app, warm Instagram audience, no control group; not evidence that this beats a trial. Context-dependent with Gabriel A. (trial vs hard paywall depends on time to value, https://x.com/dimtri_G/status/2086549203270979876) and the hard-paywall-plus-trial default for new apps (https://www.youtube.com/watch?v=8OQEg4Ii91Q&t=2604s); complementary to capped usage for AI apps with compute costs (https://www.youtube.com/watch?v=UYIgu02h8cs&t=3344s). Not a Sauce mentor's own experience.",
     "visuals": []
+  },
+  {
+    "id": "nicholas-calez-short-form-content-system-2026-11-23",
+    "title": "Nicholas (@nicholascalez): short-form system behind an app at $200k ARR with $0 on ads (bulk filming, 6 cuts per video, ~180 Trial Reels a month, winner re-uploaded fresh)",
+    "author": "Nicholas (@nicholascalez), app owner (app not named)",
+    "url": "https://x.com/nicholascalez/status/2124850775109054960",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-23",
+    "checkedAt": "2026-11-24",
+    "topics": [
+      "short-form video",
+      "trial reels",
+      "instagram reels",
+      "tiktok",
+      "posting volume",
+      "batch filming",
+      "video versions",
+      "hook testing",
+      "claude code",
+      "ffmpeg",
+      "edits app",
+      "scheduling",
+      "re-upload winner",
+      "graduate trial reel",
+      "nicholas calez"
+    ],
+    "activationTopics": [
+      "nicholascalez",
+      "ffmpeg"
+    ],
+    "activationPhrases": [
+      "film in bulk",
+      "bulk film",
+      "batch film",
+      "film a month",
+      "6 versions",
+      "six versions",
+      "versions of every video",
+      "re-cut",
+      "trial reels a month",
+      "re-upload the winner",
+      "reupload the winner",
+      "hook bank",
+      "hooks.txt",
+      "automate my posting",
+      "schedule a month of content",
+      "content system",
+      "videos a month",
+      "posts a month",
+      "all day on my phone",
+      "without spending all day",
+      "graduate",
+      "graduating",
+      "re-upload",
+      "reupload",
+      "several versions",
+      "versions of the same video",
+      "film a month",
+      "month of videos"
+    ],
+    "coverage": "Full X article and its 10 images read via FxTwitter on 2026-11-24; ARR chart and Instagram dashboard saved; workflow screenshots not saved.",
+    "summary": "Self-reported: the app crossed $200k ARR, \"every dollar\" from Instagram Trial Reels and TikTok, $0 on ads (he also writes $40k/month). Film about 30 videos for the month in 2-3 days from a shot list (competitor and other-niche formats, own Trial Reel winners), several takes, extra B-roll, outfit changes. Claude Code runs ffmpeg overnight from one recipe: each video becomes about 6 versions changing hook (first 1-3 s), length (7, 12, 15 s), clips, clip order and on-screen text, plus a shorter TikTok cut. Sound and captions go on by hand in Instagram's Edits app (royalty-free or own audio; he says Edits exports get flagged less as repeats). A month = about 180 Trial Reels, 30 TikToks, 15 main Reels, scheduled in one go from Claude (first week as drafts). Every second day the most-viewed Trial Reel is uploaded as a brand-new main Reel, not graduated; its hook goes into hooks.txt; winners are also judged on downloads and revenue. No structure once cost them $20k/month, he says.",
+    "application": "Sauce synthesis: separate making from posting; film in batches, cut each idea into several hook/length/order variants, test them as Trial Reels to non-followers, and promote only the winner as a fresh upload, keeping a running hook bank. Judge winners on installs and revenue, not views alone. Proposals.",
+    "limits": "Self-reported, unnamed app, no conversion or per-video revenue data; $200k ARR and \"$40k/month\" are not reconciled. Conflict of interest: the article promotes the Postiz scheduler. Complementary to Zach Rance (10 Trial Reels a day, move winners, https://www.instagram.com/reel/DfGiEICoFyc/) and Instagram Help (new reel for each trial, https://help.instagram.com/1013292530224018). Disagrees with yanme, who says schedulers cut reach (https://x.com/wbyanme/status/2114224055834595803). Proposed test: 2 weeks scheduled vs 2 weeks posted by hand, metric median views per Trial Reel, guardrail installs. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "nicholas-calez-arr-chart",
+        "title": "Nicholas's app ARR, Dec 16, 2025 to Nov 2026: $0 to just above $200k, flat from about May to September",
+        "url": "https://gimmethesauce.com/research/nicholas-calez-short-form-content-system/arr-chart.webp",
+        "basis": "self-reported",
+        "topics": [
+          "arr",
+          "organic growth",
+          "short-form video",
+          "revenue"
+        ],
+        "caption": "Nicholas (@nicholascalez): daily ARR, all time: about $100k by April 2026, a plateau near $120-130k to September, then past $200k by late November. App and data source not named.",
+        "publisher": "Nicholas (@nicholascalez)",
+        "speaker": "Nicholas",
+        "stage": "acquisition",
+        "kind": "case-result",
+        "metrics": [
+          "$200k ARR",
+          "$0 ad spend"
+        ]
+      },
+      {
+        "id": "nicholas-calez-instagram-dashboard-views",
+        "title": "Nicholas's Instagram dashboard, Sep 28 to Nov 3: 26.4M views, 10.8M viewers, almost all Reels views from non-followers",
+        "url": "https://gimmethesauce.com/research/nicholas-calez-short-form-content-system/instagram-dashboard-views.webp",
+        "basis": "self-reported",
+        "topics": [
+          "trial reels",
+          "instagram reels",
+          "non-followers",
+          "views"
+        ],
+        "caption": "Nicholas (@nicholascalez): Instagram dashboard Sep 28-Nov 3: 26.4M views (+203%), 10.8M viewers, 780K follower views; Reels 26M views, mostly non-followers; 136K profile visits, 2.7K bio link taps.",
+        "publisher": "Nicholas (@nicholascalez)",
+        "speaker": "Nicholas",
+        "stage": "acquisition",
+        "kind": "case-result",
+        "metrics": [
+          "26.4M views",
+          "136K profile visits",
+          "2.7K bio link taps"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jacob-pegs-swipefast-first-10-saas-customers-2026-11-23",
+    "title": "Jacob Pegs (Swipefast): first 10 paying SaaS customers in two weeks, $11K ARR, from competitor complaints, a waitlist, a paid beta and \"receipts\" content",
+    "author": "Jacob Pegs (@thejacobpegs), solo founder of Swipefast (checkout SaaS)",
+    "url": "https://x.com/thejacobpegs/status/2124754741393588614",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-23",
+    "checkedAt": "2026-11-24",
+    "topics": [
+      "first customers",
+      "first paying customers",
+      "saas launch",
+      "waitlist",
+      "paid beta",
+      "customer research",
+      "competitor complaints",
+      "build in public",
+      "founder content",
+      "landing page",
+      "b2b saas",
+      "swipefast",
+      "jacob pegs",
+      "what to post",
+      "founder content ideas",
+      "document your work",
+      "saas founder content"
+    ],
+    "activationTopics": [
+      "swipefast",
+      "thejacobpegs",
+      "receipts"
+    ],
+    "activationPhrases": [
+      "first 10 customers",
+      "first ten customers",
+      "first 10 paying customers",
+      "first paying customers",
+      "first saas customers",
+      "paid beta",
+      "charge for the beta",
+      "competitor complaints",
+      "what to post as a founder",
+      "nothing to post",
+      "what to post",
+      "never know what to post",
+      "document what i build",
+      "turn what i build into content"
+    ],
+    "coverage": "Full X article read via FxTwitter on 2026-11-24; two linked videos not watched; no data image (cover only).",
+    "summary": "Self-reported: Swipefast, a checkout platform for digital products, reached €10,261 ARR (about $11K) and got its first 10 paying customers within two weeks of the beta. Head start he states: 7 years of consulting, about 55,000 LinkedIn followers and a 6,000-person email list. Steps: survey users of competing tools about what annoys them (not whether they would buy); without an audience, search Reddit, YouTube comments, groups and reviews for \"[competitor] alternative / too expensive / sucks\", log 20 complaints with what they said, want and do now, and reuse their exact words as copy. Share the build early and run a waitlist; landing page = one headline (\"Do X without Y\"), one screenshot or 30-second demo, one \"Get early access\" button; welcome email asks for their biggest frustration. Charge an early beta price, put the first customers in a group chat, ask what made them buy. Content: collect \"receipts\" (marketing, sales, building, life) and answer what happened, what I tried, what happened, what I'd change; e.g. domain rating 6 to 18 after backlinks. Zero-audience plan: 14 days from research to paid beta, no guarantee. Next 100 customers: still testing SEO, directories, email and small Instagram ads.",
+    "application": "Sauce synthesis: before launch, mine competitor complaints for copy, collect early-access emails and charge a beta price, so the first users are buyers whose reasons you can ask. Treat his 2-week result as audience-assisted. Proposals.",
+    "limits": "Self-reported, one B2B SaaS, and his 55K LinkedIn audience and 6K list carry the result; nothing shows the zero-audience plan works. Complementary to Jon Yongfook, who found no single channel behind his first 25 customers (https://www.bannerbear.com/blog/how-to-get-your-first-25-saas-customers/), Rob Hoffman on alternative and versus pages (https://www.youtube.com/watch?v=mPeQxVCunPU) and David Attias on mining competitors' recent one-star reviews (https://gimmethesauce.com/research/david-attias-live-formation-2026-10/source-notes.html#live-2026-10-15-competitors-reviews). Proposed test: a landing page headline in customers' complaint words vs the feature headline, equal traffic, metric waitlist sign-up rate. Not a Sauce mentor's own experience.",
+    "visuals": []
   }
 ]

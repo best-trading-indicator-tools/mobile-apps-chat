@@ -3362,6 +3362,46 @@
         "question": "My Google Search campaign had great results at low spend but got worse when I scaled the budget. What should I check?",
         "guidance": "Cite Adapty’s Google Search playbook for iOS apps (2026): you may be running out of efficient demand. Check search impression share, the share lost to budget versus rank, query expansion, CPC trends and marginal subscriber cost. If extra spend goes into weaker auctions, more budget will not fix it: add keyword coverage around proven intent, a better conversion signal or another channel. Raise budgets only while impression share is lost to budget, and judge on cohort ROAS at equal age.",
         "answerBoundary": "Vendor diagnosis grid with illustrative figures only; no measured thresholds for impression share or marginal cost are given."
+      },
+      {
+        "sourceId": "nicholas-calez-short-form-content-system-2026-11-23",
+        "sourceUrl": "https://x.com/nicholascalez/status/2124850775109054960",
+        "sourceTitle": "Nicholas (@nicholascalez): the short-form system behind an app at $200k ARR with $0 on ads (bulk filming, 6 cuts per video with Claude Code + ffmpeg, ~180 Trial Reels a month, winner re-uploaded fresh)",
+        "question": "I want to film a month of short videos for my app in a few days and post about 200 a month. How do I set that up without living on my phone?",
+        "guidance": "Cite Nicholas (@nicholascalez, self-reported $200k ARR from short-form, $0 on ads): film about 30 videos in 2-3 days, let Claude Code + ffmpeg cut each into about 6 versions (hook, length, clip order, text) plus a TikTok cut, add sound in Edits, schedule the month in one go, and every second day re-upload the best Trial Reel as a new main Reel.",
+        "answerBoundary": "Unnamed app, self-reported; the article promotes the scheduler it uses; yanme reports schedulers cutting reach, so test it."
+      },
+      {
+        "sourceId": "nicholas-calez-short-form-content-system-2026-11-23",
+        "sourceUrl": "https://x.com/nicholascalez/status/2124850775109054960",
+        "sourceTitle": "Nicholas (@nicholascalez): the short-form system behind an app at $200k ARR with $0 on ads (bulk filming, 6 cuts per video with Claude Code + ffmpeg, ~180 Trial Reels a month, winner re-uploaded fresh)",
+        "question": "How do I cut one video into several versions with different hooks and lengths to test on Instagram Trial Reels?",
+        "guidance": "Cite Nicholas (@nicholascalez): change the hook (first 1-3 seconds), the length (7, 12, 15 s), which clips are used, their order and the on-screen text, not only the caption; post each as a Trial Reel, upload the winner fresh as a main Reel and add its hook to a hook bank.",
+        "answerBoundary": "His method, not a measured comparison; Instagram may limit trials it sees as the same content."
+      },
+      {
+        "sourceId": "nicholas-calez-short-form-content-system-2026-11-23",
+        "sourceUrl": "https://x.com/nicholascalez/status/2124850775109054960",
+        "sourceTitle": "Nicholas (@nicholascalez): the short-form system behind an app at $200k ARR with $0 on ads (bulk filming, 6 cuts per video with Claude Code + ffmpeg, ~180 Trial Reels a month, winner re-uploaded fresh)",
+        "question": "My best Trial Reel won. Should I graduate it or re-upload it as a fresh main Reel?",
+        "guidance": "Cite Nicholas (@nicholascalez): he leaves graduation on manual and uploads the most-viewed Trial Reel as a brand-new main Reel every second day, noting the fresh upload sometimes gets fewer views; judge winners on downloads and revenue too.",
+        "answerBoundary": "Self-reported practice from one app, not a test of graduate vs re-upload."
+      },
+      {
+        "sourceId": "jacob-pegs-swipefast-first-10-saas-customers-2026-11-23",
+        "sourceUrl": "https://x.com/thejacobpegs/status/2124754741393588614",
+        "sourceTitle": "Jacob Pegs (Swipefast): first 10 paying SaaS customers in two weeks, $11K ARR, from competitor complaints, a waitlist, a paid beta and \"receipts\" content",
+        "question": "How do I get my first 10 paying customers for a new SaaS?",
+        "guidance": "Cite Jacob Pegs (Swipefast, self-reported, about $11K ARR): he mined complaints about competing tools, shared the build early with a waitlist, charged an early beta price and got 10 paying customers within two weeks, then kept them in a group chat to learn why they bought. Say that his 55K LinkedIn followers and 6K email list carried much of it.",
+        "answerBoundary": "One B2B SaaS with a large existing audience; his zero-audience 14-day plan is untested."
+      },
+      {
+        "sourceId": "jacob-pegs-swipefast-first-10-saas-customers-2026-11-23",
+        "sourceUrl": "https://x.com/thejacobpegs/status/2124754741393588614",
+        "sourceTitle": "Jacob Pegs (Swipefast): first 10 paying SaaS customers in two weeks, $11K ARR, from competitor complaints, a waitlist, a paid beta and \"receipts\" content",
+        "question": "I'm a solo SaaS founder and never know what to post. How do I turn what I build each week into content?",
+        "guidance": "Cite Jacob Pegs (Swipefast): keep a folder of \"receipts\" (marketing, sales, building, life) and turn one into a post by answering what was happening, what I tried, what happened and what I'd change, e.g. his domain rating going from 6 to 18 after backlinks.",
+        "answerBoundary": "His content habit; no data on which receipts brought customers."
       }
     ]
   },

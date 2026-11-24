@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-24",
+ "label": "shared general knowledge / organic growth / short-form content system and Trial Reels testing",
+ "requestedBy": "Daily Grok marketing intake for 2026-11-23 (docs/grok-marketing-daily.md).",
+ "author": {
+  "name": "Nicholas",
+  "handle": "@nicholascalez",
+  "profile": "https://x.com/nicholascalez",
+  "description": "App owner (bio: \"App Owner $40k/m\"); app not named in the article."
+ },
+ "coverage": "X article https://x.com/nicholascalez/status/2124850775109054960 (Nov 23, 2026) and its 10 images plus cover read via the FxTwitter mirror. Saved: ARR chart and Instagram dashboard. Not saved: scheduler calendar views, Finder folders, terminal, Edits editor, a four-step overview collage and a creator payout dashboard not explained in the text.",
+ "notes": [
+  "nicholas-calez-short-form-content-system-2026-11-23"
+ ],
+ "assets": [
+  {
+   "visualId": "nicholas-calez-arr-chart",
+   "sourcePost": "https://x.com/nicholascalez/status/2124850775109054960",
+   "originalFile": "https://pbs.twimg.com/media/HXzufSLXIAA0XUE.jpg?name=orig",
+   "originalSha256": "b6d457e3e6112dd9178a7a91fbf87cca5173d0a9460a8b91a958c6949ec792be",
+   "path": "public/research/nicholas-calez-short-form-content-system/arr-chart.webp",
+   "width": 1200,
+   "height": 790,
+   "savedSha256": "00fec77bdf42460d13296c95b0c6e18c664029da3f56b0cbb5c20cc209a0f927",
+   "decodedPixelsSha256": "8753380d2d412b0feafdc6ca3f2354532d77728fd6d0bf54164978e7f956939d",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+   "visualReview": "Inspected: ARR title, All time / Daily / Revenue filters, y axis $0-$200k, x axis Dec 16 '25 to Oct 12 '26, line ending just above $200k; no faces or webcam; analytics vendor not named in frame.",
+   "reviewed": true
+  },
+  {
+   "visualId": "nicholas-calez-instagram-dashboard-views",
+   "sourcePost": "https://x.com/nicholascalez/status/2124850775109054960",
+   "originalFile": "https://pbs.twimg.com/media/HXzuoo2WcAAejlK.jpg?name=orig",
+   "originalSha256": "9c6c81a990fa525d6cf935a2dd026bb6992284a01a10b267a66297c134d40bad",
+   "path": "public/research/nicholas-calez-short-form-content-system/instagram-dashboard-views.webp",
+   "width": 4096,
+   "height": 2931,
+   "savedSha256": "aece4769ca8421fbdc094b4245d54d32762cd0d2a291ea25052f74669ec67b1a",
+   "decodedPixelsSha256": "d04a73eb296b0bc4ab93211d98ab58b7f4c4ce087e766cf0208de3329bc1f61f",
+   "transformation": "Full original image (three phone screenshots side by side as posted), no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+   "visualReview": "Inspected: views 26,392,332 (+203.0% vs Sep 27), viewers 10,776,588, follower views 779,848, daily chart Sep 28-Nov 3 peaking near 2.3M, Reels 26M views and 2.3M interactions mostly non-followers, profile visits 136K, bio link taps 2.7K; no faces or account names.",
+   "reviewed": true
+  }
+ ]
+}

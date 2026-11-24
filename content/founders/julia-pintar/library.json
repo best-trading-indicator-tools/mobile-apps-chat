@@ -335,7 +335,7 @@
       "title": "Julia Pintar: three UGC video formats for app growth (long text, hook + demo, talking)",
       "type": "x",
       "evidence": "verified",
-      "summary": "In a 54-second original video on her own X account, Julia Pintar says her UGC work has driven over 14 million app downloads and that she uses only three video formats. She positions long-text videos as mostly top-of-funnel, best for brand awareness and account health. Hook-plus-demo videos, where a creator shows a product they use alongside their face, are described as product-forward and conversion-heavy; she recommends a pain-point-plus-solution framework to reach the right viewers. Talking videos are for the bottom of the funnel and trust building; she suggests creators talk in depth about a relatable pain point, and treats comments asking how to solve the problem as a sign the content resonates. On-screen examples she shared include text-overlay clips and a hands-on product clip. Practical takeaway: match format to funnel stage, and judge talking videos by problem-related comments rather than by views alone.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.9s, 9.8s, 14.7s, 19.6s, 24.5s, 29.4s, 34.3s, 39.2s, 44s, 48.9s, 53.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Download figure is self-reported and cumulative with no date range or currency, so the revenue field here is a count misread through the metric enum and should not be treated as money. Automatic transcript was not human-verified and speakers were not diarized; attribution rests on the uploader account and page context. On-screen example clips are creators' content she shared as illustrations, not documented results she generated. No data is given comparing format performance, conversion rates or failed experiments. Only 12 frames were sampled; the full video was not visually reviewed or audited. The claim 'preventing shadow ban' appears only in the post description, not the spoken audio.",
+      "summary": "In a 54-second original video on her own X account, Julia Pintar says her UGC work has driven over 14 million app downloads and that she uses only three video formats. She positions long-text videos as mostly top-of-funnel, best for brand awareness and account health. Hook-plus-demo videos, where a creator shows a product they use alongside their face, are described as product-forward and conversion-heavy; she recommends a pain-point-plus-solution framework to reach the right viewers. Talking videos are for the bottom of the funnel and trust building; she suggests creators talk in depth about a relatable pain point, and treats comments asking how to solve the problem as a sign the content resonates. On-screen examples she shared include text-overlay clips and a hands-on product clip. Practical takeaway: match format to funnel stage, and judge talking videos by problem-related comments rather than by views alone.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.9s, 9.8s, 14.7s, 19.6s, 24.5s, 29.4s, 34.3s, 39.2s, 44s, 48.9s, 53.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Download figure is self-reported and cumulative with no date range or currency, so the revenue field here is a count misread through the metric enum and should not be treated as money. Automatic transcript was not human-verified and speakers were not diarized; attribution rests on the uploader account and page context. On-screen example clips are creators' content she shared as illustrations, not documented results she generated. No data is given comparing format performance, conversion rates or failed experiments. Only 12 frames were sampled; the full video was not visually reviewed or audited. The claim 'preventing shadow ban' appears only in the post description, not the spoken audio.\nPossibly outdated (recency rule): on November 23, 2026 Julia wrote that \"the old UGC playbook of spamming long-text and hook + demo videos is dying out\" and that product-forward talking videos and skits work now (https://x.com/juliapintar/status/2124929749764239552). Keep this October 29 video as history.",
       "checkedAt": "2026-11-16",
       "publishedAt": "2026-10-29",
       "topics": [
@@ -496,6 +496,33 @@
         "PlayKit",
         "founder journey",
         "company culture"
+      ]
+    },
+    {
+      "id": "julia-pintar-ugc-playbook-now-2026-11-23",
+      "url": "https://x.com/juliapintar/status/2124929749764239552",
+      "title": "Julia Pintar: the UGC playbook now (product-forward talking videos and skits replace long text and hook + demo; pay for downloads; 90-day plan; fixing a campaign)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia Pintar (Playkit) says her team did 1.5B views and 14M app downloads for consumer apps in two years (self-reported) and that \"the old UGC playbook of spamming long-text and hook + demo videos is dying out\". What works now: higher-production, product-forward talking videos and skits with more editing, the product as the hook; fewer views, more conversions (Printify: ~35M views in 7 months). Fit: Gen Z-facing and visually viral products; 60+ buyers are much harder. Sourcing: post a few videos on your own accounts first; pick 5-10 reference creators by searching the user's pain point, good lighting, strong talking videos, under 10K followers; a Claude skill DMs and emails matches a couple of times a week with product, pay, volume and a calendar link; call every creator. Pay: never purely on views or CPM; flat rate plus a bonus tied to downloads or revenue when you can attribute; otherwise flat plus a CPM bonus paid only if the creator replies to at least 75% of that video's comments. Prescriptive briefs (caption, lines, references, audio), QA every video. Formats: split tests across proven niche formats with the product plugged in, iterations of winners and formats from other verticals; check comments before doubling down. On a hit: have every creator recreate it closely, film replies to top comments, push winners to Meta ads, influencers and even the roadmap (an AI music app's text-to-song format became a feature). 90 days: week 0 recruit and warm accounts; week 1 test; week 2 recreate breakouts; month 2 reply to every comment; month 3+ add creators, move winners to paid. Fresh accounts: a couple of non-product videos first, then 1 video on day one, 2 on day two, never more than 3 a day, plus 1-2 non-product videos a week. Diagnosis: low views = content, hook or creator fit; high views, low conversion = product not shown in the first five seconds; product comments but few results = invest in ASO and SEO; still too expensive = cut low performers and pay only for top-converting formats.\nRecency: this updates her October 29, 2026 three-format video (https://x.com/juliapintar/status/2115912193460052034), where long text and hook + demo were core formats; treat that one as possibly outdated. Complementary to her UGC 101 talk (base plus bonus, 90 days, https://x.com/juliapintar/status/2118746247960084835) and Holly Frick's 18 rules (same agency; Holly still runs long-text and talking-demo slots in weeks 1-2, https://x.com/hollyfrick_/status/2123431173107954079).\nCoverage: full post and its 6 infographics read via FxTwitter on 2026-11-24 (infographics restate the text; not saved because mentor libraries carry no visuals). Limits: agency results, self-reported, clients mostly unnamed; she sells UGC services and the Trackr tool she mentions, a conflict of interest; the 75%-reply bonus rule and the 3-a-day cap are her operating rules, not tested benchmarks.",
+      "checkedAt": "2026-11-24",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "ugc",
+        "ugc creators",
+        "creator pay",
+        "creator bonus",
+        "product-forward ugc",
+        "talking videos",
+        "skits",
+        "long text videos",
+        "hook + demo",
+        "creator sourcing",
+        "90-day plan",
+        "fresh accounts",
+        "shadowban",
+        "campaign diagnosis",
+        "app marketing"
       ]
     }
   ]
