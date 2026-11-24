@@ -3442,6 +3442,54 @@
         "question": "Where should I look every week for new ad concepts for my app?",
         "guidance": "Jamil Rashid browses an ad-spy explore feed for newly scaling brands and formats (filtering to active video ads) and takes concepts and hooks from organic posts, reporting organic-sourced ads that spent over $500K on Meta; re-produce the concept for your own product and judge it on payer cost.",
         "answerBoundary": "His figures are self-reported from DTC ecommerce; the tool choice is his preference; copy concepts, not footage."
+      },
+      {
+        "sourceId": "alex-iterate-winning-ads-high-beta-variables-2026-11-23",
+        "sourceUrl": "https://x.com/heyitsalexP/status/2124911127511404944",
+        "sourceTitle": "Alex (@heyitsalexP): iterate a winning ad through its few \"high-beta\" variables: keep the belief shift, change the format or the messenger",
+        "question": "I have one Meta ad for my app that keeps winning. How should I iterate on it without making random variations?",
+        "guidance": "Cite Alex (@heyitsalexP): find the 2-3 \"high-beta\" variables the ad cannot work without (such as a credible messenger and a problem reframe), keep them, and iterate on one axis at a time: same messenger in a new format, or same format with a new messenger; then combine the winners. Drop formats that break the belief the ad has to shift.",
+        "answerBoundary": "His method and one DTC example; no hit-rate data, and he sells this as an agency service."
+      },
+      {
+        "sourceId": "alex-iterate-winning-ads-high-beta-variables-2026-11-23",
+        "sourceUrl": "https://x.com/heyitsalexP/status/2124911127511404944",
+        "sourceTitle": "Alex (@heyitsalexP): iterate a winning ad through its few \"high-beta\" variables: keep the belief shift, change the format or the messenger",
+        "question": "My creative report says one angle drove 70% of our ad spend. Should I just make more ads on that angle?",
+        "guidance": "Cite Alex (@heyitsalexP): a spend-share report mostly describes your top few ads, since spend concentrates on a small share of ads, so it does not tell you what to make next. Identify why the winner convinces (its belief shift and messenger) and brief iterations that keep that.",
+        "answerBoundary": "The 20/80 spend split is his description, not measured data."
+      },
+      {
+        "sourceId": "max-hirsch-paywall-playbook-2026-11-24",
+        "sourceUrl": "https://x.com/MaxHirsch13/status/2125048284905390255",
+        "sourceTitle": "Max Hirsch: the one-page Paywall Playbook (sell the transformation, plan-then-unlock onboarding, screen anatomy, no free trial, kill list, week one as the second paywall)",
+        "question": "What should the headline and copy on my subscription app paywall say?",
+        "guidance": "Cite Max Hirsch's Paywall Playbook: sell the transformation, not features; every line answers \"What do I become?\"; headline = their goal + a timeframe + why it's inevitable with you, e.g. \"Your plan to [goal] by [date]\"; three outcomes max, one real quote or number, one first-person CTA such as \"Start my plan\".",
+        "answerBoundary": "A mentor's checklist without test results; its header benchmarks are unsourced and not his data."
+      },
+      {
+        "sourceId": "max-hirsch-paywall-playbook-2026-11-24",
+        "sourceUrl": "https://x.com/MaxHirsch13/status/2125048284905390255",
+        "sourceTitle": "Max Hirsch: the one-page Paywall Playbook (sell the transformation, plan-then-unlock onboarding, screen anatomy, no free trial, kill list, week one as the second paywall)",
+        "question": "Should my fitness app paywall come before or after the user sees their personalized plan, and what should I test first?",
+        "guidance": "Cite Max Hirsch: onboarding is the pitch (ask the goal, take their input, mirror it, show their plan with a date) and the paywall unlocks that plan right after the aha moment; test placement first, then headline, then plan mix, one variable at a time by install cohort, judged on revenue and 7-day refunds rather than taps.",
+        "answerBoundary": "Design advice from one founder; his no-trial stance conflicts with other evidence and should be tested."
+      },
+      {
+        "sourceId": "burak-apple-developer-account-termination-risks-2026-11-23",
+        "sourceUrl": "https://x.com/xburak/status/2125001458135544302",
+        "sourceTitle": "Burak (Adapty): 11 paywall and App Store practices that can get an Apple developer account terminated, checked against the App Review Guidelines",
+        "question": "Which paywall or App Store practices could get my Apple developer account terminated?",
+        "guidance": "Cite Burak (Adapty): fake discounts against prices never charged, a weekly-equivalent price that hides the annual charge, near-identical apps for keywords, resetting countdown timers, unclear trial end and charge, showing App Review a different paywall, missing privacy policy or terms, and misleading screenshots. Tie them to Apple's guidelines (2.3.1(a), 3.1.2(c), 4.3, 2.5.19, 5.6, 5.1.1) and note that only some are explicit termination grounds.",
+        "answerBoundary": "A list post without cases; Burak works for Adapty. Not legal advice."
+      },
+      {
+        "sourceId": "burak-apple-developer-account-termination-risks-2026-11-23",
+        "sourceUrl": "https://x.com/xburak/status/2125001458135544302",
+        "sourceTitle": "Burak (Adapty): 11 paywall and App Store practices that can get an Apple developer account terminated, checked against the App Review Guidelines",
+        "question": "Can I show my yearly subscription as $2 a week on the paywall, with a crossed-out 70% off price?",
+        "guidance": "Cite Burak's list and Apple's guidelines: a weekly equivalent must not hide the full annual charge (3.1.2(c), with Schedule 2 on clear billing terms), and a discount must compare with a price you actually charged; a false price is grounds for removal and termination under 2.3.1(a).",
+        "answerBoundary": "Guideline reading by Sauce; Apple decides case by case."
       }
     ]
   },

@@ -365,6 +365,7 @@ export const chapters: Chapter[] = [
         h: 'Avoid what gets apps removed',
         p: [
           'A removal is much worse than a rejection. Lino Leighton recalls his app being removed from the App Store for 18 days: every subscription was cancelled, and he lost his ad momentum and influencer deals. He does not say why, so it shows the cost of a removal, not which rule caused it [lino-removal].',
+          'Burak, a growth developer advocate at Adapty, lists the paywall habits that can end an account: a discount against a price you never charged, a yearly plan shown only as a weekly price, near-identical apps built to rank for other keywords, countdown timers that reset on every open, an unclear trial end and a different paywall shown to the reviewer. Only some are named termination grounds in the guidelines, such as a false price under 2.3.1(a), hidden features under 2.5.19 and repeated manipulation under 5.6; the rest are rejection risks, and Burak works for a paywall vendor [burak].',
           'David Attias is candid about his own case. On October 28, 2026 he called Stoppr’s ban deserved, and in the same thread listed secondary and abandoned-cart paywalls and deliberately absent renewal reminders. This replaces his December 2025 defense of the app; it is his reflection, not Apple’s stated reason [stoppr]. The pattern to avoid is anything that surprises a paying user.',
           'Cal AI shows the opposite: its trial screens present the trial’s value, a reminder before it expires and the billing timeline [calai-reminder]. Apple’s agreement also forbids fake reviews, confusing app identities and bait-and-switch pricing [apple-agreement].',
         ],
@@ -391,6 +392,7 @@ export const chapters: Chapter[] = [
       'apple-agreement': doc('apple-reviewer', 'apple-account-agreement'),
       appeal: doc('apple-reviewer', 'apple-account-appeal'),
       'appeal-other': d('apple-reviewer', 'Does another developer’s rejected appeal'),
+      burak: note('burak-apple-developer-account-termination-risks-2026-11-23'),
     },
     quiz: [
       { q: 'What does Adam Lyttle attach to each new submission or major update?', options: ['A letter to the reviewer', 'A list of competitors', 'A demo video of the app in use', 'Extra screenshots'], answer: 2, why: 'He records a demo video with every new app or major change and says it has substantially reduced his rejections, a claim he does not quantify [lyttle-demo].' },
@@ -398,6 +400,7 @@ export const chapters: Chapter[] = [
       { q: 'Your app is rejected. What is the first step in Apple’s guidance?', options: ['Resubmit the same build straight away', 'Open a new developer account', 'Post about it publicly', 'Clarify the issue through the App Store Connect message'], answer: 3, why: 'First clarify the issue through the App Store Connect message; if unresolved, appeal with the exact cited terms and evidence [appeal].' },
       { q: 'What did Lino Leighton lose during his 18-day removal?', options: ['One day of sales', 'Every subscription, plus ad momentum and influencer deals', 'Nothing: users kept access', 'Only his app name'], answer: 1, why: 'He says every subscription was cancelled and ad momentum and influencer deals were lost during the 18 days [lino-removal].' },
       { q: 'Which practices did David list when he called Stoppr’s ban deserved?', options: ['Too many screenshots', 'A price that was too low', 'Secondary and abandoned-cart paywalls and absent renewal reminders', 'A preview video'], answer: 2, why: 'In his October 2026 thread he listed secondary and abandoned-cart paywalls and deliberately absent renewal reminders [stoppr].' },
+      { q: 'Your paywall crosses out a price you never charged to show a big discount. How does Apple treat it?', options: ['As a false price, grounds for removal and account termination', 'As normal marketing', 'As a metadata typo', 'It only matters on the web'], answer: 0, why: 'Burak lists fake discounts among the habits that can end an account, and guideline 2.3.1(a) names a false price as grounds for removal and termination [burak].' },
     ],
   },
 ];

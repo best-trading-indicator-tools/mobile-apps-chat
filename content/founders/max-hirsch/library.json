@@ -1739,6 +1739,25 @@
         "Expo",
         "retainers"
       ]
+    },
+    {
+      "id": "max-hirsch-paywall-playbook-2026-11-24",
+      "url": "https://x.com/MaxHirsch13/status/2125048284905390255",
+      "title": "Max Hirsch: one-page Paywall Playbook (sell the transformation, plan-then-unlock onboarding, screen anatomy, no free trial, kill list)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Hirsch (Maxed AI, fitness app) posted a one-page \"Paywall Playbook\" image. Sell the transformation, not features: every line answers \"What do I become?\"; headline = their goal + a timeframe + why it's inevitable with you (\"Your plan to [goal] by [date]\"). Onboarding is the pitch: ask the goal, take their input (a scan, a level test), mirror it back, show their plan and date, then unlock it right after the aha moment. Screen: outcome headline, personal progress curve, three outcomes max, one real quote or number, yearly preselected and priced per week, one first-person CTA (\"Start my plan\"), a trust line (renewal, cancel, restore, terms). Offer: gate early; no free trial (at Maxed AI upfront payment gave \"far higher ARPU\", no figures); two plans, three max; warm traffic can take a firmer offer than cold paid traffic. Kill list: feature headlines, price before value, \"Go Pro\", fake urgency or proof, hidden terms or close. After purchase: a win in session one, progress by day 7, a recap before renewal. Test placement first, then headline, then plan mix, one variable at a time by install cohort, judged on revenue and 7-day refunds.\nCoverage: Post and its single 1072 x 2048 image read via FxTwitter on 2026-11-24; original image inspected section by section; cut off at the bottom as posted. Limits: A mentor's checklist, not a test: the no-trial ARPU claim has no figure or date, and the header numbers (hard paywall vs freemium 10.7% vs 2.1% download-to-paid, 8x revenue per install at day 14, 21% higher one-year LTV) are unsourced and not his data; they compare hard paywall with freemium, not trial with no trial. The image is cut off at the bottom. Recency: matches his October 10, 2026 \"never offer a free trial\" (https://x.com/MaxHirsch13/status/2108767715632820379). Direct conflict with yanme, whose A/B tests found trials beat no trial on 90-day LTV (https://x.com/wbyanme/status/2108781688147075077); context-dependent with Vitaly (Adapty), hard paywall plus trial for new apps (https://www.youtube.com/watch?v=8OQEg4Ii91Q&t=2604s). Proposed test: same paywall with and without a 3-day trial by install cohort; metric revenue per install at day 30 net of refunds, guardrail 7-day refunds.",
+      "checkedAt": "2026-11-24",
+      "topics": [
+        "paywall",
+        "paywall design",
+        "onboarding",
+        "free trial",
+        "hard paywall",
+        "plan anchoring",
+        "maxed ai"
+      ],
+      "publishedAt": "2026-11-24"
     }
   ]
 }

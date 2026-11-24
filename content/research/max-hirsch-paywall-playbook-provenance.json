@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-24",
+ "label": "mentor library (Max Hirsch) and shared general knowledge / monetization / paywall design checklist",
+ "requestedBy": "David approved it on 2026-11-24 from the daily X For You scout (docs/x-for-you-sauce-scout.md).",
+ "author": {
+  "name": "Max Hirsch",
+  "handle": "@MaxHirsch13",
+  "profile": "https://x.com/MaxHirsch13",
+  "description": "Roster mentor; founder of Maxed AI (fitness app)."
+ },
+ "coverage": "Post https://x.com/MaxHirsch13/status/2125048284905390255 (Nov 24, 2026, 02:06 UTC) and its single image read via the FxTwitter mirror; original file inspected in five crops. The image ends mid-section (test order, rules of testing and scorecard partly visible) as posted.",
+ "notes": [
+  "max-hirsch-paywall-playbook-2026-11-24"
+ ],
+ "assets": [
+  {
+   "visualId": "max-hirsch-paywall-playbook-onepager",
+   "sourcePost": "https://x.com/MaxHirsch13/status/2125048284905390255",
+   "originalFile": "https://pbs.twimg.com/media/HX2wJnBXsAAvZc3.jpg?name=orig",
+   "originalSha256": "efdfecab3a2ce362a068731d1257c4cae66982f7a3ce13d07e0ca1383c55f0a0",
+   "path": "public/research/max-hirsch-paywall-playbook/paywall-playbook.webp",
+   "width": 1072,
+   "height": 2048,
+   "savedSha256": "95a96e0a5b0f66d56375154c182c47947f4d96bf4aa4acf9f86c54b6f9cea913",
+   "decodedPixelsSha256": "c43aa500915fdcb67737549aa09ab09335356fc0c70a8a5fdf01a3f0fa9343f9",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+   "visualReview": "Inspected: title 'Sell the transformation, not the features', four header stats (5x, 0 days, 8x, 21%) without a source line, sections 01 The one rule (feature vs transformation table, headline formula), 02 The paywall starts before the paywall (5 steps), 03 Anatomy of the screen (8 numbered elements on a phone mockup), 04 The offer, 05 Kill list, 06 After the yes (Day 0 to Month 2), 07-09 test order, rules of testing and scorecard cut off at the bottom. No faces, webcam or third-party logos.",
+   "reviewed": true
+  }
+ ]
+}

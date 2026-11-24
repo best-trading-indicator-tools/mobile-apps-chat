@@ -15968,6 +15968,26 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product"
         ]
+      },
+      {
+        "id": "max-hirsch-paywall-playbook-2026-11-24",
+        "title": "Max Hirsch: one-page Paywall Playbook (sell the transformation, plan-then-unlock onboarding, screen anatomy, no free trial, kill list)",
+        "url": "https://x.com/MaxHirsch13/status/2125048284905390255",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-24",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "paywall",
+          "paywall design",
+          "onboarding",
+          "free trial",
+          "hard paywall",
+          "plan anchoring",
+          "maxed ai",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },

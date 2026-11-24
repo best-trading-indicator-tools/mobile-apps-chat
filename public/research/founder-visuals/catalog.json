@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-24",
-  "count": 318,
+  "count": 319,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -14771,6 +14771,84 @@
           "stage": "acquisition",
           "kind": "framework",
           "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "max-hirsch-paywall-playbook-2026-11-24",
+      "title": "Max Hirsch: the one-page Paywall Playbook (sell the transformation, plan-then-unlock onboarding, screen anatomy, no free trial, kill list, week one as the second paywall)",
+      "author": "Max Hirsch (@MaxHirsch13), founder of Maxed AI (fitness app)",
+      "url": "https://x.com/MaxHirsch13/status/2125048284905390255",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-24",
+      "checkedAt": "2026-11-24",
+      "topics": [
+        "paywall design",
+        "paywall copy",
+        "outcome headline",
+        "aha moment",
+        "personalized plan",
+        "plan anchoring",
+        "free trial",
+        "paywall testing",
+        "max hirsch"
+      ],
+      "activationTopics": [
+        "maxhirsch13",
+        "maxed",
+        "transformation"
+      ],
+      "activationPhrases": [
+        "paywall headline",
+        "paywall copy",
+        "copy on my paywall",
+        "what should my paywall say",
+        "sell the transformation",
+        "features on my paywall",
+        "paywall layout",
+        "design my paywall",
+        "high converting paywall",
+        "high-converting paywall",
+        "your plan to",
+        "start my plan",
+        "personalized plan",
+        "paywall checklist",
+        "paywall mistakes",
+        "test on my paywall first",
+        "what to test on my paywall",
+        "before or after the user sees",
+        "paywall come before",
+        "paywall say",
+        "headline and copy",
+        "paywall headline and copy",
+        "copy on my subscription app paywall"
+      ],
+      "coverage": "Post and its single 1072 x 2048 image read via FxTwitter on 2026-11-24; original image inspected section by section; cut off at the bottom as posted.",
+      "summary": "Max Hirsch (Maxed AI, fitness app) posted a one-page \"Paywall Playbook\" image. Sell the transformation, not features: every line answers \"What do I become?\"; headline = their goal + a timeframe + why it's inevitable with you (\"Your plan to [goal] by [date]\"). Onboarding is the pitch: ask the goal, take their input (a scan, a level test), mirror it back, show their plan and date, then unlock it right after the aha moment. Screen: outcome headline, personal progress curve, three outcomes max, one real quote or number, yearly preselected and priced per week, one first-person CTA (\"Start my plan\"), a trust line (renewal, cancel, restore, terms). Offer: gate early; no free trial (at Maxed AI upfront payment gave \"far higher ARPU\", no figures); two plans, three max; warm traffic can take a firmer offer than cold paid traffic. Kill list: feature headlines, price before value, \"Go Pro\", fake urgency or proof, hidden terms or close. After purchase: a win in session one, progress by day 7, a recap before renewal. Test placement first, then headline, then plan mix, one variable at a time by install cohort, judged on revenue and 7-day refunds.",
+      "application": "Sauce synthesis: rewrite each paywall line as the outcome it buys, show the user's own plan and date just before the price, keep two plans and one CTA, and test placement before copy and plan mix, judging on revenue per install and refunds. Proposals; whether to keep a trial is a test, not a rule.",
+      "limits": "A mentor's checklist, not a test: the no-trial ARPU claim has no figure or date, and the header numbers (hard paywall vs freemium 10.7% vs 2.1% download-to-paid, 8x revenue per install at day 14, 21% higher one-year LTV) are unsourced and not his data; they compare hard paywall with freemium, not trial with no trial. The image is cut off at the bottom. Recency: matches his October 10, 2026 \"never offer a free trial\" (https://x.com/MaxHirsch13/status/2108767715632820379). Direct conflict with yanme, whose A/B tests found trials beat no trial on 90-day LTV (https://x.com/wbyanme/status/2108781688147075077); context-dependent with Vitaly (Adapty), hard paywall plus trial for new apps (https://www.youtube.com/watch?v=8OQEg4Ii91Q&t=2604s). Proposed test: same paywall with and without a 3-day trial by install cohort; metric revenue per install at day 30 net of refunds, guardrail 7-day refunds.",
+      "visuals": [
+        {
+          "id": "max-hirsch-paywall-playbook-onepager",
+          "title": "Max Hirsch's Paywall Playbook: one-page checklist from transformation copy to screen anatomy, offer, kill list, week one and test order",
+          "url": "https://gimmethesauce.com/research/max-hirsch-paywall-playbook/paywall-playbook.webp",
+          "basis": "conceptual",
+          "topics": [
+            "paywall design",
+            "paywall copy",
+            "onboarding",
+            "plan anchoring",
+            "kill list",
+            "paywall testing"
+          ],
+          "caption": "Max Hirsch: sell the transformation, not the features. Onboarding builds their plan, the paywall unlocks it; screen anatomy, offer rules, kill list, week one and test order. Header numbers are unsourced industry figures; the image is cut off at the bottom.",
+          "publisher": "Max Hirsch",
+          "speaker": "Max Hirsch",
+          "stage": "monetization",
+          "kind": "checklist",
+          "metrics": [],
+          "decision": "What should my paywall say and show, and what should I test first?"
         }
       ]
     },

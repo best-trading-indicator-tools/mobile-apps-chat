@@ -355,6 +355,7 @@ export const chapters: Chapter[] = [
           'In 5 of his 20 roasts David asks to reuse onboarding answers on the paywall, such as goal, plan, gender or place, so the offer feels made for this user [house-personal]. Yazio, at about $1M a month in Adapty’s estimate, does it in its headline, promising to help the user reach their goal weight by a date [library].',
           'Test a headline or plan that repeats the user’s stated goal against your current paywall, measuring paid conversion and revenue per open. The 13–35% revenue-per-user lift Adapty cites comes from tests in other apps, not a forecast for yours [personal].',
           'Personalization can also mean segmenting by intent. Nick Godwin warns that a test across your whole audience optimizes for an average user who may be only 20–40% of users, and suggests one onboarding question before the paywall to tell segments apart [pitfalls].',
+          'Max Hirsch builds the whole paywall around that answer. His one-page playbook makes onboarding the pitch: ask the goal, take an input such as a scan or a level test, mirror it back, show the user’s plan with a date, then unlock it right after that moment, under a headline that states their goal, a timeframe and why it is inevitable with the app (“Your plan to” followed by their goal and a date). It is a founder’s checklist without test results [max-playbook].',
         ],
         fig: { visual: '/research/podcast-visuals/andy-daily-yoga-personalization.webp' },
       },
@@ -385,6 +386,7 @@ export const chapters: Chapter[] = [
       joseph: d('joseph-choi', 'Our video performs well'),
       'meta-users': d('adapty-onboarding', 'Do users from Meta ads'),
       contextual: note('growth-gems-contextual-paywalls-by-feature-and-intent'),
+      'max-playbook': note('max-hirsch-paywall-playbook-2026-11-24'),
     },
     quiz: [
       { q: 'What does David ask a paywall to use instead of icons, emoji and bullet lists?', options: ['Real images or video', 'More text', 'A countdown timer', 'A comparison table'], answer: 0, why: 'In 16 of his 20 roasts he asks for real images or video, one palette and readable contrast [house-premium].' },
@@ -392,6 +394,7 @@ export const chapters: Chapter[] = [
       { q: 'What share of top apps’ paywalls use the user’s name or goal?', options: ['9% of paywalls', '52% of paywalls', '88% of paywalls', '19.2% of paywalls'], answer: 0, why: 'Only 9% of paywalls use the user’s name or goal, while 52% of top apps personalize the onboarding [answers].' },
       { q: 'How should you read the personalization lift Adapty cites from other apps’ tests?', options: ['As a reason to test, not a forecast for your app', 'As a guaranteed result', 'As the minimum you should get', 'As proof personalization always wins'], answer: 0, why: 'The 13–35% lift comes from tests elsewhere, not a forecast for this app; test your own headline against a control [personal].' },
       { q: 'Why segment a paywall test by user intent?', options: ['A whole-audience test optimizes for an average user who may be a minority', 'Apple requires segments', 'It doubles the sample size', 'It removes the need for a control group'], answer: 0, why: 'A test across the whole audience optimizes for an average user who may be only 20–40% of users [pitfalls].' },
+      { q: 'What headline does Max Hirsch’s paywall playbook recommend?', options: ['The user’s goal, a timeframe and why it is inevitable with the app', 'The full feature list', '“Go Pro” with a discount badge', 'The price, before anything else'], answer: 0, why: 'His formula is their goal plus a timeframe plus why it is inevitable with you, as in “Your plan to” followed by their goal and a date, shown after onboarding has built their plan [max-playbook].' },
     ],
   },
 

@@ -266,6 +266,7 @@ export const chapters: Chapter[] = [
           'Jamil Rashid, a creative strategist for large ecommerce advertisers, builds the same grid from one hero mechanism: the root cause your product fixes, spun into 10 to 20 angles, each a new pocket of buyers, instead of testing a new mechanism every week [mechanism]. Formats also wear out across a whole market: a format works, everyone copies it, results fade and you need the next one. He checks what is spending in your niche and in other niches you can borrow from first, such as the drama ads that followed Pixar-style story ads in ecommerce [formatcycle].',
           'Hector Serrano of Wispr Flow says Meta groups ads that are more than about 60% similar, so lookalikes fatigue faster; he leaves vetted creators free to experiment and found that some of the ugliest long screen recordings performed best. That is his account, not Meta documentation, and Julia Pintar treats loose briefs as a risk for creators without product context [hector].',
           'AI makes production cheap, but output volume alone is not evidence of profitable acquisition. Patrick Stuart-Constant ties production volume to first-party results, human creative judgment and product economics [patrick].',
+          'Once you have a winner, iterate on what makes it convince, not on its surface. Alex (@heyitsalexP), a Meta creative strategist, splits a winning ad into the elements every ad needs and the two or three it cannot work without, such as a credible messenger and a reframe of the problem. He then changes one axis at a time, the same messenger in a new format or the same format with a new messenger, and drops trending formats that would break the belief the ad has to shift. He gives no hit-rate data and sells this as an agency service [alex].',
         ],
         fig: { visual: '/research/podcast-visuals/joseph-creative-pyramid.webp' },
       },
@@ -316,6 +317,7 @@ export const chapters: Chapter[] = [
       ernesto: d('ernesto-lopez', 'Should organic creators, influencers'),
       fit: note('marcus-meta-workflows-2026-onboarding-fit'),
       onboarding: d('adapty-onboarding', 'Do users from Meta ads'),
+      alex: note('alex-iterate-winning-ads-high-beta-variables-2026-11-23'),
     },
     quiz: [
       { q: 'In Adapty’s Q3 2026 Meta data, what share of spend went to the 5.5% of ads that met the winner definition?', options: ['5.5% of spend', '25% of spend', '81% of spend', '50% of spend'], answer: 2, why: 'Those 5.5% of ads took 81% of Q3 spend, and the winner definition is about delivery, not profit [conc].' },
