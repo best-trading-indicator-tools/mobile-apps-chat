@@ -51,7 +51,7 @@ import { recordConversationUsage } from "@/lib/conversation-usage";
 import { releasedContentAttribution } from '@/lib/content-attribution';
 import { recordChatEngagement } from '@/lib/chat-engagement';
 import { claimTeamRoastAutosend, hasTeamRoastImages, openRoastStarter, openTeamRoast, roastOpeningMessage, ROAST_ENTRY, takeTeamRoastImages, TEAM_ROAST_ENTRY } from '@/lib/roast-entry';
-import { openTeamStarter, type TeamStarter } from '@/lib/team-starters';
+import { openMentorGroup, openTeamStarter, type TeamStarter } from '@/lib/team-starters';
 import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles } from "./app-profile-store";
 import { prepareProductTurn, restoreProductMedia } from '@/lib/prepare-product-turn';
@@ -115,6 +115,10 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
   // The homepage roast box can open a team hosted by any founder the visitor picked.
   const teamRoastStarter = searchParams.get('starter') === 'team-roast';
   const teamStarter = teamStarters.find(example => example.id === searchParams.get('team') && example.mentors[0] === founder.slug);
+  // A shared chat's "chat with these mentors" link: /chat/<host>?with=<guest>,<guest>
+  const withParam = searchParams.get('with');
+  const groupGuests = useMemo(() => withParam === null ? null
+    : [...new Set(withParam.split(',').filter(slug => slug !== founder.slug && slugs.includes(slug)))].slice(0, MAX_GUEST_MENTORS), [withParam, founder.slug, slugs]);
   const defaultMode: ModeId = MODES.some(mode => mode.id === urlMode) ? urlMode as ModeId : isPaywallExpert(founder) ? "roast" : "normal";
   const chats = personaConversations(snapshot, founder.slug);
   const active = chats.find(chat => chat.id === requestedId);
@@ -124,6 +128,11 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
     const repository = getChatHistory(slugs);
     if (teamStarter) {
       const chat = openTeamStarter(repository, teamStarter, apps.defaultId);
+      router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
+      return;
+    }
+    if (groupGuests) {
+      const chat = openMentorGroup(repository, founder.slug, groupGuests, apps.defaultId);
       router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
       return;
     }
@@ -142,7 +151,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
     const chat = existing ?? repository.create(founder.slug, defaultMode, apps.defaultId);
     if (urlMode && existing) repository.update(chat.slug, chat.id, { messages: chat.messages, draft: chat.draft, mode: defaultMode });
     router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
-  }, [account.ready, snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamRoastStarter, teamStarter, slugs, router, requestedId, linkedReply]);
+  }, [account.ready, snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamRoastStarter, teamStarter, groupGuests, slugs, router, requestedId, linkedReply]);
 
   // Drop the one-shot call flag so a reload does not reopen the call.
   useEffect(() => {

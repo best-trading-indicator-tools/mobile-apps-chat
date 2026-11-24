@@ -15,7 +15,8 @@ export async function GET(request: Request) {
     const people = [...new Set([record.host, ...record.turns.flatMap(turn => turn.mentor ? [turn.mentor] : [])])];
     const mentors = people.map(slug => {
       const founder = getFounder(slug);
-      return { slug, name: founder?.name || 'AI mentor', avatar: founder?.avatar };
+      // Mentors removed from the roster stay readable but can't be invited to a new chat.
+      return { slug, name: founder?.name || 'AI mentor', avatar: founder?.avatar, available: Boolean(founder) };
     });
     return reply({ ...record, mentors });
   } catch { return unavailable(); }

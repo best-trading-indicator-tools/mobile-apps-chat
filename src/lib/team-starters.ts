@@ -17,3 +17,15 @@ export function openTeamStarter(history: ChatHistory, starter: TeamStarter, appP
   history.rename(chat.slug, chat.id, starter.title);
   return history.getSnapshot().conversations.find(item => item.id === chat.id)!;
 }
+
+/** Opens an empty chat with these mentors, e.g. from a shared conversation. Reuses an untouched one so reloads don't pile up chats. */
+export function openMentorGroup(history: ChatHistory, host: string, guests: string[], appProfileId?: string | null) {
+  const same = (list: string[] = []) => list.length === guests.length && list.every((slug, i) => slug === guests[i]);
+  const existing = history.getSnapshot().conversations
+    .filter(chat => chat.slug === host && !chat.deletedAt && !chat.messages.length && !chat.draft && same(chat.mentorSlugs))
+    .sort((a, b) => b.updatedAt - a.updatedAt)[0];
+  if (existing) return existing;
+  const chat = history.create(host, 'normal', appProfileId);
+  history.update(chat.slug, chat.id, { messages: [], draft: '', mode: 'normal', mentorSlugs: guests });
+  return history.getSnapshot().conversations.find(item => item.id === chat.id)!;
+}

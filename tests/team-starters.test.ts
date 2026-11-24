@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { ChatHistory, type HistoryStorage } from '../src/lib/chat-history';
 import { PERSONA_ROSTER } from '../src/lib/founders';
 import { websiteTeamPrompts, teamStartersFor } from '../src/lib/team-prompt-catalog';
-import { openTeamStarter } from '../src/lib/team-starters';
+import { openMentorGroup, openTeamStarter } from '../src/lib/team-starters';
 
 class MemoryStorage implements HistoryStorage {
   data = new Map<string, string>();
@@ -73,4 +73,18 @@ test('a finished or trashed example opens a separate draft without changing the 
   assert.notEqual(third.id, second.id);
   assert.equal(history.getSnapshot().conversations.find(item => item.id === first.id)?.messages.length, 1);
   assert.ok(history.getSnapshot().conversations.find(item => item.id === second.id)?.deletedAt);
+});
+
+test('a shared chat link opens an empty chat with the same mentors and reuses it on reload', () => {
+  const { history } = fixture();
+  const [host, guest] = slugs;
+  const chat = openMentorGroup(history, host, [guest]);
+  assert.equal(chat.slug, host);
+  assert.deepEqual(chat.mentorSlugs, [guest]);
+  assert.equal(chat.messages.length, 0);
+  assert.equal(chat.draft, '');
+  assert.equal(openMentorGroup(history, host, [guest]).id, chat.id, 'reloading the link must not pile up chats');
+  assert.notEqual(openMentorGroup(history, host, []).id, chat.id, 'a different group gets its own chat');
+  history.update(host, chat.id, { messages: [], draft: 'my own question', mode: 'normal', mentorSlugs: [guest] });
+  assert.notEqual(openMentorGroup(history, host, [guest]).id, chat.id, 'a chat the reader already started is left alone');
 });
