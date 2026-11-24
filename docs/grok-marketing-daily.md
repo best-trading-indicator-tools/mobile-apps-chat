@@ -72,10 +72,9 @@ Run these in the worktree:
 npm run visuals:build
 node --conditions=react-server --import tsx --test tests/marketing-knowledge.test.ts
 npm run knowledge:check && npm run knowledge:quality && npm run integrations:check
-npm run knowledge:answers -- --source=<note id prefix> --limit=6
 ```
 
-Fix failures before pushing. A new note must not push an existing scenario out of its answer. Re-run `knowledge:quality` and read the failures. If the full suite might be affected, run `npm test`. Read every failed DeepSeek answer in `output/knowledge-answer-checks/`.
+Fix failures before pushing. A new note must not push an existing scenario out of its answer. Re-run `knowledge:quality` and read the failures. If the full suite might be affected, run `npm test`. Do not run `npm run knowledge:answers` on daily runs (Dave, 24 November 2026: live answer checks are off by default; he asks explicitly when he wants one).
 
 ## 6. Leads log, commit and push
 
