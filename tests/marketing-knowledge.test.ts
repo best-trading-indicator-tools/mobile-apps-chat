@@ -916,6 +916,31 @@ test('withheld-publisher subscription notes answer their scenarios without ever 
   assert.ok(!retrieveMarketingKnowledge('How do I write a cold email to investors?').some(n => n.id.startsWith(prefix)));
 });
 
+test('withheld-publisher monetization-ladder notes answer their scenarios without ever naming or linking the publisher', () => {
+  const prefix = 'monetization-ladder-2026-';
+  const notes = sources.filter(n => n.id.startsWith(prefix));
+  assert.equal(notes.length, 9);
+  const publisher = /superwall|state of app monetization|nick godwin|app week|deadly good growth/i;
+  for (const note of notes) {
+    assert.equal(note.attribution, 'background');
+    assert.equal(note.publisherWithheld, true);
+    assert.equal(note.url, `withheld:${note.id}`);
+    assert.doesNotMatch(JSON.stringify(note), publisher, note.id);
+    assert.doesNotMatch(note.limits, /withheld/);
+    assert.deepEqual(note.visuals, []);
+  }
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId.startsWith(prefix));
+  assert.equal(scenarios.length, 9);
+  for (const scenario of scenarios) {
+    assert.doesNotMatch(JSON.stringify(scenario), publisher);
+    const retrieved = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(retrieved.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(retrieved).length <= 8000);
+  }
+  // The withholding is batch-specific: Jake Mor's persona and Growth Gems keep their credits on disk.
+  assert.ok(!retrieveMarketingKnowledge('How do I find UGC creators for my app on TikTok?').some(n => n.id.startsWith(prefix)));
+});
+
 test('chat, voice and MCP never mention RevenueCat while the stored library keeps its credits', async () => {
   const { WITHHELD_NAME_RULE } = await import('../src/lib/publisher-filter');
   const named = /Revenue ?Cat|revenuecat\.com/;

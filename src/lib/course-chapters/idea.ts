@@ -29,6 +29,7 @@ export const chapters: Chapter[] = [
           'Once you have the problem, search its keyword in a revenue tool and look at who earns. Alex Slater’s rule of thumb: if every app in the niche shows under about $5K a month, he would avoid it. If one heavily advertised leader dominates, entry is hard because the users ready to pay already have that app. His best opening is an incumbent that earns but stays invisible: Brainbuddy at roughly $100K a month, whose onboarding he adapted for a younger audience [slater-doc][slater].',
           'Lino Leighton sets a similar bar in his July 2026 playbook: a painful, emotional daily problem in a niche where several apps already earn $10K+ a month [lino]. Jacob Rodri starts from apps estimated above $50K a month and launched within the past year, then looks for a better version to build [rodri-demand]. Their thresholds differ, but the logic is the same: several apps earning is a better sign than one giant or none.',
           'Free giants are a separate trap. Alex Slater cites Google Translate: when a free product already does the job well, a paid substitute is hard to sell [slater-doc].',
+          'The wider market explains why those bars matter. In a large cross-app benchmark, 66% of revenue-earning apps make under $500 a month and that bottom tier’s median proceeds fell 40% last year, while apps at $500K+ a month take about half of all proceeds. The climbers move fast: among the 1 in 4 apps that climbed a tier within the year, the median run from $500 to $10K a month took 3 months [ml-tiers].',
         ],
         fig: { chart: 'ideas-receipts' },
       },
@@ -51,6 +52,7 @@ export const chapters: Chapter[] = [
     takeaway: 'Write the problem in your user’s words, check that several apps already earn from it without one giant owning it, and treat every revenue estimate as a lead to investigate, not a forecast.',
     sources: {
       'ep-market': note('ep-signal-business-strategy--how-do-i-pick-a-market-and-problem-to-solve'),
+      'ml-tiers': note('monetization-ladder-2026-revenue-tiers'),
       'slater-doc': doc('alex-slater', 'slater-blueprint-idea-validation'),
       slater: d('alex-slater', 'How do I check on Sensor Tower'),
       lino: doc('lino-leighton', 'f96b78ae6d456203'),

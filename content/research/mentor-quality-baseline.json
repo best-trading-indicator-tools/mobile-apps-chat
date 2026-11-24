@@ -3562,6 +3562,78 @@
         "question": "I'm posting AI cartoon story videos for my app. What titles work for animated story Shorts?",
         "guidance": "Cite Avery: keep the title to about six words that state the cold open, for example 'When [character] [does the thing]', and name the series Part 2 once one pops.",
         "answerBoundary": "The 'When...' median comes from 16 titles in his winners-only sample; test titles against tracked installs."
+      },
+      {
+        "sourceId": "monetization-ladder-2026-revenue-tiers",
+        "sourceUrl": "withheld:monetization-ladder-2026-revenue-tiers",
+        "sourceTitle": "App revenue ladder (9,770 apps): 66% earn under $500 a month, and the median time to climb each rung",
+        "question": "My app’s revenue is stuck around $300 a month — how long does it take apps like mine to reach $10K a month?",
+        "guidance": "Say 66% of revenue-earning apps sit under $500 a month and the tier’s median proceeds fell 40% last year; about 1 in 4 apps climbed a tier, and climbers took a median 3 months from $500 to $10K; point to the concrete changes next-tier apps make (more products, longer trials, more tests).",
+        "answerBoundary": "One platform’s medians; climbers are self-selected, so rung times are not a promise."
+      },
+      {
+        "sourceId": "monetization-ladder-2026-per-install-economics",
+        "sourceUrl": "withheld:monetization-ladder-2026-per-install-economics",
+        "sourceTitle": "Net proceeds per install climb 12x up the revenue ladder ($0.34 → $3.99); Android earns 39 cents per iOS dollar",
+        "question": "What is a good revenue per install for a subscription app, and is Android worth paid installs?",
+        "guidance": "Give the per-tier ladder ($0.34 under $500 a month to $3.99 at $1M+), paywall view→purchase of 2.9–6.4%, and Android’s median $0.52 net per install versus $1.46 on iOS with the Dating-to-Photo & Video spread; advise weighting budgets by per-install value.",
+        "answerBoundary": "Per-install medians over 12 months, not install-LTV cohorts; one platform’s customers."
+      },
+      {
+        "sourceId": "monetization-ladder-2026-prices",
+        "sourceUrl": "withheld:monetization-ladder-2026-prices",
+        "sourceTitle": "US price medians by revenue tier: annual $34.99 under $500 a month to $59.99 at $100K–$1M; weekly tops out near $7–8",
+        "question": "Is $29.99 a year too cheap for my iOS app in the US?",
+        "guidance": "Say it sits below the $34.99 median of apps under $500 a month, while $100K–$1M apps have a median US annual price of $59.99; recommend testing upward and repeating a price test every 6–9 months.",
+        "answerBoundary": "US medians from one platform; the 6–9 month cadence is the author’s practice."
+      },
+      {
+        "sourceId": "monetization-ladder-2026-trials-paid-intros",
+        "sourceUrl": "withheld:monetization-ladder-2026-trials-paid-intros",
+        "sourceTitle": "Trials up the ladder: 7-day beats 3-day at every tier, trial reminders add 4% starts, paid intro offers correlate with 23–45% more revenue",
+        "question": "Should I run a 3-day or a 7-day trial, and is a paid intro offer worth adding?",
+        "guidance": "Say 7-day trials beat 3-day on trial-to-paid at every revenue tier (35% vs 29% at $100K–$500K), a promised-and-sent reminder adds 4% trial starts, and paid intros correlate with 23–45% more revenue but won 66% of removal tests on the main paywall — sell the paid intro off the main paywall.",
+        "answerBoundary": "Correlational medians without confound control; judge per app."
+      },
+      {
+        "sourceId": "monetization-ladder-2026-checkout-abandonment",
+        "sourceUrl": "withheld:monetization-ladder-2026-checkout-abandonment",
+        "sourceTitle": "Checkout abandonment: 73–74% of opened payment sheets close without buying under $500 a month, 57% at $500K+",
+        "question": "Most users open the Apple payment sheet but close it without buying — is that normal?",
+        "guidance": "Say yes: abandonment runs 73–74% for apps under $500 a month and still 57% at $500K+; around 50% is fine, past 70% is a concern; suggest checking price shock first, then testing one abandon offer (deep discount vs extended trial) judged on net revenue.",
+        "answerBoundary": "Thresholds are the author’s practice; verify Apple’s current guidelines before an abandon offer."
+      },
+      {
+        "sourceId": "monetization-ladder-2026-testing-cadence",
+        "sourceUrl": "withheld:monetization-ladder-2026-testing-cadence",
+        "sourceTitle": "Paywall testing cadence and base rates: bigger apps run 15–72 tests a year; 40% of variants beat control, 44% lose",
+        "question": "How many paywall tests should I run a year, and what win rate is normal?",
+        "guidance": "Say cadence climbs with revenue (1.4 a year under $500 a month, 15 at $100K, about 72 at $500K) and 40% of variants beat control while 44% lose; frame losing tests as normal and cadence as the lever.",
+        "answerBoundary": "A norm among apps on a testing platform, not a proven causal lever."
+      },
+      {
+        "sourceId": "monetization-ladder-2026-paywall-structure",
+        "sourceUrl": "withheld:monetization-ladder-2026-paywall-structure",
+        "sourceTitle": "Paywall structure up the ladder: hard paywalls fade from 65% to 33% of apps, multi-page paywalls win 52% of tests, personalization reaches 71%",
+        "question": "Should my app use a hard paywall, and when is a multi-page paywall worth testing?",
+        "guidance": "Say hard-paywall share falls from 65% of small apps to 33% at $1M+ while proceeds per install are about equal on both paths, so decide what free users are for first; multi-page paywalls win 52% of tests with a 5–9% ARPU lift and spread past $100K a month. Mention other benchmark data shows hard paywalls with higher trial starts and retention, and keep both.",
+        "answerBoundary": "Adoption shares are correlational; datasets on hard paywalls disagree and both positions are kept."
+      },
+      {
+        "sourceId": "monetization-ladder-2026-web-checkout",
+        "sourceUrl": "withheld:monetization-ladder-2026-web-checkout",
+        "sourceTitle": "Web checkout: +19% revenue per paywall viewer and 67% of head-to-head wins, despite about 15% fewer purchases",
+        "question": "Should I add Stripe web checkout next to Apple in-app purchase for my subscription app?",
+        "guidance": "Say web checkout earns about 19% more revenue per paywall viewer and wins 67% of head-to-head tests despite about 15% fewer purchases, but is probably not worth it while in Apple’s Small Business Program; recommend judging on revenue per paywall viewer net of fees.",
+        "answerBoundary": "Per-viewer head-to-heads from one platform; bigger anecdotal gains elsewhere measure whole funnels."
+      },
+      {
+        "sourceId": "monetization-ladder-2026-cancel-screen-winback",
+        "sourceUrl": "withheld:monetization-ladder-2026-cancel-screen-winback",
+        "sourceTitle": "Cancel-screen retention messages: plain text saves a median 21% vs 18% for an offer; specific loss copy saves 21% vs 6% generic; only 1 in 18 lapsed subscribers returns",
+        "question": "How many cancelling subscribers does an Apple cancel-screen message actually save, and does a promotional offer beat a plain text message?",
+        "guidance": "Say specific loss copy naming what the user accumulated saves a median 21% versus 6% for generic copy, and plain text (21%) edges a promotional offer (18%) and a plan switch (13%); add that a larger dataset reports a 17% median save with about 1% of offers accepted, so judge on renewals and realized revenue, not saves.",
+        "answerBoundary": "Early save-rate data, not a proven lift; datasets differ on medians."
       }
     ]
   },

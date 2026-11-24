@@ -40,6 +40,7 @@ export const chapters: Chapter[] = [
         p: [
           'Your most useful first reference is the price on paywalls your future users already scroll past. In the 2026 iOS benchmark for Health & Fitness, the median US annual price is $35.99, the middle half of apps charge between $24.99 and $49.99 a year, and the 90th percentile sits at $79.99 [bench]. Anything far above that range has to explain itself.',
           'Shorter plans follow the same logic. The median weekly price is $5.99 and the median monthly price is $9.99, with most monthly prices between $4.99 and $12.99 [bench]. Four weekly payments already cost more than one month: Tammy Taw of Google Play describes weekly plans as the offer for lower-intent users who have not bought after several paywall views, not a bargain for your most motivated ones [weekly].',
+          'A second benchmark slices the same prices by how much the app earns: the median US annual price goes from $34.99 for apps under $500 a month to $59.99 at $100K–$1M, the median monthly price in the $100K–$500K band rises from $9.99 to $12.49, and weekly plans top out around $7–8. Bigger apps charge more, not less — and its author recommends a price test every 6–9 months rather than a single reprice [ml-prices].',
         ],
         fig: { chart: 'price-medians' },
       },
@@ -68,6 +69,7 @@ export const chapters: Chapter[] = [
     takeaway: 'Use your category’s real prices as the starting range, adjust for how young your app is, and let your own test, not a leader’s price list, set the final number.',
     sources: {
       bench: S.bench, weekly: note('growth-gems-default-plan-by-highest-arpu'), 'house-price': S['house-price'],
+      'ml-prices': note('monetization-ladder-2026-prices'),
       sviat: note('growth-gems-early-paywall-tests-big-swings-first'),
       borrowed: doc('david-attias', 'roast-2026-03-24-benefits-and-borrowed-pricing'),
       lino: d('lino-leighton', 'Should I copy a successful competitor'),
@@ -211,6 +213,7 @@ export const chapters: Chapter[] = [
         p: [
           'Run the numbers before you switch. In a worked example on a hundred thousand euros of EU sales, with 5% provider fees and 5% fewer purchases, Apple’s standard rate keeps €74k while a web link-out keeps €76k, and Apple’s purchase wins three of the four comparisons [eu]. Small apps on the 15% rate probably should not bother unless they need pricing Apple does not support [eu].',
           'Outside the EU the trade-off can look different. Alex Slater reports a Reset test that sent buyers to pay through Stripe, at about 3% in fees, instead of Apple: it converted less but earned almost double the revenue per user [web-checkout]. Whether you may point users to an outside payment depends on the storefront and on Apple’s current rules, which differ by region and have changed [web-checkout].',
+          'The largest head-to-head sample lands between the two: across a large paywall-platform dataset, web checkout earns 19% more revenue per paywall viewer and wins 67% of tests despite about 15% fewer purchases — and in Apple’s Small Business Program it is probably not worth it [ml-web].',
         ],
       },
       {
@@ -240,6 +243,7 @@ export const chapters: Chapter[] = [
     takeaway: 'Subtract the store’s cut, taxes, payment fees and, for AI apps, the cost to serve your heaviest users: the margin that is left decides both your price and the growth you can afford.',
     sources: {
       'web-checkout': S['web-checkout'], petit: d('thomas-petit', 'How do I calculate my breakeven bid'),
+      'ml-web': note('monetization-ladder-2026-web-checkout'),
       eu: note('subscription-playbook-eu-alternative-payments-2026'), tolan: S.tolan, 'josh-minutes': S['josh-minutes'],
       'ai-tiers': note('growth-gems-ai-app-pricing-tiers-and-costs'), levels: doc('pieter-levels', '0d7fe626cdd1541a'), hallam: S.hallam,
       'marc-free': doc('marc-louvion', '791b7243904f0e25'), 'josh-models': doc('josh-mohrer', '1632865fd4ff2edc'),

@@ -1,0 +1,88 @@
+{
+  "label": "shared general knowledge / subscription monetization / revenue-tier ladder: per-install economics, prices, trials, checkout, testing, paywall structure, web checkout, cancel-screen winback",
+  "publisherPolicy": "At Dave's request (24 November 2026) the publisher of this report is never named in notes, titles, authors, prompts or answers. The nine monetization-ladder-2026-* notes carry publisherWithheld=true, attribution=background and a withheld:<id> URL; the original URL, author and talk context live only in this provenance file. Do not copy them into any served or prompted file. This withholding is specific to this report batch: the roster's Jake Mor persona and Growth Gems curation keep their existing credits unchanged.",
+  "checkedAt": "2026-11-24",
+  "scope": "The full article text (about 20K characters) was read on 24 November 2026 via two complete fetches. The embedded video of the talk the article writes up was not watched. No sub-pages or related posts were ingested.",
+  "source": {
+    "originalUrl": "https://superwall.com/blog/state-of-app-monetization-2026",
+    "title": "State of App Monetization 2026: How Apps Climb From $500 to $1M a Month",
+    "author": "Nick Godwin (Product and Growth, Superwall)",
+    "publishedAt": "2026-11-16",
+    "basis": "Written version of the author's NY App Week talk (October 2026). Platform data: 9,770 revenue-earning apps, 1.25 billion installs, 56 billion events, 12 months. Not a survey; no weighting or revenue-estimation method stated.",
+    "noteIds": [
+      "monetization-ladder-2026-revenue-tiers",
+      "monetization-ladder-2026-per-install-economics",
+      "monetization-ladder-2026-prices",
+      "monetization-ladder-2026-trials-paid-intros",
+      "monetization-ladder-2026-checkout-abandonment",
+      "monetization-ladder-2026-testing-cadence",
+      "monetization-ladder-2026-paywall-structure",
+      "monetization-ladder-2026-web-checkout",
+      "monetization-ladder-2026-cancel-screen-winback"
+    ]
+  },
+  "internalInconsistencies": [
+    "Checkout abandonment low end appears as both 73% and 74% in different captions; the notes carry 73–74%.",
+    "Tests per year: 33 is described as the end of the $100K–$500K band while a slide caption puts 71.8 (text: about 72) at $500K; the page does not reconcile them. The drop to 39 sits under the $500K–$1M+ heading without an explicit tier label, so its tier is inferred.",
+    "The $59.99 median annual price is labeled “$100K to $1M” in one place and as the end of the $100K–$500K band in another.",
+    "Both the plain-text message (vs offer types) and the specific-loss copy (vs generic copy) save a median 21%; they are different comparisons that happen to share the figure."
+  ],
+  "comparisons": [
+    {
+      "noteId": "monetization-ladder-2026-revenue-tiers",
+      "verdict": "complementary",
+      "closest": "Adapty Subscriptions persona market context (95% of revenue to the top 10% of apps; 58% of 2025 launches under $1,000) and the AppMagic decade report (store-level spend). This source adds the per-tier distribution, climb rates and median rung times that neither has."
+    },
+    {
+      "noteId": "monetization-ladder-2026-per-install-economics",
+      "verdict": "complementary, denominator warning",
+      "closest": "Adapty install LTV by category ($0.59–$1.21 12-month medians) and AppsFlyer CPI data. This source slices net proceeds per install by revenue tier, not category, over a trailing 12 months; the note warns not to mix the denominators. The Android/iOS per-install gap is new: the Adapty pack is iOS-only."
+    },
+    {
+      "noteId": "monetization-ladder-2026-prices",
+      "verdict": "complementary",
+      "closest": "Adapty regional price medians (annual $44–55 North America) and Sviat Hnizdovskyi's $49.99–$89.99 yearly sweet spots (growth-gems-early-paywall-tests-big-swings-first). Consistent ranges; this source adds the by-tier climb."
+    },
+    {
+      "noteId": "monetization-ladder-2026-trials-paid-intros",
+      "verdict": "complementary; partial duplicate on design-your-trial",
+      "closest": "subscription-playbook-trial-length-benchmarks-2026 (17,000+ apps: longer trials convert and renew better on monthly and annual) points the same direction as 7-day-beats-3-day here. Adapty's 27.8% global trial-to-paid sits inside this source's 20–31% tier band. Gabriel A.'s Android paid-intro comparison (gabriel-app-paid-intro, +39% revenue per user) complements the by-tier paid-intro correlation. Design-your-trial partially duplicates growth-gems-trial-design-choices, where the same speaker describes the play on a podcast and calls it one of his less data-backed plays; the report adds dated figures (6/10 wins, 32% vs 24%, +70% by day 90) and is the same author's most recent dated statement, so per the recency rule the figures govern and the earlier caution is kept in the note's limits."
+    },
+    {
+      "noteId": "monetization-ladder-2026-checkout-abandonment",
+      "verdict": "no conflict found in the material checked; subject new to the library",
+      "closest": "Anada Lakra's warning that trial-start lifts can be net-negative after failed payments and refunds (growth-gems-experimentation-pitfalls) complements the net-revenue judging rule. No existing note measures payment-sheet abandonment."
+    },
+    {
+      "noteId": "monetization-ladder-2026-testing-cadence",
+      "verdict": "complementary",
+      "closest": "Albert Cheng's realistic 30–50% win rates (growth-gems-experimentation-pitfalls) matches the 40% base rate here. Adapty's claim that continuously testing apps make 74% more MRR is correlational in the same direction; this source adds absolute cadence by tier."
+    },
+    {
+      "noteId": "monetization-ladder-2026-paywall-structure",
+      "verdict": "context-dependent difference, both positions preserved",
+      "closest": "The Adapty pack reports hard paywalls with 78% week-1 trial starts (vs 45% freemium) and 12.8% vs 9.3% monthly retention, while this source finds proceeds per install about equal between pay-to-play and free paths and hard-paywall share falling with scale. Different populations, metrics and windows; the note and the scenario keep both and advise deciding by free-user strategy. Multi-page paywalls, personalization adoption and products-shown are new. The source's eight-question free-user checklist was not captured in detail and is not filed."
+    },
+    {
+      "noteId": "monetization-ladder-2026-web-checkout",
+      "verdict": "direct tension, both positions preserved",
+      "closest": "The Adapty pack's “65–120% revenue increases” from web checkout are reported developer anecdotes about whole funnels; this source measures +19% revenue per paywall viewer in head-to-heads and adds the Small Business Program exclusion. Thomas Petit (growth-gems-web-to-app-when-and-how) chooses web-to-app by time-to-aha and calls fee savings the wrong reason — context-dependent with both of the above. The note states the measured figure and names the unresolved gap."
+    },
+    {
+      "noteId": "monetization-ladder-2026-cancel-screen-winback",
+      "verdict": "second dataset beside an existing one; direction agrees, medians differ",
+      "closest": "subscription-playbook-apple-retention-messaging-benchmarks (22M messages, 309 apps: 17% median save, about 1.1% of promotional offers accepted, no measurable cancellation effect) and growth-gems-cancellation-flows-and-win-back, where the same speaker reported copy-only 19.5% vs 16% for an offer, winning in 88% of side-by-side apps. All three agree copy beats offers; medians differ (17% vs 21%). The report is the same author's most recent dated statement, so its figures are his current numbers; the larger dataset stays beside it as an independent measurement. The lapsed-return rates (1 in 18; 44% different product) are new."
+    }
+  ],
+  "proposedTests": [
+    "Web checkout gap: for one app above the Small Business threshold, run a per-paywall-viewer head-to-head (App Store sheet vs web checkout) for 90 days and judge revenue per viewer net of commission and processor fees; a result near +19% supports the measured figure, a result near the anecdotal 65–120% would show whole-funnel effects dominate.",
+    "Abandon offer: on users who close the payment sheet, randomize deep discount vs extended trial vs nothing; judge net revenue per abandoned checkout after the refund window, with a guardrail on refund rate.",
+    "Cancel-screen copy: randomize specific-loss copy vs generic copy vs a promotional offer; judge share still set to renew at the next cycle and realized revenue per canceller, which would reconcile the 21% and 17% medians and the offer-acceptance gap."
+  ],
+  "images": "No image saved: the article's slides carry the publisher's branding and credit lines, which the library may not strip under the withholding policy and the no-caption-stripping rule.",
+  "excluded": [
+    "The author's eight-question free-user checklist (opinion content, not captured in detail).",
+    "Product and demo links, the keynote and Customer Center announcements, and the booking link (promotional).",
+    "The embedded talk video (not watched; the article is its written version)."
+  ]
+}

@@ -593,6 +593,7 @@ export const chapters: Chapter[] = [
         h: 'Market Android its own way',
         p: [
           'Android installs are cheaper. Adapty’s Q3 2026 Meta benchmark shows a median cost per install of $0.85 on Android against $2.73 on iOS, and 5.6 installs per thousand impressions against 2.4 [cpi]. A cheaper install is not a cheaper customer: compare revenue per install by platform before you move budget [cpi][lino-conv].',
+          'The revenue side confirms it: in a large cross-app benchmark, the same app earns a median $0.52 net per Android install against $1.46 on iOS — 39 cents per iOS dollar, from 78 cents on the dollar in Dating down to 19 cents in Photo & Video. A cheaper install can still be the dearer customer, so weight budgets by net proceeds per install, not install counts [ml-economics].',
           'The network order changes too. AppsFlyer’s 2026 index puts Apple Ads first for iOS non-gaming apps [pi], while on Android Google Ads leads, followed by Meta Ads and TikTok for Business [pia]. Ashley Black says bidding on Firebase events is a must in Google campaigns on Android [platform], and Google’s Play Store inventory only exists there [tg].',
           'Use Google Play as a test bench. Erik Hegely suggests regular store listing tests on Google Play, carrying the winners to the iOS App Store while watching live conversion [platform]. Your Spark Ads can follow the same split: David targets them with age, gender, device and country filters [david].',
         ],
@@ -609,6 +610,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Port to Android once a new video is no longer the better use of your time, price it lower with a trial and test the offer there, buy Android installs judged on revenue per install, and read every number per platform.',
     sources: {
+      'ml-economics': note('monetization-ladder-2026-per-install-economics'),
       'lino-300': doc('lino-leighton', '3d644885c8ccce11'),
       'ernesto-android': doc('ernesto-lopez', '9a7083700efc6390'),
       que: doc('michael-que', '44de2c2b0760aac6'),

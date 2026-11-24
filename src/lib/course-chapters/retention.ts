@@ -382,6 +382,7 @@ export const chapters: Chapter[] = [
           'Since November 2026, any developer can add a retention message in App Store Connect, shown when a subscriber starts cancelling in Apple’s settings. Without code, you get one message per subscription, the same text for everyone, and offers only for subscribers who have paid at least one month, so never for trial users [arm-setup].',
           'On that screen, Nick Godwin reports that a copy-only “Before you cancel” message saved 19.5% of cancellers against 16% for a promotional offer, and that copy-only won in 88% of the apps Superwall tested side by side [gg-cancel][sw-msg].',
           'Across 22 million Apple retention messages in 309 early apps, the median save rate was 17%, and subscribers accepted only about 1.1% of the promotional offers they saw: most saves happen without an offer. With 64 comparable apps, the analysts found no measurable effect on cancellations, and a save rate counts later cancellations as saved, so track renewals and revenue too [arm-bench].',
+          'A second, newer dataset points the same way: a plain text message saves a median 21% of cancelling subscribers, against 18% for a promotional offer and 13% for a plan switch. Specific copy does the work: “you’ll lose access to the app” saved 6%, while naming the scans, scores and history the person would lose saved 21%. These are early save rates, not proven lifts [ml-cancel].',
           'Write about what they would lose, why they are leaving or what is coming next. Character.AI lists the daily premium chats they would lose and the ads, slow mode and basic memory that would come back. Never mention a discount or price in the header or body: Apple rejects it [arm-setup].',
         ],
         fig: { visual: '/research/growth-gems-talks/superwall-retention-message.webp' },
@@ -400,6 +401,7 @@ export const chapters: Chapter[] = [
           'People who leave are not gone for good. At Burner, returning subscribers skip the normal onboarding, see what is new, get a more generous trial and are shown the annual plan as best value. They convert trials at 2 times the rate of new users, take the annual plan 5 times as often, and their lifetime value rose 35% [burner].',
           'Timing matters. Dan Burcaw warns that a win-back email after cancellation often comes too late, so show the offer in the app while a likely churner is still there; Patrick Campbell reminds teams to go back to past customers with new features and an offer [gg-cancel]. Karan Tibdewal uses push early in a win-back for regularly used products, then email or SMS later [push-crm].',
           'Make the message about the person. Coches coordinates email and push around each user’s interests, with topical content and a relevant vehicle recommendation [coches]. David Attias points to a spot most apps miss: a quick action in the menu that appears when someone long-presses your icon can offer a targeted discount or trial. A long press has many reasons, so it does not prove the person is about to delete the app [david-quick].',
+          'Do not count on them drifting back by themselves. In a large cross-app benchmark, only 1 in 18 lapsed subscribers returned within 6 months (8.8% at the biggest apps), and of those who did, 44% picked a different product than the one they cancelled and about 5% came back at a lower price — so show returners different plans, not the same paywall [ml-cancel].',
         ],
         fig: { visual: '/research/app-case-visuals/coches-channel-winback.webp' },
       },
@@ -412,6 +414,7 @@ export const chapters: Chapter[] = [
       'sw-msg': visual('/research/growth-gems-talks/superwall-retention-message.webp'), burner: note('subscription-playbook-conference-babbel-burner-2026'),
       'push-crm': note('growth-gems-lifecycle-push-and-crm'), coches: note('app-case-visual-coches-channel-winback'),
       'david-quick': d('david-attias', 'Can I put a discount or trial in the menu'),
+      'ml-cancel': note('monetization-ladder-2026-cancel-screen-winback'),
     },
     quiz: [
       {
@@ -425,6 +428,12 @@ export const chapters: Chapter[] = [
         options: ['Saved slightly more subscribers but earned less than half the revenue per subscriber', 'Saved fewer subscribers but earned more', 'Had no effect at all', 'Doubled revenue per subscriber'],
         answer: 0,
         why: 'It saved 22.1% against 18.8%, but revenue per subscriber was $1.24 against $3.16, with fewer left set to renew [arm-setup].',
+      },
+      {
+        q: 'Two retention messages: “you’ll lose access to the app” versus “you’ll lose your scans, scores and history”. What does the newer benchmark show?',
+        options: ['The specific loss copy saved a median 21% of cancellers; the generic line saved 6%', 'Both saved about the same share', 'The generic line saved more because it is shorter', 'Neither saved anyone without a discount attached'],
+        answer: 0,
+        why: 'Naming what the person actually accumulated saved 21% against 6% for generic loss copy — and these are save rates, not proven lifts [ml-cancel].',
       },
       {
         q: 'Who can receive an offer in a retention message set up without code in App Store Connect?',
