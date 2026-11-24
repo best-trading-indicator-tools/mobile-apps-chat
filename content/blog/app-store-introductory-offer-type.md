@@ -2,7 +2,7 @@
 title: "Free trial, pay as you go or pay up front: which App Store intro offer should your app use?"
 summary: "Compare offers per paywall view, over the same six months, and count who is still paying at the end. In a hypothetical example a one-week trial and a $2.99 pay-as-you-go offer collect almost the same cash, but the discount keeps 62 subscribers against 43."
 date: '2026-11-21'
-updated: '2026-11-21'
+updated: '2026-11-24'
 audience: App makers
 topic: Introductory offers
 section: subscriptions
@@ -39,7 +39,7 @@ Suppose a hypothetical app sells a $9.99 monthly plan. Per 1,000 paywall views:
 | Free trial, paying at $9.99 | 90 | 68 | 58 | 52 | 47 | 43 | 358 × $9.99 = **$3,576** |
 | Pay as you go, paying | 200 | 150 | 125 | 80 | 68 | 62 | 475 × $2.99 + 210 × $9.99 = **$3,518** |
 
-Cash is gross, before the App Store commission. After six months the two offers are $58 apart, but the discount still has **62** paying subscribers against **43**. If those keep renewing at the same rate, the discount pulls ahead from month seven. With fewer months of data, the free trial looks better than it is.
+Cash is gross, before the App Store commission; in the US, [a web checkout link changes what you keep per sale](/blog/ios-us-web-checkout-link) if enough buyers finish it. After six months the two offers are $58 apart, but the discount still has **62** paying subscribers against **43**. If those keep renewing at the same rate, the discount pulls ahead from month seven. With fewer months of data, the free trial looks better than it is.
 
 Measure from paywall views, not offer starts. A trial with 300 starts and a discount with 200 aren’t comparable on their own; per 1,000 views they are. Count first payments only after the trial or discount period has actually ended. [Separate unfinished trials from real outcomes](/blog/free-trials-no-paid-subscribers) before you call a trial a failure.
 

@@ -2,6 +2,7 @@
 title: "Your SaaS page ranks near the top of Google but gets no clicks. Should you rewrite the title?"
 summary: "Not until zero clicks is unlikely to be chance. If similar pages get clicked on 5% of impressions, 9 impressions with no click happens 63% of the time; you need about 59 before it falls under 5%. Use your own click rate for the position, not a general benchmark."
 date: '2026-11-20'
+updated: '2026-11-24'
 audience: SaaS makers
 topic: Search click-through
 section: acquisition
@@ -14,7 +15,7 @@ cta: Decide whether a page is ready for a rewrite
 prompt: "One of my SaaS pages has a good average position in Search Console but few or no clicks. I’ll paste its impressions, clicks, average position and top queries for 28 days, plus the click rate of my other pages at similar positions. Help me decide whether I have enough data to rewrite its title and summary, and what the rewrite should promise."
 ---
 
-Wait until zero clicks is unlikely to be chance. A page with 9 impressions and no clicks tells you very little, even at position 5. Work out the click rate your similar pages get, then the number of impressions at which zero clicks would be surprising. Below that number, leave the title alone and keep publishing.
+Wait until zero clicks is unlikely to be chance. A page with 9 impressions and no clicks tells you very little, even at position 5. Work out the click rate your similar pages get, then the number of impressions at which zero clicks would be surprising. Below that number, leave the title alone and keep publishing. If a page has no impressions at all, it may not be indexed yet: [check what the page indexing report says about it](/blog/search-console-crawled-not-indexed).
 
 ## Read the three numbers carefully
 
