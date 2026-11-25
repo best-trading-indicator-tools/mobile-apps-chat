@@ -11,6 +11,7 @@ import { appleRulesApply, currentAppleGuidelines } from '@/lib/apple-guidelines'
 import { appleGuidelinesContext } from '@/lib/apple-guidelines';
 import { knowledgeQuery } from '@/lib/knowledge';
 import { callVisualChoices } from '@/lib/call-visual-choices';
+import { alwaysReview, replyEffort } from '@/lib/reply-effort';
 
 export const maxDuration = 30;
 export async function POST(request: Request) {
@@ -46,7 +47,9 @@ export async function POST(request: Request) {
       'Public mentor research and selected mode:\n' + JSON.stringify(brief),
       'Conversation:\n' + JSON.stringify(turns.map(({ role, content, images }) => ({ role, content, ...(images?.length ? { attachments: images.map(image => image.name) } : {}) }))),
     ].filter(Boolean).join('\n\n');
-    return Response.json({ prompt, question, ...(images.length ? { images } : {}), visuals: visual?.visuals, apple: apple?.check }, { headers });
+    // The connector passes the effort to Codex, Claude Code or Grok and runs its review pass only where it is worth the wait.
+    const effort = replyEffort({ modeEffort: mode.effort, messages, voice });
+    return Response.json({ prompt, question, ...(images.length ? { images } : {}), visuals: visual?.visuals, apple: apple?.check, effort, review: alwaysReview(effort, voice) }, { headers });
   } catch (e) {
     if (request.signal.aborted) return Response.json({ error: 'Cancelled.' }, { status: 499, headers });
     return Response.json({ error: e instanceof Error ? e.message : 'Invalid mentor request.' }, { status: 400, headers });

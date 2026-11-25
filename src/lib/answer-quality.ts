@@ -73,8 +73,9 @@ Apply the shared conflict policy: the same mentor's most recent attributed advic
 Recalculate arithmetic, direction of comparisons, units and denominators. Distinguish contribution, profit, cash and revenue, and correlation from causation. Preserve all current user constraints and relevant confirmed product history. Check that advice yields the requested usable deliverable, rather than an offer to do it later. Do not add production deliverables to a feedback-only review. Preserve genuinely different team assignments; for a shared decision, the last turn supplies one concise synthesis without repeating earlier essays or claiming unavailable opinions. Enforce the visible word allocation, including diagram labels. A short requested format takes priority over extra examples.
 This is a model review using supplied evidence, not browsing or an independent factual audit. Never claim otherwise.`;
 
-export type AnswerQualityOptions = { wordLimit?: number; voice?: boolean; onChecking?: () => void; stream?: typeof streamChat };
-/** Two bounded calls on the selected provider/model; neither draft is exposed before the checks. */
+// 'when-flagged' shows a clean draft at once and runs the model review only when the free checks find a problem.
+export type AnswerQualityOptions = { wordLimit?: number; voice?: boolean; onChecking?: () => void; stream?: typeof streamChat; review?: 'always' | 'when-flagged' };
+/** One or two bounded calls on the selected provider/model; no draft is exposed before the checks. */
 export async function* streamCheckedChat(provider: ProviderId, request: ChatRequest, options: AnswerQualityOptions = {}): AsyncGenerator<string> {
   const generate = options.stream || streamChat;
   request.signal?.throwIfAborted();
@@ -86,7 +87,6 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
   }
   request.signal?.throwIfAborted();
   if (!draft.trim()) throw new Error('The model returned an empty draft. Try again.');
-  options.onChecking?.();
   const evidence = [request.persona, request.context, request.mode, ...request.messages.map(m => m.content)].join('\n');
   const { sources } = answerReviewEvidence(request);
   const question = knowledgeQuery(request.messages).focus;
@@ -98,6 +98,8 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
     ...conflictingAttributions(splitReply(text).text, sources, question).map(detail => ({ kind: 'source' as const, detail })),
   ];
   const findings = inspect(draft);
+  if (options.review === 'when-flagged' && !findings.length) { yield draft; return; }
+  options.onChecking?.();
   const review = { ...request, backgroundTask: true, mode: request.mode + '\n' + ANSWER_REVIEW + '\n' + MENTOR_DISAGREEMENT_GUIDANCE
     + (options.voice ? '\nFor this call keep the spoken explanation under 60 words, with any exact library cue. Keep grounded tables, diagrams, video and source-post links inside <display> after that explanation. Preserve the silent <followups> after the display. Never move transcript material into the spoken explanation.' : '')
     + (options.wordLimit ? `\nHard visible word allocation for this reply: ${options.wordLimit}.` : ''),

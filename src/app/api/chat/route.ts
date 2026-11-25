@@ -13,6 +13,7 @@ import { appleRulesApply, currentAppleGuidelines } from "@/lib/apple-guidelines"
 import { FREE_MAX_OUTPUT_TOKENS, FREE_MODEL, FREE_PROVIDER, freeRoastKey, reserveFreeRoast } from "@/lib/free-roast";
 import { mentorParticipants, mentorContext, cleanTeamRound, teamDeliveryContext, roundWordLimit } from "@/lib/mentor-context";
 import { streamCheckedChat } from '@/lib/answer-quality';
+import { alwaysReview } from '@/lib/reply-effort';
 import { retrieveHybrid } from '@/lib/search/retrieval';
 import { authorizeSearch } from '@/lib/search/access';
 
@@ -125,7 +126,7 @@ export async function POST(request: Request) {
   const finalCost = () => callCosts.length ? { ...sumCosts(callCosts), model, basis: callCosts.every(c => c.basis === 'usage') ? 'usage' : 'estimated' } : undefined;
   const deltas = reviewedCall ? streamCheckedChat(provider, chatRequest, { voice: true, stream: measuredStream, onChecking: () => { checking = true; } })
     : free ? streamChat(provider, chatRequest)
-    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), onChecking: () => { checking = true; } });
+    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), review: alwaysReview(chatRequest.effort, false) ? 'always' : 'when-flagged', onChecking: () => { checking = true; } });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
   const events = chatReplyEvents(deltas, reviewedCall ? prompt.callVisuals : undefined);
   const first = events.next();

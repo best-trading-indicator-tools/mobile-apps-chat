@@ -1,4 +1,5 @@
 import 'server-only';
+import { replyEffort } from './reply-effort';
 import { type Founder, isSourceBuiltExpert, isPaywallExpert, PERSONA_ROSTER } from './founders';
 import { getMode } from './modes';
 import { personaPrompt, modePrompt, modeDeliveryReminder } from './prompt';
@@ -107,7 +108,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
       mode: (voice ? `Selected tone: ${m.label}. ${m.instructions}\n${CALL_DELIVERY}` : modePrompt(m, isSourceBuiltExpert(founder))) + "\nMode changes delivery and depth, not the evidence or verdict. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
         + '\n' + DECISION_GUIDANCE
         + (hasVisuals ? ' For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested.' : ''),
-      effort: voice ? 'low' as const : m.effort,
+      effort: replyEffort({ modeEffort: m.effort, messages, voice }),
     };
   });
 }

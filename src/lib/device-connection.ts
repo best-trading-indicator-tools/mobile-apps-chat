@@ -48,10 +48,10 @@ export async function disconnectDevice(device: DeviceConnection) {
 export async function deviceMentorReply(device: DeviceConnection, body: string, signal: AbortSignal, request = fetch) {
   const prepared = await request('/api/chat/device', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, signal });
   if (!prepared.ok) return prepared;
-  const { prompt, question, visuals, apple, images = [] } = await prepared.json() as { prompt: string; question: string; images?: import('./chat-types').ImageAttachment[]; visuals?: CallVisual[]; apple?: unknown };
+  const { prompt, question, visuals, apple, images = [], effort, review } = await prepared.json() as { prompt: string; question: string; images?: import('./chat-types').ImageAttachment[]; visuals?: CallVisual[]; apple?: unknown; effort?: 'low' | 'medium'; review?: boolean };
   if (images.length && !device.capabilities?.images) throw new Error(device.capabilities ? 'This paired model does not accept images.' : 'Update Sauce Connect in Settings and pair again to send pictures and video.');
   const { deviceWebMode } = JSON.parse(body);
-  const result = await devicePost('/reply', { provider: device.provider, prompt, question, ...(images.length ? { images } : {}), webMode: device.capabilities?.web ? deviceWebMode : 'off' }, signal, device.token, request, device.client);
+  const result = await devicePost('/reply', { provider: device.provider, prompt, question, ...(images.length ? { images } : {}), webMode: device.capabilities?.web ? deviceWebMode : 'off', ...(effort ? { effort } : {}), ...(review === false ? { review: false } : {}) }, signal, device.token, request, device.client);
   if (typeof result.text !== 'string' || !result.text.trim()) throw new Error('Your agent returned an empty reply.');
   const events: object[] = [];
   if (apple) events.push({ type: 'apple-policy', check: apple });

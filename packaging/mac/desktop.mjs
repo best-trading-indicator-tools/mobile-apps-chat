@@ -62,7 +62,7 @@ function ask(request, signal) {
 async function approve(message, signal) { return (await ask({message}, signal)).allow; }
 async function approveReply(agent, question, signal) {
   if (trust && trust.token === current?.token && trust.until > Date.now()) return true;
-  const answer = await ask({kind:'reply', message:'Run this draft and review in your signed-in ' + agent.model + '?\n' + question}, signal);
+  const answer = await ask({kind:'reply', message:'Run this Sauce reply in your signed-in ' + agent.model + '?\n' + question}, signal);
   if (answer.allow && answer.minutes > 0 && current?.agent === agent) {
     setTrust({token:current.token, provider:agent.provider, until:Date.now() + answer.minutes * 60000});
   }

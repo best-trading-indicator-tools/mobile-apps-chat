@@ -386,3 +386,52 @@ test('a signed-out Antigravity signs in through its ACP personal Google account 
   assert.deepEqual(links,['https://accounts.google.com/o/oauth2/auth?client_id=agy']);
   assert.equal(agent.model,'Antigravity');
 }));
+
+test('Codex receives the reasoning effort the site picked and checks the ChatGPT login once for several replies', async () => {
+  const dir = await mkdtemp(join(tmpdir(),'sauce-test-effort-'));
+  try {
+    const binary = join(dir,'codex'), logins = join(dir,'logins');
+    await writeFile(logins,'');
+    await writeFile(binary, `#!/usr/bin/env node
+const fs=require('node:fs'), args=process.argv.slice(2);
+if(args.includes('login')) {fs.appendFileSync(${JSON.stringify(logins)},'x');console.error('Logged in using ChatGPT');process.exit(0);}
+console.log(args.find(arg=>arg.startsWith('model_reasoning_effort=')) || 'default');`,{mode:0o700});
+    const agent = {provider:'openai', binary};
+    assert.equal(await generate(agent,'q',AbortSignal.timeout(5000),{effort:'medium'}),'model_reasoning_effort="medium"');
+    // Low keeps Codex's faster default (no reasoning).
+    assert.equal(await generate(agent,'q',AbortSignal.timeout(5000),{effort:'low'}),'default');
+    assert.equal(await generate(agent,'q',AbortSignal.timeout(5000),{effort:'extreme; rm'}),'default');
+    assert.equal(await readFile(logins,'utf8'),'x');
+  } finally { await rm(dir,{recursive:true,force:true}); }
+});
+
+test('Grok receives the reasoning effort on its command line', async () => {
+  const dir = await mkdtemp(join(tmpdir(),'sauce-test-grok-effort-'));
+  try {
+    const binary = join(dir,'grok');
+    await writeFile(binary, `#!/usr/bin/env node
+const args=process.argv.slice(2), lines=require('node:readline').createInterface({input:process.stdin});
+const send=v=>console.log(JSON.stringify({jsonrpc:'2.0',...v}));
+lines.on('line',line=>{const m=JSON.parse(line);
+ if(m.method==='initialize') send({id:m.id,result:{authMethods:[{id:'cached_token'}]}});
+ if(m.method==='authenticate') send({id:m.id,result:{}});
+ if(m.method==='session/new') send({id:m.id,result:{sessionId:'s'}});
+ if(m.method==='session/prompt'){send({method:'session/update',params:{sessionId:'s',update:{sessionUpdate:'agent_message_chunk',content:{type:'text',text:args[args.indexOf('--reasoning-effort')+1]}}}});send({id:m.id,result:{stopReason:'end_turn'}});}
+});`,{mode:0o700});
+    assert.equal(await generate({provider:'grok',binary},'q',AbortSignal.timeout(5000),{effort:'medium'}),'medium');
+  } finally { await rm(dir,{recursive:true,force:true}); }
+});
+
+test('a reply the site marks as simple runs once and returns the draft; a reviewed one keeps its effort on both passes', async () => {
+  const calls = [];
+  const server = createCompanion({ approve: async () => true, inspect: async provider => ({ provider, model: 'test agent' }),
+    reply: async (_agent, prompt, _signal, options) => { calls.push({ prompt, effort: options.effort }); return calls.length === 1 ? 'draft' : 'reviewed answer'; } });
+  const args = { provider:'openai', prompt:'Mentor brief', question:'thanks!' };
+  const grant = await post(server, '/pair', args);
+  const headers = { authorization:'Bearer ' + grant.token };
+  assert.equal((await post(server,'/reply',{ ...args, effort:'low', review:false },headers)).text,'draft');
+  assert.deepEqual(calls.map(call => call.effort),['low']);
+  calls.length = 0;
+  assert.equal((await post(server,'/reply',{ ...args, effort:'medium' },headers)).text,'reviewed answer');
+  assert.deepEqual(calls.map(call => call.effort),['medium','medium']);
+});

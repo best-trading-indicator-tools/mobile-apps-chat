@@ -199,6 +199,18 @@ test('holds the bad draft, reviews on the same model, and only releases correcte
   assert.match(calls[1].messages.at(-1)!.content, /deterministicFindings/);
   assert.ok(!JSON.stringify(calls[1].messages).includes(request.apiKey));
 });
+test('a simple reply shows a clean draft after one call, but a flagged draft still gets the model review', async () => {
+  let calls = 0, checking = false;
+  const clean: typeof streamChat = async function* () { calls++; yield '20 × 0.08 = 1.60'; };
+  const output: string[] = [];
+  for await (const delta of streamCheckedChat('openai', request, { stream: clean, review: 'when-flagged', onChecking: () => { checking = true; } })) output.push(delta);
+  assert.deepEqual(output, ['20 × 0.08 = 1.60']); assert.equal(calls, 1); assert.equal(checking, false);
+  calls = 0;
+  const flagged: typeof streamChat = async function* () { calls++; yield calls === 1 ? '20 × 0.08 = 2.60' : '20 × 0.08 = 1.60'; };
+  const fixed: string[] = [];
+  for await (const delta of streamCheckedChat('openai', request, { stream: flagged, review: 'when-flagged' })) fixed.push(delta);
+  assert.deepEqual(fixed, ['20 × 0.08 = 1.60']); assert.equal(calls, 2);
+});
 test('a failed review, unresolved error or cancellation never displays the unchecked draft', async () => {
   for (const failure of ['provider', 'unresolved', 'empty', 'abort']) {
     let calls = 0; const abort = new AbortController(); const output: string[] = [];

@@ -187,6 +187,7 @@ test('chat route uses the owner key only for embeddings, reuses one vector, and 
     t.mock.method(blobBudgetStore, 'read', memoryStore(initial(MONTHLY_CAP)).store.read);
     const exhausted = await call('julia-pintar', { messages: [{ role: 'user', content: 'A new question about pricing and retention.' }] });
     assert.ok(!exhausted.some(e => e.type === 'retrieval-context')); assert.equal(embeddings, 1);
-    assert.equal(answers, 8); // Draft and review; embedding reuse remains one vector.
+    // Simple questions show their clean draft after one call; the pricing question is complex, so it gets draft and review.
+    assert.equal(answers, 5); // Embedding reuse remains one vector.
   } finally { names.forEach((name, i) => { if (old[i] === undefined) delete process.env[name]; else process.env[name] = old[i]; }); }
 });
