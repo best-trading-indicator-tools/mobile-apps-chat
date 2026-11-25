@@ -34,6 +34,12 @@ function ToolIcon({ slug }: { slug: string }) {
       <rect x="10" y="8" width="14" height="7" rx="2" fill={slug === 'app-store-fees' || slug === 'churn-to-lifetime' ? '#b2e9d5' : '#ffc09b'} />
       <path d="M11 20h2m4 0h2m4 0h0M11 25h2m4 0h2M11 30h2m4 0h2" stroke={slug === 'app-store-fees' || slug === 'churn-to-lifetime' ? '#b2e9d5' : '#ffc09b'} strokeWidth="2" strokeLinecap="round" />
       {slug === 'churn-to-lifetime' || slug === 'ltv' ? <path d="M24 34c3-9 7-13 12-14" stroke="#ffd3b5" strokeWidth="2.5" strokeLinecap="round" fill="none" /> : <circle cx="30" cy="29" r="7" fill="#ffd3b5" stroke="#221b17" strokeWidth="2" />}
+    </> : slug === 'creative-testing' ? <>
+      <rect x="4" y="9" width="17" height="24" rx="4" fill="#221b17" stroke="#b46742" strokeWidth="1.5" transform="rotate(-8 12 21)" />
+      <rect x="11" y="6" width="17" height="24" rx="4" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
+      <path d="m17.5 14 5 3-5 3v-6Z" fill="#ffc09b" />
+      <circle cx="29" cy="28" r="8" fill="#ffd3b5" stroke="#221b17" strokeWidth="2" />
+      <path d="m25.5 28 2.5 2.5 4.5-5" stroke="#56301e" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
     </> : slug === 'subscription-pricing' ? <>
       <rect x="4" y="8" width="23" height="24" rx="4" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
       <path d="M4 15h23M11 5v6M21 5v6" stroke="#ffc09b" strokeWidth="1.5" strokeLinecap="round" />

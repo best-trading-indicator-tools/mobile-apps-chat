@@ -33,6 +33,7 @@ const FLOWS: Record<string, [string[], string]> = {
   'trial-to-paid': [['Trials', 'Conversion', 'Churn'], 'MRR'],
   'churn-to-lifetime': [['Monthly churn'], 'Lifetime'],
   'influencer-profit': [['Views', 'Fee', 'Rev share'], 'Profit'],
+  'creative-testing': [['CPA', 'Conversions', 'Win rate'], 'Tests a week'],
 };
 
 type Key = string; // calculator slug, or one of the extra keys below
@@ -40,7 +41,7 @@ const BY_PLAYBOOK: Record<string, Key[]> = {
   paywalls: ['subscription-pricing', 'benchmark-check', 'iq:paywalls', 'paywalls'],
   subscriptions: ['ltv', 'churn-to-lifetime', 'trial-to-paid', 'iq:subscriptions', 'platform-rules'],
   ugc: ['influencer-profit', 'creator-deal', 'views-to-mrr', 'iq:acquisition'],
-  'paid-acquisition': ['ads-to-payback', 'benchmark-check', 'iq:acquisition', 'app-store-fees'],
+  'paid-acquisition': ['ads-to-payback', 'creative-testing', 'benchmark-check', 'iq:acquisition', 'app-store-fees'],
   onboarding: ['templates', 'views-to-mrr', 'iq:paywalls'],
   'organic-growth': ['views-to-mrr', 'trends', 'influencer-profit'],
   'seo-and-aso': ['platform-rules', 'trends', 'views-to-mrr'],

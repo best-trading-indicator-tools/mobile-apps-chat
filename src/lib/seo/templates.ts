@@ -116,7 +116,7 @@ export const TEMPLATES: Template[] = [
     description: 'A fill-in template for static app ads on Meta: three concepts, headline and primary text, an AI image prompt and a test grid, with Q3 2026 image-ad benchmarks.',
     question: 'How do I make static image ads for an app?',
     answer: 'Write one clear promise per ad, show the product result on a real screen, test several distinct concepts rather than tiny variations, and judge them on cost per paying user, not clicks alone.',
-    playbooks: ['paid-acquisition'], decisionFilter: /creative|placement|meta|ad\b|ads\b|concept/i, tools: ['ads-to-payback'], benchmarks: ['meta-ads', 'meta-ads-roas'],
+    playbooks: ['paid-acquisition'], decisionFilter: /creative|placement|meta|ad\b|ads\b|concept/i, tools: ['creative-testing', 'ads-to-payback'], benchmarks: ['meta-ads', 'meta-ads-roas'],
     blocks: n => [
       { title: 'Concept A: the result', body: `Headline on image: ${cap(n.outcome)}.\nVisual: a phone showing ${n.moment}, held in a real setting.\nPrimary text: Built for ${n.user}. Stop ${n.alternative}. [Proof you can verify.]\nCTA button: ${n.kind === 'saas' ? 'Sign up' : 'Install now'}` },
       { title: 'Concept B: before and after', body: `Left: ${n.alternative} (the messy way).\nRight: ${n.moment} (your product).\nHeadline: From [before] to [after] in [time].\nOnly show results a real user can get.` },
