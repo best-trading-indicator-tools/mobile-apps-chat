@@ -155,8 +155,8 @@
     "kind": "expert",
     "specialty": "compliance",
     "profile": {
-      "label": "Read the store review guide",
-      "url": "https://adapty.io/docs/prepare-your-app-for-store-review"
+      "label": "Read about the skill",
+      "url": "https://adapty.io/docs/paywall-compliance-skill"
     },
     "headline": "Your paywall. The store rules. Before you submit.",
     "accent": "#a78bfa",

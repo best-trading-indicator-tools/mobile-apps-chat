@@ -28,7 +28,7 @@ test('compliance analyst is an Adapty skill expert, discoverable and placed with
   assert.equal(reportPublisher(founder), 'Adapty');
   assert.equal(personaSubtitle(founder), 'AI analyst · Adapty paywall-compliance skill');
   assert.equal(personaExpertise(founder), 'Compliance · Store review & consumer law');
-  assert.equal(personaProfile(founder).url, 'https://adapty.io/docs/prepare-your-app-for-store-review');
+  assert.equal(personaProfile(founder).url, 'https://adapty.io/docs/paywall-compliance-skill');
   assert.ok(listPersonas('paywall compliance', 'expert').personas.some(p => p.slug === slug));
   const tail = PERSONA_ROSTER.slice(-5).map(p => p.slug);
   assert.deepEqual(tail, ['adapty', slug, 'adapty-onboarding', 'adapty-subscriptions', 'adapty-meta-ads']);
@@ -46,6 +46,11 @@ test('the prompt keeps the independent identity, the finding classes and the lim
   assert.match(prompt.persona, /say "Apple has rejected", never "will reject"/);
   assert.match(prompt.persona, /say "regulators have acted on this", never "this is illegal"/);
   assert.match(prompt.persona, /deliberate hard paywall/);
+  // A screenshot check must cover every row even when its detailed table was not retrieved for the turn:
+  // a first run on a real paywall (November 25, 2026) skipped the button-wording row and could not cite the reviews row.
+  assert.match(prompt.persona, /Every row to go through on a full check/);
+  assert.match(prompt.persona, /the purchase button says it buys/);
+  assert.match(prompt.persona, /reviews, ratings and user counts are real and current \(a question, never a risk; US 16 CFR Part 465/);
   assert.match(prompt.persona, /never tell an Android-only app to remove a decline/);
   assert.match(prompt.persona, /only from a SHARED WEB LOOKUP/);
   assert.match(prompt.persona, /https:\/\/adapty\.io\/docs\/prepare-your-app-for-store-review/);
@@ -105,7 +110,7 @@ test('provenance records the pinned revision, what Sauce changed and the compari
   assert.match(provenance.adaptation.dropped, /feedback note/);
   assert.match(provenance.adaptation.changed, /deliberate hard paywall/);
   assert.match(provenance.comparison.verdict, /No direct conflict/);
-  assert.equal(provenance.comparison.internalDifference.positions.length, 2);
+  assert.equal(provenance.comparison.internalDifference.positions.length, 3);
   assert.ok(provenance.comparison.contextDependent.every(c => c.nextStep.startsWith('Proposed test')));
   assert.equal(provenance.upstreamCredits.length, 3);
   const library = JSON.parse(readFileSync(new URL('../content/founders/adapty-paywall-compliance/library.json', import.meta.url), 'utf8'));

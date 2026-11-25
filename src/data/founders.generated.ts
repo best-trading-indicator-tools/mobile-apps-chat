@@ -16044,8 +16044,8 @@ export const FOUNDERS: Founder[] = [
     "specialty": "compliance",
     "name": "Adapty Paywall Compliance",
     "profile": {
-      "label": "Read the store review guide",
-      "url": "https://adapty.io/docs/prepare-your-app-for-store-review"
+      "label": "Read about the skill",
+      "url": "https://adapty.io/docs/paywall-compliance-skill"
     },
     "headline": "Your paywall. The store rules. Before you submit.",
     "accent": "#a78bfa",
@@ -16079,6 +16079,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Adapty paywall-compliance skill (adaptyteam/adapty-skills, MIT)",
         "url": "https://github.com/adaptyteam/adapty-skills/tree/main/plugin/skills/paywall-compliance",
+        "type": "article"
+      },
+      {
+        "title": "Adapty docs: Agent skill for paywall compliance",
+        "url": "https://adapty.io/docs/paywall-compliance-skill",
         "type": "article"
       },
       {

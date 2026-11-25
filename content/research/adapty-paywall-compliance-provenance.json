@@ -44,7 +44,7 @@
       "license": "MIT"
     }
   ],
-  "reviewScope": "SKILL.md and the seven Markdown reference files were read in full on 2026-11-25. The two Python files (store-check.py, localization.py) are the flow checker; they were not run, audited or imported. Confirmed to load on 2026-11-25 (HTTP 200): the public repository and pinned files, https://adapty.io/docs/prepare-your-app-for-store-review and https://adapty.io/blog/your-toggle-paywall-is-about-to-get-rejected/. Not re-read for this import: Apple's and Google's policy pages, the statutes and directives the skill cites, and the two customer rejection notices, which exist only as Adapty retells them. Sauce's live Apple guideline source is supplied to the persona at reply time and takes priority.",
+  "reviewScope": "SKILL.md and the seven Markdown reference files were read in full on 2026-11-25. The two Python files (store-check.py, localization.py) are the flow checker; they were not run, audited or imported. Confirmed to load on 2026-11-25 (HTTP 200): the public repository and pinned files, https://adapty.io/docs/prepare-your-app-for-store-review and https://adapty.io/blog/your-toggle-paywall-is-about-to-get-rejected/. Not re-read for this import: Apple's and Google's policy pages, the statutes and directives the skill cites, and the two customer rejection notices, which exist only as Adapty retells them. Sauce's live Apple guideline source is supplied to the persona at reply time and takes priority. Adapty's docs page for the skill (https://adapty.io/docs/paywall-compliance-skill, supplied by David) was read in full as Markdown on 2026-11-25: it matches the skill (five layers, the report shape, what it cannot do) and adds one statement the skill's rule table does not make, that App Store guidelines 3.1.1 and 3.1.2 require all four mechanisms including a way out.",
   "adaptation": {
     "kept": "The rule tables (required mechanisms, paywall shapes, onboarding shapes, consumer law, app-level), the finding classes and wording rules ('Apple has rejected', 'regulators have acted on this'), the report order, the questions to ask, the not-checkable reminders and the evidence behind each rule.",
     "notAvailableInSauce": "The flow path: the Adapty CLI or MCP connection, the store-check.py flow checker, custom-action mapping and hand-offs to Adapty's other skills (flow-generator, audiences, flow-audit). The persona says so and works from screenshots, recordings, descriptions, pasted code and rejection notices.",
@@ -105,7 +105,8 @@
       "topic": "Hard paywalls and the 'way out' requirement",
       "positions": [
         "Skill, references/screens-and-code.md L27 and mechanisms.md: a selling screen with no reachable close is a blocker ('someone who does not buy must be able to leave'), with no guideline number. https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L27",
-        "Skill, references/store-review.md 'Ruled out': no rejection found for 'a close button that appears late' or 'a hard paywall by itself', and 'Apple has no rule that an onboarding paywall must be closable'. https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/store-review.md#L677"
+        "Skill, references/store-review.md 'Ruled out': no rejection found for 'a close button that appears late' or 'a hard paywall by itself', and 'Apple has no rule that an onboarding paywall must be closable'. https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/store-review.md#L677",
+        "Adapty docs page for the skill, read 2026-11-25: 'A paywall that sells must have a way to restore purchases, links to your Terms of Use and Privacy Policy, and a way out for someone who doesn't buy. App Store guidelines 3.1.1 and 3.1.2 require these, so a missing one is a blocker.' https://adapty.io/docs/paywall-compliance-skill"
       ],
       "why": "Both statements are in the same revision, so the recency rule cannot choose. Sauce's library also describes hard paywalls in live apps (for example Connor Burd, https://www.youtube.com/watch?v=rD3MeYGqaec, and David Attias, https://www.youtube.com/watch?v=uyL59hnmj64) without rejection reports.",
       "nextStep": "Verify against a primary record: a rejection notice that cites a guideline for a paywall with no close, or Adapty's own clarification of the rule. Until then the persona asks whether the hard paywall is deliberate and gives both positions."
@@ -188,5 +189,6 @@
       "adapty-paywall-compliance-2026-rejection-shapes",
       "adapty-paywall-compliance-2026-consumer-law"
     ]
-  }
+  },
+  "docsUrl": "https://adapty.io/docs/paywall-compliance-skill"
 }
