@@ -288,3 +288,11 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - Ran in parallel with the cloud run: after `git pull` this run found Nov 29 at 0/2, wrote a full second edition (App Store price increase consent; SPF/DKIM/DMARC before the first send), and on the pre-commit refetch found the cloud edition (cf5d932, 05:55 UTC) had already filled Nov 29. Per the queue rule the local edition was discarded, nothing committed from it, and no date or slug was changed. The Nov 30 run picks the next topics fresh.
 - `npm run blog:performance` cannot run on the Mac: it returned “Unauthorized: Invalid token”, because the DataFast token is injected by the network proxy only in the cloud session. The cloud entry above has today’s numbers; no separate read was possible or needed here.
 - IndexNow receipt confirmed from the workflow log (run 45511702603, 00:41 Paris): HTTP 200 from Yandex, Seznam, Naver, Yep and Bing for 71 URLs, 48 changed article URLs, checkpoint saved; Bing Webmaster stats skipped (no key), matching the cloud entry.
+
+### 2026-11-25: Bing API check and batch submission (cloud, Dave's API key)
+
+- Bing Webmaster API, crawl stats: Bingbot crawled 0 to 4 pages a day from Nov 4 to Nov 21, then 10 (Nov 22), 30 (Nov 23) and 28 (Nov 24). The first 2xx responses and first indexed pages came on Nov 24: 7 pages answered 2xx, 6 in the index. Most other responses are 308 redirects from `http://` and `www.` variants to `https://gimmethesauce.com` (counted as "all other codes"), not errors. Crawl issues: none. Robots.txt blocks: 0.
+- Bing's homepage record is still the old one: last crawled Oct 2, 2026 (before this site), 3,487 bytes, discovered Nov 19, 2023. Live check today: homepage and articles answer 200 to Bingbot, no noindex, canonical correct, robots.txt allows Bingbot.
+- Submitted 92 URLs with `SubmitUrlBatch` (HTTP 200): the homepage, the 30 top-level hubs, the 46 released articles and 15 `/tools/*` calculators. Daily quota left: 8 (monthly 508). **The Mac task should submit only today's two articles through Bing URL Submission today**, not the hubs or older articles.
+- The `BING_WEBMASTER_API_KEY` GitHub secret is still missing, so the nightly stats step keeps skipping until it is set.
+
