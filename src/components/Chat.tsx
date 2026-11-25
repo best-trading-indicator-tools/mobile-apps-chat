@@ -67,6 +67,8 @@ import { WebLookupStatus, WebLookupSources } from './WebLookup';
 import { fetchTestAssets } from './TestAssets';
 import { ExperimentHint } from "./ExperimentHint";
 import { SuggestedMessageInput } from "./SuggestedMessageInput";
+import { QuestionMentorChips } from "./QuestionMentorChips";
+import { mentorsForQuestion } from "@/lib/question-mentors";
 import { experimentHintReply } from "@/lib/workspace/experiment-onboarding";
 import { ProductContextMenu } from './ProductContextMenu';
 import { useAccount } from './AccountState';
@@ -214,10 +216,6 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
   const [input, setInput] = useState(thread.draft);
   const [mediaChoices, setMediaChoices] = useState<StoreChoices>({});
   const media = turnStoreMedia(input, mediaChoices);
-  function selectProduct(id: string | null) {
-    if (id !== appProfileId) { setMediaChoices({}); if (video?.storePreviewUrl) removeVideo(); }
-    setAppProfileId(id);
-  }
   const [optionsPanel, setOptionsPanel] = useState<'product' | 'team' | 'search' | null>(null);
   function toggleOptions(panel: 'product' | 'team' | 'search') {
     setOptionsPanel(current => current === panel ? null : panel);
@@ -241,6 +239,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
   const [caret, setCaret] = useState(thread.draft.length);
   const [mentionDismissed, setMentionDismissed] = useState(false);
   const [mentionIndex, setMentionIndex] = useState(0);
+  const [hiddenQuestionMentors, setHiddenQuestionMentors] = useState('');
   const [mentorSlugs, setMentorSlugs] = useState(thread.mentorSlugs || []);
   const guests = conversationMentors(input, roster, founder.slug, mentorSlugs);
   const [referral, setReferral] = useState<Founder | null>(null);
@@ -249,7 +248,12 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
   const [expandedTeam, setExpandedTeam] = useState(() => guests.length >= DEFAULT_MENTOR_TEAM_SIZE);
   const pickerLimit = expandedTeam ? MAX_GUEST_MENTORS : DEFAULT_MENTOR_TEAM_SIZE - 1;
   const mention = !mentionDismissed ? mentionAtCaret(input, caret) : null;
-  const mentorOptions = mentorMatches(roster, mention?.query || '', [founder.slug, ...guests.map(p => p.slug)]);
+  // Mentors who fit the question being typed: local topic match, no model call. Never more than the free team slots.
+  const questionMentors = mentorsForQuestion(input, roster, [founder.slug, ...guests.map(p => p.slug)], appProfile?.productType, Math.min(DEFAULT_MENTOR_TEAM_SIZE, Math.max(0, pickerLimit - guests.length)));
+  const questionMentorsKey = questionMentors.map(match => match.persona.slug).join(',');
+  const pickerSuggestions = mention && !mention.query ? questionMentors : [];
+  const mentorOptions = [...pickerSuggestions.map(match => match.persona), ...mentorMatches(roster, mention?.query || '', [founder.slug, ...guests.map(p => p.slug)])
+    .filter(persona => !pickerSuggestions.some(match => match.persona.slug === persona.slug))].slice(0, 8);
   const activeMentionIndex = Math.min(mentionIndex, Math.max(0, mentorOptions.length - 1));
   const [images, setImages] = useState<ImageAttachment[]>([]);
   const [video, setVideo] = useState<PreparedVideo | null>(null);
@@ -274,14 +278,6 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
   const [listening, setListening] = useState(false);
   const voiceSupported = useSyncExternalStore(noopSubscribe, () => !!getRecognition(), () => false);
   const recognitionRef = useRef<Recognition | null>(null);
-
-  useEffect(() => {
-    const select = (event: Event) => {
-      if (!sendingRef.current) selectProduct((event as CustomEvent<string | null>).detail);
-    };
-    window.addEventListener('sauce:use-app', select);
-    return () => window.removeEventListener('sauce:use-app', select);
-  });
 
   useEffect(() => {
     let raw: string | null = null;
@@ -318,6 +314,14 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
     const insertion = `@${persona.slug} `;
     updateInput(before + insertion + input.slice(mention.end), before.length + insertion.length);
     requestAnimationFrame(() => { inputRef.current?.focus(); inputRef.current?.setSelectionRange(before.length + insertion.length, before.length + insertion.length); });
+  }
+
+  function inviteSuggestedMentor(persona: Founder) {
+    if (guests.length >= pickerLimit) return;
+    const insertion = `@${persona.slug} `;
+    const position = Math.min(caret, input.length) + insertion.length;
+    updateInput(insertion + input, position);
+    requestAnimationFrame(() => { inputRef.current?.focus(); inputRef.current?.setSelectionRange(position, position); });
   }
 
   function openMentors() {
@@ -373,6 +377,17 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
     if (video?.storePreviewUrl) setMediaChoices(current => ({ ...current, preview: false, previewUrl: undefined }));
     setVideo(null); setTranscribing(false);
   }
+  function selectProduct(id: string | null) {
+    if (id !== appProfileId) { setMediaChoices({}); if (video?.storePreviewUrl) removeVideo(); }
+    setAppProfileId(id);
+  }
+  useEffect(() => {
+    const select = (event: Event) => {
+      if (!sendingRef.current) selectProduct((event as CustomEvent<string | null>).detail);
+    };
+    window.addEventListener('sauce:use-app', select);
+    return () => window.removeEventListener('sauce:use-app', select);
+  });
   useEffect(() => {
     const urls = videoUrls.current;
     return () => { prepareAbort.current?.abort(); for (const url of urls) URL.revokeObjectURL(url); urls.clear(); };
@@ -767,7 +782,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
                 )}
               </div>
             )}
-            {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= pickerLimit} canExpand={!expandedTeam && guests.length < MAX_GUEST_MENTORS} onExpand={() => { setExpandedTeam(true); inputRef.current?.focus(); }} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
+            {!mention && !streaming && !listening && !callOpen && questionMentorsKey !== hiddenQuestionMentors && <QuestionMentorChips suggestions={questionMentors} onInvite={inviteSuggestedMentor} onDismiss={() => setHiddenQuestionMentors(questionMentorsKey)} />}
+            {mention && !streaming && !listening && <MentorPicker options={mentorOptions} reasons={Object.fromEntries(pickerSuggestions.map(match => [match.persona.slug, match.reason]))} active={activeMentionIndex} limitReached={guests.length >= pickerLimit} canExpand={!expandedTeam && guests.length < MAX_GUEST_MENTORS} onExpand={() => { setExpandedTeam(true); inputRef.current?.focus(); }} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
             {appProfile && <TurnStoreMedia profile={appProfile} text={input} choices={mediaChoices} onChange={setMediaChoices} disabled={streaming || preparing || transcribing} />}
             <form
               onDragOver={e => { if (e.dataTransfer.types.includes("Files")) { e.preventDefault(); setDragging(true); } }}

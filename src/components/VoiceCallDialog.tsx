@@ -26,7 +26,8 @@ import { ImageZoom } from './ChatImageViewer';
 import { CallVisualCard, CallVisualSource } from './CallVisualCard';
 import { CallIcon } from './CallIcon';
 import { PRODUCT_DESIGN_MENTOR, showProductDesignAction } from '@/lib/product-design';
-import { MAX_GUEST_MENTORS } from '@/lib/mentor-mentions';
+import { DEFAULT_MENTOR_TEAM_SIZE, MAX_GUEST_MENTORS } from '@/lib/mentor-mentions';
+import { mentorsForQuestion } from '@/lib/question-mentors';
 import { spokenText, VOICE_SPEEDS } from '@/lib/voice';
 import { FISH_VOICE_INFO } from '@/lib/voice-info';
 import { asrCost, fishSpeechCost, sumCosts, costLabel, type CallReplyCost } from '@/lib/voice-cost';
@@ -174,7 +175,10 @@ export function VoiceCallDialog({ threadId, checkIn, initialText, founder, roste
   };
   const designMentor = people.length <= MAX_GUEST_MENTORS && showProductDesignAction(messages, people.map(p => p.slug), true)
     ? roster.find(p => p.slug === PRODUCT_DESIGN_MENTOR) : undefined;
-  const designInvitation = designMentor && <button type="button" onClick={() => onPeopleChange([...people, designMentor])} disabled={state === 'connecting'} className="min-h-10 cursor-pointer rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225]">Invite Tim Gabe for a design review</button>;
+  // The mentor who best fits the last spoken question, offered once while the team is still small.
+  const lastQuestion = [...messages].reverse().find(message => message.role === 'user')?.content || '';
+  const questionMentor = !designMentor && people.length < DEFAULT_MENTOR_TEAM_SIZE ? mentorsForQuestion(lastQuestion, roster, people.map(p => p.slug), appProfile?.productType, 1)[0]?.persona : undefined;
+  const designInvitation = questionMentor ? <button type="button" onClick={() => onPeopleChange([...people, questionMentor])} disabled={state === 'connecting'} className="min-h-10 cursor-pointer rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225]">Invite {questionMentor.name} for this question</button> : designMentor && <button type="button" onClick={() => onPeopleChange([...people, designMentor])} disabled={state === 'connecting'} className="min-h-10 cursor-pointer rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225]">Invite Tim Gabe for a design review</button>;
   const speaker = (message: HistoryMessage) => message.role === 'user' ? 'You' : roster.find(persona => persona.slug === (message.personaSlug || founder.slug))?.name || founder.name;
   const llmCost = sumCosts(Object.values(replyCosts)), speechCost = fishSpeechCost(settings.fishModel, bytes), recognitionCost = asrCost(asrSeconds);
   const total = sumCosts([llmCost, speechCost, recognitionCost]);
@@ -311,7 +315,7 @@ export function VoiceCallDialog({ threadId, checkIn, initialText, founder, roste
     {workspace === 'attachments' ? connected && <CallAttachmentDialog history={messages} appProfile={appProfile} connection={activeConnection(settings)} initialText={text} error={error} notice={attachmentNotice} fast={settings.callTranscription === 'fish'}
       onSend={async (content, attachments, onSent, progress) => { setError(''); await pauseOperation.current; await session.current?.sendWithAttachments(content, attachments, onSent, progress); }}
       onCancelSend={() => session.current?.interrupt()} onClose={sent => { if (sent) setText(''); closeWorkspace(); }} />
-      : workspace && <CallWorkspaceDialog initialTab={workspace} founder={founder} people={people} roster={roster} appProfile={appProfile} connected={connected} fast={settings.callTranscription === 'fish'} onAppChange={onAppChange} onPeopleChange={onPeopleChange} onClose={closeWorkspace} />}
+      : workspace && <CallWorkspaceDialog initialTab={workspace} founder={founder} people={people} roster={roster} appProfile={appProfile} question={lastQuestion} connected={connected} fast={settings.callTranscription === 'fish'} onAppChange={onAppChange} onPeopleChange={onPeopleChange} onClose={closeWorkspace} />}
   </dialog>;
 }
 function Control({ label, ariaLabel, icon, onClick, disabled, pressed }: { label: string; ariaLabel: string; icon: 'mute' | 'mic' | 'pause' | 'play'; onClick: () => void; disabled?: boolean; pressed?: boolean }) {

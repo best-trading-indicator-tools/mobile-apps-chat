@@ -4,8 +4,8 @@ import { Avatar } from './Avatar';
 import { personaExpertise, type Founder } from '@/lib/founders';
 import { MAX_GUEST_MENTORS } from '@/lib/mentor-mentions';
 
-export function MentorPicker({ options, active, limitReached, canExpand, onExpand, onPick, onClose }: {
-  options: Founder[]; active: number; limitReached: boolean; canExpand: boolean; onExpand: () => void; onPick: (persona: Founder) => void; onClose: () => void;
+export function MentorPicker({ options, reasons = {}, active, limitReached, canExpand, onExpand, onPick, onClose }: {
+  options: Founder[]; reasons?: Record<string, string>; active: number; limitReached: boolean; canExpand: boolean; onExpand: () => void; onPick: (persona: Founder) => void; onClose: () => void;
 }) {
   return <div className="absolute inset-x-0 bottom-full z-30 mb-2 overflow-hidden rounded-2xl border border-line-strong bg-bg-2 shadow-2xl">
     <div className="flex items-center justify-between border-b border-line px-4 py-3">
@@ -18,7 +18,7 @@ export function MentorPicker({ options, active, limitReached, canExpand, onExpan
           onMouseDown={event => event.preventDefault()} onClick={() => onPick(persona)}
           className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left ${index === active ? 'bg-panel-strong' : 'hover:bg-panel-strong'}`}>
           <Avatar src={persona.avatar} name={persona.name} size={30} />
-          <span className="min-w-0 flex-1"><span className="block truncate text-sm text-text">{persona.name}</span><span className="block truncate text-xs text-dim">{personaExpertise(persona)}</span></span>
+          <span className="min-w-0 flex-1"><span className="flex items-center gap-2 text-sm text-text"><span className="truncate">{persona.name}</span>{reasons[persona.slug] && <span className="shrink-0 rounded-full bg-panel-strong px-1.5 py-0.5 text-[10px] text-sauce">Fits your question</span>}</span><span className="block truncate text-xs text-dim">{reasons[persona.slug] || personaExpertise(persona)}</span></span>
           <span className="text-xs text-muted">+</span>
         </button>) : <p className="px-3 py-4 text-sm text-muted">No matching mentors. Try a name or expertise.</p>}
     </div>

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { personaExpertise, type Founder } from '@/lib/founders';
 import type { AppProfile } from '@/lib/app-profile';
 import { mentorMatches, MAX_GUEST_MENTORS } from '@/lib/mentor-mentions';
+import { mentorsForQuestion } from '@/lib/question-mentors';
 import { mentorVoiceFor } from '@/lib/prepared-voices';
 import { Avatar } from './Avatar';
 import { ProductContextMenu } from './ProductContextMenu';
@@ -15,15 +16,18 @@ import { trapDialogFocus } from './dialog-focus';
 export type CallWorkspaceTab = 'app' | 'mentors';
 const button = 'min-h-10 rounded-xl border border-[#35353c] bg-[#202023] px-3 py-2 text-xs text-zinc-200 hover:bg-[#303035] disabled:opacity-40';
 
-export function CallWorkspaceDialog({ initialTab, founder, people, roster, appProfile, connected, fast, onAppChange, onPeopleChange, onClose }: {
-  initialTab: CallWorkspaceTab; founder: Founder; people: Founder[]; roster: Founder[]; appProfile?: AppProfile;
+export function CallWorkspaceDialog({ initialTab, founder, people, roster, appProfile, question = '', connected, fast, onAppChange, onPeopleChange, onClose }: {
+  initialTab: CallWorkspaceTab; founder: Founder; people: Founder[]; roster: Founder[]; appProfile?: AppProfile; question?: string;
   connected: boolean; fast: boolean; onAppChange: (id: string | null) => void; onPeopleChange: (people: Founder[]) => void; onClose: () => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [tab, setTab] = useState(initialTab), [query, setQuery] = useState(''), [error, setError] = useState('');
   const apps = useAppProfiles(), settings = useSettings();
-  const options = mentorMatches(roster, query.trim(), people.map(person => person.slug));
   const full = people.length >= MAX_GUEST_MENTORS + 1;
+  // With an empty search, mentors who fit the last spoken question come first.
+  const suggested = query.trim() || full ? [] : mentorsForQuestion(question, roster, people.map(person => person.slug), appProfile?.productType);
+  const reasons: Record<string, string> = Object.fromEntries(suggested.map(match => [match.persona.slug, match.reason]));
+  const options = [...suggested.map(match => match.persona), ...mentorMatches(roster, query.trim(), people.map(person => person.slug)).filter(person => !reasons[person.slug])];
   useEffect(() => { const element = dialog.current; element?.showModal(); return () => element?.close(); }, []);
   function selectApp(id: string | null) {
     try { getAppProfiles().select(id); onAppChange(id); setError(''); } catch (e) { setError((e as Error).message); }
@@ -61,7 +65,7 @@ export function CallWorkspaceDialog({ initialTab, founder, people, roster, appPr
       <input id="call-mentor-search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Name, product or expertise…" className="w-full rounded-xl border border-[#35353c] bg-[#19191c] px-3 py-3 text-sm outline-none focus:border-zinc-400" />
       {full ? <p role="status" className="mt-4 text-xs text-zinc-400">Up to {MAX_GUEST_MENTORS + 1} mentors per call. Remove someone to invite another.</p> : <ul aria-label="Available mentors" className="mt-2 max-h-64 space-y-1 overflow-y-auto">{options.map(person => <li key={person.slug}>
         <button type="button" aria-label={`Invite ${person.name} to call`} className="flex min-h-14 w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left hover:bg-[#222225]" onClick={() => onPeopleChange([...people, person])}>
-          <Avatar src={person.avatar} name={person.name} size={32} /><span className="min-w-0 flex-1"><span className="block truncate text-sm">{person.name}</span><span className="mt-0.5 block truncate text-[11px] text-zinc-500">{personaExpertise(person)}</span></span><span className="text-xs text-zinc-300">+ Invite</span>
+          <Avatar src={person.avatar} name={person.name} size={32} /><span className="min-w-0 flex-1"><span className="flex items-center gap-2 text-sm"><span className="truncate">{person.name}</span>{reasons[person.slug] && <span className="shrink-0 rounded-full bg-[#26262b] px-1.5 py-0.5 text-[10px] text-zinc-300">Fits your last question</span>}</span><span className="mt-0.5 block truncate text-[11px] text-zinc-500">{reasons[person.slug] || personaExpertise(person)}</span></span><span className="text-xs text-zinc-300">+ Invite</span>
         </button>
       </li>)}</ul>}
       {!full && !options.length && <p className="mt-4 text-xs text-zinc-400">No matching mentors. Try another name or expertise.</p>}
