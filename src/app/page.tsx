@@ -271,6 +271,11 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-blue-300">Rob Hallam · X growth & virality</p><h2 className="mt-2 text-2xl font-semibold">Earn attention. Give people a reason to follow.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Sharpen your posts, hooks, replies and launch stories. Upload X profile screenshots or a founder video for feedback, and learn how to turn reach into relevant followers and customers.</p></div>
           <span className="shrink-0 rounded-full bg-[#1b293d] px-5 py-3 text-sm font-medium text-blue-200">Talk X with Rob ↗</span>
         </Link>
+        <Link href="/chat/adapty-paywall-compliance" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#59456b] transition hover:border-[#8b72aa]">
+          <Avatar src="/avatars/adapty.svg" name="Adapty Paywall Compliance" size={60} accent="#a78bfa" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Adapty Paywall Compliance · Store review & consumer law</p><h2 className="mt-2 text-2xl font-semibold">Catch the rejection before the reviewer does.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload your paywall or onboarding screens, or paste a rejection notice. See what to fix before you submit, which shapes Apple and Google have rejected, and what subscription consumer law expects. A clean check is not an approval.</p></div>
+          <span className="shrink-0 rounded-full bg-[#2b253f] px-5 py-3 text-sm font-medium text-violet-200">Check my paywall ↗</span>
+        </Link>
         <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {RANKED.filter(f => ["vahe-baghdasaryan", "tibo-maker", "pieter-levels", "lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
             <Link key={f.slug} href={`/chat/${f.slug}`} className="surface-panel flex items-center gap-4 rounded-2xl p-5 transition hover:bg-panel-strong">
