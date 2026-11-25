@@ -1,0 +1,10 @@
+{
+  "url": "https://github.com/adaptyteam/adapty-skills/tree/main/plugin/skills/paywall-compliance",
+  "repository": "https://github.com/adaptyteam/adapty-skills",
+  "revision": "cb9cdde2479ad71b763b44991838a0e8631f4d8b",
+  "license": "MIT, Copyright (c) 2026 Adapty Tech Inc.",
+  "guide": "https://adapty.io/docs/prepare-your-app-for-store-review",
+  "publishedAt": "2026-11-25",
+  "retrieved": "2026-11-25",
+  "sha256": "716e563bc76d7efc6bc81926bf0a28ea49aa0e171b0bbd7193563c968a0a42f9"
+}

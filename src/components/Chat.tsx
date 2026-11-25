@@ -840,6 +840,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
                     ? "Listening… tap mic to stop"
                     : founder.specialty === "app-review"
                     ? "Ask about App Store review risks…"
+                    : founder.specialty === "compliance"
+                    ? "Ask if a paywall or onboarding will pass store review…"
                     : founder.specialty === "subscriptions"
                     ? "Ask about pricing, trials, LTV or retention…"
                     : mode === "roast"
@@ -1166,7 +1168,7 @@ function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void 
       )}
       <SourceLibrary key={founder.slug} founder={founder} />
       <p className="text-[11px] leading-relaxed text-dim">
-        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : isAdaptyExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : founder.specialty === "mobile-ua" ? "Independent AI analyst based on AppsFlyer’s published research. Not an official AppsFlyer service or endorsement of any ad network." : founder.specialty === "reddit" ? "Independent AI expert built on Matt Neves’s public Reddit guide and reel. Not Matt Neves, and not affiliated with or endorsed by Reddit." : founder.specialty === "mini-drama" ? "Independent AI expert built on public X posts by AI story-video creators. Not any of those creators, and not affiliated with or endorsed by the tools they name." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
+        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : founder.specialty === "compliance" ? "Independent AI analyst based on Adapty’s public paywall-compliance skill. Not an official Adapty service, not legal advice, and it cannot approve an app." : isAdaptyExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : founder.specialty === "mobile-ua" ? "Independent AI analyst based on AppsFlyer’s published research. Not an official AppsFlyer service or endorsement of any ad network." : founder.specialty === "reddit" ? "Independent AI expert built on Matt Neves’s public Reddit guide and reel. Not Matt Neves, and not affiliated with or endorsed by Reddit." : founder.specialty === "mini-drama" ? "Independent AI expert built on public X posts by AI story-video creators. Not any of those creators, and not affiliated with or endorsed by the tools they name." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
       </p>
     </div>
   );

@@ -8,7 +8,7 @@ export const REVENUE_PERIOD = "Revenue last 30 days";
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
-  specialty?: "paywalls" | "subscriptions" | "meta-ads" | "onboarding" | "mobile-ua" | "search" | "ugc" | "launch" | "youtube" | "app-review" | "x-growth" | "reddit" | "mini-drama";
+  specialty?: "paywalls" | "subscriptions" | "meta-ads" | "onboarding" | "compliance" | "mobile-ua" | "search" | "ugc" | "launch" | "youtube" | "app-review" | "x-growth" | "reddit" | "mini-drama";
   name: string;
   handle?: string;
   profile?: { label: string; url: string };
@@ -42,7 +42,7 @@ export const RANKED: Founder[] = FOUNDERS.filter(f => f.kind !== "expert").sort(
 // company-report analysts come last so Sauce does not read as a vendor ad. Revenue rankings are separate.
 export const PERSONA_ROSTER: Founder[] = [
   ...FOUNDERS.filter(f => f.specialty === "app-review"),
-  ...FOUNDERS.filter(f => !["paywalls", "subscriptions", "meta-ads", "onboarding", "mobile-ua", "app-review", "search"].includes(f.specialty || "")).sort(compareRecognition),
+  ...FOUNDERS.filter(f => !["paywalls", "subscriptions", "meta-ads", "onboarding", "compliance", "mobile-ua", "app-review", "search"].includes(f.specialty || "")).sort(compareRecognition),
   ...FOUNDERS.filter(f => f.specialty === "search"),
   ...FOUNDERS.filter(f => f.specialty === "mobile-ua"),
   ...FOUNDERS.filter(f => isAdaptyExpert(f)),
@@ -55,6 +55,7 @@ export function personaExpertise(founder: Founder): string {
   if (founder.specialty === "subscriptions") return "Subscriptions · LTV & retention";
   if (founder.specialty === "meta-ads") return "Meta Ads · Creative, costs & ROAS";
   if (founder.specialty === "onboarding") return "Onboarding · Completion, drop-off & tests";
+  if (founder.specialty === "compliance") return "Compliance · Store review & consumer law";
   if (founder.specialty === "mobile-ua") return "Mobile UA · Ad networks & rankings";
   if (founder.specialty === "ugc") return "UGC · Creator growth";
   if (founder.specialty === "youtube") return "YouTube · Channel strategy & community";
@@ -74,7 +75,7 @@ export function isPaywallExpert(founder: Founder): boolean {
 }
 
 export function isAdaptyExpert(founder: Founder): boolean {
-  return isPaywallExpert(founder) || founder.specialty === "subscriptions" || founder.specialty === "meta-ads" || founder.specialty === "onboarding";
+  return isPaywallExpert(founder) || founder.specialty === "subscriptions" || founder.specialty === "meta-ads" || founder.specialty === "onboarding" || founder.specialty === "compliance";
 }
 
 /** Analysts grounded in a company's published research, with no personal founder experience. */
@@ -100,6 +101,7 @@ export function personaSubtitle(founder: Founder): string {
   if (founder.specialty === "subscriptions") return "AI analyst · State of In-App Subscriptions 2026";
   if (founder.specialty === "meta-ads") return "AI analyst · Meta Ads benchmarks Q3 2026";
   if (founder.specialty === "onboarding") return "AI analyst · State of Onboarding 2026";
+  if (founder.specialty === "compliance") return "AI analyst · Adapty paywall-compliance skill";
   if (founder.specialty === "mobile-ua") return "AI analyst · AppsFlyer Performance Index 2026";
   if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
   if (founder.specialty === "ugc") return "AI persona · UGC & creator growth";

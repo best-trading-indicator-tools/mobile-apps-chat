@@ -28509,5 +28509,143 @@
         ]
       }
     ]
+  },
+  {
+    "author": "Adapty (paywall-compliance skill)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-25",
+    "checkedAt": "2026-11-25",
+    "coverage": "Adapty's MIT skill (adaptyteam/adapty-skills, revision cb9cdde, Nov 25, 2026) read in full on Nov 25, 2026: SKILL.md and seven reference files (content/research/adapty-paywall-compliance-provenance.json). The checker scripts were not run. The skill has no charts or images to save.",
+    "visuals": [],
+    "id": "adapty-paywall-compliance-2026-required-mechanisms",
+    "title": "Adapty paywall-compliance skill: Restore purchases, Terms of Use and Privacy Policy links are required on a subscription paywall",
+    "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L18",
+    "topics": [
+      "paywall",
+      "app review",
+      "restore purchases",
+      "terms of use",
+      "privacy policy",
+      "3.1.1",
+      "3.1.2",
+      "rejection",
+      "paywall compliance"
+    ],
+    "activationTopics": [
+      "restore",
+      "terms",
+      "privacy",
+      "eula",
+      "rejected",
+      "rejection"
+    ],
+    "activationPhrases": [
+      "restore purchases",
+      "restore button",
+      "terms of use link",
+      "privacy policy link",
+      "rejected under 3.1.2",
+      "paywall rejected",
+      "paywall compliant",
+      "paywall compliance",
+      "pass app review"
+    ],
+    "summary": "Adapty's paywall-compliance skill (Nov 25, 2026) treats three things as required on any screen that sells a subscription: a Restore purchases control on the paywall itself (App Store 3.1.1; one in Settings does not count), a Terms of Use or EULA link and a Privacy Policy link that open their pages (3.1.2). Text styled as a link with no action counts as missing. Apple's 3.1.2 rejection wording also asks for the subscription's title, length and price in the binary. The skill lists a way out of the paywall as a fourth requirement but gives no guideline number, and its own evidence notes found no rejection for a hard paywall by itself.",
+    "application": "Sauce synthesis: before submitting, check the paywall for a working Restore, Terms and Privacy link, then check that the same links are in the App Store Connect listing and that the products are approved, which no screenshot shows.",
+    "limits": "A vendor's (Adapty's) reading of store review from two customer rejection notices, policy text and forum reports; review is done by people and changes without notice. Complementary to the App Review Guidelines (https://developer.apple.com/app-store/review/guidelines/) and Burak's list (https://x.com/xburak/status/2125001458135544302). No conflict found in the material checked. Not a Sauce mentor's own experience."
+  },
+  {
+    "author": "Adapty (paywall-compliance skill)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-25",
+    "checkedAt": "2026-11-25",
+    "coverage": "Adapty's MIT skill (adaptyteam/adapty-skills, revision cb9cdde, Nov 25, 2026) read in full on Nov 25, 2026: SKILL.md and seven reference files (content/research/adapty-paywall-compliance-provenance.json). The checker scripts were not run. The skill has no charts or images to save.",
+    "visuals": [],
+    "id": "adapty-paywall-compliance-2026-rejection-shapes",
+    "title": "Adapty paywall-compliance skill: paywall and onboarding shapes Apple has rejected (trial toggle, per-week price louder than the billed amount, Skip beside a permission prompt, exit offer)",
+    "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L37",
+    "topics": [
+      "paywall",
+      "onboarding",
+      "trial toggle",
+      "per week price",
+      "billed amount",
+      "permission prompt",
+      "exit offer",
+      "app review",
+      "rejection",
+      "paywall compliance"
+    ],
+    "activationTopics": [
+      "toggle",
+      "billed",
+      "rejected",
+      "rejection",
+      "permission",
+      "skip"
+    ],
+    "activationPhrases": [
+      "trial toggle",
+      "free trial toggle",
+      "free-trial toggle",
+      "price per week",
+      "per week price",
+      "exit offer",
+      "offer when someone closes",
+      "skip button on the notifications",
+      "notifications permission screen"
+    ],
+    "summary": "Adapty's paywall-compliance skill (Nov 25, 2026) lists shapes that have drawn App Store rejections and calls each a risk, never a certain rejection. A free-trial on/off toggle (3.1.2, iOS; a wave from January to February 2026 with no guideline change): show two plans instead. A per-week or per-month figure louder than the billed amount (3.1.2(c), a June 2026 notice): make the billed amount the largest price. A Skip or Not now beside an iOS permission prompt (5.1.1(iv), about six reports 2023 to 2026): keep one button worded Continue. A second offer when the paywall is closed (5.6, one rejection in November 2024). A rating ask during onboarding (5.6.1). The permission rule is iOS only: Google asks for a way to decline.",
+    "application": "Sauce synthesis: fix these before submitting on iOS, and weigh the single-report shapes (exit offers) against what they earn in the app's own numbers rather than treating them as banned.",
+    "limits": "Adapty's account of its customers' notices and forum reports, by a paywall vendor; enforcement is inconsistent and one customer had a toggle reinstated. Context-dependent against Jake Mor, who calls trial toggles banned outright (https://x.com/jakemor/status/2062199343759626729), and Alex Slater, whose abandoned-checkout discount reportedly earned nearly double his main paywall (https://www.youtube.com/watch?v=FvY8RZHTwTU&t=10270s). Not a Sauce mentor's own experience."
+  },
+  {
+    "author": "Adapty (paywall-compliance skill)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-25",
+    "checkedAt": "2026-11-25",
+    "coverage": "Adapty's MIT skill (adaptyteam/adapty-skills, revision cb9cdde, Nov 25, 2026) read in full on Nov 25, 2026: SKILL.md and seven reference files (content/research/adapty-paywall-compliance-provenance.json). The checker scripts were not run. The skill has no charts or images to save.",
+    "visuals": [],
+    "id": "adapty-paywall-compliance-2026-consumer-law",
+    "title": "Adapty paywall-compliance skill: what US, UK and EU consumer law expects from a subscription paywall",
+    "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/consumer-law.md#L27",
+    "topics": [
+      "paywall",
+      "consumer law",
+      "ftc",
+      "rosca",
+      "renewal terms",
+      "auto-renewal",
+      "dark patterns",
+      "countdown timer",
+      "reviews",
+      "cancellation",
+      "web billing"
+    ],
+    "activationTopics": [
+      "ftc",
+      "rosca",
+      "renewal",
+      "regulators",
+      "footnote",
+      "dmcc"
+    ],
+    "activationPhrases": [
+      "ftc compliant",
+      "ftc-compliant",
+      "consumer law",
+      "renewal terms",
+      "auto-renewal terms",
+      "auto renewal terms",
+      "dark pattern",
+      "click to cancel",
+      "withdrawal button"
+    ],
+    "summary": "Adapty's paywall-compliance skill (Nov 25, 2026) lists what regulators act on when a subscription is sold, separate from store review: renewal terms as visible as the offer (US ROSCA 15 U.S.C. 8403, EU Consumer Rights Directive, UK DMCC Act 2024); a free trial that says what is charged after it; a billed price not framed as smaller; a purchase button that says it buys; no paid extra switched on by default; countdowns that end something real; neutral decline wording; real reviews and user counts; and, only where the app bills on the web, cancelling as easily as signing up and an EU withdrawal button from June 19, 2026. It notes the FTC's 2024 click-to-cancel rule was vacated in 2025.",
+    "application": "Sauce synthesis: put the recurring price, period and renewal next to the purchase button, and ask where the app sells and who bills before deciding which rows apply.",
+    "limits": "Not legal advice: a vendor's summary adapted from a third-party taxonomy, not reviewed by a lawyer for Sauce; whether a law applies depends on where the app sells and who bills. Complementary to SubHub by Adapty on FTC rules for web funnels (https://www.youtube.com/watch?v=-07UVxoRqV8). No conflict found in the material checked. Not a Sauce mentor's own experience."
   }
 ]

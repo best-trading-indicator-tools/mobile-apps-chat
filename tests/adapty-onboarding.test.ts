@@ -23,8 +23,9 @@ test('onboarding analyst is an Adapty report expert, discoverable and placed wit
   assert.equal(personaSubtitle(founder), 'AI analyst · State of Onboarding 2026');
   assert.equal(personaProfile(founder).url, 'https://adapty.io/state-of-onboarding/');
   assert.ok(listPersonas('onboarding benchmarks', 'expert').personas.some(p => p.slug === slug));
-  const tail = PERSONA_ROSTER.slice(-4).map(p => p.slug);
-  assert.deepEqual(tail, ['adapty', slug, 'adapty-subscriptions', 'adapty-meta-ads']);
+  // Adapty Paywall Compliance sits between the two roasters since November 25, 2026.
+  const tail = PERSONA_ROSTER.slice(-5).map(p => p.slug);
+  assert.deepEqual(tail, ['adapty', 'adapty-paywall-compliance', slug, 'adapty-subscriptions', 'adapty-meta-ads']);
 });
 
 test('the prompt keeps the independent identity, the corrected report link and the evidence rules', () => {

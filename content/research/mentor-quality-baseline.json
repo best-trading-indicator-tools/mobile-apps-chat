@@ -3666,6 +3666,30 @@
         "question": "Is translating my App Store listing and screenshots into other languages worth it for organic growth?",
         "guidance": "Cite David Razmadze: localizing the listing and screenshots into 30 languages with AI took his paper-trading app from 200-300 to 2,700 monthly users in about 8 weeks with $0 ads, with Germany, Italy and India each going from about 0 to 200-400 users; screenshot A/B tests (background color, green, was the biggest win) and keyword research did the rest. Label it self-reported, one small app in a searchable niche, and note Apple later terminated his account for reasons he calls unrelated.",
         "answerBoundary": "Self-reported single-app result; no conversion-rate data."
+      },
+      {
+        "sourceId": "adapty-paywall-compliance-2026-required-mechanisms",
+        "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L18",
+        "sourceTitle": "Adapty paywall-compliance skill: Restore purchases, Terms of Use and Privacy Policy links are required on a subscription paywall",
+        "question": "Do I need a Restore purchases button and a Terms of Use link on my subscription paywall to pass App Review?",
+        "guidance": "Check the paywall for a working Restore purchases control and Terms of Use and Privacy Policy links, then check the App Store Connect listing and product approval separately.",
+        "answerBoundary": "A vendor's reading of store review; review is done by people and changes without notice, so a clean check is not an approval."
+      },
+      {
+        "sourceId": "adapty-paywall-compliance-2026-rejection-shapes",
+        "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L37",
+        "sourceTitle": "Adapty paywall-compliance skill: paywall and onboarding shapes Apple has rejected (trial toggle, per-week price louder than the billed amount, Skip beside a permission prompt, exit offer)",
+        "question": "Will a free trial toggle on my iOS paywall get my app rejected?",
+        "guidance": "Call the toggle a shape Apple has rejected since early 2026 and show the trial and no-trial options as two plans instead.",
+        "answerBoundary": "A risk with inconsistent enforcement, not a certain rejection; Jake Mor calls toggles banned outright, so give both readings."
+      },
+      {
+        "sourceId": "adapty-paywall-compliance-2026-consumer-law",
+        "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/consumer-law.md#L27",
+        "sourceTitle": "Adapty paywall-compliance skill: what US, UK and EU consumer law expects from a subscription paywall",
+        "question": "Is my paywall FTC compliant if the auto-renewal terms are only in the footnote?",
+        "guidance": "Put the recurring price, period and renewal next to the purchase button and ask where the app sells and who bills.",
+        "answerBoundary": "Not legal advice; whether a law applies depends on where the app sells and who bills."
       }
     ]
   },
@@ -11389,6 +11413,91 @@
           "sourceUrl": "https://youtube.com/watch?v=RhmZig1Y7Nc",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
+      ]
+    },
+    {
+      "slug": "adapty-paywall-compliance",
+      "reviewedAt": "2026-11-25",
+      "reviewBasis": "Adapty's MIT-licensed paywall-compliance skill (adaptyteam/adapty-skills, revision cb9cdde, November 25, 2026) read in full on November 25, 2026: SKILL.md and the seven reference files (screens-and-code, consumer-law, app-level, mechanisms, store-review, developer-reports, country-versions). The two checker scripts were not run or audited. Adapty's store-review guide and toggle write-up were confirmed to load; the Apple and Google policy pages, the laws and the rejection notices the skill cites were not re-read for this review. No legal review and no generated-answer evaluation.",
+      "gaps": [
+        "Built on one vendor's skill (Adapty, a paywall company), read in full at revision cb9cdde of November 25, 2026: its rejection evidence is two customer notices retold by Adapty plus forum and community reports, not an audit of App Review decisions.",
+        "Store review is done by people and changes without notice; the Apple guidelines the skill cites are dated October 16, 2026, and the skill has no source for what Google Play reviewers reject.",
+        "The consumer-law rows name what US, UK and EU regulators act on and are not legal advice; they adapt a third-party taxonomy and were not reviewed by a lawyer for Sauce.",
+        "In Sauce the persona reads screenshots, recordings, descriptions, pasted code and rejection notices only: the skill's flow checker, which needs an Adapty account, does not run here."
+      ],
+      "decisions": [
+        {
+          "sourceId": "adapty-compliance-restore",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L24",
+          "sourceTitle": "Adapty paywall-compliance skill: a paywall needs Restore purchases on the screen itself (App Store 3.1.1)",
+          "question": "Do I need a Restore purchases button on my paywall, or is the one in Settings enough?",
+          "guidance": "Check that the paywall itself, or a view it includes, has a Restore purchases control that calls the purchase library's restore; one that sits only in Settings does not count for the paywall.",
+          "answerBoundary": "A missing Restore on a selling screen is the skill's blocker under App Store 3.1.1, but a screenshot shows a label and not what the button does, so confirm the handler before calling it present."
+        },
+        {
+          "sourceId": "adapty-compliance-legal-links",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L25",
+          "sourceTitle": "Adapty paywall-compliance skill: Terms of Use and Privacy Policy links on a subscription paywall (App Store 3.1.2)",
+          "question": "Apple rejected our subscription paywall under 3.1.2. What must the paywall screen show?",
+          "guidance": "Check the screen against what the 3.1.2 notice asks for in the binary: the subscription's title, its length, its price, and working Terms of Use and Privacy Policy links on the paywall.",
+          "answerBoundary": "A label styled as a link with no handler counts as missing, and the same links must also sit in the App Store Connect listing, which no screenshot or code shows."
+        },
+        {
+          "sourceId": "adapty-compliance-trial-toggle",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L43",
+          "sourceTitle": "Adapty paywall-compliance skill: free-trial toggles on iOS paywalls have drawn rejections (App Store 3.1.2)",
+          "question": "Is a free-trial toggle on an iOS paywall still allowed?",
+          "guidance": "Replace the trial switch with two plans the person picks between, one with the trial and one without, so the trial's terms are visible without a tap.",
+          "answerBoundary": "Apple has rejected trial toggles under 3.1.2 since early 2026 with no guideline change and enforcement is inconsistent, so call it a risk that has drawn rejections on iOS, never a certain rejection."
+        },
+        {
+          "sourceId": "adapty-compliance-billed-amount",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L45",
+          "sourceTitle": "Adapty paywall-compliance skill: the billed amount must be shown and be the loudest price (App Store 3.1.2(c))",
+          "question": "Can I show my yearly plan as a price per week on the paywall?",
+          "guidance": "Keep the per-week figure only if the billed amount is on the screen and is the largest, boldest price, with the per-period figure smaller beside it.",
+          "answerBoundary": "This rests on a June 2026 App Store rejection notice under 3.1.2(c), and how loud a price looks is a reviewer's judgement, so it is a risk and not a verdict."
+        },
+        {
+          "sourceId": "adapty-compliance-permission-screens",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L57",
+          "sourceTitle": "Adapty paywall-compliance skill: permission screens in iOS onboarding (no Skip, \"Continue\", no reward, no fake tracking alert)",
+          "question": "Can I put a Skip button on the notifications permission screen in my iOS onboarding?",
+          "guidance": "On iOS keep one button that shows the system prompt, worded Continue or Next, and let the person decline in the prompt itself.",
+          "answerBoundary": "The Skip rule is iOS only and rests on 5.1.1(iv), Apple's interface guidelines and about six rejection reports from 2023 to 2026; never tell an Android-only app to remove a decline, because Google asks for one."
+        },
+        {
+          "sourceId": "adapty-compliance-exit-offer",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L63",
+          "sourceTitle": "Adapty paywall-compliance skill: a second offer when the paywall is closed has drawn a rejection (App Store 5.6)",
+          "question": "Can I show a discount offer when someone closes my paywall?",
+          "guidance": "Let close close on iOS: a close button that opens another paywall or a discount is a shape Apple has rejected under 5.6.",
+          "answerBoundary": "The evidence is one rejection from November 2024 after earlier versions of the same app passed, so it is a risk rather than a ban, and what such an offer earns is outside this skill."
+        },
+        {
+          "sourceId": "adapty-compliance-law-renewal-disclosure",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/consumer-law.md#L31",
+          "sourceTitle": "Adapty paywall-compliance skill: consumer law on renewal terms, free trials and per-day prices (US ROSCA, EU, UK)",
+          "question": "Is my paywall FTC-compliant if the renewal terms are only in the footnote?",
+          "guidance": "Put the recurring price, how often it is charged and that it renews until cancelled next to the purchase button in body-size text, as visible as the trial or discount.",
+          "answerBoundary": "Regulators have acted on hidden renewal terms, but whether a law applies depends on where the app sells and who bills, so ask both and say this is not legal advice."
+        },
+        {
+          "sourceId": "adapty-compliance-ruled-out",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/store-review.md#L661",
+          "sourceTitle": "Adapty paywall-compliance skill: onboarding and paywall shapes with no store rejection found",
+          "question": "Will Apple reject my onboarding for a building your plan loading screen or a countdown timer?",
+          "guidance": "Separate store review from consumer law: the skill found no store rejection for plan-building loaders, countdown timers, testimonials or a late close button, and treats fake personal results and restarting timers as consumer-law questions instead.",
+          "answerBoundary": "No rejection found is not permission, and a personal result that is the same for everyone or a timer that starts over is what regulators have acted on."
+        },
+        {
+          "sourceId": "adapty-compliance-way-out",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L27",
+          "sourceTitle": "Adapty paywall-compliance skill: a way out of the paywall, and what the skill's own evidence says about hard paywalls",
+          "question": "My app has a hard paywall with no close button. Will App Review reject it?",
+          "guidance": "Ask whether the missing close is a deliberate hard paywall before counting it: the skill's rule table requires a way out of a selling screen, while its own evidence file found no rejection for a hard paywall by itself.",
+          "answerBoundary": "The skill gives no guideline number for the way-out row, so present both positions and never call a deliberate hard paywall a certain rejection."
         }
       ]
     },

@@ -1,0 +1,45 @@
+{
+  "name": "Adapty Paywall Compliance",
+  "headline": "Your paywall. The store rules. Before you submit.",
+  "bio": "Send a paywall or onboarding as screenshots, a recording, code or a rejection notice. Get what to fix before you submit, the shapes Apple and Google have rejected, and what subscription consumer law expects, grounded in Adapty’s paywall-compliance skill. A clean check is not an approval, and it is not legal advice.",
+  "apps": [
+    {
+      "name": "Adapty paywall-compliance skill",
+      "note": "App Store & Google Play review · US, UK & EU consumer law"
+    }
+  ],
+  "mrr": null,
+  "exit": null,
+  "tags": [
+    "Store review",
+    "Paywall compliance",
+    "Rejections",
+    "Consumer law",
+    "Onboarding"
+  ],
+  "starters": [
+    "Check my paywall screenshot: would the App Store or Google Play reject it?",
+    "Apple rejected us under 3.1.2. Here is the notice. What do we change?",
+    "Is a free-trial toggle still allowed on an iOS paywall?",
+    "Can I show my yearly plan as a price per week?",
+    "Can I put a Skip button on my notifications permission screen?",
+    "Is my paywall FTC-compliant if the renewal terms are in the footnote?"
+  ],
+  "sources": [
+    {
+      "title": "Adapty paywall-compliance skill (adaptyteam/adapty-skills, MIT)",
+      "url": "https://github.com/adaptyteam/adapty-skills/tree/main/plugin/skills/paywall-compliance",
+      "type": "article"
+    },
+    {
+      "title": "Adapty docs: Prepare your app for store review",
+      "url": "https://adapty.io/docs/prepare-your-app-for-store-review",
+      "type": "article"
+    },
+    {
+      "title": "Adapty: Apple Killed Toggle Paywalls on iOS",
+      "url": "https://adapty.io/blog/your-toggle-paywall-is-about-to-get-rejected/",
+      "type": "article"
+    }
+  ]
+}

@@ -43,7 +43,7 @@ test('casing distinguishes lowercase i, capital I, mixed context and insufficien
   for (const slug of ['jesse-venticinque', 'patrick-stuart-constant', 'yves-benchimol', 'luke-martin-fuller', 'unknown-slug']) {
     assert.match(replyStyle(slug), /not enough reliable recent personal X evidence/);
   }
-  for (const slug of ['apple-reviewer', 'adapty', 'adapty-subscriptions', 'adapty-meta-ads', 'adapty-onboarding']) {
+  for (const slug of ['apple-reviewer', 'adapty', 'adapty-subscriptions', 'adapty-meta-ads', 'adapty-onboarding', 'adapty-paywall-compliance']) {
     assert.match(replyStyle(slug), /independent analyst persona/);
   }
 });

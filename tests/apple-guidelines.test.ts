@@ -79,7 +79,7 @@ test('App Review is pinned under Adapty and discoverable without polluting unrel
  assert.deepEqual(PERSONA_ROSTER.slice(0,2).map(p=>p.slug),['apple-reviewer','pieter-levels']);
  assert.equal(getFounder('apple-reviewer')!.mrr,null);
  const list=PERSONA_ROSTER.map(discoveryPersona);
- assert.deepEqual(filterPersonas(list,{...DEFAULT_PERSONA_FILTERS,topic:'app-review'}).map(p=>p.slug),['apple-reviewer']);
+ assert.deepEqual(filterPersonas(list,{...DEFAULT_PERSONA_FILTERS,topic:'app-review'}).map(p=>p.slug),['apple-reviewer','adapty-paywall-compliance']);
  assert.ok(!filterPersonas(list,{...DEFAULT_PERSONA_FILTERS,topic:'creators'}).some(p=>p.slug==='apple-reviewer'));
 });
 

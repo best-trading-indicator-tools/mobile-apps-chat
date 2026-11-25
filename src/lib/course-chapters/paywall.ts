@@ -42,6 +42,7 @@ export const chapters: Chapter[] = [
           'Tim Gabe’s first question when he reviews a paywall is whether the user can tell exactly when they will be billed and what for. He moves the timing and the reason for the charge into prominent copy, and treats the plan structure as a separate test from the price [gabe-clarity].',
           'If you show a discount, the math must add up and say what it is compared with, and the full billed price must be visible, in one currency. David makes that point in 8 of his 20 roasts [house-discount]. A monthly equivalent can frame a yearly plan, but never in place of the amount the user will actually be charged [house-discount].',
           'Confusion costs money after the sale too. Bon Goo, who reports $8K+ in 2 months from his app, found that his refunds came from confused users, and concluded that the price has to be impossible to miss [bongoo].',
+          'App Review reads the same screen. Adapty’s paywall-compliance skill treats three things as required on any screen that sells a subscription: a Restore purchases control on the paywall itself, a Terms of Use link and a Privacy Policy link that open their pages [store-floor]. It also records a June 2026 rejection for a per-month figure shown louder than the billed amount, so keep the billed amount the largest price on the card [store-shapes]. This is a paywall vendor’s reading of review, and a clean check is not an approval [store-floor].',
         ],
       },
       {
@@ -64,6 +65,8 @@ export const chapters: Chapter[] = [
       'gabe-clarity': doc('tim-gabe', 'tim-gabe-paywall-clarity'),
       'house-discount': house('discount-math'),
       bongoo: note('bon-goo-pricing-trial-lessons-2026-11-19'),
+      'store-floor': note('adapty-paywall-compliance-2026-required-mechanisms'),
+      'store-shapes': note('adapty-paywall-compliance-2026-rejection-shapes'),
       parra: doc('joseph-choi', 'fccf4df58fbeaeff'),
       'house-premium': house('premium'),
     },
@@ -278,7 +281,7 @@ export const chapters: Chapter[] = [
         h: 'Explain the trial, and keep its promises',
         p: [
           'Cal AI explains its trial in three steps: what the trial gives, a reminder before it expires, and when billing starts [calai]. A reminder promise must match a notification that actually ships; the App Mafia walkthrough of QUITTR flags exactly that [mafia]. The promise also sells: when the paywall promises an expiry reminder and the app sends it, 4% more viewers start a trial, with no change in trial-to-paid [ml-trials].',
-          'Do not hide the trial in a toggle on iOS. Jake Mor reports that free-trial toggles were banned because some apps used them as a dark pattern: switching the trial on silently changed the selected plan from monthly to yearly [toggles]. And never stack a free version with a free trial: in 6 of his 20 roasts David warns that a dismissible paywall plus a trial gives two reasons not to pay [house-notboth].',
+          'Do not hide the trial in a toggle on iOS. Jake Mor reports that free-trial toggles were banned because some apps used them as a dark pattern: switching the trial on silently changed the selected plan from monthly to yearly [toggles]. Adapty’s paywall-compliance skill is less absolute: it calls the toggle a shape Apple has rejected since early 2026 with no guideline change and uneven enforcement, a risk and not a certain rejection [toggle-risk]. Both give the same fix: show the trial and the plan without it as two plans. And never stack a free version with a free trial: in 6 of his 20 roasts David warns that a dismissible paywall plus a trial gives two reasons not to pay [house-notboth].',
           'Expect fast cancellations and design the first day for them. David summarizes a report finding 44% of trials cancelled within 24 hours and 32% within one hour [cancel-fast]. Bon Goo says the two thirds of his trials that do not convert decide in the first 24 hours, so he puts the best experience in that first day [bongoo].',
         ],
         fig: { visual: '/research/app-case-visuals/cal-ai-trial-reminder-sequence.webp' },
@@ -314,6 +317,7 @@ export const chapters: Chapter[] = [
       calai: visual('/research/app-case-visuals/cal-ai-trial-reminder-sequence.webp'),
       mafia: note('appmafia-2-1-1-onboarding-and-paywalls'),
       toggles: doc('jake-mor', 'f1baabbdb868e534'),
+      'toggle-risk': note('adapty-paywall-compliance-2026-rejection-shapes'),
       'house-notboth': house('not-both'),
       'cancel-fast': doc('david-attias', 'x-archive-2112895931062636617'),
       'paid-intro': doc('vahe-baghdasaryan', 'paid-intro-d90'),

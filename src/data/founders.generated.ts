@@ -16039,6 +16039,662 @@ export const FOUNDERS: Founder[] = [
     "library": []
   },
   {
+    "slug": "adapty-paywall-compliance",
+    "kind": "expert",
+    "specialty": "compliance",
+    "name": "Adapty Paywall Compliance",
+    "profile": {
+      "label": "Read the store review guide",
+      "url": "https://adapty.io/docs/prepare-your-app-for-store-review"
+    },
+    "headline": "Your paywall. The store rules. Before you submit.",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/adapty.svg",
+    "bio": "Send a paywall or onboarding as screenshots, a recording, code or a rejection notice. Get what to fix before you submit, the shapes Apple and Google have rejected, and what subscription consumer law expects, grounded in Adapty’s paywall-compliance skill. A clean check is not an approval, and it is not legal advice.",
+    "apps": [
+      {
+        "name": "Adapty paywall-compliance skill",
+        "note": "App Store & Google Play review · US, UK & EU consumer law"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "",
+    "exit": null,
+    "tags": [
+      "Store review",
+      "Paywall compliance",
+      "Rejections",
+      "Consumer law",
+      "Onboarding"
+    ],
+    "starters": [
+      "Check my paywall screenshot: would the App Store or Google Play reject it?",
+      "Apple rejected us under 3.1.2. Here is the notice. What do we change?",
+      "Is a free-trial toggle still allowed on an iOS paywall?",
+      "Can I show my yearly plan as a price per week?",
+      "Can I put a Skip button on my notifications permission screen?",
+      "Is my paywall FTC-compliant if the renewal terms are in the footnote?"
+    ],
+    "sources": [
+      {
+        "title": "Adapty paywall-compliance skill (adaptyteam/adapty-skills, MIT)",
+        "url": "https://github.com/adaptyteam/adapty-skills/tree/main/plugin/skills/paywall-compliance",
+        "type": "article"
+      },
+      {
+        "title": "Adapty docs: Prepare your app for store review",
+        "url": "https://adapty.io/docs/prepare-your-app-for-store-review",
+        "type": "article"
+      },
+      {
+        "title": "Adapty: Apple Killed Toggle Paywalls on iOS",
+        "url": "https://adapty.io/blog/your-toggle-paywall-is-about-to-get-rejected/",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "adapty-compliance-restore",
+        "title": "Adapty paywall-compliance skill: a paywall needs Restore purchases on the screen itself (App Store 3.1.1)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L24",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "restore purchases",
+          "restore button",
+          "app store review",
+          "3.1.1",
+          "rejection",
+          "compliance",
+          "settings"
+        ]
+      },
+      {
+        "id": "adapty-compliance-legal-links",
+        "title": "Adapty paywall-compliance skill: Terms of Use and Privacy Policy links on a subscription paywall (App Store 3.1.2)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L25",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "terms of use",
+          "privacy policy",
+          "eula",
+          "legal links",
+          "3.1.2",
+          "rejected",
+          "rejection",
+          "app store review",
+          "subscription",
+          "compliance"
+        ]
+      },
+      {
+        "id": "adapty-compliance-way-out",
+        "title": "Adapty paywall-compliance skill: a way out of the paywall, and what the skill's own evidence says about hard paywalls",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L27",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "close button",
+          "hard paywall",
+          "no close",
+          "dismiss",
+          "way out",
+          "app review",
+          "reject",
+          "not now",
+          "compliance",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "adapty-compliance-trial-toggle",
+        "title": "Adapty paywall-compliance skill: free-trial toggles on iOS paywalls have drawn rejections (App Store 3.1.2)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L43",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "free trial toggle",
+          "trial toggle",
+          "toggle",
+          "switch",
+          "ios",
+          "3.1.2",
+          "rejection",
+          "allowed",
+          "compliance",
+          "product"
+        ]
+      },
+      {
+        "id": "adapty-compliance-toggle-wave",
+        "title": "Adapty paywall-compliance skill: the January to February 2026 toggle-paywall rejection wave came with no guideline change",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/store-review.md#L112",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "trial toggle",
+          "toggle paywall",
+          "rejection wave",
+          "2026",
+          "app review",
+          "3.1.2",
+          "guideline change",
+          "enforcement",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-compliance-billed-amount",
+        "title": "Adapty paywall-compliance skill: the billed amount must be shown and be the loudest price (App Store 3.1.2(c))",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L45",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "per week price",
+          "price per week",
+          "weekly price",
+          "yearly plan",
+          "billed amount",
+          "annual",
+          "3.1.2(c)",
+          "price display",
+          "compliance"
+        ]
+      },
+      {
+        "id": "adapty-compliance-per-period-notice",
+        "title": "Adapty paywall-compliance skill: the June 2026 App Store notice on a per-month price shown louder than the billed amount",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/store-review.md#L127",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "rejection notice",
+          "3.1.2(c)",
+          "per month price",
+          "billed amount",
+          "conspicuous",
+          "june 2026",
+          "app review",
+          "paywall",
+          "pricing"
+        ]
+      },
+      {
+        "id": "adapty-compliance-period-trial-terms",
+        "title": "Adapty paywall-compliance skill: say the billing period and what happens after the trial (App Store 3.1.2; Google Play)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L46",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "billing period",
+          "free trial",
+          "trial terms",
+          "then price",
+          "after the trial",
+          "3.1.2",
+          "google play",
+          "disclosure",
+          "compliance"
+        ]
+      },
+      {
+        "id": "adapty-compliance-external-link",
+        "title": "Adapty paywall-compliance skill: a link to buy outside the app is a question, not a verdict (App Store 3.1.1)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L48",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "web checkout",
+          "external purchase link",
+          "web paywall",
+          "stripe",
+          "3.1.1",
+          "us storefront",
+          "entitlement",
+          "google play billing",
+          "compliance"
+        ]
+      },
+      {
+        "id": "adapty-compliance-permission-screens",
+        "title": "Adapty paywall-compliance skill: permission screens in iOS onboarding (no Skip, \"Continue\", no reward, no fake tracking alert)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L57",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "onboarding",
+          "permission",
+          "notifications",
+          "skip button",
+          "not now",
+          "allow",
+          "tracking",
+          "att",
+          "5.1.1(iv)",
+          "5.1.2(i)",
+          "ios",
+          "compliance",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-compliance-rating-ask",
+        "title": "Adapty paywall-compliance skill: no rating ask during onboarding (App Store 5.6.1)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L61",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "onboarding",
+          "rating prompt",
+          "rate us",
+          "review prompt",
+          "5 stars",
+          "5.6.1",
+          "5.6.3",
+          "app review",
+          "compliance",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-compliance-signup-wall",
+        "title": "Adapty paywall-compliance skill: a sign-up wall in iOS onboarding is a question (App Store 5.1.1(v))",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L62",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "onboarding",
+          "sign-up wall",
+          "sign in",
+          "create account",
+          "login",
+          "5.1.1(v)",
+          "continue without account",
+          "ios",
+          "compliance",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-compliance-exit-offer",
+        "title": "Adapty paywall-compliance skill: a second offer when the paywall is closed has drawn a rejection (App Store 5.6)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L63",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "exit offer",
+          "discount on close",
+          "close paywall",
+          "second paywall",
+          "abandoned",
+          "5.6",
+          "ios",
+          "rejection",
+          "compliance"
+        ]
+      },
+      {
+        "id": "adapty-compliance-purchase-button-next",
+        "title": "Adapty paywall-compliance skill: on Google Play the purchase button must not read like the \"Next\" buttons before it",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L64",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "purchase button",
+          "continue button",
+          "cta wording",
+          "google play",
+          "android",
+          "subscriptions policy",
+          "accidental subscription",
+          "compliance"
+        ]
+      },
+      {
+        "id": "adapty-compliance-law-renewal-disclosure",
+        "title": "Adapty paywall-compliance skill: consumer law on renewal terms, free trials and per-day prices (US ROSCA, EU, UK)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/consumer-law.md#L31",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "ftc",
+          "rosca",
+          "renewal terms",
+          "auto-renew",
+          "footnote",
+          "free trial",
+          "per day price",
+          "consumer law",
+          "disclosure",
+          "compliant",
+          "dmcc"
+        ]
+      },
+      {
+        "id": "adapty-compliance-law-claims",
+        "title": "Adapty paywall-compliance skill: consumer law on \"free\", personal plans and health claims",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/consumer-law.md#L34",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "onboarding",
+          "paywall",
+          "free",
+          "personal plan",
+          "building your plan",
+          "analyzing your answers",
+          "health claims",
+          "clinically proven",
+          "consumer law",
+          "ftc"
+        ]
+      },
+      {
+        "id": "adapty-compliance-law-consent",
+        "title": "Adapty paywall-compliance skill: consumer law on consent (preselected paid extras, a purchase button that says it buys)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/consumer-law.md#L42",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "preselected",
+          "add-on",
+          "purchase button",
+          "continue",
+          "subscribe button",
+          "consent",
+          "consumer law",
+          "rosca",
+          "obligation to pay"
+        ]
+      },
+      {
+        "id": "adapty-compliance-law-pressure",
+        "title": "Adapty paywall-compliance skill: consumer law on countdowns, shamed declines, reviews and spin-to-win",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/consumer-law.md#L49",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "countdown timer",
+          "fake urgency",
+          "confirmshaming",
+          "decline",
+          "reviews",
+          "testimonials",
+          "social proof",
+          "spin the wheel",
+          "dark pattern",
+          "consumer law",
+          "ftc"
+        ]
+      },
+      {
+        "id": "adapty-compliance-law-leaving",
+        "title": "Adapty paywall-compliance skill: consumer law on leaving and cancelling (late close button, web billing, EU withdrawal button)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/consumer-law.md#L58",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "close button delay",
+          "cancel subscription",
+          "web billing",
+          "web checkout",
+          "click to cancel",
+          "withdrawal button",
+          "eu",
+          "consumer law",
+          "cancellation"
+        ]
+      },
+      {
+        "id": "adapty-compliance-app-onboarding-data",
+        "title": "Adapty paywall-compliance skill: what the onboarding asks for (personal data, account deletion, Sign in with Apple)",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/app-level.md#L17",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "onboarding",
+          "date of birth",
+          "personal data",
+          "account deletion",
+          "delete account",
+          "sign in with apple",
+          "social login",
+          "5.1.1(v)",
+          "4.8",
+          "app review",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-compliance-app-ai-content",
+        "title": "Adapty paywall-compliance skill: AI, chat and user-content rules that get apps rejected or removed",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/app-level.md#L31",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "ai app",
+          "ai companion",
+          "chat",
+          "third-party ai",
+          "consent",
+          "moderation",
+          "age rating",
+          "wrapper",
+          "4.2",
+          "4.3(b)",
+          "5.1.2(i)",
+          "1.2",
+          "banned",
+          "paywall",
+          "ai"
+        ]
+      },
+      {
+        "id": "adapty-compliance-app-paywall-copy",
+        "title": "Adapty paywall-compliance skill: paywall copy rules and changing a server-driven paywall after review",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/app-level.md#L42",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall",
+          "copy",
+          "coming soon",
+          "android badge",
+          "other platforms",
+          "loot box odds",
+          "remote config",
+          "server-driven paywall",
+          "2.5.2",
+          "2.3.10",
+          "after review",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "adapty-compliance-framing-rule",
+        "title": "Adapty paywall-compliance skill: a missing mechanism is a fact, a reviewer's judgement is advisory, and nothing certifies a pass",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/store-review.md#L18",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "app review",
+          "will apple reject",
+          "pass review",
+          "approval",
+          "blocker",
+          "risk",
+          "verdict",
+          "certify",
+          "compliance check",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-compliance-ruled-out",
+        "title": "Adapty paywall-compliance skill: onboarding and paywall shapes with no store rejection found",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/store-review.md#L661",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "onboarding",
+          "building your plan",
+          "loading screen",
+          "countdown timer",
+          "testimonials",
+          "quiz",
+          "age question",
+          "late close button",
+          "hard paywall",
+          "preselected annual",
+          "no rejection",
+          "paywall",
+          "ai"
+        ]
+      },
+      {
+        "id": "adapty-compliance-not-checkable",
+        "title": "Adapty paywall-compliance skill: what no screenshot or code can show before App Review",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L66",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "app store connect",
+          "products approved",
+          "empty prices",
+          "metadata",
+          "terms in listing",
+          "prices match",
+          "submission",
+          "review notes",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-compliance-developer-reports",
+        "title": "Adapty paywall-compliance skill: how to read recent developer rejection reports",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/developer-reports.md#L42",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "rejection reports",
+          "developer forums",
+          "what is apple rejecting",
+          "lately",
+          "app review",
+          "recent rejections",
+          "apple developer forums",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-compliance-country-versions",
+        "title": "Adapty paywall-compliance skill: keep an allowed version only in the storefronts that allow it",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/country-versions.md",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "storefront",
+          "country",
+          "us app store",
+          "web link",
+          "external purchase",
+          "segment",
+          "2.5.19",
+          "country versions",
+          "eu",
+          "paywall"
+        ]
+      },
+      {
+        "id": "adapty-compliance-report-shape",
+        "title": "Adapty paywall-compliance skill: the report's sections, verdict line and disclaimer",
+        "url": "https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/SKILL.md#L275",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "compliance report",
+          "fix before you submit",
+          "has drawn rejections",
+          "verdict",
+          "disclaimer",
+          "not legal advice",
+          "paywall check",
+          "paywall"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "adapty-onboarding",
     "kind": "expert",
     "specialty": "onboarding",

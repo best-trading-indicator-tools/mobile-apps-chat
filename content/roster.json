@@ -150,6 +150,19 @@
     "specialty": "paywalls"
   },
   {
+    "slug": "adapty-paywall-compliance",
+    "name": "Adapty Paywall Compliance",
+    "kind": "expert",
+    "specialty": "compliance",
+    "profile": {
+      "label": "Read the store review guide",
+      "url": "https://adapty.io/docs/prepare-your-app-for-store-review"
+    },
+    "headline": "Your paywall. The store rules. Before you submit.",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/adapty.svg"
+  },
+  {
     "slug": "adapty-onboarding",
     "name": "Adapty Onboarding Roaster",
     "kind": "expert",

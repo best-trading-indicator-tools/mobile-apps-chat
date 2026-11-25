@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "sourceUrl": "https://github.com/adaptyteam/adapty-skills/tree/main/plugin/skills/paywall-compliance",
+  "sourceTitle": "paywall-compliance (Adapty agent skill)",
+  "author": "Adapty (Adapty Tech Inc.); commit author eandreeva-twr",
+  "checkedAt": "2026-11-25",
+  "publicationDate": "2026-11-25",
+  "label": "new report analyst (Adapty Paywall Compliance) / shared general knowledge / paywall and onboarding compliance / store review rules, rejection shapes and subscription consumer law",
+  "skill": {
+    "url": "https://github.com/adaptyteam/adapty-skills",
+    "path": "plugin/skills/paywall-compliance",
+    "revision": "cb9cdde2479ad71b763b44991838a0e8631f4d8b",
+    "committedAt": "2026-11-25",
+    "commitSubject": "paywall-compliance: new skill for store review, consumer law and the app around a paywall; flow-audit runs its checker (#292)",
+    "license": "MIT, Copyright (c) 2026 Adapty Tech Inc.",
+    "skillSha256": "716e563bc76d7efc6bc81926bf0a28ea49aa0e171b0bbd7193563c968a0a42f9",
+    "referenceSha256": {
+      "references/screens-and-code.md": "7d125ec30a1afbbf16441972959a71e5d86586e25c3fb70f47dab1b1a3cf3e59",
+      "references/consumer-law.md": "3882b6c74f13f7f9898778d41c92e57ba327a09978f179be101b2665a6a6006a",
+      "references/app-level.md": "257f40fb1e3441794670ca983414100bc4a2a49430cde2bf831bd219324a8169",
+      "references/store-review.md": "e876e21f9e5d41c2ff88a424d25d0ecd0be3bf8cfbb666bbcb5c84eefb5a92eb",
+      "references/mechanisms.md": "23782e5f19fe5c4dd7f56d3e4bb11f1c6bfa927378202a79db8f89d0c3f7508c",
+      "references/developer-reports.md": "1a8a0f0e7372923ddae0ffe5883607e125a2bf24dc68c92de097233a7d9bcc70",
+      "references/country-versions.md": "a1ccb491d002361672b86954fd6fccdb38ad2f3b2cc687a55ac615f3d0cdaeb1"
+    }
+  },
+  "upstreamCredits": [
+    {
+      "what": "consumer-law rows",
+      "source": "paywall-council by Alexey Vorobey",
+      "url": "https://github.com/mooreslaws/paywall-council",
+      "license": "MIT"
+    },
+    {
+      "what": "app-level rows",
+      "source": "App Store Compliance Playbook by Mirza Iqbal, release of 12 August 2026",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "license": "CC BY 4.0"
+    },
+    {
+      "what": "some app-level rejection patterns",
+      "source": "app-store-preflight-skills",
+      "url": "https://github.com/truongduy2611/app-store-preflight-skills",
+      "license": "MIT"
+    }
+  ],
+  "reviewScope": "SKILL.md and the seven Markdown reference files were read in full on 2026-11-25. The two Python files (store-check.py, localization.py) are the flow checker; they were not run, audited or imported. Confirmed to load on 2026-11-25 (HTTP 200): the public repository and pinned files, https://adapty.io/docs/prepare-your-app-for-store-review and https://adapty.io/blog/your-toggle-paywall-is-about-to-get-rejected/. Not re-read for this import: Apple's and Google's policy pages, the statutes and directives the skill cites, and the two customer rejection notices, which exist only as Adapty retells them. Sauce's live Apple guideline source is supplied to the persona at reply time and takes priority.",
+  "adaptation": {
+    "kept": "The rule tables (required mechanisms, paywall shapes, onboarding shapes, consumer law, app-level), the finding classes and wording rules ('Apple has rejected', 'regulators have acted on this'), the report order, the questions to ask, the not-checkable reminders and the evidence behind each rule.",
+    "notAvailableInSauce": "The flow path: the Adapty CLI or MCP connection, the store-check.py flow checker, custom-action mapping and hand-offs to Adapty's other skills (flow-generator, audiences, flow-audit). The persona says so and works from screenshots, recordings, descriptions, pasted code and rejection notices.",
+    "dropped": "The skill's feedback note to Adapty (a CLI call after each run): the persona sends nothing anywhere.",
+    "changed": "(1) 'A way out of the paywall': the skill's rule table makes it a blocker with no guideline number, while its own store-review.md ('Ruled out') records no rejection for a hard paywall by itself and says Apple has no rule that an onboarding paywall must be closable. Sauce asks whether the missing close is a deliberate hard paywall, treats a non-deliberate one as a fix and gives both positions for a deliberate one, outside the verdict line. (2) 'What developers report lately' is written only from Sauce's shared web lookup when one is supplied; otherwise the persona says it was not checked. (3) One named community forum among the skill's rejection-report sources is described generically in chat-facing text under the standing publisher rule; the skill file keeps the name."
+  },
+  "visuals": {
+    "savedVisualCount": 0,
+    "basis": "The skill is text and two scripts; it contains no chart, table image, diagram or screenshot. Adapty's store-review guide and toggle write-up were not imported as sources of their own, so their images were not saved."
+  },
+  "limits": "A paywall vendor's reading of store review. Rejection evidence is two customer notices retold by Adapty plus forum, community and GitHub reports from 2023 to 2026; counts such as '3 of 4 flows had no restore' are a small calibration sample. Apple guidelines cited are dated 2026-10-16. No source for Google Play reviewer behaviour. Consumer-law rows are not legal advice and were not reviewed by a lawyer. No generated-answer evaluation was run (live checks are off by default since 2026-11-24).",
+  "comparison": {
+    "verdict": "No duplicate: this skill was not imported before. No direct conflict with another author found in the material checked. One internal difference inside the skill (hard paywalls) and three context-dependent differences are recorded with next steps.",
+    "searched": "Shared knowledge, all mentor libraries, The Mobile Takeaway and product cases by decision and synonyms: trial toggle, restore purchases, 3.1.2, per-week price, billed amount, exit offer, secondary paywall, permission prompt, rating prompt, sign-up wall, external purchase, FTC, ROSCA, dark pattern, countdown, hard paywall, close button.",
+    "complementary": [
+      {
+        "source": "Apple App Review Guidelines (Apple App Review persona; fetched live before replies)",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "note": "The primary policy text. The skill cites the same guideline numbers; the live text takes priority in the prompt."
+      },
+      {
+        "source": "Burak (Adapty DevRel), 11 practices that can get an Apple developer account terminated, 2026-11-23",
+        "url": "https://x.com/xburak/status/2125001458135544302",
+        "note": "Same publisher's employee, list post. Agrees on a yearly plan shown per week without the full charge, unclear trial end, missing legal links and early review prompts. Burak frames resetting countdowns under 5.6; the skill found no store rejection for countdown timers and lists them under consumer law."
+      },
+      {
+        "source": "David Attias on secondary and abandoned-cart paywalls around the Stoppr removal, 2026-10-28",
+        "url": "https://x.com/david_attisaas/status/2115389345234571295",
+        "note": "First-hand reflection consistent with the skill's exit-offer risk; neither establishes a blanket ban."
+      },
+      {
+        "source": "Adam Lyttle via The Mobile Takeaway, 2026-11-16",
+        "url": "https://www.youtube.com/watch?v=fm2SkaqrhsM",
+        "note": "Same fixes: billed amount most prominent, 'Continue' instead of 'Allow', no retention offer on close. A newsletter summary of a video Sauce did not watch."
+      },
+      {
+        "source": "SubHub by Adapty on FTC rules for web-to-app funnels, via The Mobile Takeaway, 2026-11-20",
+        "url": "https://www.youtube.com/watch?v=-07UVxoRqV8",
+        "note": "Consistent with the consumer-law rows (timers with real consequences, terms above the button, randomized wheels). Same publisher."
+      },
+      {
+        "source": "Hannah Parvaz (published by Adapty) on permission timing",
+        "url": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=460",
+        "note": "Design advice on when to ask; the skill covers how the screen before the prompt must look."
+      },
+      {
+        "source": "David Attias, ask for a review after delivering value, 2026-05-24",
+        "url": "https://x.com/david_attisaas/status/2058456717004824877",
+        "note": "Timing agrees with 'no rating ask during onboarding'. His mention of five stars is not something to copy: the skill cites 5.6.3 against asking for a set number of stars."
+      },
+      {
+        "source": "Alex Slater on onboarding legitimacy tactics he now questions, 2026-11-14",
+        "url": "https://www.youtube.com/watch?v=FvY8RZHTwTU&t=7809s",
+        "note": "A static 'analysis' screen is the shape the consumer-law row 'a personal result is really personal' describes."
+      }
+    ],
+    "internalDifference": {
+      "topic": "Hard paywalls and the 'way out' requirement",
+      "positions": [
+        "Skill, references/screens-and-code.md L27 and mechanisms.md: a selling screen with no reachable close is a blocker ('someone who does not buy must be able to leave'), with no guideline number. https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L27",
+        "Skill, references/store-review.md 'Ruled out': no rejection found for 'a close button that appears late' or 'a hard paywall by itself', and 'Apple has no rule that an onboarding paywall must be closable'. https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/store-review.md#L677"
+      ],
+      "why": "Both statements are in the same revision, so the recency rule cannot choose. Sauce's library also describes hard paywalls in live apps (for example Connor Burd, https://www.youtube.com/watch?v=rD3MeYGqaec, and David Attias, https://www.youtube.com/watch?v=uyL59hnmj64) without rejection reports.",
+      "nextStep": "Verify against a primary record: a rejection notice that cites a guideline for a paywall with no close, or Adapty's own clarification of the rule. Until then the persona asks whether the hard paywall is deliberate and gives both positions."
+    },
+    "contextDependent": [
+      {
+        "topic": "Are free-trial toggles banned or a risk?",
+        "positions": [
+          "Jake Mor (Superwall), 2026-06-03: 'Free Trial Toggles - banned, full stop.' https://x.com/jakemor/status/2062199343759626729",
+          "Adapty skill, 2026-11-25: a risk that has drawn rejections since January 2026; enforcement is inconsistent and one customer had a toggle reinstated after arguing the case. https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/store-review.md#L112",
+          "Vahe Baghdasaryan's 2025 redesign cases used trial toggles; the page now carries a February 2026 warning. https://www.revenuecat.com/blog/growth/paywall-redesigns-case-studies"
+        ],
+        "why": "Same direction, different certainty: both vendors advise removing the toggle; they differ on whether a rejection is certain. Different authors, so the recency rule does not apply between them.",
+        "nextStep": "Proposed test: none needed for the decision (both say replace it with two plans). To settle the factual question, collect dated rejection notices and approvals for toggle paywalls submitted after June 2026."
+      },
+      {
+        "topic": "An offer when the paywall is closed",
+        "positions": [
+          "Adapty skill: a second offer on close has drawn one rejection under 5.6 (November 2024) after earlier versions passed; a risk on iOS. https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/screens-and-code.md#L63",
+          "Alex Slater, 2026-11-14 (his estimates): QUITTR's abandoned-checkout discount converted around 40% and earned nearly double the main paywall. https://www.youtube.com/watch?v=FvY8RZHTwTU&t=10270s",
+          "Anada Lakra (BoldVoice) via Growth Gems: a forced discounted trial on close raised refunds by more than the extra trials; a free demo for closers was kept. https://www.youtube.com/watch?v=-5zgc14t2gc&t=1362s",
+          "Adam Lyttle via The Mobile Takeaway, 2026-11-16: calls retention offers after close 'officially banned'. https://www.youtube.com/watch?v=fm2SkaqrhsM"
+        ],
+        "why": "Review risk and revenue are different questions, and the triggers differ: Slater's offer followed a dismissed Apple purchase sheet, the skill's row is a paywall close that opens another selling screen. The skill gives no conversion evidence; the founders give no review evidence.",
+        "nextStep": "Proposed test: in one app, show the exit offer to half of the people who close the paywall; primary metric net revenue per paywall viewer at day 30 after refunds; guardrails refund rate and App Review outcomes on the next two submissions. A rejection citing 5.6, or refunds rising by more than the added revenue, would favour removing it."
+      },
+      {
+        "topic": "Countdown timers: store review or consumer law?",
+        "positions": [
+          "Burak (Adapty DevRel), 2026-11-23: countdown timers that reset on every open are among practices that can get an account terminated (Sauce matched 5.6). https://x.com/xburak/status/2125001458135544302",
+          "Adapty skill, 2026-11-25: no store rejection found for countdown timers; a restarting countdown is a consumer-law risk (FTC Act s.5, UCPD Annex I point 7). https://github.com/adaptyteam/adapty-skills/blob/cb9cdde2479ad71b763b44991838a0e8631f4d8b/plugin/skills/paywall-compliance/references/consumer-law.md#L49"
+        ],
+        "why": "Same publisher, two documents two days apart. The skill is the later and more specific statement about evidence (no rejection found), so it is the current position on store review; Burak's post stays as a dated warning without cases.",
+        "nextStep": "Proposed test: none; tie any timer to an offer that really ends. To settle the review question, look for a rejection or termination notice that names a countdown."
+      }
+    ]
+  },
+  "course": {
+    "updated": [
+      {
+        "step": "paywall",
+        "chapter": "anatomy",
+        "section": "Make the bill impossible to misread",
+        "notes": [
+          "adapty-paywall-compliance-2026-required-mechanisms",
+          "adapty-paywall-compliance-2026-rejection-shapes"
+        ],
+        "change": "New paragraph: Restore, Terms and Privacy links are required on a selling screen; keep the billed amount the largest price."
+      },
+      {
+        "step": "paywall",
+        "chapter": "free-trials",
+        "section": "Explain the trial, and keep its promises",
+        "notes": [
+          "adapty-paywall-compliance-2026-rejection-shapes"
+        ],
+        "change": "Both positions on trial toggles: Jake Mor's 'banned' and the skill's 'a risk that has drawn rejections'; same fix."
+      },
+      {
+        "step": "first-session",
+        "chapter": "permissions-and-trust",
+        "section": "Ask at the moment it helps",
+        "notes": [
+          "adapty-paywall-compliance-2026-rejection-shapes"
+        ],
+        "change": "New paragraph: one button worded Continue before an iOS permission prompt; iOS only."
+      }
+    ],
+    "leftOut": [
+      {
+        "note": "adapty-paywall-compliance-2026-consumer-law",
+        "why": "Not legal advice, and its rows depend on where an app sells and who bills; it stays in the chat's knowledge."
+      }
+    ]
+  },
+  "notes": {
+    "mentorLibrary": "content/founders/adapty-paywall-compliance/library.json (28 verified notes, one per rule family or evidence section, each anchored to a line of the skill at the pinned revision)",
+    "shared": [
+      "adapty-paywall-compliance-2026-required-mechanisms",
+      "adapty-paywall-compliance-2026-rejection-shapes",
+      "adapty-paywall-compliance-2026-consumer-law"
+    ]
+  }
+}

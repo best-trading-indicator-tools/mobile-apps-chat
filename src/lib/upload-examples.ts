@@ -19,6 +19,8 @@ export function personaUploadQuestions(founder: Pick<Founder, 'specialty' | 'tag
   const tags = founder.tags.join(' ');
   const primary = specialty === 'app-review'
     ? { question: 'Do my paywalls, trial promises or payment-exit flow create review risks?', formats: 'Screenshots or a video, including closing or cancelling payment' }
+    : specialty === 'compliance'
+      ? { question: 'Would the App Store or Google Play reject this paywall, and what should I change?', formats: 'Paywall screenshots, a screen recording or the rejection notice' }
     : specialty === 'subscriptions'
       ? { question: 'Are my subscription prices and trial terms clear, and what should I test?', formats: 'Subscription screenshots or an onboarding video' }
     : specialty === 'paywalls'
@@ -33,6 +35,7 @@ export function personaUploadQuestions(founder: Pick<Founder, 'specialty' | 'tag
               ? { question: 'What should I keep or change in this UGC video?', formats: 'Marketing video or creative screenshots' }
               : { question: 'Is the value of my product clear from these screens?', formats: 'App or SaaS screenshots, or a walkthrough video' };
   const onboarding = specialty === 'app-review' ? 'Where does my onboarding create permission or consent risks?'
+    : specialty === 'compliance' ? 'Which of my onboarding screens have the shapes stores have rejected?'
     : specialty === 'paywalls' || /paywall|pricing|monetization/i.test(tags) ? 'Does my onboarding build enough value before the paywall?'
     : specialty === 'ugc' || /ugc|creator|influencer|creative/i.test(tags) ? 'Does my onboarding deliver what my ad promises?'
     : specialty === 'search' ? 'Does my onboarding deliver the promise on my landing page?'

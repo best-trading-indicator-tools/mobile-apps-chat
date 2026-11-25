@@ -19,7 +19,7 @@ test('discovery covers the roster without exposing full research or losing defau
   assert.equal(all[0].slug, 'apple-reviewer');
   assert.equal(all[1].slug, 'pieter-levels');
   // SEO, then the Adapty experts close the list so Sauce does not read as an Adapty ad.
-  assert.deepEqual(all.slice(-6).map(persona => persona.slug).sort(), ['adapty', 'adapty-meta-ads', 'adapty-onboarding', 'adapty-subscriptions', 'appsflyer', 'ilias-ism']);
+  assert.deepEqual(all.slice(-7).map(persona => persona.slug).sort(), ['adapty', 'adapty-meta-ads', 'adapty-onboarding', 'adapty-paywall-compliance', 'adapty-subscriptions', 'appsflyer', 'ilias-ism']);
 });
 test('expertise, product and type filters combine and never force an irrelevant pinned persona', () => {
   const seoExpert = filterPersonas(personas, { ...defaults, topic:'search', product:'saas', kind:'expert' });

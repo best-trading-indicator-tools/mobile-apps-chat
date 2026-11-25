@@ -283,6 +283,7 @@ export const chapters: Chapter[] = [
           'Hannah Parvaz’s principle is to avoid stacking permission prompts before people understand their value, and to ask at the moment they become useful [hannah-perm]. Duolingo follows it on the web: it first has you set a daily goal, then explains reminders, and only then shows the browser’s notification prompt [duolingo].',
           'That explanation screen is common: a notification warm-up before the system prompt appears in 39% of top apps across seven categories, and a sign-up screen in 48% [screens8].',
           'Timing alone is no magic fix. Gabriel A. tested asking for gallery permission on the home screen and saw no improvement. When small changes keep failing, the first value may be hidden: his next test replaces the home screen with the core action itself [gabriel-friction].',
+          'On iOS, mind how that warm-up screen is built. Adapty’s paywall-compliance skill lists a Skip or Not now button beside a permission prompt among the shapes Apple has rejected: keep one button, worded Continue, and let people decline in the system prompt itself. The rule is iOS only, because Google asks for a way to decline [perm-shape].',
         ],
         fig: { visual: '/research/podcast-visuals/hannah-permission-timing.webp' },
       },
@@ -316,6 +317,7 @@ export const chapters: Chapter[] = [
     takeaway: 'Ask for each permission at the moment it becomes useful, show only real proof, and tell people exactly when they will be billed.',
     sources: {
       'hannah-perm': visual('/research/podcast-visuals/hannah-permission-timing.webp'), duolingo: { kind: 'data', id: 'duolingo' }, screens8: ob('eight-screens'),
+      'perm-shape': note('adapty-paywall-compliance-2026-rejection-shapes'),
       'gabriel-friction': note('gabriel-app-friction-tests'), fishbrain: visual('/research/app-case-visuals/fishbrain-useful-notifications.webp'),
       coches: visual('/research/app-case-visuals/coches-interest-alerts.webp'), tolan: note('subscription-playbook-conference-tolan-onboarding-2026'),
       promise: ob('category-promise'), 'house-reviews': house('reviews'), appmafia: note('appmafia-2-1-1-onboarding-and-paywalls'),

@@ -50,7 +50,7 @@ test('short sales and single-topic briefs get three relevant choices, but specia
       assert.equal(recommendMentors({ ...brief, product: 'saas' }, PERSONA_ROSTER).length, 3);
     }
   }
-  assert.equal(recommendMentors({ problem: 'Apple rejected my app', topicId: 'app-review', product: 'mobile', team: true, stage: '', outcome: '', constraints: '' }, PERSONA_ROSTER).length, 1);
+  assert.equal(recommendMentors({ problem: 'Apple rejected my app', topicId: 'app-review', product: 'mobile', team: true, stage: '', outcome: '', constraints: '' }, PERSONA_ROSTER).length, 2);
 });
 
 test('deadline releases the caller and aborts work even if a provider ignores cancellation', async () => {
