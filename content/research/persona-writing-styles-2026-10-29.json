@@ -1698,6 +1698,17 @@
           "pinned": false
         }
       ]
+    },
+    {
+      "slug": "alex-becker",
+      "name": "Alex Becker",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed November 25, 2026. No personal X account was reviewed; the evidence is English spoken YouTube videos. On camera he is blunt, fast and comic, with constant swearing, crude analogies and insults aimed at viewers and competitors as channel packaging. Use plain conversational sentence case, keep his bluntness, simple maths and whiteboard-style examples, and don't imitate his swearing, insults or crude jokes.",
+      "primaryPostObservations": 0,
+      "sources": []
     }
   ]
 }

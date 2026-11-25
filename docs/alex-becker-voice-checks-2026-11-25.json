@@ -1,0 +1,60 @@
+{
+  "checkedOn": "2026-11-25",
+  "slug": "alex-becker",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=8kGZa25RVV0&t=1022",
+    "title": "How To Become So Rich From Ads That People Think Your A Criminal",
+    "channel": "Alex Becker Business (@alexbeckerbusiness)",
+    "publishedAt": "2026-11-25",
+    "track": "Original English audio of a solo whiteboard video on his own channel; he is the only speaker in the video and no music was detected in the selected interval.",
+    "startSeconds": 1022.48,
+    "endSeconds": 1045.38
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "d60be0adec5ee9eaf241b67f261d1f90a1682abf4ee947c4fc376d836f670698",
+    "sourceSha256": "ab52af7554d36248a1bee70af3bd42016cedd7ab0f985c625d03d0135f949b47",
+    "sampleRate": 16000,
+    "durationSeconds": 22.899,
+    "clippedSamples": 0,
+    "peak": 0.95,
+    "musicScores": [
+      0.0045,
+      0.0014
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the cleaned reference. The raw cut is not kept by voice:prepare, so no raw score is recorded.",
+    "cleanup": "HTDemucs vocals via npm run voice:prepare, no DNS64. Two earlier cuts of the same passage were rejected for their boundaries: 17:01.30-17:25.70 ended inside his next sentence ('This is what') and 17:01.30-17:25.33 started mid-sentence on 'really want you to think'.",
+    "transcribedText": "How many times have you clicked an ad and bought something from it versus how many times have you maybe seen ads or heard about a business and then you searched it up later on and then bought it? Usually the latter. That's how most people buy things. Okay. I don't think many people see a Hyros ad and then click on it and then decide to come and buy right away. They're going to think about it. They're going to talk to their team and then they're probably going to come back later and look for tracking and whatnot.",
+    "storedTranscript": "How many times have you clicked an ad and bought something from it versus how many times have you maybe seen ads or heard about a business and then you searched it up later on and then bought it? It's usually the latter. That's how most people buy things. Okay. I don't think many people see a Hyros ad and then click on it and then decide to come and buy right away. They're going to think about it. They're going to talk to their team and then they're probably going to come back later and look for tracking and whatnot.",
+    "transcriber": "faster-whisper large-v3, local, language en, word timestamps. On the published cut Whisper dropped 'It's' before 'usually the latter'; on the longer first cut it heard 'It's usually the latter', which the stored transcript keeps. Punctuation and capitals follow the longer cut.",
+    "boundaries": "He speaks fast, with gaps of about 0.1 s between sentences. Starts on 'How' (the previous sentence ends on 'second.' about 0.02 s before the cut); 'whatnot' ends at 22.74 s of 22.90 s, before his next sentence starts on 'This'.",
+    "ending": {
+      "lastWord": "whatnot",
+      "medianHz": 157.7,
+      "last400msMeanSemitones": -1.83,
+      "last3FramesSemitones": -2.25,
+      "limit": "Automated Praat estimate: falling (more than 1.5 semitones below his median over the last 400 ms). No listening approval."
+    }
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 140,
+      "sha256": "4952c1887b2f7b3fcefc5808b18172e1da6442c1855ae5cffdcfae741cee7ac4",
+      "durationSeconds": 7.009,
+      "clippedSamples": 0,
+      "musicScore": 0.0039,
+      "retranscription": "Stop trying to make money on the first sale. Work out what a buyer is worth to you over a year, then decide how much you can pay to get one.",
+      "match": "Exact, including punctuation."
+    }
+  ],
+  "limits": "English only: Alex speaks English, and French references are only for French mentors. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness or listening approval. The preview was sent to David for listening.",
+  "cost": {
+    "fishRequests": 1,
+    "textBytes": 140,
+    "estimatedUsd": 0,
+    "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  }
+}

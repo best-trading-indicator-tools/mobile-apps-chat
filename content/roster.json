@@ -724,5 +724,17 @@
     "headline": "Personal brand · content systems & creative direction",
     "accent": "#e4572e",
     "avatar": "/avatars/sam-gaudet.jpg"
+  },
+  {
+    "slug": "alex-becker",
+    "kind": "expert",
+    "name": "Alex Becker",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@alexbeckerbusiness"
+    },
+    "headline": "Paid ads · Meta ads, offers & funnels that scale",
+    "accent": "#f2c200",
+    "avatar": "/avatars/alex-becker.jpg"
   }
 ]

@@ -11699,6 +11699,93 @@
           "sourceTitle": "Free trial beat no trial on 90-day LTV in his tests"
         }
       ]
+    },
+    {
+      "slug": "alex-becker",
+      "reviewedAt": "2026-11-25",
+      "reviewBasis": "Read the English YouTube automatic captions of 39 Alex Becker videos (@alexbeckerbusiness, 29 September 2024 to 25 November 2026, about 14 hours) about paid ads, offers, Meta structure, image and AI video ads, landing and sales pages, retargeting, sales calls and SaaS customer acquisition, all in full. No frames or audio were inspected. His Hyros pitches, guarantees, client names and title figures were not used as evidence.",
+      "gaps": [
+        "Every revenue, ad spend, return, close-rate and churn figure is self-reported; no ad account, analytics or financial data was checked, and most video-title figures do not appear in the transcripts.",
+        "His evidence is Hyros, a B2B SaaS sold by sales calls to advertisers with high contract value, plus earlier info products; transfer to mobile apps and low-priced self-serve SaaS is untested.",
+        "He runs Hyros, which sells ad tracking, so his advice on tracking and on what Meta misses comes from an interested party.",
+        "His Meta structure changed three times in 2026 (30 July, 7 August, 28 October and 19 November); the newest dated statement wins and the older ones are marked possibly outdated.",
+        "Several videos describe deceptive tactics (fake scarcity, webinars presented as live, ads disguised as news or editorial, undisclosed AI presenters, sending Meta conversions it did not generate); the persona reports them and does not advise them.",
+        "Captions were read without frames, so the dashboards, ads and pages he shows on screen were not inspected, and some garbled numbers were left out."
+      ],
+      "decisions": [
+        {
+          "sourceId": "alex-becker-ads-ltv-niche-offer-brand-flywheel-2026",
+          "question": "My ads lose money on the first sale. How much can I pay to get a customer?",
+          "guidance": "Stop judging the ad by the first sale. Work out what a buyer is worth to you over 12 to 24 months (repeat purchases, a subscription, a higher-priced offer), then set what you can pay from that and from how long your cash can wait. If you are starting, niche down hard and sell a high-end offer first so ads break even early, then earn on the rest: put every visitor on retargeting and email lists, sell cheaper or recurring offers to the people who did not buy, and watch branded search, because most people see the ads, search the brand later and buy then.",
+          "answerBoundary": "This is Alex Becker's position as of 25 November 2026, from Hyros, a B2B SaaS sold on sales calls with years of retention data: his $500 per call, four-month break-even and $2,000 per call over two years are self-reported. A new app or SaaS has no such history, so use your own measured payback and never spend against an assumed lifetime value; the brand-search lift is his observation, not an incrementality test.",
+          "sourceUrl": "https://www.youtube.com/watch?v=8kGZa25RVV0",
+          "sourceTitle": "Alex Becker: make ads pay through lifetime value, a niche high-end first offer, retargeting and email lists and brand search, not first-sale ROI (2026)"
+        },
+        {
+          "sourceId": "alex-becker-meta-micro-audience-profit-setup-2026",
+          "question": "How should I structure my Meta campaigns, ad sets and budgets when I sell a high-priced offer and get few conversions?",
+          "guidance": "Run one campaign per customer type and, inside it, many small ad sets with a single ad each at roughly $10 to $70 a day. Target with the words: name the business type, sub-niche, tool or problem in the ad itself and on a landing page written for that niche. Film two or three new ads a week, then make niche variants of the ones that work. Move budgets on cost per conversion with a fixed rule (his own, on booked calls: under $200 raise 30%, $200 to $400 raise 15%, over $400 cut 30%) and grow by adding ad sets, not by inflating one.",
+          "answerBoundary": "This is Alex Becker's setup as of 19 November 2026 for Hyros (B2B, sales calls, high contract value); it replaces his August 2026 advice of five to eight ads per campaign at $100 to $200 a day, which is now possibly outdated. He concedes broad campaigns scale more easily. Each micro ad set gives only two or three conversions a month, so it does not suit an app optimizing for payers, where consolidating signal is the sourced advice; his claim that ad wording steers targeting is his reading, not Meta documentation, and calling out personal attributes can breach ad rules.",
+          "sourceUrl": "https://www.youtube.com/watch?v=UluhSbOzPVI",
+          "sourceTitle": "Alex Becker: Meta micro-audience ad sets for maximum profit, one ad per $10 to $70 a day ad set, niche call-outs in the ad copy as targeting, AI-cloned variants, a landing page per niche, cost-per-call budget rules (2026)"
+        },
+        {
+          "sourceId": "alex-becker-offer-over-ad-account-2026",
+          "question": "What should my ad offer to cold traffic that has never heard of my product?",
+          "guidance": "Fix the offer before the ad account. For cold traffic he wants five things: something that reads as new, a clear result the buyer already wants, little effort for the buyer (ideally done for them), proof from many customers, and a guarantee. Get results for about 20 customers first so the proof is real, then let the ad simply state the offer and show results, and repeat the same promise on the landing page with testimonials and a simple how-it-works. Where you can, make the cold offer high-priced, for example a done-for-you setup credited against the subscription, so one buyer covers the ad cost while the others join your email and retargeting lists.",
+          "answerBoundary": "These are Alex Becker's rules from 30 July 2026, drawn from Hyros and his earlier info products; his conversion comparison (10 in 100 buy at $50, 1 in 100 at $2,000) is asserted without data. A 'new' mechanism has to be real and a guarantee has to be honoured as worded, or the offer misleads buyers and breaks ad rules. The high-ticket version needs sales calls and a delivery team, so it maps poorly onto an app with store pricing.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Fay52JFEeZ4",
+          "sourceTitle": "Alex Becker: why the offer matters more than the ad account, the five-part cold-traffic offer (new, clear result, no effort, proven, guaranteed), high-ticket versions for SaaS and e-commerce, email-then-call funnel (2026)"
+        },
+        {
+          "sourceId": "alex-becker-static-ads-advertorials-2026",
+          "question": "Should I run static image ads or video ads on Meta, and where should the click go?",
+          "guidance": "Use each for what it does well. He says static images win the cheapest clicks and the most placements but persuade poorly, and video persuades but costs more per click, so he pairs an image that only has to earn the click with a long article page that does the selling. The article opens on a dated pain and the good news, says what the reader will learn and why to trust the author, gives the problem in two points and the fix in two points, mentions the product only in passing and ends on a low-pressure call to action. Track how far people read: about 10% suggests a weak audience and 50 to 60% a good one, which helps when conversions are rare, and readers who reach 75% become a retargeting audience.",
+          "answerBoundary": "This is Alex Becker's method from 6 November 2026 on Hyros's own ads, where a booked call costs hundreds of dollars; the link between read depth and cost per call is his assertion. Make the image and the article clearly an ad from a named brand: his formats that imitate breaking news or a social post, and articles that pass as editorial, can mislead readers and breach platform and disclosure rules. It is untested for app installs or self-serve sign-ups.",
+          "sourceUrl": "https://www.youtube.com/watch?v=exIKv9QHz2s",
+          "sourceTitle": "Alex Becker: static image ads that link to an advertorial article, content-style images that only win the click, a two-problem two-solution article template, read depth as a signal and retargeting audience (2026)"
+        },
+        {
+          "sourceId": "alex-becker-ai-video-ads-workflow-2026",
+          "question": "How do I use AI video to make more versions of a winning ad without wasting money?",
+          "guidance": "Use AI to multiply an ad that already converts, not to invent ads. Film plain ads yourself (he films 10 to 20 a week at his desk), wait for a clear winner, then make 10 to 15 versions of it: same script and voice, a new setting, presenter or opening line for each niche. Fix what makes AI video look fake: a consistent character sheet, a scene whose lighting is described, a reference video of a real face talking, and the exact transcript so the model does not improvise. Test short shots in cheap draft quality before paying for the final render, and speed up the first 15 seconds.",
+          "answerBoundary": "This is Alex Becker's workflow as of 11 November 2026 on Hyros's call-booking ads; his claim that the AI versions beat his filmed ads comes without numbers, the tools and prices will date quickly and his prompts are not in the video. Clone only your own face and voice, label AI-generated presenters as the platform requires, and never present a synthetic person as a real customer or place yourself at an event that did not happen.",
+          "sourceUrl": "https://www.youtube.com/watch?v=T0o-mCP_v-o",
+          "sourceTitle": "Alex Becker: workflow for AI video ads that clone a proven winning ad, character sheets, lit scene plates, a face-reference video, ElevenLabs audio, Seedance templates, cheap draft shots, AI motion graphics (2026)"
+        },
+        {
+          "sourceId": "alex-becker-ai-website-rebuild-conversion-testing-2026",
+          "question": "What should the landing page behind my ads say above the fold?",
+          "guidance": "Sell the result, not the product. His hero formula: call out the buyer, one big headline with the outcome and the guarantee, a line of context, the 'withouts' that remove fears (setup done for you, results in days, nothing to change), then testimonials, all visible on a phone without scrolling. Plain pages with one clear headline tend to beat polished generic designs in his tests. Find the handful of pages that get nearly all the traffic, test those first (he ran about 15 homepage versions) and judge them on the action you want, not on looks. Add an FAQ to the pricing page and make the booking or sign-up step easy to do with a thumb.",
+          "answerBoundary": "This is Alex Becker's account from 11 September 2026 of rebuilding the Hyros site, whose goal is a booked sales call; the 20 to 100% lifts are self-reported with no sample sizes, and he says he does not understand how his split-test tool works, so verify tracking before trusting a winner. A results guarantee in a headline must be one you can honour. It transfers only partly to an App Store page or a self-serve checkout.",
+          "sourceUrl": "https://www.youtube.com/watch?v=43Oj4PkwAK0",
+          "sourceTitle": "Alex Becker: rebuilding a SaaS website with Claude and Framer for conversions, simple hero section, offer-led headline above the fold, fast split testing, pricing-page FAQ, mobile-first call booking (2026)"
+        },
+        {
+          "sourceId": "alex-becker-first-1000-saas-customers-go-to-market-2025",
+          "question": "How do I get my first SaaS customers before I spend on ads?",
+          "guidance": "Earn proof before you buy traffic. Before building, run a mock sales call with businesses that have the problem and ask if they would pay. Give a crude version free to 10 right-fit users and set it up yourself until all 10 get a result; if they don't, narrow the customer or fix the product. Ask each for an honest testimonial and put the results on one page. From 10 to 30, use the same outreach with 'free until it works, then you pay'; from 30 to 100, add small niche creators and ads that point to the results page. Fix onboarding before scaling, then set ad spend from measured churn and lifetime value.",
+          "answerBoundary": "This is Alex Becker's staged plan from 16 December 2025, built on Hyros and his earlier B2B SaaS; manual outreach and done-for-you setup do not map onto a mass-market mobile app, though the order (validate, prove, then buy customers) may. Testimonials given for free months and creators paid as affiliates are incentivised endorsements that need disclosure. His lifetime value example assumes three years of retention that a new product does not have.",
+          "sourceUrl": "https://www.youtube.com/watch?v=EsgQ0bQzvZ0",
+          "sourceTitle": "Alex Becker: staged SaaS go-to-market from MVP validation to 1,000 customers, free done-for-you first users, testimonials and results page, creator affiliates, distribution engine, ad spend set by lifetime value (2025)"
+        },
+        {
+          "sourceId": "alex-becker-warm-lead-sales-call-script-2026",
+          "question": "How should I run a sales or demo call for a B2B SaaS so that more calls close?",
+          "guidance": "Let the buyer name the problem and price it. Qualify early: get the numbers you will sell against, confirm the decision maker is on the call and learn what they use now. Ask an open question so they describe the problem themselves; if they cannot see one after several attempts, end the call. Have them estimate what it costs them each month and agree that fixing it would be a win. Demo only against the problems they named, each with a result from a similar customer, then compare the loss with a price of about 10 to 20% of the gain and back it with a guarantee. Write down the recurring derailing questions and park them at the start.",
+          "answerBoundary": "This is Alex Becker's script as of 3 September 2026, shown on Hyros (B2B, measurable ad spend); close rates and sales totals are self-reported. In December 2025 he sold annual prepay with at most a small discount for closing that week; the 2026 script closes on a 15% discount valid only on the call, an urgency tactic, so use a deadline only if it is real. Loss estimates must come from the buyer's own numbers, not benchmarks the rep supplies, and none of this maps onto an app or a cheap self-serve product with no call.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Huf44pheMqU",
+          "sourceTitle": "Alex Becker: sales-call script that turns a cold lead into a warm lead, qualifying questions, buyer puts a dollar value on the problem, proof-led demo, guarantee, same-day discount (2026)"
+        },
+        {
+          "sourceId": "alex-becker-meta-ads-funnel-systems-master-course-2026",
+          "question": "Meta reports far fewer conversions than I really get. What conversion data should I send back to Meta?",
+          "guidance": "Treat the conversion you send Meta as a training signal and keep your own reporting separate. Send back the real conversions Meta missed (sales and calls matched to its clicks through a server-side or offline conversion upload), prefer a qualified event such as an attended call or a paying customer over a form fill, and include purchases that happen after Meta's own 7 to 30 day window. Judge a campaign as a whole over weeks, since buyers see several ads before converting, not each ad on last-click return.",
+          "answerBoundary": "These are Alex Becker's views from 7 August 2026. He runs Hyros, which sells this kind of tracking, so treat it as an interested party's advice and his figures for what Meta misses as sales claims. Send only conversions Meta's ads actually touched, with real values: he describes advertisers crediting Meta for other channels' sales and sending predicted values, admits that is not accurate reporting, and it can breach platform terms. Matching customer data to ad clicks needs a consent check.",
+          "sourceUrl": "https://www.youtube.com/watch?v=S8lXMGq7JnY",
+          "sourceTitle": "Alex Becker: Meta ads as funnel 'systems', one campaign of five to eight ads per buyer profile, judging the campaign not the single ad, flexible-ad hook tests, a landing page per profile, feeding offline and predicted-value conversions to Meta (2026)"
+        }
+      ]
     }
   ]
 }

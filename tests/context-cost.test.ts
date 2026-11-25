@@ -61,7 +61,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // (main was at 41,767). No section budget was raised.
   // 42,200 (November 24, 2026): the Mini-Drama Director directory line adds about 170 characters
   // on top of yanme's. No section budget was raised.
-  assert.ok(a.persona.length < 42200);
+  // 42,400 (November 25, 2026): Alex Becker's directory line adds about 165 characters
+  // (main was at 42,119). No section budget was raised.
+  assert.ok(a.persona.length < 42400);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the
@@ -83,7 +85,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // put main at 84,916; yanme's and the Mini-Drama Director's directory lines add about 170 each. No section budget was raised.
   // 85,500 (November 24, 2026): the follow-up rule against suggesting evasion questions adds
   // 125 characters to the mode (main was at 85,267 after the Mini-Drama Director). No section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 85500);
+  // 85,700 (November 25, 2026): Alex Becker's directory line adds 165 characters to the persona;
+  // context and mode are unchanged. No section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 85700);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });

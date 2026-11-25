@@ -265,3 +265,18 @@ test('content system, scripting, AI script and creative director questions route
   const general = recommendMentors({ problem: 'How do I build a personal brand as a solo founder?', topicId: 'personal-brand', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
   assert.deepEqual(general.map(m => m.slug), ['jack-hopkins', 'mubbu', 'james-smith']);
 });
+
+test('Meta ads, creative, offer and scaling questions route to Alex Becker; app subscription economics keep Vahe first', () => {
+  for (const [problem, product] of [['My Meta ads stopped being profitable when I scaled the budget.', 'mobile'], ['How do I make static image ads for my paid ads on Facebook?', 'mobile'], ['My paid ads get clicks but the landing page and the offer do not convert.', 'saas'], ['Mes pubs Facebook ne sont pas rentables.', 'mobile']] as const) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'ads', problem);
+    const matches = recommendMentors({ problem, topicId: topic.id, product, team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+    assert.deepEqual(matches.map(m => m.slug), ['alex-becker', 'vahe-baghdasaryan', 'mau-baron'], problem);
+  }
+  for (const problem of ['Should I run paid ads for my app?', 'My trial starts from Meta ads are cheap but nobody subscribes.', 'What CPI should I expect from paid ads?']) {
+    const matches = recommendMentors({ problem, topicId: 'ads', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+    assert.deepEqual(matches.map(m => m.slug), ['vahe-baghdasaryan', 'alex-becker', 'mau-baron'], problem);
+  }
+  assert.equal(recommendMentors({ problem: 'Any paid ads question', topicId: 'ads', product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'alex-becker');
+  assert.equal(recommendMentors({ problem: 'Google Ads conversion tracking is broken', topicId: 'google-ads', product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'max-crakanthorp');
+});

@@ -58896,5 +58896,1200 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "alex-becker",
+    "kind": "expert",
+    "name": "Alex Becker",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@alexbeckerbusiness"
+    },
+    "headline": "Paid ads · Meta ads, offers & funnels that scale",
+    "accent": "#f2c200",
+    "avatar": "/avatars/alex-becker.jpg",
+    "bio": "Independent AI mentor based on Alex Becker (@alexbeckerbusiness), founder and CEO of the ad-tracking SaaS Hyros, who says he has built five businesses past $10 million a year on paid advertising. Make ads pay: a niche offer worth clicking, simple image and video ads, AI versions of the ads that already work, the page behind the ad, retargeting, B2B sales calls, and paying for customers on lifetime value instead of the first sale.",
+    "apps": [
+      {
+        "name": "Hyros",
+        "note": "Ad-tracking and attribution SaaS he founded and runs"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Revenue, ad spend, return and close-rate figures come from his own videos (he cites about $40 million of annual recurring revenue for Hyros in December 2025). None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Paid ads",
+      "Meta ads",
+      "Offers",
+      "Ad creative",
+      "AI ads",
+      "Landing pages",
+      "Retargeting",
+      "B2B SaaS sales"
+    ],
+    "starters": [
+      "My ads lose money on the first sale. How much can I pay to get a customer?",
+      "How should I structure my Meta campaigns, ad sets and budgets when I sell a high-priced offer and get few conversions?",
+      "What should my ad offer to cold traffic that has never heard of my product?",
+      "Should I run static image ads or video ads on Meta, and where should the click go?",
+      "How do I use AI video to make more versions of a winning ad without wasting money?",
+      "What should the landing page behind my ads say above the fold?"
+    ],
+    "sources": [
+      {
+        "title": "Alex Becker: make ads pay through lifetime value, a niche high-end first offer, retargeting and email lists and brand search, not first-sale ROI (2026)",
+        "url": "https://www.youtube.com/watch?v=8kGZa25RVV0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: AI makes a lean team the new moat, cut costs and prices instead of headcount, sell infrastructure that beats what customers can build themselves, carve micro businesses out of big markets (2026)",
+        "url": "https://www.youtube.com/watch?v=DfSGNTHQhH4",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: Meta micro-audience ad sets for maximum profit, one ad per $10 to $70 a day ad set, niche call-outs in the ad copy as targeting, AI-cloned variants, a landing page per niche, cost-per-call budget rules (2026)",
+        "url": "https://www.youtube.com/watch?v=UluhSbOzPVI",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: workflow for AI video ads that clone a proven winning ad, character sheets, lit scene plates, a face-reference video, ElevenLabs audio, Seedance templates, cheap draft shots, AI motion graphics (2026)",
+        "url": "https://www.youtube.com/watch?v=T0o-mCP_v-o",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: static image ads that link to an advertorial article, content-style images that only win the click, a two-problem two-solution article template, read depth as a signal and retargeting audience (2026)",
+        "url": "https://www.youtube.com/watch?v=exIKv9QHz2s",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: Meta micro-audience targeting, why he avoids one big CBO campaign, one campaign per customer type with many $10 to $80 a day ad sets, ad copy as targeting, AI clones of winning hooks (2026)",
+        "url": "https://www.youtube.com/watch?v=AhLFoI3NCjY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: rebuilding a SaaS website with Claude and Framer for conversions, simple hero section, offer-led headline above the fold, fast split testing, pricing-page FAQ, mobile-first call booking (2026)",
+        "url": "https://www.youtube.com/watch?v=43Oj4PkwAK0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: sales-call script that turns a cold lead into a warm lead, qualifying questions, buyer puts a dollar value on the problem, proof-led demo, guarantee, same-day discount (2026)",
+        "url": "https://www.youtube.com/watch?v=Huf44pheMqU",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: Meta ads as funnel 'systems', one campaign of five to eight ads per buyer profile, judging the campaign not the single ad, flexible-ad hook tests, a landing page per profile, feeding offline and predicted-value conversions to Meta (2026)",
+        "url": "https://www.youtube.com/watch?v=S8lXMGq7JnY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: why the offer matters more than the ad account, the five-part cold-traffic offer (new, clear result, no effort, proven, guaranteed), high-ticket versions for SaaS and e-commerce, email-then-call funnel (2026)",
+        "url": "https://www.youtube.com/watch?v=Fay52JFEeZ4",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: reaching 10 million dollars a year with a new high-ticket offer in an existing market, boutique niche services, underserved audiences, paid creators, phone or video sales letter sales (2026)",
+        "url": "https://www.youtube.com/watch?v=y3yQQ-7NLJ0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: agentic coding process for non-technical SaaS founders with Claude Code, three low-risk kinds of app, plan in chat, PRD and architecture files, clarifying questions, bug logs, setup tools that reduce churn (2026)",
+        "url": "https://www.youtube.com/watch?v=7DwDddzwoVY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: SaaS demo pitch in four phases, buyer assigns a money value to the problem, demo against it, price near 20% of the value, annual prepay with white-glove setup and refund guarantee (2025)",
+        "url": "https://www.youtube.com/watch?v=8i0ZIHDI024",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: staged SaaS go-to-market from MVP validation to 1,000 customers, free done-for-you first users, testimonials and results page, creator affiliates, distribution engine, ad spend set by lifetime value (2025)",
+        "url": "https://www.youtube.com/watch?v=EsgQ0bQzvZ0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: the high-ticket webinar funnel he says Alex Hormozi's book launch used, script order, value stacking, scarcity, objection handling, guarantees and the ethical limits (2025)",
+        "url": "https://www.youtube.com/watch?v=QuxwyZq4oI0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: how his SaaS gets customers with testimonial ads, a long results page, a guarantee and a sales-call funnel that collects a year upfront (2025)",
+        "url": "https://www.youtube.com/watch?v=vtb4qlnFaSM",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: sell a custom AI service to a narrow business niche, find where the business leaks money, fix it with combined AI tools, work free until it pays, then charge 10 to 20% of the gain (2025)",
+        "url": "https://www.youtube.com/watch?v=PGSBvSLOMNw",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: making ads cheaper by positioning, an underserved audience, a product built only for them, best in a small niche, then expand (2025)",
+        "url": "https://www.youtube.com/watch?v=UCi5JRO7dDI",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: six questions to answer before writing ads, the buying process, the result people want, problem awareness, urgency through gain or loss, proof that it works, a simple mechanism (2025)",
+        "url": "https://www.youtube.com/watch?v=2S8eKsfjF7c",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: why ad-manager tweaks only add 10-15% and what he says doubles ad returns instead, repeat purchases, brand and reviews, a unique offer, retention (2025)",
+        "url": "https://www.youtube.com/watch?v=FPSXDziI5C8",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: his Meta structure for testing many AI-made ads, intent-page conversion event, blank Advantage+ audience, daily test ad sets, best four in a scaling campaign, fresh retargeting, winners to Google Display (2025)",
+        "url": "https://www.youtube.com/watch?v=rk0Rwj_Yba4",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: making image ads with ChatGPT, restyling and sketch-guided prompts, one-change variations, product shots, face swap and LoRA for real faces, consistent mascots, daily batch testing (2025)",
+        "url": "https://www.youtube.com/watch?v=sEFARrqZ9y8",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: AI character video ads for Meta, ChatGPT base images, Hedra lip-sync from a winning ad's audio, multi-angle 5-second clips, testing characters as the opening 15 to 20 seconds (2025)",
+        "url": "https://www.youtube.com/watch?v=yyO4nwNwqqI",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: story-loop ad template, open a curiosity loop with a result tied to an unfamiliar mechanism, a big bet to prove it, stacked proof instead of explanation, a clear next step and a reason to act now (2025)",
+        "url": "https://www.youtube.com/watch?v=9mkDmdjMS9o",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: high return from small ad budgets, remarketing to your own content audience, selling a year upfront by call, adding recurring revenue, realistic urgency, remarketing by page viewed (2025)",
+        "url": "https://www.youtube.com/watch?v=8M-gcYJhImM",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: Google Search ads for online businesses, category, adjacent and competitor keyword groups, varied-angle headlines built on the keyword, story descriptions, sitelinks that answer doubts, payback by keyword group (2025)",
+        "url": "https://www.youtube.com/watch?v=mOA3UiVQL30",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: bare one-page opt-in funnels, rapport before the sale, four-line lead magnet page, downloadable template or checklist offers, email and retargeting follow-up, about $5 per lead against $30 to $50 a year (2025)",
+        "url": "https://www.youtube.com/watch?v=9Fz9oErba4A",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: breakdown of his phone-shot webinar video ad, odd-object hook with a fast result, testimonials, origin story, a prove-it challenge behind the click, showing the landing page in the ad (2025)",
+        "url": "https://www.youtube.com/watch?v=3DLxZTa1dS8",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: written sales page structure, one main benefit, objections answered in order, proof repeated every scroll, three-block explanation, routing by customer type, guarantee, urgency by cost of waiting (2025)",
+        "url": "https://www.youtube.com/watch?v=DkrQmA5-ZP4",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: retargeting your YouTube viewers with Google Display and Gmail image ads, 3, 30 and 540 day viewer audiences, face-in-image offer ads, cost per call compared with YouTube ads (2025)",
+        "url": "https://www.youtube.com/watch?v=NjBqA5aHSdc",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: three-part image ad and thumbnail formula, an attention 'trigger' image, short in-image text that raises curiosity and filters the audience, a story headline that must be clicked to finish, cold versus retargeting image ads (2025)",
+        "url": "https://www.youtube.com/watch?v=PL3IgtFYqRo",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: two-stage ad funnel, attention-grabbing brand video ads, retargeting people who watched 30 seconds or more with result-focused testimonial ads, a results page with a short sales video, a guarantee, and testimonial retargeting of page visitors (2025)",
+        "url": "https://www.youtube.com/watch?v=oIX1cPYm-qw",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: six steps behind his 60-second video ad script, a scroll-stopping opener, the one pain or gain that matters to the buyer, 'without' the past bad experience, proof, a time-sensitive reason to click, and a guarantee that removes the downside (2025)",
+        "url": "https://www.youtube.com/watch?v=OKLP1Fn2Mi0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: low-budget Facebook audience strategy, paying YouTubers, Twitter accounts and email lists for niche traffic, retargeting and 1% lookalike audiences built from high-intent page visitors, starting at $50 to $70 a day and raising 20% a day (2024)",
+        "url": "https://www.youtube.com/watch?v=QRa5NQzjKXo",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: Facebook targeting in 2024, layered interest audiences to start, then retargeting and lookalikes built from four site lists (visitors, intent, action takers, customers), widening from 1% to 3%, raising budget 20% a day, brand ads for retargeting (2024)",
+        "url": "https://www.youtube.com/watch?v=aDuMhwiOSqw",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: B2B sales-call framework, the buyer puts a monthly dollar figure on the problem, the figure is halved, same-niche customer results as proof, price set far below the stated value, annual prepay discount, results guarantee, objections designed into the product (2024)",
+        "url": "https://www.youtube.com/watch?v=u-KFs-T4aWI",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: breakdown of his 2019 Hyros video ad, a guaranteed bold claim in the first five seconds, the benefit repeated 'without' the hassle, testimonials chosen by customer type, a no-risk call to action inside 45 seconds, then more testimonials (2024)",
+        "url": "https://www.youtube.com/watch?v=-1aMZQEiKk4",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: a narrow YouTube channel as a retargeting list, give useful content to buyers only, then run cheap retargeting ads to its viewers (2024)",
+        "url": "https://www.youtube.com/watch?v=eCzmB_qHBn4",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: the testimonial ladder, give the product free to 10 customers in one niche, use each result to win a bigger name, then run plain ads to a page of nothing but results (2024)",
+        "url": "https://www.youtube.com/watch?v=OmVcuh8r8fY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Becker Business on YouTube (@alexbeckerbusiness)",
+        "url": "https://www.youtube.com/@alexbeckerbusiness",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "alex-becker-ads-ltv-niche-offer-brand-flywheel-2026",
+        "title": "Alex Becker: make ads pay through lifetime value, a niche high-end first offer, retargeting and email lists and brand search, not first-sale ROI (2026)",
+        "url": "https://www.youtube.com/watch?v=8kGZa25RVV0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paid ads",
+          "lifetime value",
+          "payback period",
+          "high-ticket offer",
+          "niching down",
+          "retargeting",
+          "email list",
+          "brand search",
+          "Meta ads",
+          "ad tracking",
+          "brand",
+          "ads",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-becker-lean-ai-teams-micro-businesses-2026",
+        "title": "Alex Becker: AI makes a lean team the new moat, cut costs and prices instead of headcount, sell infrastructure that beats what customers can build themselves, carve micro businesses out of big markets (2026)",
+        "url": "https://www.youtube.com/watch?v=DfSGNTHQhH4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "AI",
+          "lean teams",
+          "pricing",
+          "margins",
+          "micro SaaS",
+          "niche products",
+          "competitive moat",
+          "agencies",
+          "one-person business",
+          "ads",
+          "ai",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-becker-meta-micro-audience-profit-setup-2026",
+        "title": "Alex Becker: Meta micro-audience ad sets for maximum profit, one ad per $10 to $70 a day ad set, niche call-outs in the ad copy as targeting, AI-cloned variants, a landing page per niche, cost-per-call budget rules (2026)",
+        "url": "https://www.youtube.com/watch?v=UluhSbOzPVI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "Meta ads",
+          "micro audiences",
+          "ad set budget",
+          "ad copy targeting",
+          "campaign structure",
+          "AI video ads",
+          "niche landing pages",
+          "cost per call",
+          "B2B lead generation",
+          "offline conversions",
+          "ads",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-ai-video-ads-workflow-2026",
+        "title": "Alex Becker: workflow for AI video ads that clone a proven winning ad, character sheets, lit scene plates, a face-reference video, ElevenLabs audio, Seedance templates, cheap draft shots, AI motion graphics (2026)",
+        "url": "https://www.youtube.com/watch?v=T0o-mCP_v-o",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "AI video ads",
+          "AI ad creatives",
+          "creative production",
+          "cloning a winning ad",
+          "Seedance",
+          "ElevenLabs voice clone",
+          "ad variations",
+          "Meta ads",
+          "scroll-stopping hooks",
+          "ai",
+          "ads",
+          "brand",
+          "ugc",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-static-ads-advertorials-2026",
+        "title": "Alex Becker: static image ads that link to an advertorial article, content-style images that only win the click, a two-problem two-solution article template, read depth as a signal and retargeting audience (2026)",
+        "url": "https://www.youtube.com/watch?v=exIKv9QHz2s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "Meta ads",
+          "static image ads",
+          "advertorial",
+          "landing page",
+          "cost per click",
+          "retargeting",
+          "read depth tracking",
+          "ad copy",
+          "micro audiences",
+          "native-style ads",
+          "ai",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-meta-micro-audiences-2026",
+        "title": "Alex Becker: Meta micro-audience targeting, why he avoids one big CBO campaign, one campaign per customer type with many $10 to $80 a day ad sets, ad copy as targeting, AI clones of winning hooks (2026)",
+        "url": "https://www.youtube.com/watch?v=AhLFoI3NCjY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "Meta ads",
+          "micro audiences",
+          "campaign budget optimisation",
+          "ad set structure",
+          "ad copy targeting",
+          "ad fatigue",
+          "cost per call",
+          "B2B lead generation",
+          "AI ad variations",
+          "high-ticket offer",
+          "ads",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-ai-website-rebuild-conversion-testing-2026",
+        "title": "Alex Becker: rebuilding a SaaS website with Claude and Framer for conversions, simple hero section, offer-led headline above the fold, fast split testing, pricing-page FAQ, mobile-first call booking (2026)",
+        "url": "https://www.youtube.com/watch?v=43Oj4PkwAK0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-09-11",
+        "topics": [
+          "landing page",
+          "hero section",
+          "conversion rate optimization",
+          "split testing",
+          "website copywriting",
+          "Claude and Framer",
+          "pricing page FAQ",
+          "mobile booking flow",
+          "offer versus features",
+          "brand style file",
+          "product",
+          "brand",
+          "ads",
+          "pricing"
+        ]
+      },
+      {
+        "id": "alex-becker-warm-lead-sales-call-script-2026",
+        "title": "Alex Becker: sales-call script that turns a cold lead into a warm lead, qualifying questions, buyer puts a dollar value on the problem, proof-led demo, guarantee, same-day discount (2026)",
+        "url": "https://www.youtube.com/watch?v=Huf44pheMqU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-09-03",
+        "topics": [
+          "sales call script",
+          "B2B SaaS demo",
+          "lead qualification",
+          "value-based pricing",
+          "refund guarantee",
+          "testimonials as proof",
+          "objection handling",
+          "same-day discount",
+          "sales rep flowchart",
+          "product",
+          "pricing",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-becker-meta-ads-funnel-systems-master-course-2026",
+        "title": "Alex Becker: Meta ads as funnel 'systems', one campaign of five to eight ads per buyer profile, judging the campaign not the single ad, flexible-ad hook tests, a landing page per profile, feeding offline and predicted-value conversions to Meta (2026)",
+        "url": "https://www.youtube.com/watch?v=S8lXMGq7JnY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-08-07",
+        "topics": [
+          "Meta ads",
+          "campaign structure",
+          "creative testing",
+          "flexible ads",
+          "ad funnel sequence",
+          "offline conversions",
+          "predicted lifetime value",
+          "attribution",
+          "landing page",
+          "ad fatigue",
+          "ads",
+          "product",
+          "acquisition",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-becker-offer-over-ad-account-2026",
+        "title": "Alex Becker: why the offer matters more than the ad account, the five-part cold-traffic offer (new, clear result, no effort, proven, guaranteed), high-ticket versions for SaaS and e-commerce, email-then-call funnel (2026)",
+        "url": "https://www.youtube.com/watch?v=Fay52JFEeZ4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-07-30",
+        "topics": [
+          "offer design",
+          "cold traffic",
+          "Meta ads",
+          "high-ticket offer",
+          "guarantee",
+          "done-for-you service",
+          "landing page",
+          "sales call funnel",
+          "testimonials",
+          "SaaS pricing",
+          "ads",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "alex-becker-new-offer-existing-market-10m-2026",
+        "title": "Alex Becker: reaching 10 million dollars a year with a new high-ticket offer in an existing market, boutique niche services, underserved audiences, paid creators, phone or video sales letter sales (2026)",
+        "url": "https://www.youtube.com/watch?v=y3yQQ-7NLJ0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-07-25",
+        "topics": [
+          "offer design",
+          "high-ticket offer",
+          "market positioning",
+          "niche selection",
+          "boutique service business",
+          "influencer marketing",
+          "cold email",
+          "video sales letter funnel",
+          "outcome positioning",
+          "market saturation check",
+          "ads",
+          "seo",
+          "launch",
+          "ai",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-agentic-coding-process-saas-founders-2026",
+        "title": "Alex Becker: agentic coding process for non-technical SaaS founders with Claude Code, three low-risk kinds of app, plan in chat, PRD and architecture files, clarifying questions, bug logs, setup tools that reduce churn (2026)",
+        "url": "https://www.youtube.com/watch?v=7DwDddzwoVY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2026-02-05",
+        "topics": [
+          "vibe coding",
+          "Claude Code",
+          "product requirements document",
+          "SaaS onboarding",
+          "churn reduction",
+          "internal tools",
+          "MVP prototyping",
+          "context window",
+          "CLAUDE.md rules file",
+          "non-technical founder",
+          "product",
+          "ads",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "alex-becker-saas-demo-pitch-annual-upfront-2025",
+        "title": "Alex Becker: SaaS demo pitch in four phases, buyer assigns a money value to the problem, demo against it, price near 20% of the value, annual prepay with white-glove setup and refund guarantee (2025)",
+        "url": "https://www.youtube.com/watch?v=8i0ZIHDI024",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-12-27",
+        "topics": [
+          "SaaS sales demo",
+          "annual prepayment",
+          "cash flow from paid ads",
+          "value-based pricing",
+          "refund guarantee",
+          "churn reduction",
+          "B2B sales call",
+          "cost per booked call",
+          "white-glove onboarding",
+          "bootstrapped SaaS",
+          "product",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-becker-first-1000-saas-customers-go-to-market-2025",
+        "title": "Alex Becker: staged SaaS go-to-market from MVP validation to 1,000 customers, free done-for-you first users, testimonials and results page, creator affiliates, distribution engine, ad spend set by lifetime value (2025)",
+        "url": "https://www.youtube.com/watch?v=EsgQ0bQzvZ0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-12-16",
+        "topics": [
+          "SaaS go-to-market",
+          "MVP validation",
+          "first 10 customers",
+          "testimonials",
+          "results page",
+          "influencer affiliates",
+          "lifetime value",
+          "customer acquisition cost",
+          "distribution engine",
+          "onboarding and customer success",
+          "product",
+          "mvp",
+          "ads",
+          "onboarding",
+          "distribution"
+        ]
+      },
+      {
+        "id": "alex-becker-hormozi-launch-webinar-close-breakdown-2025",
+        "title": "Alex Becker: the high-ticket webinar funnel he says Alex Hormozi's book launch used, script order, value stacking, scarcity, objection handling, guarantees and the ethical limits (2025)",
+        "url": "https://www.youtube.com/watch?v=QuxwyZq4oI0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-08-22",
+        "topics": [
+          "webinar funnel",
+          "high-ticket offer",
+          "live launch",
+          "value stacking",
+          "price anchoring",
+          "scarcity and deadlines",
+          "objection handling",
+          "refund guarantee",
+          "sales ethics",
+          "Alex Hormozi",
+          "launch",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-becker-results-page-call-funnel-saas-2025",
+        "title": "Alex Becker: how his SaaS gets customers with testimonial ads, a long results page, a guarantee and a sales-call funnel that collects a year upfront (2025)",
+        "url": "https://www.youtube.com/watch?v=vtb4qlnFaSM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-08-14",
+        "topics": [
+          "testimonial ads",
+          "results landing page",
+          "B2B SaaS funnel",
+          "sales call funnel",
+          "annual prepay",
+          "results guarantee",
+          "churn and retention",
+          "customer segment pages",
+          "ad payback period",
+          "ads",
+          "pricing",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-becker-find-breakage-custom-ai-service-pay-on-results-2025",
+        "title": "Alex Becker: sell a custom AI service to a narrow business niche, find where the business leaks money, fix it with combined AI tools, work free until it pays, then charge 10 to 20% of the gain (2025)",
+        "url": "https://www.youtube.com/watch?v=PGSBvSLOMNw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-08-11",
+        "topics": [
+          "B2B offer",
+          "pay on results",
+          "value-based pricing",
+          "niche selection",
+          "lead follow-up",
+          "AI services",
+          "testimonials",
+          "first customers",
+          "revenue",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-underserved-niche-positioning-for-ads-2025",
+        "title": "Alex Becker: making ads cheaper by positioning, an underserved audience, a product built only for them, best in a small niche, then expand (2025)",
+        "url": "https://www.youtube.com/watch?v=UCi5JRO7dDI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-06-12",
+        "topics": [
+          "positioning",
+          "niche selection",
+          "underserved audience",
+          "vertical SaaS",
+          "unique selling proposition",
+          "customer acquisition cost",
+          "ad competition",
+          "market expansion",
+          "Klaviyo",
+          "Gym Launch",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-becker-customer-buying-process-six-questions-ads-2025",
+        "title": "Alex Becker: six questions to answer before writing ads, the buying process, the result people want, problem awareness, urgency through gain or loss, proof that it works, a simple mechanism (2025)",
+        "url": "https://www.youtube.com/watch?v=2S8eKsfjF7c",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-05-16",
+        "topics": [
+          "customer buying process",
+          "ad messaging",
+          "outcome versus features",
+          "problem awareness",
+          "remarketing",
+          "B2B SaaS ads",
+          "landing page proof",
+          "guarantees",
+          "mechanism explanation",
+          "low-ticket e-commerce",
+          "ads",
+          "ai",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-becker-beyond-the-ad-manager-repeat-purchase-brand-2025",
+        "title": "Alex Becker: why ad-manager tweaks only add 10-15% and what he says doubles ad returns instead, repeat purchases, brand and reviews, a unique offer, retention (2025)",
+        "url": "https://www.youtube.com/watch?v=FPSXDziI5C8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-05-01",
+        "topics": [
+          "lifetime value",
+          "repeat purchase",
+          "brand awareness",
+          "reviews and testimonials",
+          "unique offer",
+          "retention",
+          "cost per lead",
+          "ad scaling",
+          "back-end offers",
+          "organic content",
+          "ai",
+          "product",
+          "brand",
+          "launch"
+        ]
+      },
+      {
+        "id": "alex-becker-ai-creative-testing-advantage-plus-retargeting-2025",
+        "title": "Alex Becker: his Meta structure for testing many AI-made ads, intent-page conversion event, blank Advantage+ audience, daily test ad sets, best four in a scaling campaign, fresh retargeting, winners to Google Display (2025)",
+        "url": "https://www.youtube.com/watch?v=rk0Rwj_Yba4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-04-09",
+        "topics": [
+          "Meta ads",
+          "Advantage+ audience",
+          "creative testing",
+          "AI-generated ads",
+          "retargeting",
+          "ad fatigue",
+          "conversion event",
+          "campaign structure",
+          "Google Display Network",
+          "cost per call",
+          "ai",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-chatgpt-image-ads-workflow-2025",
+        "title": "Alex Becker: making image ads with ChatGPT, restyling and sketch-guided prompts, one-change variations, product shots, face swap and LoRA for real faces, consistent mascots, daily batch testing (2025)",
+        "url": "https://www.youtube.com/watch?v=sEFARrqZ9y8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-04-02",
+        "topics": [
+          "AI image ads",
+          "ChatGPT image generation",
+          "static image ads",
+          "creative variations",
+          "meme ads",
+          "face swap",
+          "LoRA and Stable Diffusion",
+          "consistent characters",
+          "e-commerce product images",
+          "creative testing",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-ai-character-video-ads-workflow-2025",
+        "title": "Alex Becker: AI character video ads for Meta, ChatGPT base images, Hedra lip-sync from a winning ad's audio, multi-angle 5-second clips, testing characters as the opening 15 to 20 seconds (2025)",
+        "url": "https://www.youtube.com/watch?v=yyO4nwNwqqI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-03-31",
+        "topics": [
+          "AI video ads",
+          "Meta ads",
+          "ad creative workflow",
+          "ChatGPT image generation",
+          "Hedra lip-sync",
+          "hook testing",
+          "creative testing",
+          "cost per call",
+          "B2B lead generation",
+          "AI avatars",
+          "ai",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-story-loop-ad-template-2025",
+        "title": "Alex Becker: story-loop ad template, open a curiosity loop with a result tied to an unfamiliar mechanism, a big bet to prove it, stacked proof instead of explanation, a clear next step and a reason to act now (2025)",
+        "url": "https://www.youtube.com/watch?v=9mkDmdjMS9o",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-03-25",
+        "topics": [
+          "ad script structure",
+          "story ads",
+          "curiosity loop",
+          "hooks",
+          "video ads",
+          "Meta ads",
+          "YouTube ads",
+          "social proof",
+          "call to action",
+          "urgency and scarcity",
+          "product",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-becker-low-budget-ads-remarketing-upfront-cash-2025",
+        "title": "Alex Becker: high return from small ad budgets, remarketing to your own content audience, selling a year upfront by call, adding recurring revenue, realistic urgency, remarketing by page viewed (2025)",
+        "url": "https://www.youtube.com/watch?v=8M-gcYJhImM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-03-20",
+        "topics": [
+          "low budget ads",
+          "remarketing",
+          "content marketing",
+          "YouTube audience retargeting",
+          "annual prepay",
+          "sales calls",
+          "recurring revenue",
+          "pricing",
+          "urgency and scarcity",
+          "behavioural retargeting",
+          "product",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-becker-google-search-ads-keyword-groups-ad-copy-2025",
+        "title": "Alex Becker: Google Search ads for online businesses, category, adjacent and competitor keyword groups, varied-angle headlines built on the keyword, story descriptions, sitelinks that answer doubts, payback by keyword group (2025)",
+        "url": "https://www.youtube.com/watch?v=mOA3UiVQL30",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-03-05",
+        "topics": [
+          "Google Search ads",
+          "keyword targeting",
+          "competitor keywords",
+          "responsive search ad headlines",
+          "sitelinks",
+          "ad copy",
+          "lead value",
+          "payback period",
+          "B2B SaaS",
+          "Google Display Network",
+          "ads",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-one-page-lead-magnet-opt-in-funnel-2025",
+        "title": "Alex Becker: bare one-page opt-in funnels, rapport before the sale, four-line lead magnet page, downloadable template or checklist offers, email and retargeting follow-up, about $5 per lead against $30 to $50 a year (2025)",
+        "url": "https://www.youtube.com/watch?v=9Fz9oErba4A",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-02-20",
+        "topics": [
+          "landing page",
+          "lead magnet",
+          "opt-in page",
+          "email list building",
+          "retargeting",
+          "headline writing",
+          "lead generation funnel",
+          "cost per lead",
+          "lifetime value",
+          "info products",
+          "ads",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-wolf-mug-webinar-video-ad-template-2025",
+        "title": "Alex Becker: breakdown of his phone-shot webinar video ad, odd-object hook with a fast result, testimonials, origin story, a prove-it challenge behind the click, showing the landing page in the ad (2025)",
+        "url": "https://www.youtube.com/watch?v=3DLxZTa1dS8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-02-06",
+        "topics": [
+          "video ad script",
+          "YouTube ads",
+          "Meta ads",
+          "hooks",
+          "webinar funnel",
+          "info products",
+          "testimonials",
+          "call to action",
+          "cost per lead",
+          "low production ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-written-sales-page-objection-flow-2025",
+        "title": "Alex Becker: written sales page structure, one main benefit, objections answered in order, proof repeated every scroll, three-block explanation, routing by customer type, guarantee, urgency by cost of waiting (2025)",
+        "url": "https://www.youtube.com/watch?v=DkrQmA5-ZP4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-01-30",
+        "topics": [
+          "sales page",
+          "landing page",
+          "copywriting",
+          "website structure",
+          "objection handling",
+          "social proof",
+          "guarantee",
+          "customer segmentation",
+          "conversion rate",
+          "B2B SaaS website",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-google-display-retargeting-youtube-viewers-2025",
+        "title": "Alex Becker: retargeting your YouTube viewers with Google Display and Gmail image ads, 3, 30 and 540 day viewer audiences, face-in-image offer ads, cost per call compared with YouTube ads (2025)",
+        "url": "https://www.youtube.com/watch?v=NjBqA5aHSdc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-01-23",
+        "topics": [
+          "Google Display Network",
+          "retargeting",
+          "YouTube viewer audiences",
+          "image ads",
+          "Gmail ads",
+          "organic YouTube content",
+          "audience windows",
+          "cost per call",
+          "B2B lead generation",
+          "YouTube Premium",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-image-ads-trigger-curiosity-headline-2025",
+        "title": "Alex Becker: three-part image ad and thumbnail formula, an attention 'trigger' image, short in-image text that raises curiosity and filters the audience, a story headline that must be clicked to finish, cold versus retargeting image ads (2025)",
+        "url": "https://www.youtube.com/watch?v=PL3IgtFYqRo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-01-15",
+        "topics": [
+          "static image ads",
+          "YouTube thumbnails",
+          "ad headlines",
+          "click-through rate",
+          "creative testing",
+          "retargeting",
+          "Meta ads",
+          "Google Display Network",
+          "cold traffic",
+          "curiosity hooks",
+          "ads",
+          "ugc",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-attention-ads-testimonial-retargeting-funnel-2025",
+        "title": "Alex Becker: two-stage ad funnel, attention-grabbing brand video ads, retargeting people who watched 30 seconds or more with result-focused testimonial ads, a results page with a short sales video, a guarantee, and testimonial retargeting of page visitors (2025)",
+        "url": "https://www.youtube.com/watch?v=oIX1cPYm-qw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-01-09",
+        "topics": [
+          "ad funnel",
+          "video view retargeting",
+          "testimonial ads",
+          "results page",
+          "money-back guarantee",
+          "brand video ads",
+          "social proof",
+          "Meta ads",
+          "YouTube ads",
+          "B2B SaaS call funnel",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-becker-six-step-video-ad-script-theory-2025",
+        "title": "Alex Becker: six steps behind his 60-second video ad script, a scroll-stopping opener, the one pain or gain that matters to the buyer, 'without' the past bad experience, proof, a time-sensitive reason to click, and a guarantee that removes the downside (2025)",
+        "url": "https://www.youtube.com/watch?v=OKLP1Fn2Mi0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2025-01-03",
+        "topics": [
+          "video ad script",
+          "ad hook",
+          "direct response ads",
+          "pain and gain angles",
+          "social proof",
+          "money-back guarantee",
+          "urgency",
+          "Meta ads",
+          "TikTok ads",
+          "creative testing",
+          "ads",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-influencer-traffic-intent-lookalike-audiences-2024",
+        "title": "Alex Becker: low-budget Facebook audience strategy, paying YouTubers, Twitter accounts and email lists for niche traffic, retargeting and 1% lookalike audiences built from high-intent page visitors, starting at $50 to $70 a day and raising 20% a day (2024)",
+        "url": "https://www.youtube.com/watch?v=QRa5NQzjKXo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2024-11-09",
+        "topics": [
+          "Meta ads",
+          "lookalike audiences",
+          "retargeting",
+          "influencer traffic",
+          "newsletter sponsorship",
+          "high-intent visitors",
+          "ad budget scaling",
+          "early-stage advertising",
+          "offline conversions",
+          "break-even front end",
+          "pricing",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-facebook-audience-ladder-interests-to-lookalikes-2024",
+        "title": "Alex Becker: Facebook targeting in 2024, layered interest audiences to start, then retargeting and lookalikes built from four site lists (visitors, intent, action takers, customers), widening from 1% to 3%, raising budget 20% a day, brand ads for retargeting (2024)",
+        "url": "https://www.youtube.com/watch?v=aDuMhwiOSqw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2024-10-29",
+        "topics": [
+          "Meta ads",
+          "interest targeting",
+          "audience layering",
+          "lookalike audiences",
+          "retargeting",
+          "customer list audiences",
+          "ad budget scaling",
+          "brand ads",
+          "offline conversions",
+          "cold direct-response ads",
+          "ads",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-quantified-problem-sales-call-framework-2024",
+        "title": "Alex Becker: B2B sales-call framework, the buyer puts a monthly dollar figure on the problem, the figure is halved, same-niche customer results as proof, price set far below the stated value, annual prepay discount, results guarantee, objections designed into the product (2024)",
+        "url": "https://www.youtube.com/watch?v=u-KFs-T4aWI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2024-10-22",
+        "topics": [
+          "sales call script",
+          "B2B SaaS sales",
+          "value-based pricing",
+          "quantifying the problem",
+          "case studies",
+          "annual prepay",
+          "results guarantee",
+          "objection handling",
+          "testimonials",
+          "high-ticket offer",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-guarantee-led-video-ad-breakdown-2024",
+        "title": "Alex Becker: breakdown of his 2019 Hyros video ad, a guaranteed bold claim in the first five seconds, the benefit repeated 'without' the hassle, testimonials chosen by customer type, a no-risk call to action inside 45 seconds, then more testimonials (2024)",
+        "url": "https://www.youtube.com/watch?v=-1aMZQEiKk4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2024-10-16",
+        "topics": [
+          "video ad script",
+          "ad hook",
+          "results guarantee",
+          "testimonial ads",
+          "social proof",
+          "call to action",
+          "YouTube ads",
+          "Meta ads",
+          "long-running ad creative",
+          "B2B SaaS call funnel",
+          "ads",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-niche-youtube-channel-retargeting-list-2024",
+        "title": "Alex Becker: a narrow YouTube channel as a retargeting list, give useful content to buyers only, then run cheap retargeting ads to its viewers (2024)",
+        "url": "https://www.youtube.com/watch?v=eCzmB_qHBn4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2024-10-03",
+        "topics": [
+          "YouTube",
+          "retargeting",
+          "remarketing list",
+          "content marketing",
+          "B2B",
+          "audience quality",
+          "YouTube ads",
+          "ads",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-becker-testimonial-ladder-2024",
+        "title": "Alex Becker: the testimonial ladder, give the product free to 10 customers in one niche, use each result to win a bigger name, then run plain ads to a page of nothing but results (2024)",
+        "url": "https://www.youtube.com/watch?v=OmVcuh8r8fY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-25",
+        "publishedAt": "2024-09-29",
+        "topics": [
+          "testimonials",
+          "social proof",
+          "landing page",
+          "first customers",
+          "B2B SaaS",
+          "case studies",
+          "niche expansion",
+          "ad creative",
+          "product",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-becker-channel",
+        "title": "Alex Becker Business on YouTube (@alexbeckerbusiness)",
+        "url": "https://www.youtube.com/@alexbeckerbusiness",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-25",
+        "topics": [
+          "paid ads",
+          "Meta ads",
+          "offers",
+          "funnels",
+          "B2B SaaS",
+          "Hyros",
+          "seo",
+          "revenue",
+          "ads",
+          "acquisition",
+          "ai"
+        ]
+      }
+    ]
   }
 ];

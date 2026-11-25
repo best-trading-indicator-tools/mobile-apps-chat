@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "alex-becker": {
+    "audio": "/voices/alex-becker.wav",
+    "source": "https://www.youtube.com/watch?v=8kGZa25RVV0&t=1022",
+    "title": "Alex Becker \u00b7 how people really buy after an ad",
+    "interval": "17:02.48\u201317:25.38",
+    "transcript": "How many times have you clicked an ad and bought something from it versus how many times have you maybe seen ads or heard about a business and then you searched it up later on and then bought it? It's usually the latter. That's how most people buy things. Okay. I don't think many people see a Hyros ad and then click on it and then decide to come and buy right away. They're going to think about it. They're going to talk to their team and then they're probably going to come back later and look for tracking and whatnot.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-25",
+      "audioSha256": "d60be0adec5ee9eaf241b67f261d1f90a1682abf4ee947c4fc376d836f670698"
+    }
+  },
   "sam-gaudet": {
     "audio": "/voices/sam-gaudet.wav",
     "source": "https://www.youtube.com/watch?v=9aHU9JjttGg&t=374",
