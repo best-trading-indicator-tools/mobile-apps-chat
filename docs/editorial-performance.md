@@ -282,3 +282,9 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - This edition fills November 29: an app acquisition guide (judging an app idea against the apps already ranking) and a SaaS subscriptions guide (cancellation reasons joined with usage). 46 released, median age 11 days.
 - Adjustment: none to the topic mix beyond the `/ideas` follow-up; median age is under 28 days.
 
+
+### 2026-11-25: daily review (Mac, scheduled Claude task)
+
+- Ran in parallel with the cloud run: after `git pull` this run found Nov 29 at 0/2, wrote a full second edition (App Store price increase consent; SPF/DKIM/DMARC before the first send), and on the pre-commit refetch found the cloud edition (cf5d932, 05:55 UTC) had already filled Nov 29. Per the queue rule the local edition was discarded, nothing committed from it, and no date or slug was changed. The Nov 30 run picks the next topics fresh.
+- `npm run blog:performance` cannot run on the Mac: it returned “Unauthorized: Invalid token”, because the DataFast token is injected by the network proxy only in the cloud session. The cloud entry above has today’s numbers; no separate read was possible or needed here.
+- IndexNow receipt confirmed from the workflow log (run 45511702603, 00:41 Paris): HTTP 200 from Yandex, Seznam, Naver, Yep and Bing for 71 URLs, 48 changed article URLs, checkpoint saved; Bing Webmaster stats skipped (no key), matching the cloud entry.
