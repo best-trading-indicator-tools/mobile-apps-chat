@@ -38,6 +38,15 @@
       "sampleSha256": "565f5f76b51d1dba570053896f951521c4cc0c8f59db3d0365ed588d7dc099cd",
       "referenceSha256": "cf627102f401290b56cca674d435542d04cd07e0473e7864cc36a45af08297a1",
       "supersedes": "Earlier Starter Story/DNS64 reference was rejected for excessive reverb."
+    },
+    "alex-becker": {
+      "status": "user-accepted",
+      "language": "en",
+      "feedback": "Voice is good",
+      "reportedOn": "2026-11-25",
+      "sample": "Alex Becker - AI voice test.wav",
+      "sampleSha256": "4952c1887b2f7b3fcefc5808b18172e1da6442c1855ae5cffdcfae741cee7ac4",
+      "referenceSha256": "d60be0adec5ee9eaf241b67f261d1f90a1682abf4ee947c4fc376d836f670698"
     }
   },
   "otherFounders": "not-yet-tested-by-user",

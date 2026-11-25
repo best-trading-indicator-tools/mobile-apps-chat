@@ -50,11 +50,17 @@
       "match": "Exact, including punctuation."
     }
   ],
-  "limits": "English only: Alex speaks English, and French references are only for French mentors. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness or listening approval. The preview was sent to David for listening.",
+  "limits": "English only: Alex speaks English, and French references are only for French mentors. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. David listened to the English preview on 25 November 2026 and approved it.",
   "cost": {
     "fishRequests": 1,
     "textBytes": 140,
     "estimatedUsd": 0,
     "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  },
+  "listening": {
+    "reportedOn": "2026-11-25",
+    "by": "David",
+    "verdict": "Voice is good",
+    "scope": "The exact English test reply (SHA-256 4952c188...ee7ac4) generated from the published reference; not every future reply, and no French reply was listened to."
   }
 }
