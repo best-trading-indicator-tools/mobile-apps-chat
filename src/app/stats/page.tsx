@@ -78,7 +78,7 @@ export default function StatsPage() {
           <h1 id="index-title">The Sauce <em>Index.</em></h1>
           <p>A field report on the conversations app builders start<br className="index-break" /> and the mentors they turn to.</p>
         </div>
-        <div className="index-plate"><SignalPrint /><span>FIG. 01 <b>/</b> CONVERSATION SIGNAL</span></div>
+        <div className="index-plate"><SignalPrint /></div>
       </section>
       <Suspense fallback={<p role="status" className="index-loading">Loading the latest activity…</p>}><Report /></Suspense>
     </main>

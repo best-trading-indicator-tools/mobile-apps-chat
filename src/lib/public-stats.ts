@@ -24,8 +24,12 @@ export function shortDate(key: string, options: Intl.DateTimeFormatOptions = { m
   return dayDate(key).toLocaleDateString('en-US', { ...options, timeZone: 'UTC' });
 }
 
+// The refresh runs just after UTC midnight, so the snapshot's own date holds only minutes of data.
+// Every headline figure and chart ends on the last complete UTC day instead.
+export const reportDay = (snapshot: StatsSnapshot) => moveDay(snapshot.updatedAt.slice(0, 10), -1);
+
 export function periodTotals(snapshot: StatsSnapshot) {
-  const day = snapshot.updatedAt.slice(0, 10);
+  const day = reportDay(snapshot);
   return (['Daily', 'Weekly', 'Monthly'] as const).map(interval => {
     const from = periodStart(day, interval);
     return snapshot.days.reduce((sum, row) => sum + (row.date >= from && row.date <= day ? row.starts : 0), 0);
@@ -33,7 +37,7 @@ export function periodTotals(snapshot: StatsSnapshot) {
 }
 
 export function activityWindow(snapshot: StatsSnapshot, interval: Interval) {
-  const end = snapshot.updatedAt.slice(0, 10);
+  const end = reportDay(snapshot);
   let from = moveDay(end, -13);
   if (interval === 'Weekly') from = moveDay(periodStart(end, interval), -7 * 11);
   if (interval === 'Monthly') {

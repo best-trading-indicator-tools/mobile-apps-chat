@@ -20,8 +20,8 @@
 .index-nav nav a:hover, .index-more:hover { background: #302923; }
 .index-nav nav a span { color: var(--accent); margin-left: 4px; }
 .index-masthead { display: grid; grid-template-columns: 1fr 31%; align-items: center; padding: 25px 0 29px; }
-.index-kicker, .index-code, .index-plate > span, .index-strip h2, .index-table-head, .index-year, .index-stamp, .index-rank { font-family: var(--mono); }
-.index-kicker, .index-code, .index-plate > span, .index-strip h2, .index-table-head, .index-year { text-transform: uppercase; }
+.index-kicker, .index-code, .index-strip h2, .index-table-head, .index-year, .index-stamp, .index-rank { font-family: var(--mono); }
+.index-kicker, .index-code, .index-strip h2, .index-table-head, .index-year { text-transform: uppercase; }
 .index-kicker { display: flex; align-items: center; gap: 10px; font-size: 10px; letter-spacing: .17em; color: #d1c6b8; }
 .index-kicker i { width: 24px; height: 2px; background: var(--accent); }
 .index-masthead h1 { margin: 9px 0 12px; font-size: clamp(58px, 6.4vw, 89px); font-weight: 510; line-height: .99; letter-spacing: -.073em; }
@@ -29,9 +29,7 @@
 .index-masthead p { font-size: clamp(15px, 1.2vw, 17px); line-height: 1.5; letter-spacing: -.018em; color: var(--sub); }
 .index-plate { position: relative; justify-self: end; width: min(100%, 322px); }
 .index-print { width: 100%; display: block; }
-.index-plate > span { position: absolute; bottom: 4px; left: 0; right: 0; font-size: 8px; letter-spacing: .17em; text-align: center; color: var(--quiet); }
-.index-plate b, .index-footer b, .index-year i, .index-code i { color: #a86a44; font-weight: 400; font-style: normal; }
-.index-plate b { margin: 0 6px; }
+.index-footer b, .index-year i, .index-code i { color: #a86a44; font-weight: 400; font-style: normal; }
 .index-strip { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 7px; padding-block: 11px; border-top: 1px solid var(--rule); }
 .index-strip h2 { font-size: 10px; letter-spacing: .14em; font-weight: 600; }
 .index-stamp { font-size: 10px; color: var(--sub); display: flex; align-items: center; gap: 7px; }
@@ -124,7 +122,6 @@
   .index-nav nav { gap: 12px; font-size: 12px; }
   .index-masthead { grid-template-columns: minmax(0,1fr) 22%; padding: 28px 0 23px; position: relative; }
   .index-plate { align-self: start; width: 135%; margin-top: -4px; }
-  .index-plate > span { display: none; }
   .index-masthead h1 { font-size: clamp(43px, 8.7vw, 59px); margin-top: 10px; }
   .index-masthead p { font-size: 14px; }
   .index-break { display: none; }

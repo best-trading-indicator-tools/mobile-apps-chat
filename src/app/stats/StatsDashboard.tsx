@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { Avatar } from '@/components/Avatar';
-import { activityWindow, mentorTrends, reportDetails, periodStart, periodTotals, shortDate, type Interval, type StatsSnapshot } from '@/lib/public-stats';
+import { activityWindow, mentorTrends, reportDay, reportDetails, periodStart, periodTotals, shortDate, type Interval, type StatsSnapshot } from '@/lib/public-stats';
 
 import { RisingMentors, Spark, UsageBreakdowns, type Mentor } from './UsageBreakdowns';
 const intervals: Interval[] = ['Daily', 'Weekly', 'Monthly'];
@@ -78,13 +78,13 @@ export function StatsDashboard({ snapshot, roster, delayed }: { snapshot: StatsS
   const names = new Map(roster.map(m => [m.slug, m]));
   const trends = mentorTrends(snapshot, [...names.keys()]);
   const details = reportDetails(snapshot, window.from, window.end);
-  const day = snapshot.updatedAt.slice(0, 10);
+  const day = reportDay(snapshot);
   const range = rangeLabel(window.from, window.end);
   const stamp = new Date(snapshot.updatedAt).toLocaleString('en-GB', { timeZone: 'UTC', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
   const ranked = roster.map(mentor => ({ ...mentor, count: window.mentors.get(mentor.slug) ?? 0 }))
     .filter(mentor => mentor.count > 0).sort((a,b) => b.count - a.count || a.name.localeCompare(b.name));
   const summary = [
-    { title: 'Today', detail: shortDate(day, { weekday: 'long', month: 'short', day: 'numeric' }) },
+    { title: 'Yesterday', detail: shortDate(day, { weekday: 'long', month: 'short', day: 'numeric' }) },
     { title: 'This week', detail: 'Week of ' + shortDate(periodStart(day, 'Weekly')) },
     { title: 'This month', detail: shortDate(day, { month: 'long', year: 'numeric' }) },
   ];

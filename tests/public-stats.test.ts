@@ -8,20 +8,21 @@ const report: StatsSnapshot = { since: '2026-12-30', updatedAt: '2027-01-04T00:1
   { date: '2027-01-04', starts: 2, mentors: { bob: 1, alice: 1 } },
 ] };
 
-test('calendar totals reset at UTC midnight, Monday, and the start of the month', () => {
-  assert.deepEqual(periodTotals(report), [2, 2, 9]);
+test('totals cover the last complete UTC day, its week and its month, not the refresh day', () => {
+  assert.deepEqual(periodTotals(report), [7, 11, 7]);
+  assert.deepEqual(periodTotals({ ...report, updatedAt: '2027-01-05T00:15:00Z' }), [2, 2, 9]);
 });
 
 test('buckets include quiet days, clip at coverage boundaries and preserve the same totals', () => {
   const daily = activityWindow(report, 'Daily');
-  assert.deepEqual(daily.bins.map(b => b.starts), [4, 0, 0, 0, 7, 2]);
-  assert.equal(daily.messages, 17);
-  assert.equal(daily.mentors.get('bob'), 10);
+  assert.deepEqual(daily.bins.map(b => b.starts), [4, 0, 0, 0, 7]);
+  assert.equal(daily.end, '2027-01-03');
+  assert.equal(daily.messages, 15);
+  assert.equal(daily.mentors.get('bob'), 9);
   assert.deepEqual(activityWindow(report, 'Weekly').bins, [
     { key: '2026-12-28', from: '2026-12-30', to: '2027-01-03', starts: 11 },
-    { key: '2027-01-04', from: '2027-01-04', to: '2027-01-04', starts: 2 },
   ]);
-  assert.deepEqual(activityWindow(report, 'Monthly').bins.map(b => b.starts), [4,9]);
+  assert.deepEqual(activityWindow(report, 'Monthly').bins.map(b => b.starts), [4,7]);
 });
 
 test('each window filters mentor usage and starts over the same dates', () => {
