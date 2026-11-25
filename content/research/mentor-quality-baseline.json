@@ -3634,6 +3634,38 @@
         "question": "How many cancelling subscribers does an Apple cancel-screen message actually save, and does a promotional offer beat a plain text message?",
         "guidance": "Say specific loss copy naming what the user accumulated saves a median 21% versus 6% for generic copy, and plain text (21%) edges a promotional offer (18%) and a plan switch (13%); add that a larger dataset reports a 17% median save with about 1% of offers accepted, so judge on renewals and realized revenue, not saves.",
         "answerBoundary": "Early save-rate data, not a proven lift; datasets differ on medians."
+      },
+      {
+        "sourceId": "daniel-hangan-silent-ugc-2026-11-24",
+        "sourceUrl": "https://x.com/danielhangan_/status/2125129041372135747",
+        "sourceTitle": "Silent UGC with real faces: text hook from frame 1, 8-12s, demo after second 3 or none; client cases 5M-27M views and why AI faces failed",
+        "question": "Should I use AI-generated people for my UGC videos or pay for real creators?",
+        "guidance": "Cite Daniel Hangan's self-reported client evidence: AI is cheaper (about $0.83 a video vs $5-13 for a real reaction clip) but YouMeal, Knowunity and Parrot all dropped AI UGC after flat reactions and falling CTR and went back to real faces; the believable face is what earns the view, so the roughly $300 saved per 30 videos is the wrong trade. Label the figures self-reported and note he sells the clip library.",
+        "answerBoundary": "Self-reported vendor cases; no independent CTR data."
+      },
+      {
+        "sourceId": "daniel-hangan-silent-ugc-2026-11-24",
+        "sourceUrl": "https://x.com/danielhangan_/status/2125129041372135747",
+        "sourceTitle": "Silent UGC format mechanics: hook on screen from frame 1, app demo after second 3 or not at all",
+        "question": "In a silent UGC video, when should the app actually appear on screen?",
+        "guidance": "Say the reaction earns the view first: keep the text hook on screen from frame 1 over a silent face and cut to the demo around second 3, or skip the demo entirely and put the app name in the text and caption, as Swerve (6.7M views, no demo) and BeQuit did; showing the app in second 1 is one of Hangan's listed failure modes. Keep videos 8-12 seconds and add a trending sound.",
+        "answerBoundary": "Format guidance from self-reported client cases, not platform data."
+      },
+      {
+        "sourceId": "joseph-abehsera-two-ugc-camps-2026-11-24",
+        "sourceUrl": "https://x.com/JosephAbehsera/status/2125355299171078359",
+        "sourceTitle": "Two separate UGC camps: ad creators paid a share of Meta spend, organic creators for familiarity",
+        "question": "How should I structure my UGC creator program so it actually lowers CAC?",
+        "guidance": "Give Joseph Abehsera's two-camp structure: a lean team of 5-10 ad creators producing hundreds of Meta ads a month, paid a percentage of the spend on their videos, plus separate organic creators whose only job is viral familiarity so later ads convert on first touch; he reports a consumer app going from $30k to $200k a month by month two. Label it self-reported and add Nick Lawton's pay benchmarks (5-10% of ad spend for software) as the pricing reference.",
+        "answerBoundary": "One self-reported case, no CAC figures; app not named."
+      },
+      {
+        "sourceId": "david-razmadze-aso-localization-2026-11-24",
+        "sourceUrl": "https://x.com/djraz369/status/2125018308579836111",
+        "sourceTitle": "Listing localization into 30 languages and screenshot A/B tests took a paper-trading app from 200-300 to 2,700 monthly users with $0 ads",
+        "question": "Is translating my App Store listing and screenshots into other languages worth it for organic growth?",
+        "guidance": "Cite David Razmadze: localizing the listing and screenshots into 30 languages with AI took his paper-trading app from 200-300 to 2,700 monthly users in about 8 weeks with $0 ads, with Germany, Italy and India each going from about 0 to 200-400 users; screenshot A/B tests (background color, green, was the biggest win) and keyword research did the rest. Label it self-reported, one small app in a searchable niche, and note Apple later terminated his account for reasons he calls unrelated.",
+        "answerBoundary": "Self-reported single-app result; no conversion-rate data."
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-24",
-  "count": 323,
+  "reviewedAt": "2026-11-25",
+  "count": 324,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -15107,6 +15107,82 @@
           "stage": "acquisition",
           "kind": "framework",
           "decision": "Script story Shorts in five beats with a loop ending."
+        }
+      ]
+    },
+    {
+      "id": "david-razmadze-aso-localization-2026-11-24",
+      "title": "David Razmadze: paper-trading iOS app from 200-300 to 2,700 monthly users in about 8 weeks with $0 ads: listing and screenshots localized into 30 languages, screenshot A/B tests (green background won), keyword research",
+      "author": "David Razmadze (@djraz369), iOS developer",
+      "url": "https://x.com/djraz369/status/2125018308579836111",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-24",
+      "checkedAt": "2026-11-25",
+      "topics": [
+        "aso",
+        "localization",
+        "app store localization",
+        "localized screenshots",
+        "screenshot a/b testing",
+        "screenshot background color",
+        "keyword research",
+        "organic downloads",
+        "international growth",
+        "germany",
+        "italy",
+        "india",
+        "david razmadze"
+      ],
+      "activationTopics": [
+        "djraz369"
+      ],
+      "activationPhrases": [
+        "localize my app store",
+        "localize my listing",
+        "localize screenshots",
+        "translate my app store page",
+        "translate screenshots",
+        "30 languages",
+        "other languages",
+        "more countries organically",
+        "international aso",
+        "screenshot a/b",
+        "screenshot test",
+        "test my screenshots",
+        "background color",
+        "screenshot order",
+        "ppo test",
+        "product page optimization",
+        "grow without ads",
+        "zero ad spend growth"
+      ],
+      "coverage": "Full text post and its analytics screenshot read via the FxTwitter mirror on 2026-11-25; the Google Analytics panel (user activity and active users by country) saved losslessly.",
+      "summary": "Self-reported: his paper-trading iOS app sat at 200-300 monthly users for years, then reached 2,700 in about 8 weeks with $0 on ads. Three moves: (1) localizing the App Store listing and screenshots into 30 languages with AI, after which Germany, Italy and India each went from about 0 to 200-400 users (his dashboard shows 2.6K active users in the US, 412 India, 247 Germany, 187 Italy); (2) screenshot A/B testing on text, background colors and screenshot order, with the background color (green) as the single biggest conversion win; (3) keyword research with Astro (@TryAstroApp) and Adam Lyttle's ASO playbook. Apple then terminated his developer account, the cliff on the chart's right edge, which he calls unrelated to these tactics. He plans to repeat the playbook on the Play Store, Chrome Web Store and YouTube, arguing it works anywhere with searchable metadata.",
+      "application": "Sauce synthesis: localization widens the organic funnel cheaply when a listing already converts, and background color and screenshot order are testable variables, not design afterthoughts; run them as product-page tests and read per-country installs before paying for ads. Proposals.",
+      "limits": "Self-reported, one small app (2,700 monthly users at peak), niche with intrinsic search demand (paper trading); no conversion-rate data, and the green-background result is one app's test, not a rule. The account termination (cause not stated) is a live reminder of platform risk: see Burak's termination-practices list (burak-apple-developer-account-termination-risks-2026-11-23, https://x.com/xburak/status/2125001458135544302). Complementary to the Adapty country data on where paying users are cheapest (adapty-apple-ads-2026-country-payers), which can prioritize which of the 30 languages matter. No conflict found in the material checked. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "david-razmadze-user-growth-countries",
+          "title": "David Razmadze's analytics: user activity peaking near 2.7K 30-day actives then the termination cliff, and active users by country after 30-language localization",
+          "url": "https://gimmethesauce.com/research/david-razmadze-aso-localization/user-growth-and-countries.webp",
+          "basis": "self-reported",
+          "topics": [
+            "aso",
+            "localization",
+            "organic growth",
+            "active users by country"
+          ],
+          "caption": "David Razmadze (@djraz369): Google Analytics user activity over time (30-day actives rising from a flat base to about 2.7K, then the drop after Apple terminated the account) and active users by country: US 2.6K, India 412, China 349, Germany 247, UK 230, Canada 223, Italy 187.",
+          "publisher": "David Razmadze (@djraz369)",
+          "speaker": "David Razmadze",
+          "stage": "acquisition",
+          "kind": "case-result",
+          "metrics": [
+            "2,700 monthly users",
+            "$0 ad spend",
+            "30 languages"
+          ]
         }
       ]
     },

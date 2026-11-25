@@ -1,0 +1,63 @@
+{
+  "day": "2026-11-24",
+  "askedAt": "2026-11-25T07:40:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/danielhangan_/status/2125129041372135747",
+      "author": "@danielhangan_",
+      "verdict": "filed",
+      "reason": "Full silent-UGC playbook with client case results (Stronger 5M views / 50k installs, Swerve 6.7M views / 6 weeks, YouMeal 27M on one reel, ProspectHalo 7,978 B2B signups) and real-vs-AI-face evidence from three clients who dropped AI UGC. Strong conflict of interest noted: he sells the clip library and MCP the article recommends.",
+      "gate": "results:views and installs on his clients' content, stated in the linked X article (dansugc.com/case-studies figures); post claims 0 to 50k MRR in 6 months",
+      "noteIds": ["daniel-hangan-silent-ugc-2026-11-24"]
+    },
+    {
+      "url": "https://x.com/djraz369/status/2125018308579836111",
+      "author": "@djraz369",
+      "verdict": "filed",
+      "reason": "Concrete ASO case with own numbers: 200-300 to 2,700 monthly users in ~8 weeks, $0 ads, via 30-language listing localization (Germany/Italy/India each ~0 to 200-400 users), screenshot A/B tests (green background biggest win) and keyword research. Analytics screenshot saved. Account later terminated by Apple (he says unrelated); noted as platform risk next to the Burak termination note.",
+      "gate": "results:200-300 to 2,700 monthly users, stated in this post with analytics screenshot",
+      "noteIds": ["david-razmadze-aso-localization-2026-11-24"]
+    },
+    {
+      "url": "https://x.com/JosephAbehsera/status/2125355299171078359",
+      "author": "@JosephAbehsera",
+      "verdict": "filed",
+      "reason": "Clear, reusable UGC program structure (two camps: ad creators paid % of Meta spend, organic creators for familiarity) backed by his own client result, $30k to $200k a month by month two. Complements Nick Lawton's creator-pay benchmarks.",
+      "gate": "revenue:$30k to $200k a month by month two, stated in this post",
+      "noteIds": ["joseph-abehsera-two-ugc-camps-2026-11-24"]
+    },
+    {
+      "url": "https://x.com/Lindseybuilds/status/2125304343687840207",
+      "author": "@Lindseybuilds",
+      "verdict": "lead",
+      "reason": "Detailed volume-UGC economics (top 1% of posts drive ~88% of views, $50k/month budget split, $30 base + $2 CPM payout ladder, warm-up protocol) from 4B+ November views on Launchpoint. Evidence tier is views only, and she runs the Launchpoint platform the playbook feeds (conflict of interest). Worth filing if a revenue- or install-level case appears; the carousel was not transcribed this run.",
+      "gate": "results:4B+ views in November on Launchpoint clients' content, stated in this post",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/zackpaid/status/2125145941837533606",
+      "author": "@zackpaid",
+      "verdict": "lead",
+      "reason": "Meta funnel rebuild with client revenue numbers (CPL $18 to $89, revenue per $1k spend $1,144 to $3,456, 3.4x cash ROAS) but for a service business's lead-gen funnel, not apps or SaaS; transfer untested, same reservation as his 2026-11-17 lead (docs/grok-marketing-leads/2026-11-17.json).",
+      "gate": "results:client funnel figures stated in the linked X article",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/NikolicMarko/status/2125109839672308071",
+      "author": "@NikolicMarko",
+      "verdict": "rejected",
+      "reason": "no own results: channel-ranking opinions (Apple Search Ads best ROI, UGC painful, AI video quality bottleneck) with no figure or case of his own stated in the post.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/qyphor/status/2125331940031037626",
+      "author": "@qyphor",
+      "verdict": "rejected",
+      "reason": "no own results: curated directory of 31 accounts, summarizing other people's results rather than a tactic or result of the author's own. Also lists @jakecastilloooo, excluded by standing request.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}

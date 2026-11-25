@@ -284,6 +284,7 @@ export const chapters: Chapter[] = [
         p: [
           'In 13 of his 20 roasts David asks you to localize the screenshots, the title, the price and the preview video for the markets you sell in, and to make the app available there [house-localize].',
           'The order matters more than translating everything at once. A 2026 synthesis of Thomas Petit’s Apple Ads work adds long-tail and second-language keywords before new countries, then adds countries where organic users already pay [petit-scaling]. Vitaly of Adapty cites an app that localized for Brazilian Portuguese and found Brazil its top LTV country, with ASO its top channel [gg-intl]. Start where people already pay you, then test one less crowded language market.',
+          'AI translation makes the opposite entry point cheap enough to try: localize broadly, then read where it lands. David Razmadze localized his paper-trading app’s listing and screenshots into 30 languages with AI and reports going from 200-300 to 2,700 monthly users in about 8 weeks with $0 on ads, Germany, Italy and India each rising from about zero to 200-400 users; screenshot A/B tests, where a green background was his biggest conversion win, and keyword research did the rest. One small self-reported case in a searchable niche, so judge it per country on installs before spending there [razmadze].',
         ],
       },
       {
@@ -319,6 +320,7 @@ export const chapters: Chapter[] = [
     sources: {
       'asa-cpp': note('adapty-apple-ads-2026-custom-product-pages'),
       'house-localize': house('localize'),
+      razmadze: note('david-razmadze-aso-localization-2026-11-24'),
       'petit-scaling': doc('thomas-petit', 'thomas-asa-incrementality-scaling'),
       'gg-intl': note('growth-gems-international-pricing-and-localization'),
       'david-offer': doc('david-attias', 'x-archive-1950459346141213061'),

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-25",
+  "label": "shared general knowledge / ASO / listing localization and screenshot testing",
+  "requestedBy": "Daily Grok marketing intake for 2026-11-24 (docs/grok-marketing-daily.md).",
+  "author": {
+    "name": "David Razmadze",
+    "handle": "@djraz369",
+    "profile": "https://x.com/djraz369",
+    "description": "iOS developer; paper-trading app (name not given in the post)."
+  },
+  "coverage": "Text post https://x.com/djraz369/status/2125018308579836111 (Nov 24, 2026) and its single image read via the FxTwitter mirror. Saved: the Google Analytics panel (user activity over time and active users by country). No other media in the post.",
+  "notes": [
+    "david-razmadze-aso-localization-2026-11-24"
+  ],
+  "assets": [
+    {
+      "visualId": "david-razmadze-user-growth-countries",
+      "sourcePost": "https://x.com/djraz369/status/2125018308579836111",
+      "originalFile": "https://pbs.twimg.com/media/HXW_CvJXMAEz2WQ.jpg?name=orig",
+      "originalSha256": "0c1e0ecf7fdfa00526d9f2bb85f2aa4fcf2e978d9086884c3a8ec506ef3eb796",
+      "path": "public/research/david-razmadze-aso-localization/user-growth-and-countries.webp",
+      "width": 1282,
+      "height": 1526,
+      "savedSha256": "01d9af39f866a2a107c7972098f6887897d5514c4b387a9dfa7a9c2529e84199",
+      "decodedPixelsSha256": "6804e6372468221cf7bfd476ff92d3931ab432585116aec8afa43857a7906c8b",
+      "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected after saving: 'User activity over time' chart with 30 DAYS 443 / 7 DAYS 167 / 1 DAY 39 legend, y axis 0-4K, Jan-to-Jan x axis, peak near 2.7K and the terminal drop; 'Active users by Country' world map and table (United States 2.6K, India 412, China 349, Germany 247, United Kingdom 230, Canada 223, Italy 187) with the Google map credit kept. No webcam, no author photo, no logo-only art.",
+      "reviewed": true
+    }
+  ]
+}
