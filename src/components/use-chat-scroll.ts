@@ -97,8 +97,14 @@ export function useChatScroll(messages: readonly unknown[], error: string | null
     // Content growth alone cannot turn auto-follow back on.
     if (downwardIntent.current && el.scrollHeight - el.clientHeight - el.scrollTop <= 2) jumpToLatest();
   };
+  // Pushing further down while already following at the end moves nothing; pausing there
+  // would flash "Jump to latest" on every wheel/touch tick at the bottom of the conversation.
+  const holdsLatest = (down: boolean) => {
+    const el = scrollRef.current;
+    return down && followingRef.current && !!el && el.scrollHeight - el.clientHeight - el.scrollTop <= 2;
+  };
   const onWheel = (event: WheelEvent<HTMLDivElement>) => {
-    if (event.deltaY === 0) return;
+    if (event.deltaY === 0 || holdsLatest(event.deltaY > 0)) return;
     pause();
     downwardIntent.current = event.deltaY > 0;
   };
@@ -106,6 +112,7 @@ export function useChatScroll(messages: readonly unknown[], error: string | null
   const onTouchMove = (event: TouchEvent<HTMLDivElement>) => {
     const y = event.touches[0]?.clientY;
     if (y === undefined || touchY.current === null || y === touchY.current) return;
+    if (holdsLatest(y < touchY.current)) { touchY.current = y; return; }
     pause();
     downwardIntent.current = y < touchY.current;
     touchY.current = y;
@@ -113,8 +120,10 @@ export function useChatScroll(messages: readonly unknown[], error: string | null
   const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
     if ((event.target as HTMLElement).closest('input, textarea, select, button, [contenteditable="true"]')) return;
     if (['ArrowUp', 'PageUp', 'Home', 'ArrowDown', 'PageDown', 'End', ' '].includes(event.key)) {
+      const down = ['ArrowDown', 'PageDown', 'End'].includes(event.key) || event.key === ' ' && !event.shiftKey;
+      if (holdsLatest(down)) return;
       pause();
-      downwardIntent.current = ['ArrowDown', 'PageDown', 'End'].includes(event.key) || event.key === ' ' && !event.shiftKey;
+      downwardIntent.current = down;
     }
   };
 

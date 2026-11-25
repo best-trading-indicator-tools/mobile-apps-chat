@@ -726,7 +726,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
 
         {/* Composer */}
         <div className="relative z-10 border-t border-line bg-bg">
-          {!following && messages.length > 0 && <button type="button" onClick={jumpToLatest} className="mx-auto my-1 block whitespace-nowrap rounded-full border border-[#45454d] bg-[#25252c] px-4 py-2 text-xs font-medium text-text shadow-lg hover:bg-[#33333c]">↓ Jump to latest</button>}
+          {/* Overlay, not in flow: showing it must not resize the message list, or it shakes at the bottom. */}
+          {!following && messages.length > 0 && <button type="button" onClick={jumpToLatest} className="absolute bottom-full left-1/2 mb-2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#45454d] bg-[#25252c] px-4 py-2 text-xs font-medium text-text shadow-lg hover:bg-[#33333c]">↓ Jump to latest</button>}
           <div className="chat-composer-tools relative mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
             <div className="chat-controls" role="group" aria-label="Chat options">
               <button ref={productTrigger} type="button" aria-expanded={optionsPanel === 'product'} aria-controls="chat-product-options" onClick={() => toggleOptions('product')}>
