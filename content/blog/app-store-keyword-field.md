@@ -49,7 +49,7 @@ That’s exactly 100 characters and 12 new terms instead of 3. Each one should m
 
 ## Choose terms you can rank for, then measure
 
-Apple notes the trade-off: popular terms like “jobs” or “social” bring traffic but are hard for a new or small app; less common terms bring less traffic and less competition. Start with specific words where your app is a clear answer.
+Apple notes the trade-off: popular terms like “jobs” or “social” bring traffic but are hard for a new or small app; less common terms bring less traffic and less competition. Start with specific words where your app is a clear answer. If you’re still choosing the app, [check who already ranks for the main term and what their users complain about](/blog/app-idea-competitors-making-money).
 
 Change keywords with an update and compare App Store search for two or three weeks before and after, with no other big change to the page. Look at impressions and downloads from search, not total downloads: [separate impressions from product page views](/blog/app-store-impressions-vs-product-page-views) so you know whether the new terms brought people to your listing. If a search term needs its own pitch, [a custom product page can be assigned keywords](/blog/app-store-custom-product-page-creator-link) and shown in search instead of your default page.
 
