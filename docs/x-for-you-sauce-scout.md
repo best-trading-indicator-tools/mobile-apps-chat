@@ -123,6 +123,8 @@ Also update `output/x-for-you-scout/seen.json` (`{"<status id>": "YYYY-MM-DD"}`)
 
 Delivery: send the report file with `SendUserFile` (`status: "proactive"`, `display: "render"`) with a one-line caption such as "Scout X : 3 posts à valider". That reaches David in the Claude app and on his phone. The file stays in `output/x-for-you-scout/` as the archive.
 
+**Links in chat, every run (David, 26 November 2026):** the closing chat message must also list every proposal and every piste, numbered, each with a short label and its full `https://x.com/<handle>/status/<id>` link (the original post first when a quote points to it). The MD file never replaces the links in the chat: David opens the posts straight from the message.
+
 ## 6. When David approves
 
 In the session where he answers (or a new one), ingest each approved post with `docs/sauce-knowledge-master-prompt.txt` and AGENTS.md: read the full original, transcribe videos, compare with the library, decide the course chapter, run the checks and the DeepSeek answer check, commit and push to `main`. Rejected posts stay in `seen.json` and are not proposed again.
