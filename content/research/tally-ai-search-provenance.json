@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-26",
+ "label": "shared general knowledge / SaaS acquisition / AI search (AEO) attribution and prompt tracking",
+ "requestedBy": "David approved it on 2026-11-26 from the daily X For You scout (docs/x-for-you-sauce-scout.md).",
+ "author": {
+  "name": "Marie Martens",
+  "handle": "@MarieMartens",
+  "profile": "https://x.com/MarieMartens",
+  "description": "Co-founder of Tally (form builder SaaS). Summary by Jake Ward (@jakezward), https://x.com/jakezward/status/2125570770621407480."
+ },
+ "coverage": "Post https://x.com/MarieMartens/status/2125530130126680303 (Nov 25, 2026) with its single image and her thread replies, plus Jake Ward's summary post, read via the FxTwitter mirror on 2026-11-26. Jake Ward's own image (an AI visibility ranking from an unnamed tool) was not saved: tool unattributed.",
+ "comparison": "Nothing on AEO prompt tracking in the library before. Context-dependent with philip-pages-redux-b2b-saas-channels-1m-arr-2026-11-20 (SEO/AEO low-volume for a young B2B SaaS). No conflict found.",
+ "notes": [
+  "tally-ai-search-discovery-playbook-2026-11-25"
+ ],
+ "assets": [
+  {
+   "visualId": "tally-discovery-survey-october-2026",
+   "sourcePost": "https://x.com/MarieMartens/status/2125530130126680303",
+   "originalFile": "https://pbs.twimg.com/media/HX9mIkVXYAABwd5.jpg?name=orig",
+   "originalSha256": "13794f238167051e72493b311e92afd438105bb722aaa9e23fde2f7d78325f7f",
+   "path": "public/research/tally-ai-search/discovery-survey.webp",
+   "width": 2160,
+   "height": 2700,
+   "savedSha256": "b26b2f0a0e7b337abd2c01da05ff4f7b54da58af81350c0dcff6cc076cdabc3e",
+   "decodedPixelsSha256": "0490cf46ef13716ceb6f203f77a49727d03639588b37c47e2db0e28d7ba77104",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+   "visualReview": "Inspected: 'Discovery survey' dashboard with four stat cards (182,806 new signups, 26,612 AI prompts, 503 creator mentions, 4 new creators), channel share bars (AI assistant 43.1%, word of mouth 10.7%, search engine 9.2%, Instagram 7.2%, other 6.2%) vs the month before, AI tools named (ChatGPT 2,022, Claude 1,892, Gemini 451, Grok 43, DeepSeek 31), and collapsed sections for prompt themes and creators. No faces or personal data.",
+   "reviewed": true
+  }
+ ]
+}

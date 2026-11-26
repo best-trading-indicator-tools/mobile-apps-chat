@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-26",
-  "count": 327,
+  "count": 330,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -15403,6 +15403,262 @@
             "$3,000 revenue",
             "71 downloads on 590,797 views"
           ]
+        }
+      ]
+    },
+    {
+      "id": "tally-ai-search-discovery-playbook-2026-11-25",
+      "title": "Tally (Marie Martens): 43% of new users found Tally through an AI assistant; ask new users for the exact prompt and engineer around it (comparison pages, AI info page, llms.txt, MCP)",
+      "author": "Marie Martens (@MarieMartens), co-founder of Tally (form builder SaaS); playbook summary by Jake Ward (@jakezward)",
+      "url": "https://x.com/MarieMartens/status/2125530130126680303",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-26",
+      "topics": [
+        "ai search",
+        "aeo",
+        "answer engine optimization",
+        "chatgpt recommendations",
+        "llm visibility",
+        "attribution survey",
+        "how did you hear about us",
+        "comparison pages",
+        "alternative pages",
+        "llms.txt",
+        "saas acquisition",
+        "reviews",
+        "reddit mentions",
+        "mcp",
+        "tally"
+      ],
+      "activationTopics": [
+        "tally",
+        "aeo",
+        "llms",
+        "chatgpt",
+        "perplexity",
+        "geo"
+      ],
+      "activationPhrases": [
+        "recommended by chatgpt",
+        "recommend my app",
+        "recommend my saas",
+        "ai search",
+        "show up in chatgpt",
+        "get mentioned by chatgpt",
+        "appear in ai answers",
+        "llm visibility",
+        "answer engine",
+        "how did you hear about us",
+        "attribution survey",
+        "track ai prompts",
+        "comparison pages",
+        "alternative pages",
+        "llms.txt",
+        "ai assistant traffic",
+        "users from chatgpt"
+      ],
+      "coverage": "Marie Martens' post and its 2160 x 2700 dashboard image (Tally's discovery survey) read via FxTwitter on 2026-11-26, with her replies in the thread; Jake Ward's summary post (https://x.com/jakezward/status/2125570770621407480, Nov 25, 2026) read in full. Tally's own comparison pages, AI info page and llms.txt were not opened; those items are reported by Jake Ward.",
+      "summary": "Marie Martens (Tally) reports that 43.1% of new users who answered Tally's signup survey from October 1-28, 2026 said they found Tally through an AI assistant (182,806 signups, 127,970 answers), ahead of word of mouth (10.7%) and search engines (9.2%). Every new user is asked how they found Tally; those who pick AI are asked for the prompt they used (26,612 free-text answers). The answers go into a shared Claude artifact: the prompts become the prompts Tally tracks in AI search, the use cases shape new content, the assistant named shows where to focus (ChatGPT 2,022 and Claude 1,892 mentions), and creators people name join an outreach list. In replies she adds that conversion from AI-referred users \"tends to be a bit higher\", that about 25% of new users discover Tally and build forms without leaving their AI chat, and that the prompt question is optional with no incentive. Jake Ward's summary adds, as reported: MRR from $258K to $422K in 10 months with 11 people; comparison and \"best/alternative\" pages written like AI answers (best-for labels, pricing, feature tables, pros/cons) and refreshed often; a list of articles that cite competitors but not Tally; daily triage of Reddit and community mentions; review requests in the newsletter and after support (G2 4.8, Product Hunt 4.9); an \"AI info\" page with guidance for assistants, an llms.txt, an MCP server, a ChatGPT app and a Claude connector. His caveat: assistants recommend Tally because people already did, across Reddit, reviews and communities.",
+      "application": "Sauce synthesis for SaaS and web-first apps: add \"How did you find us?\" with an \"AI assistant\" option to signup, and ask those users for the exact prompt. Track those real prompts in AI answers, write comparison and alternative pages that answer them plainly (who it's for, price, trade-offs), and ask happy users for reviews where assistants read. For an App Store app the same survey works in onboarding; the pages live on your website.",
+      "limits": "Self-reported survey shares among people who answered (about 70% of signups), not measured attribution; prompts are only from users who chose to type them. Tally is a mature SaaS with years of word of mouth, so the share will be far lower for a new product. Jake Ward's MRR figures and tactic list were not checked against Tally's pages here. Complementary to Philip Pages (Redux), who found SEO/AEO low-volume and supplementary for his B2B SaaS (philip-pages-redux-b2b-saas-channels-1m-arr-2026-11-20): context-dependent (category demand and brand age), no direct conflict. Proposed test: add the AI-assistant answer and prompt question to signup for 30 days, then publish pages for the top 5 prompts; metric share of signups citing AI and their trial-to-paid rate vs search, guardrail signup completion.",
+      "visuals": [
+        {
+          "id": "tally-discovery-survey-october-2026",
+          "title": "Tally's discovery survey, October 1-28, 2026: 43.1% of answering new users found Tally through an AI assistant",
+          "url": "https://gimmethesauce.com/research/tally-ai-search/discovery-survey.webp",
+          "basis": "self-reported",
+          "topics": [
+            "ai search",
+            "attribution survey",
+            "channel share",
+            "chatgpt",
+            "claude",
+            "signup survey"
+          ],
+          "caption": "Tally's internal dashboard as posted by Marie Martens: 182,806 new signups, 127,970 survey answers, 26,612 typed AI prompts; channel share AI assistant 43.1%, word of mouth 10.7%, search engine 9.2%, Instagram 7.2%; ChatGPT 2,022 and Claude 1,892 mentions.",
+          "publisher": "Tally",
+          "speaker": "Marie Martens",
+          "stage": "acquisition",
+          "kind": "dashboard",
+          "metrics": [
+            "43.1% AI assistant",
+            "182,806 signups",
+            "127,970 answers",
+            "26,612 prompts"
+          ],
+          "decision": "How do I find out whether AI assistants send me users, and which prompts?"
+        }
+      ]
+    },
+    {
+      "id": "tapcook-vs-neateat-same-day-launch-onboarding-paywall-2026-11-25",
+      "title": "TapCook vs NeatEat: two budget meal-planning apps launched July 17, 2026 with the same estimated installs; estimated October revenue $97K vs $21K (16 vs 22 onboarding steps, 2 vs 3 plans, a paywall that explains the trial vs one that sells benefits)",
+      "author": "Siro (@Siron93), ScreensDesign; revenue figures are ScreensDesign estimates",
+      "url": "https://x.com/Siron93/status/2125604410461978656",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-26",
+      "topics": [
+        "paywall design",
+        "trial timeline",
+        "free trial",
+        "plan count",
+        "onboarding length",
+        "onboarding steps",
+        "pricing",
+        "annual price",
+        "meal planning app",
+        "competitor teardown",
+        "same niche comparison",
+        "revenue per install",
+        "trial paywall",
+        "explain the free trial",
+        "benefits list",
+        "paywall benefits",
+        "subscription plans",
+        "number of plans",
+        "plans on paywall",
+        "two plans vs three"
+      ],
+      "activationTopics": [
+        "tapcook",
+        "neateat",
+        "screensdesign",
+        "meal"
+      ],
+      "activationPhrases": [
+        "explain the trial on the paywall",
+        "trial timeline",
+        "paywall explains the trial",
+        "benefits or trial",
+        "two plans or three",
+        "how many plans",
+        "how many onboarding steps",
+        "onboarding too long",
+        "same niche different revenue",
+        "meal planning app paywall",
+        "compare two paywalls",
+        "how the free trial works",
+        "explain how the free trial",
+        "trial paywall",
+        "subscription plans should my paywall",
+        "how many subscription plans",
+        "plans should my paywall show",
+        "list the app's benefits",
+        "list benefits on my paywall"
+      ],
+      "coverage": "Post and its 65-second silent screen recording (2160 x 2160) read on 2026-11-26; frames inspected every 4 seconds and the header, stats row and both paywalls read at full resolution. The video has no audio track.",
+      "summary": "Siro (ScreensDesign) compares two apps with the same job, planning meals around a grocery budget, both launched July 17, 2026. ScreensDesign estimates October revenue at $97K for TapCook (TestMaxx) and $21K for NeatEat (Streamline Merch LLC), with about 160K estimated monthly installs each. TapCook: 16 onboarding steps, a yearly plan at $29.99 ($2.50/month) preselected with a 7-day free trial and a monthly plan at $9.99; its paywall headline \"Start your 7-day FREE trial to continue\" sits above a timeline (Today: unlock the week you just built, every dinner and the grocery list priced at your store; in 6 days a reminder; in 7 days billing starts), then \"No Payment Due Now\". NeatEat: 22 onboarding steps, three plans (yearly $39.99 with a \"70% OFF\" badge and 1 week free, monthly $12.99, weekly $7.99), and a paywall listing benefits (meals planned your way, built to your budget, shop once, waste less). Onboarding screens show both asking about budget and preferences; TapCook ends on a priced grocery list from the user's store.",
+      "application": "Sauce synthesis: on a trial paywall, show what the user unlocks today (the plan they just built) and a dated reminder-and-billing timeline; offer two plans with the yearly preselected; cut onboarding steps that don't build the result shown on the paywall. Test these one at a time; this pair alone doesn't prove which change mattered.",
+      "limits": "Revenue and installs are ScreensDesign estimates, not company data, and ScreensDesign sells these flow teardowns. Same installs but 4.6x revenue suggests monetization, yet price, plan count, onboarding, trial copy and audience all differ at once, so no single cause can be isolated. NeatEat's \"70% OFF\" compares the yearly price with the weekly price, the kind of discount framing Burak lists as an App Store risk (burak-apple-developer-account-termination-risks-2026-11-23). Complementary to Max Hirsch's playbook (max-hirsch-paywall-playbook-2026-11-24) on two plans and a trust line; context-dependent with his no-trial stance, since both apps here use trials. Proposed test: trial-timeline paywall vs benefits-list paywall at the same price and plans; metric trial starts per install and day-35 paid conversion, guardrail refunds.",
+      "visuals": [
+        {
+          "id": "tapcook-neateat-onboarding-paywall-comparison",
+          "title": "TapCook vs NeatEat: same niche, same launch day, estimated $97K vs $21K October revenue, with each app's first onboarding screen and paywall",
+          "url": "https://gimmethesauce.com/research/tapcook-vs-neateat/onboarding-paywall-comparison.webp",
+          "basis": "product-example",
+          "topics": [
+            "paywall design",
+            "trial timeline",
+            "plan count",
+            "onboarding",
+            "meal planning app"
+          ],
+          "caption": "ScreensDesign comparison frame: TapCook (16 steps, $29.99/yr after a week free, two plans, trial timeline paywall) vs NeatEat (22 steps, $39.99/yr after a week free, three plans, benefits paywall). Revenue and installs are ScreensDesign estimates.",
+          "publisher": "ScreensDesign",
+          "speaker": "Siro",
+          "stage": "monetization",
+          "kind": "comparison",
+          "metrics": [
+            "$97K vs $21K est. October revenue",
+            "160K est. installs/mo each",
+            "16 vs 22 onboarding steps"
+          ],
+          "decision": "Should my trial paywall explain the trial or sell the benefits, and how many plans should it show?"
+        }
+      ]
+    },
+    {
+      "id": "an-nayal-sweatmates-comment-seeding-2026-11-19",
+      "title": "An Nayal: Sweatmates (couples fitness app) never names itself in its UGC; anonymous \"lose 20 lbs, give me your most insane ways\" videos get millions of views and the app appears only in comments",
+      "author": "An Nayal (@consumerxai), Agniverse Media (runs this tactic for apps)",
+      "url": "https://x.com/consumerxai/status/2123477161663508672",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-19",
+      "checkedAt": "2026-11-26",
+      "topics": [
+        "comment seeding",
+        "ugc",
+        "no cta",
+        "faceless accounts",
+        "problem-first hook",
+        "ask the audience hook",
+        "tiktok comments",
+        "fitness app",
+        "couples app",
+        "sweatmates",
+        "organic short-form",
+        "disclosure",
+        "ugc without the app",
+        "app not shown",
+        "without naming the app",
+        "sell without showing the app",
+        "hidden app ugc"
+      ],
+      "activationTopics": [
+        "sweatmates",
+        "seeding",
+        "comments",
+        "consumerxai",
+        "ugc",
+        "naming",
+        "showing"
+      ],
+      "activationPhrases": [
+        "comment seeding",
+        "seed comments",
+        "seeded comments",
+        "app in the comments",
+        "never mention the app",
+        "without mentioning the app",
+        "no app in the video",
+        "comment section does the sales",
+        "give me your most insane ways",
+        "ugc without showing the app",
+        "weight loss ugc"
+      ],
+      "coverage": "Original post (Nov 19, 2026) with its image and the author's follow-up reply (Sensor Tower estimate, agency link) read via FxTwitter on 2026-11-26; reposted with comment on Nov 26 (https://x.com/consumerxai/status/2125850971624600016). Videos themselves not watched.",
+      "summary": "An Nayal describes Sweatmates, a couples fitness app launched December 2025 that Sensor Tower puts at $50K-$100K a month: three accounts opened about 80 days earlier, 1,290 followers between them and 11.5M views, post the same script, \"need to lose 20 lbs, give me your most insane ways\", with no app in the video, caption or bio. When a video takes off, a comment like \"my friend started using sweatmates and lost SO much weight\" appears; in the screenshot one such comment has 9,380 likes on a video with 169.1K likes, and the account (Melanie1.Sweats, 342 followers, 201.5K likes, top video 2.3M views) replies that another friend uses Sweatmates too. He says the comments convert very well, without figures.",
+      "application": "Sauce synthesis: the transferable part is the hook format, a first-person goal plus a request for the audience's best tips, which invites comments, and letting curiosity in the comments do the selling. Sauce does not coach planting fake third-party testimonials: answer \"what app?\" comments openly from the brand or creator account, and disclose any paid relationship.",
+      "limits": "Revenue is a Sensor Tower estimate and conversion is unquantified. The seeded comment presents the team's promotion as a friend's experience, which risks undisclosed-endorsement rules (such as the FTC's) and platform policies; Sauce's Carl note already declines to coach fake praise from alt accounts (carl-open-book-tiktok-ads-guide-2026-06-20). The author's agency sells this service: conflict of interest. Complementary to Holly Frick (seed comments at about 50K views and reply on video to the top \"what app\" comment, holly-frick-ugc-campaign-rules-2026-11-19) and to alex-vech's note on Sweatmates' partner-wager mechanic. Proposed test: the same ask-the-audience videos with an open brand reply to curiosity comments vs no reply; metric installs attributed via a code or link per 1,000 views, guardrail account warnings.",
+      "visuals": [
+        {
+          "id": "sweatmates-seeded-comment-example",
+          "title": "Sweatmates: an anonymous weight-loss account's video where the app appears only in a top comment (9,380 likes)",
+          "url": "https://gimmethesauce.com/research/sweatmates-comment-seeding/seeded-comment-example.webp",
+          "basis": "observed",
+          "topics": [
+            "comment seeding",
+            "ugc",
+            "no cta",
+            "tiktok comments",
+            "fitness app"
+          ],
+          "caption": "Screenshot shared by An Nayal: the Melanie1.Sweats TikTok profile (repeated \"need to lose 20 lbs\" hooks) and a comment recommending Sweatmates with 9,380 likes, plus the account's own reply. The commenter's identity is blurred in the original.",
+          "publisher": "An Nayal",
+          "speaker": "An Nayal",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": [
+            "9,380 comment likes",
+            "169.1K video likes",
+            "11.5M views across 3 accounts"
+          ],
+          "decision": "Can UGC sell my app without ever showing or naming it?"
         }
       ]
     },

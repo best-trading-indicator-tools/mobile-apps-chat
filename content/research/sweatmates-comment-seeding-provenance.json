@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-26",
+ "label": "shared general knowledge / organic short-form / comment seeding; product case Sweatmates",
+ "requestedBy": "David approved it on 2026-11-26 from the daily X For You scout (docs/x-for-you-sauce-scout.md).",
+ "author": {
+  "name": "An Nayal",
+  "handle": "@consumerxai",
+  "profile": "https://x.com/consumerxai",
+  "description": "Agniverse Media, which sells this tactic to apps (conflict of interest)."
+ },
+ "coverage": "Original post https://x.com/consumerxai/status/2123477161663508672 (Nov 19, 2026), its image and his follow-up reply https://x.com/consumerxai/status/2123477173860520114, read via FxTwitter on 2026-11-26. Reposted Nov 26: https://x.com/consumerxai/status/2125850971624600016.",
+ "comparison": "Complementary to holly-frick-ugc-campaign-rules-2026-11-19 (seed comments at about 50K views). Sauce policy conflict with the fake-testimonial element, as in carl-open-book-tiktok-ads-guide-2026-06-20: kept with a disclosure caveat.",
+ "notes": [
+  "an-nayal-sweatmates-comment-seeding-2026-11-19"
+ ],
+ "assets": [
+  {
+   "visualId": "sweatmates-seeded-comment-example",
+   "sourcePost": "https://x.com/consumerxai/status/2123477161663508672",
+   "originalFile": "https://pbs.twimg.com/media/HXgbOZ0aQAA5lsQ.jpg?name=orig",
+   "originalSha256": "929cb77a37cb15fe74fd214a71114e7c95a61b6a8f51e91abc4ec7ba31ba9cc0",
+   "path": "public/research/sweatmates-comment-seeding/seeded-comment-example.webp",
+   "width": 1200,
+   "height": 1220,
+   "savedSha256": "fa832aa0347e408b910b2dc87669bafa6495f1073c610b91243ff33bfa0562f5",
+   "decodedPixelsSha256": "86101eae786450f062e8486d050244458cf51ab0da0b839c2c40d667da359e6c",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded JPEG. No AI cleanup; the commenter's avatar and name were already blurred by the author.",
+   "visualReview": "Inspected: TikTok profile Melanie1.Sweats (36 following, 342 followers, 201.5K likes) with six video thumbnails (\"need to lose 20 lbs\" hooks, 2.3M to 99.2K views), a video's counts (169.1K likes, 2,391 comments, 19.5K saves) and a comment recommending Sweatmates (9,380 likes) with the creator's reply (2,050 likes). Small creator video thumbnails show faces as part of the observed example; no presenter webcam.",
+   "reviewed": true
+  }
+ ]
+}

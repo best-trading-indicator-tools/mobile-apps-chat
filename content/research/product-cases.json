@@ -620,5 +620,108 @@
         "proposedTest": "Before copying it for an app, run talking-head and text-on-screen versions of the same message on matched creator accounts and compare tracked installs or trials per 1,000 views, with cost per payer as the guardrail."
       }
     ]
+  },
+  {
+    "name": "TapCook",
+    "niche": "Budget meal planning: a week of dinners and a grocery list priced at the user's store",
+    "audience": "US households planning meals around a grocery budget",
+    "platform": "iOS app",
+    "businessModel": "Subscription with 7-day free trial ($29.99/yr or $9.99/mo)",
+    "stage": "Launched July 17, 2026; about four months old at the check",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2026-10-31",
+      "signal": "ScreensDesign estimates October 2026 revenue at $97K and about 160K monthly installs. An estimate, not company data.",
+      "source": "https://x.com/Siron93/status/2125604410461978656"
+    },
+    "cases": [
+      {
+        "id": "tapcook-trial-timeline-paywall-two-plans",
+        "funnel": "Monetization",
+        "topics": [
+          "paywall design",
+          "trial timeline",
+          "free trial",
+          "two plans",
+          "onboarding length",
+          "meal planning app"
+        ],
+        "date": "2026-11-25",
+        "source": "https://x.com/Siron93/status/2125604410461978656",
+        "attribution": "Siro (ScreensDesign), comparing TapCook with NeatEat in a November 25, 2026 X post",
+        "action": "Uses a 16-step onboarding that ends on the user's priced grocery list, then a paywall headed \"Start your 7-day FREE trial to continue\" with a Today / day-6 reminder / day-7 billing timeline, two plans (yearly $29.99 preselected, monthly $9.99) and \"No Payment Due Now\".",
+        "outcome": "Estimated $97K October revenue vs $21K for NeatEat, launched the same day with similar estimated installs (ScreensDesign estimates). Several variables differ, so the cause is not isolated.",
+        "proposedTest": "Trial-timeline paywall vs benefits-list paywall at the same price and plans; metric trial starts per install and day-35 paid conversion, guardrail refunds."
+      }
+    ]
+  },
+  {
+    "name": "NeatEat",
+    "niche": "Budget meal planning: meals planned to a budget with one grocery list",
+    "audience": "US households planning meals around a grocery budget",
+    "platform": "iOS app",
+    "businessModel": "Subscription with one-week free trial on yearly ($39.99/yr, $12.99/mo, $7.99/wk)",
+    "stage": "Launched July 17, 2026; about four months old at the check",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2026-10-31",
+      "signal": "ScreensDesign estimates October 2026 revenue at $21K and about 160K monthly installs. An estimate, not company data.",
+      "source": "https://x.com/Siron93/status/2125604410461978656"
+    },
+    "cases": [
+      {
+        "id": "neateat-benefits-paywall-three-plans",
+        "funnel": "Monetization",
+        "topics": [
+          "paywall design",
+          "benefits paywall",
+          "three plans",
+          "weekly plan",
+          "discount badge",
+          "onboarding length",
+          "meal planning app"
+        ],
+        "date": "2026-11-25",
+        "source": "https://x.com/Siron93/status/2125604410461978656",
+        "attribution": "Siro (ScreensDesign), comparing NeatEat with TapCook in a November 25, 2026 X post",
+        "action": "Uses a 22-step onboarding, then a paywall listing three benefits (meals planned your way, built to your budget, shop once, waste less) with three plans: yearly $39.99 with a \"70% OFF\" badge and one week free, monthly $12.99, weekly $7.99.",
+        "outcome": "Estimated $21K October revenue vs $97K for TapCook with similar estimated installs (ScreensDesign estimates). The \"70% OFF\" compares yearly with weekly pricing, a framing Apple can treat as misleading.",
+        "proposedTest": "Drop to two plans with the yearly preselected and a trial timeline, keeping price; metric revenue per install at day 35, guardrail refunds."
+      }
+    ]
+  },
+  {
+    "name": "Sweatmates",
+    "niche": "Couples fitness: partners set workout goals and a wager",
+    "audience": "Couples who want to lose weight or work out together",
+    "platform": "iOS app",
+    "businessModel": "Subscription",
+    "stage": "Launched December 2025",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2026-11-19",
+      "signal": "Sensor Tower estimate of $50K-$100K a month, as quoted by An Nayal. Not company data.",
+      "source": "https://x.com/consumerxai/status/2123477161663508672"
+    },
+    "cases": [
+      {
+        "id": "sweatmates-anonymous-ugc-comment-seeding",
+        "funnel": "Acquisition",
+        "topics": [
+          "comment seeding",
+          "ugc",
+          "no cta",
+          "ask the audience hook",
+          "tiktok",
+          "fitness app"
+        ],
+        "date": "2026-11-19",
+        "source": "https://x.com/consumerxai/status/2123477161663508672",
+        "attribution": "An Nayal (Agniverse Media, which sells this service), November 19, 2026 X post",
+        "action": "Three accounts about 80 days old post the same \"need to lose 20 lbs, give me your most insane ways\" script with no app in the video, caption or bio; when a video takes off, a comment recommending Sweatmates as a friend's experience appears.",
+        "outcome": "Reported 11.5M views across the three accounts (1,290 followers combined); one comment reached 9,380 likes. Conversion is described as strong but not quantified. The comments present promotion as a friend's experience, which risks undisclosed-endorsement rules.",
+        "proposedTest": "Same ask-the-audience videos with an open brand reply to curiosity comments vs no reply; metric tracked installs per 1,000 views, guardrail account warnings."
+      }
+    ]
   }
 ]

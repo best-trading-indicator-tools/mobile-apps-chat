@@ -160,6 +160,7 @@ export const chapters: Chapter[] = [
           'Many apps fail this test. 52% of top apps personalize their onboarding, from 88% in Health & Fitness to 10% in Utilities, yet 33% of top apps with a quiz show no plan screen and no playback: users answer, then see nothing change [personal].',
           'Jesse Venticinque applies the same rule to a workout app: ask only what supports the next useful workout, then reduce what the user has to do in a distracting gym [jesse]. Gabriel A. kept his longer onboarding after a test, but planned to explain the purpose of each question and remove the ones that do not change the experience [gabriel].',
           'A question people cannot answer is worse than no question. At Flo, a perimenopause step lost about 10% of conversion twice while the team blamed the design, until audience analysis showed that about 75% of users could not answer it and hit a dead end. Rewritten with the medical team and given skip logic, it won 23% [flo].',
+          'One question can carry a whole path. Bitly asks at signup what the user is here to solve, and the answer routes them to a job: connectors want to create and share a link, trackers want to measure outcomes, and each path gets its own aha moments, emails and nudges. Its chief commercial officer describes it as practice, without a test result [bitly].',
         ],
       },
       {
@@ -179,7 +180,7 @@ export const chapters: Chapter[] = [
       length: note('adapty-onboarding-2026-length-revenue'), quality: ob('trial-quality-length'), categories: ob('screens-by-category'),
       complex: note('growth-gems-longer-onboarding-for-complex-apps'), tolan: note('subscription-playbook-conference-tolan-onboarding-2026'),
       'tim-q': d('tim-gabe', 'Should I cut the onboarding questionnaire'), personal: ob('personalization-top-apps'),
-      jesse: d('jesse-venticinque', 'How much information'), gabriel: note('gabriel-app-onboarding-length'), flo: note('subscription-playbook-flo-monetization-experiments'),
+      jesse: d('jesse-venticinque', 'How much information'), bitly: note('bitly-tara-robertson-signup-question-triggered-lifecycle-2026-11-25'), gabriel: note('gabriel-app-onboarding-length'), flo: note('subscription-playbook-flo-monetization-experiments'),
       olha: note('subscription-playbook-onboarding-heart-aha'), placement: note('subscription-playbook-paywall-placement-value'), wyatt: note('wyatt-feaster-progress-and-choice'),
     },
     quiz: [

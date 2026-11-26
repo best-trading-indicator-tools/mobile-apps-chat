@@ -39,7 +39,7 @@ export const chapters: Chapter[] = [
           'Ad platforms learn from conversions, and that learning costs money. On November 14, 2026 Thomas Petit put it plainly: if you cannot commit to 100+ conversions at a high CAC just for the machine to learn, and judge the result over the following weeks, better not even start [budget].',
           'The post he endorsed, by Matt Swulinski, expects a first paid CAC of $500 to $1K and about two months to go from really bad to worth scaling, so the whole test budget is walled off first. Those budgets describe a funded consumer brand, not an indie app, and Thomas endorses the logic rather than every figure [budget].',
           'Thomas’s older view, from 2023, set the bar by spend: below roughly $10-20K a month, algorithm-driven platforms such as Meta, Google and TikTok were in his words doomed to fail, and smaller players should use channels they can run at close scale, such as influencers [petit-2023]. His 2026 post moves the test from a monthly amount to conversion volume, so read the older figure as history [budget].',
-          'George Lampropoulos sets a lower entry point from his own apps: a $3K-$5K starting budget and a 10%-15% install-to-paid target, after Meta ads grew two of his apps from about $25K to over $90K in monthly revenue, a self-reported result. He calls these thresholds his experience, not universal rules, so weigh them against the conversion-volume test above [george].',
+          'George Lampropoulos sets a lower entry point from his own apps: a $3K-$5K starting budget and a 10%-15% install-to-paid target, after Meta ads grew two of his apps from about $25K to over $90K in monthly revenue, a self-reported result. He calls these thresholds his experience, not universal rules, so weigh them against the conversion-volume test above [george]. In his November 2026 Starter Story interview he adds: optimize for purchase events, not installs or awareness, and test with at least $100 a day [george-ss].',
         ],
       },
       {
@@ -64,7 +64,7 @@ export const chapters: Chapter[] = [
       roas: d('max-crakanthorp', 'What happens to break-even ROAS'),
       ltv: d('adapty-subscriptions', 'Can I compare subscriber LTV'),
       cash: d('adapty-subscriptions', 'Our annual plan collects cash'),
-      budget: note('thomas-petit-x-starting-paid-budget'),
+      budget: note('thomas-petit-x-starting-paid-budget'), 'george-ss': doc('george-lampropoulos', 'george-lampropoulos-starter-story-120k-playbook-2026-11-25'),
       'petit-2023': doc('thomas-petit', 'thomas-sub-club-paid-ua-2023'),
       george: doc('george-lampropoulos', '479f5c8064aeff7b'),
       vargas: note('subscription-playbook-paid-channel-fix-pause-kill'),

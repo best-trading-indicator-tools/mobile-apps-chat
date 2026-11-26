@@ -282,6 +282,7 @@ export const chapters: Chapter[] = [
         p: [
           'Cal AI explains its trial in three steps: what the trial gives, a reminder before it expires, and when billing starts [calai]. A reminder promise must match a notification that actually ships; the App Mafia walkthrough of QUITTR flags exactly that [mafia]. The promise also sells: when the paywall promises an expiry reminder and the app sends it, 4% more viewers start a trial, with no change in trial-to-paid [ml-trials].',
           'Do not hide the trial in a toggle on iOS. Jake Mor reports that free-trial toggles were banned because some apps used them as a dark pattern: switching the trial on silently changed the selected plan from monthly to yearly [toggles]. Adapty’s paywall-compliance skill is less absolute: it calls the toggle a shape Apple has rejected since early 2026 with no guideline change and uneven enforcement, a risk and not a certain rejection [toggle-risk]. Both give the same fix: show the trial and the plan without it as two plans. And never stack a free version with a free trial: in 6 of his 20 roasts David warns that a dismissible paywall plus a trial gives two reasons not to pay [house-notboth].',
+          'Two meal-planning apps launched on July 17, 2026 show the contrast. TapCook’s paywall says what the user unlocks today (the week they just built, priced at their store), then a reminder on day 6 and billing on day 7, with two plans; NeatEat lists benefits over three plans. ScreensDesign estimates their October revenue at $97K and $21K with similar installs. Those are outside estimates and the apps differ in price and onboarding too, so treat it as a test to run, not a proven cause [tapcook].',
           'Expect fast cancellations and design the first day for them. David summarizes a report finding 44% of trials cancelled within 24 hours and 32% within one hour [cancel-fast]. Bon Goo says the two thirds of his trials that do not convert decide in the first 24 hours, so he puts the best experience in that first day [bongoo].',
         ],
         fig: { visual: '/research/app-case-visuals/cal-ai-trial-reminder-sequence.webp' },
@@ -321,7 +322,7 @@ export const chapters: Chapter[] = [
       'house-notboth': house('not-both'),
       'cancel-fast': doc('david-attias', 'x-archive-2112895931062636617'),
       'paid-intro': doc('vahe-baghdasaryan', 'paid-intro-d90'),
-      'ml-trials': note('monetization-ladder-2026-trials-paid-intros'),
+      'ml-trials': note('monetization-ladder-2026-trials-paid-intros'), tapcook: note('tapcook-vs-neateat-same-day-launch-onboarding-paywall-2026-11-25'),
       'gabriel-intro': note('gabriel-app-paid-intro'),
       menufit: visual('/research/growth-gems-talks/superwall-dyt-menufit.webp'),
       plantcare: visual('/research/growth-gems-talks/superwall-dyt-plant-care.webp'),

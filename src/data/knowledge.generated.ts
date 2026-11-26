@@ -11319,6 +11319,29 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "mobile apps",
         "opinion"
       ]
+    },
+    {
+      "id": "george-lampropoulos-starter-story-120k-playbook-2026-11-25",
+      "url": "https://www.starterstory.com/stories/i-built-3-apps-to-100k-month-this-is-my-playbook",
+      "title": "Starter Story: I Built 3 Apps to $100K/month, This is My Playbook (from $17K to about $120K a month in a year)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his second Starter Story interview (published November 25, 2026), George Lampropoulos says his three apps (Wrestle AI, a boxing version of the same concept, and a fitness app built with a partner) went from about $17K a month a year earlier to close to $120K this month; his dashboard shows about 50,000 downloads, about 11,000 paying users and $117K in the last 28 days, with yearly plans front-loaded. Channels: Wrestle AI grew on influencers only, to about $40K in its best months, and he recommends influencers when the budget is small because that is where he got his best returns; with more capital the two newer apps ran paid ads from the start, which he calls the most predictable and easiest channel to scale. The boxing app works with about eight creators but most revenue is paid; the fitness app has one creator with equity who makes ad creatives only, not organic posts. He skipped mass UGC because niche products need real practitioners (a wrestler for wrestling videos), and founder-led content because over about 800 TikToks he passed 100K views only about three times. His steps: first a UI so intuitive that your mom understands what the app does when handed the phone; then collab posts with your first creators so later creators see a legitimate brand and accept your rates; for paid ads, set up tracking, optimize for purchase events rather than installs or awareness, and test with at least $100 a day; then read the data against other apps in the niche. To fix conversion he is more bullish on price testing than onboarding changes, saying elaborate onboardings often add confusion and lower conversion. His lesson: when results don't come, do more volume.\nCoverage: Full transcript on the Starter Story page read on 2026-11-26 (episode chapters 00:00-09:11 plus host reflections); the 104-second clip posted by @starter_story (https://x.com/starter_story/status/2125736558720586075) and George's share (https://x.com/GeorgeLampro20/status/2125786517629255906) also checked. Video not watched; the revenue screenshot was described, not seen. Limits: Self-reported revenue from one founder's dashboard; no breakdown by app, ad spend or margin. The $100/day minimum and the price-over-onboarding view are his opinion, not test results. Recency: extends his December 2025 interview (67b5fc603f38cad9, about $17K a month on influencers only) and his recurring mom test (04b1ea557d36b519). Context-dependent with notes that favor long personalized onboardings (for example max-hirsch-paywall-playbook-2026-11-24, onboarding as the pitch): George says complexity hurts conversion. Proposed test: a price test (two yearly prices) vs an onboarding rework, each against the current funnel; metric revenue per install at day 14, guardrail refunds.",
+      "checkedAt": "2026-11-26",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "Starter Story",
+        "influencer marketing",
+        "paid ads",
+        "purchase optimization",
+        "collab posts",
+        "price testing",
+        "onboarding",
+        "app portfolio",
+        "Wrestle AI",
+        "mom test",
+        "volume"
+      ]
     }
   ],
   "max-hirsch": [
@@ -18866,6 +18889,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "personalized routines",
         "paywall pricing",
         "Google Play listing"
+      ]
+    },
+    {
+      "id": "lino-leighton-1-8m-creator-deal-negotiation-2026-11-25",
+      "url": "https://x.com/LinoLeighton/status/2125635540129304604",
+      "title": "X post: negotiating creator deals is sales; 4 cross-posted videos from a 1.8M-follower creator for $1,500 upfront",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lino Leighton writes that negotiating with influencers is \"just sales\" and says he signed a creator with 1.8M followers for 4 videos, cross-posted on TikTok and Instagram, for $1,500 upfront. His screenshot of the iMessage thread shows the lever: the creator was not getting many TikTok views, so he held to his earlier offer, framed it as a long-term relationship, and agreed to judge the first month on performance before negotiating a bigger deal in month two; the creator accepted those terms. That puts the deal at about $375 a video for two platforms, with any increase tied to results.\nCoverage: Post and one of its two screenshots read via FxTwitter on 2026-11-26; the second image could not be downloaded. Limits: One self-reported deal; the creator, niche and results are not given, and part of the thread is blurred. Complements his micro-creator testing playbook (f96b78ae6d456203). Proposed test: offer large creators a one-month paid trial at a flat rate with a performance-based month-two renewal vs a standard multi-video package; metric cost per tracked install, guardrail creator acceptance rate.",
+      "checkedAt": "2026-11-26",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "influencer marketing",
+        "creator deals",
+        "negotiation",
+        "creator pricing",
+        "cross-posting",
+        "TikTok",
+        "Instagram",
+        "performance-based deals"
       ]
     }
   ],

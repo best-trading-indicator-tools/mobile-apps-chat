@@ -14082,6 +14082,35 @@ export const FOUNDERS: Founder[] = [
           "mobile apps",
           "opinion"
         ]
+      },
+      {
+        "id": "george-lampropoulos-starter-story-120k-playbook-2026-11-25",
+        "title": "Starter Story: I Built 3 Apps to $100K/month, This is My Playbook (from $17K to about $120K a month in a year)",
+        "url": "https://www.starterstory.com/stories/i-built-3-apps-to-100k-month-this-is-my-playbook",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-26",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Starter Story",
+          "influencer marketing",
+          "paid ads",
+          "purchase optimization",
+          "collab posts",
+          "price testing",
+          "onboarding",
+          "app portfolio",
+          "Wrestle AI",
+          "mom test",
+          "volume",
+          "ai",
+          "ads",
+          "revenue",
+          "creator",
+          "ugc",
+          "brand",
+          "paywall"
+        ]
       }
     ]
   },
@@ -23679,6 +23708,26 @@ export const FOUNDERS: Founder[] = [
           "pricing",
           "paywall",
           "revenue"
+        ]
+      },
+      {
+        "id": "lino-leighton-1-8m-creator-deal-negotiation-2026-11-25",
+        "title": "X post: negotiating creator deals is sales; 4 cross-posted videos from a 1.8M-follower creator for $1,500 upfront",
+        "url": "https://x.com/LinoLeighton/status/2125635540129304604",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-26",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "influencer marketing",
+          "creator deals",
+          "negotiation",
+          "creator pricing",
+          "cross-posting",
+          "TikTok",
+          "Instagram",
+          "performance-based deals",
+          "creator"
         ]
       }
     ]

@@ -3722,6 +3722,70 @@
         "question": "How many downloads should I expect from my organic TikTok views, and how do I know which video drove them?",
         "guidance": "Cite Vadim Savin's self-reported totals across 10 apps: 7M social views, 7,000 downloads, $3,000 revenue, roughly 1 download per 1,000 views; he tracks each post against downloads and trials in the hours after it and found two ~500K-view posts where one drove downloads but almost no trials. Say this is same-day correlation, not causal attribution, and that he promotes his own open-source dashboard.",
         "answerBoundary": "Aggregated self-reported totals; correlation only."
+      },
+      {
+        "sourceId": "tally-ai-search-discovery-playbook-2026-11-25",
+        "sourceUrl": "https://x.com/MarieMartens/status/2125530130126680303",
+        "sourceTitle": "Tally (Marie Martens): 43% of new users found Tally through an AI assistant; ask new users for the exact prompt and engineer around it (comparison pages, AI info page, llms.txt, MCP)",
+        "question": "How can I tell if ChatGPT and other AI assistants are sending users to my SaaS, and how do I get recommended more?",
+        "guidance": "Cite Marie Martens (Tally): add an \"AI assistant\" option to a how-did-you-find-us question at signup and ask those users for the exact prompt; track those prompts in AI answers and build comparison and alternative pages that answer them (Tally reports 43.1% of answering new users in October 2026 came via AI assistants).",
+        "answerBoundary": "Self-reported survey share for a mature SaaS with years of word of mouth; the tactic list beyond her post comes from Jake Ward's summary."
+      },
+      {
+        "sourceId": "tally-ai-search-discovery-playbook-2026-11-25",
+        "sourceUrl": "https://x.com/MarieMartens/status/2125530130126680303",
+        "sourceTitle": "Tally (Marie Martens): 43% of new users found Tally through an AI assistant; ask new users for the exact prompt and engineer around it (comparison pages, AI info page, llms.txt, MCP)",
+        "question": "Should I add a how did you hear about us question to my signup, and what should I do with the answers?",
+        "guidance": "Cite Tally (Marie Martens): yes, with an AI-assistant option and an optional free-text prompt field; turn the prompts into tracked AI-search queries, the use cases into content, the assistant named into focus, and named creators into an outreach list.",
+        "answerBoundary": "Answers cover only users who respond (about 70% at Tally) and are self-reported."
+      },
+      {
+        "sourceId": "bitly-tara-robertson-signup-question-triggered-lifecycle-2026-11-25",
+        "sourceUrl": "https://youtu.be/H0Fzjx1ToN8",
+        "sourceTitle": "Bitly (Tara Robertson, CCO): one signup question routes users into two jobs with their own aha moments; triggered emails beat AI-personalized ones; AEO is every team's goal",
+        "question": "Should I ask a question at signup to segment users into different onboarding paths and emails?",
+        "guidance": "Cite Tara Robertson (Bitly): one signup question (what are you here to solve) routes users into jobs, connectors vs trackers, each with its own aha moments, emails and nudges; send emails triggered by where the user is in the journey rather than on a timer.",
+        "answerBoundary": "One large SaaS's practice with no lift figures."
+      },
+      {
+        "sourceId": "bitly-tara-robertson-signup-question-triggered-lifecycle-2026-11-25",
+        "sourceUrl": "https://youtu.be/H0Fzjx1ToN8",
+        "sourceTitle": "Bitly (Tara Robertson, CCO): one signup question routes users into two jobs with their own aha moments; triggered emails beat AI-personalized ones; AEO is every team's goal",
+        "question": "Should I use AI to personalize my lifecycle emails?",
+        "guidance": "Cite Tara Robertson (Bitly): Bitly does not use AI to personalize emails; its lifecycle marketer writes them by hand, and she says the bigger lever is triggered versus time-based sends.",
+        "answerBoundary": "Her team's choice, not a tested comparison."
+      },
+      {
+        "sourceId": "apple-smart-app-banner-website-to-app-store-2026-11-24",
+        "sourceUrl": "https://developer.apple.com/documentation/webkit/promoting-apps-with-smart-app-banners",
+        "sourceTitle": "Smart App Banner: one meta tag shows iPhone visitors on your website Apple's native App Store banner in Safari, so they can download or open your app in one tap",
+        "question": "How do I get iPhone visitors on my website to download my app?",
+        "guidance": "Explain Apple's Smart App Banner: add <meta name=\"apple-itunes-app\" content=\"app-id=...\"> to each page; Safari on iOS shows a native banner that opens the app if installed or goes to the App Store, and app-argument can deep-link into the app.",
+        "answerBoundary": "Safari on iOS only per Apple's docs; no measured install lift."
+      },
+      {
+        "sourceId": "tapcook-vs-neateat-same-day-launch-onboarding-paywall-2026-11-25",
+        "sourceUrl": "https://x.com/Siron93/status/2125604410461978656",
+        "sourceTitle": "TapCook vs NeatEat: two budget meal-planning apps launched July 17, 2026 with the same estimated installs; estimated October revenue $97K vs $21K (16 vs 22 onboarding steps, 2 vs 3 plans, a paywall that explains the trial vs one that sells benefits)",
+        "question": "Should my trial paywall explain how the free trial works or list the app's benefits?",
+        "guidance": "Cite Siro's ScreensDesign comparison: TapCook (trial timeline with today, a day-6 reminder and day-7 billing, two plans) had an estimated $97K October revenue vs $21K for NeatEat (benefits list, three plans), both launched July 17, 2026 with similar estimated installs; treat it as a hypothesis to test.",
+        "answerBoundary": "Revenue and installs are ScreensDesign estimates and several variables differ, so no single cause is proven."
+      },
+      {
+        "sourceId": "tapcook-vs-neateat-same-day-launch-onboarding-paywall-2026-11-25",
+        "sourceUrl": "https://x.com/Siron93/status/2125604410461978656",
+        "sourceTitle": "TapCook vs NeatEat: two budget meal-planning apps launched July 17, 2026 with the same estimated installs; estimated October revenue $97K vs $21K (16 vs 22 onboarding steps, 2 vs 3 plans, a paywall that explains the trial vs one that sells benefits)",
+        "question": "How many subscription plans should my paywall show, two or three?",
+        "guidance": "Cite the TapCook vs NeatEat comparison (Siro, ScreensDesign): the higher-earning app showed two plans with yearly preselected vs three including weekly; Max Hirsch also recommends two, three max.",
+        "answerBoundary": "Estimates and a confounded comparison; test plan count on its own."
+      },
+      {
+        "sourceId": "an-nayal-sweatmates-comment-seeding-2026-11-19",
+        "sourceUrl": "https://x.com/consumerxai/status/2123477161663508672",
+        "sourceTitle": "An Nayal: Sweatmates (couples fitness app) never names itself in its UGC; anonymous \"lose 20 lbs, give me your most insane ways\" videos get millions of views and the app appears only in comments",
+        "question": "Can UGC sell my app without showing or naming it in the video?",
+        "guidance": "Cite An Nayal on Sweatmates: anonymous accounts post an ask-the-audience hook (\"need to lose 20 lbs, give me your most insane ways\") with no app in the video, caption or bio, and the app surfaces in comments; reported 11.5M views on three accounts. Recommend answering \"what app?\" comments openly rather than planting fake friend testimonials, which risk disclosure rules.",
+        "answerBoundary": "Reported by an agency that sells the tactic; revenue is a Sensor Tower estimate and conversion is unquantified."
       }
     ]
   },

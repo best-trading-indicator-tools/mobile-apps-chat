@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "checkedAt": "2026-11-26",
+ "label": "shared general knowledge / monetization / paywall and onboarding comparison; product cases TapCook and NeatEat",
+ "requestedBy": "David approved it on 2026-11-26 from the daily X For You scout (docs/x-for-you-sauce-scout.md).",
+ "author": {
+  "name": "Siro",
+  "handle": "@Siron93",
+  "profile": "https://x.com/Siron93",
+  "description": "ScreensDesign (app flow teardown library); revenue and install numbers are ScreensDesign estimates."
+ },
+ "coverage": "Post https://x.com/Siron93/status/2125604410461978656 (Nov 25, 2026) and its 65.4-second silent 2160 x 2160 video; frames sampled every 4 s, header, stats and both paywalls read at full resolution.",
+ "comparison": "Complementary to max-hirsch-paywall-playbook-2026-11-24 (two plans, trust line) and burak-apple-developer-account-termination-risks-2026-11-23 (discount framing). Context-dependent with Max Hirsch's no-trial stance.",
+ "notes": [
+  "tapcook-vs-neateat-same-day-launch-onboarding-paywall-2026-11-25"
+ ],
+ "assets": [
+  {
+   "visualId": "tapcook-neateat-onboarding-paywall-comparison",
+   "sourcePost": "https://x.com/Siron93/status/2125604410461978656",
+   "originalFile": "https://video.twimg.com/amplify_video/2125600792849653761/vid/avc1/2160x2160/79OO7s7xwDSi_vtt.mp4",
+   "originalSha256": "ae49faf5215aba5e90f2e9f00f8fe81a0fe9870c28abaf92fe961a3dc1f741dc",
+   "path": "public/research/tapcook-vs-neateat/onboarding-paywall-comparison.webp",
+   "width": 2160,
+   "height": 2160,
+   "savedSha256": "631576c4907c0fcadbb291eaffdc74193c65d31588a6104f84fd80467540a7c8",
+   "decodedPixelsSha256": "74d3751c9e3dc25d0673ca909d0b9aa1b459ca2621549228d8e77aaa3775441e",
+   "transformation": "Single frame at 2.0 s of the original video, decoded with ffmpeg to PNG and losslessly encoded to WebP with sharp; decoded pixels verified identical to the PNG frame. No crop, no AI cleanup.",
+   "visualReview": "Inspected: ScreensDesign header 'Same niche. Same launch day. $97K vs. $21K. Both launched July 17, 2026', two cards (TapCook by TestMaxx, NeatEat by Streamline Merch LLC) with est. October revenue, 160K est. installs/mo, step counts and yearly prices, each app's welcome screen and full paywall, footer 'Revenue estimates from ScreensDesign'. No faces.",
+   "reviewed": true
+  }
+ ]
+}

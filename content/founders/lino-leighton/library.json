@@ -623,6 +623,26 @@
         "paywall pricing",
         "Google Play listing"
       ]
+    },
+    {
+      "id": "lino-leighton-1-8m-creator-deal-negotiation-2026-11-25",
+      "url": "https://x.com/LinoLeighton/status/2125635540129304604",
+      "title": "X post: negotiating creator deals is sales; 4 cross-posted videos from a 1.8M-follower creator for $1,500 upfront",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lino Leighton writes that negotiating with influencers is \"just sales\" and says he signed a creator with 1.8M followers for 4 videos, cross-posted on TikTok and Instagram, for $1,500 upfront. His screenshot of the iMessage thread shows the lever: the creator was not getting many TikTok views, so he held to his earlier offer, framed it as a long-term relationship, and agreed to judge the first month on performance before negotiating a bigger deal in month two; the creator accepted those terms. That puts the deal at about $375 a video for two platforms, with any increase tied to results.\nCoverage: Post and one of its two screenshots read via FxTwitter on 2026-11-26; the second image could not be downloaded. Limits: One self-reported deal; the creator, niche and results are not given, and part of the thread is blurred. Complements his micro-creator testing playbook (f96b78ae6d456203). Proposed test: offer large creators a one-month paid trial at a flat rate with a performance-based month-two renewal vs a standard multi-video package; metric cost per tracked install, guardrail creator acceptance rate.",
+      "checkedAt": "2026-11-26",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "influencer marketing",
+        "creator deals",
+        "negotiation",
+        "creator pricing",
+        "cross-posting",
+        "TikTok",
+        "Instagram",
+        "performance-based deals"
+      ]
     }
   ]
 }
