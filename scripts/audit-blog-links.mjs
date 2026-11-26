@@ -2,7 +2,8 @@ import { readFile } from 'node:fs/promises';
 import { markdownLinks, internalLinkError } from './lib/blog-links.mjs';
 
 const read = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
-const [posts, topics, paths] = await Promise.all([read('../src/data/blog.generated.json'), read('../content/blog-topics.json'), read('../src/data/search-paths.generated.json')]);
+const [posts, topics, staticPaths, guidePaths] = await Promise.all([read('../src/data/blog.generated.json'), read('../content/blog-topics.json'), read('../src/data/search-paths.generated.json'), read('../src/data/guide-paths.generated.json')]);
+const paths = [...staticPaths, ...guidePaths];
 const dateArg = process.argv.indexOf('--date');
 const today = dateArg < 0 ? new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris' }).format(new Date()) : process.argv[dateArg + 1];
 if (!/^\d{4}-\d{2}-\d{2}$/.test(today || '') || new Date(today).toISOString().slice(0, 10) !== today) throw new Error('Use --date YYYY-MM-DD');

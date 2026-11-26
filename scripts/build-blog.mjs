@@ -31,6 +31,10 @@ const schema = z.object({
 }).strict();
 const posts = [];
 const dates = new Map();
+// One article per Paris day from November 27, 2026 (SEO overhaul B1). Earlier dates kept their two articles.
+const ONE_PER_DAY_FROM = '2026-11-27';
+// Keyword-first title rule (docs/blog-editorial.md) applies to articles written after the overhaul.
+const TITLE_RULE_FROM = '2026-12-03';
 for (const file of (await readdir(root)).filter(f => f.endsWith('.md')).sort()) {
   const slug = file.slice(0, -3);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error('Invalid article slug: ' + slug);
@@ -46,7 +50,11 @@ for (const file of (await readdir(root)).filter(f => f.endsWith('.md')).sort()) 
   if (new Set(data.mentors).size !== data.mentors.length) throw new Error('Duplicate mentor: ' + file);
   if (posts.some(post => post.title.toLowerCase() === data.title.toLowerCase())) throw new Error('Duplicate article title: ' + file);
   const count = (dates.get(data.date) || 0) + 1;
-  if (count > 2) throw new Error('More than two articles scheduled for ' + data.date);
+  const limit = data.date >= ONE_PER_DAY_FROM ? 1 : 2;
+  if (count > limit) throw new Error('More than ' + limit + ' article(s) scheduled for ' + data.date);
+  if (data.date >= TITLE_RULE_FROM && (data.title.length > 62 || data.title.trim().endsWith('?'))) {
+    throw new Error('Title must start with the target query, stay under ~60 characters and not be a question: ' + file);
+  }
   dates.set(data.date, count);
   const cover = fileURLToPath(new URL(slug + '.webp', art));
   const { width, height, format } = await sharp(cover).metadata();

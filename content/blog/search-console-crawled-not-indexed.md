@@ -1,7 +1,7 @@
 ---
 title: "Search Console says “Crawled – currently not indexed”. Should your SaaS worry?"
 summary: "Only for pages you need in search. Google says it doesn’t index every page, and “Discovered” means it hasn’t crawled yet. In a hypothetical site with 44 unindexed pages, 2 need fixing now, 12 need links or a better opening and 30 shouldn’t be in the sitemap."
-date: '2026-11-28'
+date: '2026-11-30'
 audience: SaaS makers
 topic: Page indexing
 section: acquisition

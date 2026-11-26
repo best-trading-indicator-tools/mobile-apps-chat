@@ -51,6 +51,7 @@ next-env.d.ts
 
 # Generated public-route list and server-side editorial catalog
 /src/data/search-paths.generated.json
+/src/data/guide-paths.generated.json
 /src/data/blog.generated.json
 /public/blog-art/small/
 /src/data/blog-calendar.generated.json

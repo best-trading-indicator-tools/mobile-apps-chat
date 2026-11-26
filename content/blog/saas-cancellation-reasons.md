@@ -1,7 +1,7 @@
 ---
 title: "“Too expensive” is your top SaaS cancellation reason. Is price the problem?"
 summary: "Check whether they still used the product before you cut the price. In a hypothetical month of 60 cancellations, 21 pick “too expensive”, but 13 of them hadn’t used the product in 30 days. 37 of the 60 had stopped using it before they left."
-date: '2026-11-29'
+date: '2026-12-02'
 audience: SaaS makers
 topic: Cancellation reasons
 section: subscriptions

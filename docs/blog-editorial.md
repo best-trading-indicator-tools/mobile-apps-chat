@@ -1,6 +1,15 @@
 # GimmeTheSauce editorial desk
 
-Publish exactly two original field notes per Europe/Paris calendar day, seven days a week. Each answers a different buyer question with its own worked example, reviewed cover and mentor invitation. Pair app and SaaS decisions when there is a good fit. Count only new publication dates, never revisions. Before release, check today and the next four consecutive dates with `npm run blog:queue`. Fill the earliest missing slot first, preserve existing posts and dates, and report any shortfall. On a normal run, two newly reviewed articles restore the fourth future day. The website releases dated, deployed articles at midnight Europe/Paris without a nightly rebuild. The blog index, article route and registered sitemap use the same date check.
+Publish exactly one original field note per Europe/Paris calendar day, seven days a week (since November 27, 2026; see [the SEO overhaul backlog](seo-overhaul.md)). Alternate app and SaaS topics: look at the last published post and take the other one. Each article answers one real search query with its own worked example, reviewed cover and mentor invitation. Count only new publication dates, never revisions. Before release, check today and the next four consecutive dates with `npm run blog:queue`. Fill the earliest missing date with one article, preserve existing posts, dates and slugs, and report any shortfall. The build refuses a second article on any date from November 27, 2026. The website releases dated, deployed articles at midnight Europe/Paris without a nightly rebuild. The blog index, article route and registered sitemap use the same date check.
+
+## Query, title and links (since November 26, 2026)
+
+Google impressions stayed at 3–9 a day after the November 2026 core update: the site looked like scaled AI content, and long question titles matched no real search. The only posts with impressions rank for short queries such as "staged rollout android" and "phased rollout". So every new article follows these rules:
+
+- Start from a real short search query: Search Console queries (the latest are in [the performance log](editorial-performance.md) and [the Search Console task](google-search-console-daily.md)), Google autocomplete, "People also ask" or the wording people use on Reddit. Write the query and its source in the commit message.
+- The title starts with that keyword, stays under about 60 characters and is direct, for example "How to Run a Staged Rollout on Google Play". No long question titles. The build rejects titles over 62 characters or ending with a question mark for articles dated December 3, 2026 or later.
+- The summary (meta description) gives the answer in one sentence.
+- Link 3–5 `/glossary` terms, 2–3 `/questions` pages (the topic hubs once they exist) and the matching `/course` module, using only URLs that exist. `npm run blog:links` must pass.
 
 ## Choose the work
 
@@ -97,10 +106,10 @@ Added the original Views → MRR simulator with labeled examples, an optional st
 
 ## Coordinated calculator launches
 
-When a calculator has a companion field note, release them together without exceeding two articles on a Paris date. Keep queued tool descriptions in the server-only registry. `tool-calendar.ts` guards tool routes and SVG/PNG covers; the directory, public tool-list endpoint, sitemap and MCP capabilities use the released list. The shared menu refreshes that public list on open, so a scheduled launch does not require a rebuild. Article links to future tools remain plain text. The portable skill points to the live capability list rather than advertising unreleased tools. Verify both sides of the date boundary with an isolated local clock; never add a production preview bypass.
+When a calculator has a companion field note, release them together without exceeding one article on a Paris date. Keep queued tool descriptions in the server-only registry. `tool-calendar.ts` guards tool routes and SVG/PNG covers; the directory, public tool-list endpoint, sitemap and MCP capabilities use the released list. The shared menu refreshes that public list on open, so a scheduled launch does not require a rebuild. Article links to future tools remain plain text. The portable skill points to the live capability list rather than advertising unreleased tools. Verify both sides of the date boundary with an isolated local clock; never add a production preview bypass.
 
 November 5 launch review: Creator Deal is today's distinct second article, with original 26-payer break-even and 55-payer offer-crossover examples. AI App Profit and its heavy-user example are scheduled November 6. Distribution packs are private drafts, not sent messages or earned backlinks. Subscription Pricing and its cash-versus-contribution guide are scheduled November 7. The four-date original queue stays intact. Keep any new public tool identifier allowlisted for mentor attribution; never include inputs in analytics.
 
-## November 8 two-article cadence
+## November 8 two-article cadence (historical, replaced by one article a day on November 27)
 
 Starting November 8, both daily slots are required. The new Play closed-test guide is the second published release guide, so the app-review topic is now available November 8. The collective calendar check counts original publication dates only. Existing single-article dates before this change are historical. For November 8 the Apple reviewer rehearsal still has its mentor and topic routes. Its first natural contextual incoming link arrives with November 9’s screenshot audit, which addresses a feature a reviewer cannot reach. The Google Play tester guide has a different question and does not need a reciprocal link. Subsequent editions should use the current audit rather than old dated examples above.

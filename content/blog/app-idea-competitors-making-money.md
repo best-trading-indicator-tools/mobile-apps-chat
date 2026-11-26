@@ -1,7 +1,7 @@
 ---
 title: "Other apps already make money from your idea. Should you still build it?"
 summary: "Often yes: competitors prove people pay. Check three things in the App Store results first. In a hypothetical comparison, a habit tracker faces 8 big, active apps and no shared complaint; a recipe saver faces 3, only 1 of them updated recently, and 19 of 50 bad reviews name the same problem."
-date: '2026-11-29'
+date: '2026-12-01'
 audience: App makers
 topic: Choosing an app idea
 section: acquisition

@@ -18,7 +18,7 @@
     "ideas:refresh": "node --import tsx scripts/research/ideas-evidence.mts",
     "research:pricing": "node --import tsx scripts/research/pricing-benchmarks.mts",
     "research:check": "node --import tsx --test tests/research-refresh.test.ts tests/research-video.test.ts",
-    "prebuild": "node scripts/build-founders.mjs && node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/audit-blog-links.mjs && node scripts/prepare-speech.mjs && npm run integrations:sync -- --check && npm run visuals:check",
+    "prebuild": "node scripts/build-founders.mjs && node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node --conditions=react-server --import tsx scripts/build-guide-paths.mts && node scripts/audit-blog-links.mjs && node scripts/prepare-speech.mjs && npm run integrations:sync -- --check && npm run visuals:check",
     "predev": "node scripts/build-founders.mjs && node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/prepare-speech.mjs",
     "test": "node --conditions=react-server --import tsx --test tests/*.test.ts",
     "pretest": "node scripts/build-blog.mjs",
@@ -36,7 +36,7 @@
     "visuals:build": "node scripts/build-visual-library.mjs",
     "visuals:check": "node scripts/build-visual-library.mjs --check",
     "blog:queue": "node scripts/build-blog.mjs && node scripts/check-blog-queue.mjs",
-    "blog:links": "node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/audit-blog-links.mjs",
+    "blog:links": "node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node --conditions=react-server --import tsx scripts/build-guide-paths.mts && node scripts/audit-blog-links.mjs",
     "blog:performance": "node scripts/build-blog.mjs && node scripts/blog-performance.mjs",
     "seo:health": "node scripts/seo-health.mjs",
     "course:match": "node --conditions=react-server --import tsx scripts/course-match.mts"
