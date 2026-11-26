@@ -667,7 +667,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
           role="region"
           aria-label="Conversation messages"
           tabIndex={0}
-          className="relative min-h-0 flex-1 overflow-y-auto overscroll-y-contain [overflow-anchor:none] outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-sauce"
+          className="relative min-h-0 flex-1 overflow-y-auto overscroll-y-contain scroll-pb-16 [overflow-anchor:none] outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-sauce"
         >
           <div ref={contentRef} className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-16 pt-8">
             <div className="mb-5 flex flex-wrap gap-2">
@@ -727,6 +727,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
         {/* Composer */}
         <div className="relative z-10 border-t border-line bg-bg">
           {/* Overlay, not in flow: showing it must not resize the message list, or it shakes at the bottom. */}
+          {/* The list's scroll-pb-16 keeps anything scrolled into view (e.g. the replace-draft choice) clear of it. */}
           {!following && messages.length > 0 && <button type="button" onClick={jumpToLatest} className="absolute bottom-full left-1/2 mb-2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#45454d] bg-[#25252c] px-4 py-2 text-xs font-medium text-text shadow-lg hover:bg-[#33333c]">↓ Jump to latest</button>}
           <div className="chat-composer-tools relative mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
             <div className="chat-controls" role="group" aria-label="Chat options">
