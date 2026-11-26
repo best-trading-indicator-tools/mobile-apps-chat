@@ -3690,6 +3690,38 @@
         "question": "Is my paywall FTC compliant if the auto-renewal terms are only in the footnote?",
         "guidance": "Put the recurring price, period and renewal next to the purchase button and ask where the app sells and who bills.",
         "answerBoundary": "Not legal advice; whether a law applies depends on where the app sells and who bills."
+      },
+      {
+        "sourceId": "victor-in-public-trial-reels-hook-lab-2026-11-25",
+        "sourceUrl": "https://x.com/victorinpublic/status/2125579409327280633",
+        "sourceTitle": "Instagram Trial Reels as a hook lab: one body, 5 different hooks, 25 videos in one afternoon",
+        "question": "How do I use Instagram Trial Reels to test different hooks on the same video?",
+        "guidance": "Give Victor In Public's system: pick one idea, write 20 hooks and keep the 5 most different, record the 6-9 second body and CTA once and the 5 hooks back to back (5 ideas x 5 hooks = 25 videos in an afternoon), post as Trial Reels in rounds so two versions of one idea never go out the same day, then after about 48 hours make more of any idea over 15K views and kill ideas under 3K on every hook. He reports one script ranging from 30.3K to 435K views on the hook alone. Label self-reported and add Instagram's warning that reused content can get limited trial reach.",
+        "answerBoundary": "Self-reported views on one app; no install data."
+      },
+      {
+        "sourceId": "victor-in-public-trial-reels-hook-lab-2026-11-25",
+        "sourceUrl": "https://x.com/victorinpublic/status/2125579409327280633",
+        "sourceTitle": "Batch recording 25 founder videos in one afternoon",
+        "question": "I have a 9-to-5. How can I batch record enough short videos for my app in one afternoon?",
+        "guidance": "Cite Victor In Public's batch: one afternoon, iPhone on a tripod, window light, same bedroom, 2-3 t-shirts; record each idea's body once and its 5 hooks back to back, swap the first clip in Edits (about 15 minutes for 5 videos), then schedule 2 a day so 25 videos cover almost two weeks. Label self-reported and note the scheduling tool he recommends is an affiliate link.",
+        "answerBoundary": "One founder's workflow; views only."
+      },
+      {
+        "sourceId": "silvestro-affonso-revenue-pass-2026-11-25",
+        "sourceUrl": "https://x.com/zilvestro/status/2125636393867042930",
+        "sourceTitle": "Affonso's Revenue Pass: $49 until affiliates generate $10k landed the first paying customers",
+        "question": "My SaaS has free users but nobody pays. Should I offer a lifetime deal to get the first customers?",
+        "guidance": "Cite Silvestro (Affonso): instead of a lifetime deal he sold a $49 Revenue Pass valid until the customer's affiliates generate $10,000, which landed his first paying customer after months at EUR 0 MRR, then sales went from weekly to almost daily; he raised its price and retired it while customers moved to the $9/month plan. Pair it with his manual outreach in X conversations. Label self-reported, no MRR figure disclosed.",
+        "answerBoundary": "One self-reported B2B case; outcome size undisclosed."
+      },
+      {
+        "sourceId": "vadim-savin-per-post-funnel-2026-11-25",
+        "sourceUrl": "https://x.com/VadimNotJustDev/status/2125642054923395180",
+        "sourceTitle": "7M views, 7,000 downloads, $3,000: track each post down to downloads and trials",
+        "question": "How many downloads should I expect from my organic TikTok views, and how do I know which video drove them?",
+        "guidance": "Cite Vadim Savin's self-reported totals across 10 apps: 7M social views, 7,000 downloads, $3,000 revenue, roughly 1 download per 1,000 views; he tracks each post against downloads and trials in the hours after it and found two ~500K-view posts where one drove downloads but almost no trials. Say this is same-day correlation, not causal attribution, and that he promotes his own open-source dashboard.",
+        "answerBoundary": "Aggregated self-reported totals; correlation only."
       }
     ]
   },

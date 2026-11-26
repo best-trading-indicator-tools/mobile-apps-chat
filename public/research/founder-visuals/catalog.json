@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-25",
-  "count": 324,
+  "reviewedAt": "2026-11-26",
+  "count": 327,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -15182,6 +15182,226 @@
             "2,700 monthly users",
             "$0 ad spend",
             "30 languages"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "victor-in-public-trial-reels-hook-lab-2026-11-25",
+      "title": "Victor In Public: Instagram Trial Reels as a hook lab: one body, 5 different hooks per idea, 25 videos in one afternoon; the same script got 30K to 435K views on the hook alone",
+      "author": "Victor In Public (@victorinpublic), founder marketing his own app Spudy on Instagram",
+      "url": "https://x.com/victorinpublic/status/2125579409327280633",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-26",
+      "topics": [
+        "trial reels",
+        "hook testing",
+        "hook variants",
+        "batch recording",
+        "founder-led content",
+        "organic instagram",
+        "comment to get link",
+        "victor in public",
+        "batch record videos",
+        "film short videos in one afternoon",
+        "9-to-5 founder content"
+      ],
+      "activationTopics": [
+        "victorinpublic"
+      ],
+      "activationPhrases": [
+        "test hooks",
+        "test my hooks",
+        "test different hooks",
+        "a b test hooks",
+        "a/b test hooks",
+        "hook test",
+        "hook testing",
+        "same video different hooks",
+        "same body different hook",
+        "different hooks on the same video",
+        "5 hooks",
+        "five hooks",
+        "batch record",
+        "batch recording",
+        "batch film",
+        "film enough",
+        "without filming every day",
+        "record 25 videos",
+        "one afternoon",
+        "test hooks with trial reels",
+        "hooks on trial reels",
+        "which hook won",
+        "kill an idea",
+        "hook lab"
+      ],
+      "coverage": "Post and full linked X article (prompts and 14 images) read via the FxTwitter mirror on 2026-11-26. Saved: a grid of six of his Reels with view counts; the embedded screen recording was not transcribed.",
+      "summary": "Self-reported, own app Spudy (blocks the phone until push-ups), filmed alone in his bedroom: Reels of 435K, 392K, 146K and 136K views; title claims +3M views a week, mostly from Trial Reels shown only to non-followers. Core finding: one idea (\"one push-up to use my phone\") with the same body and CTA got 74.1K, 435K, 146K, 30.3K and 38.8K views across five hooks, so the first 2-3 seconds decided reach. System: (1) a separate research Instagram account; a format qualifies only if it went viral more than once on different accounts, is recent and fits the app. (2) A Claude project (\"Hook Lab\") with rules: hooks work without sound, max 8 words on screen, filmable alone in under 2 minutes, app part of the story. His formats: POV + absurd rule, screen-time reveal, split comparison (\"8h vs 1h\"), reaction, handwritten sign. (3) One idea per video; 20 hooks, keep the 5 most different. (4) Record the 6-9s body once and the 5 hooks back to back: 5 ideas x 5 hooks = 25 videos in one afternoon; swap the first clip in Edits. (5) Unique caption per version, \"Comment APP\" with ManyChat sending the link. (6) Schedule in rounds, never two versions of one idea the same day, 2 a day, max 5. (7) After ~48 h: over 15K views on a hook = make more variations; under 3K on every hook = kill the idea; the winner goes to the main profile.",
+      "application": "Sauce synthesis: hold the body constant and vary only the opening so each Trial Reel is a real hook test; set keep/kill thresholds from your own baseline, and judge winners on comments and installs, not views. Proposals.",
+      "limits": "Self-reported views from his own screenshots; no installs or revenue for Spudy. Conflict of interest: the article promotes Postiz with an affiliate link. Context-dependent against Instagram Help, which warns trials may get limited reach when content was shared before (instagram-trial-reels-help-2026-11-19), and creator reports that text-only changes get flagged (instagram-trial-reels-new-video-creator-reports-2026-11): his variants re-shoot the hook and first shot. Zach Rance posts ten trials a day (zach-rance-ten-trial-reels-a-day-move-winners); he caps at five. Proposed test: same-body hook variants vs fully re-shot variants, a day apart; keep same-body if 48 h non-follower reach is within 20%. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "victor-in-public-trial-reel-view-counts",
+          "title": "Victor In Public's Reels for Spudy with view counts: 392K and 67.3K for reaction hooks, 71.7K for a split comparison, about 11K for the others",
+          "url": "https://gimmethesauce.com/research/victor-in-public-trial-reels-hook-lab/trial-reel-view-counts.webp",
+          "basis": "self-reported",
+          "topics": [
+            "trial reels",
+            "hook testing",
+            "reaction hook",
+            "split comparison"
+          ],
+          "caption": "Victor In Public (@victorinpublic): six of his own Reels for Spudy with view counts: reaction hook 392K, \"8h vs 1hr\" split 71.7K, another reaction 67.3K, the rest about 11K.",
+          "publisher": "Victor In Public (@victorinpublic)",
+          "speaker": "Victor In Public",
+          "stage": "acquisition",
+          "kind": "case-result",
+          "metrics": [
+            "392K views",
+            "71.7K views",
+            "67.3K views"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silvestro-affonso-revenue-pass-2026-11-25",
+      "title": "Silvestro (Affonso): from EUR 0 MRR to a SaaS that pays his bills: free bare-minimum launch, manual help in X conversations, then a $49 \"Revenue Pass\" (use it until affiliates generate $10k) that landed the first paying customers",
+      "author": "Silvestro (@zilvestro), solo founder of Affonso (affiliate software for SaaS)",
+      "url": "https://x.com/zilvestro/status/2125636393867042930",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-26",
+      "topics": [
+        "first paying customers",
+        "founder-led sales",
+        "manual outreach",
+        "lifetime deal",
+        "usage-capped deal",
+        "early pricing",
+        "b2b saas",
+        "silvestro"
+      ],
+      "activationTopics": [
+        "zilvestro",
+        "affonso"
+      ],
+      "activationPhrases": [
+        "first paying customer",
+        "first paying customers",
+        "nobody pays",
+        "nobody is paying",
+        "no one is paying",
+        "no paying users",
+        "free users but",
+        "zero mrr",
+        "0 mrr",
+        "lifetime deal",
+        "revenue pass",
+        "usage capped",
+        "early adopter offer",
+        "x pro",
+        "monitor conversations on x",
+        "launch without a paywall"
+      ],
+      "coverage": "Full long post and its quoted post with the MRR chart (values blurred by the author) read via the FxTwitter mirror on 2026-11-26. Saved: the MRR curve.",
+      "summary": "Self-reported B2B SaaS case. No audience, full-time sales job, a decade in affiliate marketing (he picked the market he knew). Built Affonso in about two months of evenings (Aug-Sep 2024) and launched it very basic (Stripe connect, tracking links, basic analytics, no payout system until a customer needed one) and free, no paywall. Weeks of a few users, nobody paying. What moved it: (1) X Pro searches for conversations about affiliate software; he joined to help without pitching, then offered free access for feedback to people with the problem, fully manual. (2) After setting a give-up deadline, in January 2025 he replaced the idea of a lifetime deal with a Revenue Pass: $49 to use Affonso until the customer's affiliates generate $10,000 in revenue. The first buyer bought to lock the offer before using it; then one a week, 2-4 a week, almost daily. He raised its price, then stopped selling it as more customers took the regular plan from $9/month, and word of mouth from people he had helped followed. The MRR chart shows EUR 0.00 on Jan 26, 2025 and a steady climb to Nov 22, 2026. No ads, no big launch, no Google ranking.",
+      "application": "Sauce synthesis: when free users don't convert, sell a capped early-adopter pass tied to the value the customer gets instead of an open-ended lifetime deal, retire it once demand appears, and find buyers by hand in public conversations. Proposals.",
+      "limits": "Self-reported; the chart hides its values and no MRR figure is given. One B2B case in a market the founder knew for ten years; the cap works where value maps to a customer outcome. Complementary to Jacob Pegs on the first 10 SaaS customers via a paid beta (jacob-pegs-swipefast-first-10-saas-customers-2026-11-23, https://x.com/thejacobpegs/status/2124754741393588614) and to Sauce mentor Marc Louvion's launch-with-the-minimum advice, which he credits. No conflict found in the material checked. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "silvestro-affonso-mrr-curve",
+          "title": "Affonso's MRR curve: EUR 0 on Jan 26, 2025 (the Revenue Pass launch) then a steady climb to November 2026, values blurred by the author",
+          "url": "https://gimmethesauce.com/research/silvestro-affonso-revenue-pass/affonso-mrr-curve.webp",
+          "basis": "self-reported",
+          "topics": [
+            "mrr growth",
+            "first paying customers",
+            "saas growth curve"
+          ],
+          "caption": "Silvestro (@zilvestro): Affonso's MRR chart from Dec 24, 2023 to Nov 22, 2026, flat at EUR 0.00 until Jan 26, 2025, then rising; the author blurred the axis values.",
+          "publisher": "Silvestro (@zilvestro)",
+          "speaker": "Silvestro",
+          "stage": "monetization",
+          "kind": "case-result",
+          "metrics": [
+            "EUR 0 MRR on Jan 26, 2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vadim-savin-per-post-funnel-2026-11-25",
+      "title": "Vadim Savin: 7M social views, 7,000 downloads, $3,000 revenue across 10 apps; track each post down to downloads and trials, because two ~500K-view posts can differ completely in trials",
+      "author": "Vadim Savin (@VadimNotJustDev), runs 10 mobile apps marketed with organic content (notJust.dev)",
+      "url": "https://x.com/VadimNotJustDev/status/2125642054923395180",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-26",
+      "topics": [
+        "organic attribution",
+        "views to downloads",
+        "views to trials",
+        "per-post analytics",
+        "funnel tracking",
+        "vadim savin",
+        "downloads from organic tiktok views",
+        "which video drove downloads",
+        "expected downloads per view"
+      ],
+      "activationTopics": [
+        "vadimnotjustdev",
+        "apphq"
+      ],
+      "activationPhrases": [
+        "which post drove",
+        "which video drove",
+        "views but no downloads",
+        "views but no installs",
+        "views don't convert",
+        "views dont convert",
+        "views not converting",
+        "views to downloads",
+        "views to installs",
+        "attribute organic",
+        "organic attribution",
+        "track my organic",
+        "downloads per view",
+        "downloads from my organic",
+        "downloads should i expect",
+        "hope marketing",
+        "one dashboard"
+      ],
+      "coverage": "Full 7-post thread and 4 images read via the FxTwitter mirror on 2026-11-26; the linked YouTube walkthrough was not watched. Saved: the per-post funnel panel.",
+      "summary": "Self-reported across his 10 mobile apps marketed only with organic content on TikTok, Instagram, Facebook and YouTube: 7 million social views, 7,000 downloads, $3,000 revenue, so roughly 1 download per 1,000 views and about $0.43 per download (Sauce arithmetic). Juggling 6 dashboards meant \"hope marketing\". His fix: one dashboard (AppHQ, open-sourced) syncing store impressions and downloads, trials and revenue, social posts and views, and Search Console every 3 hours, with each post on a timeline so he can see downloads and trials around it. Key observation: two posts with about 500K views each: one drove downloads but almost no trials, the other drove both. His Nov 9 panel: 10 posts, 590,797 views, 97 store page views, 71 downloads, 1 trial.",
+      "application": "Sauce synthesis: judge organic posts on downloads and trials in the window after they post, keep formats whose viewers start trials, and size posting volume backwards from a target at about 1 download per 1,000 views. Proposals.",
+      "limits": "Self-reported totals over 10 apps, no per-app split; same-day correlation, not causal attribution. Conflict of interest: he promotes his own dashboard and waitlist. Complementary to Briar Cochran on isolating one variable (briar-cochran-untangle-why-a-video-worked-isolate-variables) and to the Growth Gems view of installs and paying users per thousand organic views (growth-gems-organic-validation-vs-organic-scale). No conflict found in the material checked. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "vadim-savin-per-post-funnel",
+          "title": "Vadim Savin's per-post funnel panel: 10 posts and 590,797 views on Nov 9 against 97 store page views, 71 downloads and 1 trial",
+          "url": "https://gimmethesauce.com/research/vadim-savin-apphq-funnel/per-post-funnel.webp",
+          "basis": "self-reported",
+          "topics": [
+            "organic attribution",
+            "views to downloads",
+            "views to trials",
+            "per-post analytics"
+          ],
+          "caption": "Vadim Savin (@VadimNotJustDev): posts timeline (dot size = views); Nov 9: 590,797 views from 10 posts, 97 store page views, 71 downloads (42 iOS, 29 Android), 1 trial started.",
+          "publisher": "Vadim Savin (@VadimNotJustDev)",
+          "speaker": "Vadim Savin",
+          "stage": "acquisition",
+          "kind": "case-result",
+          "metrics": [
+            "7M views",
+            "7,000 downloads",
+            "$3,000 revenue",
+            "71 downloads on 590,797 views"
           ]
         }
       ]

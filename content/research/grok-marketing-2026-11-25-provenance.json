@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-26",
+  "label": "shared general knowledge / organic content, first customers and attribution (Grok intake 2026-11-25)",
+  "requestedBy": "Daily Grok marketing intake for 2026-11-25 (docs/grok-marketing-daily.md).",
+  "coverage": "Three X sources read via the FxTwitter mirror on 2026-11-26; one image saved per source.",
+  "notes": [
+    "victor-in-public-trial-reels-hook-lab-2026-11-25",
+    "silvestro-affonso-revenue-pass-2026-11-25",
+    "vadim-savin-per-post-funnel-2026-11-25"
+  ],
+  "assets": [
+    {
+      "visualId": "victor-in-public-trial-reel-view-counts",
+      "sourcePost": "https://x.com/victorinpublic/status/2125579409327280633",
+      "originalFile": "https://pbs.twimg.com/media/HXb0hREWQAAGbWH.jpg?name=orig",
+      "originalSha256": "ce32f3b6a8f6b3c86629d838949c7da723a883dd40931c1a6fbd8f905ac5600e",
+      "path": "public/research/victor-in-public-trial-reels-hook-lab/trial-reel-view-counts.webp",
+      "width": 1262,
+      "height": 1496,
+      "savedSha256": "d08105f3b51472ae666035799c86677ca0452b4bf5f951d0f7a6dc75ad8a17af",
+      "decodedPixelsSha256": "0cf94f32dcd2ad1245c6541b0de4d47a207b4b7eb74c90c1532d075016742041",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected after saving: 2x3 grid of the author's own Reels with boxed view counts 67,3K, 11,4K, 11,2K, 10,9K, 392K and 71,7K and their on-screen hooks in Spanish. The people shown are the author in his own content, not a presenter webcam panel; no logo-only art.",
+      "reviewed": true
+    },
+    {
+      "visualId": "silvestro-affonso-mrr-curve",
+      "sourcePost": "https://x.com/zilvestro/status/2125211650139599049",
+      "originalFile": "https://pbs.twimg.com/media/HX2D9o2WoAAdlHS.png?name=orig",
+      "originalSha256": "d550b4c1887c7cd81bafa2bb9c3ba64ac4e2d0a9be0c8f3caf5172d21cf6bd5d",
+      "path": "public/research/silvestro-affonso-revenue-pass/affonso-mrr-curve.webp",
+      "width": 800,
+      "height": 756,
+      "savedSha256": "fabc3b69028ad09adee4e00ecdd536f5bf29124c7d8e40166dd64b562f7357d6",
+      "decodedPixelsSha256": "4038a9d1c810b2a29a4de6ca956a7197ad6f3f42ec39e980bfee08e5ccc26045",
+      "transformation": "Full original PNG from the post quoted by the filed post, no crop. Losslessly encoded to WebP; decoded pixels verified identical. No AI cleanup. The y-axis values and the headline figure were blurred by the author in the original.",
+      "visualReview": "Inspected after saving: MRR line chart, Dec 24, 2023 to Nov 22, 2026, tooltip 'Jan 26, 2025 Amount EUR 0.00', flat then rising curve; y-axis amounts pixelated in the original. No webcam, no author photo.",
+      "reviewed": true
+    },
+    {
+      "visualId": "vadim-savin-per-post-funnel",
+      "sourcePost": "https://x.com/VadimNotJustDev/status/2125642064130080847",
+      "originalFile": "https://pbs.twimg.com/media/HX_KVCSXMAAYmQc.jpg?name=orig",
+      "originalSha256": "32885e773d6a87affad8d53caed7fec593551fd9998c04b30d4dbb802e9c9f9f",
+      "path": "public/research/vadim-savin-apphq-funnel/per-post-funnel.webp",
+      "width": 897,
+      "height": 930,
+      "savedSha256": "18742abb0aa8fd51b920af104bacf1bed5d1df0f37285c550845242068d0d89d",
+      "decodedPixelsSha256": "cbd1f0c0c9075060643e61930d441cb99904c003023f2e362f8ea4c9390a4a77",
+      "transformation": "Full original image from thread post 3, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup; the post preview in the tooltip was blurred by the author.",
+      "visualReview": "Inspected after saving: posts timeline (104 posts, dot size = views), Nov 9 tooltip 590,797 views / 10 posts, social views 268,540 (TikTok 214,368, Instagram 543, Facebook 53,629), store page views 97 (34 iOS, 63 Android), downloads 71 (42/29), trials started 1, with all axes. No webcam.",
+      "reviewed": true
+    }
+  ]
+}

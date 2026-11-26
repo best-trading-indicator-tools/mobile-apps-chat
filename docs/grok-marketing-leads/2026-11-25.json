@@ -1,0 +1,85 @@
+{
+  "day": "2026-11-25",
+  "askedAt": "2026-11-26T06:08:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/victorinpublic/status/2125579409327280633",
+      "author": "@victorinpublic",
+      "verdict": "filed",
+      "reason": "Full Trial Reels hook-testing system in a linked X article (Hook Lab prompts, 5 ideas x 5 hooks, round scheduling, 15K/3K keep-kill rules) with his own per-hook results: one body, 30.3K to 435K views on the hook alone. Context-dependent vs Instagram's duplicate-content warning; test proposed. Conflict of interest: Postiz affiliate link.",
+      "gate": "results:views on his own Reels for his app Spudy (435K, 392K, 146K...), stated in the linked article with screenshots",
+      "noteIds": [
+        "victor-in-public-trial-reels-hook-lab-2026-11-25"
+      ]
+    },
+    {
+      "url": "https://x.com/zilvestro/status/2125636393867042930",
+      "author": "@zilvestro",
+      "verdict": "filed",
+      "reason": "Zero-to-revenue SaaS case: free bare-minimum launch, manual help in X conversations, then a $49 Revenue Pass (use until affiliates generate $10k) instead of a lifetime deal, which landed the first paying customers; complements Jacob Pegs' first-10-customers note.",
+      "gate": "revenue:Affonso MRR from EUR 0 (Jan 26, 2025) to 'pays my bills', MRR chart in the quoted post https://x.com/zilvestro/status/2125211650139599049 (values blurred)",
+      "noteIds": [
+        "silvestro-affonso-revenue-pass-2026-11-25"
+      ]
+    },
+    {
+      "url": "https://x.com/VadimNotJustDev/status/2125642054923395180",
+      "author": "@VadimNotJustDev",
+      "verdict": "filed",
+      "reason": "Concrete organic funnel benchmark (7M views, 7,000 downloads, $3,000 revenue over 10 apps, ~1 download per 1,000 views) and the per-post finding that two ~500K-view posts differed completely in trials. Conflict of interest: promotes his own open-source dashboard.",
+      "gate": "revenue:$3,000 revenue and 7,000 downloads from 7M social views across his 10 apps, stated in this thread",
+      "noteIds": [
+        "vadim-savin-per-post-funnel-2026-11-25"
+      ]
+    },
+    {
+      "url": "https://x.com/rahul_singh07/status/2125604673570873369",
+      "author": "@rahul_singh07",
+      "verdict": "lead",
+      "reason": "Own result (cat-parent app, 1,000 installs and $200 MRR, $0 spend, all from automated TikTok posting) but no method described in the post; file if he shares the automation setup.",
+      "gate": "revenue:$200 MRR and 1,000 installs, stated in this post",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/chachingchaser/status/2125505293195063310",
+      "author": "@chachingchaser",
+      "verdict": "lead",
+      "reason": "Day-1 numbers only (CPI just under $1 on first 20 creatives, 4 trials, 3 of 4 chose annual) and a planned paywall change (drop trial, high weekly plan as anchor); too early to file, worth revisiting if he reports the result of the change.",
+      "gate": "results:CPI under $1 and 4 trials, stated in this post",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/roman_khaves/status/2125560732540391894",
+      "author": "@roman_khaves",
+      "verdict": "rejected",
+      "reason": "Pure product launch promo (campaign.cx, Black Friday offer); the RIZZ 5B views / ~$15M revenue figures Grok cited are not in the post.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/CryY666666/status/2125698540613628278",
+      "author": "@CryY666666",
+      "verdict": "rejected",
+      "reason": "no own results: a summary of another team's app (Sophia, third-party install estimates).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/maxzrco/status/2125681427752841433",
+      "author": "@maxzrco",
+      "verdict": "rejected",
+      "reason": "no own results: promotes a free App Store pre-review skill with no outcome reported.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/WasimShips/status/2125469645595418812",
+      "author": "@WasimShips",
+      "verdict": "rejected",
+      "reason": "no own results: generic list of 10 organic tactics.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}
