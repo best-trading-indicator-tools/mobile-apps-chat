@@ -1,6 +1,6 @@
 import styles from "./AiLogoMarquee.module.css";
 
-// Official app icons in public/brand/ai/ (96 px): ChatGPT, Claude, Gemini, Grok and DeepSeek from their App Store
+// Official app icons in public/brand/ai/ (144 px): ChatGPT, Claude, Gemini, Grok and DeepSeek from their App Store
 // listings, Codex from openai.com/codex, Cursor and Antigravity from their macOS apps. Trademarks belong to their owners;
 // they only name the assistants Sauce runs on.
 const AI_LOGOS = [
@@ -20,7 +20,7 @@ function Track({ hidden }: { hidden?: boolean }) {
       {AI_LOGOS.map(logo => (
         <li key={logo.name} className={styles.item}>
           {/* eslint-disable-next-line @next/next/no-img-element -- tiny static icons, no optimisation needed */}
-          <img className={styles.mark} src={`/brand/ai/${logo.file}.png`} alt="" width={28} height={28} loading="eager" decoding="async" />
+          <img className={styles.mark} src={`/brand/ai/${logo.file}.png`} alt="" width={44} height={44} loading="eager" decoding="async" />
           <span>{logo.name}</span>
         </li>
       ))}
