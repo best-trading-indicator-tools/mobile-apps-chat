@@ -1,5 +1,6 @@
 import Link from "next/link";
 import actions from "./HeroActions.module.css";
+import { AiLogoMarquee } from "@/components/AiLogoMarquee";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
@@ -123,10 +124,9 @@ export default function Home() {
 
       {/* Hero */}
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-10 pb-20 text-center sm:pt-16">
-        <a href="#free" className="rise group mb-7 inline-flex max-w-full items-center justify-center gap-2.5 text-center text-sm text-muted transition-colors hover:text-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none sm:mb-9 sm:text-[15px]">
-          <span>Runs on the <b className="font-semibold text-text">ChatGPT, Claude or Grok plan</b> you already pay for</span>
-          <span aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-y-0.5 motion-reduce:transition-none">↓</span>
-        </a>
+        <div className="rise">
+          <AiLogoMarquee />
+        </div>
         <h1 className="rise mx-auto max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
           Get <span className="font-serif italic font-normal sauce-text pr-1">roasted</span> by your favorite
           founders for free.
