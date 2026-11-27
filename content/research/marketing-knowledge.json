@@ -29486,5 +29486,114 @@
         ]
       }
     ]
+  },
+  {
+    "id": "jake-coppen-scratch-ai-outlier-multiple-organic-playbook-2026-11-26",
+    "title": "Jake Coppen (Scratch AI): pick formats to copy by outlier multiple against the account's own usual views; 100% copied from zero, then 80/20",
+    "author": "Jake Coppen (@jakecoppen), founder of the golf app Scratch AI and of Volume, a tool that finds outlier posts",
+    "url": "https://x.com/jakecoppen/status/2126036524752052728",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-26",
+    "checkedAt": "2026-11-27",
+    "topics": [
+      "outlier multiple",
+      "views against the account's own average",
+      "choosing formats to copy",
+      "copy proven formats",
+      "organic content from zero",
+      "TikTok and Instagram slideshows",
+      "80/20 proven formats and original ideas",
+      "weekly outlier audit",
+      "golf app",
+      "Scratch AI"
+    ],
+    "activationTopics": [
+      "jakecoppen",
+      "coppen"
+    ],
+    "activationPhrases": [
+      "jake coppen",
+      "scratch ai",
+      "outlier multiple",
+      "outlier post",
+      "outlier posts",
+      "find outliers",
+      "posts to copy",
+      "formats to copy",
+      "format to copy",
+      "posts are worth copying",
+      "copy big creators",
+      "raw views",
+      "usual views",
+      "average views",
+      "organic from zero",
+      "original ideas",
+      "proven formats",
+      "accounts in my niche",
+      "competitor accounts",
+      "golf app"
+    ],
+    "coverage": "X article read in full on 2026-11-27 with its cover chart and 5 inline images. Saved: 3 images. Not saved: the stylised cover chart, the incentive diagram and a promotional screenshot of his tool.",
+    "summary": "Self-reported (X article, 26 Nov 2026): his golf app Scratch AI got 20K downloads in 30 days with $0 ad spend and has 70K users; the only channel is organic Instagram and TikTok content, and his chart marks the jump at \"started posting slideshows\". (1) Feeds push posts that earn watch time, shares and saves (his reasoning: platforms sell ads and need your time). (2) Raw views mix the account's audience with the format: a creator who normally gets 1M views and posts a 900K-view video is below normal (0.9x); a 1K-view account that hits 100K (100x) shows the format did the work. Judge a post by its outlier multiple: its views divided by that account's normal views. 5x is worth testing. His example: a 305x TikTok recipe slideshow (@protein.daily4: 1.3M views vs a 4K average, 11K saves, 7 slides) whose first slide shows two boiled eggs and withholds the dish. (3) From zero: 100% formats copied from proven outliers, 0% original ideas (\"You need one format that works\"); once your own posts give data, 80% proven, 20% original bets. (4) Weekly audit: pick 5 accounts in your niche, small ones included; note what their last 10 posts normally get; flag posts at 5x or more; write down the hook structure, visual layout and payoff; remake that skeleton for your product without changing the pacing. (5) No guaranteed hit; copy the structure, never footage, brand voice or a word-for-word script; Instagram can restrict detected duplicates.",
+    "application": "Sauce synthesis: before a posting week, do the 5-account audit by hand and rank formats by how many times they beat their own account's usual views, not by raw views; once one format works, keep one or two test slots; judge a copied format by installs. Proposals.",
+    "limits": "Self-reported: downloads, \"users\" (not defined) and $0 spend are unaudited; no revenue, retention, post count or attribution. Conflict of interest: the article sells his tool Volume (tryvolume.app), which computes these multiples; the audit works by hand. Complementary: Rob Hallam's 5x-own-reach filter on X (rob-hallam library), victor-guo-viral-formats-2026-11-03, instagram-originality-recommendations-visuals-2024-2026. Context-dependent: Zach Rance (zach-rance-outlier-top-comment-as-hook) and Victor Guo measure outliers per follower, Matheus Gobbi by absolute views (matheus-gobbi-carousel-distribution-system-2026-11-18), Jake against the account's own usual views; Holly Frick keeps 1-2 test slots from the start (holly-frick-ugc-campaign-rules-2026-11-19); Martin Wang says surface copies flop (martin-wang-copy-the-reason-a-format-went-viral). Proposed test: 4 weeks, half the posts chosen by own-account multiple (5x+), half by raw niche views; metric installs per post, guardrail median views. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "jake-coppen-judge-post-against-own-account",
+        "title": "Judge a post against its own account: 900K on a 1M account is 0.9x, 100K on a 1K account is 100x",
+        "url": "https://gimmethesauce.com/research/jake-coppen-organic-outlier-playbook/judge-post-against-own-account.webp",
+        "sourceUrl": "https://x.com/jakecoppen/status/2126036524752052728",
+        "basis": "conceptual",
+        "topics": [
+          "outlier multiple",
+          "views against the account's own average",
+          "choosing formats to copy"
+        ],
+        "caption": "Jake Coppen (@jakecoppen): big account, normal 1M, this post 900K = 0.9x, \"skip it\"; small account, normal 1K, this post 100K = 100x, \"the format did the work. copy it.\" An illustration of his example, not data.",
+        "publisher": "Jake Coppen (@jakecoppen)",
+        "speaker": "Jake Coppen",
+        "stage": "acquisition",
+        "kind": "comparison"
+      },
+      {
+        "id": "jake-coppen-volume-305x-recipe-slideshow-breakdown",
+        "title": "A 305x TikTok recipe slideshow: 1.3M views against the account's 4K average, slide 1 withholds the dish",
+        "url": "https://gimmethesauce.com/research/jake-coppen-organic-outlier-playbook/volume-305x-slideshow-breakdown.webp",
+        "sourceUrl": "https://x.com/jakecoppen/status/2126036524752052728",
+        "basis": "product-example",
+        "topics": [
+          "outlier multiple",
+          "TikTok and Instagram slideshows",
+          "slideshow hook",
+          "withhold the payoff"
+        ],
+        "caption": "Jake Coppen (@jakecoppen), screen of his tool Volume: @protein.daily4 (27K followers), 7-slide TikTok slideshow, 305x their average views (1.3M vs 4K, 11K saves, 5K shares). Cover \"DID YOU KNOW? 2 BOILED EGGS CAN TURN INTO THIS...\"; the dish is revealed on slide 7. Multiple computed by his tool.",
+        "publisher": "Jake Coppen (@jakecoppen)",
+        "speaker": "Jake Coppen",
+        "stage": "acquisition",
+        "kind": "example",
+        "metrics": [
+          "305x the account's average views (1.3M vs 4K)"
+        ]
+      },
+      {
+        "id": "jake-coppen-copied-then-80-20-split",
+        "title": "What to post: 100% copied formats from zero, then 80% proven formats and 20% your own",
+        "url": "https://gimmethesauce.com/research/jake-coppen-organic-outlier-playbook/copied-then-80-20-split.webp",
+        "sourceUrl": "https://x.com/jakecoppen/status/2126036524752052728",
+        "basis": "conceptual",
+        "topics": [
+          "80/20 proven formats and original ideas",
+          "copy proven formats",
+          "organic content from zero"
+        ],
+        "caption": "Jake Coppen (@jakecoppen): \"starting from zero\" 100% copied; \"once your posts give you data\" 80% proven formats, 20% yours. \"Copy the format, never someone's footage or words.\" A rule of thumb, not a measurement.",
+        "publisher": "Jake Coppen (@jakecoppen)",
+        "speaker": "Jake Coppen",
+        "stage": "acquisition",
+        "kind": "framework"
+      }
+    ]
   }
 ]

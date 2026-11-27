@@ -723,5 +723,40 @@
         "proposedTest": "Same ask-the-audience videos with an open brand reply to curiosity comments vs no reply; metric tracked installs per 1,000 views, guardrail account warnings."
       }
     ]
+  },
+  {
+    "name": "Scratch AI",
+    "niche": "Golf improvement: AI shot selection, swing analysis and lessons",
+    "audience": "Amateur golfers who want a lower handicap",
+    "platform": "iOS app",
+    "businessModel": "Free download; pricing not stated in the source",
+    "stage": "App Store listing \"Scratch AI - Play Better Golf\" (Scratch Technologies LLC) released September 30, 2025; matched to the article by name, which does not link it",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2026-11-26",
+      "signal": "Founder Jake Coppen reports 70,000 users and $0 ad spend. Self-reported; \"users\" is not defined and no revenue is given.",
+      "source": "https://x.com/jakecoppen/status/2126036524752052728"
+    },
+    "cases": [
+      {
+        "id": "scratch-ai-organic-slideshows-copied-from-outlier-formats",
+        "funnel": "Acquisition",
+        "topics": [
+          "organic content",
+          "tiktok slideshows",
+          "instagram slideshows",
+          "outlier multiple",
+          "copy proven formats",
+          "zero ad spend",
+          "golf app"
+        ],
+        "date": "2026-11-26",
+        "source": "https://x.com/jakecoppen/status/2126036524752052728",
+        "attribution": "Jake Coppen (founder; he also sells Volume, an outlier-finding tool), November 26, 2026 X article",
+        "action": "Used organic Instagram and TikTok content as the only channel, posting slideshows whose formats were copied from outlier posts: posts that beat their own account's usual views by 5x or more, found on small accounts in the niche, with the structure remade for the app and never the footage or words.",
+        "outcome": "Reported 20,000 downloads in 30 days with $0 ad spend and 70,000 users to date; the article's chart marks the jump when slideshows started. Unaudited; no post count, conversion, retention or revenue.",
+        "proposedTest": "4 weeks: half the posts chosen by multiple of the source account's usual views (5x+), half by raw views in the niche; metric installs per post, guardrail median views per post."
+      }
+    ]
   }
 ]

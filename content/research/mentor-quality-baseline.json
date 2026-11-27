@@ -3834,6 +3834,30 @@
         "question": "Can I post the same reel again as a Trial Reel if I just flip it or change the hook text?",
         "guidance": "Give both positions: Eglitis posted one reel as 4 trials, original 52.5K views, mirrored 67.2K, shortened 36.6K and new hook text 61.8K, with no flag reported; creator reports and Mosseri say mirrored or text-only versions can be read as the same content. Recommend testing one re-edit against one reshoot a day apart and keeping re-edits only if non-follower reach and downloads hold. Label his numbers self-reported.",
         "answerBoundary": "One creator's self-reported trials; Instagram's duplicate handling may differ by account."
+      },
+      {
+        "sourceId": "jake-coppen-scratch-ai-outlier-multiple-organic-playbook-2026-11-26",
+        "sourceUrl": "https://x.com/jakecoppen/status/2126036524752052728",
+        "sourceTitle": "Outlier multiple: judge a post against its own account's usual views",
+        "question": "How do I decide which TikTok posts are worth copying for my app? Should I copy big creators?",
+        "guidance": "Cite Jake Coppen: raw views mix the account's audience with the format, so judge each post by its outlier multiple, its views divided by that account's normal views. A creator who normally gets 1,000,000 views and posts 900,000 is below normal (0.9x); a 1,000-view account that hits 100,000 (100x) shows the format did the work. 5x is worth testing. Look at small accounts in the niche, copy the structure and never the footage or words. Add that Victor Guo and Zach Rance measure against follower count instead, and that he sells a tool that computes these multiples.",
+        "answerBoundary": "A research heuristic with self-reported results; a high multiple does not prove the format converts to installs."
+      },
+      {
+        "sourceId": "jake-coppen-scratch-ai-outlier-multiple-organic-playbook-2026-11-26",
+        "sourceUrl": "https://x.com/jakecoppen/status/2126036524752052728",
+        "sourceTitle": "From zero: 100% copied formats, then 80% proven and 20% original",
+        "question": "I'm starting organic content from zero for my golf app. Should I come up with original ideas or copy proven formats?",
+        "guidance": "Give Jake Coppen's split for his golf app Scratch AI: from zero, 100% formats copied from proven outliers and 0% original ideas, because you need one format that works; once your own posts give data, 80% proven formats and 20% original bets. Mention his reported 20,000 downloads in 30 days and 70,000 users with $0 ad spend from Instagram and TikTok slideshows, labeled self-reported. Add the other view: Holly Frick and endy keep one or two test slots from the start, and Martin Wang warns that copying only the surface flops. Suggest judging by installs.",
+        "answerBoundary": "Self-reported downloads and users, no revenue or attribution; the author sells an outlier-finding tool."
+      },
+      {
+        "sourceId": "jake-coppen-scratch-ai-outlier-multiple-organic-playbook-2026-11-26",
+        "sourceUrl": "https://x.com/jakecoppen/status/2126036524752052728",
+        "sourceTitle": "The 5-step weekly outlier audit",
+        "question": "How do I audit competitor accounts in my niche to find outlier posts?",
+        "guidance": "Give Jake Coppen's 5 steps: pick 5 accounts in your niche including small ones; note what their last 10 posts normally get; flag any post at 5x or more above that baseline; write down the exact hook structure, visual layout and payoff; remake that skeleton for your own product without changing the pacing. His example is a 305x recipe slideshow (1.3M views against a 4K average) whose first slide withholds the dish. Say the audit can be done by hand and that Instagram can restrict detected duplicates, so the footage and words must be your own.",
+        "answerBoundary": "A method, not a measured result; the 305x figure is computed by the author's own tool."
       }
     ]
   },

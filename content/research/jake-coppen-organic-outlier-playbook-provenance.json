@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-27",
+  "label": "shared general knowledge / organic short-form / choosing formats by outlier multiple (Jake Coppen, Scratch AI); product case / Scratch AI / acquisition",
+  "requestedBy": "David shared the X article on 2026-11-27 for Sauce to ingest if it adds value.",
+  "source": {
+    "url": "https://x.com/jakecoppen/status/2126036524752052728",
+    "article": "https://x.com/i/article/2126031092129976320",
+    "title": "The secret organic playbook that got our golf app to 70,000 users",
+    "author": "Jake Coppen (@jakecoppen)",
+    "publishedAt": "2026-11-26"
+  },
+  "coverage": "X article read in full on 2026-11-27 in David's Chrome and through the FxTwitter mirror, with its cover image and 5 inline images, each opened at original size. Three images saved. Not saved: the cover chart HYEysGbXkAA63NB (a stylised, tilted rendering of \"Total users, organic only, 70,000\" with a 20K-80K axis, no time axis, annotated \"started posting slideshows\" and \"$0 spent on ads\"; its two facts are in the note), the incentive diagram HYEvJEKWAAAAe7U (platforms sell ads, ads need your time, watch time / shares / saves; the summary carries it) and the Volume library screenshot HYEw_PEXYAAXn0t (promotional product screen). The App Store listing named in the product case was found through Apple's public search on 2026-11-27 and matched by name only.",
+  "comparison": {
+    "verdict": "No conflict found in the material checked; mostly complementary, with three context-dependent differences recorded in the note's limits.",
+    "complementary": [
+      "rob-hallam-steal-viral-x-formats-bangers-2026-11-26 (rob-hallam library): same 5x-own-reach filter and skip-huge-accounts rule, on X",
+      "victor-guo-viral-formats-2026-11-03: breakouts from small accounts",
+      "martin-wang-copy-the-reason-a-format-went-viral: copy the mechanism, not the text",
+      "instagram-originality-recommendations-visuals-2024-2026: duplicates lose recommendations",
+      "endy-golf-app-organic-funnel-2026-11-19: another golf app whose winner is a photo slideshow"
+    ],
+    "contextDependent": [
+      "Baseline definition: Zach Rance and Victor Guo use views per follower, Matheus Gobbi absolute views (50-100K+, under 30 days), Jake the account's own usual views",
+      "Test slots: Holly Frick and endy keep test slots from the start; Jake starts at 0% original and moves to 20% once there is data",
+      "Fidelity: Martin Wang says surface copies flop; Jake keeps the pacing unchanged and changes the subject"
+    ],
+    "duplicates": []
+  },
+  "notes": [
+    "jake-coppen-scratch-ai-outlier-multiple-organic-playbook-2026-11-26"
+  ],
+  "productCases": [
+    "scratch-ai-organic-slideshows-copied-from-outlier-formats"
+  ],
+  "assets": [
+    {
+      "visualId": "jake-coppen-judge-post-against-own-account",
+      "sourcePost": "https://x.com/jakecoppen/status/2126036524752052728",
+      "originalFile": "https://pbs.twimg.com/media/HYEvRB8W8AEZ6Nl.jpg?name=orig",
+      "originalSha256": "0af2b99d452b2228c586d45ede5f90ff190adec5a132810d3b8b0006bb596e96",
+      "path": "public/research/jake-coppen-organic-outlier-playbook/judge-post-against-own-account.webp",
+      "width": 1492,
+      "height": 834,
+      "savedSha256": "b7c6d5c9479fb9ac4c0acd052a4f93b95277eac4e5760018715b2011375ae4d4",
+      "decodedPixelsSha256": "aa1df8b69ce5fc8fccefea2a548b0fb6bc2164fcd152549c22303b4102f658b4",
+      "basis": "conceptual",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: white hand-drawn chart on black titled \"Judge a post against its own account\". Left, \"Big account 0.9x\": bars \"normal: 1M\" and \"this post: 900K\", \"below its normal. skip it.\" Right, \"Small account 100x\": bars \"normal: 1K\" and \"this post: 100K\", \"the format did the work. copy it.\" Footer \"illustration · Jake Coppen's example\". All labels legible; no logo, webcam or banner.",
+      "reviewed": true
+    },
+    {
+      "visualId": "jake-coppen-volume-305x-recipe-slideshow-breakdown",
+      "sourcePost": "https://x.com/jakecoppen/status/2126036524752052728",
+      "originalFile": "https://pbs.twimg.com/media/HYEwziSXQAELmBq.jpg?name=orig",
+      "originalSha256": "d24f096c4f344cddd89b65cbc78e45477e9d2aa1610aaab9dd9cedde6e29285e",
+      "path": "public/research/jake-coppen-organic-outlier-playbook/volume-305x-slideshow-breakdown.webp",
+      "width": 2464,
+      "height": 1542,
+      "savedSha256": "2e93f67d766d9dbb0f9457eb149e8545f88ac3fd610da7f113763ab9f7a98610",
+      "decodedPixelsSha256": "c472439adf354c8d5b9559246d731502673e7101a5920441bb7646022eec62bf",
+      "basis": "product-example",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: a post detail screen of the author's tool Volume (no Volume logo in frame). Header \"@protein.daily4 27K followers, Food and nutrition, Healthy eating. Posted 35 days ago\" and an \"Open on TikTok\" button. \"305x their avg views\"; tiles Views 1.3M, Their avg 4K, Saves 11K, Shares 5K; \"Top 3% in Food and nutrition by views\". Format \"Withhold the dish name until the end, Slideshow\"; cover text \"DID YOU KNOW? 2 BOILED EGGS CAN TURN INTO THIS...\"; 7 slides; caption; \"Why it beat their average\", \"The move to copy\", four beats and a \"words to copy\" template that is cut off at the bottom edge in the original. The slide photo shows two boiled eggs on a plate. All numbers legible. It shows a third party's public post inside a vendor's product screen.",
+      "reviewed": true
+    },
+    {
+      "visualId": "jake-coppen-copied-then-80-20-split",
+      "sourcePost": "https://x.com/jakecoppen/status/2126036524752052728",
+      "originalFile": "https://pbs.twimg.com/media/HYEvVGHWcAAi901.jpg?name=orig",
+      "originalSha256": "368d286033fb3aa1d104f00c1f3b37c3e34330e7c5df3a55e50c0fa1e2e24157",
+      "path": "public/research/jake-coppen-organic-outlier-playbook/copied-then-80-20-split.webp",
+      "width": 1486,
+      "height": 830,
+      "savedSha256": "d2a58aa8f990fd8d79076f333c18623f3f1189b31a83ccf286e86e54ab465e71",
+      "decodedPixelsSha256": "a53b2b8ac5ac630995dbd1aaf9adb6a19aa0f9333581b05519f8b958d2d8ca7e",
+      "basis": "conceptual",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: white hand-drawn bars on black titled \"What to post\". \"starting from zero\": one full hatched bar, \"100% copied\". \"once your posts give you data\": a bar split into \"80% proven formats\" (hatched) and \"20% yours\" (empty). Footer \"Jake Coppen's rule. Copy the format, never someone's footage or words.\" All labels legible; no logo, webcam or banner.",
+      "reviewed": true
+    }
+  ]
+}
