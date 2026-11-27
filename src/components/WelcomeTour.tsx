@@ -186,8 +186,10 @@ export function WelcomeTour() {
             ));
       const focusedEntry =
         guidedRoast ||
-        (pathname === "/" && window.matchMedia("(max-width: 639px)").matches);
-      // Keep the first-use action reachable on phones and in the guided roast.
+        // The homepage hero is the roast box itself, so the tour never opens over it on its own (Dave, 27 November 2026).
+        // "Getting started" in the header still opens it.
+        pathname === "/";
+      // Keep the first-use action reachable on the homepage and in the guided roast.
       if (!focusedEntry && WELCOME_PATHS.has(pathname) && needsWelcome())
         show();
       else if (focusedEntry || !WELCOME_PATHS.has(pathname)) setOpen(false);
