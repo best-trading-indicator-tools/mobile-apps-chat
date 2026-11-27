@@ -418,7 +418,14 @@ export default function Home() {
 
       <section id="faq" aria-labelledby="faq-title" className="relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-16 sm:px-6">
         <div className="grid gap-6 border-t border-line pt-10 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)] lg:gap-16">
-          <h2 id="faq-title" className="text-3xl font-semibold tracking-tight text-text sm:text-4xl">Frequently asked questions</h2>
+          <div>
+            <h2 id="faq-title" className="text-3xl font-semibold tracking-tight text-text sm:text-4xl">Frequently asked questions</h2>
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
+              Looking up a metric or a maker decision? Browse the{" "}
+              <Link href="/glossary" className="text-text underline underline-offset-4 hover:text-sauce">growth glossary</Link>{" "}or the{" "}
+              <Link href="/questions" className="text-text underline underline-offset-4 hover:text-sauce">sourced answers to maker questions</Link>.
+            </p>
+          </div>
           <div className="divide-y divide-line border-y border-line">
             {HOME_FAQ.map(({ question, answer, link }, index) => (
               <details key={question} className="group" open={index === 0}>

@@ -5,6 +5,7 @@ import { connection } from 'next/server';
 import { GLOSSARY, getTerm, termInSentence, termLabel } from '@/lib/seo/glossary';
 import { getPlaybook, playbookMentors } from '@/lib/seo/playbooks';
 import { releasedLinks } from '@/lib/seo/links';
+import { termArticles, termMentor } from '@/lib/seo/keep-learning';
 import { breadcrumbs, faqPage, ORIGIN, organization, truncate } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { TermVisual } from '@/components/seo/TermVisual';
@@ -33,7 +34,9 @@ export default async function GlossaryTerm({ params }: PageProps<'/glossary/[slu
   const term = getTerm((await params).slug);
   if (!term) notFound();
   const label = termInSentence(term);
-  const { tools, guides } = await releasedLinks(term.tools, term.guides);
+  const { tools, articles } = await releasedLinks(term.tools, term.guides);
+  const notes = termArticles(term, articles);
+  const voice = termMentor(term);
   const related = term.related.map(getTerm).filter(t => t !== undefined);
   const playbooks = term.playbooks.map(getPlaybook).filter(p => p !== undefined);
   const mentors = playbooks[0] ? playbookMentors(playbooks[0]).slice(0, 2) : [];
@@ -65,13 +68,17 @@ export default async function GlossaryTerm({ params }: PageProps<'/glossary/[slu
       <p className="mt-4 leading-8 text-[#d8d7d5]">{term.pitfall}</p>
       {term.source && <p className="mt-8 text-sm text-muted">Source: <a href={term.source.url} rel="noopener" target="_blank" className="text-sauce underline underline-offset-4">{term.source.title} ↗</a></p>}
 
-      {(tools.length > 0 || guides.length > 0) && <>
+      {tools.length > 0 && <>
         <SectionTitle>Put it to work</SectionTitle>
         <ToolArtCards tools={tools} />
+      </>}
+      {notes.length > 0 && <>
+        <SectionTitle>Field notes that use {label}</SectionTitle>
         <ul className="mt-4 space-y-3">
-          {guides.map(guide => <li key={guide.slug}><Link href={'/blog/' + guide.slug} className="text-sauce underline underline-offset-4">{guide.title}</Link></li>)}
+          {notes.map(note => <li key={note.slug}><Link href={'/blog/' + note.slug} className="text-sauce underline underline-offset-4">{note.title}</Link></li>)}
         </ul>
       </>}
+      {voice && <p className="mt-8 text-sm leading-7 text-muted">A mentor decision that uses {label}: <Link href={'/chat/' + voice.founder.slug} className="text-text underline underline-offset-4 hover:text-sauce">{voice.founder.name}</Link> on “{voice.decision.question}” (<a href={voice.decision.sourceUrl} rel="noopener" target="_blank" className="underline underline-offset-4 hover:text-text">source ↗</a>)</p>}
       {playbooks.length > 0 && <p className="mt-8 text-sm text-muted">Part of the {playbooks.map((p, i) => <span key={p.slug}>{i > 0 && ', '}<Link href={'/playbooks/' + p.slug} className="underline underline-offset-4 hover:text-text">{p.name} playbook</Link></span>)}.</p>}
       {related.length > 0 && <>
         <SectionTitle>Related terms</SectionTitle>

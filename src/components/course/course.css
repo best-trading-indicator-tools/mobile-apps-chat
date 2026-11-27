@@ -51,6 +51,10 @@
 .course-path-body h2{margin-top:6px;font-size:22px;font-weight:600;letter-spacing:-.01em}
 .course-path-body h2 a:hover{color:var(--sauce)}
 .course-path-goal{margin-top:6px;font-size:15px;line-height:1.6;color:#cfcdca}
+.course-path-why{margin-top:8px;font-size:15px;line-height:1.6;color:var(--muted)}
+.course-path-chapters{margin-top:12px;display:grid;gap:4px;padding-left:1.25rem;list-style:decimal;font-size:14px;line-height:1.5;color:var(--dim)}
+.course-path-chapters a{color:#e4e2df;text-decoration:underline;text-decoration-color:#4a4d55;text-underline-offset:3px}
+.course-path-chapters a:hover{color:var(--sauce);text-decoration-color:currentColor}
 .course-chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
 .course-chips a,.course-chip-quiet{display:inline-block;border:1px solid var(--c-edge);background:var(--c-card-2);border-radius:999px;padding:5px 11px;font-size:13px;color:#e4e2df}
 .course-chips a:hover{border-color:var(--line-strong)}
