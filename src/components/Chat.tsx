@@ -7,7 +7,7 @@ import { FREE_REPLIES_PER_DAY, FREE_TEAM_SIZE, freeAllowanceDay, readFreeAllowan
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from 'next/link';
 import { ChatSponsorPlacement } from './ChatSponsorPlacement';
-import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import { SupportLink } from './SupportLink';
 import { MentorInviteDialog } from './MentorInviteDialog';
 import { ChatImageViewer, ImageZoom } from './ChatImageViewer';
@@ -20,7 +20,7 @@ import { useDossierPanel } from './use-dossier-panel';
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
-import { REVENUE_PERIOD, isAdaptyExpert, isPaywallExpert, isSourceBuiltExpert, reportPublisher, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
+import { REVENUE_PERIOD, isPaywallExpert, isSourceBuiltExpert, reportPublisher, personaDisclosure, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
 import { ReplyModePicker } from "./ReplyModePicker";
 import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { VideoPlayer } from './VideoPlayer';
@@ -99,7 +99,8 @@ function getRecognition(): (new () => Recognition) | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-export function Chat({ founder, roster, attributionArticles = [], teamStarters = [] }: { founder: Founder; roster: Founder[]; attributionArticles?: string[]; teamStarters?: TeamStarter[] }) {
+/** `about`: the server-rendered mentor profile (MentorAbout), shown under an empty chat so the page has crawlable text. */
+export function Chat({ founder, roster, attributionArticles = [], teamStarters = [], about }: { founder: Founder; roster: Founder[]; attributionArticles?: string[]; teamStarters?: TeamStarter[]; about?: ReactNode }) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const slugs = useMemo(() => roster.map(persona => persona.slug), [roster]);
@@ -185,7 +186,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
       onRename={(chat, title) => getChatHistory(slugs).rename(chat.slug, chat.id, title)}
       onDelete={chat => getChatHistory(slugs).trash(chat.slug, chat.id)}
       onRestore={chat => getChatHistory(slugs).restore(chat.slug, chat.id)} />
-    {active ? <ConversationView key={`${accountId || 'guest'}/${founder.slug}/${active.id}`} founder={founder} roster={roster} attributionArticles={attributionArticles} thread={active} linkedReply={linkedReply} startCall={startCall}
+    {active ? <ConversationView key={`${accountId || 'guest'}/${founder.slug}/${active.id}`} founder={founder} roster={roster} attributionArticles={attributionArticles} about={about} thread={active} linkedReply={linkedReply} startCall={startCall}
       onSave={saveChat} onTitle={titleChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
       : <main className="min-w-0 flex-1 overflow-y-auto p-6 sm:p-10"><div className="mx-auto max-w-xl">
           <p className="text-sm text-muted">AI mentor</p>
@@ -194,12 +195,12 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
           <p className="mt-5 text-sm text-dim" role="status">{requestedId && linkedReply !== null && account.ready && snapshot.ready && apps.ready
             ? <>This original chat is unavailable here. <Link href="/workspace" className="underline">Back to Workspace</Link></>
             : "Opening your conversation…"}</p>
-        </div></main>}
+        </div>{about}</main>}
   </div>;
 }
 
-function ConversationView({ founder, roster, attributionArticles, thread, linkedReply, startCall, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
-  founder: Founder; roster: Founder[]; attributionArticles: string[]; thread: Conversation; linkedReply: string | null; startCall?: boolean; onSave: (changes: ConversationChanges) => void;
+function ConversationView({ founder, roster, attributionArticles, about, thread, linkedReply, startCall, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
+  founder: Founder; roster: Founder[]; attributionArticles: string[]; about?: ReactNode; thread: Conversation; linkedReply: string | null; startCall?: boolean; onSave: (changes: ConversationChanges) => void;
   onTitle: (changes: ConversationChanges, connection: TitleConnection) => void;
   onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
 }) {
@@ -685,7 +686,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, linked
                 <button type="button" onClick={() => inputRef.current?.focus()} className="mt-4 rounded-full border border-line bg-panel-strong px-4 py-2.5 text-sm font-medium hover:border-line-strong">Edit my idea ↓</button>
               </div>
             ) : messages.length === 0 ? (
-              <EmptyState founder={founder} onPick={send} onUpload={() => fileRef.current?.click()} />
+              <><EmptyState founder={founder} onPick={send} onUpload={() => fileRef.current?.click()} />{about}</>
             ) : (
               <div className="space-y-7">
                 {messages.map((m, i) => (
@@ -1169,7 +1170,7 @@ function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void 
       )}
       <SourceLibrary key={founder.slug} founder={founder} />
       <p className="text-[11px] leading-relaxed text-dim">
-        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : founder.specialty === "compliance" ? "Independent AI analyst based on Adapty’s public paywall-compliance skill. Not an official Adapty service, not legal advice, and it cannot approve an app." : isAdaptyExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : founder.specialty === "mobile-ua" ? "Independent AI analyst based on AppsFlyer’s published research. Not an official AppsFlyer service or endorsement of any ad network." : founder.specialty === "reddit" ? "Independent AI expert built on Matt Neves’s public Reddit guide and reel. Not Matt Neves, and not affiliated with or endorsed by Reddit." : founder.specialty === "mini-drama" ? "Independent AI expert built on public X posts by AI story-video creators. Not any of those creators, and not affiliated with or endorsed by the tools they name." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
+        {personaDisclosure(founder)}
       </p>
     </div>
   );

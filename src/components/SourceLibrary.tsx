@@ -1,14 +1,39 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Founder } from "@/lib/founders";
-import { EVIDENCE_LABEL, hasKnowledge } from "@/lib/knowledge";
+import { EVIDENCE_LABEL, hasKnowledge, type KnowledgeSource } from "@/lib/knowledge";
 
+// One request per persona and page view, shared by the desktop panel and the mobile disclosure.
+const loads = new Map<string, Promise<KnowledgeSource[] | null>>();
+function loadLibrary(slug: string): Promise<KnowledgeSource[] | null> {
+  let load = loads.get(slug);
+  if (!load) {
+    load = fetch(`/chat/${slug}/sources.json`)
+      .then(response => response.ok ? response.json() : null)
+      .then(data => Array.isArray(data?.library) ? data.library as KnowledgeSource[] : null)
+      .catch(() => null);
+    void load.then(library => { if (!library) loads.delete(slug); });
+    loads.set(slug, load);
+  }
+  return load;
+}
+
+/** The persona's source library. The chat page does not inline it (it made mentor pages ~1.7 MB): it loads on mount. */
 export function SourceLibrary({ founder }: { founder: Founder }) {
   const [query, setQuery] = useState("");
   const [scope, setScope] = useState("notes");
   const [limit, setLimit] = useState(6);
-  const sources = useMemo(() => founder.library || [], [founder.library]);
+  const [loaded, setLoaded] = useState<{ slug: string; library: KnowledgeSource[] | null } | null>(null);
+  useEffect(() => {
+    if (founder.library) return;
+    let live = true;
+    void loadLibrary(founder.slug).then(library => { if (live) setLoaded({ slug: founder.slug, library }); });
+    return () => { live = false; };
+  }, [founder.slug, founder.library]);
+  const current = founder.library ? { slug: founder.slug, library: founder.library } : loaded?.slug === founder.slug ? loaded : null;
+  const library = current?.library;
+  const sources = useMemo(() => library || [], [library]);
   const notes = sources.filter(hasKnowledge).length;
   const filtered = useMemo(() => {
     const terms = query.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -19,6 +44,7 @@ export function SourceLibrary({ founder }: { founder: Founder }) {
       return order[a.evidence] - order[b.evidence] || (b.publishedAt || "").localeCompare(a.publishedAt || "") || a.title.localeCompare(b.title);
     });
   }, [sources, scope, query]);
+  if (!current) return <p className="text-[11px] uppercase tracking-[0.16em] text-dim" role="status">Loading sources…</p>;
   if (!sources.length) return (
     <div>
       <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Report & skill</p>

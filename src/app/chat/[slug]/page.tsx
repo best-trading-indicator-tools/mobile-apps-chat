@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { mentorRevenue } from "@/lib/cached-mentor-revenue";
 import { Chat } from "@/components/Chat";
-import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
+import { chatPersona, getFounder, PERSONA_ROSTER } from "@/lib/founders";
+import { MentorAbout } from "@/components/seo/MentorAbout";
 import { publishedArticles } from '@/lib/blog';
 import { teamStartersFor } from '@/lib/team-prompt-catalog';
 import { profileDescription, profileTitle } from "@/lib/seo/founder-profile";
@@ -53,6 +54,8 @@ async function FounderChat({ params }: { params: Promise<{ slug: string }> }) {
   const founder = getFounder(slug);
   if (!founder) notFound();
   const [articles, revenueLast30Days] = await Promise.all([publishedArticles(), mentorRevenue(slug)]);
-  // The chat page is only the chat: no profile or sources section below it.
-  return <Chat key={slug} founder={{ ...founder, revenueLast30Days }} roster={PERSONA_ROSTER} attributionArticles={articles.map(article => article.slug)} teamStarters={teamStartersFor(slug)} />;
+  // The page is the chat: no section below it. The short profile shows only under an empty chat.
+  // Personas go to the browser without their source libraries (B5: ~1.7 MB of HTML per mentor page).
+  return <Chat key={slug} founder={{ ...chatPersona(founder, true), revenueLast30Days }} roster={PERSONA_ROSTER.map(persona => chatPersona(persona))}
+    attributionArticles={articles.map(article => article.slug)} teamStarters={teamStartersFor(slug)} about={<MentorAbout founder={founder} />} />;
 }

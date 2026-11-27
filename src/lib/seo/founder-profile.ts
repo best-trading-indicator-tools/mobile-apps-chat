@@ -13,6 +13,20 @@ export function mentorDecisions(slug: string): MentorDecision[] {
   return ENTRIES.get(slug)?.decisions ?? [];
 }
 
+export type DatedDecision = MentorDecision & { publishedAt?: string; checkedAt?: string };
+
+/**
+ * The mentor's sourced decisions with their source's date, newest publication first (recency rule):
+ * undated sources follow, with the date the source was last checked.
+ */
+export function datedDecisions(founder: Founder, max = 5): DatedDecision[] {
+  const byUrl = new Map((founder.library ?? []).map(source => [source.url, source]));
+  return mentorDecisions(founder.slug)
+    .map(decision => ({ ...decision, publishedAt: byUrl.get(decision.sourceUrl)?.publishedAt, checkedAt: byUrl.get(decision.sourceUrl)?.checkedAt }))
+    .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''))
+    .slice(0, max);
+}
+
 export function mentorEvidenceGaps(slug: string): string[] {
   return ENTRIES.get(slug)?.gaps ?? [];
 }
