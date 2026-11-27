@@ -30,3 +30,15 @@ for (const [slug, question, expectedId] of questions) {
     assert.ok(JSON.stringify(notes).length <= 12_000);
   });
 }
+
+// Nov 27 2026: a library entry with "coverage" and "limits" fields passed the founders build but
+// broke the deploy's type check. build-founders now rejects unknown fields; keep the output clean.
+test('founder library notes carry only KnowledgeDocument fields', () => {
+  const allowed = new Set(['id', 'url', 'title', 'type', 'evidence', 'summary', 'excerpt', 'checkedAt', 'publishedAt', 'topics', 'principle']);
+  for (const [slug, docs] of Object.entries(KNOWLEDGE)) {
+    for (const doc of docs) {
+      const extra = Object.keys(doc).filter(key => !allowed.has(key));
+      assert.deepEqual(extra, [], `${slug} ${doc.id} has unknown fields`);
+    }
+  }
+});

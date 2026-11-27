@@ -9,6 +9,8 @@ import { fileURLToPath } from "node:url";
 const ROSTER = JSON.parse(readFileSync(new URL("../content/roster.json", import.meta.url), "utf8"));
 
 const root = fileURLToPath(new URL("..", import.meta.url));
+// The fields of KnowledgeDocument (src/lib/knowledge.ts) a library entry may carry.
+const LIBRARY_KEYS = new Set(["id", "url", "title", "type", "evidence", "summary", "excerpt", "checkedAt", "publishedAt", "topics"]);
 const founders = [];
 const personas = {};
 const libraries = {};
@@ -30,6 +32,10 @@ for (const base of ROSTER) {
   const urls = new Set();
   const ids = new Set();
   for (const doc of library.documents) {
+    // Every field is copied into knowledge.generated.ts, typed as KnowledgeDocument: an unknown
+    // key only fails later, in the deploy's type check. Put coverage or limits in the summary.
+    const unknown = Object.keys(doc).filter(key => !LIBRARY_KEYS.has(key));
+    if (unknown.length) throw new Error(`Unknown library field ${unknown.join(", ")} in ${base.slug} ${doc.id}: fold it into the summary.`);
     let url;
     try { url = new URL(doc.url); } catch { throw new Error(`Invalid source URL: ${base.slug}`); }
     if (url.protocol !== "https:" || url.username || url.password || /[\s“”‘’]/u.test(doc.url) || urls.has(doc.url) || ids.has(doc.id)

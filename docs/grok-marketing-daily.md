@@ -72,7 +72,10 @@ Run these in the worktree:
 npm run visuals:build
 node --conditions=react-server --import tsx --test tests/marketing-knowledge.test.ts
 npm run knowledge:check && npm run knowledge:quality && npm run integrations:check
+node scripts/build-founders.mjs && npx tsc --noEmit
 ```
+
+The last line is mandatory whenever a mentor's `library.json`, `meta.json` or `persona.md` changed: the generated modules are type-checked only at deploy, so a stray field (the Nov 27 `coverage`/`limits` keys) breaks production otherwise. A library entry may carry only `id`, `url`, `title`, `type`, `evidence`, `summary`, `excerpt`, `checkedAt`, `publishedAt` and `topics`; put coverage and limits in the summary.
 
 Fix failures before pushing. A new note must not push an existing scenario out of its answer. Re-run `knowledge:quality` and read the failures. If the full suite might be affected, run `npm test`. Do not run `npm run knowledge:answers` on daily runs (Dave, 24 November 2026: live answer checks are off by default; he asks explicitly when he wants one).
 
