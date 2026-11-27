@@ -27819,6 +27819,28 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "revenue"
         ]
+      },
+      {
+        "id": "tibo-superx-extension-only-plan-from-churn-video-2026-11-26",
+        "title": "Tibo: a churning SuperX user explained why on video, so he shipped a $19/month extension-only plan the next day (2026)",
+        "url": "https://x.com/tibo_maker/status/2125972074707476811",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "churn feedback",
+          "cancellation reasons",
+          "unbundling a plan",
+          "cheaper plan",
+          "pricing tiers",
+          "downgrade path",
+          "SuperX",
+          "browser extension",
+          "exit interview",
+          "revenue",
+          "product"
+        ]
       }
     ]
   },
@@ -29683,6 +29705,27 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "ai",
           "acquisition"
+        ]
+      },
+      {
+        "id": "rob-hallam-steal-viral-x-formats-bangers-2026-11-26",
+        "title": "Rob Hallam: how he copies the shape of viral X posts (5x outliers, bookmarks, first line), at 69K followers in 3 years (2026)",
+        "url": "https://x.com/robj3d3/status/2125976355796103265",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "viral X formats",
+          "outlier posts",
+          "5x outliers",
+          "copy the shape not the words",
+          "bookmarks signal",
+          "first line of a post",
+          "reply strategy on X",
+          "founder content on X",
+          "SuperX",
+          "product"
         ]
       }
     ]

@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-27",
-  "count": 332,
+  "count": 333,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -15684,7 +15684,10 @@
         "outsource UGC creators",
         "creator retainer and view bonuses",
         "eglitis",
-        "faceless video for a visual AI app"
+        "faceless video for a visual AI app",
+        "re-post the same trial reel",
+        "mirror a reel",
+        "change hook text only"
       ],
       "activationTopics": [
         "eglitisx",
@@ -15715,12 +15718,18 @@
         "without showing my face",
         "faceless video format",
         "faceless format converts",
-        "visual ai app"
+        "visual ai app",
+        "post the same reel again",
+        "repost the same trial reel",
+        "flip the video",
+        "mirrored reel",
+        "change only the hook text",
+        "same reel 4 times"
       ],
-      "coverage": "Post and full linked X article (7 chapters, about 25 images and 3 embedded posts) read via the FxTwitter mirror on 2026-11-27, plus his embedded Nov 6 trial-reel post and Nov 13 pricing post. Saved: his 30-day MRR chart (no axis values). Not saved: a 3D re-creation of the format showing a real celebrity, the Edits app store screenshot and promotional images.",
-      "summary": "Self-reported, last 30 days on one Instagram account and one phone: +3.7M views, +7.5K followers, ~30K attributed downloads, MRR tripled with $0 spend. (1) US first: below 50% US viewers (Insights > Audience > Top countries) expect a low view-to-download rate. He gives the account its own reset iPhone set to US, then trains it: watch and engage only with US niche content, follow US community pages, DM real ICP users, post in US hours. Setup alone can still leave ~20% US; mentioning or tagging a US celebrity of the niche pushed his US share above 80%. (2) Trial Reels (200 followers on a professional account): up to 10 a day per account; a trial past 100K-500K views gets up to 5 re-edited versions (mirror, new audio, shorter hook, moved text, 1.1x speed or crop; his Nov 6 post: the 5th version of one video got 111K views and ~1,000 downloads). Only trials over 50K go to the main feed; reposts that flop in 1-2 days get archived. (3) Format: laptop playing a YouTube clip of a famous US artist, phone 1 films POV, phone 2 photographs the artist and runs the app; screen recording of the prompt, generation (app logo on screen) and result; ending text \"who is next\" instead of a CTA. Rules: the app is the content, on screen within 3-5 s, a result the niche wants, branding on the feature screen. (4) Paywall on Superwall; his Nov 13 split: 3-day trial $39.99/yr vs direct $9.99/week, against $0.99 trial $9.99/week vs direct $79.99/yr, plus credit packs. (5) Batch 2-4 weeks and schedule with Postiz. (6) Outsource with a CapCut template to US creators in the niche: $600 to $1,000 first-month retainer plus $50/$150/$300 at 100K/300K/500K views.",
+      "coverage": "Post and full linked X article (7 chapters, about 25 images and 3 embedded posts) read via the FxTwitter mirror on 2026-11-27, plus his embedded Nov 6 trial-reel post and Nov 13 pricing post. Saved: his 30-day MRR chart (no axis values). Not saved: a 3D re-creation of the format showing a real celebrity, the Edits app store screenshot and promotional images. Added 2026-11-27: his Nov 26 post https://x.com/eglitisX/status/2125889521590133022 (the same trial reel posted 4 times) and its 4 Trial reel insights screenshots, read via FxTwitter; not saved, since each is a single-number panel whose values are in the summary.",
+      "summary": "Self-reported, last 30 days on one Instagram account and one phone: +3.7M views, +7.5K followers, ~30K attributed downloads, MRR tripled with $0 spend. (1) US first: below 50% US viewers (Insights > Audience > Top countries) expect a low view-to-download rate. He gives the account its own reset iPhone set to US, then trains it: watch and engage only with US niche content, follow US community pages, DM real ICP users, post in US hours. Setup alone can still leave ~20% US; mentioning or tagging a US celebrity of the niche pushed his US share above 80%. (2) Trial Reels (200 followers on a professional account): up to 10 a day per account; a trial past 100K-500K views gets up to 5 re-edited versions (mirror, new audio, shorter hook, moved text, 1.1x speed or crop; his Nov 6 post: the 5th version of one video got 111K views and ~1,000 downloads). Only trials over 50K go to the main feed; reposts that flop in 1-2 days get archived. (3) Format: laptop playing a YouTube clip of a famous US artist, phone 1 films POV, phone 2 photographs the artist and runs the app; screen recording of the prompt, generation (app logo on screen) and result; ending text \"who is next\" instead of a CTA. Rules: the app is the content, on screen within 3-5 s, a result the niche wants, branding on the feature screen. (4) Paywall on Superwall; his Nov 13 split: 3-day trial $39.99/yr vs direct $9.99/week, against $0.99 trial $9.99/week vs direct $79.99/yr, plus credit packs. (5) Batch 2-4 weeks and schedule with Postiz. (6) Outsource with a CapCut template to US creators in the niche: $600 to $1,000 first-month retainer plus $50/$150/$300 at 100K/300K/500K views. (7) Nov 26 post, the same reel as 4 trials in a row: original 52.5K views / 250 shares; mirrored 67.2K / 491; shortened 36.6K / 161; new hook text 61.8K / 575 (Instagram's insights showed each as a trial to non-followers, no duplicate warning reported). He calls Trial Reels the way to a first 10, 100 or 1K users with $0 spend.",
       "application": "Sauce synthesis: check your viewers' country share before judging views, signal the paying market inside the content (names, places, slang), put the app on screen in the first seconds so the video is the CTA, and pay creators a retainer plus view tiers. For winners, prefer new shoots over re-edits. Proposals.",
-      "limits": "Self-reported: no app name, no MRR level (axis hidden) and no attribution method for the ~30K downloads. Conflict of interest: the article promotes Postiz with an affiliate link. Not coached by Sauce: proxies and region spoofing for the phone, and buying 200 followers (he says to wait 1-2 weeks or risk a shadowban); both break platform rules. Context-dependent with Instagram Help (instagram-trial-reels-help-2026-11-19) and creator reports that mirror, music, speed or text-only changes get flagged as the same content (instagram-trial-reels-new-video-creator-reports-2026-11), and with Victor In Public, who reshoots the hook (victor-in-public-trial-reels-hook-lab-2026-11-25). Complementary with yanme (yanme-audience-geography-content-not-ip): content, not IP, sets the audience. Proposed test: a viral trial's re-edited version vs a reshot version a day apart; keep re-edits only if 48 h non-follower reach and downloads stay within 20%. Not a Sauce mentor's own experience.",
+      "limits": "Self-reported: no app name, no MRR level (axis hidden) and no attribution method for the ~30K downloads. Conflict of interest: the article promotes Postiz with an affiliate link. Not coached by Sauce: proxies and region spoofing for the phone, and buying 200 followers (he says to wait 1-2 weeks or risk a shadowban); both break platform rules. Context-dependent with Instagram Help (instagram-trial-reels-help-2026-11-19) and creator reports that mirror, music, speed or text-only changes get flagged as the same content (instagram-trial-reels-new-video-creator-reports-2026-11), and with Victor In Public, who reshoots the hook (victor-in-public-trial-reels-hook-lab-2026-11-25). Complementary with yanme (yanme-audience-geography-content-not-ip): content, not IP, sets the audience. His Nov 26 numbers directly contradict the creator reports that mirrored and text-only versions get flagged: there, both re-edits matched or beat the original. Proposed test: a viral trial's re-edited version (mirror or text-only) vs a reshot version a day apart; keep re-edits only if 48 h non-follower reach and downloads stay within 20%. Not a Sauce mentor's own experience.",
       "visuals": [
         {
           "id": "eglitis-mrr-last-30-days",
@@ -15814,6 +15823,99 @@
             "28.5K impressions",
             "4.8% CTR",
             "position 9.6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alex-olim-music-friend-app-micro-creator-network-2026-11-27",
+      "title": "Alex Olim: launch a social app with 5-8 music-identity micro-creators, no app on screen, one long overlay line (pattern seen on Equals' 1M-64M-play Reels)",
+      "author": "Alex Olim (@alexolim_), who says he scaled consumer apps with UGC (2B+ views, 25M+ downloads, $3M+ paid to creators)",
+      "url": "https://x.com/alexolim_/status/2126121098194346236",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-27",
+      "topics": [
+        "micro-creator network",
+        "UGC creator network for a social app",
+        "launch a social app",
+        "music taste app",
+        "friend-finding app",
+        "identity handles",
+        "creator handle naming",
+        "never show the app",
+        "text overlay hook",
+        "6-12 second videos",
+        "caption template",
+        "bio call to action",
+        "trending sound",
+        "loneliness to belonging arc",
+        "Equals app",
+        "consumer social app marketing",
+        "social app launch",
+        "make friends app",
+        "hooks for a music app",
+        "app that matches people by music taste",
+        "creator network from zero"
+      ],
+      "activationTopics": [
+        "alexolim",
+        "alex olim",
+        "equals"
+      ],
+      "activationPhrases": [
+        "launch a social app",
+        "promote a social app",
+        "market my social app",
+        "friend app",
+        "make friends app",
+        "music taste",
+        "micro creators under 5k",
+        "creators under 5k followers",
+        "creator network for my app",
+        "handle for creators",
+        "creator usernames",
+        "don't show the app",
+        "without showing the app",
+        "app not on screen",
+        "sell the feeling",
+        "find my people",
+        "6 to 12 seconds",
+        "bio download",
+        "add me on",
+        "same caption every time",
+        "launching an app from zero",
+        "social app",
+        "make friends",
+        "creator network",
+        "matches people",
+        "music app",
+        "people by music"
+      ],
+      "coverage": "8-post thread read in full via FxTwitter on 2026-11-27 with its 2 images and 2 short example clips (thumbnails only). Saved: the Equals grid.",
+      "summary": "His plan for a fictional music-friend app \"Tuned\"; his screenshots show the real pattern on the app Equals (16 Reels, 1.1M-64.3M plays, selfie clips, one overlay sentence, no app UI). (1) Narrow hot angle: friends from music taste, not \"social\". (2) 5-8 music-obsessed creators under 5K followers with identity handles (\"[name]lovesmusic\", \"[name].listens\"), posting daily with one caption template; bio \"Download Tuned\" + \"add me on Tuned: [username]\". (3) 6-12 s, creator silent (reacts, poses, dances), one long relatable overlay line, trending sound; app named only in overlay, caption and bio. (4) Hooks: \"ik i was born in the right generation because wdym someone made an app that's like spotify and instagram combined to make friends based on music taste\"; \"Wtf is ig, give me your [app]\" (reported 8.3M); \"When you find someone on [app] with your same music taste\" (reported 9M); \"You are not sad, you just need to find friends with the same music taste\"; \"'i can't hang out tonight after all sorry' but that means i get to scroll on [app] all night\". (5) Arc: loneliness to \"I found my people\"; sell the feeling, the app is where you find people like you.",
+      "application": "Sauce synthesis: for identity-driven consumer apps (social, music, dating, hobbies), test a small network of niche micro-creators posting daily overlay videos that sell belonging, app named in text, caption and bio; judge installs per account and hook, not views. Proposals.",
+      "limits": "Self-reported: career totals unverified; no installs, revenue or creator pay for Equals or the playbook; play counts are public counters, not campaign data. Context-dependent with Eglitis (eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26): for a visual AI app the app is the content, on screen in 3-5 s; the no-app rule fits apps sold on identity. Complementary with an-nayal-sweatmates-comment-seeding-2026-11-19 and growth-gems-micro-creators-and-influencer-economics. Proposed test: 2 weeks, half the posts no app, half a 2 s app flash at the end, same hooks; keep the one with more installs per 1,000 views. Paid creators must disclose. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "alex-olim-equals-creator-videos-views",
+          "title": "16 Instagram Reels promoting the music-friend app Equals, each a selfie-style clip with one long overlay line and no app on screen, with play counts from 1.1M to 64.3M",
+          "url": "https://gimmethesauce.com/research/alex-olim-music-friend-app-creators/equals-creator-videos-views.webp",
+          "basis": "observed",
+          "topics": [
+            "micro-creator network",
+            "text overlay hook",
+            "never show the app",
+            "social app marketing"
+          ],
+          "caption": "Alex Olim (@alexolim_): a grid of 16 Equals Reels with their play counts (64.3M, 38.5M, 37.4M, 28.6M down to 1.1M); every hook is a long relatable sentence about music taste or friends, and the app never appears on screen.",
+          "publisher": "Alex Olim (@alexolim_)",
+          "speaker": "Alex Olim",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": [
+            "play counts 1.1M to 64.3M on 16 Reels (public counters)"
           ]
         }
       ]

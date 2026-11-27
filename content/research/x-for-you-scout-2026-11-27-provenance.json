@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-27",
+  "label": "shared general knowledge / organic short-form and creator networks (X For You scout 2026-11-27, approved by David); mentor library / Tibo Maker (pricing, churn feedback) and Rob Hallam (X content formats)",
+  "requestedBy": "David approved items 1-4 of the X For You scout report of 2026-11-27 (output/x-for-you-scout/2026-11-27.md).",
+  "coverage": "Four X sources read via the FxTwitter mirror on 2026-11-27: Alex Olim's 8-post thread with its 2 images and 2 short example videos (thumbnails only), Eglitis's Nov 26 trial-reel post with its 4 insight screenshots, Tibo Maker's post (64-second video not transcribed) and Rob Hallam's post with its product screenshot. One image saved (Alex Olim's Equals grid); the others are single-number insight panels or product screenshots of the authors' own tool.",
+  "notes": [
+    "alex-olim-music-friend-app-micro-creator-network-2026-11-27"
+  ],
+  "updatedNotes": [
+    {
+      "id": "eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26",
+      "addedSource": "https://x.com/eglitisX/status/2125889521590133022",
+      "change": "Added the same-reel-posted-4-times numbers and recorded the direct conflict with creator reports that mirrored or text-only versions get flagged."
+    }
+  ],
+  "mentorDocuments": [
+    {
+      "slug": "tibo-maker",
+      "id": "tibo-superx-extension-only-plan-from-churn-video-2026-11-26"
+    },
+    {
+      "slug": "rob-hallam",
+      "id": "rob-hallam-steal-viral-x-formats-bangers-2026-11-26"
+    }
+  ],
+  "assets": [
+    {
+      "visualId": "alex-olim-equals-creator-videos-views",
+      "sourcePost": "https://x.com/alexolim_/status/2126121098194346236",
+      "originalFile": "https://pbs.twimg.com/media/HYF_3buXwAAVTrJ.jpg?name=orig",
+      "originalSha256": "ee0b04b15581de989d05b885b168447e7b1be7450c3f5ef4608fb9b729227e2a",
+      "path": "public/research/alex-olim-music-friend-app-creators/equals-creator-videos-views.webp",
+      "width": 1746,
+      "height": 1155,
+      "savedSha256": "96e91732d154b6a857d8558d935c3896ebc5227d4c3256912f7110307db63565",
+      "decodedPixelsSha256": "f1200d248586dfb1090ce659ec444987cc9adbed2e30122f005ee2f2341520a7",
+      "transformation": "Full original thread image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup. The red boxes around the play counts are the author's own.",
+      "visualReview": "Inspected after saving: 4x4 grid of Instagram Reels promoting Equals, each a selfie-style creator clip with one long overlay sentence about music taste or friends, play counts 64.3M, 38.5M, 37.4M, 28.6M, 36.8M, 9M, 12.6M, 9.3M, 7.4M, 13.3M, 3.3M, 7.2M, 1.1M, 4.6M, 1.4M, 1.9M, all legible. No app UI, no webcam panel, no promotional banner.",
+      "reviewed": true
+    }
+  ]
+}

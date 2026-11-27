@@ -22304,6 +22304,28 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "sales team building",
         "France relocation concerns"
       ]
+    },
+    {
+      "id": "tibo-superx-extension-only-plan-from-churn-video-2026-11-26",
+      "url": "https://x.com/tibo_maker/status/2125972074707476811",
+      "title": "Tibo: a churning SuperX user explained why on video, so he shipped a $19/month extension-only plan the next day (2026)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tibo Maker, in his own X post (26 November 2026): a SuperX user told him he would not pay after his free month and recorded a video explaining why. Tibo calls that one of the best things a leaving user can do, because most people who leave just cancel and disappear. The user loved the Chrome extension (writing post ideas inside X, opening any profile to see what made it grow, rewriting a draft with an \"engaging hook\" option) and never used the web app (queue, agents, Signals): \"not ready to pay $50 a month just for this\". The next day Tibo and Rob Hallam shipped an extension-only plan at $19/month, without the web app, and let paying users who only use the extension drop to it from their account tab. Decision pattern: when churn feedback shows customers pay for one part of a bundle, unbundle that part at a lower price rather than lose them. No conversion, churn or revenue result is reported yet, and the downgrade path may lower revenue from existing payers.\nCoverage: Post text read in full via the FxTwitter mirror on 2026-11-27; the attached 64-second video was not transcribed (no local transcription tool; post text only). Limits: one user's feedback; outcome unknown; promotional post for his own product. This updates his 17 November 2026 post that the extension is SuperX's highest value: he now prices it as a product of its own.",
+      "checkedAt": "2026-11-27",
+      "publishedAt": "2026-11-26",
+      "topics": [
+        "churn feedback",
+        "cancellation reasons",
+        "unbundling a plan",
+        "cheaper plan",
+        "pricing tiers",
+        "downgrade path",
+        "SuperX",
+        "browser extension",
+        "exit interview"
+      ],
+      "principle": true
     }
   ],
   "pieter-levels": [
@@ -23633,6 +23655,28 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "take-home vs revenue",
         "$100K goal"
       ]
+    },
+    {
+      "id": "rob-hallam-steal-viral-x-formats-bangers-2026-11-26",
+      "url": "https://x.com/robj3d3/status/2125976355796103265",
+      "title": "Rob Hallam: how he copies the shape of viral X posts (5x outliers, bookmarks, first line), at 69K followers in 3 years (2026)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rob Hallam's own X post (26 November 2026), on reaching 69,000 X followers in 3 years. His method for borrowing viral formats: (1) open the profile of someone a bit ahead of you and filter to posts that did at least 5x that account's usual reach; (2) skip huge accounts, whose average post already gets 100K views, so their hits teach nothing; (3) limit to the last few months so the hits are culture-relevant; (4) look for the same kind of opening appearing more than once (once can be luck, twice probably transfers); (5) check bookmarks: far more than usual means people want to come back and use it, which suits how-to posts; (6) copy only the shape: how the first line starts, length, where the number goes and whether there is an image (15 of his top 22 posts have one); (7) the story and words must be your own, so live an interesting life and write about it; (8) do the same on the Replies tab, because a good reply on a big post gets far more views than a small account's own posts; (9) then run the same analysis on your own profile.\nCoverage: Post text read in full via the FxTwitter mirror on 2026-11-27, plus its image (a SuperX extension table of his own top posts with a \"Bangers ≥5×\" filter), not saved as it is a product screenshot of his tool. Limits: self-reported follower count; no measured before/after for the method. Conflict of interest: the post promotes the SuperX extension, which he co-builds, and its new $19/month plan; the method itself works with any per-post analytics. Complements his 'Track format, angle and topic before repeating a winner' (2025).",
+      "checkedAt": "2026-11-27",
+      "publishedAt": "2026-11-26",
+      "topics": [
+        "viral X formats",
+        "outlier posts",
+        "5x outliers",
+        "copy the shape not the words",
+        "bookmarks signal",
+        "first line of a post",
+        "reply strategy on X",
+        "founder content on X",
+        "SuperX"
+      ],
+      "principle": true
     }
   ],
   "vahe-baghdasaryan": [

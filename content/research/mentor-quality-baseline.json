@@ -3810,6 +3810,30 @@
         "question": "Is it still worth starting a blog for SEO for my small app now that AI answers everything, and how long before it works?",
         "guidance": "Cite Steven's customer case: a small B2C app went from about 3 to about 15 Google clicks a day after 27 answer-first articles, but nothing moved for the first 6 weeks; the first clicks came around week 6 and the climb around week 11, while CTR stayed about 4.8%. Steps: 30 real user questions word for word, one question per article with the answer in the first sentences and a short FAQ, 2-3 a week on your own domain, link to the feature page, judge at week 8 and target queries at positions 8-20. Label self-reported and note he sells the tool that wrote the articles.",
         "answerBoundary": "One small self-reported case from a tool vendor; no signups or revenue."
+      },
+      {
+        "sourceId": "alex-olim-music-friend-app-micro-creator-network-2026-11-27",
+        "sourceUrl": "https://x.com/alexolim_/status/2126121098194346236",
+        "sourceTitle": "Social app launch: 5-8 music-identity micro-creators, no app on screen",
+        "question": "I'm launching a social app that helps people make friends. How should I set up a creator network on TikTok and Instagram from zero?",
+        "guidance": "Cite Alex Olim: pick a narrow hot angle (friends from music taste), recruit 5-8 niche creators under 5K followers with identity handles like [name]lovesmusic, post daily 6-12 s videos where the creator doesn't speak, one long relatable overlay line, a trending sound, the same caption template, and the app named only in text, caption and bio (\"Download X\" + \"add me on X: [username]\"). Arc: loneliness to \"I found my people\". Mention that the Equals Reels he shows range from 1.1M to 64.3M plays. Recommend judging installs per account and per hook, and labeling paid partnerships.",
+        "answerBoundary": "Playbook from public examples; no installs, revenue or creator pay are reported."
+      },
+      {
+        "sourceId": "alex-olim-music-friend-app-micro-creator-network-2026-11-27",
+        "sourceUrl": "https://x.com/alexolim_/status/2126121098194346236",
+        "sourceTitle": "Hooks for a music-taste friend app",
+        "question": "Give me hooks for short videos about an app that matches people by music taste, without showing the app.",
+        "guidance": "Give Alex Olim's five hooks adapted to the app: \"ik i was born in the right generation because wdym someone made an app that's like spotify and instagram combined...\", \"Wtf is ig, give me your [app]\", \"When you find someone on [app] with your same music taste\" (reported 9M views), \"You are not sad, you just need to find friends with the same music taste\", \"'i can't hang out tonight after all sorry' but that means i get to scroll on [app] all night\". Sell the feeling of belonging; add that an app sold on a visible result may need the app on screen instead (Eglitis).",
+        "answerBoundary": "View counts are his reports or public counters; conversion unknown."
+      },
+      {
+        "sourceId": "eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26",
+        "sourceUrl": "https://x.com/eglitisX/status/2125937729200685569",
+        "sourceTitle": "The same Trial Reel posted 4 times: original, mirrored, shortened, new hook text",
+        "question": "Can I post the same reel again as a Trial Reel if I just flip it or change the hook text?",
+        "guidance": "Give both positions: Eglitis posted one reel as 4 trials, original 52.5K views, mirrored 67.2K, shortened 36.6K and new hook text 61.8K, with no flag reported; creator reports and Mosseri say mirrored or text-only versions can be read as the same content. Recommend testing one re-edit against one reshoot a day apart and keeping re-edits only if non-follower reach and downloads hold. Label his numbers self-reported.",
+        "answerBoundary": "One creator's self-reported trials; Instagram's duplicate handling may differ by account."
       }
     ]
   },
@@ -6730,6 +6754,14 @@
           "answerBoundary": "Tibo’s citation survey is a limited author sample. Domain rating, automation, link exchanges and special schema do not guarantee inclusion in AI answers.",
           "sourceUrl": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
           "sourceTitle": "Tibo: How to get ChatGPT to cite your website"
+        },
+        {
+          "sourceId": "tibo-superx-extension-only-plan-from-churn-video-2026-11-26",
+          "question": "A trial user says they won't pay because they only use one part of my SaaS. Should I add a cheaper plan with just that part?",
+          "guidance": "Tibo's Nov 2026 case: a SuperX user explained on video that he only used the Chrome extension and wouldn't pay $50 a month; the next day Tibo shipped a $19/month extension-only plan and let current payers downgrade to it. Treat such feedback as a gift, check whether many users only use that part, and weigh the extra conversions against payers who will downgrade.",
+          "answerBoundary": "One user's feedback; Tibo reports no conversion or revenue result yet, and it promotes his own product.",
+          "sourceUrl": "https://x.com/tibo_maker/status/2125972074707476811",
+          "sourceTitle": "Tibo: churn video led to a $19/month extension-only SuperX plan (2026)"
         }
       ],
       "reviewedAt": "2026-11-05",
@@ -7082,6 +7114,14 @@
           "answerBoundary": "The policy is external platform guidance, not Rob’s personal statement or an enforcement guarantee.",
           "sourceUrl": "https://help.x.com/en/rules-and-policies/authenticity",
           "sourceTitle": "X authenticity policy — platform guidance, not Rob advice"
+        },
+        {
+          "sourceId": "rob-hallam-steal-viral-x-formats-bangers-2026-11-26",
+          "question": "How do I find post formats that go viral on X for my SaaS without copying people?",
+          "guidance": "Rob's method: study accounts a bit ahead of you, filter to posts that did 5x their usual reach in recent months, skip huge accounts, keep openings that repeat at least twice, favour posts with unusually many bookmarks for how-tos, and copy only the shape (first line, length, where the number goes, image or not); the story and words must be yours. Do the same on replies, which reach more than a small account's own posts.",
+          "answerBoundary": "Self-reported results with no before/after; the post promotes SuperX, which he co-builds.",
+          "sourceUrl": "https://x.com/robj3d3/status/2125976355796103265",
+          "sourceTitle": "Rob Hallam: copy the shape of viral X posts (2026)"
         }
       ],
       "reviewedAt": "2026-11-01",
