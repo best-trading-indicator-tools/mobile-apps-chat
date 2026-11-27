@@ -52,6 +52,8 @@ export default async function CoursePage() {
         <p className="course-path-kicker">Step {n} · {s.short} <StepBadge map={map} step={refs[n - 1]} /></p>
         <h2><Link href={`/course/${s.id}`}>{s.title}</Link></h2>
         <p className="course-path-goal">{s.goal}</p>
+        <p className="course-path-why">{s.why}</p>
+        <ol className="course-path-chapters" aria-label={`Chapters of step ${n}`}>{stepChapters(s.id).map(c => <li key={c.id}><Link href={`/course/${s.id}/${c.id}`}>{c.title}</Link></li>)}</ol>
         <ul className="course-chips">
           {tools.map(t => <li key={t.slug}><Link href={`/tools/${t.slug}`}>{t.name}</Link></li>)}
           {s.quiz && <li><Link href={`/growth-iq/${s.quiz}`}>Quiz · {TRACKS[s.quiz].name}</Link></li>}
