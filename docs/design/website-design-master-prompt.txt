@@ -92,7 +92,7 @@ Dave compared the homepage with slideshow.sh and hyros.com and approved a mockup
 - One button label on the page, "Roast it": header, box, in-page buttons that send people back to the box, the closing box and a floating button once the box is off screen. Orange is kept for it.
 - About six chapters instead of fifteen: free, why not the bare model, who answers (team picker, one row of specialist links, top three by claimed revenue), your work with the modes as one switch, voice with the demo, then the newsletter inline beside Roast My App, the FAQ and a closing box. No newsletter corner card on the homepage. Cut from the homepage: the three "Better context" cards, "Already printing?", "From advice to progress", the full leaderboard and the wall of one-mentor cards.
 - Blocks arrive as they scroll into view (he asked for this, citing the two sites and the old GoPro site). Keep it finite and skip it for reduced motion; nothing may stay hidden without JavaScript.
-Not yet seen live by Dave at the time of writing.
+- After seeing it live, Dave removed "for free" from the hero headline: it reads "Get roasted by your favorite founders." Do not put "free" back in the hero.
 
 MANDATORY SECOND DESIGN PASS
 After implementation, revisit the original complaint and inspect the rendered result separately from coding it.

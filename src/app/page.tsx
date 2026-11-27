@@ -150,9 +150,9 @@ export default function Home() {
         <div className="rise">
           <RunsOnAi />
         </div>
-        <h1 className="rise mx-auto mt-3 max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
+        <h1 className="rise mx-auto mt-3 max-w-4xl text-balance text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
           Get <span className="font-serif italic font-normal sauce-text pr-1">roasted</span> by your favorite
-          founders for free.
+          founders.
         </h1>
         <div className="rise">
           <HomeRoastBox mentors={TEAM_ROAST_MENTORS} founders={featuredFounders.map(f => ({ slug: f.slug, name: f.name, avatar: f.avatar }))}
