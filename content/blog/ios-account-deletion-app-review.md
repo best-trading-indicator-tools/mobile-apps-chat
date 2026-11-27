@@ -1,7 +1,8 @@
 ---
-title: "Does your iOS app’s account deletion flow pass App Review?"
-summary: "If people can create an account, they must be able to start deleting it in the app. Deactivation alone fails. A web page is fine if the app links straight to it. Check subscriptions, Sign in with Apple and the confirmation message before you submit."
+title: "iOS Account Deletion: How to Pass App Review"
+summary: "If people can create an account, they must be able to start deleting it in the app, directly or through a link straight to a web page, because deactivation alone fails review."
 date: '2026-11-24'
+updated: '2026-11-27'
 audience: App makers
 topic: Account deletion
 section: app-review

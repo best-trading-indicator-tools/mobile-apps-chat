@@ -1,7 +1,8 @@
 ---
-title: "A B2B customer wants to pay your SaaS by invoice. How do you set it up in Stripe?"
-summary: "Switch that customer’s subscription to send an invoice with a payment window, and decide what access they keep after the due date. In a hypothetical month of three invoiced customers, $3,600 of $9,600 is still outstanding on day 30."
+title: "Stripe Invoice Net 30 for B2B SaaS: How to Set It Up"
+summary: "Switch that customer’s subscription to send an invoice with a payment window, and decide what access they keep after the due date."
 date: '2026-11-24'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Invoice billing
 section: subscriptions

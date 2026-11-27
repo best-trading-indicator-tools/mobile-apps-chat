@@ -1,8 +1,8 @@
 ---
-title: "Is $600 plus 20% cheaper than a $1,000 creator fee?"
-summary: "With $36.72 of net receipts per payer, a $600 retainer plus 20% costs less below 55 payers. But the hybrid still needs 26 payers to cover its own costs. Work out both thresholds before choosing the deal."
+title: "Creator Retainer vs Revenue Share: Find the Break-Even"
+summary: "With $36.72 of net receipts per payer, a $600 retainer plus 20% costs less than a $1,000 fee below 55 payers, but it still needs 26 payers to cover its own costs."
 date: '2026-11-05'
-updated: '2026-11-11'
+updated: '2026-11-27'
 audience: App and SaaS makers
 topic: Creator deal economics
 section: acquisition

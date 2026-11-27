@@ -1,8 +1,8 @@
 ---
-title: "Your SaaS makes new users confirm their email first. Where do the missing 12% go?"
-summary: "Time each confirmation and split the people who never confirm by cause. In a hypothetical week of 400 signups, 352 confirm within seven days; 20 of the other 48 typed an address that bounced. Fix delivery and typos before removing the step."
+title: "SaaS Email Confirmation Drop-Off: Where Signups Go"
+summary: "Time each confirmation and split the people who never confirm by cause, then fix bounced addresses and typos before you remove the step."
 date: '2026-11-16'
-updated: '2026-11-19'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Signup confirmation
 section: activation

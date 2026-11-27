@@ -1,8 +1,8 @@
 ---
-title: "Why were 45 workspace invitations delivered but only 12 teammates joined?"
-summary: "Follow one invitation from the mail server to an accepted workspace membership. A small event ledger shows which failures justify resending and which need a product fix."
+title: "SaaS Invitations Delivered but Not Accepted: Find the Gap"
+summary: "Follow one invitation from the mail server to an accepted workspace membership to see which failures justify resending and which need a product fix."
 date: '2026-11-11'
-updated: '2026-11-12'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Team activation
 section: activation

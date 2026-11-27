@@ -1,7 +1,8 @@
 ---
-title: "My App Store screenshot test shows a 20% lift. Should I apply it?"
-summary: "Read the baseline, estimated lift and confidence status together. A worked example shows how four extra downloads can produce an impressive percentage while Apple is still collecting data."
+title: "App Store Screenshot Test Lift: When to Trust 20%"
+summary: "Read the baseline, the estimated lift and Apple’s confidence status together, because four extra downloads can produce an impressive percentage while Apple is still collecting data."
 date: '2026-11-12'
+updated: '2026-11-27'
 audience: App makers
 topic: Product page optimization
 section: acquisition

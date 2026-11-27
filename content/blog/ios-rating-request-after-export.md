@@ -1,7 +1,8 @@
 ---
-title: "When should an iPhone app ask for a rating after an export?"
-summary: "Wait until the user has finished with the file, then let StoreKit decide whether to show a request. A 60-person example shows which events your app can measure and which ones it cannot."
+title: "iOS Rating Request: When to Ask After an Export"
+summary: "Wait until the user has finished with the exported file, then let StoreKit decide whether to show the rating request."
 date: '2026-11-13'
+updated: '2026-11-27'
 audience: App makers
 topic: App rating requests
 section: activation

@@ -1,7 +1,8 @@
 ---
-title: "Stripe timed out creating a Checkout Session. Should I start a new one?"
-summary: "For the same API v1 creation attempt, retry the unchanged request with its original idempotency key. A worked $19 order shows where that protection ends and why fulfillment needs its own safeguard."
+title: "Stripe Checkout Session Timeout: Retry With the Same Key"
+summary: "Retry the unchanged API v1 creation request with its original idempotency key, and give fulfillment its own safeguard because the key’s protection ends there."
 date: '2026-11-13'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Checkout retries
 section: subscriptions

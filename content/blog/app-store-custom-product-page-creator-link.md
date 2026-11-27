@@ -1,7 +1,8 @@
 ---
-title: "Should your creator’s App Store link open a custom product page?"
-summary: "Send one creator angle to one matching custom product page, then compare it with the default page over alternating weeks. In a hypothetical four-week rotation, the custom page converted 17.8% of impressions against 14.6%."
+title: "Custom Product Page for Creator Links: Test It vs Default"
+summary: "Send one creator angle to one matching custom product page and compare it with the default page over alternating weeks, as in a hypothetical rotation where it converted 17.8% of impressions against 14.6%."
 date: '2026-11-16'
+updated: '2026-11-27'
 audience: App makers
 topic: Custom product pages
 section: acquisition

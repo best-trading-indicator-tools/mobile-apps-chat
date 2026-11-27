@@ -1,7 +1,8 @@
 ---
-title: "Should your iOS app make people create an account before they try it?"
-summary: "Only when the core feature needs an account. Apple tells apps without significant account-based features to let people use them without a login. In a hypothetical test, asking after the first result instead of at first open doubles the people who reach it, from 310 to 640 of 1,000, while accounts fall from 520 to 380."
+title: "iOS Sign-Up Before First Use: When to Require an Account"
+summary: "Only when the core feature needs an account, because Apple tells apps without significant account-based features to let people use them without a login."
 date: '2026-11-25'
+updated: '2026-11-27'
 audience: App makers
 topic: Sign-up timing
 section: activation

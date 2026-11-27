@@ -1,8 +1,8 @@
 ---
-title: Measure whether reminders work before optimizing the permission prompt
-summary: "Compare completed tasks per eligible user after the reminders come due. Permission acceptance alone can rise while fewer people follow through."
+title: "Reminder Permission Rate: Measure Completed Tasks Instead"
+summary: "Compare completed tasks per eligible user after the reminders come due, because permission acceptance can rise while fewer people follow through."
 date: '2026-11-05'
-updated: '2026-11-18'
+updated: '2026-11-27'
 audience: App makers
 topic: Activation
 section: activation

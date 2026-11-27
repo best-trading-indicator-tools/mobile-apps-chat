@@ -1,8 +1,8 @@
 ---
-title: Someone clicked cancel. Which month actually lost the customer?
-summary: "Record the request date, the end of paid access and the loss of the account separately. Five sample accounts show how to reconcile a monthly churn report."
+title: "Scheduled Cancellations vs Churn: Which Month Lost Them"
+summary: "Record the cancel request date, the end of paid access and the loss of the account separately, then reconcile your monthly churn report from those three dates."
 date: '2026-11-06'
-updated: '2026-11-13'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Subscription retention
 section: subscriptions

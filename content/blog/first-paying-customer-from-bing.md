@@ -1,7 +1,8 @@
 ---
-title: "Your first SaaS customer came from Bing. What should you do next?"
-summary: "Trace how the buyer discovered you, where they landed and how they returned to pay. A worked example shows how Bing can appear in two paid journeys while only one buyer first found the product there."
+title: "First SaaS Customer From Bing: What to Do Next"
+summary: "Trace how the buyer discovered you, where they landed and how they came back to pay before crediting Bing, since it can appear in two paid journeys while only one buyer first found you there."
 date: '2026-11-12'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Organic search attribution
 section: acquisition

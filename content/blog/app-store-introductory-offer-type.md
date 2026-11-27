@@ -1,8 +1,8 @@
 ---
-title: "Free trial, pay as you go or pay up front: which App Store intro offer should your app use?"
-summary: "Compare offers per paywall view, over the same six months, and count who is still paying at the end. In a hypothetical example a one-week trial and a $2.99 pay-as-you-go offer collect almost the same cash, but the discount keeps 62 subscribers against 43."
+title: "App Store Introductory Offers: Free Trial vs Pay as You Go"
+summary: "Compare offers per paywall view over the same six months and count who still pays at the end: in a hypothetical example a one-week trial and a $2.99 pay-as-you-go offer collect almost the same cash, but the discount keeps 62 subscribers against 43."
 date: '2026-11-21'
-updated: '2026-11-24'
+updated: '2026-11-27'
 audience: App makers
 topic: Introductory offers
 section: subscriptions

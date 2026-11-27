@@ -1,6 +1,6 @@
 ---
-title: "Should your Stripe coupon last once, a few months or forever?"
-summary: "Price the duration before you share the code. In a hypothetical launch where 100 customers redeem 40% off a $30 plan, the first-year discount is $1,200 for once, $3,252 for 3 months and about $8,610 for forever, and forever never stops."
+title: "Stripe Coupon Duration: Once, Repeating or Forever"
+summary: "Price the duration before you share the code: if 100 customers redeem 40% off a $30 plan, the first-year discount is $1,200 for once, $3,252 for 3 months and about $8,610 for forever."
 date: '2026-11-28'
 audience: SaaS makers
 topic: Discount coupons

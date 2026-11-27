@@ -1,8 +1,8 @@
 ---
-title: "350 users, seven free trials, zero revenue. What should you check first?"
-summary: "Work out how many trials reached their first billing date. Then separate the people who never saw the offer, the ones who declined renewal and any payments still in retry."
+title: "Free Trials but No Paid Subscribers: What to Check First"
+summary: "First count how many trials reached their first billing date, then separate the people who never saw the offer, those who declined renewal and payments still in retry."
 date: '2026-11-04'
-updated: '2026-11-10'
+updated: '2026-11-27'
 audience: App makers
 topic: Trial conversion
 section: subscriptions

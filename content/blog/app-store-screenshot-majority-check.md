@@ -1,7 +1,8 @@
 ---
-title: "App Store screenshots rejected? Audit each device set before redesigning"
-summary: "For a screenshot rejection under 2.3.3, count images that show the app in use within each device and language set. A four-image example shows why two useful screens are not a majority."
+title: "App Store Screenshot Rejection 2.3.3: Audit Each Set"
+summary: "For a 2.3.3 rejection, count the images that show the app in use within each device and language set, because two useful screens out of four are not a majority."
 date: '2026-11-09'
+updated: '2026-11-27'
 audience: App makers
 topic: Screenshot review
 section: app-review

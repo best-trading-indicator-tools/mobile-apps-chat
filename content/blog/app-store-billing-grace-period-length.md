@@ -1,7 +1,8 @@
 ---
-title: "Should your iOS subscription app turn on a 3, 16 or 28-day billing grace period?"
-summary: "Count recovery days before choosing. In a hypothetical 50-failure month, 16 days keeps 126 paid days on the calendar and serves 368 unpaid access days. Your recovery timing and per-day cost decide whether that trade is worth it."
+title: "App Store Billing Grace Period: 3, 16 or 28 Days"
+summary: "Pick the length from your own recovery timing and per-day cost: in a hypothetical 50-failure month, 16 days keeps 126 paid days on the calendar and serves 368 unpaid access days."
 date: '2026-11-14'
+updated: '2026-11-27'
 audience: App makers
 topic: Involuntary churn
 section: subscriptions

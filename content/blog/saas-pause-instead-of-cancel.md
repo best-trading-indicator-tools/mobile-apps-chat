@@ -1,8 +1,8 @@
 ---
-title: "Should your SaaS let customers pause instead of cancel?"
-summary: "Offer a pause to people who expect to come back, and count it as neither saved nor lost until it ends. In a hypothetical month, 12 of 40 people on the cancel page pause; 7 later resume and pay. Watch whether people who would have kept paying start pausing too."
+title: "SaaS Pause Instead of Cancel: When to Offer It"
+summary: "Offer a pause to people who expect to come back and count it as neither saved nor lost until it ends, while watching whether people who would have kept paying start pausing too."
 date: '2026-11-18'
-updated: '2026-11-25'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Subscription pauses
 section: subscriptions

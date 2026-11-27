@@ -1,8 +1,8 @@
 ---
-title: "Your SaaS trial asks for no card. Should Stripe cancel, pause or invoice when it ends?"
-summary: "Pick the end behavior before the first trial expires. In a hypothetical cohort of 120, 111 trials end without a card: cancel leaves 111 closed subscriptions, pause leaves 111 waiting to resume, and invoice leaves $3,219 in open invoices that are not revenue."
+title: "Stripe Trial Without Card: Cancel, Pause or Invoice at End"
+summary: "Pick the end behavior before the first trial expires, because cancel closes the subscriptions, pause leaves them waiting to resume and invoice creates open invoices that are not revenue."
 date: '2026-11-14'
-updated: '2026-11-14'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Card-free trials
 section: subscriptions

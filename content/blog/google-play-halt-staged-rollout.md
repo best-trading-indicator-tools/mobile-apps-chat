@@ -1,8 +1,8 @@
 ---
-title: "If I halt a Google Play rollout, what happens to people who updated?"
-summary: "Halting limits further distribution. People who already received the faulty build keep it. Use the installed version and a reproduction of the failure to decide whether to resume or ship a corrected update."
+title: "Halt a Google Play Rollout: What Happens to Updated Users"
+summary: "Halting stops further distribution, but people who already received the faulty build keep it, so use the installed version and a reproduction of the failure to choose between resuming and shipping a corrected update."
 date: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-27'
 audience: App makers
 topic: Android release recovery
 section: app-review

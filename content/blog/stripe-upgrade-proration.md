@@ -1,7 +1,8 @@
 ---
-title: "A customer upgrades mid-month. Should Stripe charge the difference now or at renewal?"
-summary: "By default Stripe adds the prorated difference to the next invoice, so the customer gets the bigger plan now and pays later. In a hypothetical $20 to $50 upgrade on day 10 of 30, that difference is $20.00. Charge it now if the upgrade unlocks costly usage."
+title: "Stripe Upgrade Proration: Charge Now or at Renewal"
+summary: "By default Stripe adds the prorated difference to the next invoice, so charge it immediately only if the upgrade unlocks costly usage."
 date: '2026-11-22'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Plan changes
 section: subscriptions

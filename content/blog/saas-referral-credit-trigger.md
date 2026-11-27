@@ -1,7 +1,8 @@
 ---
-title: "When should your SaaS give the referrer their $20 credit?"
-summary: "Tie the reward to a paid invoice, not a signup. In a hypothetical month with 60 referred signups, paying both sides at signup costs $125 per customer still paying in month three. Waiting for the friend’s first payment cuts that to $50."
+title: "SaaS Referral Credit: Pay It After the First Invoice"
+summary: "Tie the reward to the friend’s first paid invoice rather than the signup, which in a hypothetical month cuts the cost per customer still paying in month three from $125 to $50."
 date: '2026-11-15'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Referral programs
 section: acquisition

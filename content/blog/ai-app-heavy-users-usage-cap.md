@@ -1,7 +1,8 @@
 ---
-title: "Can your $20 AI plan afford its heavy users?"
-summary: "A hypothetical $20 plan has a 64.75% blended contribution margin while each heavy user loses $7.30. Count retries and free usage before setting a cap; a healthy average can hide an expensive segment."
+title: "AI App Usage Caps: Can a $20 Plan Afford Heavy Users"
+summary: "Count retries and free usage per segment before setting a cap, because a hypothetical $20 plan can keep a 64.75% blended contribution margin while each heavy user loses $7.30."
 date: '2026-11-06'
+updated: '2026-11-27'
 audience: App and SaaS makers
 topic: AI pricing and usage
 section: subscriptions

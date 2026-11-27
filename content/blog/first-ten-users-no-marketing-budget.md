@@ -1,7 +1,8 @@
 ---
-title: How to find your first ten users with no marketing budget
-summary: "Choose one reachable group with a recurring task, offer help with its next real job, and track completed work. A worked recruitment log shows when to change the audience, invitation or product."
+title: "First 10 Users With No Marketing Budget: Where to Find Them"
+summary: "Pick one reachable group with a recurring task, offer help with its next real job and track completed work to know when to change the audience, the invitation or the product."
 date: '2026-11-08'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: First customers
 section: acquisition

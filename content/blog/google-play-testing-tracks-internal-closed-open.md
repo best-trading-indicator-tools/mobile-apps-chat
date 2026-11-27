@@ -1,7 +1,8 @@
 ---
-title: "Google Play internal, closed or open testing: which track do you need first?"
-summary: "Start with internal testing for your own team, then run the closed test that new personal accounts need before production. Open testing comes after approval. A hypothetical schedule reaches production review on day 17 and approval around day 24."
+title: "Google Play Testing Tracks: Internal, Closed or Open"
+summary: "Start with internal testing for your own team, then run the closed test that new personal accounts need before production, and use open testing only after approval."
 date: '2026-11-20'
+updated: '2026-11-27'
 audience: App makers
 topic: Google Play testing tracks
 section: app-review

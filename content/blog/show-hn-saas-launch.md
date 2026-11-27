@@ -1,8 +1,8 @@
 ---
-title: "Should you launch your SaaS with a Show HN?"
-summary: "Only if people can try it without signing up and you can answer questions in the thread. Judge it by who is still using the product a week later, not by the spike. In a hypothetical launch, 2,400 visitors become 120 signups and 18 active users."
+title: "Show HN SaaS Launch: When It’s Worth Posting"
+summary: "Only if people can try it without signing up and you can answer questions in the thread, and judge it by who still uses the product a week later, not by the spike."
 date: '2026-11-21'
-updated: '2026-11-21'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Launch channels
 section: acquisition

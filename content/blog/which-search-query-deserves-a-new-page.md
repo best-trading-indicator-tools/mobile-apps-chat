@@ -1,8 +1,8 @@
 ---
-title: Does that search query deserve its own landing page?
-summary: "Compare the task behind the query with what your current page actually delivers. Use that comparison to choose between editing the page, creating a new one and passing on the query."
+title: "New Landing Page for a Search Query: When It’s Worth It"
+summary: "Compare the task behind the query with what your current page delivers, then decide whether to edit that page, create a new one or pass on the query."
 date: '2026-11-04'
-updated: '2026-11-16'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Search intent
 section: acquisition

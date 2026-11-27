@@ -1,8 +1,8 @@
 ---
-title: "Your SaaS page ranks near the top of Google but gets no clicks. Should you rewrite the title?"
-summary: "Not until zero clicks is unlikely to be chance. If similar pages get clicked on 5% of impressions, 9 impressions with no click happens 63% of the time; you need about 59 before it falls under 5%. Use your own click rate for the position, not a general benchmark."
+title: "Top Google Position but No Clicks: When to Rewrite the Title"
+summary: "Not until zero clicks is unlikely to be chance: at a 5% click rate, 9 impressions with no click happen 63% of the time, and you need about 59 before that falls under 5%."
 date: '2026-11-20'
-updated: '2026-11-24'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Search click-through
 section: acquisition

@@ -1,8 +1,8 @@
 ---
-title: "Should you offer $10 monthly or $60 annually?"
-summary: "The annual offer collects six times as much at the first payment, but it does not automatically earn more. In this worked example, monthly contributes $59.28 per starting payer versus $39 annually; changing monthly renewal loss reverses the result."
+title: "Annual vs Monthly Pricing: $10 a Month or $60 a Year"
+summary: "The annual plan collects six times as much up front but doesn’t automatically earn more: in this worked example monthly contributes $59.28 per starting payer versus $39 annually, and a different monthly renewal loss can reverse that."
 date: '2026-11-07'
-updated: '2026-11-17'
+updated: '2026-11-27'
 audience: App and SaaS makers
 topic: Subscription offer economics
 section: subscriptions

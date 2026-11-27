@@ -1,7 +1,8 @@
 ---
-title: "Should your iOS app run a win-back offer for lapsed subscribers?"
-summary: "Yes, if you count the people who would have come back anyway. In a hypothetical group of 2,000 eligible lapsed subscribers, a $4.99 offer brings back 80, but 16 would have returned at full price, costing $240 in discounts."
+title: "App Store Win-Back Offers: Are They Worth Running"
+summary: "Yes, if you count the people who would have come back anyway: in a hypothetical group of 2,000 lapsed subscribers, a $4.99 offer brings back 80, but 16 would have returned at full price, costing $240 in discounts."
 date: '2026-11-26'
+updated: '2026-11-27'
 audience: App makers
 topic: Win-back offers
 section: subscriptions

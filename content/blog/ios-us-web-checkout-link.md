@@ -1,6 +1,6 @@
 ---
-title: "Should your iOS app link US users to a web checkout?"
-summary: "Apple’s guidelines now let US storefront apps link to other ways to pay. Whether it pays depends on how many buyers you keep: on a hypothetical $9.99 plan, web checkout nets $9.40 against $8.49, so it must keep about 90% of your in-app buyers to come out ahead."
+title: "US Web Checkout Link in iOS Apps: When It Pays Off"
+summary: "It pays only if web checkout keeps enough buyers: on a hypothetical $9.99 plan it nets $9.40 against $8.49 in the app, so it must keep about 90% of your in-app buyers to come out ahead."
 date: '2026-11-29'
 audience: App makers
 topic: Web checkout links

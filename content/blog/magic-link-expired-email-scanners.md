@@ -1,7 +1,8 @@
 ---
-title: "Why do your SaaS magic links say “expired” when customers click them right away?"
-summary: "An email security scanner may have opened the link first and used it up. Count sign-in errors by type, then add a code or a confirm button. In a hypothetical week, link errors fall from 45 of 300 sign-ins to 12."
+title: "Magic Link Expired on Click: Blame Email Scanners"
+summary: "An email security scanner probably opened the link first and used it up, so count sign-in errors by type and add a code or a confirm button."
 date: '2026-11-23'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Passwordless sign-in
 section: activation

@@ -1,8 +1,8 @@
 ---
-title: "App Store conversion rate or product page views: which number tells you what to fix?"
-summary: "Apple’s conversion rate divides downloads by impressions, so it mixes your search listing with your product page. Add the share of impressions that open the page. In a hypothetical Search week, conversion rises from 7.5% to 8.6% while page opens stay near 12%."
+title: "App Store Impressions vs Product Page Views: What to Fix"
+summary: "Apple’s conversion rate divides downloads by impressions and mixes your search listing with your product page, so also track the share of impressions that open the page."
 date: '2026-11-19'
-updated: '2026-11-23'
+updated: '2026-11-27'
 audience: App makers
 topic: Store conversion
 section: acquisition

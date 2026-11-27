@@ -1,7 +1,8 @@
 ---
-title: "Will an App Store in-app event bring new users or mostly your existing ones?"
-summary: "Mostly existing ones from search: Apple shows the event card in search results only to people who already have your app. New users come from your product page, editorial placements and links you share. Measure both in App Analytics."
+title: "App Store In-App Events: New Users or Existing Ones"
+summary: "Mostly existing ones from search, because Apple shows the event card in search results only to people who already have your app; new users come from your product page, editorial placements and links you share."
 date: '2026-11-23'
+updated: '2026-11-27'
 audience: App makers
 topic: In-app events
 section: acquisition

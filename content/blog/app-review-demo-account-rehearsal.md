@@ -1,8 +1,8 @@
 ---
-title: Rehearse the App Review login on a phone nobody on your team uses
-summary: "Give a teammate a clean install and your review notes. Ask them to complete the core paid task twice, using only what a reviewer will receive."
+title: "App Review Demo Account: Rehearse the Login First"
+summary: "Give a teammate a clean install and only your review notes, and ask them to complete the core paid task twice the way a reviewer would."
 date: '2026-11-07'
-updated: '2026-11-13'
+updated: '2026-11-27'
 audience: App makers
 topic: Release operations
 section: app-review

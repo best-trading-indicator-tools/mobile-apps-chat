@@ -1,7 +1,8 @@
 ---
-title: "Google Play says your app needs more testing. What should you change before reapplying?"
-summary: "Count tester engagement, not just opt-ins. In a hypothetical closed test, 12 testers qualify on time but only 5 tried every core task. Run the next 14 days around those tasks, then answer the three application sections with what changed."
+title: "Google Play Production Access Denied: Fix Your Testing"
+summary: "Count tester engagement, not just opt-ins, then run the next 14 days around your core tasks and answer the three application sections with what changed."
 date: '2026-11-18'
+updated: '2026-11-27'
 audience: App makers
 topic: Google Play production access
 section: app-review

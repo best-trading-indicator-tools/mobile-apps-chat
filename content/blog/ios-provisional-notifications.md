@@ -1,7 +1,8 @@
 ---
-title: "Should your iOS app send provisional notifications instead of asking for permission?"
-summary: "Provisional notifications skip the prompt but arrive quietly in Notification Center. Compare reminder opens per new user, not permission rates. In a hypothetical test, the prompt reaches 10.4% of new users in week one and provisional delivery 4.7%."
+title: "iOS Provisional Notifications vs the Permission Prompt"
+summary: "Provisional notifications skip the prompt but arrive quietly in Notification Center, so compare reminder opens per new user rather than permission rates."
 date: '2026-11-22'
+updated: '2026-11-27'
 audience: App makers
 topic: Notification permission
 section: activation

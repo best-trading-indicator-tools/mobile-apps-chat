@@ -1,8 +1,8 @@
 ---
-title: "A tester left my Google Play closed test. Do the 14 days start over?"
-summary: "Count the testers who are still opted in and have each completed 14 continuous days. A replacement starts their own clock. Two calendars show when losing one person changes the application date."
+title: "Google Play Closed Testing: When a Tester Leaves"
+summary: "The 14 days don’t start over for everyone: count the testers still opted in who have each completed 14 continuous days, knowing a replacement starts their own clock."
 date: '2026-11-08'
-updated: '2026-11-16'
+updated: '2026-11-27'
 audience: App makers
 topic: Google Play closed testing
 section: app-review

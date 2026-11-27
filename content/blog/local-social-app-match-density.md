@@ -1,7 +1,8 @@
 ---
-title: "Should your local social app launch in a second neighborhood?"
-summary: "Measure whether people at the first location can find each other in time. A table-tennis club pilot shows how the same number of requests can produce eight Wednesday matches and three Saturday matches."
+title: "Local Social App Launch: Check Match Density First"
+summary: "Before opening a second neighborhood, measure whether people at the first location can find each other in time, since the same number of requests can produce eight Wednesday matches and three Saturday ones."
 date: '2026-11-11'
+updated: '2026-11-27'
 audience: App makers
 topic: Local social apps
 section: activation

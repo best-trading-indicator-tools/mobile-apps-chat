@@ -1,8 +1,8 @@
 ---
-title: "How do I raise my Stripe price for new customers only?"
-summary: "Create a new recurring Price and point new checkouts to it. Rehearse both a first purchase and a legacy renewal so you can verify who will actually be charged the new amount."
+title: "Stripe Price Increase for New Customers Only"
+summary: "Create a new recurring Price, point new checkouts to it and rehearse both a first purchase and a legacy renewal to verify who is charged the new amount."
 date: '2026-11-09'
-updated: '2026-11-18'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Subscription price changes
 section: subscriptions

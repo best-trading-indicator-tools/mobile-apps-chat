@@ -1,8 +1,8 @@
 ---
-title: "Will someone pay for your vibe-coded SaaS? Run a bounded paid pilot"
-summary: "Offer one real outcome at a clear one-time price, rehearse failure and exit paths, then record delivery, refunds and founder help. Five hypothetical customers show why collecting $150 can still leave the product unready to scale."
+title: "Vibe-Coded SaaS Paid Pilot: Test Who Will Pay"
+summary: "Offer one real outcome at a clear one-time price, rehearse failure and exit paths, and record delivery, refunds and founder help before you decide to scale."
 date: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: First paid customers
 section: acquisition

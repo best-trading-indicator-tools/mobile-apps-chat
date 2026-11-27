@@ -1,8 +1,8 @@
 ---
-title: "Should your SaaS add Sign in with Google next to email signup?"
-summary: "Measure completion and first use by method, per person. In a hypothetical week of 500 signup starts, adding Google lifts completed signups from 88% to 92%, while first projects rise only from 62.5% to 64% of starts. Check account linking before you launch it."
+title: "Sign In With Google on SaaS Signup: Measure the Lift"
+summary: "Measure completion and first use by method, per person: in a hypothetical week, Google lifts completed signups from 88% to 92% of starts but first projects only from 62.5% to 64%."
 date: '2026-11-19'
-updated: '2026-11-21'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Signup methods
 section: activation

@@ -1,7 +1,8 @@
 ---
-title: "Does pausing an App Store phased release stop a bad iOS update?"
-summary: "Only for automatic updates. In a hypothetical 50,000-user app, pausing on day 3 holds back 38,000 automatic updates, while manual updates and new installs still bring 3.2 to 6,900 people by day 7. Plan the fix for that group too."
+title: "App Store Phased Release Pause: What It Stops"
+summary: "Pausing a phased release stops only automatic updates, so manual updates and new installs keep reaching people and your fix has to plan for them too."
 date: '2026-11-15'
+updated: '2026-11-27'
 audience: App makers
 topic: iOS release recovery
 section: app-review

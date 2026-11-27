@@ -1,8 +1,8 @@
 ---
-title: "Why did your App Store conversion rate drop?"
-summary: "App Store conversion rate is total downloads divided by unique-device impressions. It can fall while every traffic source converts as before. The worked example shows the overall rate dropping from 10.4% to 7.2% with both channels steady."
+title: "App Store Conversion Rate Drop: Check the Traffic Mix"
+summary: "App Store conversion rate is downloads divided by unique-device impressions, so it can fall from 10.4% to 7.2% when the traffic mix shifts while every source converts as before."
 date: '2026-11-03'
-updated: '2026-11-15'
+updated: '2026-11-27'
 audience: App makers
 topic: Store conversion
 section: acquisition

@@ -1,7 +1,8 @@
 ---
-title: "Your teammate opened the SaaS invite the next day and it had expired. Why?"
-summary: "Auth invitation links often share the short expiry of sign-in links: one hour by default in Supabase. In a hypothetical batch of 120 invites, 60 of the 102 clicks arrive too late. Keep your own invitation that lasts a week and create the sign-in link when it’s used."
+title: "SaaS Invite Link Expired: Why and How to Fix It"
+summary: "Auth invitation links often share the short expiry of sign-in links (one hour by default in Supabase), so keep your own invitation that lasts a week and create the sign-in link when it’s used."
 date: '2026-11-26'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Team invitations
 section: activation

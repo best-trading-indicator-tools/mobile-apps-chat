@@ -1,7 +1,8 @@
 ---
-title: "Which words should go in your App Store keyword field?"
-summary: "Only words that aren’t already in your app name, subtitle or category. In a hypothetical habit tracker, 72 of the 92 characters repeat the name, subtitle or category. Rewritten, the same 100 characters hold 12 new search terms instead of 3."
+title: "App Store Keyword Field: Which Words to Put in It"
+summary: "Use only search terms that aren’t already in your app name, subtitle or category, which lets a hypothetical habit tracker fit 12 new terms into its 100 characters instead of 3."
 date: '2026-11-27'
+updated: '2026-11-27'
 audience: App makers
 topic: App Store keywords
 section: acquisition

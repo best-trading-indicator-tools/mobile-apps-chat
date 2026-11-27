@@ -1,8 +1,8 @@
 ---
-title: "A SaaS renewal failed. What should Stripe do after the last retry?"
-summary: "Choose cancel, unpaid or past-due before you need it, and tie access to each status. In a hypothetical month of 80 failed $49 renewals, 44 recover within Stripe’s default two-week retries and 6 return later. Leaving the rest past-due would bill 30 people $1,470 every month."
+title: "Stripe Failed Payment After Last Retry: Cancel or Past Due"
+summary: "Choose cancel, unpaid or past-due before you need it and tie access to each status, because in a hypothetical month of 80 failed $49 renewals, leaving the unrecovered ones past-due would bill 30 people $1,470 every month."
 date: '2026-11-17'
-updated: '2026-11-20'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Failed payments
 section: subscriptions

@@ -1,7 +1,8 @@
 ---
-title: "Which post brought your SaaS signups? Tag every launch link before you post"
-summary: "Add utm_source, utm_medium and utm_campaign in lowercase to every link you share, and store them with the signup. In a hypothetical launch week, X brings 60 of 140 signups but the newsletter brings 4 of 8 paying customers, and 40 untagged signups can’t be credited to anything."
+title: "UTM Links for a SaaS Launch: Tag Every Link First"
+summary: "Add lowercase utm_source, utm_medium and utm_campaign to every link you share and store them with the signup, or untagged signups can’t be credited to any post."
 date: '2026-11-25'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Campaign links
 section: acquisition

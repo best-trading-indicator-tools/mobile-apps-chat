@@ -1,8 +1,8 @@
 ---
-title: "How to measure API activation after the first successful request"
-summary: "Count workspaces that retrieve a result from their own input, then return for a second job. Here’s how to tell where an integration stalls."
+title: "API Activation: Measure the Second Real Job, Not the Demo"
+summary: "Count workspaces that retrieve a result from their own input and then come back for a second job, so you can see where an integration stalls."
 date: '2026-11-03'
-updated: '2026-11-04'
+updated: '2026-11-27'
 audience: SaaS makers
 topic: Developer activation
 section: activation

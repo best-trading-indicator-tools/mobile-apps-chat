@@ -1,8 +1,8 @@
 ---
-title: "Will your next TestFlight build wait for Beta App Review?"
-summary: "Only the first build you add to an external group goes to App Review; later builds may not need a full review. Internal testers don’t wait at all. Plan the beta around that, and around each build’s 90-day test window."
+title: "TestFlight Beta App Review: Which Builds Need It"
+summary: "Only the first build you add to an external group goes to Beta App Review; later builds may not need a full review and internal testers don’t wait at all."
 date: '2026-11-17'
-updated: '2026-11-20'
+updated: '2026-11-27'
 audience: App makers
 topic: TestFlight betas
 section: app-review
