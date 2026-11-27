@@ -48,6 +48,12 @@ export function stepLesson(step: CourseStep, max = 4): StepLesson {
   return { decisions, mentors };
 }
 
+/** Course steps whose lesson teaches one of this mentor's sourced decisions, in course order. */
+export function stepsTaughtBy(slug: string): CourseStep[] {
+  const taught = assignDecisions();
+  return COURSE_STEPS.filter(step => (taught.get(step.id) ?? []).slice(0, 4).some(d => d.founder.slug === slug));
+}
+
 /** Released tools of a step, in the step's order. Unreleased tools are left out, never linked early. */
 export function stepTools(step: CourseStep, today?: string): GrowthTool[] {
   const released = publicGrowthTools(today);

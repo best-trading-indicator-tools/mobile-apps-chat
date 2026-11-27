@@ -66,6 +66,18 @@ export function personaExpertise(founder: Founder): string {
   return founder.tags.slice(0, 2).join(" · ") || founder.headline;
 }
 
+/**
+ * What the chat page sends to the browser for one persona. The source library stays on the server
+ * (the dossier loads it from /chat/<slug>/sources.json when it opens): sent for the whole roster it
+ * made each mentor page ~1.7 MB of HTML. Other mentors keep only their first source link, which
+ * personaProfile() falls back to; the host keeps all of them for the dossier's short source list.
+ */
+export function chatPersona(founder: Founder, host = false): Founder {
+  const persona = { ...founder, sources: host ? founder.sources : founder.sources.slice(0, 1) };
+  delete persona.library;
+  return persona;
+}
+
 export function getFounder(slug: string): Founder | undefined {
   return FOUNDERS.find((f) => f.slug === slug);
 }
@@ -111,6 +123,17 @@ export function personaSubtitle(founder: Founder): string {
   if (founder.specialty === "reddit") return "AI expert · built on Matt Neves's Reddit guide";
   if (founder.specialty === "mini-drama") return "AI expert · built on X creators' AI story-video workflows";
   return founder.handle ? `AI persona · @${founder.handle}` : "AI founder persona";
+}
+
+/** The AI-generated, not-endorsed disclosure shown with every persona. */
+export function personaDisclosure(founder: Founder): string {
+  if (founder.specialty === "app-review") return "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety.";
+  if (founder.specialty === "compliance") return "Independent AI analyst based on Adapty’s public paywall-compliance skill. Not an official Adapty service, not legal advice, and it cannot approve an app.";
+  if (isAdaptyExpert(founder)) return "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service.";
+  if (founder.specialty === "mobile-ua") return "Independent AI analyst based on AppsFlyer’s published research. Not an official AppsFlyer service or endorsement of any ad network.";
+  if (founder.specialty === "reddit") return "Independent AI expert built on Matt Neves’s public Reddit guide and reel. Not Matt Neves, and not affiliated with or endorsed by Reddit.";
+  if (founder.specialty === "mini-drama") return "Independent AI expert built on public X posts by AI story-video creators. Not any of those creators, and not affiliated with or endorsed by the tools they name.";
+  return `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`;
 }
 
 export function personaProfile(founder: Founder): { label: string; url: string } {

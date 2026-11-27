@@ -141,6 +141,12 @@ export function playbookDecisions(playbook: Playbook, max = 12): (MentorDecision
   return out;
 }
 
+/** Playbooks whose page shows this mentor: in its "Mentors to ask" list (top 10) or among its decisions. */
+export function playbooksListing(founder: Founder): Playbook[] {
+  return PLAYBOOKS.filter(playbook => playbookMentors(playbook).slice(0, 10).some(f => f.slug === founder.slug)
+    || playbookDecisions(playbook).some(d => d.founder.slug === founder.slug));
+}
+
 export function playbooksForFounder(founder: Founder): Playbook[] {
   return PLAYBOOKS.filter(playbook => playbookMentors(playbook).some(f => f.slug === founder.slug));
 }
