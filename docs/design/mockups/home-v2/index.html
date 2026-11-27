@@ -58,9 +58,19 @@ ul, ol { list-style: none; padding: 0; }
 .burger { display: none; width: 40px; height: 40px; place-items: center; border: 1px solid #41434b; border-radius: 999px; background: #202226; }
 
 /* Hero */
-.hero { padding-top: 40px; padding-bottom: 8px; text-align: center; scroll-margin-top: 12px; }
-h1 { margin: 0 auto; max-width: 900px; font-size: 72px; font-weight: 600; line-height: 1.02; letter-spacing: -.035em; }
-.hero-row { display: grid; grid-template-columns: minmax(0, 1.14fr) 36px minmax(0, 1fr); align-items: stretch; margin-top: 34px; text-align: left; }
+.hero { padding-top: 24px; padding-bottom: 8px; text-align: center; scroll-margin-top: 12px; }
+/* Which AI it runs on: the logo and name swap, the sentence stays. */
+.runs { display: inline-flex; align-items: center; justify-content: center; gap: 0 10px; min-height: 40px; color: var(--muted); font-size: 18px; line-height: 1.3; }
+.runs:hover { color: var(--soft); }
+.runs-tail { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.runs-tail svg { color: var(--dim); }
+.ai-slot { position: relative; display: inline-block; height: 32px; color: #fff; font-size: 20px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; transition: width 460ms cubic-bezier(.2, .7, .2, 1); }
+.ai-item { position: absolute; left: 0; top: 0; width: max-content; display: inline-flex; align-items: center; gap: 9px; height: 32px; opacity: 0; transform: translateY(12px); filter: blur(6px); transition: opacity 460ms cubic-bezier(.2, .7, .2, 1), transform 460ms cubic-bezier(.2, .7, .2, 1), filter 460ms cubic-bezier(.2, .7, .2, 1); }
+.ai-item img { width: 28px; height: 28px; border-radius: 8px; }
+.ai-item.is-on { opacity: 1; transform: none; filter: none; }
+.ai-item.is-out { opacity: 0; transform: translateY(-12px); filter: blur(6px); }
+h1 { margin: 14px auto 0; max-width: 900px; font-size: 72px; font-weight: 600; line-height: 1.02; letter-spacing: -.035em; }
+.hero-row { display: grid; grid-template-columns: minmax(0, 1.14fr) 36px minmax(0, 1fr); align-items: stretch; margin-top: 30px; text-align: left; }
 .seam { align-self: center; justify-self: center; display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid var(--line-2); border-radius: 50%; background: var(--raised); color: var(--peach); z-index: 1; }
 .box { display: flex; flex-direction: column; padding: 18px 20px 16px; border: 1px solid var(--line-2); border-radius: 20px; background: var(--surface); box-shadow: 0 24px 60px -28px rgba(243, 90, 32, .5); transition: border-color 140ms ease; }
 .box:focus-within { border-color: var(--go); }
@@ -85,7 +95,33 @@ h1 { margin: 0 auto; max-width: 900px; font-size: 72px; font-weight: 600; line-h
 .faces img + img { margin-left: -10px; }
 .faces img { box-shadow: 0 0 0 2px var(--surface); }
 .team b { display: block; font-size: 15px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.team a { display: block; margin-top: 2px; color: #ff945e; font-size: 13.5px; text-decoration: underline; text-underline-offset: 3px; }
+.team .change { display: block; margin-top: 2px; color: #ff945e; font-size: 13.5px; text-decoration: underline; text-underline-offset: 3px; }
+.team .change:hover { color: #ffb58d; }
+[hidden] { display: none !important; }
+/* Change mentors: the inline picker inside the box, as on the live page. */
+.panel { margin-top: 14px; padding: 14px; border: 1px solid #34363d; border-radius: 14px; background: #1a1b1f; }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.panel-head p { color: #a4a2a0; font-size: 14px; }
+.panel-head b { margin-right: 4px; color: #f4f2ed; font-size: 15px; font-weight: 600; }
+.panel-actions { display: flex; flex: none; align-items: center; gap: 10px; }
+.clear { min-height: 32px; color: #b7b5b0; font-size: 13.5px; text-decoration: underline; text-underline-offset: 3px; }
+.done { min-height: 34px; padding: 0 14px; border-radius: 9px; background: #f0f1f3; color: #17191e; font-size: 14px; font-weight: 600; }
+.search { display: block; width: 100%; min-height: 40px; margin-top: 12px; padding: 0 12px; border: 1px solid #34363d; border-radius: 10px; background: #141416; color: #f4f2ed; font: inherit; font-size: 15px; outline: none; }
+.search:focus { border-color: var(--go); }
+.search::placeholder { color: #77767c; }
+.options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; max-height: 300px; margin-top: 10px; padding: 0 2px 0 0; overflow-y: auto; overscroll-behavior: contain; }
+.option { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 7px 10px; border: 1px solid transparent; border-radius: 10px; background: #141416; }
+.option:hover:not(:disabled) { border-color: var(--line-3); }
+.option:disabled { opacity: .4; cursor: not-allowed; }
+.option[aria-pressed="true"] { border-color: var(--go); background: #222328; }
+.otext { min-width: 0; flex: 1; }
+.otext b { display: block; color: #f4f2ed; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.otext span { display: block; overflow: hidden; color: #a4a2a0; font-size: 12.5px; white-space: nowrap; text-overflow: ellipsis; }
+.check { display: grid; flex: none; place-items: center; width: 24px; height: 24px; border: 1px solid var(--line-3); border-radius: 50%; color: #b7b5b0; font-size: 14px; line-height: 1; }
+.option[aria-pressed="true"] .check { border-color: var(--go); background: var(--go); color: #fff; }
+.options .empty { grid-column: 1 / -1; padding: 12px 4px; color: #a4a2a0; font-size: 14px; }
+.hero-row.picking { align-items: start; }
+.hero-row.picking .seam { align-self: start; margin-top: 199px; }
 .go { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 11px; min-height: 56px; padding: 0 26px; border-radius: 14px; background: var(--go); color: #fff9ef; font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1; letter-spacing: -.015em; white-space: nowrap; transition: background-color 140ms ease; }
 .go em { font-style: italic; }
 .go:hover { background: #bc390e; }
@@ -117,6 +153,8 @@ h1 { margin: 0 auto; max-width: 900px; font-size: 72px; font-weight: 600; line-h
 .picker-row button { margin-left: -12px; border-radius: 50%; transition: transform 200ms cubic-bezier(.34, 1.56, .64, 1); }
 .picker-row button:hover { z-index: 2; transform: translateY(-4px) scale(1.12); }
 .picker-row img { box-shadow: 0 0 0 2px var(--bg); }
+.picker-row button[aria-pressed="true"] { z-index: 1; }
+.picker-row button[aria-pressed="true"] img { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--go); }
 
 /* Chapters */
 .chapter { padding-top: 136px; scroll-margin-top: 0; }
@@ -326,13 +364,40 @@ footer { border-top: 1px solid var(--line); padding: 48px 0 40px; }
 .fgrid li { padding: 4px 0; color: var(--muted); font-size: 14px; }
 .legal { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--dim); font-size: 12.5px; line-height: 1.6; }
 
+/* Scroll: blocks arrive as they enter the screen. Only when the script sets .anim, so nothing stays hidden without it. */
+.anim [data-rv] { opacity: 0; transform: translateY(24px); transition: opacity 720ms cubic-bezier(.2, .7, .2, 1), transform 720ms cubic-bezier(.2, .7, .2, 1); transition-delay: calc(var(--d, 0) * 1ms); }
+.anim [data-rv].in { opacity: 1; transform: none; }
+.anim .wire[data-rv] { opacity: 1; transform: scaleX(0); transform-origin: left center; transition-duration: 420ms; }
+.anim .wire[data-rv].in { transform: scaleX(1); }
+.anim .hub[data-rv] { transform: translateY(24px) scale(.94); }
+.anim .hub[data-rv].in { transform: none; }
+.anim .phone[data-rv] { transform: translateY(44px); }
+.anim .phone[data-rv].in { transform: none; }
+.anim .hero > .runs, .anim .hero > h1, .anim .hero > .hero-row { animation: rise 620ms cubic-bezier(.2, .7, .2, 1) both; }
+.anim .hero > h1 { animation-delay: 70ms; }
+.anim .hero > .hero-row { animation-delay: 140ms; }
+@keyframes rise { from { transform: translateY(12px); } to { transform: none; } }
+/* The italic half of each chapter title warms up as it moves up the screen. */
+@supports (animation-timeline: view()) {
+  .anim .chapter h2 .serif { animation: ink linear both; animation-timeline: view(); animation-range: entry 0% cover 34%; }
+}
+@keyframes ink { from { color: #56463c; } to { color: var(--peach); } }
+.podium .rev { font-variant-numeric: tabular-nums; }
+/* Once the box has scrolled away, the same button follows along. */
+.float-go { position: fixed; left: 50%; bottom: 20px; z-index: 30; display: inline-flex; align-items: center; gap: 9px; min-height: 48px; padding: 0 20px 0 22px; border-radius: 999px; background: var(--go); color: #fff9ef; font-family: var(--serif); font-size: 23px; line-height: 1; box-shadow: 0 14px 34px -12px #000, 0 0 0 1px #00000040; opacity: 0; transform: translate(-50%, 80px); pointer-events: none; transition: opacity 260ms ease, transform 420ms cubic-bezier(.2, .7, .2, 1), background-color 140ms ease; }
+.float-go.on { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+.float-go:hover { background: #bc390e; }
+
 @media (max-width: 1000px) {
   .nav, .hdr-act .quiet, .ws { display: none; }
   .burger { display: grid; }
 }
 @media (max-width: 860px) {
   .wrap { padding: 0 16px; }
-  .hero { padding-top: 28px; }
+  .hero { padding-top: 20px; }
+  .runs { flex-wrap: wrap; font-size: 16px; }
+  .runs-tail { flex-basis: 100%; justify-content: center; }
+  .ai-slot { font-size: 18px; }
   h1 { font-size: 44px; }
   h1 br, .hero-sub br, h2 br.d { display: none; }
   .hero-row { grid-template-columns: minmax(0, 1fr); margin-top: 26px; }
@@ -341,6 +406,10 @@ footer { border-top: 1px solid var(--line); padding: 48px 0 40px; }
   .box textarea { min-height: 84px; font-size: 17px; }
   .foot { flex-direction: column; align-items: stretch; gap: 14px; }
   .go { width: 100%; }
+  .options { grid-template-columns: minmax(0, 1fr); max-height: 260px; }
+  .panel-head { align-items: flex-start; }
+  .panel-head p span { display: block; margin-top: 2px; }
+  .hero-row.picking .seam { margin-top: -8px; }
   .ex { padding: 14px 14px 14px; border-radius: 18px; }
   .ex-v { flex-wrap: wrap; }
   .ex-v p { flex-basis: 100%; order: 3; }
@@ -352,6 +421,8 @@ footer { border-top: 1px solid var(--line); padding: 48px 0 40px; }
   h2 { font-size: 36px; }
   .aside, .qa { justify-self: start; }
   .flow { grid-template-columns: minmax(0, 1fr); margin-top: 32px; }
+  .anim .wire[data-rv] { transform: scaleY(0); transform-origin: center top; }
+  .anim .wire[data-rv].in { transform: scaleY(1); }
   .wire { width: 1px; height: 30px; margin: 6px auto; }
   .wire::after { right: -4px; top: auto; bottom: -1px; transform: rotate(135deg); }
   .cmp { margin-top: 28px; }
@@ -423,6 +494,8 @@ footer { border-top: 1px solid var(--line); padding: 48px 0 40px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .ex.play .step, .tbody.swap, .quote.swap, .team.flash { animation: none; }
+  .ai-slot, .ai-item { transition: none; }
+  .float-go { transition: none; }
 }
 html.static { scroll-behavior: auto; }
 html.static .ex.play .step, html.static .tbody.swap, html.static .quote.swap { animation: none; }
@@ -452,6 +525,11 @@ html.static .ex.play .step, html.static .tbody.swap, html.static .quote.swap { a
 <main>
 <!-- 1. Hero: the box, and what comes back -->
 <section class="hero wrap" id="roast">
+  <a class="runs" id="runs" href="#free" aria-label="Runs on the AI you already pay for: ChatGPT, Claude, Gemini, Grok, Codex, Cursor, Antigravity or DeepSeek">
+    <span aria-hidden="true">Runs on the</span>
+    <span class="ai-slot" id="ai-slot" aria-hidden="true">AI</span>
+    <span class="runs-tail" aria-hidden="true">you already pay for <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></span>
+  </a>
   <h1>Get <em class="serif sauce-text">roasted</em> by your favorite<br> founders for free.</h1>
 
   <div class="hero-row">
@@ -468,10 +546,18 @@ html.static .ex.play .step, html.static .tbody.swap, html.static .quote.swap { a
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m4 17 5-4.5 4 3.5 3-2.5 4 3.5"/></svg>
         <span><b>Add screenshots of your app, paywall, onboarding, App Store page or an ad</b><span>Up to 3 · click, paste or drop them here</span></span>
       </button>
+      <div class="panel" id="panel" role="group" aria-labelledby="panel-title" hidden>
+        <div class="panel-head">
+          <p id="panel-title"><b>Who roasts you?</b> <span id="pcount">3 of 3 picked</span></p>
+          <div class="panel-actions"><button type="button" class="clear" id="pclear">Clear</button><button type="button" class="done" id="pdone">Done</button></div>
+        </div>
+        <input type="search" class="search" id="psearch" placeholder="Search 87 founders and experts" aria-label="Search founders and experts">
+        <ul class="options" id="poptions"></ul>
+      </div>
       <div class="foot">
         <div class="team" id="team">
           <span class="faces" id="faces"></span>
-          <span><b id="team-names">Marc, Pieter &amp; Nikita</b><a href="#picker">Change mentors</a></span>
+          <span><b id="team-names">Marc, Pieter &amp; Nikita</b><button type="button" class="change" id="change" aria-expanded="false">Change mentors</button></span>
         </div>
         <button type="submit" class="go" title="Mockup: on the real page this opens the team chat"><span>Roast <em>it</em></span> <svg class="arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></button>
       </div>
@@ -576,9 +662,9 @@ html.static .ex.play .step, html.static .tbody.swap, html.static .quote.swap { a
     <p>Dated public claims, normalized per month. ARR ÷ 12 is not verified MRR. Ranges rank by their lower bound.</p>
   </div>
   <ol class="podium">
-    <li><span class="rk" aria-hidden="true">#1</span><img class="av" data-src="avatars/jesse-venticinque.jpg" width="52" height="52" alt=""><b>Jesse Venticinque</b><span class="hl">Fitbod &amp; retention-led product growth</span><span class="rev">$1.7M<small>/mo</small></span><span class="lab">$20M ARR · Fitbod · May 2023</span></li>
-    <li><span class="rk" aria-hidden="true">#2</span><img class="av" data-src="avatars/patrick-stuart-constant.jpg" width="52" height="52" alt=""><b>Patrick Stuart-Constant</b><span class="hl">Sociaaal &amp; app portfolio operations</span><span class="rev">$1.3M<small>/mo</small></span><span class="lab">$16M annualized revenue · Sociaaal · July 2026</span></li>
-    <li><span class="rk" aria-hidden="true">#3</span><img class="av" data-src="avatars/matt-moss.jpg" width="52" height="52" alt=""><b>Matt Moss</b><span class="hl">Founder of Locket ($13M ARR, 10M DAU)</span><span class="rev">$1.1M<small>/mo</small></span><span class="lab">$13M ARR · Locket · May 2026</span></li>
+    <li><span class="rk" aria-hidden="true">#1</span><img class="av" data-src="avatars/jesse-venticinque.jpg" width="52" height="52" alt=""><b>Jesse Venticinque</b><span class="hl">Fitbod &amp; retention-led product growth</span><span class="rev" data-v="1.7">$1.7M<small>/mo</small></span><span class="lab">$20M ARR · Fitbod · May 2023</span></li>
+    <li><span class="rk" aria-hidden="true">#2</span><img class="av" data-src="avatars/patrick-stuart-constant.jpg" width="52" height="52" alt=""><b>Patrick Stuart-Constant</b><span class="hl">Sociaaal &amp; app portfolio operations</span><span class="rev" data-v="1.3">$1.3M<small>/mo</small></span><span class="lab">$16M annualized revenue · Sociaaal · July 2026</span></li>
+    <li><span class="rk" aria-hidden="true">#3</span><img class="av" data-src="avatars/matt-moss.jpg" width="52" height="52" alt=""><b>Matt Moss</b><span class="hl">Founder of Locket ($13M ARR, 10M DAU)</span><span class="rev" data-v="1.1">$1.1M<small>/mo</small></span><span class="lab">$13M ARR · Locket · May 2026</span></li>
   </ol>
   <div class="actions"><a class="link" href="#">See all 87 mentors, ranked ↗</a></div>
 </section>
@@ -670,6 +756,8 @@ html.static .ex.play .step, html.static .tbody.swap, html.static .quote.swap { a
 <div class="wrap"><div class="askai"><span>Curious? Ask your AI about Sauce:</span><a class="chip" href="#">Ask ChatGPT ↗</a><a class="chip" href="#">Ask Claude ↗</a><a class="chip" href="#">Ask Perplexity ↗</a><a class="chip" href="#">Ask Grok ↗</a></div></div>
 </main>
 
+<a class="float-go" id="float-go" href="#roast" data-roast aria-hidden="true" tabindex="-1"><span>Roast <em>it</em></span> <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></a>
+
 <footer>
   <div class="wrap">
     <div class="fgrid">
@@ -693,15 +781,95 @@ const $ = id => document.getElementById(id);
 const av = (file, size) => `<img class="av" src="${A}avatars/${file}" width="${size}" height="${size}" alt="">`;
 const UP = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg>';
 
+// Hero line: the AI's logo and name swap every couple of seconds; the sentence around them stays.
+const AIS = [['chatgpt', 'ChatGPT'], ['claude', 'Claude'], ['gemini', 'Gemini'], ['grok', 'Grok'], ['codex', 'Codex'], ['cursor', 'Cursor'], ['antigravity', 'Antigravity'], ['deepseek', 'DeepSeek']];
+(() => {
+  const slot = $('ai-slot');
+  const frozen = document.documentElement.classList.contains('static');
+  if (!frozen && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    // No motion: the plain approved sentence.
+    $('runs').innerHTML = 'Runs on the ChatGPT, Claude or Grok plan you already pay for ↓';
+    return;
+  }
+  slot.innerHTML = AIS.map(([file, name], i) => `<span class="ai-item${i === 0 ? ' is-on' : ''}"><img src="${A}brand/ai/${file}.png" alt="">${name}</span>`).join('');
+  const items = [...slot.children];
+  let current = 0;
+  const fit = () => { slot.style.width = Math.ceil(items[current].offsetWidth) + 'px'; };
+  fit();
+  document.fonts.ready.then(fit);
+  addEventListener('resize', fit);
+  if (frozen) return;
+  let timer;
+  const next = () => {
+    const old = items[current];
+    current = (current + 1) % items.length;
+    old.classList.remove('is-on'); old.classList.add('is-out');
+    items[current].classList.remove('is-out'); items[current].classList.add('is-on');
+    fit();
+    setTimeout(() => old.classList.remove('is-out'), 500);
+  };
+  const start = () => { clearInterval(timer); timer = setInterval(next, 2200); };
+  start();
+  // Hovering or focusing the line holds the current name.
+  $('runs').addEventListener('mouseenter', () => clearInterval(timer));
+  $('runs').addEventListener('mouseleave', start);
+  $('runs').addEventListener('focus', () => clearInterval(timer));
+  $('runs').addEventListener('blur', start);
+})();
+
 // The box's team
-let team = [['marc-louvion.jpg', 'Marc'], ['pieter-levels.jpg', 'Pieter'], ['nikita-bier.jpg', 'Nikita']];
+let picked = false; // false while the default team is untouched
+// Every founder and expert, from content/roster.json: [avatar file, name, headline]
+const ROSTER = [["zach-yadegari.jpg","Zach Yadegari","Persona founder · Cal AI co-founder"],["henry-langmack.jpg","Henry Langmack","Co-founder of Cal AI, Rift"],["blake-anderson.jpg","Blake Anderson","Umax, RizzGPT, Cal AI"],["matt-moss.jpg","Matt Moss","Founder of Locket ($13M ARR, 10M DAU)"],["jake-mor.jpg","Jake Mor","CEO of Superwall, the paywall company"],["roy-lee.jpg","Roy Lee","CEO of Cluely"],["alex-slater.jpg","Alex Slater","Co-founder of Quittr, Rift"],["connor-mclaren.jpg","Connor McLaren","Co-founder of Quittr"],["sarah-perl.jpg","Sarah Perl","Founder of Stella"],["nicole.jpg","Nicole","Builds viral AI apps"],["lucas-carry.jpg","Lucas","Consumer apps"],["aaron-paul.jpg","Aaron Paul","Sprout co-founder & CEO · Early-stage UGC"],["ernesto-lopez.jpg","Ernesto Lopez","Owns a portfolio of B2C apps"],["jay-raavi.jpg","Jay Raavi","Solo founder of NomadTable"],["michael-que.jpg","Michael Que","1M+ downloads, #2 Health & Fitness UK"],["nikita-bier.jpg","Nikita Bier","Founder of tbh (acq. Meta) & Gas (acq. Discord)"],["jack-friks.jpg","Jack Friks","Post Bridge and indie apps"],["adam-lyttle.jpg","Adam Lyttle","Indie app developer"],["george-lampropoulos.jpg","George Lampropoulos","Combat sports AI apps"],["max-hirsch.jpg","Max Hirsch","Founder of Maxed AI"],["adapty.svg","Adapty Paywall Roaster","Your paywall. The data. No sugarcoating."],["adapty.svg","Adapty Paywall Compliance","Your paywall. The store rules. Before you submit."],["adapty.svg","Adapty Onboarding Roaster","Your onboarding. The benchmarks. No sugarcoating."],["marc-louvion.jpg","Marc Louvion","ShipFast, DataFast & bootstrapped SaaS"],["mau-baron.jpg","Mau Baron","Prayer Lock · UGC & mobile-app growth"],["ilias-ism.jpg","Ilias Ism","SEO, GEO & AEO · search that converts"],["hunter-isaacson.jpg","Hunter Isaacson","NGL, Bags & viral consumer apps"],["josh-mohrer.jpg","Josh Mohrer","Wave AI & solo AI-assisted building"],["jesse-venticinque.jpg","Jesse Venticinque","Fitbod & retention-led product growth"],["guillem-ros.jpg","Guillem Ros","Hevy & community-driven fitness growth"],["patrick-stuart-constant.jpg","Patrick Stuart-Constant","Sociaaal & app portfolio operations"],["anada-lakra.jpg","Anada Lakra","BoldVoice & high-intent subscription products"],["luke-martin-fuller.jpg","Luke Martin-Fuller","Visible & mission-led health products"],["yves-benchimol.jpg","Yves Benchimol","WeWard & real-world habit growth"],["alex-vech.jpg","Alex Vech","Boost App Social, ScreensDesign & exits"],["lino-leighton.jpg","Lino Leighton","AbMaxx · niche apps & creator-led growth"],["julia-pintar.jpg","Julia Pintar","UGC · creators, content & app growth"],["matt-epstein.jpg","Matt Epstein","Tech launches · apps, SaaS & product videos"],["tibo-maker.jpg","Tibo Maker","SEO, SaaS growth & AI workflows"],["pieter-levels.jpg","Pieter Levels","Bootstrapping, AI products & shipping fast"],["apple-reviewer.svg","Apple App Review","Find review risks before you submit."],["rob-hallam.png","Rob Hallam","X growth · Attention & virality"],["vahe-baghdasaryan.jpg","Vahe Baghdasaryan","Tangent founder · Subscription monetization"],["adapty.svg","Adapty Subscriptions Expert","Pricing, trials and retention. Put your numbers in context."],["nevo-david.jpg","Nevo David","Postiz founder · Distribution & AI automation"],["robby-frank.jpg","Robby Frank","1Lookup & VoiceDrop co-founder · AI & paid growth"],["joseph-choi.jpg","Joseph Choi","Consumer Club · Organic app growth & creator strategy"],["jacob-rodri.jpg","Jacob Rodri","AppKittie founder · Find viral app ideas"],["david-attias.jpg","David Attias","App acquisitions & viral features · whatsthe.app co-builder"],["david-park.jpg","David Park","Jenni AI · Influencer growth & focused AI products"],["matt-gittleson.jpg","Matt Gittleson","Jenni AI & HardLaunch · UGC systems that convert"],["jake-motyl.jpg","Jake Motyl","CampusLaunch · Sorority & campus launches"],["oliver-brocato.jpg","Oliver Brocato","Bustem · Copycat protection & service-led growth"],["shamus-madan.jpg","Shamus Madan","Dealroom Media · Founder copywriting & LinkedIn"],["david-im.jpg","David Im","Sume · AI growth, fast experiments & challenger positioning"],["dawson-gibbs.jpg","Dawson Gibbs","EVO Marketing founder · UGC agency expert"],["mauro-botanes.jpg","Mauro Botanes","Symmetry co-founder · Fitness app growth & product experiments"],["alexxgrowth.jpg","Alex (Content Rewards)","Mobile app clipper agency expert · Content Rewards CMO"],["jon-yongfook.jpg","Jon Yongfook","Bannerbear founder · Bootstrapped SaaS and developer marketing"],["karol-zdebel.jpg","Karol Zdebel","Account warm-up & mass posting · Pamba cofounder"],["yanme.jpg","yanme","iPhone farming · organic TikTok volume"],["tyler-denk.jpg","Tyler Denk","beehiiv co-founder · Newsletters, referrals and audience growth"],["luis-von-ahn.jpg","Luis von Ahn","Duolingo co-founder · Retention, learning loops and experimentation"],["rahul-vohra.jpg","Rahul Vohra","Superhuman founder · Product-market fit and product delight"],["brian-chesky.jpg","Brian Chesky","Airbnb co-founder · Customer experience and product focus"],["jason-fried.jpg","Jason Fried","37signals co-founder · Calm SaaS, onboarding and pricing"],["dharmesh-shah.jpg","Dharmesh Shah","HubSpot co-founder · Customer success and inbound growth"],["guillermo-rauch.jpg","Guillermo Rauch","Vercel founder · Developer experience and AI products"],["tobi-lutke.jpg","Tobi Lütke","Shopify co-founder · Product judgment, metrics and AI workflows"],["max-crakanthorp.jpg","Max Crakanthorp","Kraken Digital founder · Google Ads & profitable acquisition"],["thomas-petit.jpg","Thomas Petit","Apple Ads · Structure, bids & breakeven"],["andrew-gazdecki.jpg","Andrew Gazdecki","Acquire.com founder · App & SaaS acquisitions"],["adapty.svg","Adapty Ads","Know what your ads cost. Find what pays."],["appsflyer.png","AppsFlyer Mobile Marketing","Pick the ad networks to test next. Ranked by AppsFlyer data."],["reddit-app-marketer.svg","Reddit App Marketer","Get your first app users from Reddit without getting banned."],["mini-drama-director.svg","Mini-Drama Director","AI mini-dramas, anime and story shorts that promote your app without looking like ads."],["sean-cannell.jpg","Sean Cannell","Think Media · YouTube channels and community"],["jack-hopkins.jpg","Jack Hopkins","Personal brand & lifestyle design · YouTube creator"],["tim-gabe.jpg","Tim Gabe","Product Design · Zipzap"],["connor-burd.jpg","Connor Burd","Payout co-founder · Creator partnerships & paid growth"],["mubbu.jpg","Mubbu","Founder-led content on X & LinkedIn · Mogul Media"],["antoine-bouganne.jpg","Antoine Bouganne","Creator monetisation · TikTok, YouTube & brand deals"],["rob-hoffman.jpg","Rob Hoffman","SEO, GEO & AEO · get recommended by Google and AI search"],["adam-mosseri.jpg","Adam Mosseri","Instagram reach · how Reels, Feed and Explore rank your posts"],["james-smith.jpg","James Smith","Personal brand · content, leads & money"],["sam-gaudet.jpg","Sam Gaudet","Personal brand · content systems & creative direction"],["alex-becker.jpg","Alex Becker","Paid ads · Meta ads, offers & funnels that scale"]];
+const esc = text => text.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// A team member: [avatar file, first name, index in ROSTER]
+const member = (file, short) => [file, short, ROSTER.findIndex(person => person[0] === file)];
+let team = [member('marc-louvion.jpg', 'Marc'), member('pieter-levels.jpg', 'Pieter'), member('nikita-bier.jpg', 'Nikita')];
+function drawPanel() {
+  if ($('panel').hidden) return;
+  const query = $('psearch').value.trim().toLowerCase();
+  const full = team.length >= 3;
+  $('pcount').textContent = `${team.length} of 3 picked${full ? ' · tap a name to remove it' : ''}`;
+  $('pclear').hidden = !team.length;
+  const list = $('poptions');
+  const scroll = list.scrollTop;
+  const rows = ROSTER.map((person, i) => [person, i]).filter(([[, name, headline]]) => !query || (name + ' ' + headline).toLowerCase().includes(query));
+  list.innerHTML = rows.length ? rows.map(([[file, name, headline], i]) => {
+    const on = team.some(t => t[2] === i);
+    return `<li><button type="button" class="option" data-i="${i}" aria-pressed="${on}"${!on && full ? ' disabled' : ''}>${av(file, 36)}<span class="otext"><b>${esc(name)}</b><span>${esc(headline)}</span></span><span class="check" aria-hidden="true">${on ? '✓' : '+'}</span></button></li>`;
+  }).join('') : `<li class="empty">No founder or expert matches “${esc($('psearch').value.trim())}”.</li>`;
+  list.scrollTop = scroll;
+}
 function drawTeam(flash) {
   $('faces').innerHTML = team.map(([file]) => av(file, 40)).join('');
   const names = team.map(t => t[1]);
-  $('team-names').textContent = names.length > 1 ? names.slice(0, -1).join(', ') + ' & ' + names.at(-1) : names[0];
+  $('team-names').textContent = !names.length ? 'Pick at least one founder' : names.length > 1 ? names.slice(0, -1).join(', ') + ' & ' + names.at(-1) : names[0];
   if (flash) { const el = $('team'); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+  document.querySelectorAll('#picker-row button').forEach(button => button.setAttribute('aria-pressed', String(picked && team.some(t => t[0] === button.dataset.file))));
+  drawPanel();
 }
 drawTeam(false);
+function setPicker(open) {
+  // Closing with nobody picked brings the default team back, as on the live page.
+  if (!open && !team.length) { team = [member('marc-louvion.jpg', 'Marc'), member('pieter-levels.jpg', 'Pieter'), member('nikita-bier.jpg', 'Nikita')]; picked = false; drawTeam(false); }
+  $('panel').hidden = !open;
+  $('change').hidden = open;
+  document.querySelector('.hero-row').classList.toggle('picking', open);
+  if (open) { $('psearch').value = ''; drawPanel(); $('psearch').focus({ preventScroll: true }); } else $('change').focus({ preventScroll: true });
+}
+$('change').addEventListener('click', () => setPicker(true));
+$('pdone').addEventListener('click', () => setPicker(false));
+$('panel').addEventListener('keydown', event => { if (event.key === 'Escape') { event.stopPropagation(); setPicker(false); } });
+$('psearch').addEventListener('input', drawPanel);
+$('pclear').addEventListener('click', () => { team = []; picked = true; drawTeam(false); });
+$('poptions').addEventListener('click', event => {
+  const button = event.target.closest('button'); if (!button) return;
+  const i = +button.dataset.i;
+  const [file, name] = ROSTER[i];
+  picked = true;
+  team = team.some(t => t[2] === i) ? team.filter(t => t[2] !== i) : team.length < 3 ? [...team, [file, name.split(' ')[0], i]] : team;
+  drawTeam(false);
+});
 function toBox(focus) {
   $('roast').scrollIntoView({ behavior: 'smooth', block: 'start' });
   if (focus) setTimeout(() => $('idea').focus({ preventScroll: true }), 450);
@@ -723,13 +891,13 @@ document.querySelectorAll('.starters .chip').forEach(chip => chip.addEventListen
 
 // Founder row
 const ROW = [['marc-louvion.jpg', 'Marc'], ['pieter-levels.jpg', 'Pieter'], ['nikita-bier.jpg', 'Nikita'], ['zach-yadegari.jpg', 'Zach'], ['blake-anderson.jpg', 'Blake'], ['jesse-venticinque.jpg', 'Jesse'], ['patrick-stuart-constant.jpg', 'Patrick'], ['matt-moss.jpg', 'Matt'], ['tibo-maker.jpg', 'Tibo'], ['jacob-rodri.jpg', 'Jacob'], ['julia-pintar.jpg', 'Julia'], ['matt-epstein.jpg', 'Matt E.'], ['sarah-perl.jpg', 'Sarah'], ['guillem-ros.jpg', 'Guillem'], ['vahe-baghdasaryan.jpg', 'Vahe'], ['andrew-gazdecki.jpg', 'Andrew'], ['matt-gittleson.jpg', 'Matt G.'], ['david-park.jpg', 'David P.'], ['ilias-ism.jpg', 'Ilias'], ['dawson-gibbs.jpg', 'Dawson'], ['mauro-botanes.jpg', 'Mauro'], ['rob-hallam.png', 'Rob']];
-$('picker-row').innerHTML = ROW.map(([file, name], i) => `<button type="button" data-i="${i}" aria-label="Add ${name} to your roast">${av(file, 44)}</button>`).join('');
-let picked = false;
+$('picker-row').innerHTML = ROW.map(([file, name], i) => `<button type="button" data-i="${i}" data-file="${file}" aria-pressed="false" aria-label="${name}" title="${name}">${av(file, 44)}</button>`).join('');
+// The first tap replaces the default team; tapping a picked founder removes them.
 $('picker-row').addEventListener('click', event => {
   const button = event.target.closest('button'); if (!button) return;
   const person = ROW[+button.dataset.i];
   if (!picked) { team = []; picked = true; }
-  if (!team.some(t => t[0] === person[0])) team = [...team, person].slice(-3);
+  team = team.some(t => t[0] === person[0]) ? team.filter(t => t[0] !== person[0]) : [...team, member(person[0], person[1])].slice(-3);
   drawTeam(true); toBox(false);
 });
 
@@ -778,12 +946,12 @@ function drawTeamPanel(animate) {
 }
 drawChoices(); drawTeamPanel(false);
 $('choices').addEventListener('click', event => { const b = event.target.closest('button'); if (!b) return; teamIndex = +b.dataset.i; drawChoices(); drawTeamPanel(true); });
-$('team-go').addEventListener('click', () => { team = TEAMS[teamIndex].people.map(p => [p[0], p[1].split(' ')[0]]); picked = true; drawTeam(true); toBox(true); });
+$('team-go').addEventListener('click', () => { team = TEAMS[teamIndex].people.map(p => member(p[0], p[1].split(' ')[0])); picked = true; drawTeam(true); toBox(true); });
 
 // Specialists (the old one-mentor cards, as one row)
 $('spec').insertAdjacentHTML('beforeend', [['apple-reviewer.svg', 'App Store review', 'Apple'], ['adapty.svg', 'Subscriptions & paywalls', 'Adapty'], ['zach-yadegari.jpg', 'Creator tests', 'Zach'], ['ilias-ism.jpg', 'SEO & AI answers', 'Ilias'], ['julia-pintar.jpg', 'UGC briefs', 'Julia'], ['alexxgrowth.jpg', 'Clipper teams', 'Alex'], ['mauro-botanes.jpg', 'Onboarding drop-off', 'Mauro'], ['matt-epstein.jpg', 'Launch videos', 'Matt'], ['rob-hallam.png', 'X growth', 'Rob']]
   .map(([file, topic, name]) => `<button type="button" class="chip" data-file="${file}" data-name="${name}">${av(file, 26)}${topic}</button>`).join('') + '<a class="chip all" href="#">All 87 mentors ↗</a>');
-$('spec').addEventListener('click', event => { const b = event.target.closest('button'); if (!b) return; team = [[b.dataset.file, b.dataset.name]]; picked = true; drawTeam(true); toBox(true); });
+$('spec').addEventListener('click', event => { const b = event.target.closest('button'); if (!b) return; team = [member(b.dataset.file, b.dataset.name)]; picked = true; drawTeam(true); toBox(true); });
 
 // Your work
 const WORK = [
@@ -841,6 +1009,64 @@ $('faq-list').innerHTML = [
   ['Can a mentor review my creator ad or onboarding video?'], ['Can I choose who answers in a group chat?'], ['Can I call several mentors at once?'],
   ['How do I turn a mentor’s advice into a test for my app?'], ['Can I share a mentor chat with my team?'], ['Do I need to install anything to use Sauce?'],
 ].map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${q}</summary><p>${a || 'Same answer as on the live page.'}</p></details>`).join('');
+
+// Scroll: each block arrives as it enters the screen. Skipped in static and reduced-motion modes, so nothing is ever left hidden.
+(() => {
+  const root = document.documentElement;
+  if (root.classList.contains('static') || matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  const groups = [];
+  const group = (container, children, step = 90) => document.querySelectorAll(container).forEach(box => {
+    const items = children ? [...box.querySelectorAll(children)] : [box];
+    items.forEach((el, i) => { el.setAttribute('data-rv', ''); el.style.setProperty('--d', i * step); });
+    if (items.length) groups.push([box, items]);
+  });
+  group('.chapter .head2', ':scope > *', 110);
+  group('#free .flow', ':scope > *', 190); // your plan or key, the wire, $0, the wire, the reply
+  group('#free .note');
+  group('#why .lede');
+  group('.cmp', 'tr', 80); // the comparison fills in row by row
+  group('#why .actions');
+  group('#who .work', ':scope > *', 140);
+  group('.spec');
+  group('.rank-head');
+  group('.podium', 'li', 150);
+  group('.bench');
+  group('.stage', '.phone, .result', 140);
+  group('.modes', ':scope > *', 140);
+  group('.call', ':scope > *', 160);
+  group('.stay', ':scope > *', 140);
+  group('.faq', ':scope > *', 140);
+  group('.final', ':scope > *', 120);
+  root.classList.add('anim');
+  // The top three count up to their monthly revenue.
+  const countUp = () => document.querySelectorAll('.podium .rev').forEach((el, i) => {
+    const target = parseFloat(el.dataset.v), tail = el.querySelector('small').outerHTML, start = performance.now() + i * 150;
+    const tick = now => {
+      const p = Math.min(1, Math.max(0, (now - start) / 1000));
+      el.innerHTML = '$' + (target * (1 - Math.pow(1 - p, 3))).toFixed(1) + 'M' + tail;
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+  const io = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    io.unobserve(entry.target);
+    groups.filter(([box]) => box === entry.target).forEach(([, items]) => items.forEach(el => el.classList.add('in')));
+    if (entry.target.matches('.podium')) countUp();
+  }), { rootMargin: '0px 0px -14% 0px' });
+  groups.forEach(([box]) => io.observe(box));
+
+  // The floating button shows only while no roast box or in-page Roast it button is on screen.
+  const onScreen = new Set();
+  const pill = $('float-go');
+  const watch = new IntersectionObserver(entries => {
+    entries.forEach(entry => (entry.isIntersecting ? onScreen.add(entry.target) : onScreen.delete(entry.target)));
+    pill.classList.toggle('on', onScreen.size === 0);
+  });
+  watch.observe($('box'));
+  watch.observe(document.querySelector('.final form'));
+  document.querySelectorAll('.roast-up').forEach(button => watch.observe(button));
+})();
 </script>
 </body>
 </html>
