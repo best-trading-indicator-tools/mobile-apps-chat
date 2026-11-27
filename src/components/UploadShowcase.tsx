@@ -6,6 +6,7 @@ import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 import { LandingMotion } from "./LandingMotion";
 import { UploadIllustration, UploadIcon } from "./UploadIllustrations";
 import styles from "./LandingFeatures.module.css";
+import v2 from "./HomeV2.module.css";
 
 type ExampleId = (typeof UPLOAD_EXAMPLES)[number]["id"];
 const PRESENTATION: Record<ExampleId, { label: string; title: string; body: string; keep: string; test: string }> = {
@@ -38,13 +39,14 @@ export function UploadShowcase() {
   const [replay, setReplay] = useState(0);
   const item = UPLOAD_EXAMPLES.find(example => example.id === selected)!;
   const data = PRESENTATION[selected];
+  const video = selected === "ugc" || selected === "influencer" || selected === "walkthrough";
   return (
     <section id="uploads" aria-labelledby="uploads-title" className={`relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-24 sm:px-6 ${styles.section}`}>
-      <div className={styles.sectionHeading}>
-        <div><p className={styles.eyebrow}>Show it. Get feedback.</p><h2 id="uploads-title" className={styles.heading}>Your work.<br /><span className={styles.serif}>A fresh pair of eyes.</span></h2></div>
+      <div className={styles.sectionHeading} data-rv>
+        <div><p className={styles.eyebrow}>Show it. Get feedback.</p><h2 id="uploads-title" className={styles.heading}>Your work.<br /><span className={`${styles.serif} ink`}>A fresh pair of eyes.</span></h2></div>
         <p className={styles.headingAside}>From your first screen to your next campaign. Share images or a video with an AI mentor. Get what to keep, what to change and why.</p>
       </div>
-      <div className={styles.reviewWorkbench}>
+      <div className={styles.reviewWorkbench} data-rv>
         <div className={styles.reviewControls}>
           <p className={styles.selectorLabel}>WHAT ARE YOU WORKING ON?</p>
           <div className={styles.exampleChoices} role="group" aria-label="Choose a review example">
@@ -55,7 +57,11 @@ export function UploadShowcase() {
           <div id="review-example" className={styles.selectedCopy} aria-live="polite" aria-atomic="true">
             <h3>{data.title}</h3><p>{data.body}</p>
           </div>
-          <Link href={`/chat/${item.slug}`} className={styles.reviewCta}>Review my {selected === "aso" ? "store listing" : selected === "onboarding" ? "onboarding" : selected === "app" ? "product" : "video"}<span aria-hidden="true">↗</span></Link>
+          {/* Screens go straight into the roast box; videos are reviewed in the chat. */}
+          <div className="mt-6">{video
+            ? <Link href={`/chat/${item.slug}?mode=roast`} className={v2.roastUp}><span>Roast <em>it</em> in chat</span><span aria-hidden="true" className="text-sauce">↗</span></Link>
+            : <a href="#roast" data-roast-up className={v2.roastUp}><span>Roast <em>it</em></span><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" /></svg></a>}</div>
+          <p className={styles.modeNote}>{video ? "Add your video in the chat." : "Drop your screenshots into the box above."}</p>
           <p className={styles.modeNote}>Your mentor. Your mode. Normal, Roast, Deep dive & more.</p>
         </div>
         <div className={styles.reviewStage}>

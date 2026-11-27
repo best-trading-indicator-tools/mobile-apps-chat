@@ -7,20 +7,15 @@ import { trackHomeRoast } from '@/lib/datafast-browser';
 import { prepareImage } from '@/lib/images';
 import type { ImageAttachment } from '@/lib/chat-types';
 import { stashTeamRoast, TEAM_ROAST_MAX_IMAGES, TEAM_ROAST_MAX_LENGTH, TEAM_ROAST_MAX_MENTORS, teamRoastUrl } from '@/lib/roast-entry';
+import { HOME_EXAMPLES } from '@/lib/home-examples';
+import { HOME_ROAST_EVENT, type HomeRoastRequest } from '@/lib/home-roast-events';
+import { HeroExampleRoast } from './HeroExampleRoast';
 import styles from './HomeRoastBox.module.css';
 
 type Mentor = { slug: string; name: string; avatar: string; accent?: string; headline?: string };
 
-// The first is the static placeholder; "Try an example" fills them one after another.
-const EXAMPLES = [
-  'A calorie tracker that logs meals from a photo, for busy people who quit food diaries after a week.',
-  'My paywall: $9.99/week after a 3-day trial. Most people close it. Too expensive, or the wrong moment?',
-  'A habit app for students with ADHD. 2,000 downloads, 4% pay. What would you change first?',
-  'An AI headshot app. My TikToks get views but almost no installs. What’s wrong with my hooks?',
-  'A tool that chases unpaid invoices for small agencies. How do I get my first 10 customers?',
-  'A language app for adult beginners. Only 9% are still here on day 7. Where do they drop?',
-  'A Notion template shop for freelancers. Should I launch on Product Hunt or go all in on X?',
-];
+// The first is the static placeholder; "Try an example" fills them one after another, and the panel beside the box shows the matching roast.
+const EXAMPLES = HOME_EXAMPLES.map(example => example.question);
 
 // One tap starts the sentence; the visitor finishes it or adds a screenshot.
 const STARTERS = [
@@ -55,6 +50,9 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
   const [preparing, setPreparing] = useState(false);
   const [dragging, setDragging] = useState(false);
   const nextExample = useRef(0);
+  // Which example roast the side panel shows, and a counter that replays its entrance.
+  const [example, setExample] = useState(0);
+  const [replay, setReplay] = useState(0);
   const focused = useRef(false);
   // The box grows with its text (up to the CSS max-height), so a filled example is fully visible.
   useEffect(() => {
@@ -109,6 +107,21 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
     boxRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
+  // Other homepage sections (a mentor team, the closing box, any Roast it button) send people back here.
+  useEffect(() => {
+    const onRequest = (event: Event) => {
+      const { team: slugs, text: starterText } = (event as CustomEvent<HomeRoastRequest>).detail ?? {};
+      const picked = (slugs ?? []).map(slug => roster.find(mentor => mentor.slug === slug)).filter(mentor => mentor !== undefined).slice(0, TEAM_ROAST_MAX_MENTORS);
+      if (picked.length) { setTeam(picked); setCustom(true); setFlash(value => value + 1); }
+      if (starterText) setText(starterText);
+      setHint('');
+      boxRef.current?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+      window.setTimeout(() => field.current?.focus({ preventScroll: true }), 450);
+    };
+    window.addEventListener(HOME_ROAST_EVENT, onRequest);
+    return () => window.removeEventListener(HOME_ROAST_EVENT, onRequest);
+  }, [roster]);
+
   const search = query.trim().toLowerCase();
   const options = search ? roster.filter(f => `${f.name} ${f.headline ?? ''}`.toLowerCase().includes(search)) : roster;
 
@@ -160,15 +173,16 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
   const rows = [founders.slice(0, 12), founders.slice(12)].filter(row => row.length);
 
   return <>
+    <div className={`${styles.row} ${pickerOpen ? styles.rowPicking : ''}`}>
     <form className={styles.form} onSubmit={submit} aria-label="Roast my product">
-      <div ref={boxRef} className={`${styles.field} ${dragging ? styles.dragging : ''}`}
+      <div ref={boxRef} id="roast-box" className={`${styles.field} ${dragging ? styles.dragging : ''}`}
         onDragOver={event => { if ([...event.dataTransfer.items].some(item => item.kind === 'file')) { event.preventDefault(); setDragging(true); } }}
         onDragLeave={event => { if (!event.currentTarget.contains(event.relatedTarget as Node)) setDragging(false); }}
         onDrop={drop}>
         <div className={styles.top}>
           <label htmlFor="home-roast" className={styles.label}>Describe your app or SaaS</label>
           <button type="button" className={styles.example}
-            onClick={() => { const value = EXAMPLES[nextExample.current++ % EXAMPLES.length]; setText(value); setHint(''); focusEnd(value); }}>Try an example</button>
+            onClick={() => { const index = nextExample.current++ % EXAMPLES.length; const value = EXAMPLES[index]; setText(value); setHint(''); setExample(index); setReplay(count => count + 1); focusEnd(value); }}>Try an example</button>
         </div>
         <textarea id="home-roast" ref={field} className={styles.input} rows={3} maxLength={TEAM_ROAST_MAX_LENGTH} value={text}
           placeholder={`e.g. ${EXAMPLES[0]}`}
@@ -242,6 +256,9 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
         </div>
       </div>
     </form>
+    <span className={styles.seam} aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5" /></svg></span>
+    <HeroExampleRoast examples={HOME_EXAMPLES} people={roster} index={example} replay={replay} onSelect={index => { setExample(index); setReplay(count => count + 1); }} onReplay={() => setReplay(count => count + 1)} />
+    </div>
     {children}
     <div className={styles.picker}>
       <p className={styles.pickerLabel} id="home-roast-pick">Tap a founder to add them to your roast <span aria-hidden="true">↑</span></p>

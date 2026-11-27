@@ -42,7 +42,7 @@ export function useNewsletterSignup(placement: NewsletterPlacement) {
   return { email, setEmail, status, message, submit, done: status === 'confirm' || status === 'joined' };
 }
 
-export function NewsletterSignup({ placement, preview = [], compact = false, formId = placement }: { placement: Exclude<NewsletterPlacement, 'popup'>; preview?: Preview[]; compact?: boolean; formId?: string }) {
+export function NewsletterSignup({ placement, preview = [], compact = false, formId = placement, quiet = false }: { placement: Exclude<NewsletterPlacement, 'popup'>; preview?: Preview[]; compact?: boolean; formId?: string; /** A neutral button, for pages whose orange is kept for another action. */ quiet?: boolean }) {
   const { email, setEmail, status, message, submit } = useNewsletterSignup(placement);
 
   const done = status === 'confirm' || status === 'joined';
@@ -55,14 +55,14 @@ export function NewsletterSignup({ placement, preview = [], compact = false, for
         <input id={'newsletter-email-' + formId} type="email" name="email" required autoComplete="email" placeholder="you@company.com" value={email} onChange={event => setEmail(event.target.value)}
           className="min-h-12 min-w-0 flex-1 rounded-xl border border-line-strong bg-bg px-4 text-base text-text placeholder:text-dim focus:border-sauce focus:outline-none" />
         <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] h-px w-px opacity-0" />
-        <button type="submit" disabled={status === 'sending'} className="min-h-12 shrink-0 rounded-xl bg-sauce px-5 text-sm font-semibold text-bg transition-colors duration-150 hover:bg-[#ff824d] disabled:opacity-60">
+        <button type="submit" disabled={status === 'sending'} className={`min-h-12 shrink-0 rounded-xl px-5 text-sm font-semibold transition-colors duration-150 disabled:opacity-60 ${quiet ? 'bg-[#f0f1f3] text-[#17191e] hover:bg-white' : 'bg-sauce text-bg hover:bg-[#ff824d]'}`}>
           {status === 'sending' ? 'Sending…' : 'Get the sauce'}
         </button>
       </form>;
 
   if (compact) return <section aria-label="Newsletter" className="max-w-xl">
     {form}
-    <p className="mt-2 text-sm text-muted">{status === 'error' ? <span role="alert" className="text-[#ffb08a]">{message}</span> : 'Two short emails a week, Tuesday and Friday. Unsubscribe in one click.'}</p>
+    <p className="mt-2 text-sm text-muted">{status === 'error' ? <span role="alert" className="text-[#ffb08a]">{message}</span> : quiet ? 'Free. Unsubscribe in one click.' : 'Two short emails a week, Tuesday and Friday. Unsubscribe in one click.'}</p>
   </section>;
 
   return <section aria-labelledby={'newsletter-' + placement} className="mt-10 overflow-hidden rounded-2xl border border-line-strong bg-panel">

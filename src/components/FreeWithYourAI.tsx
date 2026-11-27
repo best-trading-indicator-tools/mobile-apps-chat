@@ -4,6 +4,8 @@ import { Fragment, type CSSProperties } from "react";
 import { LandingMotion } from "./LandingMotion";
 import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
 import styles from "./FreeWithYourAI.module.css";
+import v2 from "./HomeV2.module.css";
+import { AI_LOGOS } from "@/lib/ai-logos";
 
 const ACCESS = [
   {
@@ -40,12 +42,19 @@ export function FreeWithYourAI() {
   const faces = PERSONA_ROSTER.filter(f => f.kind !== "expert" && f.specialty !== "app-review").slice(0, 5);
   return (
     <section id="free" aria-labelledby="free-title" className={`relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-24 sm:px-6 ${styles.section}`}>
-      <div className={styles.head}>
+      <div className={styles.head} data-rv>
         <p className={styles.eyebrow}>Free forever</p>
-        <h2 id="free-title" className={styles.title}>Runs on the AI<br /><span className={styles.serif}>you already pay for.</span></h2>
+        <h2 id="free-title" className={styles.title}>Runs on the AI<br /><span className={`${styles.serif} ink`}>you already pay for.</span></h2>
         <p className={styles.lede}>Sauce costs nothing. Connect the ChatGPT, Claude or Grok plan you already have, or use your API key instead.</p>
+        <ul className={v2.aiLogos} aria-label="Works with">
+          {AI_LOGOS.map(ai => <li key={ai.file}>
+            {/* eslint-disable-next-line @next/next/no-img-element -- small static logo, already sized */}
+            <img src={`/brand/ai/${ai.file}.png`} alt="" width={26} height={26} loading="lazy" decoding="async" />{ai.name}
+          </li>)}
+        </ul>
       </div>
 
+      <div data-rv>
       <LandingMotion className={styles.flow}>
         <div className={styles.access}>
           <p className={styles.accessLabel}>Pick one</p>
@@ -75,16 +84,18 @@ export function FreeWithYourAI() {
         </div>
       </LandingMotion>
       <p className={styles.flowNote}>Illustration. With a plan, a one-line connector on your computer generates the replies; it needs Node.js 22 or later. <Link href="/connect#computer">Connect your plan <span aria-hidden="true">↗</span></Link></p>
+      </div>
 
       <div className={styles.compare} aria-labelledby="compare-title">
-        <div className={styles.compareHead}>
+        <div className={styles.compareHead} data-rv>
           <div>
             <p className={styles.eyebrow}>Why not just ask ChatGPT?</p>
-            <h3 id="compare-title" className={styles.subtitle}>Same model. <span className={styles.serif}>Shortlisted from founders making real money.</span></h3>
+            <h3 id="compare-title" className={styles.subtitle}>Same model. <span className={`${styles.serif} ink`}>Shortlisted from founders making real money.</span></h3>
             <p className={styles.compareLede}>Sauce keeps what founders actually did and said, and answers from that. {BIG_EARNERS} of its mentors report over $100K a month in revenue; others built Airbnb, Duolingo or Shopify. Answers link back to the post or video they come from.</p>
           </div>
           <p className={styles.question}><span>Same question, asked both ways</span>“My app gets installs, but almost nobody starts a trial. What should I change?”</p>
         </div>
+        <div data-rv>
         <LandingMotion className={styles.board}>
           <table className={styles.table}>
             <thead>
@@ -113,9 +124,10 @@ export function FreeWithYourAI() {
             </tbody>
           </table>
         </LandingMotion>
+        </div>
         <p className={styles.vsLinks}>Detailed comparisons: <Link href="/vs/chatgpt">ChatGPT</Link> · <Link href="/vs/claude">Claude</Link> · <Link href="/vs/grok">Grok</Link></p>
         <div className={styles.actions}>
-          <Link href="/start" className={styles.primary}>Ask a mentor for free <span aria-hidden="true">↗</span></Link>
+          <a href="#roast" data-roast-up className={v2.roastUp}><span>Roast <em>it</em></span><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" /></svg></a>
           <Link href="/connect#computer" className={styles.secondary}>Connect my ChatGPT, Claude or Grok <span aria-hidden="true">↗</span></Link>
         </div>
       </div>

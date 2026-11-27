@@ -1,6 +1,6 @@
 .section { --ease: cubic-bezier(.22, 1, .36, 1); --accent: #f2f3f5; --canvas: #15171b; --ink: #e8e9ed; --tint: #24272d; --edge: #484e58; }
 .sectionHeading { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 36px; }
-.eyebrow { color: #ff945e; font-size: 10px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.eyebrow { color: #ff945e; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
 .heading { margin-top: 18px; font-size: clamp(38px, 4.8vw, 60px); line-height: 1.04; letter-spacing: -.045em; font-weight: 550; }
 .serif { font-family: var(--font-instrument-serif), Georgia, serif; font-style: italic; font-weight: 400; color: #ffb58d; letter-spacing: -.025em; }
 .headingAside { max-width: 340px; color: #b0b3bb; font-size: 14px; line-height: 1.75; padding-bottom: 3px; }

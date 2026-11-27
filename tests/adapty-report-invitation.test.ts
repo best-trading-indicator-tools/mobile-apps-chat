@@ -30,5 +30,5 @@ test('the three Adapty report personas answer partially and invite users to the 
 
 test('the homepage lists all three Adapty report personas', () => {
   const page = readFileSync(new URL('../src/app/page.tsx', import.meta.url), 'utf8');
-  for (const slug of ['adapty?mode=roast', 'adapty-subscriptions', 'adapty-onboarding?mode=roast']) assert.ok(page.includes(`href="/chat/${slug}"`), slug);
+  for (const slug of ['adapty?mode=roast', 'adapty-subscriptions', 'adapty-onboarding?mode=roast']) assert.ok(page.includes(`href: "/chat/${slug}"`), slug);
 });

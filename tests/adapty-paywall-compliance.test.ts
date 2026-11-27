@@ -83,9 +83,9 @@ test('store review problems route to the Apple reviewer first, then the complian
   assert.deepEqual(recommendMentors(brief, PERSONA_ROSTER).map(m => m.slug), ['apple-reviewer', slug]);
 });
 
-test('the homepage has a card for it, in normal mode and without a report promise', () => {
+test('the homepage links to it, in normal mode and without a report promise', () => {
   const page = readFileSync(new URL('../src/app/page.tsx', import.meta.url), 'utf8');
-  assert.ok(page.includes('href="/chat/adapty-paywall-compliance"'));
+  assert.ok(page.includes('href: "/chat/adapty-paywall-compliance"'));
   assert.match(page, /Adapty Paywall Compliance · Store review & consumer law/);
   assert.match(page, /A clean check is not an approval\./);
 });

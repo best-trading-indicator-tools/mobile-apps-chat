@@ -5,6 +5,7 @@ import { useId, useState, type CSSProperties } from 'react';
 import type { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
 import { Avatar } from './Avatar';
 import styles from './MentorTeamPrompts.module.css';
+import v2 from './HomeV2.module.css';
 
 type Team = ReturnType<typeof websiteTeamPrompts>[number];
 
@@ -18,16 +19,16 @@ export function MentorTeamPrompts({ teams }: { teams: Team[] }) {
   const team = teams.find(item => item.id === selected) ?? teams[0];
 
   return <section id="mentor-teams" aria-labelledby="mentor-teams-title" className={styles.section}>
-    <div className={styles.headingRow}>
+    <div className={styles.headingRow} data-rv>
       <div>
         <p className={styles.eyebrow}>Better together</p>
-        <h2 id="mentor-teams-title">One question.<br />The right <em>people.</em></h2>
+        <h2 id="mentor-teams-title">One question.<br />The right <em className="ink">people.</em></h2>
       </div>
       <p className={styles.intro}>Give each AI mentor a different job. Bring their perspectives into one chat, then turn them into a next step.</p>
     </div>
 
     <div className={styles.workspace}>
-      <div className={styles.selector}>
+      <div className={styles.selector} data-rv>
         <p className={styles.selectorLabel}>What are you working on?</p>
         <div role="group" aria-label="Choose a mentor team" className={styles.choices}>
           {teams.map((item, index) => <button key={item.id} type="button" aria-pressed={selected === item.id} aria-controls={panelId} onClick={() => setSelected(item.id)} className={styles.choice}>
@@ -38,7 +39,7 @@ export function MentorTeamPrompts({ teams }: { teams: Team[] }) {
         </div>
       </div>
 
-      <div id={panelId} className={styles.panel}>
+      <div id={panelId} className={styles.panel} data-rv>
         <div className={styles.panelTop}><span>YOUR NEXT CONVERSATION</span><span>{team.people.length} AI mentors</span></div>
         <div key={team.id} className={styles.selectedTeam}>
           <h3>{team.question}</h3>
@@ -53,14 +54,10 @@ export function MentorTeamPrompts({ teams }: { teams: Team[] }) {
             <span>Go deeper</span>
             {team.deeper.map(link => <Link key={link.href} href={link.href} prefetch={false}>{link.label}</Link>)}
           </nav>}
-          <details className={styles.prompt}>
-            <summary>Read the chat prompt <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round"><path d="M3 7h8M7 3v8" /></svg></span></summary>
-            <p>{team.draft}</p>
-          </details>
         </div>
         <div className={styles.action}>
-          <Link href={team.href} prefetch={false} className={styles.start}>Open this team <TeamArrow diagonal /></Link>
-          <p>Add your context in chat.<br /> Review the draft before sending.</p>
+          <a href="#roast" data-roast-up data-roast-team={team.mentors.join(',')} className={v2.roastUp}><span>Roast <em>it</em> with this team</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" /></svg></a>
+          <p>Puts these mentors in the box above.<br /> Or <Link href={team.href} prefetch={false} className="underline underline-offset-4 hover:text-white">open the full team brief <span aria-hidden="true">↗</span></Link></p>
         </div>
       </div>
     </div>

@@ -200,3 +200,16 @@
   .panelHead { align-items: flex-start; }
 }
 @media (max-width: 639px) { .panelHead p span { display: block; margin-top: 2px; } }
+
+/* November 2026: the box sits beside the example roasts; the arrow between them reads "you type this, you get that". */
+.row { display: grid; grid-template-columns: minmax(0, 1.14fr) 36px minmax(0, 1fr); align-items: stretch; margin-top: 30px; text-align: left; }
+.rowPicking { align-items: start; }
+.seam { z-index: 1; align-self: center; justify-self: center; display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid #3a3b42; border-radius: 50%; background: #1c1d21; color: #ffb089; }
+.rowPicking .seam { align-self: start; margin-top: 199px; }
+.row .form { display: flex; min-width: 0; max-width: none; margin: 0; }
+.row .field { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.row .starters { margin-top: auto; padding-top: 12px; }
+@media (max-width: 860px) {
+  .row { grid-template-columns: minmax(0, 1fr); margin-top: 26px; }
+  .seam, .rowPicking .seam { margin: -8px auto; transform: rotate(90deg); }
+}

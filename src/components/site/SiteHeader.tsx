@@ -12,6 +12,8 @@ type Props = {
   pageLabel?: string;
   /** Extra controls shown before the main action on wide screens and in the mobile menu. */
   actions?: ReactNode;
+  /** Replaces the default "Find your mentor" action (the homepage sends people to its roast box). */
+  primary?: ReactNode;
   width?: string;
 };
 
@@ -59,7 +61,7 @@ function DesktopMenu({ group, pathname, openId, setOpenId }: { group: NavGroup; 
   </div>;
 }
 
-export function SiteHeader({ pageLinks = [], pageLabel, actions, width = 'max-w-6xl' }: Props) {
+export function SiteHeader({ pageLinks = [], pageLabel, actions, primary, width = 'max-w-6xl' }: Props) {
   const pathname = usePathname() ?? '/';
   const onStart = pathname === '/start';
   const [openId, setOpenId] = useState<string | null>(null);
@@ -113,7 +115,8 @@ export function SiteHeader({ pageLinks = [], pageLabel, actions, width = 'max-w-
       </div>
       <div className="flex items-center gap-2">
         {actions && <div className="hidden items-center gap-2 lg:flex">{actions}</div>}
-        {!onStart && <Link href="/start" className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-sauce px-3.5 py-2 text-sm font-semibold text-bg hover:bg-[#ff824d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text sm:px-4">
+        {primary}
+        {!primary && !onStart && <Link href="/start" className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-sauce px-3.5 py-2 text-sm font-semibold text-bg hover:bg-[#ff824d] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text sm:px-4">
           <span className="hidden max-[359px]:inline">Start</span><span className="max-[359px]:hidden sm:hidden">Find a mentor</span><span className="hidden sm:inline">Find your mentor</span><span aria-hidden="true" className="ms-1">↗</span>
         </Link>}
         <button ref={burger} type="button" aria-expanded={mobileOpen} aria-controls={panelId} aria-label="Open menu" onClick={() => setMobileOpen(true)}
@@ -132,7 +135,8 @@ export function SiteHeader({ pageLinks = [], pageLabel, actions, width = 'max-w-
         </button>
       </div>
       <div className="mx-auto max-w-2xl px-4 pb-10 pt-4 sm:px-6">
-        {!onStart && <Link href="/start" onClick={() => setMobileOpen(false)} className="flex min-h-12 items-center justify-center rounded-full bg-sauce px-5 font-semibold text-bg">Find your mentor ↗</Link>}
+        {primary && <div className="flex justify-center" onClick={() => setMobileOpen(false)}>{primary}</div>}
+        {!primary && !onStart && <Link href="/start" onClick={() => setMobileOpen(false)} className="flex min-h-12 items-center justify-center rounded-full bg-sauce px-5 font-semibold text-bg">Find your mentor ↗</Link>}
         {actions && <div className="mt-3 flex flex-wrap items-center gap-2" onClick={() => setMobileOpen(false)}>{actions}</div>}
         <Link href={COURSE_LINK.href} onClick={() => setMobileOpen(false)} className="mt-3 flex min-h-12 items-center justify-between rounded-2xl border border-line bg-panel px-4 py-3 hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-sauce">
           <span><span className="block font-semibold">{COURSE_LINK.label}</span><span className="block text-xs text-muted">{COURSE_LINK.note}</span></span><span aria-hidden="true" className="text-sauce">→</span>
