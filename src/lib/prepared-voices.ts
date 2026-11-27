@@ -34,6 +34,18 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audioSha256": "d60be0adec5ee9eaf241b67f261d1f90a1682abf4ee947c4fc376d836f670698"
     }
   },
+  "hamza-alsamraee": {
+    "audio": "/voices/hamza-alsamraee.wav",
+    "source": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=240",
+    "title": "Hamza Alsamraee \u00b7 why watch time is the signal",
+    "interval": "4:00.60\u20134:19.86",
+    "transcript": "TikTok doesn't need you to like or share a specific piece of content for them to know that you like it. All you need to do is just watch it all the way through. So with the rise of passive signals, these platforms now have thousands of data points on you with each user session. And it's why your TikTok algorithm is so good.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-27",
+      "audioSha256": "fb5e8c4a269dd4d47819458c2ac77200dea15f543480ea230732a168e8c03df0"
+    }
+  },
   "sam-gaudet": {
     "audio": "/voices/sam-gaudet.wav",
     "source": "https://www.youtube.com/watch?v=9aHU9JjttGg&t=374",

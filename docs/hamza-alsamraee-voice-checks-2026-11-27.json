@@ -1,0 +1,60 @@
+{
+  "checkedOn": "2026-11-27",
+  "slug": "hamza-alsamraee",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=240",
+    "title": "Content is the Targeting",
+    "channel": "NewForm (@NewFormAI)",
+    "publishedAt": "2024-09-03",
+    "track": "Original English audio of his solo conference talk at Airbridge MGS 2024 in Seoul, uploaded by his own company; he is the only speaker in the selected interval, and no music or applause was detected in it.",
+    "startSeconds": 240.6,
+    "endSeconds": 259.86
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "fb5e8c4a269dd4d47819458c2ac77200dea15f543480ea230732a168e8c03df0",
+    "sourceSha256": "f1b4aae01cb6d13f751fde92c83ef8adcb442909621888dfd33be33f67db4eb3",
+    "sampleRate": 16000,
+    "durationSeconds": 19.259,
+    "clippedSamples": 0,
+    "peak": 0.95,
+    "musicScores": [
+      0.0023,
+      0.0012
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the cleaned reference; the same model scored Applause at 0.0003 and 0.0002 and Reverberation at 0.0012 and 0.0004. The raw cut is not kept by voice:prepare, so no raw score is recorded.",
+    "cleanup": "HTDemucs vocals via npm run voice:prepare, no DNS64. Two other cuts were prepared and rejected: 4:00.60-4:19.96 let the start of his next sentence ('Same thing with Reels') into the last tenth of a second, which made the ending rise; 16:15.86-16:39.58 ('The creator themselves is the biggest independent variable ... and hire them.') began on the tail of the previous word and ended above his median pitch.",
+    "transcribedText": "TikTok doesn't need you to like or share a specific piece of content for them to know that you like it. All you need to do is just watch it all the way through. So with the rise of passive signals, these platforms now have thousands of data points on you with each user session. And it's why your TikTok algorithm is so good.",
+    "storedTranscript": "TikTok doesn't need you to like or share a specific piece of content for them to know that you like it. All you need to do is just watch it all the way through. So with the rise of passive signals, these platforms now have thousands of data points on you with each user session. And it's why your TikTok algorithm is so good.",
+    "transcriber": "faster-whisper large-v3, local, language en, word timestamps. The transcription of the published cut matches the stored transcript exactly.",
+    "boundaries": "Starts 0.16 s before 'TikTok' (his previous sentence ends on 'anything.' 0.22 s before the cut); 'good.' ends at 19.20 s of 19.26 s, before his next sentence starts on 'Same'.",
+    "ending": {
+      "lastWord": "good",
+      "medianHz": 146.2,
+      "last400msMeanSemitones": -4.34,
+      "last3FramesSemitones": -5.44,
+      "limit": "Automated Praat estimate: falling (more than 1.5 semitones below his median over the last 400 ms, and still falling). No listening approval."
+    }
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 121,
+      "sha256": "71e0b5ded68dbba85ba48a0e72433d3ba2cf07d4d1aff7a60a40389cc94afc97",
+      "durationSeconds": 8.078,
+      "clippedSamples": 0,
+      "musicScore": 0.004,
+      "retranscription": "Do not judge a concept on one ad. Test several clearly different versions and stop the concept when the first four lose.",
+      "match": "Exact words; Whisper dropped the comma after 'versions'."
+    }
+  ],
+  "limits": "English only: he speaks English, and both call languages use this English reference, so French replies carry his accent. The recording is a conference talk from September 2024 through a stage microphone, so his voice may sound slightly different from his 2026 studio videos. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. The English preview was sent to David for listening; no listening verdict is recorded yet.",
+  "cost": {
+    "fishRequests": 1,
+    "textBytes": 121,
+    "estimatedUsd": 0,
+    "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  }
+}
