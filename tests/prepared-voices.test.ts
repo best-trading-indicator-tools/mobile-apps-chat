@@ -52,6 +52,7 @@ test('prepared voices are automatic, generic fallback is labeled and explicit ch
   assert.deepEqual(mentorVoiceFor('james-smith'), { id: 'james-smith', kind: 'prepared', title: PREPARED_VOICES['james-smith'].title });
   assert.deepEqual(mentorVoiceFor('sam-gaudet'), { id: 'sam-gaudet', kind: 'prepared', title: PREPARED_VOICES['sam-gaudet'].title });
   assert.deepEqual(mentorVoiceFor('alex-becker'), { id: 'alex-becker', kind: 'prepared', title: PREPARED_VOICES['alex-becker'].title });
+  assert.deepEqual(mentorVoiceFor('arnaud-labossiere'), { id: 'arnaud-labossiere', kind: 'prepared', title: PREPARED_VOICES['arnaud-labossiere'].title });
   assert.equal(mentorVoiceFor('apple-reviewer')?.kind, 'generic');
   assert.equal(mentorVoiceFor('jacob-rodri')?.kind, 'generic');
   // Source-built expert, not a real person: calls use the labeled generic AI voice, never a cloned human voice.

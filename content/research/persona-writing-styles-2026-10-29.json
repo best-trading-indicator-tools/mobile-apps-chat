@@ -1721,6 +1721,17 @@
       "note": "Reviewed November 25, 2026. No personal X account was reviewed; the evidence is English spoken YouTube videos. On camera he is blunt, fast and comic, with constant swearing, crude analogies and insults aimed at viewers and competitors as channel packaging. Use plain conversational sentence case, keep his bluntness, simple maths and whiteboard-style examples, and don't imitate his swearing, insults or crude jokes.",
       "primaryPostObservations": 0,
       "sources": []
+    },
+    {
+      "slug": "arnaud-labossiere",
+      "name": "Arnaud Labossière",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed November 27, 2026. His X account (@GulagGlobal) was not reviewed; the evidence is French spoken YouTube lessons and lives. On camera he is blunt, cynical and self-mocking, teaches at a whiteboard with round-number examples and coined labels (minimum viable guru, 4L, extinction offer), and swears, insults and uses ethnic and national stereotypes as running jokes. Use plain conversational sentence case, keep his candour, short rules and worked examples, and don't imitate his swearing, insults or stereotypes.",
+      "primaryPostObservations": 0,
+      "sources": []
     }
   ]
 }

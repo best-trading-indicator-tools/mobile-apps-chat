@@ -294,7 +294,7 @@ export const chapters: Chapter[] = [
   {
     id: 'validate-before-code',
     title: 'Validate demand before you write code',
-    summary: 'Conversations about past behavior, a manual paid version and an honest video test, and what each one can and cannot prove.',
+    summary: 'Conversations about past behavior, a manual paid version and an honest video test, what each one can and cannot prove, and a grid for choosing between ideas.',
     minutes: 8,
     intro: 'Validation is not asking friends whether they like your idea. It is collecting evidence that strangers will spend time or money on it, as cheaply as possible, before you spend months building. Each method in this chapter proves something different, so the point is to know which question each test answers.',
     sections: [
@@ -311,6 +311,7 @@ export const chapters: Chapter[] = [
         p: [
           'The strongest early signal is a payment. Before she could afford app development, Anada Lakra delivered the outcome manually, with emailed videos and worksheets, and got her first paying users that way. Her advice: define the next milestone and find a low-cost way to prove it [anada][anada-d].',
           'Speed matters as much as rigor. EP’s rule is to shorten the time from idea to a meaningful test, define in advance what progress would look like and when you will reconsider, instead of repeating a test that does not work [ep-speed].',
+          'Arnaud Labossière applies the same logic once a product is half built: do not park interested people on a waitlist. Onboard them, take payment for the unfinished version, say plainly that it is unfinished, write to each buyer yourself and offer a refund or a few free months in exchange for blunt feedback [arnaud-wait]. The rule comes from one consulting call he describes, with no result shown, so keep the honesty conditions that go with it: buyers know what they are paying for and can get their money back [arnaud-wait-d].',
         ],
       },
       {
@@ -328,6 +329,13 @@ export const chapters: Chapter[] = [
           'In his October 15, 2026 live for app makers, David Attias runs his checks before writing a line. Search first: a Google Trends curve that keeps rising for the words people really type, which he asks an AI to list for the target country. Then video: many recent TikTok, Instagram or YouTube videos on the subject above 100K views, several million being a very good sign. And money: does this audience have it and spend it [david-demand]?',
           'Then the competitors. He wants two to four apps in the niche each earning around $100K a month, estimated with a revenue tool, and he reads their recent one-star reviews: bugs, an ugly design or a broken promise in an app that still earns is the opening he looks for, while complaints that it is not free don’t count [david-rivals]. His Hyrox example shows why the order matters: rising searches and big videos, but every app he found earned under $5K a month, so he dropped the niche [david-demand].',
           'Read these as his heuristics, not measured cut-offs: Google Trends alone shows relative interest, and revenue tools give estimates [david-check]. The checklist tells you where to look; the conversations and paid tests in this chapter remain the proof.',
+        ],
+      },
+      {
+        h: 'Several ideas: score them on one grid',
+        p: [
+          'When you hold several ideas, Arnaud Labossière scores each one on the same grid before choosing: size and growth of the market, how much the problem hurts, whether the timing is right, whether the technical barrier works for or against you, how fast a first version can ship, how hard distribution will be, whether it needs outside money, whether revenue recurs, the margin, and personal or legal risk. He prefers ideas with few competitors, then cuts the first version down to something he can sell quickly, even if he delivers it by hand [arnaud-grid-d].',
+          'It is his own checklist, presented while pitching his idea product, with no evidence that ideas scored this way succeed more often [arnaud-grid-d]. It also pulls against David Attias’s check above: David wants proof that money already flows in the niche, Arnaud looks for a place the copycats have not reached yet [david-rivals][arnaud-grid]. The two meet at the same test, a first sale.',
         ],
       },
       {
@@ -353,6 +361,10 @@ export const chapters: Chapter[] = [
       sfs: note('shortformsavage-2081854329011445954'),
       lino: doc('lino-leighton', 'f96b78ae6d456203'),
       'gabriel-tt': note('gabriel-app-tiktok-validation'),
+      'arnaud-wait': doc('arnaud-labossiere', 'arnaud-labossiere-kill-what-works-stop-waiting-minimum-viable-guru-2026'),
+      'arnaud-wait-d': d('arnaud-labossiere', 'We\'ve spent months building'),
+      'arnaud-grid': doc('arnaud-labossiere', 'arnaud-labossiere-idea-over-execution-three-ideas-screening-checklist-2026'),
+      'arnaud-grid-d': d('arnaud-labossiere', 'I have three or four business ideas'),
       'gems-organic': note('growth-gems-organic-validation-vs-organic-scale'),
       reddit: d('reddit-app-marketer', 'Should I post a question about the problem on Reddit'),
     },

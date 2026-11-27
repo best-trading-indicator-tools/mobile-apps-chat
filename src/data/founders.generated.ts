@@ -60862,5 +60862,2021 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "arnaud-labossiere",
+    "kind": "expert",
+    "name": "Arnaud Labossière",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@ArnaudLabossiere"
+    },
+    "headline": "Business ideas & models · courses, communities & AI-era bets",
+    "accent": "#c8a04a",
+    "avatar": "/avatars/arnaud-labossiere.jpg",
+    "bio": "Independent AI mentor based on Arnaud Labossière (@ArnaudLabossiere on YouTube, @GulagGlobal on X), a French entrepreneur and investor long known as Tugan, who says he built his capital selling online courses, ran the paid community RX and co-founded and sold the copywriting SaaS Tugan.ai. Choose a business idea and a model, sell a course, coaching or a paid community without a complicated funnel, keep members, split a profitable business into units that run without you, and decide what to do about AI.",
+    "apps": [
+      {
+        "name": "Tugan.ai",
+        "note": "Copywriting SaaS he co-founded in 2023 and says was sold in July 2024"
+      },
+      {
+        "name": "RX",
+        "note": "His paid weekly-live community (2019 onward, now closed)"
+      },
+      {
+        "name": "ideas.xyz",
+        "note": "Business-idea research product he backs and works on"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Revenue, client and audience figures come from his own videos (he cites 60,000 paying clients for Tugan.ai and 240,000 euros in his best month on one subscription product) and he declines to publish his income or the sale price. None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Business ideas",
+      "Info-products",
+      "Paid communities",
+      "Subscriptions & retention",
+      "Newsletters",
+      "Affiliates",
+      "Selling a business",
+      "AI and small SaaS"
+    ],
+    "starters": [
+      "I have three or four business ideas. How do I pick the one worth building?",
+      "I'm launching a paid community around my content. Should I bill monthly or yearly, and at what price?",
+      "Members of my paid club cancel after two or three months. What should I change first?",
+      "My SaaS makes good money today, but AI keeps getting better. Do I keep going or get out?",
+      "My coaching business does 200K a month but it all hangs on me. How do I make it stable and sellable?",
+      "We have a waitlist and an unfinished product. Should we charge now or wait?"
+    ],
+    "sources": [
+      {
+        "title": "Arnaud Labossière: the 'if AI gets 10x better' test, 'if it can be prompted it is not an asset', and cash extracted as the KPI (2026)",
+        "url": "https://www.youtube.com/watch?v=ODuxTg7gUT4&t=382s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: which risks an online founder should refuse, proving good faith in a grey zone, plus Q&A on publishing, dispersion and 'two years left' (2026)",
+        "url": "https://www.youtube.com/watch?v=ODuxTg7gUT4&t=3246s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: do what works or kill what works, charge before the product is finished, and the 'minimum viable guru' personal brand (2026)",
+        "url": "https://www.youtube.com/watch?v=ODuxTg7gUT4&t=1144s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: 'Somalia or Attila', the two-year deadline for the internet middle class and the product that kills your market (2026)",
+        "url": "https://www.youtube.com/watch?v=eo5d_PAVMjk&t=340s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: Q&A on what to start now, e-commerce testing, closers, coaching beliefs and why he shut his clipping service (2026)",
+        "url": "https://www.youtube.com/watch?v=eo5d_PAVMjk&t=2559s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: acquisition is too soft: 200 video iterations a week, the content strategist role and his AI posting stack (2026)",
+        "url": "https://www.youtube.com/watch?v=eo5d_PAVMjk&t=1249s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: split a 200K-a-month online business into separate business units (newsletter, consulting, agency) and build a financial back-end (2026)",
+        "url": "https://www.youtube.com/watch?v=SFk1O-HiFx4",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: stop before the risky extension of a profitable business and redirect ambition sideways ('360-degree greed') (2026)",
+        "url": "https://www.youtube.com/watch?v=YO3LzbSDwvg",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: why he expects info-products to grow despite AI, and how to research competitors' ads and funnels first (whoscale.io pitch) (2026)",
+        "url": "https://www.youtube.com/watch?v=65VVKCn6irY",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: Q&A on why the idea beats execution, the price of trust, SaaS channels that convert and what to keep human (2026)",
+        "url": "https://www.youtube.com/watch?v=rj4jOaxAPmk&t=4162s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: running a company with zero human employees, ideas over categories, and his five-stage path from job to 1M a month (2026)",
+        "url": "https://www.youtube.com/watch?v=rj4jOaxAPmk&t=298s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: what Bored Ape and Richard Mille teach about scarcity and recurring cash flow, and why to pick an idea, not a category (2026)",
+        "url": "https://www.youtube.com/watch?v=lWjzXbWg0IU&t=4575s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: Dubai read as a sales funnel where every step pays for itself and the operator is vertically integrated (2026)",
+        "url": "https://www.youtube.com/watch?v=lWjzXbWg0IU&t=313s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: the luxury client ladder up to Fashion Week, and why premium is moving from goods to experiences ('XP farming') (2026)",
+        "url": "https://www.youtube.com/watch?v=lWjzXbWg0IU&t=2587s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: agent-era business ideas (migration, broker, security and gatekeeper agents), the 4-hour company and vertical agents for unglamorous industries (2026)",
+        "url": "https://www.youtube.com/watch?v=U1l6fynyvKw&t=934s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: for creators, 5,000 engaged people, a recognisable worldview, 'care' and real-life experience are what AI cannot copy (2026)",
+        "url": "https://www.youtube.com/watch?v=U1l6fynyvKw&t=4054s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: four AI threats to SaaS, the counter-arguments, and the shift from per-seat to usage or outcome pricing (2026)",
+        "url": "https://www.youtube.com/watch?v=U1l6fynyvKw&t=311s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: capital first, profit over prestige, the 4L model, unpriced talent and leverage, his strategy recap for founders (2026)",
+        "url": "https://www.youtube.com/watch?v=ax52-5RyuJE",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: reading the 2026 SaaS sell-off: value moves to the agent layer, so design switching costs and trust into your product (2026)",
+        "url": "https://www.youtube.com/watch?v=WD-B1hx3CjQ&t=515s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: AI as remedy then poison: make cash in the window, use shock-value ideas for free distribution, and his quick answers on pricing and scaling (2026)",
+        "url": "https://www.youtube.com/watch?v=WD-B1hx3CjQ&t=4418s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: pick an acute problem and a single-feature product, because cheap execution moves the value to the idea and distribution (2026)",
+        "url": "https://www.youtube.com/watch?v=GktxYAQQhdg",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: Gamblification, why products built on fast uncertain rewards and a feeling of edge pull users, and vibe coding as a slot machine (2026)",
+        "url": "https://www.youtube.com/watch?v=NaAOWti-NeY",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: Where he sees business openings in 2026, from specialised newsletters to hardware start-up marketing (2026)",
+        "url": "https://www.youtube.com/watch?v=5fHkvJ6qn7w&t=389s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: How to choose a business idea, the 'right three times' rule and his idea screening checklist (2026)",
+        "url": "https://www.youtube.com/watch?v=5fHkvJ6qn7w&t=3016s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: Rage-bait, AI avatar accounts and the 'enfant terrible' launch playbook for attention (2026)",
+        "url": "https://www.youtube.com/watch?v=5fHkvJ6qn7w&t=1846s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: business as information asymmetry, price as a signal, and opening a sale with a confession to build trust (2025)",
+        "url": "https://www.youtube.com/watch?v=ulhSn7C8Urk",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: take cash out of an online business at a set threshold instead of reinvesting everything (Musk versus Thiel) (2025)",
+        "url": "https://www.youtube.com/watch?v=5r1eFFJb44A",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: convex online income, questions to answer before choosing an info-product, automate last, start solo and how a beginner should start (2025)",
+        "url": "https://www.youtube.com/watch?v=u9cjJHFGmP4",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: filters to judge a business idea before building, on product, market and founder (2025)",
+        "url": "https://www.youtube.com/watch?v=J1BDJ8RO00k",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: the one-person conglomerate funnel, content then cash cow then equity traded for distribution (2025)",
+        "url": "https://www.youtube.com/watch?v=lnqodEJFq6o",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: his hiring grid for online businesses and how a freelancer widens scope to become a partner (2025)",
+        "url": "https://www.youtube.com/watch?v=NdL7AUqtUQA",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: 12 rules for a subscription info-product or paid club (annual pricing, retention, quick win, founder contact) (2025)",
+        "url": "https://www.youtube.com/watch?v=y-VOQ47unBY",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: his reading list for founders, 19 books and what each one is for (2025)",
+        "url": "https://www.youtube.com/watch?v=ycSnHMLp2LU",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: where an info-product business goes next: adding SaaS, the AI reskilling wave, human-only communities, live events, web3-style community mechanics and the conglomerate path (2025)",
+        "url": "https://www.youtube.com/watch?v=bmPZlDedNFw&t=2814s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: is it too late for a 1M-a-year info-product business? Red-ocean diagnosis, 'nothing to sell', 4L funnels and why not to build in public (2025)",
+        "url": "https://www.youtube.com/watch?v=bmPZlDedNFw&t=144s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: the Pump.fun pattern, why a stripped-down, gamified, zero-friction product can take a whole market, and what not to copy from it (2025)",
+        "url": "https://www.youtube.com/watch?v=jOaeU88lwJ8",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: lessons from 12 years of online business: direct-response funnels, a failed funnel-builder SaaS, the Tugan AI exit and why one annual product beats scattering (2025)",
+        "url": "https://www.youtube.com/watch?v=AkgBchYP0lA",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: which small software businesses AI assistants will absorb, and why founders selling through big platforms are tenants (techno-feudalism lecture) (2025)",
+        "url": "https://www.youtube.com/watch?v=R4qGggZPWIk",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: after a big payout, the human risks to manage (your own mistakes, parasites, predators, discretion) (2025)",
+        "url": "https://www.youtube.com/watch?v=4N--UynAFAY",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: what AI leaves for paid human work: four niches (mandated human sign-off, trust, human contact, 'made by humans' luxury) and the demand problem (2025)",
+        "url": "https://www.youtube.com/watch?v=9wjCDCRSSaY",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: who still has money to spend, why mass-market B2C and the 100k to 500k earners are squeezed, and positioning by Zeitgeist versus Weltanschauung (2025)",
+        "url": "https://www.youtube.com/watch?v=2L7DP2T50Yk",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: finding a first-million opportunity where nobody respectable is looking: conventions vs secrets, obsessive focus, pre-selling and getting from 0 to 1 fast (2025)",
+        "url": "https://www.youtube.com/watch?v=uueNhMOnxOI",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: what DeepSeek, AI agents and AI deflation mean for small SaaS and info-product founders (no moat, passive/active/collective agents) (2025)",
+        "url": "https://www.youtube.com/watch?v=zLO4WDaJtWM",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: AI is erasing barriers to entry so a win is hard to keep, plus a true/false and obvious/not-obvious matrix for spotting opportunities (live Q&A, 2025)",
+        "url": "https://www.youtube.com/watch?v=tJYd1WVYISY",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: French info-product market is saturated, SaaS risks becoming a commodity, and which skills to learn first (live Q&A, 2025)",
+        "url": "https://www.youtube.com/watch?v=-6RfeU3lJsA&t=5532s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: 10 rules for taking money out of an online business or a hot market before the music stops (2025)",
+        "url": "https://www.youtube.com/watch?v=-6RfeU3lJsA&t=320s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: will small AI products survive? LLMs as a commodity, five stages, extreme tech or extreme relation (2024)",
+        "url": "https://www.youtube.com/watch?v=PHJ1HxwTzAo&t=571s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: how Tugan.ai reached a claimed 60,000 paying clients (timing, founder audience, affiliates, card-required trial, cancel flow) (2024)",
+        "url": "https://www.youtube.com/watch?v=PHJ1HxwTzAo&t=281s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: why someone buys your SaaS and how to make it sellable (buyer motives, roll-ups, dedicated company, founder independence) (2024)",
+        "url": "https://www.youtube.com/watch?v=PHJ1HxwTzAo&t=1247s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: where to put ten years of time or capital, his hypotheses and six industries for 2034 (2024)",
+        "url": "https://www.youtube.com/watch?v=f4v1gCwlEJo&t=595s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: the audience as the asset, personality-driven companies, paying fans and relation before product (2024)",
+        "url": "https://www.youtube.com/watch?v=f4v1gCwlEJo&t=3880s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière with iClosed's founder: validating a SaaS with 100 annual prepayments, one great feature versus all-in-one, switching costs and the venture-capital trap (2024)",
+        "url": "https://www.youtube.com/watch?v=kyg5_f3I6wE&t=2414s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière with iClosed's founder: making a paid-ads-to-sales-call funnel profitable: funnel maths, headline-plus-calendar page, longer video ads and protecting the sales team (2024)",
+        "url": "https://www.youtube.com/watch?v=kyg5_f3I6wE&t=1429s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: Q&A on where to build an audience, who should hold the checkout, starting with affiliation, and the equity he takes as a marketing partner (2023)",
+        "url": "https://www.youtube.com/watch?v=5_xYC-RPCdQ&t=6472s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: beat a market leader on its single biggest pain point, reward loyal customers at every new launch, and get profitable before raising money (2023)",
+        "url": "https://www.youtube.com/watch?v=5_xYC-RPCdQ&t=4246s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: become your own 'minimum viable guru' and grow a small, personally onboarded community instead of renting influencers (2023)",
+        "url": "https://www.youtube.com/watch?v=5_xYC-RPCdQ&t=1016s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: the '10 million, one human, two years' ambition frame and the daily contact-with-the-market rule (2023)",
+        "url": "https://www.youtube.com/watch?v=dNVbi2QXZlg&t=325s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: a live-only content model fed to affiliates and AI, the undated product roadmap, and building on a platform versus owning one (2023)",
+        "url": "https://www.youtube.com/watch?v=dNVbi2QXZlg&t=2378s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: do it yourself, hire, outsource or crowdsource, and the three things an affiliate programme needs to produce sales (2023)",
+        "url": "https://www.youtube.com/watch?v=dNVbi2QXZlg&t=1307s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: what AI changes for content businesses, plus quick answers on selling before building, newsletter pricing, email clicks and community time (2023)",
+        "url": "https://www.youtube.com/watch?v=qZALppoPrhI&t=3993s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: what ten customer interviews changed in his paid community, and the 70/20/10 path he imposes on beginners (2023)",
+        "url": "https://www.youtube.com/watch?v=qZALppoPrhI&t=258s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: earning a place in early-stage tech projects by doing their marketing unasked, and using a free micro-feature as a wedge in a down market (2023)",
+        "url": "https://www.youtube.com/watch?v=qZALppoPrhI&t=1717s",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière: how social status works (reference groups, three capitals, frame, club goods) and what it means for positioning and selling (2023)",
+        "url": "https://www.youtube.com/watch?v=E5LHF-vAWUk",
+        "type": "youtube"
+      },
+      {
+        "title": "Arnaud Labossière on YouTube (@ArnaudLabossiere)",
+        "url": "https://www.youtube.com/@ArnaudLabossiere",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "arnaud-labossiere-ai-10x-test-prompted-not-asset-cash-kpi-2026",
+        "title": "Arnaud Labossière: the 'if AI gets 10x better' test, 'if it can be prompted it is not an asset', and cash extracted as the KPI (2026)",
+        "url": "https://www.youtube.com/watch?v=ODuxTg7gUT4&t=382s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "will AI kill my SaaS",
+          "AI-proof business",
+          "do with AI what AI cannot do",
+          "if it can be prompted it is not an asset",
+          "SaaS as cash flow not asset",
+          "customer purchasing power and AI",
+          "hire people or build agents",
+          "MRR vs valuation vs cash",
+          "lean high-margin company",
+          "pixel against calorie trade",
+          "his current positions November 2026",
+          "ai",
+          "brand"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-founder-risk-grey-zone-good-faith-qa-2026",
+        "title": "Arnaud Labossière: which risks an online founder should refuse, proving good faith in a grey zone, plus Q&A on publishing, dispersion and 'two years left' (2026)",
+        "url": "https://www.youtube.com/watch?v=ODuxTg7gUT4&t=3246s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "legal risk online business",
+          "grey zone business",
+          "prove good faith with lawyers",
+          "internal Slack messages in court",
+          "FTC AI before and after ads",
+          "newsletter publishing model 2026",
+          "several businesses at once",
+          "AI-resistant business ideas",
+          "boring industries marketing",
+          "offer people already want",
+          "creative strategist agency",
+          "ai",
+          "acquisition",
+          "seo"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-kill-what-works-stop-waiting-minimum-viable-guru-2026",
+        "title": "Arnaud Labossière: do what works or kill what works, charge before the product is finished, and the 'minimum viable guru' personal brand (2026)",
+        "url": "https://www.youtube.com/watch?v=ODuxTg7gUT4&t=1144s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "copy what works or innovate",
+          "extinction offer",
+          "innovator's dilemma for small founders",
+          "waitlist or charge now",
+          "sell unfinished product",
+          "developers who do not market",
+          "personal brand that brings clients",
+          "build in public",
+          "minimum viable guru",
+          "founder decision framework",
+          "vision website exercise",
+          "product",
+          "distribution",
+          "pricing",
+          "ai",
+          "brand"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-two-year-deadline-attila-product-that-kills-market-2026",
+        "title": "Arnaud Labossière: 'Somalia or Attila', the two-year deadline for the internet middle class and the product that kills your market (2026)",
+        "url": "https://www.youtube.com/watch?v=eo5d_PAVMjk&t=340s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "internet middle class",
+          "K-shaped economy",
+          "two years left before AI",
+          "should I double my revenue",
+          "100 million target",
+          "regulated industries with AI",
+          "boring industries opportunity",
+          "product that kills the market",
+          "Hormozi free content effect",
+          "information versus coaching",
+          "how to brainstorm with LLMs",
+          "do with AI what AI cannot do",
+          "revenue",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-what-to-start-now-ecommerce-testing-closers-qa-2026",
+        "title": "Arnaud Labossière: Q&A on what to start now, e-commerce testing, closers, coaching beliefs and why he shut his clipping service (2026)",
+        "url": "https://www.youtube.com/watch?v=eo5d_PAVMjk&t=2559s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "what business to start at 21",
+          "creative strategist for companies",
+          "distribution first",
+          "pre-recorded webinar niche",
+          "three beliefs coaching sale",
+          "e-commerce testing budget 2026",
+          "competitor review mining with Claude",
+          "closers and setters AI",
+          "AI agent agency crowded",
+          "short drama and live shopping",
+          "personal brand boring trade",
+          "ideas.xyz",
+          "distribution",
+          "seo",
+          "product",
+          "ads",
+          "ai",
+          "acquisition",
+          "brand"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-200-video-iterations-content-strategist-ai-posting-stack-2026",
+        "title": "Arnaud Labossière: acquisition is too soft: 200 video iterations a week, the content strategist role and his AI posting stack (2026)",
+        "url": "https://www.youtube.com/watch?v=eo5d_PAVMjk&t=1249s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "how much content to post",
+          "200 video iterations a week",
+          "sales video A/B testing",
+          "content strategist role",
+          "creative strategist",
+          "short-form video for sales",
+          "launch video every day",
+          "Claude Code content skills",
+          "automated social posting stack",
+          "paid newsletter growth with ads",
+          "Substack alternative self-hosted",
+          "acquisition team size",
+          "acquisition",
+          "ads",
+          "ai",
+          "launch"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-business-units-financial-backend-2026",
+        "title": "Arnaud Labossière: split a 200K-a-month online business into separate business units (newsletter, consulting, agency) and build a financial back-end (2026)",
+        "url": "https://www.youtube.com/watch?v=SFk1O-HiFx4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-06-25",
+        "topics": [
+          "business structuring",
+          "business units",
+          "standalone newsletter business",
+          "newsletter monetisation",
+          "continuity of service",
+          "founder dependence",
+          "sellable business",
+          "interchangeable staff and processes",
+          "profit vs revenue",
+          "agency spin-off",
+          "consulting offer",
+          "reinvest vs diversify",
+          "brand",
+          "product",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-risk-zones-one-step-too-far-360-greed-2026",
+        "title": "Arnaud Labossière: stop before the risky extension of a profitable business and redirect ambition sideways ('360-degree greed') (2026)",
+        "url": "https://www.youtube.com/watch?v=YO3LzbSDwvg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-06-17",
+        "topics": [
+          "business risk management",
+          "legal risk for online business",
+          "when to stop scaling a risky offer",
+          "diversification vs pushing further",
+          "competitor reporting to regulators",
+          "founder greed",
+          "lifestyle creep risk",
+          "affiliate to operator jump",
+          "consulting advice",
+          "FTX lesson",
+          "protecting a profitable core"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-info-product-market-thesis-ad-funnel-research-2026",
+        "title": "Arnaud Labossière: why he expects info-products to grow despite AI, and how to research competitors' ads and funnels first (whoscale.io pitch) (2026)",
+        "url": "https://www.youtube.com/watch?v=65VVKCn6irY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-05-23",
+        "topics": [
+          "info-product market outlook",
+          "courses vs ChatGPT",
+          "coaching demand",
+          "competitor ad research",
+          "funnel teardown",
+          "ad transparency in the EU",
+          "long-running ads",
+          "landing page research",
+          "white-collar customers",
+          "spy tools for creators",
+          "whoscale.io",
+          "selling transformation",
+          "product",
+          "ai",
+          "ads",
+          "creator",
+          "seo",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-idea-beats-execution-trust-saas-channels-qa-2026",
+        "title": "Arnaud Labossière: Q&A on why the idea beats execution, the price of trust, SaaS channels that convert and what to keep human (2026)",
+        "url": "https://www.youtube.com/watch?v=rj4jOaxAPmk&t=4162s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-03-29",
+        "topics": [
+          "idea versus execution",
+          "AI makes execution a commodity",
+          "value of an audience",
+          "buying trust",
+          "email or Telegram for older audience",
+          "SaaS acquisition channels",
+          "email sequence and VSL conversion",
+          "how long to test a business",
+          "keep or drop small agency",
+          "side project while employed",
+          "human customer support",
+          "selling in Africa B2C",
+          "ai",
+          "ads",
+          "product",
+          "distribution",
+          "seo",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-zero-human-company-idea-over-category-five-stages-2026",
+        "title": "Arnaud Labossière: running a company with zero human employees, ideas over categories, and his five-stage path from job to 1M a month (2026)",
+        "url": "https://www.youtube.com/watch?v=rj4jOaxAPmk&t=298s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-03-29",
+        "topics": [
+          "company with zero employees",
+          "replace team with AI agents",
+          "solo founder with agents",
+          "idea versus business category",
+          "next dropshipping",
+          "stages from job to business",
+          "freelancing to learn",
+          "several income streams",
+          "what to keep human",
+          "human assistant versus AI agent",
+          "saving rate early founder",
+          "managing business profits",
+          "product",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-scarcity-nft-failure-richard-mille-idea-over-category-2026",
+        "title": "Arnaud Labossière: what Bored Ape and Richard Mille teach about scarcity and recurring cash flow, and why to pick an idea, not a category (2026)",
+        "url": "https://www.youtube.com/watch?v=lWjzXbWg0IU&t=4575s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-03-22",
+        "topics": [
+          "scarcity strategy",
+          "Veblen goods",
+          "membership club business model",
+          "recurring revenue versus one-off sale",
+          "supply dilution",
+          "venture capital pressure",
+          "waitlist and allocation",
+          "launching a new premium brand",
+          "prestige versus profit",
+          "choosing a business idea",
+          "no next dropshipping",
+          "AI in regulated services",
+          "brand",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-dubai-funnel-every-step-profitable-2026",
+        "title": "Arnaud Labossière: Dubai read as a sales funnel where every step pays for itself and the operator is vertically integrated (2026)",
+        "url": "https://www.youtube.com/watch?v=lWjzXbWg0IU&t=313s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-03-22",
+        "topics": [
+          "funnel where every step is profitable",
+          "top of funnel that pays for itself",
+          "vertical integration",
+          "high ticket funnel design",
+          "customer lifetime value",
+          "lead qualification",
+          "churn by customer segment",
+          "user generated content as acquisition",
+          "landmark marketing",
+          "off season monetisation",
+          "geographic diversification",
+          "replicating a model as a franchise",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-luxury-value-ladder-fashion-week-experience-2026",
+        "title": "Arnaud Labossière: the luxury client ladder up to Fashion Week, and why premium is moving from goods to experiences ('XP farming') (2026)",
+        "url": "https://www.youtube.com/watch?v=lWjzXbWg0IU&t=2587s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-03-22",
+        "topics": [
+          "value ladder",
+          "exclusivity ladder",
+          "justifying a high price",
+          "premium pricing",
+          "VIP client tiers",
+          "customer qualification and segmentation",
+          "reciprocity and micro commitments",
+          "experience economy",
+          "credible scarcity",
+          "event based selling",
+          "mastermind upsells",
+          "pricing a handmade product",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-agent-business-ideas-four-hour-company-2026",
+        "title": "Arnaud Labossière: agent-era business ideas (migration, broker, security and gatekeeper agents), the 4-hour company and vertical agents for unglamorous industries (2026)",
+        "url": "https://www.youtube.com/watch?v=U1l6fynyvKw&t=934s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-02-22",
+        "topics": [
+          "AI agent business ideas",
+          "migration agent",
+          "switching costs erased by agents",
+          "negotiation agent",
+          "agent security and API keys",
+          "inbox gatekeeper agent",
+          "future of cold outreach",
+          "proprietary data moat",
+          "founder agent fit",
+          "vertical AI agent",
+          "wrapping a workflow into a product",
+          "one button product",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-engaged-audience-meaning-economy-irl-brand-2026",
+        "title": "Arnaud Labossière: for creators, 5,000 engaged people, a recognisable worldview, 'care' and real-life experience are what AI cannot copy (2026)",
+        "url": "https://www.youtube.com/watch?v=U1l6fynyvKw&t=4054s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-02-22",
+        "topics": [
+          "creator business strategy",
+          "small engaged audience",
+          "authenticity in content",
+          "personal brand and worldview",
+          "utility versus meaning",
+          "community and loneliness",
+          "customer care as differentiation",
+          "handmade and artisanal premium",
+          "real life brand experience",
+          "build your audience in public",
+          "content repurposing across platforms",
+          "high ticket community offer",
+          "ai",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-saas-threats-ai-agents-pricing-shift-2026",
+        "title": "Arnaud Labossière: four AI threats to SaaS, the counter-arguments, and the shift from per-seat to usage or outcome pricing (2026)",
+        "url": "https://www.youtube.com/watch?v=U1l6fynyvKw&t=311s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-02-22",
+        "topics": [
+          "is SaaS dead with AI",
+          "vibe coding competition",
+          "per seat pricing",
+          "usage based pricing",
+          "outcome based pricing",
+          "premium tier for power users",
+          "willingness to pay for AI products",
+          "vertical SaaS",
+          "accuracy as a moat",
+          "SaaS time horizon",
+          "AI agents as users of software",
+          "marketplaces and trust",
+          "ai",
+          "product",
+          "pricing"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-capital-profit-4l-leverage-strategy-recap-2026",
+        "title": "Arnaud Labossière: capital first, profit over prestige, the 4L model, unpriced talent and leverage, his strategy recap for founders (2026)",
+        "url": "https://www.youtube.com/watch?v=ax52-5RyuJE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-02-15",
+        "topics": [
+          "profit over prestige",
+          "4L business model low cost low tech",
+          "red ocean vs blue ocean idea",
+          "value creation vs value capture",
+          "hiring unpriced young talent",
+          "leverage get paid several times",
+          "one person conglomerate",
+          "taking profit out of an online business",
+          "first capital for a founder",
+          "pricing an info-product programme",
+          "small SaaS vs audience or deep tech",
+          "simple and spectacular product",
+          "product",
+          "distribution"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-saas-crash-switching-costs-value-capture-2026",
+        "title": "Arnaud Labossière: reading the 2026 SaaS sell-off: value moves to the agent layer, so design switching costs and trust into your product (2026)",
+        "url": "https://www.youtube.com/watch?v=WD-B1hx3CjQ&t=515s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-02-08",
+        "topics": [
+          "SaaS crash 2026",
+          "AI agents replacing SaaS",
+          "switching costs",
+          "customer lock-in by design",
+          "moat against AI clones",
+          "open versus closed data",
+          "trust and security as selling points",
+          "who captures value from AI",
+          "LLM as a commodity",
+          "infrastructure versus application layer",
+          "replacing white collar work",
+          "terminal value of software companies",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-ai-window-cash-now-dystopian-ideas-free-distribution-2026",
+        "title": "Arnaud Labossière: AI as remedy then poison: make cash in the window, use shock-value ideas for free distribution, and his quick answers on pricing and scaling (2026)",
+        "url": "https://www.youtube.com/watch?v=WD-B1hx3CjQ&t=4418s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-02-08",
+        "topics": [
+          "AI window of opportunity",
+          "urgency to build now",
+          "turning cash into capital",
+          "distribution is the bottleneck",
+          "provocative positioning",
+          "free media coverage",
+          "science fiction business ideas",
+          "pricing 97 versus 99",
+          "scaling an info-product",
+          "acquisition and conversion pairing",
+          "pricing a paid community",
+          "channels for 45 to 55 year olds",
+          "ai",
+          "ads",
+          "distribution",
+          "product",
+          "acquisition",
+          "pricing"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-acute-problem-single-feature-idea-distribution-qa-2026",
+        "title": "Arnaud Labossière: pick an acute problem and a single-feature product, because cheap execution moves the value to the idea and distribution (2026)",
+        "url": "https://www.youtube.com/watch?v=GktxYAQQhdg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-25",
+        "topics": [
+          "vibe coded SaaS can it make money",
+          "choosing a SaaS idea",
+          "acute problem single feature product",
+          "idea versus distribution",
+          "market size check",
+          "content clipping loop for coaches",
+          "fear-based B2B marketing",
+          "evergreen versus launches",
+          "matchmaking and loneliness as markets",
+          "quiz funnel free diagnostic",
+          "early signal when people grimace",
+          "social media dashboard idea",
+          "distribution",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-gamblification-variable-rewards-vibe-coding-slot-machine-2026",
+        "title": "Arnaud Labossière: Gamblification, why products built on fast uncertain rewards and a feeling of edge pull users, and vibe coding as a slot machine (2026)",
+        "url": "https://www.youtube.com/watch?v=NaAOWti-NeY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-15",
+        "topics": [
+          "gamification versus gamblification",
+          "variable rewards and streaks",
+          "Hooked model habit-forming products",
+          "why users want fast rewards",
+          "agency and edge in product design",
+          "entrepreneurship as gambling",
+          "vibe coding limits",
+          "Lovable and Bolt credits",
+          "consumer psychology of young adults",
+          "prediction markets and memecoins as consumer trend",
+          "where attention and money pool in 2026",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-2026-business-trends-where-to-build-2026",
+        "title": "Arnaud Labossière: Where he sees business openings in 2026, from specialised newsletters to hardware start-up marketing (2026)",
+        "url": "https://www.youtube.com/watch?v=5fHkvJ6qn7w&t=389s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-09",
+        "topics": [
+          "business trends 2026",
+          "where to start a business in 2026",
+          "specialised newsletter business",
+          "info-products for salaried professionals",
+          "premium private services for the wealthy",
+          "marketing agency for hardware start-ups",
+          "AI backlash positioning",
+          "gamblification of consumer products",
+          "betting on inertia versus AI hype",
+          "services for expats and mobile wealthy clients",
+          "crypto neobank marketing niche",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-idea-over-execution-three-ideas-screening-checklist-2026",
+        "title": "Arnaud Labossière: How to choose a business idea, the 'right three times' rule and his idea screening checklist (2026)",
+        "url": "https://www.youtube.com/watch?v=5fHkvJ6qn7w&t=3016s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-09",
+        "topics": [
+          "how to choose a business idea",
+          "idea versus execution",
+          "idea validation checklist",
+          "avoid crowded markets",
+          "start with a manual MVP",
+          "market size timing and pain",
+          "distribution difficulty",
+          "recurring revenue and margin",
+          "info-product trend tracker idea",
+          "AI finance community idea",
+          "window of opportunity with AI builders",
+          "ideas.xyz",
+          "ai",
+          "hiring",
+          "mvp",
+          "distribution",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-rage-bait-ai-avatars-enfant-terrible-launch-2026",
+        "title": "Arnaud Labossière: Rage-bait, AI avatar accounts and the 'enfant terrible' launch playbook for attention (2026)",
+        "url": "https://www.youtube.com/watch?v=5fHkvJ6qn7w&t=1846s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-09",
+        "topics": [
+          "rage-bait marketing",
+          "provocative launch strategy",
+          "enfant terrible strategy",
+          "Cluely style launch",
+          "AI avatar UGC accounts",
+          "faceless accounts affiliate and CPM",
+          "X to Telegram funnel",
+          "converting outrage into a waitlist",
+          "risks of controversial personal brand",
+          "reach.cat",
+          "monetising attention",
+          "ai",
+          "product",
+          "launch",
+          "brand"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-information-asymmetry-price-signal-confession-2025",
+        "title": "Arnaud Labossière: business as information asymmetry, price as a signal, and opening a sale with a confession to build trust (2025)",
+        "url": "https://www.youtube.com/watch?v=ulhSn7C8Urk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-12-18",
+        "topics": [
+          "information asymmetry in business",
+          "price as quality signal",
+          "Veblen effect pricing",
+          "premium pricing psychology",
+          "trust in marketing",
+          "confession opening",
+          "sales webinar opening",
+          "technical founder selling",
+          "info-product value",
+          "dropshipping margin",
+          "transparency and trust",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-extract-cash-from-business-variance-2025",
+        "title": "Arnaud Labossière: take cash out of an online business at a set threshold instead of reinvesting everything (Musk versus Thiel) (2025)",
+        "url": "https://www.youtube.com/watch?v=5r1eFFJb44A",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-10-28",
+        "topics": [
+          "founder cash extraction",
+          "reinvest or take profit",
+          "extraction threshold",
+          "luck in online business",
+          "repeatable acquisition and monetisation",
+          "scaling cash flow",
+          "liquidity for founders",
+          "high variance strategy",
+          "asymmetric bets",
+          "paper wealth vs cash",
+          "founders ending with nothing",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-convexity-automate-last-start-solo-beginner-qa-2025",
+        "title": "Arnaud Labossière: convex online income, questions to answer before choosing an info-product, automate last, start solo and how a beginner should start (2025)",
+        "url": "https://www.youtube.com/watch?v=u9cjJHFGmP4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-09-21",
+        "topics": [
+          "convexity of online business income",
+          "which info-product to launch",
+          "distribution before offer",
+          "automation with n8n when to automate",
+          "moving upmarket with expert content",
+          "faceless info-products limits",
+          "solo founder versus co-founder",
+          "starting at 20 with no skills",
+          "low ticket versus high ticket",
+          "operators as angel investors",
+          "newsletter in several languages",
+          "B2B versus B2C",
+          "distribution",
+          "product",
+          "ai",
+          "launch"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-business-idea-filters-product-market-founder-2025",
+        "title": "Arnaud Labossière: filters to judge a business idea before building, on product, market and founder (2025)",
+        "url": "https://www.youtube.com/watch?v=J1BDJ8RO00k",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-09-20",
+        "topics": [
+          "business idea validation",
+          "ChatGPT-proof product",
+          "AI commoditisation",
+          "extreme tech or extreme relationship",
+          "simple product one promise",
+          "founder conviction",
+          "late copycat markets",
+          "community before product",
+          "over-engineering before selling",
+          "speed of execution",
+          "contrarian thesis",
+          "angel investor criteria",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-one-person-conglomerate-funnel-distribution-2025",
+        "title": "Arnaud Labossière: the one-person conglomerate funnel, content then cash cow then equity traded for distribution (2025)",
+        "url": "https://www.youtube.com/watch?v=lnqodEJFq6o",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-08-22",
+        "topics": [
+          "distribution as moat",
+          "content vs code vs capital",
+          "equity for distribution",
+          "creator partnership for SaaS",
+          "AI replacing SaaS",
+          "vibe coding clones",
+          "undifferentiated SaaS",
+          "race to zero pricing",
+          "cash cow business",
+          "advisor equity",
+          "Alex Hormozi launch",
+          "audience monetisation",
+          "revenue",
+          "distribution",
+          "product",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-hiring-grid-freelancer-scope-partner-2025",
+        "title": "Arnaud Labossière: his hiring grid for online businesses and how a freelancer widens scope to become a partner (2025)",
+        "url": "https://www.youtube.com/watch?v=NdL7AUqtUQA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-08-18",
+        "topics": [
+          "hiring freelancers",
+          "candidate test task",
+          "high agency",
+          "copywriter pay",
+          "freelancer revenue share",
+          "widening scope",
+          "contractor to partner",
+          "equity for marketers",
+          "brand consistency on Instagram",
+          "niche knowledge before interview",
+          "junior talent online",
+          "costly mistakes in email",
+          "hiring",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-subscription-info-product-12-rules-2025",
+        "title": "Arnaud Labossière: 12 rules for a subscription info-product or paid club (annual pricing, retention, quick win, founder contact) (2025)",
+        "url": "https://www.youtube.com/watch?v=y-VOQ47unBY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-08-11",
+        "topics": [
+          "subscription info-product",
+          "paid community retention",
+          "annual vs monthly pricing",
+          "decoy monthly price",
+          "churn reduction",
+          "quick win onboarding",
+          "membership content cadence",
+          "easy cancellation",
+          "Stripe account risk",
+          "customer affiliates and clipping",
+          "one product many sales pages",
+          "list segmentation with quizzes",
+          "product",
+          "retention",
+          "brand"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-reading-list-for-founders-2025",
+        "title": "Arnaud Labossière: his reading list for founders, 19 books and what each one is for (2025)",
+        "url": "https://www.youtube.com/watch?v=ycSnHMLp2LU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-07-17",
+        "topics": [
+          "founder reading list",
+          "best business books",
+          "Cialdini Influence for marketing",
+          "what marketers should learn with AI",
+          "Retention Point Robert Skrob",
+          "subscription retention",
+          "From 6 to 7 Figures processes",
+          "delegation and process",
+          "Nathan Latka content batching",
+          "Bernard Arnault biography holdings",
+          "Peter Thiel asymmetric bets",
+          "books for beginners with no capital",
+          "ai",
+          "retention"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-info-business-future-saas-ai-reskilling-events-conglomerate-2025",
+        "title": "Arnaud Labossière: where an info-product business goes next: adding SaaS, the AI reskilling wave, human-only communities, live events, web3-style community mechanics and the conglomerate path (2025)",
+        "url": "https://www.youtube.com/watch?v=bmPZlDedNFw&t=2814s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-07-11",
+        "topics": [
+          "resale value of an info-product business",
+          "SaaS founder selling a masterclass",
+          "info-business adding software",
+          "AI layoffs and demand for retraining",
+          "paid community of verified humans",
+          "scaling past 1M revenue",
+          "payment processor account freezes",
+          "live events monetisation",
+          "community identity and status roles",
+          "community quests and engagement",
+          "holding company and diversification",
+          "personal brand business exit",
+          "brand",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-info-product-red-ocean-acquisition-playbook-2025",
+        "title": "Arnaud Labossière: is it too late for a 1M-a-year info-product business? Red-ocean diagnosis, 'nothing to sell', 4L funnels and why not to build in public (2025)",
+        "url": "https://www.youtube.com/watch?v=bmPZlDedNFw&t=144s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-07-11",
+        "topics": [
+          "info-product business in a saturated market",
+          "course and coaching offer strategy",
+          "warm traffic simple funnel",
+          "cold traffic VSL and sales call funnel",
+          "nothing to sell content strategy",
+          "affiliate clipping and organic reach",
+          "YouTube video to VSL flywheel",
+          "build in public risks",
+          "AI impact on online courses",
+          "value delivery and lifetime value",
+          "setters and closers high-ticket",
+          "paid community on Telegram or WhatsApp",
+          "acquisition",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-pump-fun-pattern-essential-desire-zero-friction-2025",
+        "title": "Arnaud Labossière: the Pump.fun pattern, why a stripped-down, gamified, zero-friction product can take a whole market, and what not to copy from it (2025)",
+        "url": "https://www.youtube.com/watch?v=jOaeU88lwJ8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-07-08",
+        "topics": [
+          "where the money is going",
+          "Pump.fun business model",
+          "essential customer desire",
+          "gamification",
+          "frictionless onboarding",
+          "barriers to entry",
+          "small team high revenue",
+          "extractive business models",
+          "category domination",
+          "Robinhood OnlyFans TikTok examples",
+          "idea selection by sector",
+          "ethical limits of growth tactics",
+          "launch",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-12-years-lessons-funnels-tugan-ai-exit-one-annual-product-2025",
+        "title": "Arnaud Labossière: lessons from 12 years of online business: direct-response funnels, a failed funnel-builder SaaS, the Tugan AI exit and why one annual product beats scattering (2025)",
+        "url": "https://www.youtube.com/watch?v=AkgBchYP0lA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-07-03",
+        "topics": [
+          "founder story and lessons learned",
+          "service to product transition",
+          "adapting US funnels to another market",
+          "free plus shipping book funnel",
+          "order bump upsell downsell",
+          "refund policy and repeat buyers",
+          "physical products and perceived value",
+          "membership with weekly live",
+          "annual versus monthly subscription",
+          "AI replacing copywriting",
+          "building an AI SaaS on ChatGPT",
+          "focus versus too many projects",
+          "product",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-ai-small-saas-extinction-platform-tenants-2025",
+        "title": "Arnaud Labossière: which small software businesses AI assistants will absorb, and why founders selling through big platforms are tenants (techno-feudalism lecture) (2025)",
+        "url": "https://www.youtube.com/watch?v=R4qGggZPWIk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-06-25",
+        "topics": [
+          "will ChatGPT kill my SaaS",
+          "AI replacing small apps",
+          "platform dependence risk",
+          "selling on Amazon risk",
+          "Shopify and Meta ads dependence",
+          "techno-feudalism Varoufakis",
+          "platform rent and commissions",
+          "account ban risk",
+          "Amazon Basics copying products",
+          "technology is deflationary",
+          "expertise commoditised by AI",
+          "AI and founders",
+          "ai",
+          "product",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-after-liquidity-event-parasites-predators-own-mistakes-2025",
+        "title": "Arnaud Labossière: after a big payout, the human risks to manage (your own mistakes, parasites, predators, discretion) (2025)",
+        "url": "https://www.youtube.com/watch?v=4N--UynAFAY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-06-12",
+        "topics": [
+          "after selling a company",
+          "managing a windfall",
+          "liquidity event mistakes",
+          "hiring impostors",
+          "background checks on hires",
+          "agencies and advisors that deliver nothing",
+          "lending money to friends and family",
+          "founder personal security",
+          "class action risk from terms of sale",
+          "discretion about wealth",
+          "ChatGPT as adversarial legal review",
+          "flatterers versus critical feedback"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-ai-post-labor-human-work-niches-2025",
+        "title": "Arnaud Labossière: what AI leaves for paid human work: four niches (mandated human sign-off, trust, human contact, 'made by humans' luxury) and the demand problem (2025)",
+        "url": "https://www.youtube.com/watch?v=9wjCDCRSSaY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-13",
+        "topics": [
+          "AI impact on jobs and services",
+          "post-labor economics",
+          "where human work keeps value",
+          "human in the loop regulated professions",
+          "trust and human presence in services",
+          "made by humans positioning",
+          "luxury and concierge services",
+          "human contact as a paid experience",
+          "consumer demand if wages fall",
+          "positioning a service business against AI",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-where-buying-power-goes-nine-percent-positioning-2025",
+        "title": "Arnaud Labossière: who still has money to spend, why mass-market B2C and the 100k to 500k earners are squeezed, and positioning by Zeitgeist versus Weltanschauung (2025)",
+        "url": "https://www.youtube.com/watch?v=2L7DP2T50Yk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-04-29",
+        "topics": [
+          "who has money to spend",
+          "mass-market B2C France",
+          "choosing a customer segment",
+          "upper-middle-class buyers at risk",
+          "AI layoffs and demand",
+          "premium and luxury demand",
+          "Twitter layoffs lean teams",
+          "vibe coding Y Combinator",
+          "Zeitgeist vs Weltanschauung",
+          "positioning on your own thesis",
+          "copying what works",
+          "where demand is going",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-first-million-contrarian-secrets-first-sale-2025",
+        "title": "Arnaud Labossière: finding a first-million opportunity where nobody respectable is looking: conventions vs secrets, obsessive focus, pre-selling and getting from 0 to 1 fast (2025)",
+        "url": "https://www.youtube.com/watch?v=uueNhMOnxOI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-04-22",
+        "topics": [
+          "how to find a business idea",
+          "contrarian niche selection",
+          "information asymmetry opportunity",
+          "avoid crowded trendy markets",
+          "mimetic desire and competition",
+          "pre-sell before building",
+          "first sale validation",
+          "ugly landing pages conversion",
+          "selling PDFs and ebooks direct",
+          "keep revenue numbers private",
+          "competitor research depth",
+          "legal limits in online business",
+          "product",
+          "ads",
+          "acquisition",
+          "launch",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-ai-agents-no-moat-deflation-small-saas-2025",
+        "title": "Arnaud Labossière: what DeepSeek, AI agents and AI deflation mean for small SaaS and info-product founders (no moat, passive/active/collective agents) (2025)",
+        "url": "https://www.youtube.com/watch?v=zLO4WDaJtWM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-30",
+        "topics": [
+          "AI agents for founders",
+          "no moat in AI",
+          "DeepSeek lesson for startups",
+          "small SaaS at risk",
+          "funnel builders replaced by agents",
+          "AI is deflationary",
+          "Jevons paradox",
+          "race to zero pricing",
+          "where value goes with AI",
+          "acquisitions as liquidity events",
+          "info-product business run by prompts",
+          "should I start a startup in the AI era",
+          "ai",
+          "seo",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-ai-barriers-to-entry-true-not-obvious-matrix-2025",
+        "title": "Arnaud Labossière: AI is erasing barriers to entry so a win is hard to keep, plus a true/false and obvious/not-obvious matrix for spotting opportunities (live Q&A, 2025)",
+        "url": "https://www.youtube.com/watch?v=tJYd1WVYISY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-18",
+        "topics": [
+          "barriers to entry and AI",
+          "startup defensibility",
+          "everything is clonable",
+          "regulated industries as a moat",
+          "AI doing a lawyer's work",
+          "true but not obvious ideas",
+          "contrarian opportunity matrix",
+          "planning 5 to 10 years ahead",
+          "same AI for rich and poor",
+          "studying competitors' sales process",
+          "buying competitor products",
+          "reading and note-taking method",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-info-product-saturation-saas-commodity-skills-qa-2025",
+        "title": "Arnaud Labossière: French info-product market is saturated, SaaS risks becoming a commodity, and which skills to learn first (live Q&A, 2025)",
+        "url": "https://www.youtube.com/watch?v=-6RfeU3lJsA&t=5532s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-03",
+        "topics": [
+          "info-product market saturation",
+          "French infopreneur market 2025",
+          "personal brand",
+          "SaaS commoditised by AI",
+          "no barrier to entry",
+          "skills to learn at 20",
+          "Cialdini Influence",
+          "niche community viability",
+          "free content leading to a SaaS",
+          "founder bad at operations",
+          "copywriting early mover advantage",
+          "research monetised by investing",
+          "product",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-ten-rules-take-cash-out-of-the-game-2025",
+        "title": "Arnaud Labossière: 10 rules for taking money out of an online business or a hot market before the music stops (2025)",
+        "url": "https://www.youtube.com/watch?v=-6RfeU3lJsA&t=320s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-03",
+        "topics": [
+          "taking profit out of a business",
+          "founder cash management",
+          "reinvest or take money out",
+          "regret minimisation",
+          "process versus exit event",
+          "Stripe screenshots versus cash banked",
+          "luck versus skill after a big win",
+          "net worth milestones",
+          "staying rich versus getting rich",
+          "fake revenue and net worth claims",
+          "dropshipping boom and bust",
+          "founder financial security",
+          "ads"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-ai-wrappers-llm-commodity-extreme-tech-or-relation-2024",
+        "title": "Arnaud Labossière: will small AI products survive? LLMs as a commodity, five stages, extreme tech or extreme relation (2024)",
+        "url": "https://www.youtube.com/watch?v=PHJ1HxwTzAo&t=571s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-10-23",
+        "topics": [
+          "AI wrapper defensibility",
+          "LLM commoditization",
+          "future of small SaaS",
+          "extreme tech vs extreme relation",
+          "community of 100 members",
+          "value capture",
+          "AI replacing copywriters",
+          "five stages of LLM products",
+          "choosing a business in the AI era",
+          "selling an MVP",
+          "ad tech SaaS saturation",
+          "ai",
+          "product",
+          "mvp"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-tugan-ai-launch-distribution-trial-churn-2024",
+        "title": "Arnaud Labossière: how Tugan.ai reached a claimed 60,000 paying clients (timing, founder audience, affiliates, card-required trial, cancel flow) (2024)",
+        "url": "https://www.youtube.com/watch?v=PHJ1HxwTzAo&t=281s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-10-23",
+        "topics": [
+          "AI SaaS launch",
+          "Tugan.ai case study",
+          "founder audience as distribution",
+          "minimum viable guru",
+          "affiliate program results",
+          "free trial with credit card",
+          "freemium credits vs timed trial",
+          "churn reduction cancel flow",
+          "Churnkey",
+          "developer co-founder",
+          "one-sentence customer desire",
+          "GPT wrapper product",
+          "ai",
+          "launch",
+          "distribution"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-saas-exit-buyer-motives-sellable-company-2024",
+        "title": "Arnaud Labossière: why someone buys your SaaS and how to make it sellable (buyer motives, roll-ups, dedicated company, founder independence) (2024)",
+        "url": "https://www.youtube.com/watch?v=PHJ1HxwTzAo&t=1247s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-10-23",
+        "topics": [
+          "selling a SaaS",
+          "exit preparation",
+          "why buyers acquire companies",
+          "valuation multiples",
+          "roll-up strategy",
+          "MRR ARR and churn",
+          "switching costs",
+          "dedicated legal entity for a SaaS",
+          "founder dependence",
+          "clean accounting before a sale",
+          "private equity buyers",
+          "reasons to sell a startup",
+          "ai",
+          "product",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-businesses-of-2034-four-hypotheses-six-industries-2024",
+        "title": "Arnaud Labossière: where to put ten years of time or capital, his hypotheses and six industries for 2034 (2024)",
+        "url": "https://www.youtube.com/watch?v=f4v1gCwlEJo&t=595s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-07-18",
+        "topics": [
+          "business ideas for the next decade",
+          "market trends 2034",
+          "choosing an industry",
+          "longevity market",
+          "fertility market",
+          "private security market",
+          "crypto consumer applications",
+          "selling to the rich",
+          "demographic trends",
+          "regulatory barriers to entry",
+          "climate and air quality services",
+          "owning the user relationship",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-audience-as-asset-paying-fans-relation-before-product-2024",
+        "title": "Arnaud Labossière: the audience as the asset, personality-driven companies, paying fans and relation before product (2024)",
+        "url": "https://www.youtube.com/watch?v=f4v1gCwlEJo&t=3880s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-07-18",
+        "topics": [
+          "personal branding vs brand",
+          "creator-led companies",
+          "audience as an asset",
+          "paying fans dollowers",
+          "paid newsletter or live subscription",
+          "relationship before product",
+          "AI or crypto startup choice",
+          "SaaS acquisition channels",
+          "faceless content vs showing your face",
+          "minimum viable guru",
+          "high-ticket coaching outlook",
+          "remote teams",
+          "product",
+          "ai",
+          "acquisition",
+          "creator"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-saas-validation-annual-prepay-single-feature-vc-2024",
+        "title": "Arnaud Labossière with iClosed's founder: validating a SaaS with 100 annual prepayments, one great feature versus all-in-one, switching costs and the venture-capital trap (2024)",
+        "url": "https://www.youtube.com/watch?v=kyg5_f3I6wE&t=2414s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-07-03",
+        "topics": [
+          "SaaS validation before building",
+          "annual upfront pricing",
+          "product-market fit test",
+          "free trial and per-seat pricing",
+          "service bundled with software",
+          "single feature product versus all-in-one",
+          "switching costs and retention",
+          "raising venture capital or bootstrapping",
+          "info-product seller moving to SaaS",
+          "feature creep and developer costs",
+          "skill stacking for founders",
+          "SaaS affiliate marketing",
+          "product",
+          "pricing",
+          "acquisition",
+          "retention",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-high-ticket-ads-to-call-funnel-math-sales-team-2024",
+        "title": "Arnaud Labossière with iClosed's founder: making a paid-ads-to-sales-call funnel profitable: funnel maths, headline-plus-calendar page, longer video ads and protecting the sales team (2024)",
+        "url": "https://www.youtube.com/watch?v=kyg5_f3I6wE&t=1429s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-07-03",
+        "topics": [
+          "high-ticket sales call funnel",
+          "paid ads to booked call",
+          "funnel conversion maths",
+          "closing rate and show rate",
+          "closers and setters commissions",
+          "landing page with calendar",
+          "long video ads",
+          "lead qualification",
+          "low-ticket offers and ad costs",
+          "ads agency versus doing it yourself",
+          "ad targeting by language",
+          "simple process that scales",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-live-qa-audience-channel-checkout-affiliation-equity-2023",
+        "title": "Arnaud Labossière: Q&A on where to build an audience, who should hold the checkout, starting with affiliation, and the equity he takes as a marketing partner (2023)",
+        "url": "https://www.youtube.com/watch?v=5_xYC-RPCdQ&t=6472s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-04-25",
+        "topics": [
+          "where to build an audience",
+          "Telegram vs Twitter reach",
+          "Facebook ads vs native ads",
+          "copywriting with AI tools",
+          "Stripe vs Patreon for memberships",
+          "Skool community platform",
+          "affiliate marketing for beginners",
+          "starting with no money",
+          "monthly recurring revenue",
+          "marketing partner equity split",
+          "funding software without VC",
+          "advertising sensitive products",
+          "ads",
+          "ai",
+          "launch",
+          "product",
+          "revenue",
+          "brand",
+          "seo"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-single-pain-point-loyalty-cohorts-bootstrap-2023",
+        "title": "Arnaud Labossière: beat a market leader on its single biggest pain point, reward loyal customers at every new launch, and get profitable before raising money (2023)",
+        "url": "https://www.youtube.com/watch?v=5_xYC-RPCdQ&t=4246s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-04-25",
+        "topics": [
+          "competing with a market leader",
+          "single feature product strategy",
+          "customer pain point",
+          "launching a second product",
+          "rewarding loyal customers",
+          "cohort marketing",
+          "paying users to join",
+          "blitzscaling critique",
+          "bootstrapping vs venture capital",
+          "from info-product to SaaS",
+          "copying a proven SaaS",
+          "shiny object syndrome",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-minimum-viable-guru-small-community-2023",
+        "title": "Arnaud Labossière: become your own 'minimum viable guru' and grow a small, personally onboarded community instead of renting influencers (2023)",
+        "url": "https://www.youtube.com/watch?v=5_xYC-RPCdQ&t=1016s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-04-25",
+        "topics": [
+          "minimum viable guru",
+          "building a micro audience from zero",
+          "personal brand for founders",
+          "community building and onboarding",
+          "small community vs big audience",
+          "opportunity mechanism vehicle offer",
+          "origin story who why how",
+          "retention of fans and customers",
+          "build in public",
+          "owning the customer relationship",
+          "alternative to paying influencers",
+          "reference group marketing",
+          "product",
+          "retention"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-ten-million-one-human-two-years-framework-2023",
+        "title": "Arnaud Labossière: the '10 million, one human, two years' ambition frame and the daily contact-with-the-market rule (2023)",
+        "url": "https://www.youtube.com/watch?v=dNVbi2QXZlg&t=325s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-04-05",
+        "topics": [
+          "10 million one human two years",
+          "one-person company",
+          "choosing an ambitious project",
+          "falling cost of starting a company",
+          "AI and variable costs",
+          "daily contact with the market",
+          "calling customers who did not buy",
+          "when to automate",
+          "founder mindset",
+          "freelancer quality drop",
+          "first 1,000 euros online",
+          "launch",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-live-only-content-model-roadmap-without-dates-2023",
+        "title": "Arnaud Labossière: a live-only content model fed to affiliates and AI, the undated product roadmap, and building on a platform versus owning one (2023)",
+        "url": "https://www.youtube.com/watch?v=dNVbi2QXZlg&t=2378s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-04-05",
+        "topics": [
+          "live-only content strategy",
+          "repurposing lives into clips and emails",
+          "does video editing increase views",
+          "content scarcity",
+          "public product roadmap",
+          "roadmap without dates",
+          "Twitter algorithm 2023",
+          "platform dependency risk",
+          "cold traffic funnel",
+          "personal brand vs direct response",
+          "niche vs mainstream audience",
+          "AI and the course business",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-four-production-modes-crowdsourced-affiliates-2023",
+        "title": "Arnaud Labossière: do it yourself, hire, outsource or crowdsource, and the three things an affiliate programme needs to produce sales (2023)",
+        "url": "https://www.youtube.com/watch?v=dNVbi2QXZlg&t=1307s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-04-05",
+        "topics": [
+          "hire vs freelancer vs affiliate",
+          "crowdsourcing work",
+          "affiliate programme design",
+          "affiliate commission rate",
+          "affiliate onboarding and training",
+          "giving affiliates ready content",
+          "why affiliates quit",
+          "pay on results",
+          "what to keep in-house",
+          "AI for low-skill contributors",
+          "transaction costs of outsourcing",
+          "ai"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-ai-content-business-sell-first-subscription-answers-2023",
+        "title": "Arnaud Labossière: what AI changes for content businesses, plus quick answers on selling before building, newsletter pricing, email clicks and community time (2023)",
+        "url": "https://www.youtube.com/watch?v=qZALppoPrhI&t=3993s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-03-30",
+        "topics": [
+          "AI and the course industry",
+          "sell before you build",
+          "free vs paid newsletter",
+          "subscription entry price",
+          "email click rate drop",
+          "funnel page templates",
+          "webinar selling",
+          "community time commitment",
+          "subscription for e-commerce",
+          "API dependency risk",
+          "monetising an audience early",
+          "specialised AI tools vs general AI",
+          "ai",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-paid-community-customer-interviews-onboarding-paths-2023",
+        "title": "Arnaud Labossière: what ten customer interviews changed in his paid community, and the 70/20/10 path he imposes on beginners (2023)",
+        "url": "https://www.youtube.com/watch?v=qZALppoPrhI&t=258s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-03-30",
+        "topics": [
+          "customer interviews for a paid community",
+          "subscription retention",
+          "too much content in a course",
+          "member onboarding paths",
+          "70/20/10 time allocation",
+          "recurring revenue vs one-off sales",
+          "affiliate income on subscriptions",
+          "daily concrete action",
+          "goal setting and deadlines",
+          "members who watch but do not apply",
+          "testing AI tools daily",
+          "acquisition",
+          "product",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-web3-contributor-method-free-feature-wedge-2023",
+        "title": "Arnaud Labossière: earning a place in early-stage tech projects by doing their marketing unasked, and using a free micro-feature as a wedge in a down market (2023)",
+        "url": "https://www.youtube.com/watch?v=qZALppoPrhI&t=1717s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-03-30",
+        "topics": [
+          "TUGAN method",
+          "contributing marketing to early-stage projects",
+          "web3 community marketing",
+          "working for tokens",
+          "ambassador content",
+          "free feature as acquisition wedge",
+          "link-in-bio page for projects",
+          "bear market go-to-market",
+          "monthly product updates",
+          "partnerships and collab managers",
+          "lessons from a failed token",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-social-status-reference-group-frame-positioning-2023",
+        "title": "Arnaud Labossière: how social status works (reference groups, three capitals, frame, club goods) and what it means for positioning and selling (2023)",
+        "url": "https://www.youtube.com/watch?v=E5LHF-vAWUk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-03-22",
+        "topics": [
+          "social status marketing",
+          "reference group vs membership group",
+          "status signalling products",
+          "premium and luxury positioning",
+          "club goods and membership",
+          "frame control in a pitch",
+          "expertise as authority",
+          "Bourdieu three forms of capital",
+          "new money vs old money buyers",
+          "referrals and credibility transfer",
+          "follower count as status",
+          "Pitch Anything Oren Klaff",
+          "product"
+        ]
+      },
+      {
+        "id": "arnaud-labossiere-channel",
+        "title": "Arnaud Labossière on YouTube (@ArnaudLabossiere)",
+        "url": "https://www.youtube.com/@ArnaudLabossiere",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-27",
+        "topics": [
+          "business ideas",
+          "info-products",
+          "paid community",
+          "subscription",
+          "newsletter",
+          "SaaS and AI",
+          "affiliates",
+          "taking profit out",
+          "ai",
+          "pricing",
+          "retention",
+          "hiring"
+        ]
+      }
+    ]
   }
 ];

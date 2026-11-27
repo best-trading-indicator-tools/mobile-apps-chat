@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "arnaud-labossiere": {
+    "audio": "/voices/arnaud-labossiere.wav",
+    "source": "https://www.youtube.com/watch?v=SFk1O-HiFx4&t=193",
+    "title": "Arnaud Labossi\u00e8re \u00b7 staying at 200K a month (fran\u00e7ais)",
+    "interval": "3:13.66\u20133:35.95",
+    "transcript": "Vous savez, très souvent, monter à des business à 200K par mois, ça a l'air dur, ça n'est pas tant que ça. Je ne dis pas que c'est facile, mais ce n'est pas aussi dur que ce qu'on croit. Ce qui est méga dur, c'est que ces business restent à 200K par mois et que ces business sortent six chiffres par mois de profit. C'est ça qui est très dur. Et pour ça, en fait, il faut privilégier la non-interruption de service.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-27",
+      "audioSha256": "56f28272aa12f7e81e9fd71032626c4a3c5de25190cf8b46624e17a4ddee4ea0"
+    }
+  },
   "alex-becker": {
     "audio": "/voices/alex-becker.wav",
     "source": "https://www.youtube.com/watch?v=8kGZa25RVV0&t=1022",

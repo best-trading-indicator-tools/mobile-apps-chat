@@ -280,3 +280,20 @@ test('Meta ads, creative, offer and scaling questions route to Alex Becker; app 
   assert.equal(recommendMentors({ problem: 'Any paid ads question', topicId: 'ads', product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'alex-becker');
   assert.equal(recommendMentors({ problem: 'Google Ads conversion tracking is broken', topicId: 'google-ads', product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'max-crakanthorp');
 });
+
+test('course, coaching and paid community questions route to Arnaud Labossière; app ideas keep the app mentors', () => {
+  for (const problem of ['I am launching a paid community around my content. Should I bill monthly or yearly?', 'How do I sell an online course without a complicated funnel?', 'Members of my paid club cancel after two months.', 'Je veux vendre une formation en ligne, par où commencer ?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'info-business', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.deepEqual(matches.map(m => m.slug), ['arnaud-labossiere', 'james-smith', 'antoine-bouganne'], problem);
+    }
+  }
+  for (const product of ['mobile', 'saas'] as const) {
+    assert.equal(recommendMentors({ problem: 'I have three business ideas (a newsletter, an agency, a small SaaS). How do I pick one?', topicId: 'ideas', product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'arnaud-labossiere');
+  }
+  assert.equal(recommendMentors({ problem: 'Is my mobile app idea for a habit tracker worth building?', topicId: 'ideas', product: 'mobile', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'jacob-rodri');
+  assert.notEqual(detectProblemTopics('How much should I pay TikTok creators for UGC videos?')[0]?.id, 'info-business');
+  assert.notEqual(detectProblemTopics('My app paywall converts badly. Should I change the price of the annual plan?')[0]?.id, 'info-business');
+});

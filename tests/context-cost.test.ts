@@ -65,7 +65,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // (main was at 42,119). No section budget was raised.
   // 42,600 (November 25, 2026): the Adapty Paywall Compliance directory line adds 167 characters
   // (main was at 42,283). No section budget was raised.
-  assert.ok(a.persona.length < 42600);
+  // 42,800 (November 27, 2026): Arnaud Labossière's directory line adds 187 characters
+  // (main was at 42,451). No section budget was raised.
+  assert.ok(a.persona.length < 42800);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the

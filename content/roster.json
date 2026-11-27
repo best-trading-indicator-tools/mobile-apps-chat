@@ -749,5 +749,17 @@
     "headline": "Paid ads · Meta ads, offers & funnels that scale",
     "accent": "#f2c200",
     "avatar": "/avatars/alex-becker.jpg"
+  },
+  {
+    "slug": "arnaud-labossiere",
+    "kind": "expert",
+    "name": "Arnaud Labossière",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@ArnaudLabossiere"
+    },
+    "headline": "Business ideas & models · courses, communities & AI-era bets",
+    "accent": "#c8a04a",
+    "avatar": "/avatars/arnaud-labossiere.jpg"
   }
 ]

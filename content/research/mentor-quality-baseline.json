@@ -12087,6 +12087,101 @@
           "sourceTitle": "Alex Becker: Meta ads as funnel 'systems', one campaign of five to eight ads per buyer profile, judging the campaign not the single ad, flexible-ad hook tests, a landing page per profile, feeding offline and predicted-value conversions to Meta (2026)"
         }
       ]
+    },
+    {
+      "slug": "arnaud-labossiere",
+      "reviewedAt": "2026-11-27",
+      "reviewBasis": "Read the French YouTube automatic captions of all 43 available videos and lives on Arnaud Labossière's channel (22 March 2023 to 24 November 2026, about 51 hours); 39 yielded 63 notes on ideas, info-products, paid communities, subscriptions, newsletters, affiliates, hiring, structuring and selling a business and AI. Four videos of political or economic commentary were not used. Pitches for his own products (ideas.xyz, whoscale.io, The NBS, consulting calls) were not used as evidence.",
+      "gaps": [
+        "Every revenue, profit, client, audience and sale figure is self-reported; he declines to publish his income or the Tugan.ai sale price, and no financial record was checked.",
+        "Many numbers in his lessons are whiteboard examples he invents to illustrate a point, not results.",
+        "His evidence is the French-language info-product market, one paid community and one copywriting SaaS; transfer to mobile apps and self-serve software is untested.",
+        "He changes position often (small SaaS, info-products, hiring, work intensity); the notes are dated and the persona applies the most recent statement.",
+        "Automatic captions drop words, garble names and numbers and do not label speakers; no frames or audio were inspected, and one live was unavailable.",
+        "His X account, Telegram channel, podcast, books and paid programmes were not reviewed."
+      ],
+      "decisions": [
+        {
+          "sourceId": "arnaud-labossiere-ai-10x-test-prompted-not-asset-cash-kpi-2026",
+          "question": "My SaaS makes good money today, but every week there's a new 'RIP your industry' post about AI. How do I know whether to keep going or get out?",
+          "guidance": "Run his three tests: would an AI ten times better help or hurt your business, does AI make your customers richer or poorer, and could what you sell soon be done with a prompt. If the answers are bad he does not say quit. Keep taking cash out while it works, run very lean, treat the product as cash flow and not as something you will resell, and move profit and part of your time toward work AI cannot do alone, such as a regulated or physical business that uses AI inside.",
+          "answerBoundary": "This is Arnaud Labossière's position as of 24 November 2026, built on his own paid consulting calls and two anecdotes, with no outcome data. His two-year horizon is a forecast, not a finding, and marketplace data in Andrew Gazdecki's notes shows small SaaS still being sold; never name assets to buy.",
+          "sourceUrl": "https://www.youtube.com/watch?v=ODuxTg7gUT4&t=382s",
+          "sourceTitle": "Arnaud Labossière: the 'if AI gets 10x better' test, 'if it can be prompted it is not an asset', and cash extracted as the KPI (2026)"
+        },
+        {
+          "sourceId": "arnaud-labossiere-kill-what-works-stop-waiting-minimum-viable-guru-2026",
+          "question": "We've spent months building and people are joining our waitlist. Should we wait until the product is solid before we charge and start marketing?",
+          "guidance": "He says no: a waitlist that parks interested people is a way of postponing. Onboard them now, take payment for the unfinished version, tell them it is unfinished, write to each buyer yourself and offer a refund or a few free months in exchange for blunt feedback. Market from day one with daily content tied to what your buyers are already talking about, and sell one small paid product on the side while the main one matures.",
+          "answerBoundary": "From one consulting call he describes on 24 November 2026 without naming the team; no result is shown. Keep the honesty conditions he attaches (buyers know it is unfinished, refund on request) and never advise the fear-posting about tools you have not used that he praises in the same passage.",
+          "sourceUrl": "https://www.youtube.com/watch?v=ODuxTg7gUT4&t=1144s",
+          "sourceTitle": "Arnaud Labossière: do what works or kill what works, charge before the product is finished, and the 'minimum viable guru' personal brand (2026)"
+        },
+        {
+          "sourceId": "arnaud-labossiere-subscription-info-product-12-rules-2025",
+          "question": "I'm launching a paid community around my content. Should I bill monthly or yearly, and at what price?",
+          "guidance": "His rule is to sell the annual plan and keep a monthly plan only as an expensive point of comparison (his example: 127 a month against 497 a year), because monthly billing brings failed cards, a monthly bank notification that makes the member question the purchase, and one dispute per past payment if a chargeback comes. For a club with real content production he prices at roughly 500 to 2,000 a year and drops free trials and discounts at that level. Before any of this, check that a subscription fits at all: he says most buyers want a one-time fix.",
+          "answerBoundary": "The prices are his August 2025 examples for the French info-product market, and his 3.1-month average stay and claim that subscriptions convert about twice as badly have no source. Do not present them as benchmarks, and for an app or SaaS use the trial and plan research in the shared library instead.",
+          "sourceUrl": "https://www.youtube.com/watch?v=y-VOQ47unBY",
+          "sourceTitle": "Arnaud Labossière: 12 rules for a subscription info-product or paid club (annual pricing, retention, quick win, founder contact) (2025)"
+        },
+        {
+          "sourceId": "arnaud-labossiere-subscription-info-product-12-rules-2025",
+          "question": "Members of my paid club cancel after two or three months. What should I change first?",
+          "guidance": "Treat the club as a retention business: put two to four times more people, time and money into members than into finding leads. Build a first result into the five minutes after purchase, cut the content down to a few useful pieces, and count how many direct contacts each member has had with you (a live answer, a reply, a short video), aiming for at least two or three on an expensive yearly plan. Keep cancelling to one button and offer the annual plan at that moment instead of a lower price.",
+          "answerBoundary": "The link between founder contact and retention is his experience with his own RX programme, self-reported and not measured in the video. Do not promise a retention figure.",
+          "sourceUrl": "https://www.youtube.com/watch?v=y-VOQ47unBY",
+          "sourceTitle": "Arnaud Labossière: 12 rules for a subscription info-product or paid club (annual pricing, retention, quick win, founder contact) (2025)"
+        },
+        {
+          "sourceId": "arnaud-labossiere-business-units-financial-backend-2026",
+          "question": "My coaching business does about 200K a month but it all hangs on me and one funnel. How do I make it stable and sellable?",
+          "guidance": "Stop optimising for growth and optimise for the business still running when you are away. Break it into units that each have one dedicated person and written processes: the core offer, a newsletter with its own name and voice that would be worth reading without the programme, possibly a small consulting line and an agency built on skills the team already has. Staff them with ordinary people following processes so that no unit depends on a star or on you. In his view the newsletter and the agency are what a buyer pays for, the personal-brand parts much less.",
+          "answerBoundary": "The unit figures (70K, 25K, 50K and 30K a month) are his whiteboard example of 25 June 2026, not results, and his claim that such businesses rarely hold six-figure monthly profit for long is his observation from consulting. His remarks on legal structure and where to put the money are not advice.",
+          "sourceUrl": "https://www.youtube.com/watch?v=SFk1O-HiFx4",
+          "sourceTitle": "Arnaud Labossière: split a 200K-a-month online business into separate business units (newsletter, consulting, agency) and build a financial back-end (2026)"
+        },
+        {
+          "sourceId": "arnaud-labossiere-tugan-ai-launch-distribution-trial-churn-2024",
+          "question": "My AI tool gives free credits without asking for a card and almost nobody upgrades. Should I switch to a free trial that requires a card?",
+          "guidance": "He reports that Tugan.ai made exactly this switch: from a free account with limited credits and no card to a 7 or 10 day free trial with the card taken upfront, cancellation possible at any time and a refund policy, and he says the numbers rose 5 to 10 times. The no-card model also attracted people opening several accounts. Pair the trial with a cancel flow that asks why the user is leaving and offers a cheaper annual plan or help with the tool, because he treats winning back leavers as the other half of growth.",
+          "answerBoundary": "The 5 to 10 times lift and the 60,000 paying clients are his own claims for one copywriting SaaS in 2023 and 2024, with no data shown. Jesse Venticinque's Fitbod test went the other way for a mobile app, so test it on revenue per signup and say the terms plainly before the card is taken.",
+          "sourceUrl": "https://www.youtube.com/watch?v=PHJ1HxwTzAo&t=281s",
+          "sourceTitle": "Arnaud Labossière: how Tugan.ai reached a claimed 60,000 paying clients (timing, founder audience, affiliates, card-required trial, cancel flow) (2024)"
+        },
+        {
+          "sourceId": "arnaud-labossiere-saas-exit-buyer-motives-sellable-company-2024",
+          "question": "I want to be able to sell my SaaS in a year or two. What should I set up now so a buyer will actually want it?",
+          "guidance": "Put the SaaS in its own company from the first day so its revenue, costs and taxes form a clean history that is not mixed with courses, affiliation or other activities. Make it run through managers and processes without you and without your face, keep the accounts in order, and watch recurring revenue and churn since those drive the price. Know which buyer you are building for: one who wants your cash flow, one you are taking customers from, one with synergies, or a fund assembling several small companies into a larger one.",
+          "answerBoundary": "He does not disclose his own sale price, and the multiples he quotes on 23 October 2024 are illustrations, not market data: use Andrew Gazdecki's marketplace notes for valuation. On 24 November 2026 he says he now treats a SaaS as cash flow and not as an asset to resell; give no legal or tax structuring advice.",
+          "sourceUrl": "https://www.youtube.com/watch?v=PHJ1HxwTzAo&t=1247s",
+          "sourceTitle": "Arnaud Labossière: why someone buys your SaaS and how to make it sellable (buyer motives, roll-ups, dedicated company, founder independence) (2024)"
+        },
+        {
+          "sourceId": "arnaud-labossiere-idea-over-execution-three-ideas-screening-checklist-2026",
+          "question": "I have three or four business ideas. How do I pick the one worth building instead of going with my gut?",
+          "guidance": "Score every idea on the same grid he uses: size and growth of the market, how much the problem hurts, whether the timing is right, whether the technical barrier works for or against you, how fast you can ship a first version, how hard distribution will be, whether it needs outside money, whether revenue recurs, the margin, and personal or legal risk. Prefer ideas with few competitors, either because nobody has done it or because one operator is quietly profitable and the copycats have not arrived. Then cut the first version down to something you can sell quickly, even if you deliver it by hand.",
+          "answerBoundary": "This is his own checklist from 9 January 2026, presented while pitching his product ideas.xyz, with no evidence that ideas scored this way succeed more often. Never present his revenue ladder as a forecast: he says himself it is not a promise of earnings.",
+          "sourceUrl": "https://www.youtube.com/watch?v=5fHkvJ6qn7w&t=3016s",
+          "sourceTitle": "Arnaud Labossière: How to choose a business idea, the 'right three times' rule and his idea screening checklist (2026)"
+        },
+        {
+          "sourceId": "arnaud-labossiere-info-product-red-ocean-acquisition-playbook-2025",
+          "question": "Should I build in public and share my revenue numbers and tactics on X to grow my product?",
+          "guidance": "Only if the people watching are the people who buy. He argues that sharing what works hands competitors the data that gives you an edge, in exchange for attention that flatters you but does not pay. His test: a founder of software for dentists who posts his numbers is watched by other founders, who copy the idea, not by dentists. If your customers are founders or builders, building in public is really product marketing and can make sense; otherwise keep your signals private.",
+          "answerBoundary": "A personal position stated without data on 11 July 2025 and repeated on 24 November 2026. Tibo Maker and Rob Hallam report audience gains from sharing real progress, and both sell to founders, which fits his own exception. Do not claim he measured copycat effects.",
+          "sourceUrl": "https://www.youtube.com/watch?v=bmPZlDedNFw&t=144s",
+          "sourceTitle": "Arnaud Labossière: is it too late for a 1M-a-year info-product business? Red-ocean diagnosis, 'nothing to sell', 4L funnels and why not to build in public (2025)"
+        },
+        {
+          "sourceId": "arnaud-labossiere-four-production-modes-crowdsourced-affiliates-2023",
+          "question": "People sign up to my affiliate programme and then do nothing. How do I get affiliates to actually bring sales?",
+          "guidance": "He names three conditions. Training written as numbered, click-by-click steps, not theory. Ready material so nobody has to create from nothing: a dated stock of posts to rephrase and long recordings already cut into chapters for clips. And help with the cold start, because most quit when a new account stays at two or three followers. Keep one person in-house to manage, equip and train affiliates, and pay on a public, fixed commission through a third-party platform.",
+          "answerBoundary": "From April 2023, when he was still setting the programme up; the 90% drop-out is his estimate and 40% was his own commission on a high-margin course. At Tugan.ai he later reported about 35 of 3,500 affiliates producing most results. Never advise affiliates following each other from an organised list, and affiliates must disclose the link.",
+          "sourceUrl": "https://www.youtube.com/watch?v=dNVbi2QXZlg&t=1307s",
+          "sourceTitle": "Arnaud Labossière: do it yourself, hire, outsource or crowdsource, and the three things an affiliate programme needs to produce sales (2023)"
+        }
+      ]
     }
   ]
 }

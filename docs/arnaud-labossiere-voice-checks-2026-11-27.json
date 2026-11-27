@@ -1,0 +1,74 @@
+{
+  "checkedOn": "2026-11-27",
+  "slug": "arnaud-labossiere",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=SFk1O-HiFx4&t=193",
+    "title": "+270K€ / MOIS OKLM (STRUCTURATION & BACKEND)",
+    "channel": "ARNAUD \"TUGAN\" LABOSSIERE (@ArnaudLabossiere)",
+    "publishedAt": "2026-06-25",
+    "track": "Original French audio of a solo whiteboard lesson on his own channel; he is the only speaker in the video and no music was detected in the selected interval.",
+    "startSeconds": 193.66,
+    "endSeconds": 215.95
+  },
+  "reference": {
+    "language": "fr",
+    "sha256": "56f28272aa12f7e81e9fd71032626c4a3c5de25190cf8b46624e17a4ddee4ea0",
+    "sourceSha256": "31815696de5e0f10c98792c5f864639b121a3a0c73953c26637702f0134c3888",
+    "sampleRate": 16000,
+    "durationSeconds": 22.289,
+    "clippedSamples": 0,
+    "peak": 0.6536,
+    "musicScores": [
+      0.0027,
+      0.0006
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the cleaned reference. The raw cut is not kept by voice:prepare, so no raw score is recorded.",
+    "cleanup": "HTDemucs vocals via npm run voice:prepare, no DNS64. First cut, no rejected candidates.",
+    "transcribedText": "Vous savez, très souvent, monter à des business à 200K par mois, ça a l'air dur, ça n'est pas tant que ça. Je ne dis pas que c'est facile, mais ce n'est pas aussi dur que ce qu'on croit. Ce qui est méga dur, c'est que ces business restent à 200K par mois et que ces business sortent ces chiffres par mois de profit. C'est ça qui est très dur. Et pour ça, en fait, il faut privilégier la non-interruption de service.",
+    "storedTranscript": "Vous savez, très souvent, monter à des business à 200K par mois, ça a l'air dur, ça n'est pas tant que ça. Je ne dis pas que c'est facile, mais ce n'est pas aussi dur que ce qu'on croit. Ce qui est méga dur, c'est que ces business restent à 200K par mois et que ces business sortent six chiffres par mois de profit. C'est ça qui est très dur. Et pour ça, en fait, il faut privilégier la non-interruption de service.",
+    "transcriber": "faster-whisper large-v3, local, language fr, word timestamps. On the published cut Whisper heard 'sortent ces chiffres'; on the longer 80-second scan of the same passage it heard 'sortent 6 chiffres', which the stored transcript keeps as 'six chiffres'. 200K is written as he says it ('deux cents K').",
+    "boundaries": "Starts 0.04 s before 'Vous' (the previous sentence ends on 'continuité de service.' about 0.06 s before the cut); 'service.' ends at 22.10 s of 22.29 s, about 0.2 s before his next sentence starts on 'Tout le monde'.",
+    "ending": {
+      "lastWord": "service.",
+      "medianHz": 107.6,
+      "last400msMeanSemitones": -2.12,
+      "last3FramesSemitones": -6.46,
+      "limit": "Automated Praat estimate: falling (more than 1.5 semitones below his median over the last 400 ms). No listening approval."
+    }
+  },
+  "generated": [
+    {
+      "language": "fr",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 203,
+      "sha256": "83b3bc59abaeb597c7fdef118b1f5c0514cb4e537ab406092beb4d3cb82891cd",
+      "durationSeconds": 9.099,
+      "clippedSamples": 0,
+      "musicScore": 0.0012,
+      "retranscription": "Monter à 200K par mois, ce n'est pas le plus dur. Le plus dur, c'est d'y rester. Alors, isole ta newsletter, donne-lui un responsable et vérifie que le business tourne sans toi pendant un mois.",
+      "match": "Exact after normalizing 'deux cents K'/'200K' and punctuation."
+    },
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 181,
+      "sha256": "9349c9fd105833232b1f4f89d3532e3b75b98e84e941ff5db768eae7e969b0fa",
+      "durationSeconds": 9.889,
+      "clippedSamples": 0,
+      "musicScore": 0.0007,
+      "retranscription": "Getting to 200k a month is not the hard part, staying there is. So give your newsletter its own owner, and check that the business still runs when you are away for a month.",
+      "match": "Exact after normalizing 'two hundred K'/'200k' and punctuation."
+    }
+  ],
+  "limits": "Automated local transcription, pitch, clipping and sound-event checks, plus two generated replies. No subjective listening approval or likeness rating is recorded. Both call languages use this French reference, so English replies carry his French accent. The previews were sent to David for listening.",
+  "cost": {
+    "provider": "Fish Audio",
+    "model": "s2.1-pro-free",
+    "fishRequests": 2,
+    "textBytes": 384,
+    "estimatedUsd": 0,
+    "note": "Two requests on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  }
+}
