@@ -61,6 +61,27 @@ export function getQuestion(slug: string) {
   return QUESTIONS.find(q => q.slug === slug);
 }
 
+/**
+ * Canonical URL of a question. Since Nov 27 2026 the single-question pages are consolidated into one
+ * hub per topic (Google left most of ~350 thin pages "Discovered – currently not indexed"); each old
+ * /questions/<slug> URL redirects permanently to its anchor on the hub.
+ */
+export function topicHubPath(topic: string) {
+  return '/questions/topic/' + topic;
+}
+
+export function questionPath(q: Question) {
+  return topicHubPath(q.playbook.slug) + '#' + q.slug;
+}
+
+export function questionTopics() {
+  return questionsByTopic().map(g => g.playbook);
+}
+
+export function topicQuestions(topic: string) {
+  return questionsByTopic().find(g => g.playbook.slug === topic);
+}
+
 export function questionsByTopic() {
   return PLAYBOOKS.map(playbook => ({ playbook, questions: QUESTIONS.filter(q => q.playbook.slug === playbook.slug) }))
     .filter(group => group.questions.length > 0);

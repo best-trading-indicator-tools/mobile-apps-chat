@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { QUESTIONS, questionsByTopic } from '@/lib/seo/questions';
+import { QUESTIONS, questionPath, questionsByTopic } from '@/lib/seo/questions';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb } from '@/components/seo/PageParts';
@@ -10,7 +10,7 @@ const description = `${QUESTIONS.length} questions about paywalls, pricing, UGC,
 export const metadata: Metadata = { title, description, alternates: { canonical: '/questions' }, openGraph: { title, description, url: '/questions' } };
 
 export default function QuestionsHub() {
-  const groups = questionsByTopic().map(g => ({ slug: g.playbook.slug, name: g.playbook.name, questions: g.questions.map(q => ({ slug: q.slug, question: q.question, mentor: q.founder.name, answer: q.guidance })) }));
+  const groups = questionsByTopic().map(g => ({ slug: g.playbook.slug, name: g.playbook.name, questions: g.questions.map(q => ({ slug: q.slug, href: questionPath(q), question: q.question, mentor: q.founder.name, answer: q.guidance })) }));
   return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization, breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Questions', path: '/questions' }]),
       { '@type': 'CollectionPage', '@id': ORIGIN + '/questions', name: title, description, url: ORIGIN + '/questions', numberOfItems: QUESTIONS.length }]} />

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { connection } from 'next/server';
 import { BENCHMARKS, CATEGORIES, REPORTS, REPORT_SCOPE, categoryProfile, categorySlug, getBenchmark, getCategory, getTable, type Benchmark, type Category } from '@/lib/seo/benchmarks';
-import { QUESTIONS } from '@/lib/seo/questions';
+import { QUESTIONS, questionPath } from '@/lib/seo/questions';
 import { getPlaybook } from '@/lib/seo/playbooks';
 import { getTerm, termLabel } from '@/lib/seo/glossary';
 import { releasedLinks } from '@/lib/seo/links';
@@ -103,7 +103,7 @@ async function MetricPage({ b }: { b: Benchmark }) {
     {questions.length > 0 && <>
       <SectionTitle>What mentors say about it</SectionTitle>
       <ul className="mt-4 divide-y divide-line border-y border-line">{questions.map(q => <li key={q.slug}>
-        <Link href={'/questions/' + q.slug} className="block py-3.5 hover:text-sauce"><span className="block font-medium">{q.question}</span><span className="block text-sm text-dim">{q.founder.name}</span></Link>
+        <Link href={questionPath(q)} className="block py-3.5 hover:text-sauce"><span className="block font-medium">{q.question}</span><span className="block text-sm text-dim">{q.founder.name}</span></Link>
       </li>)}</ul>
     </>}
 

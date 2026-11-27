@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import { useDeferredValue, useId, useState } from 'react';
 
-export type QuestionItem = { slug: string; question: string; mentor: string; answer: string };
+export type QuestionItem = { slug: string; href: string; question: string; mentor: string; answer: string };
 export type QuestionGroup = { slug: string; name: string; questions: QuestionItem[] };
 
 /** Filter every sourced question by words; groups stay in topic order. */
@@ -27,7 +27,7 @@ export function QuestionFinder({ groups }: { groups: QuestionGroup[] }) {
     {visible.map(g => <section key={g.slug} id={g.slug} aria-labelledby={g.slug + '-h'} className="scroll-mt-6">
       <h2 id={g.slug + '-h'} className="mt-12 text-2xl font-semibold tracking-tight">{g.name}</h2>
       <ul className="mt-3 divide-y divide-line border-y border-line">{g.questions.map(q => <li key={q.slug}>
-        <Link href={'/questions/' + q.slug} className="group flex items-start justify-between gap-4 py-3.5">
+        <Link href={q.href} className="group flex items-start justify-between gap-4 py-3.5">
           <span className="min-w-0"><span className="block font-medium leading-snug group-hover:text-sauce">{q.question}</span><span className="mt-0.5 block text-sm text-dim">{q.mentor}</span></span>
           <span aria-hidden="true" className="mt-0.5 text-muted group-hover:text-sauce">→</span>
         </Link>

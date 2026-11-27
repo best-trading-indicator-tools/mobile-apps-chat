@@ -9,7 +9,7 @@ import { PLAYBOOKS } from './playbooks';
 import { evidenceLabel, isPersonProfile, lastChecked, mentorDecisions, profileFaq, profileSources } from './founder-profile';
 import { ORIGIN, SITE_SUMMARY, truncate } from './site';
 import { BENCHMARKS, CATEGORIES, REPORTS, categorySlug, getTable } from './benchmarks';
-import { QUESTIONS, questionsByTopic } from './questions';
+import { QUESTIONS, questionPath, questionsByTopic } from './questions';
 import { NICHES, TEMPLATES, templateVariants } from './templates';
 import { templatePractices } from './practices';
 import { GALLERY_NICHES, PAYWALL_COUNT, gallerySentence, paywallGalleryData, paywallSource, paywallSummary, paywallsForNiche } from './paywall-library';
@@ -153,7 +153,7 @@ export async function llmsFullTxt(): Promise<string> {
     ...b.tables.map(ref => { const t = getTable(ref); return `#### ${t.title}${t.slice ? ' · ' + t.slice : ''}\n\n${mdTable(t.header, t.rows)}\n\nSource: ${t.source}${t.note ? '\n\n' + t.note : ''}`; }),
   ].join('\n\n')).join('\n\n');
   const questions = questionsByTopic().map(g => `### ${g.playbook.name}\n\n` + g.questions.map(q =>
-    `#### ${q.question}\n\n${q.guidance}${q.answerBoundary ? `\n\nLimit: ${q.answerBoundary}` : ''}\n\nMentor: [${q.founder.name}](${ORIGIN}/chat/${q.founder.slug}) · Source: [${q.sourceTitle}](${q.sourceUrl}) · Page: ${ORIGIN}/questions/${q.slug}`).join('\n\n')).join('\n\n');
+    `#### ${q.question}\n\n${q.guidance}${q.answerBoundary ? `\n\nLimit: ${q.answerBoundary}` : ''}\n\nMentor: [${q.founder.name}](${ORIGIN}/chat/${q.founder.slug}) · Source: [${q.sourceTitle}](${q.sourceUrl}) · Page: ${ORIGIN}${questionPath(q)}`).join('\n\n')).join('\n\n');
   const practiceLine = (p: { text: string; who: string; source: string; limit?: string }) => `- ${p.text} (${p.who}, ${p.source})${p.limit ? ` Limit: ${p.limit}` : ''}`;
   const templates = TEMPLATES.map(t => {
     const v = templateVariants(t)[0];

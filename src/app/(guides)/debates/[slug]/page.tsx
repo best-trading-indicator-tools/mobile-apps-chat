@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Avatar } from '@/components/Avatar';
 import { DEBATES, getDebate } from '@/lib/seo/debates';
-import type { Question } from '@/lib/seo/questions';
+import { questionPath, type Question } from '@/lib/seo/questions';
 import { breadcrumbs, faqPage, ORIGIN, organization, truncate } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { FaceOff } from '@/components/seo/PageVisuals';
@@ -27,7 +27,7 @@ function Side({ q }: { q: Question }) {
       <Avatar src={q.founder.avatar} name={q.founder.name} size={44} accent={q.founder.accent} />
       <span className="min-w-0"><span className="block font-semibold">{q.founder.name}</span><span className="block truncate text-sm text-dim">{q.founder.headline}</span></span>
     </Link>
-    <p className="mt-4 text-sm text-muted">Asked: <Link href={'/questions/' + q.slug} className="underline underline-offset-4 hover:text-text">{q.question}</Link></p>
+    <p className="mt-4 text-sm text-muted">Asked: <Link href={questionPath(q)} className="underline underline-offset-4 hover:text-text">{q.question}</Link></p>
     <p className="mt-3 flex-1 text-[1.05rem] leading-7 text-text">{q.guidance}</p>
     {q.answerBoundary && <p className="mt-4 border-t border-line pt-3 text-sm leading-6 text-muted"><span className="font-medium text-[#ffc3a5]">Limit: </span>{q.answerBoundary}</p>}
     <a href={q.sourceUrl} target="_blank" rel="nofollow noopener" className="mt-3 text-sm text-sauce underline underline-offset-4">{q.sourceTitle} ↗</a>

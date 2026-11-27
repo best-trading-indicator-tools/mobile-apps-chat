@@ -1,7 +1,7 @@
 import 'server-only';
 import { benchmarkDataset } from './benchmarks';
 import { REVENUE_ROWS } from './revenue-index';
-import { QUESTIONS } from './questions';
+import { QUESTIONS, questionPath } from './questions';
 import { DATA_TERMS, DATASET_LICENSE, ORIGIN } from './site';
 
 // Downloadable copies of the public tables, with the source on every row.
@@ -11,7 +11,7 @@ export function revenueDataset() {
 }
 
 export function questionsDataset() {
-  return QUESTIONS.map(q => ({ question: q.question, answer: q.guidance, limit: q.answerBoundary ?? null, mentor: q.founder.name, topic: q.playbook.name, source: q.sourceUrl, sourceTitle: q.sourceTitle, url: `${ORIGIN}/questions/${q.slug}` }));
+  return QUESTIONS.map(q => ({ question: q.question, answer: q.guidance, limit: q.answerBoundary ?? null, mentor: q.founder.name, topic: q.playbook.name, source: q.sourceUrl, sourceTitle: q.sourceTitle, url: ORIGIN + questionPath(q) }));
 }
 
 export function jsonResponse(name: string, rows: object[]) {

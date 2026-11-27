@@ -2,7 +2,7 @@ import baseline from '../../../content/research/mentor-quality-baseline.json';
 import cases from '../../../content/research/product-cases.json';
 import curated from '../../../content/template-practices.json';
 import notes from '../../../content/research/marketing-knowledge.json';
-import { QUESTIONS } from './questions';
+import { QUESTIONS, questionPath } from './questions';
 
 // Best practices by template, niche and business model, resolved from records that are
 // already reviewed in the Sauce library. The curated file only chooses which records apply.
@@ -48,7 +48,7 @@ function resolve(ref: string): Practice {
     const q = QUESTIONS.find(x => x.founder.slug === mentor && x.question.startsWith(prefix));
     if (!q) throw new Error('Practice reference not found: ' + ref);
     const pw = MENTOR_PAYWALL[q.founder.slug];
-    return { id: ref, text: q.guidance, ...split(q.guidance), context: q.question, who: q.founder.name, limit: q.answerBoundary, href: '/questions/' + q.slug, source: q.sourceUrl, sourceTitle: q.sourceTitle,
+    return { id: ref, text: q.guidance, ...split(q.guidance), context: q.question, who: q.founder.name, limit: q.answerBoundary, href: questionPath(q), source: q.sourceUrl, sourceTitle: q.sourceTitle,
       avatar: { src: q.founder.avatar, accent: q.founder.accent },
       ...(pw ? { image: { src: `/research/adapty-paywall-library/${pw}.webp`, alt: `${q.founder.name}’s app paywall (Adapty Paywall Library)` } } : {}) };
   }
