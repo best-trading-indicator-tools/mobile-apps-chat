@@ -3,7 +3,7 @@
  "url": "https://themobiletakeaway.com/",
  "archive": "https://themobiletakeaway.com/archive",
  "policy": "Daily public issues of The Mobile Takeaway (themobiletakeaway.com), ingested automatically every weekday. Each video or podcast summary and each news item is one shared-knowledge note labeled curated: the newsletter’s condensation, attributed to the original speaker or publisher with the original link. The linked videos, episodes and articles were not reviewed by Sauce, so figures and quotes are unaudited claims. News notes are only offered for questions about recent developments and carry their issue date. Earlier persona-specific notes from the October 28, 2026 snapshot remain in content/research/mobile-takeaway.json.",
- "coverage": "76 issues from 2026-08-13 to 2026-11-26; 627 notes (224 video/podcast summaries, 403 news items). Last archive check 2026-11-26.",
+ "coverage": "77 issues from 2026-08-13 to 2026-11-27; 633 notes (228 video/podcast summaries, 405 news items). Last archive check 2026-11-27.",
  "issues": [
   {
    "date": "2026-08-13",
@@ -536,6 +536,13 @@
    "subject": "32 states back Epic vs Apple · How a studio hit $130M ARR",
    "checkedAt": "2026-11-26",
    "notes": 9
+  },
+  {
+   "date": "2026-11-27",
+   "url": "https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway",
+   "subject": "Weekly plans got an app pulled · Web vs App Store pricing",
+   "checkedAt": "2026-11-27",
+   "notes": 6
   }
  ],
  "documents": [
@@ -23856,6 +23863,215 @@
    "limits": "Short newsletter summary as of 2026-11-26; details may have changed since and figures are unverified.",
    "visuals": [],
    "issueUrl": "https://themobiletakeaway.com/i/2026-11-26-the-mobile-takeaway",
+   "section": "Monetization"
+  },
+  {
+   "id": "mobile-takeaway-2026-11-27-17m-lines-of-ai-slop-and-the-verification-gap",
+   "title": "Fireship: 17M lines of AI slop and the verification gap (YouTube video, via The Mobile Takeaway 2026-11-27)",
+   "author": "Fireship; summarized by The Mobile Takeaway",
+   "url": "https://www.youtube.com/watch?v=Jatwf_XOncE",
+   "type": "youtube",
+   "evidence": "curated",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "topics": [
+    "the mobile takeaway",
+    "video interview",
+    "Fireship",
+    "riemann",
+    "hypothesis",
+    "lean",
+    "fireship",
+    "AI",
+    "app revenue",
+    "founders and indie developers"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "ai",
+    "agents",
+    "riemann",
+    "hypothesis",
+    "lean",
+    "fireship"
+   ],
+   "summary": "6 min YouTube video by Fireship, summarized November 27, 2026.\nKey takeaway: A speculative report on AI solving the Riemann Hypothesis highlights the \"verification gap\" where agents generate millions of lines of code that require formal languages like Lean to audit.\n- In a demonstration of AI-driven engineering, a mathematician uses Claude to generate 17 million lines of Lean code, a functional language that only compiles if the logic is formally correct.\n- The resulting codebase was described as \"full of garbage\" and slop, including a placeholder function that simply returned \"True\" appearing 118 times across 24 files.\n- Verification by the Lean community confirmed the core logic held despite the slop because the redundant functions were not actually relied upon by the compiler.\n- A competing 940-page manual proof written over 12 years was debunked by an AI auditor in eight hours, illustrating how LLMs are shifting the speed of verification.\n- Anthropic claims Claude has independently authored a 73,000-line proof for the \"VP vs VNP\" conjecture that no human mathematician has yet fully checked.\n- The $1 million prize for the hypothesis remains unclaimed due to rules requiring two years of community acceptance and publication in a qualifying journal.\nNewsletter's view: Founders using AI agents face a future where shipping speed is nearly infinite, but the cost of verifying the resulting \"slop\" becomes the primary technical and business risk.",
+   "coverage": "Newsletter summary from https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway; Sauce did not watch or hear the YouTube video. publishedAt is the newsletter date.",
+   "application": "Attributed lead: name the speaker, link the original, adapt only what fits the user; open the original before quoting a number.",
+   "limits": "Speakers’ unaudited claims, condensed by a newsletter; may omit context or promote their product.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway",
+   "section": "Watch and listen"
+  },
+  {
+   "id": "mobile-takeaway-2026-11-27-erebor-how-palmer-luckey-s-bank-built-its-own-tech-core",
+   "title": "David Senra: Erebor: how Palmer Luckey's bank built its own tech core (YouTube video, via The Mobile Takeaway 2026-11-27)",
+   "author": "David Senra; summarized by The Mobile Takeaway",
+   "url": "https://www.youtube.com/watch?v=O_dAi5KlVO0",
+   "type": "youtube",
+   "evidence": "curated",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "topics": [
+    "the mobile takeaway",
+    "video interview",
+    "David Senra",
+    "palmer",
+    "luckey",
+    "david",
+    "senra",
+    "AI",
+    "hiring and teams",
+    "founders and indie developers"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "palmer",
+    "luckey",
+    "david",
+    "senra"
+   ],
+   "summary": "61 min YouTube video by David Senra, summarized November 27, 2026.\nKey takeaway: Erebor is a new vertically integrated, founder-led bank co-founded by Palmer Luckey that built its own core technology to provide faster, specialized credit to tech and industrial builders.\n- The bank applied for a charter in June 2025 and opened by February 2026, bypassing the typical 2-3 year wait by leaning into a shifting regulatory environment.\n- Erebor maintains a conservative 50% loan-to-deposit ratio, significantly lower than the 70% industry average, to ensure stability for founders after the Silicon Valley Bank collapse.\n- The company built its own bank core and proprietary underwriting software from scratch starting in May 2025 rather than buying third-party \"bank core\" software.\n- Forty percent of the bank's employees are former founders, a hiring strategy intended to ensure staff think like business owners and prioritize P&L outcomes.\n- The bank sources cheaper deposits globally by providing dollar-account infrastructure to international fintechs, then uses that capital to fund US-based manufacturing and AI infrastructure.\n- By owning the charter and the tech stack, the bank can provide credit commitments faster than traditional institutions, which Helberg argues is more valuable to founders than a slightly lower interest rate.\nNewsletter's view: For founders, this represents a shift toward specialized banking that understands tech assets and prioritizes speed and stability over global risk-hedging.",
+   "coverage": "Newsletter summary from https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway; Sauce did not watch or hear the YouTube video. publishedAt is the newsletter date.",
+   "application": "Attributed lead: name the speaker, link the original, adapt only what fits the user; open the original before quoting a number.",
+   "limits": "Speakers’ unaudited claims, condensed by a newsletter; may omit context or promote their product.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway",
+   "section": "Watch and listen"
+  },
+  {
+   "id": "mobile-takeaway-2026-11-27-jensen-s-return-founder-timelines-and-profit-first",
+   "title": "My First Million: Jensen's return, founder timelines and Profit First (YouTube video, via The Mobile Takeaway 2026-11-27)",
+   "author": "My First Million; summarized by The Mobile Takeaway",
+   "url": "https://www.youtube.com/watch?v=DSFFZyq_qsg",
+   "type": "youtube",
+   "evidence": "curated",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "topics": [
+    "the mobile takeaway",
+    "video interview",
+    "My First Million",
+    "profit",
+    "jensen",
+    "huang",
+    "app revenue",
+    "founders and indie developers"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "profit",
+    "jensen",
+    "huang"
+   ],
+   "summary": "49 min YouTube video by My First Million, summarized November 27, 2026.\nKey takeaway: Nvidia stock jumped about 32%, adding roughly $1 trillion in market cap, after Jensen Huang was reinstated as CEO, the hosts say.\n- Shaan Puri's Jenga Theory: most people can be removed without the tower falling, but linchpins like Huang can't.\n- Sam Parr's research into 50 uber-successful founders found an average apprenticeship of 8.2 years before mastering a craft, then another 3.8 years to a breakthrough after launching.\n- The Profit First method flips accounting to Revenue - Profit = Expenses, moving target margins to a separate account as soon as money arrives.\nNewsletter's view: It quantifies how long founder mastery takes and offers a simple framework for putting profit before expenses.",
+   "coverage": "Newsletter summary from https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway; Sauce did not watch or hear the YouTube video. publishedAt is the newsletter date.",
+   "application": "Attributed lead: name the speaker, link the original, adapt only what fits the user; open the original before quoting a number.",
+   "limits": "Speakers’ unaudited claims, condensed by a newsletter; may omit context or promote their product.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway",
+   "section": "Watch and listen"
+  },
+  {
+   "id": "mobile-takeaway-2026-11-27-news-app-store-vs-web-pricing-what-you-gain-and-lose",
+   "title": "App Store vs. web pricing: what you gain and lose (Monetization, November 27, 2026)",
+   "author": "RevenueCat Blog via The Mobile Takeaway",
+   "url": "https://www.revenuecat.com/blog/growth/app-store-vs-web-pricing",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "monetization news",
+    "RevenueCat Blog",
+    "pricing",
+    "Apple and iOS",
+    "RevenueCat",
+    "app revenue",
+    "fundraising"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "pricing",
+    "revenuecat"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "November 27, 2026 (RevenueCat Blog): App Store vs. web pricing: what you gain and lose. RevenueCat details how web billing lets you test and raise prices without asking users, but leaves you handling refunds, disputes, failed cards and local laws.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway. Sauce did not read the linked RevenueCat Blog page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-11-27; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway",
+   "section": "Monetization"
+  },
+  {
+   "id": "mobile-takeaway-2026-11-27-news-readdle-adds-ai-transcription-and-summaries-to-documents-app",
+   "title": "Readdle adds AI transcription and summaries to Documents app (Platform, November 27, 2026)",
+   "author": "9to5Mac via The Mobile Takeaway",
+   "url": "https://9to5mac.com/2026/11/26/readdles-documents-app-adds-voice-recording-with-transcripts-summaries-more/",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "platform news",
+    "9to5Mac",
+    "documents",
+    "ai-powered",
+    "AI"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "ai",
+    "documents",
+    "ai-powered"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "November 27, 2026 (9to5Mac): Readdle adds AI transcription and summaries to Documents app. Readdle updated its Documents app with AI-powered voice notes that generate transcripts and summaries, showing how a major utility player is layering AI into existing file management.",
+   "coverage": "Platform item in https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway. Sauce did not read the linked 9to5Mac page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-11-27; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway",
+   "section": "Platform"
+  },
+  {
+   "id": "mobile-takeaway-2026-11-27-news-weekly-plans-a-9-refund-rate-and-an-app-pulled-by-apple",
+   "title": "Weekly plans, a 9% refund rate and an app pulled by Apple (Monetization, November 27, 2026)",
+   "author": "@HHaandr on X via The Mobile Takeaway",
+   "url": "https://x.com/HHaandr/status/2125945201026015729",
+   "type": "x",
+   "evidence": "curated",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-11-27",
+   "topics": [
+    "the mobile takeaway",
+    "builder tips",
+    "monetization news",
+    "@HHaandr on X",
+    "haandrikman",
+    "revenuecat",
+    "subscriptions",
+    "Apple and iOS",
+    "RevenueCat",
+    "app revenue"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "apple",
+    "haandrikman",
+    "revenuecat"
+   ],
+   "summary": "November 27, 2026 (@HHaandr on X): Weekly plans, a 9% refund rate and an app pulled by Apple. Hendrik Haandrikman of RevenueCat says a ~$1M/year app was pulled from the App Store for 'quality issues' after switching to weekly plans pushed its blended iOS refund rate above 9%. He says 4 in 5 weekly subscribers haven't used the app in the week before renewal, and many then refund several payments at once. The app is still banned. His advice: track refunds per product; about 2% is average.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway. Sauce did not read the linked @HHaandr on X page.",
+   "application": "Attributed tip: credit the source, check the original before relying on it.",
+   "limits": "Short newsletter summary as of 2026-11-27; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-11-27-the-mobile-takeaway",
    "section": "Monetization"
   }
  ]
