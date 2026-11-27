@@ -3786,6 +3786,30 @@
         "question": "Can UGC sell my app without showing or naming it in the video?",
         "guidance": "Cite An Nayal on Sweatmates: anonymous accounts post an ask-the-audience hook (\"need to lose 20 lbs, give me your most insane ways\") with no app in the video, caption or bio, and the app surfaces in comments; reported 11.5M views on three accounts. Recommend answering \"what app?\" comments openly rather than planting fake friend testimonials, which risk disclosure rules.",
         "answerBoundary": "Reported by an agency that sells the tactic; revenue is a Sensor Tower estimate and conversion is unquantified."
+      },
+      {
+        "sourceId": "eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26",
+        "sourceUrl": "https://x.com/eglitisX/status/2125937729200685569",
+        "sourceTitle": "One phone, US-targeted Trial Reels: 3.7M views, ~30K downloads, 3x MRR",
+        "question": "Most of my Instagram views come from outside the US and barely convert. How do I get more US viewers for my app?",
+        "guidance": "Cite Eglitis: check the US share in Insights > Audience > Top countries; below about 50% expect a low view-to-download rate. Train the account on US content in your niche (watch, follow US community pages, talk with real target users, post in US hours), then signal the US inside the video: naming or tagging a US celebrity of the niche pushed his US share above 80%. He reports 3.7M views, ~30K attributed downloads and 3x MRR in 30 days. Label self-reported; do not coach his proxy setup or buying followers, and add that content, not IP, sets the audience (yanme).",
+        "answerBoundary": "One founder's self-reported numbers; no attribution method."
+      },
+      {
+        "sourceId": "eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26",
+        "sourceUrl": "https://x.com/eglitisX/status/2125937729200685569",
+        "sourceTitle": "Faceless double-phone POV format with the app on screen in 3-5 seconds",
+        "question": "I don't want to show my face. What faceless video format converts views into downloads for a visual AI app?",
+        "guidance": "Give Eglitis's double-phone POV: a laptop plays a YouTube clip of someone the niche cares about, phone 1 films, phone 2 photographs the screen and runs the app, then the prompt, the generation with the app logo visible and the result, ending on \"who is next\" instead of a CTA. Rules: the app is the content, on screen within 3-5 seconds, a result the niche wants, branding on the feature screen. Label self-reported; mention a view-to-download benchmark only as his claim.",
+        "answerBoundary": "Self-reported; fits apps with a visual result."
+      },
+      {
+        "sourceId": "stevbuilds-answer-first-blog-6-week-wait-2026-11-26",
+        "sourceUrl": "https://x.com/StevBuilds/status/2125925098586529932",
+        "sourceTitle": "Answer-first blog: Google clicks ~3 to ~15 a day after 6 flat weeks",
+        "question": "Is it still worth starting a blog for SEO for my small app now that AI answers everything, and how long before it works?",
+        "guidance": "Cite Steven's customer case: a small B2C app went from about 3 to about 15 Google clicks a day after 27 answer-first articles, but nothing moved for the first 6 weeks; the first clicks came around week 6 and the climb around week 11, while CTR stayed about 4.8%. Steps: 30 real user questions word for word, one question per article with the answer in the first sentences and a short FAQ, 2-3 a week on your own domain, link to the feature page, judge at week 8 and target queries at positions 8-20. Label self-reported and note he sells the tool that wrote the articles.",
+        "answerBoundary": "One small self-reported case from a tool vendor; no signups or revenue."
       }
     ]
   },
@@ -11091,6 +11115,14 @@
           "answerBoundary": "This comes from a client interview on Mubbu’s own agency channel; the client’s revenue growth is self-reported and the video is promotional.",
           "sourceUrl": "https://www.youtube.com/watch?v=khSRu-6NWRI",
           "sourceTitle": "Mubbu’s case study with agency founder Fraser Cottrell on a done-for-you founder brand (2025)"
+        },
+        {
+          "sourceId": "mubbu-15-x-content-formats-2026-11-26",
+          "question": "I wrote a long X Article for my SaaS. How do I get more reach out of it, and which post formats should I rotate?",
+          "guidance": "Don't rotate formats at random: pick by positioning, the topics buyers follow, the vehicle that best carries the idea and past performance. For the article, quote-post it the next day with a Google Doc style screenshot of its strongest ideas, and redistribute a winning idea through other vehicles (infovisual, listicle, founder story, Apple Notes screenshot, short clip). Name a few of his 15 formats with when each fits.",
+          "answerBoundary": "Mubbu's agency practice without per-format numbers; the article sells his services and targets B2B founders.",
+          "sourceUrl": "https://x.com/wizofecom/status/2125966819995296256",
+          "sourceTitle": "Mubbu’s 15 content vehicles for X and how he picks them (X article, 2026)"
         }
       ],
       "supplementalEvidence": [

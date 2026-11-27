@@ -1,0 +1,77 @@
+{
+  "day": "2026-11-26",
+  "askedAt": "2026-11-27T06:10:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/eglitisX/status/2125937729200685569",
+      "author": "@eglitisX",
+      "verdict": "filed",
+      "reason": "Full A-Z linked X article: US-targeted Instagram account setup and training, Trial Reels volume and re-edit method, faceless double-phone POV format with the app on screen in 3-5 s, Superwall price split, Postiz batching, creator retainer plus view-bonus tiers. Context-dependent vs Instagram Help and creator reports on re-edited trials (test proposed); proxies and bought followers kept as not coached. Conflict of interest: Postiz affiliate link.",
+      "gate": "revenue:3x MRR, ~30K attributed downloads, 3.7M views and 7.5K followers in 30 days on his own app, stated in the linked article with an MRR chart (axis hidden)",
+      "noteIds": [
+        "eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26"
+      ]
+    },
+    {
+      "url": "https://x.com/wizofecom/status/2125966819995296256",
+      "author": "@wizofecom",
+      "verdict": "filed",
+      "reason": "Roster mentor Mubbu: 15 X content vehicles for founder accounts and his selection rule (positioning, topics, vehicles, performance), plus article-then-screenshot repurposing. Filed to his mentor library; promotional ending for his agency noted.",
+      "gate": "mentor:mubbu",
+      "noteIds": [
+        "mubbu-15-x-content-formats-2026-11-26"
+      ]
+    },
+    {
+      "url": "https://x.com/StevBuilds/status/2125925098586529932",
+      "author": "@StevBuilds",
+      "verdict": "filed",
+      "reason": "Answer-first SEO blog playbook for a small B2C app with Search Console proof: 6 flat weeks, then ~3 to ~15 clicks a day, CTR flat at 4.8%, judge at week 8, target queries at positions 8-20. Complementary with existing SEO notes. Conflict of interest: he sells the tool that writes the articles.",
+      "gate": "results:Search Console clicks and impressions for a customer app whose blog his tool runs (1.38K clicks / 28.5K impressions in 12 months), stated in the linked article; his own +4K MRR in his bio",
+      "noteIds": [
+        "stevbuilds-answer-first-blog-6-week-wait-2026-11-26"
+      ]
+    },
+    {
+      "url": "https://x.com/ManuelWorlitzer/status/2125790036679340239",
+      "author": "@ManuelWorlitzer",
+      "verdict": "lead",
+      "reason": "Own result (indie duo at 30K MRR, in post and bio) but a one-line tip: open app videos with a 'would you rather' choice users already argue about. Too thin to file; revisit if he shares view or install data for that hook type.",
+      "gate": "revenue:30K MRR on their apps, stated in this post and bio",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/jonnyscales/status/2125967079685697996",
+      "author": "@jonnyscales",
+      "verdict": "lead",
+      "reason": "Revenue-stage UGC ladder ($0-5K founder-led ... $250K+ organic winners into paid ads at 5x ROAS) with no own result in this post; his earlier hook-freezing note is already filed. File if he ties the ladder to client numbers.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/hreg15/status/2125944185882615970",
+      "author": "@hreg15",
+      "verdict": "duplicate",
+      "reason": "Summary of Tally's AI-assistant survey (43.1% vs 9.2%); the original by Tally's founder is already filed as tally-ai-search-discovery-playbook-2026-11-25 (https://x.com/MarieMartens/status/2125530130126680303). Also no own results.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/onlinedopamine/status/2125943404492185832",
+      "author": "@onlinedopamine",
+      "verdict": "rejected",
+      "reason": "no own results: estimated revenue ($58K/month) of someone else's app, ASO + Apple Ads mentioned without method.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/PKodmad/status/2125832825354256534",
+      "author": "@PKodmad",
+      "verdict": "rejected",
+      "reason": "no own results: general TikTok rules for app marketing (followers irrelevant, slideshows, warm-up, avoid automation) with no figure of the author's own; already covered by existing warm-up and slideshow notes.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}

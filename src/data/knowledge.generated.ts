@@ -42337,6 +42337,27 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "promotional post",
         "founder content"
       ]
+    },
+    {
+      "id": "mubbu-15-x-content-formats-2026-11-26",
+      "url": "https://x.com/wizofecom/status/2125966819995296256",
+      "title": "Mubbu’s 15 content vehicles for X and how he picks them (X article, 2026)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mubbu's 15 X \"vehicles\": carousels, Apple Notes screenshots, short and long listicles, Google Doc screenshots, infovisuals and cheat sheets, founder stories (what happened, why it mattered, what you did, what you learned), 30-90 second native clips, conviction takes, newsjacking (1 to 3 relevant conversations at a time), animated frameworks, tactical how-tos, behind-the-scenes decisions, proof with the strategy behind them, Reddit-style screenshots with a long answer. Repurposing: publish a long X Article, then quote-post it the next day with a Google Doc style screenshot of its strongest ideas (he credits it with one client's meeting with a nine-figure brand). Pick vehicles by positioning, buyer topics, fit to the idea and past performance, never at random; turn a winning idea into other vehicles.",
+      "checkedAt": "2026-11-27",
+      "publishedAt": "2026-11-26",
+      "topics": [
+        "repurpose an X article",
+        "format rotation",
+        "Google Doc screenshots",
+        "carousels",
+        "infovisuals",
+        "newsjacking"
+      ],
+      "coverage": "Full linked X article read via the FxTwitter mirror on 2026-11-27; its example images are other accounts' posts and were not saved.",
+      "limits": "Agency practice with no per-format numbers. Conflict of interest: the article sells Mogul Media's services. Aimed at B2B founders, not consumer-app installs.",
+      "principle": true
     }
   ],
   "antoine-bouganne": [

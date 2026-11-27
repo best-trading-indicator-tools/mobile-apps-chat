@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-27",
+  "label": "shared general knowledge / organic Instagram growth and app SEO (Grok intake 2026-11-26); mentor library / Mubbu",
+  "requestedBy": "Daily Grok marketing intake for 2026-11-26 (docs/grok-marketing-daily.md).",
+  "coverage": "Two shared X sources and one roster-mentor X article read via the FxTwitter mirror on 2026-11-27; one image saved per shared source, none for Mubbu (his example images are other accounts' posts).",
+  "notes": [
+    "eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26",
+    "stevbuilds-answer-first-blog-6-week-wait-2026-11-26"
+  ],
+  "mentorDocuments": [
+    {
+      "slug": "mubbu",
+      "id": "mubbu-15-x-content-formats-2026-11-26"
+    }
+  ],
+  "assets": [
+    {
+      "visualId": "eglitis-mrr-last-30-days",
+      "sourcePost": "https://x.com/eglitisX/status/2125937729200685569",
+      "originalFile": "https://pbs.twimg.com/media/HXoMNvTawAArLY-.jpg?name=orig",
+      "originalSha256": "e85d1509e46e85a83a5884b8e7320e5206ab803cbb24abc54e242b7690d57e8b",
+      "path": "public/research/eglitis-trial-reels-3x-mrr/mrr-last-30-days.webp",
+      "width": 1596,
+      "height": 985,
+      "savedSha256": "38e1cbf4cf3de8ec0fd5ec0797eb6f9fe35906e14747ab5815fe512cb63e5de6",
+      "decodedPixelsSha256": "3320b924ad1cdf7702781a8b143954e29741c96b3f16c43a8793b81381cf080d",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected after saving: subscription analytics MRR panel, 'Daily', 'Last 30 days', stacked area, flat then a steep rise to roughly three times the start; the y-axis has no values in the original. No webcam, no author photo, no app name.",
+      "reviewed": true
+    },
+    {
+      "visualId": "stevbuilds-search-console-blog-clicks",
+      "sourcePost": "https://x.com/StevBuilds/status/2125925098586529932",
+      "originalFile": "https://pbs.twimg.com/media/HX-vGNyXUAAhBKC.jpg?name=orig",
+      "originalSha256": "bc142851be66f976944eeef7e0ad3ceee53d5242d2518cec18813b057508d7ab",
+      "path": "public/research/stevbuilds-autopilot-seo-blog/search-console-clicks.webp",
+      "width": 1570,
+      "height": 606,
+      "savedSha256": "11d830f02f5ff0321ef1bb4e4bf0c40049e039133d1842d0c0e30a5e5284391c",
+      "decodedPixelsSha256": "977c87561165c6134c2f424d159fa7f522f1508a0341889d973de3a8eef89344",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup. The caption line and @StevBuilds credit are part of the author's original image and were kept.",
+      "visualReview": "Inspected after saving: Search Console panel, total clicks 1.38K, impressions 28.5K, CTR 4.8%, position 9.6, daily clicks and impressions 15/11/25 to mid-Nov 2026 with both axes, annotations 'Blog starts, late July' and '6 weeks: nothing'. No webcam.",
+      "reviewed": true
+    }
+  ]
+}

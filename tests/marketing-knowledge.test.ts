@@ -51,6 +51,7 @@ import ericCosuleaProvenance from '../content/research/eric-cosulea-graceup-lab-
 import nicholasCalezProvenance from '../content/research/nicholas-calez-short-form-content-system-provenance.json';
 import davidRazmadzeProvenance from '../content/research/david-razmadze-aso-localization-provenance.json';
 import grokNov25Provenance from '../content/research/grok-marketing-2026-11-25-provenance.json';
+import grokNov26Provenance from '../content/research/grok-marketing-2026-11-26-provenance.json';
 import maxHirschPaywallProvenance from '../content/research/max-hirsch-paywall-playbook-provenance.json';
 import tallyAiSearchProvenance from '../content/research/tally-ai-search-provenance.json';
 import tapcookNeateatProvenance from '../content/research/tapcook-vs-neateat-provenance.json';
@@ -584,7 +585,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + kwonFirstScreenProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length + alexisHedleyProvenance.assets.length + ericCosuleaProvenance.assets.length + nicholasCalezProvenance.assets.length + davidRazmadzeProvenance.assets.length + grokNov25Provenance.assets.length + sparkAdsXProvenance.assets.length + adaptyAppleAdsProvenance.assets.length + adaptyGoogleSearchProvenance.assets.length + jamilRashidProvenance.assets.length + maxHirschPaywallProvenance.assets.length + miniDramaProvenance.assets.length + tallyAiSearchProvenance.assets.length + tapcookNeateatProvenance.assets.length + sweatmatesProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + kwonFirstScreenProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length + alexisHedleyProvenance.assets.length + ericCosuleaProvenance.assets.length + nicholasCalezProvenance.assets.length + davidRazmadzeProvenance.assets.length + grokNov25Provenance.assets.length + grokNov26Provenance.assets.length + sparkAdsXProvenance.assets.length + adaptyAppleAdsProvenance.assets.length + adaptyGoogleSearchProvenance.assets.length + jamilRashidProvenance.assets.length + maxHirschPaywallProvenance.assets.length + miniDramaProvenance.assets.length + tallyAiSearchProvenance.assets.length + tapcookNeateatProvenance.assets.length + sweatmatesProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -1389,6 +1390,38 @@ test('Nov 25 Grok intake notes answer their scenarios, stay credited and keep th
   assert.match(sources.find(n => n.id === ids[0])!.limits, /Conflict of interest/);
   assert.match(sources.find(n => n.id === ids[2])!.limits, /Conflict of interest/);
   for (const asset of grokNov25Provenance.assets) {
+    const visual = sources.flatMap(n => n.visuals).find(v => v.id === asset.visualId)!;
+    assert.equal(visual.basis, 'self-reported');
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
+  for (const question of ['How do I write a cold email to investors?', 'How should I structure my onboarding screens?', 'What should my push notification strategy be?'])
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
+});
+
+test('Nov 26 Grok intake notes answer their scenarios, stay credited, never coach proxies or bought followers and keep their saved images intact', async () => {
+  const ids = grokNov26Provenance.notes;
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 3);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  for (const id of ids) {
+    const note = sources.find(n => n.id === id)!;
+    assert.match(note.limits, /^Self-reported/);
+    assert.match(note.limits, /Conflict of interest/);
+    assert.match(note.application, /^Sauce synthesis/);
+  }
+  const eglitis = sources.find(n => n.id === ids[0])!;
+  assert.match(eglitis.limits, /Not coached by Sauce: proxies/);
+  assert.doesNotMatch(eglitis.application, /proxy|buy (200 )?followers/i);
+  for (const asset of grokNov26Provenance.assets) {
     const visual = sources.flatMap(n => n.visuals).find(v => v.id === asset.visualId)!;
     assert.equal(visual.basis, 'self-reported');
     assert.equal(publicMediaUrl(visual.url), visual.url);

@@ -53825,6 +53825,24 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product"
         ]
+      },
+      {
+        "id": "mubbu-15-x-content-formats-2026-11-26",
+        "title": "Mubbu’s 15 content vehicles for X and how he picks them (X article, 2026)",
+        "url": "https://x.com/wizofecom/status/2125966819995296256",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "repurpose an X article",
+          "format rotation",
+          "Google Doc screenshots",
+          "carousels",
+          "infovisuals",
+          "newsjacking",
+          "brand"
+        ]
       }
     ]
   },

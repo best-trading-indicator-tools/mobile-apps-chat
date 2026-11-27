@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-26",
-  "count": 330,
+  "reviewedAt": "2026-11-27",
+  "count": 332,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -15659,6 +15659,162 @@
             "11.5M views across 3 accounts"
           ],
           "decision": "Can UGC sell my app without ever showing or naming it?"
+        }
+      ]
+    },
+    {
+      "id": "eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26",
+      "title": "Eglitis: one phone, US-targeted Instagram Trial Reels and a faceless double-phone POV format took his app from 3.7M views to ~30K attributed downloads and 3x MRR in 30 days with $0 ad spend",
+      "author": "Eglitis (@eglitisX), 22-year-old founder of his own photo-and-video app (\"take a picture, get a graphic design\") for artists and musicians",
+      "url": "https://x.com/eglitisX/status/2125937729200685569",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-26",
+      "checkedAt": "2026-11-27",
+      "topics": [
+        "trial reels",
+        "organic instagram",
+        "US audience",
+        "target US on instagram",
+        "faceless format",
+        "double phone POV",
+        "app on screen in first seconds",
+        "view to download ratio",
+        "celebrity hook",
+        "outsource UGC creators",
+        "creator retainer and view bonuses",
+        "eglitis",
+        "faceless video for a visual AI app"
+      ],
+      "activationTopics": [
+        "eglitisx",
+        "eglitis"
+      ],
+      "activationPhrases": [
+        "us audience on instagram",
+        "target us on instagram",
+        "target the us",
+        "us viewers",
+        "too many views from india",
+        "views from the wrong country",
+        "faceless format",
+        "faceless video for my app",
+        "double phone",
+        "two phones",
+        "pov format for my app",
+        "app on screen",
+        "show the app in the first",
+        "views but no downloads from instagram",
+        "view to download ratio",
+        "celebrity in my video",
+        "pay ugc creators retainer",
+        "view bonuses for creators",
+        "3x mrr from trial reels",
+        "don't want to show my face",
+        "dont want to show my face",
+        "without showing my face",
+        "faceless video format",
+        "faceless format converts",
+        "visual ai app"
+      ],
+      "coverage": "Post and full linked X article (7 chapters, about 25 images and 3 embedded posts) read via the FxTwitter mirror on 2026-11-27, plus his embedded Nov 6 trial-reel post and Nov 13 pricing post. Saved: his 30-day MRR chart (no axis values). Not saved: a 3D re-creation of the format showing a real celebrity, the Edits app store screenshot and promotional images.",
+      "summary": "Self-reported, last 30 days on one Instagram account and one phone: +3.7M views, +7.5K followers, ~30K attributed downloads, MRR tripled with $0 spend. (1) US first: below 50% US viewers (Insights > Audience > Top countries) expect a low view-to-download rate. He gives the account its own reset iPhone set to US, then trains it: watch and engage only with US niche content, follow US community pages, DM real ICP users, post in US hours. Setup alone can still leave ~20% US; mentioning or tagging a US celebrity of the niche pushed his US share above 80%. (2) Trial Reels (200 followers on a professional account): up to 10 a day per account; a trial past 100K-500K views gets up to 5 re-edited versions (mirror, new audio, shorter hook, moved text, 1.1x speed or crop; his Nov 6 post: the 5th version of one video got 111K views and ~1,000 downloads). Only trials over 50K go to the main feed; reposts that flop in 1-2 days get archived. (3) Format: laptop playing a YouTube clip of a famous US artist, phone 1 films POV, phone 2 photographs the artist and runs the app; screen recording of the prompt, generation (app logo on screen) and result; ending text \"who is next\" instead of a CTA. Rules: the app is the content, on screen within 3-5 s, a result the niche wants, branding on the feature screen. (4) Paywall on Superwall; his Nov 13 split: 3-day trial $39.99/yr vs direct $9.99/week, against $0.99 trial $9.99/week vs direct $79.99/yr, plus credit packs. (5) Batch 2-4 weeks and schedule with Postiz. (6) Outsource with a CapCut template to US creators in the niche: $600 to $1,000 first-month retainer plus $50/$150/$300 at 100K/300K/500K views.",
+      "application": "Sauce synthesis: check your viewers' country share before judging views, signal the paying market inside the content (names, places, slang), put the app on screen in the first seconds so the video is the CTA, and pay creators a retainer plus view tiers. For winners, prefer new shoots over re-edits. Proposals.",
+      "limits": "Self-reported: no app name, no MRR level (axis hidden) and no attribution method for the ~30K downloads. Conflict of interest: the article promotes Postiz with an affiliate link. Not coached by Sauce: proxies and region spoofing for the phone, and buying 200 followers (he says to wait 1-2 weeks or risk a shadowban); both break platform rules. Context-dependent with Instagram Help (instagram-trial-reels-help-2026-11-19) and creator reports that mirror, music, speed or text-only changes get flagged as the same content (instagram-trial-reels-new-video-creator-reports-2026-11), and with Victor In Public, who reshoots the hook (victor-in-public-trial-reels-hook-lab-2026-11-25). Complementary with yanme (yanme-audience-geography-content-not-ip): content, not IP, sets the audience. Proposed test: a viral trial's re-edited version vs a reshot version a day apart; keep re-edits only if 48 h non-follower reach and downloads stay within 20%. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "eglitis-mrr-last-30-days",
+          "title": "Eglitis's MRR chart, last 30 days, daily: flat for about three weeks, then a steep rise to roughly 3x (no axis values shown)",
+          "url": "https://gimmethesauce.com/research/eglitis-trial-reels-3x-mrr/mrr-last-30-days.webp",
+          "basis": "self-reported",
+          "topics": [
+            "trial reels",
+            "MRR growth",
+            "organic instagram"
+          ],
+          "caption": "Eglitis (@eglitisX): his app's MRR over the last 30 days (daily, stacked area), flat then rising steeply; the y-axis has no values, so only the shape is shown.",
+          "publisher": "Eglitis (@eglitisX)",
+          "speaker": "Eglitis",
+          "stage": "acquisition",
+          "kind": "case-result",
+          "metrics": [
+            "about 3x MRR in 30 days (self-reported)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stevbuilds-answer-first-blog-6-week-wait-2026-11-26",
+      "title": "Steven (Uisdom): a small B2C app's blog took Google clicks from ~3 to ~15 a day, but only after 6 flat weeks; answer-first articles on real user questions, 2-3 a week, then aim at queries ranked 8-20",
+      "author": "Steven (@StevBuilds), founder of Uisdom, an automated SEO blog tool; the app is one of his customers",
+      "url": "https://x.com/StevBuilds/status/2125925098586529932",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-26",
+      "checkedAt": "2026-11-27",
+      "topics": [
+        "SEO",
+        "blog for my app",
+        "google search console",
+        "answer-first articles",
+        "content marketing",
+        "AI overviews",
+        "organic search",
+        "stevbuilds"
+      ],
+      "activationTopics": [
+        "stevbuilds",
+        "uisdom"
+      ],
+      "activationPhrases": [
+        "start a blog",
+        "blog for my app",
+        "is seo dead",
+        "ai killed seo",
+        "seo for my app",
+        "seo for a small app",
+        "google clicks",
+        "search console",
+        "how long does seo take",
+        "seo takes how long",
+        "no results from my blog",
+        "blog not working",
+        "articles per week",
+        "answer first",
+        "position 8 to 20",
+        "starting a blog",
+        "worth starting a blog",
+        "blog for seo",
+        "seo for my small app",
+        "how long before seo works",
+        "how long before it works"
+      ],
+      "coverage": "Post and full linked X article with 2 images read via the FxTwitter mirror on 2026-11-27. Saved: the Search Console chart.",
+      "summary": "Self-reported by the tool maker for a customer: a small B2C app with a web version for resellers, already technically sound (fast, indexed). Before the blog: 8 months at 2-4 Google clicks a day. Blog started late July 2026; 27 articles since. Six weeks: no change. First clicks in September, 10-20 a day from mid-October (about week 11); impressions from ~50 to 350-500 a day; last 3 months 579 clicks, 12.1K impressions, average position 9.5. CTR stayed about 4.8%: more questions answered meant more appearances, not better click rates, despite AI Overviews. Steps: (1) collect 30 real questions word for word from Search Console queries (even position 40), People also ask, support inbox and DMs, Reddit; (2) one question per article, the answer in the first 2-3 sentences, then detail, then a 3-5 question FAQ; (3) 2-3 articles a week on your own domain /blog, same days; (4) link each article to its feature or signup page and 2 older articles; (5) sitemap once, request indexing per article; (6) don't judge before week 8, then write about the queries at positions 8-20. Mistake: writing about yourself (\"our new feature\").",
+      "application": "Sauce synthesis: treat a blog as a 2-3 month bet, decide in advance to judge it at week 8 on impressions, not clicks, and point new articles at queries already ranking 8-20. Proposals.",
+      "limits": "Self-reported Search Console data for one unnamed customer; tiny absolute numbers (~15 clicks a day), no signups or revenue tied to them. Conflict of interest: Steven sells the tool that wrote the articles, and the article promotes it. The Pew and Ahrefs figures he quotes were not checked here. Complementary with growth-gems-seo-for-app-companies (match the search page, link SEO pages into the product) and the bootstrapped SaaS channel notes from Saurav (saurav-salesrobot-bootstrapped-saas-channels-2026-11-19) and Philip Pages; context-dependent with Tally's AI-assistant discovery (tally-ai-search-discovery-playbook-2026-11-25). No conflict found in the material checked. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "stevbuilds-search-console-blog-clicks",
+          "title": "Google Search Console, whole site, 12 months to 16 Nov 2026: flat clicks, blog starts late July, 6 flat weeks, then clicks and impressions climb from mid-September",
+          "url": "https://gimmethesauce.com/research/stevbuilds-autopilot-seo-blog/search-console-clicks.webp",
+          "basis": "self-reported",
+          "topics": [
+            "SEO",
+            "search console",
+            "blog results timeline"
+          ],
+          "caption": "Steven (@StevBuilds): a customer app's Search Console, 12 months: 1.38K clicks, 28.5K impressions, CTR 4.8%, average position 9.6; blog starts late July, 6 weeks of nothing, then clicks rise to 10-20 a day.",
+          "publisher": "Steven (@StevBuilds)",
+          "speaker": "Steven",
+          "stage": "acquisition",
+          "kind": "case-result",
+          "metrics": [
+            "1.38K clicks",
+            "28.5K impressions",
+            "4.8% CTR",
+            "position 9.6"
+          ]
         }
       ]
     },
