@@ -266,6 +266,17 @@ test('content system, scripting, AI script and creative director questions route
   assert.deepEqual(general.map(m => m.slug), ['jack-hopkins', 'mubbu', 'james-smith']);
 });
 
+test('Ad creative volume, variation and testing questions route to Hamza Alsamraee first; other paid-ads routes are unchanged', () => {
+  for (const [problem, product] of [['How many ad variations should I make per concept before I kill it?', 'mobile'], ['How many new creatives a month do I need for $50K of Meta ads?', 'mobile'], ['My hook rate is high but the ad does not convert on paid ads.', 'mobile'], ['How should I set up creative testing for my Meta ads?', 'saas'], ['When should I be turning off a winning ad in my paid ads account?', 'mobile']] as const) {
+    const matches = recommendMentors({ problem, topicId: 'ads', product, team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+    assert.equal(matches[0].slug, 'hamza-alsamraee', problem);
+    assert.equal(new Set(matches.map(m => m.slug)).size, matches.length, problem);
+  }
+  for (const problem of ['Should I run paid ads for my app?', 'My Meta ads stopped being profitable when I scaled the budget.', 'What CPI should I expect from paid ads?'])
+    assert.ok(!recommendMentors({ problem, topicId: 'ads', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER).some(m => m.slug === 'hamza-alsamraee'), problem);
+  assert.notEqual(recommendMentors({ problem: 'How many ad variations should I test in Apple Search Ads?', topicId: 'apple-ads', product: 'mobile', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'hamza-alsamraee');
+});
+
 test('Meta ads, creative, offer and scaling questions route to Alex Becker; app subscription economics keep Vahe first', () => {
   for (const [problem, product] of [['My Meta ads stopped being profitable when I scaled the budget.', 'mobile'], ['How do I make static image ads for my paid ads on Facebook?', 'mobile'], ['My paid ads get clicks but the landing page and the offer do not convert.', 'saas'], ['Mes pubs Facebook ne sont pas rentables.', 'mobile']] as const) {
     const topic = detectProblemTopics(problem)[0];

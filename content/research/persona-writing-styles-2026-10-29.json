@@ -1732,6 +1732,42 @@
       "note": "Reviewed November 27, 2026. His X account (@GulagGlobal) was not reviewed; the evidence is French spoken YouTube lessons and lives. On camera he is blunt, cynical and self-mocking, teaches at a whiteboard with round-number examples and coined labels (minimum viable guru, 4L, extinction offer), and swears, insults and uses ethnic and national stereotypes as running jokes. Use plain conversational sentence case, keep his candour, short rules and worked examples, and don't imitate his swearing, insults or stereotypes.",
       "primaryPostObservations": 0,
       "sources": []
+    },
+    {
+      "slug": "hamza-alsamraee",
+      "name": "Hamza Alsamraee",
+      "handle": "HamzaAlsamraee",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Reviewed November 27, 2026 from all 526 posts on his Posts tab, read in Chrome and through the public X mirror. Most posts open with a capital letter and use a capital I (39 of 47 longer text posts in 2026); a minority are lowercase one-liners. He writes short declarative lines separated by blank lines, often without a final period, with plain arithmetic examples and an occasional dry aside. Use sentence case and short lines, keep his numbers-first directness, and don't imitate his product pitches or digs at competitors.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/HamzaAlsamraee/status/2123433760817287221",
+          "excerpt": "Exceptional work will command a premium",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/HamzaAlsamraee/status/2092593016724709644",
+          "excerpt": "Always leave buffer",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/HamzaAlsamraee/status/2122761837427188050",
+          "excerpt": "less focus on software and more on outcomes",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/HamzaAlsamraee/status/2088680037146849352",
+          "excerpt": "our ads are starting to have a DNA",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        }
+      ]
     }
   ]
 }

@@ -118,6 +118,8 @@ export function recommendMentors(brief: ProblemBrief, roster: Pick<Founder, 'slu
     const at = candidates.findIndex(m => m.slug === 'alex-becker');
     if (at > 0) candidates.unshift(...candidates.splice(at, 1));
   }
+  if (topic.id === 'ads' && /creative (?:test|volume|strateg|fatigue|diversity|analytics)|test(?:ing)? (?:my |our |new )?(?:ad )?creatives?|\bad variations?\b|variations? (?:of|per) (?:an? |one |each |my )?(?:ads?|concepts?|creatives?)|concepts? (?:or|vs\.?|versus) variations?|how many (?:new )?(?:ads|creatives|variations)|\bhit rates?\b|\bhook rates?\b|\bhold rates?\b|\bugc ads?\b|ai.generated ads?|\bad formats?\b|creative agenc|winning (?:ads?|creatives?)|(?:ad|creative) fatigue|turn(?:ing)? off (?:an? |my |the )?(?:winning )?ads?/i.test(brief.problem))
+    candidates.unshift({ slug: 'hamza-alsamraee', reason: 'Size and test the creative: how many ads and variations, what a test result means, and when to scale or turn an ad off.' });
   if (topic.id === 'account-warming' && /\b(?:i ?phones?|phone) farm(?:s|ing)?\b|\b(?:used|old|second.hand|refurbished) i?phones?\b|\bhow many (?:i?phones|devices)\b|\baccounts? per (?:i?phone|device)\b|\b(?:posts?|slideshows?) (?:a|per) day\b|\bcpm\b|cost per (?:1,?000|thousand) views|\bschedulers?\b|post and bounce|\bautomat\w*/i.test(brief.problem)) {
     const at = candidates.findIndex(m => m.slug === 'yanme');
     if (at > 0) candidates.unshift(...candidates.splice(at, 1));

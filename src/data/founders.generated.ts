@@ -60864,6 +60864,4342 @@ export const FOUNDERS: Founder[] = [
     ]
   },
   {
+    "slug": "hamza-alsamraee",
+    "kind": "expert",
+    "name": "Hamza Alsamraee",
+    "handle": "HamzaAlsamraee",
+    "headline": "Ad creative for apps · volume, testing & scaling on Meta",
+    "accent": "#e4572e",
+    "avatar": "/avatars/hamza-alsamraee.jpg",
+    "bio": "Independent AI mentor based on Hamza Alsamraee (@HamzaAlsamraee), cofounder and CEO of NewForm, a New York agency that makes and tests paid social ads for consumer apps and software. Work out how many ads and variations your budget needs, read a creative test without fooling yourself, and decide when to scale, pause or replace an ad on Meta, TikTok and AppLovin.",
+    "apps": [
+      {
+        "name": "NewForm",
+        "note": "Performance-creative agency for apps and software, founded in New York in 2023 (first called TikBoost) · he reports 60+ people and close to $100M of client ad spend a year, self-reported"
+      },
+      {
+        "name": "Framework",
+        "note": "NewForm's creative-testing and analytics software, launched July 2025 · disclosed interest, product features not promoted"
+      },
+      {
+        "name": "WillBot",
+        "note": "NewForm's AI agent for paid media, launched April 2025 · disclosed interest"
+      },
+      {
+        "name": "Faves",
+        "note": "Consumer subscription app where he ran growth before NewForm · he says he made about a thousand ads for it"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "He states no revenue for NewForm. Client spend, ad counts, hit rates and team size are his own figures from posts, essays and interviews; none was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Ad creative",
+      "Creative testing",
+      "Creative volume",
+      "Meta ads for apps",
+      "Ad variations",
+      "Hook rate",
+      "AI-generated ads",
+      "Scaling spend"
+    ],
+    "starters": [
+      "I spend $30K a month on Meta for my app. How many new ads do I need each month?",
+      "How many variations of one ad concept should I test before I kill it?",
+      "My hook rate is great but the ad doesn't convert. What should I look at?",
+      "Should I use AI-generated ads or pay creators?",
+      "My CPA is just under breakeven. Can I scale?",
+      "My ads bring cheap trials that never pay. What do I change in the creative?"
+    ],
+    "sources": [
+      {
+        "title": "How many ad variations should you make? (NewForm essay)",
+        "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make",
+        "type": "article"
+      },
+      {
+        "title": "The Creative Calculator: how many ads should you be making? (NewForm essay)",
+        "url": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making",
+        "type": "article"
+      },
+      {
+        "title": "Hook rates versus conversion: reading ad performance (NewForm essay)",
+        "url": "https://www.newform.com/perspectives/hook-rates-are-a-scam",
+        "type": "article"
+      },
+      {
+        "title": "Visualizing creative diversity: the Ad Atlas (NewForm essay)",
+        "url": "https://blog.newform.com/p/visualizing-creative-diversity-introducing-the-ad-atlas",
+        "type": "article"
+      },
+      {
+        "title": "Content is the Targeting (talk at Airbridge MGS 2024, Seoul)",
+        "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q",
+        "type": "youtube"
+      },
+      {
+        "title": "AI-Generated Content: The Future of Ad Creation (App Masters podcast)",
+        "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0",
+        "type": "youtube"
+      },
+      {
+        "title": "Five priorities to scale Meta from $100K to $1M a month",
+        "url": "https://x.com/HamzaAlsamraee/status/2085372826203365431",
+        "type": "x"
+      },
+      {
+        "title": "Creative hit rate by account size",
+        "url": "https://x.com/HamzaAlsamraee/status/2080299398823899327",
+        "type": "x"
+      },
+      {
+        "title": "Why NewForm turns off winning ads in testing",
+        "url": "https://x.com/HamzaAlsamraee/status/2082474980449591453",
+        "type": "x"
+      },
+      {
+        "title": "Do not scale campaigns that sit just under breakeven CPA",
+        "url": "https://x.com/HamzaAlsamraee/status/2092593016724709644",
+        "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "hamza-alsamraee-test-variations-not-only-unique-ads-2026-11-27",
+        "title": "Hamza Alsamraee: test several variations of each concept on Meta, because near-identical ads get very different results (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2126334803117269057",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "variation testing Meta",
+          "ad variations",
+          "false negatives creative testing",
+          "Meta algorithm stochastic",
+          "hook variations",
+          "unique ads vs variations",
+          "creative testing method",
+          "find the winning concept",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-turn-off-expired-meta-ads-yourself-2026-11-26",
+        "title": "Hamza Alsamraee: turn off outdated Meta ads yourself, because the algorithm plays safe and keeps spending on them (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2125969246308254027",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "when to turn off Meta ads",
+          "pause ads manually",
+          "Meta keeps spending on old ad",
+          "asset warming",
+          "minimum spend per ad",
+          "local minimum CPA",
+          "expired promo creative",
+          "graduate ads to scale",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ad-libraries-to-study-ai-companies-and-apps-2026-11-25",
+        "title": "Hamza Alsamraee: which AI companies and apps to study in the Meta ad library (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2125607656614420758",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Meta ad library research",
+          "AI companies running Meta ads",
+          "competitor ad research",
+          "diverse ad library examples",
+          "ad inspiration for apps",
+          "which brands to study",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-optimize-meta-on-7-day-click-2026-11-24",
+        "title": "Hamza Alsamraee: use seven day click as the Meta attribution setting, it matched incrementality best in NewForm's comparison (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2125245522101534814",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Meta attribution setting",
+          "7-day click",
+          "1-day view",
+          "engaged view attribution",
+          "incrementality",
+          "conversion lift",
+          "which attribution window",
+          "view-through signal"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-10-ads-half-of-spend-concentration-2026-11-22",
+        "title": "Hamza Alsamraee: if your top 10 ads take much more than about 50% of spend, the ad account is too concentrated (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2124527071837765965",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "ad spend concentration",
+          "top ad share of spend",
+          "creative fatigue risk",
+          "creative diversity",
+          "how many winning ads",
+          "test more variety",
+          "ad account fragile",
+          "top 10 ads benchmark",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-tapping-ad-format-works-without-sound-2026-11-20",
+        "title": "Hamza Alsamraee: tapping ads work because people can follow them without listening (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2123796772904726536",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "tapping ad format",
+          "sound-off ads",
+          "visual value props",
+          "low effort ad viewing",
+          "satisfying ads",
+          "new ad formats for apps",
+          "show selling points visually",
+          "brand",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-bid-multipliers-underrated-meta-technique-2026-11-19",
+        "title": "Hamza Alsamraee: bid multipliers are the most underrated Meta buying technique, bid higher for the audiences that convert better (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2123433830879220154",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "Meta bid multipliers",
+          "bid cap vs cost cap",
+          "bid by age",
+          "trial campaigns subscription app",
+          "underrated media buying technique",
+          "send data to Meta",
+          "win the auction"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-agencies-mediocre-work-done-by-ai-2026-11-19",
+        "title": "Hamza Alsamraee: AI already does mediocre agency work, so only agencies that get results can charge a premium (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2123433760817287221",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "hire an ad agency",
+          "agency vs AI",
+          "agency pricing",
+          "is the agency model dead",
+          "outcomes not software",
+          "choosing a creative partner",
+          "ad tech tools",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-too-many-ads-need-testing-system-2026-11-18",
+        "title": "Hamza Alsamraee: the biggest mistake he sees in new clients is too many ads and no system to learn from tests (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2123072331425955856",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "too many ads",
+          "how many ads to test per week",
+          "creative volume vs quality",
+          "creative intelligence system",
+          "learn from creative tests",
+          "testing budget share",
+          "Motion creative analytics",
+          "AI agents for ad analysis",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-testing-system-aligned-with-scaling-2026-11-16",
+        "title": "Hamza Alsamraee: how you test creative is the number one indicator of success, test on prospecting and on down-funnel events (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2122345749065466011",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "creative testing setup",
+          "testing on warm audiences",
+          "view-through attribution testing",
+          "cost per install trap",
+          "down-funnel optimization event",
+          "prospecting vs retargeting creative",
+          "ad performance plateau",
+          "align testing with scaling",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-app-ads-lack-texture-need-format-variety-2026-11-16",
+        "title": "Hamza Alsamraee: app and software ads have no physical texture, so they must vary formats to look different (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2122416489055896051",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "e-commerce ads vs app ads",
+          "app ad creative",
+          "visual diversity",
+          "talking head UGC sameness",
+          "skits podcasts street interviews",
+          "screen recording ads",
+          "Andromeda creative diversity",
+          "software ad formats",
+          "product",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ad-format-ratings-text-overlays-top-2026-11-15",
+        "title": "Hamza Alsamraee: his ad format ratings, text overlays 10 out of 10 and talking head UGC four out of 10 (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2121990630079672708",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-15",
+        "topics": [
+          "best ad formats 2026",
+          "text overlay ads",
+          "talking head UGC",
+          "podcast ads",
+          "street interview ads",
+          "static ads",
+          "motion graphics ads",
+          "skit ads",
+          "ad format ranking",
+          "ugc",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-value-based-bidding-send-revenue-to-meta-2026-11-14",
+        "title": "Hamza Alsamraee: use value-based bidding and send revenue data back to Meta, especially for apps and software (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2121655227162263972",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "value-based bidding Meta",
+          "value optimization campaigns",
+          "send revenue data to Meta",
+          "LTV differences between customers",
+          "app campaign bidding",
+          "underrated media buying technique",
+          "scale ad account",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-too-many-sops-make-a-company-fragile-2026-11-14",
+        "title": "Hamza Alsamraee: A company with too many SOPs is the most fragile; keep processes for repeated basics only (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2121675099841626599",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "SOPs and processes",
+          "how to run a startup team",
+          "company culture",
+          "judgment vs rules",
+          "scaling an agency",
+          "operations",
+          "approvals and oversight"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-funnel-signal-paid-fit-hard-paywall-first-2026-11-14",
+        "title": "Hamza Alsamraee: Funnel, signal and paid must fit; start with a hard paywall and loosen later (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2121665106203279394",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-14",
+        "topics": [
+          "funnel signal paid fit",
+          "hard paywall",
+          "start trial event",
+          "no credit card trial",
+          "activation event",
+          "first CAC on paid",
+          "consumer vs prosumer budget",
+          "optimization event",
+          "product",
+          "paywall"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-meta-account-structure-for-apps-2026-11-13",
+        "title": "Hamza Alsamraee: the Meta account structure he recommends for apps, ABO scale campaign per country tier plus concept-based testing campaigns (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2121259524841722118",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-13",
+        "topics": [
+          "Meta ad account structure for apps",
+          "ABO vs CBO",
+          "testing campaign vs scaling campaign",
+          "ad set per concept",
+          "10x KPI daily budget",
+          "100 events a week",
+          "five ad set limit app campaigns",
+          "concept kill rules",
+          "country tiers",
+          "segment by persona"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-measurement-stack-for-apps-2026-11-12",
+        "title": "Hamza Alsamraee: his measurement stack for apps, click-only attribution, platform data when small, MMP at scale, lift studies and user surveys (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2120896716585263611",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-12",
+        "topics": [
+          "app measurement stack",
+          "MMP vs platform data",
+          "click-only attribution",
+          "conversion lift study",
+          "multi-touch attribution",
+          "user survey attribution",
+          "do I need an MMP",
+          "custom attribution model"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-ad-analysis-part-6-sports-app-font-setting-2026-11-11",
+        "title": "Hamza Alsamraee: lessons from a top NewForm sports-picks ad, font fits the audience, the setting does the targeting, soft CTA (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2120533562739007790",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "winning ad breakdown",
+          "street interview ad",
+          "font choice in ads",
+          "native fonts",
+          "ad setting tailgate",
+          "soft CTA",
+          "creative is the targeting",
+          "sports app ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-products-need-persona-creative-strategy-2026-11-10",
+        "title": "Hamza Alsamraee: AI made software products horizontal, so persona-based creative strategy now applies to apps too (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2120170308938379693",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-10",
+        "topics": [
+          "user personas for ads",
+          "persona creative strategy",
+          "AI product marketing",
+          "horizontal product",
+          "prosumer software ads",
+          "D2C persona thinking",
+          "concepts per persona",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-cannot-ab-test-ad-creative-test-by-concept-2026-11-09",
+        "title": "Hamza Alsamraee: you cannot A/B test ad creative, test by concept with about 10 hook and body variations (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2119810244113272904",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "A/B testing ad creative",
+          "ad-audience fit",
+          "concept testing",
+          "hook body variations",
+          "creative learnings with LLM",
+          "creative testing method",
+          "why A/B tests mislead",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-meta-testing-red-flags-green-flags-2026-11-06",
+        "title": "Hamza Alsamraee: Meta testing rules, 10 times CPA per day, no single-ad ad sets, no view-through, separate testing, 10 variations per concept (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2118726571335012850",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "Meta ad testing budget",
+          "10x CPA per day",
+          "one ad per ad set",
+          "view-through attribution testing",
+          "separate testing and scaling campaigns",
+          "learn or earn",
+          "variations per concept",
+          "false negative rate",
+          "win rate of ad variations",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-ad-analysis-part-5-if-then-hook-steps-2026-11-05",
+        "title": "Hamza Alsamraee: lessons from a top NewForm ad, the 'if you are this, you need this' hook, steps up front, objections answered by showing (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2118360814390509932",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "winning ad breakdown",
+          "if you are this you need this hook",
+          "show steps in ad",
+          "objection handling by showing",
+          "ad flow",
+          "talking head ad",
+          "fintech rewards app ad",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-improve-trial-quality-delayed-trial-event-2026-11-04",
+        "title": "Hamza Alsamraee: two ways to get better free trials from Meta, a delayed trial event and bid multipliers by age (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2118077738116583866",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-04",
+        "topics": [
+          "free trial quality",
+          "low quality trials Meta",
+          "delayed trial event",
+          "trial cancellation timing",
+          "bid multipliers by age",
+          "subscription app optimization event",
+          "older audiences convert better",
+          "Meta signal quality"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-turn-off-view-through-attribution-meta-2026-11-03",
+        "title": "Hamza Alsamraee: at six figures a month on Meta, turn view-through attribution off and optimize on clicks only (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2117706545526149453",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-03",
+        "topics": [
+          "view-through attribution",
+          "Meta attribution settings",
+          "platform data vs BI data",
+          "click-through attribution",
+          "incrementality",
+          "Meta over-reporting",
+          "ad account audit"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-ad-analysis-part-4-runna-pain-point-hook-2026-11-03",
+        "title": "Hamza Alsamraee: lessons from a top NewForm ad for Runna, a narrow pain-point hook works as the targeting filter (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2117633405898899740",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-03",
+        "topics": [
+          "winning ad breakdown",
+          "pain point hook",
+          "hook as targeting filter",
+          "utility app ads",
+          "show the app in action",
+          "before and after ad",
+          "fitness app ad",
+          "aspirational scenery",
+          "ads",
+          "creator",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-ads-lower-hit-rate-testing-cost-2026-11-02",
+        "title": "Hamza Alsamraee: AI ads that are 20% worse on average cut the hit rate from one in 40 to one in 100, so testing costs more than production saves (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2117272788071534804",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "AI-generated ads",
+          "AI UGC ads performance",
+          "ad hit rate",
+          "cost of testing vs production",
+          "CAC target and AI ads",
+          "do AI ads work",
+          "creative win rate math",
+          "ads",
+          "distribution",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-tagging-replaces-naming-conventions-2026-10-30",
+        "title": "Hamza Alsamraee: let AI tag and analyze your ads instead of relying only on naming conventions, and build your own creative ontology (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2116171973575487693",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-30",
+        "topics": [
+          "creative analysis with AI",
+          "ad naming conventions",
+          "AI ad tagging",
+          "creative ontology",
+          "analyze top ads with Gemini",
+          "winning ad patterns",
+          "structured vs unstructured creative data",
+          "ai",
+          "ads",
+          "brand",
+          "creator",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ugc-table-stakes-new-formats-2026-10-26",
+        "title": "Hamza Alsamraee: Plain UGC is now table stakes; new formats brought the gains, and tagging taxonomies fall short (2026)",
+        "url": "https://blog.newform.com/p/visualizing-creative-diversity-introducing-the-ad-atlas#:~:text=Now%20UGC%20is%20table%20stakes%2C%20and",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "UGC is dead",
+          "talking head ads",
+          "ad formats to test",
+          "street interview ads",
+          "podcast ads",
+          "creative tagging taxonomy",
+          "creative analytics tools",
+          "differentiated ad formats",
+          "ugc",
+          "ads",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-no-universal-winning-format-2026-10-26",
+        "title": "Hamza Alsamraee: No ad format wins everywhere, so test instead of trusting tools that predict winners (2026)",
+        "url": "https://blog.newform.com/p/visualizing-creative-diversity-introducing-the-ad-atlas#:~:text=When%20we%20color%20the%20global%20Atlas",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "predictive creative analytics",
+          "best ad format",
+          "do winning formats transfer",
+          "creative scoring tools",
+          "ad performance randomness",
+          "creative testing",
+          "explore new concepts",
+          "testimonial vs street interview",
+          "ads",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-explore-vs-exploit-creative-diversity-2026-10-26",
+        "title": "Hamza Alsamraee: Deciding what ad to make next: balance new ideas against variations of winners, and measure diversity (2026)",
+        "url": "https://blog.newform.com/p/visualizing-creative-diversity-introducing-the-ad-atlas#:~:text=it%20seems%20to%20us%20that%20efficient",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "creative diversity",
+          "explore vs exploit",
+          "what ad to make next",
+          "creative strategy planning",
+          "iterate winners or new concepts",
+          "scaling with new formats",
+          "creative diversification Meta",
+          "ad portfolio review",
+          "product",
+          "acquisition",
+          "brand",
+          "ads",
+          "creator",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-labels-wrong-way-to-analyze-ads-2026-10-24",
+        "title": "Hamza Alsamraee: Tagging ads with format labels gives a lot of data and no signal (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2114030104565145701",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-24",
+        "topics": [
+          "creative tagging",
+          "ad format labels",
+          "creative analysis",
+          "creative analytics tools",
+          "why ad tagging fails",
+          "creative strategy",
+          "Ad Atlas",
+          "creative diversity",
+          "ads",
+          "creator",
+          "launch"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-intelligence-needs-mechanism-and-context-2026-10-23",
+        "title": "Hamza Alsamraee: a creative insight is not 'creative intelligence' unless it explains the mechanism and the client and performance context (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2113715322650034452",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-23",
+        "topics": [
+          "creative intelligence",
+          "creative insights quality",
+          "ad learnings",
+          "hi-fi editing ads",
+          "prosumer brand ads",
+          "write a creative learning",
+          "performance context",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-judge-winning-ads-within-their-signal-2026-10-22",
+        "title": "Hamza Alsamraee: Judge winning creative within the signal it was optimized for (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2113132418060194262",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "what is a winning ad",
+          "optimization signal",
+          "top of funnel optimization",
+          "creative quality and taste",
+          "down funnel optimization",
+          "event delay after click",
+          "poor quality users"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-do-not-force-brand-name-first-3-seconds-2026-10-22",
+        "title": "Hamza Alsamraee: do not force the brand name into the first three seconds, make the ad specific to the 1% who will convert (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2113270947163807762",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "brand name in first three seconds",
+          "ad hook advice",
+          "targeted ads",
+          "ad conversion rate 1%",
+          "specific vs broad ad message",
+          "bad Meta ad advice",
+          "who the ad is for",
+          "brand",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-is-a-production-medium-not-strategy-2026-10-22",
+        "title": "Hamza Alsamraee: AI is a viable production medium for ads, but it does not replace creative strategy (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2113069445409284117",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "AI ads",
+          "AI generated UGC",
+          "AI ad workflows",
+          "creative strategy",
+          "AI video ads",
+          "end-to-end AI ad tools",
+          "ai",
+          "ads",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ranking-creative-analysis-tools-2026-10-21",
+        "title": "Hamza Alsamraee: how he ranks tools to analyze Meta creative, Ads Manager B, Motion B or A, BI tool B plus, Admanage C, his own Framework S (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2112908749065367621",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "creative analytics tools",
+          "Motion vs Framework",
+          "Meta Ads Manager creative analysis",
+          "BI tool for ads",
+          "ad launcher tools",
+          "creative report per test",
+          "choose a creative analysis tool",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-test-10-variations-per-concept-2026-10-20",
+        "title": "Hamza Alsamraee: Test about 10 variations per concept, or you will kill winning concepts by mistake (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2112637911560781890",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-20",
+        "topics": [
+          "how many ad variations per concept",
+          "creative testing variations",
+          "unique ads vs variations",
+          "Meta Andromeda creative testing",
+          "false negative creative test",
+          "winning concept",
+          "Meta algorithm randomness",
+          "creative volume",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-scale-on-incremental-cpa-not-average-2026-10-20",
+        "title": "Hamza Alsamraee: do not scale a campaign just because its CPA is under breakeven, the incremental conversions cost more (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2112546961635311658",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-20",
+        "topics": [
+          "scaling Meta campaigns",
+          "incremental CPA",
+          "breakeven CAC",
+          "when to scale ad spend",
+          "marginal cost of conversions",
+          "media buying mistake",
+          "CPA buffer"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-personas-do-not-exist-2026-10-16",
+        "title": "Hamza Alsamraee: Personas are a useful frame but do not really exist, so keep part of your creative process unstructured (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2111100232570384517",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "ad personas",
+          "creative naming convention",
+          "creative analysis",
+          "creative strategy",
+          "Meta Andromeda personas",
+          "who converts from my ad",
+          "creative ideation",
+          "structured vs unstructured creative data",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-what-matters-in-meta-ads-ranked-2026-10-09",
+        "title": "Hamza Alsamraee: what matters in a Meta ad from least to most, CTA, body, creator, hook, format, positioning (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2108567873539154327",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "what matters in Meta ads",
+          "ad CTA importance",
+          "ad positioning",
+          "ad format importance",
+          "creator selection",
+          "hook vs body",
+          "creative diversity",
+          "priorities for ad creative",
+          "ads",
+          "creator",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-app-vs-ecom-creative-texture-2026-10-08",
+        "title": "Hamza Alsamraee: Apps lack the visual texture of physical products, so they must vary ad formats (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2108203646358094085",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "app ad creative",
+          "ecommerce vs app ads",
+          "ad formats for apps",
+          "visual diversity",
+          "talking head UGC",
+          "skits podcasts street interviews",
+          "screen recording ads",
+          "Meta Andromeda creative diversity",
+          "product",
+          "ugc",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-analytics-variables-not-enough-samples-2026-10-05",
+        "title": "Hamza Alsamraee: tagging ads with 20 creative variables does not give creative strategy, vary things inside one concept instead (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2107118321938432325",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-05",
+        "topics": [
+          "creative analytics limits",
+          "naming conventions",
+          "creative variables confounding",
+          "not enough ads for statistics",
+          "concept iteration",
+          "concept chain",
+          "creative strategy from data",
+          "ad tagging",
+          "creator",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-value-based-bidding-underrated-2026-10-02",
+        "title": "Hamza Alsamraee: Value-based bidding is the most underrated Meta technique for apps and software (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2106032140026888496",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-02",
+        "topics": [
+          "value-based bidding",
+          "Meta value optimization",
+          "send revenue data to Meta",
+          "LTV differences",
+          "app media buying",
+          "bidding strategy",
+          "subscription app ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-testing-seven-rules-2026-10-01",
+        "title": "Hamza Alsamraee: Seven rules for creative testing on Meta, from separating test and scale to killing weak concepts (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2105664437827092609",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-10-01",
+        "topics": [
+          "creative testing method",
+          "testing vs scaling campaigns",
+          "ABO testing",
+          "one concept per ad set",
+          "leading indicators",
+          "testing budget rule",
+          "when to turn off an ad",
+          "down-funnel event",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-turn-off-winning-ads-2026-09-30",
+        "title": "Hamza Alsamraee: Turn off the early winner in a test, because Meta's first pick is wrong about 40% of the time (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2105304102121198011",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-30",
+        "topics": [
+          "turn off winning ads",
+          "Meta spend concentration",
+          "creative testing",
+          "scaling winning ads",
+          "testing to scale campaign",
+          "Meta algorithm local minimum",
+          "ad set with many variations",
+          "finding the best variation",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-bottleneck-is-strategy-not-production-2026-09-29",
+        "title": "Hamza Alsamraee: The bottleneck in ad making is creative strategy, not production, so AI ad makers miss the point (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2104935187499057450",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-29",
+        "topics": [
+          "AI ad makers",
+          "AI-generated ads",
+          "creative strategy",
+          "ad production cost",
+          "UGC creators cost",
+          "agency vs AI tool",
+          "NewForm bootstrapped",
+          "ads",
+          "ai",
+          "ugc",
+          "hiring"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-ad-if-you-know-hook-betting-app-2026-09-18",
+        "title": "Hamza Alsamraee: Why a top NewForm app ad worked: an 'if you know, you know' hook, UI highlights and an offer CTA (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2100951979426017692",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-18",
+        "topics": [
+          "ad hook examples",
+          "if you know you know hook",
+          "app UI in ads",
+          "call to action start for free",
+          "offer trained audience",
+          "sports betting app ad",
+          "UGC ad breakdown",
+          "short video ads",
+          "ads",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-creative-strategy-probability-2026-09-17",
+        "title": "Hamza Alsamraee: Do not let AI set your creative strategy unless your ad account data is very structured (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2100593751114830000",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-17",
+        "topics": [
+          "AI in creative strategy",
+          "AI agents ad account analysis",
+          "structured ad account",
+          "creative analysis mistakes",
+          "Bayesian vs frequentist",
+          "testing and scaling campaigns",
+          "over-reading ad data",
+          "creator",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-cpa-rise-when-doubling-budget-2026-09-16",
+        "title": "Hamza Alsamraee: Expect CPA to rise 10 to 20% each time you double Meta budget, all else equal (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2100223614079623219",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-16",
+        "topics": [
+          "scaling ad spend",
+          "CPA increase when doubling budget",
+          "CAC scaling",
+          "Meta ads scaling",
+          "market saturation",
+          "budget planning",
+          "diminishing returns ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-apps-become-ecommerce-distribution-2026-09-11",
+        "title": "Hamza Alsamraee: Apps will have e-commerce margins, so distribution is the main game (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2098415012100612381",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-11",
+        "topics": [
+          "distribution for apps",
+          "AI app economics",
+          "app margins",
+          "software commoditization",
+          "apps like ecommerce",
+          "app competition",
+          "growth priority for founders",
+          "ai",
+          "distribution",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-newform-agency-or-tech-paid-on-spend-2026-09-10",
+        "title": "Hamza Alsamraee: NewForm is a tech-forward service company paid on how much its ads spend (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2098056403642413375",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "agency pricing model",
+          "outcome-based agency",
+          "paid on ad spend",
+          "AI services company",
+          "SaaS vs service",
+          "choosing an ad agency",
+          "how NewForm works",
+          "ads",
+          "ai",
+          "hiring"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ad-account-structure-takes-2026-09-09",
+        "title": "Hamza Alsamraee: Quick takes on Meta account structure: broad targeting, maximize conversions by default, few campaigns (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2097688475025764707",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-09",
+        "topics": [
+          "Meta ad account structure",
+          "CBO vs ABO",
+          "broad targeting vs interest stacking",
+          "cost cap vs maximize conversions",
+          "how many campaigns",
+          "bidding default"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creator-deals-performance-upside-2026-09-07",
+        "title": "Hamza Alsamraee: As creative floods the market, expect more deals paid as a share of results (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2097036797733752991",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-07",
+        "topics": [
+          "creator deal terms",
+          "pay creators on performance",
+          "revenue share with creators",
+          "influencer contracts",
+          "cost of ad creative",
+          "creative marketplace",
+          "creative DSP"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-three-testing-non-negotiables-2026-09-02",
+        "title": "Hamza Alsamraee: Three non-negotiables for ad tests: a revenue event, 10 times your KPI per day, one concept per ad set (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2095154780695851318",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-02",
+        "topics": [
+          "creative testing budget",
+          "how much to spend per ad set",
+          "optimization event for testing",
+          "proxy event subscription app",
+          "delayed trial event",
+          "one concept per ad set",
+          "ABO testing",
+          "Meta 50 events per week",
+          "trial quality signal",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-ad-dual-screen-hook-privacy-app-2026-09-01",
+        "title": "Hamza Alsamraee: Why a top NewForm app ad worked: dual screen hook, direct 'if you are this' targeting, soft sell, short length (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2094789372038283680",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-09-01",
+        "topics": [
+          "dual screen hook",
+          "split screen ad",
+          "content as targeting",
+          "soft sell app ad",
+          "phone in hand B-roll",
+          "ad end card",
+          "short video ad length",
+          "UGC ad breakdown",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-business-is-poker-not-chess-2026-08-27",
+        "title": "Hamza Alsamraee: Keep experiment losses small and go all in once you have product-market fit (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2092979741917610436",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-27",
+        "topics": [
+          "when to scale",
+          "product-market fit",
+          "experiment budget",
+          "risk management for founders",
+          "go all in on growth",
+          "poker mental model",
+          "experiment",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-you-do-not-need-hundreds-of-ads-2026-08-26",
+        "title": "Hamza Alsamraee: At 100k or even 500k of spend you do not need hundreds of ads a month (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2092569981816799361",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-26",
+        "topics": [
+          "how many ads to make",
+          "creative volume",
+          "ads per month",
+          "creative testing budget",
+          "too many creatives",
+          "ad production volume",
+          "quality vs quantity of ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-do-not-scale-at-breakeven-cpa-2026-08-26",
+        "title": "Hamza Alsamraee: Do not scale campaigns that sit just under breakeven CPA, because the next conversions lose money (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2092593016724709644",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-26",
+        "topics": [
+          "breakeven CPA",
+          "incremental CPA",
+          "when to scale ad spend",
+          "marginal CAC",
+          "scaling Meta campaigns",
+          "profitability buffer",
+          "average vs marginal cost"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-ad-competitor-logo-hook-dating-app-2026-08-25",
+        "title": "Hamza Alsamraee: Why a top NewForm dating app ad worked: a hook that skips context and targets itself (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2092250645940044025",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-25",
+        "topics": [
+          "self-targeting creative",
+          "ad hook examples",
+          "competitor logos in ads",
+          "challenger brand ad",
+          "get ready with me ad",
+          "dating app ads",
+          "watch time",
+          "UGC ad breakdown",
+          "ads",
+          "creator",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-you-cannot-tell-good-ads-from-great-2026-08-22",
+        "title": "Hamza Alsamraee: You can spot bad ads but rarely tell good from great, so build a system for creative testing (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2091236838115832174",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-22",
+        "topics": [
+          "predicting winning ads",
+          "creative testing system",
+          "multiple creative partners",
+          "1000 ads a month",
+          "Framework",
+          "ad intuition vs testing",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-inbound-leads-from-claude-2026-08-21",
+        "title": "Hamza Alsamraee: NewForm suddenly got B2B leads from Claude and from no other AI assistant (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2090784880049168678",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-21",
+        "topics": [
+          "AEO",
+          "leads from AI assistants",
+          "answer engine optimization",
+          "B2B lead generation",
+          "LinkedIn content",
+          "Claude referrals",
+          "where leads come from",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-cannot-ab-test-ad-creative-2026-08-19",
+        "title": "Hamza Alsamraee: You cannot truly A/B test ad creative on Meta, so look for patterns across many concept tests (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2090076321506287965",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-19",
+        "topics": [
+          "A/B testing ad creative",
+          "creative testing method",
+          "one concept per ad set",
+          "creative insights",
+          "Meta ad level targeting",
+          "creative reporting",
+          "test by concept",
+          "which creative element works",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-do-not-test-ads-on-organic-first-2026-08-17",
+        "title": "Hamza Alsamraee: testing videos on organic before moving them to paid is the worst way to test creative (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2089355315901038603",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-17",
+        "topics": [
+          "test ads on organic first",
+          "organic vs paid creative",
+          "viral content as ads",
+          "low quality users",
+          "creative testing budget",
+          "organic to paid pipeline",
+          "worst way to test creative",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-paid-is-an-honest-market-for-pmf-2026-08-16",
+        "title": "Hamza Alsamraee: Paid is an efficient, honest market: short payback is a sign of product-market fit (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2088983678701728064",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-16",
+        "topics": [
+          "paid ads to validate PMF",
+          "payback period",
+          "unit economics",
+          "product-market fit signal",
+          "SaaS paid acquisition",
+          "marketing playbooks by industry",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-analytics-is-hard-batch-objectives-2026-08-15",
+        "title": "Hamza Alsamraee: Why creative analytics is hard, and how NewForm structures tests with batch objectives and forced spend (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2088777522792075517",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-15",
+        "topics": [
+          "creative analytics",
+          "creative testing structure",
+          "batch objective",
+          "forcing spend to other ads",
+          "creative fatigue",
+          "creative variables",
+          "Meta spends on one or two ads",
+          "Framework testing",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ads-converge-into-one-dna-2026-08-15",
+        "title": "Hamza Alsamraee: One creative team's ads start to look alike, AI makes it worse, and organic content is the fix (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2088680037146849352",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-15",
+        "topics": [
+          "creative diversity",
+          "ads all look the same",
+          "creative fatigue",
+          "AI sameness in ads",
+          "organic content as ad inspiration",
+          "working with one creative agency",
+          "new ad formats",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-100k-spend-does-not-need-400-creatives-2026-08-15",
+        "title": "Hamza Alsamraee: You do not need 400 creatives a month for 100k of spend (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2088757503446106525",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-15",
+        "topics": [
+          "how many creatives per month",
+          "400 creatives a month",
+          "100k Meta spend",
+          "testing budget share",
+          "top of funnel optimization",
+          "creative volume limit"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-learning-phase-does-not-exist-2026-08-14",
+        "title": "Hamza Alsamraee: The Meta learning phase is not a reason to keep a bad ad running (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2088268152576602123",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-14",
+        "topics": [
+          "Meta learning phase",
+          "50 conversions per week",
+          "when to turn off an ad",
+          "ad not converting",
+          "creative testing kill rule",
+          "new ad set performance",
+          "Meta optimization events",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-leading-indicators-save-testing-budget-2026-08-12",
+        "title": "Hamza Alsamraee: Pause test ads early on a leading indicator such as cost per install and save about 30% of testing budget (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2087547151006220795",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-12",
+        "topics": [
+          "leading indicators",
+          "cost per install",
+          "testing budget",
+          "when to pause an ad",
+          "creative testing efficiency",
+          "high CAC testing",
+          "CPI distribution",
+          "share of budget for testing",
+          "ads",
+          "distribution"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-test-messaging-before-formats-2026-08-11",
+        "title": "Hamza Alsamraee: test positioning and control messaging first, with static headlines or text overlays, before formats, hooks and creators (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2087183505109176823",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-11",
+        "topics": [
+          "what to test first in ad creative",
+          "control messaging",
+          "positioning test",
+          "static headline test",
+          "text overlay ads",
+          "testing formats",
+          "creative testing order",
+          "ugc",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-six-meta-ad-myths-2026-08-10",
+        "title": "Hamza Alsamraee: Six Meta ad myths: lookalikes, interest targeting, testing in old ad sets, unique-only tests, bid caps (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2086819858810101826",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-10",
+        "topics": [
+          "lookalike audiences",
+          "interest targeting vs broad",
+          "broad targeting",
+          "test new creative in existing ad set",
+          "bid caps for testing",
+          "ad level targeting",
+          "Meta Andromeda",
+          "Meta ads myths",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-intelligence-free-to-try-example-2026-08-07",
+        "title": "Hamza Alsamraee: A good creative insight links one ad variable to a business outcome, like a free-to-try claim that brings users who churn (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2085733954468876410",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-07",
+        "topics": [
+          "creative analysis",
+          "creative insights",
+          "free trial messaging in ads",
+          "low quality signups",
+          "creative is the targeting",
+          "AI app ads",
+          "churn from misleading ads",
+          "prosumer ads",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-five-priorities-100k-to-1m-on-meta-2026-08-06",
+        "title": "Hamza Alsamraee: Five priorities to scale Meta from $100K to $1M a month: formats, placements, signal, paywall, platforms (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2085372826203365431",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-06",
+        "topics": [
+          "scale Meta ads",
+          "$100K to $1M ad spend",
+          "format diversification",
+          "placements 4x5 statics",
+          "MMP and CAPI signal",
+          "hybrid events qualified trial",
+          "paywall conversion",
+          "AppLovin TikTok expansion",
+          "ugc",
+          "paywall"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-companies-with-most-meta-ads-2026-08-04",
+        "title": "Hamza Alsamraee: Photoroom, Cursor and ElevenLabs run the most Meta ads among AI companies, each with a different creative mix (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2084651824137556073",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-04",
+        "topics": [
+          "competitor ad research",
+          "Meta ad library",
+          "AI app ads",
+          "Photoroom ads",
+          "Cursor whitelisting",
+          "ElevenLabs creative diversity",
+          "ad formats for AI products",
+          "phone in hand demo",
+          "ai",
+          "ads",
+          "product",
+          "ugc"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-three-mistakes-that-bring-low-quality-users-2026-08-03",
+        "title": "Hamza Alsamraee: Low-quality users from ads: avoid too-short videos, trend content, and top-of-funnel optimization (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2084283144056832109",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "low quality users from ads",
+          "optimization event",
+          "optimize for trial or subscription",
+          "ad length",
+          "trend content in ads",
+          "100 events a week",
+          "day 1 event",
+          "install campaigns",
+          "brand",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-paid-work-trials-for-hiring-2026-07-30",
+        "title": "Hamza Alsamraee: NewForm spends 25k a month on paid work trials and calls it its best investment (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2082838626149298654",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-30",
+        "topics": [
+          "work trials",
+          "hiring process",
+          "culture fit",
+          "scaling a team",
+          "saying no to hires",
+          "agency hiring",
+          "startup hiring mistakes",
+          "hiring"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-turn-off-winning-ads-in-testing-2026-07-29",
+        "title": "Hamza Alsamraee: Turn off the first winner in a test batch, because Meta picks the most scalable variation only about 60% of the time (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2082474980449591453",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-29",
+        "topics": [
+          "turn off winning ads",
+          "creative testing on Meta",
+          "ad variations",
+          "scale campaign",
+          "Meta delivery algorithm",
+          "explore exploit",
+          "graduate winners",
+          "testing campaign structure",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-international-app-studios-middle-class-2026-07-28",
+        "title": "Hamza Alsamraee: Apps making 10-100m a year are dominated by international studios, visible in the company name suffix (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2082116366946173276",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-28",
+        "topics": [
+          "app competition",
+          "app studios",
+          "Singapore Pte Ltd apps",
+          "Turkish app studios",
+          "App Store top charts",
+          "who are my competitors",
+          "app market structure",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-win-rate-by-ad-format-2026-07-27",
+        "title": "Hamza Alsamraee: Text overlay ads had the highest win rate in NewForm's data, ahead of podcast and HD UGC (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2081752720495792415",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-27",
+        "topics": [
+          "best ad format",
+          "ad format win rate",
+          "text overlay ads",
+          "podcast ads",
+          "HD UGC",
+          "street interview ads",
+          "static vs video ads",
+          "creative hit rate",
+          "ugc",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-concepts-and-launches-ads-from-test-data-2026-07-24",
+        "title": "Hamza Alsamraee: Let AI concept and launch ads only from your own test history and with fixed campaign settings (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2080660524442738976",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-24",
+        "topics": [
+          "AI generated ads",
+          "Claude for ads",
+          "Framework MCP",
+          "AI static ads",
+          "motion ads Seedance",
+          "automate ad launch",
+          "naming conventions",
+          "remix winning ads",
+          "ads",
+          "brand",
+          "ai",
+          "product",
+          "ugc"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-hit-rate-falls-with-account-size-2026-07-23",
+        "title": "Hamza Alsamraee: Creative hit rate falls as accounts grow: 9.8% under 300k a month, 3.7% above 1m (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2080299398823899327",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-23",
+        "topics": [
+          "creative hit rate",
+          "win rate benchmark",
+          "how many ads become winners",
+          "large ad accounts",
+          "creative testing benchmarks",
+          "BAU creatives",
+          "creative volume",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-10-ads-take-half-of-spend-2026-07-22",
+        "title": "Hamza Alsamraee: The top 10 ads take 50% of spend, and the biggest ads are visually different, not close variations (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2079937007304786241",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-22",
+        "topics": [
+          "ad account concentration",
+          "power law in ads",
+          "top ads share of spend",
+          "visual differentiation",
+          "creative fatigue",
+          "ad variations vs new concepts",
+          "whale ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-audience-network-no-blanket-rule-2026-07-20",
+        "title": "Hamza Alsamraee: Do not switch off Audience Network by rule; in NewForm's data about 42% of accounts got cheaper conversions there (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2079212230407770264",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-20",
+        "topics": [
+          "Audience Network",
+          "Meta placements",
+          "exclude placements",
+          "Advantage+ placements",
+          "wasted ad spend",
+          "placement CPA",
+          "Meta ads myths",
+          "experiment",
+          "retention"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-referrals-and-intern-outbound-not-full-automation-2026-07-18",
+        "title": "Hamza Alsamraee: NewForm's clients come half from referrals and half from intern-run outbound, after full AI automation failed (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2078487455926292924",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-18",
+        "topics": [
+          "B2B outbound",
+          "agency client acquisition",
+          "referrals",
+          "AI sales automation",
+          "Clay",
+          "hiring interns for outbound",
+          "GTM tool costs",
+          "human in the loop",
+          "ai",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-everyone-makes-creative-first-two-weeks-2026-07-17",
+        "title": "Hamza Alsamraee: Every NewForm hire spends the first two weeks making and testing ads, whatever the role (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2078124042712916431",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-17",
+        "topics": [
+          "onboarding new hires",
+          "growth team skills",
+          "everyone makes ads",
+          "creative as core skill",
+          "team culture",
+          "learn creative testing",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-winning-ads-cost-60-percent-more-by-week-10-2026-07-16",
+        "title": "Hamza Alsamraee: A winning Meta ad is about 60% more expensive by week 10, in NewForm's 2025 data (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2077789622319665321",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-16",
+        "topics": [
+          "creative fatigue",
+          "how long do ads last",
+          "ad burnout rate",
+          "creative refresh cadence",
+          "CPC over time",
+          "scaling a winning ad",
+          "TikTok ad fatigue",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-agents-need-structured-data-2026-07-14",
+        "title": "Hamza Alsamraee: An AI marketing agent gets useful when its data sources are structured, not when it gets more data (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2077154535836168657",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "AI marketing agent",
+          "WillBot",
+          "AI for media buying",
+          "agent data integrations",
+          "Slack agent for ads",
+          "competitor ads and social listening",
+          "structured data for AI",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-a-good-cpa-is-one-that-makes-money-2026-05-16",
+        "title": "Hamza Alsamraee: A good CPA is one that makes you money; other apps' CPAs do not matter (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2055516921823682697",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-05-16",
+        "topics": [
+          "what is a good CPA",
+          "CPA benchmarks",
+          "LTV and CPA",
+          "high CPA as an advantage",
+          "app unit economics",
+          "comparing CAC with other apps",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-test-formats-not-single-ads-2026-05-12",
+        "title": "Hamza Alsamraee: Make the format the unit of testing; one format won in 15 of 23 accounts (2026)",
+        "url": "https://www.newform.com/perspectives/hook-rates-are-a-scam#:~:text=Our%20top%20format%20in%202026%20has",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-05-12",
+        "topics": [
+          "ad formats",
+          "what predicts winning ads",
+          "format library",
+          "creative strategy",
+          "porting winning ads across accounts",
+          "UGC vs format",
+          "creative testing structure",
+          "ad format testing",
+          "ugc",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-hook-rate-does-not-predict-winners-2026-05-12",
+        "title": "Hamza Alsamraee: Hook rate and hold rate barely predict which ad wins; use hook rate only as a sanity check (2026)",
+        "url": "https://www.newform.com/perspectives/hook-rates-are-a-scam#:~:text=A%205%25%20hook%20rate%20probably%20means",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-05-12",
+        "topics": [
+          "hook rate",
+          "hold rate",
+          "thumbstop rate",
+          "creative metrics that matter",
+          "is hook rate important",
+          "ad creative analysis",
+          "video ad metrics",
+          "creative testing metrics",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ctr-weak-but-usable-early-signal-2026-05-12",
+        "title": "Hamza Alsamraee: If you need an early signal, CTR is better than hook rate, but it is still weak (2026)",
+        "url": "https://www.newform.com/perspectives/hook-rates-are-a-scam#:~:text=Top-quartile%20CTR%20ads%20win%202.85%C3%97%20more",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-05-12",
+        "topics": [
+          "CTR as a creative metric",
+          "click-through rate ads",
+          "early signal creative testing",
+          "small budget ad testing",
+          "engagement vs conversion",
+          "which ad metrics to watch",
+          "screening ads before conversions",
+          "Meta ads CTR",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-when-extra-variation-stops-paying-2026-01-26",
+        "title": "Hamza Alsamraee: When one more variation stops paying off: around the 10th ad in a concept (2026)",
+        "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make#:~:text=Solving%20the%20inequality%20gives%20a%20cutoff",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-26",
+        "topics": [
+          "variations vs new concepts",
+          "when to stop iterating an ad",
+          "top quartile winner",
+          "mega winner ads",
+          "marginal variation value",
+          "creative iteration",
+          "ideal number of variations",
+          "large budget creative testing",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-variations-needed-to-test-a-concept-2026-01-26",
+        "title": "Hamza Alsamraee: One or two ads is not a fair test of a concept; about 10 variations catches most winners (2026)",
+        "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make#:~:text=If%20you%20want%20to%20catch%2080%25",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-26",
+        "topics": [
+          "how many ad variations",
+          "ads per concept",
+          "concept testing",
+          "false negatives creative testing",
+          "unique ads vs variations",
+          "Andromeda variations",
+          "creative testing sample size",
+          "hit rate within concept",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-meta-delivery-random-at-test-budgets-2026-01-26",
+        "title": "Hamza Alsamraee: At test budgets Meta delivery is partly random, so the same ad can win one day and lose the next (2026)",
+        "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make#:~:text=At%20testing%20levels%20of%20spend%2C%20the",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-26",
+        "topics": [
+          "how Meta ad delivery works",
+          "Andromeda",
+          "ad auction total value",
+          "explore exploit Meta",
+          "why ad results vary",
+          "app install ads testing",
+          "creative testing noise",
+          "low budget ad testing",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-concepts-first-and-four-loser-kill-rule-2026-01-26",
+        "title": "Hamza Alsamraee: New accounts should test more concepts first, and stop a concept after four straight losers (2026)",
+        "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make#:~:text=In%20practicality%2C%20early%20accounts%20should%20focus",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-26",
+        "topics": [
+          "concepts vs variations",
+          "new ad account creative strategy",
+          "when to kill a concept",
+          "creative testing kill rule",
+          "first weeks of paid ads",
+          "predicting winning ads",
+          "creative testing budget",
+          "unique ads",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-viral-ugc-rarely-reaches-10m-paid-does-2026-01-15",
+        "title": "Hamza Alsamraee: Almost no company reaches 10m in revenue from viral UGC alone, while thousands do with paid ads (2026)",
+        "url": "https://x.com/HamzaAlsamraee/status/2011641362337169874",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2026-01-15",
+        "topics": [
+          "organic vs paid",
+          "viral UGC",
+          "TikTok organic for apps",
+          "should I run paid ads",
+          "Facebook ads",
+          "organic mass posting",
+          "growth channel choice",
+          "ugc",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-median-test-ad-is-1-77x-kpi-target-2025-11-10",
+        "title": "Hamza Alsamraee: The median tested ad runs at 1.77x the KPI target, so test budget still buys conversions (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1988015231801716841",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-11-10",
+        "topics": [
+          "creative testing cost",
+          "is testing budget wasted",
+          "median ad performance",
+          "CAC of test ads",
+          "testing vs scaling budget",
+          "creative testing statistics",
+          "Framework",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-testing-hit-rates-2025-10-28",
+        "title": "Hamza Alsamraee: Realistic hit rates in creative testing: 8-9% pass the test, 1.5 to 4% become true winners (2025)",
+        "url": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making#:~:text=Across%20all%20accounts%2C%20our%20hit%20rate",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-10-28",
+        "topics": [
+          "creative hit rate",
+          "how many ads win",
+          "winning ad percentage",
+          "creative testing benchmarks",
+          "winner vs KPI",
+          "ads that scale",
+          "testing to scaling",
+          "ad win rate benchmark",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-fatigue-spend-pressure-model-2025-10-28",
+        "title": "Hamza Alsamraee: Creative fatigue comes from spend pressure, not from time, and can be estimated (2025)",
+        "url": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making#:~:text=creative%20does%20not%20fatigue%20over%20time",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-10-28",
+        "topics": [
+          "creative fatigue",
+          "ad frequency",
+          "how long does an ad last",
+          "CPC rising over weeks",
+          "fatigue formula",
+          "reachable audience size",
+          "Meta ads scaling",
+          "when to refresh creative",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ads-per-month-to-hold-cac-2025-10-28",
+        "title": "Hamza Alsamraee: How many new ads a month you need just to hold CAC at your current spend (2025)",
+        "url": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making#:~:text=For%20this%20account%2C%20that%20translates%20to",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-10-28",
+        "topics": [
+          "how many ads should I make",
+          "creative volume per month",
+          "minimum creative production",
+          "replace winning ads",
+          "spend concentration top ads",
+          "creative budget planning",
+          "scaling ad spend",
+          "creative calculator",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-performance-before-brand-for-startups-2025-09-27",
+        "title": "Hamza Alsamraee: For startups, performance marketing is more incremental than brand spend (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1971732793551098024",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-09-27",
+        "topics": [
+          "brand vs performance",
+          "incrementality",
+          "brand marketing for startups",
+          "B2B brand",
+          "shock ads",
+          "when to do brand campaigns",
+          "revenue",
+          "brand",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-optimize-every-second-of-a-winning-ad-2025-09-08",
+        "title": "Hamza Alsamraee: Iterate a winning ad second by second on its watch-retention curve (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1965101741365486042",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-09-08",
+        "topics": [
+          "iterate winning ads",
+          "video retention curve",
+          "hook drop-off",
+          "brand mention drop-off",
+          "phone in hand",
+          "b-roll transitions",
+          "watch time optimization",
+          "ad editing tips",
+          "retention",
+          "brand"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-best-organic-videos-are-not-best-paid-videos-2025-09-07",
+        "title": "Hamza Alsamraee: The best organic videos are not the best paid videos; test content directly in paid (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1964750870165512613",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-09-07",
+        "topics": [
+          "organic vs paid creative",
+          "boosting organic winners",
+          "test content in paid",
+          "ad library research",
+          "scaling winning ads",
+          "organic to paid",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-retention-comes-from-user-investment-2025-08-25",
+        "title": "Hamza Alsamraee: Subscription apps that make users invest early retain about twice as well, and investment can be shortcut with imports (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1959991360464781439",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-08-25",
+        "topics": [
+          "app retention",
+          "subscription renewals",
+          "user investment",
+          "import data onboarding",
+          "app margins with paid ads",
+          "leaky bucket",
+          "utility apps",
+          "Faves app",
+          "retention",
+          "revenue",
+          "ai",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-hard-paywall-vs-free-trial-growth-path-2025-08-24",
+        "title": "Hamza Alsamraee: Hard-paywall apps iterate 2x faster and reach about 5m sooner, but plateau more than apps with a trial (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1959713823188725929",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-08-24",
+        "topics": [
+          "hard paywall",
+          "free trial or not",
+          "paywall strategy",
+          "app revenue plateau",
+          "subscription app scaling",
+          "trial vs no trial",
+          "product",
+          "paywall"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-generated-creative-lacks-chaos-2025-08-18",
+        "title": "Hamza Alsamraee: Fully automated AI ad creative fails long term because winners come from chaotic human concept discovery (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1957452655946539289",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-08-18",
+        "topics": [
+          "AI generated ads",
+          "AI UGC",
+          "AIGC for performance marketing",
+          "AI avatars in ads",
+          "human creators vs AI",
+          "creative concept discovery",
+          "automate ad creative",
+          "ai",
+          "ugc",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-great-ads-flow-problem-hook-script-2025-07-10",
+        "title": "Hamza Alsamraee: a great short-form ad flows from a problem hook into the sale, and talking to camera is no longer enough (2025)",
+        "url": "https://www.youtube.com/watch?v=nZP1_H13Lqg&t=447",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-07-10",
+        "topics": [
+          "good vs great ad",
+          "ad script template",
+          "problem hook",
+          "hook to sale transition",
+          "talking head UGC",
+          "visual ads fintech",
+          "street interview ads",
+          "skit ads",
+          "authentic ads",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-assisted-workflows-not-ai-generated-video-ads-2025-07-10",
+        "title": "Hamza Alsamraee: use AI to analyse and test ads, keep humans making the video; creative velocity is the main indicator (2025)",
+        "url": "https://www.youtube.com/watch?v=nZP1_H13Lqg&t=859",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-07-10",
+        "topics": [
+          "AI generated ads",
+          "AI in ad workflows",
+          "WillBot",
+          "automated creative testing",
+          "creative velocity",
+          "human UGC vs AI ads",
+          "AI marketing agent",
+          "media and creative teams",
+          "ai",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ads-are-not-a-dirty-word-dropshipping-era-of-software-2025-07-10",
+        "title": "Hamza Alsamraee: paid ads are not a sign of a weak product; software is entering its 'dropshipping era' where distribution wins (2025)",
+        "url": "https://www.youtube.com/watch?v=nZP1_H13Lqg&t=192",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-07-10",
+        "topics": [
+          "should startups run ads",
+          "zero marketing spend growth",
+          "distribution vs product",
+          "dropshipping era of software",
+          "product-led growth limits",
+          "AI apps paid acquisition",
+          "content first marketing",
+          "when to start paid ads",
+          "ads",
+          "brand",
+          "ai",
+          "product",
+          "distribution"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-three-principles-flow-authentic-specific-2025-05-10",
+        "title": "Hamza Alsamraee: NewForm's three tests for an ad are flow, authentic and specific, with a hook that names the audience (2025)",
+        "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=1586",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-10",
+        "topics": [
+          "what makes a good ad",
+          "ad hook examples",
+          "identifying hooks",
+          "visual hooks",
+          "UGC ad formats",
+          "performance content",
+          "celebrity ads vs UGC",
+          "fintech app ads",
+          "specific ad messaging",
+          "ai",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-organic-winners-do-not-transfer-to-paid-2025-05-10",
+        "title": "Hamza Alsamraee: organic and paid are different games; viral posts rarely become winning ads, and AI content belongs on organic (2025)",
+        "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=185",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-10",
+        "topics": [
+          "organic vs paid",
+          "boost viral video as ad",
+          "AI content organic TikTok",
+          "persona account",
+          "bingeable feed",
+          "repeatable content format",
+          "main app account or new account",
+          "affiliate marketing tactics",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-no-true-ab-test-in-creative-content-market-fit-2025-05-10",
+        "title": "Hamza Alsamraee: there is no true A/B test for ad creative; look for content-market fit and patterns across many concepts (2025)",
+        "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=2864",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-10",
+        "topics": [
+          "A/B testing ad creative",
+          "creative testing method",
+          "content market fit",
+          "isolate creative variables",
+          "male vs female creator test",
+          "static ad testing",
+          "ad level targeting",
+          "pattern finding in ads",
+          "ai",
+          "ads",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-hooks-by-problem-and-solution-awareness-2025-05-10",
+        "title": "Hamza Alsamraee: choose the hook by how aware the viewer is of the problem and the solutions, and say 'I' not 'you' to the unaware (2025)",
+        "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=2743",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-10",
+        "topics": [
+          "problem aware solution aware",
+          "ad hooks by audience",
+          "first person ads",
+          "I vs you in ad hooks",
+          "competitor comparison ads",
+          "weight loss app ads",
+          "ad messaging framework",
+          "target audience hooks",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-first-100-days-paid-ads-budget-30-installs-a-day-2025-05-10",
+        "title": "Hamza Alsamraee: in the first 100 days study competitors, make the ads yourself, use one channel and budget for 30 installs a day (2025)",
+        "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=1404",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-10",
+        "topics": [
+          "first 100 days app marketing",
+          "paid ads starting budget",
+          "minimum ad budget app",
+          "30 installs a day",
+          "CPI benchmark",
+          "one channel first Meta or TikTok",
+          "ad spy tools PiPiAds",
+          "low CPI app categories",
+          "choose app category",
+          "ai",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-cost-per-creative-winner-count-testing-cost-2025-05-10",
+        "title": "Hamza Alsamraee: measure cost per creative winner, because testing spend can make a profitable top ad unprofitable overall (2025)",
+        "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=186",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-10",
+        "topics": [
+          "cost per creative winner",
+          "creative testing budget",
+          "cost of testing ads",
+          "how many ads to test",
+          "creative hit rate",
+          "ROAS threshold winner",
+          "one in 30 ads",
+          "testing vs scaling budget",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-generated-ads-lose-on-paid-once-testing-is-counted-2025-05-10",
+        "title": "Hamza Alsamraee: AI-generated ads usually lose money on paid at scale once testing cost is counted, but fit organic, low-CPI apps and beginners (2025)",
+        "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=428",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-10",
+        "topics": [
+          "AI generated ads",
+          "AIGC vs UGC",
+          "AI UGC ads performance",
+          "cost of testing AI ads",
+          "one in 215 ads",
+          "low CPI apps",
+          "AI ads for beginners",
+          "AI avatar ads paid",
+          "ai",
+          "ugc",
+          "ads",
+          "distribution"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-google-ai-max-for-search-summary-2025-05-07",
+        "title": "Hamza Alsamraee: Google's AI Max for Search: what it changes and the uplift Google claims (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1920137080581042642",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-07",
+        "topics": [
+          "Google Ads AI Max",
+          "search campaigns",
+          "broad match",
+          "keywordless search",
+          "final URL expansion",
+          "Google Ads automation",
+          "search ads for SaaS",
+          "launch",
+          "ai",
+          "brand"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-tiktok-app-profile-page-and-mmp-2025-05-03",
+        "title": "Hamza Alsamraee: On TikTok, the app profile page tested better, and use an MMP instead of the TikTok SDK (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1918752798906233104",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-03",
+        "topics": [
+          "TikTok app profile page",
+          "TikTok SDK",
+          "MMP for TikTok",
+          "TikTok app campaigns",
+          "A/B test destination",
+          "mobile measurement partner"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-apple-ruling-external-payments-margin-2025-05-02",
+        "title": "Hamza Alsamraee: After the Apple ruling, developers can skip the 30% fee, and he expects Meta to gain most from the extra margin (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1918354887886487654",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-05-02",
+        "topics": [
+          "Apple 30% fee",
+          "external payments",
+          "web checkout for apps",
+          "app margins",
+          "Apple ruling 2025",
+          "afford higher CAC",
+          "Meta ads after iOS14",
+          "revenue",
+          "acquisition",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-agency-plus-ai-tools-not-ad-generator-2025-04-08",
+        "title": "Hamza Alsamraee: Why NewForm is an agency with AI tools and not an AI ad generator (2025)",
+        "url": "https://blog.newform.com/p/the-newform-manifesto",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-04-08",
+        "topics": [
+          "agency vs AI ad generator",
+          "AI generated ads",
+          "AIGC",
+          "creative over targeting",
+          "Advantage+",
+          "hiring a performance creative agency",
+          "martech tools",
+          "building an agency then software",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-no-true-ab-test-in-paid-social-2025-03-15",
+        "title": "Hamza Alsamraee: There is never a true A/B test on Meta; learn from analyses across hundreds of ads (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1900987762993754127",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-03-15",
+        "topics": [
+          "A/B testing Meta ads",
+          "creative testing method",
+          "ad level targeting",
+          "noise in ad tests",
+          "sample size",
+          "creative learnings",
+          "early stage testing",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-how-to-run-creative-experiments-2025-03-05",
+        "title": "Hamza Alsamraee: Creative testing rules: about 20% of budget at $50K a month, 5-10% at $1M, and a winner needs 10 to 30 purchases (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1897314913124581567",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-03-05",
+        "topics": [
+          "creative testing budget",
+          "how much to spend on testing",
+          "winner threshold",
+          "testing campaign",
+          "statistical significance in ad tests",
+          "optimization event for tests",
+          "batch testing"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-bottlenecks-at-each-ad-spend-level-2025-03-04",
+        "title": "Hamza Alsamraee: The bottleneck changes with spend: tracking first, then content quality, then a creative testing system (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1896942711061831819",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-03-04",
+        "topics": [
+          "ad spend scaling stages",
+          "what to fix first in ads",
+          "attribution and tracking setup",
+          "$0 to $100K ad spend",
+          "$300K to $1M ad spend",
+          "creative testing engine",
+          "placement diversity",
+          "product",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-ugc-at-scale-claim-is-misleading-2025-03-04",
+        "title": "Hamza Alsamraee: One studio scaling with AI UGC ads does not prove AI UGC works; they vary licensed UGC with AI (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1896812919113052626",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-03-04",
+        "topics": [
+          "AI UGC ads",
+          "Codeway ads",
+          "AI variations of UGC",
+          "licensed UGC",
+          "AI ads at scale",
+          "app studio user acquisition",
+          "ai",
+          "ugc",
+          "ads",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-performance-first-until-10m-then-add-brand-2025-03-03",
+        "title": "Hamza Alsamraee: Stay on performance marketing until about $10M revenue, then add brand as returns plateau (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1896622603604775045",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-03-03",
+        "topics": [
+          "brand vs performance marketing",
+          "when to invest in brand",
+          "marketing budget split",
+          "$10M revenue plateau",
+          "incrementality testing",
+          "conversion lift",
+          "diminishing returns on ads",
+          "brand",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-at-1m-a-month-convert-the-warm-middle-2025-03-03",
+        "title": "Hamza Alsamraee: At $1M+ a month, the biggest opportunity is people who know the brand but have not acted (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1896586614379581832",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-03-03",
+        "topics": [
+          "mid funnel ads",
+          "retargeting at scale",
+          "offer and CTA creative",
+          "content diversity as targeting",
+          "$1M a month ad spend",
+          "prospecting vs bottom of funnel",
+          "seasonal offers for apps",
+          "brand"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-conversion-campaigns-break-at-10m-a-month-2025-02-28",
+        "title": "Hamza Alsamraee: At 10m+ a month in media spend, conversion-optimized campaigns stop making sense (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1895500969678709060",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-28",
+        "topics": [
+          "very large ad budgets",
+          "audience saturation",
+          "reach campaigns",
+          "fixed CPM deals",
+          "conversion campaigns",
+          "Temu ads",
+          "limits of algorithm optimization"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-agency-vs-saas-business-model-2025-02-26",
+        "title": "Hamza Alsamraee: Running an agency and a SaaS: service contracts start higher, SaaS retains better (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1894568587979088038",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-26",
+        "topics": [
+          "agency vs SaaS",
+          "percent of ad spend pricing",
+          "productized service",
+          "contract value",
+          "agency growth",
+          "performance pricing",
+          "ads",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-do-not-hire-paid-social-in-house-too-soon-2025-02-25",
+        "title": "Hamza Alsamraee: Hiring an in-house paid social person too early is a mistake; use an external team first (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1894458329931682019",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-25",
+        "topics": [
+          "agency vs in-house",
+          "first growth hire",
+          "hire a media buyer",
+          "paid social team",
+          "when to hire in-house",
+          "agency cost vs salary",
+          "SKAN attribution skills",
+          "hiring",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-flip-ads-without-over-editing-2025-02-19",
+        "title": "Hamza Alsamraee: Flip's unedited testimonial ads beat its old over-edited ones, in his reading (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1892243419168465371",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-19",
+        "topics": [
+          "over-edited ads",
+          "authentic ads",
+          "testimonial ads",
+          "organic feel",
+          "polished vs raw creative",
+          "Flip app ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-content-onboarding-fit-2025-02-12",
+        "title": "Hamza Alsamraee: Aim for content onboarding fit: the app must match what the ad promised (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1889751707338358804",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-12",
+        "topics": [
+          "content onboarding fit",
+          "ad to onboarding match",
+          "app onboarding conversion",
+          "misleading ads",
+          "fake gaming ads",
+          "install quality",
+          "product-market fit",
+          "trial quality",
+          "product",
+          "onboarding",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-simple-organic-looking-ads-duet-and-flip-2025-02-11",
+        "title": "Hamza Alsamraee: Simple text-overlay ads that feel organic took a dating app to the top of the App Store (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1889430571601768622",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-11",
+        "topics": [
+          "simple ads",
+          "text overlay ads",
+          "lo-fi vs polished ads",
+          "organic looking ads",
+          "over-edited ads",
+          "dating app ads",
+          "Flip app ads",
+          "do I need to show the app",
+          "ads",
+          "creator",
+          "distribution",
+          "retention",
+          "brand"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-tiktok-as-search-engine-2025-02-10",
+        "title": "Hamza Alsamraee: TikTok is becoming a search engine, and content there is cheaper than ranking on Google (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1889055078381961659",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "TikTok search",
+          "TikTok vs Google",
+          "Gen Z search behavior",
+          "organic TikTok",
+          "local search",
+          "cheap content distribution",
+          "SEO alternative"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-superwall-founder-on-ai-built-apps-2025-02-10",
+        "title": "Hamza Alsamraee: Superwall's founder: most new paywall customers are first-time builders using AI, so retention is the higher bar (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1889009347411554514",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "AI built apps",
+          "solo founder apps",
+          "paywall optimization",
+          "Superwall",
+          "app retention bar",
+          "price discrimination",
+          "vibe coded apps competition",
+          "distribution",
+          "ai",
+          "retention"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-prove-hook-then-pitch-2025-02-06",
+        "title": "Hamza Alsamraee: Develop a new ad format one variable at a time: first the hook, then the product pitch (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1887570827102548444",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-06",
+        "topics": [
+          "street interview ads",
+          "hook testing",
+          "product pitch in ads",
+          "methodical creative testing",
+          "early stage ad testing",
+          "new ad format",
+          "testing one variable",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-new-clip-every-three-to-five-seconds-2025-02-04",
+        "title": "Hamza Alsamraee: Cut to a new clip every three to five seconds in video ads (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1886866100702392676",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-04",
+        "topics": [
+          "video ad pacing",
+          "how often to cut",
+          "ad editing",
+          "clips and cuts",
+          "viewer retention in ads",
+          "jump cuts",
+          "ad performance correlation",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-cost-per-winning-creative-2025-02-04",
+        "title": "Hamza Alsamraee: Track cost per winning creative, because about 3% of creatives drive half of results (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1886839890987364666",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-02-04",
+        "topics": [
+          "cost per winning creative",
+          "creative power law",
+          "creator performance",
+          "kill losing ads",
+          "creative metrics",
+          "80/20 in ads",
+          "working with creators",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-six-second-text-overlays-2025-01-31",
+        "title": "Hamza Alsamraee: Six-second text overlay videos were the best performing cheap ad style in early 2025 (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1885365359357628685",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-31",
+        "topics": [
+          "text overlay ads",
+          "six-second video ads",
+          "cheap ad formats",
+          "creative volume",
+          "CPM",
+          "user acquisition cost",
+          "best ad format for apps",
+          "creative styles",
+          "acquisition",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-batch-content-test-15-videos-per-concept-2025-01-31",
+        "title": "Hamza Alsamraee: Test a concept in a batch of at least 15 videos before judging it (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1885371968230224205",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-31",
+        "topics": [
+          "batch testing creative",
+          "videos per concept",
+          "false negatives in ad tests",
+          "hooks bodies visuals",
+          "positioning angles",
+          "when to drop a concept",
+          "creative testing method",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-soundmap-seven-growth-principles-2025-01-29",
+        "title": "Hamza Alsamraee: Soundmap's playbook: 75% organic, a referral wall in the first 24 hours, and 6-8 second face videos (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1884609921645183348",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-29",
+        "topics": [
+          "referral program",
+          "invite wall",
+          "ambassador accounts",
+          "organic app growth",
+          "App Store category choice",
+          "in-app currency monetization",
+          "Soundmap case study",
+          "acquisition",
+          "ugc",
+          "retention",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-lowest-cost-bidding-lower-funnel-events-2025-01-29",
+        "title": "Hamza Alsamraee: Use lowest cost bidding; optimize for lower funnel events on mature algorithms, installs often win on TikTok (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1884647347508174916",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-29",
+        "topics": [
+          "bid caps vs lowest cost",
+          "Meta bidding strategy",
+          "install vs event optimization",
+          "TikTok optimization event",
+          "lower funnel events",
+          "event tracking",
+          "attribution"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-short-form-video-underpriced-vs-static-2025-01-22",
+        "title": "Hamza Alsamraee: most Meta spend still went to static ads in early 2025, so short-form video was underpriced distribution (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1882093317506338837",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-22",
+        "topics": [
+          "short-form video ads",
+          "static ads vs video ads",
+          "Meta ad spend mix",
+          "underpriced distribution",
+          "video ad opportunity",
+          "why make video ads",
+          "distribution",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-retention-starts-with-ad-content-2025-01-22",
+        "title": "Hamza Alsamraee: Retention starts in the ad: no trend content, phone-in-hand demos, and no install campaigns at under-25s (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1882132869046501607",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-22",
+        "topics": [
+          "content-onboarding fit",
+          "ads and retention",
+          "phone in hand demo",
+          "trend based content",
+          "under 25 audience",
+          "user quality from ads",
+          "show premium features in ads",
+          "retention",
+          "onboarding",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-agent-took-over-ad-reporting-2025-01-21",
+        "title": "Hamza Alsamraee: NewForm says an AI agent took over ad analysis and reporting and saved 90+ hours a week (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1881718897981739057",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-21",
+        "topics": [
+          "AI media buyer",
+          "AI agent for ad reporting",
+          "WillBot",
+          "automate performance analysis",
+          "Claude agent for marketing",
+          "media buyer time savings",
+          "AI in marketing ops",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-passive-signals-watch-time-2025-01-20",
+        "title": "Hamza Alsamraee: platforms now learn from passive signals like watch time, not likes and shares (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1881402397383422341",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-20",
+        "topics": [
+          "passive signals",
+          "active signals",
+          "watch time signal",
+          "how the TikTok algorithm works",
+          "Reels algorithm",
+          "content is the targeting",
+          "why broad targeting works"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-apps-need-external-triggers-to-bring-users-back-2025-01-14",
+        "title": "Hamza Alsamraee: An app without external triggers, like an iMessage extension, struggles to bring users back (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1879289433863663656",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-14",
+        "topics": [
+          "retention loops",
+          "external triggers",
+          "iMessage apps",
+          "share to Snapchat Instagram",
+          "D7 retention",
+          "re-engagement",
+          "social app growth",
+          "retention",
+          "launch"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-broad-targeting-narrow-content-2025-01-06",
+        "title": "Hamza Alsamraee: Go broad on targeting and make the content narrow and specific (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1876400093261406415",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-06",
+        "topics": [
+          "broad targeting",
+          "audience targeting on Meta and TikTok",
+          "over-optimizing ads",
+          "specific messaging",
+          "let the algorithm target",
+          "creative as targeting",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-five-mistakes-consumer-app-founders-make-2025-01-04",
+        "title": "Hamza Alsamraee: Five paid-ad mistakes for consumer apps: under-25 audiences, narrow targeting, Android, tier-2 countries, too many creators (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1875633410682896629",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-04",
+        "topics": [
+          "iOS vs Android ad spend",
+          "which countries to target",
+          "tier 2 countries",
+          "under 25 audience",
+          "broad targeting",
+          "how many creators to work with",
+          "subscription app ads mistakes",
+          "revenue",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-reliable-in-house-creator-beats-many-freelancers-2025-01-02",
+        "title": "Hamza Alsamraee: One reliable, analytical creator who iterates beats briefs sent to many random UGC creators (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1874863308324663793",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-02",
+        "topics": [
+          "UGC creators",
+          "in-house creator",
+          "sourcing creators",
+          "content iteration speed",
+          "iterate on positioning",
+          "creator reliability",
+          "agency with in-house creators",
+          "ugc",
+          "brand",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-burner-account-to-research-your-niche-2025-01-02",
+        "title": "Hamza Alsamraee: Use a fresh account for 15 minutes to see which content and ads your audience is served (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1874931172469600357",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-02",
+        "topics": [
+          "competitor research",
+          "content research",
+          "TikTok FYP research",
+          "find ad ideas",
+          "what competitors run",
+          "niche content formats",
+          "Instagram discover",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ad-hooks-i-hate-i-need-heres-how-2025-01-01",
+        "title": "Hamza Alsamraee: Hooks that open on a pain: \"I hate\", \"I need\" and \"Here's how\" (2025)",
+        "url": "https://x.com/HamzaAlsamraee/status/1874531801395597418",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2025-01-01",
+        "topics": [
+          "ad hooks",
+          "TikTok ad hooks",
+          "hook templates",
+          "painkiller vs vitamin positioning",
+          "first line of an ad",
+          "UGC script opening",
+          "hook examples",
+          "ads",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-volume-statistical-guarantee-ev-2024-12-22",
+        "title": "Hamza Alsamraee: More creative volume improves results statistically, but the extra ad must still be positive EV (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1870687376650993973",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-12-22",
+        "topics": [
+          "creative testing volume data",
+          "expected value of a new ad",
+          "cost of testing creatives",
+          "is more creative better",
+          "production cost vs performance",
+          "creative volume evidence",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-distribution-first-and-unit-economics-day-one-2024-12-09",
+        "title": "Hamza Alsamraee: Distribution-first app teams are beating better-funded products; get unit economics right from day one (2024)",
+        "url": "https://blog.newform.com/p/east-v-west",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-12-09",
+        "topics": [
+          "distribution vs product",
+          "Chinese app developers",
+          "Temu ads",
+          "unit economics from day one",
+          "good enough product",
+          "app store competition",
+          "monetization early",
+          "consumer app strategy",
+          "distribution",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-early-stage-brand-marketing-is-a-paradox-2024-11-18",
+        "title": "Hamza Alsamraee: early-stage startups should skip brand and trend content in paid ads and state one clear problem (2024)",
+        "url": "https://www.youtube.com/watch?v=7ybmE2MJnW4&t=607",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-11-18",
+        "topics": [
+          "brand marketing early stage",
+          "brand vs performance ads",
+          "Duolingo style content",
+          "trends in paid ads",
+          "ad hook picks audience",
+          "evergreen ad creative",
+          "enterprise vs startup marketing",
+          "marketing 101 problem",
+          "brand",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-content-engine-founder-takes-ads-zero-to-one-2024-11-18",
+        "title": "Hamza Alsamraee: build a content engine that iterates daily, and take paid ads from zero to one yourself before hiring an agency (2024)",
+        "url": "https://www.youtube.com/watch?v=7ybmE2MJnW4&t=303",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-11-18",
+        "topics": [
+          "content engine",
+          "when to hire an ad agency",
+          "founder makes own ads",
+          "first paid ads",
+          "TikTok Creator Marketplace",
+          "Facebook Ad Library competitors",
+          "ad iteration speed",
+          "distribution is the moat",
+          "Jake from State Farm creator",
+          "distribution",
+          "ads",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-bootstrapped-agency-cash-flow-funds-software-2024-11-18",
+        "title": "Hamza Alsamraee: NewForm was bootstrapped, and agency cash flow paid for its analytics software, used in-house first (2024)",
+        "url": "https://www.youtube.com/watch?v=7ybmE2MJnW4&t=973",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-11-18",
+        "topics": [
+          "bootstrapped agency",
+          "raise money or bootstrap",
+          "agency funds software product",
+          "build internal tool first",
+          "NewForm team size",
+          "AI creative analytics",
+          "seed funding product-market fit",
+          "service to product",
+          "ads",
+          "ai",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-100-apps-win-with-paid-acquisition-2024-11-14",
+        "title": "Hamza Alsamraee: apps ranked 10 to 100 in a category win by putting first-year cash flow back into paid acquisition (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1857107491407999107",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-11-14",
+        "topics": [
+          "paid user acquisition for apps",
+          "CAC lower than first-year LTV",
+          "top 100 apps strategy",
+          "reinvest cash flow into ads",
+          "app store charts",
+          "overseas app publishers",
+          "how apps grow",
+          "distribution",
+          "acquisition",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-app-studios-reinvest-paid-ua-volume-2024-11-13",
+        "title": "Hamza Alsamraee: Mid-size subscription apps scale by reinvesting revenue into paid ads and testing a high volume of creative (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1856800713369616702",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-11-13",
+        "topics": [
+          "paid user acquisition",
+          "app studios",
+          "creative volume",
+          "how many ads per month",
+          "ad fatigue",
+          "subscription app payback",
+          "reinvest revenue in ads",
+          "SwipeWipe",
+          "revenue",
+          "acquisition",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-dropshipping-era-of-software-2024-11-12",
+        "title": "Hamza Alsamraee: Consumer software is in its drop shipping era; frontier tech or distribution as moat (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1856474298225250417",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-11-12",
+        "topics": [
+          "dropshipping era of software",
+          "distribution as a moat",
+          "consumer app competition",
+          "DTC playbook for apps",
+          "solo founder apps",
+          "why distribution matters",
+          "revenue",
+          "ugc",
+          "distribution"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-no-ai-ads-testing-costs-more-than-making-2024-11-05",
+        "title": "Hamza Alsamraee: in 2024 NewForm refused AI ads, because testing a weak ad costs more than making a good one (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1853929347414962608",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-11-05",
+        "topics": [
+          "AI ads vs human creators",
+          "cost of testing ads",
+          "AI UGC",
+          "ad production cost",
+          "brand dilution",
+          "real creators",
+          "do AI ads work",
+          "ai",
+          "ads",
+          "brand",
+          "distribution"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-short-form-data-beats-att-2024-10-21",
+        "title": "Hamza Alsamraee: Short-form platform data outweighs ATT limits, so content becomes self-targeting (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1848393672271831546",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-10-21",
+        "topics": [
+          "ATT",
+          "App Tracking Transparency",
+          "self-targeting content",
+          "creative as targeting",
+          "short-form video ads",
+          "TikTok algorithm",
+          "NewForm thesis",
+          "privacy and ad targeting"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-keep-media-buying-and-creative-together-2024-10-21",
+        "title": "Hamza Alsamraee: Do not separate media buying from creative; run them as one process (2024)",
+        "url": "https://blog.newform.com/p/content-and-organizational-structure",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-10-21",
+        "topics": [
+          "media buying and creative",
+          "agency structure",
+          "in-house creative team",
+          "account structure",
+          "creative testing process",
+          "hiring a media buyer",
+          "separate creative agency",
+          "ad account organization",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-interest-graph-collaborative-filter-2024-10-18",
+        "title": "Hamza Alsamraee: TikTok's interest graph recommends from what similar viewers watch, not from who you follow (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1847368176612626916",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-10-18",
+        "topics": [
+          "interest graph",
+          "social graph",
+          "collaborative filtering",
+          "how TikTok recommends content",
+          "followers do not matter",
+          "content is the targeting",
+          "algorithm basics for advertisers"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-mix-and-match-content-components-2024-10-17",
+        "title": "Hamza Alsamraee: Systematically mix and match content components to widen your luck surface area (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1846920871249580455",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-10-17",
+        "topics": [
+          "mix and match creative",
+          "modular ads",
+          "testing combinations",
+          "hook and body",
+          "phrasing tone delivery",
+          "structured creative testing"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-narrow-content-broad-targeting-new-form-2024-10-14",
+        "title": "Hamza Alsamraee: after ATT, target with narrow content and broad audiences, which is what 'new form' means (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1845896206871941614",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-10-14",
+        "topics": [
+          "content is the targeting",
+          "broad targeting after ATT",
+          "lookalike audiences",
+          "retargeting less effective",
+          "SKAN restrictions",
+          "narrow content broad audience",
+          "why Facebook ads stopped working",
+          "NewForm name meaning"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-test-hooks-and-bodies-together-2024-10-07",
+        "title": "Hamza Alsamraee: Do not optimize the hook alone; test hooks and bodies in combination (2024)",
+        "url": "https://blog.newform.com/p/content-isn-t-composition",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-10-07",
+        "topics": [
+          "hook testing",
+          "hook and body",
+          "mix and match ads",
+          "creative batches",
+          "is the hook everything",
+          "ad variations",
+          "TikTok ad creative",
+          "modular creative testing",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-manual-targeting-is-dead-2024-09-26",
+        "title": "Hamza Alsamraee: Manual targeting is dead on Meta: use broad targeting and narrow content (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1839366159906537517",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-09-26",
+        "topics": [
+          "manual targeting",
+          "broad targeting",
+          "narrow content",
+          "Meta algorithm",
+          "manual bidding",
+          "CPM arbitrage",
+          "media buying",
+          "NewForm thesis",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-paid-is-investing-organic-is-gambling-2024-09-08",
+        "title": "Hamza Alsamraee: Organic is like gambling, paid is like investing (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1832853771426156551",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-09-08",
+        "topics": [
+          "paid vs organic",
+          "organic virality risk",
+          "paid acquisition scalability",
+          "going viral",
+          "predictable growth",
+          "underpriced distribution",
+          "acquisition",
+          "distribution",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-self-targeting-ads-specific-relatable-authentic-2024-09-03",
+        "title": "Hamza Alsamraee: your ad content decides who you reach, so make it specific, relatable and authentic (2024)",
+        "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=580",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-09-03",
+        "topics": [
+          "self-targeting ad content",
+          "wrong audience from ads",
+          "age targeting not working",
+          "specific ad hooks",
+          "18Birdies golf app ads",
+          "Rocket Money ads",
+          "content before targeting",
+          "cost per trial",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-rocket-money-top-ad-teardown-2024-09-03",
+        "title": "Hamza Alsamraee: Teardown of Rocket Money's top ad: 60 seconds, 22 cuts, first person direct hook (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1831031298833719656",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-09-03",
+        "topics": [
+          "ad teardown",
+          "Rocket Money ad",
+          "scene cuts per ad",
+          "sound effects in ads",
+          "first person hook",
+          "direct hook",
+          "fintech app ads",
+          "Acorns conversation format"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-one-in-30-ads-structured-volume-2024-09-03",
+        "title": "Hamza Alsamraee: one in 30 ads takes half the spend, so test in volume but vary hook and concept together (2024)",
+        "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=775",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-09-03",
+        "topics": [
+          "one in 30 ads",
+          "creative volume",
+          "how many ads to test",
+          "hook and body testing",
+          "structured creative testing",
+          "Pareto principle ads",
+          "creative hypotheses",
+          "top ads drive spend",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-learning-retention-hire-the-creator-2024-09-03",
+        "title": "Hamza Alsamraee: stop churning through influencers; find one creator who works, hire them and write down what you learn (2024)",
+        "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=960",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-09-03",
+        "topics": [
+          "creative learning retention",
+          "UGC creators churn",
+          "hire in-house creator",
+          "creator as variable",
+          "document creative learnings",
+          "influencer testing",
+          "creative testing spreadsheet",
+          "retention",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-content-is-the-targeting-2024-09-03",
+        "title": "Hamza Alsamraee: after ATT, target with narrow content and broad audiences, not narrow audiences (2024)",
+        "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=120",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-09-03",
+        "topics": [
+          "content is the targeting",
+          "broad targeting after ATT",
+          "lookalike audiences not working",
+          "SKAN restrictions",
+          "passive signals TikTok",
+          "interest graph",
+          "creative as targeting",
+          "Meta broad targeting",
+          "ads",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-content-is-the-new-targeting-2024-09-03",
+        "title": "Hamza Alsamraee: Content is the new targeting, because of SKAdNetwork limits and passive signals (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1830975011626086512",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-09-03",
+        "topics": [
+          "content is the new targeting",
+          "SKAdNetwork targeting limits",
+          "passive signals watch time",
+          "broad targeting apps",
+          "privacy changes and ads",
+          "creative as targeting",
+          "TikTok and Instagram ad delivery"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-ads-cost-per-winner-2024-08-08",
+        "title": "Hamza Alsamraee: AI-generated ads for paid acquisition are a fool's errand; cut cost per winner, not cost per video (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1821563743764931044",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-08-08",
+        "topics": [
+          "AI generated ads",
+          "AIGC for paid user acquisition",
+          "cost per winning creative",
+          "cost per video",
+          "AI UGC vs human creators",
+          "creative testing cost",
+          "ad production budget",
+          "launch",
+          "ai",
+          "acquisition",
+          "distribution",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-top-apps-are-ua-machines-2024-08-06",
+        "title": "Hamza Alsamraee: Top apps are user acquisition machines; distribution beats product outside a few categories (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1820881572633178171",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-08-06",
+        "topics": [
+          "distribution vs product",
+          "app store rankings",
+          "user acquisition machine",
+          "health and fitness apps",
+          "utility apps",
+          "product-led growth",
+          "AI lowers building cost",
+          "acquisition",
+          "product",
+          "distribution",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-app-funnel-beats-web-funnel-2024-08-06",
+        "title": "Hamza Alsamraee: Stay in the app store: app conversion of about 3-10% against 1-3% for ecommerce (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1820927616435597739",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-08-06",
+        "topics": [
+          "web funnel vs app",
+          "Apple 30% fee",
+          "web to app",
+          "app conversion rate",
+          "consumer retention on web",
+          "quiz funnel",
+          "subscription app economics",
+          "product",
+          "retention"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-no-algorithm-ad-markets-priced-in-2024-07-21",
+        "title": "Hamza Alsamraee: There is no algorithm to crack; ad markets are priced in, so win on data, creative and product (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1815077398687470070",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-07-21",
+        "topics": [
+          "cracking the algorithm",
+          "manual targeting",
+          "broad targeting",
+          "ad auction as a market",
+          "CPM penalty for bad content",
+          "media buying edge",
+          "collaborative filtering ads",
+          "simple account structure",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-grammarly-ad-teardown-i-hate-hooks-2024-06-04",
+        "title": "Hamza Alsamraee: Grammarly ad teardown: pain-point 'I hate' hook, phone-in-hand demo, and three fixes (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1798067759802360142",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-06-04",
+        "topics": [
+          "pain point hooks",
+          "I hate hooks",
+          "painkillers vs vitamins",
+          "Grammarly ad",
+          "end card social proof",
+          "caption style",
+          "ad teardown",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-volume-number-one-predictor-2024-05-21",
+        "title": "Hamza Alsamraee: in 2024 he called creative volume the number one predictor of success on any ad account (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1792982900654387358",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-05-21",
+        "topics": [
+          "creative volume",
+          "how many ads to make",
+          "ad testing volume",
+          "predicting winning ads",
+          "test and iterate",
+          "A/B testing creatives",
+          "down-funnel conversions not cheap clicks",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-hook-variation-test-cac-40-vs-110-2024-04-15",
+        "title": "Hamza Alsamraee: Five hook variations of one ad gave a CAC of $40 to $110 in a client test (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1779957316865167864",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-04-15",
+        "topics": [
+          "hook variations",
+          "creative iteration",
+          "same ad different hook",
+          "CAC difference between ad variations",
+          "CPC test",
+          "variation testing",
+          "client case",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-phone-in-hand-content-tiktok-2024-04-11",
+        "title": "Hamza Alsamraee: in 2024 he said lo-fi phone-in-hand content always outperformed other TikTok ad styles for apps (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1778485794103247336",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-04-11",
+        "topics": [
+          "phone-in-hand ads",
+          "lo-fi UGC",
+          "TikTok ads for apps",
+          "show the app in the ad",
+          "simple ad concepts",
+          "best TikTok ad style",
+          "app demo content",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-cold-email-short-subject-lines-2024-04-10",
+        "title": "Hamza Alsamraee: NewForm's cold emails: thousands sent, 88% average open rate, subject lines of a few words (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1778200640503812381",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-04-10",
+        "topics": [
+          "cold email",
+          "subject lines",
+          "agency lead generation",
+          "B2B outbound",
+          "open rate",
+          "founder sales",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-content-product-fit-wrong-audience-2024-04-09",
+        "title": "Hamza Alsamraee: Content can attract the wrong customers; you need content-product fit (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1777758793331597508",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-04-09",
+        "topics": [
+          "content-product fit",
+          "attracting the wrong audience",
+          "product-market fit and ads",
+          "B2B positioning",
+          "agency client selection",
+          "messaging and lead quality",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-proof-of-context-builds-trust-2024-04-08",
+        "title": "Hamza Alsamraee: Proof of context: in-group references in content build trust (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1777475722350862717",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-04-08",
+        "topics": [
+          "proof of context",
+          "in-group references",
+          "trust in ads",
+          "native content",
+          "organic style paid ads",
+          "cultural signals in creative",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-creative-volume-leading-indicator-2024-04-08",
+        "title": "Hamza Alsamraee: Creative volume is the number one leading indicator of success on an ad account (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1777422945075573137",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-04-08",
+        "topics": [
+          "creative volume",
+          "creative fatigue",
+          "how many ads to make",
+          "scaling with exhausted creatives",
+          "leading indicator ad account",
+          "one winning ad is not enough",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-short-form-survives-tiktok-ban-2024-04-05",
+        "title": "Hamza Alsamraee: a TikTok ban would not matter for advertisers, because short-form is the habit, not the app (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1776375346000257119",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-04-05",
+        "topics": [
+          "TikTok ban",
+          "short-form video future",
+          "platform risk",
+          "short-form ads on other platforms",
+          "should I invest in TikTok ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-broll-hooks-double-thumbstop-2024-04-03",
+        "title": "Hamza Alsamraee: B-roll hooks doubled thumbstop ratios across 1000+ ads made in one month (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1775591428116320720",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-04-03",
+        "topics": [
+          "b-roll hooks",
+          "thumbstop ratio",
+          "visual hook",
+          "first three seconds",
+          "satisfying b-roll",
+          "hook ideas",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-ai-apps-retention-painkillers-not-vitamins-2024-03-21",
+        "title": "Hamza Alsamraee: AI apps keep users when they solve frequent, real pain points (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1770771205211001308",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-03-21",
+        "topics": [
+          "AI app retention",
+          "AI tourists",
+          "painkiller vs vitamin",
+          "frequent use case",
+          "consumer AI churn",
+          "product-market fit for AI apps",
+          "ai",
+          "retention"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-optimize-right-event-signal-vs-frequency-2024-03-19",
+        "title": "Hamza Alsamraee: Pick the optimization event that balances signal and frequency: 50+ events a day (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1770114859918635079",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-03-19",
+        "topics": [
+          "optimization event",
+          "install vs purchase optimization",
+          "50 events per day",
+          "hybrid event",
+          "app event optimization",
+          "test campaign and scale campaign",
+          "learning phase",
+          "signal quality"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-five-app-ad-mistakes-march-2024-2024-03-18",
+        "title": "Hamza Alsamraee: Common app ad mistakes: too short, overproduced, rotating creators, chasing trends (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1769739238722121987",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-03-18",
+        "topics": [
+          "app ad mistakes",
+          "overproduced ads",
+          "rotating UGC creators",
+          "in-house creators",
+          "trend content for startups",
+          "ad length for fintech",
+          "creator learning",
+          "ads",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-three-ad-sins-low-quality-users-2024-02-02",
+        "title": "Hamza Alsamraee: Three ad mistakes that bring low quality users: too short, trend-based, optimized for clicks (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1753418124412809506",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-02-02",
+        "topics": [
+          "low quality users from ads",
+          "optimize for clicks",
+          "conversion event optimization",
+          "trend-based ads",
+          "ad video too short",
+          "short-form ad mistakes",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-video-length-follows-trust-2024-02-01",
+        "title": "Hamza Alsamraee: Shorter ads are not better; the more trust the product needs, the longer the video (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1753055642246603122",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-02-01",
+        "topics": [
+          "ad video length",
+          "how long should an ad be",
+          "10 second ads",
+          "trust and video duration",
+          "fintech ad length",
+          "short-form ad duration",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-content-market-fit-first-two-months-2024-01-31",
+        "title": "Hamza Alsamraee: NewForm spends the first two months on core messaging before wider experiments (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1752760659690062043",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-01-31",
+        "topics": [
+          "content market fit",
+          "core messaging",
+          "positioning before testing",
+          "agency onboarding period",
+          "start simple with content",
+          "how long until ads work",
+          "experiment"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-in-house-creators-paid-six-figures-2024-01-30",
+        "title": "Hamza Alsamraee: NewForm pays in-house creators six figures because creator quality beats every other variable (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1752350526912741815",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-01-30",
+        "topics": [
+          "in-house creators",
+          "creator pay",
+          "UGC creator quality",
+          "hiring creators",
+          "agency model",
+          "analytical creators",
+          "creators vs influencers",
+          "ads",
+          "hiring",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-q5-cheaper-ads-after-holidays-2024-01-17",
+        "title": "Hamza Alsamraee: Q5: ads are cheaper right after the holiday rush (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1747616869538836683",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-01-17",
+        "topics": [
+          "Q5 advertising",
+          "cheap CPMs in January",
+          "seasonality of ad costs",
+          "when to start ads",
+          "bidding pressure",
+          "post-holiday ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-tiktok-shop-64k-week-zero-ad-spend-2024-01-14",
+        "title": "Hamza Alsamraee: TikTok Shop: 64k revenue in a week with no ad spend, using mass affiliate outreach (2024)",
+        "url": "https://x.com/HamzaAlsamraee/status/1746669112296923647",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2024-01-14",
+        "topics": [
+          "TikTok Shop",
+          "affiliate creators",
+          "zero ad spend revenue",
+          "platform subsidies",
+          "influencer outreach automation",
+          "ecommerce on TikTok",
+          "revenue",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-payback-period-yearly-subscription-2023-12-24",
+        "title": "Hamza Alsamraee: Get your ad money back fast; a yearly plan is better 90% of the time (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1738967892467806349",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-12-24",
+        "topics": [
+          "payback period",
+          "yearly vs monthly subscription",
+          "cash flow vs LTV",
+          "LTV to CAC",
+          "MRR for iOS apps",
+          "subscription pricing for paid ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-80-percent-drop-off-first-3-seconds-2023-12-23",
+        "title": "Hamza Alsamraee: 80% of ad drop-off happens in the first 3 seconds (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1738605516186911094",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-12-23",
+        "topics": [
+          "first 3 seconds",
+          "hook drop-off",
+          "TikTok ad retention",
+          "why hooks matter",
+          "hook testing",
+          "video ad analysis",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-split-screen-hooks-2023-12-19",
+        "title": "Hamza Alsamraee: Split screen hooks: a face on top and b-roll below (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1737156020240290050",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-12-19",
+        "topics": [
+          "split screen hook",
+          "dual screen hook",
+          "green screen hook",
+          "video hook for conversions",
+          "b-roll under talking head",
+          "watch time",
+          "founder story ad format",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-split-screen-hook-definition-2023-12-19",
+        "title": "Hamza Alsamraee: a split screen hook puts a face on top and B-roll or a satisfying clip below (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1737156086246051870",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-12-19",
+        "topics": [
+          "split screen hook",
+          "hook formats",
+          "B-roll hook",
+          "satisfying clip hook",
+          "TikTok ad hooks",
+          "thumbstop",
+          "creator"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-tiktok-winners-transfer-to-meta-2023-12-16",
+        "title": "Hamza Alsamraee: A creative that works on TikTok will most likely work on Meta, but not the reverse (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1736068853640425879",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-12-16",
+        "topics": [
+          "TikTok creative on Meta",
+          "cross-platform creative",
+          "reuse ads across platforms",
+          "attention span TikTok",
+          "Facebook ads creative",
+          "where to test creative first"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-x-ads-cheap-cpms-unstable-quality-2023-12-14",
+        "title": "Hamza Alsamraee: X ads became cheap after big advertisers left, but quality was unstable (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1735344215310385602",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-12-14",
+        "topics": [
+          "X ads",
+          "Twitter ads",
+          "cheap CPMs",
+          "advertisers leaving X",
+          "small budget ad test",
+          "ad targeting quality decay",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-phone-in-hand-app-demo-ads-2023-12-13",
+        "title": "Hamza Alsamraee: Phone-in-hand app demos outperform other app ad content (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1735011333240934465",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-12-13",
+        "topics": [
+          "phone in hand ads",
+          "app demo in ads",
+          "cost per install",
+          "screen recording vs live demo",
+          "app ad formats",
+          "UGC for apps",
+          "legitimacy in app ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-tiktok-to-100k-meta-more-scalable-2023-12-11",
+        "title": "Hamza Alsamraee: TikTok is the easiest place to scale to 100k a month; Meta scales further (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1734242012860473605",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-12-11",
+        "topics": [
+          "TikTok vs Meta ads",
+          "which platform first",
+          "scaling ad spend",
+          "100k a month ad spend",
+          "ROAS on small budgets",
+          "startup ad budget",
+          "ads",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-short-form-basics-after-10000-videos-2023-10-17",
+        "title": "Hamza Alsamraee: Short-form basics after 10,000 videos: hooks first, first person, study competitor ads (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1714304545516409258",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-10-17",
+        "topics": [
+          "short-form video basics",
+          "hooks first 3 seconds",
+          "first person scripts",
+          "pain-point hooks",
+          "PiPi Ads",
+          "competitor ad research",
+          "b-roll",
+          "watch time",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-paywall-a-repeated-behavior-2023-09-12",
+        "title": "Hamza Alsamraee: Put the paywall on a behavior users repeat; cosmetic features never work (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1701605835951280256",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-09-12",
+        "topics": [
+          "what to paywall",
+          "paywall placement",
+          "freemium monetization",
+          "premium features",
+          "cosmetic features",
+          "consumer app monetization",
+          "paywall",
+          "product"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-faves-four-user-acquisition-strategies-2023-08-29",
+        "title": "Hamza Alsamraee: How he grew Faves to 200k+ users: authentic content, no CTA, creators not influencers, simple campaigns (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1696561339261505791",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-08-29",
+        "topics": [
+          "Faves case study",
+          "consumer app growth",
+          "cut the CTA",
+          "creators vs influencers",
+          "simple campaign setup",
+          "authentic ads",
+          "5x ROAS",
+          "ads",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-tiktok-top-ads-remix-method-2023-08-24",
+        "title": "Hamza Alsamraee: Find ad ideas in TikTok Top Ads, then remix each into 6-8 variations (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1694752080341135464",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-08-24",
+        "topics": [
+          "TikTok Top Ads",
+          "ad inspiration research",
+          "competitor ads",
+          "remix winning ads",
+          "creative variations",
+          "ad idea sourcing",
+          "TikTok Creative Center",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-tiktok-content-strategy-intro-thread-2023-08-22",
+        "title": "Hamza Alsamraee: His 2023 TikTok ad playbook: authentic content, hook volume, comments, fast production, broad targeting (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1694006669586366594",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-08-22",
+        "topics": [
+          "TikTok ads playbook",
+          "authentic vs polished ads",
+          "hook testing",
+          "comment section and ad performance",
+          "content production speed",
+          "broad campaigns",
+          "CAC reduction claims",
+          "ads"
+        ]
+      },
+      {
+        "id": "hamza-alsamraee-one-creative-per-3k-spend-2023-06-28",
+        "title": "Hamza Alsamraee: Rule of thumb: at least 1 creative per 3k of monthly spend, 30 to 50+ at 100k (2023)",
+        "url": "https://x.com/HamzaAlsamraee/status/1674172149425209345",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-27",
+        "publishedAt": "2023-06-28",
+        "topics": [
+          "how many creatives per month",
+          "creatives per ad spend",
+          "creative testing budget",
+          "minimum number of ads",
+          "100k ad spend creatives",
+          "creative volume rule"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "arnaud-labossiere",
     "kind": "expert",
     "name": "Arnaud Labossière",

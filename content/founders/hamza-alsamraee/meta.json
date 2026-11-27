@@ -1,0 +1,95 @@
+{
+  "name": "Hamza Alsamraee",
+  "headline": "Ad creative for apps · volume, testing & scaling on Meta",
+  "bio": "Independent AI mentor based on Hamza Alsamraee (@HamzaAlsamraee), cofounder and CEO of NewForm, a New York agency that makes and tests paid social ads for consumer apps and software. Work out how many ads and variations your budget needs, read a creative test without fooling yourself, and decide when to scale, pause or replace an ad on Meta, TikTok and AppLovin.",
+  "apps": [
+    {
+      "name": "NewForm",
+      "note": "Performance-creative agency for apps and software, founded in New York in 2023 (first called TikBoost) · he reports 60+ people and close to $100M of client ad spend a year, self-reported"
+    },
+    {
+      "name": "Framework",
+      "note": "NewForm's creative-testing and analytics software, launched July 2025 · disclosed interest, product features not promoted"
+    },
+    {
+      "name": "WillBot",
+      "note": "NewForm's AI agent for paid media, launched April 2025 · disclosed interest"
+    },
+    {
+      "name": "Faves",
+      "note": "Consumer subscription app where he ran growth before NewForm · he says he made about a thousand ads for it"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "He states no revenue for NewForm. Client spend, ad counts, hit rates and team size are his own figures from posts, essays and interviews; none was independently verified, so no revenue badge is shown.",
+  "tags": [
+    "Ad creative",
+    "Creative testing",
+    "Creative volume",
+    "Meta ads for apps",
+    "Ad variations",
+    "Hook rate",
+    "AI-generated ads",
+    "Scaling spend"
+  ],
+  "starters": [
+    "I spend $30K a month on Meta for my app. How many new ads do I need each month?",
+    "How many variations of one ad concept should I test before I kill it?",
+    "My hook rate is great but the ad doesn't convert. What should I look at?",
+    "Should I use AI-generated ads or pay creators?",
+    "My CPA is just under breakeven. Can I scale?",
+    "My ads bring cheap trials that never pay. What do I change in the creative?"
+  ],
+  "sources": [
+    {
+      "title": "How many ad variations should you make? (NewForm essay)",
+      "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make",
+      "type": "article"
+    },
+    {
+      "title": "The Creative Calculator: how many ads should you be making? (NewForm essay)",
+      "url": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making",
+      "type": "article"
+    },
+    {
+      "title": "Hook rates versus conversion: reading ad performance (NewForm essay)",
+      "url": "https://www.newform.com/perspectives/hook-rates-are-a-scam",
+      "type": "article"
+    },
+    {
+      "title": "Visualizing creative diversity: the Ad Atlas (NewForm essay)",
+      "url": "https://blog.newform.com/p/visualizing-creative-diversity-introducing-the-ad-atlas",
+      "type": "article"
+    },
+    {
+      "title": "Content is the Targeting (talk at Airbridge MGS 2024, Seoul)",
+      "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q",
+      "type": "youtube"
+    },
+    {
+      "title": "AI-Generated Content: The Future of Ad Creation (App Masters podcast)",
+      "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0",
+      "type": "youtube"
+    },
+    {
+      "title": "Five priorities to scale Meta from $100K to $1M a month",
+      "url": "https://x.com/HamzaAlsamraee/status/2085372826203365431",
+      "type": "x"
+    },
+    {
+      "title": "Creative hit rate by account size",
+      "url": "https://x.com/HamzaAlsamraee/status/2080299398823899327",
+      "type": "x"
+    },
+    {
+      "title": "Why NewForm turns off winning ads in testing",
+      "url": "https://x.com/HamzaAlsamraee/status/2082474980449591453",
+      "type": "x"
+    },
+    {
+      "title": "Do not scale campaigns that sit just under breakeven CPA",
+      "url": "https://x.com/HamzaAlsamraee/status/2092593016724709644",
+      "type": "x"
+    }
+  ]
+}

@@ -48114,6 +48114,4236 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-25"
     }
   ],
+  "hamza-alsamraee": [
+    {
+      "id": "hamza-alsamraee-test-variations-not-only-unique-ads-2026-11-27",
+      "title": "Hamza Alsamraee: test several variations of each concept on Meta, because near-identical ads get very different results (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2126334803117269057",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "variation testing Meta",
+        "ad variations",
+        "false negatives creative testing",
+        "Meta algorithm stochastic",
+        "hook variations",
+        "unique ads vs variations",
+        "creative testing method",
+        "find the winning concept"
+      ],
+      "summary": "Local automatic transcript of his 55-second X video, read in full, published 27 November 2026; on-screen visuals not seen. What he reports from NewForm: they ran 30,000 of their ads through a machine learning model. His reading of the result: (1) Meta's algorithm is stochastic, so very similar creative can get very different outcomes. (2) Many people test only unique ads and get a lot of false negatives: a creative fails, but the concept behind it could be a winner and they never learn it. (3) He points to a chart 'above me' that the transcript does not describe. He says it shows creatives inside the same concept that look very similar (only the hook or something small changes), and that winners sit very close to a bunch of losers and ads that got no spend. (4) Do not scale several variations of the same concept together. The goal is to find the most efficient variation, and you cannot do that if you only test uniques. Related: on 6 November 2026 he gave figures for this (https://x.com/HamzaAlsamraee/status/2118726571335012850). Limits: the chart was not seen, and he gives no result numbers in this video beyond the 30,000 ads. The data is NewForm's own, self-reported and unaudited. Conflict of interest: he sells ad production (NewForm) and creative-testing software (Framework), so advice to make and test more variations matches what he sells.",
+      "excerpt": "A lot of people only test uniques and they get a lot of false negatives as a result.",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-turn-off-expired-meta-ads-yourself-2026-11-26",
+      "title": "Hamza Alsamraee: turn off outdated Meta ads yourself, because the algorithm plays safe and keeps spending on them (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2125969246308254027",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "when to turn off Meta ads",
+        "pause ads manually",
+        "Meta keeps spending on old ad",
+        "asset warming",
+        "minimum spend per ad",
+        "local minimum CPA",
+        "expired promo creative",
+        "graduate ads to scale"
+      ],
+      "summary": "Local automatic transcript of his 93-second X video, read in full, published 26 November 2026; on-screen visuals not seen. His answer to 'when should you turn off Meta ads?' is that yes, you should turn ads off. (1) The Meta algorithm is stochastic: very small changes in creative or another variable can lead to massive differences in outcome. He says Meta has fought this with a lot of R and D, which is why CPAs are now more or less stable. (2) That work also makes Meta play safe. He draws a graph that the transcript only partly describes: CPA on one axis, and audience, creative or another variable on the other. Meta starts from an initial guess, optimizes down to a nearby low point, and misses a much lower CPA elsewhere (a 'global minimum'), because it will not risk a big jump when it already has data that the current spot does decently. (3) Ways to fight this: a minimum spend on each ad, or some sort of asset warming on other campaigns before you graduate ads to scale. He says NewForm does the second. (4) Meta sometimes needs a helping hand. NewForm sees 'all the time' that Meta keeps spending on outdated or non-evergreen creative that expired a few days ago and no longer brings conversions, because the historical data tells it to and it has no context about your brand. So turn those ads off by hand. Limits: observation from NewForm's accounts with no figures; his description of how Meta's system behaves is his interpretation, not Meta documentation. The drawn graph was not seen.",
+      "publishedAt": "2026-11-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ad-libraries-to-study-ai-companies-and-apps-2026-11-25",
+      "title": "Hamza Alsamraee: which AI companies and apps to study in the Meta ad library (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2125607656614420758",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Meta ad library research",
+        "AI companies running Meta ads",
+        "competitor ad research",
+        "diverse ad library examples",
+        "ad inspiration for apps",
+        "which brands to study"
+      ],
+      "summary": "Local automatic transcript of his 19-second X video, read in full, published 25 November 2026; on-screen visuals not seen. He reads a list titled 'Top 20 AI companies by active Meta ads': Photoroom, Cursor, ElevenLabs, OpenAI, Suno, Granola, Perplexity, Speak, Anthropic, Replit, Lovable, Synthesia, Grammarly, Runway, Fireflies AI, Character AI, Luma AI, Notion, Cohere, Descript. He gives no ad counts and does not say how or when the ranking was made. In a 14-second video on 17 November 2026 (https://x.com/HamzaAlsamraee/status/2122708613487878250) he lists 'apps with the most diverse ad libraries': Rocket Money, Kalshi, SeatGeek, Flo Health, Fetch Rewards, Suno, Depop, Vinted, Cloaked, Better, Speak AI, Rise Science, plus three names the transcript does not render clearly ('Grokbot', 'Cantina', 'Rips'). How a founder can use it: these are public ad libraries to study for formats and variety. That use is my reading; he only says 'thank me later'. Limits: lists only, no method and no numbers, and the names come from an automatic transcript. Some of these companies may be NewForm clients; he does not say.",
+      "excerpt": "Top 20 AI companies by active meta ads.",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-optimize-meta-on-7-day-click-2026-11-24",
+      "title": "Hamza Alsamraee: use seven day click as the Meta attribution setting, it matched incrementality best in NewForm's comparison (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2125245522101534814",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Meta attribution setting",
+        "7-day click",
+        "1-day view",
+        "engaged view attribution",
+        "incrementality",
+        "conversion lift",
+        "which attribution window",
+        "view-through signal"
+      ],
+      "summary": "Local automatic transcript of his 46-second X video, read in full, published 24 November 2026; on-screen visuals not seen. What NewForm looked at: which attribution model corresponds best to incrementality and conversion lift results. They compared seven day click, one day click, and seven day click plus one day view. The result he reports: the best was plain seven day click. His advice: (1) Many people will tell you to add one day engaged view or one day view to improve the signal, but 'more signal does not mean better signal', because you pass back conversions that might have happened anyway. (2) Seven day click is what you should optimize for, as a general rule of thumb. (3) He says this starts to really matter 'in that middle range around seven figures a month'. Related: 3 November 2026, turn view-through off (https://x.com/HamzaAlsamraee/status/2117706545526149453); 12 November 2026, click-only always (https://x.com/HamzaAlsamraee/status/2120896716585263611). Limits: he gives no sample size, no list of accounts and no numbers for how closely each setting matched the lift results. Self-reported and unaudited. The result comes from NewForm's client mix, mostly consumer apps, and may differ for other businesses.",
+      "excerpt": "more signal does not mean better signal. You're ultimately passing back conversions that might've happened anyway.",
+      "publishedAt": "2026-11-24",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-10-ads-half-of-spend-concentration-2026-11-22",
+      "title": "Hamza Alsamraee: if your top 10 ads take much more than about 50% of spend, the ad account is too concentrated (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2124527071837765965",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad spend concentration",
+        "top ad share of spend",
+        "creative fatigue risk",
+        "creative diversity",
+        "how many winning ads",
+        "test more variety",
+        "ad account fragile",
+        "top 10 ads benchmark"
+      ],
+      "summary": "Local automatic transcript of his 52-second X video, read in full, published 22 November 2026; on-screen visuals not seen. What NewForm measured: they looked at about 20 ad accounts operating at high scale and asked what share of spend the top ad gets, the number two ad, and so on. Results he states: (1) About 11.5% of spend goes into the top ad on average. (2) The number five ad goes down to 4.4%. (3) The number 10 ad goes down to about two and a half percent (he says 'I think'). (4) The top 10 ads together command around 50% of the overall budget. How he uses it: if you operate at real scale and you are above this number, that is 'probably cause for some concern'. At 80% it is 'definitely cause for concern', because you are too fragile: only a few ads do most of the heavy lifting and creative fatigue will come after you. His fix: test more creative, and also more variety of creative, across different formats, personas and angles. Limits: about 20 accounts, not named; 'high scale' is not defined; no time period; self-reported and unaudited; he hedges on the number 10 figure. Conflict of interest: he ends with 'you can hit us up', and he sells ad production (NewForm) and testing software (Framework), so 'test more creative' matches what he sells.",
+      "excerpt": "it turns out the top 10 command around 50% of the overall budget.",
+      "publishedAt": "2026-11-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-tapping-ad-format-works-without-sound-2026-11-20",
+      "title": "Hamza Alsamraee: tapping ads work because people can follow them without listening (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2123796772904726536",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "tapping ad format",
+        "sound-off ads",
+        "visual value props",
+        "low effort ad viewing",
+        "satisfying ads",
+        "new ad formats for apps",
+        "show selling points visually"
+      ],
+      "summary": "Local automatic transcript of his 69-second X video, read in full, published 20 November 2026; on-screen visuals not seen. He comments on an ad shown on screen that the transcript does not describe; the brand is not named. The automatic transcript writes 'Taffy ad format', which I read as the tapping format named in the post title. His points: (1) The format is working really well. It is satisfying and simple to understand. (2) What most people miss: in which places is your ad even understandable? An ad you must actively listen to reaches fewer moments than one you can just view, which is a really low effort activity. A visual ad can serve more people at more times of the day, for example when they scroll at night or are in a busy area. (3) It uses the same value props as other ads, but in a visual way. He stresses that you only have a few key selling points and run out of them fast, so the work is to communicate them in new visual ways. (4) Details he likes in this ad: it ends with a sticky note, and the colors of the different hands. (5) His advice: add this tapping format to your ad library. He also says NewForm did this one 'before they did'. Limits: opinion on one ad, no performance numbers, visuals not seen. Conflict of interest: he sells ad production (NewForm), so advice to add formats matches what he sells.",
+      "publishedAt": "2026-11-20",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-bid-multipliers-underrated-meta-technique-2026-11-19",
+      "title": "Hamza Alsamraee: bid multipliers are the most underrated Meta buying technique, bid higher for the audiences that convert better (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2123433830879220154",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Meta bid multipliers",
+        "bid cap vs cost cap",
+        "bid by age",
+        "trial campaigns subscription app",
+        "underrated media buying technique",
+        "send data to Meta",
+        "win the auction"
+      ],
+      "summary": "Local automatic transcript of his 43-second X video, read in full, published 19 November 2026; on-screen visuals not seen. Question and answer format; the answer is taken as Hamza's. His opinion: (1) The most underrated Meta media buying technique is bid multipliers. He does not see them used nearly enough. (2) He talks about them instead of a bid cap or cost caps because they give Meta more information about the customer you want to reach and about your business objectives. (3) His example is an 'if', not a measured result: if you run trial campaigns for a subscription app and 50 year olds convert at twice the rate of 20 year olds, tell Meta by bidding higher for that audience. This helps Meta win the auction and get you the users you want. (4) First principle: send as much data as possible into the Meta machine so it can bid appropriately against all the other advertisers. Related: on 4 November 2026 he gave the same tip as bid multipliers by age range and said older audiences usually convert higher (https://x.com/HamzaAlsamraee/status/2118077738116583866). On 14 November 2026 he answered the same question with value-based bidding (https://x.com/HamzaAlsamraee/status/2121655227162263972). Limits: no data, no account sample and no setup steps. The example is hypothetical, so the right multiplier depends on your own conversion data.",
+      "publishedAt": "2026-11-19",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-agencies-mediocre-work-done-by-ai-2026-11-19",
+      "title": "Hamza Alsamraee: AI already does mediocre agency work, so only agencies that get results can charge a premium (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2123433760817287221",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "hire an ad agency",
+        "agency vs AI",
+        "agency pricing",
+        "is the agency model dead",
+        "outcomes not software",
+        "choosing a creative partner",
+        "ad tech tools"
+      ],
+      "summary": "X post read in full, published 19 November 2026. His opinion on the debate about the agency model: (1) The main point is that mediocre work can already be done by AI, so the agencies doing mediocre work are dying. (2) Exceptional work will command a premium. Agencies who get results will be able to charge more, because the range of options has shifted. Two days earlier (17 November 2026, https://x.com/HamzaAlsamraee/status/2122761837427188050) he wrote that the ad space is converging, with less focus on software and more on outcomes, and that people do not care what your software does unless you verify it produces economic value. The same day (https://x.com/HamzaAlsamraee/status/2122694417391730831) he added that the tech and insights are all there, and the difference is who can turn them into economic value. For a founder choosing a partner, this means judging an agency or a tool on verified results, not on features. Limits: opinion only, no data. Conflict of interest: he runs an agency (NewForm) that also sells software (Framework, WillBot), so a view that rewards results-driven agencies fits what he sells.",
+      "excerpt": "The main takeaway is mediocre work can already be done by AI. So the agencies doing that are dying",
+      "publishedAt": "2026-11-19",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-too-many-ads-need-testing-system-2026-11-18",
+      "title": "Hamza Alsamraee: the biggest mistake he sees in new clients is too many ads and no system to learn from tests (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2123072331425955856",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "too many ads",
+        "how many ads to test per week",
+        "creative volume vs quality",
+        "creative intelligence system",
+        "learn from creative tests",
+        "testing budget share",
+        "Motion creative analytics",
+        "AI agents for ad analysis"
+      ],
+      "summary": "Local automatic transcript of his 65-second X video, read in full, published 18 November 2026; on-screen visuals not seen. Interview format: he is asked which mistakes he sees most often when he meets new or prospective clients. What he reports seeing: (1) 'Too many ads.' People produce too many and the wrong ones, because they think the solution is more. (2) His example: a company spending 'maybe a few hundred thousand a month' and testing a hundred ads a week. His view: at that scale you do not need more ads, because you probably spend a majority of your budget just testing them. You need better ones. (3) What most people lack is a system to test and learn from creative. Looking in Motion ('emotion' in the transcript) at what spends and what does not is a starting point and directionally accurate, but it is not a true 'creative intelligence system'. (4) You want to learn from each test: which variables went into it, what you were testing, and what came out. (5) He says this is hard across hundreds of ads, and that you need an automated system and agents to go through that many creatives and all the data. Limits: opinion from client meetings, no sample or figures beyond the example. Conflict of interest: he sells this kind of system (Framework) and an AI agent (WillBot). This differs from his 2024 line that creative volume is the number one predictor of success (https://x.com/HamzaAlsamraee/status/1792982900654387358).",
+      "excerpt": "The biggest thing that I'm seeing right now is actually people are just producing too many and they're producing the wrong ones.",
+      "publishedAt": "2026-11-18",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-testing-system-aligned-with-scaling-2026-11-16",
+      "title": "Hamza Alsamraee: how you test creative is the number one indicator of success, test on prospecting and on down-funnel events (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2122345749065466011",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative testing setup",
+        "testing on warm audiences",
+        "view-through attribution testing",
+        "cost per install trap",
+        "down-funnel optimization event",
+        "prospecting vs retargeting creative",
+        "ad performance plateau",
+        "align testing with scaling"
+      ],
+      "summary": "Local automatic transcript of his 80-second X video, read in full, published 16 November 2026; on-screen visuals not seen. His opinion: (1) The way you test creatives is the number one indicator of success in a paid ads program. With the wrong system you make worse and worse decisions with every small tweak. (2) Three things that make a testing system wrong: it uses view-through attribution; it tests creatives overwhelmingly on warm audiences that are already bound to convert; or it tests on an event that does not indicate a quality user or is not down-funnel enough. (3) The loop: a creative spends or hits a good cost per install, you make more creative that looks like it, and performance against your business objective gets worse and worse. (4) What to do early: unite your creative testing infrastructure as much as possible with the way you scale campaigns. Check that a creative makes you revenue or does something important to the business, and does not just generate a top-of-funnel event. (5) Test on prospecting audiences, meaning new users, not in a retargeting pool. He says such creatives are 'not that interesting' and can wait; the transcript says 'prospecting' at that point, which looks like a slip for retargeting. (6) If you are at high scale and plateauing, look at how you test creatives. It may explain the plateau. Limits: opinion, no data or examples. Conflict of interest: he sells creative-testing software (Framework) and ad production (NewForm).",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-app-ads-lack-texture-need-format-variety-2026-11-16",
+      "title": "Hamza Alsamraee: app and software ads have no physical texture, so they must vary formats to look different (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2122416489055896051",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "e-commerce ads vs app ads",
+        "app ad creative",
+        "visual diversity",
+        "talking head UGC sameness",
+        "skits podcasts street interviews",
+        "screen recording ads",
+        "Andromeda creative diversity",
+        "software ad formats"
+      ],
+      "summary": "Local automatic transcript of his 74-second X video, read in full, published 16 November 2026; on-screen visuals not seen. His opinion on the difference between e-commerce creative and app or tech creative: (1) The biggest difference is texture. A physical product can be shown, opened, heard, unboxed and used in different settings. (2) You cannot really do that for an app. Shooting phone in hand is hard (it is 'a whole art' just to keep the glare out), and he says you do not want screen recordings because they look janky on the feed. You want real-looking creative. (3) So you must be creative about visual diversity. Otherwise all your ads look like the same talking head UGC ads, which is where most apps settle. (4) Visually differentiated formats matter even more for apps: skits, podcasts, street interviews. (5) What NewForm sees: software and app companies adopt these formats a lot more than D2C, which stays mostly with traditional UGC testimonial ads because it benefits from texture. (6) He says visual differentiation is 'very much rewarded by Andromeda and meta these days'. Limits: observation and opinion, no data. The claim about what Meta rewards is his reading, not a Meta statement in this clip. Conflict of interest: he sells ad production in these formats (NewForm).",
+      "excerpt": "The biggest difference is texture. And that means you need to be creative about visual diversity.",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ad-format-ratings-text-overlays-top-2026-11-15",
+      "title": "Hamza Alsamraee: his ad format ratings, text overlays 10 out of 10 and talking head UGC four out of 10 (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2121990630079672708",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "best ad formats 2026",
+        "text overlay ads",
+        "talking head UGC",
+        "podcast ads",
+        "street interview ads",
+        "static ads",
+        "motion graphics ads",
+        "skit ads",
+        "ad format ranking"
+      ],
+      "summary": "Local automatic transcript of his 63-second X video, read in full, published 15 November 2026; on-screen visuals not seen. His ratings, as opinion from NewForm's work: (1) Talking head UGC: four out of 10, 'barely works anymore', unless you add another move such as a comment bubble. (2) Podcast ads: seven to eight out of 10. Hard to pull off, good if you can. (3) Street interviews: the same, maybe slightly higher, also hard to pull off. (4) Skits: six. For some brands it is really hard to explain the value of the product in a skit. (5) Static ads: 6.5. They work consistently for basically everybody, but will not be your top creatives. (6) Motion graphics: 'a solid five', better on Meta than TikTok, good for very numbers-driven offers such as fintechs. (7) Text overlays: 10 out of 10. The simplest format, the easiest way to test positioning in a video, and one NewForm has seen work 'time and time again'. Use aspirational B-roll and a core pain point or aspiration of the persona. Earlier tier list, 19 October 2026 (https://x.com/HamzaAlsamraee/status/2112277021321785791): motion graphics D tier for Meta, static B or C, HD UGC A or maybe B, podcast ads A, street interviews A, talking head UGC 'probably a C now', text overlays S tier. A 23 October 2026 video ranks formats by industry, but the formats are only shown on screen (https://x.com/HamzaAlsamraee/status/2113632481257947384). Limits: opinions, no spend or win-rate data. Conflict of interest: he sells production of these formats (NewForm).",
+      "publishedAt": "2026-11-15",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-value-based-bidding-send-revenue-to-meta-2026-11-14",
+      "title": "Hamza Alsamraee: use value-based bidding and send revenue data back to Meta, especially for apps and software (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2121655227162263972",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "value-based bidding Meta",
+        "value optimization campaigns",
+        "send revenue data to Meta",
+        "LTV differences between customers",
+        "app campaign bidding",
+        "underrated media buying technique",
+        "scale ad account"
+      ],
+      "summary": "Local automatic transcript of his 32-second X video, read in full, published 14 November 2026; on-screen visuals not seen. Question and answer format. His opinion: (1) The technique people do not talk about nearly enough is value-based bidding, especially in the app and software world. (2) Reason: businesses have very different LTVs across their customers. One customer might be worth 10 times or 100 times as much as another. If you do not send that data back to Meta, you miss out on a lot of growth. (3) What he reports about clients: the biggest ad accounts NewForm works with 'overwhelmingly' have this as part of their media buying strategy. (4) If you do not use some sort of value-based campaigns and send revenue data back, you are leaving money on the table. On 19 November 2026 he answered the same question with bid multipliers (https://x.com/HamzaAlsamraee/status/2123433830879220154). Both answers rest on the same idea: give Meta more data about who is valuable. Limits: no numbers on results; 'biggest accounts' are not counted or named; self-reported. He does not say at what spend or event volume value-based bidding starts to work, so a small account should not assume it applies.",
+      "excerpt": "if you're not using some sort of value-based campaigns and sending revenue data back, you're just leaving money on the table.",
+      "publishedAt": "2026-11-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-too-many-sops-make-a-company-fragile-2026-11-14",
+      "title": "Hamza Alsamraee: A company with too many SOPs is the most fragile; keep processes for repeated basics only (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2121675099841626599",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "SOPs and processes",
+        "how to run a startup team",
+        "company culture",
+        "judgment vs rules",
+        "scaling an agency",
+        "operations",
+        "approvals and oversight"
+      ],
+      "summary": "X post read in full, published 14 November 2026. His opinion on running a company, drawn from NewForm: (1) A business that is too structured and has too many SOPs is the most fragile. He says he felt insecure for a while that NewForm did not have many processes, and now sees that as valuable. (2) His example: after the 1910 US forest fire that burned 3 million acres, the US Forest Service set the 10am rule, to suppress every fire by 10am the morning after it was reported. He says that preventing small fires let deadwood build up and made later fires catastrophic. (3) He sees the same in companies. Each mistake leads to a new approval, a new SOP or another layer of oversight. Each decision looks rational, but together they make the organization depend on rules instead of judgment, and people lose the ability to improvise. (4) He still wants processes for the most fundamental, repeated tasks, and says you still need to contain fires when they happen. Limits: this is an analogy and an opinion. He gives no company data.",
+      "excerpt": "Every time something goes wrong, the instinct is to create a process to ensure it never happens again.",
+      "publishedAt": "2026-11-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-funnel-signal-paid-fit-hard-paywall-first-2026-11-14",
+      "title": "Hamza Alsamraee: Funnel, signal and paid must fit; start with a hard paywall and loosen later (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2121665106203279394",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "funnel signal paid fit",
+        "hard paywall",
+        "start trial event",
+        "no credit card trial",
+        "activation event",
+        "first CAC on paid",
+        "consumer vs prosumer budget",
+        "optimization event"
+      ],
+      "summary": "Two X replies to @MattSwulinski, read in full, published 14 November 2026. @MattSwulinski wrote (approximate context) that a first CAC on paid lands between $500 and $1,000 and that it takes about 2 months to go from really bad to worth scaling. Those are his numbers, not Hamza's. Hamza's replies: (1) That range is for higher priced prosumer products. A consumer product can get away with much less budget because CACs are much lower, and should probably optimize for the down-funnel event because it can (https://x.com/HamzaAlsamraee/status/2121648616552996945). (2) Most people do not think about \"funnel <> signal <> paid fit\". Example: people optimize for a start trial event, but if the trial requires no credit card, that event is not useful. Then you need to optimize for activation or change the funnel mechanics. (3) His bias: \"play checkers first\", an idea he credits to @philgcarter. Go for a hard paywall or something that puts more of the burden on the creative and the paid ad, and loosen the funnel over time as the product and your understanding of the customer journey improve. (4) He says mental models get you 80% of the way. Limits: opinion with no data. He sells ad creative, and a hard paywall puts more weight on the ad.",
+      "publishedAt": "2026-11-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-meta-account-structure-for-apps-2026-11-13",
+      "title": "Hamza Alsamraee: the Meta account structure he recommends for apps, ABO scale campaign per country tier plus concept-based testing campaigns (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2121259524841722118",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Meta ad account structure for apps",
+        "ABO vs CBO",
+        "testing campaign vs scaling campaign",
+        "ad set per concept",
+        "10x KPI daily budget",
+        "100 events a week",
+        "five ad set limit app campaigns",
+        "concept kill rules",
+        "country tiers",
+        "segment by persona"
+      ],
+      "summary": "Local automatic transcript of his 113-second X video, read in full, published 13 November 2026; on-screen visuals not seen. He calls this the best Meta ad account structure for apps. (1) Scale campaign: one for each tier of country. Tier one is realistically US and Canada; he has seen UK included sometimes. (2) Make it ABO, with ad sets by persona or by month of winner. He recommends persona if your personas are established: they can convert differently down the funnel, and ABO gives better control of budget and user quality. With CBO one ad set naturally gets a lot of the budget. (3) Keep a separate testing campaign. Testing and scaling should optimize for the same down-funnel event, usually a trial or subscription: the most down-funnel event that gets at least 100 events a week per campaign and happens within the first day or two. (4) In testing, segment by concept. NewForm does around 10 variations per concept. 'Put each in its own ad set' with 10 times your KPI per day as the budget. I read 'each' as each concept, because a week earlier he called one ad per ad set a red flag. (5) Set concept kill rules: if the first few variations perform really badly, turn the whole concept off. (6) Meta has a five ad set limit for app campaigns, so you keep making new testing campaigns, with one or two active at a time. (7) Graduate winners automatically into the right ad set on scaling, and otherwise do not touch the account too much. Limits: his practice, no results data. Conflict of interest: he sells ad production (NewForm) and testing software (Framework), and this structure needs many variations.",
+      "publishedAt": "2026-11-13",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-measurement-stack-for-apps-2026-11-12",
+      "title": "Hamza Alsamraee: his measurement stack for apps, click-only attribution, platform data when small, MMP at scale, lift studies and user surveys (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2120896716585263611",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "app measurement stack",
+        "MMP vs platform data",
+        "click-only attribution",
+        "conversion lift study",
+        "multi-touch attribution",
+        "user survey attribution",
+        "do I need an MMP",
+        "custom attribution model"
+      ],
+      "summary": "Local automatic transcript of his 24-second X video, read in full, published 12 November 2026; on-screen visuals not seen. A quick 'this or that' on the best measurement stack for apps. His picks: (1) Click-only attribution or view-through included: 'Click-only always.' (2) MMP or platform data: platform data actually works better if you are small or just getting started; MMP at scale. (3) Multi-touch attribution or conversion lift study: conversion lift study. 'You don't want to get too messy into MTAs.' (4) Custom attribution model or user survey: user survey. Keep it simple. You do not need to reinvent the wheel unless you run at massive scale, and even then simpler is sometimes better. Related: 24 November 2026, seven day click matched lift results best (https://x.com/HamzaAlsamraee/status/2125245522101534814); 3 November 2026, turn view-through off (https://x.com/HamzaAlsamraee/status/2117706545526149453). Limits: opinions in a very short format, with no reasons, data or spend thresholds. He does not define 'small' or 'at scale' here.",
+      "excerpt": "Platform data actually works better if you're small or just getting started. MMP at scale.",
+      "publishedAt": "2026-11-12",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-ad-analysis-part-6-sports-app-font-setting-2026-11-11",
+      "title": "Hamza Alsamraee: lessons from a top NewForm sports-picks ad, font fits the audience, the setting does the targeting, soft CTA (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2120533562739007790",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "winning ad breakdown",
+        "street interview ad",
+        "font choice in ads",
+        "native fonts",
+        "ad setting tailgate",
+        "soft CTA",
+        "creative is the targeting",
+        "sports app ads"
+      ],
+      "summary": "Local automatic transcript of his 81-second X video, read in full, published 11 November 2026; on-screen visuals not seen. Part six of his series on top ads NewForm made. The ad opens with a street-style question about which app someone uses to make NFL picks; the app name is not clear in the transcript. There may be a second commentator, and the transcript has no speaker labels. Points made: (1) The type of font matters for your audience. This loud font would work 'terribly' for a female audience, where very small, lowercase, softer fonts tend to work. NewForm's general guidance is to use native fonts, but here a non-native, in-your-face font works really well. Part of the on-screen text is highlighted in green. (2) The setting matters a lot: 'creative is the targeting'. The ad is filmed at a tailgate, so it reaches a sports audience. (3) The mix of a reaction that turns into an actual interview works well. (4) The acting is 'a bit cringe' but it works. (5) It highlights how much you can win. (6) The ending is nonchalant, not a hard push to download. He thinks it is more and more important not to have an in-your-face CTA. (7) He says this was one of the client's top ads last season. Limits: one ad, no spend or CPA figures, visuals not seen, and the client is not clearly named. The category looks like sports betting or picks, a regulated area; take the craft lessons only. Conflict of interest: it is NewForm's own work.",
+      "excerpt": "You don't want a very like in your face CTA.",
+      "publishedAt": "2026-11-11",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-products-need-persona-creative-strategy-2026-11-10",
+      "title": "Hamza Alsamraee: AI made software products horizontal, so persona-based creative strategy now applies to apps too (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2120170308938379693",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "user personas for ads",
+        "persona creative strategy",
+        "AI product marketing",
+        "horizontal product",
+        "prosumer software ads",
+        "D2C persona thinking",
+        "concepts per persona"
+      ],
+      "summary": "Local automatic transcript of his 60-second X video, read in full, published 10 November 2026; on-screen visuals not seen. Question and answer format. His opinion: (1) In creative strategy for D2C brands, personas dominate the conversation: make concepts for this persona, then that one. (2) For tech products this did not map well in the past, because tech products were quite vertical. The average prosumer product of five years ago solved one problem and had one general persona, and the focus was on explaining it with different formats and different messaging. (3) With AI, products are much more horizontal and satisfy a larger and larger group of people. The average prosumer product is now made for product managers, founders, engineers and more, and each persona uses it slightly differently. (4) So persona thinking is moving from D2C circles into tech and app circles, which he puts down to AI features and the speed of product development. For a founder of an AI product this means: list the personas that use the product differently and plan concepts for each. That step is my reading; he gives no method here. In his 13 November 2026 account-structure video he suggests segmenting scale ad sets by persona (https://x.com/HamzaAlsamraee/status/2121259524841722118). Limits: opinion, no data.",
+      "excerpt": "With AI, products today are much more horizontal. They're satisfying a larger and larger group of people.",
+      "publishedAt": "2026-11-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-cannot-ab-test-ad-creative-test-by-concept-2026-11-09",
+      "title": "Hamza Alsamraee: you cannot A/B test ad creative, test by concept with about 10 hook and body variations (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2119810244113272904",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "A/B testing ad creative",
+        "ad-audience fit",
+        "concept testing",
+        "hook body variations",
+        "creative learnings with LLM",
+        "creative testing method",
+        "why A/B tests mislead"
+      ],
+      "summary": "Local automatic transcript of his 95-second X video, read in full, published 9 November 2026; on-screen visuals not seen (he appears to draw a diagram). His argument: (1) In an A/B test you test variant A and variant B on a control audience. But ad A and ad B hit very different audiences, so what you really measure is 'ad-audience fit', not something absolute about which ad works better. (2) Even with the same tightly controlled audience, too many variables change between two unique ads to know what moved the needle. It is subject to interpretation. (3) You can still learn from creative, but by concept. Test one concept at a time with, for example, 10 variations. NewForm uses a hook and body structure (he names combinations such as H1B1, H2B2, H3B1) to explore the sample space and detect which hooks and which bodies drive performance, clustered tightly around one concept. (4) For general insights, take the report of concept one, concept two and so on, and run them through an LLM such as Claude or ChatGPT. You will start to see patterns, and that is how you get general creative learnings for your brand. (5) Saying that one single A/B test tells you that is 'mathematically disingenuous'. Limits: reasoning, no data in this video. Conflict of interest: he sells ad production (NewForm) and creative-testing software built on this method (Framework). A 2024 video already said the answer is not A/B testing but testing many creatives (https://x.com/HamzaAlsamraee/status/1786075791492853779).",
+      "excerpt": "You're not measuring something absolute about whether ad-A or ad-B works better.",
+      "publishedAt": "2026-11-09",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-meta-testing-red-flags-green-flags-2026-11-06",
+      "title": "Hamza Alsamraee: Meta testing rules, 10 times CPA per day, no single-ad ad sets, no view-through, separate testing, 10 variations per concept (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2118726571335012850",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Meta ad testing budget",
+        "10x CPA per day",
+        "one ad per ad set",
+        "view-through attribution testing",
+        "separate testing and scaling campaigns",
+        "learn or earn",
+        "variations per concept",
+        "false negative rate",
+        "win rate of ad variations"
+      ],
+      "summary": "Local automatic transcript of his 79-second X video, read in full, published 6 November 2026; on-screen visuals not seen. His verdicts: (1) Testing ads at 5x CPA per day: red flag. You need at least 10 times your CPA per day, so Meta has enough budget and enough events to optimize properly. (2) One ad per ad set: 'extreme red flag'. He calls it not Andromeda friendly, with no room for sequencing of ads across consideration stages. It also fails for apps, which have a five ad set per campaign limit and a limited number of campaigns. (3) Testing ads on view-through attribution: red flag. View-through attributions are not as incremental as click-through, so you make worse decisions about which creative to scale. (4) Separate campaigns for testing and scaling: green flag. NewForm's philosophy is 'learn or earn': test in the learning campaign, then graduate ads into the earning or scaling campaign, and keep the two separate. (5) Testing 10 variations per concept: green flag. What NewForm observes: even within winning concepts, only about 25% of variations are winners. He says that means a 75% false negative rate if you only test unique concepts. To get a false negative rate they feel comfortable with, which is 10%, you need around 10 variations. Limits: the 25% is NewForm's own observation, with no sample size in this video; self-reported and unaudited. Conflict of interest: he sells ad production (NewForm) and testing software (Framework), so more variations per concept matches what he sells.",
+      "excerpt": "What we observe is even within winning concepts, only about 25% of variations are winners.",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-ad-analysis-part-5-if-then-hook-steps-2026-11-05",
+      "title": "Hamza Alsamraee: lessons from a top NewForm ad, the 'if you are this, you need this' hook, steps up front, objections answered by showing (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2118360814390509932",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "winning ad breakdown",
+        "if you are this you need this hook",
+        "show steps in ad",
+        "objection handling by showing",
+        "ad flow",
+        "talking head ad",
+        "fintech rewards app ad"
+      ],
+      "summary": "Local automatic transcript of his 72-second X video, read in full, published 5 November 2026; on-screen visuals not seen. Part five of his series on top ads NewForm made last year. The ad is a short talking head for an app the transcript calls Pogo: if your bank account looks like this, you need this; get the app, link your bank account, start playing games; 'I made $10 while I made this video'. His comments: (1) The hook 'if you are this, then you need this' is a type he has seen work really well for all types of products. He notes these are old ads that share a similar DNA. (2) Showing steps helps a lot, almost putting them up front. (3) Showing the list of bank accounts likely contributed. Users will have objections, and you can front-run them by showing the answer without saying it; saying 'it works with your bank account' directly would be awkward. (4) The video is very short and the visual is satisfying. (5) NewForm stresses 'flow'. He admits he has always struggled to define it, but you know it when an ad flows. (6) The claim at the end, the $10, adds to the conversion in his view. Limits: one ad, no spend or CPA numbers, visuals not seen, and he says the ads are old. An earnings claim like the $10 must be true and typical for your own app before you copy it; that caution is mine, not his. Conflict of interest: it is NewForm's own work.",
+      "excerpt": "Trust me, like users will have objections and you almost like front run it without saying it directly.",
+      "publishedAt": "2026-11-05",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-improve-trial-quality-delayed-trial-event-2026-11-04",
+      "title": "Hamza Alsamraee: two ways to get better free trials from Meta, a delayed trial event and bid multipliers by age (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2118077738116583866",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "free trial quality",
+        "low quality trials Meta",
+        "delayed trial event",
+        "trial cancellation timing",
+        "bid multipliers by age",
+        "subscription app optimization event",
+        "older audiences convert better",
+        "Meta signal quality"
+      ],
+      "summary": "Local automatic transcript of his 33-second X video, read in full, published 4 November 2026; on-screen visuals not seen. For a subscription app that gets low quality trials, he gives two actions. (1) Pass back what NewForm calls a 'delayed trial event'. His claim: most trial cancellations happen in the first few hours. So a user who has not cancelled a few hours in is a higher quality user. Optimize for that event and you send higher quality signals to Meta without waiting seven days. (2) Apply bid multipliers by age range. What NewForm has seen: older audiences are usually higher converting. His example is conditional: if 50-year-olds convert at twice the rate that 18-year-olds do, you should tell Meta that. (3) His frame: Meta is a 'business results machine', but you need to feed it the right data and the right creative. Related: 19 November 2026 on bid multipliers (https://x.com/HamzaAlsamraee/status/2123433830879220154). Limits: he gives no exact number of hours, no share of cancellations, no sample, and no results from accounts that made the change. It is a self-reported observation from NewForm's client accounts. The age example is an 'if', not a benchmark.",
+      "publishedAt": "2026-11-04",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-turn-off-view-through-attribution-meta-2026-11-03",
+      "title": "Hamza Alsamraee: at six figures a month on Meta, turn view-through attribution off and optimize on clicks only (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2117706545526149453",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "view-through attribution",
+        "Meta attribution settings",
+        "platform data vs BI data",
+        "click-through attribution",
+        "incrementality",
+        "Meta over-reporting",
+        "ad account audit"
+      ],
+      "summary": "Local automatic transcript of his 40-second X video, read in full, published 3 November 2026; on-screen visuals not seen. His claim: if you spend six figures a month on Meta, you should not do view-through attribution. (1) What he observes: he says he audits dozens of ad accounts every single month, and the number one problem is people complaining that Meta is not doing well in their BI data while the platform data looks great. (2) His number one reason: they count view-through attributions in the overall platform numbers. Those are a lot less incremental than click-through attributions. (3) What to do: only look at click-through in your settings. You can still watch view-through conversions, but do not send that data back to Meta. Otherwise Meta optimizes around it and spends money on audiences that were going to convert anyway. (4) Next time you set up a campaign, turn that view-through setting off. Related: 24 November 2026, seven day click matched incrementality best (https://x.com/HamzaAlsamraee/status/2125245522101534814); 16 November 2026, do not test creative on view-through (https://x.com/HamzaAlsamraee/status/2122345749065466011). Limits: based on his audits, with no count of accounts, no lift numbers and no named cases in this video. Self-reported. He frames it for six-figure monthly spend and does not say here what to do below that.",
+      "publishedAt": "2026-11-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-ad-analysis-part-4-runna-pain-point-hook-2026-11-03",
+      "title": "Hamza Alsamraee: lessons from a top NewForm ad for Runna, a narrow pain-point hook works as the targeting filter (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2117633405898899740",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "winning ad breakdown",
+        "pain point hook",
+        "hook as targeting filter",
+        "utility app ads",
+        "show the app in action",
+        "before and after ad",
+        "fitness app ad",
+        "aspirational scenery"
+      ],
+      "summary": "Local automatic transcript of his 92-second X video, read in full, published 3 November 2026; on-screen visuals not seen. Part four of his series on top ads NewForm made. The ad for the running app Runna opens with: if you want to stop feeling out of breath during your marathon training, stop scrolling. The creator says she went from a couple of miles to half marathons. His comments: (1) It is a 'classic utility app' ad with a very targeted pain point. He says this type can still do well, but NewForm has seen it start to do less well lately; it worked well in '24, 25'. (2) The hook works as a custom filter. He says Meta removed custom targeting, so you cannot target people who will train for a marathon in the next 90 days. But if you say it in the ad, whoever scrolls past is not training for a marathon. He would scroll past himself, because he is not the target audience. (3) The mood goes from cloudy to sunny, matching the before and after. He does not know if that was intentional. (4) The ending is strong: the app in real life, sped up slightly. With e-commerce you can simply show the physical product; with app, tech or software ads you must make a very conscious effort to show the product in action. (5) Good walkthrough of the app's features, and aspirational scenery. Limits: one ad, no spend or CPA figures, visuals not seen, and he says the style is fading. Conflict of interest: it is NewForm's own work.",
+      "publishedAt": "2026-11-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-ads-lower-hit-rate-testing-cost-2026-11-02",
+      "title": "Hamza Alsamraee: AI ads that are 20% worse on average cut the hit rate from one in 40 to one in 100, so testing costs more than production saves (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2117272788071534804",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI-generated ads",
+        "AI UGC ads performance",
+        "ad hit rate",
+        "cost of testing vs production",
+        "CAC target and AI ads",
+        "do AI ads work",
+        "creative win rate math"
+      ],
+      "summary": "Local automatic transcript of his 70-second X video, read in full, published 2 November 2026; on-screen visuals not seen (he draws distributions that the transcript only partly describes). His argument, 'as proven by math': (1) Plot all ads by a performance metric such as ROAS. He describes a normal-type distribution where most ads are poor, and the ads you look for sit around two standard deviations away, 'one in 40, roughly'. (2) AI ads move the average down. His assumption: 'let's say the average AI ad is maybe 20 or 30% worse'. (3) These distributions are very sensitive to the mean. If you move the mean even 20%, the hit rate does not just get 20% worse. It goes from one in 40 to one in 100, and he adds that 'the actual number is a little bit higher'. (4) So even if you save a lot of money producing these hundred ads, the cost of testing outweighs the production savings. (5) Where it breaks: for anything above a '15 or $20' CAC target, the math breaks. If your CAC target is at 50 or a hundred, you lose more money testing the ads than you save on production. Limits: this is a model with assumed inputs (the 20 or 30% gap is 'let's say', not a measurement shown here), and the chart was not seen. By implication the math may hold below a 15 or 20 dollar CAC target. Conflict of interest: NewForm sells human-made ad production, so an argument against AI ads matches what he sells. A shorter version from 5 November 2024: https://x.com/HamzaAlsamraee/status/1853929347414962608.",
+      "excerpt": "Your hit rate all of a sudden goes from one in 40 to one in 100.",
+      "publishedAt": "2026-11-02",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-tagging-replaces-naming-conventions-2026-10-30",
+      "title": "Hamza Alsamraee: let AI tag and analyze your ads instead of relying only on naming conventions, and build your own creative ontology (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2116171973575487693",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative analysis with AI",
+        "ad naming conventions",
+        "AI ad tagging",
+        "creative ontology",
+        "analyze top ads with Gemini",
+        "winning ad patterns",
+        "structured vs unstructured creative data"
+      ],
+      "summary": "Local automatic transcript of his 104-second X video, read in full, published 30 October 2026; on-screen visuals not seen. Question and answer format. What he describes: (1) Back in the day, creative analysis was naming conventions and manual work. He once saw a company with 17 fields in its naming convention, and people ran SQL queries to learn whether female or male creators, or a certain angle or feature, worked better. (2) Now AI can do almost all of the tagging, 'within our platform and other platforms', and you can build your own ontology on the go. He says NewForm has seen this change how fast you iterate on creative concepts. (3) Naming conventions draw a box around the concepts and the strategy you can come up with: 'a language is only as expressive as its words'. If something outside the naming convention drives performance, you will not see it. (4) Today the useful mix is structured plus unstructured creative intelligence. Keep structure where it helps. For general insights, give a model such as Gemini a list of your 100 top ads, ask it to look through the videos and analyze the common winning patterns, and add what it finds to your 'creative ontology'. (5) What matters differs by brand: the gender of the creator, the feature they talk about, the length of the video. Not every variable matters everywhere, so you must work out your own. Limits: opinion and experience, no results data. Conflict of interest: 'our platform' is his own product (Framework), which sells this kind of AI creative analysis.",
+      "excerpt": "If you think about it, a language is only as expressive as its words. And in this case, the language is just the naming convention.",
+      "publishedAt": "2026-10-30",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ugc-table-stakes-new-formats-2026-10-26",
+      "title": "Hamza Alsamraee: Plain UGC is now table stakes; new formats brought the gains, and tagging taxonomies fall short (2026)",
+      "url": "https://blog.newform.com/p/visualizing-creative-diversity-introducing-the-ad-atlas#:~:text=Now%20UGC%20is%20table%20stakes%2C%20and",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "UGC is dead",
+        "talking head ads",
+        "ad formats to test",
+        "street interview ads",
+        "podcast ads",
+        "creative tagging taxonomy",
+        "creative analytics tools",
+        "differentiated ad formats"
+      ],
+      "summary": "Essay read in full, with its figures, published 26 October 2026. (1) His claim, repeating a post from earlier in 2026 (https://blog.newform.com/p/ugc-is-dead-and-we-have-killed-it): UGC started as an edge and is now table stakes. Feeds are full of mediocre talking-head ads. NewForm noticed the decay in early 2025. (2) What they tried first: WillBot, built to understand the fine variables of UGC and produce better UGC systematically. He says it did not produce the outsized wins they wanted. (3) Observed from Q3 of 2025: new creative formats were often responsible for disproportionate gains. Specific types of street interviews, podcasts and reaction ads outperformed the usual UGC, often with less strategy work. He credits the visual or semantic difference of the format. No numbers are given. (4) They then labelled every test with a format, subformat and other attributes. He calls this useful on the surface but clunky and incomplete: one ad can be a reaction, a testimonial and a street interview at once. The taxonomy grew from 17 questions to 91. (5) Building the map: the first version grouped ads by brand, with 42% of an ad's ten nearest neighbors from the same brand. After evaluating 103 map configurations across 1,100 tested ads from 62 brands, the recommended one reached 29%, close to a 28% baseline. (6) A labelled map in the essay names format regions such as two-host podcast, scripted street interview, problem-first skit, silent POV demo and us-vs-them tier list. Limits: the gains from new formats are stated without data. Self-reported. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), and now a tool built on this map.",
+      "excerpt": "Now UGC is table stakes, and feeds are filled with mediocre talking-head ads that do not drive differentiated advertiser outcomes.",
+      "publishedAt": "2026-10-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-no-universal-winning-format-2026-10-26",
+      "title": "Hamza Alsamraee: No ad format wins everywhere, so test instead of trusting tools that predict winners (2026)",
+      "url": "https://blog.newform.com/p/visualizing-creative-diversity-introducing-the-ad-atlas#:~:text=When%20we%20color%20the%20global%20Atlas",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "predictive creative analytics",
+        "best ad format",
+        "do winning formats transfer",
+        "creative scoring tools",
+        "ad performance randomness",
+        "creative testing",
+        "explore new concepts",
+        "testimonial vs street interview"
+      ],
+      "summary": "Essay read in full, with its figures, published 26 October 2026. NewForm mapped more than 50,000 ads so that similar ads sit close together (the Ad Atlas) and overlaid test results. (1) Observed on the map: winning ads appear throughout the space. There is no cluster where all the winners sit. Podcasts, reactions, product demonstrations and animations all win. The image has no counts, so this is his reading, not a statistic. (2) Observed: winners and losers can sit almost on top of each other. Two nearly identical ads, differing by a hook or some edits, can perform very differently. He cites his January 2026 analysis (https://blog.newform.com/p/how-many-ad-variations-should-you-make) of 2,360 ads, 365 concepts and 31 clients, where the best and worst variation in a winning concept differed by 4x on average. (3) His three reasons: small creative differences change how people respond. Results are noisy at small testing budgets, where a few conversions sway them. And Meta's own predictions are not stable: he cites Meta research in which exact copies of the same content received different predictions. (4) Opinion: he distrusts predictive creative analytics and rules like \"testimonials beat street interviews on CAC\". Past data is limited and may not hold for your account. Prediction also pushes you to exploit instead of explore. (5) What to do: one failed ad in a new creative area tells you very little. Explore enough, then exploit the promising concepts with variations. Limits: no numbers on the spread of winners. Self-reported. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so advice to keep testing matches what he sells.",
+      "publishedAt": "2026-10-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-explore-vs-exploit-creative-diversity-2026-10-26",
+      "title": "Hamza Alsamraee: Deciding what ad to make next: balance new ideas against variations of winners, and measure diversity (2026)",
+      "url": "https://blog.newform.com/p/visualizing-creative-diversity-introducing-the-ad-atlas#:~:text=it%20seems%20to%20us%20that%20efficient",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "creative diversity",
+        "explore vs exploit",
+        "what ad to make next",
+        "creative strategy planning",
+        "iterate winners or new concepts",
+        "scaling with new formats",
+        "creative diversification Meta",
+        "ad portfolio review"
+      ],
+      "summary": "Essay read in full, with its figures, published 26 October 2026. (1) His experience scaling accounts: efficient scale depends on differentiated creative, not just creative volume. A new format, a different way of stating the product's value, or a novel execution often unlocks more spend at attractive acquisition costs. No numbers are given. (2) Explore or exploit: only exploiting winners leaves you dependent on a narrow set of concepts. Only exploring drops ideas before you get their full value. You need both, the balance keeps changing, and he sees no reliable mathematical solution because sequencing and creative fatigue are unpredictable. (3) Ad count is not diversity. A brand can make 100 ads that are all slightly different talking-head videos. Even many formats can be narrow if every ad uses the same positioning, creator or concept. (4) Three measures NewForm is developing: internal diversity (how different your own ads are, for example by Vendi Score), global coverage (how much of a reference library of over 50,000 ads your portfolio covers) and platform nativeness (how close your ads are to what people consume on that platform). (5) Use in account reviews: find the regions a brand has not tested and take real ads from there as references. For one partner, podcast ads did well but creator diversity was lacking. (6) His caveats: an unexplored region is not always a good opportunity, and some of the best opportunities sit close to what you already make. Limits: he says these measures are still developing and that their link to advertiser outcomes is not established. He sells ad production, creative-testing software, an AI agent and now the Atlas tool.",
+      "excerpt": "it seems to us that efficient scale is a function of not just creative volume but differentiated creative.",
+      "publishedAt": "2026-10-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-labels-wrong-way-to-analyze-ads-2026-10-24",
+      "title": "Hamza Alsamraee: Tagging ads with format labels gives a lot of data and no signal (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2114030104565145701",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative tagging",
+        "ad format labels",
+        "creative analysis",
+        "creative analytics tools",
+        "why ad tagging fails",
+        "creative strategy",
+        "Ad Atlas",
+        "creative diversity"
+      ],
+      "summary": "X post read in full, published 24 October 2026. His first argument that labeling ads is the wrong way to understand creative: (1) Take format labels such as testimonial, reaction, podcast, street interview, talking head. One ad can be two of these at once, for example a testimonial street interview. (2) Allowing several labels does not fix it, because a label carries associations. A podcast ad suggests authority, a two person conversation, authenticity and educational content. NewForm once had a kid in a podcast ad and it worked well, which the label would not lead you to imagine. (3) These associations change as culture and formats change. (4) Adding more variables (tone, pacing, delivery, positioning, visual style, creator characteristics) creates interactions that are not additive. (5) The result is a lot of data and no signal, and the job turns from creative strategy into data labeling. Two days later (26 October 2026, https://x.com/HamzaAlsamraee/status/2114733743684653521) he shared the launch of NewForm's Ad Atlas, quoting NewForm's Alec: they tested 1000s of creative variables on 50,000 ads and concluded that tagging does not work. Limits: an argument, not a published study; the 50,000 ads figure is self-reported. Conflict of interest: NewForm sells the alternative (Ad Atlas, Framework).",
+      "excerpt": "The best ad is not merely a linear combination of all your best creative attributes.",
+      "publishedAt": "2026-10-24",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-intelligence-needs-mechanism-and-context-2026-10-23",
+      "title": "Hamza Alsamraee: a creative insight is not 'creative intelligence' unless it explains the mechanism and the client and performance context (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2113715322650034452",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative intelligence",
+        "creative insights quality",
+        "ad learnings",
+        "hi-fi editing ads",
+        "prosumer brand ads",
+        "write a creative learning",
+        "performance context"
+      ],
+      "summary": "Local automatic transcript of his 36-second X video, read in full, published 23 October 2026; on-screen visuals not seen. He judges two example statements in a 'creative intelligence versus not' game. (1) 'Short videos don't work for prosumer brands.' His verdict: definitely not creative intelligence. First, it is wrong. Second, it tells you nothing about why it does not work, about the context of the product, or about the performance context. (2) 'Hi-fi editing improves CPAs for prosumer brands because the target audience has a strong eye for good editing and wants to associate with a brand that reflects that.' His verdict: not really creative intelligence. There is some insight that hi-fi editing may work better, but he says it does not explain the mechanism that unlocks it, and it ignores the client context and the performance context. What a founder can take from it: a creative learning should say what worked, why it works (the mechanism), for which product, and against which numbers. That summary is my reading; he gives no positive example in this clip. Limits: opinion, two examples, no data. Conflict of interest: 'creative intelligence' is the selling point of his software (Framework).",
+      "excerpt": "it doesn't tell you anything about why it doesn't work, or the context of the product, or the performance context.",
+      "publishedAt": "2026-10-23",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-judge-winning-ads-within-their-signal-2026-10-22",
+      "title": "Hamza Alsamraee: Judge winning creative within the signal it was optimized for (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2113132418060194262",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "what is a winning ad",
+        "optimization signal",
+        "top of funnel optimization",
+        "creative quality and taste",
+        "down funnel optimization",
+        "event delay after click",
+        "poor quality users"
+      ],
+      "summary": "X reply to @vitaliidodonov, read in full, published 22 October 2026. The post above his reply (approximate context) describes a conversation about paid growth with a head of growth; its content is not Hamza's. Hamza adds one point about judging ad creative: (1) Look at creative within the context of your signal, meaning the event the campaign optimizes for. A \"winner\" is only a winner for the signal it was judged on. (2) If you optimize nearer the top of the funnel, pay more attention to creative quality. Your own taste is a layer of defense against spending a lot of money on poor quality users. (3) The further down the funnel you optimize, the more you can let the machine run it. (4) But the event should still happen within a couple of days of a click, ideally the same day. Limits: no numbers or examples. \"A couple of days\" is his rule of thumb, with no platform named. Compare his March 2024 thread on choosing the optimization event.",
+      "publishedAt": "2026-10-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-do-not-force-brand-name-first-3-seconds-2026-10-22",
+      "title": "Hamza Alsamraee: do not force the brand name into the first three seconds, make the ad specific to the 1% who will convert (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2113270947163807762",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "brand name in first three seconds",
+        "ad hook advice",
+        "targeted ads",
+        "ad conversion rate 1%",
+        "specific vs broad ad message",
+        "bad Meta ad advice",
+        "who the ad is for"
+      ],
+      "summary": "Local automatic transcript of his 27-second X video, read in full, published 22 October 2026; on-screen visuals not seen. Question and answer format. The 'dumbest industry advice' he has heard: you have to mention the brand name in the first three seconds because most people scroll after the first three seconds. His view: (1) That is one way to guarantee most people scroll after the first three seconds. (2) You do not care about catching all the viewers of an ad and converting everyone. That is a losing battle. (3) Make your ads targeted. Even if 1% of the viewers of an ad convert, that is 'an amazing result' and 'an amazing conversion rate'. (4) So make the ad really specific to that 1% and convert those, instead of trying to make it for everyone and converting no one. Limits: opinion, no test data. The 1% is an illustration, not a benchmark he measured. It fits his wider thesis that content does the targeting (https://x.com/HamzaAlsamraee/status/1845896206871941614).",
+      "excerpt": "Even if 1% of the viewers of an ad convert, that's an amazing result.",
+      "publishedAt": "2026-10-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-is-a-production-medium-not-strategy-2026-10-22",
+      "title": "Hamza Alsamraee: AI is a viable production medium for ads, but it does not replace creative strategy (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2113069445409284117",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI ads",
+        "AI generated UGC",
+        "AI ad workflows",
+        "creative strategy",
+        "AI video ads",
+        "end-to-end AI ad tools"
+      ],
+      "summary": "X reply to @rahulb_co, read in full, published 22 October 2026. @rahulb_co wrote (approximate context) that AI ads are cheaper to make but need more creativity, because people swipe away when an ad is obviously AI. Hamza agreed and added: (1) When people think of AI ads they think of A to Z workflows, and that does not work well. (2) AI as a production medium for ads is viable. (3) It does not replace creative strategy. This differs from his 2024 position. On 8 August 2024 (https://x.com/HamzaAlsamraee/status/1821563743764931044) he called AI-generated content for paid user acquisition \"a fools errand\", and on 5 November 2024 (https://x.com/HamzaAlsamraee/status/1853929347414962608) he wrote that NewForm made its ads with real creators only. Limits: a three-sentence reply with no data and no description of which AI steps work. He sells ad production and an AI agent (WillBot), so both the limits and the use of AI that he describes match his products.",
+      "excerpt": "Ai as a production medium for ads is viable but it doesn’t replace creative strategy",
+      "publishedAt": "2026-10-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ranking-creative-analysis-tools-2026-10-21",
+      "title": "Hamza Alsamraee: how he ranks tools to analyze Meta creative, Ads Manager B, Motion B or A, BI tool B plus, Admanage C, his own Framework S (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2112908749065367621",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative analytics tools",
+        "Motion vs Framework",
+        "Meta Ads Manager creative analysis",
+        "BI tool for ads",
+        "ad launcher tools",
+        "creative report per test",
+        "choose a creative analysis tool"
+      ],
+      "summary": "Local automatic transcript of his 98-second X video, read in full, published 21 October 2026; on-screen visuals not seen. His tier list for ways to analyze Meta creative: (1) Meta Ads Manager: B tier. He still uses it if he really knows an ad account; it shows the creative very quickly and the comments very easily. (2) Motion: B or A tier depending on how well you have it configured. It has a lot of options, but he says it lacks launching capabilities and deeper creative insights. (3) BI tool: depends how technical you are. He has seen people build great Claude tools ('claw' in the transcript) to analyze creative. From B tier with regular naming conventions up to S tier if you have mastered your own analysis; he settles on 'like a B plus'. (4) Admanage ('Ad manage' in the transcript): a great ad launcher for ad ops and for uploading many ads at once, with some basic rules for turning off creative, but very limited creative analytics. C tier. (5) Framework: S tier. He says it combines launching, a more sophisticated rule set you can customize, and a creative report after each creative test, with vision capabilities that look inside the asset, where other platforms are only retrospective. Limits: Framework is his own product, and this video is in part an advertisement for it (it ends with a link). Treat the ranking of competitors as a seller's opinion. No data. The useful part for a founder is the criteria: launching, rules, a report per test, and analysis of the video itself.",
+      "publishedAt": "2026-10-21",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-test-10-variations-per-concept-2026-10-20",
+      "title": "Hamza Alsamraee: Test about 10 variations per concept, or you will kill winning concepts by mistake (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2112637911560781890",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "how many ad variations per concept",
+        "creative testing variations",
+        "unique ads vs variations",
+        "Meta Andromeda creative testing",
+        "false negative creative test",
+        "winning concept",
+        "Meta algorithm randomness",
+        "creative volume"
+      ],
+      "summary": "Local automatic transcript of his 73-second X video, read in full, published 20 October 2026; on-screen visuals not seen. He explains why NewForm still tests several variations of each concept after Meta's Andromeda update. (1) Measured at NewForm: they looked at over 10,000 ads tested this year and grouped them concept by concept. Even inside winning concepts, only 25% of variations won. (2) His conclusion: if you test only unique ads, one per concept, you have a 75% chance of missing a winning concept. He calls this a very high false negative rate. (3) With two variations that chance drops to 56%. (4) NewForm is comfortable with a 10% false negative rate. He says this needs around 10 variations, then adds that the right number is around 11. (5) His reason: Meta's algorithm is stochastic, not deterministic. A good concept can fail to find the right audience on one try, and then you stop iterating on it too early. He makes the same point more briefly on 10 August 2026 (https://x.com/HamzaAlsamraee/status/2086819858810101826) and 1 October 2026 (https://x.com/HamzaAlsamraee/status/2105664437827092609). Limits: figures are self-reported and unaudited. He does not define a winner or show the calculation behind 10 or 11. Conflict of interest: he sells ad production (NewForm) and creative-testing software (Framework), so advice to make more variations matches what he sells.",
+      "excerpt": "And we found that even within Winning Concepts, only 25% of variations within those Winning Concepts won.",
+      "publishedAt": "2026-10-20",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-scale-on-incremental-cpa-not-average-2026-10-20",
+      "title": "Hamza Alsamraee: do not scale a campaign just because its CPA is under breakeven, the incremental conversions cost more (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2112546961635311658",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "scaling Meta campaigns",
+        "incremental CPA",
+        "breakeven CAC",
+        "when to scale ad spend",
+        "marginal cost of conversions",
+        "media buying mistake",
+        "CPA buffer"
+      ],
+      "summary": "X post text and local automatic transcript of his 44-second X video, read in full, published 20 October 2026; on-screen visuals not seen. Question and answer format: the number one mistake media buyers make. His reasoning, with his example: (1) If your breakeven CAC is 50 and your campaign is at 48, that does not mean you should scale it. (2) As you scale you will eventually hit 50. For the average to rise from 48 to 50, your incremental conversions must cost more: he says the incremental conversion will cost '52 or 55 or whatever'. (3) In the post text he writes that those conversions end up being unprofitable, and that you must think about what the incremental CPA will be, not just your current CPA. (4) Rule: always leave a little room between your breakeven CPA and where you are, and look at incremental CPA when you make scaling decisions. He made the same point with a drawn graph on 13 August 2026 (61-second video, https://x.com/HamzaAlsamraee/status/2087906519949914526): with a $50 CPA target, people scale a $48 campaign until it reaches the $50 mark, but by then the incremental conversion is 'really at 52, maybe 55', so do not scale a campaign that is very close to your CPA target and keep a buffer. Limits: a worked example, not measured data. He does not say how much room to leave or how to measure incremental CPA in practice.",
+      "excerpt": "your incremental CPA is what you should look at when doing scaling decisions.",
+      "publishedAt": "2026-10-20",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-personas-do-not-exist-2026-10-16",
+      "title": "Hamza Alsamraee: Personas are a useful frame but do not really exist, so keep part of your creative process unstructured (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2111100232570384517",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad personas",
+        "creative naming convention",
+        "creative analysis",
+        "creative strategy",
+        "Meta Andromeda personas",
+        "who converts from my ad",
+        "creative ideation",
+        "structured vs unstructured creative data"
+      ],
+      "summary": "Local automatic transcript of his 99-second X video, read in full, published 16 October 2026; on-screen visuals not seen. Starting point: at a Meta conference a few months earlier, someone asked if the Andromeda updates would show which personas work for them. His answer is opinion, based on the teams NewForm talks to. (1) The idea of a persona does not really exist. It is a useful mental frame for creative analysis, for finding angles, and for imagining who might see the ad. (2) You would be surprised who converts from your ad. He says most teams they talk to are surprised. (3) Personas and any structured creative naming system are 'imperfect at best and dangerous at worst'. He has seen teams 'again and again' care about the wrong things. (4) The real goal is to make as many winning ads as possible for as many different audiences as possible. Persona thinking helps because you try to reach new groups. (5) Later it limits you. Ideas that do not fit neatly into one persona get discouraged. (6) Any language about creative is incomplete, so keep some unstructured data and unstructured ideation in the process. He says this is how you find your biggest wins. Compare his videos of 19 August 2026 (https://x.com/HamzaAlsamraee/status/2090076321506287965) and 2 September 2026 (https://x.com/HamzaAlsamraee/status/2095154780695851318), where he tells teams to structure tests by persona and concept. Limits: no data is given. He does not say how much structure is too much.",
+      "excerpt": "Ultimately, these ideas of personas and any structured creative naming system is imperfect at best and dangerous at worst.",
+      "publishedAt": "2026-10-16",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-what-matters-in-meta-ads-ranked-2026-10-09",
+      "title": "Hamza Alsamraee: what matters in a Meta ad from least to most, CTA, body, creator, hook, format, positioning (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2108567873539154327",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "what matters in Meta ads",
+        "ad CTA importance",
+        "ad positioning",
+        "ad format importance",
+        "creator selection",
+        "hook vs body",
+        "creative diversity",
+        "priorities for ad creative"
+      ],
+      "summary": "Local automatic transcript of his 46-second X video, read in full, published 9 October 2026; on-screen visuals not seen. His ranking of everything that matters in making Meta ads, from least to most important: (1) Least important: the CTA. 'Nobody ever changed their mind when you told them to download this thing today.' He says to skip it entirely. (2) The body. What you say matters, but you probably already know what to say and you cannot innovate too much in the body. (3) The creator. Some are boring, some are very interesting, and there is a 'creator magic effect'. Test different demographics too: different creators cater to different people, and content is the targeting. (4) The hook. He does not expand, because everyone knows hooks are important. (5) Second most important: the format. It matters so much 'when creative diversity rules the engine'. You want visually different formats, 'like the one here'; the format of this video was not seen. (6) Most important: positioning. None of this matters if you have a product nobody wants, so get a good product and talk about it in a way that entices people. Related: 11 August 2026, test messaging before formats (https://x.com/HamzaAlsamraee/status/2087183505109176823). Limits: opinion, no data; 'skip the CTA' is not tested here. Conflict of interest: he sells ad production (NewForm), where format variety is the product.",
+      "excerpt": "Nobody ever changed their mind when you told them to download this thing today.",
+      "publishedAt": "2026-10-09",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-app-vs-ecom-creative-texture-2026-10-08",
+      "title": "Hamza Alsamraee: Apps lack the visual texture of physical products, so they must vary ad formats (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2108203646358094085",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "app ad creative",
+        "ecommerce vs app ads",
+        "ad formats for apps",
+        "visual diversity",
+        "talking head UGC",
+        "skits podcasts street interviews",
+        "screen recording ads",
+        "Meta Andromeda creative diversity"
+      ],
+      "summary": "Local automatic transcript of his 74-second X video, read in full, published 8 October 2026; on-screen visuals not seen. He compares ad creative for physical products and for apps. This is his opinion and what he sees in the market, with no numbers. (1) A physical product has texture. You can show it, open it, hear it, unbox it, and use it in different settings. (2) An app has none of this. Filming a phone in hand is hard, and even avoiding glare on the screen is 'a whole art'. He says plain screen recordings look janky in the feed, and you want creative that looks real. (3) Because of this, most apps settle on the same talking-head UGC ads, so all their ads look alike. (4) His advice for apps: work on visual diversity through different formats, for example skits, podcasts and street interviews. (5) He observes that software and app companies adopt these formats much more than D2C brands, which mostly stay with traditional UGC and testimonial ads because texture already gives them variety. (6) He says visually differentiated creative is 'very much rewarded' by Andromeda and Meta these days. He seems to hold up a product at the start ('I can like crack it open'); the transcript does not say what it is. Limits: no test data. Conflict of interest: NewForm sells production of these ad formats for apps.",
+      "excerpt": "The biggest difference is texture. And that means you need to be creative about visual diversity.",
+      "publishedAt": "2026-10-08",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-analytics-variables-not-enough-samples-2026-10-05",
+      "title": "Hamza Alsamraee: tagging ads with 20 creative variables does not give creative strategy, vary things inside one concept instead (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2107118321938432325",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative analytics limits",
+        "naming conventions",
+        "creative variables confounding",
+        "not enough ads for statistics",
+        "concept iteration",
+        "concept chain",
+        "creative strategy from data",
+        "ad tagging"
+      ],
+      "summary": "Local automatic transcript of his 105-second X video, read in full, published 5 October 2026; on-screen visuals not seen. His argument for why creative analytics is 'mathematically very difficult' the way most people do it: (1) Most people analyze creative with naming conventions or creative variables, maybe 20 of them. (2) These are not independent variables. They interact: the gender of the creator may slightly change what the positioning is, for example. They have confounding effects you do not understand. (3) If you cut ads side by side on a variable, you do not have enough samples. As with any data set with many dimensions, you need several orders more samples than dimensions. 'Nobody has 100,000 ads with good data.' (4) So statements like 'ads with this creative variable are performing by X percent' are incomplete and rather misleading. They rarely tell you not to do the other option. At most they say where to focus directionally, and they do not give you creative strategy. (5) What to do: focus on the concept and vary things within the concept. Only then can you understand which variable is changing and how to improve the concept. Think of a 'concept chain' and keep iterating on it. (6) He admits this is boring, takes a long time and is really hard to do across hundreds of ads, so very few people do it. Limits: reasoning, no data. Conflict of interest: he sells software (Framework) built on concept-level testing. Related: 9 November 2026, why you cannot A/B test creative (https://x.com/HamzaAlsamraee/status/2119810244113272904).",
+      "excerpt": "When you do creative analytics, you have to focus on the concept and you have to vary things within the concept.",
+      "publishedAt": "2026-10-05",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-value-based-bidding-underrated-2026-10-02",
+      "title": "Hamza Alsamraee: Value-based bidding is the most underrated Meta technique for apps and software (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2106032140026888496",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "value-based bidding",
+        "Meta value optimization",
+        "send revenue data to Meta",
+        "LTV differences",
+        "app media buying",
+        "bidding strategy",
+        "subscription app ads"
+      ],
+      "summary": "Local automatic transcript of his 32-second X video, read in full, published 2 October 2026; on-screen visuals not seen. He names value-based bidding as the most underrated Meta media buying technique, especially for apps and software. (1) His reasoning: customers do not all have the same lifetime value. One customer might be worth 10 times or 100 times as much as another. (2) If you do not send that revenue data back to Meta, he says you miss a lot of growth. (3) What he reports about clients: the biggest ad accounts NewForm works with 'overwhelmingly' use value-based bidding as part of their media buying. (4) His advice: run some kind of value-based campaign and send revenue data back, or you leave money on the table. Limits: he gives no lift figure, no test, and no minimum volume of purchase events needed before value optimization works. The client observation is self-reported. It may also reflect that large accounts have more data, not that the technique made them large.",
+      "excerpt": "The biggest ad accounts that we work with overwhelmingly have this as part of their media buying strategy.",
+      "publishedAt": "2026-10-02",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-testing-seven-rules-2026-10-01",
+      "title": "Hamza Alsamraee: Seven rules for creative testing on Meta, from separating test and scale to killing weak concepts (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2105664437827092609",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative testing method",
+        "testing vs scaling campaigns",
+        "ABO testing",
+        "one concept per ad set",
+        "leading indicators",
+        "testing budget rule",
+        "when to turn off an ad",
+        "down-funnel event"
+      ],
+      "summary": "Local automatic transcript of his 53-second X video, read in full, published 1 October 2026; on-screen visuals not seen. He says NewForm has tested over 30,000 ads on Meta and lists its creative testing rules. (1) Separate testing and scaling. Without this you have no consistent system for learning from creative. (2) Test concept by concept in an ABO setup. This forces spend to new concepts. Otherwise you stay stuck with concepts that already work. (3) Do not test only unique ads. Test variations too, because Meta's algorithm is stochastic and should not be trusted blindly. (4) If something is not working, turn it off, even if Meta is spending on it. If something is working, turn it off in testing and move it to scale. (5) Look at leading indicators. They show that a creative is doing very badly before you have enough budget to call it a loser. (6) Test on a down-funnel event with a statistically meaningful budget. His rule of thumb is 10 times your KPI per day. (7) If the first few ads in a concept do not work, turn the whole concept off. It is probably the concept. More detail on budget and proxy events is in his video of 2 September 2026 (https://x.com/HamzaAlsamraee/status/2095154780695851318), and on leading indicators in his video of 12 August 2026 (https://x.com/HamzaAlsamraee/status/2087547151006220795). Limits: rules only, no results shown. The 30,000 figure is self-reported. Conflict of interest: he sells ad production (NewForm) and creative-testing software (Framework).",
+      "excerpt": "Number two, test concept by concept in an ABO setup. You want to force spend to new concepts.",
+      "publishedAt": "2026-10-01",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-turn-off-winning-ads-2026-09-30",
+      "title": "Hamza Alsamraee: Turn off the early winner in a test, because Meta's first pick is wrong about 40% of the time (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2105304102121198011",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "turn off winning ads",
+        "Meta spend concentration",
+        "creative testing",
+        "scaling winning ads",
+        "testing to scale campaign",
+        "Meta algorithm local minimum",
+        "ad set with many variations",
+        "finding the best variation"
+      ],
+      "summary": "Local automatic transcript of his 85-second X video, read in full, published 30 September 2026; on-screen visuals not seen. He says clients hate it, but NewForm turns off winning ads in testing. (1) His description of Meta: if you put 10 variations in a new ad set, Meta concentrates 80% of spend in the top one or two ads. (2) Measured at NewForm: in their data set, Meta's early pick is correct about 60% of the time. About 40% of the time the ad that scaled the most was not one of the first ones Meta picked. (3) How they know: they move winning variations from testing into a scale campaign and monitor how much spend each gets there. The third, fourth or later ad gets the best scale about 40% of the time. (4) So if you only follow Meta's first pick, you miss your main scaled winner 40% of the time. (5) Their method: turn the early winner off so Meta has to guess again and can find a better variation and audience. On 1 October 2026 he states it as: when something works, turn it off in testing and move it to scale (https://x.com/HamzaAlsamraee/status/2105664437827092609). (6) His explanation: Meta is stochastic and predicts from historical data with models that are good but not perfect, so it can settle on a local minimum. He points to a drawing ('here', 'CPA is right here') that the transcript does not describe. Limits: self-reported and unaudited. He gives no size for the data set and no definition of the 'correct' pick.",
+      "publishedAt": "2026-09-30",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-bottleneck-is-strategy-not-production-2026-09-29",
+      "title": "Hamza Alsamraee: The bottleneck in ad making is creative strategy, not production, so AI ad makers miss the point (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2104935187499057450",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI ad makers",
+        "AI-generated ads",
+        "creative strategy",
+        "ad production cost",
+        "UGC creators cost",
+        "agency vs AI tool",
+        "NewForm bootstrapped"
+      ],
+      "summary": "Local automatic transcript of his 74-second X video, read in full, published 29 September 2026; on-screen visuals not seen. (1) His claim: ads made by NewForm have now spent more money than the combined fundraising rounds of every AI ad maker. He gives no figure for either side. He says NewForm has taken zero outside funding. (2) His opinion: the bottleneck in ad making has never been production. Most ads are platform native, and for those, production and UGC creators are 'not that expensive'. AI may make big ad productions more efficient. (3) The bottleneck is thoughtful creative strategy. He says AI ad platforms built on the production layer and ignored whether the ads win. (4) He says these companies are now moving to studio or service models. He names no company. (5) Viewers do not care whether an ad uses AI. They care that it is engaging. The company cares that it works. (6) His advice: use AI thoughtfully as one part of the process and of the creative strategy layer. He points to an example on screen ('stuff that looks like this') that the transcript does not describe. Limits: the headline claim is unaudited and aimed at competitors. The video ends with a hiring pitch. Conflict of interest: NewForm sells human-led ad production and strategy, so 'strategy beats AI production' is also his sales argument.",
+      "excerpt": "The bottleneck is not production The bottleneck is thoughtful creative strategy",
+      "publishedAt": "2026-09-29",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-ad-if-you-know-hook-betting-app-2026-09-18",
+      "title": "Hamza Alsamraee: Why a top NewForm app ad worked: an 'if you know, you know' hook, UI highlights and an offer CTA (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2100951979426017692",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad hook examples",
+        "if you know you know hook",
+        "app UI in ads",
+        "call to action start for free",
+        "offer trained audience",
+        "sports betting app ad",
+        "UGC ad breakdown",
+        "short video ads"
+      ],
+      "summary": "Local automatic transcript of his 91-second X video, read in full, published 18 September 2026; on-screen visuals not seen. Part three of his series on top ads NewForm made. The first lines are the ad itself, not him: a creator says they kept missing parlays by one leg until they used an app that shows the probability of each leg. The transcript writes the app as 'hall of fame app'; the name may be mis-heard. His comments: (1) The hook is an 'if you know, you know' hook. It names a very specific pain that only someone in the market understands. He says he does not bet on sports himself. (2) The creator should feel like a real member of that community. (3) Explain the UI. App interfaces are hard to follow in an ad. A screen recording or B-roll is not enough. Use edits and highlights to show the viewer where to look. (4) The video is short and goes straight to the point. (5) The CTA 'start for free' suits what he calls an 'offer trained audience'. Sports bettors get many sportsbook ads with offers, like his example 'get $50 for your first trade'. Ask what your audience is trained to hear. Other parts: 25 August 2026 (https://x.com/HamzaAlsamraee/status/2092250645940044025) and 1 September 2026 (https://x.com/HamzaAlsamraee/status/2094789372038283680). Limits: one ad chosen by NewForm from its own work. No spend or result figures. The ad was not seen.",
+      "excerpt": "You're almost like thinking about what are they trained to hear?",
+      "publishedAt": "2026-09-18",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-creative-strategy-probability-2026-09-17",
+      "title": "Hamza Alsamraee: Do not let AI set your creative strategy unless your ad account data is very structured (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2100593751114830000",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI in creative strategy",
+        "AI agents ad account analysis",
+        "structured ad account",
+        "creative analysis mistakes",
+        "Bayesian vs frequentist",
+        "testing and scaling campaigns",
+        "over-reading ad data"
+      ],
+      "summary": "Local automatic transcript of his 112-second X video, read in full, published 17 September 2026; on-screen visuals not seen. This is his opinion, with no test shown. (1) He says humans are mostly Bayesian. We hold prior assumptions and update them with new evidence. When a human sees one street interview ad fail, they do not write off the whole format, creator or concept. They know something else may have caused it. (2) He says AI thinks in a frequentist way. If an agent sees that eight out of nine top ads share one creative variable, even a trivial one like the color green, a specific creator or a specific audience, it takes this literally and is swayed too much. (3) He says AI is bad at weighing different viewpoints and priors into one coherent creative strategy. (4) His advice: do not use AI to inform creative strategy unless your data is 'super structured'. Agents can only understand your ad account as well as the account is structured, and most ad accounts are messy. (5) He gives this as the reason NewForm keeps separate testing and scaling campaigns and tests in a fixed way. Limits: the claim about how AI models reason is his framing, not a measured result. Conflict of interest: he sells an AI agent (WillBot) and creative-testing software (Framework) that depend on structured account data, so the conclusion matches what he sells.",
+      "excerpt": "Ultimately, your agents are only as able to understand your ad account as your ad account is structured.",
+      "publishedAt": "2026-09-17",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-cpa-rise-when-doubling-budget-2026-09-16",
+      "title": "Hamza Alsamraee: Expect CPA to rise 10 to 20% each time you double Meta budget, all else equal (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2100223614079623219",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "scaling ad spend",
+        "CPA increase when doubling budget",
+        "CAC scaling",
+        "Meta ads scaling",
+        "market saturation",
+        "budget planning",
+        "diminishing returns ads"
+      ],
+      "summary": "Local automatic transcript of his 34-second X video, read in full, published 16 September 2026; on-screen visuals not seen. Question: how much will my CPAs rise if I double my budget? (1) It depends on what share of your market your ads already reach. (2) If you already reach 100% of the viable market, doubling spend without changing creative will cause 'a pretty decent spike' in CPA. (3) If you are small, or your industry is very large and you hold a small share, CPAs will move less. (4) His rule of thumb: with each doubling of budget, expect a 10 to 20% increase in CPAs, all else equal. (5) His view: with better creative and better campaigns you should be able to hold your CPA as you scale. The post caption calls this 'CAC scaling laws for meta ads'. Limits: this is a rule of thumb. He shows no data set, no sample and no time frame. It is useful for planning a budget increase, not as a guarantee.",
+      "publishedAt": "2026-09-16",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-apps-become-ecommerce-distribution-2026-09-11",
+      "title": "Hamza Alsamraee: Apps will have e-commerce margins, so distribution is the main game (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2098415012100612381",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "distribution for apps",
+        "AI app economics",
+        "app margins",
+        "software commoditization",
+        "apps like ecommerce",
+        "app competition",
+        "growth priority for founders"
+      ],
+      "summary": "Local automatic transcript of his 48-second X video, read in full, published 11 September 2026; on-screen visuals not seen. This is opinion and a prediction. (1) He says technology has a profile: high gross margins and low competition. Software no longer fits it. (2) Software and app companies operate more and more like e-commerce companies. (3) As AI makes software easier to mass produce, he predicts that every app will end up with the margin profile of an e-commerce store. Apps are no longer frontier tech. (4) What it means for someone building an app: distribution is more important than ever, and it is 'the game to figure out'. (5) He says e-commerce understood this 10 years ago and apps are waking up to it now. The sooner you treat distribution as the most important part of building an app, the faster the app should grow. Limits: no data or examples. Conflict of interest: NewForm sells paid distribution (ads) to apps, so this argument supports what he sells.",
+      "excerpt": "As software becomes easier and easier to mass produce with AI, eventually every app is going to have the margin profile of an e-commerce store.",
+      "publishedAt": "2026-09-11",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-newform-agency-or-tech-paid-on-spend-2026-09-10",
+      "title": "Hamza Alsamraee: NewForm is a tech-forward service company paid on how much its ads spend (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2098056403642413375",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "agency pricing model",
+        "outcome-based agency",
+        "paid on ad spend",
+        "AI services company",
+        "SaaS vs service",
+        "choosing an ad agency",
+        "how NewForm works"
+      ],
+      "summary": "Local automatic transcript of his 80-second X video, read in full, published 10 September 2026; on-screen visuals not seen. He answers the question: is NewForm an agency or a tech company? What he states about NewForm: (1) It has a lot of production, with resources and studios. (2) Its engineering team is as big as its production team, and it has a platform that he says keeps compounding results. (3) It is outcomes based. NewForm is paid based on how much its ads spend. Its pitch is 'we make winning ads', using software plus human strategy. His opinion on the market: (4) SaaS models are less attractive because software is clunky, hard to use and poorly understood. (5) People who do master the software can 10x their impact and sell a high-value service. (6) He sees a new kind of company, which he calls tech-forward service or AI services companies, appearing in several fields, marketing included. He refers to resources around him ('resources like this') that the transcript does not describe. Limits: no figures. The video ends with a hiring pitch. For a founder choosing a partner, note the incentive: pay tied to ad spend rewards ads that scale, and it also means NewForm earns more when you spend more.",
+      "excerpt": "We get paid based off of how much our ads spend. We make winning ads and that's our pitch.",
+      "publishedAt": "2026-09-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ad-account-structure-takes-2026-09-09",
+      "title": "Hamza Alsamraee: Quick takes on Meta account structure: broad targeting, maximize conversions by default, few campaigns (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2097688475025764707",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Meta ad account structure",
+        "CBO vs ABO",
+        "broad targeting vs interest stacking",
+        "cost cap vs maximize conversions",
+        "how many campaigns",
+        "bidding default"
+      ],
+      "summary": "Local automatic transcript of his 11-second X video, read in full, published 9 September 2026; on-screen visuals not seen. Four rapid answers on Meta ad account structure, with no reasons given. (1) CBO or ABO: 'CBO for stability, ABO for scale'. (2) Broad or interest stacking: broad. (3) Cost cap or maximize conversions: sometimes both, but maximize conversions as the default. The transcript writes 'cost gap'; cost cap is the clear meaning. (4) Few campaigns or many: as few as possible. Limits: opinion only, no data, no context on budget or stage. In his other videos he uses ABO for creative testing with one concept per ad set (https://x.com/HamzaAlsamraee/status/2095154780695851318), so 'ABO for scale' may be a slip or a mis-hearing. Nobody has listened to the audio. Check before relying on point (1).",
+      "excerpt": "CBO or ABO. CBO for stability, ABO for scale. Broad or interest stacking. Broad.",
+      "publishedAt": "2026-09-09",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creator-deals-performance-upside-2026-09-07",
+      "title": "Hamza Alsamraee: As creative floods the market, expect more deals paid as a share of results (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2097036797733752991",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creator deal terms",
+        "pay creators on performance",
+        "revenue share with creators",
+        "influencer contracts",
+        "cost of ad creative",
+        "creative marketplace",
+        "creative DSP"
+      ],
+      "summary": "X post read in full, published 7 September 2026. His opinion on how ad creative will be paid for: (1) As more creative floods the market, incentivized deals (a percentage) will become more popular, not less. (2) He says this is already visible: creators now demand performance upside, which was mostly unheard of in influencer deals a few years ago. (3) He calls it the only way this market balances itself. A later one-line prediction (18 November 2026, https://x.com/HamzaAlsamraee/status/2123124900584210906) goes further: creative will be bought and sold like programmatic ad impressions within the next 36 months, which he calls the creative DSP. For a founder: expect creators and creative partners to ask for a share of results, and prepare deal terms and tracking for that. Limits: these are predictions with no data. Conflict of interest: he sells ad production (NewForm), so the way creative is priced directly affects his own business.",
+      "excerpt": "As more creative floods the market, incentivized deals (ie %) are going to be more popular not less.",
+      "publishedAt": "2026-09-07",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-three-testing-non-negotiables-2026-09-02",
+      "title": "Hamza Alsamraee: Three non-negotiables for ad tests: a revenue event, 10 times your KPI per day, one concept per ad set (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2095154780695851318",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative testing budget",
+        "how much to spend per ad set",
+        "optimization event for testing",
+        "proxy event subscription app",
+        "delayed trial event",
+        "one concept per ad set",
+        "ABO testing",
+        "Meta 50 events per week",
+        "trial quality signal"
+      ],
+      "summary": "Local automatic transcript of his 65-second X video, read in full, published 2 September 2026; on-screen visuals not seen. He says NewForm spent over a million dollars testing new ad creatives last month and gives three non-negotiables. (1) Test on an event that is revenue or predicts revenue, such as subscriptions or purchases. If that event is too delayed or too rare, use a proxy event that predicts it. For subscription apps he has seen a 'delayed trial' work well: someone who does not cancel their trial within the first couple of hours. (2) Minimum budget: 10 times your KPI per day, at the ad set level. He says this is about 70X a week. He calls Meta's guideline of 50 events a week 'kind of meaningless' for creative testing, because a test ad set rarely hits KPI, so it needs more buffer. He does not define KPI; it reads as your target cost per conversion. (3) One concept per ad set, in ABO. He calls this an Andromeda-friendly structure. Each concept gets a fair shot across its variations and reaches the right audiences. A shorter list of the same rules is in his video of 1 October 2026 (https://x.com/HamzaAlsamraee/status/2105664437827092609). Limits: the spend figure is self-reported and unaudited. No results are shown. Conflict of interest: he sells ad production (NewForm) and creative-testing software (Framework), so advice to test more matches what he sells.",
+      "publishedAt": "2026-09-02",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-ad-dual-screen-hook-privacy-app-2026-09-01",
+      "title": "Hamza Alsamraee: Why a top NewForm app ad worked: dual screen hook, direct 'if you are this' targeting, soft sell, short length (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2094789372038283680",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "dual screen hook",
+        "split screen ad",
+        "content as targeting",
+        "soft sell app ad",
+        "phone in hand B-roll",
+        "ad end card",
+        "short video ad length",
+        "UGC ad breakdown"
+      ],
+      "summary": "Local automatic transcript of his 76-second X video, read in full, published 1 September 2026; on-screen visuals not seen. Part two of his series on top spending ads NewForm made last year. The first lines are the ad itself, not him: spam texts and calls mean your data has leaked, and an app searches databases and gives a privacy score. The transcript writes the app as 'Privacy Hawk'; the name may be mis-heard. His comments: (1) The hook uses a dual screen. He sees this do well for apps and for all types of products. More fits on the screen and there is more to look at. (2) The content works as targeting. It is direct: if you are this, then you need this. (3) It does not sell too hard. He sees this often in D2C and not nearly enough in consumer apps or tech. (4) The B-roll is fresh, and he likes the cuts between phone-in-hand shots and screen recordings. (5) The end card is simply the app being opened. (6) It is short and straight to the point. He says 'It's like 18 seconds'. Other parts: 25 August 2026 (https://x.com/HamzaAlsamraee/status/2092250645940044025) and 18 September 2026 (https://x.com/HamzaAlsamraee/status/2100951979426017692). Limits: one ad chosen by NewForm from its own work. No spend or result figures. One phrase about the B-roll is garbled. The ad was not seen.",
+      "publishedAt": "2026-09-01",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-business-is-poker-not-chess-2026-08-27",
+      "title": "Hamza Alsamraee: Keep experiment losses small and go all in once you have product-market fit (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2092979741917610436",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "when to scale",
+        "product-market fit",
+        "experiment budget",
+        "risk management for founders",
+        "go all in on growth",
+        "poker mental model"
+      ],
+      "summary": "X post read in full, published 27 August 2026. He shares a mental model he finds useful, \"Business is like poker not chess\": (1) You will not win the vast majority of hands. (2) On the hands you do play, you have to be convinced. (3) Keep the size of your losses small while you experiment, and when you know you have a winning hand, go all in. (4) Once you have product-market fit, you cannot slow down your growth, or you are back to square one. Applied to paid growth (my reading, not his words): run many small and cheap tests, and scale hard only when something clearly works. Limits: opinion with no data. Conflict of interest: he sells ad production and testing software, so \"go all in once it works\" fits what he sells.",
+      "excerpt": "Minimize the magnitude of losses as you experiment + when you know you have a winning hand, go all in",
+      "publishedAt": "2026-08-27",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-you-do-not-need-hundreds-of-ads-2026-08-26",
+      "title": "Hamza Alsamraee: At 100k or even 500k of spend you do not need hundreds of ads a month (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2092569981816799361",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "how many ads to make",
+        "creative volume",
+        "ads per month",
+        "creative testing budget",
+        "too many creatives",
+        "ad production volume",
+        "quality vs quantity of ads"
+      ],
+      "summary": "X post read in full, published 26 August 2026. His opinion on creative volume: (1) He calls it propaganda that you need hundreds of creatives a month. (2) If you spend 100k, or even 500k, you do not need hundreds of ads. (3) If you find that you do, you are probably making the wrong ads. He does not state the period for the spend figures. This sits next to posts where he argues for volume. On 23 July 2026 (https://x.com/HamzaAlsamraee/status/2080299398823899327) he wrote that in large accounts about 1 in 100 ads becomes a true winner and concluded that volume is critical. On 6 August 2026 (https://x.com/HamzaAlsamraee/status/2085372826203365431) he advised accounts going from $100K to $1M/mo to raise output and aim for about 10 variations a concept. Read together (my reading): the number of ads you need rises with spend, and below very large budgets the kind of ad matters more than the count. Limits: opinion, no data in this post. Conflict of interest: he sells ad production, which makes this warning against volume notable. A video on the same theme was posted on 18 November 2026 (not used).",
+      "excerpt": "If you’re spending 100k, even 500k, you don’t need hundreds of ads. If you find that you do you’re probably making the wrong ads",
+      "publishedAt": "2026-08-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-do-not-scale-at-breakeven-cpa-2026-08-26",
+      "title": "Hamza Alsamraee: Do not scale campaigns that sit just under breakeven CPA, because the next conversions lose money (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2092593016724709644",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "breakeven CPA",
+        "incremental CPA",
+        "when to scale ad spend",
+        "marginal CAC",
+        "scaling Meta campaigns",
+        "profitability buffer",
+        "average vs marginal cost"
+      ],
+      "summary": "X post read in full, published 26 August 2026. His rule for when not to scale: (1) If your breakeven CPA is 50 and your campaigns are at 48, you should not scale them. (2) As you scale, conversions get more expensive, so you will reach the 50 mark. (3) For the average to rise to 50, the next conversions must each cost more than 50. So the incremental conversions are unprofitable. (4) Always leave a buffer between your current CPA and your breakeven CPA. He repeated the idea in the text of a post on 20 October 2026 (https://x.com/HamzaAlsamraee/status/2112546961635311658; its attached 44-second video was not used here): when you scale, think about what the incremental CPA will be, not only what the current CPA is. Limits: this is arithmetic and opinion, not measured data. He does not say how large the buffer should be, and the rule assumes costs always rise with spend.",
+      "excerpt": "If your breakeven CPA is 50 and your campaigns are at a 48 say, you should not scale your campaigns",
+      "publishedAt": "2026-08-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-ad-competitor-logo-hook-dating-app-2026-08-25",
+      "title": "Hamza Alsamraee: Why a top NewForm dating app ad worked: a hook that skips context and targets itself (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2092250645940044025",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "self-targeting creative",
+        "ad hook examples",
+        "competitor logos in ads",
+        "challenger brand ad",
+        "get ready with me ad",
+        "dating app ads",
+        "watch time",
+        "UGC ad breakdown"
+      ],
+      "summary": "Local automatic transcript of his 87-second X video, read in full, published 25 August 2026; on-screen visuals not seen. Part one of his series on top ads NewForm made last year. The first lines are the ad itself, not him: a creator says many dating apps encourage hookup culture, endless swiping and ghosting, and that she likes Coffee Meets Bagel. His comments: (1) The hook shows logos of other dating apps. He says blurred logos create mystery. People stay a little longer to check if it is the logo they think, which helps watch time. The transcript is unclear on whether this ad blurred the logos or showed them clearly. (2) Known logos also give instant context for what the product is. He calls this 'borrowing brand equity' and says it fits a challenger brand. (3) Many NewForm hooks try to skip the explanation of what the app does. A person who is not in the market will scroll anyway. The aim is creative that is 'almost self-targeting'. Creative is only as strong a targeting lever as you make it. (4) The 'get ready with me' style, with the creator applying makeup, helps engagement. (5) He admits the B-roll and editing are not the best. The hook is the main reason it worked. Other parts: 1 September 2026 (https://x.com/HamzaAlsamraee/status/2094789372038283680) and 18 September 2026 (https://x.com/HamzaAlsamraee/status/2100951979426017692). Limits: one ad, no figures. He does not discuss trademark or ad policy risk when showing competitor logos.",
+      "excerpt": "what we're trying to do is give the algorithm creative that is almost self-targeting.",
+      "publishedAt": "2026-08-25",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-you-cannot-tell-good-ads-from-great-2026-08-22",
+      "title": "Hamza Alsamraee: You can spot bad ads but rarely tell good from great, so build a system for creative testing (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2091236838115832174",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "predicting winning ads",
+        "creative testing system",
+        "multiple creative partners",
+        "1000 ads a month",
+        "Framework",
+        "ad intuition vs testing"
+      ],
+      "summary": "X reply to @arlanr, read in full, published 22 August 2026, with his related reply to @irabukht of 27 August 2026 (https://x.com/HamzaAlsamraee/status/2092980307993514390). The posts he answers are not fully in the files, so the context is approximate. To @arlanr he says: (1) This is \"like alchemy but for ads\": you do not know what works until you test it. (2) You can usually tell bad ads, but rarely can you tell good from great. (3) He agrees that something \"doesn't correlate\" and says a claim about timing is empirically untrue; the files do not show what these refer to. To @irabukht, who wrote about the team needed to ship 1,000+ ads a month, he says: (4) Companies usually work with multiple creative partners: in-house, influencers, agencies. (5) What you need is a system built for scaling creative testing, and he links NewForm's Framework product (https://newform.com/framework). Limits: short replies with no data. Point 2 is the reason he gives for testing instead of choosing ads by judgment. He sells the testing system he recommends.",
+      "excerpt": "You don’t know what works until you test it. You can usually tell bad ads but rarely can you tell good from great",
+      "publishedAt": "2026-08-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-inbound-leads-from-claude-2026-08-21",
+      "title": "Hamza Alsamraee: NewForm suddenly got B2B leads from Claude and from no other AI assistant (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2090784880049168678",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AEO",
+        "leads from AI assistants",
+        "answer engine optimization",
+        "B2B lead generation",
+        "LinkedIn content",
+        "Claude referrals",
+        "where leads come from"
+      ],
+      "summary": "X post read in full, published 21 August 2026. An observation about NewForm's own inbound leads, phrased as a question: (1) NewForm suddenly started getting \"a whole bunch of leads\" from Claude. (2) He has not heard of any coming from ChatGPT or any other source. (3) He asks whether NewForm's customer profile simply uses Claude more, or whether the models rank sources differently. (4) What NewForm had done before: a lot of LinkedIn content and some articles written for answer engines (AEO), \"but not much\". For a B2B or SaaS founder (my reading): ask new leads which AI assistant sent them, because the answer may differ by assistant. Limits: one company, no lead counts, and he says himself that he does not know the cause.",
+      "excerpt": "All of a sudden we’re getting a whole bunch of leads from Claude",
+      "publishedAt": "2026-08-21",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-cannot-ab-test-ad-creative-2026-08-19",
+      "title": "Hamza Alsamraee: You cannot truly A/B test ad creative on Meta, so look for patterns across many concept tests (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2090076321506287965",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "A/B testing ad creative",
+        "creative testing method",
+        "one concept per ad set",
+        "creative insights",
+        "Meta ad level targeting",
+        "creative reporting",
+        "test by concept",
+        "which creative element works"
+      ],
+      "summary": "Local automatic transcript of his 74-second X video, read in full, published 19 August 2026; on-screen visuals not seen. (1) His claim about Meta: each ad now goes to a different audience. Ad one goes to audience one, ad two goes to audience two. (2) So comparing two ads is never a true A/B test. You do not learn how both ads work on the same audience. You only learn how well each ad matched the audience Meta found for it. (3) This does not make testing random. Structure it by persona and by concept. NewForm tests one concept per ad set, with different variations that aim at the same general concept. (4) One result of 'ad one beat ad two' does not tell you what drove performance. You need a series of tests across different concepts before patterns show. (5) NewForm indexes each creative report in its platform and looks for patterns across personas and concepts. Only then does it say that a creative variable or element works across the board. He points to a drawing ('how strong is this line') that the transcript does not describe. On 16 October 2026 he became more doubtful about personas (https://x.com/HamzaAlsamraee/status/2111100232570384517). Limits: this is his description of Meta's delivery, with no data shown. Conflict of interest: he sells the creative-testing software (Framework) that does this indexing.",
+      "publishedAt": "2026-08-19",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-do-not-test-ads-on-organic-first-2026-08-17",
+      "title": "Hamza Alsamraee: testing videos on organic before moving them to paid is the worst way to test creative (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2089355315901038603",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "test ads on organic first",
+        "organic vs paid creative",
+        "viral content as ads",
+        "low quality users",
+        "creative testing budget",
+        "organic to paid pipeline",
+        "worst way to test creative"
+      ],
+      "summary": "Local automatic transcript of his 59-second X video, read in full, published 17 August 2026; on-screen visuals not seen. His opinion: (1) Testing videos on organic, seeing if they perform, and then moving them into paid ads is 'probably the dumbest thing I've ever heard'. He says he hears it a lot on Twitter. (2) Reason: the algorithms work off different incentive structures. What performs on organic is the most universally engaging content. Paid ads should be targeted: 'creative as the targeting', ads that feel personalized to the end customer. (3) If you optimize for what goes viral on organic, you end up looking for the lowest quality user. He says that with a strategy like this you will often see low LTVs, low activation rates and low subscription rates. (4) The overlap between what goes viral organically and what performs on paid is 'very, very tiny'. (5) A much better strategy: take that content and test it on paid. It does not take much budget, and you can kill things that do not work very quickly. Limits: opinion from his experience, no figures or sample. He speaks about paid performance accounts and does not discuss apps that grow mainly through organic. Conflict of interest: he sells paid ad creative (NewForm) and paid creative-testing software (Framework).",
+      "excerpt": "The Venn diagram between stuff that goes viral organically and stuff that performs on paid is very, very tiny, that overlap.",
+      "publishedAt": "2026-08-17",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-paid-is-an-honest-market-for-pmf-2026-08-16",
+      "title": "Hamza Alsamraee: Paid is an efficient, honest market: short payback is a sign of product-market fit (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2088983678701728064",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "paid ads to validate PMF",
+        "payback period",
+        "unit economics",
+        "product-market fit signal",
+        "SaaS paid acquisition",
+        "marketing playbooks by industry"
+      ],
+      "summary": "Two X replies to @HarryStebbings, read in full, published 16 August 2026. The posts above his replies (approximate context) quote a podcast guest who says paid is the easiest way to validate product-led growth and that the e-commerce playbook is the right playbook for SaaS. Those quotes are not Hamza's. Hamza's replies: (1) Paid is an extremely efficient, honest market. If you have a product worth paying for, your unit economics will tell you. (2) The shorter your paybacks, the more you know you have product-market fit. (3) In the second reply (https://x.com/HamzaAlsamraee/status/2088984278969508248) he gives the order in which marketing advances usually spread: affiliate, then ecommerce, then consumer app, then B2B SaaS, then enterprise. He adds that enterprises are still learning about Facebook ads. Limits: opinion, no data. Payback also depends on price, plan length and channel, so a long payback is not by itself proof that product-market fit is missing; the reply does not go into this. He runs a paid ads agency, so \"paid is the honest test\" matches what he sells.",
+      "excerpt": "The shorter your paybacks the more you know you have PMF",
+      "publishedAt": "2026-08-16",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-analytics-is-hard-batch-objectives-2026-08-15",
+      "title": "Hamza Alsamraee: Why creative analytics is hard, and how NewForm structures tests with batch objectives and forced spend (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2088777522792075517",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative analytics",
+        "creative testing structure",
+        "batch objective",
+        "forcing spend to other ads",
+        "creative fatigue",
+        "creative variables",
+        "Meta spends on one or two ads",
+        "Framework testing"
+      ],
+      "summary": "X reply to @eric_seufert, read in full, published 15 August 2026. @eric_seufert wrote (approximate context) about actionable creative analytics and his model for predicting ad creative performance. Hamza says he had not read the essay yet and answers the post. Why he finds creative analytics hard: (1) There are thousands of creative variables and only so many observations, even for larger advertisers. (2) Creative performance is stochastic. NewForm tests concept by concept, and the best and worst variation show large differences even when they differ only in hook wording. (3) Data sets are never clean. Fatigue makes it hard to know if an ad did badly because of the creative or because too much budget was pushed into it. (4) Targeting happens at the creative level, so the same variable can work with one set of other variables and fail with another. Example: small, soft fonts often work for creatives aimed at female audiences and usually not for male audiences. What NewForm does: structure tests further and let human intuition guide which variables to study. In their platform each test has a batch objective written by a human creative strategist. Meta usually spends most of the budget on one or two ads, so they turn those top ads off to force spend to the others. He adds that after scaling, the most scaled ads are often not the ones Meta picked. Then they look for patterns across reports. He calls it an imperfect science that has worked \"somewhat well\". Limits: no figures; he sells this platform.",
+      "excerpt": "Creative performance is stochastic. Very small changes trigger large differences in outcomes.",
+      "publishedAt": "2026-08-15",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ads-converge-into-one-dna-2026-08-15",
+      "title": "Hamza Alsamraee: One creative team's ads start to look alike, AI makes it worse, and organic content is the fix (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2088680037146849352",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative diversity",
+        "ads all look the same",
+        "creative fatigue",
+        "AI sameness in ads",
+        "organic content as ad inspiration",
+        "working with one creative agency",
+        "new ad formats"
+      ],
+      "summary": "X post read in full, published 15 August 2026. What he observes at NewForm at scale: (1) NewForm's ads are starting to have a \"DNA\". Good, because the team doubles down on what it sees work. Bad, because convergence is what you must avoid: you want diversified creative. (2) He can instantly recognize ads made by other creative partners through small tells: the studio, the narrative structure, the type of font. Clients now recognize NewForm ads even when creators and studios are different. (3) His opinion: AI makes this much worse, because the same context gets multiplied over and over. If your team uses AI in any way, convergence gets worse. (4) How NewForm fights it: by taking many inputs from organic content, which he calls the most liquid content market. Their ad ideas channel is filled with organic posts, and he thinks many organic formats have not yet been translated properly to paid ads. (5) He admits they are far from covering the whole space. Limits: observation and opinion from one agency, no numbers. Conflict of interest: he sells ad production; here he admits a weakness of relying on a single creative partner.",
+      "excerpt": "convergence is what you need to avoid at all costs. You want diversified creative, in every sense of the word.",
+      "publishedAt": "2026-08-15",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-100k-spend-does-not-need-400-creatives-2026-08-15",
+      "title": "Hamza Alsamraee: You do not need 400 creatives a month for 100k of spend (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2088757503446106525",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "how many creatives per month",
+        "400 creatives a month",
+        "100k Meta spend",
+        "testing budget share",
+        "top of funnel optimization",
+        "creative volume limit"
+      ],
+      "summary": "X reply to @MattSwulinski, read in full, published 15 August 2026. @MattSwulinski wrote (approximate context) that $100K on Meta needs 400 creatives a month. That is his claim, not Hamza's. Hamza disagreed: (1) You do not need 400 creatives a month for 100k of spend. (2) At that volume most of your budget goes to testing. (3) The exception he gives is when you optimize for something very top of funnel, and that will not get you quality users. This puts an upper limit on his usual advice to make more creative. His older lower limit, from a reply of 28 June 2023 (https://x.com/HamzaAlsamraee/status/1674172149425209345): at least 1 creative per 3k of monthly spend, and 30+ creatives, ideally 50+, at 100k of spend. Limits: one short reply. He gives no number of his own for the right count in 2026 and no formula. He sells ad production and testing software, so it is worth noting that here he argues against a higher volume.",
+      "excerpt": "You don’t need 400 creatives a month for 100k. That’s most of your budget on testing unless you’re optimizing for something super top of funnel",
+      "publishedAt": "2026-08-15",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-learning-phase-does-not-exist-2026-08-14",
+      "title": "Hamza Alsamraee: The Meta learning phase is not a reason to keep a bad ad running (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2088268152576602123",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Meta learning phase",
+        "50 conversions per week",
+        "when to turn off an ad",
+        "ad not converting",
+        "creative testing kill rule",
+        "new ad set performance",
+        "Meta optimization events"
+      ],
+      "summary": "Local automatic transcript of his 55-second X video, read in full, published 14 August 2026; on-screen visuals not seen. His claim: the learning phase does not really exist. (1) Before Meta serves a new ad or ad set, it already knows what worked in your account. It knows who engaged and who converted, and it uses this for the first targeting. A creative 'in the learning phase' already benefits from that data. (2) The 50 event guideline is not a hard-coded number. It is a general guideline. Meta does need a certain number of events and budget to optimize, but there is no fixed 50. (3) A creative that performs badly at the start, while still in the learning phase, is 'really unlikely to change course'. (4) His rule: if an ad has already spent multiples of your CPA with very few or no conversions, turn it off and let other ads spend. Do not wait for the learning phase to end. He repeats the point about the 50 event guideline on 2 September 2026 (https://x.com/HamzaAlsamraee/status/2095154780695851318). Limits: this is his reading of how Meta works, not Meta documentation, and he shows no data. He does not say how many multiples of CPA.",
+      "excerpt": "The 50 event guideline that you see all the time is actually not a hard-coded number. It's more of a general guideline.",
+      "publishedAt": "2026-08-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-leading-indicators-save-testing-budget-2026-08-12",
+      "title": "Hamza Alsamraee: Pause test ads early on a leading indicator such as cost per install and save about 30% of testing budget (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2087547151006220795",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "leading indicators",
+        "cost per install",
+        "testing budget",
+        "when to pause an ad",
+        "creative testing efficiency",
+        "high CAC testing",
+        "CPI distribution",
+        "share of budget for testing"
+      ],
+      "summary": "Local automatic transcript of his 73-second X video, read in full, published 12 August 2026; on-screen visuals not seen. He explains how NewForm stops losing ads earlier. (1) His example: you have a $100 CAC. A test ad has spent 200 dollars and has zero conversions. From this data alone you cannot reliably call it a loser. He says the higher your CAC, the better this method works. (2) Look at a leading indicator, for example cost per install, a step that comes before the subscription in your funnel. (3) Plot the distribution of that cost on your top ads. He says it follows a normal distribution. His illustration is an average $20 CPI on top ads, given as a guess ('I don't know'). (4) If the new ad sits far at the high end of that distribution, it is most likely a loser. NewForm pauses ads that have very few or no conversions and a very high cost per leading indicator. (5) Measured at NewForm: they A/B tested this rule against using conversion data only. They found the same winners and losers and saved around 30% of testing budget. (6) He sees testing at around 20% of overall budget as typical, so the saving is around 6% at the ad account level. Limits: self-reported and unaudited, with no sample size and no exact cut-off for 'far away'. He may refer to a chart that the transcript does not describe. Conflict of interest: he sells creative-testing software (Framework).",
+      "publishedAt": "2026-08-12",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-test-messaging-before-formats-2026-08-11",
+      "title": "Hamza Alsamraee: test positioning and control messaging first, with static headlines or text overlays, before formats, hooks and creators (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2087183505109176823",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "what to test first in ad creative",
+        "control messaging",
+        "positioning test",
+        "static headline test",
+        "text overlay ads",
+        "testing formats",
+        "creative testing order"
+      ],
+      "summary": "Local automatic transcript of his 32-second X video, read in full, published 11 August 2026; on-screen visuals not seen. Question and answer format, filmed in a podcast setting. His opinion: (1) A lot of people get creative testing wrong. They immediately go to testing formats such as UGC, text overlays, podcasts or street interviews. (2) The most important thing is your positioning, your message, your 'control messaging'. Everything else is downstream of that. (3) How to find it: once you lock in on a control message, run static headline tests or text overlay ads to understand which messaging is working. (4) Only then move to testing formats, hooks and different creators. Do not test these other things until you get the messaging right. This matches his ranking of 9 October 2026, where positioning is most important and format second (https://x.com/HamzaAlsamraee/status/2108567873539154327). Limits: opinion, no data, and no rule for when messaging counts as right. Conflict of interest: he sells ad production (NewForm) and testing software (Framework).",
+      "excerpt": "The most important is ultimately your positioning, your message, your control messaging.",
+      "publishedAt": "2026-08-11",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-six-meta-ad-myths-2026-08-10",
+      "title": "Hamza Alsamraee: Six Meta ad myths: lookalikes, interest targeting, testing in old ad sets, unique-only tests, bid caps (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2086819858810101826",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "lookalike audiences",
+        "interest targeting vs broad",
+        "broad targeting",
+        "test new creative in existing ad set",
+        "bid caps for testing",
+        "ad level targeting",
+        "Meta Andromeda",
+        "Meta ads myths"
+      ],
+      "summary": "Local automatic transcript of his 69-second X video, read in full, published 10 August 2026; on-screen visuals not seen. Six true or false statements with his quick answers. All are opinion from his experience, with no data. The transcript does not label who reads the statements. (1) Lookalike audiences still work: false. Maybe for B2B, but even there it means you are not sending back the right events or qualifying leads well. It 'definitely doesn't work for consumer'. (2) Interest targeting improves CPA: false. Maybe for a day. Broad targeting almost always wins long term, and he has never seen it lose, as long as you have the right creative and the right exclusions (the transcript writes 'exclusives'). (3) Test new creative inside existing ad sets: false. The new creative will not get spend, you get no signal, and you keep spending on the same old fatiguing ads. (4) Only test unique ads after Andromeda: false. NewForm still sees very big differences between the best and worst variation. Variations give more chances to find winners despite Meta's stochastic nature. (5) Ads are targeted at the ad level: true. Meta uses the ad and the creative as a signal to find the right users. This is why he focuses on creative. (6) Bid caps are the best way to test creative: false. You only test whether Meta likes that creative. Bid caps may be a good way to scale an account, but are 'a terrible way to test creative'. Limits: short answers without evidence or conditions.",
+      "excerpt": "Maybe for a day, you know, but broad targeting almost always wins. Long-term, I've never seen it not.",
+      "publishedAt": "2026-08-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-intelligence-free-to-try-example-2026-08-07",
+      "title": "Hamza Alsamraee: A good creative insight links one ad variable to a business outcome, like a free-to-try claim that brings users who churn (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2085733954468876410",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative analysis",
+        "creative insights",
+        "free trial messaging in ads",
+        "low quality signups",
+        "creative is the targeting",
+        "AI app ads",
+        "churn from misleading ads",
+        "prosumer ads"
+      ],
+      "summary": "X post read in full, published 7 August 2026. He shows three levels of creative insight: (1) Weak: short videos do not work for prosumer brands. He calls this surface level and objectively wrong. (2) Middle: high-fi editing improves CPAs for prosumer brands because the audience has a strong eye for editing. Some insight, but not very actionable, and it does not explain an outcome. (3) Strong: saying in the ad that an AI video product is free to try for video generation brings users who sign up at high rates to try video generation, which is usually paid because of compute costs. These users churn at higher rates when they understand the app is gated. So there is a mismatch between the creative and the outcome you want, which is subscriptions. His point: creative intelligence is not saying an ad works because it is authentic or engaging. It is looking at each creative variable and the outcome it drives. Because creative is the targeting, it changes both who you reach and how they move through the funnel. Limits: the example is illustrative, with no figures. Conflict of interest: he sells creative strategy and analysis software. A video with the same title was posted on 23 October 2026 (not used).",
+      "excerpt": "Creative is the targeting. That means it impacts both audience and performance (funnel) outcomes",
+      "publishedAt": "2026-08-07",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-five-priorities-100k-to-1m-on-meta-2026-08-06",
+      "title": "Hamza Alsamraee: Five priorities to scale Meta from $100K to $1M a month: formats, placements, signal, paywall, platforms (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2085372826203365431",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "scale Meta ads",
+        "$100K to $1M ad spend",
+        "format diversification",
+        "placements 4x5 statics",
+        "MMP and CAPI signal",
+        "hybrid events qualified trial",
+        "paywall conversion",
+        "AppLovin TikTok expansion"
+      ],
+      "summary": "X post read in full, published 6 August 2026. His five priorities for scaling from $100K to $1M/mo on Meta: (1) Format diversification and creative volume. Do not stay with the basic UGC that got you to $100K. Add street interviews, podcasts and skits while keeping your core positioning. Raise output across concepts and variations, and aim for about 10 variations a concept to reduce false negatives. (2) Placement maximization. If Reels work, expand into 4x5 formats and static feed posts so your creative covers every placement. (3) Signal optimization. He calls this arguably the most critical piece for apps and software, less so for ecom. Perfect the MMP setup and postbacks. On web, use CAPI and send every possible data point back to Meta. Test hybrid events, for example a qualified trial or signup. (4) Conversion. A 10-20% improvement in paywall performance means much more in ad account scale, because you can tolerate higher traffic costs. (5) Platform expansion. Also work TikTok, Google, AppLovin and Snap. An earlier version (28 January 2025, text in an image, https://x.com/HamzaAlsamraee/status/1884259135631548608) covers the same areas without a number of variations. Limits: opinion from agency experience, no data in the post. Conflict of interest: he sells ad production and testing software, so advice to add formats and volume matches what he sells.",
+      "excerpt": "Aim for about 10 variations a concept to minimize false negatives.",
+      "publishedAt": "2026-08-06",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-companies-with-most-meta-ads-2026-08-04",
+      "title": "Hamza Alsamraee: Photoroom, Cursor and ElevenLabs run the most Meta ads among AI companies, each with a different creative mix (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2084651824137556073",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "competitor ad research",
+        "Meta ad library",
+        "AI app ads",
+        "Photoroom ads",
+        "Cursor whitelisting",
+        "ElevenLabs creative diversity",
+        "ad formats for AI products",
+        "phone in hand demo"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 4 August 2026. NewForm went through the Meta ad library to see which AI companies have the most ads. (1) Photoroom, Cursor and ElevenLabs are the top 3. The chart (\"Top 20 AI Companies by Active Ads\") shows bars without exact values; after the top 3 come OpenAI, Suno, Granola, Perplexity, Speak, Anthropic and Replit. (2) Photoroom leans on simple phone in hand and demo formats. Most of what he sees as their winning ads start with a person taking a photo of an object and then move into AI generated video. He thinks they have room to add formats. (3) Cursor leans heavily on whitelisted posts where creators build things with the product. He rates their influencer UGC program but notes they lack street interviews, podcasts and text overlays. (4) ElevenLabs is the most diverse, with UGC, influencer content, street interviews, podcasts and AI generated content. Limits: a count of active ads at one moment, read from outside. The number of ads is not spend or results, and he has no access to these companies' performance. Conflict of interest: he sells ad production and praises format diversity. A 19-second video on the same ranking was posted on 25 November 2026 (not used).",
+      "excerpt": "ElevenLabs seems to be the most diverse in their creative approach.",
+      "publishedAt": "2026-08-04",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-three-mistakes-that-bring-low-quality-users-2026-08-03",
+      "title": "Hamza Alsamraee: Low-quality users from ads: avoid too-short videos, trend content, and top-of-funnel optimization (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2084283144056832109",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "low quality users from ads",
+        "optimization event",
+        "optimize for trial or subscription",
+        "ad length",
+        "trend content in ads",
+        "100 events a week",
+        "day 1 event",
+        "install campaigns"
+      ],
+      "summary": "X post read in full, published 3 August 2026. Three things he says to avoid in paid video if you get low-quality users: (1) Shorter is not always better. For more complicated products (fintech, prosumer), longer videos are often what brings the best quality users. (2) Do not go after trends unless you are a big brand. Trends give the viewer no information or context, so memes and dances do not work as ads unless people already know you. (3) Do not optimize campaigns for top of funnel metrics. Always optimize for a down funnel conversion event (trial, subscription, first time deposit), because the creatives that drive the most installs are not always the ones that drive the most subscriptions. His rule of thumb: optimize for the most down-funnel event that happens on day 1, and make sure it happens often enough to give 100+ attributed events a week on your scale campaigns. Related one-liners: asked what a good CPI is, he answered \"whatever makes you money\" (6 September 2025, https://x.com/HamzaAlsamraee/status/1964459927352856614). Note that an image he posted on 5 March 2025 (https://x.com/HamzaAlsamraee/status/1897314913124581567) advised lower budgets to target higher-funnel events such as installs. Limits: rules of thumb from agency experience, no data shown.",
+      "excerpt": "A general rule of thumb: optimize for the most down-funnel event that happens on day 1.",
+      "publishedAt": "2026-08-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-paid-work-trials-for-hiring-2026-07-30",
+      "title": "Hamza Alsamraee: NewForm spends 25k a month on paid work trials and calls it its best investment (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2082838626149298654",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "work trials",
+        "hiring process",
+        "culture fit",
+        "scaling a team",
+        "saying no to hires",
+        "agency hiring",
+        "startup hiring mistakes"
+      ],
+      "summary": "X post read in full, published 30 July 2026. How NewForm hires: (1) NewForm spends 25k/mo on work trials, and he calls it the best investment the company makes. (2) The team grew from 20 to 60+ people in less than a year. His biggest lesson is to say no more often. (3) Early on you say yes to many initiatives and often hire to meet customer demand. As you grow, culture becomes the most sacred thing, and each hire brings the average up or down. (4) Someone can have great skills or solve an urgent problem, but if they are not a cultural fit the long-term cost is higher than the immediate benefit. (5) Interviews only do so much. Work trials check that the person fits the culture and can deliver. He says they are not perfect, but hiring quality went up sharply. He credits @mattepstein for the idea. Limits: self-reported, one company, and no measure of hiring quality is given.",
+      "excerpt": "We spend 25k/mo on work trials. It's the best investment we make as a company.",
+      "publishedAt": "2026-07-30",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-turn-off-winning-ads-in-testing-2026-07-29",
+      "title": "Hamza Alsamraee: Turn off the first winner in a test batch, because Meta picks the most scalable variation only about 60% of the time (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2082474980449591453",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "turn off winning ads",
+        "creative testing on Meta",
+        "ad variations",
+        "scale campaign",
+        "Meta delivery algorithm",
+        "explore exploit",
+        "graduate winners",
+        "testing campaign structure"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 29 July 2026. Why NewForm turns off winning ads in testing, although clients hate it: (1) Measured at NewForm: across batches, Meta picks the most scalable winner to spend on first only about 60% of the time. The other 40% of the time it first spends on a worse variation. The chart splits this: 74% for batches with exactly 2 winners and 53% for batches with 3+ winners. (2) What they do: turn the winner off in the test, move it to a scale campaign, and let the other variations spend. (3) His view: concepts with several winning variations are a gold mine, and riding only the first winner costs incremental scale almost half of the time. (4) His explanation: Meta's delivery is stochastic. It is several ML prediction models stitched together, so its choice of which ad to spend on is a good guess. Meta favors creative and audiences close to what performed well before. That keeps the account stable but does not ensure it scales. Limits: self-reported NewForm data. The number of batches and the definition of \"most scalable\" are not given. Conflict of interest: he sells creative-testing software (Framework) that automates this step. A video on the same topic was posted on 30 September 2026 (not used).",
+      "excerpt": "Meta only picks the most scalable winner about 60% of the time across batches.",
+      "publishedAt": "2026-07-29",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-international-app-studios-middle-class-2026-07-28",
+      "title": "Hamza Alsamraee: Apps making 10-100m a year are dominated by international studios, visible in the company name suffix (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2082116366946173276",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "app competition",
+        "app studios",
+        "Singapore Pte Ltd apps",
+        "Turkish app studios",
+        "App Store top charts",
+        "who are my competitors",
+        "app market structure"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 28 July 2026. His market observation: (1) The biggest apps belong to large American companies. But the \"middle class\" of apps doing 10-100m/yr is dominated by international app studios. (2) He says you can see it in the company entity name. Three on the rise: Pte. Ltd. (Singapore, mostly Chinese developers domiciled there), GmbH (usually Germany, sometimes Austria or Switzerland) and A.S. (Turkey). (3) The chart, which he had Perplexity build from Apple's top 100 feeds for the US storefront across 24 categories, counts chart appearances by entity suffix: Limited 374, Ltd. 330, Pte. Ltd. 236, GmbH 62, AB (Sweden) 36, A.S. (Turkey) 34. (4) He says it is under-attributed, because many companies based abroad use US LLCs. For a founder (my reading): many competitors in paid acquisition are experienced foreign studios. Limits: the chart counts ranking appearances, not revenue, so it does not prove the 10-100m/yr claim. Domicile is inferred from the name suffix only.",
+      "excerpt": "But the middle class of apps doing 10-100m/yr? Dominated by international app studios",
+      "publishedAt": "2026-07-28",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-win-rate-by-ad-format-2026-07-27",
+      "title": "Hamza Alsamraee: Text overlay ads had the highest win rate in NewForm's data, ahead of podcast and HD UGC (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2081752720495792415",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "best ad format",
+        "ad format win rate",
+        "text overlay ads",
+        "podcast ads",
+        "HD UGC",
+        "street interview ads",
+        "static vs video ads",
+        "creative hit rate"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 27 July 2026. NewForm looked at recent win rates by ad format across its accounts: (1) The top 3 in the post: text overlay (11% win rate), podcast (8.5%) and HD UGC (7.5%). (2) The chart gives the full list: text overlay 11.37%, podcast 8.58%, hd ugc 7.55%, street interview 5.01%, ugc/talking head 4.84%, static/motion 4.64%, skit 4.21%, other 2.25%, with a mean of 6.1%. (3) His point: podcasts and HD UGC need a lot of production investment, while text overlays are very simple to make. So they should be in your creative mix whether you are just starting or at massive scale. Limits: self-reported NewForm data. The post does not give the number of ads, the period, or how a win is defined. Win rate is the share of tested ads that win, not how far the winners scale. The format labels are NewForm's own, and he later argued that format labels are a poor way to understand creative (24 October 2026, https://x.com/HamzaAlsamraee/status/2114030104565145701). Conflict of interest: he sells ad production. A video on which formats work best was posted on 19 October 2026 (not used).",
+      "excerpt": "While podcasts and HD ugc require a lot of investment into production, text overlays are super simple.",
+      "publishedAt": "2026-07-27",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-concepts-and-launches-ads-from-test-data-2026-07-24",
+      "title": "Hamza Alsamraee: Let AI concept and launch ads only from your own test history and with fixed campaign settings (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2080660524442738976",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI generated ads",
+        "Claude for ads",
+        "Framework MCP",
+        "AI static ads",
+        "motion ads Seedance",
+        "automate ad launch",
+        "naming conventions",
+        "remix winning ads"
+      ],
+      "summary": "X post read in full, published 24 July 2026; the attached 46-second demo video was not used. He describes a workflow where Claude, connected to NewForm's testing tool Framework through an MCP, goes from brief to live Meta ads in minutes: (1) Claude pulls the last 10 creative testing batches for the brand: what won, what died and why. (2) It uses the winning hooks and formats to concept 3 new static ads. (3) Higgsfield renders each static with headline, layout and logo. (4) Each static is animated into a 5-second motion ad with Seedance 2.0. (5) Framework queues the batch with fixed Meta settings: objective, budget, copy preset, naming conventions and tags. He says AI launching ads usually leaves orphaned campaigns and mystery ad sets in the account. A related post on 5 August 2026 (https://x.com/HamzaAlsamraee/status/2085007920379420757, video not used) describes a Claude skill that remixes recent winning ads: work out why the ad won, write a new text overlay script, find b-roll in your library, pick a soundtrack and stitch a new ad. Transferable lesson (my reading): base new concepts on your own past test results, and lock campaign settings and naming before any automation launches ads. Limits: product promotion with no results for the AI-made ads. Conflict of interest: he sells Framework. Compare his January 2025 view that AI UGC will not work (https://x.com/HamzaAlsamraee/status/1881776606420607388).",
+      "excerpt": "AI launching ads usually means chaos in your ad account.",
+      "publishedAt": "2026-07-24",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-hit-rate-falls-with-account-size-2026-07-23",
+      "title": "Hamza Alsamraee: Creative hit rate falls as accounts grow: 9.8% under 300k a month, 3.7% above 1m (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2080299398823899327",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative hit rate",
+        "win rate benchmark",
+        "how many ads become winners",
+        "large ad accounts",
+        "creative testing benchmarks",
+        "BAU creatives",
+        "creative volume"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 23 July 2026. NewForm analyzed creative hit rate by account size, with this year's data across dozens of accounts: (1) The chart (\"Creative Hit Rate by Account Size\", 10k+ ads analyzed) shows 9.8% for accounts under 300k/mo, 7.8% for 300k-1m/mo and 3.7% for 1m+/mo. (2) In his words, the biggest accounts struggle to bat 1 in 30. (3) His explanation: in large accounts the existing BAU creatives already pick up the vast majority of conversions, so ads in testing find it much harder to prospect audiences and prove themselves. (4) These numbers are winners in testing. In NewForm's data only about a third of them scale well and keep their CAC as they scale. (5) So for large accounts about 1 in 100 ads is a true winner that you spend six figures or more on. His conclusion is that volume is critical. Limits: self-reported NewForm data, and the definition of a hit is not given. Conflict of interest: he sells ad production and testing software, so a conclusion in favor of volume matches what he sells. See also his 26 August 2026 post that accounts at 100k or even 500k do not need hundreds of ads (https://x.com/HamzaAlsamraee/status/2092569981816799361).",
+      "excerpt": "In our data, only about a third of these ads scale well and maintain CACs as they scale.",
+      "publishedAt": "2026-07-23",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-10-ads-take-half-of-spend-2026-07-22",
+      "title": "Hamza Alsamraee: The top 10 ads take 50% of spend, and the biggest ads are visually different, not close variations (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2079937007304786241",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad account concentration",
+        "power law in ads",
+        "top ads share of spend",
+        "visual differentiation",
+        "creative fatigue",
+        "ad variations vs new concepts",
+        "whale ads"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 22 July 2026. NewForm looked across its scaled-up clients at how spend is spread over ads: (1) On average the top ad is 11.5% of spend and the tenth ad only 2.4%. The top 10 ads take 50% of the ad account at any given point. The chart adds that the top 5 ads take 34%, shows ranks 2 to 9 at 7.6%, 5.6%, 5.0%, 4.4%, 3.9%, 3.5%, 3.1% and 2.7%, and says the data covers 20 companies. (2) The average number of ads tested in these accounts is in the thousands. (3) He sees a similar pattern on weekly, monthly and yearly time frames: an extreme power law. (4) What the biggest ads (\"whales\") had in common, in his reading: visual differentiation. They were rarely close variations visually, and most had similar positionings. (5) So do test variations, but do not expect parallel variations to reach whale size. (6) His explanation: creative fatigue is really creative-audience fatigue, and something visually distinct has a better chance of being watched. Limits: self-reported, 20 companies, total spend hidden in the chart. The visual differentiation finding is an observation, not a controlled test. Conflict of interest: he sells ad production. A video on the same question was posted on 22 November 2026 (not used).",
+      "excerpt": "On average, the top ad is 11.5% of spend. The tenth top ad? Only 2.4%.",
+      "publishedAt": "2026-07-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-audience-network-no-blanket-rule-2026-07-20",
+      "title": "Hamza Alsamraee: Do not switch off Audience Network by rule; in NewForm's data about 42% of accounts got cheaper conversions there (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2079212230407770264",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Audience Network",
+        "Meta placements",
+        "exclude placements",
+        "Advantage+ placements",
+        "wasted ad spend",
+        "placement CPA",
+        "Meta ads myths"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 20 July 2026. NewForm checked its last 30 days of Meta data to see whether Audience Network wastes budget: (1) The vast majority of companies had barely any spend on Audience Network. (2) Around 42% of companies had Audience Network deliver cheaper conversions. (3) The majority had worse CPAs there, but not by enough to justify a blanket rule against it. Most clients had marginally higher CPAs on about 1% of spend. (4) One outlier had a 17.5x CPA, capped in the chart. (5) The chart plots anonymized organizations numbered up to Org 28: the Audience Network share of spend against Audience Network CPA divided by other CPA. (6) His advice: maybe turn it off, but first look at how it performs in your own account and experiment. He calls most of what is said about this on Twitter and LinkedIn an overreaction. Limits: self-reported, 30 days, a small set of accounts, and CPA only. The post does not look at user quality or retention from this placement.",
+      "excerpt": "Around 42% of companies had audience network deliver CHEAPER conversions.",
+      "publishedAt": "2026-07-20",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-referrals-and-intern-outbound-not-full-automation-2026-07-18",
+      "title": "Hamza Alsamraee: NewForm's clients come half from referrals and half from intern-run outbound, after full AI automation failed (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2078487455926292924",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "B2B outbound",
+        "agency client acquisition",
+        "referrals",
+        "AI sales automation",
+        "Clay",
+        "hiring interns for outbound",
+        "GTM tool costs",
+        "human in the loop"
+      ],
+      "summary": "X post read in full, published 18 July 2026. How NewForm gets its own clients: (1) Half of clients come from referrals and the other half from outbound run by college interns. On 10 August 2025 he gave the referral share as 40% (https://x.com/HamzaAlsamraee/status/1954347083571609874). (2) Early outbound worked very well and booked calls with companies like Intuit, Quora, Acorns and Expedia, but his cofounder did all of it. (3) They tried to automate the entire flow. At one point NewForm spent more on SaaS costs than on GTM salaries: tens of thousands of dollars on a dozen platforms and AI credits. Outbound got weaker every month. (4) They cut everything except Clay and hired college interns: hungry, smart people who knew nothing on day 1 and by day 30 could get a call booked with just about anyone. (5) His lesson is that A to Z AI workflows do not work. The balance between machine and human is delicate, and the end objective is what matters, not automation for its own sake. Limits: self-reported, one B2B agency, no conversion numbers. Note the contrast with his own product post of 5 August 2026, which promises full automation, start to finish, for remixing ads (https://x.com/HamzaAlsamraee/status/2085007920379420757).",
+      "excerpt": "A->Z AI workflows don't work. They didn't work last year, they sure as hell don't still",
+      "publishedAt": "2026-07-18",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-everyone-makes-creative-first-two-weeks-2026-07-17",
+      "title": "Hamza Alsamraee: Every NewForm hire spends the first two weeks making and testing ads, whatever the role (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2078124042712916431",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "onboarding new hires",
+        "growth team skills",
+        "everyone makes ads",
+        "creative as core skill",
+        "team culture",
+        "learn creative testing"
+      ],
+      "summary": "X post read in full, published 17 July 2026. A rule he uses at NewForm: (1) He compares growth to sushi. To be a sushi master you must first master the rice. He says that at high end sushi restaurants in Tokyo you make the rice for 10 years before you may touch the fish. (2) At NewForm, no matter how senior you are, your first two weeks are spent scripting and producing creative, getting data on it and iterating on the ads, even if your long-term job is different. (3) In his words, what rice is for sushi, creative is for growth. Everyone at NewForm is expected to be able to make great creative. For a founder (my reading): have everyone who works on growth make and test ads themselves before anything else. Limits: an internal practice and an opinion, with no data on its effect. Conflict of interest: he sells ad creative, so \"creative is the core of growth\" matches what he sells.",
+      "excerpt": "What rice is for sushi, creative is for growth. Everyone at Newform is expected to be able to make great creative.",
+      "publishedAt": "2026-07-17",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-winning-ads-cost-60-percent-more-by-week-10-2026-07-16",
+      "title": "Hamza Alsamraee: A winning Meta ad is about 60% more expensive by week 10, in NewForm's 2025 data (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2077789622319665321",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative fatigue",
+        "how long do ads last",
+        "ad burnout rate",
+        "creative refresh cadence",
+        "CPC over time",
+        "scaling a winning ad",
+        "TikTok ad fatigue"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 16 July 2026. How fast winning ads burn out, from what NewForm observed in 2025: (1) On Meta, by week 10 the average winner is 60% more expensive. He says it is even faster on TikTok, without a number. (2) The first decline in efficiency is largely caused by scaling the ad. After a winner is found, NewForm's platform moves it automatically to a scale campaign, and a sudden 20% jump in costs follows from the higher spend. (3) By week 4 real creative fatigue starts: a consistent 3-4% week over week, averaged across creative. (4) The chart is \"Average Normalized CPC by Week (First 10 Weeks)\" for ads with more than $2,500 spend in 2025. Week 1 is 1.00, then 1.18, 1.26, 1.25, 1.39, 1.43, 1.45, 1.55, 1.56 and 1.60. For planning (my reading): expect a winner to cost more every week and keep new ads coming. Limits: self-reported averages. The chart measures cost per click, not CPA or CAC. Only ads that were scaled are included, and the number of ads is not given. Conflict of interest: he sells ad production, and fast fatigue is an argument for buying more ads.",
+      "excerpt": "By week 10, the average winner is 60% more expensive.",
+      "publishedAt": "2026-07-16",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-agents-need-structured-data-2026-07-14",
+      "title": "Hamza Alsamraee: An AI marketing agent gets useful when its data sources are structured, not when it gets more data (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2077154535836168657",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI marketing agent",
+        "WillBot",
+        "AI for media buying",
+        "agent data integrations",
+        "Slack agent for ads",
+        "competitor ads and social listening",
+        "structured data for AI"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 14 July 2026. What made NewForm's performance marketing agent WillBot useful: (1) He says usage recently went up 10x, with both the internal team and partners. (2) The key unlock was setting up integrations with all the other data they use \"the RIGHT way\". (3) His lesson: too much data risks worse outputs if you are not careful. Agents do not just need a lot of data. They work best with structured data and an architecture to navigate that data. (4) The team can now look at ad account data, competitor ads, social listening and internal best practices with one agent that lives in Slack. He says decisions get made faster and with higher confidence. The chart shows the number of WillBot chats by week: flat from early February to early April, then a steep rise in the last two weeks shown. Limits: self-reported product promotion, and \"faster decisions\" is not measured. The chart's weeks run from Feb 3 to Apr 21, which does not fit a post written in July, so it may show older data. Conflict of interest: he sells WillBot.",
+      "excerpt": "Agents don't just need a lot of data, they thrive with structured data and an architecture to navigate that data properly.",
+      "publishedAt": "2026-07-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-a-good-cpa-is-one-that-makes-money-2026-05-16",
+      "title": "Hamza Alsamraee: A good CPA is one that makes you money; other apps' CPAs do not matter (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2055516921823682697",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "what is a good CPA",
+        "CPA benchmarks",
+        "LTV and CPA",
+        "high CPA as an advantage",
+        "app unit economics",
+        "comparing CAC with other apps"
+      ],
+      "summary": "X reply to @SinaSinry, read in full, published 16 May 2026. @SinaSinry asked app founders (approximate context) what average CPA they get, and said his own is around $30 in the US. Hamza's answer: (1) The CPA someone else gets should not matter to you. (2) Every app has a different LTV, and yearly against monthly plans and trials all make the math different. (3) A good CPA is one that makes you money. (4) A high CPA is good if you can afford it. If your product's LTV is high enough to pay a higher CPA, competitors \"don't stand a chance\". Related earlier posts: 24 December 2023 on payback period (https://x.com/HamzaAlsamraee/status/1738967892467806349) and 20 March 2024 on LTV:CAC (https://x.com/HamzaAlsamraee/status/1770255149585363154). Limits: opinion, with no numbers of his own. He does not say over which period the CPA must pay back, which decides whether a high CPA is affordable for a small company.",
+      "excerpt": "A good cpa is one that makes you money",
+      "publishedAt": "2026-05-16",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-test-formats-not-single-ads-2026-05-12",
+      "title": "Hamza Alsamraee: Make the format the unit of testing; one format won in 15 of 23 accounts (2026)",
+      "url": "https://www.newform.com/perspectives/hook-rates-are-a-scam#:~:text=Our%20top%20format%20in%202026%20has",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "ad formats",
+        "what predicts winning ads",
+        "format library",
+        "creative strategy",
+        "porting winning ads across accounts",
+        "UGC vs format",
+        "creative testing structure",
+        "ad format testing"
+      ],
+      "summary": "Essay read in full, published 12 May 2026. (1) His claim: the strongest predictor of an ad winning is not a metric. It is the format. (2) His definition: format is not a broad category such as UGC, podcast clip or street interview. Those are containers. Format is the structural choice inside: the exact framing of the camera, the first ten seconds of dialogue, the visual setup of the offer, the role of the on-screen text. (3) Reported result: NewForm's top format in 2026 worked in 15 of the 23 accounts they tried it on. He calls that a 65% hit rate against a baseline winner rate of ~8.5%, and says the format is 8x more likely to produce a winner than a random ad in the same testing program. (4) He does not publish the format. He says it would lose its value once everyone runs it. (5) Advice: build a library of formats that have beaten baseline. Test new creatives inside those formats. Test new formats against the library. In Framework, winners graduate a format and losers retire it. He says a format hypothesis is portable across accounts in a way a single ad is not. Limits: this is one format, chosen after the fact as the best, in 23 accounts. \"Worked\" is counted per account while the baseline is per ad, so the 8x comparison is not like for like. The format is undisclosed, so the claim cannot be checked. Unaudited. He sells ad production (NewForm), an AI agent (WillBot) and Framework, which tags every ad by format. Later, on 26 October 2026 (https://blog.newform.com/p/visualizing-creative-diversity-introducing-the-ad-atlas), he wrote that no creative cluster wins everywhere and that a format label alone tells you little.",
+      "publishedAt": "2026-05-12",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-hook-rate-does-not-predict-winners-2026-05-12",
+      "title": "Hamza Alsamraee: Hook rate and hold rate barely predict which ad wins; use hook rate only as a sanity check (2026)",
+      "url": "https://www.newform.com/perspectives/hook-rates-are-a-scam#:~:text=A%205%25%20hook%20rate%20probably%20means",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "hook rate",
+        "hold rate",
+        "thumbstop rate",
+        "creative metrics that matter",
+        "is hook rate important",
+        "ad creative analysis",
+        "video ad metrics",
+        "creative testing metrics"
+      ],
+      "summary": "Essay read in full, with its two charts, published 12 May 2026. Data: 4,067 ads across 23 NewForm client accounts, all on Meta, tested through Framework between Q4 2024 and Q1 2026. Each metric is rank-normalized inside its own test batch. Winners are declared at 95% confidence against the batch control on conversion outcomes. (1) Measured: the within-batch correlation between hook rate and winner status is 0.036. (2) Measured: winners average 0.858 normalized hook rate and 0.694 hold rate. Losers average 0.853 and 0.680. (3) Measured by quartile, against a baseline winner rate of 8.5%: top-quartile hook rate ads win 10.0% of the time and bottom-quartile ads 6.0%, a ratio of 1.67x. For hold rate it is 9.7% against 7.1%, or 1.37x. (4) His reading: hook rate has a small directional signal, but filtering on it throws out roughly as many winners as it surfaces. (5) His explanation, as opinion: engagement is table stakes in 2026. Hook libraries are public and any competent ad hooks well. (6) Advice: use hook rate like bounce rate. A 5% hook rate probably means a broken ad. A 90% hook rate does not mean a winning ad. Limits: the headline says 10,000+ ads but the stated data set is 4,067. The scatter chart legend shows 578 winners and 3,489 losers, which does not fit an 8.5% winner rate, and the essay does not explain the gap. One agency's clients, unaudited. He sells ad production (NewForm), an AI agent (WillBot) and Framework, the testing software this essay promotes. Related: his 7 October 2024 essay (https://blog.newform.com/p/content-isn-t-composition) already called \"the hook is king\" an oversimplification.",
+      "publishedAt": "2026-05-12",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ctr-weak-but-usable-early-signal-2026-05-12",
+      "title": "Hamza Alsamraee: If you need an early signal, CTR is better than hook rate, but it is still weak (2026)",
+      "url": "https://www.newform.com/perspectives/hook-rates-are-a-scam#:~:text=Top-quartile%20CTR%20ads%20win%202.85%C3%97%20more",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "CTR as a creative metric",
+        "click-through rate ads",
+        "early signal creative testing",
+        "small budget ad testing",
+        "engagement vs conversion",
+        "which ad metrics to watch",
+        "screening ads before conversions",
+        "Meta ads CTR"
+      ],
+      "summary": "Essay read in full, with its two charts, published 12 May 2026. Same data set: 4,067 ads across 23 NewForm client accounts on Meta, each ad ranked inside its own test batch. (1) Measured: CTR is the only one of the three engagement metrics with a clean gradient. Top-quartile CTR ads win 13.1% of the time and bottom-quartile ads 4.6%, a ratio of 2.85x. The chart shows 9.8% and 6.9% for the two middle quartiles. The baseline winner rate is 8.5%. (2) Measured: across the full data set the correlation between CTR and winning is r ≈ 0.15. He says CTR explains roughly 2% of the variance in which ads win the conversion test. (3) His advice: use CTR as a screen. Bad CTR almost certainly means a bad ad. It is a useful filter when sample sizes are small. A good CTR does not mean a winner. (4) His reasoning: hook rate, hold rate and CTR all measure engagement. None is what the campaign pays for, which is the install, subscription, purchase or lead. Judge ads on the downstream conversion event. Limits: the chart note says the quartile view is limited to batches with at least 4 ads, and quartile sample sizes are shown only as ranges. One agency's clients, Meta only, unaudited. The headline says 10,000+ ads but the stated data set is 4,067. He sells ad production (NewForm), an AI agent (WillBot) and Framework, the testing software that declares these winners.",
+      "excerpt": "Top-quartile CTR ads win 2.85× more often than bottom-quartile, which is enough to make CTR a useful filter when sample sizes are small.",
+      "publishedAt": "2026-05-12",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-when-extra-variation-stops-paying-2026-01-26",
+      "title": "Hamza Alsamraee: When one more variation stops paying off: around the 10th ad in a concept (2026)",
+      "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make#:~:text=Solving%20the%20inequality%20gives%20a%20cutoff",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "variations vs new concepts",
+        "when to stop iterating an ad",
+        "top quartile winner",
+        "mega winner ads",
+        "marginal variation value",
+        "creative iteration",
+        "ideal number of variations",
+        "large budget creative testing"
+      ],
+      "summary": "Essay read in full, with its charts and formula images, published 26 January 2026. This note covers his second reason to make variations: finding the most efficient version of a winning concept. Same data set: 2360 ads, 365 concepts, N=31 clients. (1) His point: at the highest scales you need ads that win big. He studies winners that are top quartile relative to the account. (2) Model: the chance that the next variation in a winning concept is such a winner falls with each failed variation. He writes it as p_w(1 - p_w)^n, where n is the number of variations. (3) He compares it with the global probability, across all ads, of hitting such a winner, which is 3.93% in their data set. Once the next variation is less likely to hit than that, a new concept is the better bet. (4) Result: a cutoff around 9, meaning 10 variations is ideal. The chart marks the switch point at about 8.8 failures for the median client. (5) A second chart shows the modelled chance of at least one top-quartile winner rising with the number of variations tested, with a band for 25th to 75th percentile clients. (6) Larger budgets push toward more variations, because the global hit rate falls as budgets grow. His footnote says 3.93% is skewed by early-stage accounts and that larger accounts have a considerably smaller rate. Limits: both curves are model outputs fitted on NewForm data, not observed outcomes. He says the magic number will vary by dataset and scale of ad account. Self-reported and unaudited. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so more variations per concept matches what he sells.",
+      "excerpt": "Solving the inequality gives a cutoff around 9, meaning 10 variations is ideal.",
+      "publishedAt": "2026-01-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-variations-needed-to-test-a-concept-2026-01-26",
+      "title": "Hamza Alsamraee: One or two ads is not a fair test of a concept; about 10 variations catches most winners (2026)",
+      "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make#:~:text=If%20you%20want%20to%20catch%2080%25",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "how many ad variations",
+        "ads per concept",
+        "concept testing",
+        "false negatives creative testing",
+        "unique ads vs variations",
+        "Andromeda variations",
+        "creative testing sample size",
+        "hit rate within concept"
+      ],
+      "summary": "Essay read in full, with its charts, tables and formula images, published 26 January 2026. Data: 2360 ads with significant spend, 365 concepts, N=31 clients, run through NewForm's Framework from late Q3 through Q4. (1) Measured: 131 concept batches had one or more winner and 234 had none. A winning concept has 2.16 winners on average. (2) Measured: inside a concept, the best and worst ad differ by 4.55x on average, or 1.96x KPI. His example: with a $50 KPI, the best variation may be at $40 and the worst at $138. (3) Measured: within winning concepts, roughly 25% of ads are winners. The chart gives a mean of 0.336 and a median of 0.273 over 131 concepts. (4) Model: at a 25% hit rate, testing one ad gives a 75% chance of wrongly killing a winning concept. With two ads it is 56.25%. (5) Model using each batch's own hit rate: catching 80% of winning concepts needs n=6-7 variations, 90% needs 11, 95% needs 16. NewForm makes ~9.7 ads per concept and catches 89%. (6) This assumes variations are distinct enough to be roughly independent. Less diverse variations mean you need more, not fewer. Limits: the recall numbers are model outputs. The data is from Meta tests at one agency, self-reported and unaudited. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so making more variations matches what he sells. An earlier essay (7 October 2024, https://blog.newform.com/p/content-isn-t-composition) made the same point with a smaller spread.",
+      "publishedAt": "2026-01-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-meta-delivery-random-at-test-budgets-2026-01-26",
+      "title": "Hamza Alsamraee: At test budgets Meta delivery is partly random, so the same ad can win one day and lose the next (2026)",
+      "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make#:~:text=At%20testing%20levels%20of%20spend%2C%20the",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "how Meta ad delivery works",
+        "Andromeda",
+        "ad auction total value",
+        "explore exploit Meta",
+        "why ad results vary",
+        "app install ads testing",
+        "creative testing noise",
+        "low budget ad testing"
+      ],
+      "summary": "Essay read in full, including the appendix, published 26 January 2026. This note covers how he says Meta delivers ads. It is his reading of Meta's public papers, not a NewForm measurement. (1) Meta scores each candidate ad roughly as total value = bid x probability of the desired action (given user, creative, context) minus a penalty. The penalty reflects how engaging the ad is, which he says is why bad creatives see higher CPMs on average. (2) Do not just maximize hooks. Meta does not reward each part of a creative separately, which he says is why the best organic videos fail as ads. (3) Meta balances explore and exploit. At low spend the explore budget is a significant fraction of the total, so results depend on what Meta happened to explore first. The first few hundred impressions can send an ad down different paths. (4) So at testing levels of spend the same ad can be a winner one day and a loser another. He says NewForm has seen this happen at least twice. More budget helps but does not fix it. (5) He rejects the claim that under Andromeda Meta clusters variations as one ad. Any creative test shows variations performing differently. (6) App installs: in a table from Meta's SUM paper, the mobile app install model (MAI CVR) gains least from user embeddings (NE diff -0.04, FI=24). He concludes that app-install concepts need more variations for a fair test than concepts optimized for denser signals like CTR. Limits: points (3) to (6) are inference from research papers, and \"at least twice\" is a very small sample. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so advice to test more versions matches what he sells.",
+      "publishedAt": "2026-01-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-concepts-first-and-four-loser-kill-rule-2026-01-26",
+      "title": "Hamza Alsamraee: New accounts should test more concepts first, and stop a concept after four straight losers (2026)",
+      "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make#:~:text=In%20practicality%2C%20early%20accounts%20should%20focus",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "concepts vs variations",
+        "new ad account creative strategy",
+        "when to kill a concept",
+        "creative testing kill rule",
+        "first weeks of paid ads",
+        "predicting winning ads",
+        "creative testing budget",
+        "unique ads"
+      ],
+      "summary": "Essay read in full, with its footnotes and tables, published 26 January 2026. Practical rules he draws from 2360 ads, 365 concepts and N=31 clients. (1) Early accounts should find their \"bread and butter\" concepts as fast as possible. That means more concepts and fewer variations. For new clients NewForm runs through ~10 concepts within the first 6 weeks. (2) As creative learnings build up, variations become more valuable statistically. (3) Kill rule from their data: if the first four ads that pick up spend in a concept are losers, it is highly unlikely (4% in their data) that the rest of the batch has any winners. Variations past 4 failures have an individual hit rate of .8%. NewForm now turns those concepts off. (4) Context: the global average for an ad to be a winner in testing is ~10%, and the average concept in the data set has ~10 variations. (5) Losing concepts are usually very bad. Batches with 0 winners averaged a CPA of 2.574 times KPI, against 1.534 for batches with a winner. (6) Opinion: make ads you believe in and do not make variations for their own sake, but never make single unique ads. (7) People cannot pick winners by eye. On an internal quiz he \"only got 2/3 right\". The screenshot shows 17 correct predictions in 25 batches, a 68% accuracy rate. Limits: self-reported and unaudited. The 4% figure has no count behind it. Ads with more than 3x KPI in spend and no events were given a CPA equal to their spend, which shapes the averages. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot).",
+      "publishedAt": "2026-01-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-viral-ugc-rarely-reaches-10m-paid-does-2026-01-15",
+      "title": "Hamza Alsamraee: Almost no company reaches 10m in revenue from viral UGC alone, while thousands do with paid ads (2026)",
+      "url": "https://x.com/HamzaAlsamraee/status/2011641362337169874",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "organic vs paid",
+        "viral UGC",
+        "TikTok organic for apps",
+        "should I run paid ads",
+        "Facebook ads",
+        "organic mass posting",
+        "growth channel choice"
+      ],
+      "summary": "X post read in full, published 15 January 2026. His claim about organic UGC versus paid ads: (1) He asks: if viral UGC is so good, why do about zero companies get to 10m in revenue off of it? (2) He says thousands, if not tens of thousands, get there with paid. Related posts: on 22 October 2025 he told founders to get off Twitter and market to middle America with Facebook ads (https://x.com/HamzaAlsamraee/status/1981131779265450421). On 25 August 2025 he wrote that with ads you get a slightly better audience than with a few viral TikToks (https://x.com/HamzaAlsamraee/status/1959991360464781439). On 27 August 2026 he wrote that whoever works out how to replace programmatic CPM budgets with an equivalent in organic mass posting will be very rich (https://x.com/HamzaAlsamraee/status/2093108526256161120), which implies he thinks it is not solved. Limits: no data or source for the company counts. It is a rhetorical claim. Conflict of interest: he sells paid ad production, so \"paid beats organic\" matches what he sells. He has also published a counter-example: a guest playbook from Sound Map that describes 75% organic growth (https://x.com/HamzaAlsamraee/status/1884609921645183348).",
+      "excerpt": "Thousands (if not tens of thousands) get there with paid",
+      "publishedAt": "2026-01-15",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-median-test-ad-is-1-77x-kpi-target-2025-11-10",
+      "title": "Hamza Alsamraee: The median tested ad runs at 1.77x the KPI target, so test budget still buys conversions (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1988015231801716841",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative testing cost",
+        "is testing budget wasted",
+        "median ad performance",
+        "CAC of test ads",
+        "testing vs scaling budget",
+        "creative testing statistics",
+        "Framework"
+      ],
+      "summary": "X post read in full, with its chart viewed, published 10 November 2025. NewForm compared the average tested ad with top ads, using its testing dataset from the last month: (1) The median ad is at 1.77x the KPI target. His example: if your winning ads have a $50 CAC in scaling campaigns, your median ad is at a $89 CAC. (2) The mean is much worse, at 2.23x, because of outliers. The chart (\"All Ads: % of KPI Target\") shows a median of 177.4% and a mean of 223.9%, with a long tail up to 1000%. (3) His point: creative testing is not entirely sunk budget. The average ad still drives conversions, at a higher cost. (4) NewForm's stated goal is to balance the opportunity cost of testing new creative against the chance of true outsized winners. He says questions such as how many ads to make and how many concepts versus variations are critical and that no one has good answers yet. Limits: self-reported, one month, and the number of ads is not stated. Conflict of interest: he sells creative testing software (Framework), and the post ends by promoting it.",
+      "excerpt": "The median turns out to be 1.77x the KPI target.",
+      "publishedAt": "2025-11-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-testing-hit-rates-2025-10-28",
+      "title": "Hamza Alsamraee: Realistic hit rates in creative testing: 8-9% pass the test, 1.5 to 4% become true winners (2025)",
+      "url": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making#:~:text=Across%20all%20accounts%2C%20our%20hit%20rate",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "creative hit rate",
+        "how many ads win",
+        "winning ad percentage",
+        "creative testing benchmarks",
+        "winner vs KPI",
+        "ads that scale",
+        "testing to scaling",
+        "ad win rate benchmark"
+      ],
+      "summary": "Essay read in full, with its charts, published 28 October 2025. These are NewForm's own numbers from its client accounts. (1) Hit rate in testing across all accounts: 8-9%. For the most competitive ad accounts it is closer to 2%. For easier accounts, or ones they know well, they may hit 15%. He says the rate is skewed because making winners is their job. (2) Passing the test is not enough. Only about one in two ads that win in testing graduates to a true winner, meaning an ad that takes at least 2% of spend volume. That leaves only 1.5 to 4% of ads as true winners. (3) How good is a winner: in their data set a winner is on average 62% of the KPI in testing. The histogram shows a mean of 61.2% and a median of 62.4% and keeps only the 20 to 100 range. He then says that excluding the left tail gives ~70%. (4) His reading: even after the initial 25% rise when an ad scales, the average winner still beats KPI by a decent bit. Use: plan budget and volume on these rates. Most ads you test will not carry spend. Limits: no count of accounts or ads is given for the hit rates, and the histogram does not state its sample. A win is judged against each client's own KPI, so rates are not comparable across businesses. Self-reported and unaudited. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so low hit rates support the case for buying more ads and more testing.",
+      "publishedAt": "2025-10-28",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-fatigue-spend-pressure-model-2025-10-28",
+      "title": "Hamza Alsamraee: Creative fatigue comes from spend pressure, not from time, and can be estimated (2025)",
+      "url": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making#:~:text=creative%20does%20not%20fatigue%20over%20time",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "creative fatigue",
+        "ad frequency",
+        "how long does an ad last",
+        "CPC rising over weeks",
+        "fatigue formula",
+        "reachable audience size",
+        "Meta ads scaling",
+        "when to refresh creative"
+      ],
+      "summary": "Essay read in full, with its charts and formula images, published 28 October 2025. (1) His claim: an ad does not fatigue over time, it fatigues under spend pressure. The same ad can last two years or two weeks. Fatigue follows frequency, which depends on CPM, reachable audience and Meta's ability to find new people. (2) Measured at NewForm: a chart of average normalized CPC by week, for ads with more than $2,500 spend in 2025, reads 1.00 in week 1, 1.18 in week 2, 1.26 in week 3, 1.39 in week 5 and 1.60 in week 10. He describes an initial 25% jump while the ad scales, then a steady ~3% after week 5. The chart shows CPC, not CAC. (3) Observed across clients: at scale, ads fatigue 10-20% week over week. At small scale, ads can last months or years with decent CAC. For software and app advertisers, a weekly frequency of 2.5+ is usually when things get bad. (4) His model: weekly fatigue = k x exp(weekly impressions / total reachable audience), with k around 0.03 from client analysis. Model outputs, not measurements: an audience of 100 million and a CPM of 10 give 8.15% at $1M per week, around 3.9% at 250k/week and about 5% at 500k/week. Limits: the model assumes Meta can keep finding new audiences for you. k is one constant fitted on NewForm clients, with no sample size given. The CPC chart gives no count of ads or accounts. Figures are self-reported and unaudited. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so a model in which ads wear out matches what he sells.",
+      "excerpt": "creative does not fatigue over time, it fatigues under spend pressure. The same creative can last two years or two weeks.",
+      "publishedAt": "2025-10-28",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ads-per-month-to-hold-cac-2025-10-28",
+      "title": "Hamza Alsamraee: How many new ads a month you need just to hold CAC at your current spend (2025)",
+      "url": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making#:~:text=For%20this%20account%2C%20that%20translates%20to",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "how many ads should I make",
+        "creative volume per month",
+        "minimum creative production",
+        "replace winning ads",
+        "spend concentration top ads",
+        "creative budget planning",
+        "scaling ad spend",
+        "creative calculator"
+      ],
+      "summary": "Essay read in full, with its charts and formula images, published 28 October 2025. This is a worked model, not a measured result. Goal: keep CAC flat at current spend by replacing winners that burn out. (1) Definition: a true winner is an ad with at least 2% SV (spend volume). Some take as much as 30% SV. (2) Measured at NewForm: about 15 assets are true winners at a given time, from their data over the last quarter. A chart of average spend share by ad rank shows the top ad at 11.5%, the top 5 ads at 34% and the top 10 ads at 50%, across 20 companies. (3) Model example: 500k/week at a CPM of 10 with an audience of 100m gives a 5% weekly fatigue rate and about 20% monthly decay. So 15 x 0.2 = 3 assets to replace per month. (4) Only 1.5 to 4% of ads become true winners at NewForm (see the hit-rate note from the same essay). So this account needs between 3/.04 = 75 and 3/.015 = 200 ads per month, just to maintain efficiency. (5) For aggressive scaling at the same CAC he says the number is ~double these ranges. The math is promised for a later essay. (6) Very high-scale advertisers need to replace all 15 true winners every month, except unicorns. Limits: 75 to 200 is a model output for one invented account, built on NewForm's own hit rates and on his fatigue formula. The average hides that some ads last years and others burn out within two weeks. Total spend behind the chart is masked. Unaudited. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so high volume targets match what he sells. The essay links a calculator.",
+      "publishedAt": "2025-10-28",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-performance-before-brand-for-startups-2025-09-27",
+      "title": "Hamza Alsamraee: For startups, performance marketing is more incremental than brand spend (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1971732793551098024",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "brand vs performance",
+        "incrementality",
+        "brand marketing for startups",
+        "B2B brand",
+        "shock ads",
+        "when to do brand campaigns"
+      ],
+      "summary": "X reply to @colmdotcom, read in full, published 27 September 2025. @colmdotcom wrote (approximate context) that brands like Apple had revenue before big brand commercials and that the startup under discussion was too early for such spending. Hamza's point: (1) For Apple, the next dollar on performance is not incremental, so they need to do brand. (2) For just about every startup, performance done right is far more incremental. Related replies: on 28 February 2025 to @ppcguru (https://x.com/HamzaAlsamraee/status/1895538891966546209) he said that brand matters more for B2B if you want quicker growth, because sales cycles are long while consumer consideration cycles usually are not, and that pure performance takes 10 years to get there. On 22 July 2024 to @mattepstein (https://x.com/HamzaAlsamraee/status/1815388333721145775) he said reasonable ads can make money without shocking the viewer, and that sticking to a brand matters if what you sell has some margin. Limits: opinions with no incrementality data. He runs a performance agency, so \"performance first for startups\" matches what he sells.",
+      "excerpt": "For just about every startup performance done right is way more incremental",
+      "publishedAt": "2025-09-27",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-optimize-every-second-of-a-winning-ad-2025-09-08",
+      "title": "Hamza Alsamraee: Iterate a winning ad second by second on its watch-retention curve (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1965101741365486042",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "iterate winning ads",
+        "video retention curve",
+        "hook drop-off",
+        "brand mention drop-off",
+        "phone in hand",
+        "b-roll transitions",
+        "watch time optimization",
+        "ad editing tips"
+      ],
+      "summary": "X post read in full, with its image viewed, published 8 September 2025. His method for iterating on a winning ad at scale: optimize every second like a MrBeast video. (1) Look at each second of a winning ad and notice where the slope of watch retention flattens or drops. Flat is good and a dropping slope is bad. The first second has the most drop-off, then the second. (2) When the brand name is finally mentioned there is always more drop-off on that frame. Reduce it by setting up the sell so the ad flows. NewForm calls this \"alignment\". (3) Abrupt changes between b-roll and face hurt watch time. Make transitions seamless or satisfying. (4) For apps, phone in hand works better for watch time. If you see drop-off on app b-roll, swap it for phone in hand, and add a flick of the hand or finger. (5) Movement is better: a good talking head hook can work better if the person is moving, applying makeup or getting ready. (6) His claim: optimizing watch time on a winning concept gives a very high likelihood of new wins, and the biggest wins come from careful iteration on smaller wins. The image is a video retention curve that falls steeply in the first seconds and flattens after about 0:05. Limits: craft rules from NewForm's experience, with no test data. Watch time is not the same as conversions. Conflict of interest: he sells ad production.",
+      "excerpt": "Optimizing watch time on a winning concept means very high likelihood of new wins",
+      "publishedAt": "2025-09-08",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-best-organic-videos-are-not-best-paid-videos-2025-09-07",
+      "title": "Hamza Alsamraee: The best organic videos are not the best paid videos; test content directly in paid (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1964750870165512613",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "organic vs paid creative",
+        "boosting organic winners",
+        "test content in paid",
+        "ad library research",
+        "scaling winning ads",
+        "organic to paid"
+      ],
+      "summary": "X reply to @rebrithy and @niklogvinenko, read in full, published 7 September 2025. The post he answers is not in the files (the context line shows one of his own replies), so the context is approximate. It seems to concern a list of companies said to choose paid ads from their organic content. Hamza's reply: (1) He does not know everyone on the list, but NewForm knows a couple of them and they do not do this. (2) They test content directly for its ability in paid, then scale winners, \"like how it's supposed to be done\". (3) He tells readers to check the ad libraries. (4) His rule: the best organic videos are not the best paid videos, and the reverse is also true. Compare his post of 16 December 2023 (https://x.com/HamzaAlsamraee/status/1736068853640425879) that a TikTok winner will most likely work on Meta: that was about moving creative between platforms, not from organic to paid. Limits: no data, and the companies are not named in the files. He sells paid creative testing.",
+      "excerpt": "The best organic videos are not the best paid videos and vice versa",
+      "publishedAt": "2025-09-07",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-retention-comes-from-user-investment-2025-08-25",
+      "title": "Hamza Alsamraee: Subscription apps that make users invest early retain about twice as well, and investment can be shortcut with imports (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1959991360464781439",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "app retention",
+        "subscription renewals",
+        "user investment",
+        "import data onboarding",
+        "app margins with paid ads",
+        "leaky bucket",
+        "utility apps",
+        "Faves app"
+      ],
+      "summary": "X post read in full, published 25 August 2025. His view on retention for subscription apps: (1) You can get an app to 10, 20, even 30m with great performance marketing, but margins will be poor, maybe 10%, because ad spend is 50% of revenue if not more, like an ecom business. (2) The profit in subscription apps comes from renewals, which are 0 CAC revenue. (3) The main difference he has seen between apps with baseline retention of about 20% and about 40% is user \"investment\". An AI scan and solve app has none and retains poorly. Flo demands investment to use the app and is stickier. (4) His own example: his last app Faves (\"Pinterest for your favorite content\") had top quartile consumer app retention, paid and free, because users built collections. (5) Investment can be shortcut. Faves let users import entire TikTok collections in one go instead of saving posts one by one, and sold subscriptions by capping this. (6) Other examples: Beli imports reservations from your email, and fitness apps import data from an Apple Watch. He rates auto-following contacts or picking interests in onboarding as weaker. (7) Apps with no natural investment are the \"plumbing companies of the internet\": useful utilities that must think about the business differently. Limits: the retention figures are his rough observations, and he does not define the metric or period. He mentions ranges based on about 100 apps but does not show them.",
+      "excerpt": "Once you get a user to invest, they’ll pay to keep investing.",
+      "publishedAt": "2025-08-25",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-hard-paywall-vs-free-trial-growth-path-2025-08-24",
+      "title": "Hamza Alsamraee: Hard-paywall apps iterate 2x faster and reach about 5m sooner, but plateau more than apps with a trial (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1959713823188725929",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "hard paywall",
+        "free trial or not",
+        "paywall strategy",
+        "app revenue plateau",
+        "subscription app scaling",
+        "trial vs no trial"
+      ],
+      "summary": "X post read in full, published 24 August 2025. What he has seen about hard paywalls versus free trials: (1) Some apps can do without a free trial, and others need one because of the nature of the product. (2) The apps that can use a hard paywall iterate 2x faster and scale to about 5m quicker. (3) But they plateau much more at that level. With a trial, if you hit 5m you can reasonably scale to 10, 20 or even more. (4) His guess at the reason: apps with a trial were forced to really work on the product and its messaging, and they get the benefit in the long term. Limits: his impression from the apps he has seen, with no sample size and no data. The unit of 5m is not stated in the post. He does not say how to tell which kind of product you have.",
+      "excerpt": "The ones that can get away with a hard paywall iterate 2x faster and scale to ≈5m quicker",
+      "publishedAt": "2025-08-24",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-generated-creative-lacks-chaos-2025-08-18",
+      "title": "Hamza Alsamraee: Fully automated AI ad creative fails long term because winners come from chaotic human concept discovery (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1957452655946539289",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI generated ads",
+        "AI UGC",
+        "AIGC for performance marketing",
+        "AI avatars in ads",
+        "human creators vs AI",
+        "creative concept discovery",
+        "automate ad creative"
+      ],
+      "summary": "X post read in full, published 18 August 2025. His opinion on AI in ad creative: (1) AI in creative generation has a fundamental problem: there is not enough chaos. (2) The biggest creative winners come from chaotic, intuition led concept discovery. (3) LLMs are only as good as the data you feed them, so AI creative will be mostly iterations of the same thing. That helps in the short term and fails in the long term. (4) So humans need to run the system, and a fully automated AIGC system is a paradoxical idea. Earlier posts are blunter. On 21 January 2025 (https://x.com/HamzaAlsamraee/status/1881776606420607388) he wrote that AI UGC will not work for performance marketing, that AIGC will not crack 10% of ad spend for 3+ years, that UGC is still cheaper and performs better, and that AI should crunch data to guide human creators. On 17 January 2025 (https://x.com/HamzaAlsamraee/status/1880049748713107570) he wrote that the people most excited about AIGC are companies not spending at scale. On 6 January 2025 (https://x.com/HamzaAlsamraee/status/1876056952490627098) he wrote that AI only replaces the bottom quartile and makes the top quartile a lot better. Limits: opinions and a forecast, no data. Conflict of interest: he sells human-made ad production. By July 2026 he was promoting AI-generated static and motion ads launched through his own software (https://x.com/HamzaAlsamraee/status/2080660524442738976), so his position moved.",
+      "excerpt": "The biggest creative winners come from chaotic, intuition led concept discovery",
+      "publishedAt": "2025-08-18",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-great-ads-flow-problem-hook-script-2025-07-10",
+      "title": "Hamza Alsamraee: a great short-form ad flows from a problem hook into the sale, and talking to camera is no longer enough (2025)",
+      "url": "https://www.youtube.com/watch?v=nZP1_H13Lqg&t=447",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "good vs great ad",
+        "ad script template",
+        "problem hook",
+        "hook to sale transition",
+        "talking head UGC",
+        "visual ads fintech",
+        "street interview ads",
+        "skit ads",
+        "authentic ads"
+      ],
+      "summary": "CEO.com interview (CEOdotcom YouTube channel). English automatic captions read in full (27:42), published 10 July 2025. This note uses 7:27 to 9:09 and 21:58 to 23:30. (1) Opinion: a person talking to the camera 'worked maybe three years ago'. Now an ad must stand out visually, most of all in crowded markets such as fintech. The hard part is not that software is hard to explain, but finding the right way to explain it in a 30 second video. (2) Client example: Acorns, a former client ('we don't work with them anymore'), says the same thing as every investing app, but shows it in a visual and engaging way. (3) Good versus great: good ads sell the product and cover the selling points. 'Great ads flow well.' They feel natural, like talking to a friend. (4) Many people think hard about the hook and not about how it leads into the sale. One simple script NewForm uses: the hook states a problem, 'I hate X problem' (his example: 'I hate being broke'), then 'so I found X and it did Y for me'. (5) Then make the same script more interesting to watch: a street interview, a podcast set, or a skit outdoors. (6) He says authenticity comes from doing it many times, and this is why he wants humans in the loop. About NewForm: he says they make thousands of ads a month with an in-house team and a studio in New York. Limits: no performance data is given for this script. A first-person line like 'it did Y for me' must describe a real experience. He sells ad production (NewForm), so 'ads need production skill' matches what he sells. Related: his three principles (flow, authentic, specific) on App Masters, 10 May 2025 (https://www.youtube.com/watch?v=Q-6KQGbV3r0).",
+      "excerpt": "So, good ads sell the product um and like they'll go over the the good selling points. Great ads flow well.",
+      "publishedAt": "2025-07-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-assisted-workflows-not-ai-generated-video-ads-2025-07-10",
+      "title": "Hamza Alsamraee: use AI to analyse and test ads, keep humans making the video; creative velocity is the main indicator (2025)",
+      "url": "https://www.youtube.com/watch?v=nZP1_H13Lqg&t=859",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "AI generated ads",
+        "AI in ad workflows",
+        "WillBot",
+        "automated creative testing",
+        "creative velocity",
+        "human UGC vs AI ads",
+        "AI marketing agent",
+        "media and creative teams"
+      ],
+      "summary": "CEO.com interview (CEOdotcom YouTube channel). English automatic captions read in full (27:42), published 10 July 2025. This note uses 14:19 to 21:58. (1) His position in July 2025: 'we don't believe in AI for generation' of marketing material, at least for video. He says NewForm makes thousands of videos a month and all use human creators. He admits this 'may sound really dumb' in a few years as models improve. (2) His reason: among the advertisers NewForm works with, none of the big ones use AI-generated ads. 'Even if AI ads are like just 5% worse', on a million dollars of budget a month that is '50 grand', and he says making even 100 human UGC ads costs less than that. (3) Where AI pays: 'AI assisted workflows'. NewForm's agent WillBot (the captions write 'Woolbot' and 'Wilbot') lives in Slack, syncs with Facebook Ads and TikTok Ads, and can watch the ad videos. You can ask it, for example, if female or male creators did better. He says their creative testing is 'fully automated': it uses statistics to choose what to scale and what to turn off, then compares winners and losers. He claims it made their people '10 times more productive'. (4) His comparison: Cursor makes good programmers better and does not replace them. (5) Media and creative teams should work as one loop. 'Creative velocity' is NewForm's number one indicator of success: 10 iterations a month reach targets faster than one. Fuller math: App Masters, 10 May 2025 (https://www.youtube.com/watch?v=Q-6KQGbV3r0). Limits: the productivity claim is self-reported with no measurement shown. He sells both human-made ads (NewForm) and the agent (WillBot), so both halves of the argument favour his products.",
+      "excerpt": "even if AI ads are like just 5% worse if you're managing a million dollars worth of budget a month that's 50 grand right",
+      "publishedAt": "2025-07-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ads-are-not-a-dirty-word-dropshipping-era-of-software-2025-07-10",
+      "title": "Hamza Alsamraee: paid ads are not a sign of a weak product; software is entering its 'dropshipping era' where distribution wins (2025)",
+      "url": "https://www.youtube.com/watch?v=nZP1_H13Lqg&t=192",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "should startups run ads",
+        "zero marketing spend growth",
+        "distribution vs product",
+        "dropshipping era of software",
+        "product-led growth limits",
+        "AI apps paid acquisition",
+        "content first marketing",
+        "when to start paid ads"
+      ],
+      "summary": "CEO.com interview (CEOdotcom YouTube channel). English automatic captions read in full (27:42), published 10 July 2025. This note uses 3:12 to 6:50 and 9:09 to 12:50. (1) Opinion: in tech, 'ads is a dirty word'. Founders brag about growth with zero dollars in marketing. His answer: then you could have grown faster. (2) He calls this the 'dropshipping era of software'. E-commerce accepted long ago that growth comes from marketing, because tools such as Shopify, Klaviyo and Alibaba let anyone start a brand. He says AI tools and B2B SaaS providers (for compliance, or a brokerage) now do the same for software, so consumer tech companies will shift focus from product to distribution. (3) Exception: a truly new technology such as ChatGPT grows through the product. But 'if you're the 10th investing app' and '10% better', that is probably not enough to reach 100 million users. You need marketing, 'and that's okay'. (4) How to do it: content first, audience second. Speak the language of your customer and let the algorithm find them. His own experience at the app Faves: he made the ads himself and asked what would look organic on the ideal customer's For You page. He says Faves reached a 'million dollar run rate in a few months' through TikTok ads after monetization was turned on (the captions say 'turned down', likely a mis-hearing). (5) NewForm's typical client: VC-backed software companies from Series A to D, many AI apps, with a good product and organic growth, that now want to 'add fuel to the fire'. Limits: opinion; the Faves figure is self-reported and unaudited. Conflict of interest: he sells ad production (NewForm), so 'you should run ads' matches what he sells.",
+      "publishedAt": "2025-07-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-three-principles-flow-authentic-specific-2025-05-10",
+      "title": "Hamza Alsamraee: NewForm's three tests for an ad are flow, authentic and specific, with a hook that names the audience (2025)",
+      "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=1586",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "what makes a good ad",
+        "ad hook examples",
+        "identifying hooks",
+        "visual hooks",
+        "UGC ad formats",
+        "performance content",
+        "celebrity ads vs UGC",
+        "fintech app ads",
+        "specific ad messaging"
+      ],
+      "summary": "App Masters podcast, 'AI-Generated Content: The Future of Ad Creation' (host Steve P. Young). English automatic captions read in full (78:44), published 10 May 2025. Only Hamza's words are used. This note uses 26:26 to 30:31, 34:36 to 36:00, 38:38 to 39:38 and 42:41 to 43:42. NewForm's three principles for an ad: it flows well, it is authentic, and it is specific. (1) Flow: the hook and the body match. Do not grab attention with a random hook and then sell something else. (2) Authentic: the ad blends into the target user's For You page. Heavy edits are wrong for a millennial mom. (3) Specific: solve one pain point for one group. A plain hook like 'if you're [persona], then I have something for you' works better than people expect. Another example: 'if you don't make 100K a year, this ad isn't for you'. He calls these 'identifying hooks': platforms learn from who watches, so the hook should send away people outside your audience. (4) Visual hooks. For Acorns, for whom he says NewForm made 'probably 100 plus' ads, a jar of change is thrown in the trash. For a credit-building app, a paper with a low credit score is burned. (5) UGC is more than a person talking to a camera for 30 seconds. He lists street interviews, podcast-style ads ('fake podcast ads') and skits, such as those of BlueChew, which he says NewForm works with. He calls this 'performance content'. (6) You do not need a celebrity. He says ad spy tools show the Acorns ads with Dwayne Johnson are not their top ads, and that ordinary, relatable people do well. Limits: NewForm's practice, with no test figures; the celebrity point rests on third-party ad spy data. He sells ad production (NewForm).",
+      "excerpt": "Ads that flow well, are authentic, and specific.",
+      "publishedAt": "2025-05-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-organic-winners-do-not-transfer-to-paid-2025-05-10",
+      "title": "Hamza Alsamraee: organic and paid are different games; viral posts rarely become winning ads, and AI content belongs on organic (2025)",
+      "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=185",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "organic vs paid",
+        "boost viral video as ad",
+        "AI content organic TikTok",
+        "persona account",
+        "bingeable feed",
+        "repeatable content format",
+        "main app account or new account",
+        "affiliate marketing tactics"
+      ],
+      "summary": "App Masters podcast, 'AI-Generated Content: The Future of Ad Creation' (host Steve P. Young). English automatic captions read in full (78:44), published 10 May 2025. Only Hamza's words are used. This note uses 3:05 to 4:06, 9:10 to 10:10, 30:31 to 33:36 and 49:48 to 51:49. (1) Organic has almost no opportunity cost: the next video is free and a good video simply gets more views. So for organic he calls AI-generated content 'a gold mine': 'post a thousand videos a day if you can'. (2) Paid is different: you must spend money to learn if an ad works. (3) What NewForm observed: a video that does well organically does not reliably work as a paid ad. They posted paid ads organically and they flopped. They boosted organic posts and those did not do as well. (4) It depends on the app. A fintech pitch rarely goes viral. A social app or a trendy wallpaper app can. He says the younger and broader the audience, the more organic winners carry over to paid. (5) For organic AI content, find one formula and repeat it. Start a new profile with one persona instead of the main app account. Keep the same person, a similar hook and a similar format, so the feed looks 'bingeable'. (6) He tells app founders to watch affiliate and e-commerce marketers, who he says are ahead. His order of marketing sophistication: affiliates, e-commerce, apps, B2B. Limits: he gives no numbers for organic results. He notes himself that affiliates do 'really shady stuff', and his example is an AI-made fake doctor. A persona that hides that it is AI, or claims authority it does not have, can break platform rules and advertising law, so that part should not be copied. Mass posting can also be treated as spam.",
+      "excerpt": "we've tried to post our paid ads organically and they flopped and vice versa.",
+      "publishedAt": "2025-05-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-no-true-ab-test-in-creative-content-market-fit-2025-05-10",
+      "title": "Hamza Alsamraee: there is no true A/B test for ad creative; look for content-market fit and patterns across many concepts (2025)",
+      "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=2864",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "A/B testing ad creative",
+        "creative testing method",
+        "content market fit",
+        "isolate creative variables",
+        "male vs female creator test",
+        "static ad testing",
+        "ad level targeting",
+        "pattern finding in ads"
+      ],
+      "summary": "App Masters podcast, 'AI-Generated Content: The Future of Ad Creation' (host Steve P. Young). English automatic captions read in full (78:44), published 10 May 2025. Only Hamza's words are used. This note uses 47:44 to 49:48. (1) His claim: 'there's no AB tests in creative'. Platforms now target at the ad level, so two different ads reach two different audiences. The comparison is 'apples to oranges'. (2) You can set up a proper A/B test in the ads dashboard, but he says nobody does. People put ads in competing ad sets. (3) Testing one variable at a time feels productive but can be counterproductive. One female-creator ad against one male-creator ad differs in 'like 50 different variables': the type of creator, tone, delivery, indoor or outdoor setting. (4) Static ads are easier to A/B test, but he says even that is not a true test, because a different positioning reaches a different audience. This is what he means by 'content is the targeting'. (5) The better question is 'content market fit': can this piece of content find an audience on Meta or TikTok, and how strong is the match? (6) What to do: make more concepts and more ads, then look for patterns. He says NewForm tests variables and concepts this way, and that its agent is a 'pattern finder'. Limits: this is his opinion and NewForm's practice, with no data shown. Controlled creative tests are still possible in the platforms' own test tools, as he admits. Conflict of interest: he sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so 'make more ads and find patterns' matches what he sells.",
+      "excerpt": "instead of calling it AB test, you're trying to validate if there's content market fit.",
+      "publishedAt": "2025-05-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-hooks-by-problem-and-solution-awareness-2025-05-10",
+      "title": "Hamza Alsamraee: choose the hook by how aware the viewer is of the problem and the solutions, and say 'I' not 'you' to the unaware (2025)",
+      "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=2743",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "problem aware solution aware",
+        "ad hooks by audience",
+        "first person ads",
+        "I vs you in ad hooks",
+        "competitor comparison ads",
+        "weight loss app ads",
+        "ad messaging framework",
+        "target audience hooks"
+      ],
+      "summary": "App Masters podcast, 'AI-Generated Content: The Future of Ad Creation' (host Steve P. Young). English automatic captions read in full (78:44), published 10 May 2025. Only Hamza's words are used. This note uses 45:43 to 47:44 and 51:49 to 54:52. (1) Sort your audience with two questions: do they know they have the problem, and do they know solutions exist? (2) Problem aware and solution aware: use a comparison with competitors. (3) Not aware of the problem: start from zero. Describe the symptom, for example always waking up tired, and suggest the cause. (4) For this problem-unaware group, do not say 'you' in the hook. Say 'I'. What NewForm noticed: the first person does 'a lot better' with this audience. 'I struggled with X because of Y' lets the viewer think 'me too' and keep watching. You are not selling; you take them on a user journey. (5) Solution-aware viewers already know apps exist, so show why yours is different. You do not need to name a competitor. In a static ad, a side-by-side list with checkboxes can work. In a video he suggests a softer line, such as saying you used many weight loss apps and they were all expensive and buggy. (6) One app can have several of these audiences. One of them will probably convert best, and you should focus on it. (7) These are frameworks to start from, not rules. He says NewForm runs workshops on them with its creators and account managers, and that there is no perfect ad because ads are personalised. Limits: he gives no numbers for the 'I' versus 'you' finding. A first-person story or a claim about competitors in an ad must be true. He sells ad production (NewForm).",
+      "publishedAt": "2025-05-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-first-100-days-paid-ads-budget-30-installs-a-day-2025-05-10",
+      "title": "Hamza Alsamraee: in the first 100 days study competitors, make the ads yourself, use one channel and budget for 30 installs a day (2025)",
+      "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=1404",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "first 100 days app marketing",
+        "paid ads starting budget",
+        "minimum ad budget app",
+        "30 installs a day",
+        "CPI benchmark",
+        "one channel first Meta or TikTok",
+        "ad spy tools PiPiAds",
+        "low CPI app categories",
+        "choose app category"
+      ],
+      "summary": "App Masters podcast, 'AI-Generated Content: The Future of Ad Creation' (host Steve P. Young). English automatic captions read in full (78:44), published 10 May 2025. Only Hamza's words are used. This note uses 23:24 to 26:26, 33:36 to 34:36, 40:38 to 44:42 and 54:52 to 60:00. (1) Before spending, study where competitors in your space put their money, because you have few shots. Tools he names: PiPiAds for TikTok, the free Meta Ad Library (he finds AdSpy, at 100 bucks, not much better), Foreplay, and Twitter. (2) Make the first ads yourself with a phone. He says he made a thousand ads at Faves. Do not start by paying an influencer a thousand dollars for a few ads. (3) Crack one channel first, two at most. If five creatives are far off on Meta, they will probably not work on TikTok. (4) Budget: aim for at least 30 installs a day, or you lack conversion data. At a $10 CPI, 10,000 buys a thousand installs. The low end is 'a thousand bucks a month'; below that he would not do paid at all. NewForm usually recommends 'closer to 10', 'around 10 a month' (thousand dollars, from context), and 15 or 20 for fintech. (5) If your CPI is above $10, something is probably wrong, even in fintech. (6) Low CPI apps reach younger or lower-income users (entertainment, wallpapers, step counters, rewarded gaming) and also have lower LTV. He would instead pick a category where a high-revenue app has stopped innovating; his example is Cal AI against MyFitnessPal. (7) NewForm's AI agent is not for beginners: under about 100k a month of spend it 'probably doesn't make sense'. Limits: rules of thumb, no data shown. He runs an agency (NewForm) and sells the agent (WillBot).",
+      "excerpt": "What you're trying to go for I would say is at least like 30 installs a day, right?",
+      "publishedAt": "2025-05-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-cost-per-creative-winner-count-testing-cost-2025-05-10",
+      "title": "Hamza Alsamraee: measure cost per creative winner, because testing spend can make a profitable top ad unprofitable overall (2025)",
+      "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=186",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "cost per creative winner",
+        "creative testing budget",
+        "cost of testing ads",
+        "how many ads to test",
+        "creative hit rate",
+        "ROAS threshold winner",
+        "one in 30 ads",
+        "testing vs scaling budget"
+      ],
+      "summary": "App Masters podcast, 'AI-Generated Content: The Future of Ad Creation' (host Steve P. Young). English automatic captions read in full (78:44), published 10 May 2025. Only Hamza's words are used. This note uses 3:05 to 7:08, 8:10 to 9:10, 10:10 to 11:40 and 14:14 to 15:15. (1) The goal of paid ads is not more videos. One ad with 'a 5x ROAS is all you need'. Volume only exists to find that ad. (2) Every ad costs money to test, and tests have a lower ROI than your top creative. If you spend half of your budget on testing, you waste a lot. He says he has seen 'again and again' accounts where the top ad is profitable but marketing as a whole is not, because of testing spend. (3) His core metric: cost per creative winner. That is the money spent on both testing and production to get one winner. You define a winner with a ROAS threshold. He says NewForm computes it monthly for partners. (4) What NewForm measured: they analysed $100 million worth of ad spend and got 'one in 30, one in 40', about two standard deviations from the average. He says creative ROI follows a bell curve and most creatives slightly lose money. (5) 'You can definitely tell a terrible ad from a good ad, but you can't tell a good ad from a great ad.' That is why you test. (6) The advice to test 10 or 20 ads a week assumes the ads are good. (7) He doubts claims like a $100,000 budget that tests a thousand ads a month: then all the ads are in test. Limits: self-reported and unaudited; the winner threshold is not given; one ROI percentage at 8:10 is unreadable and left out. He sells ad production (NewForm) and creative-testing software (Framework), though here he argues for fewer, better tests.",
+      "excerpt": "Your your core metric is your cost per creative winner. That's the core metric.",
+      "publishedAt": "2025-05-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-generated-ads-lose-on-paid-once-testing-is-counted-2025-05-10",
+      "title": "Hamza Alsamraee: AI-generated ads usually lose money on paid at scale once testing cost is counted, but fit organic, low-CPI apps and beginners (2025)",
+      "url": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=428",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "AI generated ads",
+        "AIGC vs UGC",
+        "AI UGC ads performance",
+        "cost of testing AI ads",
+        "one in 215 ads",
+        "low CPI apps",
+        "AI ads for beginners",
+        "AI avatar ads paid"
+      ],
+      "summary": "App Masters podcast, 'AI-Generated Content: The Future of Ad Creation' (host Steve P. Young). English automatic captions read in full (78:44), published 10 May 2025. Only Hamza's words are used. This note uses 7:08 to 8:10 and 11:40 to 19:18. (1) NewForm's numbers: with UGC, 'usually one in 30 ads will be a winner'. With AI-generated ads (AIGC) 'it's closer to one in 200'. (2) What he reports about partners: AIGC did roughly 20% worse than UGC on average. He thinks the real gap is larger, because partners only ran their best AI ads. (3) Winners sit in the tail of a normal distribution, so a 20% lower average moves the rate from one in 40 to one in 215. (4) Testing cost: if you spend 'a hundred bucks' per creative to know if it works, 200 ads need $20,000 of testing budget and 30 UGC ads need 3,000. Even if AI ads cost nothing to make, the saving is gone. (5) He says the result still holds at 10% worse, and that AIGC would need to be about 5% worse to work. (6) Exceptions, in his opinion. Organic posts, where the next video is free. Apps with a low CPI, 'a dollar or 50 cents', where a test may need only 30 bucks. Beginners with a few thousand dollars, for whom $1,000 on a dozen UGC ads is a big share of budget: 'if you're just starting out, just do AIGC'. At 100 grand or a million a month, he thinks AIGC will not work. Earlier version: Casey Adams Show, 18 November 2024 (https://www.youtube.com/watch?v=7ybmE2MJnW4), with rougher numbers. Limits: self-reported and unaudited. The partner sample is not given, and the model assumes a normal distribution and a fixed test cost. He says himself that AI is moving fast. Conflict of interest: he sells human-made ads (NewForm).",
+      "excerpt": "even if it's if it's 20% worse, you go from needing one in 40 ads to make a winner to one in 215.",
+      "publishedAt": "2025-05-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-google-ai-max-for-search-summary-2025-05-07",
+      "title": "Hamza Alsamraee: Google's AI Max for Search: what it changes and the uplift Google claims (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1920137080581042642",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Google Ads AI Max",
+        "search campaigns",
+        "broad match",
+        "keywordless search",
+        "final URL expansion",
+        "Google Ads automation",
+        "search ads for SaaS"
+      ],
+      "summary": "X post read in full, published 7 May 2025; the attached 10-second video was not used. He summarizes Google's launch of AI Max for Search campaigns: (1) Search term matching: AI-driven broad match and keywordless technology find queries your keywords miss, and existing keyword rules still apply. (2) Gemini adapts ad copy to user intent in real time. (3) Final URL expansion serves the most relevant landing page, and you can still exclude URLs. (4) Controls and reporting: location targeting at ad group level, brand inclusion and exclusion at campaign and ad group level, a new URL parameter for visibility into search terms, and reporting on dynamic headlines and URLs. (5) What Google says, as he reports it: 14% more conversions or conversion value at similar CPA/ROAS, and up to 27% more conversions for campaigns using exact and phrase match keywords. Case studies named: L'Oreal with 2x conversion rate and 31% lower CPA, and MyConnect with 16% more leads and 13% lower CPA. (6) He says the global rollout begins that month. Limits: every figure is Google's own marketing claim, not NewForm data, and he reports no test of his own. The tone is promotional and urgent, so treat it as a feature summary and test before moving budget.",
+      "excerpt": "14% more conversions or conversion value at similar CPA/ROAS.",
+      "publishedAt": "2025-05-07",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-tiktok-app-profile-page-and-mmp-2025-05-03",
+      "title": "Hamza Alsamraee: On TikTok, the app profile page tested better, and use an MMP instead of the TikTok SDK (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1918752798906233104",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok app profile page",
+        "TikTok SDK",
+        "MMP for TikTok",
+        "TikTok app campaigns",
+        "A/B test destination",
+        "mobile measurement partner"
+      ],
+      "summary": "X reply to @jakemor, read in full, published 3 May 2025. The question he answers is not in the files (the context line only shows an earlier reply of his own), so the context is approximate. His reply has two numbered points about TikTok app campaigns: (2) The app profile page works better after several experiments of theirs, but you should A/B test it because it depends on the app. The advantage he names for the app profile page: more data, faster, for TikTok. (3) He recommends a mobile measurement partner (MMP), because in his words the TikTok SDK \"sucks\". Limits: very short, no numbers, and the alternative he compares the app profile page with is not visible. Platform features change often, so treat this as his view in May 2025. For a related view see his reply of 29 January 2025, where he calls TikTok's ad algorithm inconsistent for lower funnel events.",
+      "excerpt": "app profile page works better after doing several experiments but you should AB test. it depends on the app.",
+      "publishedAt": "2025-05-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-apple-ruling-external-payments-margin-2025-05-02",
+      "title": "Hamza Alsamraee: After the Apple ruling, developers can skip the 30% fee, and he expects Meta to gain most from the extra margin (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1918354887886487654",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Apple 30% fee",
+        "external payments",
+        "web checkout for apps",
+        "app margins",
+        "Apple ruling 2025",
+        "afford higher CAC",
+        "Meta ads after iOS14"
+      ],
+      "summary": "X post read in full, published 2 May 2025. His reading of the Apple ruling: (1) Developers are no longer obliged to pay the 30% Apple tax. They can direct users to make payments elsewhere and skip it entirely. (2) He thinks this feels sweet for Meta. iOS14 hurt Meta's revenue growth, and now the increased margin for developers means Meta has the most to gain. For an app founder (my reading, not his words): taking payment outside the App Store raises margin per subscriber, which raises the acquisition cost you can afford on paid ads. Limits: a short opinion written just after the ruling. He does not cover where the ruling applies, the fees of other payment processors, or the conversion you may lose on an external checkout. He gives no data. Check Apple's current rules for your country before acting.",
+      "excerpt": "Now, developers aren't obligated to pay the 30% apple tax.",
+      "publishedAt": "2025-05-02",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-agency-plus-ai-tools-not-ad-generator-2025-04-08",
+      "title": "Hamza Alsamraee: Why NewForm is an agency with AI tools and not an AI ad generator (2025)",
+      "url": "https://blog.newform.com/p/the-newform-manifesto",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "agency vs AI ad generator",
+        "AI generated ads",
+        "AIGC",
+        "creative over targeting",
+        "Advantage+",
+        "hiring a performance creative agency",
+        "martech tools",
+        "building an agency then software"
+      ],
+      "summary": "Essay read in full, published 8 April 2025, co-written with Alec Velikanov and Andrew Presser. It is a company manifesto, so read it as positioning. (1) Three shifts he says changed advertising. Feeds moved from friends to interest-based content from strangers, which moved power from media buying to creative. Platforms keep restricting data (he names SKAN 4), and he expects targeting to shrink to platform-controlled tools like Advantage+. And AI agents with rich data can now do vertical work that was not possible before. (2) After Apple introduced ATT in 2021, he says, the right creative resonating with the right audience matters most again. Winners speak to interests, not demographics. (3) Opinion: most marketing software fails because it lacks creative context and forces rigid dashboards. (4) Opinion: agencies will grow, not disappear. What you really hire an agency for is its specific knowledge. (5) Position on AI-generated ads: \"We firmly believe AIGC is doomed to fail.\" AI will not take you from A to Z because it lacks your context, but the right agents multiply your output. (6) How NewForm was built: start as a TikTok marketing agency to learn the real problems, then build tools. In just over a year they served more than 60 clients. They then built WillBot, an agent that works in Slack and not in dashboards. Use for a founder: put effort into creative more than manual targeting, and expect AI to speed up a team, not replace it. Limits: no performance data. The client count is self-reported. The essay promotes his agency (NewForm) and his AI agent (WillBot).",
+      "excerpt": "We firmly believe AIGC is doomed to fail. AI won’t take you a to z. Because it’ll never have all the context you have.",
+      "publishedAt": "2025-04-08",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-no-true-ab-test-in-paid-social-2025-03-15",
+      "title": "Hamza Alsamraee: There is never a true A/B test on Meta; learn from analyses across hundreds of ads (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1900987762993754127",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "A/B testing Meta ads",
+        "creative testing method",
+        "ad level targeting",
+        "noise in ad tests",
+        "sample size",
+        "creative learnings",
+        "early stage testing"
+      ],
+      "summary": "X reply to @gao_zibo, read in full, published 15 March 2025. @gao_zibo joked (approximate context) about a dream of being taught how to A/B test paid ads in Meta. Hamza's answer: (1) There is never a true A/B test. (2) Targeting is done at the ad level, so each ad is hitting different audiences. (3) The only way to get learnings is to run analyses across hundreds of ads, where the noise and variance cancel out. Related earlier post, 8 May 2024 (https://x.com/HamzaAlsamraee/status/1788257397770965169): being data driven with a sample size of 5 is terrible; forget about A/B testing early on, start with a best guess and iterate once you have enough data. He develops the same idea in his reply to @eric_seufert of 15 August 2026. Limits: an argument with no data. \"Hundreds of ads\" is out of reach for small accounts, and he sells the ad volume and the software (Framework) that this approach requires.",
+      "excerpt": "The only way to get learnings is to run analyses across hundreds of ads. The noise/variance cancels out",
+      "publishedAt": "2025-03-15",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-how-to-run-creative-experiments-2025-03-05",
+      "title": "Hamza Alsamraee: Creative testing rules: about 20% of budget at $50K a month, 5-10% at $1M, and a winner needs 10 to 30 purchases (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1897314913124581567",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative testing budget",
+        "how much to spend on testing",
+        "winner threshold",
+        "testing campaign",
+        "statistical significance in ad tests",
+        "optimization event for tests",
+        "batch testing"
+      ],
+      "summary": "X post read in full, published 5 March 2025. The advice is in the attached image (\"My Notes On How To Run Creative Experiments for Performance Marketing\"), which was read. The post text says NewForm oversees close to 9 figures of ad spend. (1) Run experiments every week. The testing budget does not need to scale linearly with spend: at $50K/month use about 20% for testing ($10K), and at $1M/month about 5-10% ($50K-$100K). (2) Use dedicated testing campaigns, group similar concepts in batches, and give a consistent daily budget, for example a couple hundred dollars a day for a type of content. (3) Pick the optimization event by budget: lower budgets target higher-funnel events (installs, registrations) and higher budgets target lower-funnel events (trials, purchases). (4) Set a clear threshold for a winner, for example 10 purchases below target CAC ($38 against a $40 target). More confidence needs more conversions, ideally 30 purchases. (5) High CAC products ($100+) need larger testing budgets. (6) Test new creatives, not the structure of the account or campaigns. Test small tweaks rather than whole new approaches, and at high budgets test a lot of new things. (7) Winners in higher-funnel tests often, but not always, match winners lower in the funnel, if the content is not click-bait. Limits: his notes, no data. Point (3) differs from his 3 August 2026 advice to always optimize for a down funnel event (https://x.com/HamzaAlsamraee/status/2084283144056832109). Conflict of interest: he sells creative testing.",
+      "excerpt": "Testing budget doesn't need to scale linearly with total spend",
+      "publishedAt": "2025-03-05",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-bottlenecks-at-each-ad-spend-level-2025-03-04",
+      "title": "Hamza Alsamraee: The bottleneck changes with spend: tracking first, then content quality, then a creative testing system (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1896942711061831819",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad spend scaling stages",
+        "what to fix first in ads",
+        "attribution and tracking setup",
+        "$0 to $100K ad spend",
+        "$300K to $1M ad spend",
+        "creative testing engine",
+        "placement diversity"
+      ],
+      "summary": "X post read in full, published 4 March 2025. The advice is in the attached image (\"Ad Spend Scaling: Key Bottlenecks at Each Level\"), which was read. The post text says NewForm oversees near $100M of ad spend every year. (1) $0-$100K monthly ad spend: the main bottlenecks are events, attribution, tracking and funnel optimization. Good creative helps but is not the main blocker. With a decent product, market fit, proper event tracking and non-terrible onboarding, reaching $20-30K/month at breakeven should be achievable. (2) $100K-$300K: the focus is content quality and funnel optimization. Find what worked and double down. He adds that the first scaling phase ($30K-$100K) is always challenging. (3) $300K-$1M: the lever is a systematic creative testing engine, creative diversity across personas and demographics, new platforms, and placement diversity (stories, explore page, feeds, statics, video sizes). (4) Reaching $1M/month needs a volume-driven, numbers-based testing process with formal systems. (5) The image opens with the claim that 90% of brands scaling past $20k/month fail because they mistake content for creative systems. On 18 August 2025 (https://x.com/HamzaAlsamraee/status/1957550328032669997) he gave a similar order: creative sense, then a system for making creative, then a system for testing it. Limits: his framework, and the 90% figure has no source. Conflict of interest: he sells creative production and testing.",
+      "excerpt": "Good creative helps but isn't the main blocker",
+      "publishedAt": "2025-03-04",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-ugc-at-scale-claim-is-misleading-2025-03-04",
+      "title": "Hamza Alsamraee: One studio scaling with AI UGC ads does not prove AI UGC works; they vary licensed UGC with AI (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1896812919113052626",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI UGC ads",
+        "Codeway ads",
+        "AI variations of UGC",
+        "licensed UGC",
+        "AI ads at scale",
+        "app studio user acquisition"
+      ],
+      "summary": "X reply to @rom1trs, read in full, published 4 March 2025. @rom1trs wrote (approximate context) that he sees teams scaling past $10M while A/B testing thousands of AI UGC ads. Hamza called this a \"terrible take\" and misleading. His claims, which these files do not verify: (1) The example is the app studio Codeway. (2) Codeway is Turkish and, he says, gets subsidies from the government for its user acquisition. (3) He says they do less UGC because they do not have the capabilities to make it well. (4) He says they still license UGC and vary it with AI. Our reading of his point: one studio's AI-heavy ad library is not proof that fully AI-made UGC ads are efficient, because its costs and inputs differ from what the post suggests. Limits: these are his statements about a named third party, with no source given. At that date he sold human-made ads. For his later view see his reply of 22 October 2026, where he says AI as a production medium is viable.",
+      "excerpt": "They still license ugc and vary it with ai. This is misleading",
+      "publishedAt": "2025-03-04",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-performance-first-until-10m-then-add-brand-2025-03-03",
+      "title": "Hamza Alsamraee: Stay on performance marketing until about $10M revenue, then add brand as returns plateau (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1896622603604775045",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "brand vs performance marketing",
+        "when to invest in brand",
+        "marketing budget split",
+        "$10M revenue plateau",
+        "incrementality testing",
+        "conversion lift",
+        "diminishing returns on ads"
+      ],
+      "summary": "X post read in full, published 3 March 2025. His playbook for when to move from performance to brand: (1) Below $10M in annual revenue, performance marketing is survival. Every dollar must bring immediate, measurable returns, with direct attribution and fast feedback loops, even if you are well funded. (2) At about $10M the incremental return on performance marketing starts to plateau, through audience saturation in high-converting segments, more competition and diminishing returns. It does not stop working, and he says many companies scale to $100M+ mainly through performance channels. (3) Then brand investment shows comparative advantage: more trust and conversion, more organic and direct traffic, pricing power, longer customer lifetime value. Performance returns come in days to weeks, brand returns in months to years. A shorter post on 28 February 2025 (https://x.com/HamzaAlsamraee/status/1895507783258353765) gives the split: at 0-$10M yearly revenue, 90-100% performance; at $10M-$50M, 70-80% performance and 20-30% brand, measured over 3-6 month windows, with first incrementality and conversion lift tests; at $50M+, 50-60% performance and 40-50% brand, with incrementality and conversion lift driving decisions. Limits: opinion with round thresholds and no data. Conflict of interest: he sells performance creative, and this advice keeps companies under $10M fully on performance.",
+      "excerpt": "Brand marketing absolutely moves numbers—just not overnight.",
+      "publishedAt": "2025-03-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-at-1m-a-month-convert-the-warm-middle-2025-03-03",
+      "title": "Hamza Alsamraee: At $1M+ a month, the biggest opportunity is people who know the brand but have not acted (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1896586614379581832",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "mid funnel ads",
+        "retargeting at scale",
+        "offer and CTA creative",
+        "content diversity as targeting",
+        "$1M a month ad spend",
+        "prospecting vs bottom of funnel",
+        "seasonal offers for apps"
+      ],
+      "summary": "X post read in full, published 3 March 2025. A near-identical post appeared on 28 February 2025 (https://x.com/HamzaAlsamraee/status/1895534935395741804). For accounts spending at high levels ($1M+/month), from having overseen $100M+ in spend in the past year: (1) The largest opportunity is converting moderately engaged audiences who are familiar with the brand but have not taken action yet. (2) Diversify content as a targeting mechanism. Content diversity reaches different audience pockets, including people at different stages of their journey, not only age and gender groups. (3) Top of funnel: keep the majority of creatives focused on prospecting and keep finding new audiences. (4) Middle and bottom of funnel is the key opportunity: for people who know the brand but have not converted, use more CTA and offer-based content. (5) Consider seasonal approaches and borrow strategies from the ecom playbook. Limits: opinion from agency experience, with no results shown. Conflict of interest: he sells ad production, and \"more diverse content\" matches what he sells.",
+      "excerpt": "The largest opportunity is converting moderately engaged audiences who are familiar with the brand but haven't taken action yet.",
+      "publishedAt": "2025-03-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-conversion-campaigns-break-at-10m-a-month-2025-02-28",
+      "title": "Hamza Alsamraee: At 10m+ a month in media spend, conversion-optimized campaigns stop making sense (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1895500969678709060",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "very large ad budgets",
+        "audience saturation",
+        "reach campaigns",
+        "fixed CPM deals",
+        "conversion campaigns",
+        "Temu ads",
+        "limits of algorithm optimization"
+      ],
+      "summary": "X post read in full, published 28 February 2025. His claim about very high scale (10m+/mo in digital media spend): (1) Conversion campaigns do not work anymore. You pay higher CPMs for no reason and are \"essentially donating to the platforms\". (2) He bets that an advertiser like Temu does not pump budget into purchase optimized campaigns, and that they negotiate fixed CPMs so it becomes a reach and impression play. This is his guess. (3) His reasoning: if the available ad inventory is not orders of magnitude higher than your budget, the ML behind the algorithms has little to optimize. (4) What NewForm saw first hand: with the client Mrsool, more people in the target audience already had the app than did not. (5) In his words, best principles almost flip at that point. Limits: one client example and no data, and the Temu point is speculation. This describes a very small number of advertisers. For almost every app founder the normal advice to optimize for a conversion event still applies (my note).",
+      "excerpt": "If the ad inventory available isn’t orders of magnitude higher than your budget, the ml behind these algorithms doesn’t know what to do.",
+      "publishedAt": "2025-02-28",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-agency-vs-saas-business-model-2025-02-26",
+      "title": "Hamza Alsamraee: Running an agency and a SaaS: service contracts start higher, SaaS retains better (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1894568587979088038",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "agency vs SaaS",
+        "percent of ad spend pricing",
+        "productized service",
+        "contract value",
+        "agency growth",
+        "performance pricing"
+      ],
+      "summary": "X reply to @DylanAnder, read in full, published 26 February 2025. @DylanAnder asked (approximate context) what differs between running an agency and running a SaaS company. Hamza answered as someone who runs both: (1) SaaS is a longer game to get contract values up. It has to grow and expand over time, by usage or by seats. (2) NewForm is a paid ads agency paid on a percentage of spend, so some contracts scaled quickly. (3) A service can usually charge more upfront, so the average contract starts higher. (4) SaaS has stronger LTV and retention, so it is worth it. Related replies: 26 March 2024 to @peterkang34 (https://x.com/HamzaAlsamraee/status/1772644598772273324): traditional wisdom is 25-50 clients, but an agency with 1000 clients probably has a productized service that can become a self-serve platform. 17 November 2026 to @ads4apps (https://x.com/HamzaAlsamraee/status/2122521297821306918): build a base of revenue to hire first; once you know your ideal customer and how to hire to meet demand, \"performance becomes very lucrative\" if you are good. The post he answers there is cut off, so its subject is approximate. Limits: his own company, no figures.",
+      "excerpt": "Saas is a longer game to get contract values up. We’re a paid agency so we’ve scaled some contracts pretty quickly (% of spend).",
+      "publishedAt": "2025-02-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-do-not-hire-paid-social-in-house-too-soon-2025-02-25",
+      "title": "Hamza Alsamraee: Hiring an in-house paid social person too early is a mistake; use an external team first (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1894458329931682019",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "agency vs in-house",
+        "first growth hire",
+        "hire a media buyer",
+        "paid social team",
+        "when to hire in-house",
+        "agency cost vs salary",
+        "SKAN attribution skills"
+      ],
+      "summary": "X post read in full, published 25 February 2025. The same text was posted on 7 January 2025 (https://x.com/HamzaAlsamraee/status/1876699640948756747) and in shorter form on 25 January 2025 (https://x.com/HamzaAlsamraee/status/1883249145722339766). His claim: the biggest mistake in paid social is hiring in-house too soon. (1) One in-house person must understand creative, content operations and attribution (SKAN and so on), be a cultural fit, and find performance with a product that is still figuring things out. (2) He advises bringing in an external resource that has seen these things many times and can spread its costs over all of its clients. (3) With an agency you get a creative director, editors and campaign managers, plus an understanding of attribution, product and conversion, often at or below the cost of an in-house resource. (4) In a reply he points to MrBeast, who he says always hires consultants and advisors when starting something new. Limits: opinion, with no cost figures. Conflict of interest is direct: he runs an agency and the advice is to hire an agency. Compare his 2 January 2025 thread, which lists a dedicated in-house creator as one valid option (https://x.com/HamzaAlsamraee/status/1874863308324663793).",
+      "excerpt": "The biggest mistake in paid-social is hiring in-house too soon.",
+      "publishedAt": "2025-02-25",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-flip-ads-without-over-editing-2025-02-19",
+      "title": "Hamza Alsamraee: Flip's unedited testimonial ads beat its old over-edited ones, in his reading (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1892243419168465371",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "over-edited ads",
+        "authentic ads",
+        "testimonial ads",
+        "organic feel",
+        "polished vs raw creative",
+        "Flip app ads"
+      ],
+      "summary": "Reply in his own X thread (reply to @HamzaAlsamraee), read in full, published 19 February 2025. The opening post of the thread is not in the files; the context line shows him saying that the app Flip's old ads were over-edited and felt fake. In this reply he says: (1) Flip's new content strategy is making the app grow fast. (2) The new ads have no over-editing and no flashy effects, only people talking about how the app has helped them. (3) He credits the organic feel for the growth, then points to a recent winning ad (not in the files). This repeats a claim he has made since 2023: \"Authenticity is King: Overly polished ads stick out\" (22 August 2023, https://x.com/HamzaAlsamraee/status/1694006678897697056) and \"Overproduction lowers trust\" (thread of 18 March 2024, https://x.com/HamzaAlsamraee/status/1769739238722121987). Limits: an outside reading of another company's ads. He shows no Flip data, and growth can have other causes than ad style. The files do not say whether Flip was a NewForm client.",
+      "excerpt": "No over-editing. No flashy effects. Just people talking about how the app has helped them.",
+      "publishedAt": "2025-02-19",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-content-onboarding-fit-2025-02-12",
+      "title": "Hamza Alsamraee: Aim for content onboarding fit: the app must match what the ad promised (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1889751707338358804",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "content onboarding fit",
+        "ad to onboarding match",
+        "app onboarding conversion",
+        "misleading ads",
+        "fake gaming ads",
+        "install quality",
+        "product-market fit",
+        "trial quality"
+      ],
+      "summary": "Local automatic transcript of his 54-second X video, read in full, published 12 February 2025; on-screen visuals not seen. Clip from a conversation. A second voice interjects once, and the transcript does not label speakers; the main speaker is taken to be Hamza. (1) Many people talk about product market fit. NewForm thinks about 'content onboarding fit'. (2) If your content says the app is one thing and the app shows another experience, it will not work. It does not matter how good the ad is or how good the app is. (3) The expectation a user gets from your content should match the app itself as closely as possible. (4) He gives gaming as the field that does it differently, with 'fake gaming ads'. The ad is more catchy than the game. He says the games that get users to click on an ad and the games that make money are very different. (5) Simple things you can show in an ad will get installs, but they are not necessarily what makes the most money. Practical reading, not his words: align the first screens of onboarding with the promise of the ad that brought the user. Limits: no data. One sentence about gaming is garbled. He describes fake gameplay ads as an industry practice; it conflicts with his own rule and a mentor should not coach it.",
+      "excerpt": "You want the expectation that a user has from your content to match as closely as possible to the app itself.",
+      "publishedAt": "2025-02-12",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-simple-organic-looking-ads-duet-and-flip-2025-02-11",
+      "title": "Hamza Alsamraee: Simple text-overlay ads that feel organic took a dating app to the top of the App Store (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1889430571601768622",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "simple ads",
+        "text overlay ads",
+        "lo-fi vs polished ads",
+        "organic looking ads",
+        "over-edited ads",
+        "dating app ads",
+        "Flip app ads",
+        "do I need to show the app"
+      ],
+      "summary": "X post read in full, with his replies in the same thread, published 11 February 2025; the videos attached to the replies were not used. (1) His advice: stop overcomplicating your ads. He points to the dating app Duet, which he says hit 5th on the App Store with simple text overlays: no fancy edits, no app demos, just a viral trend and a relatable creator. The tracker post he quotes shows it at #6. (2) He says you do not even need to show the app. Mention it and make it feel organic. (3) In a reply he notes that sentiment on this app is overwhelmingly negative, and yet distribution wins. On 19 February 2025 (https://x.com/HamzaAlsamraee/status/1892243320111616104) he made the same point with Flip, a TikTok Shop competitor: 140m+ paid impressions that year, a $100M creator fund and $1M/day paid out for the first 30 days. He says Flip's old ads were over-edited and felt fake, and the new ones are just people talking about how the app has helped them. Limits: he reads these apps from outside, without their spend or retention data, and a chart rank is not profit. Two tensions with his other advice: he says not to go after trends unless you are a big brand (3 August 2026, https://x.com/HamzaAlsamraee/status/2084283144056832109), and on 31 July 2026 he wrote that hifi creative performs better and better (https://x.com/HamzaAlsamraee/status/2083200510291579137). Paid creator content still needs proper ad disclosure (my note).",
+      "excerpt": "You don’t even need to show the app—just mention it & make it feel organic.",
+      "publishedAt": "2025-02-11",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-tiktok-as-search-engine-2025-02-10",
+      "title": "Hamza Alsamraee: TikTok is becoming a search engine, and content there is cheaper than ranking on Google (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1889055078381961659",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok search",
+        "TikTok vs Google",
+        "Gen Z search behavior",
+        "organic TikTok",
+        "local search",
+        "cheap content distribution",
+        "SEO alternative"
+      ],
+      "summary": "Local automatic transcript of his 40-second X video, read in full, published 10 February 2025; on-screen visuals not seen. Clip from a conversation. The first line ('You were telling me Google is dead') is another speaker; the rest is taken to be Hamza. (1) He says a third of Gen Z already uses TikTok over Google to look things up, especially for hyper local things. He gives no source. (2) He says Google is not going anywhere, but TikTok is a new search player and can be the better search engine for local needs. His example is the hot dog place down the street. (3) The cost is different. He can create a TikTok for very little money and time. To rank on Google you need a significant investment, even for a random town. Limits: the statistic is unsourced and from early 2025. The clip is about local search, not about apps. He does not say how to make content that ranks in TikTok search. For a founder it is a reason to test cheap organic TikTok content on the questions buyers search for, but that step is a reading of the clip, not his words.",
+      "excerpt": "A third of Gen Z already uses TikTok over Google to look up stuff, especially on things that are hyper local.",
+      "publishedAt": "2025-02-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-superwall-founder-on-ai-built-apps-2025-02-10",
+      "title": "Hamza Alsamraee: Superwall's founder: most new paywall customers are first-time builders using AI, so retention is the higher bar (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1889009347411554514",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI built apps",
+        "solo founder apps",
+        "paywall optimization",
+        "Superwall",
+        "app retention bar",
+        "price discrimination",
+        "vibe coded apps competition"
+      ],
+      "summary": "X post read in full, published 10 February 2025. He announces episode 4 of NewForm's podcast Distribution with Jake Mor of Superwall and reports the guest's claims: (1) Jake went from losing $25k in ad spend to building a $3.5M ARR fitness app through ruthless optimization, and thinks most founders overcomplicate growth. (2) 80% of Superwall's new customers are first-time creators using AI to build apps. (3) The guest's quote: the bar for retention will be higher than ever, but someone is going to nail it and hit $50M ARR as a solo founder. (4) The episode covers his approach to paywalls and price discrimination. For a founder (my reading): AI makes building easy, so more apps compete, and retention becomes the harder test. Limits: these are a guest's claims inside a promotional post, and the post gives no detail on methods. The full episode is on YouTube (https://www.youtube.com/watch?v=0_WKb05QuRk) and was not used for this note.",
+      "excerpt": "80% of Superwall's new customers are first-time creators using AI to build apps.",
+      "publishedAt": "2025-02-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-prove-hook-then-pitch-2025-02-06",
+      "title": "Hamza Alsamraee: Develop a new ad format one variable at a time: first the hook, then the product pitch (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1887570827102548444",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "street interview ads",
+        "hook testing",
+        "product pitch in ads",
+        "methodical creative testing",
+        "early stage ad testing",
+        "new ad format",
+        "testing one variable"
+      ],
+      "summary": "Local automatic transcript of his 34-second X video, read in full, published 6 February 2025; on-screen visuals not seen. Clip from a conversation; a second voice says one word. This is his opinion on how to develop a new ad format at an early stage. (1) Ask what the next thing is that you must prove in order to get a winning video. (2) For street interviews, start with the hook. Find the question without which the content would not work. (3) Once that works, the next variable is how you pitch the product to the people in the video. (4) Build content in this order, one variable after another. He says to think methodically 'instead of just testing a whole bunch of stuff', because untargeted testing ends up more expensive. Limits: no numbers and no example results. It applies to the early stage of a format. In other videos he asks for high volume once a concept exists, for example around 10 variations per concept on 20 October 2026 (https://x.com/HamzaAlsamraee/status/2112637911560781890).",
+      "publishedAt": "2025-02-06",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-new-clip-every-three-to-five-seconds-2025-02-04",
+      "title": "Hamza Alsamraee: Cut to a new clip every three to five seconds in video ads (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1886866100702392676",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "video ad pacing",
+        "how often to cut",
+        "ad editing",
+        "clips and cuts",
+        "viewer retention in ads",
+        "jump cuts",
+        "ad performance correlation"
+      ],
+      "summary": "Local automatic transcript of his 34-second X video, read in full, published 4 February 2025; on-screen visuals not seen. Clip from a conversation. The first lines are another speaker asking when fast cuts become so jumpy that viewers leave. His answer: (1) Do not cut to a new thing every second. (2) Do not wait 10 seconds for the next clip either. (3) His rule of thumb: bring in a new clip every few seconds, three to five. He says there is no perfect ratio. (4) What he reports seeing: 'a pretty direct correlation' between ads with more clips and more cuts and performance. Limits: the correlation is stated without figures, sample or platform. Correlation does not show that adding cuts causes better results. It dates from early 2025. Conflict of interest: he sells ad production (NewForm).",
+      "excerpt": "a good rule of thumb is every few seconds, three to five, you want a new clip to come in.",
+      "publishedAt": "2025-02-04",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-cost-per-winning-creative-2025-02-04",
+      "title": "Hamza Alsamraee: Track cost per winning creative, because about 3% of creatives drive half of results (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1886839890987364666",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "cost per winning creative",
+        "creative power law",
+        "creator performance",
+        "kill losing ads",
+        "creative metrics",
+        "80/20 in ads",
+        "working with creators"
+      ],
+      "summary": "X post read in full, published 4 February 2025. His claim: the most important metric for consumer apps working with creators is cost per winning creative. (1) Creative performance follows an extreme power law, so the 80/20 rule is even stronger here. (2) Just 3% of creatives (two standard deviations from the mean) drive half of all results, and in some ad accounts the disparity is even more drastic. (3) The top creatives are so much better than average ones that you should not waste time optimizing mediocre assets. (4) Be ruthless: find winners, and drop what is not performing. Later NewForm data points the same way: the top 10 ads take 50% of spend (22 July 2026, https://x.com/HamzaAlsamraee/status/2079937007304786241). His 8 September 2025 advice to iterate carefully on winning ads (https://x.com/HamzaAlsamraee/status/1965101741365486042) fits with this: improve winners, not mediocre ads. Limits: the 3% figure is self-reported with no sample or period. Conflict of interest: he sells ad production, and a metric that rewards producing many ads to find winners fits what he sells.",
+      "excerpt": "Just 3% of creatives (two standard deviations from the mean) drive half of all results",
+      "publishedAt": "2025-02-04",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-six-second-text-overlays-2025-01-31",
+      "title": "Hamza Alsamraee: Six-second text overlay videos were the best performing cheap ad style in early 2025 (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1885365359357628685",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "text overlay ads",
+        "six-second video ads",
+        "cheap ad formats",
+        "creative volume",
+        "CPM",
+        "user acquisition cost",
+        "best ad format for apps",
+        "creative styles"
+      ],
+      "summary": "Local automatic transcript of his 38-second X video, read in full, published 31 January 2025; on-screen visuals not seen. Clip from a conversation. Another speaker asks which creative styles work right now; the answers are taken to be Hamza. (1) In January 2025 the biggest thing working for NewForm was text overlays. (2) They are simple six-second videos with a block of text on screen. (3) He says people sit and read the whole block, so engagement is much better than with other styles. (4) What NewForm saw: 'surprisingly good' user acquisition costs and better CPMs. He gives no figures. (5) Asked why not read the text aloud, he answers that you read faster than you can listen. (6) They are cheap to make, so you can produce a lot of volume. He thinks this is why they worked at that time. A video of 21 August 2025 shows how to make the B-roll with AI (https://x.com/HamzaAlsamraee/status/1958566265980674451). Limits: no numbers besides the length. Formats wear out, and this is early 2025. On 8 October 2026 he stresses visually different formats such as skits, podcasts and street interviews for apps (https://x.com/HamzaAlsamraee/status/2108203646358094085).",
+      "excerpt": "They're six-second videos where you just put a bunch of text. People actually sit down and want to read that whole block of text.",
+      "publishedAt": "2025-01-31",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-batch-content-test-15-videos-per-concept-2025-01-31",
+      "title": "Hamza Alsamraee: Test a concept in a batch of at least 15 videos before judging it (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1885371968230224205",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "batch testing creative",
+        "videos per concept",
+        "false negatives in ad tests",
+        "hooks bodies visuals",
+        "positioning angles",
+        "when to drop a concept",
+        "creative testing method"
+      ],
+      "summary": "X post read in full, published 31 January 2025. The advice is in the attached image (\"The top 10 tips on how to batch content and test creative for ads\"), which was read. (1) Test at least 15 videos per concept to reach statistical significance and avoid false negatives. (2) Mix different hooks, bodies and visual styles within each batch. (3) Do not abandon a concept after just 2-3 poor performing pieces. (4) Products have limited core positioning angles, so test each one thoroughly before moving on. (5) When the core message becomes repetitive, vary the visual presentation (b-roll, tone, location) and keep the message consistent. (6) Think of content performance as a 3D graph with several variables: you need enough data points to find the peak. (7) Include some experimental \"out there\" ideas, balanced with proven approaches. (8) Test both what you say (messaging) and how you say it (visual communication). (9) Use batched testing to find the true performance ceiling of each positioning angle. (10) Plan larger batch sizes upfront. He later gave a smaller number, about 10 variations a concept (6 August 2026, https://x.com/HamzaAlsamraee/status/2085372826203365431). Limits: rules of thumb with no data, and he does not show that 15 videos gives statistical significance. Conflict of interest: he sells ad production by volume.",
+      "excerpt": "Test at least 15 videos per concept to achieve statistical significance and avoid false negatives",
+      "publishedAt": "2025-01-31",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-soundmap-seven-growth-principles-2025-01-29",
+      "title": "Hamza Alsamraee: Soundmap's playbook: 75% organic, a referral wall in the first 24 hours, and 6-8 second face videos (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1884609921645183348",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "referral program",
+        "invite wall",
+        "ambassador accounts",
+        "organic app growth",
+        "App Store category choice",
+        "in-app currency monetization",
+        "Soundmap case study"
+      ],
+      "summary": "X post read in full, published 29 January 2025. The content is in the attached image, which was read: NewForm's summary of its podcast interview with Zibo Gao, founder of Soundmap (#2 in iOS music). These are the guest's practices as summarized by NewForm: (1) Channel balance: 75% organic growth, spread across referrals, paid acquisition and App Store searches. (2) Referral system: lifetime premium for eight friend invites, with the invite wall shown frequently and a heavy focus on the first 24 hours. (3) Simple paid marketing: basic 6-8 second face videos with text overlays, managed through an ambassador program of 10-15 accounts. (4) True UGC comes from real user love, not professional creators, so build features worth sharing. (5) Retention first: keep improving the product rather than rushing monetization. (6) Category positioning: a less competitive category (music games rather than music) for visibility. (7) Monetization: in-app currency and power ups, like a game, instead of subscription revenue. A reply links the full episode (https://www.youtube.com/watch?v=8fovsU-pNOk). Limits: one guest's account of one app, summarized by NewForm, with no revenue or retention figures. Point (6) only applies if the category honestly fits the app (my note).",
+      "excerpt": "they focus on basic 6-8 second face videos with text overlays, managed through an ambassador program of 10-15 accounts",
+      "publishedAt": "2025-01-29",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-lowest-cost-bidding-lower-funnel-events-2025-01-29",
+      "title": "Hamza Alsamraee: Use lowest cost bidding; optimize for lower funnel events on mature algorithms, installs often win on TikTok (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1884647347508174916",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "bid caps vs lowest cost",
+        "Meta bidding strategy",
+        "install vs event optimization",
+        "TikTok optimization event",
+        "lower funnel events",
+        "event tracking",
+        "attribution"
+      ],
+      "summary": "X reply, read in full, published 29 January 2025. The file lists it as a reply to @cosineloss, but his text addresses @jonlinked, so the context is approximate. The question above his reply: bid caps or lowest cost on Meta, and whether results at scale are better when optimizing for installs or for lower-funnel events. His answers: (1) Lowest cost. (2) Lower funnel events \"almost always\" if the platform has a mature algorithm. He names DSPs, Meta and Google. (3) For what he calls bad algorithms, TikTok or X, it is never consistent. Most of the time NewForm has better CACs with installs there, but it is not as stable. The day before, replying to @alecvxyz (https://x.com/HamzaAlsamraee/status/1884275337376457214), he explained that a \"flawless\" core event optimization means both tracking and funnel: perfect attribution is a paradox, but you should have no event issues, and the steps that lead to the core event must be optimized too. Limits: short answers with no account data. Compare his March 2024 thread, where the scale campaign is optimized for an app event without a platform exception.",
+      "publishedAt": "2025-01-29",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-short-form-video-underpriced-vs-static-2025-01-22",
+      "title": "Hamza Alsamraee: most Meta spend still went to static ads in early 2025, so short-form video was underpriced distribution (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1882093317506338837",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "short-form video ads",
+        "static ads vs video ads",
+        "Meta ad spend mix",
+        "underpriced distribution",
+        "video ad opportunity",
+        "why make video ads"
+      ],
+      "summary": "Local automatic transcript of his 37-second X video, read in full, published 22 January 2025; on-screen visuals not seen. One voice, taken as Hamza's; the first words are garbled. His claims: (1) Over half of all user time spent on the internet is going to be spent watching short-form video. (2) But most of the money spent on Meta 'these days' is still on static assets. (3) That gap is where the biggest opportunity lies. He says short-form video converts a lot better and engages users a lot better, but not enough people know how to make it, which is why the spend does not go there. (4) He calls it the biggest opportunity since Meta started: cheap distribution that is 'ineffectively priced' because most people do not know how to do it right. Later view: in November 2026 he says static ads work consistently for basically everybody but will not be your top creatives (https://x.com/HamzaAlsamraee/status/2121990630079672708). Limits: no source for the time-spent claim or the spend claim, and both describe January 2025; the market may have moved. Conflict of interest: NewForm sells short-form video ads.",
+      "publishedAt": "2025-01-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-retention-starts-with-ad-content-2025-01-22",
+      "title": "Hamza Alsamraee: Retention starts in the ad: no trend content, phone-in-hand demos, and no install campaigns at under-25s (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1882132869046501607",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "content-onboarding fit",
+        "ads and retention",
+        "phone in hand demo",
+        "trend based content",
+        "under 25 audience",
+        "user quality from ads",
+        "show premium features in ads"
+      ],
+      "summary": "X thread read in full (head post plus his 4 replies), published 22 January 2025. He says he has helped 30+ apps and gives 3 things he would do to retain users better. Frame: most of retention and monetization is an onboarding problem, and onboarding begins with your content. NewForm calls this \"content-onboarding fit\". If the content sets incorrect expectations about the product, it is bound to fail. (1) Do not go after trend based content (sounds, challenges). It brings in fleeting users, across all apps. Pitch the app for what it is. (2) Show, don't tell. NewForm found \"phone in hand\" content works better than purely green screen or screen recording content. Use live demos with a phone in someone's hand, and show premium features in the content. (3) Avoid targeting the wrong audience with install campaigns. For a subscription app with a revenue goal, avoid audiences under 25. He says tons of data shows that younger users are more likely to churn. On 28 January 2025 (https://x.com/HamzaAlsamraee/status/1884241631622357130) he added that 80% of spending comes from people aged 25+. Limits: observations from client work, with no retention numbers. Conflict of interest: he sells ad creative, and the thread frames retention as largely an ad content problem.",
+      "excerpt": "At the end of the day – most of retention and monetization is an onboarding problem.",
+      "publishedAt": "2025-01-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-agent-took-over-ad-reporting-2025-01-21",
+      "title": "Hamza Alsamraee: NewForm says an AI agent took over ad analysis and reporting and saved 90+ hours a week (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1881718897981739057",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI media buyer",
+        "AI agent for ad reporting",
+        "WillBot",
+        "automate performance analysis",
+        "Claude agent for marketing",
+        "media buyer time savings",
+        "AI in marketing ops"
+      ],
+      "summary": "X post read in full, published 21 January 2025; the attached 29-second video was not used. His account of the internal agent that later became WillBot: (1) NewForm \"replaced a $100k+ media buyer\" with an AI agent built on Claude. (2) Before, the team wasted 90+ hours a week on repetitive client questions, performance analysis and cohort reports. (3) In just three months, he says, the agent delivered fully automated Meta, TikTok and Google Ads analysis, 90+ hours of weekly time savings, thousands of dollars saved by catching mistakes, and 2x faster creative iterations. (4) The work handed to the agent is analysis and reporting, not making ads. On 8 April 2025 NewForm launched it as WillBot, which syncs with ad platforms, watches the ads and answers in Slack (https://x.com/HamzaAlsamraee/status/1909626762222616908). On 23 April 2025 he reported 15,000+ comments asking for access and 200+ demo requests in 7 days (https://x.com/HamzaAlsamraee/status/1915101616107340253). Transferable lesson (my reading): a first low-risk use of AI in an ad team is reporting and analysis on your own account data. Limits: all figures are self-reported with no detail on how they were measured, and \"replaced a media buyer\" is a headline claim. Conflict of interest: he sells WillBot.",
+      "excerpt": "We used to waste 90+ hours/week on repetitive client questions, performance analysis, and cohort reports.",
+      "publishedAt": "2025-01-21",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-passive-signals-watch-time-2025-01-20",
+      "title": "Hamza Alsamraee: platforms now learn from passive signals like watch time, not likes and shares (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1881402397383422341",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "passive signals",
+        "active signals",
+        "watch time signal",
+        "how the TikTok algorithm works",
+        "Reels algorithm",
+        "content is the targeting",
+        "why broad targeting works"
+      ],
+      "summary": "Local automatic transcript of his 45-second X video, read in full, published 20 January 2025; on-screen visuals not seen. The same clip was first posted on 28 August 2024 (https://x.com/HamzaAlsamraee/status/1828834004088615151). His explanation: (1) Back in the day, on Twitter for example, platforms knew what interests you through active signals: likes, shares, comments. (2) Now, with passive signals and 'algorithm-friendly design', platforms have a lot more data on you even if you do nothing. TikTok does not need a like or a share to know you like a piece of content. You only need to watch it all the way through. (3) He says platforms now have thousands of data points on you with each user session, and that this is why the TikTok algorithm is so good. (4) Reels built a similar algorithm: from watching 10 videos, it knows what you are into. A 55-second version from 30 October 2024 (https://x.com/HamzaAlsamraee/status/1851648769021944007) adds that Twitter showed five tweets at a time, while TikTok shows one piece of content at a time, so watching it through is the signal. He gives no action in this clip. It is the background for his advice to let content do the targeting (https://x.com/HamzaAlsamraee/status/1845896206871941614). Limits: his explanation of how the platforms work, not platform documentation; 'thousands of data points' and '10 videos' are given without a source.",
+      "publishedAt": "2025-01-20",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-apps-need-external-triggers-to-bring-users-back-2025-01-14",
+      "title": "Hamza Alsamraee: An app without external triggers, like an iMessage extension, struggles to bring users back (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1879289433863663656",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "retention loops",
+        "external triggers",
+        "iMessage apps",
+        "share to Snapchat Instagram",
+        "D7 retention",
+        "re-engagement",
+        "social app growth"
+      ],
+      "summary": "X post read in full, published 14 January 2025. His take on Nikita Bier's app Explode, which sends disappearing texts and photos inside iMessage: (1) He calls the UI/UX some of the most impressive and very thoughtful, but says there is still too much friction. (2) His retention point: iMessage extensions lack ways to remind users to come back. (3) Earlier successful apps used external triggers, such as sharing to dominant social platforms like Snapchat and Instagram, which gave natural reminders for users to re-engage. (4) Two days later (https://x.com/HamzaAlsamraee/status/1879776336451186951) he took the under on 25% d7 retention for the app. For a founder (my reading): before building on a surface with no notifications or share loop, decide what will remind a user to come back. Limits: an outside opinion at launch, with no data from the app. The result of his bet is not in the source.",
+      "excerpt": "iMessage extensions lack ways to remind users to come back.",
+      "publishedAt": "2025-01-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-broad-targeting-narrow-content-2025-01-06",
+      "title": "Hamza Alsamraee: Go broad on targeting and make the content narrow and specific (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1876400093261406415",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "broad targeting",
+        "audience targeting on Meta and TikTok",
+        "over-optimizing ads",
+        "specific messaging",
+        "let the algorithm target",
+        "creative as targeting"
+      ],
+      "summary": "X thread read in full (head post plus his 5 replies), published 6 January 2025. His claim: you make a mistake by over-optimizing your ads, and the answer is broad targeting with narrow content. (1) Why broad targeting: algorithms know more about your audience than you ever could, and hyper-specific targeting limits their power. Broad targeting feeds the algorithm enough data to optimize. (2) Why narrow content: you do not need to speak to everyone. A strong, specific message that resonates with a smaller group will outperform generic content that tries to appeal to all. (3) So do not overthink targeting. Put your energy into content that is sharp and specific. He opens with the statistic that short-form videos make up 82% of global internet traffic that year, with no source. Two days earlier (https://x.com/HamzaAlsamraee/status/1875633410682896629) he made the same point: the algorithm knows better than 99% of media buyers. Limits: opinion, with no test data. Conflict of interest: he sells ad content, and the thread ends with a link to book a call with NewForm.",
+      "excerpt": "But most people are missing the secret to making them work: broad targeting, narrow content.",
+      "publishedAt": "2025-01-06",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-five-mistakes-consumer-app-founders-make-2025-01-04",
+      "title": "Hamza Alsamraee: Five paid-ad mistakes for consumer apps: under-25 audiences, narrow targeting, Android, tier-2 countries, too many creators (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1875633410682896629",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "iOS vs Android ad spend",
+        "which countries to target",
+        "tier 2 countries",
+        "under 25 audience",
+        "broad targeting",
+        "how many creators to work with",
+        "subscription app ads mistakes"
+      ],
+      "summary": "X thread read in full (head post plus his 6 replies), published 4 January 2025. He says he worked with 30+ consumer apps over the past year and that 95% make the same mistakes. Five things he would avoid: (1) Targeting the wrong audience with install campaigns. For a subscription app with a revenue goal, avoid audiences under 25. They may show great top of funnel metrics (CPI, CPT) but do not convert well down the funnel. This matters less if you optimize towards a payment event. (2) Targeting too narrow. The algorithm knows better than 99% of media buyers, so for the vast majority of apps go with broad targeting. (3) Spending too much on Android. Android users have similar acquisition costs to iOS users but are harder to monetize. NewForm focuses about 90% of its spend on iOS users. (4) Spending too much on T2 countries. They may show very low CPI but are hard to scale profitably. 90% of NewForm's spend is in the U.S. Other profitable countries he lists: the UK, Ireland, Canada, Australia, New Zealand, Germany, France, Italy, Spain, Scandinavian countries, Singapore, South Korea, Japan. (5) Working with 50+ creators. The top 1% of creators are much better than the rest, so stick with the top performers only. Limits: figures are self-reported and reflect NewForm's client mix at the start of 2025. Conflict of interest: the thread ends with a link to book a call.",
+      "excerpt": "Android users have similar acquisition costs to iOS users, but are harder to monetize.",
+      "publishedAt": "2025-01-04",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-reliable-in-house-creator-beats-many-freelancers-2025-01-02",
+      "title": "Hamza Alsamraee: One reliable, analytical creator who iterates beats briefs sent to many random UGC creators (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1874863308324663793",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "UGC creators",
+        "in-house creator",
+        "sourcing creators",
+        "content iteration speed",
+        "iterate on positioning",
+        "creator reliability",
+        "agency with in-house creators"
+      ],
+      "summary": "X thread read in full (head post plus his 9 replies), published 2 January 2025. He says he generated over 1 Billion views on TikTok for companies like Binance, Acorns, Flo and Western Union, and that his one \"hack\" is good content reached through fast iteration. (1) There is no golden content style. The key is quick, efficient iteration, and most teams fail at it. (2) Why: most agencies and in-house teams contact a bunch of influencers or UGC creators. He says creators are slow and rarely hit deadlines, that a single short form video can cost a brand hundreds or thousands of dollars, and that good affordable UGC creators are rare, so brands cycle through dozens. (3) His own experience: he ran growth at Faves, a subscription app with 1M+ downloads, and personally made 1000+ videos for it. (4) His answer: a reliable, in-house creator with an analytical mind who makes dozens of videos a month methodically, through NewForm or as a direct employee. (5) This lets you control for content quality and iterate on positioning, which he says is what unlocks profitable, scalable growth. Do not change too many variables at once. (6) His summary: make content yourself, hire someone in-house full-time, or hire a team with in-house creators. Limits: self-reported, with no performance data. Conflict of interest: the thread is a pitch for NewForm's in-house creator model and ends with a booking link.",
+      "excerpt": "It is this iteration on positioning that ultimately unlocks profitable, scalable growth for your app.",
+      "publishedAt": "2025-01-02",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-burner-account-to-research-your-niche-2025-01-02",
+      "title": "Hamza Alsamraee: Use a fresh account for 15 minutes to see which content and ads your audience is served (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1874931172469600357",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "competitor research",
+        "content research",
+        "TikTok FYP research",
+        "find ad ideas",
+        "what competitors run",
+        "niche content formats",
+        "Instagram discover"
+      ],
+      "summary": "X post read in full, published 2 January 2025. His way to understand your content niche in 15 mins, which he calls the \"burner\" approach: (1) Start a fresh TikTok or IG account. (2) Look up content in your niche: gym content for a workout app, homework content for a studying tool. (3) Do this for 15 mins and engage with posts your audience would like, so the platform treats you as your ideal customer. For IG, he says discover recommends more of what you click on rather than what you engage with. (4) Then watch what the feed shows you, both organic posts and ads: these are the types of content that work for that niche. (5) Repeat with other new accounts. (6) Bonus: use a VPN to test other countries, or other phones to compare Android and iOS. His point: people make content thinking they know their customers but overlook what is actually working in the market. Limits: a research habit with no data. It shows what is being served, not what converts. Use it to observe only. His separate advice to use burner accounts to plant comments (23 January 2025) is a different thing and is not coached here.",
+      "excerpt": "People make content thinking they know their customers but overlook what's actually working in the market.",
+      "publishedAt": "2025-01-02",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ad-hooks-i-hate-i-need-heres-how-2025-01-01",
+      "title": "Hamza Alsamraee: Hooks that open on a pain: \"I hate\", \"I need\" and \"Here's how\" (2025)",
+      "url": "https://x.com/HamzaAlsamraee/status/1874531801395597418",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad hooks",
+        "TikTok ad hooks",
+        "hook templates",
+        "painkiller vs vitamin positioning",
+        "first line of an ad",
+        "UGC script opening",
+        "hook examples"
+      ],
+      "summary": "X thread published 1 January 2025. Read: the head post and hooks 1, 4 and 5. Hooks 2 and 3 were not in the files. He says NewForm has made over 10,000 ads representing 10B paid views and that 95% of the content comes down to the hook. He announces 5 hooks. (1) The word \"hate\". Almost half of NewForm's top performing videos start with \"I hate ___\". His reason: painkillers sell much better than vitamins, so position your app as a painkiller. (4) \"I need\". The creator states a need for a solution to one of their biggest problems, one that matches the ideal customer, in the form \"I need [audience problem]\". The audience relates and waits for a solution. (5) \"Here's how\". Offer a solution to the pain point right away, for example \"Here's how you can start reading twice as fast\". Limits: self-reported. \"Almost half\" has no sample or period, and two of the hooks are missing from this note. A related video post on the best hook (3 February 2025) was not used. Conflict of interest: he sells ad scripts and production.",
+      "excerpt": "Almost half our top performing videos start the video with “I hate ___.”",
+      "publishedAt": "2025-01-01",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-volume-statistical-guarantee-ev-2024-12-22",
+      "title": "Hamza Alsamraee: More creative volume improves results statistically, but the extra ad must still be positive EV (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1870687376650993973",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative testing volume data",
+        "expected value of a new ad",
+        "cost of testing creatives",
+        "is more creative better",
+        "production cost vs performance",
+        "creative volume evidence"
+      ],
+      "summary": "X reply to @codyplof, read in full, published 22 December 2024. @codyplof asked (approximate context) whether anyone has data that links creative testing volume with success, and worried about bad advice from chasing volume only. Hamza's answer is a statistical argument, not a dataset: (1) If the next asset's performance is not perfectly correlated with the previous assets' performance, more volume improving performance is \"a statistical guarantee\". (2) The real question is whether the cost of producing and testing that extra asset still makes the calculation positive expected value (EV+). (3) He says that is not always the case. He links his essay on the math of AI-generated content (https://blog.newform.ai/p/mathematical-expos-aigc). Limits: he gives no numbers here and no way to estimate the expected gain of one more ad. The reply admits that volume can stop paying. He sells ad production and testing software, so the pro-volume side of the argument matches what he sells.",
+      "publishedAt": "2024-12-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-distribution-first-and-unit-economics-day-one-2024-12-09",
+      "title": "Hamza Alsamraee: Distribution-first app teams are beating better-funded products; get unit economics right from day one (2024)",
+      "url": "https://blog.newform.com/p/east-v-west",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "distribution vs product",
+        "Chinese app developers",
+        "Temu ads",
+        "unit economics from day one",
+        "good enough product",
+        "app store competition",
+        "monetization early",
+        "consumer app strategy"
+      ],
+      "summary": "Essay read in full, published 9 December 2024, co-written with Andrew Presser. It reports themes from a New York dinner NewForm hosted for 30 consumer tech founders. It is opinion, with a few market figures he does not source. (1) Claim: the story that Silicon Valley creates and the East copies is inverting. Chinese and other Eastern teams win through fast operations and distribution, not deep technical breakthroughs. (2) Reasons he gives: a \"good-enough\" product philosophy that puts speed to market ahead of perfection, and market limits that forced discipline. He says the Eastern advertising market is a quarter the size of the US and consumers there dislike subscriptions, so companies had to get unit economics right from day one. He contrasts this with \"we'll figure out monetization later\". (3) Example: Temu takes market share through operational and distribution force, flooding the market with over 9,000 ads across platforms. He says Amazon launched \"Amazon Haul\" in response. (4) App stores: he says teams from the East now claim serious territory in the top charts through a relentless focus on distribution, and he sees the same distribution-first founders from Cyprus to Warsaw, Istanbul, Paris and New York. Use for a founder: treat distribution as a core skill, ship a good-enough product fast, and make the unit economics work early. Limits: anecdotes from one dinner and no NewForm data. He runs an ads agency, so \"distribution wins\" matches what he sells.",
+      "excerpt": "Unlike the Silicon Valley mantra of \"we'll figure out monetization later,\" the East adopted a \"tomorrow isn't promised\" mentality that demanded immediate profitability.",
+      "publishedAt": "2024-12-09",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-early-stage-brand-marketing-is-a-paradox-2024-11-18",
+      "title": "Hamza Alsamraee: early-stage startups should skip brand and trend content in paid ads and state one clear problem (2024)",
+      "url": "https://www.youtube.com/watch?v=7ybmE2MJnW4&t=607",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "brand marketing early stage",
+        "brand vs performance ads",
+        "Duolingo style content",
+        "trends in paid ads",
+        "ad hook picks audience",
+        "evergreen ad creative",
+        "enterprise vs startup marketing",
+        "marketing 101 problem"
+      ],
+      "summary": "Casey Adams Show interview (NewForm YouTube channel). English automatic captions read in full (30:08), published 18 November 2024. This note uses 10:07 to 16:13. (1) Opinion: early-stage founders overestimate brand 'because they don't have one'. He calls brand marketing at an early-stage startup 'a paradox' and 'an oxymoron'. Brand is earned. (2) Example: startups copy Duolingo-style jokes when nobody knows them. Jokes between Wendy's and McDonald's work because people already know those brands. (3) What he reports about clients: large brands play a different game. For a Saudi food delivery app NewForm worked with (the captions garble the name; NewForm's site spells it Mrsool), more people in Saudi Arabia had the app than did not, so the work is getting existing users to buy more. For Binance, a current client, a campaign with Cristiano Ronaldo also speaks to people who already know the brand. (4) For paid ads, where the goal is ROI and assets that last a long time, do not build on trends: they fade fast. Trends can suit organic posts of a well-known brand. Avoid buzzwords. (5) Go back to 'marketing 101': solve a problem, make the problem clear, and identify the core audience. (6) The hook picks the audience. His example for a finance product: 'I don't know where to invest my money' and 'I need a new side hustle' both speak to people who want more money, but they attract different audiences. Wrong content attracts the wrong users. Limits: opinion and examples, no figures. He sells performance ad production (NewForm), which benefits when founders choose performance ads over brand work.",
+      "excerpt": "a lot of early stage Founders overestimate the power of brand because they don't have one",
+      "publishedAt": "2024-11-18",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-content-engine-founder-takes-ads-zero-to-one-2024-11-18",
+      "title": "Hamza Alsamraee: build a content engine that iterates daily, and take paid ads from zero to one yourself before hiring an agency (2024)",
+      "url": "https://www.youtube.com/watch?v=7ybmE2MJnW4&t=303",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "content engine",
+        "when to hire an ad agency",
+        "founder makes own ads",
+        "first paid ads",
+        "TikTok Creator Marketplace",
+        "Facebook Ad Library competitors",
+        "ad iteration speed",
+        "distribution is the moat",
+        "Jake from State Farm creator"
+      ],
+      "summary": "Casey Adams Show interview (NewForm YouTube channel). English automatic captions read in full (30:08), published 18 November 2024. This note uses 5:03 to 10:07 and 27:25 to 28:50. (1) Opinion: short-form content is no longer new. What most teams miss is turning it into an engine, with a process for quality, volume and speed. (2) Paying an influencer '500 bucks for a video', getting it two weeks later and learning from it two weeks after that is too slow, because competitors iterate every day. (3) He argues distribution is now the moat, because tools make products easier to build. (4) Every business needs its own 'Jake from State Farm', a recurring face for its ads. His own experience: at Faves, a VC-backed app, he was head of growth and made every ad himself, 'maybe a thousand ads'. (5) What he reports about another company (not named as a client; the name is unclear in the captions): the founders of a recipe app make hundreds of ads every month and get hundreds of thousands of downloads every month. (6) First steps if you have never run paid ads: start with a small number of assets. Hire one creator, for example from TikTok Creator Marketplace. Look at competitors in the free Facebook Ad Library and, in his words, 'replicate a few of those ads'. Or film it yourself on your phone. You do not need tens of thousands of dollars to test the channel. (7) He says NewForm is 'not good at taking things from zero to one'. Founders should do that part, and an agency comes in once something works. Limits: no results data; the recipe app figures are second-hand. He runs an agency, so 'come to us after it works' also describes his own sales filter.",
+      "publishedAt": "2024-11-18",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-bootstrapped-agency-cash-flow-funds-software-2024-11-18",
+      "title": "Hamza Alsamraee: NewForm was bootstrapped, and agency cash flow paid for its analytics software, used in-house first (2024)",
+      "url": "https://www.youtube.com/watch?v=7ybmE2MJnW4&t=973",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "bootstrapped agency",
+        "raise money or bootstrap",
+        "agency funds software product",
+        "build internal tool first",
+        "NewForm team size",
+        "AI creative analytics",
+        "seed funding product-market fit",
+        "service to product"
+      ],
+      "summary": "Casey Adams Show interview (NewForm YouTube channel). English automatic captions read in full (30:08), published 18 November 2024. This note uses 16:13 to 23:21. What he says about NewForm at that date: (1) At the start he was a 'one man show': he made all the ads, 'hundreds of ads every week', and managed the campaigns. Now he works on operations and scaling the team. (2) The company is 'about 15 people' and has 'like 30 clients or something'. (3) 'We haven't raised', 'we're completely bootstrapped'. The agency's cash flow pays for the engineers and the tech investment, and he says they do not want to raise. (4) They make so many ads that manual review no longer works. So a third cofounder and CTO, Alex, has spent 'the last several months' building an AI creative analytics suite. They use it on their own work first, have outside design partners, and he calls it 'janky as hell right now'. His opinions: (5) Many founders raise money to go and find a problem. He says seed investors now expect revenue, customers and some product-market fit, so he prefers to spend the time building and talking to customers. (6) He predicts the next large advertising companies will be content and content-analytics first, as the last wave was targeting first, and that within the next five years this space will be as big as targeting. The lesson for a founder: a service business can fund a product, and using your own tool first shows if it works. Limits: all figures are self-reported, unaudited, and a snapshot from November 2024. He does not name the product here. This note does not cover whether the funding position changed later.",
+      "excerpt": "the agency cash flows are funding the actual Tech investment",
+      "publishedAt": "2024-11-18",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-100-apps-win-with-paid-acquisition-2024-11-14",
+      "title": "Hamza Alsamraee: apps ranked 10 to 100 in a category win by putting first-year cash flow back into paid acquisition (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1857107491407999107",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "paid user acquisition for apps",
+        "CAC lower than first-year LTV",
+        "top 100 apps strategy",
+        "reinvest cash flow into ads",
+        "app store charts",
+        "overseas app publishers",
+        "how apps grow"
+      ],
+      "summary": "Local automatic transcript of his 68-second X video, read in full, published 14 November 2024; on-screen visuals not seen. His observation of the App Store: (1) In any category, the first five apps are almost always big American unicorns. (2) From number 10 to 100 you see something else: most of these apps are made overseas. (3) They win at distribution by investing in paid user acquisition. He calls them 'very sweaty marketers' who optimize for CACs lower than their LTVs in the first year, so they can put all that cash flow back into ads. (4) He says these apps spend tens of millions on ads every year, in some cases more, 'and getting that money back and then some'. (5) His caveat: if you want to be the next Facebook, this is probably not the way. If you want to be one of the top 100 apps 'that are printing', it is the way to go. Limits: his reading of the charts, with no named apps, no data source and no sample; the spend figures are his estimate. A 2024 statement. Conflict of interest: he sells paid ad creative (NewForm), so a claim that paid acquisition is how apps win matches what he sells. Compare the 2026 clip he posted on two different app playbooks (https://x.com/HamzaAlsamraee/status/2126053028700852303).",
+      "excerpt": "They're very sweaty marketers and are trying to optimize for CACs that are lower than their LTVs on that first year.",
+      "publishedAt": "2024-11-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-app-studios-reinvest-paid-ua-volume-2024-11-13",
+      "title": "Hamza Alsamraee: Mid-size subscription apps scale by reinvesting revenue into paid ads and testing a high volume of creative (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1856800713369616702",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "paid user acquisition",
+        "app studios",
+        "creative volume",
+        "how many ads per month",
+        "ad fatigue",
+        "subscription app payback",
+        "reinvest revenue in ads",
+        "SwipeWipe"
+      ],
+      "summary": "Local automatic transcript of his 116-second X video, read in full, published 13 November 2024; on-screen visuals not seen. A scripted dialogue. A second voice asks the questions; the explanations are taken to be Hamza. (1) Below the big brands in the App Store charts, many smaller apps make millions of dollars in revenue. Many are based in Asia and Europe. His example is SwipeWipe, which he says was just acquired by MWM, a large app studio in Paris. (2) He says these apps scale by reinvesting all their money into paid user acquisition. With app subscriptions they capture revenue and reach payback within the first month. (3) What these studios share is volume. They test hundreds of assets and many variations to find the best content. (4) NewForm's own practice: at least 30 videos per month for every client, and hundreds for the biggest clients. (5) Ads have a short life cycle. An ad can work well at first and deteriorate a few weeks or months later, so you must keep adding new ones. (6) The other voice says they make only one or two ads a month. His answer is that you have to make many more. He makes the same argument on 25 November 2024 and ends it with a pitch to talk to NewForm (https://x.com/HamzaAlsamraee/status/1861162701679919614); a payback figure in that transcript is garbled and left out. Limits: claims about other companies are unverified. Conflict of interest: he sells ad production (NewForm), so 'make more ads' is what he sells.",
+      "excerpt": "For all our clients, we're making at least 30 videos per month. For the biggest clients, we're making hundreds.",
+      "publishedAt": "2024-11-13",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-dropshipping-era-of-software-2024-11-12",
+      "title": "Hamza Alsamraee: Consumer software is in its drop shipping era; frontier tech or distribution as moat (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1856474298225250417",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "dropshipping era of software",
+        "distribution as a moat",
+        "consumer app competition",
+        "DTC playbook for apps",
+        "solo founder apps",
+        "why distribution matters"
+      ],
+      "summary": "X thread (opening post and seven replies) read in full, published 12 November 2024. His thesis: consumer software is following the path of direct-to-consumer (DTC) commerce, and \"we're in the drop shipping era of software\". (1) He opens with an anecdote: a 17-year-old in Long Island who makes more money than most companies NewForm has talked to (5M ARR). (2) History he gives: Alibaba let small businesses bypass supply chains; DTC brands such as Casper and Dollar Shave Club scaled with VC money; Gymshark started as a drop shipping side hustle and grew to over $500M in revenue using influencers and UGC; rails like Stripe, Shopify and Amazon FBA lowered entry barriers. (3) The same is now happening in software: development tools are more accessible and infrastructure is more modular. (4) Two ways to win in consumer software: solve hard problems at the frontier (he names OpenAI and Waymo), or use the drop shipper playbook, where distribution becomes your moat. (5) He says this is why NewForm was started, and ends with a booking link. Earlier, 5 September 2024 (https://x.com/HamzaAlsamraee/status/1831697884481286276): \"App twitter is like ecom twitter in 2016\". Limits: an analogy with one anecdote; third-party figures are not sourced. The thread sells NewForm's distribution service.",
+      "excerpt": "How did we get here? Consumer software is following the path of DTC.",
+      "publishedAt": "2024-11-12",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-no-ai-ads-testing-costs-more-than-making-2024-11-05",
+      "title": "Hamza Alsamraee: in 2024 NewForm refused AI ads, because testing a weak ad costs more than making a good one (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1853929347414962608",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI ads vs human creators",
+        "cost of testing ads",
+        "AI UGC",
+        "ad production cost",
+        "brand dilution",
+        "real creators",
+        "do AI ads work"
+      ],
+      "summary": "X post text and local automatic transcript of his 31-second X video, read in full, published 5 November 2024; on-screen visuals not seen. Asked if NewForm tests AI ads, he says no (with a swear word) and explains: (1) Any good marketer will tell you it costs a lot more to test a piece of content than to make it. (2) Even if AI ads are just 20% worse than normal ads, the extra testing budget you put towards bad ads outweighs whatever cost savings you had on the AI ads. (3) You end up losing more money than you are making, and you dilute your brand. (4) So NewForm does not do AI ads. In the post text he adds that NewForm makes over 1,200 ads a month with real creators only. Later versions: on 2 November 2026 he makes the same argument with a distribution model and a limit, saying the math breaks above a 15 or 20 dollar CAC target (https://x.com/HamzaAlsamraee/status/2117272788071534804). On 5 August 2026 he promotes a Claude skill that remixes winning ads from a b-roll library (https://x.com/HamzaAlsamraee/status/2085007920379420757). Limits: the 20% is a hypothetical ('even if'), not a measurement; the 1,200 figure is self-reported and unaudited. Conflict of interest: NewForm sells ads made with human creators.",
+      "excerpt": "any good marketer will tell you it costs a lot more to test a piece of content than to make it.",
+      "publishedAt": "2024-11-05",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-short-form-data-beats-att-2024-10-21",
+      "title": "Hamza Alsamraee: Short-form platform data outweighs ATT limits, so content becomes self-targeting (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1848393672271831546",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ATT",
+        "App Tracking Transparency",
+        "self-targeting content",
+        "creative as targeting",
+        "short-form video ads",
+        "TikTok algorithm",
+        "NewForm thesis",
+        "privacy and ad targeting"
+      ],
+      "summary": "Local automatic transcript of his 60-second X video, read in full, published 21 October 2024; on-screen visuals not seen. He states NewForm's founding thesis. (1) He says two things happened in 2020. ATT restrictions severely limited the data that advertisers have. At the same time TikTok was the number one app and people consumed short-form content at a fast growing pace. (2) Short-form content gives platforms much more data about each user. The number of passive actions they can read keeps growing. (3) So advertisers have less data while platforms have more. (4) The result is that content becomes self-targeting. The platform knows users well enough to match your creative to the right people. (5) NewForm's thesis: the depth of platform data outweighs the ATT limitations, if used in the right way. Limits: this is a thesis with no measurement. He does not cover the measurement side of ATT, such as attribution with SKAN or an MMP. He states the related idea of broad targeting with narrow content on 26 September 2024 (https://x.com/HamzaAlsamraee/status/1839366159906537517). Conflict of interest: he sells ad creative (NewForm), so 'creative is the targeting' supports what he sells.",
+      "excerpt": "Our fundamental thesis at Nuform is that the depth of data actually outweighs the ATT limitations if used in the right way.",
+      "publishedAt": "2024-10-21",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-keep-media-buying-and-creative-together-2024-10-21",
+      "title": "Hamza Alsamraee: Do not separate media buying from creative; run them as one process (2024)",
+      "url": "https://blog.newform.com/p/content-and-organizational-structure",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "media buying and creative",
+        "agency structure",
+        "in-house creative team",
+        "account structure",
+        "creative testing process",
+        "hiring a media buyer",
+        "separate creative agency",
+        "ad account organization"
+      ],
+      "summary": "Essay read in full, published 21 October 2024, co-written with Andrew Presser. It gives no numbers. (1) Claim: separating media buying from content creation is like a bureaucracy that has forgotten why its processes exist. (2) His analogy: the ad account is an organization. Each piece of content is an employee and the media buyer is the CEO who decides how to use the resources. Even the best content can fail inside the wrong account structure. (3) There is no objectively best content in the abstract. Content is only best relative to a defined process and goal. (4) NewForm's view: the media buying process should inform how you build content, and the way you create content should inform how you buy media. The worst outcome is wasting winning assets through ineffective testing or account structure. (5) He says legacy media buying methods fit poorly after iOS 14 and the move to short-form content. Use for a founder: when you hire an agency or build a team, keep the people who make the ads and the people who run the account in one loop with a shared testing method. Limits: opinion only, with no data or example. The essay ends with a link to book a sales call. He sells ad production (NewForm), which joins both sides.",
+      "publishedAt": "2024-10-21",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-interest-graph-collaborative-filter-2024-10-18",
+      "title": "Hamza Alsamraee: TikTok's interest graph recommends from what similar viewers watch, not from who you follow (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1847368176612626916",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "interest graph",
+        "social graph",
+        "collaborative filtering",
+        "how TikTok recommends content",
+        "followers do not matter",
+        "content is the targeting",
+        "algorithm basics for advertisers"
+      ],
+      "summary": "Local automatic transcript of his 54-second X video, read in full, published 18 October 2024; on-screen visuals not seen (he points at a diagram of users and videos that the transcript does not show). The same clip was first posted on 4 September 2024 (https://x.com/HamzaAlsamraee/status/1831353196700144122). His explanation: (1) The social graph is old platforms like Facebook, Instagram and Twitter. The interest graph is what TikTok innovated. (2) It does not matter who you follow, or if you follow anyone. You only need to consume content, and the patterns in what you consume lead to better and better algorithmic decisions. (3) It works through a collaborative filter. If two users both watch the same pieces of content, and one of them already liked another similar piece, that piece is recommended to the other user, who did nothing but wait. (4) Multiply that by millions of actions every day: the algorithm gets better even when you are not using it, because other users do the hard work for you. He gives no direct action here. It supports his advice to rely on content and broad targeting (https://x.com/HamzaAlsamraee/status/1845896206871941614). Limits: a simplified explanation, not platform documentation; no data.",
+      "excerpt": "It doesn't matter who you follow. It doesn't matter if you follow anyone, for that matter. All you need to do is just consume content.",
+      "publishedAt": "2024-10-18",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-mix-and-match-content-components-2024-10-17",
+      "title": "Hamza Alsamraee: Systematically mix and match content components to widen your luck surface area (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1846920871249580455",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "mix and match creative",
+        "modular ads",
+        "testing combinations",
+        "hook and body",
+        "phrasing tone delivery",
+        "structured creative testing"
+      ],
+      "summary": "X post read in full, published 17 October 2024. His view on how to test ad content: (1) Mixing and matching content maximizes your chances of success, because it gives you more \"luck surface area\" to find the right combination. (2) It is less about throwing things at the wall and more about systematically testing combinations to see how each component interacts with the others. One week earlier, 10 October 2024 (https://x.com/HamzaAlsamraee/status/1844448902151537139), he wrote that content is far more than a hook and a body: phrasing, tone and delivery are what shift audience engagement. Later, on 15 August 2026, he described the limits of this approach in a reply to @eric_seufert: the same variable can work in one concept and fail in another. Limits: a principle with no numbers or example. He sells creative production and testing, so \"test more combinations\" matches what he sells.",
+      "excerpt": "It gives you more of a \"luck surface area\" to find the perfect combination.",
+      "publishedAt": "2024-10-17",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-narrow-content-broad-targeting-new-form-2024-10-14",
+      "title": "Hamza Alsamraee: after ATT, target with narrow content and broad audiences, which is what 'new form' means (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1845896206871941614",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "content is the targeting",
+        "broad targeting after ATT",
+        "lookalike audiences",
+        "retargeting less effective",
+        "SKAN restrictions",
+        "narrow content broad audience",
+        "why Facebook ads stopped working",
+        "NewForm name meaning"
+      ],
+      "summary": "Local automatic transcript of his 53-second X video, read in full, published 14 October 2024; on-screen visuals not seen. The same clip was first posted on 11 September 2024 (https://x.com/HamzaAlsamraee/status/1833937819607466088). His thesis: (1) There is a hundred billion dollars of spend on Meta every year, but with ATT you cannot target that narrowly anymore. (2) The result is a lot of liquidity and very high efficiency at the ad level. Lookalikes and retargeting audiences are no longer as effective, and with the SKAN restrictions you get less and less data, so 'everything becomes priced in'. (3) Narrow targeting is like trying to beat the stock market: most of the time you will not be the best media buyer or the best trader. (4) What is left to target with is creative. Pre-ATT was broad content, narrowly targeted, which he calls 'old form'. Post-ATT it is narrow content, broadly targeted, which he calls 'new form'. In a 38-second video on 25 October 2024 (https://x.com/HamzaAlsamraee/status/1849806262826836290) he adds that in 2021 Facebook went from a platform focused on manual media buying to one focused on the quality of your content, that broad targeting is how you get to the next level, and that you cannot go broad without great content. Limits: thesis and analogy, no account data; the hundred billion figure has no source. Conflict of interest: this thesis is the reason NewForm exists, and it sells the content.",
+      "publishedAt": "2024-10-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-test-hooks-and-bodies-together-2024-10-07",
+      "title": "Hamza Alsamraee: Do not optimize the hook alone; test hooks and bodies in combination (2024)",
+      "url": "https://blog.newform.com/p/content-isn-t-composition",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "hook testing",
+        "hook and body",
+        "mix and match ads",
+        "creative batches",
+        "is the hook everything",
+        "ad variations",
+        "TikTok ad creative",
+        "modular creative testing"
+      ],
+      "summary": "Essay read in full, published 7 October 2024, co-written with Andrew Presser. (1) Claim: an ad is not the sum of its parts. Hook and body react with each other, like elements in a chemical compound. He calls \"the hook is king\" a dangerous oversimplification. (2) NewForm practice at the time: mix and match hooks and bodies in batches, typically five hooks and three bodies. That gives 15 variations to test against one another. (3) Observed at NewForm: a hook that works well with one body might flop with another. They often see a 2-3x performance variance between the best and worst-performing ads from the same batch. (4) His explanation, as opinion: ad platforms rely on engagement signals, and those signals are shaped by the whole video. Small differences in phrasing, tone or delivery change which audience the algorithm reaches. He cites Eugene Wei on TikTok. (5) He adds that batching is not the only way to succeed. The takeaway is to treat creative as reactive and not tune parts in isolation. Limits: no data set or sample is given for the 2-3x figure. Self-reported and unaudited. The essay ends with a sales link. He sells ad production (NewForm) and later creative-testing software (Framework) and an AI agent (WillBot), so testing many versions matches what he sells. Later, on 26 January 2026 (https://blog.newform.com/p/how-many-ad-variations-should-you-make), he published measured figures on the spread inside a concept and on how many variations to make.",
+      "publishedAt": "2024-10-07",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-manual-targeting-is-dead-2024-09-26",
+      "title": "Hamza Alsamraee: Manual targeting is dead on Meta: use broad targeting and narrow content (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1839366159906537517",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "manual targeting",
+        "broad targeting",
+        "narrow content",
+        "Meta algorithm",
+        "manual bidding",
+        "CPM arbitrage",
+        "media buying",
+        "NewForm thesis"
+      ],
+      "summary": "Local automatic transcript of his 41-second X video, read in full, published 26 September 2024; on-screen visuals not seen. (1) He says over $100 billion was spent on Meta ads alone 'last year'. He gives no source. (2) His argument: with that much money, attention is effectively priced in, like stocks. CPMs by audience, age and demographic already reflect their value. (3) He says that if you are one of the 99% of people who try to media buy manually on Meta, you are not beating the algorithm, because it has an information advantage. (4) You will rarely get the arbitrage that manual bidding used to give. (5) NewForm's thesis since it started: broad targeting, narrow content. He still holds this in 2026: on 10 August 2026 he says broad targeting almost always wins (https://x.com/HamzaAlsamraee/status/2086819858810101826). Limits: opinion by analogy, no test shown. The 99% is rhetorical. In 2026 he still allows manual bid controls in some cases, such as cost caps 'sometimes' (https://x.com/HamzaAlsamraee/status/2097688475025764707). Conflict of interest: he sells ad creative (NewForm), so 'creative replaces targeting' supports what he sells.",
+      "excerpt": "So if you're any of the 99% of people that are trying to manually media buy on meta, you're not beating the algorithm.",
+      "publishedAt": "2024-09-26",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-paid-is-investing-organic-is-gambling-2024-09-08",
+      "title": "Hamza Alsamraee: Organic is like gambling, paid is like investing (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1832853771426156551",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "paid vs organic",
+        "organic virality risk",
+        "paid acquisition scalability",
+        "going viral",
+        "predictable growth",
+        "underpriced distribution"
+      ],
+      "summary": "X post read in full, published 8 September 2024. His comparison of paid and organic growth, as opinion: (1) Organic is like gambling. It is asymmetric: you can make a lot, but you usually do not. (2) Paid is like investing. You will not get a 10x ROI, but if you are persistent you make your money back and more, for a long time. Related posts: on 14 May 2024 (https://x.com/HamzaAlsamraee/status/1790225452965261715) he wrote that VCs call paid acquisition non scalable while businesses profitably run 10s of millions of ad spend per month. On 12 April 2024 (https://x.com/HamzaAlsamraee/status/1778834313842397505) he wrote that going viral is not as great as people think: with escape velocity you are locked into something that may not be best long term, without it you may chase virality forever, so make sure core metrics are healthy before trying to make a splash. On 9 September 2024 (https://x.com/HamzaAlsamraee/status/1833137379684581538) he advised going for underpriced distribution. Limits: analogy and opinion, no data. He runs a paid ads agency, so the preference for paid matches what he sells.",
+      "publishedAt": "2024-09-08",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-self-targeting-ads-specific-relatable-authentic-2024-09-03",
+      "title": "Hamza Alsamraee: your ad content decides who you reach, so make it specific, relatable and authentic (2024)",
+      "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=580",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "self-targeting ad content",
+        "wrong audience from ads",
+        "age targeting not working",
+        "specific ad hooks",
+        "18Birdies golf app ads",
+        "Rocket Money ads",
+        "content before targeting",
+        "cost per trial"
+      ],
+      "summary": "Solo conference talk 'Content is the Targeting' at Airbridge MGS 2024 in Seoul (NewForm YouTube channel). English automatic captions read in full (19:22), published 3 September 2024. This note uses 9:40 to 12:55. He gives three traits of ads that target by themselves. (1) Specific. His example is Rocket Money, which he describes as one of the biggest app advertisers in the US (he does not call it a client). Its hooks are concrete, such as 'watch me cut my monthly expenses in half' and 'stop budgeting like this', not general financial well-being. (2) Relatable. For NewForm client 18Birdies, a golf app, they wrote hooks that only someone who already plays golf would understand. (3) Authentic. One client set targeting to 25 plus but got teenagers, 'like the 13 year olds', because the ads were trendy, gimmicky content. He says you cannot force content onto an audience. The reverse also happened: 18Birdies set targeting to just 18 plus, and most of the audience reached was above the age of 35. His rule: think about content before targeting. The content should weed out people outside your target group, because the algorithms optimise for installs or cost per trial and find the right people if you feed them the right content. (4) Feedback loop: make ads about the features users really use. When one ad gets a very good CPI or cost per trial, give that feature more weight in the product. Limits: two client stories with no spend or result figures; self-reported and unaudited. He sells ad production (NewForm), so 'fix the creative, not the targeting' matches what he sells.",
+      "excerpt": "you want to think about content first before targeting your content should naturally weed out people that are not in your Target demographic",
+      "publishedAt": "2024-09-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-rocket-money-top-ad-teardown-2024-09-03",
+      "title": "Hamza Alsamraee: Teardown of Rocket Money's top ad: 60 seconds, 22 cuts, first person direct hook (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1831031298833719656",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad teardown",
+        "Rocket Money ad",
+        "scene cuts per ad",
+        "sound effects in ads",
+        "first person hook",
+        "direct hook",
+        "fintech app ads",
+        "Acorns conversation format"
+      ],
+      "summary": "Text of his X thread read in full (opening post and two replies), published 3 September 2024. The attached 60-second video was not used. He analyzes what he calls Rocket Money's top ad, part 1/30 of a daily series. What he states about the ad: 3 million+ spent just on TikTok and millions more on Meta (he gives no source for these spend figures). Stats he lists: (1) a 60 second video, with the remark that shorter is not better; (2) 22 scene cuts, 2.7 seconds per scene; (3) 10 sound effects, one every 6 seconds. Why he thinks it works: (4) a first person hook (\"watch ME, not you\"), which builds authenticity; (5) a direct hook (\"CUT expenses, not reduce\"), which makes it powerful; (6) b-roll that expresses emotion, in-app b-roll and sound effects, which he says make the video 10x more engaging. The next day, 4 September 2024 (https://x.com/HamzaAlsamraee/status/1831424267608785311), he looked at an Acorns ad built on the \"conversation\" finance format that was popular on TikTok in 2021, and called it a content style, not a trend. Limits: one ad and his own reading. The spend figures and the \"10x\" are not measured in the thread. The context line for the third reply is approximate; its post ID places it in this thread.",
+      "excerpt": "First person hook (watch ME, not you). Builds authenticity",
+      "publishedAt": "2024-09-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-one-in-30-ads-structured-volume-2024-09-03",
+      "title": "Hamza Alsamraee: one in 30 ads takes half the spend, so test in volume but vary hook and concept together (2024)",
+      "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=775",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "one in 30 ads",
+        "creative volume",
+        "how many ads to test",
+        "hook and body testing",
+        "structured creative testing",
+        "Pareto principle ads",
+        "creative hypotheses",
+        "top ads drive spend"
+      ],
+      "summary": "Solo conference talk 'Content is the Targeting' at Airbridge MGS 2024 in Seoul (NewForm YouTube channel). English automatic captions read in full (19:22), published 3 September 2024. This note uses 12:55 to 16:00. (1) What NewForm measured: 'one in 30 ads drives half the total ad spend'. He says this comes from their analysis of dozens of clients across about $100 million of ad spend, and that it gets more extreme with scale. He adds that at Rocket Money (his outside example) the top 5% of ads drive the vast majority of results. (2) His conclusion: top ads are very good and the average ad is very bad. You cannot guess the winner, so you need volume. (3) But volume must be structured. Do not hire random creators or test random concepts. Write hypotheses about which hooks and concepts will attract the right audience. (4) Vary the hook and the body (the concept) at the same time, to 'map out' the whole space. He names two common mistakes: trying 10 different hooks on one concept, or trying new concepts without testing hooks. (5) The call to action and click-through rate matter too, not only the hook. (6) Without structure your learnings are unstructured: you do not know if the next batch will move you closer to your goal. Limits: the figure is self-reported and unaudited, and the method is not shown. It describes share of spend, not profit. On App Masters (10 May 2025, https://www.youtube.com/watch?v=Q-6KQGbV3r0) he words it as about one in 30 ads being a 'winner'. Conflict of interest: he sells ad production (NewForm) and creative-testing software (Framework), so 'make and test more ads' matches what he sells.",
+      "publishedAt": "2024-09-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-learning-retention-hire-the-creator-2024-09-03",
+      "title": "Hamza Alsamraee: stop churning through influencers; find one creator who works, hire them and write down what you learn (2024)",
+      "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=960",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "creative learning retention",
+        "UGC creators churn",
+        "hire in-house creator",
+        "creator as variable",
+        "document creative learnings",
+        "influencer testing",
+        "creative testing spreadsheet"
+      ],
+      "summary": "Solo conference talk 'Content is the Targeting' at Airbridge MGS 2024 in Seoul (NewForm YouTube channel). English automatic captions read in full (19:22), published 3 September 2024. This note uses 16:00 to 17:13 and the recap at 18:45. He calls this pillar 'creative learning retention'. (1) His observation: most app advertisers churn through dozens of influencers. The creator is 'the biggest independent variable', so when you change creators each time you cannot tell if the result came from the creator or from the concept or hook. (2) His advice: test a lot of creators at first, find one that works for you, and hire them. (3) His own experience: at his first app he made the content and ran the campaigns himself. (4) Keep the learning inside your team. Write it down in a Google Doc or a spreadsheet, because learnings compound and that is how you reach scale. (5) His three pillars in the recap: volume, focus, and creative learning retention. He repeats the idea on the Casey Adams Show (18 November 2024, https://www.youtube.com/watch?v=7ybmE2MJnW4), where he says every business needs its own 'Jake from State Farm'. Limits: this is advice from his own practice; he gives no numbers for it. NewForm itself works with in-house creators, so the advice fits his model.",
+      "publishedAt": "2024-09-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-content-is-the-targeting-2024-09-03",
+      "title": "Hamza Alsamraee: after ATT, target with narrow content and broad audiences, not narrow audiences (2024)",
+      "url": "https://www.youtube.com/watch?v=Y8IP10xoq3Q&t=120",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "content is the targeting",
+        "broad targeting after ATT",
+        "lookalike audiences not working",
+        "SKAN restrictions",
+        "passive signals TikTok",
+        "interest graph",
+        "creative as targeting",
+        "Meta broad targeting"
+      ],
+      "summary": "Solo conference talk 'Content is the Targeting' at Airbridge MGS 2024 in Seoul (NewForm YouTube channel). English automatic captions read in full (19:22), published 3 September 2024. This note uses 2:00 to 9:40 and 17:13 to 18:55. His argument: (1) In 2020 two things happened together: Apple's ATT rules cut the data advertisers get, and TikTok made short video the main format. (2) Short video gives platforms passive signals. They do not need a like or a share; watching a video to the end is enough. He says this gives hundreds of data points per user session, sometimes more, and that algorithms can spot the top 10% of ads from view-through and hook rates, without install data. (3) Platforms moved from the social graph (who you follow) to the interest graph (what you watch). (4) Narrow audience tools (lookalikes, retargeting, uploaded audiences) work less well after ATT and SKAN. He compares narrow targeting to trying to beat the stock market, and going broad to buying an index fund. (5) So the creative does the targeting. Before ATT: broad content, narrowly targeted ('old form'). After ATT: narrow content, broadly targeted ('new form'). His opinion: with the right content you can get back to pre-2020 levels of performance, and paid acquisition is 'as effective as ever'. Limits: this is his thesis; the talk shows no test data for it, and one Meta spend figure at 7:07 is unreadable in the captions and left out. Conflict of interest: he sells ad production (NewForm), so 'creative is the main lever' matches what he sells.",
+      "excerpt": "our fundamental thesis is paid acquisition is as effective as ever the way to do it right has just changed",
+      "publishedAt": "2024-09-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-content-is-the-new-targeting-2024-09-03",
+      "title": "Hamza Alsamraee: Content is the new targeting, because of SKAdNetwork limits and passive signals (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1830975011626086512",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "content is the new targeting",
+        "SKAdNetwork targeting limits",
+        "passive signals watch time",
+        "broad targeting apps",
+        "privacy changes and ads",
+        "creative as targeting",
+        "TikTok and Instagram ad delivery"
+      ],
+      "summary": "X post text read in full, published 3 September 2024. The attached 600-second video was not used. NewForm's stated thesis: \"content is the new targeting\". He gives two reasons. (1) SKAdNetwork limits precise targeting. (2) Short-form platforms such as TikTok and Instagram collect a large volume of passive signals. He explains that older algorithms relied on active signals (likes, comments, shares), while today's rely heavily on passive engagement such as watch time. His conclusion: paid social algorithms are good at finding the right audience for a piece of ad content without explicit targeting, even with few active data points. He adds a nuance: traditional targeting is not dead, but letting content do the heavy work of targeting is a winning strategy as privacy rules grow. Because the engagement data is held by the platforms themselves, he says OS privacy changes will not destroy ad effectiveness. Later repeat: on 8 April 2025, replying to @codyplof (https://x.com/HamzaAlsamraee/status/1909636802178433265), he wrote \"content is the targeting\" and said this is why NewForm launched its agent. Limits: a thesis with no numbers or tests in the post. He sells ad content production, so the thesis supports his own service.",
+      "excerpt": "Paid social algorithms excel at finding the right audience for ad content, even without explicit targeting.",
+      "publishedAt": "2024-09-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-ads-cost-per-winner-2024-08-08",
+      "title": "Hamza Alsamraee: AI-generated ads for paid acquisition are a fool's errand; cut cost per winner, not cost per video (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1821563743764931044",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI generated ads",
+        "AIGC for paid user acquisition",
+        "cost per winning creative",
+        "cost per video",
+        "AI UGC vs human creators",
+        "creative testing cost",
+        "ad production budget"
+      ],
+      "summary": "X post read in full, published 8 August 2024 (it quotes a Captions launch post about AI Skits). His opinion at that date: (1) AI-generated content (AIGC) for paid user acquisition is \"a fools errand\". When you pay for distribution, the goal is the efficacy of the content you put media behind, not the volume or efficiency of creation. (2) You can make 1000 AI ads, but if they are all bad you have no winning ad and you have lost a lot of ad spend. (3) Cutting video cost is \"pennywise and pound-foolish\", because a true winning ad can sustain millions in ad spend. (4) If you pay 1000 per video, AIGC is probably exciting. At around 100 per video, for a real scaled operation, AIGC wastes ad dollars on low efficacy content. (5) The number to reduce is cost per creative winner, not cost per video. (6) He says organic is a different case. Repeat: on 5 November 2024 (https://x.com/HamzaAlsamraee/status/1853929347414962608) he wrote that NewForm makes over 1,200 ads a month with real creators only, because testing costs far outweigh the cost of making good content, and he linked his essay on the math. Limits: opinion, with self-reported figures and no data shown. This is a 2024 position; his later replies on AI ads are different. He sold human-made ad production through NewForm, so this view matched what he sold.",
+      "excerpt": "the ultimate goal with paid content is reducing your cost/creative winner. not your cost/video. those are two different things",
+      "publishedAt": "2024-08-08",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-top-apps-are-ua-machines-2024-08-06",
+      "title": "Hamza Alsamraee: Top apps are user acquisition machines; distribution beats product outside a few categories (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1820881572633178171",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "distribution vs product",
+        "app store rankings",
+        "user acquisition machine",
+        "health and fitness apps",
+        "utility apps",
+        "product-led growth",
+        "AI lowers building cost"
+      ],
+      "summary": "X post read in full, published 6 August 2024 (it quotes a post by @tibo_maker). His observation about app store rankings, as opinion: (1) The top apps are not necessarily the greatest products. They are user acquisition (UA) machines, usually based in China, Cyprus, Turkey or another country that is not venture capital minded. (2) Exceptions where product can win: culture-heavy categories such as social apps, and heavily regulated ones such as fintech or pharma. (3) In categories like health and fitness or utilities, he sees \"a very clear story that distribution > product\". (4) He tells readers to check the App Store rankings themselves. Related one-liners: 22 March 2024 (https://x.com/HamzaAlsamraee/status/1770994334977917112), with AI taking building costs to about 0, the only advantages left are data and distribution; 24 March 2024 (https://x.com/HamzaAlsamraee/status/1772040730229252308), a good product is no longer enough; 12 June 2024 (https://x.com/HamzaAlsamraee/status/1800988949390721253), \"product led growth is dead and apple killed it\". Limits: his reading of rankings, no dataset. He sells paid distribution services, so \"distribution beats product\" matches what he sells.",
+      "excerpt": "you see a very clear story that distribution > product",
+      "publishedAt": "2024-08-06",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-app-funnel-beats-web-funnel-2024-08-06",
+      "title": "Hamza Alsamraee: Stay in the app store: app conversion of about 3-10% against 1-3% for ecommerce (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1820927616435597739",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "web funnel vs app",
+        "Apple 30% fee",
+        "web to app",
+        "app conversion rate",
+        "consumer retention on web",
+        "quiz funnel",
+        "subscription app economics"
+      ],
+      "summary": "Two X replies to @JosephKChoi, read in full, published 6 August 2024 (the other reply is https://x.com/HamzaAlsamraee/status/1820921046465184063). @JosephKChoi suggested (approximate context) that apps with no tech moat could sell a web based product instead of giving 30% to Apple, and that a quiz funnel with an info product upsell might be more efficient in some cases. Those are his words, not Hamza's. Hamza disagreed: (1) Consumer retention is hard, and web consumer retention is even worse. (2) Web funnels are much harder to optimize than app funnels, and conversion is naturally higher in an app. (3) His rough numbers: ecommerce conversion rates are 1-3%, app is \"like 3-10%\", and the app is a subscription on top. (4) His conclusion at that date: however strong Apple's monopoly is, the ecosystem is too good to leave. Limits: rough ranges with no source and no definition of the conversion step. This is a 2024 opinion. Web-to-app funnels and store payment rules may have changed since, so check his later material before relying on it.",
+      "excerpt": "As crazy as the apple monopoly is, it just is too good to leave that ecosystem",
+      "publishedAt": "2024-08-06",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-no-algorithm-ad-markets-priced-in-2024-07-21",
+      "title": "Hamza Alsamraee: There is no algorithm to crack; ad markets are priced in, so win on data, creative and product (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1815077398687470070",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "cracking the algorithm",
+        "manual targeting",
+        "broad targeting",
+        "ad auction as a market",
+        "CPM penalty for bad content",
+        "media buying edge",
+        "collaborative filtering ads",
+        "simple account structure"
+      ],
+      "summary": "X post (long essay) read in full, published 21 July 2024. His argument: (1) There is no \"algorithm\" to crack. Ad delivery is machine learning that maximizes some event, and each campaign, day and cost is a different optimization problem. If someone says they cracked the algorithm, \"run before you get scammed\". (2) The ad system is a financial market where ad inventory is traded. Costs rise when more advertisers spend. (3) Everything is priced in, including your audience's quality. Trying to price it in yourself by targeting narrowly will not work and the system will punish you. (4) If your content makes users scroll away or leave the app, the paid system raises your CPM. (5) Delivery relies on collaborative filtering across users and content, which hashtag or topic interests do not capture. (6) So the only way to win at scale is fundamentals: data, creative and product. He says a 2% click through rate is amazing for most advertisers. What he reports about NewForm: they oversee close to 100mm of spend annually, and the more sophisticated the client, the more they know simple is better. Earlier and later versions: 3 April 2024 (https://x.com/HamzaAlsamraee/status/1775600288004788573), 11 April 2024 (https://x.com/HamzaAlsamraee/status/1778439671250633032), 2 May 2024 (https://x.com/HamzaAlsamraee/status/1786075791492853779) and 26 September 2024 (https://x.com/HamzaAlsamraee/status/1839366159906537517). Limits: reasoning by analogy, no test data. The spend figure is self-reported and unaudited. He sells ad creative, so \"content is the only edge\" matches what he sells.",
+      "publishedAt": "2024-07-21",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-grammarly-ad-teardown-i-hate-hooks-2024-06-04",
+      "title": "Hamza Alsamraee: Grammarly ad teardown: pain-point 'I hate' hook, phone-in-hand demo, and three fixes (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1798067759802360142",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "pain point hooks",
+        "I hate hooks",
+        "painkillers vs vitamins",
+        "Grammarly ad",
+        "end card social proof",
+        "caption style",
+        "ad teardown"
+      ],
+      "summary": "Three text replies in his own X thread read in full, published 4 June 2024. The thread opens a series on the best short-form ads he sees on TikTok and looks at a Grammarly ad. The attached 24-second video was not used, and point 2 of his three points was not in the files. (1) Pain point focused hooks. \"Painkillers sell better than vitamins\": target the customer's pain points with precision. He says \"I hate\" hooks are especially strong. (3) Phone in hand footage. In NewForm's experiments, videos that show a phone in hand demo of the app perform 20-50% better than those that do not, and even a tiny clip of the app working helps significantly. What he would still change in the Grammarly ad: the caption style is outdated and should be swapped; the logo at the top left adds nothing; the end card needs more social proof, such as reviews and publication features. Earlier mention of \"I hate\" hooks: 17 October 2023 (https://x.com/HamzaAlsamraee/status/1714304547928129911). Limits: one ad, his opinion. The 20-50% figure is self-reported, with no sample or metric given.",
+      "excerpt": "In our experiments, videos that show a phone in hand demo of the app perform 20-50% better than those that don't",
+      "publishedAt": "2024-06-04",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-volume-number-one-predictor-2024-05-21",
+      "title": "Hamza Alsamraee: in 2024 he called creative volume the number one predictor of success on any ad account (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1792982900654387358",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative volume",
+        "how many ads to make",
+        "ad testing volume",
+        "predicting winning ads",
+        "test and iterate",
+        "A/B testing creatives",
+        "down-funnel conversions not cheap clicks"
+      ],
+      "summary": "X post text and local automatic transcript of his 26-second X video, read in full, published 21 May 2024; on-screen visuals not seen. His claim: (1) Creative volume is the number one predictor of success on any ad account. (2) No matter what your marketing agency tells you will work, humans are bad at predicting the future. (3) It is important to be intentional and smart with scripting and targeting, but your audience is a forever moving target, because people are always changing. (4) So the only honest solution to running ads is testing and reiterating until you hit your target. In a 28-second video on 2 May 2024 (https://x.com/HamzaAlsamraee/status/1786075791492853779) he says the best way is not A/B testing but 'A-B-C-D and the rest of the alphabet testing': different pieces of high-quality creative, judged on conversions all the way down the funnel, not cheap clicks with gimmicks. Later change: on 18 November 2026 he says the biggest mistake he sees is too many ads, and that advertisers need better ads and a system to learn from tests (https://x.com/HamzaAlsamraee/status/2123072331425955856). On 16 November 2026 he calls the way you test creatives the number one indicator of success (https://x.com/HamzaAlsamraee/status/2122345749065466011). Limits: an assertion with no data in this video. Conflict of interest: NewForm sells ad volume.",
+      "excerpt": "Creative volume is the number one predictor of success on any ad account.",
+      "publishedAt": "2024-05-21",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-hook-variation-test-cac-40-vs-110-2024-04-15",
+      "title": "Hamza Alsamraee: Five hook variations of one ad gave a CAC of $40 to $110 in a client test (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1779957316865167864",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "hook variations",
+        "creative iteration",
+        "same ad different hook",
+        "CAC difference between ad variations",
+        "CPC test",
+        "variation testing",
+        "client case"
+      ],
+      "summary": "X post read in full, published 15 April 2024. A client story from NewForm. A client did not believe that variations of the same ad can perform differently and almost churned over the disagreement. NewForm tested it with a set budget behind each variation. (1) Setup: the same exact body with 5 hook variations, all quite similar, with minor changes in visual and copy. (2) Result he reports: the best video had a 1.3 CPC and the worst a 2.2 CPC, which he calls a 40% reduction. CAC was $40 for the best video and $110 for the worst, which he calls a 65% reduction. (3) His lesson: small changes make a large difference, so test tight variations. Earlier examples of the same claim: 22 August 2023 (https://x.com/HamzaAlsamraee/status/1694006681183662096), where the attached image shows two near-identical videos at 45 cent CPI and 80 cent CPI (iOS, US), and 24 August 2023 (https://x.com/HamzaAlsamraee/status/1694752093548998896), where he advises 6-8 variations per idea. Limits: one client, five ads; budget per ad and number of conversions are not given, so part of the gap may be noise. Self-reported and unaudited. He sells ad production and testing, so \"make more variations\" matches what he sells.",
+      "excerpt": "The best video had a 1.3 CPC. The worst had a 2.2 CPC. That's a 40% reduction",
+      "publishedAt": "2024-04-15",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-phone-in-hand-content-tiktok-2024-04-11",
+      "title": "Hamza Alsamraee: in 2024 he said lo-fi phone-in-hand content always outperformed other TikTok ad styles for apps (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1778485794103247336",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "phone-in-hand ads",
+        "lo-fi UGC",
+        "TikTok ads for apps",
+        "show the app in the ad",
+        "simple ad concepts",
+        "best TikTok ad style",
+        "app demo content"
+      ],
+      "summary": "X post text and local automatic transcript of his 33-second X video, read in full, published 11 April 2024; on-screen visuals not seen. What he reports from NewForm: (1) After making 10,000 videos (the post text says 10,000+ TikTok videos for apps), there is one type of content that 'always outperforms the others'. (2) It is phone-in-hand content. It looks pretty lo-fi, but it works. (3) He says this simple technique allowed NewForm to scale its clients' TikTok ads 'to up to $500,000 a month'. (4) When they started switching content to this style, it clicked with many people. (5) His rule: do not overcomplicate concepts for your customer. Show what your app does and the right people will download it. Later change: in November 2026 he says shooting phone in hand is pretty difficult, that most apps settle into the same talking head UGC, and that apps need visually different formats (https://x.com/HamzaAlsamraee/status/2122416489055896051). His November 2026 format ratings put text overlays first and talking head UGC last (https://x.com/HamzaAlsamraee/status/2121990630079672708). Limits: self-reported and unaudited; no client names, no time period and no comparison data; it is about TikTok in early 2024. Conflict of interest: NewForm sells this content.",
+      "excerpt": "You don't need to overcomplicate concepts for your customer. Just show them what your app does and the right people will download it.",
+      "publishedAt": "2024-04-11",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-cold-email-short-subject-lines-2024-04-10",
+      "title": "Hamza Alsamraee: NewForm's cold emails: thousands sent, 88% average open rate, subject lines of a few words (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1778200640503812381",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "cold email",
+        "subject lines",
+        "agency lead generation",
+        "B2B outbound",
+        "open rate",
+        "founder sales"
+      ],
+      "summary": "X post read in full, published 10 April 2024. How NewForm does outbound sales, in his words: (1) They have sent thousands of cold emails for NewForm. (2) Their average open rate is 88%. (3) Their subject lines rarely exceed a few words. His lesson: simple works. Related: on 23 August 2023 (https://x.com/HamzaAlsamraee/status/1694365125611032879) he wrote that 20 calls had been booked just from X in his first days of posting, and on 24 September 2023 (https://x.com/HamzaAlsamraee/status/1706053084881846292) he offered to share a cold email he wrote. Limits: self-reported and unaudited. He does not give reply rate, meetings booked or revenue from email, and those matter more than opens. Open rates can also be inflated by mail privacy features that pre-load emails, so 88% should not be used as a benchmark. The email text itself is not in the files.",
+      "excerpt": "Our subject lines rarely exceed a few words",
+      "publishedAt": "2024-04-10",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-content-product-fit-wrong-audience-2024-04-09",
+      "title": "Hamza Alsamraee: Content can attract the wrong customers; you need content-product fit (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1777758793331597508",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "content-product fit",
+        "attracting the wrong audience",
+        "product-market fit and ads",
+        "B2B positioning",
+        "agency client selection",
+        "messaging and lead quality"
+      ],
+      "summary": "X post read in full, published 9 April 2024. He says \"content is truly the new targeting\" applies to B2B as well as B2C, and tells a story about NewForm's own marketing. (1) NewForm used to center its materials on scaling very early products, because it looked impressive. (2) It was impressive, but it drew the wrong audience: companies without traction or real product-market fit (PMF). (3) His view: good marketers cannot force PMF. NewForm does its best work with products people already want. (4) They changed the message across the company, from marketing materials to sales calls. His rule: if you want the right clients, do not talk about problems that the wrong clients have. Content can work \"too well\" and attract the wrong audience, so you need \"content-product fit\". Related one-liner, 23 March 2024 (https://x.com/HamzaAlsamraee/status/1771669296214692030): marketing is only half the equation, and the product must convert the traffic into money. Limits: one company's own experience, no numbers. It also explains which clients NewForm prefers (products with existing demand).",
+      "excerpt": "We're good marketers but can't force PMF. We do our best work with products that are already desired by people",
+      "publishedAt": "2024-04-09",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-proof-of-context-builds-trust-2024-04-08",
+      "title": "Hamza Alsamraee: Proof of context: in-group references in content build trust (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1777475722350862717",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "proof of context",
+        "in-group references",
+        "trust in ads",
+        "native content",
+        "organic style paid ads",
+        "cultural signals in creative"
+      ],
+      "summary": "X post text read in full, published 8 April 2024. The attached 10-second video was not used. His idea of \"proof of context\": just as proof of work makes networks like Bitcoin run, social trust is built by showing that you belong to the viewer's world (\"if you know, you know\"). (1) NewForm uses this in content all the time. (2) His own example: when he made content for his previous startup Faves, he showed Ice Spice flags in the background. (3) He says brands like Ryanair do this really well in organic content. (4) He sees it much less often in paid ads, and says NewForm is \"all in on it\". His conclusion: proof of context drives trust. Limits: a concept with one personal example and no performance data. In-group references age quickly and can exclude viewers outside the group; the post does not discuss this.",
+      "excerpt": "Proof of context is how social trust and social networks are built",
+      "publishedAt": "2024-04-08",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-creative-volume-leading-indicator-2024-04-08",
+      "title": "Hamza Alsamraee: Creative volume is the number one leading indicator of success on an ad account (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1777422945075573137",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creative volume",
+        "creative fatigue",
+        "how many ads to make",
+        "scaling with exhausted creatives",
+        "leading indicator ad account",
+        "one winning ad is not enough"
+      ],
+      "summary": "X post read in full, published 8 April 2024. His claim: creative volume is the number one leading indicator of success on an ad account. His reasoning: (1) People think one \"banger\" ad is all they need. (2) Then that ad stops working, and they are stuck trying to scale with exhausted creatives. (3) If you are not making good ads at scale, the account will suffer. Note his wording: good ads at scale, not just many ads. Same claim elsewhere: 19 March 2024, \"Creative volume is the #1 predictor of success on any ad account\" (https://x.com/HamzaAlsamraee/status/1770108224433275320), and 21 May 2024 (https://x.com/HamzaAlsamraee/status/1792982900654387358, a video post). For how many creatives he suggests per budget, see his replies of 28 June 2023 and 15 August 2026. Limits: stated as a rule with no data in these posts. When asked for data on 22 December 2024 he answered with a statistical argument, not a dataset. He sells ad production and creative testing, so this advice matches what he sells.",
+      "excerpt": "Creative volume is the #1 leading indicator of success.",
+      "publishedAt": "2024-04-08",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-short-form-survives-tiktok-ban-2024-04-05",
+      "title": "Hamza Alsamraee: a TikTok ban would not matter for advertisers, because short-form is the habit, not the app (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1776375346000257119",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok ban",
+        "short-form video future",
+        "platform risk",
+        "short-form ads on other platforms",
+        "should I invest in TikTok ads"
+      ],
+      "summary": "Local automatic transcript of his 16-second X video, read in full, published 5 April 2024; on-screen visuals not seen. His opinion: (1) TikTok is not getting banned, and even if it did, it would not matter. (2) Short-form is here to stay. People will migrate to the other social media apps, but the method of communication will stay the same. (3) People are conditioned to consume short-form, and that does not change with whether a certain app is on your phone. For a founder: creative and skills built for short-form video carry over to other platforms. That last sentence is my reading of his point. Limits: a prediction from April 2024 with no data. Conflict of interest: NewForm sells short-form video ads.",
+      "excerpt": "People are conditioned to consume Shortform, and that's not going to change whether or not a certain app is on your phone.",
+      "publishedAt": "2024-04-05",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-broll-hooks-double-thumbstop-2024-04-03",
+      "title": "Hamza Alsamraee: B-roll hooks doubled thumbstop ratios across 1000+ ads made in one month (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1775591428116320720",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "b-roll hooks",
+        "thumbstop ratio",
+        "visual hook",
+        "first three seconds",
+        "satisfying b-roll",
+        "hook ideas"
+      ],
+      "summary": "X post text read in full, published 3 April 2024. The attached 16-second video was not used. What he reports from NewForm: they made 1000+ ads in March, and the biggest lesson was that b-roll hooks work. (1) They have seen b-roll hooks double thumbstop ratios. (2) His advice: make the opening weird, satisfying or grand, whatever it takes to get the user to watch the first three seconds. (3) Example: they bought a hundred golf balls for one hook and he says it paid off. Limits: self-reported and unaudited. He does not give the number of tests, the baseline thumbstop ratio, or whether the gain carried through to installs or purchases. Thumbstop is an attention metric, not a revenue metric. He sells ad production.",
+      "excerpt": "We've seen these broll hooks double thumbstop ratios",
+      "publishedAt": "2024-04-03",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-ai-apps-retention-painkillers-not-vitamins-2024-03-21",
+      "title": "Hamza Alsamraee: AI apps keep users when they solve frequent, real pain points (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1770771205211001308",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI app retention",
+        "AI tourists",
+        "painkiller vs vitamin",
+        "frequent use case",
+        "consumer AI churn",
+        "product-market fit for AI apps"
+      ],
+      "summary": "X reply to @omooretweets, read in full, published 21 March 2024. The post above his reply (approximate context) said that AI-era consumer companies get traction faster than ever and raised the question of retention, with a16z benchmarks. Hamza's answer: (1) The \"AI shopper\" phenomenon is real (the context suggests users who try AI apps and do not stay). (2) But it applies if you build for use cases that are one-off, which he calls \"vitamins\". (3) What he reports about clients: the AI apps NewForm works with that build for frequent and real pain points do not have this problem. (4) His rule: painkillers sell better than vitamins. He used the same line for ad hooks on 4 June 2024 (https://x.com/HamzaAlsamraee/status/1798067759802360142). Limits: no retention numbers and no app names. \"Do not have this problem\" is his own reading of a client base that NewForm selects for existing demand.",
+      "excerpt": "The AI apps we work with that build for frequent and real pain points don't have this problem",
+      "publishedAt": "2024-03-21",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-optimize-right-event-signal-vs-frequency-2024-03-19",
+      "title": "Hamza Alsamraee: Pick the optimization event that balances signal and frequency: 50+ events a day (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1770114859918635079",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "optimization event",
+        "install vs purchase optimization",
+        "50 events per day",
+        "hybrid event",
+        "app event optimization",
+        "test campaign and scale campaign",
+        "learning phase",
+        "signal quality"
+      ],
+      "summary": "X thread (opening post and six replies) read in full, published 19 March 2024. How to pick the event your app campaign optimizes for. (1) It is a trade-off between signal (quality) and frequency (quantity). Neither \"quality beats quantity\" nor the opposite is true here. (2) Optimizing for installs gives a lot of frequency but weak signal. Optimizing for purchases gives great signal, but you are \"stuck learning forever\" without enough frequency. (3) Budget matters most. You want 50+ events per day, ideally 100+, and you should pick the highest-signal event that can reach those numbers. (4) If no good event exists, make one up: watch what your best users do on their first day and optimize for a \"hybrid event\" that mirrors it. Client example: users who opened the app twice in the first day were much more likely to become paying users, and optimizing for that event was \"a game changer\". (5) At scale he expects two main campaigns: a test campaign optimized for installs for new creatives, and a scale campaign optimized for an app event with winning creatives only. Earlier versions: 25 December 2023 (https://x.com/HamzaAlsamraee/status/1739330215661428878, \"around 50 events/day\") and 20 December 2023 (https://x.com/HamzaAlsamraee/status/1737518353202520151, optimize lower in the funnel on TikTok). Limits: one unnamed client, no figures. Platform thresholds may have changed since 2024.",
+      "excerpt": "You want 50+ events/day. Ideally 100+ so the algorithm can learn",
+      "publishedAt": "2024-03-19",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-five-app-ad-mistakes-march-2024-2024-03-18",
+      "title": "Hamza Alsamraee: Common app ad mistakes: too short, overproduced, rotating creators, chasing trends (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1769739238722121987",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "app ad mistakes",
+        "overproduced ads",
+        "rotating UGC creators",
+        "in-house creators",
+        "trend content for startups",
+        "ad length for fintech",
+        "creator learning"
+      ],
+      "summary": "X thread read in the parts available, published 18 March 2024: the opening post and four replies. Point 2 was not in the files, and point 3 is seen only in an approximate context line. He lists five common mistakes when running ads for an app. (1) Short is not better. Match duration to the product: higher trust products such as fintech should aim for 20+ seconds. He says Acorns does this well. (3) Overproduction lowers trust. Consumers see through it, so blend in with normal content. (4) \"Speed dating\" creators. Most agencies have a revolving door of creators, which changes independent variables too often to learn anything, so you start from 0 each time. Creators should compound content learnings and be as aware of the product and the problem as the CEO. He says NewForm's creators are entirely in-house for this reason. (5) Trend content is earned. If nobody knows who you are, trend chasing looks bad. It is funny when McDonald's does it because it is McDonald's; a startup should forget it. Limits: opinions with no data. Point 4 describes NewForm's own in-house creator model, which he sells.",
+      "excerpt": "Most agencies have a revolving door of creators. Shifts independent variables too often to actually learn anything - leaving you starting from 0 each time.",
+      "publishedAt": "2024-03-18",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-three-ad-sins-low-quality-users-2024-02-02",
+      "title": "Hamza Alsamraee: Three ad mistakes that bring low quality users: too short, trend-based, optimized for clicks (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1753418124412809506",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "low quality users from ads",
+        "optimize for clicks",
+        "conversion event optimization",
+        "trend-based ads",
+        "ad video too short",
+        "short-form ad mistakes"
+      ],
+      "summary": "X post and its reply read in full, published 2 February 2024. For advertisers who run paid short-form ads and get low quality users, he lists three things to avoid: (1) Do not make the video too short. Shorter is not always better. (2) Do not make trend-based videos. Trends give the consumer no information. (3) Do not optimize for clicks. Always optimize for a conversion event, such as an install or a form submission. Related posts: on 1 February 2024 he explained video length by trust (https://x.com/HamzaAlsamraee/status/1753055642246603122); on 20 December 2023 (https://x.com/HamzaAlsamraee/status/1737518353202520151) he wrote that people who dismiss TikTok as a low quality audience are probably optimizing for the wrong thing, for example a click when the goal is revenue. Limits: rules stated without data or examples, in a very short post.",
+      "excerpt": "Do NOT optimize for clicks. Always optimize for a conversion event (install, form submission, etc)",
+      "publishedAt": "2024-02-02",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-video-length-follows-trust-2024-02-01",
+      "title": "Hamza Alsamraee: Shorter ads are not better; the more trust the product needs, the longer the video (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1753055642246603122",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad video length",
+        "how long should an ad be",
+        "10 second ads",
+        "trust and video duration",
+        "fintech ad length",
+        "short-form ad duration"
+      ],
+      "summary": "X post and its first reply read in full, published 1 February 2024. The reply ends with \"Here are some rough guidelines\", but those guidelines were not in the files. His claim: \"the shorter the better\" is terrible advice for ad videos. (1) A 10 second video will not do much for you. (2) To set video length, consider your industry. The more trust the product needs, the longer the video has to be to build that trust. Same point elsewhere: 18 March 2024 (https://x.com/HamzaAlsamraee/status/1769739284670734783): higher trust products such as fintech should aim for 20+ seconds, and Acorns does this well. 3 September 2024 (https://x.com/HamzaAlsamraee/status/1831031298833719656): his notes on a Rocket Money ad list a 60 second video with the remark \"shorter =/= better\". 2 February 2024 (https://x.com/HamzaAlsamraee/status/1753418128032460851): do not make your video too short. Limits: no test data in these posts, and the detailed length guidelines by industry are missing from our copy.",
+      "excerpt": "The more trust you need, the longer the video needs to be to really build trust",
+      "publishedAt": "2024-02-01",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-content-market-fit-first-two-months-2024-01-31",
+      "title": "Hamza Alsamraee: NewForm spends the first two months on core messaging before wider experiments (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1752760659690062043",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "content market fit",
+        "core messaging",
+        "positioning before testing",
+        "agency onboarding period",
+        "start simple with content",
+        "how long until ads work"
+      ],
+      "summary": "Replies in his own X thread (replies to @HamzaAlsamraee), read in full, published 31 January 2024. Only the opening post, the first reply and the last two replies of the thread are in the files. The thread tells how he built what he calls the largest Instagram math page over the pandemic. He started very simply: a page called \"Daily Integrals\", where every single day he posted a calculus integral and solved it, at first scribbled on a piece of paper. He then links the story to how NewForm works with clients: (1) The first two months with any client are spent drilling down the core messaging and positioning. (2) Once they find \"content market fit\", they start experimenting a whole lot more. (3) He reminds readers to experiment and says his guidelines are not set in stone. Limits: the middle of the thread, with the detailed guidelines, is missing from our copy. \"Two months\" is his description of NewForm's process, with no result data. The thread ends with a sales call link.",
+      "excerpt": "The first two months of working with any of our clients is drilling down the core messaging/positioning",
+      "publishedAt": "2024-01-31",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-in-house-creators-paid-six-figures-2024-01-30",
+      "title": "Hamza Alsamraee: NewForm pays in-house creators six figures because creator quality beats every other variable (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1752350526912741815",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "in-house creators",
+        "creator pay",
+        "UGC creator quality",
+        "hiring creators",
+        "agency model",
+        "analytical creators",
+        "creators vs influencers"
+      ],
+      "summary": "X post and two replies read in full, published 30 January 2024. How NewForm staffs creative, in his words: (1) NewForm pays its in-house creators 6 figures, more than he and his cofounder pay themselves. (2) His reason: high quality creators outperform every other variable every time. (3) They only hire creators who are \"the best in the game\". All have grown organic channels before, some reaching 100m+ impressions, and NewForm then teaches them to make ads. (4) He says many big agencies hire subpar creators and give subpar instructions. Related: on 20 September 2023 (https://x.com/HamzaAlsamraee/status/1704558799879598539) he wrote that he pays his top creators $200/hr. On 20 February 2024 (https://x.com/HamzaAlsamraee/status/1759787982700093458) he quoted his cofounder's post about hiring only investment bankers, engineers and filmmakers to make content, and added \"Analytical ability >> vanity metrics\". Limits: pay figures are self-reported and also serve as a recruiting and sales message. No data compares creator quality with other variables. He sells this in-house creator model.",
+      "excerpt": "Because high quality creators outperform every other variable every single time",
+      "publishedAt": "2024-01-30",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-q5-cheaper-ads-after-holidays-2024-01-17",
+      "title": "Hamza Alsamraee: Q5: ads are cheaper right after the holiday rush (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1747616869538836683",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Q5 advertising",
+        "cheap CPMs in January",
+        "seasonality of ad costs",
+        "when to start ads",
+        "bidding pressure",
+        "post-holiday ads"
+      ],
+      "summary": "X post and its reply read in full, published 17 January 2024. He describes \"Q5\", a marketer's name for the period right after the Thanksgiving and Christmas advertising rush. (1) Less bidding pressure means cheaper ads. (2) He says NewForm was seeing this first hand at the time of the post, in mid January. (3) His advice: it is the best time possible to start advertising, so take advantage of it. Limits: no CPM or CAC numbers are given. It is one season, observed by one agency. Cheaper impressions do not by themselves mean better payback, because buyer intent after the holidays can differ by category; the post does not cover this.",
+      "excerpt": "Less bidding pressure = Cheaper ads",
+      "publishedAt": "2024-01-17",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-tiktok-shop-64k-week-zero-ad-spend-2024-01-14",
+      "title": "Hamza Alsamraee: TikTok Shop: 64k revenue in a week with no ad spend, using mass affiliate outreach (2024)",
+      "url": "https://x.com/HamzaAlsamraee/status/1746669112296923647",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok Shop",
+        "affiliate creators",
+        "zero ad spend revenue",
+        "platform subsidies",
+        "influencer outreach automation",
+        "ecommerce on TikTok"
+      ],
+      "summary": "X post and two replies read in full, published 14 January 2024. This is about selling physical products, not apps. What he reports: (1) 64k in revenue in one week on TikTok Shop with 0 ad spend. The attached screenshot shows revenue of $64,200.83, 2,741 SKU orders and 2,709 buyers for 01/01 to 01/07. (2) His explanation: TikTok was heavily subsidizing its new shop product, paying for free shipping and discounts to get users to buy, while the seller keeps all the revenue. He warned this would not last very long. (3) Method: NewForm built an AI agent that sends thousands of influencer requests, so that thousands of creators push the client's products. Two days earlier, in a thread only partly present in the files (https://x.com/HamzaAlsamraee/status/1745853861594890269), an approximate context line shows him saying they were piloting this agent for brands doing above 5mil in sales per year. Limits: one week, one account, self-reported; by the screenshot's own definition the revenue includes cancellations and refunds. The subsidy he describes was a January 2024 condition. The post promotes a NewForm pilot.",
+      "excerpt": "They're paying for free shipping and discounts just to get users to buy YOUR products",
+      "publishedAt": "2024-01-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-payback-period-yearly-subscription-2023-12-24",
+      "title": "Hamza Alsamraee: Get your ad money back fast; a yearly plan is better 90% of the time (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1738967892467806349",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "payback period",
+        "yearly vs monthly subscription",
+        "cash flow vs LTV",
+        "LTV to CAC",
+        "MRR for iOS apps",
+        "subscription pricing for paid ads"
+      ],
+      "summary": "X post read in full, published 24 December 2023. His view after, in his words, running ads for 30+ startups: (1) People underrate the payback period. You need to make your money back as soon as possible. (2) In his opinion, 90% of the time a yearly subscription is better for a startup. (3) His formula for \"this environment\": cash flow matters more than LTV (\"Cashflow>LTV\"). Related post, 20 March 2024 (https://x.com/HamzaAlsamraee/status/1770255149585363154): quoting a post that calls MRR a misleading metric for iOS apps, he says NewForm's focus is on LTV:CAC and payback periods. Limits: opinion from late 2023, tied to an environment he does not define. No client numbers are given. The 90% is his estimate, not a measured share. A yearly plan brings cash forward, but the post does not discuss refunds, renewal rates or price points.",
+      "excerpt": "IMO, 90% of the time a yearly subscription is better for your startup",
+      "publishedAt": "2023-12-24",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-80-percent-drop-off-first-3-seconds-2023-12-23",
+      "title": "Hamza Alsamraee: 80% of ad drop-off happens in the first 3 seconds (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1738605516186911094",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "first 3 seconds",
+        "hook drop-off",
+        "TikTok ad retention",
+        "why hooks matter",
+        "hook testing",
+        "video ad analysis"
+      ],
+      "summary": "X post read in full, published 23 December 2023. What he reports from NewForm: they analyzed thousands of TikTok ads and found that 80% of drop off happens within the first 3 seconds of an ad. His conclusion: hooks are that important, which is why NewForm tests so many of them, and a bad hook loses the customer. Related posts on hooks: 17 October 2023 (https://x.com/HamzaAlsamraee/status/1714304546720153886), 19 December 2023 on split screen hooks (https://x.com/HamzaAlsamraee/status/1737156020240290050) and 3 April 2024 on b-roll hooks (https://x.com/HamzaAlsamraee/status/1775591428116320720). Limits: self-reported and unaudited. He does not say exactly how many ads, which accounts or categories, or how drop off was measured. The post does not compare ads with strong and weak hooks, so the figure alone does not show how much a better hook changes results. He sells ad production and hook testing.",
+      "excerpt": "80% of drop off happens within the first 3 seconds of an ad",
+      "publishedAt": "2023-12-23",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-split-screen-hooks-2023-12-19",
+      "title": "Hamza Alsamraee: Split screen hooks: a face on top and b-roll below (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1737156020240290050",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "split screen hook",
+        "dual screen hook",
+        "green screen hook",
+        "video hook for conversions",
+        "b-roll under talking head",
+        "watch time",
+        "founder story ad format"
+      ],
+      "summary": "X thread (opening post and three replies) read in full, published 19 December 2023. One reply had an 11-second video that was not used. He writes that he has generated 10m+ in revenue through TikTok and calls the split screen hook the best video hook for conversions. (1) Definition: a hook with two pieces of footage instead of one. Usually the top is a face and the bottom is b-roll or a satisfying clip. (2) He calls it \"a visual magnet\" and says it improves CPM, CTR, CPC and CPI. (3) He says NewForm has made thousands of these videos for dozens of clients. Related: on 17 October 2023 (https://x.com/HamzaAlsamraee/status/1714304546720153886) he wrote that the first 3 seconds can change video performance by 100%+ and that dual screen hooks add another 50%. On 8 September 2025, replying to @oliverbrocato who asked for feedback on an ad (https://x.com/HamzaAlsamraee/status/1965099116557717914), he suggested a split screen or green screen with the b-roll to improve watch time, because people want to focus on one thing, and said a founder story works better in a podcast or street interview format. Limits: no test numbers in the 2023 thread itself; the revenue figure is self-reported. The thread ends with a sales call link.",
+      "publishedAt": "2023-12-19",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-split-screen-hook-definition-2023-12-19",
+      "title": "Hamza Alsamraee: a split screen hook puts a face on top and B-roll or a satisfying clip below (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1737156086246051870",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "split screen hook",
+        "hook formats",
+        "B-roll hook",
+        "satisfying clip hook",
+        "TikTok ad hooks",
+        "thumbstop"
+      ],
+      "summary": "X post text and local automatic transcript of his 11-second X video, read in full, published 19 December 2023; on-screen visuals not seen. In the post he defines the format: a split screen hook is a hook that has two pieces of footage instead of one. Usually the top is a face and the bottom is B-roll or a satisfying clip. The video is the example ad, not his commentary. In it a creator promises to help you get through books twice as fast with an app that reads text aloud from a picture; the transcript gives the app name as 'VoiceStream', which may be a mis-hearing. He gives no performance numbers for this ad and does not say whose ad it is. Related: in April 2024 he reported that B-roll hooks doubled thumbstop ratios (https://x.com/HamzaAlsamraee/status/1775591428116320720). Limits: a definition and one example from 2023, no data.",
+      "publishedAt": "2023-12-19",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-tiktok-winners-transfer-to-meta-2023-12-16",
+      "title": "Hamza Alsamraee: A creative that works on TikTok will most likely work on Meta, but not the reverse (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1736068853640425879",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok creative on Meta",
+        "cross-platform creative",
+        "reuse ads across platforms",
+        "attention span TikTok",
+        "Facebook ads creative",
+        "where to test creative first"
+      ],
+      "summary": "X post read in full, published 16 December 2023. His claim: if a creative works well on TikTok, it will most likely work well on Meta, but the opposite is not true. His reason: on TikTok you are optimizing for shorter attention spans. He said the same on 22 August 2023 in a reply to @YongSooChung (https://x.com/HamzaAlsamraee/status/1694022602967200176): content that works on TikTok works well on other platforms such as Facebook, but content that works on Facebook does not necessarily work on TikTok, because a TikTok video has to be catchy to win. Limits: stated as experience, with no data. This is a 2023 view. Later replies add nuance: on 7 September 2025 he wrote that the best organic videos are not the best paid videos, and on 29 January 2025 he called TikTok's ad algorithm a bad one.",
+      "excerpt": "If a piece of creative works well on Tiktok, it’ll most likely work well on Meta",
+      "publishedAt": "2023-12-16",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-x-ads-cheap-cpms-unstable-quality-2023-12-14",
+      "title": "Hamza Alsamraee: X ads became cheap after big advertisers left, but quality was unstable (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1735344215310385602",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "X ads",
+        "Twitter ads",
+        "cheap CPMs",
+        "advertisers leaving X",
+        "small budget ad test",
+        "ad targeting quality decay"
+      ],
+      "summary": "X post read in full, published 14 December 2023. His claim at that date: with big advertisers leaving X, bidding pressure on ads fell sharply, which means very good CPMs and ROAS, and low budgets go far. He tells readers to try it. Three months earlier, on 19 September 2023 (https://x.com/HamzaAlsamraee/status/1704209170034032721), he reported a problem with the same platform: after a week or two of a campaign going well, targeting quality decreases. At that time he was only retargeting and changing copy, and he asked for advice. Limits: no numbers are given in either post, and both are from 2023. On 29 January 2025 he listed X with TikTok as a \"bad algo\" where lower funnel optimization is never consistent. Taken together, his own posts describe X ads as cheap but unstable.",
+      "excerpt": "With big advertisers leaving X, bidding pressure on ads has taken a nosedive",
+      "publishedAt": "2023-12-14",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-phone-in-hand-app-demo-ads-2023-12-13",
+      "title": "Hamza Alsamraee: Phone-in-hand app demos outperform other app ad content (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1735011333240934465",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "phone in hand ads",
+        "app demo in ads",
+        "cost per install",
+        "screen recording vs live demo",
+        "app ad formats",
+        "UGC for apps",
+        "legitimacy in app ads"
+      ],
+      "summary": "X thread (opening post and three replies) read in full, published 13 December 2023. After, in his words, making over 10,000 TikTok videos for apps, he names one content type that keeps outperforming: \"phone in hand\" content, where a person holds a phone and shows the app. His claims at that date: (1) it lowers cost per install \"tenfold\"; (2) ads with an app demo convert 70% better than those without; (3) the reason he gives is that these ads make the app seem more legitimate to users, and more legitimacy means more downloads; (4) if you have an app, there is \"zero reason\" not to focus on this. Later statements with different numbers: 4 June 2024 (https://x.com/HamzaAlsamraee/status/1798067764214804633): in NewForm's experiments, videos with a phone in hand demo perform 20-50% better than those without, and even a tiny clip of the app working helps. 22 January 2025 (https://x.com/HamzaAlsamraee/status/1882132874918257120): phone in hand works better than pure green screen or screen recording content; add live demos and show premium features. Limits: self-reported and unaudited. The three effect sizes (tenfold, 70%, 20-50%) do not agree, and no sample or metric definition is given. The thread ends with a sales call link.",
+      "excerpt": "Ads with an app demo convert 70% better than those without",
+      "publishedAt": "2023-12-13",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-tiktok-to-100k-meta-more-scalable-2023-12-11",
+      "title": "Hamza Alsamraee: TikTok is the easiest place to scale to 100k a month; Meta scales further (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1734242012860473605",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok vs Meta ads",
+        "which platform first",
+        "scaling ad spend",
+        "100k a month ad spend",
+        "ROAS on small budgets",
+        "startup ad budget"
+      ],
+      "summary": "X post read in full, published 11 December 2023. His view at that date: (1) TikTok is the easiest place to scale to 100k a month. (2) You can spend 1M a month on Meta efficiently, but TikTok's ROAS on smaller budgets is \"amazing\". (3) His summary: TikTok ads give a startup more for its money, Meta ads are more scalable. Earlier, in his introduction thread of 22 August 2023 (https://x.com/HamzaAlsamraee/status/1694006676179882157), he wrote that TikTok is \"king\" for user acquisition, because TikTok audiences spend reactively and consume about 300 unique videos per day. On 21 March 2024 (https://x.com/HamzaAlsamraee/status/1770832658479677665) he added that even if TikTok were banned, short-form content would stay and attention would move to Meta or YouTube. Limits: opinion from 2023, no account data. His later wording is less positive about TikTok's ad system: on 29 January 2025 he called TikTok a \"bad algo\" where results are never consistent. Check current platform conditions before using the 100k figure.",
+      "excerpt": "TikTok is the easiest place to scale to 100k a month",
+      "publishedAt": "2023-12-11",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-short-form-basics-after-10000-videos-2023-10-17",
+      "title": "Hamza Alsamraee: Short-form basics after 10,000 videos: hooks first, first person, study competitor ads (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1714304545516409258",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "short-form video basics",
+        "hooks first 3 seconds",
+        "first person scripts",
+        "pain-point hooks",
+        "PiPi Ads",
+        "competitor ad research",
+        "b-roll",
+        "watch time"
+      ],
+      "summary": "X thread (opening post and six replies) read in full, published 17 October 2023. He says he had just made his 10,000th short-form video and lists basics that he says can raise watch time by 100%+. (1) Hooks. If you put time into anything, put it into hooks. The first 3 seconds of watch time can change video performance by 100%+, and dual screen hooks add another 50%. (2) While doing so: use engaging b-roll, write pain-point hooks (example: \"I hate this - here's how to solve this problem\"), and analyze your top-performing videos and their length to iterate. (3) Always use first person. Say \"Here's how I lost weight\", not \"Here's how you can lose weight\". He reports a 10-30% increase in engagement when this is applied. (4) Use PiPi Ads, an ad research tool he calls the best $150 you will spend, to look up content by industry and see how ads perform. Collect the best competitor ads, then repurpose or draw inspiration. Limits: self-reported ranges with no sample or test design. Tool price and features are from 2023. Copying a competitor's ad is not the same as drawing inspiration; see notCoached. The thread ends with a sales call link.",
+      "excerpt": "The first 3 seconds of watch time can change the outcome of your video performance by 100%+",
+      "publishedAt": "2023-10-17",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-paywall-a-repeated-behavior-2023-09-12",
+      "title": "Hamza Alsamraee: Put the paywall on a behavior users repeat; cosmetic features never work (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1701605835951280256",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "what to paywall",
+        "paywall placement",
+        "freemium monetization",
+        "premium features",
+        "cosmetic features",
+        "consumer app monetization"
+      ],
+      "summary": "X post read in full, published 12 September 2023. The whole post is two sentences. His monetization rule for consumer apps: find a behavior that people do repeatedly in the app, then put the paywall on that behavior. He adds that cosmetic features \"never work\" as the thing you charge for. A related one-line view from 23 March 2024 (https://x.com/HamzaAlsamraee/status/1771667237285294542): too many consumer companies build for their power users, which feels good but is, in his words, the worst way to grow a company. Limits: opinion in a very short post, with no example, app name or number. At that date his main product experience was the app Faves, which he says had pivoted to freemium. \"Never\" is his wording; the post does not say which categories he tested. For his later view on hard paywalls, see his reply of 14 November 2026.",
+      "excerpt": "Find a behavior that people repeatedly do on the app, then paywall it.",
+      "publishedAt": "2023-09-12",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-faves-four-user-acquisition-strategies-2023-08-29",
+      "title": "Hamza Alsamraee: How he grew Faves to 200k+ users: authentic content, no CTA, creators not influencers, simple campaigns (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1696561339261505791",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Faves case study",
+        "consumer app growth",
+        "cut the CTA",
+        "creators vs influencers",
+        "simple campaign setup",
+        "authentic ads",
+        "5x ROAS"
+      ],
+      "summary": "X thread (opening post and six replies) read in full, published 29 August 2023. He says he grew the consumer app Faves from 0 to 200k+ active users and from 0 to about 1M in \"AR\" (his abbreviation), with an average 5x ROAS, which he defines as $5 of LTV for every dollar spent. His four strategies: (1) Authentic content. Overly polished ads stick out. (2) Cut the call to action from the video. He argues consumers know what to do after seeing a good product, and a CTA only dilutes the video and makes it longer. (3) Creators. \"Phenomenal creators = Phenomenal CAC\". Pay creators, not influencers. He calls influencer marketing wildly overrated, and says this as someone who used to live off Instagram brand deals. (4) Campaign setup. Set a campaign optimized for a core metric (installs, purchases) and let it run. He says simple campaigns beat manual optimization 99% of the time. The attached chart shows monthly active users rising steeply from early 2023 to \"100s of thousands of users\", with no axis values. Limits: one app, self-reported and unaudited; ROAS is measured against LTV, which is an estimate. The thread ends with a sales call link for NewForm.",
+      "excerpt": "Simple campaigns beat manual optimization 99% of the time.",
+      "publishedAt": "2023-08-29",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-tiktok-top-ads-remix-method-2023-08-24",
+      "title": "Hamza Alsamraee: Find ad ideas in TikTok Top Ads, then remix each into 6-8 variations (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1694752080341135464",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok Top Ads",
+        "ad inspiration research",
+        "competitor ads",
+        "remix winning ads",
+        "creative variations",
+        "ad idea sourcing",
+        "TikTok Creative Center"
+      ],
+      "summary": "X thread (opening post and nine replies) read in full, published 24 August 2023. One reply had a 19-second video that was not used. He presents one method to find ad ideas, and claims 300 million+ views, an average 5.6 return on ad spend ($5.60 for every $1 spent) and a 50% average decrease in CAC from using it. Steps: (1) Start from quality. He says high-quality content made for your audience matters more than targeting, hashtags or location. (2) Go to TikTok Top Ads, a public TikTok site that shows ads in the top 10% of performance. (3) Filter by industry instead of searching. His example: the filter \"Financial services app\" gave 500+ results, while searching \"finance app\" gave fewer than 300. (4) Select ads in the top 1-20% of likes, to remove low-budget ads that did well by luck or cannot scale. (5) Do not just copy. Remix, and make 6-8 variations of each idea you test, because small variations make a big difference (his image: 45 cent CPI against 80 cent CPI for two near-identical videos, iOS, US). (6) Push the ones that do well based on data. He says this is one of ten ways they find ideas. Limits: self-reported and unaudited; the result figures cover his whole practice, not this method alone. The TikTok tool and its filters are described as of 2023. The thread ends with a sales call link.",
+      "excerpt": "Make 6-8 variations of each content idea you want to test. You've already validated this idea's quality. Quantity wins here.",
+      "publishedAt": "2023-08-24",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-tiktok-content-strategy-intro-thread-2023-08-22",
+      "title": "Hamza Alsamraee: His 2023 TikTok ad playbook: authentic content, hook volume, comments, fast production, broad targeting (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1694006669586366594",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok ads playbook",
+        "authentic vs polished ads",
+        "hook testing",
+        "comment section and ad performance",
+        "content production speed",
+        "broad campaigns",
+        "CAC reduction claims"
+      ],
+      "summary": "X thread (opening post and nine replies) read in full, published 22 August 2023. One reply had a 53-second video that was not used. He introduces himself as a Stanford-based growth hacker and claims results for consumer companies: 0 to 1M in ARR in a few months, 5M+ users, and an average 48% decrease in CAC. His content strategy for TikTok ads: (1) Authentic content. Overly polished ads stick out. His image compares a professional-looking video at 60 cent CPC with a simple one at 40 cent CPC. (2) Creative volume. Small changes in hooks matter. The same visuals with a slightly different hook gave close to a 2x difference (image: 45 cent CPI against 80 cent CPI, iOS, US). At Faves they made and tested 1000+ videos within 1 year. (3) Comments are the reviews section. Positive against negative comment sections showed a 60% performance difference in their tests. (4) Scale production. Influencers are expensive and slow. His trained creators make 15 videos within 3 days of starting. (5) Targeting. A simple broad campaign with good content beats complex retargeting. Limits: self-reported, unaudited, single examples. He also describes seeding comments from his side, which is deceptive and is listed under notCoached. The thread sells NewForm.",
+      "excerpt": "Comments are your reviews section. Positive vs negative comment sections showed a 60% performance difference in our tests.",
+      "publishedAt": "2023-08-22",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "hamza-alsamraee-one-creative-per-3k-spend-2023-06-28",
+      "title": "Hamza Alsamraee: Rule of thumb: at least 1 creative per 3k of monthly spend, 30 to 50+ at 100k (2023)",
+      "url": "https://x.com/HamzaAlsamraee/status/1674172149425209345",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "how many creatives per month",
+        "creatives per ad spend",
+        "creative testing budget",
+        "minimum number of ads",
+        "100k ad spend creatives",
+        "creative volume rule"
+      ],
+      "summary": "X reply to @IstvanicMarin, read in full, published 28 June 2023. The post above his reply (approximate context) argued that the number of creatives does not matter and that at least 20% of budget should go to creative testing. That is the other person's view, not Hamza's. Hamza's own rule in the reply: (1) at least 1 creative per 3k of monthly spend; (2) ten creatives even at low spend; (3) at 100k of spend you should have 30+ creatives, ideally 50+. This is the earliest numeric rule from him in these files. For comparison, on 15 August 2026 (https://x.com/HamzaAlsamraee/status/2088757503446106525) he wrote that 100k of spend does not need 400 creatives a month. Limits: a rule of thumb from 2023 with no data behind it in the reply. It does not say whether \"creatives\" means concepts or variations, or which platform. He sells ad production, so advice on minimum creative counts matches what he sells.",
+      "excerpt": "I recommend at least 1 creative per 3k of spend monthly, with ten creatives even at low spend",
+      "publishedAt": "2023-06-28",
+      "checkedAt": "2026-11-27"
+    }
+  ],
   "arnaud-labossiere": [
     {
       "id": "arnaud-labossiere-ai-10x-test-prompted-not-asset-cash-kpi-2026",

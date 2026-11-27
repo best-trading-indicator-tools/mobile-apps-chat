@@ -67,7 +67,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // (main was at 42,283). No section budget was raised.
   // 42,800 (November 27, 2026): Arnaud Labossière's directory line adds 187 characters
   // (main was at 42,451). No section budget was raised.
-  assert.ok(a.persona.length < 42800);
+  // 43,000 (November 27, 2026): Hamza Alsamraee's directory line adds about 180 characters
+  // (the persona is at 42,811 with it). No section budget was raised.
+  assert.ok(a.persona.length < 43000);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the
@@ -93,7 +95,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // context and mode are unchanged. No section budget was raised.
   // 85,900 (November 25, 2026): the Adapty Paywall Compliance directory line adds 167 characters to the
   // persona; context and mode are unchanged. No section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 85900);
+  // 86,100 (November 27, 2026): Hamza Alsamraee's directory line adds about 180 characters to the
+  // persona (total 85,914); context and mode are unchanged. No section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 86100);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });

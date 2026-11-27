@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-27",
-  "count": 336,
+  "count": 342,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -16026,6 +16026,261 @@
           "speaker": "Jake Coppen",
           "stage": "acquisition",
           "kind": "framework"
+        }
+      ]
+    },
+    {
+      "id": "hamza-newform-creative-calculator-ads-per-month-2025-10-28",
+      "title": "Hamza Alsamraee (NewForm): how many new ads a month a Meta budget needs just to hold CAC, from spend concentration, fatigue and hit rates",
+      "author": "Hamza Alsamraee (@HamzaAlsamraee), cofounder and CEO of NewForm, an ad-creative agency for apps that also sells the creative-testing software Framework",
+      "url": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2025-10-28",
+      "checkedAt": "2026-11-27",
+      "topics": [
+        "creative volume",
+        "how many ads per month",
+        "creative fatigue",
+        "creative hit rate",
+        "spend concentration",
+        "Meta ads for apps",
+        "ad testing budget"
+      ],
+      "activationTopics": [
+        "hamzaalsamraee",
+        "alsamraee",
+        "newform"
+      ],
+      "activationPhrases": [
+        "how many ads",
+        "how many creatives",
+        "how many new ads",
+        "how many new creatives",
+        "ads per month",
+        "ads a month",
+        "creatives per month",
+        "creatives a month",
+        "creatives per week",
+        "creative volume",
+        "creative calculator"
+      ],
+      "coverage": "Essay read in full on 2026-11-27 with its 10 images, plus his July and August 2026 X posts on the same data. Saved: 2 charts.",
+      "summary": "Self-reported NewForm data and a worked model (28 Oct 2025). Measured at NewForm: across 20 companies the top ad takes 11.5% of spend on average, the top 5 take 34% and the top 10 take 50%; about 15 ads are \"true winners\" (at least 2% of spend) at a time; 8-9% of tested ads win the test and about one in two of those scales, so 1.5 to 4% become true winners; an ad's CPC, indexed to its first week, reaches 1.39 by week 5 and 1.60 by week 10 (ads over $2,500 spend, 2025). Model: fatigue comes from spend pressure, not age. His example account ($500k a week, CPM of 10, audience of 100m) loses about 20% of its winners a month, so 3 of 15 need replacing, which takes 75 to 200 new ads a month just to hold CAC, about double to scale at the same CAC. Later posts: hit rate falls with size, 9.8% under 300k a month, 7.8% at 300k-1m, 3.7% above 1m (23 Jul 2026); yet \"you don't need 400 creatives a month for 100k\", because then most of the budget goes to testing (15 Aug 2026). His 2023 floor was 1 creative per 3k of monthly spend.",
+      "application": "Sauce synthesis: size creative output from your own numbers: count the ads that carry at least 2% of spend, estimate how many fade each month, divide by your own test-to-winner rate, and check that the test budget this implies stays a minority of spend. Proposals.",
+      "limits": "Self-reported and unaudited; total spend is masked, the fatigue chart is CPC not CAC with no sample size, and 75 to 200 is a model output for one invented large account, not a benchmark. Conflict of interest: he sells ad production and testing software, so more ads and more tests match what he sells. Complementary: Adapty (5.5% of ads take 81% of spend, adapty-meta-q3-concentration) and Hector Serrano (an ad fades near $100K of spend, hector-serrano-paid-ugc-roster-model). Context-dependent: Gessica Bicego sizes volume from the test budget, about 7 concepts a month at $50K (gessica-meta-2026-creative-testing); George Lampropoulos and Lino Leighton report $25-50K a month on 3 to 8 ads (their mentor libraries); Alex Becker calls fatigue overstated for his B2B funnel. The models fit large accounts; small ones need few ads. Proposed test: for 8 weeks log weekly CPA of your top 5 ads against their cumulative spend; add output only if CPA rises faster than new winners arrive. Not a Sauce mentor's measured result.",
+      "visuals": [
+        {
+          "id": "hamza-newform-spend-share-by-ad-rank",
+          "title": "Average share of ad spend by ad rank across 20 NewForm client accounts: top ad 11.5%, top 5 ads 34%, top 10 ads 50%",
+          "url": "https://gimmethesauce.com/research/hamza-alsamraee-newform/spend-share-by-ad-rank.webp",
+          "sourceUrl": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making",
+          "basis": "self-reported",
+          "topics": [
+            "spend concentration",
+            "creative volume",
+            "true winner"
+          ],
+          "caption": "NewForm (Hamza Alsamraee), October 2025: average share of total spend for ads ranked #1 to #10 (11.5%, 7.6%, 5.6%, 5.0%, 4.4%, 3.9%, 3.5%, 3.1%, 2.7%, 2.4%) and the rest. \"Top 5 ads: 34%, top 10 ads: 50%, across 20 companies\"; total spend is masked. Self-reported.",
+          "publisher": "NewForm (Hamza Alsamraee)",
+          "speaker": "Hamza Alsamraee",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "top ad 11.5% of spend",
+            "top 10 ads 50% of spend",
+            "20 companies"
+          ]
+        },
+        {
+          "id": "hamza-newform-normalized-cpc-by-week",
+          "title": "Average CPC of an ad by week since launch, indexed to week 1, rising to 1.60 by week 10",
+          "url": "https://gimmethesauce.com/research/hamza-alsamraee-newform/normalized-cpc-by-week.webp",
+          "sourceUrl": "https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making",
+          "basis": "self-reported",
+          "topics": [
+            "creative fatigue",
+            "ad fatigue",
+            "how long an ad lasts"
+          ],
+          "caption": "NewForm (Hamza Alsamraee), October 2025: average normalized CPC by week for ads with more than $2,500 of spend in 2025: 1.00, 1.18, 1.26, 1.25, 1.39, 1.43, 1.45, 1.55, 1.56, 1.60. It shows CPC, not CAC, and the number of ads is not stated. Self-reported.",
+          "publisher": "NewForm (Hamza Alsamraee)",
+          "speaker": "Hamza Alsamraee",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "CPC index 1.39 at week 5",
+            "CPC index 1.60 at week 10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hamza-newform-ad-variations-per-concept-2026-01-26",
+      "title": "Hamza Alsamraee (NewForm): test about 10 variations of a concept before killing it, and stop after four straight losers",
+      "author": "Hamza Alsamraee (@HamzaAlsamraee), cofounder and CEO of NewForm, an ad-creative agency for apps that also sells the creative-testing software Framework",
+      "url": "https://blog.newform.com/p/how-many-ad-variations-should-you-make",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-01-26",
+      "checkedAt": "2026-11-27",
+      "topics": [
+        "ad variations",
+        "concepts versus variations",
+        "creative testing on Meta",
+        "false negatives in ad tests",
+        "when to kill a concept",
+        "variation testing"
+      ],
+      "activationTopics": [
+        "hamzaalsamraee",
+        "alsamraee",
+        "newform"
+      ],
+      "activationPhrases": [
+        "how many variations",
+        "ad variations",
+        "variations per concept",
+        "variations of an ad",
+        "variations of one ad",
+        "variation testing",
+        "concepts or variations",
+        "concepts versus variations",
+        "concepts vs variations",
+        "new concepts or",
+        "kill a concept",
+        "kill the concept",
+        "false negative",
+        "iterate on winners",
+        "iterations or new"
+      ],
+      "coverage": "Essay read in full on 2026-11-27 with its 18 images, plus his July 2026 X post on turning off test winners. Saved: 2 charts.",
+      "summary": "Self-reported NewForm data (26 Jan 2026): 2360 ads with significant spend, 365 concepts, 31 clients, tested on Meta through its own software. Measured: 131 concepts had at least one winner and 234 had none; inside one concept the best and worst ad differ by 4.55x on average; in winning concepts the share of ads that win has a median of 0.273 and a mean of 0.336. Model: at a 25% hit rate, testing one ad of a winning concept wrongly kills it 75% of the time and two ads 56.25%; catching 80% of winning concepts takes 6-7 variations, 90% takes 11 and 95% takes 16, provided the variations differ enough. NewForm makes about 9.7 ads per concept. Rules he draws: new accounts should run more concepts with fewer variations first (about 10 concepts in the first 6 weeks); when the first four ads that get spend are losers, stop the concept (4% of such batches had a later winner); after roughly 9 failed variations a fresh concept is the better bet (model). Related (29 Jul 2026): Meta spends first on the most scalable variation only about 60% of the time, so he moves a test winner to the scale campaign and lets the other variations spend.",
+      "application": "Sauce synthesis: never judge a concept on one or two ads; with a small budget run fewer concepts but give each 4 to 6 clearly different executions, apply the four-loser stop, and widen to about 10 only for concepts that showed a winner. Proposals.",
+      "limits": "Self-reported and unaudited, one agency, Meta only; the recall figures and the switch point are model outputs, and \"winner\" depends on each client's KPI. Conflict of interest: he sells ad production and testing software, so more ads and more tests match what he sells. Complementary: Manson Chen's 4-6 variations per concept and Pok Pok's 70/30 split (growth-gems-creative-iteration-vs-new-concepts), Gessica Bicego's 5-10 iterations (gessica-meta-2026-creative-testing). Context-dependent: Hector Serrano says Meta groups look-alike ads, which fatigue faster (hector-serrano-open-briefs-creative-diversity), and the course teaches testing concepts, not tiny variations; Hamza's own condition is that variations must differ. Ten variations per concept at a $40 CPA costs far more than Gessica's about $1,440 per concept. Proposed test: 6 weeks, half the concepts with 2 ads and half with 6 distinct ads at equal spend per concept; count concepts that produce a winner per $1,000. Not a Sauce mentor's measured result.",
+      "visuals": [
+        {
+          "id": "hamza-newform-hit-rate-within-winning-concepts",
+          "title": "In 131 winning ad concepts, the share of ads that won: median 0.273, mean 0.336",
+          "url": "https://gimmethesauce.com/research/hamza-alsamraee-newform/hit-rate-within-winning-concepts.webp",
+          "sourceUrl": "https://blog.newform.com/p/how-many-ad-variations-should-you-make",
+          "basis": "self-reported",
+          "topics": [
+            "ad variations",
+            "concepts versus variations",
+            "false negatives in ad tests"
+          ],
+          "caption": "NewForm (Hamza Alsamraee), January 2026: histogram of hit rate (share of ads in a concept that are winners) for the 131 concepts with at least one winner: mean 0.336, median 0.273, p25 0.167, p75 0.477. Most winning concepts have more losing ads than winning ones. Self-reported.",
+          "publisher": "NewForm (Hamza Alsamraee)",
+          "speaker": "Hamza Alsamraee",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "median hit rate 0.273 in winning concepts",
+            "131 winning concepts"
+          ]
+        },
+        {
+          "id": "hamza-newform-variations-vs-top-quartile-winner",
+          "title": "Model: chance of finding at least one top-quartile winner in a winning concept, by number of variations tested",
+          "url": "https://gimmethesauce.com/research/hamza-alsamraee-newform/variations-vs-top-quartile-winner.webp",
+          "sourceUrl": "https://blog.newform.com/p/how-many-ad-variations-should-you-make",
+          "basis": "illustrative",
+          "topics": [
+            "ad variations",
+            "variation testing",
+            "how many variations"
+          ],
+          "caption": "NewForm (Hamza Alsamraee), January 2026: modelled probability of at least one top-quartile winner by number of variations tested in a winner-capable concept (median client, 25th-75th percentile band). The curve passes roughly 0.6 at 10 variations and 0.85 at 20. A model built on NewForm client data, not a measured outcome.",
+          "publisher": "NewForm (Hamza Alsamraee)",
+          "speaker": "Hamza Alsamraee",
+          "stage": "acquisition",
+          "kind": "chart"
+        }
+      ]
+    },
+    {
+      "id": "hamza-newform-hook-rate-vs-winners-2026-05-12",
+      "title": "Hamza Alsamraee (NewForm): hook rate and hold rate barely predict which ad wins on conversions; CTR is a weak but usable early screen",
+      "author": "Hamza Alsamraee (@HamzaAlsamraee), cofounder and CEO of NewForm, an ad-creative agency for apps that also sells the creative-testing software Framework",
+      "url": "https://www.newform.com/perspectives/hook-rates-are-a-scam",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-05-12",
+      "checkedAt": "2026-11-27",
+      "topics": [
+        "hook rate",
+        "hold rate",
+        "CTR as an early signal",
+        "leading indicators in ad testing",
+        "thumbstop ratio",
+        "judging ad creatives"
+      ],
+      "activationTopics": [
+        "hamzaalsamraee",
+        "alsamraee",
+        "newform"
+      ],
+      "activationPhrases": [
+        "hook rate",
+        "hook rates",
+        "hold rate",
+        "thumbstop",
+        "thumb stop",
+        "3 second view",
+        "3-second view",
+        "leading indicator",
+        "leading indicators",
+        "early signal",
+        "ctr predict",
+        "good ctr",
+        "high ctr",
+        "low ctr"
+      ],
+      "coverage": "Essay read in full on 2026-11-27 with its 2 charts. Saved: both.",
+      "summary": "Self-reported NewForm data (12 May 2026): 4,067 Meta ads from 23 client accounts, tested between Q4 2024 and Q1 2026; each metric is ranked inside the ad's own test batch and a winner beats the batch control on conversions at 95% confidence. Measured: the within-batch correlation between hook rate and winning is 0.036; winners average a normalized hook rate of 0.858 and hold rate of 0.694, losers 0.853 and 0.680. Against a baseline winner rate of 8.5%, top-quartile hook-rate ads win 10.0% of the time and bottom-quartile ads 6.0%; for hold rate 9.7% and 7.1%. CTR is the only metric with a steady gradient: 13.1%, 9.8%, 6.9% and 4.6% from best to worst quartile, with a correlation of about 0.15. His advice: read hook rate like a bounce rate (a 5% hook rate probably means a broken ad, a 90% one does not mean a winner), use a bad CTR to screen out ads when samples are small, and judge on the event you pay for: install, trial, subscription or purchase. He adds that one undisclosed format won in 15 of the 23 accounts where it was tried; in October 2026 he wrote that no format wins everywhere.",
+      "application": "Sauce synthesis: keep hook rate and CTR as checks for broken ads, never as the reason to scale; rank test ads on cost per trial or payer, and when conversions are too few, use CTR only to drop the bottom quarter. Proposals.",
+      "limits": "Self-reported, one agency, Meta only. The headline says 10,000+ ads but the data set is 4,067; the scatter legend (578 winners, 3,489 losers) does not match the 8.5% baseline and the essay does not explain it. Conflict of interest: he sells ad production and testing software, so more ads and more tests match what he sells. The essay promotes Framework, which declares these winners. Complementary: Adapty finds cost per payer is not monotonic in hook rate, $67, $45 and $58 across thirds (adapty-meta-q3-hooks), and Marcus Burke shows the cheaper trial was the dearer payer (marcus-meta-workflows-2026-breakdown-reporting). Context-dependent: Manson Chen gives working thresholds, hook rate above 30% and link CTR above 1% (growth-gems-ad-creative-formats-and-benchmarks); both hold if thresholds are floors, not predictors. Proposed test: over your last 30 tested ads, rank by hook rate and by cost per paid conversion and compare the two top-10 lists. Not a Sauce mentor's measured result.",
+      "visuals": [
+        {
+          "id": "hamza-newform-winner-rate-by-metric-quartile",
+          "title": "Share of ads that won on conversions, by within-batch quartile of hook rate, hold rate and CTR (baseline 8.5%)",
+          "url": "https://gimmethesauce.com/research/hamza-alsamraee-newform/winner-rate-by-metric-quartile.webp",
+          "sourceUrl": "https://www.newform.com/perspectives/hook-rates-are-a-scam",
+          "basis": "self-reported",
+          "topics": [
+            "hook rate",
+            "hold rate",
+            "CTR as an early signal",
+            "leading indicators in ad testing"
+          ],
+          "caption": "NewForm (Hamza Alsamraee), May 2026: winner rate by quartile, best to worst in batch. Hook rate 10.0%, 10.3%, 8.1%, 6.0%; hold rate 9.7%, 9.0%, 8.6%, 7.1%; CTR 13.1%, 9.8%, 6.9%, 4.6%; baseline 8.5%. Limited to batches with at least 4 ads. Self-reported.",
+          "publisher": "NewForm (Hamza Alsamraee)",
+          "speaker": "Hamza Alsamraee",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "CTR top quartile wins 13.1% vs 4.6% bottom",
+            "hook rate top quartile 10.0% vs 6.0% bottom",
+            "baseline winner rate 8.5%"
+          ]
+        },
+        {
+          "id": "hamza-newform-hook-rate-vs-hold-rate-scatter",
+          "title": "Winning and losing ads overlap almost fully on hook rate and hold rate",
+          "url": "https://gimmethesauce.com/research/hamza-alsamraee-newform/hook-rate-vs-hold-rate-scatter.webp",
+          "sourceUrl": "https://www.newform.com/perspectives/hook-rates-are-a-scam",
+          "basis": "self-reported",
+          "topics": [
+            "hook rate",
+            "hold rate",
+            "judging ad creatives"
+          ],
+          "caption": "NewForm (Hamza Alsamraee), May 2026: each dot is an ad placed by normalized hook rate and hold rate within its batch; winners (green, n=578) and losers (red, n=3,489) overlap, with centroids at (0.858, 0.694) and (0.853, 0.680). The legend counts do not match the essay's 8.5% baseline and two labels are cut off in the original. Self-reported.",
+          "publisher": "NewForm (Hamza Alsamraee)",
+          "speaker": "Hamza Alsamraee",
+          "stage": "acquisition",
+          "kind": "chart"
         }
       ]
     },

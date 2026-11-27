@@ -751,6 +751,15 @@
     "avatar": "/avatars/alex-becker.jpg"
   },
   {
+    "slug": "hamza-alsamraee",
+    "kind": "expert",
+    "name": "Hamza Alsamraee",
+    "handle": "HamzaAlsamraee",
+    "headline": "Ad creative for apps · volume, testing & scaling on Meta",
+    "accent": "#e4572e",
+    "avatar": "/avatars/hamza-alsamraee.jpg"
+  },
+  {
     "slug": "arnaud-labossiere",
     "kind": "expert",
     "name": "Arnaud Labossière",
