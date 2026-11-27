@@ -31,7 +31,7 @@ Here’s an illustrative example for one territory, one platform and an app with
 
 The share of impressions coming from search halved. Apply the old rates to the new volumes: 4,000 × 12% + 6,000 × 4% = **720 expected downloads**. That matches what happened. The aggregate drop supplies no evidence that screenshot two hurt conversion. It also tells you nothing about whether the extra referral users were worth acquiring.
 
-Use Apple’s definitions when you copy the figures. Its store conversion metric uses unique device impressions as the denominator. Total downloads include redownloads, and pre-orders have their own counting rule. Dividing first-time downloads by product page views answers a different question. [Apple’s metric definitions](https://developer.apple.com/help/app-store-connect-analytics/reference/metrics-definitions)
+Use Apple’s definitions when you copy the figures. Its store conversion metric uses unique device impressions as the denominator. Total downloads include redownloads, and pre-orders have their own counting rule. Dividing first-time downloads by product page views answers a different question. [Apple’s metric definitions](https://developer.apple.com/help/app-store-connect-analytics/reference/metrics-definitions) The same care applies when you judge the overall rate against other apps: [compare it with the benchmark that shares its denominator](/blog/app-store-conversion-rate-benchmark), such as your peer group percentiles in App Store Connect, not a published tap-to-download rate.
 
 ## Do the comparison on your own app
 
