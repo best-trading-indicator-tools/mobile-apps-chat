@@ -13,10 +13,8 @@ export const metadata: Metadata = { title, description, alternates: { canonical:
 // Log scale from 1,000 to 50 million views: the gaps are too wide for a linear bar.
 const LOW = 3, HIGH = Math.log10(50_000_000);
 const width = (n: number) => `${Math.max(2, ((Math.log10(n) - LOW) / (HIGH - LOW)) * 100).toFixed(1)}%`;
-const at = (t: number) => `${NO_VIEWS_SOURCE.url}&t=${t}s`;
 
 const TONE = { hit: 'text-[#4ade80]', flop: 'text-[#f87171]' } as const;
-const clock = (t: number) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 const TRIES = [16, 16, 16, 6, 20, 20, 100, 26, 10, 14];
 
 /** One comparison from the video: the previews are stills, the labels and counts are drawn here in English. */
@@ -37,10 +35,7 @@ function Compare({ c }: { c: Comparison }) {
         {shot.label && <p className={'text-[0.8125rem] leading-5 ' + (shot.views ? 'mt-0.5 text-muted' : 'mt-2 ' + (shot.tone ? TONE[shot.tone] : 'text-[#d8d7d5]'))}>{shot.label}</p>}
       </li>)}
     </ul>}
-    <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-sm leading-6">
-      {c.note && <span className="text-[#d8d7d5]">{c.note}</span>}
-      <a href={at(Math.floor(c.t))} rel="nofollow noopener" target="_blank" className="shrink-0 text-dim underline underline-offset-4 hover:text-text">In the video at {clock(c.t)} ↗</a>
-    </figcaption>
+    {c.note && <figcaption className="mt-3 text-sm leading-6 text-[#d8d7d5]">{c.note}</figcaption>}
   </figure>;
 }
 
@@ -89,7 +84,6 @@ export default function NoViewsPage() {
           <p className="font-mono text-xs text-sauce">Reasons {part.reasons[0].n} to {part.reasons.at(-1)!.n}</p>
           <h2 id={part.id + '-title'} className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">{part.title}</h2>
           <p className="mt-3 text-[0.975rem] leading-7 text-muted">{part.lede}</p>
-          <a href={at(part.t)} rel="nofollow noopener" target="_blank" className="mt-3 inline-block text-sm text-sauce underline underline-offset-4">Watch this part ↗</a>
           {part.id === 'film' && <figure className="mt-6 rounded-2xl border border-line bg-panel p-5">
             <h3 className="text-sm font-semibold">Out of the 24 most viral videos</h3>
             <ul className="mt-4 space-y-3">{TOP_24.map(row => <li key={row.label}>
