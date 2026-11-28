@@ -1768,6 +1768,42 @@
           "pinned": false
         }
       ]
+    },
+    {
+      "slug": "benny-glitchy",
+      "name": "Benny",
+      "handle": "GlitchCEO",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Reviewed November 28, 2026 from all 358 posts on his Posts tab and his own threads, read through the public X mirror. He opens posts with a capital letter and uses a capital I; short lines separated by blank lines, usually without a final period, with occasional capitals for emphasis and frequent emoji in 2024. Longer posts are plain paragraphs. Use sentence case and short lines, keep his blunt, fast, act-now directness, and don't imitate his swearing, income flexing, digs at dropshippers, agencies and course sellers, or pitches for Glitchy.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/GlitchCEO/status/2109278512557314291",
+          "excerpt": "Sell and market before you build.",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/GlitchCEO/status/1980876260634161386",
+          "excerpt": "You don’t need motivation. You need results.",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/GlitchCEO/status/2120914471338049889",
+          "excerpt": "Build a profitable scalable business. That’s your priority.",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/GlitchCEO/status/1797009230706114713",
+          "excerpt": "Work an offer into your skillset",
+          "verification": "original post text read via public X mirror API",
+          "pinned": false
+        }
+      ]
     }
   ]
 }

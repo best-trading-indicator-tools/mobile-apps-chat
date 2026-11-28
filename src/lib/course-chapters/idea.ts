@@ -312,6 +312,7 @@ export const chapters: Chapter[] = [
           'The strongest early signal is a payment. Before she could afford app development, Anada Lakra delivered the outcome manually, with emailed videos and worksheets, and got her first paying users that way. Her advice: define the next milestone and find a low-cost way to prove it [anada][anada-d].',
           'Speed matters as much as rigor. EP’s rule is to shorten the time from idea to a meaningful test, define in advance what progress would look like and when you will reconsider, instead of repeating a test that does not work [ep-speed].',
           'Arnaud Labossière applies the same logic once a product is half built: do not park interested people on a waitlist. Onboard them, take payment for the unfinished version, say plainly that it is unfinished, write to each buyer yourself and offer a refund or a few free months in exchange for blunt feedback [arnaud-wait]. The rule comes from one consulting call he describes, with no result shown, so keep the honesty conditions that go with it: buyers know what they are paying for and can get their money back [arnaud-wait-d].',
+          'Benny, who runs the affiliate platform Glitchy, tests one step earlier, before anything is built: an ad that shows exactly what you plan to sell, sent to an early-access page with a form that takes an email and asks what the person wants from the product. He reads two numbers, the share of viewers who click the ad and the number who fill in the form, then tries a presale and builds only if that comes close to paying for itself [benny-sell-d]. He gives no thresholds and no results, and his own example ad quotes a survey that does not exist: say plainly that it is early access, invent nothing, and promise a refund on any presale [benny-sell][benny-sell-d].',
         ],
       },
       {
@@ -363,6 +364,8 @@ export const chapters: Chapter[] = [
       'gabriel-tt': note('gabriel-app-tiktok-validation'),
       'arnaud-wait': doc('arnaud-labossiere', 'arnaud-labossiere-kill-what-works-stop-waiting-minimum-viable-guru-2026'),
       'arnaud-wait-d': d('arnaud-labossiere', 'We\'ve spent months building'),
+      'benny-sell': doc('benny-glitchy', 'benny-sell-before-you-build-ad-test-2022-12-22'),
+      'benny-sell-d': d('benny-glitchy', 'I have an app idea'),
       'arnaud-grid': doc('arnaud-labossiere', 'arnaud-labossiere-idea-over-execution-three-ideas-screening-checklist-2026'),
       'arnaud-grid-d': d('arnaud-labossiere', 'I have three or four business ideas'),
       'gems-organic': note('growth-gems-organic-validation-vs-organic-scale'),

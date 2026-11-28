@@ -308,3 +308,14 @@ test('course, coaching and paid community questions route to Arnaud Labossière;
   assert.notEqual(detectProblemTopics('How much should I pay TikTok creators for UGC videos?')[0]?.id, 'info-business');
   assert.notEqual(detectProblemTopics('My app paywall converts badly. Should I change the price of the annual plan?')[0]?.id, 'info-business');
 });
+
+test('Affiliate and pay-per-result questions route to Benny (Glitchy) first; other paid-ads routes are unchanged', () => {
+  for (const [problem, topicId, product] of [['Should I start an affiliate program for my app, and what do I pay affiliates?', 'ads', 'mobile'], ['Is paying per install through a CPA network worth it for a subscription app?', 'ads', 'mobile'], ['How much commission should affiliates get for my SaaS?', 'acquisition', 'mobile'], ['Can I pay creators as affiliates instead of a flat fee?', 'influencer-partnerships', 'mobile']] as const) {
+    const matches = recommendMentors({ problem, topicId, product, team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+    assert.equal(matches[0].slug, 'benny-glitchy', problem);
+    assert.equal(new Set(matches.map(m => m.slug)).size, matches.length, problem);
+  }
+  for (const problem of ['Should I run paid ads for my app?', 'How many ad variations should I make per concept before I kill it?', 'What CPI should I expect from paid ads?'])
+    assert.ok(!recommendMentors({ problem, topicId: 'ads', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER).some(m => m.slug === 'benny-glitchy'), problem);
+  assert.notEqual(recommendMentors({ problem: 'How do I add affiliates to my paid community?', topicId: 'info-business', product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'benny-glitchy');
+});

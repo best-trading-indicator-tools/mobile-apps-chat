@@ -65200,6 +65200,687 @@ export const FOUNDERS: Founder[] = [
     ]
   },
   {
+    "slug": "benny-glitchy",
+    "kind": "expert",
+    "name": "Benny",
+    "handle": "GlitchCEO",
+    "headline": "Affiliates & pay-per-result growth · original ad creative, test before you build",
+    "accent": "#7c3aed",
+    "avatar": "/avatars/benny-glitchy.jpg",
+    "bio": "Independent AI mentor based on Benny (@GlitchCEO), founder and CEO of Glitchy, a Miami platform where affiliate marketers promote other companies' offers, many of them apps, and brands pay per result. Decide whether an affiliate program fits your app and how to pay for it, come up with ads that are not copies, test an ad and its landing page properly, and check demand before you build. It will not teach the grey-area tactics he has posted.",
+    "apps": [
+      {
+        "name": "Glitchy",
+        "note": "Affiliate marketing platform and free training community, Miami · he states 200,000+ users, 2,000+ affiliate programs and $100M+ paid out to marketers, all self-reported · disclosed interest, never promoted"
+      },
+      {
+        "name": "Dropshipping stores",
+        "note": "His e-commerce brands from 2020 to 2022 · he states about $7M in sales, self-reported"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "His figures change from post to post ($30M in the first year, $50M a year, '$0 to $100,000,000 in 2 years', $100M paid out to marketers). All are his own statements, none was independently verified, and a network's revenue is mostly money passed on to affiliates, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Affiliate programs",
+      "Pay-per-result marketing",
+      "Original ad creative",
+      "A/B testing",
+      "Sell before you build",
+      "Community-led startup",
+      "Funnels & retargeting",
+      "Hiring assistants"
+    ],
+    "starters": [
+      "Should I put my app on an affiliate network, and what should I pay per result?",
+      "I keep copying competitors' winning ads. Why should I make my own?",
+      "I have an app idea. How do I check demand before I build it?",
+      "How do I A/B test my ad and my landing page without fooling myself?",
+      "My ad shows our biggest success story and nobody clicks. Why?",
+      "How do I build a product with my community instead of guessing?"
+    ],
+    "sources": [
+      {
+        "title": "How to stop relying on stolen ads (32-minute talk)",
+        "url": "https://x.com/GlitchCEO/status/2126462847978733637",
+        "type": "x"
+      },
+      {
+        "title": "My \"MVP\" advertising secret: sell before you build",
+        "url": "https://x.com/GlitchCEO/status/1606054094602489882",
+        "type": "x"
+      },
+      {
+        "title": "Community based startups: how I created Glitchy",
+        "url": "https://x.com/GlitchCEO/status/1823663032465285470",
+        "type": "x"
+      },
+      {
+        "title": "Advice on starting an affiliate program",
+        "url": "https://x.com/GlitchCEO/status/1978208620740501940",
+        "type": "x"
+      },
+      {
+        "title": "A $1,000 result got 3x the clicks of a $20,000 one",
+        "url": "https://x.com/GlitchCEO/status/1809904141365641569",
+        "type": "x"
+      },
+      {
+        "title": "Glitchy's ten team laws",
+        "url": "https://x.com/GlitchCEO/status/1980693167868715475",
+        "type": "x"
+      },
+      {
+        "title": "Why networks hide margins and what to track instead",
+        "url": "https://x.com/GlitchCEO/status/1843479833361428583",
+        "type": "x"
+      },
+      {
+        "title": "Last-click attribution is structurally exploitable",
+        "url": "https://x.com/GlitchCEO/status/2075849119642358165",
+        "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "benny-first-to-market-stop-copying-ads-2026-11-27",
+        "title": "Benny (Glitchy): copying winning ads caps you; being first with an ad, channel or offer is worth 3 to 4 times more (2026)",
+        "url": "https://x.com/GlitchCEO/status/2126462847978733637",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "copy competitors ads",
+          "stolen ads",
+          "first to market",
+          "original ad creative",
+          "first mover advantage",
+          "ad spy tools",
+          "creative marketer",
+          "copycats",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "benny-creative-inspiration-and-getting-unstuck-2026-11-27",
+        "title": "Benny (Glitchy): where to find new ad ideas, and how to stop being stuck (2026)",
+        "url": "https://x.com/GlitchCEO/status/2126462847978733637#t=4m21s",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "ad inspiration",
+          "creative ideas",
+          "ad angles",
+          "pain points",
+          "target audience",
+          "brainstorming",
+          "ad spy tools",
+          "historical ad campaigns",
+          "ads",
+          "product",
+          "ai",
+          "launch"
+        ]
+      },
+      {
+        "id": "benny-ad-rules-ctr-cpm-content-is-targeting-2026-11-27",
+        "title": "Benny (Glitchy): ad rules: match the ad to the page, CTR times conversion times CPM, and let the content pick the audience (2026)",
+        "url": "https://x.com/GlitchCEO/status/2126462847978733637#t=11m52s",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "ad and landing page mismatch",
+          "CTR",
+          "CPM",
+          "conversion rate",
+          "broad targeting",
+          "content is the targeting",
+          "engagement signals",
+          "creator account ads",
+          "Spark ads",
+          "ads",
+          "creator"
+        ]
+      },
+      {
+        "id": "benny-multi-step-retargeting-and-owning-the-contact-2026-11-27",
+        "title": "Benny (Glitchy): three-step retargeting from a creator ad, and why you should keep a way to reach the user again (2026)",
+        "url": "https://x.com/GlitchCEO/status/2126462847978733637#t=19m21s",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "retargeting sequence",
+          "multi-step ads",
+          "influencer ad",
+          "funnel",
+          "email capture",
+          "push notifications",
+          "buy one get one",
+          "video sales letter",
+          "product"
+        ]
+      },
+      {
+        "id": "benny-ab-testing-rules-and-quality-campaign-2026-11-27",
+        "title": "Benny (Glitchy): A/B testing rules for ads and funnels, and running one campaign for quality and one for return (2026)",
+        "url": "https://x.com/GlitchCEO/status/2126462847978733637#t=25m58s",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "A/B testing ads",
+          "split test",
+          "one variable at a time",
+          "landing page test",
+          "funnel test",
+          "traffic quality",
+          "ROAS",
+          "campaign budget optimization",
+          "revenue",
+          "brand"
+        ]
+      },
+      {
+        "id": "benny-sell-before-you-build-ad-test-2022-12-22",
+        "title": "Benny (Glitchy): sell before you build: run an ad and an early-access page before the product exists (2022)",
+        "url": "https://x.com/GlitchCEO/status/1606054094602489882",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2022-12-22",
+        "topics": [
+          "sell before you build",
+          "validate app idea",
+          "smoke test",
+          "early access landing page",
+          "waitlist",
+          "MVP",
+          "idea validation with ads",
+          "fake door test",
+          "mvp",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "benny-equal-tests-and-primitive-mvp-2022-12-22",
+        "title": "Benny (Glitchy): keep tests equal, and test the idea in its most primitive state (2022)",
+        "url": "https://x.com/GlitchCEO/status/1606054102072320000",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2022-12-22",
+        "topics": [
+          "fair test",
+          "MVP comparison",
+          "false positive",
+          "idea validation",
+          "landing page test",
+          "profit margin"
+        ]
+      },
+      {
+        "id": "benny-presale-step-before-building-2025-10-14",
+        "title": "Benny (Glitchy): landing page and ads first, then early-access sign-ups, then presales, then build (2025)",
+        "url": "https://x.com/GlitchCEO/status/1978234432931639746",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-14",
+        "topics": [
+          "presale",
+          "validate before building",
+          "early access",
+          "landing page first",
+          "idea validation",
+          "build quality",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "benny-test-more-ideas-sell-before-build-2026-10-11",
+        "title": "Benny (Glitchy): \"It's not that your ideas suck. It's that you haven't tested enough of them.\" (2026)",
+        "url": "https://x.com/GlitchCEO/status/2109278512557314291",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-11",
+        "topics": [
+          "test more ideas",
+          "sell before you build",
+          "idea validation",
+          "number of ideas",
+          "product",
+          "distribution"
+        ]
+      },
+      {
+        "id": "benny-community-first-startup-glitchy-2024-08-14",
+        "title": "Benny (Glitchy): building a startup around a community: survey members, build with them, launch to them (2024)",
+        "url": "https://x.com/GlitchCEO/status/1823663032465285470",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-08-14",
+        "topics": [
+          "community-led startup",
+          "build with users",
+          "Discord community",
+          "user surveys",
+          "beta launch",
+          "waitlist launch",
+          "feature requests",
+          "Lean Startup",
+          "launch",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "benny-smaller-proof-beat-bigger-proof-split-test-2024-07-07",
+        "title": "Benny (Glitchy): a $1,000 first-week result got 3 times the clicks of a $20,000 day in his ad test (2024)",
+        "url": "https://x.com/GlitchCEO/status/1809904141365641569",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-07-07",
+        "topics": [
+          "social proof",
+          "believable claims",
+          "testimonial ads",
+          "too good to be true",
+          "ad click-through rate",
+          "results screenshots",
+          "split test",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "benny-advice-to-brands-starting-an-affiliate-program-2025-10-14",
+        "title": "Benny (Glitchy): starting an affiliate program: who your affiliates are decides it, and give up margin at the start (2025)",
+        "url": "https://x.com/GlitchCEO/status/1978208620740501940",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-14",
+        "topics": [
+          "affiliate program for app",
+          "affiliate marketing",
+          "pay affiliates",
+          "commission rate",
+          "pay per install",
+          "performance marketing",
+          "CPA network",
+          "creator commissions",
+          "product"
+        ]
+      },
+      {
+        "id": "benny-pay-per-result-pitch-to-brands-2025-10-06",
+        "title": "Benny (Glitchy): his pay-per-result pitch to brands: thousands of affiliates, a strict conversion event, one invoice (2025)",
+        "url": "https://x.com/GlitchCEO/status/1975301336280481976",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-06",
+        "topics": [
+          "pay per result marketing",
+          "affiliate network for apps",
+          "conversion event",
+          "traffic quality",
+          "app installs",
+          "lead generation",
+          "affiliate payouts",
+          "brand",
+          "revenue",
+          "ads",
+          "launch",
+          "retention"
+        ]
+      },
+      {
+        "id": "benny-why-networks-hide-margins-roas-is-the-truth-2024-10-08",
+        "title": "Benny (Glitchy): affiliate networks set CPA and EPC as they like; your own return is the only true number (2024)",
+        "url": "https://x.com/GlitchCEO/status/1843479833361428583",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-10-08",
+        "topics": [
+          "affiliate network margins",
+          "EPC",
+          "CPA",
+          "ROAS",
+          "affiliate payouts",
+          "network fees",
+          "rebrokering",
+          "revenue"
+        ]
+      },
+      {
+        "id": "benny-small-test-caps-put-affiliates-off-2024-11-11",
+        "title": "Benny (Glitchy): a $250 test cap is too small for an affiliate to bother with (2024)",
+        "url": "https://x.com/GlitchCEO/status/1855928128570261685",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-11-11",
+        "topics": [
+          "affiliate test budget",
+          "offer cap",
+          "pay per result test",
+          "affiliate program launch",
+          "CPA network"
+        ]
+      },
+      {
+        "id": "benny-how-glitchy-sweepstakes-offers-work-2025-12-09",
+        "title": "Benny (Glitchy): how the sweepstakes offers on Glitchy work: survey, opt-in, then an offer wall of app installs and trials (2025)",
+        "url": "https://x.com/GlitchCEO/status/1998274098154049980",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-12-09",
+        "topics": [
+          "sweepstakes offers",
+          "offer wall",
+          "incentivized installs",
+          "incentivised traffic",
+          "app install quality",
+          "reward apps",
+          "lead generation",
+          "retention"
+        ]
+      },
+      {
+        "id": "benny-glitchy-team-laws-2025-10-21",
+        "title": "Benny (Glitchy): the ten team laws he says took Glitchy 'from $0 to $100,000,000 in 2 years' (2025)",
+        "url": "https://x.com/GlitchCEO/status/1980693167868715475",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-21",
+        "topics": [
+          "team principles",
+          "company culture",
+          "simplify product",
+          "remove steps",
+          "peer review",
+          "bureaucracy",
+          "user first",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "benny-hiring-trial-and-delegation-lessons-2022-07-22",
+        "title": "Benny (Glitchy): hiring assistants: bring in 10 to 30 applicants, give a test, run a one-week trial, use contracts (2022)",
+        "url": "https://x.com/GlitchCEO/status/1550480830824325121",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2022-07-22",
+        "topics": [
+          "hiring virtual assistants",
+          "delegation",
+          "trial week",
+          "contracts",
+          "paying contractors",
+          "onlinejobs",
+          "outsourcing",
+          "hiring"
+        ]
+      },
+      {
+        "id": "benny-tasks-not-hours-for-digital-teams-2025-11-18",
+        "title": "Benny (Glitchy): give a digital team tasks and deadlines, not 9-to-5 hours (2025)",
+        "url": "https://x.com/GlitchCEO/status/1990721275476554036",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-11-18",
+        "topics": [
+          "remote team",
+          "working hours",
+          "team morale",
+          "results not hours",
+          "managing a team"
+        ]
+      },
+      {
+        "id": "benny-skill-before-offer-and-one-focus-2024-06-01",
+        "title": "Benny (Glitchy): fit the offer to your skill, not your skill to the offer, and keep one focus (2024)",
+        "url": "https://x.com/GlitchCEO/status/1797009230706114713",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-06-01",
+        "topics": [
+          "focus",
+          "pick a channel",
+          "skillset",
+          "one business model",
+          "marketing skill",
+          "channel choice",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "benny-starting-with-ads-or-organic-2024-07-13",
+        "title": "Benny (Glitchy): starting out: $500 to $1,000 to learn paid ads, organic if you have no money (2024)",
+        "url": "https://x.com/GlitchCEO/status/1812244366649446573",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-07-13",
+        "topics": [
+          "first ad budget",
+          "paid ads or organic",
+          "starting budget",
+          "beginner ads",
+          "TikTok ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "benny-organic-mass-account-playbook-2024-05-29",
+        "title": "Benny (Glitchy): his 2024 organic playbook: several accounts reposting other people's viral videos (history, not advised)",
+        "url": "https://x.com/GlitchCEO/status/1795942739642871816",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-05-29",
+        "topics": [
+          "mass posting",
+          "multiple accounts",
+          "reposting videos",
+          "organic affiliate",
+          "Instagram Reels",
+          "account farms",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "benny-ad-platform-glitches-he-no-longer-recommends-2023-08-12",
+        "title": "Benny (Glitchy): the ad-platform \"glitches\" his name comes from, and his own warning not to run them now (2023)",
+        "url": "https://x.com/GlitchCEO/status/1690193809026740224",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-08-12",
+        "topics": [
+          "ad platform exploits",
+          "pixel cloaking",
+          "ad approval",
+          "bid tricks",
+          "engagement panels",
+          "platform rules",
+          "account bans"
+        ]
+      },
+      {
+        "id": "benny-social-seo-sniping-undisclosed-links-2025-05-09",
+        "title": "Benny (Glitchy): \"Social SEO sniping\": answering Reddit and Facebook posts with affiliate links (2025, not advised)",
+        "url": "https://x.com/GlitchCEO/status/1920938396148498611",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-05-09",
+        "topics": [
+          "Reddit marketing",
+          "Facebook groups",
+          "community posting",
+          "undisclosed affiliate links",
+          "bought upvotes",
+          "astroturfing",
+          "problem solution posts",
+          "product"
+        ]
+      },
+      {
+        "id": "benny-last-click-attribution-is-exploitable-2026-07-11",
+        "title": "Benny (Glitchy): the Phia case: \"last-click attribution is just a structurally exploitable model\" (2026)",
+        "url": "https://x.com/GlitchCEO/status/2075849119642358165",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-07-11",
+        "topics": [
+          "last-click attribution",
+          "cookie stuffing",
+          "affiliate fraud",
+          "attribution",
+          "affiliate program risk",
+          "discount code extensions",
+          "creator"
+        ]
+      },
+      {
+        "id": "benny-check-claims-with-traffic-data-2025-10-22",
+        "title": "Benny (Glitchy): check what a founder says about their company against public traffic estimates (2025)",
+        "url": "https://x.com/GlitchCEO/status/1981061366883467371",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-22",
+        "topics": [
+          "due diligence",
+          "vet partners",
+          "traffic estimates",
+          "agency claims",
+          "fake gurus",
+          "verify revenue claims",
+          "revenue"
+        ]
+      },
+      {
+        "id": "benny-ai-video-ads-and-long-prompts-2025-10-04",
+        "title": "Benny (Glitchy): AI video for ad creative: one-line prompts in 2025, essay-long prompts in 2026",
+        "url": "https://x.com/GlitchCEO/status/1974469680057512195",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-04",
+        "topics": [
+          "AI video ads",
+          "AI-generated ads",
+          "ad creative with AI",
+          "prompts",
+          "AI UGC",
+          "AI disclosure",
+          "ads",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "benny-train-an-ai-agent-from-a-screen-recording-2025-11-04",
+        "title": "Benny (Glitchy): train an AI agent on a task from a narrated screen recording and its written procedure (2025)",
+        "url": "https://x.com/GlitchCEO/status/1985713896703836662",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-11-04",
+        "topics": [
+          "AI agent",
+          "standard operating procedure",
+          "automation",
+          "screen recording",
+          "delegating to AI"
+        ]
+      },
+      {
+        "id": "benny-company-figures-he-states-2025-10-14",
+        "title": "Benny (Glitchy): the company figures he states, and how they differ from post to post (2024 to 2026)",
+        "url": "https://x.com/GlitchCEO/status/1978074558948048964",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-14",
+        "topics": [
+          "Glitchy revenue",
+          "Glitchy payouts",
+          "company size",
+          "revenue claims",
+          "background",
+          "revenue"
+        ]
+      },
+      {
+        "id": "benny-ugc-priced-on-click-through-rate-2022-10-13",
+        "title": "Benny (Glitchy): what makes a creator video convert, and why he would pay for click-through rate, not per video (2022)",
+        "url": "https://x.com/GlitchCEO/status/1580511371564699648",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2022-10-13",
+        "topics": [
+          "UGC pricing",
+          "creator video",
+          "click-through rate",
+          "call to action",
+          "creator briefs",
+          "testing videos",
+          "product",
+          "creator",
+          "ads"
+        ]
+      },
+      {
+        "id": "benny-test-ad-platforms-others-ignore-2024-07-20",
+        "title": "Benny (Glitchy): test the ad platforms other marketers ignore (2024)",
+        "url": "https://x.com/GlitchCEO/status/1814744596351504428",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-07-20",
+        "topics": [
+          "ad platforms",
+          "new channels",
+          "X ads",
+          "Reddit ads",
+          "channel testing",
+          "first to a channel",
+          "ads",
+          "product"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "arnaud-labossiere",
     "kind": "expert",
     "name": "Arnaud Labossière",

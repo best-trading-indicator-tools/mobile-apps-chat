@@ -52344,6 +52344,615 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-27"
     }
   ],
+  "benny-glitchy": [
+    {
+      "id": "benny-first-to-market-stop-copying-ads-2026-11-27",
+      "title": "Benny (Glitchy): copying winning ads caps you; being first with an ad, channel or offer is worth 3 to 4 times more (2026)",
+      "url": "https://x.com/GlitchCEO/status/2126462847978733637",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "copy competitors ads",
+        "stolen ads",
+        "first to market",
+        "original ad creative",
+        "first mover advantage",
+        "ad spy tools",
+        "creative marketer",
+        "copycats"
+      ],
+      "summary": "Local automatic transcript of his 32-minute X video (posted 27 November 2026), read in full; the slides he points at were not seen. He is speaking to Glitchy affiliates who run other companies' offers. 0:00 to 4:21. What he says: (1) Taking other people's ads and editing them slightly is a means to an end. If you cannot find the winning ad someone else is scaling, your revenue stops, and you never get a first-to-market advantage. (2) His claim: being first with a new strategy, a new channel or a type of offer nobody else runs gives 'three to four times better results on average', not 1.5 times. (3) Competitors are slower than you think: they see it, take a few days or a week, copy it, and then it works less well. A slight variation of what already works does not count as original. (4) Two ways he gives to slow copycats: put the call to action where other marketers do not expect it (slide seven of a slideshow when everyone uses slide three), or use a format so different that other marketers scroll past without seeing it is an ad. Limits: the 3 to 4 times figure comes with no data, sample or definition; it is his experience running affiliate offers, not an app's own ads. An ad built so people do not realise it is an ad must still be labelled as the platform requires. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-28",
+      "excerpt": "First to market advantage isn't 1.5 times better. It's three to four times better."
+    },
+    {
+      "id": "benny-creative-inspiration-and-getting-unstuck-2026-11-27",
+      "title": "Benny (Glitchy): where to find new ad ideas, and how to stop being stuck (2026)",
+      "url": "https://x.com/GlitchCEO/status/2126462847978733637#t=4m21s",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad inspiration",
+        "creative ideas",
+        "ad angles",
+        "pain points",
+        "target audience",
+        "brainstorming",
+        "ad spy tools",
+        "historical ad campaigns"
+      ],
+      "summary": "Local automatic transcript of his 32-minute X video (posted 27 November 2026), read in full; the slides he points at were not seen. He is speaking to Glitchy affiliates who run other companies' offers. 4:21 to 11:52. Inspiration: if you look at the same ads every day you will make something 2% different. His sources: search keywords close to your category and engage with every video you find clever, so your feed fills with that kind of content; search X for people showing winning creatives (he warns many are fake); the platforms' own search and trend insight tools; ad spy tools, looking beyond your own product to other offers aimed at the same audience; an AI model asked for angles with very little context, to get variety; and old campaigns such as Apple's Macintosh launch, because 'the concepts are the same'. Getting unstuck: train yourself to name the pain point, the audience and the best platform for any product. Sell the solution, not the thing: solar is sold on energy cost, a reward on what the money buys. Brainstorm with three people you trust and stop sharing with those who give nothing back; he cites The Lean Startup's point that a competitor will not act on your idea until they see it work. Also talk to marketers in other industries, and hire creative people. Limits: opinion from experience, no data. He also says to keep the AI's context short so it does not refuse on terms-of-service grounds; Sauce does not advise working around a model's or a platform's rules. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-28",
+      "excerpt": "You're not going to sell the product on what it is. You're going to sell the consumer on what the solution is."
+    },
+    {
+      "id": "benny-ad-rules-ctr-cpm-content-is-targeting-2026-11-27",
+      "title": "Benny (Glitchy): ad rules: match the ad to the page, CTR times conversion times CPM, and let the content pick the audience (2026)",
+      "url": "https://x.com/GlitchCEO/status/2126462847978733637#t=11m52s",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad and landing page mismatch",
+        "CTR",
+        "CPM",
+        "conversion rate",
+        "broad targeting",
+        "content is the targeting",
+        "engagement signals",
+        "creator account ads",
+        "Spark ads"
+      ],
+      "summary": "Local automatic transcript of his 32-minute X video (posted 27 November 2026), read in full; the slides he points at were not seen. He is speaking to Glitchy affiliates who run other companies' offers. 11:52 to 19:21. His rules for people running ads: (1) Offers that ask more of the user need better content and a better funnel; simple offers do better with a simple call to action and a simple funnel. (2) Think like the consumer at each step. The failures he sees most are small: broken English on the landing page, a page that never says what to do, or an ad that promises something different from the page, which causes drop-off at once. (3) Pixels, demographics and interests have uses, mostly for offers that need high-intent users; many of his affiliates run broad. (4) He says CPM and CPC are controllable: the content, the account you run from and the text on the landing page all change the cost and the quality of the traffic. (5) Treat CTR, funnel conversion rate and CPM as three separate multipliers; the best ad with the best funnel and the cheapest traffic can turn a 1.3x return into 2x or 3x. (6) The content does as much targeting as interest settings: a video with a 40-year-old woman reaches 40-year-old women. (7) Platforms favour accounts and videos that people engage with, so an ad run from a creator's account with a large following can get better traffic, even if its return is lower at first. Limits: no data, examples are hypothetical, and Glitchy is 'called Glitchy because of glitches' that lowered CPM, which included platform exploits he no longer recommends (see his August 2023 thread). Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-28",
+      "excerpt": "The things that you can control as a media buyer, you need to do them very, very well and they need to fit well together."
+    },
+    {
+      "id": "benny-multi-step-retargeting-and-owning-the-contact-2026-11-27",
+      "title": "Benny (Glitchy): three-step retargeting from a creator ad, and why you should keep a way to reach the user again (2026)",
+      "url": "https://x.com/GlitchCEO/status/2126462847978733637#t=19m21s",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "retargeting sequence",
+        "multi-step ads",
+        "influencer ad",
+        "funnel",
+        "email capture",
+        "push notifications",
+        "buy one get one",
+        "video sales letter"
+      ],
+      "summary": "Local automatic transcript of his 32-minute X video (posted 27 November 2026), read in full; the slides he points at were not seen. He is speaking to Glitchy affiliates who run other companies' offers. 19:21 to 25:58. His story from an e-commerce store years ago: ad one ran from a well-known influencer's account, just him using the product; everyone who watched more than six seconds got ad two, a longer video explaining the product; everyone who saw ad two got ad three, a loud, simple buy-one-get-one-free offer. He says he lost money on the first, about broke even on the second and made enough on the third for a 2x return overall, and that people who copied the third ad could not compete because they had neither the audience nor the influencer. Funnels: build the funnel for the offer and for what you want from the user later; collect an email, or use a web app or wallet pass with push notifications, so you can reach the same person again instead of paying for them twice; for a complex, high-payout offer consider several steps with a video and teaching material. He describes a TikTok account that goes live daily and walks viewers through each sign-up step. Limits: one self-reported campaign with no figures beyond 2x; no dates. In the same passage he presents as 'a cool strategy' sending opposite stock picks to two halves of a list so that some people see three correct calls in a row. That is a known fraud pattern. Sauce does not advise it and the persona must not teach it. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-28",
+      "excerpt": "By the time the consumers had gotten to that, they all had seen the product three times."
+    },
+    {
+      "id": "benny-ab-testing-rules-and-quality-campaign-2026-11-27",
+      "title": "Benny (Glitchy): A/B testing rules for ads and funnels, and running one campaign for quality and one for return (2026)",
+      "url": "https://x.com/GlitchCEO/status/2126462847978733637#t=25m58s",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "A/B testing ads",
+        "split test",
+        "one variable at a time",
+        "landing page test",
+        "funnel test",
+        "traffic quality",
+        "ROAS",
+        "campaign budget optimization"
+      ],
+      "summary": "Local automatic transcript of his 32-minute X video (posted 27 November 2026), read in full; the slides he points at were not seen. He is speaking to Glitchy affiliates who run other companies' offers. 25:58 to the end. He calls A/B testing the most underrated thing in marketing: a creative that is 1.3 times better, a strategy that buys traffic 2 times cheaper and a funnel that loses 1.8 times fewer people multiply together, and the parts competitors cannot see are hard to copy. His rules: (1) do not mix variables: when testing five creatives, keep the same funnel and the same ad setup; (2) make sure each version gets an equal share of traffic, because a campaign-level budget will pour the money into one creative before you have data; (3) start with versions that are very different, and only once something works move to small changes such as colour, font and wording, which he says move conversion more than people expect; (4) work on one goal at a time, either quality or revenue. For affiliates squeezed between quality and return he suggests two campaigns at once: a small, tightly targeted one with a deeper funnel for quality, and a broad one with an obvious call to action for return, scaled together, because the brand looks at your overall quality. He adds that better-quality users should earn a higher payout. Limits: no test data is shown; the multipliers are illustrations. The two-campaign idea blends good and weaker traffic so the brand sees an average: a brand buying from affiliates should ask for quality by source for that reason. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Don't mix variables. If you're testing five creatives, use the same funnel, use the same strategy for all of them."
+    },
+    {
+      "id": "benny-sell-before-you-build-ad-test-2022-12-22",
+      "title": "Benny (Glitchy): sell before you build: run an ad and an early-access page before the product exists (2022)",
+      "url": "https://x.com/GlitchCEO/status/1606054094602489882",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "sell before you build",
+        "validate app idea",
+        "smoke test",
+        "early access landing page",
+        "waitlist",
+        "MVP",
+        "idea validation with ads",
+        "fake door test"
+      ],
+      "summary": "Thread 'My MVP Advertising Secret' read in full through the public X mirror, published 22 December 2022; he quoted it as 'Still valid' on 14 October 2025. Method: once you know what you want to build but not whether anyone wants it, do not spend 12 hours building. Make an ad that shows exactly what you intend to sell, aim it at a very broad audience, with no product built. Send it to a 'coming soon' page with a form that collects contact details and asks 'what would you like to get out of our product'. His reading: the ad's click-through rate tells you how many people are interested; the form submissions tell you how many are very interested. He says it applies to products and to seeking investment. Limits: no numbers or thresholds are given, and he does not say what result is enough. His example ad is a news-style snippet citing 'new surveys' that do not exist; Sauce does not advise invented surveys or fake news formats, and an ad for a product that does not exist yet should say it is early access. The closest library advice is Arnaud Labossiere on validating demand before building.",
+      "publishedAt": "2022-12-22",
+      "checkedAt": "2026-11-28",
+      "excerpt": "The ads CTR will tell you how many people are interested. The form submissions tell you how many are VERY interested."
+    },
+    {
+      "id": "benny-equal-tests-and-primitive-mvp-2022-12-22",
+      "title": "Benny (Glitchy): keep tests equal, and test the idea in its most primitive state (2022)",
+      "url": "https://x.com/GlitchCEO/status/1606054102072320000",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "fair test",
+        "MVP comparison",
+        "false positive",
+        "idea validation",
+        "landing page test",
+        "profit margin"
+      ],
+      "summary": "Same 22 December 2022 thread, read in full through the public X mirror. His point: if you test one idea with a polished page, upsells and emails and another with a bare page, the comparison is unfair and can give a false positive. Each minimum version should exist only to answer one specific question, and all tests should be built to the same level. He adds that if an idea is only barely profitable when everything around it is already built, you have no room to improve it and a rise in ad costs wipes out the margin; if people want it in its most primitive state, it should do better as you build. Limits: reasoning from his e-commerce experience, no data.",
+      "publishedAt": "2022-12-22",
+      "checkedAt": "2026-11-28",
+      "excerpt": "If customers want it in its most primitive state, imagine how it will do as it's built."
+    },
+    {
+      "id": "benny-presale-step-before-building-2025-10-14",
+      "title": "Benny (Glitchy): landing page and ads first, then early-access sign-ups, then presales, then build (2025)",
+      "url": "https://x.com/GlitchCEO/status/1978234432931639746",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "presale",
+        "validate before building",
+        "early access",
+        "landing page first",
+        "idea validation",
+        "build quality"
+      ],
+      "summary": "Reply in his 14 October 2025 ask-me-anything, read through the public X mirror. Asked whether to build fast or build well, he answers that he always starts with marketing: make the landing page and ads before the product exists, pick the audience, run ads or promote it in conversation, add an email field for early access; if people sign up, test presales; if presales break even or close to it, build the product. He says the real risk is not speed or usability but building something nobody wants, and that once the idea is confirmed he would put quality first, because early adopters should not get something they do not want. On 11 October 2026 he repeated the short version ('Sell and market before you build'). Limits: no numbers. Taking presale money for something that may never ship needs a clear refund promise; Sauce adds that.",
+      "publishedAt": "2025-10-14",
+      "checkedAt": "2026-11-28",
+      "excerpt": "The real problem is, without market data, you may end up building a product nobody wants."
+    },
+    {
+      "id": "benny-test-more-ideas-sell-before-build-2026-10-11",
+      "title": "Benny (Glitchy): \"It's not that your ideas suck. It's that you haven't tested enough of them.\" (2026)",
+      "url": "https://x.com/GlitchCEO/status/2109278512557314291",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "test more ideas",
+        "sell before you build",
+        "idea validation",
+        "number of ideas"
+      ],
+      "summary": "Post of 11 October 2026, read through the public X mirror. Full text: he 'cannot stress this enough': sell and market before you build; the problem is not that your ideas are bad but that you have not tested enough of them. This is his most recent statement of the sell-first method from his December 2022 thread. It also sits beside his 12 November 2025 post 'Stop building on your product. Focus on sales.' and his 27 February 2026 post that distribution is the only moat left online and a product you cannot market will fail. Limits: one-line opinions with no data.",
+      "publishedAt": "2026-10-11",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Sell and market before you build."
+    },
+    {
+      "id": "benny-community-first-startup-glitchy-2024-08-14",
+      "title": "Benny (Glitchy): building a startup around a community: survey members, build with them, launch to them (2024)",
+      "url": "https://x.com/GlitchCEO/status/1823663032465285470",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "community-led startup",
+        "build with users",
+        "Discord community",
+        "user surveys",
+        "beta launch",
+        "waitlist launch",
+        "feature requests",
+        "Lean Startup"
+      ],
+      "summary": "Thread 'Community Based Startups: how I created Glitchy' of 14 August 2024, read through the public X mirror (the parts shown on his Replies tab; a few middle posts were not loaded). What he describes: he read The Lean Startup at 16; Glitchy grew out of a free Discord where he shared ad strategies; he surveyed members on almost every decision so he would not build what nobody wanted; he held a daily call with the team and a weekly call with the community to check the features being built; for the beta he locked the community channels, posted daily, and opened a sign-up site with a countdown and a mass text at zero; growth was slow for some weeks after launch, with one fire after another; a suggestions section produced about a hundred small fixes in a few days, each checked with the community before building. His conclusion: being your own target user does not remove the founder's blind spot, so stay very close to customers, and ask yourself who your audience is, how to get them together and how to build alongside them. Limits: one founder's account of his own company, no retention or revenue figures; 'guaranteed to succeed' is his phrase, not a finding. On 26 October 2024 the company account offered members a 'comment bot'; Sauce does not advise fake engagement.",
+      "publishedAt": "2024-08-14",
+      "checkedAt": "2026-11-28",
+      "excerpt": "When you have a community, you don't need to worry about these questions. Your users TELL YOU."
+    },
+    {
+      "id": "benny-smaller-proof-beat-bigger-proof-split-test-2024-07-07",
+      "title": "Benny (Glitchy): a $1,000 first-week result got 3 times the clicks of a $20,000 day in his ad test (2024)",
+      "url": "https://x.com/GlitchCEO/status/1809904141365641569",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "social proof",
+        "believable claims",
+        "testimonial ads",
+        "too good to be true",
+        "ad click-through rate",
+        "results screenshots",
+        "split test"
+      ],
+      "summary": "Three posts of 7 July 2024, read through the public X mirror. He ran two ads for Glitchy with two screenshots, both from real users by his account: one of a user making $20,000 in a day, one of a user making $1,000 in his first week. He reports that the $1,000 screenshot got 3 times the clicks. His explanation: people call the product 'too good to be true', smaller numbers lower that doubt, and it is easier to say something is impossible than to try it. Limits: one self-reported test with no impressions, spend or conversions given, measured on clicks only; the product is a money-making offer, so the effect may be weaker elsewhere. Earnings shown in ads need to be typical or clearly labelled as not typical; Sauce adds that. In an app ad the same idea means leading with a result a new user can believe in their first week.",
+      "publishedAt": "2024-07-07",
+      "checkedAt": "2026-11-28",
+      "excerpt": "The $1000 screenshot got 3X the clicks, even though both screenshots were from real users."
+    },
+    {
+      "id": "benny-advice-to-brands-starting-an-affiliate-program-2025-10-14",
+      "title": "Benny (Glitchy): starting an affiliate program: who your affiliates are decides it, and give up margin at the start (2025)",
+      "url": "https://x.com/GlitchCEO/status/1978208620740501940",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "affiliate program for app",
+        "affiliate marketing",
+        "pay affiliates",
+        "commission rate",
+        "pay per install",
+        "performance marketing",
+        "CPA network",
+        "creator commissions"
+      ],
+      "summary": "Reply in his 14 October 2025 ask-me-anything to someone asking about an affiliate program for their own product, read through the public X mirror. His answer: 'The only issue is who your affiliates are.' People from outside the affiliate industry usually struggle to make sales and stop posting. Real marketers will only keep promoting if the offer converts well for them. It works when the incentive is there, and his recommendation is to give affiliates as much as possible and sacrifice as much margin as you can at the start, so nobody can outprice you. Related, same day: he says it is much easier to get someone to download an app or fill in a form than to pay by card, and on 5 March 2026 he wrote that Glitchy 'pivoted heavily into marketing apps and digital products' a year earlier. Limits: opinion from the network's side with no data, and a higher payout is in his interest. He does not cover fraud, incentivised traffic or how an app should check the quality of what affiliates send; those are Sauce additions. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2025-10-14",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Give as much as possible to your affiliates, and sacrifice as much margin as you can at the start, so nobody can outprice you."
+    },
+    {
+      "id": "benny-pay-per-result-pitch-to-brands-2025-10-06",
+      "title": "Benny (Glitchy): his pay-per-result pitch to brands: thousands of affiliates, a strict conversion event, one invoice (2025)",
+      "url": "https://x.com/GlitchCEO/status/1975301336280481976",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "pay per result marketing",
+        "affiliate network for apps",
+        "conversion event",
+        "traffic quality",
+        "app installs",
+        "lead generation",
+        "affiliate payouts"
+      ],
+      "summary": "Long post of 6 October 2025, read through the public X mirror. It is a sales pitch for Glitchy, kept here as his description of what a brand buys, not as a recommendation. Claims: his team has 'scaled hundreds of brands', drives 'tens of millions of clicks each month' and 'over $50M in revenue'; three examples (Playful Rewards 0 to 152,000 users in 55 days; Freecash 100,000 active users in 84 days; Stimulus Assistance 100,000 verified leads in 90 days). How he says it works: thousands of affiliates post and run ads for the brand; before launch the two sides define a strict conversion event and targeting rules (age, sex, country or state; installs, form fills or calls); the brand can keep or cut a traffic source 'in two clicks'; the brand pays only on the agreed event and gets one invoice while Glitchy pays the affiliates; quests inside the app motivate affiliates. Limits: every figure is his own and unaudited, the examples are reward and lead-generation products, and nothing is said about retention or paying users after the event. The parts worth keeping for an app founder: define the paid event as deep as you can, cap the first test, and ask to see and cut traffic by source. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2025-10-06",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Before we launch a single campaign, we define a strict conversion event and precise targeting rules."
+    },
+    {
+      "id": "benny-why-networks-hide-margins-roas-is-the-truth-2024-10-08",
+      "title": "Benny (Glitchy): affiliate networks set CPA and EPC as they like; your own return is the only true number (2024)",
+      "url": "https://x.com/GlitchCEO/status/1843479833361428583",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "affiliate network margins",
+        "EPC",
+        "CPA",
+        "ROAS",
+        "affiliate payouts",
+        "network fees",
+        "rebrokering"
+      ],
+      "summary": "Thread of 8 October 2024 ('Why we are the best, and every network sucks'), read through the public X mirror; its charts were not seen. His account: he says he made over $7 million in dropshipping sales and did marketing for well-known brands, then moved to affiliate marketing and was scammed 'for well over $50k' by networks, including one in 2022 that did not pay people he had introduced, some of whom he says he repaid himself. Glitchy's model as he states it: use the number of marketers to demand a higher revenue share from each offer owner ('a union of sorts'), and withhold the equivalent of 15% of revenue, which he says he explains publicly. His warning to affiliates: networks can show any CPA or EPC they want, so the only source of truth is your own return on ad spend, or return per click that you track yourself. On 29 July 2026 he repeated that Glitchy is the only company in the space that publishes its margins. Limits: all claims are his own, the comparison charts were not inspected and no competitor is named. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2024-10-08",
+      "checkedAt": "2026-11-28",
+      "excerpt": "The only actual source of truth is your return on ad spend (ROAS), or return on the number of clicks YOU track."
+    },
+    {
+      "id": "benny-small-test-caps-put-affiliates-off-2024-11-11",
+      "title": "Benny (Glitchy): a $250 test cap is too small for an affiliate to bother with (2024)",
+      "url": "https://x.com/GlitchCEO/status/1855928128570261685",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "affiliate test budget",
+        "offer cap",
+        "pay per result test",
+        "affiliate program launch",
+        "CPA network"
+      ],
+      "summary": "Post of 11 November 2024, read through the public X mirror. He complains that some offer owners, even after hearing about him from several people, give a $250 cap on a first test. His reason: affiliates push paid traffic to each offer one by one, so an offer needs a new creative, a new ad account and a new bridge page; nobody will do that work for a test that can only earn pennies. Useful to a founder as the affiliate's side of the first test. Limits: one complaint, no numbers on what cap works, and a larger cap is in his interest. A cap exists to limit the damage from bad traffic; Sauce's reading is to size the first cap so a serious affiliate can earn something, while paying only on a deep event. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2024-11-11",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Who can even ask a marketer to push $250 with a straight face."
+    },
+    {
+      "id": "benny-how-glitchy-sweepstakes-offers-work-2025-12-09",
+      "title": "Benny (Glitchy): how the sweepstakes offers on Glitchy work: survey, opt-in, then an offer wall of app installs and trials (2025)",
+      "url": "https://x.com/GlitchCEO/status/1998274098154049980",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "sweepstakes offers",
+        "offer wall",
+        "incentivized installs",
+        "incentivised traffic",
+        "app install quality",
+        "reward apps",
+        "lead generation"
+      ],
+      "summary": "Reply of 9 December 2025, read through the public X mirror, answering a critic. His description: the consumer wants an incentive; they fill in a survey and knowingly opt in to emails from the companies in it; then they reach an offer wall where they download apps and start free trials (he names Disney+ as an example), and each completed deal brings them closer to the incentive. He says credit-card sweepstakes exist elsewhere but not on Glitchy. On 24 July 2025 he put it this way: 'I make people download apps and fill out surveys.' Why it matters to an app founder: part of the traffic an affiliate platform sends can be people installing or starting a trial to earn a reward, not because they want the app. Limits: his own description; no share of traffic is given. Sauce's reading: an app that pays per install or per trial start for this traffic should expect weak retention, pay on a later event, and check its ad network's and Apple's rules on incentivised installs. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
+      "publishedAt": "2025-12-09",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Whenever they complete one of the deals, they get closer to the incentive."
+    },
+    {
+      "id": "benny-glitchy-team-laws-2025-10-21",
+      "title": "Benny (Glitchy): the ten team laws he says took Glitchy 'from $0 to $100,000,000 in 2 years' (2025)",
+      "url": "https://x.com/GlitchCEO/status/1980693167868715475",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "team principles",
+        "company culture",
+        "simplify product",
+        "remove steps",
+        "peer review",
+        "bureaucracy",
+        "user first"
+      ],
+      "summary": "Post of 21 October 2025, read through the public X mirror. The laws, in short: (1) the marketer (his user) always comes first; (2) question every 'requirement', many rules are outdated; (3) make every feature as simple as possible and remove steps until you have to add some back; (4) do not copy competitors, do it differently, and answer attacks only with more value; (5) always pay out in full with minimal delay and work to keep promises; (6) no settling for average; (7) avoid bureaucracy, own what you are in charge of and pass the rest to the person who is; (8) use colleagues' brains: brainstorm, share, argue, peer review; (9) the product must be beautiful, front and back; (10) the company works beside its community and does not control it, and 'if someone else can build something faster or more impactful than us, then our company deserves to die'. Limits: the $100,000,000 figure is his own, undefined (he has elsewhere said revenue, and elsewhere payouts) and unaudited. Laws 2 and 3 echo a widely known engineering checklist; they are principles, not evidence.",
+      "publishedAt": "2025-10-21",
+      "checkedAt": "2026-11-28",
+      "excerpt": "If you haven't removed enough steps that you need to add a few back, you probably haven't removed enough."
+    },
+    {
+      "id": "benny-hiring-trial-and-delegation-lessons-2022-07-22",
+      "title": "Benny (Glitchy): hiring assistants: bring in 10 to 30 applicants, give a test, run a one-week trial, use contracts (2022)",
+      "url": "https://x.com/GlitchCEO/status/1550480830824325121",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "hiring virtual assistants",
+        "delegation",
+        "trial week",
+        "contracts",
+        "paying contractors",
+        "onlinejobs",
+        "outsourcing"
+      ],
+      "summary": "Thread on delegation of 22 July 2022 (lessons 4 to 10 were loaded; the first posts were not), read through the public X mirror. Lessons: pay people exactly when promised, wages come before everything else; have a contract stating exact tasks, the length of service and payment; give bonuses for good work; do not give decision-making work to someone without the skill for it, give them near-mechanical tasks, and pay skilled people more once they prove it; when hiring one person, bring in 10 to 30, have them watch a video and take notes, and trial the one with the best notes for a week, judging speed, effort and character; be quick to end it if the fit is wrong; do not micromanage, explain clearly. On 1 June 2024 he described the same process for a $300 to $500 a month role posted on a Philippines job board, and on 14 July 2024 he wrote that anyone who has made $5,000 of profit without hiring an assistant should 'duplicate yourself'. Limits: his own practice for low-cost remote assistants doing repeatable marketing tasks; no outcomes are given.",
+      "publishedAt": "2022-07-22",
+      "checkedAt": "2026-11-28",
+      "excerpt": "CONTRACTS CONTRACTS CONTRACTS"
+    },
+    {
+      "id": "benny-tasks-not-hours-for-digital-teams-2025-11-18",
+      "title": "Benny (Glitchy): give a digital team tasks and deadlines, not 9-to-5 hours (2025)",
+      "url": "https://x.com/GlitchCEO/status/1990721275476554036",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "remote team",
+        "working hours",
+        "team morale",
+        "results not hours",
+        "managing a team"
+      ],
+      "summary": "Post of 18 November 2025 (about 4.5 million views), read through the public X mirror. His view: unless you are in an industry such as insurance, there is no logical reason for a digital team to work 9 to 5; give people tasks and projects, expect them done, and let them do what they want when they finish; morale goes up. In a reply the same day he says the post is about giving team members more freedom to manage their own time. On 14 October 2025 he said he had managed a team of over 50 people. Limits: opinion, no data on output.",
+      "publishedAt": "2025-11-18",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Give your team tasks and projects and expect they get them done."
+    },
+    {
+      "id": "benny-skill-before-offer-and-one-focus-2024-06-01",
+      "title": "Benny (Glitchy): fit the offer to your skill, not your skill to the offer, and keep one focus (2024)",
+      "url": "https://x.com/GlitchCEO/status/1797009230706114713",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "focus",
+        "pick a channel",
+        "skillset",
+        "one business model",
+        "marketing skill",
+        "channel choice"
+      ],
+      "summary": "Post of 1 June 2024, read through the public X mirror: 'Don't work your skillset into an offer. Work an offer into your skillset.' His example: do not start Google ads for a product if all you have done is TikTok ads because 'Google would be better for this offer'; your skills matter far more than the offer. This repeats his 14 October 2023 thread on a single focus (pick one skill, narrow it, for example from 'marketing' to 'Google ads', spend a month on it, test a new offer or angle each week, then decide whether to continue) and his 4 September 2024 post to choose one business model and stay with it for years. Limits: opinion from affiliate marketing, where the product is someone else's; a founder with one product should read it as 'start with the channel you already know'.",
+      "publishedAt": "2024-06-01",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Don't work your skillset into an offer. Work an offer into your skillset."
+    },
+    {
+      "id": "benny-starting-with-ads-or-organic-2024-07-13",
+      "title": "Benny (Glitchy): starting out: $500 to $1,000 to learn paid ads, organic if you have no money (2024)",
+      "url": "https://x.com/GlitchCEO/status/1812244366649446573",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "first ad budget",
+        "paid ads or organic",
+        "starting budget",
+        "beginner ads",
+        "TikTok ads"
+      ],
+      "summary": "Post of 13 July 2024, read through the public X mirror: asked how much is needed to start with ads, he recommends $500 to $1,000, enough 'to make some mistakes and figure it out'. Around it: on 27 May 2024 he wrote that someone with money should start with ads because organic is much harder to build from zero; on 4 July 2024 his plan was organic first, reinvest into learning TikTok ads, then scale; on 15 October 2025 he answered that paid ads are easier to scale but have 'a huge learning curve', that you can lose money, and that someone already earning $5,000 a month from organic should first do ten times more of what works. So his most recent position favours scaling what already works before adding paid. Limits: all about affiliates promoting other companies' offers with instant payouts, not an app with a payback period; no data.",
+      "publishedAt": "2024-07-13",
+      "checkedAt": "2026-11-28",
+      "excerpt": "$500-1k is a good amount to make some mistakes and figure it out"
+    },
+    {
+      "id": "benny-organic-mass-account-playbook-2024-05-29",
+      "title": "Benny (Glitchy): his 2024 organic playbook: several accounts reposting other people's viral videos (history, not advised)",
+      "url": "https://x.com/GlitchCEO/status/1795942739642871816",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "mass posting",
+        "multiple accounts",
+        "reposting videos",
+        "organic affiliate",
+        "Instagram Reels",
+        "account farms"
+      ],
+      "summary": "Post of 29 May 2024, read through the public X mirror, kept as a record of what he taught. Steps he gave beginners with no money: open an Instagram account for a niche; put affiliate offers on a link page in the bio; find viral videos in the niche, download them and change them slightly (trim a few seconds, add a colour overlay) so they are not flagged as duplicates; post once or twice a day; run five accounts, then more; when sales come, hire an assistant to do it. Later posts push the number to 10, then 50 to 100 accounts, and on 25 August 2024 he praised someone running 50,000 accounts. On 14 October 2025 he said phone farms are good for mass posting and that his affiliates use anti-detect browsers and proxies mainly for ad accounts. By October 2025 his advice had shifted to making original AI videos and posting them on several accounts. Limits and position: reposting other people's videos is copyright infringement and breaks platform rules, and edits made to dodge duplicate detection are evasion. The persona must not teach this. The usable parts are the ones other mentors already source: several accounts for one product, a posting rhythm, and judging on results.",
+      "publishedAt": "2024-05-29",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Consistency is key with Instagram."
+    },
+    {
+      "id": "benny-ad-platform-glitches-he-no-longer-recommends-2023-08-12",
+      "title": "Benny (Glitchy): the ad-platform \"glitches\" his name comes from, and his own warning not to run them now (2023)",
+      "url": "https://x.com/GlitchCEO/status/1690193809026740224",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad platform exploits",
+        "pixel cloaking",
+        "ad approval",
+        "bid tricks",
+        "engagement panels",
+        "platform rules",
+        "account bans"
+      ],
+      "summary": "Thread of 12 August 2023, read through the public X mirror, with earlier threads from 2022 and April 2024. Kept as history: this is where 'Glitch' comes from. What he described over the years: TikTok ad set-ups with hundreds of low-budget ad groups deleted every third day to avoid the learning phase ('force bidding'); 'pixel cloaking', hiding the landing page from the ad platform to lower CPM (June 2022); buying likes and views from a panel to boost a Reel (2022); the 'baby-step' method of getting an ad approved by swapping the video and the link after approval (April 2024); and showing one video repeatedly to the same people until they follow (July 2024). In this 2023 thread he says: 'I wouldn't recommend running these strategies in the same way now, as you'll probably get shut down.' His stated lesson: platforms are built by people, people are flawed, so look for what others miss. In June 2024 he wrote that affiliates get ten ad accounts banned in a day. Position: these methods break the platforms' advertising rules, and cloaking and post-approval swaps deceive the reviewer. The persona must not teach them; it can say they existed, quote his own warning, and give the honest version (cost caps, broad targeting, clean landing pages).",
+      "publishedAt": "2023-08-12",
+      "checkedAt": "2026-11-28",
+      "excerpt": "I wouldn't recommend running these strategies in the same way now, as you'll probably get shut down."
+    },
+    {
+      "id": "benny-social-seo-sniping-undisclosed-links-2025-05-09",
+      "title": "Benny (Glitchy): \"Social SEO sniping\": answering Reddit and Facebook posts with affiliate links (2025, not advised)",
+      "url": "https://x.com/GlitchCEO/status/1920938396148498611",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Reddit marketing",
+        "Facebook groups",
+        "community posting",
+        "undisclosed affiliate links",
+        "bought upvotes",
+        "astroturfing",
+        "problem solution posts"
+      ],
+      "summary": "Local automatic transcript of his 15-minute X video of 9 May 2025, read in full; the screen he shows was not seen. What he teaches affiliates: find recent posts in subreddits, Facebook groups and other communities where someone asks for a recommendation, and reply as a helpful person with a hyperlinked affiliate link, or write a post that describes a problem you supposedly had and the offer as the fix; 'it can't look like an ad'; prefer small, active, niche or local groups over big ones already full of links; link to an article you wrote so it looks like a trusted source, or ask people to message you and reply through an automation tool with a two-minute delay 'to look like a real person'; then hand the routine to an assistant. He also tells them to buy 10 to 15 upvotes to rank a comment, to buy aged accounts, and to set a false hometown to pass as a local. Position: undisclosed paid recommendations, bought votes, bought accounts and a false identity are deceptive, break Reddit's and Facebook's rules and consumer-protection law in most countries. The persona must not teach them. The honest core, which the Reddit App Marketer persona covers with sources: answer real questions where your users already ask them, in small active communities, and say that it is your product.",
+      "publishedAt": "2025-05-09",
+      "checkedAt": "2026-11-28",
+      "excerpt": "It's essentially problem solution marketing."
+    },
+    {
+      "id": "benny-last-click-attribution-is-exploitable-2026-07-11",
+      "title": "Benny (Glitchy): the Phia case: \"last-click attribution is just a structurally exploitable model\" (2026)",
+      "url": "https://x.com/GlitchCEO/status/2075849119642358165",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "last-click attribution",
+        "cookie stuffing",
+        "affiliate fraud",
+        "attribution",
+        "affiliate program risk",
+        "discount code extensions"
+      ],
+      "summary": "Post of 11 July 2026, read through the public X mirror, commenting on a Bloomberg report about the shopping app Phia. His explanation of the mechanism as he understands it: the browser extension fills in discount codes, and to earn commission it opened a hidden tab to its own affiliate link so that the network placed the last-click cookie, whether or not it had a code to offer; so it took credit for purchases it had nothing to do with. He calls the effort 'genius' and 'elite ball knowledge', says a purchase that came from a creator but used the extension's code is 'anyone's game', calls loading the link with no discount 'blatant', and concludes that last-click attribution is structurally exploitable. Limits: his reading of a news report, not first-hand; the admiring tone is his. For a founder paying affiliates or creators on last click, the lesson is that the last click can be manufactured: check for conversions with no real visit, compare with a holdout or with codes, and write the rule into the affiliate terms.",
+      "publishedAt": "2026-07-11",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Tbh last-click attribution is just a structurally exploitable model."
+    },
+    {
+      "id": "benny-check-claims-with-traffic-data-2025-10-22",
+      "title": "Benny (Glitchy): check what a founder says about their company against public traffic estimates (2025)",
+      "url": "https://x.com/GlitchCEO/status/1981061366883467371",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "due diligence",
+        "vet partners",
+        "traffic estimates",
+        "agency claims",
+        "fake gurus",
+        "verify revenue claims"
+      ],
+      "summary": "Post of 22 October 2025, read through the public X mirror: whenever someone tells you they own a company, compare what they say about its size with a public web-traffic estimator, which shows traffic and main countries; he calls it 'basically a lie detector' (also 27 August 2024). Related warnings from him: course sellers borrow access to other people's stores and post the screenshots as their own (8 October 2024); 'If you can't understand what someone does, they are a scammer', and sign contracts, after he lost about $34,000 to a fake verification service and an unpaid store partnership in 2021 (18 October 2025). Limits: traffic estimates are rough, miss app-only businesses and can be inflated. The same check applies to him: his revenue and payout figures are his own and unaudited.",
+      "publishedAt": "2025-10-22",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Basically a lie detecter."
+    },
+    {
+      "id": "benny-ai-video-ads-and-long-prompts-2025-10-04",
+      "title": "Benny (Glitchy): AI video for ad creative: one-line prompts in 2025, essay-long prompts in 2026",
+      "url": "https://x.com/GlitchCEO/status/1974469680057512195",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI video ads",
+        "AI-generated ads",
+        "ad creative with AI",
+        "prompts",
+        "AI UGC",
+        "AI disclosure"
+      ],
+      "summary": "Thread of 4 October 2025, read through the public X mirror (the videos were not viewed). After a new video model's release he wrote that there was 'no excuse' not to have the best ads all quarter and shared the one-line prompts he used for affiliate offers: a 1990s used-car-salesman ad for car insurance, a medieval scene for a retailer gift-card offer, a man on a pile of cash for a play-games-for-cash app. On 14 October 2025 he told a beginner to make AI creatives 'with crazy hooks', remove the watermarks and post twice a day on every platform until one works, then move to paid. On 30 March 2026 he praised fully AI-made creator-style ads for speed: 50 angles in a day. On 20 August 2026 he wrote that his respect for AI had gone up and for how people use it had gone down: he writes an essay-long prompt with context, business logic and diagrams, and 'stop sending 2 sentence prompts. Your work will be slop.' The August 2026 position on prompting is current. Limits: no performance data for any AI ad. Several prompts use real brands' names for offers those brands do not run, and removing an AI watermark hides that the video is synthetic; Sauce does not advise either, and AI presenters should be labelled as the platform requires.",
+      "publishedAt": "2025-10-04",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Stop sending 2 sentence prompts. Your work will be slop."
+    },
+    {
+      "id": "benny-train-an-ai-agent-from-a-screen-recording-2025-11-04",
+      "title": "Benny (Glitchy): train an AI agent on a task from a narrated screen recording and its written procedure (2025)",
+      "url": "https://x.com/GlitchCEO/status/1985713896703836662",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "AI agent",
+        "standard operating procedure",
+        "automation",
+        "screen recording",
+        "delegating to AI"
+      ],
+      "summary": "Post of 4 November 2025, read through the public X mirror; its two images were not seen. His steps: record a short narrated screen video of yourself doing the task; let the recording tool generate a written procedure and a transcript; add background documents about the company; give all of it to an agent in a browser where the needed accounts are signed in, with a prompt that names the job, points to the procedure and transcript and lists task-specific rules; if the result is poor, have the model study the documents first and write more detailed instructions. Limits: no results are given. His prompt tells the agent never to ask for help and to keep going when unsure, and he suggests telling the model you are 'testing' it to get past a refusal; Sauce advises the opposite for anything that sends messages, spends money or touches accounts: keep a human check, and do not misstate the purpose to a model.",
+      "publishedAt": "2025-11-04",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Create a short Loom video of you doing the task while explaining what you are doing."
+    },
+    {
+      "id": "benny-company-figures-he-states-2025-10-14",
+      "title": "Benny (Glitchy): the company figures he states, and how they differ from post to post (2024 to 2026)",
+      "url": "https://x.com/GlitchCEO/status/1978074558948048964",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Glitchy revenue",
+        "Glitchy payouts",
+        "company size",
+        "revenue claims",
+        "background"
+      ],
+      "summary": "His own statements, read through the public X mirror and Glitchy's site on 28 November 2026; none is audited. On 14 October 2025, 'At 22': a marketing app doing over $50 million in annual revenue, over $10 million himself in affiliate and e-commerce, a team of over 50. Earlier: 'on track to $1M a day revenue in 45 days' (23 March 2024); '6 figures every day for 2 months' (3 May 2024); 15,000 members and millions paid out a month (30 August 2024); '$30 Million in revenue with my affiliate tech company in its 1st year' and $7 million from his own stores (8 October 2024); a '$50M business' (11 November 2024); 100,000 sign-ups (16 February 2025). Later: 'from $0 to $100,000,000 in 2 years' (21 October 2025); the company account's '$20M in payouts to our marketers in 2026' so far (5 March 2026); 'over 200,000 users, over 2000 affiliate programs' and 'paid out over $100m to marketers' (7 September 2026); the site says '$100M+ paid to members' and '200K+'. His timeline (5 March 2026): a free community four years earlier, first version three years earlier, 'actually started to work' two years earlier, a pivot to apps and digital products one year earlier. In February 2024 he replied that 'revenue is very different than profit'. Reading: the $100 million appears once as growth 'from $0', elsewhere as cumulative payouts; revenue for a network is mostly money passed on to affiliates. Treat every figure as self-reported and do not turn any into a revenue badge.",
+      "publishedAt": "2025-10-14",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Revenue is very different than profit."
+    },
+    {
+      "id": "benny-ugc-priced-on-click-through-rate-2022-10-13",
+      "title": "Benny (Glitchy): what makes a creator video convert, and why he would pay for click-through rate, not per video (2022)",
+      "url": "https://x.com/GlitchCEO/status/1580511371564699648",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "UGC pricing",
+        "creator video",
+        "click-through rate",
+        "call to action",
+        "creator briefs",
+        "testing videos"
+      ],
+      "summary": "Thread for creators of 13 October 2022, read through the public X mirror (first post not loaded). His definitions: CTR is the share of viewers who click the ad's button; he calls 0.5 to 1% bad and 3% or more good, and 1% to 3% means three times the clicks. A converting video needs a strong call to action, a reason to buy (the problem the product solves, or the product in use) and a fit with the target audience. For organic reach, work out what entertains the audience and film that, and try Reels and Shorts, where he says it was easier to grow than on TikTok. On price: he would pay $5,000 for a video with a 10% CTR, while many creators charge $150 a video without using any marketing measure, and he sometimes tests 50 videos before finding a winner. Limits: 2022, e-commerce on TikTok, his own thresholds with no data; the thread promotes the creator marketplace he ran then. Hamza Alsamraee's 2026 data in this library finds CTR useful as a screen for bad ads, not as proof of a winner.",
+      "publishedAt": "2022-10-13",
+      "checkedAt": "2026-11-28",
+      "excerpt": "I sometimes test 50 videos before finding a winner."
+    },
+    {
+      "id": "benny-test-ad-platforms-others-ignore-2024-07-20",
+      "title": "Benny (Glitchy): test the ad platforms other marketers ignore (2024)",
+      "url": "https://x.com/GlitchCEO/status/1814744596351504428",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ad platforms",
+        "new channels",
+        "X ads",
+        "Reddit ads",
+        "channel testing",
+        "first to a channel"
+      ],
+      "summary": "Post of 20 July 2024, read through the public X mirror: in a world full of TikTok and Facebook ad buyers, be the one testing Telegram, Quora, Reddit, Spotify, Twitter and adult ad networks; 'You never know what'll happen.' On 23 August 2024 he said people fail in affiliate marketing because they copy the same saturated method. On 8 October 2024 he said X ads had 'huge potential': enough users, fewer restrictions and good conversion in his past tests; on 19 October 2025 he called X ad CPMs excellent; on 28 August 2024 he shared a screenshot he described as a 7x return on a food-delivery app's ad placements. This is the same argument as his November 2026 talk: being first on a channel pays. Limits: single screenshots and impressions with no spend, period or product named; 'fewer restrictions' is an affiliate's reason, not a founder's. A founder with one product should weigh it against his own advice to stay with the channel they already know.",
+      "publishedAt": "2024-07-20",
+      "checkedAt": "2026-11-28",
+      "excerpt": "Test some shit"
+    }
+  ],
   "arnaud-labossiere": [
     {
       "id": "arnaud-labossiere-ai-10x-test-prompted-not-asset-cash-kpi-2026",
