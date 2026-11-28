@@ -38,9 +38,22 @@ export default function ViralFormatsPage() {
       <div>
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Organic video</p>
         <h1 className="mt-3 text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">{total} viral video formats, and why each one works</h1>
-        <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">A format is the edit that carries a video: two columns, a tier list, a score out of 10. Each one below comes with a real example. {overMillion} of the {total} examples passed a million views, and the biggest has {viewsLabel(top.views)}.</p>
-        <p className="mt-4 text-[0.975rem] leading-7 text-muted">For every format: what is on screen, why people keep watching, and how to use it for an app. The view counts are those of the example videos. The reasons are our reading, not a measurement.</p>
-        <nav aria-label="Families" className="mt-7 flex flex-wrap gap-2">
+        <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">A format is the edit that carries a video: two columns, a tier list, a score out of 10. This page breaks down {total} of them, one by one, each with a real example. {overMillion} of the examples passed a million views, and the biggest has {viewsLabel(top.views)}.</p>
+        <a href={'#' + FORMAT_FAMILIES[0].id} className="mt-6 inline-flex min-h-11 items-center rounded-full bg-sauce px-5 text-sm font-semibold text-bg hover:bg-[#ff824d]">Read the {total} breakdowns ↓</a>
+
+        {/* One real breakdown in the first screen, so it is clear what waits further down the page. */}
+        <a href={'#' + top.slug} aria-label={`${top.name}: read this breakdown`} className="group mt-6 grid grid-cols-[4.25rem_minmax(0,1fr)] gap-x-4 rounded-xl border border-line bg-panel p-3.5 hover:border-line-strong">
+          <Still format={top} className="h-auto w-full rounded-md border border-line-strong bg-black" />
+          <span className="min-w-0">
+            <span className="block text-xs font-semibold uppercase tracking-[0.12em] text-dim">Every format gets this</span>
+            <span className="mt-1 flex flex-wrap items-baseline gap-x-2"><span className="font-semibold">{top.name}</span><span className="font-mono text-[0.8125rem] text-muted">{viewsLabel(top.views)} views</span></span>
+            <span className="mt-1 block text-sm leading-6 text-[#d8d7d5]"><span className="font-semibold text-sauce">Why it works: </span>{top.why.split('. ')[0]}.</span>
+            <span className="mt-1 block text-sm text-muted">Plus what is on screen and how to use it for an app <span className="text-sauce group-hover:underline">↓</span></span>
+          </span>
+        </a>
+
+        <p className="mt-6 text-sm text-muted">Or jump to a family</p>
+        <nav aria-label="Families" className="mt-2 flex flex-wrap gap-2">
           {FORMAT_FAMILIES.map(family => <a key={family.id} href={'#' + family.id} className="rounded-lg border border-line bg-panel px-3 py-2 text-sm text-[#d8d7d5] hover:border-line-strong hover:text-text">
             {family.short}<span className="ml-2 font-mono text-xs text-sauce">{family.formats.length}</span>
           </a>)}
@@ -49,7 +62,7 @@ export default function ViralFormatsPage() {
 
       <figure className="rounded-2xl border border-line bg-panel p-5 sm:p-6">
         <h2 className="text-base font-semibold">The most viewed example of each family</h2>
-        <p className="mt-1 text-sm text-muted">Views of the example video. Log scale.</p>
+        <p className="mt-1 text-sm text-muted">Pick one to read its breakdown. Views of the example video, log scale.</p>
         <ul className="mt-5 space-y-3">
           {FORMAT_FAMILIES.map(family => {
             const best = family.formats[0];
@@ -57,7 +70,7 @@ export default function ViralFormatsPage() {
               <a href={'#' + best.slug} className="group grid grid-cols-[2.25rem_minmax(0,1fr)] items-center gap-3">
                 <Still format={best} className="h-16 w-9 rounded-md border border-line-strong bg-black object-cover" />
                 <span className="min-w-0">
-                  <span className="flex flex-wrap items-baseline justify-between gap-x-3 text-sm"><span className="font-medium group-hover:text-sauce">{best.name}</span><span className="text-[0.8125rem] text-dim">{family.short}</span></span>
+                  <span className="flex flex-wrap items-baseline justify-between gap-x-3 text-sm"><span className="font-medium group-hover:text-sauce">{best.name}</span><span className="text-[0.8125rem] text-dim group-hover:text-sauce">{family.short} ↓</span></span>
                   <span className="mt-1.5 flex items-center gap-2" role="img" aria-label={`${best.name}: ${viewsLabel(best.views)} views`}>
                     <span className="h-2.5 rounded-sm bg-sauce" style={{ width: width(best.views) }} /><span className="shrink-0 font-mono text-[0.8125rem] text-text">{viewsLabel(best.views)}</span>
                   </span>
