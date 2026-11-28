@@ -70,6 +70,7 @@ ${WHEN_TO_USE}
 - [Platform rules](${ORIGIN}/platform-rules): App Store, Google Play and Stripe rules that change subscription revenue (grace periods, billing retries, intro offers, testing, rollouts, trials, prices), each with its official source and check date
 - [Subscription pricing by category](${ORIGIN}/tools/subscription-pricing/health-and-fitness-apps): the pricing calculator pre-filled with a category's median weekly, monthly and annual prices; replace health-and-fitness-apps with any benchmark category slug
 - [Why no views](${ORIGIN}/no-views): 32 reasons app videos get no views on TikTok and Instagram, each with a fix, from an analysis of 1,633 app videos
+- [Viral formats](${ORIGIN}/viral-formats): 71 short-video formats for TikTok and Reels, each with a real example and its view count, why it holds attention and how to use it for an app
 - [Growth IQ](${ORIGIN}/growth-iq): three 10-question benchmark quizzes with a public leaderboard
 - [MCP tools](${ORIGIN}/connect/tools): Every tool the Sauce MCP server exposes
 - [Changelog](${ORIGIN}/changelog): New mentors, tools and features

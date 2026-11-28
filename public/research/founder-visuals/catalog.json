@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-28",
-  "count": 345,
+  "count": 354,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -16439,6 +16439,609 @@
       "summary": "Self-reported (YouTube, 25 Oct 2026), part 1 of 5: formats before volume. His claim: the most important thing for views is not posting more or recruiting more creators, it is having the most viral formats, \"not just viral formats\". Figures he gives for his app Blow Up: 455 million views in the last 30 days (shown on screen; the dashboard still in the same intro reads 478.6M and the video title says 400 million), €400,000 of revenue a month, and 80% of those views made by only 10 creators. A creator who joined 3 months earlier and had never made content has days between 2 and 10 million views. His circle: with an ultra-viral format a new creator breaks through on video 2, 3 or 4, not video 20; so they stay (ten videos in a row with no views and they leave); one of them earns a lot; that motivates the others; they post more, and go viral fast because the format is strong. He says this is how each of their app launches reaches millions of views within weeks. Recruiting comes second: some of their creators post 10 times a day and he says 600 post every day (promised for a later video).",
       "application": "Sauce synthesis: before paying to recruit more creators, count how many posts a new creator needs before a first video above your normal views, and what share of views your top 10 creators make. If most creators stop before a first hit, fix the list of formats you hand them first. Judge on installs and payers per creator, not views. Proposals.",
       "limits": "Self-reported, with no data linking views to revenue: installs and payers per view are not given, and the same month is stated as 455 million, 478.6M and 400 million views. \"With 10 creators you can make well over €100,000 a month\" is his extrapolation. Conflict of interest: every search is shown inside Gump (paid plans, linked first under the video; whether he owns it was not established) and he mentions people he coaches. Complementary with Holly Frick (holly-frick-ugc-campaign-rules-2026-11-19: 0.3% of videos made 64.6% of views; one creator's 3 videos made 59% of a campaign). Context-dependent with Daniel Kwon (daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18), who cites a study where creator type mattered about twice as much as format and says arbitraging formats with volume hits diminishing returns. Proposed test: give half of the next 20 creators only formats that passed 100K at least 3 times and the other half a free choice; compare posts until a first 100K video, creators still posting after 30 days and installs per creator. Not a Sauce mentor's own experience."
+    },
+    {
+      "id": "gump-viral-formats-side-by-side-2026-11-28",
+      "title": "Gump viral format library: two takes, side by side (6 formats, 1.7M to 78.3M views)",
+      "author": "Gump (gump.io), a paid tool that finds viral videos and applies their edit to your own footage; the example videos are by the TikTok and Instagram creators named",
+      "url": "https://gump.io/#side-by-side",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "side by side video format",
+        "wrong vs right format",
+        "do and don't format",
+        "A vs B video",
+        "question and answer split screen",
+        "slow vs fast comparison",
+        "viral video formats",
+        "short-form video edits"
+      ],
+      "activationTopics": [
+        "gump"
+      ],
+      "activationPhrases": [
+        "viral format",
+        "viral formats",
+        "viral video format",
+        "viral video formats",
+        "edit template",
+        "edit templates",
+        "format to copy",
+        "formats to copy",
+        "format to replicate",
+        "formats to replicate",
+        "gump",
+        "wrong vs right",
+        "wrong way and the right way",
+        "wrong and right",
+        "do and don't",
+        "dos and don'ts",
+        "a vs b",
+        "split screen",
+        "side by side",
+        "cross and tick",
+        "question and answer format"
+      ],
+      "coverage": "Gump's public record of each format read on 2026-11-28 (name, description, creator, views) with a 3-second preview; the full videos were not watched.",
+      "summary": "Observed on Gump's public format library (gump.io, read in full on 28 Nov 2026), family 1 of 9: two takes, side by side, 6 formats. Each line gives the format's name, the views of its example video and what is on screen. Wrong, right (78.3M views, Instagram @pierredalati): The frame is split in two: the wrong way on the left under a red cross, the correct way on the right under a green tick, one white word at a time in the middle. A vs B (49M views, Instagram @zoandemfit): One option per half of the frame under a header naming the two (here Home vs Gym), with each side’s item named on its half and changed every round. Do and don't (12.1M views, TikTok @treybryantstyle): A red cross on the shot of what not to do, a green tick on what to do, cut one after the other. Both takes sit side by side in the hook. Cross and tick (10.5M views, TikTok @gerhardiaxx): Two takes side by side with a glowing red cross on one and a green tick box on the other. The marks start at waist height during the hook, then fly above the heads. Question, answer (4.4M views, TikTok @escobaradvogados): The same person twice: on the left asking under a red PERGUNTA (question) label, on the right answering under RESPOSTA (answer). Slow or fast, days (1.7M views, Instagram @personalbrandlaunch): Two plans under the words SLOW and FAST, compared day by day. At each step both columns refill with what that plan does.",
+      "application": "Sauce synthesis: The screen is cut in two and each half carries one version: wrong and right, do and don’t, question and answer. The viewer compares before a word is said, so the video works with the sound off and in any language. For an app: Wrong, right: Film the task done the usual way and done with your app, same framing, same length. A vs B: Your app against the habit it replaces (a spreadsheet, a notes app, doing it by hand), round by round. Say which side is yours. A note on each of the 6: https://gimmethesauce.com/viral-formats#side-by-side. Proposals, not source claims.",
+      "limits": "One example video per format, chosen by Gump, which sells the tool that applies these edits (conflict of interest); Robin Dormion asks for 3 videos above 100K views with the same format before copying it (robin-dormion-viral-formats-three-layer-format-research-2026-10-25). Counts are Gump's on 28 Nov 2026: raw views, not outlier multiples, and not installs. The reasons and app uses are Sauce's reading of the edit, not measurements. Complementary to Jeremy Pitault's comparison format the app wins (jeremy-pitault-1633-app-videos-seven-formats-2026-11-19) and Tuan Le's hooks built on comparison (tuan-le-repeatable-video-formats-2026-11-04). Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "gump-viral-formats-side-by-side",
+          "title": "Two takes, side by side: one frame from each of the 6 example videos",
+          "url": "https://gimmethesauce.com/research/gump-viral-formats/family-side-by-side.webp",
+          "sourceUrl": "https://gump.io/",
+          "basis": "reference",
+          "topics": [
+            "side by side video format",
+            "wrong vs right format",
+            "do and don't format",
+            "A vs B video"
+          ],
+          "caption": "One frame per format, most viewed first, left to right: Wrong, right, A vs B, Do and don't, Cross and tick, Question, answer, Slow or fast, days. Frames of the creators' own videos from Gump's format library. Examples of an edit, not proof it will perform.",
+          "publisher": "Gump (gump.io)",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "Which two-sided comparison edit to use, and what to put on each half."
+        }
+      ]
+    },
+    {
+      "id": "gump-viral-formats-paid-free-2026-11-28",
+      "title": "Gump viral format library: paid vs free (6 formats, 261K to 6.4M views)",
+      "author": "Gump (gump.io), a paid tool that finds viral videos and applies their edit to your own footage; the example videos are by the TikTok and Instagram creators named",
+      "url": "https://gump.io/#paid-free",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "paid vs free tools format",
+        "free alternatives video",
+        "logo pairs video",
+        "tool comparison video",
+        "viral video formats",
+        "short-form video edits"
+      ],
+      "activationTopics": [
+        "gump"
+      ],
+      "activationPhrases": [
+        "viral format",
+        "viral formats",
+        "viral video format",
+        "viral video formats",
+        "edit template",
+        "edit templates",
+        "format to copy",
+        "formats to copy",
+        "format to replicate",
+        "formats to replicate",
+        "gump",
+        "paid vs free",
+        "free vs paid",
+        "paid and free",
+        "free alternative",
+        "free alternatives",
+        "free tools video"
+      ],
+      "coverage": "Gump's public record of each format read on 2026-11-28 (name, description, creator, views) with a 3-second preview; the full videos were not watched.",
+      "summary": "Observed on Gump's public format library (gump.io, read in full on 28 Nov 2026), family 2 of 9: paid vs free, 6 formats. Each line gives the format's name, the views of its example video and what is on screen. Paid, free (6.4M views, TikTok @skylineauh): Two plain white words, Paid and Free, at the top corners. For each pair, the paid tool’s logo appears under Paid as it is named, then the free one under Free. Paid, free, outlined (5.9M views, TikTok @triomedia.ae): The words Paid and Free, bold and outlined, sit at the top left and right. For each pair, one logo fades in under each word, then both cut away together. Paid, VS, free (1.6M views, TikTok @arthuralves.ai): A numbered category title on a white card, a fixed Paid / VS / Free row under it (in Portuguese in the example). For each category the paid tool slides in from the left and the free one from the right. Paid, free, yellow (1.2M views, TikTok @vaibhavv.ai): PAID vs FREE in big yellow and blue capitals across the middle of the frame. For each pair, one logo pops in above each word. Free or paid (355K views, Instagram @personalbrandlaunch): FREE vs PAID in huge lime letters at the top. For each use, the two tools’ icons with their names on small labels, and the use written between them. Paid, free, tiles (261K views, TikTok @dani_douen): A split screen with the speaker on both halves, two big logo tiles at the top, Paid and Free under them with a yellow “vs” between.",
+      "application": "Sauce synthesis: Two words stay on screen, Paid and Free. For each task, a tool people pay for appears on one side and a free one on the other. Each pair is a small reveal, and every viewer checks whether something they pay for is in the paid column. For an app: Paid, free: Only if your app really is the free or cheaper option. Put it in one pair among tools people know, and say it is yours. Paid, free, outlined: Five pairs in your category. Check that each free tool is still free the day you post. A note on each of the 6: https://gimmethesauce.com/viral-formats#paid-free. Proposals, not source claims.",
+      "limits": "One example video per format, chosen by Gump, which sells the tool that applies these edits (conflict of interest); Robin Dormion asks for 3 videos above 100K views with the same format before copying it (robin-dormion-viral-formats-three-layer-format-research-2026-10-25). Counts are Gump's on 28 Nov 2026: raw views, not outlier multiples, and not installs. The reasons and app uses are Sauce's reading of the edit, not measurements. A paid-vs-free list that hides the maker's interest is an undisclosed promotion: say which tool is yours, and check each free plan the day you post. Complementary to Jeremy Pitault's top 3 list (jeremy-pitault-1633-app-videos-seven-formats-2026-11-19), with the same disclosure condition. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "gump-viral-formats-paid-free",
+          "title": "Paid vs free: one frame from each of the 6 example videos",
+          "url": "https://gimmethesauce.com/research/gump-viral-formats/family-paid-free.webp",
+          "sourceUrl": "https://gump.io/",
+          "basis": "reference",
+          "topics": [
+            "paid vs free tools format",
+            "free alternatives video",
+            "logo pairs video",
+            "tool comparison video"
+          ],
+          "caption": "One frame per format, most viewed first, left to right: Paid, free, Paid, free, outlined, Paid, VS, free, Paid, free, yellow, Free or paid, Paid, free, tiles. Frames of the creators' own videos from Gump's format library. Examples of an edit, not proof it will perform.",
+          "publisher": "Gump (gump.io)",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "How to lay out a paid-vs-free tools video, and when an app may put itself in it."
+        }
+      ]
+    },
+    {
+      "id": "gump-viral-formats-sort-2026-11-28",
+      "title": "Gump viral format library: sort it into columns (10 formats, 185K to 17.6M views)",
+      "author": "Gump (gump.io), a paid tool that finds viral videos and applies their edit to your own footage; the example videos are by the TikTok and Instagram creators named",
+      "url": "https://gump.io/#sort",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "sorting format",
+        "important vs not important format",
+        "yes or no rapid fire",
+        "myth or fact video",
+        "lose or gain weight sort",
+        "verdict sort",
+        "viral video formats",
+        "short-form video edits"
+      ],
+      "activationTopics": [
+        "gump"
+      ],
+      "activationPhrases": [
+        "viral format",
+        "viral formats",
+        "viral video format",
+        "viral video formats",
+        "edit template",
+        "edit templates",
+        "format to copy",
+        "formats to copy",
+        "format to replicate",
+        "formats to replicate",
+        "gump",
+        "important or not",
+        "important vs not important",
+        "yes or no format",
+        "yes no maybe",
+        "myth or fact",
+        "myths video",
+        "rapid fire",
+        "sorting format",
+        "sort into"
+      ],
+      "coverage": "Gump's public record of each format read on 2026-11-28 (name, description, creator, views) with a 3-second preview; the full videos were not watched.",
+      "summary": "Observed on Gump's public format library (gump.io, read in full on 28 Nov 2026), family 3 of 9: sort it into columns, 10 formats. Each line gives the format's name, the views of its example video and what is on screen. Bulk or slim down (17.6M views, TikTok @gabimilaneznutri): Two rounded labels at the top (gain mass, lose weight). Each food pops in the centre, then flies under its category. Lose or gain weight (16.8M views, TikTok @cesare_shapable): Two labels at the top corners, Lose weight in green and Gain weight in red. Each food’s cut-out appears over the chest as it is named, then flies into a growing grid under its label. Yes, no, maybe (6.4M views, TikTok @drnolamacdonald): A rapid-fire round: each item’s photo slides in on a card above the head, and the verdict (Yes, No or Maybe) is written on the chest with a tick, a no-entry sign or a shrug. Yes or no, photos (5.3M views, TikTok @cesare_shapable): A myth-or-fact rapid-fire round with Yes in green and No in red at the top. Each claim’s photo pops in the middle, then flies into the grid under its word. Middle to millionaire (1.6M views, TikTok @elieattia.fr): Three tiers (middle class, rich, millionaire) in red, yellow and green. Each habit’s icon pops under the captions and flies into the grid under its tier. Important or not, ring (1M views, TikTok @josh_jerge): Each topic is written word by word above an Important / Not important board. Its icon waits in a dashed ring and flies into its column when the verdict is given. Important or not, mini (652K views, TikTok @tesspagel): Two group names at the top split by a dashed line. Each item appears on a big white card under the chest, then flies into a grid of small cards under its group. Important or not, lime (601K views, Instagram @personalbrandlaunch): A board at the top with lime and red column headings. Each topic is named in big lime letters over the chest with its screenshot, which flies into its column. Poor, middle, rich (212K views, TikTok @hub.ipd): A chart on a white card: three columns in solid red, yellow and green. Each choice’s icon appears over the chest and drops into its column. Important or not, T (185K views, TikTok @zeddkhanofficial): A T chart under the face with serif column headings. Each topic drops from the captions into its column as a line of text.",
+      "application": "Sauce synthesis: Two or three columns are on screen from the start: lose weight or gain weight, important or not, yes or no. Each item appears, the speaker gives a verdict and, in most versions, the item flies into its column. The viewer guesses before it lands. For an app: Bulk or slim down: Sort what your app measures: foods, habits, expenses, exercises. End on the app doing the sorting for the viewer. Lose or gain weight: Pick the items people get wrong in your niche and let the app’s own data give the verdict. A note on each of the 10: https://gimmethesauce.com/viral-formats#sort. Proposals, not source claims.",
+      "limits": "One example video per format, chosen by Gump, which sells the tool that applies these edits (conflict of interest); Robin Dormion asks for 3 videos above 100K views with the same format before copying it (robin-dormion-viral-formats-three-layer-format-research-2026-10-25). Counts are Gump's on 28 Nov 2026: raw views, not outlier multiples, and not installs. The reasons and app uses are Sauce's reading of the edit, not measurements. Several examples give health or money verdicts; Sauce does not coach verdicts the facts do not support. Complementary to Jeremy Pitault's guess-the-result format (jeremy-pitault-1633-app-videos-seven-formats-2026-11-19). Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "gump-viral-formats-sort",
+          "title": "Sort it into columns: one frame from each of the 10 example videos",
+          "url": "https://gimmethesauce.com/research/gump-viral-formats/family-sort.webp",
+          "sourceUrl": "https://gump.io/",
+          "basis": "reference",
+          "topics": [
+            "sorting format",
+            "important vs not important format",
+            "yes or no rapid fire",
+            "myth or fact video"
+          ],
+          "caption": "One frame per format, most viewed first, left to right: Bulk or slim down, Lose or gain weight, Yes, no, maybe, Yes or no, photos, Middle to millionaire, Important or not, ring, Important or not, mini, Important or not, lime, Poor, middle, rich, Important or not, T. Frames of the creators' own videos from Gump's format library. Examples of an edit, not proof it will perform.",
+          "publisher": "Gump (gump.io)",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "How to build a video that sorts items into two or three columns."
+        }
+      ]
+    },
+    {
+      "id": "gump-viral-formats-three-tier-2026-11-28",
+      "title": "Gump viral format library: bad, good, great (8 formats, 55K to 27.2M views)",
+      "author": "Gump (gump.io), a paid tool that finds viral videos and applies their edit to your own footage; the example videos are by the TikTok and Instagram creators named",
+      "url": "https://gump.io/#three-tier",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "bad good great format",
+        "good better best format",
+        "three tier ranking video",
+        "too late early right now",
+        "viral video formats",
+        "short-form video edits"
+      ],
+      "activationTopics": [
+        "gump"
+      ],
+      "activationPhrases": [
+        "viral format",
+        "viral formats",
+        "viral video format",
+        "viral video formats",
+        "edit template",
+        "edit templates",
+        "format to copy",
+        "formats to copy",
+        "format to replicate",
+        "formats to replicate",
+        "gump",
+        "bad good great",
+        "bad, good, great",
+        "good better best",
+        "good, better, best",
+        "good great excellent",
+        "three levels",
+        "three tiers",
+        "three columns"
+      ],
+      "coverage": "Gump's public record of each format read on 2026-11-28 (name, description, creator, views) with a 3-second preview; the full videos were not watched.",
+      "summary": "Observed on Gump's public format library (gump.io, read in full on 28 Nov 2026), family 4 of 9: bad, good, great, 8 formats. Each line gives the format's name, the views of its example video and what is on screen. Good, better, best (27.2M views, TikTok @amber.memories): Three tier labels in red, yellow and green across the top, cut in as each is named. The icons of the apps being ranked are pasted above their tier. Too late, early, now (990K views, TikTok @_russellckai): TOO LATE, EARLY and RIGHT NOW in red, orange and green boxes across the top. The logo of each stock named goes under its tier, three new logos each round. Good, great, excellent (949K views, TikTok @kelsey.poulter): Three round photos across the top, all pasted when the round starts and replaced at each round. No tier names on screen. Bad, good, great (418K views, Instagram @ryanchoice_): BAD, GOOD and GREAT in red, yellow and green in a staircase, a white card with an app logo under each. The logos are blurred until named, and the use case sits mid-frame as a question (“study notes?”). Three columns (331K views, Instagram @personalbrandlaunch): A comparison board at the top: one label per option with a view-count badge under it. Each phrase said appears in a small card under the column it talks about. 100, 100K, 1M views (120K views, TikTok @maxencetison.fr): Three phone screenshots across the top labelled 100, 100K and 1M views. All are black and white except the one being discussed. The niche sits in a yellow label and changes each round. 3 levels with images (111K views, TikTok @therealmarcozavala): Three level names in a staggered row above the speaker’s head, each with its picture above it, arriving as it is named. Three picks, figures (55K views, Instagram @personalbrandlaunch): Three round icons across the top split by a small “v.s.”. Under the one being discussed, a white card with a big figure and two options that get a cross or a tick.",
+      "application": "Sauce synthesis: Three labels on screen, from worst to best. The order is the promise: “great” is coming, so people stay for it. Along the way they look for the option they use themselves, to see where it lands. For an app: Good, better, best: Rank three apps for one task, with yours where it honestly belongs, and say it is yours. Too late, early, now: Trends, tools or tactics in your niche sorted by timing. Not for anything that reads as financial advice. A note on each of the 8: https://gimmethesauce.com/viral-formats#three-tier. Proposals, not source claims.",
+      "limits": "One example video per format, chosen by Gump, which sells the tool that applies these edits (conflict of interest); Robin Dormion asks for 3 videos above 100K views with the same format before copying it (robin-dormion-viral-formats-three-layer-format-research-2026-10-25). Counts are Gump's on 28 Nov 2026: raw views, not outlier multiples, and not installs. The reasons and app uses are Sauce's reading of the edit, not measurements. The stock-timing example is not a model for financial advice. Complementary to Jeremy Pitault's top 3 list and three-way comparison (jeremy-pitault-1633-app-videos-seven-formats-2026-11-19). Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "gump-viral-formats-three-tier",
+          "title": "Bad, good, great: one frame from each of the 8 example videos",
+          "url": "https://gimmethesauce.com/research/gump-viral-formats/family-three-tier.webp",
+          "sourceUrl": "https://gump.io/",
+          "basis": "reference",
+          "topics": [
+            "bad good great format",
+            "good better best format",
+            "three tier ranking video",
+            "too late early right now"
+          ],
+          "caption": "One frame per format, most viewed first, left to right: Good, better, best, Too late, early, now, Good, great, excellent, Bad, good, great, Three columns, 100, 100K, 1M views, 3 levels with images, Three picks, figures. Frames of the creators' own videos from Gump's format library. Examples of an edit, not proof it will perform.",
+          "publisher": "Gump (gump.io)",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "How to rank three options from worst to best in one video."
+        }
+      ]
+    },
+    {
+      "id": "gump-viral-formats-levels-2026-11-28",
+      "title": "Gump viral format library: levels and ladders (7 formats, 295K to 20.3M views)",
+      "author": "Gump (gump.io), a paid tool that finds viral videos and applies their edit to your own footage; the example videos are by the TikTok and Instagram creators named",
+      "url": "https://gump.io/#levels",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "levels format",
+        "easy to hard levels",
+        "language level test video",
+        "budget ladder video",
+        "amount by age video",
+        "viral video formats",
+        "short-form video edits"
+      ],
+      "activationTopics": [
+        "gump"
+      ],
+      "activationPhrases": [
+        "viral format",
+        "viral formats",
+        "viral video format",
+        "viral video formats",
+        "edit template",
+        "edit templates",
+        "format to copy",
+        "formats to copy",
+        "format to replicate",
+        "formats to replicate",
+        "gump",
+        "easy to hard",
+        "level test",
+        "levels format",
+        "a1 to c2",
+        "by age",
+        "by budget",
+        "budget ladder",
+        "which level"
+      ],
+      "coverage": "Gump's public record of each format read on 2026-11-28 (name, description, creator, views) with a 3-second preview; the full videos were not watched.",
+      "summary": "Observed on Gump's public format library (gump.io, read in full on 28 Nov 2026), family 5 of 9: levels and ladders, 7 formats. Each line gives the format's name, the views of its example video and what is on screen. Easy to hard levels (20.3M views, TikTok @learnativenglish): A question pinned on top (“When do you stop understanding?”) over a row of level tiles from A1 to C2. The level being spoken lights up and a small flag slides along a track. Levels on bars (2.9M views, TikTok @hellotalk_english): A title on a red band and a ladder of coloured bars from A1 to C2. Each level gets its example, written as it is said. Levels in tiles (1.7M views, TikTok @maria.lessons): A row of white level tiles at the top. The level being said turns yellow and a marker glides along a track under the tiles. Amount by age (1.3M views, TikTok @ciara__anne): A title card (“£1 million for retirement”), a line for the assumed return, and a list of ages whose monthly amount appears as each is said. Budgets on the right (919K views, TikTok @harleygperkins): A title at the top and budgets from £0 to £20k down the side in big type. Each pick is written beside its budget as it is said. Ladder with photos (791K views, TikTok @elsensei): A yellow ladder of amounts from $10 to $1M down the left. For each rung, a question in the lower part of the frame, then a photo of the answer, which shrinks to sit beside its amount. Centered budgets (295K views, TikTok @maxwxbb): A black title on a white block and five rows under it, each budget with its pick, written as it is said.",
+      "application": "Sauce synthesis: A scale is on screen: language levels from A1 to C2 (beginner to fluent), ages from 25 to 50, budgets from £1k to £250k. The speaker climbs it one rung at a time. Each viewer waits for the rung that is theirs, then looks at the one above. For an app: Easy to hard levels: Any skill your app teaches, cut into levels. The video is the placement test and the app is where they move up. Levels on bars: Words, exercises or recipes by level, one example per rung. A note on each of the 7: https://gimmethesauce.com/viral-formats#levels. Proposals, not source claims.",
+      "limits": "One example video per format, chosen by Gump, which sells the tool that applies these edits (conflict of interest); Robin Dormion asks for 3 videos above 100K views with the same format before copying it (robin-dormion-viral-formats-three-layer-format-research-2026-10-25). Counts are Gump's on 28 Nov 2026: raw views, not outlier multiples, and not installs. The reasons and app uses are Sauce's reading of the edit, not measurements. No conflict found in the material checked. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "gump-viral-formats-levels",
+          "title": "Levels and ladders: one frame from each of the 7 example videos",
+          "url": "https://gimmethesauce.com/research/gump-viral-formats/family-levels.webp",
+          "sourceUrl": "https://gump.io/",
+          "basis": "reference",
+          "topics": [
+            "levels format",
+            "easy to hard levels",
+            "language level test video",
+            "budget ladder video"
+          ],
+          "caption": "One frame per format, most viewed first, left to right: Easy to hard levels, Levels on bars, Levels in tiles, Amount by age, Budgets on the right, Ladder with photos, Centered budgets. Frames of the creators' own videos from Gump's format library. Examples of an edit, not proof it will perform.",
+          "publisher": "Gump (gump.io)",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "How to build a video around a scale the viewer places themselves on."
+        }
+      ]
+    },
+    {
+      "id": "gump-viral-formats-rating-2026-11-28",
+      "title": "Gump viral format library: scores out of 10 (9 formats, 201K to 5.8M views)",
+      "author": "Gump (gump.io), a paid tool that finds viral videos and applies their edit to your own footage; the example videos are by the TikTok and Instagram creators named",
+      "url": "https://gump.io/#rating",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "rating out of 10 format",
+        "expert rates products",
+        "score reveal video",
+        "dermatologist rates skincare",
+        "viral video formats",
+        "short-form video edits"
+      ],
+      "activationTopics": [
+        "gump"
+      ],
+      "activationPhrases": [
+        "viral format",
+        "viral formats",
+        "viral video format",
+        "viral video formats",
+        "edit template",
+        "edit templates",
+        "format to copy",
+        "formats to copy",
+        "format to replicate",
+        "formats to replicate",
+        "gump",
+        "out of 10",
+        "rating format",
+        "rates products",
+        "rate products",
+        "dermatologist rates",
+        "coach rates",
+        "score reveal"
+      ],
+      "coverage": "Gump's public record of each format read on 2026-11-28 (name, description, creator, views) with a 3-second preview; the full videos were not watched.",
+      "summary": "Observed on Gump's public format library (gump.io, read in full on 28 Nov 2026), family 6 of 9: scores out of 10, 9 formats. Each line gives the format's name, the views of its example video and what is on screen. Photo only, no score (5.8M views, TikTok @orhanipekre): A title at the top, then only a photo of each item named (here a country’s flag) pasted on the chest, fading in and out. The verdict is spoken and captioned: no score on screen. Out of 10, photo (3M views, TikTok @romain.hamard): A title card (a coach rates foods for bulking from 1 to 10), then for each food a white label replaced by a big rating number, with a photo under it. Out of 10, pill (2.7M views, TikTok @drsamanthaellis): A two-line header on a white box for the whole video. Each product is a product photo on the speaker’s chest with its name on a white label, replaced by the score on a green badge (red under 5). Out of 10, white (1.7M views, TikTok @romain.hamard): A hook in white capitals on a black block, then each item’s photo on the chest with its name over it. The name is replaced in place by the score. Out of 10, big (1.3M views, Instagram @diet_by_swinkle): An acid green title on black. Each product appears as a cut-out in front of the speaker with its name on a label, then its score in big black figures on a white card by the head. Out of 10, outlined (1M views, TikTok @drjennyliu): A header on a white box says a dermatologist rates viral Korean skincare. Each product photo sits on the chest with its name outlined over it, replaced by the score on a small green badge. Out of 10, card (447K views, TikTok @myssyjym): A white title card on top and, for each product, a picture card with a coloured score badge. Out of 10, black (229K views, TikTok @dermatologysurgeon): A black header on a white box. Each product photo sits on the chest with its name on a white label above it, replaced by the score on a green badge (red under 5). Question, then names (201K views, TikTok @matteoprsn): A question in white capitals at the top (how many times a week you can eat each starchy food when losing weight), then each food on the chest with its name in big rounded capitals. The answer is spoken and appears only as a caption, with no score graphic.",
+      "application": "Sauce synthesis: In most of these, someone qualified rates things the viewer already owns or eats: a dermatologist on skincare, a coach on foods, a nutritionist on coffee brands. The item appears, then its score. That one-second wait, repeated ten times, holds the video. For an app: Photo only, no score: Judge what your app deals with (meals, workouts, budgets), one picture per item, with the app as the source of the verdict. Out of 10, photo: Rate the options your users hesitate between. The app is where the score comes from, or the top-rated item. A note on each of the 9: https://gimmethesauce.com/viral-formats#rating. Proposals, not source claims.",
+      "limits": "One example video per format, chosen by Gump, which sells the tool that applies these edits (conflict of interest); Robin Dormion asks for 3 videos above 100K views with the same format before copying it (robin-dormion-viral-formats-three-layer-format-research-2026-10-25). Counts are Gump's on 28 Nov 2026: raw views, not outlier multiples, and not installs. The reasons and app uses are Sauce's reading of the edit, not measurements. Three near-identical edits by three dermatologists range from 229K to 2.7M views: within this family the template does not explain the result, which fits Martin Wang's warning that surface copies flop (martin-wang-copy-the-reason-a-format-went-viral). Ratings need a real qualification and a fair score. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "gump-viral-formats-rating",
+          "title": "Scores out of 10: one frame from each of the 9 example videos",
+          "url": "https://gimmethesauce.com/research/gump-viral-formats/family-rating.webp",
+          "sourceUrl": "https://gump.io/",
+          "basis": "reference",
+          "topics": [
+            "rating out of 10 format",
+            "expert rates products",
+            "score reveal video",
+            "dermatologist rates skincare"
+          ],
+          "caption": "One frame per format, most viewed first, left to right: Photo only, no score, Out of 10, photo, Out of 10, pill, Out of 10, white, Out of 10, big, Out of 10, outlined, Out of 10, card, Out of 10, black, Question, then names. Frames of the creators' own videos from Gump's format library. Examples of an edit, not proof it will perform.",
+          "publisher": "Gump (gump.io)",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "How to build an expert rating video, and what decides its result."
+        }
+      ]
+    },
+    {
+      "id": "gump-viral-formats-ranking-2026-11-28",
+      "title": "Gump viral format library: rankings and tier lists (9 formats, 493K to 22.2M views)",
+      "author": "Gump (gump.io), a paid tool that finds viral videos and applies their edit to your own footage; the example videos are by the TikTok and Instagram creators named",
+      "url": "https://gump.io/#ranking",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "tier list video",
+        "top 10 format",
+        "top 5 countdown",
+        "guess the top 10",
+        "ranking format",
+        "viral video formats",
+        "short-form video edits"
+      ],
+      "activationTopics": [
+        "gump"
+      ],
+      "activationPhrases": [
+        "viral format",
+        "viral formats",
+        "viral video format",
+        "viral video formats",
+        "edit template",
+        "edit templates",
+        "format to copy",
+        "formats to copy",
+        "format to replicate",
+        "formats to replicate",
+        "gump",
+        "tier list",
+        "tier lists",
+        "top 10",
+        "top 5",
+        "ranking format",
+        "ranking video",
+        "countdown",
+        "guess the top"
+      ],
+      "coverage": "Gump's public record of each format read on 2026-11-28 (name, description, creator, views) with a 3-second preview; the full videos were not watched.",
+      "summary": "Observed on Gump's public format library (gump.io, read in full on 28 Nov 2026), family 7 of 9: rankings and tier lists, 9 formats. Each line gives the format's name, the views of its example video and what is on screen. Guess the top 10 (22.2M views, TikTok @maxklymenko): A street quiz where people guess a top 10. Two columns of numbered tiles turn green with the name and figure as each place is found, above a big TOP10 title. Top 10 with icons (5.2M views, TikTok @asesorfinancieromjr): A best-to-worst ranking of ten things. Each item pops up in yellow in the middle with a line icon, then the icon lands in its numbered disc on a strip down the left edge. Tier list with cards (2.4M views, TikTok @jeffnippardfitness): An S-to-F tier list beside the speaker. Each item arrives as a big square card under the board and flies into its row when the verdict is given. Tier list with photos (2M views, TikTok @thevinnyrodriguez): An S-to-F board under the face. Each item slides in as a large photo over the chest, then glides into its row. Top 5 with logos (1.3M views, TikTok @carterpcs): The contenders are lined up during the hook, then each place appears as a big outlined number, written 5), next to the contender’s logo. Picks in two columns (948K views, TikTok @themakeshiftproject): An underlined title mid-frame (“Guess the top 10 cheapest countries to travel around”) and the picks written one by one under it in two columns. Top 5 board (670K views, TikTok @leandrovascular): A title on top, a board numbered 1 to 5 on the left that fills with small product icons in reverse order, and a larger product shot held while each is named. Centered red block (649K views, TikTok @_russellckai): A white title on a red block high in the middle (“Top stocks for growth in November”) and five numbered picks written one by one below. Red block, picks (493K views, TikTok @_russellckai): A white title on a red block at the top and the numbered picks written one by one under it in white outlined text.",
+      "application": "Sauce synthesis: A numbered list or an S-to-F board (S is best, F is worst) shows up empty and fills in as the video goes on. Each empty slot is an open question, and number one is kept for the end. For an app: Guess the top 10: A top 10 your audience thinks they know (most downloaded apps, most common mistakes). Film friends guessing if you cannot film strangers. Top 10 with icons: Ten options in your category from best to worst, one icon each. A note on each of the 9: https://gimmethesauce.com/viral-formats#ranking. Proposals, not source claims.",
+      "limits": "One example video per format, chosen by Gump, which sells the tool that applies these edits (conflict of interest); Robin Dormion asks for 3 videos above 100K views with the same format before copying it (robin-dormion-viral-formats-three-layer-format-research-2026-10-25). Counts are Gump's on 28 Nov 2026: raw views, not outlier multiples, and not installs. The reasons and app uses are Sauce's reading of the edit, not measurements. Complementary to Robin Dormion, who puts known tools in the lower tiers and his own at the top with one striking reason (robin-dormion-viral-formats-product-integration-step-by-step-2026-10-25), and to Briar Cochran, who used a tier list himself (briar-cochran-content-mindset-tier-list-trials-volume-ai). A ranking that includes the maker's own app must say so. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "gump-viral-formats-ranking",
+          "title": "Rankings and tier lists: one frame from each of the 9 example videos",
+          "url": "https://gimmethesauce.com/research/gump-viral-formats/family-ranking.webp",
+          "sourceUrl": "https://gump.io/",
+          "basis": "reference",
+          "topics": [
+            "tier list video",
+            "top 10 format",
+            "top 5 countdown",
+            "guess the top 10"
+          ],
+          "caption": "One frame per format, most viewed first, left to right: Guess the top 10, Top 10 with icons, Tier list with cards, Tier list with photos, Top 5 with logos, Picks in two columns, Top 5 board, Centered red block, Red block, picks. Frames of the creators' own videos from Gump's format library. Examples of an edit, not proof it will perform.",
+          "publisher": "Gump (gump.io)",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "How to build a ranking or tier-list video that people watch to the end."
+        }
+      ]
+    },
+    {
+      "id": "gump-viral-formats-steps-2026-11-28",
+      "title": "Gump viral format library: steps, checklists and tables (6 formats, 113K to 40.8M views)",
+      "author": "Gump (gump.io), a paid tool that finds viral videos and applies their edit to your own footage; the example videos are by the TikTok and Instagram creators named",
+      "url": "https://gump.io/#steps",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "numbered steps format",
+        "checklist video",
+        "routine video",
+        "table reveal video",
+        "one step one product",
+        "viral video formats",
+        "short-form video edits"
+      ],
+      "activationTopics": [
+        "gump"
+      ],
+      "activationPhrases": [
+        "viral format",
+        "viral formats",
+        "viral video format",
+        "viral video formats",
+        "edit template",
+        "edit templates",
+        "format to copy",
+        "formats to copy",
+        "format to replicate",
+        "formats to replicate",
+        "gump",
+        "numbered steps",
+        "step by step video",
+        "checklist video",
+        "checklist format",
+        "routine video",
+        "numbered list",
+        "table format"
+      ],
+      "coverage": "Gump's public record of each format read on 2026-11-28 (name, description, creator, views) with a 3-second preview; the full videos were not watched.",
+      "summary": "Observed on Gump's public format library (gump.io, read in full on 28 Nov 2026), family 8 of 9: steps, checklists and tables, 6 formats. Each line gives the format's name, the views of its example video and what is on screen. One step, one product (40.8M views, Instagram @saraalikhan95): Each step of a routine slides in at the bottom right: “Step 2” between two thin lines, the step’s name in large capitals, and the product cut out beside it. The routine’s name closes the video. Red numbered steps (1.1M views, TikTok @elodiesancheznaturopathe): A title at the top left and six numbers down the side. Each step is written next to its number as it is said. Table, row by row (375K views, TikTok @_russellckai): A white title card (“$ invested in stocks for $1000 dividends / month”) and a table whose rows fill in as each amount and share count is spoken. Timed checklist (362K views, TikTok @millee.md): A title with an aside in brackets (“in under 26 seconds”), a two-column checklist of 20 empty numbers that fill in one by one, and a stopwatch counting up under it. Blue numbered steps (238K views, Instagram @coco.stratogene): A black title label with a white subtitle label (in French: financial freedom, in 4 steps), then the steps written one by one, with the key figure of each step in blue. Table, cell by cell (113K views, TikTok @_russellckai): A two-line title and a table on the left two thirds, with ticker labels down the side. Each figure appears in its cell as it is spoken.",
+      "application": "Sauce synthesis: The numbers are on screen before the content: 1 to 6 down the side, twenty empty lines, an empty table. The viewer knows how long it will take and watches each line fill in. For an app: One step, one product: A routine where one step is your app: a morning routine, a study session, a budget day. One step, not all of them. Red numbered steps: How to get one result in 4 to 6 steps, one of them inside your app. A note on each of the 6: https://gimmethesauce.com/viral-formats#steps. Proposals, not source claims.",
+      "limits": "One example video per format, chosen by Gump, which sells the tool that applies these edits (conflict of interest); Robin Dormion asks for 3 videos above 100K views with the same format before copying it (robin-dormion-viral-formats-three-layer-format-research-2026-10-25). Counts are Gump's on 28 Nov 2026: raw views, not outlier multiples, and not installs. The reasons and app uses are Sauce's reading of the edit, not measurements. The 40.8M routine example carries a skincare brand's logo and reads as a paid collaboration, so its views may owe much to who is in it and to paid reach. One pair by the same creator (row by row 375K, cell by cell 113K) proves nothing on its own. Complementary to Robin Dormion's placement of the product as one step of a step-by-step method (robin-dormion-viral-formats-product-integration-step-by-step-2026-10-25). Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "gump-viral-formats-steps",
+          "title": "Steps, checklists and tables: one frame from each of the 6 example videos",
+          "url": "https://gimmethesauce.com/research/gump-viral-formats/family-steps.webp",
+          "sourceUrl": "https://gump.io/",
+          "basis": "reference",
+          "topics": [
+            "numbered steps format",
+            "checklist video",
+            "routine video",
+            "table reveal video"
+          ],
+          "caption": "One frame per format, most viewed first, left to right: One step, one product, Red numbered steps, Table, row by row, Timed checklist, Blue numbered steps, Table, cell by cell. Frames of the creators' own videos from Gump's format library. Examples of an edit, not proof it will perform.",
+          "publisher": "Gump (gump.io)",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "How to build a steps, checklist or table video, and where a product goes in it."
+        }
+      ]
+    },
+    {
+      "id": "gump-viral-formats-illustrated-2026-11-28",
+      "title": "Gump viral format library: show what you say (10 formats, 102K to 22.8M views)",
+      "author": "Gump (gump.io), a paid tool that finds viral videos and applies their edit to your own footage; the example videos are by the TikTok and Instagram creators named",
+      "url": "https://gump.io/#illustrated",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "illustrated talking head",
+        "picture per idea",
+        "before after diagram",
+        "symptom and cause format",
+        "ai edited video format",
+        "talking head overlays",
+        "viral video formats",
+        "short-form video edits"
+      ],
+      "activationTopics": [
+        "gump"
+      ],
+      "activationPhrases": [
+        "viral format",
+        "viral formats",
+        "viral video format",
+        "viral video formats",
+        "edit template",
+        "edit templates",
+        "format to copy",
+        "formats to copy",
+        "format to replicate",
+        "formats to replicate",
+        "gump",
+        "talking head",
+        "talking-head",
+        "b-roll",
+        "picture per idea",
+        "image per idea",
+        "before and after diagram",
+        "symptom and cause",
+        "cutouts",
+        "overlays on a talking"
+      ],
+      "coverage": "Gump's public record of each format read on 2026-11-28 (name, description, creator, views) with a 3-second preview; the full videos were not watched.",
+      "summary": "Observed on Gump's public format library (gump.io, read in full on 28 Nov 2026), family 9 of 9: show what you say, 10 formats. Each line gives the format's name, the views of its example video and what is on screen. Before, after, diagram (22.8M views, TikTok @drrodpt): A white panel over the top third shows two line drawings, BEFORE in red and AFTER in green with an arrow between them. The exercise is filmed below. A new pair of drawings comes with each change. Symptom and cause (3.7M views, TikTok @gregaerofit): Pairs: the symptom appears on the left as a picture on a grey disc with its name, then its cause on the right. The pair is held until the next one. Illustration per idea (2.6M views, TikTok @dafayrajaa): A small illustration of each idea cuts in above the head on the first word of its sentence. No card, captions just under it. I didn't edit (2.1M views, Instagram @justyn.ai): The creator says an AI edited the video and shows the prompts live: each request in a prompt bubble, followed by its effect on the video itself. Categories in a grid (1.5M views, TikTok @tsintrainer): A white card with the title above the chest. Each item of a category cuts in as it is named, laid out in a grid over the torso. The whole group leaves together. Members in pairs (1.2M views, TikTok @coachnutrisport): No title card. As each category is announced, all its items appear at once over the torso, arranged in pairs. One image per idea (674K views, TikTok @fayka.abh): A rectangular picture above the head, cut to the next at each new idea, with one-word captions in heavy capitals under it. Categories and members (628K views, TikTok @sport.diet8): Each category’s name in big white capitals on the chest, and its items cut in together around the body. Portrait per quote (208K views, Instagram @evann.chatraix): The picture of each person quoted cuts in above the head on the first word of their quote. No card, captions under it. Type this, get that (102K views, Instagram @personalbrandlaunch): The instruction in huge lime capitals on the chest (TYPE THIS), then what to change, in the same letters, one word per cut.",
+      "application": "Sauce synthesis: A talking head with one addition: each idea, name or item gets a picture that appears as it is named. Sound and image say the same thing at the same moment, and the picture changes every few seconds. For an app: Before, after, diagram: Top of the frame: the result as a simple diagram. Bottom: the action that gets it, done in your app. Symptom and cause: Signs your user can spot themselves, each paired with its cause, and the app as the way to track it. No health claim the facts do not support. A note on each of the 10: https://gimmethesauce.com/viral-formats#illustrated. Proposals, not source claims.",
+      "limits": "One example video per format, chosen by Gump, which sells the tool that applies these edits (conflict of interest); Robin Dormion asks for 3 videos above 100K views with the same format before copying it (robin-dormion-viral-formats-three-layer-format-research-2026-10-25). Counts are Gump's on 28 Nov 2026: raw views, not outlier multiples, and not installs. The reasons and app uses are Sauce's reading of the edit, not measurements. Context-dependent with Jeremy Pitault (jeremy-pitault-1633-app-videos-how-to-film-the-app-2026-11-19): 14 of his 24 most viral app videos show no face and 16 film the app on a real phone, while these are face-to-camera formats; for an app, keep the app on screen. Context-dependent with Briar Cochran, who says to get away from the talking head unless the brand is established. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "gump-viral-formats-illustrated",
+          "title": "Show what you say: one frame from each of the 10 example videos",
+          "url": "https://gimmethesauce.com/research/gump-viral-formats/family-illustrated.webp",
+          "sourceUrl": "https://gump.io/",
+          "basis": "reference",
+          "topics": [
+            "illustrated talking head",
+            "picture per idea",
+            "before after diagram",
+            "symptom and cause format"
+          ],
+          "caption": "One frame per format, most viewed first, left to right: Before, after, diagram, Symptom and cause, Illustration per idea, I didn't edit, Categories in a grid, Members in pairs, One image per idea, Categories and members, Portrait per quote, Type this, get that. Frames of the creators' own videos from Gump's format library. Examples of an edit, not proof it will perform.",
+          "publisher": "Gump (gump.io)",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "How to make a talking-head video hold attention with pictures timed to the words."
+        }
+      ]
     },
     {
       "id": "tim-gabe-product-design-trust",

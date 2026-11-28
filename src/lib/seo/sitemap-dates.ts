@@ -47,6 +47,7 @@ export const PAGE_UPDATED: Record<string, string> = {
   '/tools/trial-to-paid': '2026-11-21',
   '/tools/views-to-mrr': '2026-11-16',
   '/trust': '2026-11-19',
+  '/viral-formats': '2026-11-28',
   '/voice': '2026-11-16',
 };
 
