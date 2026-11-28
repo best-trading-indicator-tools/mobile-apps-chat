@@ -50,11 +50,17 @@
       "match": "Exact, including punctuation."
     }
   ],
-  "limits": "English only. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. The speaker is identified by his own statement in the video, not by a voice comparison. No human listening approval is recorded.",
+  "limits": "English only. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. The speaker is identified by his own statement in the video, not by a voice comparison. David listened to the English test reply on 28 November 2026 and approved it.",
   "cost": {
     "fishRequests": 1,
     "textBytes": 115,
     "estimatedUsd": 0,
     "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  },
+  "listening": {
+    "reportedOn": "2026-11-28",
+    "by": "David",
+    "verdict": "Voice is good",
+    "scope": "The exact English test reply (SHA-256 0f31eaff...65fe16f) generated from the published reference; not every future reply, and no French reply was listened to."
   }
 }
