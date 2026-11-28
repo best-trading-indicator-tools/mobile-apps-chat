@@ -1,0 +1,61 @@
+{
+  "checkedOn": "2026-11-28",
+  "slug": "ben-heath",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=S7K_RybaTmw&t=303",
+    "title": "The REAL Secret to Winning with Meta Ads",
+    "channel": "Ben Heath (@BenHeath)",
+    "publishedAt": "2026-11-11",
+    "track": "Original English audio of a solo talking-head video on his own channel; he is the only speaker and no music was detected in the selected interval.",
+    "startSeconds": 303.1,
+    "endSeconds": 327.4
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "a1ad36d689c30e75a97449a91b255a218602e9e150622b18aa260622cc407d2d",
+    "sourceSha256": "44707a78b0f45e4cffaf2c7e4e0013f087be343544f066672bd0f7d2571bdd37",
+    "sampleRate": 16000,
+    "durationSeconds": 24.299,
+    "clippedSamples": 0,
+    "peak": 0.95,
+    "musicScores": [
+      0.0004,
+      0.0001
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the cleaned reference. The raw cut is not kept by voice:prepare, so no raw score is recorded.",
+    "cleanup": "HTDemucs vocals via npm run voice:prepare, no DNS64. Boundaries chosen from the caption word timings: it starts on 'And I very often' after his rhetorical question and ends on 'first transaction.' before the next sentence.",
+    "transcribedText": "And I very often will go back and say, I don't know how this is performing for you unless I can see your unit economics. So the first thing I'll go back with would be like, what do you make per customer? What's your average order value? Things along those lines. So how do we go about calculating this? So the first thing that we've got here is our average order value. So this is going to be how much money someone gives you in that first transaction.",
+    "storedTranscript": "Identical to transcribedText.",
+    "ending": {
+      "method": "faster-whisper large-v3 word timings and Praat pitch, last 400 ms before the last word end",
+      "meanSemitonesBelowMedian": -3.72,
+      "slopeSemitones": -1.37,
+      "verdict": "falling"
+    }
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 123,
+      "sha256Pcm": "07fa88d98e003ccb152cf301379ce6a800dae2564488a5f234fc0c5d55cef4bd",
+      "durationSeconds": 6.499,
+      "clippedSamples": 0,
+      "musicScores": [
+        0.0007,
+        0.0007
+      ],
+      "retranscription": "Before you touch the ad account, work out what a customer is worth to you, then the cost per customer, where you break even.",
+      "match": "Same words; Whisper adds one comma.",
+      "endingSemitones": -4.17
+    }
+  ],
+  "limits": "English only. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. No listening review has been reported yet.",
+  "cost": {
+    "fishRequests": 1,
+    "textBytes": 123,
+    "estimatedUsd": 0,
+    "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  }
+}

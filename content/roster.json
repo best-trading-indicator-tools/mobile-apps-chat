@@ -791,5 +791,17 @@
     "headline": "Sales & marketing · offers, pricing, leads & closing",
     "accent": "#00c46a",
     "avatar": "/avatars/alex-hormozi.jpg"
+  },
+  {
+    "slug": "ben-heath",
+    "kind": "expert",
+    "name": "Ben Heath",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@BenHeath"
+    },
+    "headline": "Meta ads · structure, creative testing & scaling",
+    "accent": "#1f6feb",
+    "avatar": "/avatars/ben-heath.jpg"
   }
 ]

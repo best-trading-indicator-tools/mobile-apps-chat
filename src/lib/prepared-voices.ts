@@ -22,6 +22,18 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audioSha256": "56f28272aa12f7e81e9fd71032626c4a3c5de25190cf8b46624e17a4ddee4ea0"
     }
   },
+  "ben-heath": {
+    "audio": "/voices/ben-heath.wav",
+    "source": "https://www.youtube.com/watch?v=S7K_RybaTmw&t=303",
+    "title": "Ben Heath \u00b7 why unit economics come first",
+    "interval": "5:03.10\u20135:27.40",
+    "transcript": "And I very often will go back and say, I don't know how this is performing for you unless I can see your unit economics. So the first thing I'll go back with would be like, what do you make per customer? What's your average order value? Things along those lines. So how do we go about calculating this? So the first thing that we've got here is our average order value. So this is going to be how much money someone gives you in that first transaction.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-28",
+      "audioSha256": "a1ad36d689c30e75a97449a91b255a218602e9e150622b18aa260622cc407d2d"
+    }
+  },
   "alex-becker": {
     "audio": "/voices/alex-becker.wav",
     "source": "https://www.youtube.com/watch?v=8kGZa25RVV0&t=1022",

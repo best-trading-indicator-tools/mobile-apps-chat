@@ -69555,5 +69555,1515 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "ben-heath",
+    "kind": "expert",
+    "name": "Ben Heath",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@BenHeath"
+    },
+    "headline": "Meta ads · structure, creative testing & scaling",
+    "accent": "#1f6feb",
+    "avatar": "/avatars/ben-heath.jpg",
+    "bio": "Independent AI mentor based on Ben Heath (@BenHeath), founder of the UK Meta ads agency Heath Media, who says he has spent over $300 million on Facebook and Instagram ads. Run Meta ads the way delivery works after Andromeda: the right objective and conversion event, one consolidated ad set, many different creatives, testing without killing winners, value rules, budgets you scale in steps and a break-even cost per customer.",
+    "apps": [
+      {
+        "name": "Heath Media",
+        "note": "Meta ads agency he founded and runs"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Ad spend, return and client figures come from his own videos (he cites over $300 million spent in 11 years and about $100 million a year through his agency). None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Meta ads",
+      "Facebook ads",
+      "Instagram ads",
+      "Campaign structure",
+      "Creative testing",
+      "Scaling",
+      "Value rules",
+      "Attribution"
+    ],
+    "starters": [
+      "How should I structure my Meta campaigns and ad sets in 2026?",
+      "My Meta ad set says learning limited. How do I fix it?",
+      "How do I test new ad creatives on Meta without hurting the ads that already work?",
+      "My Meta campaign is profitable. How fast can I raise the budget?",
+      "Should my Meta ads be static images or videos?",
+      "How much can I afford to pay per customer on Meta ads?"
+    ],
+    "sources": [
+      {
+        "title": "Ben Heath: set up a first Meta ad campaign from scratch, business portfolio and access, auction not reservation, sales or leads objective, one campaign one ad set one ad, daily budget, default bidding, broad suggested targeting (2026)",
+        "url": "https://www.youtube.com/watch?v=wJTjW8DUj_8",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta Ads Super Burst, reservation-bought reach in 3 to 24 hours, one impression per person, country-level targeting, cheap CPMs, for launches, news tie-ins and sale deadlines, risky for small budgets (2026)",
+        "url": "https://www.youtube.com/watch?v=yrVkUnVxcDE",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: unit economics decide Meta ads success, lifetime gross profit to CAC ratio, raise repeat purchases and subscriptions before cutting CPA, break-even cost per purchase and per lead formulas, keep headroom to scale (2026)",
+        "url": "https://www.youtube.com/watch?v=S7K_RybaTmw",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta removed hard gender targeting, gender is now only a suggestion, workaround with a value rule cutting bids 90% for the unwanted gender per ad set, value rules as the new targeting for placements too (2026)",
+        "url": "https://www.youtube.com/watch?v=4eTmzmDLkjA",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: static image ads now winning more budget than video, keep mixed formats in one ad set, more statics for creative volume, persona-specific messaging, avoid AI-looking images, video still for new concepts and expertise (2026)",
+        "url": "https://www.youtube.com/watch?v=2VWnj9C9PvQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: why Meta ads feel harder, rising CPMs from demand and capped supply, judge by ROAS not CPM, patience measured in conversions, partnership ads and value rules over structure tweaks, lifetime value over cheap CAC (2026)",
+        "url": "https://www.youtube.com/watch?v=3ReT1bzLFhU",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta's push delivery to this ad for testing new creatives inside existing ad sets, 20% budget for 7 days by default, testing share 10 to 50%, judge by conversion volume, when to use the creative testing tool instead (2026)",
+        "url": "https://www.youtube.com/watch?v=9mUwsvSK0NY",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta's customer lifecycle strategy to acquire new customers, check audience segment breakdown first, exclude existing customers not engaged audiences, expect higher CPA, better than custom audience exclusions, incremental attribution as softer option (2026)",
+        "url": "https://www.youtube.com/watch?v=X2Iww-AH7Zs",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta Ads Creative Studio and the Meta AI business assistant, creative insights versus category top performers, editable minimum performance thresholds, hook rate and hold rate, AI hook swaps and image variations, be the filter (2026)",
+        "url": "https://www.youtube.com/watch?v=RTrRKB0iXwQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Hormozi's post-Andromeda approach as he reports it, 50+ new ads a week, no six-ads-per-ad-set limit, diverse formats and styles, accurate tracking, optimise for qualified leads with form logic, SMS-verified instant forms, value optimisation for sales (2026)",
+        "url": "https://www.youtube.com/watch?v=oTWfDI_91Fs",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta One subscription tiers for businesses, Advanced tier recommended for most advertisers, links in posts and reels, Facebook follow invites, WhatsApp broadcast credits, paid human support (2026)",
+        "url": "https://www.youtube.com/watch?v=qnJZ1mmxGps",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta removing ad set placement, platform, device and OS controls, keep all placements for sales and lead campaigns, account-level placement blocks and value rules that cut Audience Network bids by 90% for traffic campaigns (2026)",
+        "url": "https://www.youtube.com/watch?v=qkXMTQfLgvE",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: train Meta on what you really want, instant form conditional logic so unqualified people never count as leads, higher intent forms with SMS phone verification, maximize value of conversions instead of number for sales campaigns (2026)",
+        "url": "https://www.youtube.com/watch?v=S-F3yxya2WE",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta creative enhancements switch themselves back on when you duplicate, edit or preview an ad, recheck them every time, turn off the new personalized destinations landing page feature (2026)",
+        "url": "https://www.youtube.com/watch?v=pxPx6YGA1wk",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: core Meta ads levers, creator partnership ads via Creator Marketplace, lifetime value over CPA, value rules for data Meta cannot see, creative diversification after Andromeda, pixel plus Conversions API, optimize for the lowest funnel event with 20-25 a week, incremental attribution, creative testing tool (2026)",
+        "url": "https://www.youtube.com/watch?v=6TRy9eUAPVg",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: how Meta ads strategy changes from $100 to $100,000 a month, one campaign one ad set at small budgets, separate testing campaigns with 10-30% of spend at scale, a weekly creative cadence, value and CRM optimization, scaling increments that shrink as spend grows (2026)",
+        "url": "https://www.youtube.com/watch?v=du6rDgRf06g",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta ads basics for beginners, campaign ad set ad layers, Business Portfolio instead of boosting, pixel plus Conversions API, budget from what you can pay per customer, broad audiences, 2-3 ad variations, judge only ROAS or cost per conversion after a few days (2026)",
+        "url": "https://www.youtube.com/watch?v=p8pthMjKKXk",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: August 2026 Meta scaling bug where raising budget on a winning campaign or ad set crashed results by 90% or more, temporary fix of duplicating at the higher budget and turning off the original, not horizontal scaling (2026)",
+        "url": "https://www.youtube.com/watch?v=G1og9QXdkZQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: sponsored demo of a hosted AI agent connected to Meta and Google Ads for daily performance summaries, cross-platform budget comparison, alerts and rule-based actions (2026)",
+        "url": "https://www.youtube.com/watch?v=qIlJjn_y3fc",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta adds calendar booking to instant forms (Calendly and HighLevel first, HubSpot expected), keep leads on platform with higher intent, start without friction to reach 50 leads a week, add qualifiers only if call quality is poor (2026)",
+        "url": "https://www.youtube.com/watch?v=HBM3ShZ2dLE",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: interview with Meta CMO Alex Schultz, creators beat reach-first influencer buys, rising CPMs matter less than ROAS, ads shown to AI agents, AI review for compliance-heavy advertisers (2026)",
+        "url": "https://www.youtube.com/watch?v=wwdvrZBjock",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: AI UGC ad workflow inside Claude with Meta's MCP and Arcads, research prompt, 18-20 second script structure, approve actor images before video, $30 a day broad sales test, iterate on the winner (2026)",
+        "url": "https://www.youtube.com/watch?v=TpZrPY6jTE8",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: five levels of Meta ads strategy from brand ad library teardowns, made-for-Meta creative, clear calls to action, matching landing pages, creative variety, offers and ads per customer avatar (2026)",
+        "url": "https://www.youtube.com/watch?v=XtoJVbu4Bys",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: paid ad platform tier list, Instagram S, Facebook A, Google A, YouTube B, TikTok C, why Meta suits most small businesses, search intent limits scale, cheap TikTok clicks versus weaker returns (2026)",
+        "url": "https://www.youtube.com/watch?v=gmNefChzGBI",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: creator partnership ads as the best-performing format, finding creators in Meta's Creator Marketplace, request ad usage rights, start with 2 to 4 creators, brief the call to action and multiple hooks but not the script (2026)",
+        "url": "https://www.youtube.com/watch?v=gbcQq19jbjs",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: hands-on review of Meta's AI business assistant in Ads Manager on three live accounts, useful diagnosis and creative ideas, benchmarks, distrust budget and auto-enhancement advice, maximize value of conversions (2026)",
+        "url": "https://www.youtube.com/watch?v=zO3UOcVHEp0",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: succeeding with a new Meta ad account, no boosted posts, specific avatar messaging, check the pixel is not firing conversions on page load, optimise for sales or leads not traffic, one campaign one ad set, results diagnosis framework (2026)",
+        "url": "https://www.youtube.com/watch?v=vaBxYgZ7MAU",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: two ways to scale Meta ads, automated rules adding 3% a day when cost per result beats target over 7 days, or manual stepped budget increases every 5 to 10 days, never duplicate campaigns, find your scaling ceiling (2026)",
+        "url": "https://www.youtube.com/watch?v=FyWyHJh_6Ng",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: recovering a disabled Meta ad account, request a review honestly, use the AI business assistant to reach a human agent, contact your Meta rep, complete business verification, avoid recovery services and bought accounts (2026)",
+        "url": "https://www.youtube.com/watch?v=V9puDlCF-KM",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta value rules as hybrid targeting, keep broad audiences but raise or lower bids by age, gender, location, device, OS, placement or conversion location using your own lifetime value, refund and close-rate data (2026)",
+        "url": "https://www.youtube.com/watch?v=bv8AsY0xkIk",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: beginner Instagram ads setup in Ads Manager, auction buying, sales or leads objective, an affordable test budget, broad location with suggestions not hard limits, pixel plus Conversions API, one campaign one ad set one ad (2026)",
+        "url": "https://www.youtube.com/watch?v=q7W4hgLb2mE",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: set up a Meta business account (business portfolio) properly, move your Facebook page, Instagram professional account and existing ad account in, give team members partial per-asset access, add yourself (2026)",
+        "url": "https://www.youtube.com/watch?v=ZB0qXMU2kxY",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: spy on competitors in the Meta Ad Library with the new sort by impressions, pick ads that ran long and got many impressions, count active ads, model landing pages and offers too (2026)",
+        "url": "https://www.youtube.com/watch?v=6s1iHL2mv0g",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta's 2026 attribution change, click-through now needs a link click, new engage-through window for likes, comments and 5-second video views, expect fewer reported conversions, keep windows wide and check back-end data (2026)",
+        "url": "https://www.youtube.com/watch?v=4mYjto4VeIk",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: eight Meta ads strategies for 2026, value rules instead of hard targeting, defined audience segments, 20 creatives per ad set, partnership ads, the creative testing tool, hybrid retargeting, free or high-ticket offers, WhatsApp funnels (2026)",
+        "url": "https://www.youtube.com/watch?v=JLlcwojiVtw",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: what learning limited means and how to fix it, Meta's 50 results a week, do not raise budget on an unprofitable campaign, consolidate ad sets, optimize a higher-funnel event only when 50 is unrealistic, change ad sets at most once a week (2026)",
+        "url": "https://www.youtube.com/watch?v=dlVx7HgKL_I",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta's test 'describe your audience' AI targeting, a 2,000-character customer description turned into interests, buggy and minor for now, his prediction that Meta will target straight from the description (2026)",
+        "url": "https://www.youtube.com/watch?v=iJ2O3vOSmYY",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: which Advantage+ creative enhancements to switch on for image and video ads, filter Meta's AI image variations, enhanced CTA and visual touch-ups on, text replacement and overlays off for text-heavy images, keep captions centred (2026)",
+        "url": "https://www.youtube.com/watch?v=mMKLLRTk-7c",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta retargeting has changed, cold ad sets already spend about 40% on warm audiences, run one hybrid warm and cold ad set, define audience segments, keep custom audiences and the pixel, hard-limit only for customer-only offers (2026)",
+        "url": "https://www.youtube.com/watch?v=YZ_zNzXHOio",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: build a hook rate column (3-second plays divided by impressions), compare it with cost per result, splice your best hook onto the body of a low-hook ad that converts well (2026)",
+        "url": "https://www.youtube.com/watch?v=bAo6SICFyIE",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: test big variables before small ones, in the order offer, angle, creative style, hook, then copy tweaks; expect most tests to lose and accept the short-term drop; use Meta's creative testing tool for hook tests; influencer partnership ads (2026)",
+        "url": "https://www.youtube.com/watch?v=8dJxOaZrK1M",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: build creative strategy from what prospects need to hear, define a narrow ideal customer from your most profitable customers, list buying reasons and give each its own ad, test angles before formats and hooks, angles change with the buyer (2026)",
+        "url": "https://www.youtube.com/watch?v=inJWYXen3Xc",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: reviews long-running local-service and coaching ads, match production polish to the business, open with a location or problem call-out, always state the next step, strong offers and scarcity, cut long videos down, high-risk meme editing (2026)",
+        "url": "https://www.youtube.com/watch?v=flfZWB_IWD4",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: small-budget Meta ads, under $3,000 a month, change ads only every 7 to 14 days, niche down hard, copy competitors' long-running ads, only leads or sales campaigns, reuse best organic posts as ads, accept a higher cost per customer, one offer and one ad set (2026)",
+        "url": "https://www.youtube.com/watch?v=XLagiyzYYpE",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: updated 2026 Meta campaign structure, merge cold and warm audiences, one campaign and one ad set with 20+ diverse ads, test locations not interests, copy variants inside one ad, funnel stages as ads not campaigns, separate campaigns per product range (2026)",
+        "url": "https://www.youtube.com/watch?v=13s-G9Uj51A",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: how to still test near-identical creatives after Andromeda, use Meta's creative testing tool for text overlays, image tweaks and video hooks, set the metric to cost per result, test big format differences without it, a realistic creative schedule beats 20 perfect ads (2026)",
+        "url": "https://www.youtube.com/watch?v=onFwSud9C2Y",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: use the 'maximize value of conversions' performance goal instead of number of conversions, unlocked by choosing a single website conversion location, feed purchase values back, assign estimated lead values by service or by budget answer for lead campaigns (2026)",
+        "url": "https://www.youtube.com/watch?v=FiZ9IEQteMU",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: reviews e-commerce Meta ads, movement and a pattern-interrupt hook, value and objections early, social proof and third-party endorsements, native-speaker voiceovers, show real use cases, clever openings risky for cold audiences, always a concrete call to action and offer (2026)",
+        "url": "https://www.youtube.com/watch?v=1Oq_yxUr254",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: Meta placement strategy, keep Advantage+ placements for true sales or leads campaigns, restrict to Facebook and Instagram feeds, stories and reels and drop Audience Network for awareness, traffic or engagement campaigns, untick the 5% excluded-placement spend (2026)",
+        "url": "https://www.youtube.com/watch?v=-2Uevcin8eg",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: when Meta puts nearly all budget on one ad, four options, do nothing for short or broad campaigns, a separate testing campaign only above 50 optimised conversions a week, add very different ads to the same ad set, Meta's creative testing tool, never switch off the winner (2026)",
+        "url": "https://www.youtube.com/watch?v=v_u9qcbW5hY",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath on YouTube (@BenHeath)",
+        "url": "https://www.youtube.com/@BenHeath",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "ben-heath-first-meta-campaign-setup-beginners-2026",
+        "title": "Ben Heath: set up a first Meta ad campaign from scratch, business portfolio and access, auction not reservation, sales or leads objective, one campaign one ad set one ad, daily budget, default bidding, broad suggested targeting (2026)",
+        "url": "https://www.youtube.com/watch?v=wJTjW8DUj_8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Meta ads",
+          "beginner campaign setup",
+          "business portfolio",
+          "campaign objective",
+          "campaign structure",
+          "daily budget",
+          "bid strategy",
+          "special ad categories",
+          "targeting",
+          "placements",
+          "ad creative",
+          "app promotion objective",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "ben-heath-ads-super-burst-reservation-reach-2026",
+        "title": "Ben Heath: Meta Ads Super Burst, reservation-bought reach in 3 to 24 hours, one impression per person, country-level targeting, cheap CPMs, for launches, news tie-ins and sale deadlines, risky for small budgets (2026)",
+        "url": "https://www.youtube.com/watch?v=yrVkUnVxcDE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "Meta ads",
+          "Ads Super Burst",
+          "Reach Planner",
+          "reservation buying",
+          "reach campaigns",
+          "CPM",
+          "product launch",
+          "Black Friday",
+          "frequency cap",
+          "new Meta features",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "ben-heath-unit-economics-ltgp-cac-break-even-2026",
+        "title": "Ben Heath: unit economics decide Meta ads success, lifetime gross profit to CAC ratio, raise repeat purchases and subscriptions before cutting CPA, break-even cost per purchase and per lead formulas, keep headroom to scale (2026)",
+        "url": "https://www.youtube.com/watch?v=S7K_RybaTmw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "unit economics",
+          "lifetime value",
+          "LTGP to CAC",
+          "customer acquisition cost",
+          "break-even CPA",
+          "cost per lead",
+          "subscriptions",
+          "gross margin",
+          "sales process",
+          "payback period",
+          "Meta ads",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-gender-targeting-removed-value-rules-2026",
+        "title": "Ben Heath: Meta removed hard gender targeting, gender is now only a suggestion, workaround with a value rule cutting bids 90% for the unwanted gender per ad set, value rules as the new targeting for placements too (2026)",
+        "url": "https://www.youtube.com/watch?v=4eTmzmDLkjA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-03",
+        "topics": [
+          "Meta ads",
+          "gender targeting",
+          "value rules",
+          "targeting changes",
+          "Advantage+ audience",
+          "bid adjustments",
+          "placements",
+          "Audience Network",
+          "new Meta features",
+          "special ad categories",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "ben-heath-static-image-ads-overtaking-video-2026",
+        "title": "Ben Heath: static image ads now winning more budget than video, keep mixed formats in one ad set, more statics for creative volume, persona-specific messaging, avoid AI-looking images, video still for new concepts and expertise (2026)",
+        "url": "https://www.youtube.com/watch?v=2VWnj9C9PvQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "Meta ads",
+          "static image ads",
+          "video ads",
+          "ad formats",
+          "creative diversification",
+          "creative volume",
+          "Andromeda",
+          "AI-generated images",
+          "ad messaging",
+          "warm audiences",
+          "animated statics",
+          "ads",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-ads-harder-patience-leverage-2026",
+        "title": "Ben Heath: why Meta ads feel harder, rising CPMs from demand and capped supply, judge by ROAS not CPM, patience measured in conversions, partnership ads and value rules over structure tweaks, lifetime value over cheap CAC (2026)",
+        "url": "https://www.youtube.com/watch?v=3ReT1bzLFhU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-20",
+        "topics": [
+          "Meta ads",
+          "CPM",
+          "ad costs",
+          "conversion volume",
+          "testing patience",
+          "partnership ads",
+          "value rules",
+          "customer lifetime value",
+          "differentiation",
+          "testing budget split",
+          "advertiser mindset",
+          "ads",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "ben-heath-push-delivery-creative-testing-2026",
+        "title": "Ben Heath: Meta's push delivery to this ad for testing new creatives inside existing ad sets, 20% budget for 7 days by default, testing share 10 to 50%, judge by conversion volume, when to use the creative testing tool instead (2026)",
+        "url": "https://www.youtube.com/watch?v=9mUwsvSK0NY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-13",
+        "topics": [
+          "Meta ads",
+          "creative testing",
+          "push delivery",
+          "testing budget",
+          "conversion volume",
+          "campaign structure",
+          "data fragmentation",
+          "creative testing tool",
+          "Andromeda",
+          "Black Friday",
+          "new Meta features",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-customer-lifecycle-acquire-new-customers-2026",
+        "title": "Ben Heath: Meta's customer lifecycle strategy to acquire new customers, check audience segment breakdown first, exclude existing customers not engaged audiences, expect higher CPA, better than custom audience exclusions, incremental attribution as softer option (2026)",
+        "url": "https://www.youtube.com/watch?v=X2Iww-AH7Zs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-07",
+        "topics": [
+          "Meta ads",
+          "customer lifecycle strategy",
+          "new customer acquisition",
+          "audience segments",
+          "existing customers",
+          "engaged audience",
+          "custom audience exclusions",
+          "incremental attribution",
+          "ROAS",
+          "new Meta features"
+        ]
+      },
+      {
+        "id": "ben-heath-ads-creative-studio-meta-ai-assistant-2026",
+        "title": "Ben Heath: Meta Ads Creative Studio and the Meta AI business assistant, creative insights versus category top performers, editable minimum performance thresholds, hook rate and hold rate, AI hook swaps and image variations, be the filter (2026)",
+        "url": "https://www.youtube.com/watch?v=RTrRKB0iXwQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-09-29",
+        "topics": [
+          "Meta ads",
+          "Ads Creative Studio",
+          "Meta AI business assistant",
+          "AI ad creative",
+          "creative fatigue",
+          "hook rate",
+          "creative iteration",
+          "performance thresholds",
+          "account issues",
+          "new Meta features",
+          "ai",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "ben-heath-hormozi-creative-volume-qualified-lead-optimization-2026",
+        "title": "Ben Heath: Hormozi's post-Andromeda approach as he reports it, 50+ new ads a week, no six-ads-per-ad-set limit, diverse formats and styles, accurate tracking, optimise for qualified leads with form logic, SMS-verified instant forms, value optimisation for sales (2026)",
+        "url": "https://www.youtube.com/watch?v=oTWfDI_91Fs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-09-23",
+        "topics": [
+          "Meta ads",
+          "Andromeda",
+          "creative volume",
+          "creative diversification",
+          "lead quality",
+          "qualified leads",
+          "instant forms",
+          "conversion events",
+          "value optimization",
+          "tracking accuracy",
+          "Alex Hormozi",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-one-subscription-tiers-advanced-2026",
+        "title": "Ben Heath: Meta One subscription tiers for businesses, Advanced tier recommended for most advertisers, links in posts and reels, Facebook follow invites, WhatsApp broadcast credits, paid human support (2026)",
+        "url": "https://www.youtube.com/watch?v=qnJZ1mmxGps",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-09-15",
+        "topics": [
+          "Meta One",
+          "Meta Verified",
+          "organic reach",
+          "links in reels",
+          "WhatsApp broadcasts",
+          "Meta business agent",
+          "human support",
+          "verified badge",
+          "Facebook follow invites",
+          "Instagram search",
+          "Meta news",
+          "ai",
+          "acquisition",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-placement-controls-removed-value-rules-workaround-2026",
+        "title": "Ben Heath: Meta removing ad set placement, platform, device and OS controls, keep all placements for sales and lead campaigns, account-level placement blocks and value rules that cut Audience Network bids by 90% for traffic campaigns (2026)",
+        "url": "https://www.youtube.com/watch?v=qkXMTQfLgvE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "Meta ads",
+          "placements",
+          "Advantage+ placements",
+          "Audience Network",
+          "value rules",
+          "account controls",
+          "traffic campaigns",
+          "placement breakdown",
+          "campaign objective",
+          "Meta news"
+        ]
+      },
+      {
+        "id": "ben-heath-qualified-lead-conditional-logic-value-optimization-2026",
+        "title": "Ben Heath: train Meta on what you really want, instant form conditional logic so unqualified people never count as leads, higher intent forms with SMS phone verification, maximize value of conversions instead of number for sales campaigns (2026)",
+        "url": "https://www.youtube.com/watch?v=S-F3yxya2WE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-09-01",
+        "topics": [
+          "Meta ads",
+          "lead quality",
+          "instant forms",
+          "conditional logic",
+          "higher intent form",
+          "phone verification",
+          "conversion value optimization",
+          "value rules",
+          "lead generation",
+          "sales campaigns"
+        ]
+      },
+      {
+        "id": "ben-heath-creative-enhancements-turn-back-on-personalized-destinations-2026",
+        "title": "Ben Heath: Meta creative enhancements switch themselves back on when you duplicate, edit or preview an ad, recheck them every time, turn off the new personalized destinations landing page feature (2026)",
+        "url": "https://www.youtube.com/watch?v=pxPx6YGA1wk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-08-26",
+        "topics": [
+          "Meta ads",
+          "creative enhancements",
+          "Advantage+ creative",
+          "personalized destinations",
+          "brand safety",
+          "ad compliance",
+          "AI image variations",
+          "text overlays",
+          "landing pages",
+          "Meta news",
+          "ai",
+          "brand",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-ads-fundamentals-creators-ltv-value-rules-testing-2026",
+        "title": "Ben Heath: core Meta ads levers, creator partnership ads via Creator Marketplace, lifetime value over CPA, value rules for data Meta cannot see, creative diversification after Andromeda, pixel plus Conversions API, optimize for the lowest funnel event with 20-25 a week, incremental attribution, creative testing tool (2026)",
+        "url": "https://www.youtube.com/watch?v=6TRy9eUAPVg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-08-18",
+        "topics": [
+          "Meta ads",
+          "creator partnership ads",
+          "Creator Marketplace",
+          "lifetime value",
+          "value rules",
+          "creative diversification",
+          "Andromeda",
+          "Conversions API",
+          "conversion event selection",
+          "incremental attribution",
+          "creative testing tool",
+          "product",
+          "ads",
+          "creator",
+          "ugc"
+        ]
+      },
+      {
+        "id": "ben-heath-small-vs-large-budget-meta-strategy-2026",
+        "title": "Ben Heath: how Meta ads strategy changes from $100 to $100,000 a month, one campaign one ad set at small budgets, separate testing campaigns with 10-30% of spend at scale, a weekly creative cadence, value and CRM optimization, scaling increments that shrink as spend grows (2026)",
+        "url": "https://www.youtube.com/watch?v=du6rDgRf06g",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-08-12",
+        "topics": [
+          "Meta ads",
+          "small budget",
+          "campaign structure",
+          "scaling",
+          "testing campaigns",
+          "creative cadence",
+          "ad fatigue",
+          "value rules",
+          "conversion leads",
+          "incremental attribution",
+          "account audience settings",
+          "product",
+          "creator",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-ads-beginner-setup-basics-2026",
+        "title": "Ben Heath: Meta ads basics for beginners, campaign ad set ad layers, Business Portfolio instead of boosting, pixel plus Conversions API, budget from what you can pay per customer, broad audiences, 2-3 ad variations, judge only ROAS or cost per conversion after a few days (2026)",
+        "url": "https://www.youtube.com/watch?v=p8pthMjKKXk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-08-06",
+        "topics": [
+          "Meta ads",
+          "beginners",
+          "account setup",
+          "Business Portfolio",
+          "Meta pixel",
+          "Conversions API",
+          "daily budget",
+          "broad targeting",
+          "static ads",
+          "video ads",
+          "ad copy",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ben-heath-scaling-bug-duplicate-at-higher-budget-2026",
+        "title": "Ben Heath: August 2026 Meta scaling bug where raising budget on a winning campaign or ad set crashed results by 90% or more, temporary fix of duplicating at the higher budget and turning off the original, not horizontal scaling (2026)",
+        "url": "https://www.youtube.com/watch?v=G1og9QXdkZQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "Meta ads",
+          "scaling",
+          "budget increases",
+          "ad account bug",
+          "duplicating campaigns",
+          "horizontal scaling",
+          "data fragmentation",
+          "learning phase",
+          "Meta news",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-ai-agent-meta-ads-reporting-automation-2026",
+        "title": "Ben Heath: sponsored demo of a hosted AI agent connected to Meta and Google Ads for daily performance summaries, cross-platform budget comparison, alerts and rule-based actions (2026)",
+        "url": "https://www.youtube.com/watch?v=qIlJjn_y3fc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-07-28",
+        "topics": [
+          "Meta ads",
+          "AI agents",
+          "ad reporting",
+          "automation",
+          "Meta Marketing API",
+          "Google Ads",
+          "budget allocation",
+          "alerts",
+          "automated rules",
+          "ai",
+          "pricing",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-instant-form-calendar-booking-2026",
+        "title": "Ben Heath: Meta adds calendar booking to instant forms (Calendly and HighLevel first, HubSpot expected), keep leads on platform with higher intent, start without friction to reach 50 leads a week, add qualifiers only if call quality is poor (2026)",
+        "url": "https://www.youtube.com/watch?v=HBM3ShZ2dLE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-07-23",
+        "topics": [
+          "Meta ads",
+          "instant forms",
+          "lead generation",
+          "calendar booking",
+          "Calendly",
+          "booked calls",
+          "lead quality",
+          "conversion volume",
+          "B2B lead generation",
+          "Meta news",
+          "launch"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-cmo-interview-creators-cpm-roas-2026",
+        "title": "Ben Heath: interview with Meta CMO Alex Schultz, creators beat reach-first influencer buys, rising CPMs matter less than ROAS, ads shown to AI agents, AI review for compliance-heavy advertisers (2026)",
+        "url": "https://www.youtube.com/watch?v=wwdvrZBjock",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-07-20",
+        "topics": [
+          "Meta ads",
+          "Meta CMO",
+          "creator ads",
+          "partnership ads",
+          "CPM",
+          "ROAS",
+          "Meta business agents",
+          "AI agents advertising",
+          "compliance",
+          "AI ad creative",
+          "WhatsApp",
+          "ai",
+          "creator",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "ben-heath-claude-meta-mcp-arcads-ai-ugc-workflow-2026",
+        "title": "Ben Heath: AI UGC ad workflow inside Claude with Meta's MCP and Arcads, research prompt, 18-20 second script structure, approve actor images before video, $30 a day broad sales test, iterate on the winner (2026)",
+        "url": "https://www.youtube.com/watch?v=TpZrPY6jTE8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "Meta ads",
+          "AI UGC ads",
+          "Claude",
+          "Meta MCP",
+          "AI video ads",
+          "ad scripts",
+          "creative testing",
+          "broad targeting",
+          "sales objective",
+          "creative volume",
+          "ai",
+          "ads",
+          "ugc",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "ben-heath-five-levels-meta-ads-brand-teardown-2026",
+        "title": "Ben Heath: five levels of Meta ads strategy from brand ad library teardowns, made-for-Meta creative, clear calls to action, matching landing pages, creative variety, offers and ads per customer avatar (2026)",
+        "url": "https://www.youtube.com/watch?v=XtoJVbu4Bys",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-07-02",
+        "topics": [
+          "Meta ads",
+          "ad library",
+          "ad creative",
+          "creative variety",
+          "landing pages",
+          "post-click experience",
+          "customer avatars",
+          "offers",
+          "call to action",
+          "UGC",
+          "creator partnerships",
+          "ads",
+          "ugc",
+          "product",
+          "creator",
+          "brand"
+        ]
+      },
+      {
+        "id": "ben-heath-ad-platform-tier-list-meta-google-tiktok-youtube-2026",
+        "title": "Ben Heath: paid ad platform tier list, Instagram S, Facebook A, Google A, YouTube B, TikTok C, why Meta suits most small businesses, search intent limits scale, cheap TikTok clicks versus weaker returns (2026)",
+        "url": "https://www.youtube.com/watch?v=gmNefChzGBI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-06-18",
+        "topics": [
+          "paid ads",
+          "ad platforms",
+          "Meta ads",
+          "Instagram ads",
+          "Facebook ads",
+          "Google Ads",
+          "YouTube ads",
+          "TikTok ads",
+          "partnership ads",
+          "CPM",
+          "search intent",
+          "ads",
+          "creator",
+          "ai"
+        ]
+      },
+      {
+        "id": "ben-heath-creator-partnership-ads-creator-marketplace-2026",
+        "title": "Ben Heath: creator partnership ads as the best-performing format, finding creators in Meta's Creator Marketplace, request ad usage rights, start with 2 to 4 creators, brief the call to action and multiple hooks but not the script (2026)",
+        "url": "https://www.youtube.com/watch?v=gbcQq19jbjs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-06-15",
+        "topics": [
+          "Meta ads",
+          "partnership ads",
+          "creator ads",
+          "influencer marketing",
+          "Creator Marketplace",
+          "creative brief",
+          "hooks",
+          "usage rights",
+          "ad fatigue",
+          "UGC",
+          "ai",
+          "ads",
+          "creator",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-ai-business-assistant-ads-manager-review-2026",
+        "title": "Ben Heath: hands-on review of Meta's AI business assistant in Ads Manager on three live accounts, useful diagnosis and creative ideas, benchmarks, distrust budget and auto-enhancement advice, maximize value of conversions (2026)",
+        "url": "https://www.youtube.com/watch?v=zO3UOcVHEp0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-06-03",
+        "topics": [
+          "Meta ads",
+          "Meta AI business assistant",
+          "Ads Manager",
+          "campaign analysis",
+          "creative diagnostics",
+          "industry benchmarks",
+          "Advantage+ creative enhancements",
+          "value optimization",
+          "hook rate",
+          "click-through rate",
+          "account issues",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-new-meta-ad-account-setup-diagnosis-framework-2026",
+        "title": "Ben Heath: succeeding with a new Meta ad account, no boosted posts, specific avatar messaging, check the pixel is not firing conversions on page load, optimise for sales or leads not traffic, one campaign one ad set, results diagnosis framework (2026)",
+        "url": "https://www.youtube.com/watch?v=vaBxYgZ7MAU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-05-27",
+        "topics": [
+          "Meta ads",
+          "new ad account",
+          "campaign structure",
+          "conversion tracking",
+          "Meta pixel",
+          "learning phase",
+          "campaign objective",
+          "performance goal",
+          "customer avatars",
+          "offer",
+          "landing page",
+          "scaling",
+          "ads",
+          "pricing"
+        ]
+      },
+      {
+        "id": "ben-heath-scaling-meta-ads-automated-rules-stepped-budgets-2026",
+        "title": "Ben Heath: two ways to scale Meta ads, automated rules adding 3% a day when cost per result beats target over 7 days, or manual stepped budget increases every 5 to 10 days, never duplicate campaigns, find your scaling ceiling (2026)",
+        "url": "https://www.youtube.com/watch?v=FyWyHJh_6Ng",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-05-19",
+        "topics": [
+          "Meta ads",
+          "scaling",
+          "automated rules",
+          "budget increases",
+          "daily budget",
+          "learning phase",
+          "campaign duplication",
+          "auction overlap",
+          "scaling ceiling",
+          "cost per result",
+          "ROAS",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-recover-disabled-meta-ad-account-2026",
+        "title": "Ben Heath: recovering a disabled Meta ad account, request a review honestly, use the AI business assistant to reach a human agent, contact your Meta rep, complete business verification, avoid recovery services and bought accounts (2026)",
+        "url": "https://www.youtube.com/watch?v=V9puDlCF-KM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-05-12",
+        "topics": [
+          "Meta ads",
+          "disabled ad account",
+          "account recovery",
+          "Meta AI business assistant",
+          "Meta support",
+          "business verification",
+          "Meta rep",
+          "advertising policies",
+          "account restrictions",
+          "ai"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-value-rules-bid-by-audience-value-2026",
+        "title": "Ben Heath: Meta value rules as hybrid targeting, keep broad audiences but raise or lower bids by age, gender, location, device, OS, placement or conversion location using your own lifetime value, refund and close-rate data (2026)",
+        "url": "https://www.youtube.com/watch?v=bv8AsY0xkIk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-05-05",
+        "topics": [
+          "Meta ads",
+          "value rules",
+          "broad targeting",
+          "bidding",
+          "lifetime value",
+          "iOS vs Android",
+          "Audience Network",
+          "refund rate",
+          "attribution window",
+          "CRM data",
+          "consolidation",
+          "ads",
+          "brand",
+          "retention"
+        ]
+      },
+      {
+        "id": "ben-heath-instagram-ads-beginner-campaign-setup-2026",
+        "title": "Ben Heath: beginner Instagram ads setup in Ads Manager, auction buying, sales or leads objective, an affordable test budget, broad location with suggestions not hard limits, pixel plus Conversions API, one campaign one ad set one ad (2026)",
+        "url": "https://www.youtube.com/watch?v=q7W4hgLb2mE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-04-28",
+        "topics": [
+          "Meta ads",
+          "Instagram ads",
+          "campaign setup",
+          "campaign objective",
+          "performance goal",
+          "daily budget",
+          "bid strategy",
+          "special ad categories",
+          "Meta pixel",
+          "Conversions API",
+          "placements",
+          "beginners",
+          "ads",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-business-portfolio-setup-2026",
+        "title": "Ben Heath: set up a Meta business account (business portfolio) properly, move your Facebook page, Instagram professional account and existing ad account in, give team members partial per-asset access, add yourself (2026)",
+        "url": "https://www.youtube.com/watch?v=ZB0qXMU2kxY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-04-21",
+        "topics": [
+          "Meta business account",
+          "business portfolio",
+          "Meta Business Suite",
+          "Business Manager",
+          "ad account",
+          "Facebook page",
+          "Instagram professional account",
+          "team permissions",
+          "agency access",
+          "account setup",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-ad-library-sort-by-impressions-competitor-research-2026",
+        "title": "Ben Heath: spy on competitors in the Meta Ad Library with the new sort by impressions, pick ads that ran long and got many impressions, count active ads, model landing pages and offers too (2026)",
+        "url": "https://www.youtube.com/watch?v=6s1iHL2mv0g",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-04-14",
+        "topics": [
+          "Meta Ad Library",
+          "competitor research",
+          "ad creative",
+          "modeling ads",
+          "impressions",
+          "funnel hacking",
+          "creative volume",
+          "landing pages",
+          "ad inspiration",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-attribution-engage-through-link-click-change-2026",
+        "title": "Ben Heath: Meta's 2026 attribution change, click-through now needs a link click, new engage-through window for likes, comments and 5-second video views, expect fewer reported conversions, keep windows wide and check back-end data (2026)",
+        "url": "https://www.youtube.com/watch?v=4mYjto4VeIk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-04-07",
+        "topics": [
+          "Meta ads",
+          "attribution",
+          "engage-through attribution",
+          "click-through attribution",
+          "view-through attribution",
+          "reporting",
+          "Google Analytics",
+          "video ads",
+          "conversion tracking",
+          "attribution window",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-ads-2026-strategies-value-rules-20-creatives-2026",
+        "title": "Ben Heath: eight Meta ads strategies for 2026, value rules instead of hard targeting, defined audience segments, 20 creatives per ad set, partnership ads, the creative testing tool, hybrid retargeting, free or high-ticket offers, WhatsApp funnels (2026)",
+        "url": "https://www.youtube.com/watch?v=JLlcwojiVtw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-04-03",
+        "topics": [
+          "Meta ads",
+          "value rules",
+          "audience segments",
+          "creative diversity",
+          "Andromeda",
+          "partnership ads",
+          "creative testing tool",
+          "retargeting",
+          "offer pricing",
+          "click-to-WhatsApp",
+          "ad fatigue",
+          "retention",
+          "ads",
+          "ai",
+          "creator",
+          "brand"
+        ]
+      },
+      {
+        "id": "ben-heath-learning-limited-fix-50-conversions-2026",
+        "title": "Ben Heath: what learning limited means and how to fix it, Meta's 50 results a week, do not raise budget on an unprofitable campaign, consolidate ad sets, optimize a higher-funnel event only when 50 is unrealistic, change ad sets at most once a week (2026)",
+        "url": "https://www.youtube.com/watch?v=dlVx7HgKL_I",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-03-31",
+        "topics": [
+          "Meta ads",
+          "learning phase",
+          "learning limited",
+          "conversion volume",
+          "consolidation",
+          "optimization event",
+          "budget scaling",
+          "ad set changes",
+          "campaign stability",
+          "small budgets",
+          "launch",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ben-heath-describe-your-audience-ai-targeting-2026",
+        "title": "Ben Heath: Meta's test 'describe your audience' AI targeting, a 2,000-character customer description turned into interests, buggy and minor for now, his prediction that Meta will target straight from the description (2026)",
+        "url": "https://www.youtube.com/watch?v=iJ2O3vOSmYY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-03-27",
+        "topics": [
+          "Meta ads",
+          "AI targeting",
+          "describe your audience",
+          "detailed targeting",
+          "ideal customer profile",
+          "suggested audience",
+          "Meta feature news",
+          "CPM",
+          "targeting strategy",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ben-heath-advantage-plus-creative-enhancements-2026",
+        "title": "Ben Heath: which Advantage+ creative enhancements to switch on for image and video ads, filter Meta's AI image variations, enhanced CTA and visual touch-ups on, text replacement and overlays off for text-heavy images, keep captions centred (2026)",
+        "url": "https://www.youtube.com/watch?v=mMKLLRTk-7c",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-03-24",
+        "topics": [
+          "Meta ads",
+          "Advantage+ creative",
+          "creative enhancements",
+          "AI image variations",
+          "image ads",
+          "video ads",
+          "aspect ratios",
+          "placements",
+          "flex media",
+          "ad creative",
+          "ai",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "ben-heath-retargeting-hybrid-ad-sets-audience-segments-2026",
+        "title": "Ben Heath: Meta retargeting has changed, cold ad sets already spend about 40% on warm audiences, run one hybrid warm and cold ad set, define audience segments, keep custom audiences and the pixel, hard-limit only for customer-only offers (2026)",
+        "url": "https://www.youtube.com/watch?v=YZ_zNzXHOio",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-03-17",
+        "topics": [
+          "Meta ads",
+          "retargeting",
+          "audience segments",
+          "custom audiences",
+          "hybrid ad sets",
+          "campaign structure",
+          "auction overlap",
+          "Meta pixel",
+          "existing customers",
+          "Andromeda",
+          "product",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ben-heath-hook-rate-combine-best-hook-best-body-2026",
+        "title": "Ben Heath: build a hook rate column (3-second plays divided by impressions), compare it with cost per result, splice your best hook onto the body of a low-hook ad that converts well (2026)",
+        "url": "https://www.youtube.com/watch?v=bAo6SICFyIE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-03-10",
+        "topics": [
+          "Meta ads",
+          "hook rate",
+          "video ads",
+          "creative testing",
+          "custom metrics",
+          "cost per result",
+          "ROAS",
+          "ad iteration",
+          "creative analysis",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-test-order-offer-angle-style-hook-2026",
+        "title": "Ben Heath: test big variables before small ones, in the order offer, angle, creative style, hook, then copy tweaks; expect most tests to lose and accept the short-term drop; use Meta's creative testing tool for hook tests; influencer partnership ads (2026)",
+        "url": "https://www.youtube.com/watch?v=8dJxOaZrK1M",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-03-03",
+        "topics": [
+          "Meta ads",
+          "creative testing",
+          "testing order",
+          "offer",
+          "ad angles",
+          "creative styles",
+          "video hooks",
+          "hook rate",
+          "creative testing tool",
+          "Andromeda",
+          "influencer ads",
+          "partnership ads",
+          "ads",
+          "ugc",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ben-heath-ideal-customer-one-angle-per-ad-creative-strategy-2026",
+        "title": "Ben Heath: build creative strategy from what prospects need to hear, define a narrow ideal customer from your most profitable customers, list buying reasons and give each its own ad, test angles before formats and hooks, angles change with the buyer (2026)",
+        "url": "https://www.youtube.com/watch?v=inJWYXen3Xc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-02-27",
+        "topics": [
+          "Meta ads",
+          "creative strategy",
+          "ideal customer profile",
+          "ad angles",
+          "messaging",
+          "niching down",
+          "B2B marketing",
+          "creative testing",
+          "risk-averse buyers",
+          "credibility",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "ben-heath-ad-review-local-services-callouts-cta-scarcity-2026",
+        "title": "Ben Heath: reviews long-running local-service and coaching ads, match production polish to the business, open with a location or problem call-out, always state the next step, strong offers and scarcity, cut long videos down, high-risk meme editing (2026)",
+        "url": "https://www.youtube.com/watch?v=flfZWB_IWD4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-02-24",
+        "topics": [
+          "Meta ads",
+          "ad creative review",
+          "local business ads",
+          "video hooks",
+          "call to action",
+          "call-outs",
+          "offers",
+          "scarcity",
+          "production value",
+          "Meta Ads Library",
+          "lead generation",
+          "ads",
+          "product",
+          "ai",
+          "brand",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "ben-heath-small-budget-meta-ads-playbook-2026",
+        "title": "Ben Heath: small-budget Meta ads, under $3,000 a month, change ads only every 7 to 14 days, niche down hard, copy competitors' long-running ads, only leads or sales campaigns, reuse best organic posts as ads, accept a higher cost per customer, one offer and one ad set (2026)",
+        "url": "https://www.youtube.com/watch?v=XLagiyzYYpE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-02-20",
+        "topics": [
+          "Meta ads",
+          "small budget",
+          "learning phase",
+          "optimization schedule",
+          "niching down",
+          "Meta Ads Library",
+          "sales campaigns",
+          "organic content as ads",
+          "customer acquisition cost",
+          "return on ad spend",
+          "campaign consolidation",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "ben-heath-campaign-structure-consolidate-one-ad-set-2026",
+        "title": "Ben Heath: updated 2026 Meta campaign structure, merge cold and warm audiences, one campaign and one ad set with 20+ diverse ads, test locations not interests, copy variants inside one ad, funnel stages as ads not campaigns, separate campaigns per product range (2026)",
+        "url": "https://www.youtube.com/watch?v=13s-G9Uj51A",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-02-17",
+        "topics": [
+          "Meta ads",
+          "campaign structure",
+          "consolidation",
+          "retargeting",
+          "audience segments",
+          "Advantage+ audience",
+          "creative diversity",
+          "ad copy variations",
+          "location targeting",
+          "ad sequencing",
+          "learning phase",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "ben-heath-creative-testing-tool-post-andromeda-2026",
+        "title": "Ben Heath: how to still test near-identical creatives after Andromeda, use Meta's creative testing tool for text overlays, image tweaks and video hooks, set the metric to cost per result, test big format differences without it, a realistic creative schedule beats 20 perfect ads (2026)",
+        "url": "https://www.youtube.com/watch?v=onFwSud9C2Y",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-02-10",
+        "topics": [
+          "Meta ads",
+          "Andromeda",
+          "creative testing tool",
+          "creative diversity",
+          "video hooks",
+          "image ads",
+          "split testing",
+          "creative production",
+          "cost per lead",
+          "ad fatigue",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "ben-heath-maximize-value-of-conversions-goal-2026",
+        "title": "Ben Heath: use the 'maximize value of conversions' performance goal instead of number of conversions, unlocked by choosing a single website conversion location, feed purchase values back, assign estimated lead values by service or by budget answer for lead campaigns (2026)",
+        "url": "https://www.youtube.com/watch?v=FiZ9IEQteMU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-02-03",
+        "topics": [
+          "Meta ads",
+          "performance goal",
+          "value optimization",
+          "maximize value of conversions",
+          "conversion location",
+          "lead value",
+          "conversions API",
+          "Meta pixel",
+          "lead quality",
+          "e-commerce",
+          "sales campaigns",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ben-heath-ecommerce-ad-review-hooks-objections-cta-2026",
+        "title": "Ben Heath: reviews e-commerce Meta ads, movement and a pattern-interrupt hook, value and objections early, social proof and third-party endorsements, native-speaker voiceovers, show real use cases, clever openings risky for cold audiences, always a concrete call to action and offer (2026)",
+        "url": "https://www.youtube.com/watch?v=1Oq_yxUr254",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-01-27",
+        "topics": [
+          "Meta ads",
+          "ad creative review",
+          "e-commerce ads",
+          "video hooks",
+          "objection handling",
+          "social proof",
+          "call to action",
+          "influencer ads",
+          "partnership ads",
+          "AI voiceover",
+          "cold vs warm audiences",
+          "ads",
+          "product",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "ben-heath-placements-advantage-plus-vs-manual-2026",
+        "title": "Ben Heath: Meta placement strategy, keep Advantage+ placements for true sales or leads campaigns, restrict to Facebook and Instagram feeds, stories and reels and drop Audience Network for awareness, traffic or engagement campaigns, untick the 5% excluded-placement spend (2026)",
+        "url": "https://www.youtube.com/watch?v=-2Uevcin8eg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-01-20",
+        "topics": [
+          "Meta ads",
+          "placements",
+          "Advantage+ placements",
+          "Audience Network",
+          "performance goal",
+          "awareness campaigns",
+          "traffic campaigns",
+          "breakdown by placement",
+          "Instagram reels",
+          "Facebook feed"
+        ]
+      },
+      {
+        "id": "ben-heath-meta-spends-on-one-ad-four-fixes-2026",
+        "title": "Ben Heath: when Meta puts nearly all budget on one ad, four options, do nothing for short or broad campaigns, a separate testing campaign only above 50 optimised conversions a week, add very different ads to the same ad set, Meta's creative testing tool, never switch off the winner (2026)",
+        "url": "https://www.youtube.com/watch?v=v_u9qcbW5hY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-01-13",
+        "topics": [
+          "Meta ads",
+          "creative testing",
+          "budget distribution",
+          "ad fatigue",
+          "testing campaign",
+          "creative testing tool",
+          "Andromeda",
+          "creative diversity",
+          "conversion volume",
+          "scaling campaign",
+          "ads"
+        ]
+      },
+      {
+        "id": "ben-heath-channel",
+        "title": "Ben Heath on YouTube (@BenHeath)",
+        "url": "https://www.youtube.com/@BenHeath",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Meta ads",
+          "Facebook ads",
+          "Instagram ads",
+          "campaign structure",
+          "creative testing",
+          "scaling",
+          "value rules",
+          "attribution",
+          "ads",
+          "ai"
+        ]
+      }
+    ]
   }
 ];
