@@ -13,8 +13,8 @@
     "durationSeconds": 1576
   },
   "coverage": "All 26:16 read on 2026-11-28 from YouTube's automatic French captions and their English auto-translation (both downloaded with yt-dlp, no login). The audio was not listened to. The picture was sampled at one frame every 10 seconds (158 frames, 720p) plus 22 close-ups at the moments example videos are shown, to check on-screen view counters and account handles. On-screen counters animate upward, so mid-count frames (for example 364,531 likes, 831,587 views, 62,092,153 views) are not the final figures; the spoken figures in the French captions are used (555,700 likes, 981,100 views, 63 million views).",
-  "appNames": "Confirmed by on-screen handle: Quizard (@quizard.ai), Yuka (@yuka_app), Timo (@timoapp), Jotbot (@myjotbot, heard as 'Jod Bot'), StudyFetch (@studyfetchjeanne), Push Up Arena (@pushuparena.app), Finch (@finchcare). From captions only: Turbo AI, Soundscape, Skylight, Brainrot, Moshi, Mello. Described by category because the caption spelling could not be confirmed: the learn-to-code app ('Side me'), the ingredient-scanning app ('Talo'/'Tallo'), the calorie-scanning app ('Calscan'), the note app of the 'my mom showed me' video ('Coconut', left out of the notes), the weight-loss app with cats, the Pilates app and the investing app.",
-  "visuals": "None saved. The video is made of lesson title cards, a seven-part plan card, counters and other creators' TikTok and Instagram videos, many with faces; there is no chart, table or framework slide that answers a question better than the text.",
+  "appNames": "Confirmed by on-screen handle: Quizard (@quizard.ai), Yuka (@yuka_app), Timo (@timoapp), Jotbot (@myjotbot, heard as 'Jod Bot'), StudyFetch (@studyfetchjeanne), Push Up Arena (@pushuparena.app), Finch (@finchcare). From captions only: Turbo AI, Soundscape, Skylight, Brainrot, Moshi, Mello. Described by category because the caption spelling could not be confirmed: the learn-to-code app ('Side me'), the ingredient-scanning app ('Talo'/'Tallo'), the calorie-scanning app ('Calscan'), the note app of the 'my mom showed me' video ('Coconut', left out of the notes), the weight-loss app with cats, the Pilates app and the investing app. Second pass on 2026-11-28 (on-screen handles): the learn-to-code app is Sideme (@sideme.ai), the ingredient-scanning app Tallow (@tallowapp), the cat weight-loss account @kittyweight, the 'my mom showed me' app Coconote (@coconote.app), Turbo AI (@getturboai), Soundscape (@soundscape.study), Skylight (@myskylight).",
+  "visuals": "No visual is attached to the research notes. Nine comparison frames are saved for the public page /no-views only (pageImages), at David's request on 2026-11-28 (“need images … the comparisons videos shown in videos”).",
   "exclusions": [
     "His sales pitch (free PDF of 100 viral contents, action plan, strategy call) is recorded only as a conflict of interest.",
     "Lesson 25's advice to raise the viewer's anxiety for about 40 seconds before showing the app is reported as his description and not coached; the application line asks for accurate news and no manufactured fear.",
@@ -61,5 +61,112 @@
     "jeremy-pitault-1633-app-videos-seven-formats-2026-11-19",
     "jeremy-pitault-1633-app-videos-variance-repeat-formats-2026-11-19"
   ],
-  "assets": []
+  "assets": [],
+  "pageImages": {
+    "folder": "public/research/jeremy-pitault-1633-app-videos/",
+    "sourceFile": "YouTube 720p video stream of 45JR-FwfxcU, downloaded with yt-dlp on 2026-11-28 (1280x720)",
+    "transformation": "One frame per image at the stated second, cropped to the two or three phone previews with their account handles and view counters, losslessly encoded to WebP (decoded pixels identical to the cropped frame). The presenter never appears in these frames. French lesson titles and captions around the previews are outside the crops, except the hook quotes between the two Turbo AI previews.",
+    "review": "Each saved file was viewed. They show Jeremy Pitault's own comparison graphics, which embed stills of third-party TikTok and Instagram posts, several with the creator's face; no chart or measurement beyond the on-screen view counters. Counters are the final values (the count-up animation had finished); three differ slightly from the rounded figures he speaks: 5,397 (spoken 5,400), 7,959 (spoken 8,000), 2,702 (spoken 2,700). Remove an image on request from the app or creator shown.",
+    "assets": [
+      {
+        "reason": 1,
+        "path": "public/research/jeremy-pitault-1633-app-videos/yuka-carousel-vs-announcement.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=45JR-FwfxcU&t=226s",
+        "second": 226,
+        "width": 720,
+        "height": 546,
+        "savedSha256": "7493ff28a55f379947a2c8ffc960457c0f4454c3884f6204b8897a0639cf2009",
+        "decodedPixelsSha256": "5c488954b2dae7e2759f43c019e54b3927569b6c0a1c1a2dfe5217c74e238b64",
+        "basis": "product-example"
+      },
+      {
+        "reason": 2,
+        "path": "public/research/jeremy-pitault-1633-app-videos/jotbot-demo-vs-founder-to-camera.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=45JR-FwfxcU&t=308s",
+        "second": 308,
+        "width": 960,
+        "height": 514,
+        "savedSha256": "cdfa9ad861e77bb9b2cf7594cab4205b93a7553a53e6ba63a91bc9a4b6a863f6",
+        "decodedPixelsSha256": "d84c5c0e0dcd96a7f2338794d2403089cf390f2ddb51da1d095bea354a2ee98f",
+        "basis": "product-example"
+      },
+      {
+        "reason": 3,
+        "path": "public/research/jeremy-pitault-1633-app-videos/sideme-3d-ad-vs-screen-recording.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=45JR-FwfxcU&t=372s",
+        "second": 372,
+        "width": 720,
+        "height": 546,
+        "savedSha256": "3693fac87ac0f1c9fe6446362a6c76264aa14f597c8f9876de22b432487cdb6a",
+        "decodedPixelsSha256": "8a00523859d094ea11bc365a730252db54fa457cd020f4d229ea15843a2ad1ef",
+        "basis": "product-example"
+      },
+      {
+        "reason": 6,
+        "path": "public/research/jeremy-pitault-1633-app-videos/turbo-ai-hook-about-viewer-vs-creator.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=45JR-FwfxcU&t=498s",
+        "second": 498,
+        "width": 1170,
+        "height": 616,
+        "savedSha256": "ccc3834ded643732a1c7fc0ffa8a6146ebf8b2a611000431dab50e3502406250",
+        "decodedPixelsSha256": "37ffbe48a026952cd8b9a0a823b81d568f1512efa129a09e9c1b6664bcaecf09",
+        "basis": "product-example"
+      },
+      {
+        "reason": 7,
+        "path": "public/research/jeremy-pitault-1633-app-videos/soundscape-same-demo-two-hooks.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=45JR-FwfxcU&t=544s",
+        "second": 544,
+        "width": 1160,
+        "height": 572,
+        "savedSha256": "48cc4772c0e52bf1c96edcd9c382a11970119d8e4de2fd69a14fee4f4054556f",
+        "decodedPixelsSha256": "8172ab29b9f2a664d6c3a9749ad040b34e432aa8711ec1499a21a8a113657923",
+        "basis": "product-example"
+      },
+      {
+        "reason": 8,
+        "path": "public/research/jeremy-pitault-1633-app-videos/kitty-weight-lazy-vs-easiest.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=45JR-FwfxcU&t=606s",
+        "second": 606,
+        "width": 1120,
+        "height": 544,
+        "savedSha256": "1ded166cc4575b84c3d272ab63df6cf5cba7d8ed0934db60295ffde30e792544",
+        "decodedPixelsSha256": "654dce8c68da83fc6f81943b5f606d6f1c9c0bf9b31ee011e8231756d55856c4",
+        "basis": "product-example"
+      },
+      {
+        "reason": 17,
+        "path": "public/research/jeremy-pitault-1633-app-videos/quizard-close-up-vs-far.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=45JR-FwfxcU&t=918s",
+        "second": 918,
+        "width": 720,
+        "height": 530,
+        "savedSha256": "ede9160d200f304d0415561364607512f3456dc44a19a2b3b54fad7b023b986d",
+        "decodedPixelsSha256": "ea0f8aca6606ca8ef3b8435554d7cae05ec333adc7578e2837589365250c6047",
+        "basis": "product-example"
+      },
+      {
+        "reason": 26,
+        "path": "public/research/jeremy-pitault-1633-app-videos/quizard-same-video-reposted.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=45JR-FwfxcU&t=22s",
+        "second": 22,
+        "width": 720,
+        "height": 528,
+        "savedSha256": "10cfbeaafe4f8c4098952d01c56e37c0f54fb768aa364ee09324733e37d16a66",
+        "decodedPixelsSha256": "16f72f7865b474957c51f2bc673678fc8696b9011b627de6b49f076180683a37",
+        "basis": "product-example"
+      },
+      {
+        "reason": 31,
+        "path": "public/research/jeremy-pitault-1633-app-videos/push-up-arena-with-and-without-music.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=45JR-FwfxcU&t=1414s",
+        "second": 1414,
+        "width": 720,
+        "height": 548,
+        "savedSha256": "49c54c87c5042659d63f1072b5e13905f81915dbad09cd4148a01993c7073a3f",
+        "decodedPixelsSha256": "7cb557fbd7daa2fb81b0cc02f24b92bd95dee9114a0d163d0682d8467c90e061",
+        "basis": "product-example"
+      }
+    ]
+  }
 }

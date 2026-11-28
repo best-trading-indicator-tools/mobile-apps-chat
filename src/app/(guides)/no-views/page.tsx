@@ -76,6 +76,9 @@ export default function NoViewsPage() {
               <h3 className="text-lg font-semibold leading-7">{item.reason}</h3>
               <p className="mt-1.5 text-[0.975rem] leading-7 text-[#d8d7d5]"><span className="font-semibold text-sauce">Fix: </span>{item.fix}</p>
               {item.proof && <p className="mt-1.5 text-sm leading-6 text-muted">{item.proof}</p>}
+              {/* eslint-disable-next-line @next/next/no-img-element -- lossless stills from the source video */}
+              {item.img && <img src={item.img.src} alt={item.img.alt} width={item.img.width} height={item.img.height} loading="lazy" decoding="async"
+                className="mt-4 h-auto w-full rounded-xl border border-line bg-black" style={{ maxWidth: Math.min(640, item.img.width / 1.5) }} />}
             </div>
           </li>)}
         </ol>

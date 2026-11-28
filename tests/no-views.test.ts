@@ -3,6 +3,11 @@ import assert from 'node:assert/strict';
 import sources from '../content/research/marketing-knowledge.json';
 import { NO_VIEWS_SOURCE, REASON_PARTS, TOP_24, VIEW_PAIRS } from '../src/lib/seo/no-views';
 import { NAV_GROUPS } from '../src/lib/site-nav';
+import provenance from '../content/research/jeremy-pitault-1633-app-videos-provenance.json';
+import { createHash } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import sharp from 'sharp';
 
 const notes = new Map(sources.map(n => [n.id, n]));
 // "5.2 million", "8,282", "15%": each figure as written must be in the note it is taken from.
@@ -31,4 +36,19 @@ test('the two charts on the 32 reasons page only use figures from the notes', ()
   const written = (n: number) => n >= 1_000_000 ? `${+(n / 1_000_000).toFixed(1)} million` : n.toLocaleString('en-US');
   for (const pair of VIEW_PAIRS) for (const n of [pair.hit, pair.flop]) assert.ok(text.includes(written(n)), `${pair.label}: ${written(n)}`);
   for (const row of TOP_24) assert.ok(new RegExp(`\\b${row.count === 1 ? 'only one' : row.count + ' '}`).test(text), row.label);
+});
+
+test('comparison images on the 32 reasons page match their provenance', async () => {
+  const shown = REASON_PARTS.flatMap(part => part.reasons).filter(r => r.img);
+  assert.equal(shown.length, provenance.pageImages.assets.length);
+  for (const r of shown) {
+    const asset = provenance.pageImages.assets.find(a => a.reason === r.n)!;
+    assert.equal('public' + r.img!.src, asset.path);
+    assert.equal(r.img!.t, asset.second);
+    assert.ok(r.img!.alt.length > 40, String(r.n));
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const meta = await sharp(bytes).metadata();
+    assert.deepEqual([meta.width, meta.height, meta.format], [r.img!.width, r.img!.height, 'webp']);
+  }
 });
