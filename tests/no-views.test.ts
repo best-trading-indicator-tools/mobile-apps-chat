@@ -38,21 +38,22 @@ test('the two charts on the 32 reasons page only use figures from the notes', ()
   for (const row of TOP_24) assert.ok(new RegExp(`\\b${row.count === 1 ? 'only one' : row.count + ' '}`).test(text), row.label);
 });
 
-test('every reason on the page has a comparison image, and each image matches its provenance', async () => {
+test('every reason has a comparison, in English, whose previews match their provenance', async () => {
   const reasons = REASON_PARTS.flatMap(part => part.reasons);
-  for (const r of reasons) assert.ok(r.imgs?.length, `reason ${r.n} has no image`);
-  const shown = reasons.flatMap(r => r.imgs!.map(img => ({ n: r.n, img })));
-  assert.equal(shown.length, provenance.pageImages.assets.length);
-  assert.equal(new Set(shown.map(s => s.img.src)).size, shown.length);
-  for (const { n, img } of shown) {
-    const asset = provenance.pageImages.assets.find(a => a.path === 'public' + img.src)!;
-    assert.ok(asset, img.src);
-    assert.equal(asset.reason, n);
-    assert.equal(img.t, asset.second);
-    assert.ok(img.alt.length > 40, img.src);
+  for (const r of reasons) assert.ok(r.cmp?.length, `reason ${r.n} has no comparison`);
+  const shots = reasons.flatMap(r => r.cmp!.flatMap(c => c.shots.map(shot => ({ n: r.n, c, shot }))));
+  assert.equal(shots.length, provenance.pageImages.assets.length);
+  assert.equal(new Set(shots.map(s => s.shot.src)).size, shots.length);
+  for (const { n, c, shot } of shots) {
+    const asset = provenance.pageImages.assets.find(a => a.path === 'public' + shot.src)!;
+    assert.ok(asset, shot.src);
+    assert.deepEqual([asset.reason, asset.comparison, asset.second], [n, c.id, c.t]);
     const bytes = await readFile(join(process.cwd(), asset.path));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
     const meta = await sharp(bytes).metadata();
-    assert.deepEqual([meta.width, meta.height, meta.format], [img.width, img.height, 'webp']);
+    assert.deepEqual([meta.width, meta.height, meta.format], [shot.width, shot.height, 'webp']);
   }
+  // The page's own words stay English: none of the source video's French labels.
+  const words = JSON.stringify(reasons.map(r => r.cmp!.map(c => [c.note, c.shots.map(s => [s.label, s.views])])));
+  assert.doesNotMatch(words, /\bvues\b|commentaires|demandent|essais|m[êe]me |lendemain|jours? /i);
 });

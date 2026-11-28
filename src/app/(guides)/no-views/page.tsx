@@ -4,7 +4,7 @@ import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { PLAYBOOKS, playbookMentors } from '@/lib/seo/playbooks';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, MentorAction, displayDay } from '@/components/seo/PageParts';
-import { NO_VIEWS_SOURCE, REASON_PARTS, TOP_24, VIEW_PAIRS, views } from '@/lib/seo/no-views';
+import { NO_VIEWS_SOURCE, REASON_PARTS, TOP_24, VIEW_PAIRS, views, type Comparison } from '@/lib/seo/no-views';
 
 const title = '32 Reasons Your App Gets No Views on TikTok and Instagram';
 const description = 'Why app videos flop and what to change: 32 reasons from an analysis of 1,633 app videos, each with the fix and the view counts behind it.';
@@ -14,6 +14,35 @@ export const metadata: Metadata = { title, description, alternates: { canonical:
 const LOW = 3, HIGH = Math.log10(50_000_000);
 const width = (n: number) => `${Math.max(2, ((Math.log10(n) - LOW) / (HIGH - LOW)) * 100).toFixed(1)}%`;
 const at = (t: number) => `${NO_VIEWS_SOURCE.url}&t=${t}s`;
+
+const TONE = { hit: 'text-[#4ade80]', flop: 'text-[#f87171]' } as const;
+const clock = (t: number) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+const TRIES = [16, 16, 16, 6, 20, 20, 100, 26, 10, 14];
+
+/** One comparison from the video: the previews are stills, the labels and counts are drawn here in English. */
+function Compare({ c }: { c: Comparison }) {
+  const n = c.shots.length;
+  return <figure className="mt-4 rounded-xl border border-line bg-panel p-3 sm:p-4">
+    {c.chart === 'ten-tries' && <div role="img" aria-label="Ten posts of one format: nine stay low, the seventh takes off" className="flex h-36 max-w-sm items-end gap-2">
+      {TRIES.map((h, i) => <div key={i} className="flex h-full flex-1 flex-col justify-end gap-1.5">
+        <div className={'rounded-sm ' + (h === 100 ? 'bg-sauce' : 'bg-line-strong')} style={{ height: `${h}%` }} />
+        <span className="text-center font-mono text-xs text-dim">{i + 1}</span>
+      </div>)}
+    </div>}
+    {n > 0 && <ul className={'grid gap-3 ' + (n === 6 ? 'grid-cols-3 sm:grid-cols-6' : '')} style={n === 6 ? { maxWidth: 720 } : { gridTemplateColumns: `repeat(${n}, minmax(0, 1fr))`, maxWidth: n * 176 }}>
+      {c.shots.map(shot => <li key={shot.src} className="min-w-0">
+        {/* eslint-disable-next-line @next/next/no-img-element -- lossless stills from the source video */}
+        <img src={shot.src} alt={[shot.label, shot.views && shot.views + ' views'].filter(Boolean).join(': ') || 'Video preview'} width={shot.width} height={shot.height} loading="lazy" decoding="async" className="h-auto w-full rounded-lg border border-line-strong bg-black" />
+        {shot.views && <p className={'mt-2 font-mono text-sm font-semibold leading-5 ' + (shot.tone ? TONE[shot.tone] : 'text-text')}>{shot.views}<span className="font-sans text-xs font-normal text-dim"> views</span></p>}
+        {shot.label && <p className={'text-[0.8125rem] leading-5 ' + (shot.views ? 'mt-0.5 text-muted' : 'mt-2 ' + (shot.tone ? TONE[shot.tone] : 'text-[#d8d7d5]'))}>{shot.label}</p>}
+      </li>)}
+    </ul>}
+    <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-sm leading-6">
+      {c.note && <span className="text-[#d8d7d5]">{c.note}</span>}
+      <a href={at(Math.floor(c.t))} rel="nofollow noopener" target="_blank" className="shrink-0 text-dim underline underline-offset-4 hover:text-text">In the video at {clock(c.t)} ↗</a>
+    </figcaption>
+  </figure>;
+}
 
 export default function NoViewsPage() {
   const mentors = playbookMentors(PLAYBOOKS.find(p => p.slug === 'organic-growth')!).slice(0, 2);
@@ -76,11 +105,7 @@ export default function NoViewsPage() {
               <h3 className="text-lg font-semibold leading-7">{item.reason}</h3>
               <p className="mt-1.5 text-[0.975rem] leading-7 text-[#d8d7d5]"><span className="font-semibold text-sauce">Fix: </span>{item.fix}</p>
               {item.proof && <p className="mt-1.5 text-sm leading-6 text-muted">{item.proof}</p>}
-              {item.imgs?.map(img => <a key={img.src} href={at(Math.floor(img.t))} rel="nofollow noopener" target="_blank" className="mt-4 block w-fit max-w-full">
-                {/* eslint-disable-next-line @next/next/no-img-element -- lossless stills from the source video */}
-                <img src={img.src} alt={img.alt} width={img.width} height={img.height} loading="lazy" decoding="async"
-                  className="h-auto w-full rounded-xl border border-line bg-black hover:border-line-strong" style={{ maxWidth: Math.min(640, img.width / 1.5) }} />
-              </a>)}
+              {item.cmp?.map(c => <Compare key={c.id} c={c} />)}
             </div>
           </li>)}
         </ol>
