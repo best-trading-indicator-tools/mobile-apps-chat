@@ -42,6 +42,7 @@ function Compare({ c }: { c: Comparison }) {
 export default function NoViewsPage() {
   const mentors = playbookMentors(PLAYBOOKS.find(p => p.slug === 'organic-growth')!).slice(0, 2);
   const total = REASON_PARTS.reduce((n, part) => n + part.reasons.length, 0);
+  const first = REASON_PARTS[0].reasons[0];
   return <main className="mx-auto max-w-5xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
       { '@type': 'Article', '@id': ORIGIN + '/no-views', headline: title, description, url: ORIGIN + '/no-views', datePublished: NO_VIEWS_SOURCE.checked, dateModified: NO_VIEWS_SOURCE.checked,
@@ -55,8 +56,19 @@ export default function NoViewsPage() {
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Organic video</p>
         <h1 className="mt-3 text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">{total} reasons your app gets no views</h1>
         <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">The same account posts two videos. One gets 28.5 million views, the other 2,268. {NO_VIEWS_SOURCE.author} and his team went through 1,633 TikTok and Instagram videos that show an app to find what separates them.</p>
-        <p className="mt-4 text-[0.975rem] leading-7 text-muted">Each reason below comes with the fix and the numbers he reports. They measure views. He says he does not know how many downloads any of these videos brought.</p>
-        <nav aria-label="Parts" className="mt-7 flex flex-wrap gap-2">
+        <a href={'#' + REASON_PARTS[0].id} className="mt-6 inline-flex min-h-11 items-center rounded-full bg-sauce px-5 text-sm font-semibold text-bg hover:bg-[#ff824d]">Read the {total} reasons ↓</a>
+
+        {/* One real reason in the first screen, so it is clear what waits further down the page. */}
+        <a href={'#reason-' + first.n} aria-label={`Reason ${first.n}: read it in full`} className="group mt-6 block rounded-xl border border-line bg-panel p-3.5 hover:border-line-strong">
+          <span className="block text-xs font-semibold uppercase tracking-[0.12em] text-dim">Every reason gets this</span>
+          <span className="mt-1 block font-semibold"><span className="mr-2 font-mono text-sm font-normal text-dim">{String(first.n).padStart(2, '0')}</span>{first.reason}</span>
+          <span className="mt-1 block text-sm leading-6 text-[#d8d7d5]"><span className="font-semibold text-sauce">Fix: </span>{first.fix}</span>
+          <span className="mt-1 block text-sm text-muted">Plus why it happens, the numbers and the videos compared <span className="text-sauce group-hover:underline">↓</span></span>
+        </a>
+
+        <p className="mt-5 text-[0.975rem] leading-7 text-muted">The numbers are the ones he reports. They measure views. He says he does not know how many downloads any of these videos brought.</p>
+        <p className="mt-5 text-sm text-muted">Or jump to a part</p>
+        <nav aria-label="Parts" className="mt-2 flex flex-wrap gap-2">
           {REASON_PARTS.map(part => <a key={part.id} href={'#' + part.id} className="rounded-lg border border-line bg-panel px-3 py-2 text-sm text-[#d8d7d5] hover:border-line-strong hover:text-text">
             <span className="mr-2 font-mono text-xs text-sauce">{part.reasons[0].n}–{part.reasons.at(-1)!.n}</span>{part.title}
           </a>)}
