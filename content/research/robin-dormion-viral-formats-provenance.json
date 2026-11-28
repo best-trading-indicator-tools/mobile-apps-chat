@@ -17,10 +17,10 @@
       "https://www.amazon.fr/vache-pourpre"
     ]
   },
-  "coverage": "All 29:08 read on 2026-11-28 from YouTube's automatic French captions (fr-orig, downloaded with yt-dlp, no login). The automatic English captions of the auto-dubbed audio track were read too and are wrong on the headline figure: they say 45 million views where the French says 455 million, so the French track is the record. The audio was not listened to. The picture was sampled at one frame every 10 seconds (175 frames, 720p), plus every 2 seconds for the first 40 seconds and a 1080p clip of 1:08-1:20.",
+  "coverage": "All 29:08 read on 2026-11-28 from YouTube's automatic French captions (fr-orig, downloaded with yt-dlp, no login). The automatic English captions of the auto-dubbed audio track were read too and are wrong on the headline figure: they say 45 million views where the French says 455 million, so the French track is the record. The audio was not listened to. The picture was sampled at one frame every 10 seconds (175 frames, 720p), plus every 2 seconds for the first 40 seconds and a 1080p clip of 1:08-1:20 for the circle diagram.",
   "figures": "On-screen checks: the intro overlay reads 'VUES SUR BLOW UP 455 000 000'; a dashboard still captioned 'Tableau de bord Blow Up, 30 derniers jours' reads Views 478.6M (+134.6M) and Likes 12.5M; an overlay reads 'Chiffre d'affaires - Blow Up 400 000 EUR / mois'; a slide reads '80% des vues faites par seulement 10 createurs'. The video title says 400 million views a month. The three view figures for the same month are kept side by side in the note's limits.",
   "names": "Blow Up confirmed on screen (captions hear 'Blue Up'). The competitor in his example is Higgsfield, confirmed by an on-screen title card (captions hear 'Xfield'); it is described in the notes as the market leader and not named, because the example is a fictional positioning exercise that lists a real company's bad reviews. The fictional SaaS is written 'Rafelo' in his notes. Gump (gump.si) is the search tool on screen for the whole research part; its site lists paid plans from 49 EUR a month; the account shown is his, but ownership of the tool was not established.",
-  "visuals": "One saved: the circle of ultra-viral formats (full frame at 1:13, no presenter). Not saved: the beginner creator's daily-views chart (no axis values), the 455M and revenue counters (overlays on the webcam), the '80% des vues' slide (animated dots, no data), the Trustpilot slide listing a named competitor's bad reviews, his note pages, and every Gump screen (other creators' videos and faces, a third-party paid product's interface, his webcam inset).",
+  "visuals": "One saved, in English: the circle of ultra-viral formats. The slide is in French, so Sauce redrew it in English from the frame at 1:15 (Dave's rule of 2026-11-28: a saved image must read in English) and saved the redraw, not the French frame. Not saved: the beginner creator's daily-views chart (no axis values), the 455M and revenue counters (overlays on the webcam), the '80% des vues' slide (animated dots, no data), the Trustpilot slide listing a named competitor's bad reviews, his note pages, and every Gump screen (other creators' videos and faces, a third-party paid product's interface, his webcam inset).",
   "exclusions": [
     "His invitation to like, subscribe and follow, and the promised follow-up on recruiting 600 creators, are recorded only as a teaser: no method is given for it in this video.",
     "The earnings claims inside the example videos he opens (what a kids' YouTube channel pays per million views, 10,000 dollars a month) are those creators' claims and are not repeated as facts.",
@@ -74,18 +74,54 @@
     {
       "visualId": "robin-dormion-ultra-viral-formats-circle",
       "noteId": "robin-dormion-viral-formats-format-quality-creator-flywheel-2026-10-25",
-      "sourceUrl": "https://www.youtube.com/watch?v=wQnBj8u15Es&t=73s",
-      "timestampSeconds": 73,
+      "sourceUrl": "https://www.youtube.com/watch?v=wQnBj8u15Es&t=75s",
+      "timestampSeconds": 75,
       "path": "public/research/robin-dormion-viral-formats/ultra-viral-formats-circle.webp",
       "width": 1920,
       "height": 1080,
-      "sourceWidth": 1920,
-      "sourceHeight": 1080,
-      "frameDecodedSha256": "9dd00eb4e7f63f150a2c2c0f5ae5a7704a6b9634407b8ab9525f72ea30aa534b",
-      "savedSha256": "435fa5da0ff3671c0303802ad154ce047927168380d8c4f423999753ac168da3",
-      "decodedPixelsSha256": "9dd00eb4e7f63f150a2c2c0f5ae5a7704a6b9634407b8ab9525f72ea30aa534b",
-      "extraction": "A 12-second clip (1:08-1:20, 1080p AV1, video only) downloaded from the publisher's YouTube video on 2026-11-28 with yt-dlp; one native frame at 1:13 extracted with ffmpeg, no crop or resize. Lossless WebP, decoded pixels verified identical to the extracted frame. No generative reconstruction or AI cleanup.",
-      "visualReview": "Inspected after saving: title 'LE CERCLE DES FORMATS ULTRA VIRAUX' and six labelled boxes on a circle, clockwise: 'Format ultra viral', 'Le createur perce a sa 2e video, pas sa 20e', 'Il reste', 'Il gagne de l'argent', 'Ca motive les autres', 'Ils postent plus'. All labels complete and readable. Full-screen slide: no webcam, no photo, no logo. The frame at 1:14 was rejected because one box is mid-animation.",
+      "savedSha256": "38251e36c380db622aec2b37ae66585c8a0d6e263e0b9dee107af526264a20df",
+      "decodedPixelsSha256": "6cc87982f36923f176cf02fd18ec684ef0a0aa06b2020fff15ccf7eee738f4ab",
+      "originalLanguage": "French",
+      "redrawnInEnglish": true,
+      "referenceFrame": {
+        "timestampSeconds": 75,
+        "width": 1920,
+        "height": 1080,
+        "decodedSha256": "8ea628a224db02a026d37e8f9e723093f06b5e03aa8eb344aa6c8f1f2b626c49",
+        "extraction": "A 12-second clip (1:08-1:20, 1080p AV1, video only) downloaded from the publisher's YouTube video on 2026-11-28 with yt-dlp; one native frame at 1:15 extracted with ffmpeg, after the circle's last arc has drawn. The French frame is not published."
+      },
+      "translation": [
+        {
+          "original": "LE CERCLE DES FORMATS ULTRA VIRAUX",
+          "english": "THE CIRCLE OF ULTRA-VIRAL FORMATS"
+        },
+        {
+          "original": "Format ultra viral",
+          "english": "Ultra-viral format"
+        },
+        {
+          "original": "Le créateur perce à sa 2e vidéo, pas sa 20e",
+          "english": "The creator breaks through on video 2, not video 20"
+        },
+        {
+          "original": "Il reste",
+          "english": "They stay"
+        },
+        {
+          "original": "Il gagne de l'argent",
+          "english": "They earn money"
+        },
+        {
+          "original": "Ça motive les autres",
+          "english": "It motivates the others"
+        },
+        {
+          "original": "Ils postent plus",
+          "english": "They post more"
+        }
+      ],
+      "transformation": "Redrawn by Sauce as an HTML page (Poppins 700/800, the slide's measured colours, box positions and circle) and rendered at 1920 x 1080 in headless Chrome, then losslessly encoded to WebP (decoded pixels verified identical to the render). Only the seven text labels changed, to the translations listed; the title, six boxes, their clockwise order and the closed circle are the slide's. No generative model. No credit or 'translated' band added inside the image.",
+      "visualReview": "Compared side by side with the French frame after saving: same title position, six boxes at the same places in the same clockwise order, closed yellow circle, same dark blue background; every label complete and readable in English. No webcam, photo or logo. An earlier save used the French frame at 1:13, which also lacked the circle's last arc (still animating); it was replaced by this redraw.",
       "reviewed": true
     }
   ]

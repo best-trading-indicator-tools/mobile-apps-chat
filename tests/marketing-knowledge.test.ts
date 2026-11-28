@@ -1814,6 +1814,13 @@ test('Robin Dormion viral-format notes answer their scenarios, stay self-reporte
   for (const asset of dormionProvenance.assets) {
     const visual = notes[0].visuals.find(v => v.id === asset.visualId)!;
     assert.equal(visual.basis, 'conceptual');
+    // The slide is in French: the saved image is an English redraw, and the record keeps every label with its translation.
+    assert.equal(asset.originalLanguage, 'French');
+    assert.equal(asset.redrawnInEnglish, true);
+    assert.match(visual.caption, /^Sauce's English redraw of Robin Dormion's French slide/);
+    assert.equal(asset.translation.length, 7);
+    for (const label of asset.translation) assert.ok(label.original && label.english && label.original !== label.english);
+    assert.equal(visual.timestampSeconds, asset.referenceFrame.timestampSeconds);
     assert.equal(publicMediaUrl(visual.url), visual.url);
     const bytes = await readFile(join(process.cwd(), asset.path));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);

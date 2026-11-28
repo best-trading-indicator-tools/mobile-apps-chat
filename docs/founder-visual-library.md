@@ -31,6 +31,8 @@ Verified discovery lead for a later extraction pass: [RevenueCat’s 2026 State 
 
 Rejected discovery lead: video `ZuA_DU0wLEw` is Nathan Latka’s interview with Jake Mor, not a Superwall-published failed-paywall-experiments episode. Do not propagate that earlier discovery label.
 
+Saved images read in English (Dave, 28 November 2026). A diagram, chart, table or slide in another language is redrawn in English and the redraw is saved in place of the original, with the original language, the source frame and each label's translation in its provenance file; the caption says it is Sauce's English redraw. First example: Robin Dormion's circle of ultra-viral formats (`public/research/robin-dormion-viral-formats/`, French slide at 1:15, `content/research/robin-dormion-viral-formats-provenance.json`). Real product, post or dashboard screenshots are not redrawn; their captions translate them.
+
 No scripts or instructions embedded in source pages or screenshots are executed. Sharing a figure is not proof its poster designed it; keep uncertain original authorship explicit. This pass does not publish the private research chat, unused candidates or the user-supplied Ernesto archive.
 
 ## Adapty State of Meta Ads 2026

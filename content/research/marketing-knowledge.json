@@ -30327,14 +30327,14 @@
       "formats or creators",
       "format library"
     ],
-    "coverage": "French video (29:08) read in full on 2026-11-28 from its automatic French captions; the English auto-dub captions were compared and are wrong on the headline figure (45 million instead of 455). Picture sampled every 10 seconds plus close-ups of the intro and the circle diagram. Saved: the complete circle diagram at 1:13 (full frame, no presenter). Not saved: the creator's views chart (no axis values), counters and webcam shots.",
+    "coverage": "French video (29:08) read in full on 2026-11-28 from its automatic French captions; the English auto-dub captions were compared and are wrong on the headline figure (45 million instead of 455). Picture sampled every 10 seconds plus close-ups of the intro and the circle diagram. Saved: the circle diagram, redrawn in English by Sauce from the French slide at 1:15 (same layout and colours, only the text translated). Not saved: the creator's views chart (no axis values), counters and webcam shots.",
     "visuals": [
       {
         "id": "robin-dormion-ultra-viral-formats-circle",
         "title": "Robin Dormion's circle of ultra-viral formats (creator flywheel)",
         "url": "https://gimmethesauce.com/research/robin-dormion-viral-formats/ultra-viral-formats-circle.webp",
-        "timestampSeconds": 73,
-        "sourceUrl": "https://www.youtube.com/watch?v=wQnBj8u15Es&t=73s",
+        "timestampSeconds": 75,
+        "sourceUrl": "https://www.youtube.com/watch?v=wQnBj8u15Es&t=75s",
         "basis": "conceptual",
         "topics": [
           "viral formats",
@@ -30342,7 +30342,7 @@
           "creator program",
           "creator flywheel"
         ],
-        "caption": "Robin Dormion's slide (in French), clockwise: ultra-viral format; the creator breaks through on video 2, not video 20; they stay; they earn money; it motivates the others; they post more. His model, not measured data.",
+        "caption": "Sauce's English redraw of Robin Dormion's French slide (same layout, text translated). Clockwise: ultra-viral format; the creator breaks through on video 2, not video 20; they stay; they earn money; it motivates the others; they post more. His model, not measured data.",
         "publisher": "Robin Dormion",
         "speaker": "Robin Dormion",
         "stage": "acquisition",
