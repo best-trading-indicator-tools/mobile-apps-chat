@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import actions from "./HeroActions.module.css";
 import { Avatar } from "@/components/Avatar";
@@ -24,6 +25,12 @@ import { SiteHeader } from '@/components/site/SiteHeader';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { faqPage, ORIGIN, organization, SITE_SUMMARY } from '@/lib/seo/site';
+
+// The layout's relative canonical ("./") resolves against Next's internal route name for the home page
+// when the metadata is rendered in <head> for crawlers that cannot read streamed metadata (Bingbot, Yandex,
+// DuckDuckBot, social previews): they received https://gimmethesauce.com/index and Bing refused to index
+// the home page as "an alternate version". An absolute path does not depend on the route name.
+export const metadata: Metadata = { alternates: { canonical: '/' } };
 
 const TEAM_ROAST_MENTORS = [TEAM_ROAST_HOST, ...TEAM_ROAST_GUESTS].map(slug => {
   const founder = getFounder(slug);

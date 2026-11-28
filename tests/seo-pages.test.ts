@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import catalog from '../src/data/blog.generated.json';
 import { GROWTH_TOOLS } from '../src/lib/growth-tools';
 import { TOOL_RELEASES } from '../src/lib/tool-calendar';
@@ -86,4 +87,10 @@ test('profile dateModified is a full ISO 8601 date-time for Google ProfilePage',
     const checked = lastChecked(founder);
     if (checked) assert.ok(!Number.isNaN(Date.parse(isoDateTime(checked))) && /T\d{2}:\d{2}:\d{2}Z$/.test(isoDateTime(checked)), founder.slug + ' ' + checked);
   }
+});
+
+test('the home page sets an absolute canonical', () => {
+  // The layout's relative canonical became /index in the head served to Bingbot and Yandex (Nov 28 2026).
+  const home = readFileSync(new URL('../src/app/page.tsx', import.meta.url), 'utf8');
+  assert.match(home, /export const metadata: Metadata = \{ alternates: \{ canonical: '\/' \} \}/);
 });
