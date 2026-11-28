@@ -64,6 +64,7 @@ export function detectProblemTopics(text: string): ProblemTopic[] {
     'info-business': /\b(?:sell(?:ing)?|launch(?:ing)?|pric(?:e|ing)|vendre|lancer)\b.{0,40}\b(?:courses?|coaching|memberships?|paid (?:community|club|newsletter)|formations?)\b|\b(?:members?|membres?)\b.{0,40}\b(?:paid (?:club|community)|cancel|churn)\b|\bpaid (?:club|community)\b.{0,40}\b(?:cancel|churn|monthly|yearly|annual)\b/,
     clipping: /\b(?:creators|clippers)\b.{0,70}\b(?:slideshows?|\d+ (?:original )?(?:short )?videos? (?:a|per) (?:day|week))\b/,
     'viral-feature': /(?:viral|magic|wow|aha).{0,35}(?:feature|fonctionnalit)|(?:feature|fonctionnalit).{0,35}(?:viral|magic|wow|aha)|sound off|son coupe/,
+    sales: /\bsales (?:calls?|pitch|scripts?|team|reps?)\b|\bdemo calls?\b|\bclose rates?\b|\b(?:price|sales) objections?\b|\bneed to think about it\b|\bupsells?\b|\bdownsells?\b|\blead quality\b|\bunqualified leads?\b|\bundercharg\w*/,
     onboarding: /(?:leave|stop|quit|drop off|stuck|abandon).{0,45}(?:onboarding|sign up|signup|first session)|(?:onboarding|sign up|signup).{0,45}(?:leave|stop|quit|drop off|abandon)/,
     retention: /(?:stop using|never come back|not coming back|keep cancelling|keep canceling)/,
     'app-review': /(?:apple|app store).{0,30}(?:reject|terminat)|(?:reject|terminat).{0,30}(?:apple|app store)/,
@@ -124,6 +125,12 @@ export function recommendMentors(brief: ProblemBrief, roster: Pick<Founder, 'slu
     const at = candidates.findIndex(m => m.slug === 'benny-glitchy');
     if (at >= 0) candidates.splice(at, 1);
     candidates.unshift({ slug: 'benny-glitchy', reason: 'Decide whether affiliates fit, which event to pay on, how much to pay and how to keep the traffic honest.' });
+  }
+  if (['sales', 'acquisition', 'subscriptions', 'info-business'].includes(topic.id) && /\bsales (?:calls?|pitch|scripts?|team|reps?|process)\b|\bdemo calls?\b|\bclos(?:e|ing) (?:rates?|more|deals?|the sale|prospects?)\b|\bobjections?\b|\bthink about it\b|\bprospects?\b|\bupsells?\b|\bdownsells?\b|\blead (?:quality|magnets?)\b|\bunqualified leads?\b|\bundercharg\w*|\braise (?:my |our )?prices?\b|\bgross margins?\b|\bgrand slam\b|\bhormozi\b|\b(?:my|our) offer\b|\bcheaper competitors?\b/i.test(brief.problem)
+    && !/\b(?:paywall|app store|google play|onboarding|installs?|free trial|trial conversion)\b/i.test(brief.problem) && roster.some(m => m.slug === 'alex-hormozi')) {
+    const at = candidates.findIndex(m => m.slug === 'alex-hormozi');
+    if (at >= 0) candidates.splice(at, 1);
+    candidates.unshift({ slug: 'alex-hormozi', reason: 'Fix the sale itself: the offer, the price, lead quality, the sales conversation and what a customer must be worth.' });
   }
   if (topic.id === 'account-warming' && /\b(?:i ?phones?|phone) farm(?:s|ing)?\b|\b(?:used|old|second.hand|refurbished) i?phones?\b|\bhow many (?:i?phones|devices)\b|\baccounts? per (?:i?phone|device)\b|\b(?:posts?|slideshows?) (?:a|per) day\b|\bcpm\b|cost per (?:1,?000|thousand) views|\bschedulers?\b|post and bounce|\bautomat\w*/i.test(brief.problem)) {
     const at = candidates.findIndex(m => m.slug === 'yanme');

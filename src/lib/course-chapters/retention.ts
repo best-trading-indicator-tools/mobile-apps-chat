@@ -478,6 +478,7 @@ export const chapters: Chapter[] = [
           'LTV is an average that hides a wide spread, Jake Mor notes, and lifetime plans attract users who would have stayed anyway, which can lower it [payback]. Before you compare LTV with acquisition cost, align the population, the observation window and the plan mix, and never mix per-install and per-subscriber figures [ltv-cac].',
           'Cash timing is not value. Anada Lakra leads with annual plans partly because the cash arrives right after the 7-day trial, so first-year LTV per channel is known at once, while a monthly subscriber may stay one month or 24 [payback]. But annual cash is not profit: separate when the money arrives from what you keep after refunds, costs and acquisition [annual].',
           'Do not shortcut the math either. Dividing this month’s revenue by this month’s downloads mixes your installed base with new users, so Jacob Rodri keeps the two flows apart instead of calling that ratio lifetime value [rodri].',
+          'Churn also sets a ceiling on growth. Alex Hormozi divides new customers per month by monthly churn: 5 a month at 10% churn levels out at 50 customers, however long you keep going. Compare that ceiling with where you are before choosing between more acquisition and better retention. It is arithmetic on made-up examples and assumes both rates stay constant, which they rarely do in an app [hormozi-ceiling].',
         ],
       },
       {
@@ -512,6 +513,7 @@ export const chapters: Chapter[] = [
       compound: note('podcast-visual-patrick-retention-compounding'), 'gg-viral': note('growth-gems-viral-hooks-and-core-retention'),
       guillem: d('guillem-ros', 'Our subscription is inexpensive'), payback: note('growth-gems-payback-ltv-and-when-to-pay-for-users'),
       'ltv-cac': d('adapty-subscriptions', 'Can I compare subscriber LTV'), annual: d('adapty-subscriptions', 'Our annual plan collects cash'),
+      'hormozi-ceiling': doc('alex-hormozi', 'alex-hormozi-acq-inflow-churn-ltv-equation-2026'),
       rodri: d('jacob-rodri', 'Can I divide monthly revenue'), luis: d('luis-von-ahn', 'How should I judge a paywall'),
       'ltv-checks': note('podcast-visual-patrick-ltv-experiment-checks'), experiments: note('growth-gems-experimentation-pitfalls'),
       aaron: d('aaron-paul', 'Moving payment later'), 'onb-paywall': note('growth-gems-onboarding-paywall-raised-retention-anecdote'),

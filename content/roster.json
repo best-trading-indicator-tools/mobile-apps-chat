@@ -779,5 +779,17 @@
     "headline": "Business ideas & models · courses, communities & AI-era bets",
     "accent": "#c8a04a",
     "avatar": "/avatars/arnaud-labossiere.jpg"
+  },
+  {
+    "slug": "alex-hormozi",
+    "kind": "expert",
+    "name": "Alex Hormozi",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@ACQofficial"
+    },
+    "headline": "Sales & marketing · offers, pricing, leads & closing",
+    "accent": "#00c46a",
+    "avatar": "/avatars/alex-hormozi.jpg"
   }
 ]

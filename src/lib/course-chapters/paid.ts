@@ -30,6 +30,7 @@ export const chapters: Chapter[] = [
           'Max Crakanthorp traces the chain from cost per click through paid conversion rate to cost per acquisition, then compares it with what a customer contributes over a consistent payback window [cpa]. His promotion example shows why margin matters: at $100 of revenue and $50 of variable cost, break-even ROAS is 2, and a 30% discount raises it to 3.5 if those costs stay fixed [roas].',
           'Compare like with like. Subscriber LTV and install LTV use different denominators, so align the population, observation window and plan mix before you set either against acquisition cost [ltv]. Jake Mor adds that LTV is an average hiding a wide spread of customers [payback].',
           'Alex Becker, founder of the ad-tracking company Hyros, sets what he pays from lifetime value rather than from the first sale: he says Hyros sometimes pays about $500 for a sales call from ads, breaks even after about four months and makes about $2K per call over two years, which lets it outbid competitors who need a profit at once. That is a B2B product sold on calls with years of retention behind it and the figures are self-reported; apply the principle with your own measured payback, never with an assumed lifetime value [becker-ltv].',
+          'Alex Hormozi checks three numbers before he buys traffic: the full cost of getting a customer, lifetime value counted as gross profit and not revenue, and the cash a new customer pays in the first 30 days. He wants lifetime gross profit above 3 to 1 against that cost, and the 30-day cash to cover it, so each customer pays for the next. When the 30-day cash falls short, he adds something to buy early, such as an upsell or an add-on, before cutting spend. These are his rules of thumb with invented examples, from services, not measured app benchmarks [hormozi-cac].',
         ],
         fig: { visual: '/research/podcast-visuals/joseph-ad-economics.webp' },
       },
@@ -53,7 +54,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Fix the weakest step of your funnel first, know what one paying customer is worth after costs, and start only when you can fund enough conversions for the platform to learn.',
     sources: {
-      'becker-ltv': doc('alex-becker', 'alex-becker-ads-ltv-niche-offer-brand-flywheel-2026'),
+      'becker-ltv': doc('alex-becker', 'alex-becker-ads-ltv-niche-offer-brand-flywheel-2026'), 'hormozi-cac': doc('alex-hormozi', 'alex-hormozi-acq-cac-ltv-30-day-cash-2026'),
       kwakyi: note('growth-gems-product-before-paid-and-channel-fit'),
       lyttle: d('adam-lyttle', 'Downloads and usage are growing'),
       slater: d('alex-slater', 'Our ads get attention'),

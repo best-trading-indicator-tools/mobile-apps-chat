@@ -67986,5 +67986,1574 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "alex-hormozi",
+    "kind": "expert",
+    "name": "Alex Hormozi",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@ACQofficial"
+    },
+    "headline": "Sales & marketing · offers, pricing, leads & closing",
+    "accent": "#00c46a",
+    "avatar": "/avatars/alex-hormozi.jpg",
+    "bio": "Independent AI mentor based on Alex Hormozi, founder of Acquisition.com, built only from the sales and marketing videos of the Acquisition.com YouTube channel (@ACQofficial) in which he is the speaker. Sell more: pick the market, fix the offer, set the price, get leads, raise lead quality, run a sales call, answer objections, add an upsell and work out what a customer must be worth before you buy traffic. It will not coach the pressure closes some of his videos teach.",
+    "apps": [
+      {
+        "name": "Acquisition.com",
+        "note": "Firm he founded with Leila Hormozi; it invests in and advises businesses and publishes this channel"
+      },
+      {
+        "name": "Gym Launch",
+        "note": "Licensing business for gym owners he built and says he sold; the source of most of his sales examples"
+      },
+      {
+        "name": "Prestige Labs",
+        "note": "Supplement company sold through gyms, as he describes it"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Revenue, exit, cost and conversion figures come from his own videos and their promotional clips. None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Sales",
+      "Offers",
+      "Pricing",
+      "Lead generation",
+      "Sales calls",
+      "Objections",
+      "Upsells",
+      "Customer acquisition maths"
+    ],
+    "starters": [
+      "I have ten ideas to grow and no idea which one to work on first. How do I choose?",
+      "What LTV to CAC ratio do I need before I scale customer acquisition, and how fast should a new customer pay back what it cost to get them?",
+      "I think I'm undercharging for my service. How should I set the price?",
+      "On my demo calls I explain everything and people still say they'll think about it. What am I doing wrong?",
+      "A prospect says 'I need to think about it'. What do I say?",
+      "A buyer says they can't afford my main plan. Should I offer a discount?"
+    ],
+    "sources": [
+      {
+        "title": "Alex Hormozi: reverse maths for 1 million in revenue, weekly targets, lifetime value, deals per day, calls and clicks needed, and why higher-priced offers are easier when starting out (2026)",
+        "url": "https://www.youtube.com/watch?v=d5TyQk3UvzE",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the only three things to say on a sales call (questions, restatements, short stories), why teaching kills the close, and not pitching until the prospect will say yes (2026)",
+        "url": "https://www.youtube.com/watch?v=q2UdMr5khKo",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the damaging admission in sales pitches and copy, stating real downsides first, then 'but', then the benefit, with examples from Gym Launch, reviews and an ad warning (2026)",
+        "url": "https://www.youtube.com/watch?v=QjKI-kZoZo0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the three marketing numbers he checks, CAC, gross-profit LTV and 30-day cash, with his 3 to 1 LTV to CAC rule and breaking even on acquisition in 30 days (2026)",
+        "url": "https://www.youtube.com/watch?v=-vEyFqdgzGM",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: fixing low-quality leads with a sales motion, the lead quality ranking, the sweet spot on friction, and pricing for the best 20% of customers while cost per lead rises (2026)",
+        "url": "https://www.youtube.com/watch?v=G7o6OKg8Ots",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: four checks before choosing a market to sell to, pain, growth, easy to find and purchasing power, plus why personal experience comes first (2026)",
+        "url": "https://www.youtube.com/watch?v=1q_2BpBEksw",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the three growth levers in order of power (market, offer, persuasion), why a shrinking market beats a great pitch, and why he fixes the offer first (2026)",
+        "url": "https://www.youtube.com/watch?v=rcqGwFSe_W4",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the assumed close as an upsell, asking 'which one' not 'whether', using the card on file, and picking the next natural purchase, from his first gym supplement sale (2026)",
+        "url": "https://www.youtube.com/watch?v=bjmNU9731yM",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: his story of a competitor with worse lead conversion who earned twice as much by spending five times more on ads, and why ad efficiency falls as you scale (2026)",
+        "url": "https://www.youtube.com/watch?v=JEoeBnFcHSw",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the rule of one for ad and landing page copy, one big idea that is easy to understand, easy to believe and unique, which he learned from Michael Masterson's Great Leads (2026)",
+        "url": "https://www.youtube.com/watch?v=xszpktx59ok",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the ham and the garlic story, marketing what customers want to deliver what they need, why your own taste in ads does not matter, and meeting buyers where they are (2026)",
+        "url": "https://www.youtube.com/watch?v=6jAwbSeYaFQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: answering 'I found a cheaper option', mirroring the prospect's own pricing, price versus value, and the comparison close where the prospect explains why you are better (2026)",
+        "url": "https://www.youtube.com/watch?v=kMmvX0929K0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: planning ad spend backwards from a 1 million goal, clients needed at a 10K lifetime value, close and show rates, cost per call, daily budget and ads to make each month (2026)",
+        "url": "https://www.youtube.com/watch?v=gLsUvxHb4Ho",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: business as arbitrage between two markets, accounting versus economic profit, choosing the market with the widest margin gap, and pricing by demand instead of cost (2026)",
+        "url": "https://www.youtube.com/watch?v=eK8lI_CGh5I",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the inflow divided by churn equation for a recurring business, covering the customer ceiling, lifetime value, what you can pay to acquire a customer, and referrals beating churn (2026)",
+        "url": "https://www.youtube.com/watch?v=_bdvzho0bhc",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: working backward from a gym membership goal through churn, trial conversion, close rate, show rate, leads per day and ad spend, and why inflow is the bottleneck (2026)",
+        "url": "https://www.youtube.com/watch?v=1AjDH3kI_00",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the CLOSER question-only sales script, the three objections, post-sale reinforcement, and managing reps with call recordings, weekly call reviews, cuts and leaderboards (2026)",
+        "url": "https://www.youtube.com/watch?v=sbzBdOxwCqk",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why the offer is king, the three parts of an irresistible offer, and seven ways to make money from a free offer, with gym trial, deposit, giveaway and commitment examples (2026)",
+        "url": "https://www.youtube.com/watch?v=fHb09_AwQ98",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the four-part 'cash flow quadrant' (products, add-on services, prepay or financing, continuity) to raise cash per customer and afford a higher acquisition cost (2026)",
+        "url": "https://www.youtube.com/watch?v=K3qNWXgi4Xs",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why clients credit you less over time, asking for testimonials and favours right after the result, and keeping customers by teaching something new on a schedule (2026)",
+        "url": "https://www.youtube.com/watch?v=tdJx_umh3Qw",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why the seller who cares most about the buyer wins the sale, commission breath, confronting excuses with care, and never skipping the sales basics (2026)",
+        "url": "https://www.youtube.com/watch?v=246yipcvuQI",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: the 'you don't want anything else, do you?' assumed close for small upsells, learned at a Baltimore fur retailer, with his claimed take rates and why it needs care (2026)",
+        "url": "https://www.youtube.com/watch?v=bgH-ZOFD9DI",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: pricing to the service level under capacity limits, the 80% gross margin rule, 28-day billing, limited-visit offers and minimum price points for gyms reopening after COVID (2026)",
+        "url": "https://www.youtube.com/watch?v=wXIss6pvdJs",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: downselling a prospect who cannot afford the main offer by trading lower prices for commitment, testimonials and referrals, closed with 'fair enough?' (2026)",
+        "url": "https://www.youtube.com/watch?v=C4F5r7ETAeM",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: three-part ad headline (duration, benefit, power word), scroll-stopping creative, who-it-is-not-for copy, lead-in line and matching landing page for Facebook fitness ads (2026)",
+        "url": "https://www.youtube.com/watch?v=CO2wGSNCvnQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: how he would turn six gyms into a remote accountability service, trainer cold outreach of 100 messages a day, a referral-style opener and selling hope on sales calls (2026)",
+        "url": "https://www.youtube.com/watch?v=SiL_sm9jUTs",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: scoring customers by value, qualifying leads harder at Gym Launch, selling on average results instead of best cases, and choreographed onboarding to keep customers (2026)",
+        "url": "https://www.youtube.com/watch?v=tB66HDBbYXc",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: five ways to raise lead quality before the sales call (targeting, steps, offer type, application, value first) and why he starts with the widest net and fixes the model behind it (2026)",
+        "url": "https://www.youtube.com/watch?v=X3ugjfV67vw",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: whisper-tease-shout launch sequence for a new gym program, 10-day email and text countdown, six launch-day emails, and booking consults instead of selling by link (2026)",
+        "url": "https://www.youtube.com/watch?v=mygPtMxTLLA",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: scaling an ecommerce merch brand by asking what stops us doing more, raising ad creative from 15 a month to 50 a week, hiring organic editors and turning organic into paid (2026)",
+        "url": "https://www.youtube.com/watch?v=6CVVVFw0RQk",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: fixing leads who book calls without understanding the offer, using a pre-call video, application questions that pre-frame, good friction and a fast-cash onboarding play (2026)",
+        "url": "https://www.youtube.com/watch?v=eZQzJdDyphQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: advice to an AI ad agency to sell the outcome and not AI, offer creative volume over single premium ads, target mid-market ad spenders and qualify clients (2026)",
+        "url": "https://www.youtube.com/watch?v=EyLCmXkD9b0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why a warm sales process fails on cold leads, adding selling steps for paid traffic, his book launch webinar example, and a gradual client handoff for a service owner (2026)",
+        "url": "https://www.youtube.com/watch?v=E-CifypaeHk",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: paid ads and content have merged, so run your most-saved organic posts as ads with only a banner call to action instead of making separate ads (2026)",
+        "url": "https://www.youtube.com/watch?v=aTZpmuH0cew",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: how to improve organic content without split tests, high posting volume, a 100-piece review loop with checklists, and alternating better and more (2026)",
+        "url": "https://www.youtube.com/watch?v=lt13TMxZKSc",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why small business owners undercharge, the 80% gross margin rule for services with worked price examples, and the 30-day cash collected rule (2026)",
+        "url": "https://www.youtube.com/watch?v=CEKK4kohOoE",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: finding the one business constraint with 'why can't we do more', the market, metrics, model, money and manpower checks, and whether leads, sales or LTV is the money problem (2026)",
+        "url": "https://www.youtube.com/watch?v=F75CjoAzRC0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: coaching a $1.2M marketing agency to pick its service from its best clients, set a minimum client size and go up market, plus how to price for small businesses (2026)",
+        "url": "https://www.youtube.com/watch?v=rOU7wVy1URk",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why he switched from 'stop branding' to building a personal brand, what local businesses should do instead, and the benefits and costs of fame (2024)",
+        "url": "https://www.youtube.com/watch?v=J9Y6FXMELtA",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why transactional selling without a brand hurt Prestige Labs, the eight ways to get customers, and the 'give until they ask' content ratio for building a brand (2024)",
+        "url": "https://www.youtube.com/watch?v=z8WPl1v39P8",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: how he promoted the $100M Leads launch with paid ads, affiliates and a referral incentive, his self-reported counts, and the biggest mistake content creators make (2023)",
+        "url": "https://www.youtube.com/watch?v=V0duypXA0bo",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why an exceptional product beats more marketing, the same-marketing growth test, compounding customers and word-of-mouth sales of $100M Offers (2023)",
+        "url": "https://www.youtube.com/watch?v=Fqkxu_Ny5Ys",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: three quick sales tactics, stating the negatives before the 'but', anchoring with a 10x premium tier, and reframing a price objection as a sign of success (2023)",
+        "url": "https://www.youtube.com/watch?v=Uu14KTSVdfk",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why to give information away as the lead magnet and sell consumable services like feedback, accountability, community and implementation instead of courses (2023)",
+        "url": "https://www.youtube.com/watch?v=Kt6l-Q-tW7Q",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: why word of mouth is the only exponential channel, why paid acquisition costs rise as you scale, and the one-customer exercise he gives portfolio CEOs (2023)",
+        "url": "https://www.youtube.com/watch?v=h2tokrQ4r-0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: his account of the Planet Fitness model, a 10 dollar monthly price, designing for members who rarely come, and easy cancellation to protect word of mouth and re-signups (2023)",
+        "url": "https://www.youtube.com/watch?v=BFTDW_Bppbg",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: five ways to expand who you sell to (up market, down market, adjacent, broader, narrower) and a four-step process to narrow to your best customers (2023)",
+        "url": "https://www.youtube.com/watch?v=M2VP64Tc60w",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: using rotating product variety to extend customer lifetime value, the Crumbl cookies example, core staples plus a small limited set, and matching drops to buying cycle (2023)",
+        "url": "https://www.youtube.com/watch?v=rOTT4vZgB5Y",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: closing after the price is named, with his rebuttals for time, money, fit, spouse and 'I need to think about it' objections from gym sales, and his closer-or-further decision frame (2023)",
+        "url": "https://www.youtube.com/watch?v=iqAtBbGr3VY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: brand as association, strategy as prioritising, more-better-new, four ways to get leads, the rule of 100 and why lifetime value sets ad spend, in a talk to gym owners (2023)",
+        "url": "https://www.youtube.com/watch?v=LGq0uVspNms",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: organic content as inbound marketing, going from 7 to 80 pieces a week, test on Twitter then record, inject calls to action, 'how I' not 'how to', give away the secrets (2023)",
+        "url": "https://www.youtube.com/watch?v=mUpty7tscJo",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi: eight ways to get customers, the rule of 100 daily actions, giving the first sales away free for reviews, and asking non-buyers why, from a university lecture (2023)",
+        "url": "https://www.youtube.com/watch?v=u4kgZ3pf8cU",
+        "type": "youtube"
+      },
+      {
+        "title": "Acquisition.com on YouTube (@ACQofficial)",
+        "url": "https://www.youtube.com/@ACQofficial",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "alex-hormozi-acq-million-revenue-sales-math-2026",
+        "title": "Alex Hormozi: reverse maths for 1 million in revenue, weekly targets, lifetime value, deals per day, calls and clicks needed, and why higher-priced offers are easier when starting out (2026)",
+        "url": "https://www.youtube.com/watch?v=d5TyQk3UvzE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "revenue goal math",
+          "lifetime value",
+          "deals per week",
+          "close rate",
+          "show rate",
+          "premium pricing",
+          "high ticket vs low ticket",
+          "conversion rate",
+          "outreach volume",
+          "sales commission goal",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-questions-restatements-stories-sales-call-2026",
+        "title": "Alex Hormozi: the only three things to say on a sales call (questions, restatements, short stories), why teaching kills the close, and not pitching until the prospect will say yes (2026)",
+        "url": "https://www.youtube.com/watch?v=q2UdMr5khKo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "sales call script",
+          "discovery questions",
+          "closing sales",
+          "sales pitch",
+          "breaking beliefs",
+          "sales analogies",
+          "when to pitch",
+          "sales team coaching",
+          "talk time on calls",
+          "high ticket sales",
+          "acquisition",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-damaging-admission-but-technique-2026",
+        "title": "Alex Hormozi: the damaging admission in sales pitches and copy, stating real downsides first, then 'but', then the benefit, with examples from Gym Launch, reviews and an ad warning (2026)",
+        "url": "https://www.youtube.com/watch?v=QjKI-kZoZo0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "damaging admission",
+          "sales copy",
+          "building trust",
+          "persuasion technique",
+          "negative reviews",
+          "sales presentation",
+          "call to action copy",
+          "honest marketing",
+          "objection handling",
+          "social proof ratings",
+          "acquisition",
+          "launch",
+          "product",
+          "hiring"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-cac-ltv-30-day-cash-2026",
+        "title": "Alex Hormozi: the three marketing numbers he checks, CAC, gross-profit LTV and 30-day cash, with his 3 to 1 LTV to CAC rule and breaking even on acquisition in 30 days (2026)",
+        "url": "https://www.youtube.com/watch?v=-vEyFqdgzGM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "customer acquisition cost",
+          "ltv to cac ratio",
+          "lifetime value",
+          "gross profit",
+          "payback period",
+          "30-day cash",
+          "marketing metrics",
+          "upsells",
+          "unit economics",
+          "funding customer acquisition",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-lead-quality-friction-avatar-pricing-2026",
+        "title": "Alex Hormozi: fixing low-quality leads with a sales motion, the lead quality ranking, the sweet spot on friction, and pricing for the best 20% of customers while cost per lead rises (2026)",
+        "url": "https://www.youtube.com/watch?v=G7o6OKg8Ots",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "lead quality",
+          "cost per lead",
+          "ppc leads",
+          "funnel friction",
+          "sales process",
+          "customer avatar",
+          "raise prices",
+          "customer acquisition cost",
+          "outsourcing lead generation",
+          "high end customers",
+          "acquisition",
+          "revenue",
+          "product",
+          "hiring"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-four-checks-good-market-2026",
+        "title": "Alex Hormozi: four checks before choosing a market to sell to, pain, growth, easy to find and purchasing power, plus why personal experience comes first (2026)",
+        "url": "https://www.youtube.com/watch?v=1q_2BpBEksw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "market selection",
+          "target market",
+          "choosing a niche",
+          "customer pain",
+          "growing market",
+          "purchasing power",
+          "ad targeting",
+          "ideal customer",
+          "niche validation",
+          "who to sell to",
+          "acquisition",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-market-offer-persuasion-growth-levers-2026",
+        "title": "Alex Hormozi: the three growth levers in order of power (market, offer, persuasion), why a shrinking market beats a great pitch, and why he fixes the offer first (2026)",
+        "url": "https://www.youtube.com/watch?v=rcqGwFSe_W4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "market selection",
+          "shrinking market",
+          "grand slam offer",
+          "offer creation",
+          "repackaging an offer",
+          "persuasion skills",
+          "growth levers",
+          "why business is not growing",
+          "pricing and terms",
+          "sales skills",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-assumed-close-either-or-upsell-2026",
+        "title": "Alex Hormozi: the assumed close as an upsell, asking 'which one' not 'whether', using the card on file, and picking the next natural purchase, from his first gym supplement sale (2026)",
+        "url": "https://www.youtube.com/watch?v=bjmNU9731yM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "assumed close",
+          "either or close",
+          "upsell script",
+          "upsell after purchase",
+          "card on file",
+          "cover acquisition cost",
+          "supplement sales in gyms",
+          "close rate",
+          "next natural purchase",
+          "sales script",
+          "acquisition",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-ad-efficiency-vs-total-profit-2026",
+        "title": "Alex Hormozi: his story of a competitor with worse lead conversion who earned twice as much by spending five times more on ads, and why ad efficiency falls as you scale (2026)",
+        "url": "https://www.youtube.com/watch?v=JEoeBnFcHSw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "ad spend",
+          "return on ad spend",
+          "scaling ads",
+          "lead conversion rate",
+          "ad efficiency",
+          "total profit vs roas",
+          "local ads",
+          "ad budget",
+          "diminishing returns",
+          "customer acquisition",
+          "acquisition",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-rule-of-one-copywriting-2026",
+        "title": "Alex Hormozi: the rule of one for ad and landing page copy, one big idea that is easy to understand, easy to believe and unique, which he learned from Michael Masterson's Great Leads (2026)",
+        "url": "https://www.youtube.com/watch?v=xszpktx59ok",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "copywriting",
+          "rule of one",
+          "one big idea",
+          "ad copy",
+          "landing page copy",
+          "unique selling proposition",
+          "sales message",
+          "headline bullets",
+          "offer messaging",
+          "acquisition",
+          "ads",
+          "launch"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-ham-and-garlic-market-what-they-want-2026",
+        "title": "Alex Hormozi: the ham and the garlic story, marketing what customers want to deliver what they need, why your own taste in ads does not matter, and meeting buyers where they are (2026)",
+        "url": "https://www.youtube.com/watch?v=6jAwbSeYaFQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "marketing positioning",
+          "ad messaging",
+          "customer language",
+          "front-end offer",
+          "ham and garlic",
+          "landing pages",
+          "fitness challenge offer",
+          "customer awareness",
+          "brand vs response",
+          "acquisition",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-cheaper-competitor-comparison-close-2026",
+        "title": "Alex Hormozi: answering 'I found a cheaper option', mirroring the prospect's own pricing, price versus value, and the comparison close where the prospect explains why you are better (2026)",
+        "url": "https://www.youtube.com/watch?v=kMmvX0929K0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "price objection",
+          "cheaper competitor",
+          "comparison close",
+          "price vs value",
+          "sales objections",
+          "closing script",
+          "premium pricing",
+          "sales call",
+          "competitor pricing",
+          "return on investment",
+          "acquisition",
+          "pricing"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-ad-spend-from-sales-goal-2026",
+        "title": "Alex Hormozi: planning ad spend backwards from a 1 million goal, clients needed at a 10K lifetime value, close and show rates, cost per call, daily budget and ads to make each month (2026)",
+        "url": "https://www.youtube.com/watch?v=gLsUvxHb4Ho",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "ad budget planning",
+          "cost per call",
+          "close rate",
+          "show rate",
+          "lifetime value",
+          "revenue goal math",
+          "sales calls per week",
+          "ad creative volume",
+          "paid ads",
+          "customer acquisition math",
+          "acquisition",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-arbitrage-pricing-market-choice-2026",
+        "title": "Alex Hormozi: business as arbitrage between two markets, accounting versus economic profit, choosing the market with the widest margin gap, and pricing by demand instead of cost (2026)",
+        "url": "https://www.youtube.com/watch?v=eK8lI_CGh5I",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-21",
+        "topics": [
+          "pricing strategy",
+          "price versus cost",
+          "value based pricing",
+          "profit margin",
+          "market selection",
+          "opportunity cost",
+          "arbitrage",
+          "growing markets",
+          "what to sell",
+          "acquisition",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-inflow-churn-ltv-equation-2026",
+        "title": "Alex Hormozi: the inflow divided by churn equation for a recurring business, covering the customer ceiling, lifetime value, what you can pay to acquire a customer, and referrals beating churn (2026)",
+        "url": "https://www.youtube.com/watch?v=_bdvzho0bhc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "churn rate",
+          "lifetime value",
+          "customer acquisition cost",
+          "recurring revenue ceiling",
+          "subscription growth maths",
+          "referral rate",
+          "negative churn",
+          "ltv to cac",
+          "growth plateau",
+          "monthly recurring revenue",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-gym-membership-goal-backward-math-2026",
+        "title": "Alex Hormozi: working backward from a gym membership goal through churn, trial conversion, close rate, show rate, leads per day and ad spend, and why inflow is the bottleneck (2026)",
+        "url": "https://www.youtube.com/watch?v=1AjDH3kI_00",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "customer acquisition math",
+          "churn rate",
+          "trial to paid conversion",
+          "close rate",
+          "show rate",
+          "cost per lead",
+          "ad spend budget",
+          "sales capacity planning",
+          "lead flow bottleneck",
+          "sales calendar blocking",
+          "acquisition",
+          "launch",
+          "ads",
+          "onboarding",
+          "hiring"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-closer-sales-script-team-management-2026",
+        "title": "Alex Hormozi: the CLOSER question-only sales script, the three objections, post-sale reinforcement, and managing reps with call recordings, weekly call reviews, cuts and leaderboards (2026)",
+        "url": "https://www.youtube.com/watch?v=sbzBdOxwCqk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "sales script",
+          "closer framework",
+          "sales objections",
+          "price objection",
+          "sales call review",
+          "sales team management",
+          "sales leaderboard",
+          "call recordings",
+          "buyer remorse",
+          "sales contests",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-seven-free-offers-2026",
+        "title": "Alex Hormozi: why the offer is king, the three parts of an irresistible offer, and seven ways to make money from a free offer, with gym trial, deposit, giveaway and commitment examples (2026)",
+        "url": "https://www.youtube.com/watch?v=fHb09_AwQ98",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "free offer",
+          "irresistible offer",
+          "free trial",
+          "trial to paid conversion",
+          "upsell",
+          "downsell",
+          "price anchoring",
+          "giveaway leads",
+          "customer acquisition cost",
+          "offer clarity",
+          "acquisition",
+          "product",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-cash-flow-quadrant-per-customer-2026",
+        "title": "Alex Hormozi: the four-part 'cash flow quadrant' (products, add-on services, prepay or financing, continuity) to raise cash per customer and afford a higher acquisition cost (2026)",
+        "url": "https://www.youtube.com/watch?v=K3qNWXgi4Xs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "customer acquisition cost",
+          "lifetime value",
+          "upsell sequence",
+          "prepay discount",
+          "continuity offer",
+          "average order value",
+          "cash per show",
+          "add-on services",
+          "front end offer",
+          "monetization",
+          "acquisition",
+          "launch",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-ask-for-testimonials-right-after-result-2026",
+        "title": "Alex Hormozi: why clients credit you less over time, asking for testimonials and favours right after the result, and keeping customers by teaching something new on a schedule (2026)",
+        "url": "https://www.youtube.com/watch?v=tdJx_umh3Qw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "testimonial timing",
+          "asking for reviews",
+          "customer goodwill",
+          "client retention",
+          "coaching business",
+          "selling information products",
+          "perceived value",
+          "reciprocity",
+          "referral timing",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-who-cares-most-wins-sale-2026",
+        "title": "Alex Hormozi: why the seller who cares most about the buyer wins the sale, commission breath, confronting excuses with care, and never skipping the sales basics (2026)",
+        "url": "https://www.youtube.com/watch?v=246yipcvuQI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "sales mindset",
+          "commission breath",
+          "sales calls",
+          "close rate",
+          "building trust in sales",
+          "handling excuses",
+          "sales script",
+          "gym sales",
+          "sales training",
+          "sales basics",
+          "acquisition",
+          "launch",
+          "product",
+          "hiring"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-say-no-upsell-close-2026",
+        "title": "Alex Hormozi: the 'you don't want anything else, do you?' assumed close for small upsells, learned at a Baltimore fur retailer, with his claimed take rates and why it needs care (2026)",
+        "url": "https://www.youtube.com/watch?v=bgH-ZOFD9DI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "upsell script",
+          "assumed close",
+          "upsell take rate",
+          "add-on sales",
+          "cross-sell",
+          "closing techniques",
+          "retail upsell",
+          "supplement upsell",
+          "free gift promotion",
+          "sales psychology",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-gym-reopening-pricing-margin-math-2026",
+        "title": "Alex Hormozi: pricing to the service level under capacity limits, the 80% gross margin rule, 28-day billing, limited-visit offers and minimum price points for gyms reopening after COVID (2026)",
+        "url": "https://www.youtube.com/watch?v=wXIss6pvdJs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "pricing strategy",
+          "gross margin",
+          "raise prices",
+          "billing cycle",
+          "weekly billing",
+          "capacity pricing",
+          "supply and demand pricing",
+          "gym pricing",
+          "unlimited vs limited plan",
+          "price points ending in 99",
+          "acquisition",
+          "launch",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-downsell-step-down-fair-exchange-2026",
+        "title": "Alex Hormozi: downselling a prospect who cannot afford the main offer by trading lower prices for commitment, testimonials and referrals, closed with 'fair enough?' (2026)",
+        "url": "https://www.youtube.com/watch?v=C4F5r7ETAeM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "downsell",
+          "price objection",
+          "cannot afford it objection",
+          "discount negotiation",
+          "sales script",
+          "closing questions",
+          "reciprocity in sales",
+          "testimonial for discount",
+          "referral for discount",
+          "close rate",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-three-part-ad-headline-formula-2026",
+        "title": "Alex Hormozi: three-part ad headline (duration, benefit, power word), scroll-stopping creative, who-it-is-not-for copy, lead-in line and matching landing page for Facebook fitness ads (2026)",
+        "url": "https://www.youtube.com/watch?v=CO2wGSNCvnQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "ad headline formula",
+          "facebook ads copy",
+          "ad creative",
+          "call out the audience",
+          "who it is not for",
+          "landing page congruence",
+          "lead quality",
+          "power words",
+          "fitness challenge offer",
+          "ad colours and fonts",
+          "acquisition",
+          "launch",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-remote-gym-accountability-outreach-2026",
+        "title": "Alex Hormozi: how he would turn six gyms into a remote accountability service, trainer cold outreach of 100 messages a day, a referral-style opener and selling hope on sales calls (2026)",
+        "url": "https://www.youtube.com/watch?v=SiL_sm9jUTs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "cold outreach",
+          "outreach script",
+          "referral ask",
+          "accountability as the product",
+          "recurring revenue",
+          "remote coaching offer",
+          "sales calls",
+          "gym marketing",
+          "selling in a crisis",
+          "founder does sales",
+          "acquisition",
+          "launch",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-qualify-leads-set-expectations-onboarding-2026",
+        "title": "Alex Hormozi: scoring customers by value, qualifying leads harder at Gym Launch, selling on average results instead of best cases, and choreographed onboarding to keep customers (2026)",
+        "url": "https://www.youtube.com/watch?v=tB66HDBbYXc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "lead qualification",
+          "customer scoring",
+          "ideal customer profile",
+          "setting expectations in sales",
+          "customer onboarding",
+          "lifetime value",
+          "churn reduction",
+          "testimonials average results",
+          "turning away customers",
+          "sales qualification criteria",
+          "acquisition",
+          "launch",
+          "pricing",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-five-ways-to-raise-lead-quality-2026",
+        "title": "Alex Hormozi: five ways to raise lead quality before the sales call (targeting, steps, offer type, application, value first) and why he starts with the widest net and fixes the model behind it (2026)",
+        "url": "https://www.youtube.com/watch?v=X3ugjfV67vw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "lead quality",
+          "lead qualification",
+          "application form",
+          "lead volume vs quality",
+          "cost per lead",
+          "lead magnet",
+          "free trial payback",
+          "sales call booking",
+          "upsells",
+          "ad targeting",
+          "acquisition",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-whisper-tease-shout-launch-countdown-2026",
+        "title": "Alex Hormozi: whisper-tease-shout launch sequence for a new gym program, 10-day email and text countdown, six launch-day emails, and booking consults instead of selling by link (2026)",
+        "url": "https://www.youtube.com/watch?v=mygPtMxTLLA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "product launch sequence",
+          "pre-launch hype",
+          "launch email cadence",
+          "countdown emails",
+          "warm audience launch",
+          "whisper tease shout",
+          "launch day emails",
+          "sms marketing",
+          "facebook group posts",
+          "bring a friend referral",
+          "acquisition",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-ad-creative-volume-ecommerce-2026",
+        "title": "Alex Hormozi: scaling an ecommerce merch brand by asking what stops us doing more, raising ad creative from 15 a month to 50 a week, hiring organic editors and turning organic into paid (2026)",
+        "url": "https://www.youtube.com/watch?v=6CVVVFw0RQk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "ad creative volume",
+          "ecommerce ads",
+          "organic to paid",
+          "video editors",
+          "customer acquisition",
+          "ltv to cac",
+          "call to action",
+          "lead magnet",
+          "scaling ad spend",
+          "customer concentration",
+          "acquisition",
+          "revenue",
+          "brand",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-good-friction-pre-framing-sales-calls-2026",
+        "title": "Alex Hormozi: fixing leads who book calls without understanding the offer, using a pre-call video, application questions that pre-frame, good friction and a fast-cash onboarding play (2026)",
+        "url": "https://www.youtube.com/watch?v=eZQzJdDyphQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-08",
+        "topics": [
+          "lead qualification",
+          "good friction",
+          "video sales letter",
+          "application questions",
+          "pre-framing",
+          "cost per call",
+          "return on ad spend",
+          "sales efficiency",
+          "fast cash onboarding",
+          "conditional guarantee",
+          "acquisition",
+          "launch",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-ai-ad-agency-positioning-2026",
+        "title": "Alex Hormozi: advice to an AI ad agency to sell the outcome and not AI, offer creative volume over single premium ads, target mid-market ad spenders and qualify clients (2026)",
+        "url": "https://www.youtube.com/watch?v=EyLCmXkD9b0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-08",
+        "topics": [
+          "ai agency",
+          "positioning",
+          "ad creative volume",
+          "value proposition",
+          "agency pricing",
+          "target customer",
+          "client qualification",
+          "meta ads creative",
+          "media buying",
+          "selling outcomes",
+          "acquisition",
+          "ai",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-warm-process-cold-leads-2026",
+        "title": "Alex Hormozi: why a warm sales process fails on cold leads, adding selling steps for paid traffic, his book launch webinar example, and a gradual client handoff for a service owner (2026)",
+        "url": "https://www.youtube.com/watch?v=E-CifypaeHk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "cold leads",
+          "warm leads",
+          "sales process",
+          "paid ads funnel",
+          "webinar",
+          "video sales letter",
+          "word of mouth",
+          "founder led sales",
+          "client handoff",
+          "google ads",
+          "acquisition",
+          "launch",
+          "revenue",
+          "ads",
+          "product",
+          "pricing"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-run-best-organic-content-as-ads-2026",
+        "title": "Alex Hormozi: paid ads and content have merged, so run your most-saved organic posts as ads with only a banner call to action instead of making separate ads (2026)",
+        "url": "https://www.youtube.com/watch?v=aTZpmuH0cew",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "paid ads",
+          "organic content as ads",
+          "ad creative",
+          "content saves",
+          "call to action",
+          "meta ads",
+          "short form content",
+          "ad testing",
+          "content volume",
+          "paid and organic",
+          "acquisition",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-organic-content-volume-checklist-2026",
+        "title": "Alex Hormozi: how to improve organic content without split tests, high posting volume, a 100-piece review loop with checklists, and alternating better and more (2026)",
+        "url": "https://www.youtube.com/watch?v=lt13TMxZKSc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-07",
+        "topics": [
+          "organic content",
+          "content volume",
+          "posting frequency",
+          "split testing content",
+          "hooks",
+          "content checklist",
+          "instagram reels",
+          "tiktok posting",
+          "personal brand",
+          "short form video",
+          "acquisition",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-gross-margin-80-percent-pricing-2026",
+        "title": "Alex Hormozi: why small business owners undercharge, the 80% gross margin rule for services with worked price examples, and the 30-day cash collected rule (2026)",
+        "url": "https://www.youtube.com/watch?v=CEKK4kohOoE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "pricing",
+          "gross margin",
+          "undercharging",
+          "value based pricing",
+          "raise prices",
+          "net margin",
+          "commodity offer",
+          "payback period",
+          "customer acquisition cost",
+          "30 day cash collected",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-find-the-one-constraint-2026",
+        "title": "Alex Hormozi: finding the one business constraint with 'why can't we do more', the market, metrics, model, money and manpower checks, and whether leads, sales or LTV is the money problem (2026)",
+        "url": "https://www.youtube.com/watch?v=F75CjoAzRC0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "business constraint",
+          "bottleneck",
+          "do more of what works",
+          "cost per lead",
+          "close rate",
+          "lifetime value",
+          "churn",
+          "front end and back end",
+          "scaling a business",
+          "theory of constraints",
+          "acquisition",
+          "launch"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-agency-positioning-up-market-2026",
+        "title": "Alex Hormozi: coaching a $1.2M marketing agency to pick its service from its best clients, set a minimum client size and go up market, plus how to price for small businesses (2026)",
+        "url": "https://www.youtube.com/watch?v=rOU7wVy1URk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "agency positioning",
+          "going up market",
+          "ideal customer profile",
+          "niching down",
+          "ltv to cac",
+          "smb pricing",
+          "churn",
+          "saying no to small customers",
+          "80/20 customers",
+          "minimum customer size",
+          "acquisition",
+          "seo",
+          "ai",
+          "ads",
+          "pricing"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-why-build-personal-brand-tradeoffs-2024",
+        "title": "Alex Hormozi: why he switched from 'stop branding' to building a personal brand, what local businesses should do instead, and the benefits and costs of fame (2024)",
+        "url": "https://www.youtube.com/watch?v=J9Y6FXMELtA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-04-02",
+        "topics": [
+          "personal brand",
+          "founder brand",
+          "organic content",
+          "local business marketing",
+          "referrals",
+          "affiliate partnerships",
+          "cold outreach",
+          "paid ads vs content",
+          "audience building",
+          "brand and hiring",
+          "acquisition",
+          "brand",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-brand-over-transactional-give-until-ask-2024",
+        "title": "Alex Hormozi: why transactional selling without a brand hurt Prestige Labs, the eight ways to get customers, and the 'give until they ask' content ratio for building a brand (2024)",
+        "url": "https://www.youtube.com/watch?v=z8WPl1v39P8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2024-02-12",
+        "topics": [
+          "brand building",
+          "personal brand",
+          "content marketing",
+          "ways to get customers",
+          "give to ask ratio",
+          "direct response vs brand",
+          "affiliates",
+          "referrals",
+          "paid ads vs content",
+          "free content strategy",
+          "acquisition",
+          "brand",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-book-launch-ads-affiliates-referrals-2023",
+        "title": "Alex Hormozi: how he promoted the $100M Leads launch with paid ads, affiliates and a referral incentive, his self-reported counts, and the biggest mistake content creators make (2023)",
+        "url": "https://www.youtube.com/watch?v=V0duypXA0bo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-11-17",
+        "topics": [
+          "book launch",
+          "product launch marketing",
+          "affiliate marketing",
+          "referral incentive",
+          "paid ads",
+          "launch bonuses",
+          "content creator mistakes",
+          "personal brand",
+          "lead generation",
+          "acquisition",
+          "launch",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-product-quality-word-of-mouth-2023",
+        "title": "Alex Hormozi: why an exceptional product beats more marketing, the same-marketing growth test, compounding customers and word-of-mouth sales of $100M Offers (2023)",
+        "url": "https://www.youtube.com/watch?v=Fqkxu_Ny5Ys",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-10-15",
+        "topics": [
+          "word of mouth",
+          "product quality",
+          "repeat customers",
+          "customer retention",
+          "compounding growth",
+          "marketing vs product",
+          "book launch",
+          "organic growth",
+          "referrals",
+          "acquisition",
+          "product",
+          "launch",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-negatives-anchoring-objection-reframe-2023",
+        "title": "Alex Hormozi: three quick sales tactics, stating the negatives before the 'but', anchoring with a 10x premium tier, and reframing a price objection as a sign of success (2023)",
+        "url": "https://www.youtube.com/watch?v=Uu14KTSVdfk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-09-26",
+        "topics": [
+          "price anchoring",
+          "premium tier",
+          "sales objections",
+          "price objection",
+          "pricing tiers",
+          "persuasion",
+          "closing deals",
+          "average order value",
+          "sales script",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-give-away-information-sell-services-2023",
+        "title": "Alex Hormozi: why to give information away as the lead magnet and sell consumable services like feedback, accountability, community and implementation instead of courses (2023)",
+        "url": "https://www.youtube.com/watch?v=Kt6l-Q-tW7Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-09-11",
+        "topics": [
+          "info product",
+          "online course business",
+          "lead magnet",
+          "free content strategy",
+          "recurring revenue",
+          "community and accountability",
+          "service upsell",
+          "enterprise value",
+          "competitor gives it away free",
+          "acquisition",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-word-of-mouth-one-customer-exercise-2023",
+        "title": "Alex Hormozi: why word of mouth is the only exponential channel, why paid acquisition costs rise as you scale, and the one-customer exercise he gives portfolio CEOs (2023)",
+        "url": "https://www.youtube.com/watch?v=h2tokrQ4r-0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-07-16",
+        "topics": [
+          "word of mouth",
+          "referrals",
+          "customer acquisition cost",
+          "scaling paid ads",
+          "cold audiences",
+          "conversion rate at scale",
+          "viral growth",
+          "customer experience",
+          "retention",
+          "product quality as marketing",
+          "acquisition",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-planet-fitness-low-price-easy-cancel-2023",
+        "title": "Alex Hormozi: his account of the Planet Fitness model, a 10 dollar monthly price, designing for members who rarely come, and easy cancellation to protect word of mouth and re-signups (2023)",
+        "url": "https://www.youtube.com/watch?v=BFTDW_Bppbg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-07-15",
+        "topics": [
+          "subscription pricing",
+          "low price membership",
+          "easy cancellation",
+          "cancellation flow",
+          "word of mouth",
+          "win back customers",
+          "churn",
+          "target customer",
+          "gym business model",
+          "acquisition",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-five-ways-to-expand-market-2023",
+        "title": "Alex Hormozi: five ways to expand who you sell to (up market, down market, adjacent, broader, narrower) and a four-step process to narrow to your best customers (2023)",
+        "url": "https://www.youtube.com/watch?v=M2VP64Tc60w",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-07-01",
+        "topics": [
+          "target market",
+          "niche down",
+          "going up market",
+          "going down market",
+          "adjacent markets",
+          "total addressable market",
+          "ideal customer profile",
+          "customer avatar",
+          "best customers analysis",
+          "enterprise sales",
+          "acquisition",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-rotating-variety-lifetime-value-2023",
+        "title": "Alex Hormozi: using rotating product variety to extend customer lifetime value, the Crumbl cookies example, core staples plus a small limited set, and matching drops to buying cycle (2023)",
+        "url": "https://www.youtube.com/watch?v=rOTT4vZgB5Y",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-06-13",
+        "topics": [
+          "lifetime value",
+          "product variety",
+          "limited drops",
+          "retention",
+          "repeat purchases",
+          "novelty",
+          "consumer products",
+          "crumbl cookies",
+          "limited edition",
+          "choice overload",
+          "acquisition",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-closing-objections-with-logic-2023",
+        "title": "Alex Hormozi: closing after the price is named, with his rebuttals for time, money, fit, spouse and 'I need to think about it' objections from gym sales, and his closer-or-further decision frame (2023)",
+        "url": "https://www.youtube.com/watch?v=iqAtBbGr3VY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-06-06",
+        "topics": [
+          "sales objections",
+          "closing a sale",
+          "i need to think about it",
+          "too expensive objection",
+          "spouse objection",
+          "no time objection",
+          "money back guarantee close",
+          "sales call recording",
+          "testimonials as proof",
+          "sales team belief",
+          "acquisition",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-brand-strategy-rule-of-100-2023",
+        "title": "Alex Hormozi: brand as association, strategy as prioritising, more-better-new, four ways to get leads, the rule of 100 and why lifetime value sets ad spend, in a talk to gym owners (2023)",
+        "url": "https://www.youtube.com/watch?v=LGq0uVspNms",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-06-06",
+        "topics": [
+          "brand building",
+          "rule of 100",
+          "lead generation channels",
+          "cold outreach",
+          "lifetime value",
+          "referrals",
+          "prioritising growth work",
+          "niche down and raise price",
+          "local business marketing",
+          "affiliates",
+          "acquisition",
+          "launch",
+          "brand",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-organic-content-volume-model-2023",
+        "title": "Alex Hormozi: organic content as inbound marketing, going from 7 to 80 pieces a week, test on Twitter then record, inject calls to action, 'how I' not 'how to', give away the secrets (2023)",
+        "url": "https://www.youtube.com/watch?v=mUpty7tscJo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-05-22",
+        "topics": [
+          "content strategy",
+          "organic content volume",
+          "repurposing content",
+          "call to action in content",
+          "personal brand",
+          "inbound leads",
+          "niche authority",
+          "give away secrets sell implementation",
+          "hook story framework",
+          "content cost per month",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-eight-ways-to-get-customers-rule-of-100-2023",
+        "title": "Alex Hormozi: eight ways to get customers, the rule of 100 daily actions, giving the first sales away free for reviews, and asking non-buyers why, from a university lecture (2023)",
+        "url": "https://www.youtube.com/watch?v=u4kgZ3pf8cU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2023-04-26",
+        "topics": [
+          "first customers",
+          "warm outreach",
+          "cold outreach",
+          "rule of 100",
+          "free first customers",
+          "reviews and referrals",
+          "affiliates",
+          "customer feedback",
+          "choosing a co-founder",
+          "starting a service business",
+          "acquisition",
+          "ads",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-hormozi-acq-channel",
+        "title": "Acquisition.com on YouTube (@ACQofficial)",
+        "url": "https://www.youtube.com/@ACQofficial",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-28",
+        "topics": [
+          "sales",
+          "marketing",
+          "offers",
+          "pricing",
+          "lead generation",
+          "Acquisition.com",
+          "acquisition",
+          "launch",
+          "revenue"
+        ]
+      }
+    ]
   }
 ];

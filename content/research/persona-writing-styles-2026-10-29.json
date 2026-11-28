@@ -1804,6 +1804,17 @@
           "pinned": false
         }
       ]
+    },
+    {
+      "slug": "alex-hormozi",
+      "name": "Alex Hormozi",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed November 28, 2026. No X account was reviewed; the evidence is English spoken videos on the Acquisition.com YouTube channel. On camera he is blunt and fast, defines his terms, does arithmetic out loud with round numbers and repeats a few short maxims; some talks use tough-love shaming and swearing. Use plain conversational sentence case, keep the definitions, the simple maths and the directness, and don't imitate the shaming or the swearing.",
+      "primaryPostObservations": 0,
+      "sources": []
     }
   ]
 }

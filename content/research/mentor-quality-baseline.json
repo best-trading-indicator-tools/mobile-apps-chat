@@ -12644,6 +12644,94 @@
           "sourceTitle": "Benny (Glitchy): a $1,000 first-week result got 3 times the clicks of a $20,000 day in his ad test (2024)"
         }
       ]
+    },
+    {
+      "slug": "alex-hormozi",
+      "reviewedAt": "2026-11-28",
+      "reviewBasis": "Read in full, in English automatic captions from the YouTube transcript panel, the 96 videos of the Acquisition.com channel (@ACQofficial) whose titles pointed to sales or marketing, out of 346 long-form videos listed on 28 November 2026 (about 19 hours). The 52 in which Alex Hormozi is the speaker and gives a concrete sales or marketing decision (26 April 2023 to 28 November 2026, about 12 hours) became notes. No frames or audio were inspected. His book, workshop and free-download pitches were not used as evidence.",
+      "gaps": [
+        "Every revenue, price, conversion, close-rate and result figure is self-reported or an invented illustration; no sales, ad or financial data was checked.",
+        "The pack covers one channel and one subject at David's request: his personal channel, books, podcast and X account were not read, and 250 videos on management, hiring, money and personal topics were left out.",
+        "The channel mixes Alex, Leila Hormozi and other Acquisition.com partners without speaker labels; the speaker was identified from what is said, and for a few short 2023 clips only from the channel's title. 40 videos were excluded because he is not the speaker or the speaker could not be confirmed.",
+        "Many November 2026 uploads are recordings from his Gym Launch years with a recent clip appended, so upload dates do not order his statements; the recency rule uses recording clues where the transcript gives them.",
+        "His evidence is gyms, a gym licensing business sold by phone, supplements, agencies and local services; transfer to mobile apps and low-priced self-serve SaaS is untested.",
+        "Several videos teach pressure closes (shaming, arguing around a partner, false final offers, wearing down refusals, unexplained add-ons, 'free' offers with penalties); the persona reports them and does not advise them.",
+        "Captions were read without frames, so whiteboards and slides were not seen, and some garbled numbers were left out."
+      ],
+      "decisions": [
+        {
+          "sourceId": "alex-hormozi-acq-find-the-one-constraint-2026",
+          "question": "I have ten ideas to grow and no idea which one to work on first. How do I choose?",
+          "guidance": "Ask one question first: why can't we do more of what already works? Doing more of a working channel beats starting something new, because new rarely works. Then name the real blocker. If you don't know your numbers, get them first. If the answer is 'I can't afford more', find which of three numbers is the problem and fix only that one: leads cost too much (more and better creative, the funnel, a better lead magnet), too few of them buy (message, script, price points, follow-up) or a customer is worth too little (add something to sell after the first purchase, or fix churn before blaming acquisition cost).",
+          "answerBoundary": "This is Alex Hormozi's diagnostic from a live session uploaded on 6 November 2026, recorded after his 2026 book launch. He says it comes from thousands of Q&As, mostly with service and local businesses, and gives no data. Nothing in it is specific to apps or SaaS: for an app, 'sales' is the store page, the first session and the paywall, so check those numbers before applying it.",
+          "sourceUrl": "https://www.youtube.com/watch?v=F75CjoAzRC0",
+          "sourceTitle": "Alex Hormozi: finding the one business constraint with 'why can't we do more', the market, metrics, model, money and manpower checks, and whether leads, sales or LTV is the money problem (2026)"
+        },
+        {
+          "sourceId": "alex-hormozi-acq-cac-ltv-30-day-cash-2026",
+          "question": "What LTV to CAC ratio do I need before I scale customer acquisition, and how fast should a new customer pay back what it cost to get them?",
+          "guidance": "Check three numbers before you scale. What a customer costs to get, counted in full: ad spend, commissions, the people and the tools. What a customer is worth, counted as gross profit over their lifetime, not revenue. And the cash a new customer pays in the first 30 days. He wants lifetime gross profit above three times the acquisition cost, and 30-day cash at least equal to it, so each customer pays for the next one. If 30-day cash falls short, add something to buy early (an upsell, an annual plan, an add-on) before you cut spend.",
+          "answerBoundary": "These are Alex Hormozi's rules of thumb, uploaded on 26 November 2026 with invented examples and no measured data; he says he uses them on businesses he invests in. Thresholds for subscription apps differ by price and retention, and a new product has no lifetime value yet: use the cash you have actually collected by day 30, not a forecast.",
+          "sourceUrl": "https://www.youtube.com/watch?v=-vEyFqdgzGM",
+          "sourceTitle": "Alex Hormozi: the three marketing numbers he checks, CAC, gross-profit LTV and 30-day cash, with his 3 to 1 LTV to CAC rule and breaking even on acquisition in 30 days (2026)"
+        },
+        {
+          "sourceId": "alex-hormozi-acq-market-offer-persuasion-growth-levers-2026",
+          "question": "Sales are flat. Should I change my pitch, my offer or who I sell to?",
+          "guidance": "Check them in this order. Market first: if the people you sell to are shrinking in number or in budget, no offer or pitch will fix it, so change who you sell to. If the market is flat or growing, rework the offer next: what they get, the price and the terms can change in a day. Work on sales and marketing skill last, because it takes long practice. A good market needs four things at once: real pain, growth, a place where you can reach buyers, and money to pay.",
+          "answerBoundary": "This is Alex Hormozi's framework from a video uploaded on 23 November 2026 (recorded earlier: his examples are from the COVID period), supported by a friend's story, not data. The four market checks come from a second video uploaded on 24 November 2026. It tells you where to look, not how big the change must be; test a new offer on a small group before rebuilding the product around it.",
+          "sourceUrl": "https://www.youtube.com/watch?v=rcqGwFSe_W4",
+          "sourceTitle": "Alex Hormozi: the three growth levers in order of power (market, offer, persuasion), why a shrinking market beats a great pitch, and why he fixes the offer first (2026)"
+        },
+        {
+          "sourceId": "alex-hormozi-acq-gross-margin-80-percent-pricing-2026",
+          "question": "I think I'm undercharging for my service. How should I set the price?",
+          "guidance": "Price from what the solved problem is worth to the customer, not from your effort or what you would pay yourself. He says owners undercharge because they sell out of their own wallet. Then check two numbers. Gross margin: he wants at least 80% on a service, so a service that costs you $100 a month to deliver is priced at $500. And the cash collected in the first 30 days should be more than the delivery cost plus the cost of getting that customer. If buyers only compare you on price, the offer is a commodity: change the offer before the price.",
+          "answerBoundary": "These are Alex Hormozi's rules of thumb for services, from a live session uploaded on 6 November 2026, stated without data; his proof is his own account of fixing gyms. Software has different delivery costs, so the 80% figure is not the lesson for an app; the order is (value first, margin check second). Raise the price on new customers first and measure conversion and refunds.",
+          "sourceUrl": "https://www.youtube.com/watch?v=CEKK4kohOoE",
+          "sourceTitle": "Alex Hormozi: why small business owners undercharge, the 80% gross margin rule for services with worked price examples, and the 30-day cash collected rule (2026)"
+        },
+        {
+          "sourceId": "alex-hormozi-acq-questions-restatements-stories-sales-call-2026",
+          "question": "On my demo calls I explain everything and people still say they'll think about it. What am I doing wrong?",
+          "guidance": "Stop teaching on the call. He allows three things out of your mouth: questions (why are you here, what have you tried, how is that going, why does it matter), restatements ('so what I'm hearing is... does that sound right?') and short prepared stories that get agreement on what has to change. Do not present the product until you believe the person will say yes: wait until they ask how it works, or ask permission to explain. A script made of paragraphs is the wrong script, and a rep who talks for five minutes straight loses the buyer.",
+          "answerBoundary": "This is Alex Hormozi's coaching for his own sales team, uploaded on 27 November 2026 but recorded in his Gym Launch years, where the product was a high-priced programme sold by phone. He gives no close rates. It applies to a demo or sales call, not to a self-serve app; there the same idea is to let the onboarding ask before the paywall tells.",
+          "sourceUrl": "https://www.youtube.com/watch?v=q2UdMr5khKo",
+          "sourceTitle": "Alex Hormozi: the only three things to say on a sales call (questions, restatements, short stories), why teaching kills the close, and not pitching until the prospect will say yes (2026)"
+        },
+        {
+          "sourceId": "alex-hormozi-acq-closing-objections-with-logic-2023",
+          "question": "A prospect says 'I need to think about it'. What do I say?",
+          "guidance": "Treat it as a request for information, not time. Ask what they are weighing, then check four things with them: does the product work, do they trust you, will it work for them, and can they get the money. Deal with the one that is open, then ask whether starting moves them closer to their goal or further from it. The aim is a decision either way, not a yes: reward a clear no as well. Record your sales calls so you can review them.",
+          "answerBoundary": "This is Alex Hormozi's talk to gym owners, uploaded on 6 June 2023, built on in-person gym and weight-loss sales with no data (his 10% never buy, 10% always buy, 80% need help is an estimate). Several of his rebuttals in the same talk shame the prospect, go through a low-income buyer's spending or argue around a partner's say; do not use those. For an app or SaaS, make 'try it and decide' honest with a real trial or refund.",
+          "sourceUrl": "https://www.youtube.com/watch?v=iqAtBbGr3VY",
+          "sourceTitle": "Alex Hormozi: closing after the price is named, with his rebuttals for time, money, fit, spouse and 'I need to think about it' objections from gym sales, and his closer-or-further decision frame (2023)"
+        },
+        {
+          "sourceId": "alex-hormozi-acq-five-ways-to-raise-lead-quality-2026",
+          "question": "I get plenty of leads but most are poor quality. Should I add an application or more steps?",
+          "guidance": "Every filter trades volume for quality, so add one only when it pays. His five filters: tighter targeting, more steps before the call, a more direct offer (book a call instead of a free gift), an application with written answers and a stated minimum budget, and useful content first. His default is the opposite: start with the widest, easiest entry to get flow, and make what you sell after it pay for the traffic. Add filters when you have more leads than you can handle or the people arriving do not understand the offer, and judge the change on close rate and return, not on cost per lead.",
+          "answerBoundary": "The five filters come from a video uploaded on 17 November 2026 that was recorded in Alex Hormozi's Gym Launch years; in live answers recorded in 2026 he calls this 'good friction' and tells businesses with too many unqualified calls to add a short video and application questions and to price for their best customers. Both say the same thing for different situations. His one measured number is a self-reported 16% lift from a checkbox on his own launch page; everything else is illustration from high-priced services sold on calls.",
+          "sourceUrl": "https://www.youtube.com/watch?v=X3ugjfV67vw",
+          "sourceTitle": "Alex Hormozi: five ways to raise lead quality before the sales call (targeting, steps, offer type, application, value first) and why he starts with the widest net and fixes the model behind it (2026)"
+        },
+        {
+          "sourceId": "alex-hormozi-acq-run-best-organic-content-as-ads-2026",
+          "question": "Should I make separate ads, or promote the content I already post?",
+          "guidance": "Use the content. Post a lot, let the platform show which pieces are best, and run those exact pieces as ads with only a small banner saying what to click for. Pick them by saves and follows, not views; he says middle and bottom of funnel pieces with many saves work best. If you post little, run every piece as an ad and let the ad system sort them. Do not expect the reverse to work: an ad reposted as content is material that was not strong enough to travel free. If ads already pay and budget is not the limit, raise the number of creatives before anything else.",
+          "answerBoundary": "This is Alex Hormozi's description of his own media team in live sessions uploaded on 7 and 9 November 2026, with no performance numbers; he has a very large audience, so his best posts are already proven on millions of views. Audience voices are mixed into the captions and two lines could not be attributed to him. A promoted post must still be labelled as an ad where the platform requires it, and for an app the test is cost per paying user, not saves.",
+          "sourceUrl": "https://www.youtube.com/watch?v=aTZpmuH0cew",
+          "sourceTitle": "Alex Hormozi: paid ads and content have merged, so run your most-saved organic posts as ads with only a banner call to action instead of making separate ads (2026)"
+        },
+        {
+          "sourceId": "alex-hormozi-acq-downsell-step-down-fair-exchange-2026",
+          "question": "A buyer says they can't afford my main plan. Should I offer a discount?",
+          "guidance": "Lower the price only in exchange for something: a longer commitment, a testimonial, a review, a referral. A cut with no reason reads as begging and makes your other customers' price indefensible; a different price for different terms is defensible. Keep two or three such trades ready, offer the next step down once, and treat a small first purchase as a start: he says people who buy the small thing and are served well often buy the full one within weeks.",
+          "answerBoundary": "This is Alex Hormozi's training for gym owners, uploaded on 18 November 2026 and recorded years earlier; he claims it raises close rates and gives no numbers. His own script keeps offering after several refusals, says 'this is the best I can do' and then drops the price again, and makes cost claims that may not be true: leave those out. The honest version is one prepared step down with stated terms. On a paywall the equivalent is a longer plan or a lighter plan, not a surprise discount.",
+          "sourceUrl": "https://www.youtube.com/watch?v=C4F5r7ETAeM",
+          "sourceTitle": "Alex Hormozi: downselling a prospect who cannot afford the main offer by trading lower prices for commitment, testimonials and referrals, closed with 'fair enough?' (2026)"
+        }
+      ]
     }
   ]
 }

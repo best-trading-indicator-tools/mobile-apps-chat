@@ -319,3 +319,19 @@ test('Affiliate and pay-per-result questions route to Benny (Glitchy) first; oth
     assert.ok(!recommendMentors({ problem, topicId: 'ads', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER).some(m => m.slug === 'benny-glitchy'), problem);
   assert.notEqual(recommendMentors({ problem: 'How do I add affiliates to my paid community?', topicId: 'info-business', product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'benny-glitchy');
 });
+
+test('sales call, objection, offer and pricing questions route to Alex Hormozi; app paywall and install questions do not', () => {
+  for (const problem of ['On my sales calls prospects say they need to think about it.', 'What do I say to price objections on a demo call?', 'My close rate dropped and my sales team blames lead quality.']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'sales', problem);
+    for (const product of ['saas', 'mobile'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'alex-hormozi', problem);
+      assert.equal(matches.length, 3, problem);
+    }
+  }
+  assert.equal(recommendMentors({ problem: 'I think I am undercharging. Should I raise my prices?', topicId: 'subscriptions', product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'alex-hormozi');
+  for (const problem of ['No sales yet from my app.', 'My paywall gets views but no purchases, should I raise my prices?', 'Installs are fine but nobody upgrades after onboarding.'])
+    assert.ok(!recommendMentors({ problem, topicId: 'sales', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER).some(m => m.slug === 'alex-hormozi'), problem);
+  assert.ok(!recommendMentors({ problem: 'How do I handle objections on sales calls for my ads agency?', topicId: 'ads', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER).some(m => m.slug === 'alex-hormozi'));
+});
