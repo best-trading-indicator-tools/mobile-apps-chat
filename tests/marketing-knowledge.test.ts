@@ -52,6 +52,7 @@ import nicholasCalezProvenance from '../content/research/nicholas-calez-short-fo
 import davidRazmadzeProvenance from '../content/research/david-razmadze-aso-localization-provenance.json';
 import grokNov25Provenance from '../content/research/grok-marketing-2026-11-25-provenance.json';
 import grokNov26Provenance from '../content/research/grok-marketing-2026-11-26-provenance.json';
+import grokNov27Provenance from '../content/research/grok-marketing-2026-11-27-provenance.json';
 import xScoutNov27Provenance from '../content/research/x-for-you-scout-2026-11-27-provenance.json';
 import jakeCoppenProvenance from '../content/research/jake-coppen-organic-outlier-playbook-provenance.json';
 import pitaultProvenance from '../content/research/jeremy-pitault-1633-app-videos-provenance.json';
@@ -589,7 +590,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + kwonFirstScreenProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length + alexisHedleyProvenance.assets.length + ericCosuleaProvenance.assets.length + nicholasCalezProvenance.assets.length + davidRazmadzeProvenance.assets.length + grokNov25Provenance.assets.length + grokNov26Provenance.assets.length + xScoutNov27Provenance.assets.length + jakeCoppenProvenance.assets.length + hamzaAlsamraeeProvenance.assets.length + sparkAdsXProvenance.assets.length + adaptyAppleAdsProvenance.assets.length + adaptyGoogleSearchProvenance.assets.length + jamilRashidProvenance.assets.length + maxHirschPaywallProvenance.assets.length + miniDramaProvenance.assets.length + tallyAiSearchProvenance.assets.length + tapcookNeateatProvenance.assets.length + sweatmatesProvenance.assets.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + kwonFirstScreenProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length + alexisHedleyProvenance.assets.length + ericCosuleaProvenance.assets.length + nicholasCalezProvenance.assets.length + davidRazmadzeProvenance.assets.length + grokNov25Provenance.assets.length + grokNov26Provenance.assets.length + grokNov27Provenance.assets.length + xScoutNov27Provenance.assets.length + jakeCoppenProvenance.assets.length + hamzaAlsamraeeProvenance.assets.length + sparkAdsXProvenance.assets.length + adaptyAppleAdsProvenance.assets.length + adaptyGoogleSearchProvenance.assets.length + jamilRashidProvenance.assets.length + maxHirschPaywallProvenance.assets.length + miniDramaProvenance.assets.length + tallyAiSearchProvenance.assets.length + tapcookNeateatProvenance.assets.length + sweatmatesProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -1468,6 +1469,44 @@ test('Nov 27 X scout notes answer their scenarios, stay credited, keep the no-ap
   }
   for (const question of ['How do I write a cold email to investors?', 'What should my push notification strategy be?', 'How do I price a B2B SaaS annual plan?'])
     assert.ok(!retrieveMarketingKnowledge(question).some(n => n.id === alex.id), question);
+});
+
+test('Nov 27 Grok intake notes answer their scenarios, stay credited, judge on the paid event and keep their saved diagrams intact', async () => {
+  const ids = grokNov27Provenance.notes;
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 3);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  for (const id of ids) {
+    const note = sources.find(n => n.id === id)!;
+    assert.match(note.limits, /^Self-reported/);
+    assert.match(note.limits, /Conflict of interest/);
+    assert.match(note.limits, /Proposed test/);
+    assert.match(note.application, /^Sauce synthesis/);
+  }
+  const cards = sources.find(n => n.id === ids[0])!;
+  assert.match(cards.limits, /airdrop incentive/);
+  assert.match(cards.limits, /10M\+ impressions while the article title says 1,000,000/);
+  const graft = sources.find(n => n.id === ids[1])!;
+  assert.match(graft.summary, /not the main reason the account scaled/);
+  assert.match(graft.limits, /hamza-newform-hook-rate-vs-winners-2026-05-12/);
+  assert.match(graft.application, /cost per trial or per payer/);
+  assert.equal(grokNov27Provenance.assets.length, 2);
+  for (const asset of grokNov27Provenance.assets) {
+    const visual = cards.visuals.find(v => v.id === asset.visualId)!;
+    assert.equal(visual.basis, 'conceptual');
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
+  for (const question of ['How do I write a cold email to investors?', 'How should I structure my onboarding screens?', 'What should my push notification strategy be?'])
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
 });
 
 test('Spark Ads notes from Carl (Open Book) and Will answer their scenarios, never coach comment seeding and keep their images intact', async () => {

@@ -3930,6 +3930,30 @@
         "question": "One of my videos went viral and the next video flopped. How many times should I post a format before giving up, and can I repost the same video?",
         "guidance": "Cite Jeremy Pitault: part of the result is luck. One identical video reposted 3 days apart got 963,300 and 5,400 views, and an investing app's near-identical videos got 428,000, 165,000 and 1,700. Do not republish the same file; remake it with the same structure and a new subject, keep the same music, and post a format at least 10 times before judging it. Add the other views: Martin Wang says to copy the reason a format worked, not its surface, and Holly Frick calls a format proven after 5 separate 100K+ videos. Judge on installs.",
         "answerBoundary": "Self-reported counts from his own unpublished sample; views only, he says downloads are unknown."
+      },
+      {
+        "sourceId": "ruthybuilds-cards-share-card-k-factor-2026-11-27",
+        "sourceUrl": "https://x.com/ruthybuilds/status/2126331034082099243",
+        "sourceTitle": "CARDS share-card playbook: a card non-users can make, K above 1 in the first 72 hours",
+        "question": "I want users to post a Spotify Wrapped style share card from my app. How do I design it so it actually spreads?",
+        "guidance": "Cite Julian Stafford's CARDS: the card leads with the person (photo, handle, one number only they have, a label they are proud of, your logo small), the number comes from what you sell, and anyone who sees a card can make their own from a public handle with no sign-up in under five taps, then post in one tap with their own link. Launch it as an event (pre-made cards for the 30-50 biggest accounts, founders first, reply to every handle with its card) and expect a 48-72 hour window. Mention his ETHGas case (126,000 cards, X account about 22K to 288K) as self-reported and helped by an airdrop reward.",
+        "answerBoundary": "Self-reported framework from a go-to-market consultant; one crypto case with an airdrop incentive, no signup or revenue data."
+      },
+      {
+        "sourceId": "ruthybuilds-cards-share-card-k-factor-2026-11-27",
+        "sourceUrl": "https://x.com/ruthybuilds/status/2126331034082099243",
+        "sourceTitle": "Share-card K-factor: posts per maker x views per post x % who make their own",
+        "question": "We launched a share card and only got a few hundred posts. How do I work out the K-factor and what should I fix first?",
+        "guidance": "Give Julian Stafford's formula: K = posts per maker x views per post x share of viewers who make their own (his example 1 x 400 x 0.3% = 1.2); below 1 every round shrinks. The three levers match the three terms: one-tap posting in every size, big accounts first and replying with cards, and a reason to tag a friend or compare. His rule: if K is under 1 by hour 12, fix the card rather than paying for reach, and check that non-users can make one without an account. Say the curve figures are illustrative.",
+        "answerBoundary": "Illustrative maths from one consultant; no measured K values."
+      },
+      {
+        "sourceId": "lorenzo-pravata-hook-graft-top-spender-2026-11-27",
+        "sourceUrl": "https://x.com/lorenzo_pravata/status/2126256534367674839",
+        "sourceTitle": "Graft your best hook onto your top-spending Meta ad",
+        "question": "My top spending ad on Meta is slowing down and I can't afford a new shoot. How can I get a new version of my best ad?",
+        "guidance": "Cite Lorenzo Pravata: sort ads by spend, open the top one, take the opening from your best hook-rate ad that fits it, put it in the first second and keep the rest; test 3 hooks, usually 1 wins. His example: an app account's top spender at a 25% hook rate got a hook from a 58% ad and scaled more, though he says new concepts were the main driver and it does not always work. Add Hamza Alsamraee's finding that hook rate barely predicts winners, so judge the new version on cost per trial or payer.",
+        "answerBoundary": "One self-reported example without cost figures from an agency owner."
       }
     ]
   },

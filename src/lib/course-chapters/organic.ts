@@ -49,6 +49,7 @@ export const chapters: Chapter[] = [
         p: [
           'A share is only the first step of a loop. App Mafia’s viral design lesson separates explicit loops, where someone is asked to follow a link or accept an invite, from implicit loops, where an exported image or video is recognizable through its branding. NGL’s loop ran from a friend’s shared link to sending a message, getting your own link and sharing the replies [loops].',
           'Small details change how often people share. Alex Slater says adding text and a highlight above the share buttons raised his product’s K-factor, without giving numbers [slater]. Fitbod builds sharing on its core hook: a shared workout rescales for the person who receives it, and guest passes give three free workouts. In a 2021 survey, 83% of its active subscribers said they had referred someone, a self-reported figure [fitbod].',
+          'Julian Stafford, a go-to-market consultant, gives the loop a formula for share cards: K = posts per maker x views per post x the share of viewers who make their own, and below 1 every round of sharing shrinks. His point for a small app: a card that only existing users can make cannot bring new ones, so let anyone who sees a card make their own from a public handle with no sign-up, in five taps or fewer, and post it with their own link. He says a card runs hot for 48-72 hours, so fix a card whose K is under 1 by hour 12 instead of paying for reach. His framework and his one case, which had an airdrop reward, are self-reported [cards].',
           'Make the invitation survive the install. David built a Locket-inspired STOPPR widget that shares a no-sugar streak with accountability partners: a friend who has the app opens the link straight into the widget, while a new recipient goes to the store and a deferred link restores the invitation after install. He reported no invite or install counts [widget].',
         ],
         fig: { visual: '/research/app-case-visuals/robinhood-referral-sharing.webp' },
@@ -81,6 +82,7 @@ export const chapters: Chapter[] = [
       soundoff: doc('david-attias', 'sound-off-feature'),
       hevy: doc('guillem-ros', 'd4488736b0420ab6'),
       loops: note('appmafia-2-x-viral-app-design'),
+      cards: note('ruthybuilds-cards-share-card-k-factor-2026-11-27'),
       slater: doc('alex-slater', 'dc293e7ac60a6aaa'),
       fitbod: doc('jesse-venticinque', '4ea2db5c6dbdb589'),
       widget: doc('david-attias', 'x-1925620652888740221'),

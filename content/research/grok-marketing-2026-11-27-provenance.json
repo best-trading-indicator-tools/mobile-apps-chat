@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-28",
+  "label": "shared general knowledge / viral loops and share cards; shared general knowledge / Meta ads creative iteration (Grok intake 2026-11-27)",
+  "requestedBy": "Daily Grok marketing intake for 2026-11-27 (docs/grok-marketing-daily.md).",
+  "coverage": "Two shared X sources read via the FxTwitter mirror on 2026-11-28: one post with its full linked X article (two of ten diagrams saved) and one text post without images.",
+  "notes": [
+    "ruthybuilds-cards-share-card-k-factor-2026-11-27",
+    "lorenzo-pravata-hook-graft-top-spender-2026-11-27"
+  ],
+  "assets": [
+    {
+      "visualId": "ruthybuilds-share-card-k-factor",
+      "sourcePost": "https://x.com/ruthybuilds/status/2126331034082099243",
+      "originalFile": "https://pbs.twimg.com/media/HYI8m7nbgAEM9Zm.jpg?name=orig",
+      "originalSha256": "952fffc4ed116fd54fb278b2cd99246692c7d8e74fb73d4facedb11abdc14f62",
+      "path": "public/research/ruthybuilds-cards-share-card/k-factor-formula.webp",
+      "width": 1600,
+      "height": 900,
+      "savedSha256": "906424a244a67df3ece35d2a8bc589c032570598c98972a24c3ef5874caa5cde",
+      "decodedPixelsSha256": "5c85774ba6797366bd4cb88494c2b235e0de005bdd4a6fc3e87dbc2b55b4c818",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected after saving: title \"The number that decides it: K\", formula box (K = posts per maker x views per post x % who make their own; 1 x 400 x 0.3% = 1.2), \"below 1: every round shrinks / above 1: every round grows\", two curves labeled K 1.2 -> ~48,500 and K 0.5 -> ~2,000, x-axis \"Rounds of sharing, start: 1,000 people\". All labels complete. No webcam, no photo, no logo.",
+      "reviewed": true
+    },
+    {
+      "visualId": "ruthybuilds-cards-checklist",
+      "sourcePost": "https://x.com/ruthybuilds/status/2126331034082099243",
+      "originalFile": "https://pbs.twimg.com/media/HYI9l1LbQAAUXCL.jpg?name=orig",
+      "originalSha256": "08073dfc06f36a7d5fc4069f76d2c62500d4de49f28e91b1c228404442b2b2a4",
+      "path": "public/research/ruthybuilds-cards-share-card/share-card-checklist.webp",
+      "width": 1600,
+      "height": 900,
+      "savedSha256": "33a0285e47d41e12ad2efe9faf1d15c7b16b48e1c870a5bc2021dfa8218a00e9",
+      "decodedPixelsSha256": "fe43aa29e028893a075ef38210c324b9e5f98e1b33d5bc389a4deb50549cf5b9",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected after saving: title \"The share card checklist\", five groups (C Card, A Alignment, R Route, D Drop, S Spread) with 18 checkbox lines, all readable. No webcam, no photo, no logo.",
+      "reviewed": true
+    }
+  ]
+}

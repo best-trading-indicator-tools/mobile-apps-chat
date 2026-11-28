@@ -1,0 +1,83 @@
+{
+  "day": "2026-11-27",
+  "askedAt": "2026-11-28T06:08:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/ruthybuilds/status/2126331034082099243",
+      "author": "@ruthybuilds",
+      "verdict": "filed",
+      "reason": "Full linked X article: share-card (Spotify Wrapped style) playbook with the K formula, the CARDS steps (card about the user, tied to the product, usable by non-users in under 5 taps, launched as an event, 48-72 hour window) and the ETHGas Gas ID case. No share-card note existed; complementary with App Mafia viral app design, Tim Gabe and David Attias on sharing as identity; context-dependent with the referral-programs note (test proposed). Limits kept: post says 10M+ impressions, article title 1,000,000; client link to ETHGas not stated; airdrop incentive; he sells GTM services.",
+      "gate": "results:views on a client's content, \"My client earned 10M+ impressions with $0 ad spend\" in this post; ETHGas case in the linked article (126,000 cards, X account ~22K to 288K), self-reported",
+      "noteIds": [
+        "ruthybuilds-cards-share-card-k-factor-2026-11-27"
+      ]
+    },
+    {
+      "url": "https://x.com/lorenzo_pravata/status/2126256534367674839",
+      "author": "@lorenzo_pravata",
+      "verdict": "filed",
+      "reason": "Low-cost Meta creative iteration: put the opening of the best hook-rate ad in front of the top-spending ad, test 3 hooks, with one app-account example (25% hook rate replaced by a hook from a 58% ad) and his own caveats. New tactic in the library; complementary with BetterMe modular hooks, context-dependent with Hamza Alsamraee and Adapty on hook rate not predicting payer cost (test proposed). Conflict of interest: he sells Meta ads services.",
+      "gate": "results:client app account result stated in this post (top spender 25% hook rate, grafted 58% hook, scaled more); \"$100M+ revenue generated for clients\" in his bio, self-reported",
+      "noteIds": [
+        "lorenzo-pravata-hook-graft-top-spender-2026-11-27"
+      ]
+    },
+    {
+      "url": "https://x.com/alexolim_/status/2126121098194346236",
+      "author": "@alexolim_",
+      "verdict": "duplicate",
+      "reason": "Already filed as alex-olim-music-friend-app-micro-creator-network-2026-11-27 in marketing-knowledge.json (same status URL).",
+      "gate": "results:2B+ views, 25M+ downloads, $3M+ paid to creators, stated in this post",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/vovalukashov/status/2126258067117396007",
+      "author": "@vovalukashov",
+      "verdict": "lead",
+      "reason": "Own numbers (week 18 build in public: $529 MRR, 90 subscriptions, web $91 vs App Store $47 this week, nobody paid after an App Store trial) but a status update with no marketing tactic to reuse. Revisit if he explains why the web converts better or what drives the downloads.",
+      "gate": "revenue:$529 MRR and $2,735 since July on his own apps, stated in this post",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/isakeng9/status/2126336997862125584",
+      "author": "@isakeng9",
+      "verdict": "lead",
+      "reason": "Clipper path for apps (pay per 1,000 verified views, app in hand with the name and \"search [app] on the App Store\" on screen, cut formats that get views but no installs, \"under $2\" installs) written as a generic story with no named app or dated figures, by the founder of a clipping service. The on-screen name and judge-on-installs points are already covered by Jeremy Pitault and Eglitis. File if he publishes a client case with views, installs and cost.",
+      "gate": "results:\"50M+ organic views generated\" for clients, stated in his bio only",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Jackhaldorsson/status/2126292391619424684",
+      "author": "@Jackhaldorsson",
+      "verdict": "rejected",
+      "reason": "no own results: 10 funnel templates (waitlist, free trial, demo call, lead magnet, viral launch, creator, social card...) promoting his how.marketing tool, with no figure from his own or his clients' work in the post, the quoted launch post or his bio.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/simonecanciello/status/2126338658055676185",
+      "author": "@simonecanciello",
+      "verdict": "rejected",
+      "reason": "no own results: hypothetical \"how I'd scale an app to $30k/month\" workflow (AI face-swapped UGC, then Meta ads, then a FunnelFox web funnel) with no result of his own; the prompt replaces a real creator's face in her video, which Sauce does not coach.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/ChadAppDev/status/2126369366061244614",
+      "author": "@ChadAppDev",
+      "verdict": "rejected",
+      "reason": "no own results: slideshow-first validation checklist (find a format, 1 to 3 posts a day, 1,000+ views, 16 accounts on 2 phones) built around slideshow.sh, with no figures of his own in the post or bio.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/julscales/status/2126401667268817215",
+      "author": "@julscales",
+      "verdict": "rejected",
+      "reason": "no own results: a question to other founders about web-to-app funnels, no tactic or figure of his own.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}
