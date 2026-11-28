@@ -50,11 +50,17 @@
       "match": "Exact words; Whisper dropped the comma after 'versions'."
     }
   ],
-  "limits": "English only: he speaks English, and both call languages use this English reference, so French replies carry his accent. The recording is a conference talk from September 2024 through a stage microphone, so his voice may sound slightly different from his 2026 studio videos. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. The English preview was sent to David for listening; no listening verdict is recorded yet.",
+  "limits": "English only: he speaks English, and both call languages use this English reference, so French replies carry his accent. The recording is a conference talk from September 2024 through a stage microphone, so his voice may sound slightly different from his 2026 studio videos. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. David listened to the English preview on 28 November 2026 and approved it.",
   "cost": {
     "fishRequests": 1,
     "textBytes": 121,
     "estimatedUsd": 0,
     "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  },
+  "listening": {
+    "reportedOn": "2026-11-28",
+    "by": "David",
+    "verdict": "Voice is good",
+    "scope": "The exact English test reply (SHA-256 71e0b5de...94afc97) generated from the published reference; not every future reply, and no French reply was listened to."
   }
 }
