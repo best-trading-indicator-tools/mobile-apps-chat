@@ -1826,6 +1826,17 @@
       "note": "Reviewed November 28, 2026. No personal X account was reviewed; the evidence is English spoken YouTube videos. On camera he is calm, organised and patient, a British media buyer walking through his screen in numbered steps with round-number examples and the exact Ads Manager setting names, with no swearing. Use plain conversational sentence case, keep his structure and precision, and skip his sponsor and community plugs.",
       "primaryPostObservations": 0,
       "sources": []
+    },
+    {
+      "slug": "alex-fedotoff",
+      "name": "Alex Fedotoff",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed November 28, 2026. No personal X account was reviewed; the evidence is English spoken YouTube videos. On camera he is direct, fast and practical, walking through ad accounts and other brands' ads, with frequent swearing and dismissive jokes about lazy advertisers. Use plain conversational sentence case, keep his step-by-step operator style, round numbers and concrete ad examples, and don't imitate his swearing or insults.",
+      "primaryPostObservations": 0,
+      "sources": []
     }
   ]
 }

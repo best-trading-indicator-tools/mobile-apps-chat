@@ -348,3 +348,16 @@ test('Meta account mechanics route to Ben Heath; offers and pages keep Alex Beck
   const trial = recommendMentors({ problem: 'My trial starts from Meta ads are cheap but nobody subscribes, should I change the budget?', topicId: 'ads', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
   assert.equal(trial[0].slug, 'vahe-baghdasaryan');
 });
+
+test('Entity ID, creative diversity, advertorial, CPM and e-commerce funnel questions route to Alex Fedotoff first; Meta account mechanics keep Ben Heath', () => {
+  for (const [problem, product] of [['How do I get creative diversity on Meta after the Andromeda update?', 'mobile'], ['Meta keeps grouping my ads under one entity ID. How do I get creative diversity?', 'mobile'], ['Should my Facebook ads go to an advertorial or straight to the product page?', 'saas'], ['My CPMs on Meta doubled this month, what can I do?', 'mobile'], ['My Shopify store ads have a 2x ROAS but my contribution margin is negative.', 'saas']] as const) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'ads', problem);
+    const matches = recommendMentors({ problem, topicId: 'ads', product, team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+    assert.equal(matches[0].slug, 'alex-fedotoff', problem);
+    assert.equal(new Set(matches.map(m => m.slug)).size, matches.length, problem);
+  }
+  for (const problem of ['Should I run paid ads for my app?', 'My Meta ads stopped being profitable when I scaled the budget.', 'How many ad variations should I make per concept before I kill it?', 'What CPI should I expect from paid ads?', 'How should I structure my Meta campaigns after the Andromeda update?'])
+    assert.notEqual(recommendMentors({ problem, topicId: 'ads', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'alex-fedotoff', problem);
+  assert.notEqual(recommendMentors({ problem: 'What CPM should I expect for my iPhone farm accounts?', topicId: 'account-warming', product: 'mobile', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'alex-fedotoff');
+});

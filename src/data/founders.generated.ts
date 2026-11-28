@@ -65291,6 +65291,1437 @@ export const FOUNDERS: Founder[] = [
     ]
   },
   {
+    "slug": "alex-fedotoff",
+    "kind": "expert",
+    "name": "Alex Fedotoff",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@AlexFedotofff"
+    },
+    "headline": "Paid ads · Meta creative, Andromeda & funnels that scale",
+    "accent": "#ff9f1c",
+    "avatar": "/avatars/alex-fedotoff.jpg",
+    "bio": "Independent AI mentor based on Alex Fedotoff (@AlexFedotofff), an e-commerce operator who says he has made over $200 million in online sales and spent over $6 million on Facebook ads in the past year. Scale Meta ads the post-Andromeda way: simple broad campaigns, creative diversity as the targeting, win rate before volume, image, native, UGC and AI ads, the advertorial or page behind the ad, lower CPMs, and margin and lifetime profit before scale.",
+    "apps": [
+      {
+        "name": "E-commerce brands",
+        "note": "Physical-product and branded-dropshipping stores he runs and coaches; he also builds the ad-research tool Get Hooked"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Sales, ad spend, ROAS and CPM figures come from his own videos (over $200 million in e-commerce sales over the years and over $6 million of Facebook ad spend in the 12 months to October 2026). None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Paid ads",
+      "Meta ads",
+      "Andromeda",
+      "Creative strategy",
+      "AI ads",
+      "Advertorials",
+      "CPM",
+      "E-commerce"
+    ],
+    "starters": [
+      "How should I structure my Meta campaigns and budget now that targeting barely matters?",
+      "I make 20 versions of my winning ad with new hooks but results keep getting worse. What counts as a new ad on Meta?",
+      "How many new ads a week do I need to scale, and how do I know if my creative is good enough?",
+      "My Meta CPMs suddenly doubled. What can I actually do about it?",
+      "Should my ads send people straight to the product page or to an advertorial first?",
+      "My Meta ads show a 2x ROAS but I am not making money. What should I look at?"
+    ],
+    "sources": [
+      {
+        "title": "Alex Fedotoff: a community member's story on unit economics as the unfair advantage past $1 million a month, lifetime profit rather than revenue LTV, adding subscriptions and raising AOV, a strong back end, native ads as a second channel (2026)",
+        "url": "https://www.youtube.com/watch?v=RNRtC1M5vPY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: client case study of a UK founder-led brand, own manufacturing, hiring creative strategists with direct-response skills, two competing creative pods with bonuses, repeat purchases without a subscription, a lean team (2026)",
+        "url": "https://www.youtube.com/watch?v=ITlWXVBOBvs",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: AI image ads rebuilt from competitors' longest-running ads, brand DNA files first, filter image ads running 60-plus days, the message matters more than the visual, ChatGPT image generation with a real product photo (2026)",
+        "url": "https://www.youtube.com/watch?v=2cD0i1lqd2c",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: lowering Meta CPMs, what you can and cannot control, pixel and account age, gradual scaling, creative diversity across people, settings and emotions, frequency, calmer landing pages, conversion events and cheaper countries (2026)",
+        "url": "https://www.youtube.com/watch?v=1kJNc2j-oO4",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: breakdown of a third party's 'free coin, just pay shipping' funnel with 14 upsells, order bumps and memberships inside upsells, why higher AOV is an unfair advantage, his 20% upsell take-rate benchmark (2026)",
+        "url": "https://www.youtube.com/watch?v=dmcM-8NaeGQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: breakdown of a cat-supplement brand's ads and funnel, thousands of active ads from 21 pages, animation and comparison ads, weak upsells against a $15 to $20 upsell AOV target, missing micro-angles (2026)",
+        "url": "https://www.youtube.com/watch?v=sOLadWXFKjM",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: travel vlog from an AI commerce event in Saigon, use AI only for high-upside problems such as better ads, do the few highest-impact CRO fixes, hiring engineers in Vietnam (2026)",
+        "url": "https://www.youtube.com/watch?v=6kc6EMmhaZM",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: AI animation ads in seven steps, brand DNA research, modelling long-running ads, extracting an ad's structure with a Claude skill, editing the AI script, storyboard, Kling 3.0 in Higgsfield as a cheaper option than Seedance (2026)",
+        "url": "https://www.youtube.com/watch?v=9LoyYT19UFU",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: AI UGC workflow for a talking-selfie ad, sharp real photo references, product shots from several angles, a micro angle picked with Claude, one ChatGPT image per script segment, first and last frames in Google's video model, about $4 per 9-second draft clip (2026)",
+        "url": "https://www.youtube.com/watch?v=lFhwavmOk9I",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: hiring creative strategists, recruit from communities, X and networking rather than recruiters, hire hungry direct-response students, and what good ones do: micro angles, customer calls, comments and tickets turned into ads, long-term testimonials for higher LTV (2026)",
+        "url": "https://www.youtube.com/watch?v=xOSfNPE9FFc",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: scaling Meta ads is win rate times volume, a winner is an ad that spent $1,000 profitably, win-rate benchmarks, micro-angles per avatar, vary faces, locations and formats so Meta counts separate entity IDs, settings are 10% of success (2026)",
+        "url": "https://www.youtube.com/watch?v=J2jmPRqZUSE",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: breakdown of a supplement brand's funnel, quiz front end, bundle bonuses, seven post-purchase upsells with pre-selected subscriptions and a digital course, statics and comparison-article pre-sell ads, why back-end monetisation beats better ads (2026)",
+        "url": "https://www.youtube.com/watch?v=QR7CuYObs_I",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: seven mistakes that stall a $30k to $100k a month store, redesigning the product too early, relying on one winning ad, ROAS instead of contribution margin, no retention, one traffic channel, entering the US too early, switching products instead of fixing marketing (2026)",
+        "url": "https://www.youtube.com/watch?v=rHu2jGVT6hY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: 36 e-commerce lessons from his own mistakes, validate demand cheaply before buying inventory, write ads in customers' own words, commit to one ad format, model rather than copy competitor ads, plan cash flow, back up ad accounts and payment processors (2026)",
+        "url": "https://www.youtube.com/watch?v=1zgmzjithjM",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: breakdown of a one-product supplement store, many AI UGC presenters and benefit angles, 15-20 Facebook pages without the brand name, a 28-day pre-checked subscription, his research workflow with GetHooked, Claude and Notion (2026)",
+        "url": "https://www.youtube.com/watch?v=qpAnhdnCq8k",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: six e-commerce landing page types (news mimic, story, listicle, comparison, authority, quiz), pre-selling before the product page, matching the page to awareness level, subscription-first offers, bundles and financing (2026)",
+        "url": "https://www.youtube.com/watch?v=JCqE_nLJGZQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: walkthrough of about 37 ad formats, native-looking static retargeting ads (Notes, iMessage, X post, product page with price), AI podcast and AI UGC talking heads, long-copy native ads, VSLs, offer statics, one core format plus creative diversity (2026)",
+        "url": "https://www.youtube.com/watch?v=kaGvA6f-WtE",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: Meta's entity ID and creative diversity, what counts as a genuinely new ad versus a cosmetic variation, presenters of different ethnicities, warning signs that ads collapse into one entity, competitor angle-gap audits (2026)",
+        "url": "https://www.youtube.com/watch?v=a68rp-vO5sw",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: the ad is the targeting after Andromeda, broad ad sets, Meta groups look-alike ads under one entity ID, creative diversity across avatars, formats and awareness levels, mining a competitor's micro-angle clusters with Claude (2026)",
+        "url": "https://www.youtube.com/watch?v=7b1svZ0-ysM",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: long-copy native image ads where the copy sells and the image only stops the scroll, model ads running 21+ days from other niches, have Claude reverse-engineer a winner's structure before writing, multiply hooks and avatars into 12 to 16 variants (2026)",
+        "url": "https://www.youtube.com/watch?v=ls44VS40n5U",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: making 100% AI Facebook ads without slop, iteration speed with human-level quality, creative diversity over duplicated ads, images versus long VSLs, researching long-running ads by angle, generating variants with GPT Image 2 or Nano Banana Pro (2026)",
+        "url": "https://www.youtube.com/watch?v=85LJoCfKFp0",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: post-Andromeda Meta account structure, one broad Advantage+ scaling campaign with 75% of budget, 20% testing, 5% retargeting, creative is the targeting, net new concepts instead of minor variants, kill after $50 to $100, hire a creative strategist (2026)",
+        "url": "https://www.youtube.com/watch?v=QgYAIPNvOYA",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: the 'scaling illusion' in e-commerce, a cash self-test, inventory, acquisition-cost and fixed-cost leaks, net-60 supplier terms, financing and card float, margin and AOV fixes, a green-yellow-red rule for when to scale, AI before hiring (2026)",
+        "url": "https://www.youtube.com/watch?v=pDW6FqI-I9c",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: AI UGC ad tutorial with a consistent character, avatar image, ChatGPT description, Nano Banana product placement, a four-part 10-second script, Kling 3.0 in Higgsfield or Sora 2, CapCut edit and captions, ElevenLabs voice changer, cost versus creators (2026)",
+        "url": "https://www.youtube.com/watch?v=6jog_YNcKQQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: when an advertorial beats a product page, six advertorial types picked by the buyer's obstacle, a block-by-block structure with three layers of proof, CTA placement and click-through targets between pages (2025)",
+        "url": "https://www.youtube.com/watch?v=QarVsFi9cmw",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: turning losses into lessons, accept fast, separate ego from the result, find the real cause, change one thing at a time, set realistic goals and stack small wins, pause before reacting, turn each loss into a rule (2025)",
+        "url": "https://www.youtube.com/watch?v=AKk1RJvdTfY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: AI UGC talking-head ad workflow, rewrite a long-running competitor ad's script in Claude, a look-alike AI presenter from Higgsfield or Midjourney, ElevenLabs or HeyGen voice, HeyGen Avatar 4 for videos up to three minutes, captions and an Instagram-style text overlay (2025)",
+        "url": "https://www.youtube.com/watch?v=UlR93l6aL0U",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: AI image ads for cold traffic with Gemini, before-and-after as his most scalable format, competitor ads and landing pages as context, letting the model write prompts, long ad copy, fixing product accuracy, Canva touch-ups (2025)",
+        "url": "https://www.youtube.com/watch?v=AQzBwo4RU_Q",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: Meta's GEM, Lattice and sequence learning beyond Andromeda as relayed from his Meta rep, go broad with fewer campaigns, at least 10 new diverse creatives, weekly refresh, kill weak ads early, exclusions and clean pixel data (2025)",
+        "url": "https://www.youtube.com/watch?v=5-WGT161mPY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: 11 Black Friday image-ad formats from other brands, add seasonal messaging to proven ads, run the sale before and after the day, test large bundle offers, keep ad and landing page congruent, roll the winning offer out everywhere (2025)",
+        "url": "https://www.youtube.com/watch?v=3uOeL3hHWgI",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: target buyers with broad audiences and micro angles after Andromeda, why interests, lookalikes and custom audiences stop scaling, how Meta reads the ad itself, AI customer research for audience segments, objections and life-moment stories (2025)",
+        "url": "https://www.youtube.com/watch?v=v0eiueEL9hA",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: about 35 Facebook ads lessons from eight years of dropshipping, creative over targeting, at least 10 creatives per product, broad targeting and Advantage+, kill losers after $50 to $100, scale winners by doubling budgets, weekly creative refresh, offer tests, captions, new countries (2025)",
+        "url": "https://www.youtube.com/watch?v=vBj6AZ5_6g4",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: pre-frame skeptical buyers with third-party style review ads and 'top 5' comparison pages that rank your product first before a quiz or product page, recreate competitor images in ChatGPT by extracting the text first (2025)",
+        "url": "https://www.youtube.com/watch?v=_zn43p5odCE",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: the Meta creative similarity update he expected, similar ads treated as one, creative fatigue and similarity metrics, four creative themes (humour, nostalgia, savings, social proof), net new visuals and messaging for micro personas (2025)",
+        "url": "https://www.youtube.com/watch?v=SddbjAJtymI",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: why creative, not ABO versus CBO or account settings, decides whether Meta ads scale, new concepts instead of minor tweaks, high weekly image ad volume with AI, modelling competitors and other niches, deep audience research (2025)",
+        "url": "https://www.youtube.com/watch?v=tzH8_3JdoIU",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: seven AI-made ad types, dramatic product demonstrations, 1-minute and 3-to-5-minute AI avatar VSLs, AI podcast and on-stage avatars, hook-stacked VSLs, random footage with long-form copy, scrolling text-on-screen stories (2025)",
+        "url": "https://www.youtube.com/watch?v=LdA-rkvf60o",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: scaling Meta ads after Andromeda, broad targeting instead of interests, lookalikes or horizontal scaling, creative diversification, 3 to 6 ads per ad set, images and videos in separate campaigns, three-hour budget surfing with KPI cuts (2025)",
+        "url": "https://www.youtube.com/watch?v=72HSVwnTUXg",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: 11 image-ad formats, before and after, facts and stats, FAQ explainer, features and benefits, seasonal, humour, press, promotion, reasons why, testimonials, us versus them, about five ads per format (2025)",
+        "url": "https://www.youtube.com/watch?v=-Gw0qx2KZIY",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: why ROAS collapses when you scale, check product then funnel then ads, 3x markup, no seasonal or clothing products, 3% conversion or $100 AOV, post-purchase upsells, link CTR above 2%, 50 creatives a week per $100k a month (2025)",
+        "url": "https://www.youtube.com/watch?v=seSovWZErzA",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: an ad account run on AI image ads, why images beat video for speed, angle testing and face testing, an angle-research prompt fed with a competitor's copy, AI variations of faces, text and backgrounds, portrait format (2025)",
+        "url": "https://www.youtube.com/watch?v=X8u6BIW1DeU",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: tier list of e-commerce ad formats, VSLs and edited UGC on top, plain UGC, podcast and image ads as A tier, AI UGC, B-roll and high-production comedy as B, carousels as C, and a varied format mix (2025)",
+        "url": "https://www.youtube.com/watch?v=Y-rgyLJYsXs",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: seven levers to double Shopify sales, product page elements for conversion rate, post-purchase upsells and downsells for order value, high creative testing volume, a lean creative team by revenue stage, email and SMS, supply chain, a mentor (2025)",
+        "url": "https://www.youtube.com/watch?v=bRhdOTyHytI",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: how to read Facebook ad data, the column set he uses, KPIs for frequency, CTR, CPC, hook rate, hold rate and cost per 3-second view, aiming 10-15% above break-even ROAS, accept high CPMs in competitive niches, when third-party tracking is needed (2025)",
+        "url": "https://www.youtube.com/watch?v=iTEVYouw_Yg",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: interview with Moose on protecting Meta ad assets with backup admins and accounts, answering ad comments, diversifying traffic and hiring through Facebook job ads (2025)",
+        "url": "https://www.youtube.com/watch?v=lwhoktIBf2Y",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: funnel scaling for branded dropshipping, ad to advertorial to sales page to order page with bundles, three one-time offers each with a downsell, upsell ideas from Amazon's frequently bought together, the conversion and order-value maths (2025)",
+        "url": "https://www.youtube.com/watch?v=PChfHJrbYls",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff: six-step creative process for branded dropshipping ads, swipe brands with 100+ active ads and duplicated ads, AI-rewritten scripts with three hooks, $100 to $150 creators with 10 to 20 b-roll clips, overseas editors, iterate winners by hook, actor and b-roll (2025)",
+        "url": "https://www.youtube.com/watch?v=Gs3w-01DK7M",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff on YouTube (@AlexFedotofff)",
+        "url": "https://www.youtube.com/@AlexFedotofff",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "alex-fedotoff-unfair-advantage-ltv-native-ads-2026",
+        "title": "Alex Fedotoff: a community member's story on unit economics as the unfair advantage past $1 million a month, lifetime profit rather than revenue LTV, adding subscriptions and raising AOV, a strong back end, native ads as a second channel (2026)",
+        "url": "https://www.youtube.com/watch?v=RNRtC1M5vPY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "how much to pay for a customer",
+          "outbid competitors",
+          "lifetime profit",
+          "LTV",
+          "customer acquisition cost",
+          "payback period",
+          "unit economics",
+          "subscriptions",
+          "native ads",
+          "advertorial",
+          "revenue",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-client-case-study-creative-pods-2026",
+        "title": "Alex Fedotoff: client case study of a UK founder-led brand, own manufacturing, hiring creative strategists with direct-response skills, two competing creative pods with bonuses, repeat purchases without a subscription, a lean team (2026)",
+        "url": "https://www.youtube.com/watch?v=ITlWXVBOBvs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "case study",
+          "creative strategist",
+          "creative team structure",
+          "hiring",
+          "repeat purchase rate",
+          "manufacturing",
+          "quality control",
+          "founder ads",
+          "lean team",
+          "scaling",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ai-image-ads-long-running-ads-2026",
+        "title": "Alex Fedotoff: AI image ads rebuilt from competitors' longest-running ads, brand DNA files first, filter image ads running 60-plus days, the message matters more than the visual, ChatGPT image generation with a real product photo (2026)",
+        "url": "https://www.youtube.com/watch?v=2cD0i1lqd2c",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "AI image ads",
+          "image ads",
+          "Meta ads",
+          "competitor research",
+          "ad library",
+          "brand research",
+          "ChatGPT image generation",
+          "ad copy",
+          "Claude",
+          "creative strategy",
+          "ads",
+          "ai",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-lower-cpm-2026",
+        "title": "Alex Fedotoff: lowering Meta CPMs, what you can and cannot control, pixel and account age, gradual scaling, creative diversity across people, settings and emotions, frequency, calmer landing pages, conversion events and cheaper countries (2026)",
+        "url": "https://www.youtube.com/watch?v=1kJNc2j-oO4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-15",
+        "topics": [
+          "Meta ads",
+          "CPM",
+          "creative diversity",
+          "frequency",
+          "ad account trust",
+          "landing pages",
+          "conversion event",
+          "country expansion",
+          "broad targeting",
+          "unit economics",
+          "ads",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-free-plus-shipping-upsell-funnel-breakdown-2026",
+        "title": "Alex Fedotoff: breakdown of a third party's 'free coin, just pay shipping' funnel with 14 upsells, order bumps and memberships inside upsells, why higher AOV is an unfair advantage, his 20% upsell take-rate benchmark (2026)",
+        "url": "https://www.youtube.com/watch?v=dmcM-8NaeGQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "funnel breakdown",
+          "upsells",
+          "average order value",
+          "free plus shipping",
+          "order bumps",
+          "subscriptions",
+          "offer design",
+          "ClickFunnels",
+          "unfair advantage",
+          "chargebacks",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-cat-supplement-brand-breakdown-2026",
+        "title": "Alex Fedotoff: breakdown of a cat-supplement brand's ads and funnel, thousands of active ads from 21 pages, animation and comparison ads, weak upsells against a $15 to $20 upsell AOV target, missing micro-angles (2026)",
+        "url": "https://www.youtube.com/watch?v=sOLadWXFKjM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "brand breakdown",
+          "pet supplements",
+          "Meta ads",
+          "upsells",
+          "average order value",
+          "micro-angles",
+          "animation ads",
+          "comparison ads",
+          "persona pages",
+          "subscriptions",
+          "brand",
+          "ads",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ai-commerce-event-vlog-use-ai-deliberately-2026",
+        "title": "Alex Fedotoff: travel vlog from an AI commerce event in Saigon, use AI only for high-upside problems such as better ads, do the few highest-impact CRO fixes, hiring engineers in Vietnam (2026)",
+        "url": "https://www.youtube.com/watch?v=6kc6EMmhaZM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "AI tools",
+          "AI workflows",
+          "prioritisation",
+          "conversion rate optimisation",
+          "80/20",
+          "hiring engineers",
+          "offshore teams",
+          "business bottlenecks",
+          "e-commerce",
+          "ai",
+          "ads",
+          "seo",
+          "hiring",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ai-animation-ads-workflow-2026",
+        "title": "Alex Fedotoff: AI animation ads in seven steps, brand DNA research, modelling long-running ads, extracting an ad's structure with a Claude skill, editing the AI script, storyboard, Kling 3.0 in Higgsfield as a cheaper option than Seedance (2026)",
+        "url": "https://www.youtube.com/watch?v=9LoyYT19UFU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-25",
+        "topics": [
+          "AI animation ads",
+          "AI video ads",
+          "creative strategy",
+          "ad scripts",
+          "Claude",
+          "Kling 3.0",
+          "Higgsfield",
+          "storyboard",
+          "unique mechanism",
+          "swipe file",
+          "ai",
+          "ads",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ai-ugc-selfie-ad-workflow-2026",
+        "title": "Alex Fedotoff: AI UGC workflow for a talking-selfie ad, sharp real photo references, product shots from several angles, a micro angle picked with Claude, one ChatGPT image per script segment, first and last frames in Google's video model, about $4 per 9-second draft clip (2026)",
+        "url": "https://www.youtube.com/watch?v=lFhwavmOk9I",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-23",
+        "topics": [
+          "AI UGC ads",
+          "AI video ads",
+          "ChatGPT image generation",
+          "Nano Banana",
+          "micro-angles",
+          "ad scripts",
+          "product images",
+          "creative production",
+          "Claude",
+          "supplement ads",
+          "brand",
+          "product",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-hiring-creative-strategists-2026",
+        "title": "Alex Fedotoff: hiring creative strategists, recruit from communities, X and networking rather than recruiters, hire hungry direct-response students, and what good ones do: micro angles, customer calls, comments and tickets turned into ads, long-term testimonials for higher LTV (2026)",
+        "url": "https://www.youtube.com/watch?v=xOSfNPE9FFc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "creative strategist",
+          "hiring",
+          "team building",
+          "micro-angles",
+          "direct response copywriting",
+          "customer research",
+          "objection handling",
+          "LTV",
+          "ad creative",
+          "e-commerce scaling",
+          "brand",
+          "ads",
+          "ai",
+          "ugc",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-scaling-win-rate-volume-micro-angles-2026",
+        "title": "Alex Fedotoff: scaling Meta ads is win rate times volume, a winner is an ad that spent $1,000 profitably, win-rate benchmarks, micro-angles per avatar, vary faces, locations and formats so Meta counts separate entity IDs, settings are 10% of success (2026)",
+        "url": "https://www.youtube.com/watch?v=J2jmPRqZUSE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "Meta ads",
+          "scaling",
+          "win rate",
+          "creative volume",
+          "micro-angles",
+          "entity ID",
+          "creative diversity",
+          "ad formats",
+          "ad iteration",
+          "Andromeda",
+          "ads",
+          "brand",
+          "ugc",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-bioma-quiz-funnel-upsells-subscriptions-breakdown-2026",
+        "title": "Alex Fedotoff: breakdown of a supplement brand's funnel, quiz front end, bundle bonuses, seven post-purchase upsells with pre-selected subscriptions and a digital course, statics and comparison-article pre-sell ads, why back-end monetisation beats better ads (2026)",
+        "url": "https://www.youtube.com/watch?v=QR7CuYObs_I",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "funnel breakdown",
+          "quiz funnel",
+          "upsells",
+          "subscriptions",
+          "average order value",
+          "bundles",
+          "static ads",
+          "pre-sell article",
+          "supplements",
+          "competitor research",
+          "ads",
+          "ai",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ecom-growth-mistakes-contribution-margin-retention-2026",
+        "title": "Alex Fedotoff: seven mistakes that stall a $30k to $100k a month store, redesigning the product too early, relying on one winning ad, ROAS instead of contribution margin, no retention, one traffic channel, entering the US too early, switching products instead of fixing marketing (2026)",
+        "url": "https://www.youtube.com/watch?v=rHu2jGVT6hY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-09-26",
+        "topics": [
+          "contribution margin",
+          "ROAS but no profit",
+          "not making money on ads",
+          "retention",
+          "subscriptions",
+          "customer acquisition cost",
+          "e-commerce scaling",
+          "channel diversification",
+          "Amazon",
+          "one winning ad",
+          "product",
+          "ads",
+          "acquisition",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-36-ecommerce-lessons-validation-ads-cash-flow-2026",
+        "title": "Alex Fedotoff: 36 e-commerce lessons from his own mistakes, validate demand cheaply before buying inventory, write ads in customers' own words, commit to one ad format, model rather than copy competitor ads, plan cash flow, back up ad accounts and payment processors (2026)",
+        "url": "https://www.youtube.com/watch?v=1zgmzjithjM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-09-25",
+        "topics": [
+          "e-commerce lessons",
+          "product validation",
+          "dropshipping",
+          "customer research",
+          "ad formats",
+          "VSL",
+          "native ads",
+          "creative fatigue",
+          "cash flow",
+          "payment processing",
+          "ads",
+          "brand",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-one-product-supplement-store-ai-ugc-breakdown-2026",
+        "title": "Alex Fedotoff: breakdown of a one-product supplement store, many AI UGC presenters and benefit angles, 15-20 Facebook pages without the brand name, a 28-day pre-checked subscription, his research workflow with GetHooked, Claude and Notion (2026)",
+        "url": "https://www.youtube.com/watch?v=qpAnhdnCq8k",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-09-03",
+        "topics": [
+          "competitor research",
+          "AI UGC ads",
+          "creative strategy",
+          "supplements",
+          "subscription offer",
+          "multiple Facebook pages",
+          "ad spy tools",
+          "Claude MCP workflow",
+          "dropshipping",
+          "angles",
+          "brand",
+          "ads",
+          "product",
+          "ai",
+          "ugc",
+          "launch"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-landing-page-types-presell-2026",
+        "title": "Alex Fedotoff: six e-commerce landing page types (news mimic, story, listicle, comparison, authority, quiz), pre-selling before the product page, matching the page to awareness level, subscription-first offers, bundles and financing (2026)",
+        "url": "https://www.youtube.com/watch?v=JCqE_nLJGZQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-09-02",
+        "topics": [
+          "landing pages",
+          "advertorial",
+          "pre-sell page",
+          "quiz funnel",
+          "listicle",
+          "comparison page",
+          "awareness levels",
+          "subscriptions",
+          "AOV",
+          "conversion rate",
+          "product",
+          "ugc"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-37-ad-formats-2026",
+        "title": "Alex Fedotoff: walkthrough of about 37 ad formats, native-looking static retargeting ads (Notes, iMessage, X post, product page with price), AI podcast and AI UGC talking heads, long-copy native ads, VSLs, offer statics, one core format plus creative diversity (2026)",
+        "url": "https://www.youtube.com/watch?v=kaGvA6f-WtE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-08-29",
+        "topics": [
+          "Meta ads",
+          "ad formats",
+          "creative diversity",
+          "image ads",
+          "retargeting",
+          "AI UGC ads",
+          "native ads",
+          "VSL",
+          "hooks",
+          "top of funnel",
+          "ads",
+          "product",
+          "ai",
+          "ugc"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-entity-id-creative-diversity-2026",
+        "title": "Alex Fedotoff: Meta's entity ID and creative diversity, what counts as a genuinely new ad versus a cosmetic variation, presenters of different ethnicities, warning signs that ads collapse into one entity, competitor angle-gap audits (2026)",
+        "url": "https://www.youtube.com/watch?v=a68rp-vO5sw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-08-26",
+        "topics": [
+          "Meta ads",
+          "entity ID",
+          "creative diversity",
+          "ad fatigue",
+          "awareness levels",
+          "ad avatars",
+          "micro-angles",
+          "competitor research",
+          "frequency",
+          "CPM",
+          "ads",
+          "ugc",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-entity-id-micro-angles-broad-targeting-2026",
+        "title": "Alex Fedotoff: the ad is the targeting after Andromeda, broad ad sets, Meta groups look-alike ads under one entity ID, creative diversity across avatars, formats and awareness levels, mining a competitor's micro-angle clusters with Claude (2026)",
+        "url": "https://www.youtube.com/watch?v=7b1svZ0-ysM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-08-24",
+        "topics": [
+          "Meta ads",
+          "Andromeda",
+          "entity ID",
+          "creative diversity",
+          "micro-angles",
+          "broad targeting",
+          "awareness levels",
+          "competitor research",
+          "Claude",
+          "creative strategy",
+          "ads",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-native-ads-long-copy-ai-workflow-2026",
+        "title": "Alex Fedotoff: long-copy native image ads where the copy sells and the image only stops the scroll, model ads running 21+ days from other niches, have Claude reverse-engineer a winner's structure before writing, multiply hooks and avatars into 12 to 16 variants (2026)",
+        "url": "https://www.youtube.com/watch?v=ls44VS40n5U",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-08-18",
+        "topics": [
+          "native ads",
+          "long-form ad copy",
+          "image ads",
+          "Meta ads",
+          "direct response copywriting",
+          "unique mechanism",
+          "competitor research",
+          "AI copywriting",
+          "ad variations",
+          "CTR",
+          "ads",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-100-percent-ai-facebook-ads-research-diversity-2026",
+        "title": "Alex Fedotoff: making 100% AI Facebook ads without slop, iteration speed with human-level quality, creative diversity over duplicated ads, images versus long VSLs, researching long-running ads by angle, generating variants with GPT Image 2 or Nano Banana Pro (2026)",
+        "url": "https://www.youtube.com/watch?v=85LJoCfKFp0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-07-31",
+        "topics": [
+          "AI image ads",
+          "AI ad creatives",
+          "creative diversity",
+          "creative testing",
+          "VSL",
+          "image ads",
+          "ad research",
+          "GPT Image 2",
+          "Nano Banana Pro",
+          "Meta ads",
+          "ai",
+          "ads",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-post-andromeda-account-structure-creative-diversity-2026",
+        "title": "Alex Fedotoff: post-Andromeda Meta account structure, one broad Advantage+ scaling campaign with 75% of budget, 20% testing, 5% retargeting, creative is the targeting, net new concepts instead of minor variants, kill after $50 to $100, hire a creative strategist (2026)",
+        "url": "https://www.youtube.com/watch?v=QgYAIPNvOYA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-07-23",
+        "topics": [
+          "Meta ads",
+          "Andromeda",
+          "ad account structure",
+          "Advantage+",
+          "broad targeting",
+          "creative diversity",
+          "creative testing",
+          "kill rules",
+          "scaling",
+          "creative strategist",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-scaling-cash-flow-margins-2026",
+        "title": "Alex Fedotoff: the 'scaling illusion' in e-commerce, a cash self-test, inventory, acquisition-cost and fixed-cost leaks, net-60 supplier terms, financing and card float, margin and AOV fixes, a green-yellow-red rule for when to scale, AI before hiring (2026)",
+        "url": "https://www.youtube.com/watch?v=pDW6FqI-I9c",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-03-10",
+        "topics": [
+          "scaling",
+          "cash flow",
+          "unit economics",
+          "gross margin",
+          "inventory",
+          "customer acquisition cost",
+          "average order value",
+          "email and SMS",
+          "AI creative",
+          "team structure",
+          "ads",
+          "revenue",
+          "acquisition",
+          "ai",
+          "hiring"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ai-ugc-consistent-character-higgsfield-sora-2026",
+        "title": "Alex Fedotoff: AI UGC ad tutorial with a consistent character, avatar image, ChatGPT description, Nano Banana product placement, a four-part 10-second script, Kling 3.0 in Higgsfield or Sora 2, CapCut edit and captions, ElevenLabs voice changer, cost versus creators (2026)",
+        "url": "https://www.youtube.com/watch?v=6jog_YNcKQQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-02-20",
+        "topics": [
+          "AI UGC ads",
+          "AI video ads",
+          "Higgsfield",
+          "Sora 2",
+          "Kling 3.0",
+          "Nano Banana",
+          "ElevenLabs",
+          "UGC script",
+          "creative production",
+          "ad testing costs",
+          "ai",
+          "ugc",
+          "ads",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-advertorial-types-structure-2025",
+        "title": "Alex Fedotoff: when an advertorial beats a product page, six advertorial types picked by the buyer's obstacle, a block-by-block structure with three layers of proof, CTA placement and click-through targets between pages (2025)",
+        "url": "https://www.youtube.com/watch?v=QarVsFi9cmw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-12-22",
+        "topics": [
+          "advertorial",
+          "landing pages",
+          "presell page",
+          "awareness levels",
+          "direct response copywriting",
+          "unique mechanism",
+          "objection handling",
+          "funnel metrics",
+          "Meta ads",
+          "e-commerce funnels",
+          "product",
+          "ai",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-turn-losses-into-wins-mindset-2025",
+        "title": "Alex Fedotoff: turning losses into lessons, accept fast, separate ego from the result, find the real cause, change one thing at a time, set realistic goals and stack small wins, pause before reacting, turn each loss into a rule (2025)",
+        "url": "https://www.youtube.com/watch?v=AKk1RJvdTfY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-12-14",
+        "topics": [
+          "mindset",
+          "entrepreneurship",
+          "learning from failure",
+          "decision making",
+          "goal setting",
+          "testing one variable",
+          "resilience",
+          "founder psychology",
+          "personal story",
+          "e-commerce",
+          "ads",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ai-ugc-ads-heygen-workflow-2025",
+        "title": "Alex Fedotoff: AI UGC talking-head ad workflow, rewrite a long-running competitor ad's script in Claude, a look-alike AI presenter from Higgsfield or Midjourney, ElevenLabs or HeyGen voice, HeyGen Avatar 4 for videos up to three minutes, captions and an Instagram-style text overlay (2025)",
+        "url": "https://www.youtube.com/watch?v=UlR93l6aL0U",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-12-05",
+        "topics": [
+          "AI UGC ads",
+          "AI avatars",
+          "HeyGen",
+          "ElevenLabs",
+          "Higgsfield",
+          "Claude",
+          "ad scripts",
+          "captions",
+          "creative production",
+          "Meta ads",
+          "ai",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ai-image-ads-gemini-workflow-2025",
+        "title": "Alex Fedotoff: AI image ads for cold traffic with Gemini, before-and-after as his most scalable format, competitor ads and landing pages as context, letting the model write prompts, long ad copy, fixing product accuracy, Canva touch-ups (2025)",
+        "url": "https://www.youtube.com/watch?v=AQzBwo4RU_Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-11-27",
+        "topics": [
+          "Meta ads",
+          "image ads",
+          "AI image ads",
+          "Gemini",
+          "before and after ads",
+          "cold traffic",
+          "ad concepts",
+          "ad copy",
+          "Canva",
+          "creative testing",
+          "ads",
+          "product",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-meta-gem-lattice-sequence-learning-2025",
+        "title": "Alex Fedotoff: Meta's GEM, Lattice and sequence learning beyond Andromeda as relayed from his Meta rep, go broad with fewer campaigns, at least 10 new diverse creatives, weekly refresh, kill weak ads early, exclusions and clean pixel data (2025)",
+        "url": "https://www.youtube.com/watch?v=5-WGT161mPY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-11-19",
+        "topics": [
+          "Meta ads",
+          "Andromeda",
+          "GEM",
+          "sequence learning",
+          "broad targeting",
+          "Advantage+",
+          "creative diversity",
+          "creative fatigue",
+          "CPM",
+          "pixel data",
+          "ads",
+          "launch"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-black-friday-ad-formats-offers-2025",
+        "title": "Alex Fedotoff: 11 Black Friday image-ad formats from other brands, add seasonal messaging to proven ads, run the sale before and after the day, test large bundle offers, keep ad and landing page congruent, roll the winning offer out everywhere (2025)",
+        "url": "https://www.youtube.com/watch?v=3uOeL3hHWgI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-11-12",
+        "topics": [
+          "Black Friday",
+          "image ads",
+          "offers",
+          "bundles",
+          "free gift",
+          "landing page congruence",
+          "seasonal ads",
+          "Meta ads",
+          "ad formats",
+          "advertorials",
+          "ads",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-broad-targeting-micro-angles-andromeda-2025",
+        "title": "Alex Fedotoff: target buyers with broad audiences and micro angles after Andromeda, why interests, lookalikes and custom audiences stop scaling, how Meta reads the ad itself, AI customer research for audience segments, objections and life-moment stories (2025)",
+        "url": "https://www.youtube.com/watch?v=v0eiueEL9hA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-11-08",
+        "topics": [
+          "Meta ads",
+          "Andromeda",
+          "micro angles",
+          "broad targeting",
+          "interest targeting",
+          "lookalike audiences",
+          "customer research",
+          "creative strategy",
+          "AI research prompts",
+          "audience segments",
+          "ads",
+          "ai",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-facebook-ads-lessons-brain-dump-2025",
+        "title": "Alex Fedotoff: about 35 Facebook ads lessons from eight years of dropshipping, creative over targeting, at least 10 creatives per product, broad targeting and Advantage+, kill losers after $50 to $100, scale winners by doubling budgets, weekly creative refresh, offer tests, captions, new countries (2025)",
+        "url": "https://www.youtube.com/watch?v=vBj6AZ5_6g4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-11-04",
+        "topics": [
+          "Meta ads",
+          "creative strategy",
+          "broad targeting",
+          "Advantage+ campaigns",
+          "kill rules",
+          "scaling",
+          "ad fatigue",
+          "offer testing",
+          "UGC ads",
+          "international expansion",
+          "ads",
+          "product",
+          "ugc",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-third-party-review-pages-trust-2025",
+        "title": "Alex Fedotoff: pre-frame skeptical buyers with third-party style review ads and 'top 5' comparison pages that rank your product first before a quiz or product page, recreate competitor images in ChatGPT by extracting the text first (2025)",
+        "url": "https://www.youtube.com/watch?v=_zn43p5odCE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-27",
+        "topics": [
+          "advertorial",
+          "listicle landing page",
+          "trust building",
+          "pre-sell page",
+          "quiz funnel",
+          "image ads",
+          "ChatGPT image generation",
+          "Meta ads",
+          "health supplements",
+          "deceptive advertising risk",
+          "ads",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-meta-creative-similarity-update-2025",
+        "title": "Alex Fedotoff: the Meta creative similarity update he expected, similar ads treated as one, creative fatigue and similarity metrics, four creative themes (humour, nostalgia, savings, social proof), net new visuals and messaging for micro personas (2025)",
+        "url": "https://www.youtube.com/watch?v=SddbjAJtymI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-15",
+        "topics": [
+          "Meta ads",
+          "Andromeda",
+          "creative similarity",
+          "creative fatigue",
+          "creative diversity",
+          "micro personas",
+          "CPM",
+          "creative themes",
+          "Q4",
+          "ad iteration",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-creative-first-mindset-2025",
+        "title": "Alex Fedotoff: why creative, not ABO versus CBO or account settings, decides whether Meta ads scale, new concepts instead of minor tweaks, high weekly image ad volume with AI, modelling competitors and other niches, deep audience research (2025)",
+        "url": "https://www.youtube.com/watch?v=tzH8_3JdoIU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-09",
+        "topics": [
+          "Meta ads",
+          "creative strategy",
+          "creative diversity",
+          "Andromeda",
+          "image ads",
+          "creative volume",
+          "competitor research",
+          "AI ad creation",
+          "audience research",
+          "scaling",
+          "ads",
+          "ai",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ai-ad-types-vsl-podcast-2025",
+        "title": "Alex Fedotoff: seven AI-made ad types, dramatic product demonstrations, 1-minute and 3-to-5-minute AI avatar VSLs, AI podcast and on-stage avatars, hook-stacked VSLs, random footage with long-form copy, scrolling text-on-screen stories (2025)",
+        "url": "https://www.youtube.com/watch?v=LdA-rkvf60o",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-10-04",
+        "topics": [
+          "AI video ads",
+          "AI avatars",
+          "VSL",
+          "AI podcast ads",
+          "hook stacking",
+          "long-form ad copy",
+          "product demonstration",
+          "text on screen ads",
+          "ElevenLabs",
+          "Meta ads",
+          "ads",
+          "ai",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-andromeda-scaling-three-hour-budgets-2025",
+        "title": "Alex Fedotoff: scaling Meta ads after Andromeda, broad targeting instead of interests, lookalikes or horizontal scaling, creative diversification, 3 to 6 ads per ad set, images and videos in separate campaigns, three-hour budget surfing with KPI cuts (2025)",
+        "url": "https://www.youtube.com/watch?v=72HSVwnTUXg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-09-28",
+        "topics": [
+          "Meta ads",
+          "Andromeda",
+          "scaling",
+          "broad targeting",
+          "budget rules",
+          "creative diversity",
+          "ABO",
+          "Advantage+ shopping",
+          "kill rules",
+          "learning phase",
+          "ugc",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-11-image-ad-formats-2025",
+        "title": "Alex Fedotoff: 11 image-ad formats, before and after, facts and stats, FAQ explainer, features and benefits, seasonal, humour, press, promotion, reasons why, testimonials, us versus them, about five ads per format (2025)",
+        "url": "https://www.youtube.com/watch?v=-Gw0qx2KZIY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-08-22",
+        "topics": [
+          "image ads",
+          "static ads",
+          "ad formats",
+          "before and after",
+          "testimonial ads",
+          "comparison ads",
+          "creative diversity",
+          "Meta ads",
+          "AI image generation",
+          "retargeting",
+          "ads",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-scaling-diagnosis-product-funnel-ads-2025",
+        "title": "Alex Fedotoff: why ROAS collapses when you scale, check product then funnel then ads, 3x markup, no seasonal or clothing products, 3% conversion or $100 AOV, post-purchase upsells, link CTR above 2%, 50 creatives a week per $100k a month (2025)",
+        "url": "https://www.youtube.com/watch?v=seSovWZErzA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-07-13",
+        "topics": [
+          "scaling",
+          "product validation",
+          "profit margin",
+          "conversion rate",
+          "average order value",
+          "post-purchase upsells",
+          "CTR",
+          "customer research",
+          "creative volume",
+          "funnels",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ai-image-ads-angle-testing-2025",
+        "title": "Alex Fedotoff: an ad account run on AI image ads, why images beat video for speed, angle testing and face testing, an angle-research prompt fed with a competitor's copy, AI variations of faces, text and backgrounds, portrait format (2025)",
+        "url": "https://www.youtube.com/watch?v=X8u6BIW1DeU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-06-25",
+        "topics": [
+          "image ads",
+          "AI image ads",
+          "angle testing",
+          "creative testing",
+          "ChatGPT",
+          "Midjourney",
+          "ad variations",
+          "Meta ads",
+          "ROAS",
+          "creative production",
+          "ads",
+          "product",
+          "ai",
+          "ugc",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-ad-format-tier-list-2025",
+        "title": "Alex Fedotoff: tier list of e-commerce ad formats, VSLs and edited UGC on top, plain UGC, podcast and image ads as A tier, AI UGC, B-roll and high-production comedy as B, carousels as C, and a varied format mix (2025)",
+        "url": "https://www.youtube.com/watch?v=Y-rgyLJYsXs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-04-28",
+        "topics": [
+          "Meta ads",
+          "ad formats",
+          "VSL",
+          "UGC ads",
+          "AI UGC ads",
+          "podcast ads",
+          "image ads",
+          "creative diversity",
+          "retargeting",
+          "e-commerce",
+          "ai",
+          "ugc",
+          "ads",
+          "creator",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-double-shopify-sales-conversion-aov-creative-team-2025",
+        "title": "Alex Fedotoff: seven levers to double Shopify sales, product page elements for conversion rate, post-purchase upsells and downsells for order value, high creative testing volume, a lean creative team by revenue stage, email and SMS, supply chain, a mentor (2025)",
+        "url": "https://www.youtube.com/watch?v=bRhdOTyHytI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-04-13",
+        "topics": [
+          "conversion rate",
+          "product page",
+          "average order value",
+          "upsells",
+          "creative testing volume",
+          "creative team structure",
+          "email and SMS",
+          "supply chain",
+          "Shopify",
+          "e-commerce scaling",
+          "product",
+          "brand",
+          "ugc",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-facebook-ad-metrics-columns-kpis-2025",
+        "title": "Alex Fedotoff: how to read Facebook ad data, the column set he uses, KPIs for frequency, CTR, CPC, hook rate, hold rate and cost per 3-second view, aiming 10-15% above break-even ROAS, accept high CPMs in competitive niches, when third-party tracking is needed (2025)",
+        "url": "https://www.youtube.com/watch?v=iTEVYouw_Yg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-04-09",
+        "topics": [
+          "Meta ads",
+          "ad metrics",
+          "break-even ROAS",
+          "CTR",
+          "hook rate",
+          "hold rate",
+          "CPM",
+          "frequency",
+          "attribution settings",
+          "Triple Whale",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-moose-account-backups-comments-hiring-2025",
+        "title": "Alex Fedotoff: interview with Moose on protecting Meta ad assets with backup admins and accounts, answering ad comments, diversifying traffic and hiring through Facebook job ads (2025)",
+        "url": "https://www.youtube.com/watch?v=lwhoktIBf2Y",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-03-25",
+        "topics": [
+          "Meta ads",
+          "ad account restrictions",
+          "business manager backups",
+          "ad comment moderation",
+          "social proof",
+          "traffic diversification",
+          "payment processor backups",
+          "hiring",
+          "team building",
+          "scaling",
+          "brand",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-funnel-scaling-advertorial-sales-page-otos-2025",
+        "title": "Alex Fedotoff: funnel scaling for branded dropshipping, ad to advertorial to sales page to order page with bundles, three one-time offers each with a downsell, upsell ideas from Amazon's frequently bought together, the conversion and order-value maths (2025)",
+        "url": "https://www.youtube.com/watch?v=PChfHJrbYls",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-03-18",
+        "topics": [
+          "sales funnel",
+          "advertorial",
+          "sales page",
+          "bundles",
+          "upsells",
+          "one-time offer",
+          "downsell",
+          "average order value",
+          "conversion rate",
+          "branded dropshipping",
+          "product",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-creative-process-swipe-script-source-iterate-2025",
+        "title": "Alex Fedotoff: six-step creative process for branded dropshipping ads, swipe brands with 100+ active ads and duplicated ads, AI-rewritten scripts with three hooks, $100 to $150 creators with 10 to 20 b-roll clips, overseas editors, iterate winners by hook, actor and b-roll (2025)",
+        "url": "https://www.youtube.com/watch?v=Gs3w-01DK7M",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2025-03-12",
+        "topics": [
+          "creative process",
+          "swipe file",
+          "ad scripts",
+          "hooks",
+          "UGC creators",
+          "b-roll",
+          "video editors",
+          "ad iteration",
+          "Meta ads",
+          "branded dropshipping",
+          "ads",
+          "brand",
+          "ugc",
+          "product",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "alex-fedotoff-channel",
+        "title": "Alex Fedotoff on YouTube (@AlexFedotofff)",
+        "url": "https://www.youtube.com/@AlexFedotofff",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-28",
+        "topics": [
+          "Meta ads",
+          "Facebook ads",
+          "e-commerce",
+          "branded dropshipping",
+          "ad creative",
+          "advertorials",
+          "AI ads",
+          "scaling",
+          "product",
+          "ads",
+          "revenue",
+          "ai"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "benny-glitchy",
     "kind": "expert",
     "name": "Benny",

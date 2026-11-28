@@ -1,0 +1,59 @@
+{
+  "checkedOn": "2026-11-28",
+  "slug": "alex-fedotoff",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=1kJNc2j-oO4&t=110",
+    "title": "how to lower your CPM in 18 minutes",
+    "channel": "Alex Fedotoff (@AlexFedotofff)",
+    "publishedAt": "2026-11-15",
+    "track": "Original English audio of a solo video on his own channel; he is the only speaker and no music was detected in the selected interval.",
+    "startSeconds": 110.49,
+    "endSeconds": 128.34
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "1ccc08142ab61b0428fccd1770a99468949e2b99b4335c17895ffe88b676f64d",
+    "sampleRate": 16000,
+    "durationSeconds": 17.849,
+    "clippedSamples": 0,
+    "peak": 0.95,
+    "musicScores": [
+      0.002,
+      0.0025
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the cleaned reference. The raw cut is not kept by voice:prepare, so no raw score is recorded.",
+    "cleanup": "HTDemucs vocals via npm run voice:prepare, no DNS64. Rejected cuts: 2:00.28-2:24.04 (ending on 'how to fix it' rose about 2.0 semitones above his median over the last 400 ms) and 1:50.36-2:08.32 (began on the tail of the previous word 'right?').",
+    "transcribedText": "If you want to buy like an expensive car and there's like only 10 of those in the world, then that car will go up in value because there's only so many of them and a lot of people want them. You also cannot control algorithm changes. Like if algo changes, I mean, you're just like suffering because of that. There's nothing you can do about it.",
+    "storedTranscript": "If you want to buy like an expensive car and there's like only 10 of those in the world, then that car will go up in value because there's only so many of them and a lot of people want them. You also cannot control algorithm changes. Like if algo changes, I mean, you're just like suffering because of that. There's nothing you can do about it.",
+    "transcriber": "faster-whisper large-v3, local, language en, word timestamps.",
+    "boundaries": "Starts on 'If' at 0.00 s; 'it' ends at 17.80 s of 17.85 s, before his next sentence starts on 'But'.",
+    "ending": {
+      "lastWord": "it",
+      "medianHz": 149.6,
+      "last400msMeanSemitones": -7.88,
+      "last3FramesSemitones": -9.94,
+      "limit": "Automated Praat estimate: falling (more than 1.5 semitones below his median over the last 400 ms). No listening approval."
+    }
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 125,
+      "sha256": "98d6f3ea483d0311637c446e7084860c3b5fa4f32f1929674826b25105517794",
+      "durationSeconds": 6.641,
+      "clippedSamples": 0,
+      "musicScore": 0.0029,
+      "retranscription": "Your ads all look the same, so matter shows them to the same people. Make three different concepts before you touch the budget.",
+      "match": "Exact except 'Meta', transcribed as 'matter'."
+    }
+  ],
+  "limits": "English only: Alex speaks English (with an accent), and French references are only for French mentors. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. No listening approval is recorded.",
+  "cost": {
+    "fishRequests": 1,
+    "textBytes": 125,
+    "estimatedUsd": 0,
+    "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  }
+}

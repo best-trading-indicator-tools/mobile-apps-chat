@@ -58,6 +58,18 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audioSha256": "fb5e8c4a269dd4d47819458c2ac77200dea15f543480ea230732a168e8c03df0"
     }
   },
+  "alex-fedotoff": {
+    "audio": "/voices/alex-fedotoff.wav",
+    "source": "https://www.youtube.com/watch?v=1kJNc2j-oO4&t=110",
+    "title": "Alex Fedotoff \u00b7 what you cannot control on Meta",
+    "interval": "1:50.49\u20132:08.34",
+    "transcript": "If you want to buy like an expensive car and there's like only 10 of those in the world, then that car will go up in value because there's only so many of them and a lot of people want them. You also cannot control algorithm changes. Like if algo changes, I mean, you're just like suffering because of that. There's nothing you can do about it.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-28",
+      "audioSha256": "1ccc08142ab61b0428fccd1770a99468949e2b99b4335c17895ffe88b676f64d"
+    }
+  },
   "sam-gaudet": {
     "audio": "/voices/sam-gaudet.wav",
     "source": "https://www.youtube.com/watch?v=9aHU9JjttGg&t=374",

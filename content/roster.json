@@ -760,6 +760,18 @@
     "avatar": "/avatars/hamza-alsamraee.jpg"
   },
   {
+    "slug": "alex-fedotoff",
+    "kind": "expert",
+    "name": "Alex Fedotoff",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@AlexFedotofff"
+    },
+    "headline": "Paid ads · Meta creative, Andromeda & funnels that scale",
+    "accent": "#ff9f1c",
+    "avatar": "/avatars/alex-fedotoff.jpg"
+  },
+  {
     "slug": "benny-glitchy",
     "kind": "expert",
     "name": "Benny",

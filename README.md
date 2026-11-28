@@ -175,6 +175,10 @@ Alex Hormozi, founder of Acquisition.com, joins the experts as the sales mentor.
 
 Ben Heath (@BenHeath on YouTube, about 471,000 subscribers), founder of the UK Meta ads agency Heath Media, joins the experts as the Meta ads mentor under the `ads` topic. Meta account questions about campaign structure, ad sets, the learning phase, Advantage+, value rules, budgets and scaling, placements, attribution, the pixel, targeting, instant forms, partnership ads, push delivery, the Ad Library or a disabled ad account route to him first; offers, landing pages, funnels and sales calls keep Alex Becker first, and app questions about trials, subscribers, installs or CPI keep Vahe Baghdasaryan first.
 
+### Alex Fedotoff, 28 November 2026
+
+Alex Fedotoff (@AlexFedotofff on YouTube, about 87,000 subscribers), an e-commerce and branded-dropshipping operator who teaches Meta ads, joins the experts as a paid ads mentor under the `ads` topic. His library is 46 videos (12 March 2025 to 27 November 2026, about 13.4 hours) read in full through the YouTube transcript panel, plus a channel reference. Paid-ads questions about Andromeda, entity IDs, creative diversity, micro-angles, advertorials and native ads, pre-sell pages, Meta CPMs, e-commerce or Shopify funnels, upsells, order value, contribution margin or hiring a creative strategist route to him first; other paid-ads routes (Alex Becker, Vahe Baghdasaryan, Hamza Alsamraee, Apple Ads, Google Ads) are unchanged. His roster profile is his YouTube channel, so the Monday caption collector watches his new uploads. Calls use his own English voice.
+
 ## Verify
 
 ```sh

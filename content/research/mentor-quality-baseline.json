@@ -12819,6 +12819,93 @@
           "sourceTitle": "Ben Heath: small-budget Meta ads, under $3,000 a month, change ads only every 7 to 14 days, niche down hard, copy competitors' long-running ads, only leads or sales campaigns, reuse best organic posts as ads, accept a higher cost per customer, one offer and one ad set (2026)"
         }
       ]
+    },
+    {
+      "slug": "alex-fedotoff",
+      "reviewedAt": "2026-11-28",
+      "reviewBasis": "Read the YouTube transcript panel of 46 Alex Fedotoff videos (@AlexFedotofff, 12 March 2025 to 27 November 2026, about 13.4 hours) about Meta account structure, creative diversity and entity IDs, win rate and creative volume, CPMs, AI image, UGC and animation ads, native long-copy ads, advertorials and landing pages, funnels and upsells, metrics, contribution margin, lifetime profit and creative teams, all in full. No frames or audio were inspected. His Get Hooked, coaching and programme pitches, sponsor reads and title figures were not used as evidence.",
+      "gaps": [
+        "Every revenue, ad spend, ROAS, CPM, win-rate and conversion figure is self-reported; no ad account, analytics or financial data was checked, and several video-title figures do not appear in the videos.",
+        "His evidence is physical-product e-commerce and branded dropshipping (supplements, beauty, gadgets) optimizing for purchases on Shopify-style funnels; transfer to mobile apps and SaaS, which optimize for installs, trials or sign-ups, is untested and he never addresses them.",
+        "He builds and sells the ad-research tool Get Hooked and runs a paid coaching programme, so advice to model competitors' long-running ads and to produce more creative matches what he sells.",
+        "His positions moved during 2025 and 2026 (variations of a winner, ads per ad set, retargeting, AI UGC, before-and-after images, VSL length, upsell count); the newest dated statement wins and the older ones are marked possibly outdated.",
+        "Many videos describe deceptive tactics (invented doctors and personas, undisclosed AI people as customers, fake review pages, news-styled ads, fake scarcity, pre-checked subscriptions, cloaked bridge pages, copying competitors' ads); the persona reports them and does not advise them.",
+        "Transcripts were read without frames, so the dashboards, ads and pages he shows were not inspected; Meta mechanics he describes (entity ID, GEM, Lattice, a creative similarity update) are his account or relayed from a Meta representative, not Meta documentation."
+      ],
+      "decisions": [
+        {
+          "sourceId": "alex-fedotoff-post-andromeda-account-structure-creative-diversity-2026",
+          "question": "How should I structure my Meta campaigns and budget now that targeting barely matters?",
+          "guidance": "Keep the account simple and let creative do the targeting. Run one broad scaling campaign (country, language and age only) holding three to six proven ads with most of the budget (he uses about 75%), a broad testing campaign with about 20% whose winners graduate into it, and at most about 5% on retargeting. Exclude past buyers, keep image ads and video ads in separate ad sets so video does not take all the spend, kill an ad that shows no life after roughly one to two times your target cost per purchase, double budgets only on clear winners, and stop editing ads every few hours. Spend your effort on new ads, not on CBO, ABO or bid settings.",
+          "answerBoundary": "This is Alex Fedotoff's setup as of 23 July 2026 for e-commerce brands optimizing for purchases; he repeated on 16 October 2026 that settings are about 10% of results and creative about 90%. His $50 to $100 kill line fits products priced around $50 to $150 and should scale with your own target cost per purchase. Budget shares and results are self-reported. An app optimizing for installs or trials has different campaign types and event limits, so keep the principle (few broad campaigns, creative as targeting) and check the platform's current app campaign rules. Alex Becker's November 2026 micro ad sets for B2B calls are the opposite structure for rare, high-value conversions.",
+          "sourceUrl": "https://www.youtube.com/watch?v=QgYAIPNvOYA",
+          "sourceTitle": "Alex Fedotoff: post-Andromeda Meta account structure, one broad Advantage+ scaling campaign with 75% of budget, 20% testing, 5% retargeting, creative is the targeting, net new concepts instead of minor variants, kill after $50 to $100, hire a creative strategist (2026)"
+        },
+        {
+          "sourceId": "alex-fedotoff-entity-id-creative-diversity-2026",
+          "question": "I make 20 versions of my winning ad with new hooks but results keep getting worse. What counts as a new ad on Meta?",
+          "guidance": "Stop counting hook swaps as new ads. He says Meta groups ads it sees as the same (same body copy with a new crop, colour, music, captions, trimmed intro or first line) and shows them to the same small group, so frequency and CPMs rise. A genuinely new ad changes the concept, the buyer's motivation, the awareness stage, the person on screen (age, sex, look, setting, accent) or the format (static, long native copy, UGC video, carousel, animation). Keep a proven angle and change its execution, and audit your own ad library: count how many distinct concepts, people and formats you really run, and fill the gaps, including ads for people who do not yet know they have the problem.",
+          "answerBoundary": "Alex Fedotoff's position as of 26 August 2026 and 16 October 2026; on 12 March 2025 he taught growing a winner with 5 to 10 new hooks, now possibly outdated. 'Entity ID' is his reading of Meta delivery, not Meta documentation. His 30 to 40% unaware-ad target and the competitor counts are his own analysis with the tool he sells. Never misrepresent who the people in an ad are: vary real presenters or clearly labelled AI ones. Hamza Alsamraee still tests about ten variations per concept for apps before judging it; both agree variations must differ visibly.",
+          "sourceUrl": "https://www.youtube.com/watch?v=a68rp-vO5sw",
+          "sourceTitle": "Alex Fedotoff: Meta's entity ID and creative diversity, what counts as a genuinely new ad versus a cosmetic variation, presenters of different ethnicities, warning signs that ads collapse into one entity, competitor angle-gap audits (2026)"
+        },
+        {
+          "sourceId": "alex-fedotoff-scaling-win-rate-volume-micro-angles-2026",
+          "question": "How many new ads a week do I need to scale, and how do I know if my creative is good enough?",
+          "guidance": "Treat scaling as win rate times volume. Define a winner (his: an ad that spent $1,000 or more at a profit) and track what share of new ads become winners: under about 5% means fix quality before adding volume, 5 to 10% is average, 10 to 15% is great, above 20% means you only need more ads. Raise the win rate with micro-angles, one specific person with one specific problem, and pick the format that suits each angle. Only then raise volume; most ads in big scaling libraries are new executions of proven angles, not random AI images.",
+          "answerBoundary": "Alex Fedotoff, 16 October 2026, from his own supplement and e-commerce stores; the benchmarks, his $6 million of yearly spend and the 10-a-week versus 50-a-day volumes are self-reported. In July 2025 he gave 50 creatives a week for about $100,000 a month, consistent in direction. The $1,000 winner line assumes his order values: set yours as a multiple of your own target cost per purchase or per paying user. Win-rate thresholds were not measured on app installs.",
+          "sourceUrl": "https://www.youtube.com/watch?v=J2jmPRqZUSE",
+          "sourceTitle": "Alex Fedotoff: scaling Meta ads is win rate times volume, a winner is an ad that spent $1,000 profitably, win-rate benchmarks, micro-angles per avatar, vary faces, locations and formats so Meta counts separate entity IDs, settings are 10% of success (2026)"
+        },
+        {
+          "sourceId": "alex-fedotoff-lower-cpm-2026",
+          "question": "My Meta CPMs suddenly doubled. What can I actually do about it?",
+          "guidance": "Separate what you cannot control (elections, Q4 budgets, algorithm changes) from what you can. Use a seasoned pixel and ad account and raise budgets gradually rather than in huge jumps. Fix creative first: many similar ads count as few, so vary the person, setting, emotion and awareness stage, and watch cold-traffic frequency (2.5 to 3 means you keep hitting the same people). Tone down aggressive before-and-after images, lots of skin and shocking words on the landing page, which he links to CPMs around $200, and speed the page up. Optimizing for a cheaper event than purchase helps only a week or two; with about 50 or more purchases per ad set a week, stay on purchase. Test other English-speaking or cheaper countries you can serve. Margins and the funnel matter more than the CPM itself.",
+          "answerBoundary": "Alex Fedotoff, 15 November 2026, from e-commerce accounts; the CPM ranges and the morning-launch effect are his observations, not tests. On 27 November 2025 he called before-and-after his most scalable image format; the 2026 warning about aggressive versions is current. He also mentions a clean 'bridge page' shown to Meta's review in front of the real page; never advise it, as it evades Meta review and breaches policy. For apps, the conversion-event advice maps to install versus trial or purchase events and needs its own check.",
+          "sourceUrl": "https://www.youtube.com/watch?v=1kJNc2j-oO4",
+          "sourceTitle": "Alex Fedotoff: lowering Meta CPMs, what you can and cannot control, pixel and account age, gradual scaling, creative diversity across people, settings and emotions, frequency, calmer landing pages, conversion events and cheaper countries (2026)"
+        },
+        {
+          "sourceId": "alex-fedotoff-ai-image-ads-long-running-ads-2026",
+          "question": "How do I use ChatGPT or another AI tool to make image ads that actually convert?",
+          "guidance": "Start from the customer, not the tool. Write short brand files first: the brand, the offer, the buyers and the beliefs they must change, or the AI writes generic copy. Then study ads proven by time (image ads running 60 days or more, often in other niches), have an LLM break one down into concept, layout, emotional trigger and hook, and notice that the message usually does the work, not the visual. Ask for several new concepts in your own words, generate them with your real product photo as reference, and check every claim and every word on the image before you launch. Good images cannot save a page that does not convert.",
+          "answerBoundary": "Alex Fedotoff, 17 November 2026; his $800,000 a month from image ads is self-reported, and the research step runs through Get Hooked, his own tool. In November 2025 he used Gemini and Canva and fixed many packaging errors; his 2026 view that ChatGPT now renders text reliably is the current one, still worth checking per image. His demo recreated a competitor's own ad; borrow structure and insight, never another brand's ad, wording or look.",
+          "sourceUrl": "https://www.youtube.com/watch?v=2cD0i1lqd2c",
+          "sourceTitle": "Alex Fedotoff: AI image ads rebuilt from competitors' longest-running ads, brand DNA files first, filter image ads running 60-plus days, the message matters more than the visual, ChatGPT image generation with a real product photo (2026)"
+        },
+        {
+          "sourceId": "alex-fedotoff-advertorial-types-structure-2025",
+          "question": "Should my ads send people straight to the product page or to an advertorial or pre-sell page first?",
+          "guidance": "Send ready buyers to the product page and everyone else to a page that builds intent first. Use an advertorial or pre-sell page when the product needs a few minutes of explanation, the market is skeptical or crowded, or the mechanism is new. Pick the type by the buyer's obstacle: a story when trust is low, an expert when people need permission, a comparison or buyer's guide when they face too many options. Build it as hook, reader's problem and its cost, why other fixes fail, the product, proof, offer, objections, guarantee and calls to action after each key block. Judge it on click-through to the next page (about 30 to 40%) and whole-funnel conversion, testing the page type first, then the headline, then where the proof sits.",
+          "answerBoundary": "Alex Fedotoff, 22 December 2025, repeated in his six landing-page types of 2 September 2026; his targets and the $50,000 to $100,000-a-day ceiling are self-reported. It is built for physical products bought on the web. For an app, the 'page' is usually the store listing or a web-to-app funnel, so treat it as a hypothesis. Label it as an ad from your brand: his examples include news-styled pages, fake doctors, invented personas and brand-run 'independent' reviews, which mislead buyers and breach Meta policy and consumer law.",
+          "sourceUrl": "https://www.youtube.com/watch?v=QarVsFi9cmw",
+          "sourceTitle": "Alex Fedotoff: when an advertorial beats a product page, six advertorial types picked by the buyer's obstacle, a block-by-block structure with three layers of proof, CTA placement and click-through targets between pages (2025)"
+        },
+        {
+          "sourceId": "alex-fedotoff-ecom-growth-mistakes-contribution-margin-retention-2026",
+          "question": "My Meta ads show a 2x ROAS but I am not making money. What should I look at?",
+          "guidance": "Stop managing to ROAS and manage to contribution margin: revenue after product cost, shipping, payment fees, refunds and the other variable costs. A 2 to 3x ROAS can hide zero profit. Then work on what a customer is worth after the first order, because in a crowded auction everyone pays a similar cost per customer and the brand that earns more per customer through subscriptions, consumables or repeat purchases can outbid the rest. Do not rely on one winning ad (every ad dies), max out one channel before adding others, and do not redesign a product that already sells profitably before scaling it.",
+          "answerBoundary": "Alex Fedotoff, 26 September 2026, from his e-commerce stores; the $3 million ad, the competitor story and the Amazon uplift are self-reported. For a subscription app, contribution margin means revenue after store fees and refunds, and retention data replaces repeat orders; the logic transfers, his numbers do not.",
+          "sourceUrl": "https://www.youtube.com/watch?v=rHu2jGVT6hY",
+          "sourceTitle": "Alex Fedotoff: seven mistakes that stall a $30k to $100k a month store, redesigning the product too early, relying on one winning ad, ROAS instead of contribution margin, no retention, one traffic channel, entering the US too early, switching products instead of fixing marketing (2026)"
+        },
+        {
+          "sourceId": "alex-fedotoff-unfair-advantage-ltv-native-ads-2026",
+          "question": "How much can I afford to pay for a customer, and how do I outbid competitors on ads?",
+          "guidance": "Measure lifetime profit, not lifetime revenue, and set what you can pay from it and from how long your cash can wait. In his example $500 of revenue over ten shipments that cost $20 each is $300 of profit, which can justify $150 to $200 to acquire the customer, paid back over 6 to 12 months. Past a certain size the winner is whoever can afford to pay most for a customer, so build that advantage: a subscription for something people use up, a higher order value and a better funnel. Before adding subscriptions, build the back end (fast refunds, dispute handling, an operations lead) so churn and chargebacks do not eat the gain.",
+          "answerBoundary": "Alex Fedotoff, 27 November 2026, his most recent video at review, retelling an unnamed community member's growth to $8 to $9 million a month, which is unverified. His ten-cent native-ad clicks versus $1 to $3 on Meta are his claim. A new app or SaaS has no retention history: use measured payback, not an assumed lifetime. Never pre-tick subscriptions or hide them in upsells, which he shows in other videos: it misleads buyers and drives disputes.",
+          "sourceUrl": "https://www.youtube.com/watch?v=RNRtC1M5vPY",
+          "sourceTitle": "Alex Fedotoff: a community member's story on unit economics as the unfair advantage past $1 million a month, lifetime profit rather than revenue LTV, adding subscriptions and raising AOV, a strong back end, native ads as a second channel (2026)"
+        },
+        {
+          "sourceId": "alex-fedotoff-ai-ugc-selfie-ad-workflow-2026",
+          "question": "Can I use AI UGC videos for my ads, and how do I make them look good?",
+          "guidance": "Use AI video to test angles cheaply, then keep what works. Start from a sharp, realistic reference image, give the model clean product shots from several angles, pick one micro-angle that fits the presenter, write a prompt per script segment, keep the face consistent by generating each frame from the previous one, draft short clips in low resolution before paying for the final render, and expect to iterate (his 4-second hook took 9). Have a human edit the result, and check every claim the script makes. If an AI-made angle wins, consider remaking it with a real person.",
+          "answerBoundary": "Alex Fedotoff, 23 October 2026 (tools and prices date quickly); on 28 April 2025 he ranked AI UGC low-trust and rarely scaling, and on 29 August 2026 said it works well, so the 2026 view is current. His results are self-reported and the demo used another brand's product. Never present an AI person as a real customer or add props to deflect questions, as he does: disclose AI-generated people as Meta requires, and do not build a person from someone's real photo without consent.",
+          "sourceUrl": "https://www.youtube.com/watch?v=lFhwavmOk9I",
+          "sourceTitle": "Alex Fedotoff: AI UGC workflow for a talking-selfie ad, sharp real photo references, product shots from several angles, a micro angle picked with Claude, one ChatGPT image per script segment, first and last frames in Google's video model, about $4 per 9-second draft clip (2026)"
+        }
+      ]
     }
   ]
 }
