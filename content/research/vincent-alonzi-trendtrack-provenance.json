@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-28",
+  "label": "shared general knowledge / SaaS marketing / channel focus, MCP integration as distribution, creator placements and feature launches, SEO with free tools, affiliate program and budget, long-lead data features, learning from founders ahead (Vincent Alonzi, TrendTrack)",
+  "requestedBy": "David shared the YouTube link on 2026-11-28 as good general marketing knowledge for SaaS to add to Sauce. No persona was requested or created.",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=f8fcS6zTE9o",
+    "title": "Il génère 1 MILLION €/mois avec son SaaS : son Playbook COMPLET",
+    "author": "Vincent Alonzi (@Bixentee_), guest; hosts Kylian Khalifa and Alexy Mouly",
+    "channel": "https://www.youtube.com/channel/UC5WSlP5fTX80lUIC-NZii8w",
+    "channelName": "opensource",
+    "publishedAt": "2026-11-20",
+    "language": "French",
+    "durationSeconds": 7400,
+    "descriptionLinks": [
+      "https://trendtrack.io?fpr=opensource",
+      "https://www.linkedin.com/in/vincent-alo/",
+      "https://x.com/Bixentee_",
+      "https://www.youtube.com/@vincent.alonzi",
+      "https://youtu.be/HOt_EyeLgLg"
+    ]
+  },
+  "coverage": "All 2:03:20 read on 2026-11-28 from YouTube's automatic French captions (fr-orig, downloaded with yt-dlp, no login; the English caption download was refused with HTTP 429 and was not needed). The audio was not listened to: the captions carry no speaker labels, so statements are attributed to the guest or the hosts from the question-and-answer context, and only the guest's statements are filed. The picture was checked at the three screen shares only, in 60-second clips at 720p (the highest resolution YouTube offers for this video): 3:10-4:10, 1:23:20-1:24:20 and 1:41:20-1:42:20.",
+  "figures": "On-screen checks. Stripe overview at 3:22 (account name TrendTrack, date range all time, monthly): MRR $1.08M with the tooltip 'Nov 2026, Amount $1.08M', ARR $12.9M, x axis Oct 2024 to Nov 2026. Affiliate dashboard at 1:41:53 (campaign: all): Revenue generated $3,134,962, Referrals 21,012, Paying customers 14,034, Promoters 1,115. Spoken only, not shown: $40K MRR in April 2025, $100K around October 2025, $1M in October 2026, about 15 people, 13,000+ paying users, more than 100K of MRR a month from SEO, 20-30% affiliate commission, a refused offer of 10 million in cash. The video title says 1 million euros a month; the dashboard and the episode description are in dollars.",
+  "names": "Captions mis-hear several names. TrendTrack is heard as 'Train Track', 'Trend Strat' and others; the Stripe account name on screen confirms TrendTrack. The affiliate tool is heard as 'Force promoteur' and read as FirstPromoter (the podcast's own TrendTrack link carries the fpr parameter); the notes say so. A competitor and an AI company heard as 'X Field' are unclear and left out. The launch consultant, the mobile-app founder he trades tips with and his other company are heard too uncertainly to name and are described, not named. Hosts' names follow the episode description.",
+  "visuals": "Two saved, both real dashboards in English, kept unchanged: the MRR and ARR cards of the Stripe overview and the four totals of the affiliate dashboard. Each is a native-resolution crop that leaves out the three webcam panels, the podcast logo, the recording-tool overlay and the areas the podcast blurred. Seen and not saved: the Black Friday mode of the product (other brands' emails and ads), the blurred affiliate chart and the Stripe balances.",
+  "exclusions": [
+    "The hiring and management half of the episode (A-players, 'dictator' management, remote work, pay and equity, grandes écoles) is outside the requested scope of marketing knowledge and is not filed, apart from the one-specialist-per-channel rule and the partner reviews.",
+    "The hosts' own statements (their podcast's revenue, the Superprof acquisition play, anecdotes about other founders and public figures) are third-party talk and are not filed.",
+    "Personal passages (lifestyle, exit and identity, the refused 10 million offer) are not filed.",
+    "His remark about cutting competitors' MCP access and joking with them is reported in one line and not coached."
+  ],
+  "comparison": {
+    "verdict": "No direct conflict found in the material checked (shared notes, mentor libraries searched for MCP, affiliates, free tools, creator sponsorship, launches and channel focus). Mostly complementary, with five context-dependent differences kept side by side in the notes' limits.",
+    "duplicates": [],
+    "complementary": [
+      "saurav-salesrobot-bootstrapped-saas-channels-2026-11-19: another bootstrapped B2B SaaS near $1M ARR adding channels one after another; affiliates about 20% of new MRR; SEO as a channel",
+      "nevo-david mixergy-agents: Postiz added MCP and agent access after a plateau; the revenue jump could not be separated from publicity",
+      "josh-mohrer e168af2efb3cd020 and jake-mor 6231c21b485f5318: products made usable from the user's own AI assistant",
+      "growth-gems-micro-creators-and-influencer-economics, appmafia-4-1-1-what-is-influencer-marketing, hector-serrano-creator-pay-smart-retainer: small creators chosen for fit, trust, and how to pay them",
+      "growth-gems-seo-for-app-companies, marc-louvion 7a696b4752418bf0, ilias-ism 9ea724a8b0ab9f44, tally-ai-search-discovery-playbook-2026-11-25: free tools and pages that lead into the product, AI search",
+      "benny-glitchy benny-advice-to-brands-starting-an-affiliate-program-2025-10-14: give affiliates margin at the start; who the affiliates are decides it",
+      "nahessprod-trendtrack-product-design: the same company's designer on placing features from observed usage",
+      "growth-gems-strategy-coherent-model-and-focus: benchmark about five companies of similar size"
+    ],
+    "contextDependent": [
+      "Channel focus: Alonzi deepens one channel at $300K MRR and above; Jon Yongfook (yongfook-first-customers) found no single channel behind his first 25 customers. Different stage.",
+      "Creators: Alonzi reports creators as his main channel; Nevo David (growth-by-stage) reports early X and TikTok influencer tests that failed before audience and positioning changed.",
+      "Free tools: Alonzi credits them for about a tenth of MRR; Jon Yongfook (yongfook-free-tools) notes that visitors who need one free output may never subscribe.",
+      "Affiliates: Alonzi shows $3.13M attributed; Tibo (6747580de9dca9dc) warns that coupon and brand-name placements claim buyers who were coming anyway; growth-gems-referral-programs-realistic reports user referrals at about 2% of growth, a different mechanism.",
+      "Copycats: Alonzi says copiers work for him; David Attias (david-attias-stoppr-adapting-a-proven-app) and Benny (benny-first-to-market-stop-copying-ads-2026-11-27) describe when copying pays and when it caps you. Leader versus newcomer."
+    ],
+    "proposedTests": [
+      "Channel focus: for one quarter put the next marketing hire and 80% of new budget on the best channel; continue while its cost per new payer stays within 20% of today's.",
+      "MCP: tag signups from posts and videos that name the assistant integration and compare 30-day paid conversion and cost per payer with other creator placements.",
+      "Creator tiers: the same budget in each tier for one release; compare paid signups per dollar after 30 days.",
+      "Free tools: signups and 60-day payers per 1,000 visits per tool against blog pages.",
+      "Affiliates: for one month pay no commission on sales where the buyer had visited before the affiliate click, and see how much attributed revenue remains.",
+      "Paid calls: one written change per call, kept only if one in three changes pays for the calls after 90 days."
+    ]
+  },
+  "course": {
+    "updated": [
+      "organic > viral-feature > Referral programs: a helper, not the engine (new paragraph: affiliates are a different tool from user referrals, with Alonzi's dashboard, Saurav's share and Tibo's caution)"
+    ],
+    "leftOut": [
+      "double-down-winning-channel: a decision made at $300K MRR and above with a team; the course stops at the first paid ads and its step order already teaches one channel before the next.",
+      "mcp-integration-as-distribution: no measured result and it fits data products sold to professionals, not the consumer apps the course follows.",
+      "influencer-placements-and-feature-launches: the creators chapter already teaches fit, pay and starting small from sourced cases; this adds a three-tier claim without figures.",
+      "seo-free-tools-churn-ltv: the search chapter already teaches free tools with Jon Yongfook's caveat; this adds one self-reported total and no method.",
+      "year-ahead-data-feature-and-roadmap: product planning for an established data tool, without an outcome.",
+      "paid-calls-and-investigating-bigger-companies: founder habits, not a step of the funnel."
+    ]
+  },
+  "notes": [
+    "vincent-alonzi-trendtrack-1m-mrr-double-down-winning-channel-2026-11-20",
+    "vincent-alonzi-trendtrack-1m-mrr-mcp-integration-as-distribution-2026-11-20",
+    "vincent-alonzi-trendtrack-1m-mrr-influencer-placements-and-feature-launches-2026-11-20",
+    "vincent-alonzi-trendtrack-1m-mrr-seo-free-tools-churn-ltv-2026-11-20",
+    "vincent-alonzi-trendtrack-1m-mrr-affiliate-program-and-budget-2026-11-20",
+    "vincent-alonzi-trendtrack-1m-mrr-year-ahead-data-feature-and-roadmap-2026-11-20",
+    "vincent-alonzi-trendtrack-1m-mrr-paid-calls-and-investigating-bigger-companies-2026-11-20"
+  ],
+  "assets": [
+    {
+      "visualId": "vincent-alonzi-trendtrack-stripe-mrr-arr",
+      "noteId": "vincent-alonzi-trendtrack-1m-mrr-double-down-winning-channel-2026-11-20",
+      "sourceUrl": "https://www.youtube.com/watch?v=f8fcS6zTE9o&t=202s",
+      "timestampSeconds": 202,
+      "path": "public/research/vincent-alonzi-trendtrack/stripe-mrr-arr-overview.webp",
+      "width": 376,
+      "height": 226,
+      "savedSha256": "061f2e218b21b25569a723ed4295bb31d7f47ae2b267c0eb0c97f8275ca3e60a",
+      "decodedPixelsSha256": "ff6422eccf3e895c9edbc06295b14cd93cfd65fa75be4b2e4f6cc60182503195",
+      "originalLanguage": "English",
+      "redrawnInEnglish": false,
+      "referenceFrame": {
+        "timestampSeconds": 202,
+        "width": 1280,
+        "height": 720,
+        "decodedSha256": "2754cba71ea108a4458e491a44f5adb9d5e08b23c89946b0514004c538c488de",
+        "extraction": "A 60-second clip (3:10-4:10, 720p AV1, video only; 720p is the highest resolution offered) downloaded from the publisher's YouTube video on 2026-11-28 with yt-dlp; one native frame 12 seconds in extracted with ffmpeg."
+      },
+      "transformation": "Cropped to 376 x 226 at offset 334,198 of the 1280 x 720 frame (the 'Your overview' heading, the date-range controls and the MRR and ARR cards), no scaling, then losslessly encoded to WebP; decoded pixels verified identical to the crop.",
+      "visualReview": "Inspected after saving (enlarged 3x for reading): heading, both card titles, $1.08M and $12.9M, the Nov 2026 tooltip, both y axes ($0 to $1.2M and $0 to $15M) and the Oct 2024 to Nov 2026 x axes are complete and readable. No webcam panel, podcast logo or blurred area in the crop. The Stripe balances and sidebar are left out. Small source resolution: text is soft but legible.",
+      "reviewed": true
+    },
+    {
+      "visualId": "vincent-alonzi-trendtrack-affiliate-totals",
+      "noteId": "vincent-alonzi-trendtrack-1m-mrr-affiliate-program-and-budget-2026-11-20",
+      "sourceUrl": "https://www.youtube.com/watch?v=f8fcS6zTE9o&t=6113s",
+      "timestampSeconds": 6113,
+      "path": "public/research/vincent-alonzi-trendtrack/affiliate-dashboard-totals.webp",
+      "width": 956,
+      "height": 90,
+      "savedSha256": "ce6c56214e0f2f8d88c206c136304b67b9b750058c5b4bee2fb41247281174e7",
+      "decodedPixelsSha256": "9847ea99ab18dbd39e65854cef327f4956ea68a148e038287e64e57b5df6aa30",
+      "originalLanguage": "English",
+      "redrawnInEnglish": false,
+      "referenceFrame": {
+        "timestampSeconds": 6113,
+        "width": 1280,
+        "height": 720,
+        "decodedSha256": "0583a4992d99f23e13d32fd3c2a16dcdd0b807f1aaeba39fc7ad925ff0966900",
+        "extraction": "A 60-second clip (1:41:20-1:42:20, 720p AV1, video only) downloaded from the publisher's YouTube video on 2026-11-28 with yt-dlp; one native frame 33 seconds in extracted with ffmpeg."
+      },
+      "transformation": "Cropped to 956 x 90 at offset 130,138 of the 1280 x 720 frame (the 'Dashboard' heading and the four totals), no scaling, then losslessly encoded to WebP; decoded pixels verified identical to the crop.",
+      "visualReview": "Inspected after saving (enlarged 2x for reading): Revenue generated $3,134,962, Referrals 21,012, Paying customers 14,034, Promoters 1,115 and 'Campaign: All' are complete and readable. The chart and lists below were blurred by the podcast and are left out, as are the account name, webcams and logo.",
+      "reviewed": true
+    }
+  ]
+}

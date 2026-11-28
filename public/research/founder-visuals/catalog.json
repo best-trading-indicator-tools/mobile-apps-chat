@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-28",
-  "count": 356,
+  "count": 358,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -17210,6 +17210,147 @@
           "kind": "checklist"
         }
       ]
+    },
+    {
+      "id": "vincent-alonzi-trendtrack-1m-mrr-double-down-winning-channel-2026-11-20",
+      "title": "Vincent Alonzi (TrendTrack, $1M MRR): max out the channel that already works before adding channels, then put one specialist on each channel",
+      "author": "Vincent Alonzi (@Bixentee_), founder of TrendTrack, a bootstrapped ad and store research SaaS for e-commerce; guest of the French podcast opensource (hosts Kylian Khalifa and Alexy Mouly)",
+      "url": "https://www.youtube.com/watch?v=f8fcS6zTE9o&t=476s",
+      "type": "youtube",
+      "evidence": "verified",
+      "publishedAt": "2026-11-20",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "SaaS growth",
+        "channel focus",
+        "marketing team structure",
+        "channel specialists",
+        "marketing budget",
+        "influencer marketing",
+        "B2B ads on mobile",
+        "bootstrapped SaaS",
+        "plateau"
+      ],
+      "activationTopics": [
+        "vincentalonzi",
+        "alonzi",
+        "trendtrack"
+      ],
+      "activationPhrases": [
+        "add a new channel",
+        "add another channel",
+        "second channel",
+        "which channel should i",
+        "one channel or several",
+        "focus on one channel",
+        "double down on",
+        "saas plateau",
+        "mrr plateau",
+        "stuck at the same mrr",
+        "hire a media buyer",
+        "hire a marketer",
+        "structure my marketing team",
+        "from 300k",
+        "1m mrr",
+        "million mrr"
+      ],
+      "coverage": "French podcast episode (2:03:20) read in full on 2026-11-28 from its automatic French captions; speakers told apart by question and answer, the audio was not listened to. Picture checked at the three screen shares (Stripe overview at 3:22, Black Friday mode at 1:23-1:25, affiliate dashboard at 1:41:53). Saved: the MRR and ARR cards of the Stripe overview, cropped from the frame at 3:22.",
+      "visuals": [
+        {
+          "id": "vincent-alonzi-trendtrack-stripe-mrr-arr",
+          "title": "TrendTrack's Stripe overview: MRR $1.08M and ARR $12.9M, October 2024 to November 2026",
+          "url": "https://gimmethesauce.com/research/vincent-alonzi-trendtrack/stripe-mrr-arr-overview.webp",
+          "timestampSeconds": 202,
+          "sourceUrl": "https://www.youtube.com/watch?v=f8fcS6zTE9o&t=202s",
+          "basis": "self-reported",
+          "topics": [
+            "MRR curve",
+            "ARR",
+            "TrendTrack",
+            "1M MRR",
+            "Stripe overview"
+          ],
+          "caption": "Vincent Alonzi's screen share of TrendTrack's Stripe overview (all time, monthly): MRR $1.08M and ARR $12.9M at November 2026, flat until early 2025, then steeper each quarter. Shown by the founder on a podcast; not audited.",
+          "publisher": "opensource podcast",
+          "speaker": "Vincent Alonzi",
+          "stage": "strategy",
+          "kind": "chart",
+          "decision": "How steep TrendTrack's MRR curve was on the way to $1M, as context for the founder's channel advice."
+        }
+      ],
+      "summary": "Self-reported (opensource podcast, 20 Nov 2026), part 1 of 7: channel focus. Context: the Stripe overview he shares shows MRR $1.08M and ARR $12.9M in Nov 2026; he says bootstrapped, about 15 people, 13,000+ paying users, $40K MRR in April 2025, $100K around October 2025 and $1M in October 2026. At about $300K MRR the team was about to add ads and other channels. After calls with founders ahead of them and a look at their own numbers, they saw that influencer marketing worked best and that they were \"not even at 10%\" of what it could do, so they rebuilt the team around it first. His rule: the founder keeps co-piloting the channel that brings about 80% of growth and cannot delegate it fully, but adds people to carry it. Then split by channel: one expert per channel (his example: Meta ads, YouTube ads, AppLovin), paid \"5, 10, 15\" to profitably deploy \"50, 100\" more budget a month (thousands, in context), with bonuses for the best placements and the winning creatives. He puts product and marketing at half each. Later, at $1M, he says a company has to \"do everything\" and keep advertising the way Coca-Cola does; their paid ads run on mobile and mostly build awareness, because B2B buyers convert on a computer.",
+      "application": "Sauce synthesis: before opening a second channel, write down what share of last month's new paying customers each channel brought and how much more the best one could still take at the same payback (creators not yet contacted, budget not yet spent). Open the next channel when the best one stops absorbing budget at your payback target, and give each channel one owner with one number. Proposals.",
+      "limits": "Self-reported, one bootstrapped B2B SaaS selling to e-commerce owners and media buyers. The Stripe overview was shown on screen and is not audited; the video title says €1M a month while the dashboard is in dollars. He gives no revenue split by channel (\"I don't have the figures in my head\"), so \"not even at 10%\" is his estimate, and the specialist pay and budget figures are examples with no unit. Conflict of interest: the first link under the video is the podcast's own TrendTrack affiliate link with a discount code. Complementary with Saurav (saurav-salesrobot-bootstrapped-saas-channels-2026-11-19: outbound, then SEO, then content, added one after another). Context-dependent with Jon Yongfook, who found no single channel behind his first 25 customers (yongfook-first-customers): that is the first-customers stage, this is $300K MRR and above. Proposed test: for one quarter put the next marketing hire and 80% of new budget on the best channel; keep going while its cost per new payer stays within 20% of today's, and open a second channel when it does not. Not a Sauce mentor's own experience."
+    },
+    {
+      "id": "vincent-alonzi-trendtrack-1m-mrr-affiliate-program-and-budget-2026-11-20",
+      "title": "Vincent Alonzi (TrendTrack): $3.1M generated by 1,115 affiliates at 20-30% commission, and a budget steered in monthly envelopes",
+      "author": "Vincent Alonzi (@Bixentee_), founder of TrendTrack, a bootstrapped ad and store research SaaS for e-commerce; guest of the French podcast opensource (hosts Kylian Khalifa and Alexy Mouly)",
+      "url": "https://www.youtube.com/watch?v=f8fcS6zTE9o&t=5864s",
+      "type": "youtube",
+      "evidence": "verified",
+      "publishedAt": "2026-11-20",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "affiliate program",
+        "affiliate commission",
+        "SaaS affiliates",
+        "marketing budget allocation",
+        "attribution",
+        "double attribution",
+        "brand awareness",
+        "failed tests",
+        "bootstrapped SaaS"
+      ],
+      "activationTopics": [
+        "vincentalonzi",
+        "alonzi",
+        "trendtrack"
+      ],
+      "activationPhrases": [
+        "affiliate program",
+        "affiliate programme",
+        "affiliates for my saas",
+        "affiliate commission",
+        "what commission",
+        "pay affiliates",
+        "recruit affiliates",
+        "affiliate marketing for",
+        "firstpromoter",
+        "allocate my marketing budget",
+        "marketing budget split",
+        "split my marketing budget",
+        "double attribution",
+        "afford to lose",
+        "failed marketing tests"
+      ],
+      "coverage": "French podcast episode (2:03:20) read in full on 2026-11-28 from its automatic French captions; speakers told apart by question and answer, the audio was not listened to. Picture checked at the three screen shares (Stripe overview at 3:22, Black Friday mode at 1:23-1:25, affiliate dashboard at 1:41:53). Saved: the four totals of the affiliate dashboard, cropped from the frame at 1:41:53 (the rest of the screen is blurred by the podcast).",
+      "visuals": [
+        {
+          "id": "vincent-alonzi-trendtrack-affiliate-totals",
+          "title": "TrendTrack's affiliate dashboard totals: $3.13M generated, 21,012 referrals, 14,034 paying customers, 1,115 promoters",
+          "url": "https://gimmethesauce.com/research/vincent-alonzi-trendtrack/affiliate-dashboard-totals.webp",
+          "timestampSeconds": 6113,
+          "sourceUrl": "https://www.youtube.com/watch?v=f8fcS6zTE9o&t=6113s",
+          "basis": "self-reported",
+          "topics": [
+            "affiliate program",
+            "affiliate partners",
+            "TrendTrack",
+            "affiliate revenue",
+            "promoters"
+          ],
+          "caption": "Vincent Alonzi's screen share of TrendTrack's affiliate dashboard, all campaigns, since the project began: revenue generated $3,134,962, referrals 21,012, paying customers 14,034, promoters 1,115. Revenue attributed to affiliate links by the tool; not audited.",
+          "publisher": "opensource podcast",
+          "speaker": "Vincent Alonzi",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "What a mature affiliate program can add up to, and what its attributed figures do and do not show."
+        }
+      ],
+      "summary": "Self-reported, part 5 of 7: affiliates and budget. He shares his affiliate dashboard: $3,134,962 revenue generated, 21,012 referrals, 14,034 paying customers and 1,115 promoters since the project began, and says this leaves out paid creator placements. Commission is 20 to 30% (30% at the top). Some affiliates, he says, earn more from the program than from their own e-commerce. The share of revenue paid out falls with time: at first most sales carry a commission, then the brand gets known and more people come direct. What he credits: a product that converts, simple marketing, teaching each feature, training material for affiliates, and going to talk to every new e-commerce community (a call, a demo). On budget he cannot give a split (\"it comes in from everywhere\"): spend is steered in monthly envelopes per channel, as much as possible goes to creators, and one envelope pays for calls with experts. Attribution is messy: cookies double-count subscribers who later click an ad, and they tried tracking tools for it. Failed acquisition tests cost them about 20K each; he sees that as an edge over smaller rivals for whom it is a whole month's budget, and says the time to take such risks is once salaries and cash reserves are covered.",
+      "application": "Sauce synthesis: open an affiliate program once the product converts cold visitors, with a recurring commission you can afford for the customer's lifetime, a page of ready material, and a personal demo for each community or creator who teaches your users. Review monthly what share of affiliate sales came from people who already knew you. Set a fixed monthly amount you are willing to lose on tests. Proposals.",
+      "limits": "Self-reported: the dashboard was shown on screen and is not audited; \"revenue generated\" is what the tool attributes to affiliate links, not extra revenue, and he says himself that attribution double-counts. The captions name the tool as \"Force promoteur\", read here as FirstPromoter. The program sells to people who teach e-commerce for a living, an unusually motivated affiliate base. Conflict of interest: the first link under the video is the podcast's own TrendTrack affiliate link with a discount code. Complementary with Saurav (saurav-salesrobot-bootstrapped-saas-channels-2026-11-19: affiliates about 20% of new MRR) and Benny (give affiliates as much margin as you can at the start). Context-dependent with Tibo, who warns that coupon and brand-name placements claim buyers who were coming anyway, and with growth-gems-referral-programs-realistic (user referrals were about 2% of growth for one app: a different mechanism from paid affiliates). Proposed test: for one month, pay no commission on sales where the buyer had visited the site before the affiliate click, and see how much attributed revenue remains. Not a Sauce mentor's own experience."
     },
     {
       "id": "tim-gabe-product-design-trust",

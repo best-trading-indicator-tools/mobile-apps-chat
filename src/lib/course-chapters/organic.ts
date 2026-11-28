@@ -60,6 +60,7 @@ export const chapters: Chapter[] = [
           'A paid referral program rarely carries growth on its own. Alex Ross reports referrals at about 2% of his app’s growth against 10% from word of mouth, which comes from a product people want to share [referrals]. Jon Yongfook’s referral credit had no noticeable effect on his first 25 paying customers [yongfook].',
           'The reward depends on your price. Phil Carter says cash incentives work for high-priced subscriptions, while at Quizlet’s $10–20 a year there is too little margin, so lean on the good feeling of sharing or non-cash perks. Wise cares most about giving the invited friend free use, and The Way gives invited friends extra free sessions [referrals]. Alex Vech lists apps that reward invites with free Premium, extra credits or, at RIZZ, $5 cash when the referred friend pays [vech].',
           'Referrals follow a power law, so give your few super-referrers direct attention, and read referral rates by how long users have been around, since long-time users have already invited their networks [referrals]. Aaron Paul adds a 2026 twist: his app’s 3-friends referral barely moved conversion, but it got users commenting about it under the videos. He argues that the K-factor that matters in consumer apps is now the one of the video about your app [aaron].',
+          'Affiliates are a different tool from user referrals: the partner is not a user inviting a friend but someone who already teaches your buyers, paid a share of each sale. It suits software sold to people who earn money with it. Vincent Alonzi, whose SaaS sells to e-commerce owners, pays 20 to 30% and shows a dashboard that attributes about $3.1M to more than a thousand affiliates, a self-reported total that he says double-counts some buyers [alonzi-affiliates]. Saurav reports affiliates at about 20% of new monthly revenue for his B2B tool [saurav-channels]. Tibo’s caution applies to both: affiliates amplify a product that already converts, and coupon or brand-name placements can claim buyers who were coming anyway, so check how many attributed sales are really new [tibo-affiliates].',
         ],
       },
       {
@@ -87,6 +88,9 @@ export const chapters: Chapter[] = [
       fitbod: doc('jesse-venticinque', '4ea2db5c6dbdb589'),
       widget: doc('david-attias', 'x-1925620652888740221'),
       referrals: note('growth-gems-referral-programs-realistic'),
+      'alonzi-affiliates': note('vincent-alonzi-trendtrack-1m-mrr-affiliate-program-and-budget-2026-11-20'),
+      'saurav-channels': note('saurav-salesrobot-bootstrapped-saas-channels-2026-11-19'),
+      'tibo-affiliates': doc('tibo-maker', '6747580de9dca9dc'),
       yongfook: doc('jon-yongfook', 'yongfook-first-customers'),
       vech: doc('alex-vech', '753ac366e64dce48'),
       aaron: doc('aaron-paul', 'e0203e05df3aaad2'),
