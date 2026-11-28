@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-28",
+  "label": "shared general knowledge / creator and influencer marketing / David Park's Jenni AI playbook as summarised by Matt Gittleson; mentor libraries / Matt Gittleson (his post) and David Park (secondhand account, plus his own 2024 article re-read)",
+  "requestedBy": "David shared the X post on 2026-11-28 as sauce to ingest and asked whether its author is already a persona (he is: Matt Gittleson; David Park is one too).",
+  "source": {
+    "url": "https://x.com/mattgittleson/status/2126411881674125369",
+    "author": "Matt Gittleson (@mattgittleson)",
+    "publishedAt": "2026-11-27T20:24:34Z",
+    "text": "David Park just exited his startup, Jenni AI, after scaling it to $1M MRR.\n\nHere's his creator marketing playbook:",
+    "taggedOnImages": "David Park (@Davidjpark96)",
+    "counters": "6,118 views, 88 likes, 130 bookmarks when read"
+  },
+  "coverage": "Post text and both attached images (two pages of text) read in full via the FxTwitter mirror on 2026-11-28; replies not read. For comparison, David Park's X article of 12 May 2024 (https://x.com/Davidjpark96/status/1789773192435060737, 21,996 characters) and his posts of 29 October and 7 November 2026 were read in full the same way, and one web search for the 2025 figures found no other source.",
+  "notes": [
+    "david-park-creator-playbook-find-bet-convert-2026-11-27",
+    "david-park-creator-playbook-series-scale-commit-2026-11-27"
+  ],
+  "mentorDocuments": [
+    {
+      "slug": "matt-gittleson",
+      "id": "david-park-creator-playbook-2026-11-27"
+    },
+    {
+      "slug": "david-park",
+      "id": "gittleson-playbook-summary-2026-11-27"
+    }
+  ],
+  "updatedMentorDocuments": [
+    {
+      "slug": "david-park",
+      "id": "growth-channel-playbook",
+      "change": "Re-read in full and rewritten with the article's own figures ($4000 for 20 videos a month, 7 million+ impressions, 48 versus 55k followers, 30 million versus 50k views, 300 million+ views, over half a million dollars, 3x LTV to CAC, payback under 3 months). Evidence label unchanged (curated: read through the FxTwitter mirror, as in October)."
+    }
+  ],
+  "claimOrigins": [
+    {
+      "claim": "Creator sourcing from users' following lists, suggested accounts and a fresh account; 100k+ view videos on new accounts",
+      "origin": "David Park, 12 May 2024 article",
+      "status": "restated"
+    },
+    {
+      "claim": "Portfolio of smaller influencers; run a flopped video back; one good partnership pays for failed ones",
+      "origin": "David Park, 12 May 2024 article (\"several\"; \"ten\" is Matt's wording)",
+      "status": "restated, number changed"
+    },
+    {
+      "claim": "Negotiate 3–10 videos and a conversion-based bonus",
+      "origin": "Conversion-based pay is in the 2024 article; \"3–10 videos\" is not",
+      "status": "partly new"
+    },
+    {
+      "claim": "30M-view videos barely converting, 50k-view videos converting well; a straight-up ad beats a passing mention",
+      "origin": "David Park, 12 May 2024 article",
+      "status": "restated"
+    },
+    {
+      "claim": "$4k/mo for 20 videos on a new dedicated account, 7M+ impressions in the first month",
+      "origin": "David Park, 12 May 2024 article (creator with 500k followers)",
+      "status": "restated"
+    },
+    {
+      "claim": "\"POV: you have an essay due\" series: 300M+ views and over $500k in revenue",
+      "origin": "David Park, 12 May 2024 article (\"probably\" 300 million+ views; \"over half a million dollars\")",
+      "status": "restated"
+    },
+    {
+      "claim": "48-follower account outperformed the 55k-follower account with identical content",
+      "origin": "David Park, 12 May 2024 article (\"in some cases\")",
+      "status": "restated"
+    },
+    {
+      "claim": "$20k, $100k, $1M MRR ladder: copy, innovate, proliferate",
+      "origin": "Matt Gittleson's post only",
+      "status": "new, secondhand"
+    },
+    {
+      "claim": "A copied competitor format is often near the end of its lifecycle; pain-point content helps the algorithm find payers",
+      "origin": "Matt Gittleson's post only",
+      "status": "new, secondhand"
+    },
+    {
+      "claim": "David regretted pausing UGC to diversify; 2025 tests; 148 active creators, 3,800 videos, 35.6M views roughly 90 days later; $1M MRR in April 2026",
+      "origin": "Matt Gittleson's post only; David's own posts confirm a plateau, acquisitions, key hires, $10M ARR and a record MRR before closing, without these figures",
+      "status": "new, secondhand, unverified"
+    }
+  ],
+  "comparison": {
+    "verdict": "No direct conflict found in the material checked. Mostly a duplicate of David Park's own 2024 article, which was reused and upgraded; the new parts are complementary or context-dependent.",
+    "duplicate": [
+      "david-park/growth-channel-playbook (same tactics and figures, first-hand, 2024)",
+      "david-park/influencer-portfolio (several smaller bets; high views with weak conversion)"
+    ],
+    "complementary": [
+      "hector-serrano-creator-recruiting",
+      "subscription-playbook-praktika-creator-program",
+      "jake-castillo-shared-native-creator-integration",
+      "andrew-shin-santa-cruz-paleo-ugc-campaign-2026-11-17",
+      "victor-guo-viral-formats-2026-11-03",
+      "thomas-petit-x-organic-ugc-as-paid-creative",
+      "matt-gittleson/ugc-operating-guide",
+      "matt-gittleson/3b49c189abe40717"
+    ],
+    "contextDependent": [
+      {
+        "with": "alex-olim-music-friend-app-micro-creator-network-2026-11-27",
+        "difference": "A straight-up ad that shows the product versus never showing the app: the first for a tool with a visible result, the second for apps sold on identity."
+      },
+      {
+        "with": "nick-lawton-sideshift-ugc-creator-pay",
+        "difference": "A bonus on conversions versus pay gated on views: conversions need a tracked link or code per creator."
+      },
+      {
+        "with": "jake-coppen-scratch-ai-outlier-multiple-organic-playbook-2026-11-26 and robin-dormion-viral-formats-three-layer-format-research-2026-10-25",
+        "difference": "They start from copied formats; the ladder agrees at $20k MRR and moves to original content at $100k MRR."
+      },
+      {
+        "with": "david-park/summer-seasonality and david-park/superhuman-growth-channels",
+        "difference": "David's 2024 material describes reducing organic emphasis in summer and expanding into SEO, affiliates and paid; Matt reports a later regret about pausing UGC to diversify. Secondhand, so the older first-hand statements are not marked outdated."
+      }
+    ],
+    "unresolved": [
+      {
+        "with": "robin-dormion-viral-formats-weekly-hook-variants-2026-10-25",
+        "difference": "\"Copycats will exhaust your winning formats\" and a copied format being near the end of its life, versus formats lasting several months with weekly new hooks."
+      }
+    ]
+  },
+  "nextSteps": [
+    "Ask for or look for David Park's own statement on pausing and restarting UGC (a post, interview or podcast from 2025 or 2026); until then the 2025 figures and the April 2026 $1M MRR stay labelled as Matt's report.",
+    "Proposed test on format lifespan: log each week the median views of your oldest format; switch when it stays below half its first-month median for 3 weeks despite new hooks.",
+    "Proposed test on integration: same creator, same week, one integrated-series video and one plain ad with separate links; keep the one with more paid conversions per 1,000 views."
+  ],
+  "assets": [
+    {
+      "visualId": "david-park-creator-playbook-page-1",
+      "sourcePost": "https://x.com/mattgittleson/status/2126411881674125369",
+      "originalFile": "https://pbs.twimg.com/media/HYKIMNLaQAASxr5.jpg?name=orig",
+      "originalSha256": "60e2f9f821a97aa1aab19e101792826cd71da6cc3a14500c0473dad371609486",
+      "path": "public/research/david-park-creator-playbook/creator-playbook-page-1.webp",
+      "width": 924,
+      "height": 1194,
+      "savedSha256": "a2656efea17381d376e89a282ae336432507f39b8967ed9d3e1d889add5731e0",
+      "decodedPixelsSha256": "7dae8768e9ab004107be102d0772fd3f72915864d46e28e974a5382025d464d2",
+      "originalLanguage": "English",
+      "transformation": "Full original post image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup. The yellow highlight in the title is the author's own.",
+      "visualReview": "Inspected after saving: a white page of black text titled \"David Park's creator marketing playbook ($1M/mo → exit)\" with five headed sections of bullet points (the MRR ladder, finding creators, a portfolio of bets, making viewers want the product, borrowing an audience), all legible. Text only: no presenter, webcam panel, logo or promotional banner.",
+      "reviewed": true
+    },
+    {
+      "visualId": "david-park-creator-playbook-page-2",
+      "sourcePost": "https://x.com/mattgittleson/status/2126411881674125369",
+      "originalFile": "https://pbs.twimg.com/media/HYKIP-1aQAAV2Hv.jpg?name=orig",
+      "originalSha256": "3e7d9bd0235c0d8667f07e08b194577b403378448e83b9a44a1b5eba87c63f39",
+      "path": "public/research/david-park-creator-playbook/creator-playbook-page-2.webp",
+      "width": 924,
+      "height": 1198,
+      "savedSha256": "27affb8b67cf22503cd44581a0fd00a2819ce98be7c11ca705cba8f323bf4553",
+      "decodedPixelsSha256": "e802ef0db4eb607e84000ef69ff0ed90e9d7e200bef7975a57b7faa2161ca248",
+      "originalLanguage": "English",
+      "transformation": "Full original post image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup. The yellow highlight in the title is the author's own.",
+      "visualReview": "Inspected after saving: a white page of black text with five headed sections of bullet points (viral series, extracting everything from a winning format, making each view more valuable, building distribution like a startup, committing once convinced), all legible. One bullet has a stray comma in the original (\"diversify, Jenni's growth channels\"). Text only: no presenter, webcam panel, logo or promotional banner.",
+      "reviewed": true
+    }
+  ]
+}

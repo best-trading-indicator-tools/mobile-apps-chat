@@ -4026,6 +4026,38 @@
         "question": "What video format works for a language app, something like easy to hard levels where viewers find their level?",
         "guidance": "Give the levels family from the Gump library: a row of level tiles from A1 to C2 with the current one lit and a marker on a track, under a question such as “When do you stop understanding?”; the examples have 20.3M, 2.9M and 1.7M views. The reading: it is a test, viewers play to find where they drop out and comment their level. For the app: the video is the placement test and the app is where they move up. Mention the budget and age ladders as the same idea.",
         "answerBoundary": "Single examples with raw views, mostly from language teachers; no install data."
+      },
+      {
+        "sourceId": "david-park-creator-playbook-find-bet-convert-2026-11-27",
+        "sourceUrl": "https://x.com/mattgittleson/status/2126411881674125369",
+        "sourceTitle": "David Park's creator playbook, summarised by Matt Gittleson (1/2): the $20k, $100k, $1M MRR ladder, finding creators, a portfolio of bets, a new account on a borrowed audience",
+        "question": "How do I find influencers that my customers already watch, and should I put my budget on one big creator?",
+        "guidance": "Give the method from David Park's playbook as Matt Gittleson summarises it: look through your users' Instagram following lists for creators several customers follow, explore suggested accounts, then use a fresh research account so the feed brings similar creators; new accounts with multiple 100k+ view videos are the best finds. Spread the budget across smaller influencers, negotiate 3–10 videos and a conversion-based bonus with promising ones, and run a flopped first video back when the audience is right.",
+        "answerBoundary": "Secondhand summary of 2024-era self-reported practice at Jenni AI; no conversion rates or costs per customer."
+      },
+      {
+        "sourceId": "david-park-creator-playbook-find-bet-convert-2026-11-27",
+        "sourceUrl": "https://x.com/mattgittleson/status/2126411881674125369",
+        "sourceTitle": "David Park's creator playbook, summarised by Matt Gittleson (1/2): the $20k, $100k, $1M MRR ladder, finding creators, a portfolio of bets, a new account on a borrowed audience",
+        "question": "Should I pay an established creator to post on a new account dedicated to my product instead of their main account?",
+        "guidance": "Report the Jenni AI case: an established creator posts on a new account dedicated to the product, starts with content similar to the main account and then introduces the product; Jenni paid one creator $4k/mo for 20 videos and the new account generated 7M+ impressions in its first month. Mention Andrew Shin's fresh brand accounts as a second example if retrieved, and that the partnership must be disclosed.",
+        "answerBoundary": "One self-reported case from 2024 with impressions only; no installs or revenue for that account."
+      },
+      {
+        "sourceId": "david-park-creator-playbook-series-scale-commit-2026-11-27",
+        "sourceUrl": "https://x.com/mattgittleson/status/2126411881674125369",
+        "sourceTitle": "David Park's creator playbook, summarised by Matt Gittleson (2/2): viral series, multiplying a winner, original content, UGC run like a startup, committing",
+        "question": "One of our videos went viral. How do we turn it into a viral series and multiply it across several accounts?",
+        "guidance": "Extend the winner before inventing a new idea: Jenni's \"POV: you have an essay due\" series changed the opening scenario and kept the same product demo, for an estimated 300M+ views and over $500k in revenue. Then multiply across creators, accounts, platforms and languages, pay pages to repost and reuse it for paid ads; a 48-follower Jenni account outperformed the 55k-follower one with identical content. Expect copycats to exhaust the format and keep experimenting.",
+        "answerBoundary": "Self-reported estimates from David Park's 2024 article as restated by Matt Gittleson; reposting identical videos across accounts can lose recommendations on Instagram."
+      },
+      {
+        "sourceId": "david-park-creator-playbook-series-scale-commit-2026-11-27",
+        "sourceUrl": "https://x.com/mattgittleson/status/2126411881674125369",
+        "sourceTitle": "David Park's creator playbook, summarised by Matt Gittleson (2/2): viral series, multiplying a winner, original content, UGC run like a startup, committing",
+        "question": "We paused UGC to diversify our growth channels and growth slowed. Should we commit to UGC again?",
+        "guidance": "Report what Matt Gittleson says about David Park: he regretted pausing UGC to diversify Jenni's channels, re-tested in 2025, then hired and acquired startups; roughly 90 days later Jenni had 148 active creators, 3,800 videos and 35.6M views, and Matt credits renewed UGC plus product improvements for the return to growth and $1M MRR in April 2026. Advise re-testing first and committing only if tracked conversions hold.",
+        "answerBoundary": "Matt's secondhand report, and he sells UGC services; about 9,400 views a video with no installs given, and the growth is not separated from product work and acquisitions."
       }
     ]
   },
@@ -8178,9 +8210,25 @@
           "answerBoundary": "Acquisition growth did not resolve the retention problem in that interview; never claim it did.",
           "sourceUrl": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
           "sourceTitle": "David Park: retention remained unresolved while acquisition scaled"
+        },
+        {
+          "sourceId": "growth-channel-playbook",
+          "question": "Should I pay a creator with a big following to start a brand-new account about my product?",
+          "guidance": "David's 2024 case: a creator with 500k followers was paid $4000 for 20 videos a month on a new account dedicated to Jenni, and the first month brought 7 million+ impressions because the algorithm pushed the new account to his existing audience. Start with videos like the main account, then feature the product, and look for a series you can tweak and repost.",
+          "answerBoundary": "One dated self-reported case with impressions only; no installs, revenue or cost per customer for that account.",
+          "sourceUrl": "https://x.com/Davidjpark96/status/1789773192435060737",
+          "sourceTitle": "Park’s long-form playbook: repeatable series, channel sequence and hiring"
+        },
+        {
+          "sourceId": "gittleson-playbook-summary-2026-11-27",
+          "question": "We paused our UGC program to diversify into other channels. Do you regret doing that at Jenni?",
+          "guidance": "Say plainly that this comes from Matt Gittleson's November 2026 summary, not from David's own post: Matt reports that David regretted pausing UGC to diversify, re-tested in 2025, then hired and acquired startups, reaching 148 active creators, 3,800 videos and 35.6M views roughly 90 days later, and $1M MRR in April 2026. Advise re-testing the channel before committing a team to it.",
+          "answerBoundary": "Secondhand and unaudited; David's own posts confirm the plateau, the acquisitions and the hires, not the regret or the figures.",
+          "sourceUrl": "https://x.com/mattgittleson/status/2126411881674125369",
+          "sourceTitle": "Matt Gittleson's November 2026 summary of Park's creator playbook: the MRR ladder, the return to UGC and $1M MRR (secondhand)"
         }
       ],
-      "reviewedAt": "2026-11-01",
+      "reviewedAt": "2026-11-28",
       "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
       "supplementalEvidence": [
         {
@@ -8218,9 +8266,17 @@
           "answerBoundary": "The 25-video anecdote is not a mandatory trial length or a promise that persistence will work.",
           "sourceUrl": "https://www.youtube.com/watch?v=Ca_VnMTosRo",
           "sourceTitle": "Superwall interview: creator coaching, format research and conversion"
+        },
+        {
+          "sourceId": "david-park-creator-playbook-2026-11-27",
+          "question": "How should my creator marketing change between $20k MRR, $100k MRR and $1M MRR?",
+          "guidance": "Use the ladder Matt drew from David Park's Jenni AI playbook: at $20k MRR copy proven formats and learn what your users already watch; at $100k MRR innovate with original content about the pain point your product solves; at $1M MRR proliferate winning formats across an entire creator network, with data on which creators, countries, platforms and formats convert and someone hired to own the channel.",
+          "answerBoundary": "The ladder is Matt's summary of one company's path, the results are Jenni's self-reports, and Matt sells UGC services.",
+          "sourceUrl": "https://x.com/mattgittleson/status/2126411881674125369",
+          "sourceTitle": "Matt's summary of David Park's creator marketing playbook: copy at $20k MRR, innovate at $100k, proliferate at $1M, then commit"
         }
       ],
-      "reviewedAt": "2026-11-01",
+      "reviewedAt": "2026-11-28",
       "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
       "supplementalEvidence": [
         {

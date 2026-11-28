@@ -68,6 +68,7 @@ import adaptyGoogleSearchProvenance from '../content/research/adapty-google-sear
 import jamilRashidProvenance from '../content/research/jamil-rashid-creative-system-provenance.json';
 import miniDramaProvenance from '../content/research/mini-drama-director-provenance.json';
 import gumpViralFormatsProvenance from '../content/research/gump-viral-formats-provenance.json';
+import parkPlaybookProvenance from '../content/research/david-park-creator-playbook-provenance.json';
 
 const sources = [...sourceRecords, ...designKnowledge] as MarketingKnowledgeDocument[];
 
@@ -592,7 +593,7 @@ test('viral-feature examples keep their publisher images and provenance in share
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + kwonFirstScreenProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length + alexisHedleyProvenance.assets.length + ericCosuleaProvenance.assets.length + nicholasCalezProvenance.assets.length + davidRazmadzeProvenance.assets.length + grokNov25Provenance.assets.length + grokNov26Provenance.assets.length + grokNov27Provenance.assets.length + xScoutNov27Provenance.assets.length + jakeCoppenProvenance.assets.length + hamzaAlsamraeeProvenance.assets.length + sparkAdsXProvenance.assets.length + adaptyAppleAdsProvenance.assets.length + adaptyGoogleSearchProvenance.assets.length + jamilRashidProvenance.assets.length + maxHirschPaywallProvenance.assets.length + miniDramaProvenance.assets.length + tallyAiSearchProvenance.assets.length + tapcookNeateatProvenance.assets.length + sweatmatesProvenance.assets.length + dormionProvenance.assets.length + gumpViralFormatsProvenance.images.familyGrids.length);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length + timDesignVisuals.assets.length + appMagicDecadeProvenance.assets.length + appsFlyerProvenance.assets.length + appsFlyerGamingProvenance.assets.length + ikeaEffectProvenance.assets.length + yanmeProvenance.assets.length + yasminCultBrandProvenance.assets.length + growthGemsProvenance.visuals.length + thomasPetitXProvenance.assets.length + victorGoalsProvenance.assets.length + andreyStoryboardProvenance.assets.length + instagramMosseriProvenance.assets.length + gobbiCarouselProvenance.assets.length + kwonStoryProvenance.assets.length + kwonFirstScreenProvenance.assets.length + redditGuideProvenance.assets.length + airbridgeAdTruthProvenance.assets.length + martinWangProvenance.assets.length + zachRanceProvenance.assets.length + alexisHedleyProvenance.assets.length + ericCosuleaProvenance.assets.length + nicholasCalezProvenance.assets.length + davidRazmadzeProvenance.assets.length + grokNov25Provenance.assets.length + grokNov26Provenance.assets.length + grokNov27Provenance.assets.length + xScoutNov27Provenance.assets.length + jakeCoppenProvenance.assets.length + hamzaAlsamraeeProvenance.assets.length + sparkAdsXProvenance.assets.length + adaptyAppleAdsProvenance.assets.length + adaptyGoogleSearchProvenance.assets.length + jamilRashidProvenance.assets.length + maxHirschPaywallProvenance.assets.length + miniDramaProvenance.assets.length + tallyAiSearchProvenance.assets.length + tapcookNeateatProvenance.assets.length + sweatmatesProvenance.assets.length + dormionProvenance.assets.length + gumpViralFormatsProvenance.images.familyGrids.length + parkPlaybookProvenance.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -1829,5 +1830,49 @@ test('Robin Dormion viral-format notes answer their scenarios, stay self-reporte
     assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
   }
   for (const question of ['How do I write a cold email to investors?', 'What should my push notification strategy be?', 'How do I price a B2B SaaS annual plan?'])
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
+});
+
+test('David Park\'s creator playbook (Matt Gittleson\'s summary) answers its scenarios, stays labelled secondhand and keeps both pages intact', async () => {
+  const ids: string[] = parkPlaybookProvenance.notes;
+  assert.equal(ids.length, 2);
+  const notes = ids.map(id => sources.find(n => n.id === id)!);
+  for (const note of notes) {
+    assert.equal(note.url, 'https://x.com/mattgittleson/status/2126411881674125369');
+    assert.match(note.summary, /^Secondhand: Matt\'s two-page summary/);
+    assert.match(note.limits, /^Secondhand, self-reported: Matt\'s wording, not David\'s; Matt sells UGC services/);
+    // The tactics that David Park published himself stay traceable to his own 2024 article.
+    assert.match(note.limits, /x\.com\/Davidjpark96\/status\/1789773192435060737/);
+    assert.match(note.limits, /Proposed test/);
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.ok(JSON.stringify(note).length <= 6000);
+  }
+  // What only Matt reports must not read as David's own statement or as audited results.
+  assert.match(notes[1].summary, /Matt reports that David regretted pausing UGC/);
+  assert.match(notes[1].limits, /no public statement by David found/);
+  assert.match(notes[1].limits, /about 9,400 views a video/);
+  assert.match(notes[0].limits, /the "ten" is Matt\'s/);
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 4);
+  for (const scenario of scenarios) {
+    const found = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(found.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(found).length <= 8000);
+  }
+  // A reviewed scenario this note once displaced keeps its own evidence.
+  assert.ok(retrieveMarketingKnowledge('One of our creator videos just went viral. Should we make 50 more like it right away?').some(n => n.id === 'daniel-kwon-first-screen-story-hunt-2026-11-20'));
+  assert.equal(parkPlaybookProvenance.assets.length, 2);
+  for (const asset of parkPlaybookProvenance.assets) {
+    const visual = notes.flatMap(n => n.visuals).find(v => v.id === asset.visualId)!;
+    assert.equal(visual.basis, 'self-reported');
+    assert.equal(asset.originalLanguage, 'English');
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
+  for (const question of ['How do I write a cold email to investors?', 'What should my push notification strategy be?', 'How do I price a B2B SaaS annual plan?', 'How do I reduce churn in my subscription app?'])
     assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
 });

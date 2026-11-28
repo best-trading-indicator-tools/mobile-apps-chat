@@ -29540,20 +29540,28 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "url": "https://x.com/Davidjpark96/status/1789773192435060737",
       "type": "x",
       "evidence": "curated",
-      "checkedAt": "2026-10-30",
+      "checkedAt": "2026-11-28",
       "topics": [
-        "growth playbook",
-        "UGC",
-        "influencer",
-        "SEO",
-        "paid ads",
-        "LTV",
         "CAC",
+        "conversion bonus",
+        "dedicated product account",
+        "distribution",
+        "follower count",
+        "growth playbook",
         "hiring",
-        "distribution"
+        "influencer",
+        "LTV",
+        "paid ads",
+        "paid ads payback",
+        "portfolio of bets",
+        "SEO",
+        "UGC",
+        "views versus conversions",
+        "viral series"
       ],
-      "summary": "Park describes turning successful short videos into repeatable series, adapting them across platforms and languages, then restarting experimentation when a format tires. For influencers he starts from existing users’ interests, checks geography and past sponsored work, and spreads risk across partnerships. He reports examples where fewer views produced more conversions. SEO begins once power users are understood, despite its slower feedback; branded search should not all be credited to SEO. Paid acquisition follows useful audience and creative data, with historical LTV/CAC and payback gates rather than a fixed spend target. Once a channel works, he documents it and hires for speed and resilience to take it over. His numerical results, platform explanations and thresholds are dated self-reports, not current guarantees. The full authored text was read through a public mirror, not a logged-in X session.",
-      "publishedAt": "2024-05-12"
+      "summary": "David Park's own X article (12 May 2024), \"How to go from 0 to $5M ARR profitably\". Organic short-form: follower counts don't matter; he would sponsor a fresh account over a YouTuber with a million subs at similar views. Find a face, craft a viral \"series\", multiply accounts. He paid a creator with 500k followers $4000 for 20 videos a month on a brand-new account dedicated to Jenni; the first month brought 7 million+ impressions as the algorithm pushed the new account to the creator's existing audience. Start with videos like the creator's main account, then feature the product; post 1+ videos per day and repost on Reels, TikTok and Shorts. A series is a video you tweak slightly and repost: \"POV you have an essay due\" kept the same ending in Jenni with a different 10 second intro, has \"probably\" generated 300 million+ views and made \"over half a million dollars\". Jenni ran about 5 accounts; in some cases one with 48 followers got more views than the main account with 55k, with identical videos. Then translate, sponsor other pages to repost, reuse for paid ads, and restart when copycats play the series out. Influencers: start from the accounts your users follow, use suggested similar accounts recursively, then a new account whose feed surfaces more; a new-ish account with multiple 100k+ view videos is \"absolute GOLD\". DMs beat emails; say it is paid; never pay more than half upfront; tie part of the pay to conversions by coupon code or UTM link; check viewer countries and past sponsored videos. Views are irrelevant: videos with 30 million views gave barely any conversions while a 50k-view video converted \"like hotcakes\", and a straight-up ad converts better than a casual mention. Make a portfolio of bets and run a flopped first video back when the account has conversion potential. SEO starts once power users are understood; branded search should not all be credited to SEO. Paid ads came last, only after product-market fit, 3x LTV to CAC and a payback under 3 months. Once a channel works, document it and hire for resilience and speed; the marketing team was 3 people. Coverage: full authored text read via the FxTwitter mirror on 2026-11-28 (earlier read through another public mirror). Limits: dated self-reports for a student writing tool sold on the web; no cohorts, conversion rates or audit. Matt Gittleson reports (27 November 2026) that David later regretted pausing UGC to diversify channels; that is Matt's account, not David's own statement, so the channel order here stands as David's last first-hand position.",
+      "publishedAt": "2024-05-12",
+      "principle": true
     },
     {
       "id": "superhuman-growth-channels",
@@ -29620,6 +29628,32 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "company exit",
         "humorous list"
       ]
+    },
+    {
+      "id": "gittleson-playbook-summary-2026-11-27",
+      "url": "https://x.com/mattgittleson/status/2126411881674125369",
+      "title": "Matt Gittleson's November 2026 summary of Park's creator playbook: the MRR ladder, the return to UGC and $1M MRR (secondhand)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Secondhand account, not David's own words: Matt Gittleson, who built UGC at Jenni AI, posted a two-page summary of David Park's creator marketing playbook on 27 November 2026 and tagged David on both pages. Most sections restate David's May 2024 article (creator sourcing from users' following lists, a portfolio of smaller influencers, views versus conversions, an established creator on a new dedicated account, the \"POV: you have an essay due\" series, a 48-follower account beating the 55k one). What is new in Matt's summary: (1) a ladder by revenue: at $20k MRR copy proven formats and understand what users already want to watch; at $100k MRR innovate with original content about the pain point the product solves; at $1M MRR proliferate winning formats across an entire creator network. (2) By the time you copy a competitor's viral format it is often closer to the end of its lifecycle than the beginning; content built around the product's pain point helps the algorithm find likelier payers. (3) Scaling UGC is almost a startup in itself, with its own team, systems and risks; collect data on which creators, countries, platforms and formats convert, and hire someone to become better at the channel than you. (4) Matt reports that David regretted pausing UGC to diversify Jenni's growth channels; after new tests in 2025 he immediately started hiring and acquiring startups, and roughly 90 days later Jenni had 148 active creators, 3,800 videos and 35.6M views. Matt quotes the lesson as \"Most startups die slow deaths because they take half measures\" and says renewed UGC investment and product improvements helped Jenni return to growth, reaching $1M MRR in April 2026 before the acquisition was announced in October.\nCoverage: Post text and both images read in full via the FxTwitter mirror on 2026-11-28; replies not read. Limits: Matt's report, unaudited, and Matt sells UGC services. No public statement by David confirming the regret, the 2025 figures or the April 2026 $1M MRR was found (searched 2026-11-28); his own posts give $10M ARR, \"startup stops growing\", \"double down on Jenni\", \"acquire companies\", \"add key hires\" and \"our highest MRR ever shortly before deal close\". Under the recency rule a secondhand paraphrase cannot replace David's own dated statements: present this as what Matt reports about David's later thinking, and keep the 2024 channel order (organic, influencers, SEO alongside, paid ads last) as his last first-hand position. 35.6M views over 3,800 videos is about 9,400 views a video (Sauce arithmetic); no installs or revenue are given for that period, and the return to growth is not separated from product work and acquisitions.",
+      "checkedAt": "2026-11-28",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "creator marketing playbook",
+        "MRR ladder",
+        "pausing UGC",
+        "diversifying growth channels",
+        "commit to a channel",
+        "half measures",
+        "creator network",
+        "scaling UGC",
+        "format lifecycle",
+        "original content",
+        "$1M MRR",
+        "Jenni AI growth plateau",
+        "Matt Gittleson"
+      ],
+      "principle": true
     }
   ],
   "matt-gittleson": [
@@ -29882,6 +29916,37 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "David (Jenni AI)",
         "decision to share"
       ]
+    },
+    {
+      "id": "david-park-creator-playbook-2026-11-27",
+      "url": "https://x.com/mattgittleson/status/2126411881674125369",
+      "title": "Matt's summary of David Park's creator marketing playbook: copy at $20k MRR, innovate at $100k, proliferate at $1M, then commit",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt Gittleson, in his own X post (27 November 2026), a month after Jenni AI's sale: two pages summarising founder David Park's creator marketing playbook. Matt built UGC at Jenni, so he reports part of it from the inside, but the playbook and the results are David's and Jenni's. The ladder: at $20k MRR copy proven formats and understand what your users already want to watch; at $100k MRR innovate with original content about the pain point your product solves; at $1M MRR proliferate winning formats across an entire creator network. \"Most founders can copy. Some can innovate. Very few can scale.\" Nine sections follow. Find creators through your users' Instagram following lists, suggested accounts and a fresh research account (new accounts with multiple 100k+ view videos are \"absolute gold\"). Spread the budget across smaller influencers, negotiate 3–10 videos and a conversion-based bonus with promising ones, and run a flopped first video back if the audience is right. Make viewers want the product: Jenni has had 30M-view videos barely convert while 50k-view videos converted exceptionally well, and a straight-up ad can beat a passing mention. Pay an established creator to post on a new account dedicated to your product ($4k/mo for 20 videos, 7M+ impressions in the first month). Turn a viral video into a series (the \"POV: you have an essay due\" format: an estimated 300M+ views and over $500k in revenue), then multiply it across creators, accounts, platforms and languages, meme pages and paid ads; a 48-follower Jenni account outperformed its 55k-follower account with identical content. Copied competitor formats are often near the end of their lifecycle, so original content built on your product's pain point makes each view more valuable. Scaling UGC is almost a startup in itself: collect data on which creators, countries, platforms and formats convert and hire someone to own the channel. Finally, commit: Matt reports that David regretted pausing UGC to diversify Jenni's growth channels; after new tests in 2025 he started hiring and acquiring startups, and roughly 90 days later Jenni had 148 active creators, 3,800 videos and 35.6M views. Matt says renewed UGC investment plus product improvements helped Jenni return to growth, reaching $1M MRR in April 2026 before the acquisition was announced in October.\nCoverage: Post text and both attached images read in full via the FxTwitter mirror on 2026-11-28; replies not read. Compared the same day with David Park's own X article of 12 May 2024, read in full. Limits: the creator-sourcing, portfolio, conversion, new-account, series and multi-account sections restate that 2024 article, which carries the same figures; the MRR ladder, the lifecycle point, the regret about pausing UGC, the 2025 figures and the April 2026 $1M MRR appear only in Matt's post and are his report, unaudited. 35.6M views over 3,800 videos is about 9,400 views a video (Sauce arithmetic), with no installs or revenue given. Matt runs the UGC agency HardLaunch, so the conclusion also serves his business. It agrees with his earlier notes (a viral video can produce no business result; test whether a format travels across accounts).",
+      "checkedAt": "2026-11-28",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "creator marketing playbook",
+        "Jenni AI",
+        "David Park",
+        "MRR ladder",
+        "copy proven formats",
+        "original content",
+        "creator network",
+        "find influencers",
+        "portfolio of bets",
+        "conversion-based bonus",
+        "views versus conversions",
+        "dedicated product account",
+        "viral series",
+        "multiply accounts",
+        "format lifecycle",
+        "scaling UGC",
+        "pausing UGC",
+        "commit to a channel"
+      ],
+      "principle": true
     }
   ],
   "jake-motyl": [

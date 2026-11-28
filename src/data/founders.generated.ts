@@ -36709,6 +36709,11 @@ export const FOUNDERS: Founder[] = [
         "title": "47 Simple Steps to Go From $0 to Selling Your Company (only takes 16 years to complete!)",
         "url": "https://x.com/Davidjpark96/status/2119207592383877256",
         "type": "x"
+      },
+      {
+        "title": "Matt Gittleson’s summary of Park’s creator playbook and the return to UGC (secondhand)",
+        "url": "https://x.com/mattgittleson/status/2126411881674125369",
+        "type": "x"
       }
     ],
     "library": [
@@ -36880,20 +36885,31 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/Davidjpark96/status/1789773192435060737",
         "type": "x",
         "evidence": "curated",
-        "checkedAt": "2026-10-30",
+        "checkedAt": "2026-11-28",
         "publishedAt": "2024-05-12",
         "topics": [
-          "growth playbook",
-          "UGC",
-          "influencer",
-          "SEO",
-          "paid ads",
-          "LTV",
           "CAC",
-          "hiring",
+          "conversion bonus",
+          "dedicated product account",
           "distribution",
+          "follower count",
+          "growth playbook",
+          "hiring",
+          "influencer",
+          "LTV",
+          "paid ads",
+          "paid ads payback",
+          "portfolio of bets",
+          "SEO",
+          "UGC",
+          "views versus conversions",
+          "viral series",
+          "creator",
+          "brand",
+          "product",
+          "ads",
           "seo",
-          "acquisition"
+          "ugc"
         ]
       },
       {
@@ -36968,6 +36984,39 @@ export const FOUNDERS: Founder[] = [
           "humorous list",
           "revenue",
           "product"
+        ]
+      },
+      {
+        "id": "gittleson-playbook-summary-2026-11-27",
+        "title": "Matt Gittleson's November 2026 summary of Park's creator playbook: the MRR ladder, the return to UGC and $1M MRR (secondhand)",
+        "url": "https://x.com/mattgittleson/status/2126411881674125369",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "creator marketing playbook",
+          "MRR ladder",
+          "pausing UGC",
+          "diversifying growth channels",
+          "commit to a channel",
+          "half measures",
+          "creator network",
+          "scaling UGC",
+          "format lifecycle",
+          "original content",
+          "$1M MRR",
+          "Jenni AI growth plateau",
+          "Matt Gittleson",
+          "ugc",
+          "ai",
+          "creator",
+          "revenue",
+          "product",
+          "hiring",
+          "acquisition",
+          "seo",
+          "ads"
         ]
       }
     ]
@@ -37077,6 +37126,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Matt Gittleson on why he decided to publicly post about what David and Jenni have achieved",
         "url": "https://x.com/mattgittleson/status/2115794434126467325",
+        "type": "x"
+      },
+      {
+        "title": "Matt’s summary of David Park’s creator marketing playbook at Jenni AI",
+        "url": "https://x.com/mattgittleson/status/2126411881674125369",
         "type": "x"
       }
     ],
@@ -37359,6 +37413,43 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "revenue",
           "product"
+        ]
+      },
+      {
+        "id": "david-park-creator-playbook-2026-11-27",
+        "title": "Matt's summary of David Park's creator marketing playbook: copy at $20k MRR, innovate at $100k, proliferate at $1M, then commit",
+        "url": "https://x.com/mattgittleson/status/2126411881674125369",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-28",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "creator marketing playbook",
+          "Jenni AI",
+          "David Park",
+          "MRR ladder",
+          "copy proven formats",
+          "original content",
+          "creator network",
+          "find influencers",
+          "portfolio of bets",
+          "conversion-based bonus",
+          "views versus conversions",
+          "dedicated product account",
+          "viral series",
+          "multiply accounts",
+          "format lifecycle",
+          "scaling UGC",
+          "pausing UGC",
+          "commit to a channel",
+          "ai",
+          "creator",
+          "ugc",
+          "product",
+          "revenue",
+          "ads",
+          "hiring",
+          "acquisition"
         ]
       }
     ]
