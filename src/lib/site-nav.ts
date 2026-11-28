@@ -18,6 +18,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: '/course', label: 'Course: idea to revenue', note: 'Eight steps, a free tool for each' },
       { href: '/ideas', label: 'App ideas', note: 'Ideas with receipts: who already earns there' },
       { href: '/questions', label: 'Questions', note: 'Short sourced answers to maker questions' },
+      { href: '/no-views', label: 'Why no views?', note: '32 reasons app videos flop, with the fix' },
       { href: '/templates', label: 'Templates', note: 'Paywall, onboarding, ads and UGC briefs' },
       { href: '/paywalls', label: 'Paywall examples', note: 'Real paywalls from top-earning apps' },
       { href: '/trends', label: 'Trends', note: 'What app builders are watching this week' },

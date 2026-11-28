@@ -24,6 +24,7 @@ export const PAGE_UPDATED: Record<string, string> = {
   '/directory/terms': '2026-11-16',
   '/methodology': '2026-11-17',
   '/newsletter': '2026-11-22',
+  '/no-views': '2026-11-28',
   '/platform-rules': '2026-11-18',
   '/press': '2026-11-16',
   '/security': '2026-11-20',

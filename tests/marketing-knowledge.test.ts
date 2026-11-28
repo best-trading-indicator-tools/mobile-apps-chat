@@ -54,6 +54,7 @@ import grokNov25Provenance from '../content/research/grok-marketing-2026-11-25-p
 import grokNov26Provenance from '../content/research/grok-marketing-2026-11-26-provenance.json';
 import xScoutNov27Provenance from '../content/research/x-for-you-scout-2026-11-27-provenance.json';
 import jakeCoppenProvenance from '../content/research/jake-coppen-organic-outlier-playbook-provenance.json';
+import pitaultProvenance from '../content/research/jeremy-pitault-1633-app-videos-provenance.json';
 import hamzaAlsamraeeProvenance from '../content/research/hamza-alsamraee-provenance.json';
 import maxHirschPaywallProvenance from '../content/research/max-hirsch-paywall-playbook-provenance.json';
 import tallyAiSearchProvenance from '../content/research/tally-ai-search-provenance.json';
@@ -1711,6 +1712,33 @@ test('Hamza Alsamraee shared notes answer their scenarios, keep the conflict of 
   }
   // An existing scenario about creative hit rates keeps its own source first in line.
   assert.ok(retrieveMarketingKnowledge("Why haven't my first weeks of creative testing found a winner, and what hit rate should I expect?").some(n => n.id === 'growth-gems-creative-testing-volume-and-hit-rate'));
+  for (const question of ['How do I write a cold email to investors?', 'What should my push notification strategy be?', 'How do I price a B2B SaaS annual plan?'])
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
+});
+
+test('Jeremy Pitault app-video notes answer their scenarios, stay self-reported views-only evidence, and create no persona', () => {
+  const ids: string[] = pitaultProvenance.notes;
+  assert.equal(ids.length, 6);
+  const notes = ids.map(id => sources.find(n => n.id === id)!);
+  assert.equal(new Set(notes.map(n => n.url)).size, 6);
+  for (const note of notes) {
+    assert.match(note.url, /^https:\/\/www\.youtube\.com\/watch\?v=45JR-FwfxcU&t=\d+s$/);
+    assert.match(note.summary, /^Self-reported/);
+    assert.match(note.limits, /^Self-reported/);
+    assert.match(note.limits, /downloads are unknown/);
+    assert.match(note.limits, /Conflict of interest/);
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.equal(note.visuals.length, 0);
+    assert.ok(JSON.stringify(note).length <= 4600);
+  }
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 6);
+  for (const scenario of scenarios) {
+    const found = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(found.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(found).length <= 8000);
+  }
+  assert.equal(pitaultProvenance.assets.length, 0);
   for (const question of ['How do I write a cold email to investors?', 'What should my push notification strategy be?', 'How do I price a B2B SaaS annual plan?'])
     assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
 });

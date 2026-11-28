@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-28",
+  "label": "shared general knowledge / organic short-form video for apps / what flops, hooks, app placement, filming, formats, variance and repeating formats (Jeremy Pitault, 1,633 app videos)",
+  "requestedBy": "David shared the YouTube link on 2026-11-28 as good general video marketing knowledge for Sauce, with no persona to be created.",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=45JR-FwfxcU",
+    "title": "J'ai analysé 1 633 vidéos d'apps et j'ai appris ça (32 leçons)",
+    "author": "Jeremy Pitault (@jeremy_pitault)",
+    "channel": "https://www.youtube.com/channel/UCG3ElQ0v4dyI71RDdac4ftw",
+    "publishedAt": "2026-11-19",
+    "language": "French",
+    "durationSeconds": 1576
+  },
+  "coverage": "All 26:16 read on 2026-11-28 from YouTube's automatic French captions and their English auto-translation (both downloaded with yt-dlp, no login). The audio was not listened to. The picture was sampled at one frame every 10 seconds (158 frames, 720p) plus 22 close-ups at the moments example videos are shown, to check on-screen view counters and account handles. On-screen counters animate upward, so mid-count frames (for example 364,531 likes, 831,587 views, 62,092,153 views) are not the final figures; the spoken figures in the French captions are used (555,700 likes, 981,100 views, 63 million views).",
+  "appNames": "Confirmed by on-screen handle: Quizard (@quizard.ai), Yuka (@yuka_app), Timo (@timoapp), Jotbot (@myjotbot, heard as 'Jod Bot'), StudyFetch (@studyfetchjeanne), Push Up Arena (@pushuparena.app), Finch (@finchcare). From captions only: Turbo AI, Soundscape, Skylight, Brainrot, Moshi, Mello. Described by category because the caption spelling could not be confirmed: the learn-to-code app ('Side me'), the ingredient-scanning app ('Talo'/'Tallo'), the calorie-scanning app ('Calscan'), the note app of the 'my mom showed me' video ('Coconut', left out of the notes), the weight-loss app with cats, the Pilates app and the investing app.",
+  "visuals": "None saved. The video is made of lesson title cards, a seven-part plan card, counters and other creators' TikTok and Instagram videos, many with faces; there is no chart, table or framework slide that answers a question better than the text.",
+  "exclusions": [
+    "His sales pitch (free PDF of 100 viral contents, action plan, strategy call) is recorded only as a conflict of interest.",
+    "Lesson 25's advice to raise the viewer's anxiety for about 40 seconds before showing the app is reported as his description and not coached; the application line asks for accurate news and no manufactured fear.",
+    "Lesson 22 (put your app in a top 3 list) is kept with the condition that the maker says the app is theirs."
+  ],
+  "comparison": {
+    "verdict": "No direct conflict found in the material checked; mostly complementary, with four context-dependent differences kept side by side in the notes' limits.",
+    "duplicates": [],
+    "complementary": [
+      "kyler-organic-app-placement-2026-10-25: problem-first videos, let viewers ask for the app (Pitault adds counts: 14 of 15 presentation videos under the account's usual views; about 15% of comments ask for the app)",
+      "x-launch-top100-2026-paid-views-like-rate: huge views with almost no likes read as paid or disliked",
+      "daniel-hangan-silent-ugc-2026-11-24: text hook on frame one, 8-12 second videos",
+      "eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26: faceless phone POV with the app on screen in the first seconds",
+      "matheus-gobbi-carousel-distribution-system-2026-11-18 and holly-frick-ugc-campaign-rules-2026-11-19: carousels as a cheap test format",
+      "instagram-originality-recommendations-visuals-2024-2026: identical reposts lose recommendations",
+      "jake-coppen-scratch-ai-outlier-multiple-organic-playbook-2026-11-26: remake a proven format without changing the pacing"
+    ],
+    "contextDependent": [
+      "App name: App Mafia (appmafia-2-2-1-viral-design) wants the name visible where viewers can identify it; Pitault and Kyler leave it out and let viewers ask. Different goals (identification versus retention).",
+      "Fidelity: Martin Wang (martin-wang-copy-the-reason-a-format-went-viral) says surface copies flop and to keep only the reason a format worked; Pitault says to copy shot lengths, music, angle and voice to the letter and change only the niche and app.",
+      "Repetition: Briar Cochran (briar-cochran-space-out-an-outlier-and-vary-the-format, briar-cochran-content-mindset-tier-list-trials-volume-ai) spaces a winning topic weekly and ranks out-volume posting and identical hook copies low for personal brands; Pitault posts a format at least 10 times with new subjects on app accounts reaching non-followers.",
+      "Re-edits and music: Eglitis re-edits one reel (mirror, new audio) and reports it worked; Pitault says never to republish the same video and to keep the same music when remaking."
+    ],
+    "proposedTests": [
+      "Name on screen: the same format posted with and without the app name visible, at least 10 posts each, judged on installs per 1,000 views with 'what app is this' comments as a guardrail. If the named version installs as well or better, keep the name.",
+      "Fidelity: ten faithful remakes of one proven format against ten that keep only its mechanism, compared on median views against the account's usual views and on installs per 1,000 views. If the mechanism-only batch matches the faithful one, fidelity is not what carries the format for this app."
+    ]
+  },
+  "course": {
+    "updated": [
+      "organic › hooks-first-seconds › Name the subject, then add a surprise you can deliver (viewer-first hooks)",
+      "organic › formats-that-work › Make the product the content (ad-like videos, filming, app placement)",
+      "organic › volume-cadence-accounts › When something hits, repeat it the right way (variance and remakes)"
+    ],
+    "leftOut": [
+      "seven-formats: its formats (input then output, carousels, comparisons, product as content) are already taught in the formats chapter; it stays in chat knowledge and on the Learn page."
+    ]
+  },
+  "notes": [
+    "jeremy-pitault-1633-app-videos-ad-like-videos-flop-2026-11-19",
+    "jeremy-pitault-1633-app-videos-viewer-first-hooks-2026-11-19",
+    "jeremy-pitault-1633-app-videos-when-to-show-the-app-2026-11-19",
+    "jeremy-pitault-1633-app-videos-how-to-film-the-app-2026-11-19",
+    "jeremy-pitault-1633-app-videos-seven-formats-2026-11-19",
+    "jeremy-pitault-1633-app-videos-variance-repeat-formats-2026-11-19"
+  ],
+  "assets": []
+}

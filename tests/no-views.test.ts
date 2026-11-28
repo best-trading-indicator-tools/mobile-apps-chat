@@ -1,0 +1,34 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import sources from '../content/research/marketing-knowledge.json';
+import { NO_VIEWS_SOURCE, REASON_PARTS, TOP_24, VIEW_PAIRS } from '../src/lib/seo/no-views';
+import { NAV_GROUPS } from '../src/lib/site-nav';
+
+const notes = new Map(sources.map(n => [n.id, n]));
+// "5.2 million", "8,282", "15%": each figure as written must be in the note it is taken from.
+const figures = (text: string) => text.match(/\d[\d,.]*\d(?: million)?|\d+(?: million)?/g) ?? [];
+
+test('the 32 reasons page lists 32 numbered reasons, each with a fix', () => {
+  const all = REASON_PARTS.flatMap(part => part.reasons);
+  assert.deepEqual(all.map(r => r.n), Array.from({ length: 32 }, (_, i) => i + 1));
+  for (const r of all) assert.ok(r.reason.length > 10 && r.fix.length > 10, String(r.n));
+  assert.ok(NAV_GROUPS.find(g => g.id === 'learn')!.links.some(l => l.href === '/no-views'));
+});
+
+test('every figure on the 32 reasons page is in the research note of its part', () => {
+  for (const part of REASON_PARTS) {
+    const note = notes.get(NO_VIEWS_SOURCE.notePrefix + part.note);
+    assert.ok(note, part.note);
+    assert.ok(note.url.endsWith(`&t=${part.t}s`), part.id);
+    const text = `${note.title} ${note.summary}`;
+    for (const r of part.reasons) for (const n of figures(`${r.proof ?? ''} ${r.fix}`))
+      assert.ok(text.includes(n), `reason ${r.n}: “${n}” is not in ${part.note}`);
+  }
+});
+
+test('the two charts on the 32 reasons page only use figures from the notes', () => {
+  const text = [...notes.values()].filter(n => n.id.startsWith(NO_VIEWS_SOURCE.notePrefix)).map(n => n.summary).join(' ');
+  const written = (n: number) => n >= 1_000_000 ? `${+(n / 1_000_000).toFixed(1)} million` : n.toLocaleString('en-US');
+  for (const pair of VIEW_PAIRS) for (const n of [pair.hit, pair.flop]) assert.ok(text.includes(written(n)), `${pair.label}: ${written(n)}`);
+  for (const row of TOP_24) assert.ok(new RegExp(`\\b${row.count === 1 ? 'only one' : row.count + ' '}`).test(text), row.label);
+});
