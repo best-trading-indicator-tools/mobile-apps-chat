@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-28",
+  "label": "shared general knowledge / paid ads / AI-animated story ads: camouflage, story and craft, audience research, skill order (TJ \"Pounds\" on Ads with Cami)",
+  "requestedBy": "David shared the YouTube link on 2026-11-28 with the words \"paid ads sauce\". Filed as shared paid-ads knowledge. No persona was requested or created.",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=UuDSEt1HhI8",
+    "title": "The Guy Behind Hollywood-Level AI Animated Ads | Ft. Pounds",
+    "author": "TJ \"Pounds\" (@pounddz on X), guest; Cami (@adswithcami), host",
+    "channel": "https://www.youtube.com/@adswithcami",
+    "publishedAt": "2026-11-25",
+    "language": "English",
+    "durationSeconds": 3802,
+    "descriptionLinks": [
+      "https://x.com/pounddz",
+      "https://revana.si/",
+      "https://instagram.com/adswithcami",
+      "https://twitter.com/adswithcami"
+    ]
+  },
+  "coverage": "All 1:03:22 read on 2026-11-28 from YouTube's automatic English captions (en-orig, downloaded with yt-dlp, no login). The audio was not listened to. The picture was sampled at one frame every 20 seconds from a 360p copy: two people talking at a table, with a few seconds of his ads and a tweet card in the intro.",
+  "names": "The captions spell names by ear. Kept as heard and not relied on: 'Frankie Shaw' (the creator whose AI UGC inspired him), 'Joey' (author of the acting skill), 'Christian' (who reviews his videos), 'Narek' (the host's editor), 'Glitchy' and 'Content Rewards' (companies he worked with), 'AI AdLabs' (the host's agency). Corrected from context: 'Sea Dance / C dance / C Lands' is Seedance, 'Cling' is Kling, 'Hicksfield' is Higgsfield, 'clothed skills' is Claude skills, 'WAP' is Whop, 'UDC' is UGC, 'resonance in France' is the Renaissance. The book the captions render as 'Break Through 1000' and 'break through ads' is read as Eugene Schwartz's Breakthrough Advertising; that reading is an inference and the notes say so. His handle is taken from the description link (x.com/pounddz) and from him spelling it at 1:02:40; the description also writes twitter.com/pounds.",
+  "figures": "All figures are spoken and unaudited: £1,000 spent learning AI animation; about £10 per Seedance generation; a drama ad in about 4 hours instead of 8; an acquaintance shipping 10 drama ads a day; $12,000 in his first month of TikTok slideshows for sweepstakes affiliate offers. The description says he works on 'a brand doing 30M/month'; in the video he says a group whose brands spend 'like 30 million a month or something', so the figure is left out of the notes. His personal income figures are left out.",
+  "visuals": "None saved. The video is a two-person podcast with no chart, table, diagram or slide. The short clips of his ads in the intro are other brands' advertising and carry no data.",
+  "exclusions": [
+    "His personal story (leaving his warehouse job, the car accident, the Athens trip) and his income from X brand deals: no maker decision in them.",
+    "Sweepstakes affiliate marketing as a business model: mentioned only as the context of one unverified figure.",
+    "The sponsor's product and discount code.",
+    "The untested idea of an hour-long film as a sales letter."
+  ],
+  "comparison": {
+    "verdict": "No direct conflict found in the material checked. Mostly complementary; three context-dependent differences are kept side by side in the notes' limits.",
+    "duplicates": [],
+    "complementary": [
+      "growth-gems-ad-creative-formats-and-benchmarks: lo-fi ads that do not look like ads perform well; same idea as camouflage, from app advertisers.",
+      "jeremy-pitault-1633-app-videos-ad-like-videos-flop-2026-11-19: organic app videos that look like an ad flop.",
+      "jamil-rashid-format-fatigue-research-engine-2026-11-22: drama ads as the current DTC format and formats fading once copied; TJ also expects drama and animation to tire.",
+      "daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18: story before format.",
+      "marcus-meta-workflows-2026-audience-research: six written research pools; TJ adds the buyer's live feed and people around you."
+    ],
+    "contextDependent": [
+      "hector-serrano-ai-final-creative (2026-11-01): keeps AI out of the final asset viewers see, citing backlash, above all for an AI company. TJ builds whole ads with AI for ecommerce brands. Different products and audiences; neither gives figures.",
+      "daniel-hangan-silent-ugc-2026-11-24: three apps tried AI faces and went back to real ones. That is AI standing in for a real person; TJ's ads are openly animated characters.",
+      "hamza-newform-creative-calculator-ads-per-month-2025-10-28: models a need for many new ads on large accounts. TJ still ships volume for clients and argues that quality inside the volume is what stands out."
+    ],
+    "proposedTests": [
+      "One story-style ad against the best direct ad at equal spend for a week: cost per trial, cost per payer, comment sentiment.",
+      "Two versions of one drama ad, fall-rise against rise-fall-rise, same character and offer: 15-second hold rate and cost per trial.",
+      "Two ads briefed from a feed-and-interview session against two from review mining: link CTR and cost per trial.",
+      "For one month, 10 quick variants of a winner against 3 carefully written story ads: share of spend and cost per payer."
+    ]
+  },
+  "course": {
+    "updated": [
+      "paid › creative-testing › Test concepts, not tiny variations: one paragraph on camouflage, starting from a proven format, and the rise-fall-rise story (notes 1 and 2).",
+      "paid › creative-testing › Find angles cheaply and keep the promise: one paragraph on reading the buyer's live feed (note 3)."
+    ],
+    "leftOut": [
+      "pounds-ai-animated-ads-skills-before-ai-generation-2026-11-25: opinions and predictions about which skill to learn and where formats go, with no evidence to teach; stays in chat knowledge.",
+      "The camera, lighting and acting rules of note 2: tool-specific craft that dates with each model release; the course keeps only the story structure."
+    ]
+  },
+  "notes": [
+    "pounds-ai-animated-ads-camouflage-proven-format-2026-11-25",
+    "pounds-ai-animated-ads-story-camera-light-acting-2026-11-25",
+    "pounds-ai-animated-ads-audience-research-feeds-2026-11-25",
+    "pounds-ai-animated-ads-skills-before-ai-generation-2026-11-25"
+  ],
+  "assets": []
+}

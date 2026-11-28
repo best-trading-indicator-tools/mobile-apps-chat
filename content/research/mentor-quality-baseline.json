@@ -3996,6 +3996,38 @@
         "answerBoundary": "Self-reported figures from his own app and rules of thumb; views only, no installs or payers; he promotes the search tool he demonstrates."
       },
       {
+        "sourceId": "pounds-ai-animated-ads-camouflage-proven-format-2026-11-25",
+        "sourceUrl": "https://www.youtube.com/watch?v=UuDSEt1HhI8&t=1713s",
+        "sourceTitle": "Camouflage the ad; start from a proven format",
+        "question": "Should my ad look like an ad? Everyone in my niche runs drama ads and song ads now, should I invent a new format or copy one?",
+        "guidance": "Cite TJ \"Pounds\": his main rule is camouflage, an ad should not look like an ad, which he says is why drama ads work; the story should still help a viewer who is looking for a solution. He does not invent formats: he takes one already working and adds a small twist, as when he changed two words of a trending hook, and says his polished showpieces are not the ads that spend. Advise one story-style ad against the best direct ad on cost per trial or payer. Give the other view: Hector Serrano keeps AI out of the final asset, and Jamil Rashid says a copied format fades. Label AI content.",
+        "answerBoundary": "One practitioner interviewed on a podcast; ecommerce ads, not apps; no spend, ROAS or cost figures; he sells ad editing and plans a course."
+      },
+      {
+        "sourceId": "pounds-ai-animated-ads-story-camera-light-acting-2026-11-25",
+        "sourceUrl": "https://www.youtube.com/watch?v=UuDSEt1HhI8&t=2115s",
+        "sourceTitle": "Story first, then camera, one light source, acting",
+        "question": "My AI video ads made with Seedance look washed out and lifeless and the story is predictable. How do I make an AI animated ad feel like a film?",
+        "guidance": "Cite TJ \"Pounds\": story first, no camera angle saves a weak one. Use rise, fall, rise instead of the usual fall then rise, and a hero who makes the buyer's real mistake, shown not told. Then three craft rules: name camera moves such as a dolly or tracking shot in the prompt; give each location one main light source and say where it comes from, or the model invents its own and the picture goes grey; give each character a personality, backstory and fixed way of talking. Mention his cost: £1,000 of mistakes learning, about £10 a generation. Help write the five-line story and one shot.",
+        "answerBoundary": "One practitioner interviewed on a podcast; ecommerce ads, not apps; no spend, ROAS or cost figures; he sells ad editing and plans a course."
+      },
+      {
+        "sourceId": "pounds-ai-animated-ads-audience-research-feeds-2026-11-25",
+        "sourceUrl": "https://www.youtube.com/watch?v=UuDSEt1HhI8&t=1295s",
+        "sourceTitle": "Research the buyer through their real feed",
+        "question": "I am not my target audience, my buyers are older women. How do I do audience research to find ad angles that feel relatable?",
+        "guidance": "Cite TJ \"Pounds\": look at real life and at the feed your buyer sees. He opens a fresh Instagram or Facebook account, or looks at his mother's Facebook with her, and reads the videos and comments that come up; then searches the problem on YouTube and Reddit. His example angle came from questions he asked his 60-year-old mother, with no figures. Add Marcus Burke's six written pools (Reddit, store reviews, social comments, competitor reviews, support tickets, book reviews). Advise asking consent, noting exact sentences, and confirming an angle in reviews before spending.",
+        "answerBoundary": "One practitioner interviewed on a podcast; ecommerce ads, not apps; no spend, ROAS or cost figures; he sells ad editing and plans a course."
+      },
+      {
+        "sourceId": "pounds-ai-animated-ads-skills-before-ai-generation-2026-11-25",
+        "sourceUrl": "https://www.youtube.com/watch?v=UuDSEt1HhI8&t=1514s",
+        "sourceTitle": "AI video generation is the last skill to learn",
+        "question": "Should I learn AI video generation to make ads for my app, or learn direct response copywriting first? Can Claude just make my ads?",
+        "guidance": "Cite TJ \"Pounds\": generating video is not the moat and is the last skill to learn; being able to generate good videos does not mean you can make good ads. Learn storytelling, basic direct-response copy, research and editing first. AI copies an existing format well; a person has to find the new one, then AI multiplies it. He expects drama and animation ads to get boring fast, and calls slideshows a cheap way to learn. These are opinions and predictions. Advise finding a converting angle with screen recordings or slideshows first, then using AI video to multiply it, judged on cost per payer.",
+        "answerBoundary": "One practitioner interviewed on a podcast; ecommerce ads, not apps; no spend, ROAS or cost figures; he sells ad editing and plans a course."
+      },
+      {
         "sourceId": "gump-viral-formats-overview-2026-11-28",
         "sourceUrl": "https://gump.io/",
         "sourceTitle": "Gump viral format library: 71 short-video formats in nine families, and what they share",
