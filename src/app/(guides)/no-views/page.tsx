@@ -4,7 +4,7 @@ import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { PLAYBOOKS, playbookMentors } from '@/lib/seo/playbooks';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, MentorAction, displayDay } from '@/components/seo/PageParts';
-import { NO_VIEWS_SOURCE, REASON_PARTS, TOP_24, VIEW_PAIRS, views, type Comparison } from '@/lib/seo/no-views';
+import { NO_VIEWS_SOURCE, REASON_PARTS, TAKEAWAYS, TOP_24, VIEW_PAIRS, views, type Comparison } from '@/lib/seo/no-views';
 
 const title = '32 Reasons Your App Gets No Views on TikTok and Instagram';
 const description = 'Why app videos flop and what to change: 32 reasons from an analysis of 1,633 app videos, each with the fix and the view counts behind it.';
@@ -83,7 +83,7 @@ export default function NoViewsPage() {
         <div className="lg:sticky lg:top-24 lg:self-start">
           <p className="font-mono text-xs text-sauce">Reasons {part.reasons[0].n} to {part.reasons.at(-1)!.n}</p>
           <h2 id={part.id + '-title'} className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">{part.title}</h2>
-          <p className="mt-3 text-[0.975rem] leading-7 text-muted">{part.lede}</p>
+          {part.intro.map(text => <p key={text} className="mt-3 text-[0.975rem] leading-7 text-muted">{text}</p>)}
           {part.id === 'film' && <figure className="mt-6 rounded-2xl border border-line bg-panel p-5">
             <h3 className="text-sm font-semibold">Out of the 24 most viral videos</h3>
             <ul className="mt-4 space-y-3">{TOP_24.map(row => <li key={row.label}>
@@ -97,7 +97,8 @@ export default function NoViewsPage() {
             <span aria-hidden="true" className="font-mono text-sm leading-7 text-dim">{String(item.n).padStart(2, '0')}</span>
             <div>
               <h3 className="text-lg font-semibold leading-7">{item.reason}</h3>
-              <p className="mt-1.5 text-[0.975rem] leading-7 text-[#d8d7d5]"><span className="font-semibold text-sauce">Fix: </span>{item.fix}</p>
+              <p className="mt-2 text-[0.975rem] leading-7 text-[#d8d7d5]">{item.why}</p>
+              <p className="mt-3 text-[0.975rem] leading-7 text-text"><span className="font-semibold text-sauce">Fix: </span>{item.fix}</p>
               {item.proof && <p className="mt-1.5 text-sm leading-6 text-muted">{item.proof}</p>}
               {item.cmp?.map(c => <Compare key={c.id} c={c} />)}
             </div>
@@ -105,6 +106,18 @@ export default function NoViewsPage() {
         </ol>
       </div>
     </section>)}
+
+    <section aria-labelledby="keep" className="mt-16 border-t border-line pt-8">
+      <div className="grid gap-x-10 gap-y-6 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
+        <h2 id="keep" className="text-2xl font-semibold tracking-tight sm:text-3xl">If you keep five things</h2>
+        <div>
+          <ol className="divide-y divide-line border-y border-line">{TAKEAWAYS.map((text, i) => <li key={text} className="grid grid-cols-[2.25rem_minmax(0,1fr)] gap-x-3 py-4 sm:grid-cols-[3rem_minmax(0,1fr)]">
+            <span aria-hidden="true" className="font-mono text-sm leading-7 text-sauce">{i + 1}</span><span className="text-lg leading-7">{text}</span>
+          </li>)}</ol>
+          <p className="mt-5 text-[0.975rem] leading-7 text-muted">The best sign that a video works is not its view count. It is engagement: people asking for your app in the comments and, above all, downloads.</p>
+        </div>
+      </div>
+    </section>
 
     <section aria-labelledby="source" className="mt-16 rounded-2xl border border-line bg-panel p-6">
       <h2 id="source" className="text-xl font-semibold tracking-tight">Where this comes from, and its limits</h2>
