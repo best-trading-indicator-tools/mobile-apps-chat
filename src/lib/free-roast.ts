@@ -8,7 +8,7 @@ import { browserCheck, networkIdentity } from './search/access';
 export const FREE_PROVIDER = 'openai';
 export const FREE_MODEL = 'gpt-6.1-sol';
 export const FREE_MAX_OUTPUT_TOKENS = 2500;
-// gpt-6.1-sol: $2 input / $10 output per 1M tokens, checked 2026-10-29. Integer nanodollars per token.
+// gpt-6.1-sol: $2 input / $10 output per 1M tokens, checked 2026-11-28. Integer nanodollars per token.
 const INPUT_RATE = 2000, OUTPUT_RATE = 10000;
 export const FREE_DAILY_CAP = 5_000_000_000; // $5/day across all visitors
 const MAX_VISITORS = 2000;

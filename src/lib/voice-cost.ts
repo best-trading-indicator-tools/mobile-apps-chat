@@ -1,5 +1,5 @@
 // Public standard rates, not an account balance or an invoice. Prices expire rather than becoming $0.
-export const VOICE_PRICE_DATE = '2026-10-31';
+export const VOICE_PRICE_DATE = '2026-11-28';
 // Reasoning shares the provider's output allowance. Keep speech short through
 // CALL_DELIVERY, with enough room here to think and finish the spoken answer.
 export const VOICE_MAX_OUTPUT = 2048;
@@ -7,7 +7,8 @@ export const ASR_HOURLY_USD = 0.36;
 export type UsdEstimate = { low: number | null; high: number | null };
 export type CallReplyCost = UsdEstimate & { basis: 'estimated' | 'usage'; model: string };
 export type TokenUsage = { model: string; input: number; output: number; read: number; write: number };
-type Rate = { input: number; output: number; read: number; write: number; expires?: string; floor?: number };
+// `expires` is the first day a published price stops applying; `then` is the price the provider announced from that day.
+type Rate = { input: number; output: number; read: number; write: number; expires?: string; floor?: number; then?: Rate };
 const rates: Record<string, Record<string, Rate>> = {
   anthropic: {
     'claude-fable-5-1': { input: 10, output: 50, read: .25, write: 12.5 },
@@ -19,12 +20,13 @@ const rates: Record<string, Record<string, Rate>> = {
   openai: {
     'gpt-6-astra': { input: 10, output: 50, read: 1, write: 12.5 },
     'gpt-6.1-sol': { input: 2, output: 10, read: .1, write: 2.5 },
-    'gpt-5.6-sol': { input: 4, output: 20, read: .4, write: 5, expires: '2026-11-22' },
+    'gpt-5.6-sol': { input: 4, output: 20, read: .4, write: 5 },
   },
   gemini: {
-    'gemini-4-argon': { input: 2, output: 10, read: .1, write: 2, expires: '2026-12-01' },
-    'gemini-3.8-flash': { input: .75, output: 3.75, read: .075, write: .75 },
-    'gemini-2.5-flash': { input: .3, output: 2.5, read: .03, write: .3 },
+    'gemini-4-argon': { input: 2, output: 10, read: .1, write: 2, expires: '2026-12-01', then: { input: 4, output: 20, read: .2, write: 4 } },
+    'gemini-3.8-flash': { input: .75, output: 3.75, read: .075, write: .75, expires: '2027-01-01' },
+    // Google routes this name to another model from December 1, 2026.
+    'gemini-2.5-flash': { input: .3, output: 2.5, read: .03, write: .3, expires: '2026-12-01' },
     'gemini-2.5-flash-lite': { input: .1, output: .4, read: .01, write: .1 },
   },
   deepseek: {
@@ -40,8 +42,9 @@ export const VOICE_PRICE_SOURCES: Record<string, string> = {
 };
 export const unknownCost: UsdEstimate = { low: null, high: null };
 function rateFor(provider: string, model: string, now: number) {
-  const rate = rates[provider]?.[model];
-  return rate && now < Date.parse(rate.expires || '2026-12-01') && now - Date.parse(VOICE_PRICE_DATE) < 30 * 86400000 ? rate : undefined;
+  let rate: Rate | undefined = rates[provider]?.[model];
+  if (rate?.expires && now >= Date.parse(rate.expires)) rate = rate.then;
+  return rate && now - Date.parse(VOICE_PRICE_DATE) < 30 * 86400000 ? rate : undefined;
 }
 export function estimateVoiceReply(provider: string, model: string, stable: string, dynamic: string, media = false, now = Date.now()) {
   const bytes = new TextEncoder().encode(stable + dynamic).length + 400, inputTokens = Math.ceil(bytes / 3);

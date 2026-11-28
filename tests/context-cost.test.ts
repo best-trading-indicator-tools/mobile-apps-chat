@@ -5,7 +5,7 @@ import { PERSONAS } from '../src/data/personas.generated';
 import { getFounder } from '../src/lib/founders';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { personaCore, researchSections, relevantResearch, selectAppleSections } from '../src/lib/context-selection';
-import { estimateTextReply, totalCost } from '../src/lib/request-cost';
+import { estimateTextReply, totalCost, PRICE_CHECKED_AT } from '../src/lib/request-cost';
 import { estimateMentorCost } from '../src/lib/estimate-mentor-cost';
 import { streamChat } from '../src/lib/providers';
 import { POST as estimate } from '../src/app/api/chat/estimate/route';
@@ -145,17 +145,20 @@ test('OpenAI title and search endpoints force Luna without expensive fallback', 
 });
 
 test('estimates count all mentors, include fresh cache writes and never price unknown models at zero', () => {
-  const now = Date.parse('2026-10-29');
+  const now = Date.parse(PRICE_CHECKED_AT);
   const one = estimateTextReply('openai', 'gpt-6-astra', 'a'.repeat(4000), 'b'.repeat(3600), now);
   assert.equal(one.low, (1000 * 12.5 + 1000 * 10 + 512 * 50) / 1e6);
   assert.ok(one.high! > one.low!);
   const rows = Array.from({ length: 3 }, (_, i) => ({ slug: String(i), name: 'Mentor', ...one }));
   assert.equal(totalCost(rows).high, one.high! * 3);
   assert.equal(estimateTextReply('deepseek', 'deepseek-v4-pro', 'a', 'b', now).low, null);
-  assert.equal(estimateTextReply('openai', 'gpt-6-astra', 'a', 'b', Date.parse('2026-12-01')).high, null);
+  assert.ok(estimateTextReply('openai', 'gpt-6-astra', 'a', 'b', now + 30 * 86400000 - 1).high! > 0);
+  assert.equal(estimateTextReply('openai', 'gpt-6-astra', 'a', 'b', now + 30 * 86400000).high, null);
 });
 
-test('preview has no provider calls, credentials or media bytes; validates persona list', async () => {
+test('preview has no provider calls, credentials or media bytes; validates persona list', async t => {
+  // The route reads the clock itself: pin it to the price check date so the test cannot fail by date alone.
+  t.mock.timers.enable({ apis: ['Date'], now: Date.parse(PRICE_CHECKED_AT) });
   const original = globalThis.fetch; let called = 0;
   globalThis.fetch = async () => { called++; throw new Error('No network in estimate'); };
   try {

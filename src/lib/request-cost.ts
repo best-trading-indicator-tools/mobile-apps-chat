@@ -1,6 +1,6 @@
 // Standard USD rates per million tokens, checked against official model pricing.
 // Unknown or stale prices stay unknown rather than turning into a $0 quote.
-export const PRICE_CHECKED_AT = '2026-10-29';
+export const PRICE_CHECKED_AT = '2026-11-28';
 export const PRICE_SOURCE = 'https://developers.openai.com/api/docs/pricing';
 export const MAX_MENTOR_OUTPUT_TOKENS = 16000;
 const RATES: Record<string, { input: number; output: number; write: number }> = {
