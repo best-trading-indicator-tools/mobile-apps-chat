@@ -1,0 +1,60 @@
+{
+  "checkedOn": "2026-11-28",
+  "slug": "alex-hormozi",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=M2VP64Tc60w&t=82",
+    "title": "5 Ways to Scale ANY Business",
+    "channel": "Acquisition.com (@ACQofficial)",
+    "publishedAt": "2023-07-01",
+    "track": "Original English audio of a solo video; he states his name and that he founded Acquisition.com at 0:08 and is the only speaker. The video has a music bed and jump cuts.",
+    "startSeconds": 82.68,
+    "endSeconds": 98.62
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "c4bd749421098899680809efd36d3a220946b3bf0c2e06bdc456a58a38fc016a",
+    "sourceSha256": "5c937995956a5c7ab122f0632c764c5a6de1b311f00be514e5c1d8e7ecaa995b",
+    "sampleRate": 16000,
+    "durationSeconds": 15.939,
+    "clippedSamples": 0,
+    "peak": 0.8652,
+    "musicScores": [
+      0.0048,
+      0.0023
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the cleaned reference. A wider 30-second cut of the same passage cleaned with HTDemucs only scored 0.3188 and 0.4761, so DNS64 was added.",
+    "cleanup": "HTDemucs vocals then DNS64 via npm run voice:prepare --speech-denoise. A candidate from another solo upload (-vEyFqdgzGM, 532.40-549.50 s; music 0.0010 and 0.0011, ending -5.98 semitones, HTDemucs only) was set aside because nothing said in that video names the speaker.",
+    "transcribedText": "So in the beginning, you want to niche down. So that's normal. So if you're new, it's normal to want to niche down. That's always the advice for people starting out because it's much easier to attract a narrow field. It's also easier to deliver to a very narrow segment. You can talk in their language. You can be exactly what they want. Over time though, it's natural for a business to expand its scope and by extension, its market.",
+    "storedTranscript": "So in the beginning, you want to niche down. So that's normal. So if you're new, it's normal to want to niche down. That's always the advice for people starting out because it's much easier to attract a narrow field. It's also easier to deliver to a very narrow segment. You can talk in their language. You can be exactly what they want. Over time though, it's natural for a business to expand its scope and by extension, its market.",
+    "transcriber": "faster-whisper large-v3, local, language en, word timestamps. Exact match.",
+    "boundaries": "Starts on 'So' (the previous sentence ends on 'thing.' about 0.12 s before the cut); 'market.' ends at 15.80 s of 15.94 s, and his next sentence ('If you look at Apple') starts about 0.02 s after the cut.",
+    "ending": {
+      "lastWord": "market",
+      "medianHz": 132.7,
+      "last400msMeanSemitones": -4.38,
+      "last3FramesSemitones": -5.94,
+      "limit": "Automated Praat estimate: falling (more than 1.5 semitones below his median over the last 400 ms). No listening approval."
+    }
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 115,
+      "sha256": "0f31eaffd4f4e2fb7b8d40c1cf35b6129129aa1d3484299b096467c1c65fe16f",
+      "durationSeconds": 5.991,
+      "clippedSamples": 0,
+      "musicScore": 0.0058,
+      "retranscription": "Before you buy more traffic, work out what one customer is worth to you. If that number is too small, fix it first.",
+      "match": "Exact, including punctuation."
+    }
+  ],
+  "limits": "English only. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. The speaker is identified by his own statement in the video, not by a voice comparison. No human listening approval is recorded.",
+  "cost": {
+    "fishRequests": 1,
+    "textBytes": 115,
+    "estimatedUsd": 0,
+    "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  }
+}

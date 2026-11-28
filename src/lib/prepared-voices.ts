@@ -34,6 +34,19 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audioSha256": "a1ad36d689c30e75a97449a91b255a218602e9e150622b18aa260622cc407d2d"
     }
   },
+  "alex-hormozi": {
+    "audio": "/voices/alex-hormozi.wav",
+    "source": "https://www.youtube.com/watch?v=M2VP64Tc60w&t=82",
+    "title": "Alex Hormozi \u00b7 niche down first, then expand",
+    "interval": "1:22.68\u20131:38.62",
+    "transcript": "So in the beginning, you want to niche down. So that's normal. So if you're new, it's normal to want to niche down. That's always the advice for people starting out because it's much easier to attract a narrow field. It's also easier to deliver to a very narrow segment. You can talk in their language. You can be exactly what they want. Over time though, it's natural for a business to expand its scope and by extension, its market.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-28",
+      "audioSha256": "c4bd749421098899680809efd36d3a220946b3bf0c2e06bdc456a58a38fc016a",
+      "speechDenoiser": "dns64"
+    }
+  },
   "alex-becker": {
     "audio": "/voices/alex-becker.wav",
     "source": "https://www.youtube.com/watch?v=8kGZa25RVV0&t=1022",
