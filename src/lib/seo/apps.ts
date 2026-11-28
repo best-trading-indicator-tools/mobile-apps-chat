@@ -60,7 +60,8 @@ function build(): AppEntity[] {
       if (founder.mrr && (mentions(founder.mrr.label, entity.name) || (onlyApp && !/portfolio|current company|undisclosed/i.test(founder.mrr.label)))) {
         entity.revenue.push({ founder, label: founder.mrr.label, asOf: founder.mrr.asOf, source: founder.mrr.source });
       }
-      if (founder.exit && mentions(founder.exit, entity.name)) entity.exits.push({ founder, text: founder.exit });
+      // Co-founders report the same exit in the same words: show it once.
+      if (founder.exit && mentions(founder.exit, entity.name) && !entity.exits.some(e => e.text === founder.exit)) entity.exits.push({ founder, text: founder.exit });
       for (const decision of mentorDecisions(founder.slug)) {
         if (safe && [decision.question, decision.guidance, decision.sourceTitle].some(text => mentions(text, entity.name))) entity.decisions.push({ ...decision, founder });
       }
@@ -89,4 +90,32 @@ export function getApp(slug: string): AppEntity | undefined {
 
 export function appForFounder(founder: Founder): AppEntity[] {
   return APP_ENTITIES.filter(app => app.founders.some(f => f.founder.slug === founder.slug));
+}
+
+/** The app profile behind one of a founder's listed apps, when that app has a page. */
+export function founderAppProfile(founder: Founder, appName: string): AppEntity | undefined {
+  const slug = appSlug(appName);
+  return appForFounder(founder).find(app => app.slug === slug);
+}
+
+/**
+ * Other app profiles to link from an app page: the same founders' apps and the apps whose founders
+ * share the most topics first (two at most), then the next apps in the index order. The second
+ * half walks the index as a ring, so every app page is linked from other app pages and not only
+ * from the /apps index.
+ */
+export function relatedApps(app: AppEntity, max = 4): AppEntity[] {
+  const at = APP_ENTITIES.indexOf(app);
+  const others = APP_ENTITIES.filter(other => other.slug !== app.slug);
+  if (at < 0 || !others.length) return [];
+  const mine = new Set(app.founders.map(f => f.founder.slug));
+  const topics = new Set(app.founders.flatMap(f => f.founder.tags));
+  const close = others
+    .map(other => ({ other, same: other.founders.some(f => mine.has(f.founder.slug)), shared: new Set(other.founders.flatMap(f => f.founder.tags).filter(tag => topics.has(tag))).size }))
+    .filter(x => x.same || x.shared > 0)
+    .sort((a, b) => Number(b.same) - Number(a.same) || b.shared - a.shared || a.other.name.localeCompare(b.other.name))
+    .slice(0, Math.floor(max / 2))
+    .map(x => x.other);
+  const ring = Array.from({ length: APP_ENTITIES.length - 1 }, (_, step) => APP_ENTITIES[(at + step + 1) % APP_ENTITIES.length]);
+  return [...new Set([...close, ...ring])].slice(0, max);
 }

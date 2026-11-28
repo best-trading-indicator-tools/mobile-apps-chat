@@ -33,7 +33,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const articleDate = (post: (typeof published)[number]) => post.updated || post.date;
 
   const playbookDates = new Map(PLAYBOOKS.map(p => [p.slug, latest([SECTION_UPDATED.playbooks, ...playbookDecisions(p).map(d => decisionsReviewed(d.founder.slug))])!]));
-  const appDates = new Map(APP_ENTITIES.map(app => [app.slug, latest([...app.sources.flatMap(s => [s.checkedAt, s.publishedAt]), ...app.decisions.map(d => decisionsReviewed(d.founder.slug)), ...app.founders.map(f => mentorUpdated(f.founder))])!]));
+  const appDates = new Map(APP_ENTITIES.map(app => [app.slug, latest([SECTION_UPDATED.apps, ...app.sources.flatMap(s => [s.checkedAt, s.publishedAt]), ...app.decisions.map(d => decisionsReviewed(d.founder.slug)), ...app.founders.map(f => mentorUpdated(f.founder))])!]));
   const questionDate = (q: (typeof QUESTIONS)[number]) => decisionsReviewed(q.founder.slug)!;
   const debateDate = (d: (typeof DEBATES)[number]) => latest([SECTION_UPDATED.debates, decisionsReviewed(d.left.founder.slug), decisionsReviewed(d.right.founder.slug)])!;
   const stepDate = (id: string) => latest([COURSE_UPDATED[id], COURSE_STEPS_UPDATED])!;

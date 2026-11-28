@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { connection } from 'next/server';
-import { APP_ENTITIES, getApp } from '@/lib/seo/apps';
+import { APP_ENTITIES, getApp, relatedApps } from '@/lib/seo/apps';
 import { evidenceLabel } from '@/lib/seo/founder-profile';
 import { playbooksForFounder } from '@/lib/seo/playbooks';
 import { publishedArticles } from '@/lib/blog';
@@ -42,6 +42,7 @@ export default async function AppPage({ params }: PageProps<'/apps/[slug]'>) {
     ...(app.exits.length ? [{ question: `Was ${app.name} acquired?`, answer: app.exits.map(e => e.text).join(' ') + '.' }] : []),
   ];
   const url = `${ORIGIN}/apps/${app.slug}`;
+  const related = relatedApps(app);
   return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
       { '@type': 'WebPage', '@id': url, url, name: app.name, isPartOf: { '@id': ORIGIN + '/#website' },
@@ -91,6 +92,18 @@ export default async function AppPage({ params }: PageProps<'/apps/[slug]'>) {
 
     <SectionTitle>FAQ</SectionTitle>
     <FaqList items={faq} />
+
+    {related.length > 0 && <>
+      <SectionTitle>More apps behind the mentors</SectionTitle>
+      <ul className="mt-5 grid gap-3 sm:grid-cols-2">{related.map(other => <li key={other.slug}>
+        <Link href={'/apps/' + other.slug} className="block h-full rounded-2xl border border-line p-4 hover:bg-panel">
+          <span className="block font-semibold">{other.name}</span>
+          <span className="mt-1 block text-sm text-muted">{other.founders.map(f => f.founder.name).join(', ')}</span>
+          {other.revenue[0] && <span className="mt-1 block text-xs text-dim">{other.revenue[0].label} · {other.revenue[0].asOf}</span>}
+        </Link>
+      </li>)}</ul>
+      <p className="mt-4 text-sm text-muted"><Link href="/apps" className="text-sauce underline underline-offset-4">All {APP_ENTITIES.length} apps</Link></p>
+    </>}
     <p className="mt-10 text-xs leading-6 text-dim">GimmeTheSauce is not affiliated with {app.name} or its founders. Figures are self-reported public claims with their dates; check the linked sources.</p>
   </main>;
 }

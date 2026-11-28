@@ -106,3 +106,40 @@ test('articles, mentors and glossary terms link to question hubs that exist', as
     if (hub) assert.ok(hubPaths.has(hub.path));
   }
 });
+
+// Google left the pages that only one page links to at "Discovered – currently not indexed" (Nov 28 crawl:
+// 57 app pages linked from /apps alone, 8 idea pages, 4 comparisons, and /newsletter linked from nowhere).
+test('app, idea and newsletter pages are linked from related pages, not only from their index', async () => {
+  const { APP_ENTITIES, appForFounder, founderAppProfile, relatedApps } = await import('../src/lib/seo/apps');
+  const { APP_IDEAS, moreIdeas } = await import('../src/lib/ideas');
+  const { FOOTER_EXTRA, NAV_GROUPS } = await import('../src/lib/site-nav');
+
+  const fromApps = new Map(APP_ENTITIES.map(app => [app.slug, 0]));
+  for (const app of APP_ENTITIES) {
+    const related = relatedApps(app);
+    assert.equal(related.length, 4, app.slug);
+    assert.ok(!related.includes(app), app.slug);
+    assert.equal(new Set(related).size, related.length, app.slug);
+    for (const other of related) fromApps.set(other.slug, fromApps.get(other.slug)! + 1);
+  }
+  for (const [slug, n] of fromApps) assert.ok(n >= 2, `/apps/${slug} is linked from ${n} other app page(s)`);
+
+  // Every app page is also linked from the page of a mentor who built it.
+  const fromMentors = new Set(FOUNDERS.flatMap(founder => founder.apps.map(app => founderAppProfile(founder, app.name)?.slug)));
+  for (const app of APP_ENTITIES) assert.ok(fromMentors.has(app.slug), `/apps/${app.slug} has no link from a mentor page`);
+  const levels = FOUNDERS.find(f => f.slug === 'pieter-levels')!;
+  assert.ok(appForFounder(levels).length > 0);
+  assert.equal(founderAppProfile(levels, 'An app nobody built'), undefined);
+
+  const fromIdeas = new Map(APP_IDEAS.map(idea => [idea.slug, 0]));
+  for (const idea of APP_IDEAS) {
+    const more = moreIdeas(idea);
+    assert.equal(more.length, 3, idea.slug);
+    assert.ok(more.every(other => other.slug !== idea.slug), idea.slug);
+    for (const other of more) fromIdeas.set(other.slug, fromIdeas.get(other.slug)! + 1);
+  }
+  for (const [slug, n] of fromIdeas) assert.ok(n >= 1, `/ideas/${slug} is linked from no other idea page`);
+
+  const menu = [...NAV_GROUPS, ...FOOTER_EXTRA].flatMap(group => group.links.map(link => link.href));
+  assert.ok(menu.includes('/newsletter'));
+});

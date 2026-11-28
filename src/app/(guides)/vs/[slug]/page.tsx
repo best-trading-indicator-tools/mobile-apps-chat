@@ -56,6 +56,7 @@ export default async function ComparisonPage({ params }: PageProps<'/vs/[slug]'>
     <SectionTitle>FAQ</SectionTitle>
     <FaqList items={faq} />
     <p className="mt-8 text-xs leading-6 text-dim">Information about {c.name} comes from <a href={c.url} rel="nofollow noopener" target="_blank" className="underline underline-offset-4">its website</a>, checked {displayDay(c.checked)}. Products change; check their current pages before deciding. GimmeTheSauce is not affiliated with {c.name}.</p>
+    <p className="mt-6 text-sm leading-6 text-muted">Other comparisons: {COMPARISONS.filter(o => o.slug !== c.slug).map((o, i) => <span key={o.slug}>{i > 0 && ', '}<Link href={'/vs/' + o.slug} className="underline underline-offset-4 hover:text-text">GimmeTheSauce vs {o.name}</Link></span>)}.</p>
     <div className="mt-8 flex flex-wrap gap-2">
       <Link href="/start" className="inline-flex min-h-11 items-center rounded-full bg-sauce px-5 text-sm font-medium text-bg hover:bg-[#ff824d]">Describe my problem and get matched ↗</Link>
       {client && <Link href={'/connect/' + client.id} className="inline-flex min-h-11 items-center rounded-full border border-line-strong px-5 text-sm font-medium hover:bg-panel-strong">Add Sauce to {client.name} ↗</Link>}

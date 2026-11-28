@@ -5,6 +5,7 @@ import { datedDecisions, isPersonProfile, lastChecked, profileDescription } from
 import { playbooksListing } from '@/lib/seo/playbooks';
 import { stepsTaughtBy } from '@/lib/course-server';
 import { mentorHubs } from '@/lib/seo/keep-learning';
+import { founderAppProfile } from '@/lib/seo/apps';
 import { JsonLd } from './JsonLd';
 
 function displayDate(date: string) {
@@ -55,7 +56,7 @@ export function MentorAbout({ founder }: { founder: Founder }) {
     {(founder.apps.length > 0 || founder.mrr || founder.exit) && <dl className="mt-5 grid gap-3 sm:grid-cols-2">
       {founder.apps.length > 0 && <div className="rounded-2xl border border-line bg-panel p-4">
         <dt className={label}>{person ? 'Built' : 'Covers'}</dt>
-        <dd className="mt-2 text-sm leading-6 text-text">{founder.apps.map(app => <span key={app.name} className="block">{app.name}{app.note && <span className="text-muted"> · {app.note}</span>}</span>)}</dd>
+        <dd className="mt-2 text-sm leading-6 text-text">{founder.apps.map(app => { const profile = person ? founderAppProfile(founder, app.name) : undefined; return <span key={app.name} className="block">{profile ? <Link href={'/apps/' + profile.slug} className="underline decoration-line-strong underline-offset-4 hover:text-sauce">{app.name}</Link> : app.name}{app.note && <span className="text-muted"> · {app.note}</span>}</span>; })}</dd>
       </div>}
       {founder.mrr && <div className="rounded-2xl border border-line bg-panel p-4">
         <dt className={label}>Reported revenue</dt>

@@ -182,6 +182,17 @@ function buildIdea(def: IdeaDefinition) {
 }
 
 export const APP_IDEAS = IDEAS.map(buildIdea);
+
+/**
+ * Other ideas to show under an idea: same category first, then the next ideas in list order
+ * (walked as a ring), so every idea page is linked from other idea pages and not only from /ideas.
+ */
+export function moreIdeas(idea: { slug: string; category: string }, max = 3) {
+  const at = APP_IDEAS.findIndex(i => i.slug === idea.slug);
+  const ring = Array.from({ length: APP_IDEAS.length - 1 }, (_, step) => APP_IDEAS[(at + step + 1) % APP_IDEAS.length]);
+  const same = ring.filter(i => i.category === idea.category).slice(0, max - 1);
+  return [...new Set([...same, ...ring])].slice(0, max);
+}
 export type AppIdea = (typeof APP_IDEAS)[number];
 export const getIdea = (slug: string) => APP_IDEAS.find(i => i.slug === slug);
 export const IDEAS_CHECKED = evidence.checkedAt;

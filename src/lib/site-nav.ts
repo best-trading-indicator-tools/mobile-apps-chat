@@ -53,6 +53,7 @@ export const FOOTER_EXTRA: NavGroup[] = [
     id: 'company', label: 'Company', links: [
       { href: '/about', label: 'About' },
       { href: '/changelog', label: 'Changelog' },
+      { href: '/newsletter', label: 'Newsletter' },
       { href: '/press', label: 'Press kit' },
       { href: '/advertise', label: 'Advertise' },
       { href: '/connect/tools', label: 'MCP tools' },

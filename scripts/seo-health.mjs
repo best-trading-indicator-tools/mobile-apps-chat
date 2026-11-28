@@ -74,6 +74,7 @@ for (const m of sitemap.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)) {
 const titles = new Map();
 const descriptions = new Map();
 const links = new Map(); // internal href -> first page that links to it
+const outgoing = new Map(); // sitemap page -> the internal pages its HTML links to
 await pool(pages, 8, async url => {
   const u = new URL(url);
   if (u.origin !== ORIGIN) return err(url, `sitemap URL outside ${ORIGIN}`);
@@ -123,10 +124,28 @@ await pool(pages, 8, async url => {
     if (/^\/(api|mcp|_next)\b/.test(href.pathname) || /\.(webp|png|jpe?g|gif|svg|txt|json|csv|xml|mjs|zip|pdf|mp4|mp3|html)$/i.test(href.pathname)) continue;
     const clean = ORIGIN + href.pathname.replace(/\/$/, '') || ORIGIN + '/';
     if (!links.has(clean)) links.set(clean, url);
+    const self = url.replace(/\/$/, '');
+    if (clean !== self) outgoing.set(self, (outgoing.get(self) ?? new Set()).add(clean));
   }
 });
 for (const [t, urls] of titles) if (urls.length > 1) warn(urls[0], `title shared by ${urls.length} pages: "${t.slice(0, 60)}" (${urls.slice(1, 4).map(u => u.replace(ORIGIN, '')).join(', ')})`);
 for (const [, urls] of descriptions) if (urls.length > 1) warn(urls[0], `meta description shared by ${urls.length} pages (${urls.slice(1, 4).map(u => u.replace(ORIGIN, '')).join(', ')})`);
+
+// 2b. Crawlers that cannot read streamed metadata (Bingbot, Yandex, social previews) get a separately
+// rendered <head>. On Nov 28 2026 that head gave the home page the canonical /index, so Bing would not index it.
+const BOT_UA = 'Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)';
+for (const url of [ORIGIN + '/', ORIGIN + '/blog'].filter(u => pageSet.has(u) || pageSet.has(u.replace(/\/$/, '')))) {
+  try {
+    const res = await fetch(local(url), { redirect: 'manual', headers: { 'user-agent': BOT_UA }, signal: AbortSignal.timeout(30_000) });
+    if (res.status !== 200) { err(url, `returns ${res.status} to Bingbot's user agent`); continue; }
+    const canon = (head(await res.text()).match(/<link[^>]+rel=["']canonical["'][^>]*>/gi) ?? []).map(t => attr(t, 'href'));
+    if (canon.length !== 1) err(url, `${canon.length} canonical links for Bingbot's user agent`);
+    else {
+      const c = new URL(decode(canon[0]), ORIGIN).href.replace(/\/$/, '');
+      if (c !== url.replace(/\/$/, '')) err(url, `canonical for Bingbot's user agent points elsewhere: ${c}`);
+    }
+  } catch (e) { warn(url, `fetch with Bingbot's user agent failed (${e.cause?.code ?? e.message})`); }
+}
 
 // 3. Internal links that are not in the sitemap: broken or redirecting links Google crawls anyway.
 const extra = [...links.keys()].filter(l => !pageSet.has(l) && !pageSet.has(l + '/') && l !== ORIGIN && !blocked(new URL(l).pathname));
@@ -139,7 +158,27 @@ await pool(extra, 8, async link => {
   else if (res.status === 200 && !/noindex/i.test(res.headers.get('x-robots-tag') ?? '') && !/<meta[^>]+name=["']robots["'][^>]+noindex/i.test(head(res.body))) warn(link, `indexable page linked from ${from.replace(ORIGIN, '') || '/'} but missing from the sitemap`);
 });
 
-const report = { checkedAt: new Date().toISOString(), base, sitemapUrls: pages.length, internalLinksOutsideSitemap: extra.length, errors, warnings, notes };
+// 4. Internal links into every sitemap page. A link that sits on most pages is the header or footer
+// menu: it proves the page is reachable, not that anything on the site refers to it. A page nothing
+// links to is only known from the sitemap, and one that a single page links to depends on that page
+// being crawled first: both are the pages Google leaves at "Discovered – currently not indexed".
+const key = u => u.replace(/\/$/, '');
+const inbound = new Map(pages.map(p => [key(p), new Set()]));
+const everywhere = new Map();
+for (const [from, targets] of outgoing) for (const target of targets) {
+  everywhere.set(target, (everywhere.get(target) ?? 0) + 1);
+  inbound.get(target)?.add(from);
+}
+const menu = new Set([...everywhere].filter(([, n]) => n > pages.length * 0.8).map(([target]) => target));
+const unlinked = [];
+const singleLink = [];
+for (const [page, from] of inbound) {
+  if (page === ORIGIN || menu.has(page) || /\.[a-z0-9]+$/i.test(new URL(page).pathname)) continue; // static files are not followed above
+  if (from.size === 0) { unlinked.push(page); warn(page, 'in the sitemap but no page links to it'); }
+  else if (from.size === 1) singleLink.push({ url: page, from: [...from][0] });
+}
+
+const report = { checkedAt: new Date().toISOString(), base, sitemapUrls: pages.length, internalLinksOutsideSitemap: extra.length, unlinked, singleLink, errors, warnings, notes };
 if (asJson) console.log(JSON.stringify(report, null, 2));
 else {
   console.log(`SEO health ${base}: ${pages.length} sitemap URLs, ${extra.length} other internal links checked.`);
@@ -153,6 +192,10 @@ else {
       for (const x of items.slice(0, 8)) console.log(`    ${x.url.replace(ORIGIN, '') || '/'}  ${x.issue}`);
       if (items.length > 8) console.log(`    … ${items.length - 8} more (use --json)`);
     }
+  }
+  if (singleLink.length) {
+    const sections = Object.entries(singleLink.reduce((g, x) => { const s = '/' + x.url.replace(ORIGIN, '').split('/')[1]; g[s] = (g[s] ?? 0) + 1; return g; }, {})).sort((a, b) => b[1] - a[1]);
+    console.log(`\nLINKED FROM ONE PAGE ONLY: ${singleLink.length} (${sections.map(([s, n]) => `${s} ${n}`).join(', ')}). Add a link from a related page; use --json for the list.`);
   }
   if (notes.length) console.log(`\nNOTES (length only, no action unless Bing lists it): ${group(notes).map(([k, v]) => `${k} ${v.length}`).join('; ')}`);
 }

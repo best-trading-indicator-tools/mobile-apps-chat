@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { formatMoney, getFounder } from '@/lib/founders';
-import { APP_IDEAS, IDEA_SOURCES, IDEAS_CHECKED, STRENGTH_LABEL, getIdea, headlineReceipt, ideaCard, shortName } from '@/lib/ideas';
+import { APP_IDEAS, IDEA_SOURCES, IDEAS_CHECKED, STRENGTH_LABEL, getIdea, headlineReceipt, ideaCard, moreIdeas, shortName } from '@/lib/ideas';
 import { breadcrumbs, ORIGIN, organization, thirdPartyImageRights } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, displayDay } from '@/components/seo/PageParts';
@@ -51,7 +51,7 @@ export default async function IdeaPage({ params }: PageProps<'/ideas/[slug]'>) {
   })();
   const themes = idea.voice.themes;
   const topTheme = themes[0];
-  const others = APP_IDEAS.filter(i => i.slug !== idea.slug).sort((a, b) => Number(b.category === idea.category) - Number(a.category === idea.category)).slice(0, 3);
+  const others = moreIdeas(idea);
   const url = `${ORIGIN}/ideas/${idea.slug}`;
 
   return <main className="mx-auto max-w-6xl px-5 pb-20 pt-9 sm:px-8">
