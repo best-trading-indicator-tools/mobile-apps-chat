@@ -136,7 +136,9 @@ export async function subscriptionSession(browser, viewport, options) {
 export function subscriptionCases(scenario) {
   scenario('subscription 6 - clean Mac pairing, Jesse reply and reload with no key',async s=>{
     await s.page.goto(origin);
-    if (s.page.viewportSize().width >= 640) await s.button('Skip for now').click();
+    // The welcome tour never opens by itself over the homepage hero (Dave, 27 November 2026).
+    await s.page.getByRole('link',{name:/Use Sauce in your AI/}).waitFor();
+    assert.equal(await s.button('Skip for now').count(),0,'The welcome tour must not open over the homepage');
     // The site never links an unnotarized Mac preview.
     assert.equal(await s.page.locator('a[href*="file=preview"]').count(),0);
     await s.page.getByRole('link',{name:/Use Sauce in your AI/}).click();
