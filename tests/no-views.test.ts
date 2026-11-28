@@ -38,17 +38,21 @@ test('the two charts on the 32 reasons page only use figures from the notes', ()
   for (const row of TOP_24) assert.ok(new RegExp(`\\b${row.count === 1 ? 'only one' : row.count + ' '}`).test(text), row.label);
 });
 
-test('comparison images on the 32 reasons page match their provenance', async () => {
-  const shown = REASON_PARTS.flatMap(part => part.reasons).filter(r => r.img);
+test('every reason on the page has a comparison image, and each image matches its provenance', async () => {
+  const reasons = REASON_PARTS.flatMap(part => part.reasons);
+  for (const r of reasons) assert.ok(r.imgs?.length, `reason ${r.n} has no image`);
+  const shown = reasons.flatMap(r => r.imgs!.map(img => ({ n: r.n, img })));
   assert.equal(shown.length, provenance.pageImages.assets.length);
-  for (const r of shown) {
-    const asset = provenance.pageImages.assets.find(a => a.reason === r.n)!;
-    assert.equal('public' + r.img!.src, asset.path);
-    assert.equal(r.img!.t, asset.second);
-    assert.ok(r.img!.alt.length > 40, String(r.n));
+  assert.equal(new Set(shown.map(s => s.img.src)).size, shown.length);
+  for (const { n, img } of shown) {
+    const asset = provenance.pageImages.assets.find(a => a.path === 'public' + img.src)!;
+    assert.ok(asset, img.src);
+    assert.equal(asset.reason, n);
+    assert.equal(img.t, asset.second);
+    assert.ok(img.alt.length > 40, img.src);
     const bytes = await readFile(join(process.cwd(), asset.path));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
     const meta = await sharp(bytes).metadata();
-    assert.deepEqual([meta.width, meta.height, meta.format], [r.img!.width, r.img!.height, 'webp']);
+    assert.deepEqual([meta.width, meta.height, meta.format], [img.width, img.height, 'webp']);
   }
 });
