@@ -345,3 +345,10 @@ Act on evidence, not on one day of noise. Pages under four weeks old are still b
 - 50 articles released, 8 queued. `blog:queue` is full for Nov 28–Dec 2 (queue runs to Dec 6), so no article was written today.
 - Adjustment: none on articles (no search entrance yet to act on). SEO overhaul: B1, B2, B4, B5 and B6 passed their live checks and are done; the rest of B3 (question-hub links from articles, mentor pages and glossary terms; field notes and course steps on each hub) shipped today. See [the backlog](seo-overhaul.md).
 
+
+### 2026-11-28: new page `/no-views` submitted (Claude, Mac Chrome)
+
+- Released `/no-views` ("32 reasons your app gets no views", Learn menu). Live: HTTP 200, self-canonical, in `sitemap.xml` with lastmod 2026-11-28.
+- Google Search Console: URL Inspection says "URL is unknown to Google". Request indexing refused: daily quota exceeded. `sitemap.xml` resubmitted (accepted; it was last read Nov 27, before the page existed). **Next Mac run: request indexing for `/no-views`.**
+- IndexNow (`search-indexing.yml` dispatched, run 46116789811): HTTP 200 from Bing, Yandex, Seznam, Naver and Yep for 189 changed URLs.
+- Bing Webmaster URL Submission: `/no-views` accepted at 07:32 (quota 100 left before it).
