@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-28",
+  "label": "shared general knowledge / organic short-form video for apps and SaaS / formats before volume, viral product positioning, format research, product placement, hook variants (Robin Dormion, Blow Up)",
+  "requestedBy": "David shared the YouTube link on 2026-11-28 as good general app marketing content to ingest into the knowledge base. No persona was requested or created.",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=wQnBj8u15Es",
+    "title": "Comment Je Fais 400 Millions de Vues par Mois pour Mon App.",
+    "author": "Robin Dormion (@robin.dormion)",
+    "channel": "https://www.youtube.com/channel/UCb2syf8RdF1UXYTuc7G-Dow",
+    "publishedAt": "2026-10-25",
+    "language": "French",
+    "durationSeconds": 1748,
+    "descriptionLinks": [
+      "https://gump.si/",
+      "https://www.instagram.com/robin.dormion/",
+      "https://www.amazon.fr/vache-pourpre"
+    ]
+  },
+  "coverage": "All 29:08 read on 2026-11-28 from YouTube's automatic French captions (fr-orig, downloaded with yt-dlp, no login). The automatic English captions of the auto-dubbed audio track were read too and are wrong on the headline figure: they say 45 million views where the French says 455 million, so the French track is the record. The audio was not listened to. The picture was sampled at one frame every 10 seconds (175 frames, 720p), plus every 2 seconds for the first 40 seconds and a 1080p clip of 1:08-1:20.",
+  "figures": "On-screen checks: the intro overlay reads 'VUES SUR BLOW UP 455 000 000'; a dashboard still captioned 'Tableau de bord Blow Up, 30 derniers jours' reads Views 478.6M (+134.6M) and Likes 12.5M; an overlay reads 'Chiffre d'affaires - Blow Up 400 000 EUR / mois'; a slide reads '80% des vues faites par seulement 10 createurs'. The video title says 400 million views a month. The three view figures for the same month are kept side by side in the note's limits.",
+  "names": "Blow Up confirmed on screen (captions hear 'Blue Up'). The competitor in his example is Higgsfield, confirmed by an on-screen title card (captions hear 'Xfield'); it is described in the notes as the market leader and not named, because the example is a fictional positioning exercise that lists a real company's bad reviews. The fictional SaaS is written 'Rafelo' in his notes. Gump (gump.si) is the search tool on screen for the whole research part; its site lists paid plans from 49 EUR a month; the account shown is his, but ownership of the tool was not established.",
+  "visuals": "One saved: the circle of ultra-viral formats (full frame at 1:13, no presenter). Not saved: the beginner creator's daily-views chart (no axis values), the 455M and revenue counters (overlays on the webcam), the '80% des vues' slide (animated dots, no data), the Trustpilot slide listing a named competitor's bad reviews, his note pages, and every Gump screen (other creators' videos and faces, a third-party paid product's interface, his webcam inset).",
+  "exclusions": [
+    "His invitation to like, subscribe and follow, and the promised follow-up on recruiting 600 creators, are recorded only as a teaser: no method is given for it in this video.",
+    "The earnings claims inside the example videos he opens (what a kids' YouTube channel pays per million views, 10,000 dollars a month) are those creators' claims and are not repeated as facts.",
+    "His remark that he could almost reuse a competitor's background clip is reported and not coached; the application line asks for own footage.",
+    "His example controversy hook (autonomous AIs have taken control of Instagram) is reported as his example and not coached; the application line asks for a true and specific claim."
+  ],
+  "comparison": {
+    "verdict": "No direct conflict found in the material checked. Mostly complementary, with five context-dependent differences kept side by side in the notes' limits.",
+    "duplicates": [],
+    "complementary": [
+      "holly-frick-ugc-campaign-rules-2026-11-19: views concentrate in a few videos and creators (0.3% of videos made 64.6% of views); research only formats from the last 90 days",
+      "jeremy-pitault-1633-app-videos-ad-like-videos-flop-2026-11-19: check likes against views before copying a video",
+      "appmafia-2-2-1-viral-design and daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18: a product whose value moment is visual becomes the content",
+      "andrey-chernyshuk-launch-video-storyboards-2026-11-17: a controversial or bold-promise hook",
+      "kyler-organic-app-placement-2026-10-25: the app appears as part of how the problem gets fixed",
+      "jonny-scales-ugc-hook-testing-system-2026-11-17 and daniel-kwon-first-screen-story-hunt-2026-11-20: change one piece of a working video at a time"
+    ],
+    "contextDependent": [
+      "Proof threshold: Dormion copies a format after 3 videos above 100K views; Holly Frick calls a format proven after 5 separate 100K+ videos; Jeremy Pitault posts a format at least 10 times before judging it. Dormion is choosing what to copy from others, Frick and Pitault are judging their own posts.",
+      "What counts as a hit: Dormion uses a fixed 100K views; Jake Coppen and Victor Guo read a post against that account's normal views or follower count.",
+      "Format or creator: Dormion puts the format first; Daniel Kwon cites a study where creator type mattered about twice as much as format and says format arbitrage with volume hits diminishing returns.",
+      "Fidelity: Dormion (like Pitault) copies a competitor's format closely; Martin Wang keeps only the reason it worked; Jake Coppen copies the structure and never the footage.",
+      "Format lifespan: Dormion says formats last months with weekly hook variants on many creator accounts; Jamil Rashid describes format fatigue in paid DTC ads; Briar Cochran spaces a winning topic weekly on a personal brand."
+    ],
+    "proposedTests": [
+      "Formats before recruits: half of the next 20 creators get only formats that passed 100K at least 3 times, half choose freely; compare posts until a first 100K video, creators still posting after 30 days and installs per creator.",
+      "Threshold: formats picked by the 3-above-100K rule against formats picked by a 5x outlier multiple, 10 posts each; compare median views and installs per 1,000 views.",
+      "Placement: the app as step 3 of a method against the app at the top of a ranking, 10 posts each, on installs per 1,000 views with average watch time as the guardrail.",
+      "Refresh or replace: on a stalled format, 10 posts with three new hooks against 10 posts of a new format, on median views and installs per 1,000 views."
+    ]
+  },
+  "course": {
+    "updated": [
+      "organic > formats-that-work > Borrow why a format works, not its surface (how many times a format must have worked; three places to look)",
+      "organic > creators > Make it work yourself, then start small (formats before recruits; views concentrated in 10 creators)",
+      "organic > volume-cadence-accounts > When something hits, repeat it the right way (change the hook before retiring a format)"
+    ],
+    "leftOut": [
+      "viral-product-before-views: an opinion worked on a fictional product with no outcome; the viral-feature chapter already teaches the visible product moment from sourced cases.",
+      "product-integration-step-by-step: the formats chapter already teaches the product as the fix inside the story; this adds a placement pattern without install data, and its ranking placement needs a disclosure condition better handled in chat."
+    ]
+  },
+  "notes": [
+    "robin-dormion-viral-formats-format-quality-creator-flywheel-2026-10-25",
+    "robin-dormion-viral-formats-viral-product-before-views-2026-10-25",
+    "robin-dormion-viral-formats-three-layer-format-research-2026-10-25",
+    "robin-dormion-viral-formats-product-integration-step-by-step-2026-10-25",
+    "robin-dormion-viral-formats-weekly-hook-variants-2026-10-25"
+  ],
+  "assets": [
+    {
+      "visualId": "robin-dormion-ultra-viral-formats-circle",
+      "noteId": "robin-dormion-viral-formats-format-quality-creator-flywheel-2026-10-25",
+      "sourceUrl": "https://www.youtube.com/watch?v=wQnBj8u15Es&t=73s",
+      "timestampSeconds": 73,
+      "path": "public/research/robin-dormion-viral-formats/ultra-viral-formats-circle.webp",
+      "width": 1920,
+      "height": 1080,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "frameDecodedSha256": "9dd00eb4e7f63f150a2c2c0f5ae5a7704a6b9634407b8ab9525f72ea30aa534b",
+      "savedSha256": "435fa5da0ff3671c0303802ad154ce047927168380d8c4f423999753ac168da3",
+      "decodedPixelsSha256": "9dd00eb4e7f63f150a2c2c0f5ae5a7704a6b9634407b8ab9525f72ea30aa534b",
+      "extraction": "A 12-second clip (1:08-1:20, 1080p AV1, video only) downloaded from the publisher's YouTube video on 2026-11-28 with yt-dlp; one native frame at 1:13 extracted with ffmpeg, no crop or resize. Lossless WebP, decoded pixels verified identical to the extracted frame. No generative reconstruction or AI cleanup.",
+      "visualReview": "Inspected after saving: title 'LE CERCLE DES FORMATS ULTRA VIRAUX' and six labelled boxes on a circle, clockwise: 'Format ultra viral', 'Le createur perce a sa 2e video, pas sa 20e', 'Il reste', 'Il gagne de l'argent', 'Ca motive les autres', 'Ils postent plus'. All labels complete and readable. Full-screen slide: no webcam, no photo, no logo. The frame at 1:14 was rejected because one box is mid-animation.",
+      "reviewed": true
+    }
+  ]
+}

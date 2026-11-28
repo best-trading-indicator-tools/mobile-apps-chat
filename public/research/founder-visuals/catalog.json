@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-28",
-  "count": 344,
+  "count": 345,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -16371,6 +16371,74 @@
           "decision": "What to check before launching a share-card campaign."
         }
       ]
+    },
+    {
+      "id": "robin-dormion-viral-formats-format-quality-creator-flywheel-2026-10-25",
+      "title": "Robin Dormion (Blow Up): the most viral formats matter more than more videos or more creators; 80% of views came from 10 creators",
+      "author": "Robin Dormion (@robin.dormion), French app founder (Blow Up) who says his creators made 455 million views in 30 days; he demonstrates his method inside the paid video-search tool Gump",
+      "url": "https://www.youtube.com/watch?v=wQnBj8u15Es&t=0s",
+      "type": "youtube",
+      "evidence": "verified",
+      "publishedAt": "2026-10-25",
+      "checkedAt": "2026-11-28",
+      "topics": [
+        "viral formats",
+        "creator program",
+        "creator retention",
+        "UGC creators",
+        "views concentrated in few creators",
+        "format library",
+        "organic app videos",
+        "recruiting creators",
+        "flywheel"
+      ],
+      "activationTopics": [
+        "robindormion",
+        "dormion"
+      ],
+      "activationPhrases": [
+        "more creators",
+        "recruit creators",
+        "recruiting creators",
+        "creators quit",
+        "creators leave",
+        "creators stop posting",
+        "creator retention",
+        "keep my creators",
+        "handful of creators",
+        "few creators",
+        "top creators",
+        "better formats",
+        "most viral formats",
+        "formats or creators",
+        "format library"
+      ],
+      "coverage": "French video (29:08) read in full on 2026-11-28 from its automatic French captions; the English auto-dub captions were compared and are wrong on the headline figure (45 million instead of 455). Picture sampled every 10 seconds plus close-ups of the intro and the circle diagram. Saved: the complete circle diagram at 1:13 (full frame, no presenter). Not saved: the creator's views chart (no axis values), counters and webcam shots.",
+      "visuals": [
+        {
+          "id": "robin-dormion-ultra-viral-formats-circle",
+          "title": "Robin Dormion's circle of ultra-viral formats (creator flywheel)",
+          "url": "https://gimmethesauce.com/research/robin-dormion-viral-formats/ultra-viral-formats-circle.webp",
+          "timestampSeconds": 73,
+          "sourceUrl": "https://www.youtube.com/watch?v=wQnBj8u15Es&t=73s",
+          "basis": "conceptual",
+          "topics": [
+            "viral formats",
+            "ultra-viral format",
+            "creator program",
+            "creator flywheel"
+          ],
+          "caption": "Robin Dormion's slide (in French), clockwise: ultra-viral format; the creator breaks through on video 2, not video 20; they stay; they earn money; it motivates the others; they post more. His model, not measured data.",
+          "publisher": "Robin Dormion",
+          "speaker": "Robin Dormion",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Whether weak formats, not too few creators, are what limits a creator program."
+        }
+      ],
+      "summary": "Self-reported (YouTube, 25 Oct 2026), part 1 of 5: formats before volume. His claim: the most important thing for views is not posting more or recruiting more creators, it is having the most viral formats, \"not just viral formats\". Figures he gives for his app Blow Up: 455 million views in the last 30 days (shown on screen; the dashboard still in the same intro reads 478.6M and the video title says 400 million), €400,000 of revenue a month, and 80% of those views made by only 10 creators. A creator who joined 3 months earlier and had never made content has days between 2 and 10 million views. His circle: with an ultra-viral format a new creator breaks through on video 2, 3 or 4, not video 20; so they stay (ten videos in a row with no views and they leave); one of them earns a lot; that motivates the others; they post more, and go viral fast because the format is strong. He says this is how each of their app launches reaches millions of views within weeks. Recruiting comes second: some of their creators post 10 times a day and he says 600 post every day (promised for a later video).",
+      "application": "Sauce synthesis: before paying to recruit more creators, count how many posts a new creator needs before a first video above your normal views, and what share of views your top 10 creators make. If most creators stop before a first hit, fix the list of formats you hand them first. Judge on installs and payers per creator, not views. Proposals.",
+      "limits": "Self-reported, with no data linking views to revenue: installs and payers per view are not given, and the same month is stated as 455 million, 478.6M and 400 million views. \"With 10 creators you can make well over €100,000 a month\" is his extrapolation. Conflict of interest: every search is shown inside Gump (paid plans, linked first under the video; whether he owns it was not established) and he mentions people he coaches. Complementary with Holly Frick (holly-frick-ugc-campaign-rules-2026-11-19: 0.3% of videos made 64.6% of views; one creator's 3 videos made 59% of a campaign). Context-dependent with Daniel Kwon (daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18), who cites a study where creator type mattered about twice as much as format and says arbitraging formats with volume hits diminishing returns. Proposed test: give half of the next 20 creators only formats that passed 100K at least 3 times and the other half a free choice; compare posts until a first 100K video, creators still posting after 30 days and installs per creator. Not a Sauce mentor's own experience."
     },
     {
       "id": "tim-gabe-product-design-trust",
