@@ -1,8 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { cacheLife } from 'next/cache';
 import { notFound } from 'next/navigation';
 import { questionTopics, topicHubPath, topicQuestions, benchmarksFor } from '@/lib/seo/questions';
 import { getTerm, termLabel } from '@/lib/seo/glossary';
+import { playbookArticles } from '@/lib/seo/keep-learning';
+import type { Playbook } from '@/lib/seo/playbooks';
+import { readPublishedArticles } from '@/lib/blog-catalog';
+import { COURSE_STEPS } from '@/lib/course';
 import { breadcrumbs, ORIGIN, organization, truncate } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, SectionTitle } from '@/components/seo/PageParts';
@@ -24,6 +29,16 @@ export async function generateMetadata({ params }: PageProps<'/questions/topic/[
   return { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path } };
 }
 
+/**
+ * Released field notes on the hub's topic. Cached for about an hour, so the hub stays static and a
+ * note appears soon after its release, never before: the release date is checked when the cache refills.
+ */
+async function releasedNotes(playbook: Playbook) {
+  'use cache';
+  cacheLife('hours');
+  return playbookArticles(playbook, readPublishedArticles()).map(({ slug, title, summary }) => ({ slug, title, summary }));
+}
+
 export default async function QuestionTopicHub({ params }: PageProps<'/questions/topic/[topic]'>) {
   const group = topicQuestions((await params).topic);
   if (!group) notFound();
@@ -32,6 +47,8 @@ export default async function QuestionTopicHub({ params }: PageProps<'/questions
   const url = ORIGIN + path;
   const terms = playbook.terms.map(getTerm).filter(t => t !== undefined);
   const mentors = [...new Map(questions.map(q => [q.founder.slug, q.founder])).values()];
+  const notes = await releasedNotes(playbook);
+  const steps = COURSE_STEPS.filter(s => s.playbook === playbook.slug);
   const otherTopics = questionTopics().filter(p => p.slug !== playbook.slug);
   return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
@@ -70,9 +87,17 @@ export default async function QuestionTopicHub({ params }: PageProps<'/questions
     <SectionTitle>Keep going</SectionTitle>
     <ul className="mt-4 space-y-3">
       <li><Link href={'/playbooks/' + playbook.slug} className="text-sauce underline underline-offset-4">{playbook.name} playbook</Link></li>
+      {steps.map(s => <li key={s.id}><Link href={'/course/' + s.id} className="text-sauce underline underline-offset-4">Course step {COURSE_STEPS.indexOf(s) + 1}: {s.title}</Link></li>)}
       <li><Link href="/questions" className="text-sauce underline underline-offset-4">All questions by topic</Link></li>
     </ul>
     {terms.length > 0 && <ul className="mt-5 flex flex-wrap gap-2">{terms.map(t => <li key={t.slug}><Link href={'/glossary/' + t.slug} className="inline-block rounded-full border border-line px-3 py-1.5 text-sm text-muted hover:text-text">{termLabel(t)}</Link></li>)}</ul>}
+    {notes.length > 0 && <>
+      <SectionTitle>Field notes: {playbook.name}</SectionTitle>
+      <ul className="mt-4 space-y-3">{notes.map(a => <li key={a.slug}>
+        <Link href={'/blog/' + a.slug} className="text-sauce underline underline-offset-4">{a.title}</Link>
+        <span className="mt-1 block text-sm leading-6 text-muted">{a.summary}</span>
+      </li>)}</ul>
+    </>}
     <SectionTitle>Other topics</SectionTitle>
     <ul className="mt-4 flex flex-wrap gap-2">{otherTopics.map(p => <li key={p.slug}><Link href={topicHubPath(p.slug)} className="inline-flex min-h-9 items-center rounded-full border border-line px-3 text-sm text-muted hover:text-text">{p.name}</Link></li>)}</ul>
   </main>;

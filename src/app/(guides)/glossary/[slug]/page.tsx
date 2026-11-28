@@ -5,7 +5,7 @@ import { connection } from 'next/server';
 import { GLOSSARY, getTerm, termInSentence, termLabel } from '@/lib/seo/glossary';
 import { getPlaybook, playbookMentors } from '@/lib/seo/playbooks';
 import { releasedLinks } from '@/lib/seo/links';
-import { termArticles, termMentor } from '@/lib/seo/keep-learning';
+import { playbookHub, termArticles, termMentor } from '@/lib/seo/keep-learning';
 import { breadcrumbs, faqPage, ORIGIN, organization, truncate } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { TermVisual } from '@/components/seo/TermVisual';
@@ -39,6 +39,7 @@ export default async function GlossaryTerm({ params }: PageProps<'/glossary/[slu
   const voice = termMentor(term);
   const related = term.related.map(getTerm).filter(t => t !== undefined);
   const playbooks = term.playbooks.map(getPlaybook).filter(p => p !== undefined);
+  const hubs = playbooks.map(playbookHub).filter(h => h !== undefined);
   const mentors = playbooks[0] ? playbookMentors(playbooks[0]).slice(0, 2) : [];
   const faq = [
     { question: `What is ${label}?`, answer: term.short },
@@ -80,6 +81,7 @@ export default async function GlossaryTerm({ params }: PageProps<'/glossary/[slu
       </>}
       {voice && <p className="mt-8 text-sm leading-7 text-muted">A mentor decision that uses {label}: <Link href={'/chat/' + voice.founder.slug} className="text-text underline underline-offset-4 hover:text-sauce">{voice.founder.name}</Link> on “{voice.decision.question}” (<a href={voice.decision.sourceUrl} rel="noopener" target="_blank" className="underline underline-offset-4 hover:text-text">source ↗</a>)</p>}
       {playbooks.length > 0 && <p className="mt-8 text-sm text-muted">Part of the {playbooks.map((p, i) => <span key={p.slug}>{i > 0 && ', '}<Link href={'/playbooks/' + p.slug} className="underline underline-offset-4 hover:text-text">{p.name} playbook</Link></span>)}.</p>}
+      {hubs.length > 0 && <p className="mt-2 text-sm text-muted">Founders’ answers: {hubs.map((h, i) => <span key={h.path}>{i > 0 && ', '}<Link href={h.path} className="underline underline-offset-4 hover:text-text">{h.name} questions ({h.count})</Link></span>)}.</p>}
       {related.length > 0 && <>
         <SectionTitle>Related terms</SectionTitle>
         <ul className="mt-4 flex flex-wrap gap-2">{related.map(t => <li key={t.slug}><Link href={'/glossary/' + t.slug} className="inline-block rounded-full border border-line px-3 py-1.5 text-sm text-muted hover:text-text">{termLabel(t)}</Link></li>)}</ul>

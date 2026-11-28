@@ -69,3 +69,40 @@ test('every sitemap page has a real content date', () => {
     assert.ok(indexPaths.has(path) || PAGE_UPDATED[path], `${path} needs a date in src/lib/seo/sitemap-dates.ts`);
   }
 });
+
+test('articles, mentors and glossary terms link to question hubs that exist', async () => {
+  const { keepLearning: kl, mentorHubs, playbookArticles, playbookHub } = await import('../src/lib/seo/keep-learning');
+  const { QUESTIONS, questionTopics, topicHubPath } = await import('../src/lib/seo/questions');
+  const { PLAYBOOKS } = await import('../src/lib/seo/playbooks');
+  const hubPaths = new Set(questionTopics().map(p => topicHubPath(p.slug)));
+  for (const article of published) {
+    const { hub, playbook } = kl(article);
+    if (hub) { assert.ok(hubPaths.has(hub.path), article.slug); assert.equal(hub.path, topicHubPath(playbook!.slug)); assert.ok(hub.count > 0); }
+  }
+  assert.ok(published.filter(a => kl(a).hub).length >= published.length * 0.9, 'most articles link a question hub');
+  // A mentor's hub links point at one of the mentor's own answers, and cover all of them.
+  for (const founder of FOUNDERS) {
+    const hubs = mentorHubs(founder.slug);
+    const mine = QUESTIONS.filter(q => q.founder.slug === founder.slug);
+    assert.equal(hubs.reduce((n, h) => n + h.count, 0), mine.length, founder.slug);
+    for (const h of hubs) {
+      const [path, anchor] = h.path.split('#');
+      assert.ok(hubPaths.has(path), h.path);
+      assert.ok(mine.some(q => q.slug === anchor && topicHubPath(q.playbook.slug) === path), h.path);
+    }
+  }
+  assert.equal(mentorHubs('david-attias').length, 0);
+  // Each hub lists only field notes whose own playbook is the hub's, newest first.
+  for (const playbook of PLAYBOOKS) {
+    const notes = playbookArticles(playbook, published);
+    assert.ok(notes.length <= 6);
+    for (const [i, note] of notes.entries()) {
+      assert.equal(articlePlaybook(note)?.slug, playbook.slug);
+      if (i) assert.ok(notes[i - 1].date >= note.date);
+    }
+  }
+  for (const term of GLOSSARY) for (const slug of term.playbooks) {
+    const hub = playbookHub(PLAYBOOKS.find(p => p.slug === slug));
+    if (hub) assert.ok(hubPaths.has(hub.path));
+  }
+});

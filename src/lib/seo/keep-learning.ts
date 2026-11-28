@@ -2,6 +2,7 @@ import { COURSE_STEPS, type CourseStep } from '@/lib/course';
 import { GLOSSARY, type GlossaryTerm } from './glossary';
 import { mentorDecisions, type MentorDecision } from './founder-profile';
 import { PLAYBOOKS, playbookMentors, type Playbook } from './playbooks';
+import { QUESTIONS, topicHubPath, topicQuestions } from './questions';
 import { FOUNDERS } from '@/data/founders.generated';
 import type { Founder } from '@/lib/founders';
 
@@ -112,9 +113,33 @@ export function articleCourseStep(article: Article, playbook = articlePlaybook(a
   return scored[0]?.step;
 }
 
+/** The question hub of a playbook, when founders' answers exist for it. */
+export function playbookHub(playbook: Playbook | undefined): { path: string; name: string; count: number } | undefined {
+  const group = playbook && topicQuestions(playbook.slug);
+  return group ? { path: topicHubPath(group.playbook.slug), name: group.playbook.name, count: group.questions.length } : undefined;
+}
+
 export function keepLearning(article: Article) {
   const playbook = articlePlaybook(article);
-  return { terms: articleTerms(article), playbook, step: articleCourseStep(article, playbook) };
+  return { terms: articleTerms(article), playbook, step: articleCourseStep(article, playbook), hub: playbookHub(playbook) };
+}
+
+/** Field notes whose own words put them in this playbook, newest first (for the question hub of the same topic). */
+export function playbookArticles<T extends Article>(playbook: Playbook, articles: T[], max = 6): T[] {
+  return articles.filter(article => articlePlaybook(article)?.slug === playbook.slug)
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, max);
+}
+
+/** The question hubs that hold a mentor's answers, with the anchor of the first one, largest topic first. */
+export function mentorHubs(slug: string): { path: string; name: string; count: number }[] {
+  const mine = QUESTIONS.filter(q => q.founder.slug === slug);
+  return [...new Set(mine.map(q => q.playbook))]
+    .map(playbook => {
+      const answers = mine.filter(q => q.playbook === playbook);
+      return { path: topicHubPath(playbook.slug) + '#' + answers[0].slug, name: playbook.name, count: answers.length };
+    })
+    .sort((a, b) => b.count - a.count);
 }
 
 /** Published field notes that use the term: hand-picked guides first, then the most mentions, then the newest. */

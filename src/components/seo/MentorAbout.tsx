@@ -4,6 +4,7 @@ import { breadcrumbs, isoDateTime, ORIGIN, organization } from '@/lib/seo/site';
 import { datedDecisions, isPersonProfile, lastChecked, profileDescription } from '@/lib/seo/founder-profile';
 import { playbooksListing } from '@/lib/seo/playbooks';
 import { stepsTaughtBy } from '@/lib/course-server';
+import { mentorHubs } from '@/lib/seo/keep-learning';
 import { JsonLd } from './JsonLd';
 
 function displayDate(date: string) {
@@ -16,7 +17,7 @@ const label = 'text-[11px] uppercase tracking-[0.16em] text-dim';
 /**
  * Server-rendered mentor profile shown under an empty chat (B5 in docs/seo-overhaul.md): who the
  * person is, dated key ideas with their primary source, official profiles and where the mentor
- * appears in the playbooks and the course. Everything comes from founder data and the reviewed
+ * appears in the question hubs, the playbooks and the course. Everything comes from founder data and the reviewed
  * decisions in content/research/mentor-quality-baseline.json; nothing is written for the page.
  */
 export function MentorAbout({ founder }: { founder: Founder }) {
@@ -25,6 +26,7 @@ export function MentorAbout({ founder }: { founder: Founder }) {
   const ideas = datedDecisions(founder, 5);
   const playbooks = playbooksListing(founder);
   const steps = stepsTaughtBy(founder.slug);
+  const hubs = mentorHubs(founder.slug);
   const checked = lastChecked(founder);
   const url = `${ORIGIN}/chat/${founder.slug}`;
   const main = personaProfile(founder);
@@ -90,9 +92,10 @@ export function MentorAbout({ founder }: { founder: Founder }) {
         <ul className="mt-2 space-y-1.5 text-sm">{profiles.map(p => <li key={p.url}><a href={p.url} rel="nofollow noopener" target="_blank" className="text-muted underline underline-offset-4 hover:text-text">{p.label} ↗</a></li>)}</ul>
         {checked && <p className="mt-2 text-xs text-dim">Research last checked {displayDate(checked)}</p>}
       </div>
-      {(playbooks.length > 0 || steps.length > 0) && <div>
+      {(playbooks.length > 0 || steps.length > 0 || hubs.length > 0) && <div>
         <h3 className={label}>Learn more on Sauce</h3>
         <ul className="mt-2 space-y-1.5 text-sm">
+          {hubs.map(h => <li key={h.path}><Link href={h.path} className="text-muted underline underline-offset-4 hover:text-text">{h.name} questions: {h.count === 1 ? '1 answer' : `${h.count} answers`}</Link></li>)}
           {playbooks.map(p => <li key={p.slug}><Link href={`/playbooks/${p.slug}`} className="text-muted underline underline-offset-4 hover:text-text">{p.name} playbook</Link></li>)}
           {steps.map(s => <li key={s.id}><Link href={`/course/${s.id}`} className="text-muted underline underline-offset-4 hover:text-text">Course: {s.title}</Link></li>)}
         </ul>
