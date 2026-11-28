@@ -11,6 +11,7 @@ import { Breadcrumb } from '@/components/seo/PageParts';
 import { Avatar } from '@/components/Avatar';
 import { CourseResume, StepBadge, type StepRef } from '@/components/course/CourseClient';
 import { StepVisual } from '@/components/course/CourseVisuals';
+import { CertificateCard } from '@/components/course/Certificate';
 import '@/components/course/course.css';
 
 const title = 'Free App Growth Course: From Idea to Revenue, Step by Step';
@@ -64,6 +65,16 @@ export default async function CoursePage() {
         <StepVisual id={s.id} tool={tools[0]} compact />
       </Link>
     </li>)}</ol>
+
+    <section className="course-finish" aria-labelledby="certificate">
+      <div>
+        <p className="course-eyebrow">The finish line</p>
+        <h2 id="certificate">Pass all {steps.length} steps, get a certificate worth posting.</h2>
+        <p className="course-finish-body">Once every chapter quiz is passed, your certificate unlocks with your name on it. Post it on LinkedIn or X, add it to your LinkedIn profile, or download it as an image.</p>
+        <Link href="/course/certificate" className="course-primary">See your certificate <span aria-hidden="true">→</span></Link>
+      </div>
+      <CertificateCard cert={{ name: 'Your name', date: '2026-11-28', chapters: map.reduce((n, s) => n + s.chapters.length, 0), score: 100 }} sample />
+    </section>
 
     <section className="course-why">
       <h2>Why this order</h2>

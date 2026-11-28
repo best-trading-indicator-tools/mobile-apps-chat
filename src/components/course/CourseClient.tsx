@@ -30,7 +30,7 @@ export function CourseResume({ map }: { map: CourseMap }) {
       <p className="course-resume-label">{!next ? 'Course complete' : passed ? `${passed} of ${total} chapters passed` : `${map.length} steps · ${total} chapters, each with a quiz`}</p>
       {next
         ? <Link href={chapterHref(next.step.id, next.chapter.id)} className="course-primary">{passed ? `Continue: ${next.chapter.title}` : 'Start chapter 1'} <span aria-hidden="true">→</span></Link>
-        : <Link href="/workspace" className="course-primary">Review your tests in the workspace <span aria-hidden="true">→</span></Link>}
+        : <Link href="/course/certificate" className="course-primary">Get your certificate <span aria-hidden="true">→</span></Link>}
       <p className="course-resume-note">Pass a chapter’s quiz to open the next one. Progress stays in this browser.{passed > 0 && <> <button type="button" className="course-link-button" onClick={() => { if (confirm('Clear your course progress in this browser?')) updateCourse(() => ({ done: {}, moves: {}, quizzes: {} })); }}>Reset</button></>}</p>
     </div>
   </div>;
@@ -74,7 +74,7 @@ export function StepStart({ map, step }: { map: CourseMap; step: string }) {
   if (ready && stepFinished(progress, map, step)) {
     const next = map[i + 1];
     return next ? <Link href={`/course/${next.id}`} className="course-primary">Step finished · go to step {next.n} <span aria-hidden="true">→</span></Link>
-      : <Link href="/workspace" className="course-primary">Course finished · open your workspace <span aria-hidden="true">→</span></Link>;
+      : <Link href="/course/certificate" className="course-primary">Course finished · get your certificate <span aria-hidden="true">→</span></Link>;
   }
   if (ready && !stepOpen(progress, map, step)) return <span className="course-locked-note"><Lock /> Opens when step {map[i - 1]?.n} is finished</span>;
   const c = s.chapters.find(x => !chapterPassed(progress, step, x.id)) ?? s.chapters[0];

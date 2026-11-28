@@ -101,7 +101,7 @@ export default async function CourseStepPage({ params }: PageProps<'/course/[ste
 
     <nav className="course-pager" aria-label="Previous and next step">
       {prev ? <Link href={`/course/${prev.id}`}><small>← Step {n - 1}</small>{prev.title}</Link> : <Link href="/course"><small>← Course</small>All {COURSE_STEPS.length} steps</Link>}
-      {next ? <Link href={`/course/${next.id}`} className="is-next"><small>Step {n + 1} →</small>{next.title}</Link> : <Link href="/workspace" className="is-next"><small>Finished →</small>Track your tests in the workspace</Link>}
+      {next ? <Link href={`/course/${next.id}`} className="is-next"><small>Step {n + 1} →</small>{next.title}</Link> : <Link href="/course/certificate" className="is-next"><small>Finished →</small>Get your certificate</Link>}
     </nav>
   </main>;
 }

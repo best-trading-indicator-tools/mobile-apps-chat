@@ -51,7 +51,7 @@ export default async function ChapterPage({ params }: PageProps<'/course/[step]/
   const nextChapter = chapters[k + 1];
   const nextStep = COURSE_STEPS[n];
   const next = nextChapter ? { href: `/course/${step.id}/${nextChapter.id}`, label: `Next chapter: ${nextChapter.title}` }
-    : nextStep ? { href: `/course/${nextStep.id}`, label: `Step finished · go to step ${n + 1}` } : { href: '/workspace', label: 'Course finished · open your workspace' };
+    : nextStep ? { href: `/course/${nextStep.id}`, label: `Step finished · go to step ${n + 1}` } : { href: '/course/certificate', label: 'Course finished · get your certificate' };
   return <main className="course-page mx-auto max-w-6xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Course', path: '/course' }, { name: `Step ${n}: ${step.short}`, path: '/course/' + step.id }, { name: chapter.title, path: `/course/${step.id}/${chapter.id}` }]),

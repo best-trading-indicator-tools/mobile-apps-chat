@@ -81,6 +81,7 @@ export function courseTool(stepId?: string) {
   if (!step) return {
     course: 'From idea to revenue', url: `${ORIGIN}/course`, steps: outline,
     use: 'Find the first step the user has not done, or the one their question belongs to, and call again with its id. Progress is kept in the visitor’s browser on the website; hosts cannot read it.',
+    certificate: { url: `${ORIGIN}/course/certificate`, how: 'On the website, passing the quiz of every chapter unlocks a certificate with the learner’s name, to post on LinkedIn or X, add to a LinkedIn profile or download as an image. It is issued from the website progress only: a host cannot issue one for chapters studied in chat.' },
   };
   const n = COURSE_STEPS.indexOf(step) + 1;
   const { decisions } = stepLesson(step);
