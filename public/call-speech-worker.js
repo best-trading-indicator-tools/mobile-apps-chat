@@ -13,7 +13,7 @@ async function ready() {
     },
   }).then(async result => {
     model = result;
-    self.postMessage({ type: 'progress', text: 'Warming up local speech recognition before you speak…' });
+    self.postMessage({ type: 'progress', text: 'Preparing on-device speech recognition…' });
     // Compile the first encoder/decoder run before announcing that we are listening.
     // One generated token is enough; never surface the silence probe as user speech.
     await model(new Float32Array(16000), { language: 'en', task: 'transcribe', max_new_tokens: 1 });
@@ -25,6 +25,11 @@ async function handle(data) {
   try {
     await ready();
     if (data.type === 'init') { self.postMessage({ type: 'ready' }); return; }
+    if (data.language) {
+      const result = await model(data.audio, { language: data.language, task: 'transcribe', chunk_length_s: 30, stride_length_s: 5 });
+      self.postMessage({ type: 'transcript', id: data.id, text: result.text || '', language: data.language });
+      return;
+    }
     const config = model.model.generation_config;
     let language;
     const result = await model(data.audio, {
@@ -34,7 +39,7 @@ async function handle(data) {
       logits_processor: [transcriptionPrefix(config, detected => { language = detected; })],
     });
     self.postMessage({ type: 'transcript', id: data.id, text: result.text || '', language });
-  } catch { self.postMessage({ type: 'error', id: data.id, text: 'Local speech recognition could not finish. Try again or use the call text box.' }); }
+  } catch { self.postMessage({ type: 'error', id: data.id, text: 'On-device speech recognition could not finish. Check your connection if the model is downloading, then try again.' }); }
 }
 
 // Transformers.js 4.3 defaults to English when language is omitted (its detector

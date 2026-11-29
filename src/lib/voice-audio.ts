@@ -91,13 +91,13 @@ export class LocalCallTranscriber {
     };
     this.worker.onerror = () => this.dispose();
   }
-  private request(type: string, audio?: Float32Array): Promise<string> {
+  private request(type: string, audio?: Float32Array, language?: string): Promise<string> {
     const id = this.id++;
     return new Promise((resolve, reject) => {
-      const timer = setTimeout(() => { this.pending.delete(id); reject(new Error('Speech recognition timed out. You can type in the call instead.')); }, type === 'init' ? 240_000 : 60_000);
-      this.pending.set(id, { resolve, reject, timer }); this.worker.postMessage({ type, id, audio });
+      const timer = setTimeout(() => { this.pending.delete(id); reject(new Error('Speech recognition timed out. Try dictating a shorter passage.')); }, type === 'init' ? 240_000 : 60_000);
+      this.pending.set(id, { resolve, reject, timer }); this.worker.postMessage({ type, id, audio, language });
     });
   }
-  transcribe(audio: Float32Array) { return this.request('transcribe', audio); }
+  transcribe(audio: Float32Array, language?: string) { return this.request('transcribe', audio, language); }
   dispose() { this.worker.terminate(); for (const item of this.pending.values()) { clearTimeout(item.timer); item.reject(new Error('Speech recognition stopped.')); } this.pending.clear(); }
 }

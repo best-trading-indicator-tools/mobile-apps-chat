@@ -208,8 +208,8 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
           onChange={event => { setText(event.target.value); if (hint) setHint(''); }}
           onKeyDown={event => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) submit(event); }} />
         <div className="mt-1 flex flex-wrap items-center gap-2">
-          <DictationButton listening={dictation.listening} toggle={dictation.toggle} label="Dictate your idea" showLabel disabled={busy} />
-          <span role="status" className="text-sm text-muted">{dictation.listening ? 'Listening…' : dictation.notice}</span>
+          <DictationButton listening={dictation.listening} toggle={dictation.toggle} working={dictation.working} language={dictation.language} label="Dictate your idea" showLabel disabled={busy} />
+          <span role="status" className="text-sm text-muted">{dictation.notice || (dictation.listening ? 'Listening…' : '')}</span>
         </div>
         {(images.length > 0 || preparing) && <ul className={styles.shots} aria-label="Screenshots">
           {images.map(image => <li key={image.id}>

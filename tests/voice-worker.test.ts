@@ -14,6 +14,11 @@ test('local speech detects each turn language within one transcription pass and 
     calls.push(options); running++; maxRunning = Math.max(maxRunning, running);
     await new Promise(resolve => setTimeout(resolve, 5)); running--;
     if (options.max_new_tokens === 1) return { text: '' };
+    if (options.language) {
+      assert.equal(options.language, 'fr');
+      assert.equal(options.task, 'transcribe');
+      return { text: 'Je dicte en français.' };
+    }
     assert.equal(options.decoder_input_ids?.[0], 50258);
     assert.equal(options.begin_suppress_tokens, null);
     const prefix = options.logits_processor![0];
@@ -42,20 +47,22 @@ test('local speech detects each turn language within one transcription pass and 
   const done = new Promise<void>(resolve => { finish = resolve; });
   const self = {
     onmessage: (_event: { data: object }) => { void _event; },
-    postMessage(message: { type: string; text?: string; language?: string }) { if (message.type === 'progress') return; messages.push(message); if (messages.length === 3) finish(); },
+    postMessage(message: { type: string; text?: string; language?: string }) { if (message.type === 'progress') return; messages.push(message); if (messages.length === 4) finish(); },
   };
   runInNewContext(source, { self, env: { backends: { onnx: { wasm: {} } } }, pipeline: async () => recognizer });
   self.onmessage({ data: { type: 'init', id: 0 } });
   self.onmessage({ data: { type: 'transcribe', id: 1, audio: new Float32Array([1]) } });
   self.onmessage({ data: { type: 'transcribe', id: 2, audio: new Float32Array([0]) } });
+  self.onmessage({ data: { type: 'transcribe', id: 3, audio: new Float32Array([0]), language: 'fr' } });
   let timeout: ReturnType<typeof setTimeout>;
   try {
     await Promise.race([done, new Promise((_, reject) => { timeout = setTimeout(() => reject(new Error('Worker did not finish')), 2000); })]);
     assert.equal(messages[0].type, 'ready');
     assert.equal(messages[1].language, 'fr'); assert.match(messages[1].text!, /^Bonjour/);
     assert.equal(messages[2].language, 'en'); assert.match(messages[2].text!, /^How/);
+    assert.equal(messages[3].language, 'fr'); assert.equal(messages[3].text, 'Je dicte en français.');
     assert.equal(calls[0].max_new_tokens, 1);
-    assert.equal(calls.length, 3); // One warmup, then exactly one pipeline call per turn.
+    assert.equal(calls.length, 4); // One warmup, then exactly one pipeline call per turn.
     assert.equal(maxRunning, 1);
   } finally { clearTimeout(timeout!); }
 });
