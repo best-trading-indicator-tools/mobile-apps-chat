@@ -57,3 +57,9 @@ test('every reason has a comparison, in English, whose previews match their prov
   const words = JSON.stringify(reasons.map(r => r.cmp!.map(c => [c.note, c.shots.map(s => [s.label, s.views])])));
   assert.doesNotMatch(words, /\bvues\b|commentaires|demandent|essais|m[êe]me |lendemain|jours? /i);
 });
+
+test('the 32 reasons page cites its source video without a VideoObject (it does not play it)', async () => {
+  const page = await readFile(join(process.cwd(), 'src/app/(guides)/no-views/page.tsx'), 'utf8');
+  assert.ok(!page.includes("'VideoObject'"), 'a VideoObject here is an invalid Google video item');
+  assert.ok(page.includes("isBasedOn: { '@type': 'CreativeWork'"));
+});

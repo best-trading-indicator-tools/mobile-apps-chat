@@ -47,7 +47,9 @@ export default function NoViewsPage() {
     <JsonLd nodes={[organization,
       { '@type': 'Article', '@id': ORIGIN + '/no-views', headline: title, description, url: ORIGIN + '/no-views', datePublished: NO_VIEWS_SOURCE.checked, dateModified: NO_VIEWS_SOURCE.checked,
         author: { '@id': ORIGIN + '/#organization' }, publisher: { '@id': ORIGIN + '/#organization' },
-        isBasedOn: { '@type': 'VideoObject', name: NO_VIEWS_SOURCE.title, url: NO_VIEWS_SOURCE.url, uploadDate: NO_VIEWS_SOURCE.published, author: { '@type': 'Person', name: NO_VIEWS_SOURCE.author } } },
+        // The source video is cited, not played here: a VideoObject on a page without the video is an invalid
+        // Google video item (Search Console, Nov 29 2026: missing thumbnailUrl on /no-views).
+        isBasedOn: { '@type': 'CreativeWork', name: NO_VIEWS_SOURCE.title, url: NO_VIEWS_SOURCE.url, datePublished: NO_VIEWS_SOURCE.published, author: { '@type': 'Person', name: NO_VIEWS_SOURCE.author } } },
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Why no views', path: '/no-views' }])]} />
     <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Why no views' }]} />
 
