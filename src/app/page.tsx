@@ -3,7 +3,7 @@ import Link from "next/link";
 import actions from "./HeroActions.module.css";
 import { Avatar } from "@/components/Avatar";
 import { WelcomeButton } from "@/components/WelcomeTour";
-import { EXPERTS, formatMonthlyRevenue, getFounder, RANKED, PERSONA_ROSTER } from "@/lib/founders";
+import { EXPERTS, formatMonthlyRevenue, getFounder, RANKED, PERSONA_ROSTER, reportPublisher } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { UploadShowcase } from "@/components/UploadShowcase";
 import { FreeWithYourAI } from "@/components/FreeWithYourAI";
@@ -113,16 +113,15 @@ const MODE_SAMPLES: Record<ModeId, string> = {
 const SPECIALISTS: { href: string; avatar: string; label: string; who: string }[] = [
   { href: "/chat/apple-reviewer", avatar: "/avatars/apple-reviewer.svg", label: "App Store review", who: "Apple App Review · Independent AI reviewer" },
   { href: "/chat/marc-louvion", avatar: "/avatars/marc-louvion.jpg", label: "Pricing & first customers", who: "Marc Lou · ShipFast & DataFast" },
-  { href: "/chat/adapty-subscriptions", avatar: "/avatars/adapty.svg", label: "Subscription numbers", who: "Adapty Subscriptions Expert · Pricing, LTV & retention" },
+  { href: "/chat/vahe-baghdasaryan", avatar: "/avatars/vahe-baghdasaryan.jpg", label: "Subscriptions & pricing", who: "Vahe Baghdasaryan" },
   { href: "/chat/pieter-levels", avatar: "/avatars/pieter-levels.jpg", label: "Scope an MVP", who: "Pieter Levels · Photo AI & Remote OK" },
   { href: "/chat/zach-yadegari", avatar: "/avatars/zach-yadegari.jpg", label: "Creator tests", who: "Zach Yadegari · Cal AI" },
-  { href: "/chat/adapty?mode=roast", avatar: "/avatars/adapty.svg", label: "Paywall roast", who: "Adapty · A little roast. A lot of data." },
+  { href: "/chat/jake-mor?mode=roast", avatar: "/avatars/jake-mor.jpg", label: "Paywall roast", who: "Jake Mor · Superwall" },
   { href: "/chat/ilias-ism", avatar: "/avatars/ilias-ism.jpg", label: "SEO & AI answers", who: "Ilias Ism · SEO expert · GEO / AEO" },
   { href: "/chat/julia-pintar", avatar: "/avatars/julia-pintar.jpg", label: "UGC briefs", who: "Julia Pintar · UGC & creator growth" },
   { href: "/chat/dawson-gibbs", avatar: "/avatars/dawson-gibbs.jpg", label: "UGC agencies", who: "Dawson Gibbs · UGC agency expert" },
   { href: "/chat/alexxgrowth", avatar: "/avatars/alexxgrowth.jpg", label: "Clipper teams", who: "Alex (@alexxgrowth) · Clipper agency expert · Content Rewards CMO" },
   { href: "/chat/mauro-botanes", avatar: "/avatars/mauro-botanes.jpg", label: "Onboarding drop-off", who: "Mauro Botanes · Symmetry co-founder" },
-  { href: "/chat/adapty-onboarding?mode=roast", avatar: "/avatars/adapty.svg", label: "Onboarding roast", who: "Adapty Onboarding Roaster · Completion, drop-off & tests" },
   { href: "/chat/matt-epstein", avatar: "/avatars/matt-epstein.jpg", label: "Launch videos", who: "Matt Epstein · Launch videos" },
   { href: "/chat/rob-hallam", avatar: "/avatars/rob-hallam.png", label: "X growth", who: "Rob Hallam · X growth & virality" },
   { href: "/chat/adapty-paywall-compliance", avatar: "/avatars/adapty.svg", label: "Paywall compliance", who: "Adapty Paywall Compliance · Store review & consumer law" },
@@ -163,7 +162,7 @@ export default function Home() {
         </h1>
         <div className="rise">
           <HomeRoastBox mentors={TEAM_ROAST_MENTORS} founders={featuredFounders.map(f => ({ slug: f.slug, name: f.name, avatar: f.avatar }))}
-            roster={PERSONA_ROSTER.map(f => ({ slug: f.slug, name: f.name, avatar: f.avatar, headline: f.headline }))}>
+            roster={PERSONA_ROSTER.map(f => ({ slug: f.slug, name: f.name, avatar: f.avatar, headline: f.headline, publisher: reportPublisher(f) }))}>
         <p className="rise mx-auto mt-7 max-w-3xl text-[15px] leading-relaxed text-muted sm:text-base">
           AI versions of the founders behind Cal AI, TrustMRR and Photo AI.<br className="hidden sm:block" />{" "}
           They roast your idea, your product or your marketing. Screenshots and videos welcome.

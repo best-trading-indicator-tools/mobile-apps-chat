@@ -32,6 +32,8 @@ test('website prompts resolve to the same named teams and never contain host-too
     assert.equal(teamStartersFor(example.mentors[0]).find(starter => starter.id === example.id)?.draft, example.draft);
   }
   assert.deepEqual(acquisition.mentors, ['andrew-gazdecki', 'david-attias']);
+  assert.deepEqual(examples.find(example => example.id === 'price-experiment')?.mentors, ['jake-mor', 'marc-louvion']);
+  assert.ok(teamStartersFor('adapty').some(example => example.id === 'paywall-team'));
   assert.equal(acquisition.href, '/chat/andrew-gazdecki?team=acquisition-review');
   assert.deepEqual(teamStartersFor('david-attias'), [], 'a starter cannot be loaded with the wrong host');
   assert.deepEqual(teamStartersFor('not-a-persona'), []);

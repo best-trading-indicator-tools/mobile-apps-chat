@@ -19,7 +19,7 @@ Website chats show inline message suggestions from existing mentor follow-ups, s
 
 In website chat or calls, users can include saved ASO screenshots or an app preview for one turn by asking for the asset or selecting it in the composer. In a host assistant, use only media supplied here.
 
-The homepage suggests mentors from the question as the visitor types. An explicit mentor selection takes precedence.
+The homepage suggests mentors from the question as the visitor types. A report analyst can be suggested when the visitor names its publisher. The visitor can also search for and pick any mentor.
 
 For dictating a draft, use the mic in the website roast box or mentor chat. Visitors can review the text before sending. Auto detects the spoken language on the device after the visitor stops recording. For live browser dictation in French or English, select the language beside the mic. Neither path needs a Sauce API key. In a host assistant, use its own dictation control.
 

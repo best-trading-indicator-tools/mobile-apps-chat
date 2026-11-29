@@ -34,19 +34,19 @@ export const HOME_EXAMPLES: readonly HomeExample[] = [
     label: 'Paywall',
     question: 'My paywall: $9.99/week after a 3-day trial. Most people close it. Too expensive, or the wrong moment?',
     mentors: [
-      // adapty.io/state-of-paywalls/report: the median paywall view to trial start rate is a single-digit percentage.
-      { slug: 'adapty', line: 'Most people close every paywall. Benchmark your trial-start rate before you blame the price.' },
       // Superwall Podcast show notes (buzzsprout.com/2522779/episodes/18216394): multi-step trial explanations, clear terms.
       { slug: 'vahe-baghdasaryan', line: 'Explain the trial step by step first. A confusing offer looks expensive at any price.' },
       // x.com/jakemor/status/2079763622449045923: teams test the paywall and leave the screens before it unchanged.
       { slug: 'jake-mor', line: 'Don’t only test the paywall. Test the screens before it too.' },
+      // x.com/Mauro_Botanes/status/1968924117241126945: show a useful free action before asking for payment.
+      { slug: 'mauro-botanes', line: 'What did I get to try before you asked for $9.99? Let me do one useful thing first.' },
     ],
     verdict: 'Keep the price. Test the trial explanation and the screens before the paywall.',
   },
   {
-    id: 'hook',
-    label: 'TikTok hook',
-    question: 'An AI headshot app. My TikToks get views but almost no installs. What’s wrong with my hooks?',
+    id: 'ugc-video',
+    label: 'UGC video',
+    question: 'A creator filmed a UGC video for my AI headshot app. It gets views but almost no installs. What should we change?',
     mentors: [
       // youtube.com/watch?v=5fQ-JyHggBI: subtle organic integrations did not carry over when reused as ads.
       { slug: 'zach-yadegari', line: 'A subtle product mention earns views, not installs. Make the app the point of the video.' },

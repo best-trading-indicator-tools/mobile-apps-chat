@@ -7,14 +7,14 @@ import { trackHomeRoast } from '@/lib/datafast-browser';
 import { prepareImage } from '@/lib/images';
 import type { ImageAttachment } from '@/lib/chat-types';
 import { stashTeamRoast, TEAM_ROAST_MAX_IMAGES, TEAM_ROAST_MAX_LENGTH, TEAM_ROAST_MAX_MENTORS, teamRoastUrl } from '@/lib/roast-entry';
-import { mentorsForQuestion } from '@/lib/question-mentors';
+import { homeMentorsForQuestion } from '@/lib/question-mentors';
 import { HOME_EXAMPLES } from '@/lib/home-examples';
 import { HOME_ROAST_EVENT, type HomeRoastRequest } from '@/lib/home-roast-events';
 import { DictationButton, useDictation } from './Dictation';
 import { HeroExampleRoast } from './HeroExampleRoast';
 import styles from './HomeRoastBox.module.css';
 
-type Mentor = { slug: string; name: string; avatar: string; accent?: string; headline?: string };
+type Mentor = { slug: string; name: string; avatar: string; accent?: string; headline?: string; publisher?: string | null };
 
 // The first is the static placeholder; "Try an example" fills them one after another, and the panel beside the box shows the matching roast.
 const EXAMPLES = HOME_EXAMPLES.map(example => example.question);
@@ -24,7 +24,7 @@ const STARTERS = [
   { id: 'idea', label: 'App idea', text: 'Roast my app idea: ' },
   { id: 'paywall', label: 'Paywall', text: 'Roast my paywall: ' },
   { id: 'onboarding', label: 'Onboarding', text: 'Roast my onboarding: ' },
-  { id: 'hook', label: 'TikTok hook', text: 'Roast my TikTok hook: ' },
+  { id: 'ugc-video', label: 'UGC video', text: 'Roast my UGC video: ' },
 ] as const;
 
 const IMAGE_TYPES = ['image/png', 'image/jpeg', 'image/webp'];
@@ -49,7 +49,7 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
   const [busy, setBusy] = useState(false);
   const [pickedTeam, setPickedTeam] = useState<Mentor[]>([]);
   const custom = pickedTeam.length > 0;
-  const suggestions = useMemo(() => custom ? [] : mentorsForQuestion(text, roster, [], undefined, TEAM_ROAST_MAX_MENTORS), [custom, text, roster]);
+  const suggestions = useMemo(() => custom ? [] : homeMentorsForQuestion(text, roster, TEAM_ROAST_MAX_MENTORS), [custom, text, roster]);
   const team = custom ? pickedTeam : suggestions.length ? suggestions.map(match => match.persona) : mentors;
   const [images, setImages] = useState<ImageAttachment[]>([]);
   const [preparing, setPreparing] = useState(false);
@@ -67,7 +67,8 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
     box.style.height = `${box.scrollHeight}px`;
   }, [text]);
 
-  const names = team.map(mentor => firstName(mentor.name));
+  const firstNames = team.map(mentor => firstName(mentor.name));
+  const names = team.map((mentor, i) => firstNames.indexOf(firstNames[i]) === firstNames.lastIndexOf(firstNames[i]) ? firstNames[i] : mentor.name);
   const teamLabel = names.length > 1 ? `${names.slice(0, -1).join(', ')} & ${names.at(-1)}` : names[0];
   const starter = STARTERS.find(item => text.startsWith(item.text));
 
@@ -140,7 +141,7 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
   const search = query.trim().toLowerCase();
   const reasons = new Map(suggestions.map(match => [match.persona.slug, match.reason]));
   const options = search ? roster.filter(f => `${f.name} ${f.headline ?? ''}`.toLowerCase().includes(search))
-    : [...suggestions.map(match => match.persona), ...roster.filter(person => !reasons.has(person.slug))];
+    : [...suggestions.map(match => match.persona), ...roster.filter(person => !reasons.has(person.slug) && (!person.publisher || inTeam(person.slug)))];
 
   async function addImages(files: File[]) {
     const pictures = files.filter(file => IMAGE_TYPES.includes(file.type));

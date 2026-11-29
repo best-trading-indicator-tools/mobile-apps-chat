@@ -1,10 +1,25 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { PERSONA_ROSTER } from '../src/lib/founders';
-import { mentorsForQuestion, questionText } from '../src/lib/question-mentors';
+import { PERSONA_ROSTER, reportPublisher } from '../src/lib/founders';
+import { homeMentorsForQuestion, mentorsForQuestion, questionText } from '../src/lib/question-mentors';
+import { HOME_EXAMPLES } from '../src/lib/home-examples';
 import { detectProblemTopics } from '../src/lib/problem-brief';
 
 const slugs = (text: string, excluded: string[] = [], limit?: number) => mentorsForQuestion(text, PERSONA_ROSTER, excluded, undefined, limit).map(match => match.persona.slug);
+
+test('the homepage suggests people for a generic paywall and at most one analyst from a named publisher', () => {
+  const roster = PERSONA_ROSTER.map(person => ({ slug: person.slug, publisher: reportPublisher(person) }));
+  const example = HOME_EXAMPLES.find(item => item.id === 'paywall')!;
+  const team = (text: string) => homeMentorsForQuestion(text, roster, 3).map(match => match.persona.slug);
+  assert.deepEqual(team(example.question), example.mentors.map(person => person.slug));
+  for (const text of [example.question, 'Roast my paywall: ' + example.question, 'Improve my subscription onboarding', 'Adaptyness: review my paywall']) {
+    assert.ok(team(text).length > 0);
+    assert.ok(team(text).every(slug => !slug.startsWith('adapty')));
+  }
+  const explicit = team('With ADAPTY, ' + example.question);
+  assert.equal(explicit.length, 3);
+  assert.equal(explicit.filter(slug => slug.startsWith('adapty')).length, 1);
+});
 
 test('a typed question suggests the mentors of its topic, with a reason for each', () => {
   const question = 'People leave during onboarding and almost nobody reaches the paywall';

@@ -30,3 +30,17 @@ export function mentorsForQuestion<T extends Pick<Founder, 'slug'>>(text: string
     .flatMap(match => { const persona = roster.find(p => p.slug === match.slug); return persona ? [{ persona, reason: match.reason }] : []; })
     .slice(0, limit);
 }
+
+/** In the homepage composer, report analysts are opt-in and each publisher gets at most one seat. */
+export function homeMentorsForQuestion<T extends { slug: string; publisher?: string | null }>(text: string, roster: T[], limit: number) {
+  const words = new Set(text.toLowerCase().match(/[\p{L}\p{N}]+/gu));
+  const eligible = roster.filter(person => !person.publisher || words.has(person.publisher.toLowerCase()));
+  const matches = mentorsForQuestion(text, eligible, [], undefined, Infinity);
+  const publishers = new Set<string>();
+  return matches.filter(({ persona }) => {
+    if (!persona.publisher) return true;
+    if (publishers.has(persona.publisher)) return false;
+    publishers.add(persona.publisher);
+    return true;
+  }).slice(0, limit);
+}

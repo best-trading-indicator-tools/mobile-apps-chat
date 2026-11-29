@@ -154,6 +154,7 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   },
   {
     id: 'price-experiment', label: 'Can I charge more?', category: 'product', mentors: ['jake-mor', 'marc-louvion'],
+    chat: { label: 'Test paywall pricing', question: 'Is my paywall price the problem, or is the offer unclear?', roles: ['Design a test that measures conversion, refunds and renewals.', 'Check what paying customers get at this price.'], outcome: 'Pick one change to test first and explain how we’ll know whether it worked.', context: 'My paywall, plans, trial terms and current conversion' },
     text: 'Use Sauce in Deep dive mode to review a price increase. Jake Mor: design a comparison that accounts for conversion, refunds and renewal. Marc Louvion: challenge the value proposition and packaging. Explain when a higher price could lose despite more revenue per buyer. My current offer and numbers: [add context].',
   },
   {
