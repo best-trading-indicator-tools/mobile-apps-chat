@@ -7,7 +7,7 @@ import { parseStoreUrl } from '../app-profile';
 import { GALLERY_NICHES, paywallFacts, paywallSource, paywallsForNiche, type PaywallApp } from '../seo/paywall-library';
 import { arr, bool, chatBrief, cleanCommon, cleanSections, guardRoast, num, obj, ROAST_STYLE, str, stripSourceTags } from './clean';
 import { factsForPrompt, numberFacts, scrubClaims, splitSentences } from './verify';
-import { callCost, estimateTokens, FREE_RUN, limitError, reserveRun, roastCall, type RoastRun } from './llm';
+import { roastCall, type RoastRun } from './llm';
 import { infoRow, median, patternRow, sauceScore } from './score';
 import { roastMentors, roastSources, sourcesForPrompt } from './sources';
 import type { RoastComparison, RoastError, RoastLocale, RoastLocalization, RoastPeer, RoastResult } from './types';
@@ -212,7 +212,7 @@ export function cleanPaywallImages(raw: unknown, locale = false): ImageAttachmen
 
 const OBSERVED_SCHEMA = `{"headline":string|null,"plans":[{"label":string|null,"price":"<the recurring price exactly as printed, e.g. R$ 23,90; an intro offer goes in badge>"|null,"period":"week|month|year|lifetime|other|unknown","preselected":bool,"badge":string|null}],"trialMentioned":bool,"trialDays":number|null,"trialToggle":bool,"socialProof":bool,"featureList":bool,"comparisonTable":bool,"closeButtonVisible":bool,"ctaText":string|null,"discountShown":bool,"billingTermsVisible":bool,"restoreVisible":bool,"language":"<ISO 639-1 of the paywall copy>","currency":"<ISO 4217 of the prices, null if no price>"}`;
 
-export async function roastPaywall(input: { images: ImageAttachment[]; images2?: ImageAttachment[]; niche: string; app: string; note: string; appUrl?: string }, request: Request, signal: AbortSignal, run: RoastRun = FREE_RUN()): Promise<RoastResult | RoastError> {
+export async function roastPaywall(input: { images: ImageAttachment[]; images2?: ImageAttachment[]; niche: string; app: string; note: string; appUrl?: string }, request: Request, signal: AbortSignal, run: RoastRun): Promise<RoastResult | RoastError> {
   const niche = GALLERY_NICHES.find(n => n.id === input.niche);
   if (!niche) return { error: 'Choose your app’s category.', status: 400 };
   const second = input.images2 ?? [];
@@ -222,8 +222,6 @@ export async function roastPaywall(input: { images: ImageAttachment[]; images2?:
     try { link = parseStoreUrl(input.appUrl); } catch { return { error: 'That App Store link could not be read. Paste a full apps.apple.com link, or leave it empty.', status: 400 }; }
     if (link.platform !== 'apple') return { error: 'Only App Store links (apps.apple.com) can be checked for country prices.', status: 400 };
   }
-  const model = run.model;
-  if (run.mode === 'free' && !model) return { error: 'The paywall roast is resting right now. Try again later or ask the mentors in chat.', status: 503 };
   const timed = AbortSignal.any([signal, AbortSignal.timeout(45_000)]);
   // Storefront prices need no model: start them now, they run while the screens are read.
   const store = link ? loadStorefronts(link.appId, link.country, null, timed, { shots: false }).catch(() => null) : Promise.resolve(null);
@@ -268,9 +266,6 @@ ${second.length ? `"locale2":${OBSERVED_SCHEMA},\n` : ''}"verdict":"<one savage-
 "actions":{"fixNow":"<do today>","testNext":"<one A/B test with the metric to watch${second.length ? '; a per-country price or translation test if locale B is not adapted' : ''}>","ignore":"<a tempting change that won't matter yet>"},
 "chatQuestion":"<the one question to ask the mentors next, first person>"}`;
   const images = [...input.images, ...second];
-  const inputTokens = estimateTokens(ROAST_STYLE + text, images.length);
-  const reserved = await reserveRun(run, request, callCost(model, inputTokens, MAX_OUTPUT + (second.length ? 400 : 0)));
-  if (reserved !== 'ok') return limitError(reserved);
   const raw = obj(await roastCall(run, { system: ROAST_STYLE, text, images, maxOutputTokens: MAX_OUTPUT + (second.length ? 400 : 0), signal: timed }));
   const you = cleanObserved(raw.observed);
   const them = second.length ? cleanObserved(raw.locale2) : null;

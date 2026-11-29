@@ -55,7 +55,7 @@ export default function Security() {
     <header className="mt-6 max-w-3xl">
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Security & privacy</p>
       <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-6xl">Free to use.<br />Your key <span className="font-serif font-normal italic sauce-text">stays yours.</span></h1>
-      <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">Sauce is a free tool. You can use it without any key. If you add your own, it is saved in your browser, used only to reach your AI provider, and never written to our database or logs.</p>
+      <p className="mt-5 text-lg leading-8 text-[#d8d7d5]">Sauce is a free tool. You can use it with the ChatGPT, Claude or Grok plan you already have, without any key. If you add a key, it is saved in your browser, used only to reach your AI provider, and never written to our database or logs.</p>
     </header>
 
     <section aria-labelledby="key-path" className="mt-10">
@@ -91,8 +91,8 @@ export default function Security() {
     <FaqList items={FAQ} />
 
     <aside className="mt-12 rounded-2xl border border-line-strong bg-panel p-6 sm:p-8">
-      <h2 className="text-2xl font-semibold">Try it without a key</h2>
-      <p className="mt-2 text-sm leading-6 text-muted">Describe your product problem and get a mentor’s take. No subscription, no card.</p>
+      <h2 className="text-2xl font-semibold">Try it on your own AI</h2>
+      <p className="mt-2 text-sm leading-6 text-muted">Describe your product problem and get a mentor’s take, on the ChatGPT, Claude or Grok plan you already have. No subscription, no card.</p>
       <Link href="/start" className="mt-5 inline-flex min-h-11 items-center rounded-full bg-sauce px-5 font-semibold text-bg hover:bg-[#ff824d]">Find my mentors ↗</Link>
     </aside>
   </main>;

@@ -1,14 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { DevicePrompt, reserveRun, roastCall, type RoastRun } from '../src/lib/roast/llm';
+import { DevicePrompt, roastCall, type RoastRun } from '../src/lib/roast/llm';
 import { roastRoute, roastRunFor } from '../src/lib/roast/route';
 import { changedShare, pickScreens, sampleStep, signatureDiff, type Sample } from '../src/lib/screen-frames';
 import { cleanOnboardingImages } from '../src/lib/roast/onboarding';
 
 const req = (headers: Record<string, string> = {}, body: unknown = {}) => new Request('https://gimmethesauce.com/api/roast/paywall', { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body) });
 
-test('run mode comes from the headers: free by default, the visitor’s key, or the paired plan', () => {
-  assert.equal((roastRunFor(req(), {}, true) as RoastRun).mode, 'free');
+test('run mode comes from the headers: the visitor’s key or the paired plan', () => {
   const key = roastRunFor(req({ authorization: 'Bearer sk-ant-test', 'x-sauce-run': 'key', 'x-sauce-provider': 'anthropic', 'x-sauce-model': 'claude-opus-5-5' }), {}, true) as RoastRun;
   assert.equal(key.mode, 'key');
   assert.deepEqual({ provider: key.model!.provider, model: key.model!.model, apiKey: key.model!.apiKey }, { provider: 'anthropic', model: 'claude-opus-5-5', apiKey: 'sk-ant-test' });
@@ -23,9 +22,11 @@ test('run mode comes from the headers: free by default, the visitor’s key, or 
   assert.equal((roastRunFor(req({ 'x-sauce-run': 'other' }), {}, true) as { status: number }).status, 400);
 });
 
-test('only free runs spend the shared budget; a device run returns its prompt, then reads the reply', async () => {
-  assert.equal(await reserveRun({ mode: 'key', model: null }, req(), 1), 'ok');
-  assert.equal(await reserveRun({ mode: 'device', model: null }, req(), 1), 'ok');
+test('a request that names no AI is refused with the code the page turns into the connect panel', () => {
+  assert.deepEqual(roastRunFor(req(), {}, true), { error: 'Connect your ChatGPT, Claude or Grok plan, or add your API key, to run this roast.', status: 401, code: 'own-ai' });
+});
+
+test('a device run returns its prompt, then reads the reply', async () => {
   const input = { system: 'S', text: 'T', images: [], maxOutputTokens: 10, signal: AbortSignal.timeout(1000) };
   await assert.rejects(roastCall({ mode: 'device', model: null }, input), (e: unknown) => e instanceof DevicePrompt && e.payload.text === 'T');
   assert.deepEqual(await roastCall({ mode: 'device', model: null, deviceOutput: 'Sure:\n```json\n{"verdict":"ok"}\n```' }, input), { verdict: 'ok' });
@@ -38,10 +39,10 @@ test('the device prompt sends back the page’s own pictures as references', asy
   assert.equal(res.status, 200);
   const body = await res.json() as { devicePrompt: { images: unknown[] } };
   assert.deepEqual(body.devicePrompt.images, [{ ref: 0 }, { mediaType: 'image/jpeg', dataUrl: store.dataUrl }]);
-  // A spent free cap comes back as a code the page turns into the own-AI invite.
-  const limited = await roastRoute(req(), 10_000, async () => ({ error: 'You’ve used today’s free roasts.', status: 429, code: 'free-limit' }));
-  assert.equal(limited.status, 429);
-  assert.equal((await limited.json() as { code: string }).code, 'free-limit');
+  // Without a connected AI the route answers before any roast code runs: Sauce has no house model.
+  const keyless = await roastRoute(req(), 10_000, async () => { throw new Error('must not run'); });
+  assert.equal(keyless.status, 401);
+  assert.equal((await keyless.json() as { code: string }).code, 'own-ai');
 });
 
 const sig = (v: number) => new Uint8Array(40).fill(v);

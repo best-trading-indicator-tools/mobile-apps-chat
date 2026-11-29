@@ -62,8 +62,8 @@ guarantee. A malformed visual, unprovided Markdown citation/image URL, detectabl
 explicit arithmetic error or over-budget answer fails with an actionable retry
 message. The checks do not fetch arbitrary URLs or run model-generated code.
 
-The owner-funded first free reply and voice retain one generation and the shared
-evidence/decision rules. Text cost estimates and the composer disclose two calls.
+Voice retains one generation and the shared evidence/decision rules. There is no
+owner-funded reply: every answer runs on the visitor's own AI (29 November 2026). Text cost estimates and the composer disclose two calls.
 Cancellation propagates to either call; no hidden correction/retry loop is added.
 Provider SDK transport retry behavior remains unchanged.
 

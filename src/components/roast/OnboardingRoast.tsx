@@ -8,7 +8,7 @@ import { trackToolAction } from '@/lib/datafast-browser';
 import { videoScreens } from '@/lib/screen-frames';
 import { videoTime } from '@/lib/video-types';
 import { recordRoast, RoastProgress, RoastReport, type HistoryRow, type RoastMentor } from './RoastReport';
-import { fitImages, OwnAiInvite, postRoast, type RoastVia } from './OwnAi';
+import { fitImages, defaultVia, OwnAiInvite, postRoast, type RoastVia } from './OwnAi';
 
 export type FilmFrame = { image: string; screen: number; caption: string };
 export type Film = { frames: FilmFrame[]; total: number; width: number; height: number; capturedAt: string; url: string };
@@ -34,8 +34,8 @@ export function OnboardingRoast({ roster, categories, film }: { roster: RoastMen
   const [times, setTimes] = useState<Record<string, number>>({});
   const [recording, setRecording] = useState<{ duration: number; checked: number; name: string } | null>(null);
   const [reading, setReading] = useState<number | null>(null);
-  const [limit, setLimit] = useState<'used' | 'paused' | null>(null);
-  const [via, setVia] = useState<RoastVia>('free');
+  const [limit, setLimit] = useState(false);
+  const [via, setVia] = useState<RoastVia | null>(null);
   // The captured screens play once in order (under five seconds) and stop on the first lesson; a click takes over.
   const last = film.frames.length - 1;
   const [shown, setShown] = useState(0);
@@ -79,22 +79,23 @@ export function OnboardingRoast({ roster, categories, film }: { roster: RoastMen
   function drop(e: DragEvent) { e.preventDefault(); setDragging(false); void add([...e.dataTransfer.files]); }
   function paste(e: ClipboardEvent) { const files = [...e.clipboardData.files]; if (files.some(f => TYPES.includes(f.type))) { e.preventDefault(); void add(files); } }
 
-  async function roast(event?: FormEvent, how: RoastVia = via) {
+  async function roast(event?: FormEvent, how: RoastVia | null = via ?? defaultVia('images')) {
     event?.preventDefault();
     if (!images.length) { setError('Add your onboarding screenshots or a screen recording, in the order users see them.'); return; }
     if (!category) { setError('Choose your app’s category so we compare you with the right apps.'); document.getElementById('roast-category')?.focus(); return; }
+    if (!how) { setError(''); setLimit(true); return; }
     setBusy(true); setError(''); setResult(null);
     trackToolAction('tool_interacted', 'onboarding-roast');
     try {
       const fitted = await fitImages(images);
       const fromVideo = recording && images.every(i => times[i.id] !== undefined) ? { duration: recording.duration, times: images.map(i => times[i.id]) } : undefined;
-      const { ok, status, data } = await postRoast('/api/roast/onboarding', { images: fitted.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), category, app, note, ...(fromVideo ? { video: fromVideo } : {}) }, how);
+      const { ok, data } = await postRoast('/api/roast/onboarding', { images: fitted.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), category, app, note, ...(fromVideo ? { video: fromVideo } : {}) }, how);
       if (!ok) {
-        if (data.code === 'free-limit') { setLimit(status === 429 ? 'used' : 'paused'); return; }
+        if (data.code === 'own-ai') { setLimit(true); return; }
         throw new Error(typeof data.error === 'string' ? data.error : 'The roast failed this time. Try again in a minute.');
       }
       const r = data as unknown as RoastResult;
-      setVia(how); setLimit(null);
+      setVia(how); setLimit(false);
       setPrevious(recordRoast(r, `${category}:${app.trim().toLowerCase() || 'onboarding'}`));
       setSent(images); setResult(r);
     } catch (e) { setError((e as Error).message); }
@@ -155,7 +156,7 @@ export function OnboardingRoast({ roster, categories, film }: { roster: RoastMen
       </div>
       {error && <p className="roast-error" role="alert">{error}</p>}
     </form>
-    {limit && !busy && <OwnAiInvite reason={limit} needs="images" busy={busy} onRun={how => void roast(undefined, how)} />}
+    {limit && !busy && <OwnAiInvite needs="images" busy={busy} onRun={how => void roast(undefined, how)} />}
     {busy && <RoastProgress kind="onboarding" />}
     {result && <RoastReport result={result} roster={roster} previous={previous} images={sent}
       shots={sent.map((img, i) => ({ src: img.dataUrl, label: `Screen ${i + 1}` }))}

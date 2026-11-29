@@ -34,13 +34,13 @@ test('fresh verification needs no request and malformed responses cannot grant s
   assert.equal(await refreshSearchAccess({ provider: 'openai', apiKey: 'synthetic', searchAccess: next }, signal, async () => { throw Error('Not called'); }, now), next);
   assert.equal(await refreshSearchAccess({ provider: 'openai', apiKey: 'synthetic-malformed' }, signal, async () => Response.json({ searchAccess: 'invalid' }), now), undefined);
 });
-test('browser rounds skip verification for search opt-out and free replies', async () => {
+test('browser rounds skip verification when search is opted out', async () => {
   const original = Object.getOwnPropertyDescriptor(globalThis, 'window');
   Object.defineProperty(globalThis, 'window', { configurable: true, value: {} });
   try {
-    for (const free of [false, true]) {
+    {
       await runMentorRound({ history: [{ role: 'user', content: 'Help with a launch' }], hostSlug: 'marc-louvion', participants: ['marc-louvion'],
-        connection: { provider: 'deepseek', model: 'deepseek-v4-pro', apiKey: 'synthetic-optout', free }, hybridSearch: free, mode: 'normal', signal,
+        connection: { provider: 'deepseek', model: 'deepseek-v4-pro', apiKey: 'synthetic-optout' }, hybridSearch: false, mode: 'normal', signal,
         onReply: () => {}, request: async url => { assert.equal(url, '/api/chat'); return new Response('{"type":"delta","text":"A reply"}\n{"type":"done"}\n'); } });
     }
   } finally { if (original) Object.defineProperty(globalThis, 'window', original); else Reflect.deleteProperty(globalThis, 'window'); }

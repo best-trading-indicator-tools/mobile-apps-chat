@@ -2,9 +2,8 @@ import 'server-only';
 import { get, put } from '@vercel/blob';
 import type { ImageAttachment } from '../chat-types';
 import { boundedFetch } from '../store-import';
-import { freeAllowanceDay } from '../free-allowance';
 import { arr, num, obj, str } from './clean';
-import { callCost, estimateTokens, roastJson, type RoastModel } from './llm';
+import { callCost, estimateTokens, roastDay, roastJson, type RoastModel } from './llm';
 import { parseIaps, PRICE_MARKETS, STORE_MARKETS, type Storefront } from './localization';
 
 // One app across storefronts: Apple's lookup per country (title, description, first screenshot,
@@ -57,7 +56,7 @@ async function front(appId: string, country: string, page: boolean | string, sig
 
 /** Storefront data for one app. `read()` adds the AI read of each distinct screenshot 1's language (once a day). */
 export async function loadStorefronts(appId: string, home: string, model: RoastModel | null, signal: AbortSignal, opts: { prices?: boolean; shots?: boolean; homeHtml?: string } = {}) {
-  const day = freeAllowanceDay(), p = path(appId, home, day);
+  const day = roastDay(), p = path(appId, home, day);
   const cached = await readCache(p);
   const markets = [home, ...STORE_MARKETS.filter(c => c !== home)];
   let base = cached;

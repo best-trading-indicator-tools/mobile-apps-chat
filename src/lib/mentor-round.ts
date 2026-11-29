@@ -76,8 +76,7 @@ type RoundOptions = {
   participants: string[];
   // Addressed turns and retries can request a subset of the conversation’s participants.
   respondents?: string[];
-  // free: the keyless first roast. The server picks the model and pays for it.
-  connection: { provider: ProviderId; model: string; apiKey: string; searchAccess?: string; free?: boolean; device?: DeviceConnection };
+  connection: { provider: ProviderId; model: string; apiKey: string; searchAccess?: string; device?: DeviceConnection };
   backups?: { provider: ProviderId; model: string; apiKey: string }[];
   mode: ModeId;
   hybridSearch?: boolean;
@@ -97,7 +96,7 @@ type RoundOptions = {
 export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection: primary, backups = [], mode, hybridSearch = true, delivery, round, onCost, signal, onReply, lookup, deviceWebMode = lookup?.mode ?? 'auto', onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
   let connection = primary;
-  let searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.free && !connection.device
+  let searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.device
     ? await refreshSearchAccess(connection, signal, request) : connection.searchAccess;
   if (lookup && (!connection.device || (!connection.device.capabilities?.web && lookup.connection))) {
     onLookupStatus?.(lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
@@ -111,7 +110,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
   const needsImages = history.some(m => m.images?.length || m.appImages?.length || m.video);
   const hasWebp = history.some(m => [...(m.images || []), ...(m.appImages || [])].some(i => i.mediaType === 'image/webp'));
   const tried = new Set([primary.apiKey]);
-  const available = primary.free || primary.device ? [] : backups.filter(candidate =>
+  const available = primary.device ? [] : backups.filter(candidate =>
     (!needsImages || supportsImages(candidate.provider, candidate.model)) && !(hasWebp && candidate.provider === 'grok'));
   let retrievalToken: string | undefined;
   for (const [index, slug] of respondents.entries()) {
@@ -122,10 +121,10 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
     onReply(slug, reply);
     try {
       const messages = mentorRequestHistory(history);
-      const body = JSON.stringify({ ...(connection.device ? { deviceWebMode } : {}), provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, round: round ?? (delivery ? undefined : { respondents, index }), ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
+      const body = JSON.stringify({ ...(connection.device ? { deviceWebMode } : {}), provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, round: round ?? (delivery ? undefined : { respondents, index }), ...(delivery ? { delivery } : {}) });
       if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new ReplyRequestError('This chat is too large. Start a new chat or use fewer pictures/videos.');
       const res = connection.device ? await deviceMentorReply(connection.device, body, signal, request) : await request('/api/chat', {
-        method: 'POST', signal, headers: { 'Content-Type': 'application/json', ...(connection.free ? {} : { Authorization: `Bearer ${connection.apiKey}` }),
+        method: 'POST', signal, headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${connection.apiKey}`,
           ...(searchAccess ? { 'x-sauce-search-access': searchAccess } : {}) }, body,
       });
       if (!res.ok || !res.body) {

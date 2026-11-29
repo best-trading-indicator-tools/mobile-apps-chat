@@ -1,4 +1,3 @@
-import { freeConversationAllowed } from '@/lib/free-allowance';
 import { estimateVoiceReply, sumCosts, priceVoiceUsage, VOICE_MAX_OUTPUT, type CallReplyCost } from '@/lib/voice-cost';
 import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
 import { chatReplyEvents } from '@/lib/call-visual-stream';
@@ -10,7 +9,6 @@ import { cleanMessages } from "@/lib/chat-validation";
 import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
 import { PERSONAS } from "@/data/personas.generated";
 import { appleRulesApply, currentAppleGuidelines } from "@/lib/apple-guidelines";
-import { FREE_MAX_OUTPUT_TOKENS, FREE_MODEL, FREE_PROVIDER, freeRoastKey, reserveFreeRoast } from "@/lib/free-roast";
 import { mentorParticipants, mentorContext, cleanTeamRound, teamDeliveryContext, roundWordLimit } from "@/lib/mentor-context";
 import { streamCheckedChat } from '@/lib/answer-quality';
 import { alwaysReview } from '@/lib/reply-effort';
@@ -49,14 +47,13 @@ export async function POST(request: Request) {
   try { body = await readBody(request); }
   catch (e) { return error(e instanceof SyntaxError ? "Invalid request." : (e as Error).message, 400); }
   if (!body || typeof body !== "object") return error("Invalid request.", 400);
-  // Without a key, a visitor's first message can use the owner-funded free roast.
-  const free = !userKey && body.free === true;
+  // Every reply runs on the visitor's own AI: Sauce has no house model (Dave, 29 November 2026).
   if (body.delivery === 'voice' && !userKey) return error('Connect your own AI provider key to start a call.', 401);
-  if (!userKey && !free) return error("Add your API key in Settings to start chatting.", 401);
-  const apiKey = userKey || freeRoastKey() || "";
-  const provider = free ? FREE_PROVIDER : body.provider, model = free ? FREE_MODEL : body.model;
+  if (!userKey) return error("Connect your ChatGPT, Claude or Grok plan, or add your API key, to get a reply.", 401);
+  const apiKey = userKey;
+  const provider = body.provider, model = body.model;
   const { slug, mode } = body;
-  if (!isProvider(provider) || typeof model !== "string" || (!free && !PROVIDERS[provider].preferred.includes(model)) || typeof slug !== "string") {
+  if (!isProvider(provider) || typeof model !== "string" || !PROVIDERS[provider].preferred.includes(model) || typeof slug !== "string") {
     return error("Choose a supported chat model in Settings.", 400);
   }
   const founder = getFounder(slug);
@@ -71,10 +68,7 @@ export async function POST(request: Request) {
     messages = cleanMessages(body.messages, round?.respondents.slice(0, round.index));
   }
   catch (e) { return error((e as Error).message, 400); }
-  if (free && (!freeConversationAllowed(messages, participants))) {
-    return error("Connect your ChatGPT, Claude or Grok plan, or your API key, to keep going. Video reviews need a paired visual agent or a vision-capable API model.", 402);
-  }
-  if (messages.some(m => m.images?.length || m.video) && !free && !supportsImages(provider, model)) {
+  if (messages.some(m => m.images?.length || m.video) && !supportsImages(provider, model)) {
     return error("This model cannot read images or video frames. Choose a vision-capable model in Settings.", 400);
   }
   if (provider === "grok" && messages.some(m => m.images?.some(image => image.mediaType === "image/webp"))) {
@@ -90,28 +84,17 @@ export async function POST(request: Request) {
   try { if (appleRulesApply(founder, messages)) apple = await currentAppleGuidelines(abort.signal); }
   catch { cleanup(); return error("Request cancelled.", 499); }
   const conversation = mentorContext(messages, slug, body.hostSlug || slug);
-  const actors = free || body.hybridSearch === false || process.env.SAUCE_HYBRID_SEARCH !== 'enabled' ? null : await authorizeSearch(request, provider, apiKey);
+  const actors = body.hybridSearch === false || process.env.SAUCE_HYBRID_SEARCH !== 'enabled' ? null : await authorizeSearch(request, provider, apiKey);
   const retrieval = actors ? await retrieveHybrid(slug, messages, participants, apiKey, body.retrievalToken, abort.signal, actors) : {};
   let markThinking = () => {};
   const thinking = new Promise<"thinking">(resolve => { markThinking = () => resolve("thinking"); });
   const revenueLast30Days = await readMentorRevenue(slug);
   const prompt = buildChatPrompt({ ...founder, revenueLast30Days }, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection, body.delivery === 'voice' ? 'voice' : undefined);
   prompt.mode += teamDeliveryContext(messages, round, body.delivery === 'voice' ? 'voice' : undefined);
-  if (free) {
-    // Worst-case cost: bytes / 2 per token, plus 1,500 tokens per screenshot.
-    const inputTokens = Math.ceil(new TextEncoder().encode(prompt.persona + prompt.mode + (prompt.context || "") + JSON.stringify(conversation.map(m => m.content))).length / 2)
-      + 1500 * messages.reduce((sum, m) => sum + (m.images?.length || 0), 0);
-    const result = await reserveFreeRoast(request, inputTokens);
-    if (result !== "ok") {
-      cleanup();
-      return error(result === "used" ? "Connect your ChatGPT, Claude or Grok plan, or your API key, to keep going."
-        : "Connect your ChatGPT, Claude or Grok plan, or your API key, to get a reply.", 402);
-    }
-  }
   let checking = false;
   const chatRequest = {
     apiKey, model, ...prompt, messages: conversation, signal: abort.signal,
-    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : body.delivery === 'voice' ? { maxOutputTokens: VOICE_MAX_OUTPUT } : {}),
+    ...(body.delivery === 'voice' ? { maxOutputTokens: VOICE_MAX_OUTPUT } : {}),
     onThinking: () => markThinking(),
   };
   const reviewedCall = body.delivery === 'voice';
@@ -125,7 +108,6 @@ export async function POST(request: Request) {
   };
   const finalCost = () => callCosts.length ? { ...sumCosts(callCosts), model, basis: callCosts.every(c => c.basis === 'usage') ? 'usage' : 'estimated' } : undefined;
   const deltas = reviewedCall ? streamCheckedChat(provider, chatRequest, { voice: true, stream: measuredStream, onChecking: () => { checking = true; } })
-    : free ? streamChat(provider, chatRequest)
     : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), review: alwaysReview(chatRequest.effort, false) ? 'always' : 'when-flagged', onChecking: () => { checking = true; } });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
   const events = chatReplyEvents(deltas, reviewedCall ? prompt.callVisuals : undefined);
@@ -148,8 +130,7 @@ export async function POST(request: Request) {
       try {
         const next = firstPending ? first : events.next();
         // Keep the connection live and show progress while drafts are held for review.
-        let timer: ReturnType<typeof setInterval> | undefined;
-        if (!free) timer = setInterval(() => {
+        const timer = setInterval(() => {
           if (abort.signal.aborted) return;
           controller.enqueue(encode({ type: checking ? 'checking' : 'thinking' }));
           const cost = finalCost();

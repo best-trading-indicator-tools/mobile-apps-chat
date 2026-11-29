@@ -9,7 +9,6 @@ export type UsageEvent =
   | { name: 'Connected Chat Started'; props: { persona: string } }
   | { name: 'Message Sent'; props: { persona: string; mode: string } }
   | { name: 'Mentor Round'; props: { mentors: number; attachment: 'none' | 'images' | 'video' } }
-  | { name: 'Free Roast'; props: { persona: string; answered: boolean } }
   | { name: 'Key Connected'; props: { provider: string; purpose: 'chat' | 'search' } }
   | { name: 'Mentors Matched'; props: { mentors: number; source: 'ai' | 'local' } }
   | { name: 'Sponsor Shown'; props: { brand: string } }

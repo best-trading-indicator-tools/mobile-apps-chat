@@ -6,7 +6,7 @@ import type { RoastResult } from '@/lib/roast/types';
 import { prepareImage } from '@/lib/images';
 import { trackToolAction } from '@/lib/datafast-browser';
 import { recordRoast, RoastProgress, RoastReport, type HistoryRow, type RoastMentor } from './RoastReport';
-import { OwnAiInvite, postRoast, type RoastVia } from './OwnAi';
+import { defaultVia, OwnAiInvite, postRoast, type RoastVia } from './OwnAi';
 
 export type NicheTop = { app: string; image: string; width: number; height: number; revenue: string };
 const MAX_STEPS = 5, MAX_LOCALE = 2, MAX_IMAGES = 6, TYPES = ['image/png', 'image/jpeg', 'image/webp'];
@@ -28,9 +28,9 @@ export function PaywallRoast({ roster, niches, tops }: { roster: RoastMentor[]; 
   const [sent, setSent] = useState<ImageAttachment[]>([]);
   const fileInput = useRef<HTMLInputElement>(null);
   const [previous, setPrevious] = useState<HistoryRow | null>(null);
-  // Free roasts used up: the same roast on the visitor's own AI (OwnAi.tsx); later roasts keep that choice.
-  const [limit, setLimit] = useState<'used' | 'paused' | null>(null);
-  const [via, setVia] = useState<RoastVia>('free');
+  // A roast runs on the visitor's own AI (OwnAi.tsx); with none connected yet, the page shows how to connect one.
+  const [limit, setLimit] = useState(false);
+  const [via, setVia] = useState<RoastVia | null>(null);
   const shown = tops[niche] ?? tops['health-fitness'] ?? [];
 
   async function add(files: File[]) {
@@ -61,22 +61,23 @@ export function PaywallRoast({ roster, niches, tops }: { roster: RoastMentor[]; 
   function drop(e: DragEvent) { e.preventDefault(); setDragging(false); void add([...e.dataTransfer.files]); }
   function paste(e: ClipboardEvent) { const files = [...e.clipboardData.files]; if (files.some(f => TYPES.includes(f.type))) { e.preventDefault(); void add(files); } }
 
-  async function roast(event?: FormEvent, how: RoastVia = via) {
+  async function roast(event?: FormEvent, how: RoastVia | null = via ?? defaultVia('images')) {
     event?.preventDefault();
     if (!images.length) { setError('Add at least one paywall screenshot.'); return; }
     if (!niche) { setError('Choose your app’s category so we compare you with the right apps.'); document.getElementById('roast-niche')?.focus(); return; }
     if (appUrl.trim() && !/^https:\/\/apps\.apple\.com\/.+\/id\d{5,15}/i.test(appUrl.trim())) { setError('Paste a full App Store link, like https://apps.apple.com/us/app/…/id123456789, or leave it empty.'); return; }
     if (images.length + images2.length > MAX_IMAGES) { setError(`Up to ${MAX_IMAGES} screenshots in all. Remove a step or a second-country screen.`); return; }
+    if (!how) { setError(''); setLimit(true); return; }
     setBusy(true); setError(''); setResult(null);
     trackToolAction('tool_interacted', 'paywall-roast');
     try {
-      const { ok, status, data } = await postRoast('/api/roast/paywall', { images: images.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), images2: images2.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), niche, app, note, appUrl: appUrl.trim() }, how);
+      const { ok, data } = await postRoast('/api/roast/paywall', { images: images.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), images2: images2.map(({ mediaType, dataUrl }) => ({ mediaType, dataUrl })), niche, app, note, appUrl: appUrl.trim() }, how);
       if (!ok) {
-        if (data.code === 'free-limit') { setLimit(status === 429 ? 'used' : 'paused'); return; }
+        if (data.code === 'own-ai') { setLimit(true); return; }
         throw new Error(typeof data.error === 'string' ? data.error : 'The roast failed this time. Try again in a minute.');
       }
       const r = data as unknown as RoastResult;
-      setVia(how); setLimit(null);
+      setVia(how); setLimit(false);
       setPrevious(recordRoast(r, `${niche}:${app.trim().toLowerCase() || 'paywall'}`));
       setSent(images); setSent2(images2); setResult(r);
     } catch (e) { setError((e as Error).message); }
@@ -147,7 +148,7 @@ export function PaywallRoast({ roster, niches, tops }: { roster: RoastMentor[]; 
       </div>
       {error && <p className="roast-error" role="alert">{error}</p>}
     </form>
-    {limit && !busy && <OwnAiInvite reason={limit} needs="images" busy={busy} onRun={how => void roast(undefined, how)} />}
+    {limit && !busy && <OwnAiInvite needs="images" busy={busy} onRun={how => void roast(undefined, how)} />}
     {busy && <RoastProgress kind="paywall" />}
     {result && <RoastReport result={result} roster={roster} previous={previous} images={sent}
       shots={[...sent.map((img, i) => ({ src: img.dataUrl, label: sent.length > 1 ? `Step ${i + 1}` : 'Your paywall' })), ...sent2.map((img, i) => ({ src: img.dataUrl, label: `Second country${sent2.length > 1 ? ` ${i + 1}` : ''}` }))]}

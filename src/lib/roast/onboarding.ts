@@ -4,7 +4,7 @@ import type { ImageAttachment } from '../chat-types';
 import { MAX_IMAGE_BYTES } from '../chat-types';
 import { arr, chatBrief, cleanCommon, cleanSections, guardRoast, obj, ROAST_STYLE, str } from './clean';
 import { factsForPrompt, numberFacts } from './verify';
-import { callCost, estimateTokens, FREE_RUN, limitError, reserveRun, roastCall, type RoastRun } from './llm';
+import { roastCall, type RoastRun } from './llm';
 import { sauceScore } from './score';
 import { roastMentors, roastSources, sourcesForPrompt } from './sources';
 import { fillEmpty, strictRoast } from './strict';
@@ -43,11 +43,9 @@ const SCHEMA = `{"screens":[{"n":1,"kind":"${SCREEN_KINDS.join('|')}","summary":
 "goalQuestion":bool,"nameQuestion":bool,"asksHowTheyHeard":bool,"socialProof":bool,"featureCarousel":bool,"notificationWarmUp":bool,"trialTimeline":bool,"signUpSkippable":bool|null,
 "dayTwo":"${DAY_TWO.join('|')}","dayTwoText":"<the exact words that give a reason to return tomorrow, or null>"}`;
 
-export async function roastOnboarding(input: { images: ImageAttachment[]; category: string; app: string; note: string; video?: { duration: number; times: number[] } }, request: Request, signal: AbortSignal, run: RoastRun = FREE_RUN()): Promise<RoastResult | RoastError> {
+export async function roastOnboarding(input: { images: ImageAttachment[]; category: string; app: string; note: string; video?: { duration: number; times: number[] } }, request: Request, signal: AbortSignal, run: RoastRun): Promise<RoastResult | RoastError> {
   const cat = onboardingCategory(input.category);
   if (!cat) return { error: 'Choose your app’s category.', status: 400 };
-  const model = run.model;
-  if (run.mode === 'free' && !model) return { error: 'The onboarding roast is resting right now. Try again later or ask the mentors in chat.', status: 503 };
   const timed = AbortSignal.any([signal, AbortSignal.timeout(110_000)]);
   const n = input.images.length;
   const retrieved = roastSources(`onboarding first session day 1 retention activation first value time to value quiz personalization notification permission sign up paywall placement habit streak reminder ${cat.label}`, ['adapty-onboarding', 'david-attias', 'jack-friks', 'alex-slater']);
@@ -76,9 +74,6 @@ Return JSON:
 "sections":[${SECTIONS.map(s => `{"id":"${s.id}","score":0-10,"roast":"<one punchline, max 15 words>","fix":"<one change, max 20 words${s.id === 'first' || s.id === 'tomorrow' ? ', with replacement copy' : ''}>","sources":["s1"]}`).join(',')}],
 "actions":{"fixNow":"<do today>","testNext":"<one A/B test; metric: share of new users who open the app again the next day, with onboarding completion as guardrail>","ignore":"<a tempting change that won't matter yet>"},
 "chatQuestion":"<the one question to ask the mentors next, first person>"}`;
-  const inputTokens = estimateTokens(ROAST_STYLE + text, n);
-  const reserved = await reserveRun(run, request, callCost(model, inputTokens, MAX_OUTPUT));
-  if (reserved !== 'ok') return limitError(reserved);
   const raw = obj(await roastCall(run, { system: ROAST_STYLE, text, images: input.images, maxOutputTokens: MAX_OUTPUT, signal: timed }));
   const read = cleanOnboarding(raw.read, n);
   const m = measureOnboarding(read);

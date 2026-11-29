@@ -1,7 +1,6 @@
 "use client";
 import { backupConnections } from "./settings-store";
 import { AssistantHandoff } from './AssistantHandoff';
-import { FREE_REPLIES_PER_DAY, FREE_TEAM_SIZE, freeAllowanceDay, readFreeAllowance } from '@/lib/free-allowance';
 
 
 import { useRouter, useSearchParams } from "next/navigation";
@@ -193,7 +192,6 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
   const appProfile = apps.profiles.find(p => p.id === appProfileId);
   const conn = activeConnection(settings);
   const [messages, setMessages] = useState<Msg[]>(thread.messages);
-  const [freeRoastDone, setFreeRoastDone] = useState(false);
   const [mode, setMode] = useState<ModeId>(thread.mode);
   const [input, setInput] = useState(thread.draft);
   const [mediaChoices, setMediaChoices] = useState<StoreChoices>({});
@@ -409,14 +407,9 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
         return;
       }
       if (appProfileId && !appProfile) { setError("This product profile was removed. Choose another product or No product context before sending."); return; }
-      // A keyless visitor's first message in a new chat is the free roast.
       const invited = conversationMentors(content, roster, founder.slug, mentorSlugs);
-      // A team's opening round can also be free: one reply per mentor, from the same daily allowance.
-      const userTurns = messages.filter(m => m.role === "user").length, freeLeft = FREE_REPLIES_PER_DAY - freeRepliesUsed();
-      const freeTeam = invited.length > 0 && !userTurns && invited.length < FREE_TEAM_SIZE && freeLeft > 0;
-      const freeRoast = !conn && !video && !(appProfile && wanted.preview) && (invited.length ? freeTeam : userTurns < FREE_REPLIES_PER_DAY && !freeRoastUsed());
-      let freeAnswered = false, freeAnsweredReplies = 0;
-      const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
+      // Every reply runs on the visitor's own AI; with none connected, the connection dialog opens.
+      const connection = conn;
       if (!connection) {
         recordChatEngagement(thread.id, founder.slug, 'connection_needed', thread.entry || 'standard', 'connected', contentSource);
         openSettings();
@@ -430,8 +423,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
       const team = [founder, ...invited];
       const participants = team.map(person => person.slug);
       const lastSpeaker = messages.findLast(m => m.role === 'assistant' && m.content.trim() && (!m.replyStatus || m.replyStatus === 'complete'))?.personaSlug;
-      // A free team round answers with as many mentors as the visitor has free replies left today.
-      const respondents = chatRespondents(content, team, lastSpeaker).slice(0, freeRoast && invited.length ? freeLeft : undefined);
+      const respondents = chatRespondents(content, team, lastSpeaker);
       if (!respondents.length) { setError('Choose at least one mentor to answer.'); return; }
       if (messages.length + 1 + respondents.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
       setError(null);
@@ -453,7 +445,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
         history[history.length - 1] = user;
         setMediaChoices({}); setMessages([...history, ...queued]); setAudioStatus("");
         recordConversationUsage(thread.id, participants, !messages.length, 'text', thread.entry || 'standard', contentSource);
-        recordChatEngagement(thread.id, founder.slug, messages.length ? 'submitted' : 'first_submitted', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
+        recordChatEngagement(thread.id, founder.slug, messages.length ? 'submitted' : 'first_submitted', thread.entry || 'standard', 'connected', contentSource);
         if (conn && !messages.length) countUsage({ name: 'Connected Chat Started', props: { persona: founder.slug } });
         await runMentorRound({ backups: backupConnections(settings), history, hostSlug: founder.slug, participants, respondents, connection, mode, signal: ctrl.signal,
           hybridSearch: settings.hybridSearch !== false,
@@ -465,10 +457,9 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
           },
           onReply: (slug, reply) => {
             if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) {
-              freeAnswered = true; freeAnsweredReplies++;
-              recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
+              recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', 'connected', contentSource);
             }
-            if (reply.replyStatus === 'error') recordChatEngagement(thread.id, founder.slug, 'reply_failed', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
+            if (reply.replyStatus === 'error') recordChatEngagement(thread.id, founder.slug, 'reply_failed', thread.entry || 'standard', 'connected', contentSource);
             setMessages(previous => {
               const next = previous.slice();
               next[history.length + respondents.indexOf(slug)] = reply;
@@ -476,12 +467,6 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
             });
           },
         });
-        // The server enforces the limit; locally, only an answered free roast shows the "that was it" note.
-        if (freeRoast) {
-          // The server enforces the real count; locally, count answered mentors (at least one, as before).
-          markFreeRoastUsed(Math.max(1, freeAnsweredReplies)); setFreeRoastDone(freeAnswered);
-          countUsage({ name: 'Free Roast', props: { persona: founder.slug, answered: freeAnswered } });
-        }
       } catch (e) {
         if (!ctrl.signal.aborted) setError((e as Error).message);
         // Context or audio preparation failed before any mentor request; restore the unsent material.
@@ -641,13 +626,6 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
 
             {designMentor && <button type="button" onClick={() => setReferral(designMentor)} className="mt-4 cursor-pointer rounded-full border border-line bg-panel px-4 py-2 text-sm hover:bg-panel-strong">Invite Tim Gabe for a design review</button>}
             <ChatSponsorPlacement conversationId={`${founder.slug}/${thread.id}`} messages={messages} streaming={streaming} />
-
-            {freeRoastDone && !conn && (
-              <div role="status" className="mt-6 rounded-2xl border border-sauce bg-sauce-soft px-4 py-3 text-sm text-text">
-                {Math.max(0, FREE_REPLIES_PER_DAY - freeRepliesUsed()) > 0 ? "Ask a follow-up below, or keep going with your ChatGPT, Claude or Grok plan." : "Keep going with your ChatGPT, Claude or Grok plan, or your API key."}{" "}
-                <button onClick={() => openSettings()} className="font-semibold underline underline-offset-4">Connect your AI</button>
-              </div>
-            )}
 
             {suggestions.length > 0 && <FollowupQuestions suggestions={suggestions} value={input}
               disabled={listening || preparing || transcribing} onChoose={next => {
@@ -902,12 +880,6 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
   );
 }
 
-const FREE_ROAST_FLAG = "sauce-free-replies-v2";
-// The server picks and pays for the free model; this one only drives client-side capability checks.
-const FREE_CONNECTION = { provider: "openai" as const, model: "gpt-6.1-sol", apiKey: "", free: true };
-function freeRepliesUsed() { try { return readFreeAllowance(localStorage.getItem(FREE_ROAST_FLAG)); } catch { return 0; } }
-function freeRoastUsed() { return freeRepliesUsed() >= FREE_REPLIES_PER_DAY; }
-function markFreeRoastUsed(replies = 1) { try { localStorage.setItem(FREE_ROAST_FLAG, JSON.stringify({ day: freeAllowanceDay(), count: Math.min(FREE_REPLIES_PER_DAY, freeRepliesUsed() + replies) })); } catch { /* still limited server-side */ } }
 
 function ThinkingTime({ since }: { since: number }) {
   const [now, setNow] = useState(since);

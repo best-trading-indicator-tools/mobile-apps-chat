@@ -6,12 +6,11 @@ import type { ImageAttachment } from '../chat-types';
 import { parseStoreUrl, type StoreListing } from '../app-profile';
 import { boundedFetch, parseAppleListing } from '../store-import';
 import { applePageMedia } from '../store-page-media';
-import { freeAllowanceDay } from '../free-allowance';
 import { arr, bool, chatBrief, cleanCommon, cleanSections, cleanSlots, guardRoast, num, obj, ROAST_STYLE, str } from './clean';
 import { factsForPrompt, numberFacts, scrubClaims } from './verify';
 import { stripSourceTags } from './clean';
 import { median } from './score';
-import { callCost, estimateTokens, FREE_RUN, limitError, reserveRun, roastCall, roastJson, type RoastModel, type RoastRun } from './llm';
+import { callCost, estimateTokens, roastCall, roastDay, roastJson, type RoastModel, type RoastRun } from './llm';
 import { daysSince, formatCount, hasDescriptor, infoRow, patternRow, rankRow, sauceScore, towardMedianRow } from './score';
 import { roastMentors, roastSources, sourcesForPrompt } from './sources';
 import type { RoastComparison, RoastError, RoastPeer, RoastResult, RoastReviews } from './types';
@@ -111,7 +110,7 @@ async function lookup(ids: string[], country: string, signal: AbortSignal): Prom
 }
 
 async function loadPeers(country: string, genre: number, genreName: string, model: RoastModel | null, signal: AbortSignal): Promise<{ cache: PeerCache; cost: number; read: () => Promise<PeerCache> }> {
-  const day = freeAllowanceDay(), path = cachePath(country, genre, day);
+  const day = roastDay(), path = cachePath(country, genre, day);
   const cached = await readCache(path);
   if (cached?.read) return { cache: cached, cost: 0, read: async () => cached };
   let base = cached;
@@ -229,12 +228,11 @@ async function keywordRanks(me: StoreFacts, country: string, signal: AbortSignal
 export const keywordRows = (ranks: KeywordRank[]): RoastComparison[] => ranks.map((k, i) => infoRow(`kw-${i}`, `Search rank: “${k.term}”`, k.rank ? `#${k.rank}` : 'Not in top 25', k.rank === 1 ? `next: ${k.next || '—'}` : k.first ? `#1 ${k.first}` : '—'));
 export const keywordFacts = (ranks: KeywordRank[], country: string) => ranks.map(k => `In ${country.toUpperCase()} App Store search for “${k.term}”, the app ${k.rank ? `ranks #${k.rank} of 25` : 'is not in the top 25'}${k.rank === 1 ? '' : k.first ? ` (first result: ${k.first})` : ''}.`);
 
-export async function roastAppStore(url: string, request: Request, signal: AbortSignal, run: RoastRun = FREE_RUN()): Promise<RoastResult | RoastError> {
+export async function roastAppStore(url: string, request: Request, signal: AbortSignal, run: RoastRun): Promise<RoastResult | RoastError> {
   let link;
   try { link = parseStoreUrl(url); } catch (e) { return { error: (e as Error).message, status: 400 }; }
   if (link.platform !== 'apple') return { error: 'Paste an App Store link (apps.apple.com). Google Play is not supported yet.', status: 400 };
   const model = run.model;
-  if (run.mode === 'free' && !model) return { error: 'The App Store roast is resting right now. Try again later or ask the mentors in chat.', status: 503 };
   const timed = AbortSignal.any([signal, AbortSignal.timeout(40_000)]);
   const [lookupRes, pageRes] = await Promise.allSettled([lookup([link.appId], link.country, timed), boundedFetch(`https://apps.apple.com/${link.country}/app/id${link.appId}`, timed, 'listing').then(decode)]);
   const app = lookupRes.status === 'fulfilled' ? lookupRes.value.find(a => String(a.trackId) === link.appId) : undefined;
@@ -259,7 +257,6 @@ export async function roastAppStore(url: string, request: Request, signal: Abort
   const peerLoad = peerRes.v;
   const retrieved = roastSources(`App Store listing ${genreName} screenshots first screenshot caption title subtitle keywords ASO ratings conversion localization`, ['adam-lyttle', 'david-attias', 'connor-burd', 'alex-slater', 'thomas-petit']);
   const shotUrls = me.screenshots.slice(0, MY_SHOTS);
-  const peers0 = peerLoad.cache.peers.filter(p => p.id !== me.id);
   const today = new Date().toISOString();
   // Facts from other storefronts use what is known before the screenshot-language read (it runs beside the roast).
   const loc0 = storeRes ? storeLocalization(link.country, storeRes.fronts, storeRes.appLangs, today) : null;
@@ -321,9 +318,6 @@ Return JSON:
 ${promptReviews.length ? `"reviews":{"complaints":[{"theme":"<what unhappy users (3★ or lower) complain about, max 6 words>","review":"R1","quote":"<5 to 14 consecutive words copied exactly from that review>","fix":"<what to do about it, max 14 words>"}],"praise":{"review":"R2","quote":"<5 to 14 words copied exactly from a 4–5★ review: the words happy users use>"},"caption":"<a screenshot caption built from those words, max 7 words>"},
 ` : ''}"actions":{"fixNow":"<do today>","testNext":"<one product page or custom product page test, with the metric>","ignore":"<a tempting change that won't matter yet; never the preview video or the number of screenshots>"},
 "chatQuestion":"<the one question to ask the mentors next, first person>"}`;
-  const cost = peerLoad.cost + (storeRes?.cost ?? 0) + callCost(model, estimateTokens(ROAST_STYLE + prompt(peers0), shotUrls.length + 1), MAX_OUTPUT);
-  const reserved = await reserveRun(run, request, cost);
-  if (reserved !== 'ok') return limitError(reserved);
 
   const [peerCache, shotImages, iconImage] = await Promise.all([peerLoad.read().catch(() => peerLoad.cache), Promise.all(shotUrls.map((u, i) => fetchShot(u, timed, i + 1))),
     me.icon ? fetchShot(me.icon, timed, 0).then(x => x && { ...x, id: 'icon', name: 'App icon' }) : Promise.resolve(null)]);

@@ -13,6 +13,10 @@
 - Keep API keys, environment files, deployment credentials and local build artifacts out of commits.
 - Jake Castillo requested removal on November 4, 2026. Do not restore his persona, profile, avatar or voice reference in future roster or research updates. The user explicitly approved retaining his attributed public influencer/app-marketing research in the shared marketing knowledge library; preserve its citations and evidence limits without recreating a persona.
 
+## Every answer runs on the visitor's AI
+
+- Dave's rule, 29 November 2026 ("ils utilisent leur LLM now, not mine anymore"): Sauce has no house model. The chat, voice calls and the four roast tools (App Store, paywall, hook, onboarding) run only on the visitor's paired ChatGPT, Claude or Grok plan or their own API key. Do not add back a free reply, a free roast or any visitor-facing model call paid by a Sauce key, and no daily dollar cap that implies one. A visitor with no AI connected is shown how to connect theirs (the settings dialog in chat, the "Runs on your AI" panel in the roast tools). Sauce keys stay for what Sauce itself runs: the knowledge index, embeddings and the scheduled research jobs.
+
 ## Text chat and voice calls
 
 - Every new GimmeTheSauce text chat feature must also ship in mentor voice calls in the same release. Plan both paths together and verify that the user can get the same result during an active call. Use the call transcript for visual content, clickable sources and actions.

@@ -78,29 +78,6 @@ test('scores, text clipping and the chat brief stay within bounds', () => {
   assert.ok(brief.length <= 600 && brief.endsWith('What first?'));
 });
 
-test('free tool roasts have their own daily count and share the free dollar cap', async () => {
-  const { reserveToolRoast, reserveFreeRoast, TOOL_ROASTS_PER_DAY, FREE_DAILY_CAP } = await import('../src/lib/free-roast');
-  const saved = new Map<string, { value: unknown; etag: string }>();
-  const store = { read: async (p: string) => saved.get(p) ?? null, write: async (p: string, value: never, etag?: string) => { if (saved.get(p)?.etag !== etag) return false; saved.set(p, { value, etag: String(Math.random()) }); return true; } };
-  const human = { verify: async () => ({ isHuman: true, isBot: false, isVerifiedBot: false, bypassed: false }) } as never;
-  const env = process.env as Record<string, string | undefined>;
-  const before = { NODE_ENV: env.NODE_ENV, VERCEL: env.VERCEL, SECRET: env.SAUCE_RETRIEVAL_SECRET, KEY: env.SAUCE_FREE_ROAST_API_KEY };
-  Object.assign(env, { NODE_ENV: 'test', VERCEL: '1', SAUCE_RETRIEVAL_SECRET: 'test-secret', SAUCE_FREE_ROAST_API_KEY: 'k' });
-  try {
-    const req = () => new Request('https://gimmethesauce.com/api/roast/paywall', { method: 'POST', headers: { 'x-vercel-forwarded-for': '203.0.113.9' } });
-    const now = Date.parse('2026-11-21T12:00:00Z');
-    for (let i = 0; i < TOOL_ROASTS_PER_DAY; i++) assert.equal(await reserveToolRoast(req(), 1_000_000, store as never, now, human), 'ok');
-    assert.equal(await reserveToolRoast(req(), 1_000_000, store as never, now, human), 'used');
-    // The chat's own free reply is still available to the same visitor.
-    assert.equal(await reserveFreeRoast(req(), 1000, store as never, now, human), 'ok');
-    assert.equal(await reserveToolRoast(req(), FREE_DAILY_CAP, store as never, now, human), 'unavailable');
-  } finally {
-    for (const [k, v] of Object.entries({ NODE_ENV: before.NODE_ENV, VERCEL: before.VERCEL, SAUCE_RETRIEVAL_SECRET: before.SECRET, SAUCE_FREE_ROAST_API_KEY: before.KEY })) {
-      if (v === undefined) delete env[k]; else env[k] = v;
-    }
-  }
-});
-
 test('model JSON with unescaped quotes in captions is repaired', () => {
   const raw = 'Here you go:\n{"slots":[{"slot":1,"headline":"GET STRONGER, WITH A PLAN.","reason":"LADDER says "GET STRONGER" and you say nothing"}],"verdict":"ok"}';
   const parsed = parseJsonObject(raw) as { slots: { reason: string }[]; verdict: string };

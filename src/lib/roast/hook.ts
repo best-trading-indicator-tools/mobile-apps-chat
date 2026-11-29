@@ -2,7 +2,7 @@ import 'server-only';
 import { randomUUID } from 'node:crypto';
 import { arr, chatBrief, cleanCommon, cleanSections, guardRoast, obj, ROAST_STYLE, str } from './clean';
 import { factsForPrompt, numberFacts, splitSentences } from './verify';
-import { callCost, estimateTokens, FREE_RUN, limitError, reserveRun, roastCall, type RoastRun } from './llm';
+import { roastCall, type RoastRun } from './llm';
 import { formatCount, sauceScore } from './score';
 import { roastMentors, roastSources, sourcesForPrompt } from './sources';
 import { HOOK_TYPE_GUIDE, HOOK_TYPE_LABEL, HOOK_TYPES, hookFeatures, type HookType } from './hook-features';
@@ -49,15 +49,13 @@ const twinCard = (t: TwinStats, category: string): HookTwin => ({ creator: t.acc
   best: { hook: t.best.hook, posts: t.best.posts, views: t.best.views, url: t.best.url, image: t.best.image }, worst: { hook: t.worst.hook, posts: t.worst.posts, views: t.worst.views, url: t.worst.url, image: t.worst.image },
   gap: t.gap, repost: t.repost && t.spread !== null ? { hook: t.repost.hook, posts: t.repost.posts, min: t.repost.min, max: t.repost.max, spread: t.spread } : null, summary: twinSummary() });
 
-export async function roastHook(input: { hook: string; category: string; app: string; about: string }, request: Request, signal: AbortSignal, run: RoastRun = FREE_RUN()): Promise<RoastResult | RoastError> {
+export async function roastHook(input: { hook: string; category: string; app: string; about: string }, request: Request, signal: AbortSignal, run: RoastRun): Promise<RoastResult | RoastError> {
   const category = HOOK_CATEGORIES.find(c => c.id === input.category);
   if (!category) return { error: 'Choose your app’s category.', status: 400 };
   const resolved = await resolveHook(input.hook, signal);
   if ('error' in resolved) return resolved;
   const text = resolved.text.replace(/\s+/g, ' ').trim().slice(0, HOOK_MAX_CHARS);
   if (text.split(' ').length < 2) return { error: 'Paste the first line or two of your video, at least a few words.', status: 400 };
-  const model = run.model;
-  if (run.mode === 'free' && !model) return { error: 'The hook roast is resting right now. Try again later or ask the mentors in chat.', status: 503 };
 
   // Never benchmark a hook against itself: the same line (or the pasted video) leaves the reference set and becomes a fact.
   const norm = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
@@ -102,8 +100,6 @@ Return JSON:
 "chatQuestion":"<the one question to ask the mentors next, first person>"}
 ${twins.length ? 'This exact line already went viral (see the facts): the user may be testing a known hook or roasting their own video. Judge the words on their merits and say so; never call it a copy.\n' : ''}Write every number as digits. Never write an id (s1, H1, F1) inside a sentence: ids go only in the sources and ref fields. Do not start the verdict with a quotation mark.
 Rewrites: three different patterns, each modelled on a reference hook you name by id; never copy a reference word for word; no hashtags; no view promises.`;
-  const reserved = await reserveRun(run, request, callCost(model, estimateTokens(ROAST_STYLE + prompt, 0), MAX_OUTPUT));
-  if (reserved !== 'ok') return limitError(reserved);
   const raw = obj(await roastCall(run, { system: ROAST_STYLE, text: prompt, maxOutputTokens: MAX_OUTPUT, signal }));
 
   const type: HookType = (HOOK_TYPES as readonly string[]).includes(str(raw.type, 20)) ? str(raw.type, 20) as HookType : 'claim';

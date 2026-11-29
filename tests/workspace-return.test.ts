@@ -34,7 +34,6 @@ test("only exhausted credit before a visible reply retries the same speaker on a
     "stream credit",
     "rate limit",
     "partial credit",
-    "free",
   ]) {
     const providers: string[] = [],
       speakers: string[] = [],
@@ -53,7 +52,6 @@ test("only exhausted credit before a visible reply retries the same speaker on a
         provider: "deepseek",
         model: "deepseek-v4-pro",
         apiKey: "primary-fixture",
-        free: scenario === "free",
       },
       backups: [
         { provider: "openai", model: "gpt-6-sol", apiKey: "backup-fixture" },

@@ -1,7 +1,7 @@
 'use client';
 
-// The free roasts run on Sauce's model under a shared daily cap. When it is reached, the visitor can run the
-// same roast on their own AI: their paired ChatGPT, Claude or Grok plan (Sauce Connect) or their API key.
+// Every roast runs on the visitor's own AI: their paired ChatGPT, Claude or Grok plan (Sauce Connect) or their
+// API key. Sauce has no house model (Dave, 29 November 2026).
 // Only connections that can do the job are offered: screenshot and video roasts need a model that reads pictures.
 import type { ImageAttachment } from '@/lib/chat-types';
 import { supportsImages } from '@/lib/chat-types';
@@ -9,7 +9,7 @@ import { deviceRoastReply } from '@/lib/device-connection';
 import { PROVIDERS } from '@/lib/provider-catalog';
 import { getSettings, openSettings, useSettings, type Settings } from '@/components/settings-store';
 
-export type RoastVia = 'free' | 'key' | 'device';
+export type RoastVia = 'key' | 'device';
 export type RoastNeeds = 'images' | 'text';
 type Reply = { ok: boolean; status: number; data: Record<string, unknown> };
 
@@ -54,7 +54,13 @@ async function post(url: string, body: unknown, headers: Record<string, string>,
   return { ok: res.ok, status: res.status, data };
 }
 
-/** Runs one roast request: on Sauce's free model, on the visitor's API key, or on their paired plan. */
+/** The connection a roast uses when the visitor has not picked one: their paired plan first, then their API key. */
+export function defaultVia(needs: RoastNeeds): RoastVia | null {
+  const own = ownAi(getSettings(), needs);
+  return own.device?.ok ? 'device' : own.key?.ok ? 'key' : null;
+}
+
+/** Runs one roast request on the visitor's API key or on their paired plan. */
 export async function postRoast(url: string, body: Record<string, unknown>, via: RoastVia, signal?: AbortSignal): Promise<Reply> {
   const s = getSettings();
   if (via === 'key') {
@@ -62,7 +68,7 @@ export async function postRoast(url: string, body: Record<string, unknown>, via:
     if (!p || !key || !model) throw new Error('Add your API key and pick a model in Settings first.');
     return post(url, body, { Authorization: `Bearer ${key}`, 'x-sauce-run': 'key', 'x-sauce-provider': p, 'x-sauce-model': model }, signal);
   }
-  if (via === 'device') {
+  {
     if (!s.device) throw new Error('Connect your ChatGPT, Claude or Grok plan first.');
     const first = await post(url, body, { 'x-sauce-run': 'device' }, signal);
     const prompt = first.data.devicePrompt as { system: string; text: string; images: ({ ref: number } | ImageAttachment)[] } | undefined;
@@ -73,19 +79,18 @@ export async function postRoast(url: string, body: Record<string, unknown>, via:
     const text = await deviceRoastReply(s.device, { system: prompt.system, text: prompt.text, images }, signal ?? AbortSignal.timeout(300_000));
     return post(url, { ...body, deviceOutput: text }, { 'x-sauce-run': 'device' }, signal);
   }
-  return post(url, body, {}, signal);
 }
 
-/** Shown once the free roasts are used up: the visitor's own AI, either way, filtered to what this roast needs. */
-export function OwnAiInvite({ reason, needs, busy, onRun }: { reason: 'used' | 'paused'; needs: RoastNeeds; busy: boolean; onRun: (via: RoastVia) => void }) {
+/** Shown when a roast has no AI to run on yet: the visitor's own, either way, filtered to what this roast needs. */
+export function OwnAiInvite({ needs, busy, onRun }: { needs: RoastNeeds; busy: boolean; onRun: (via: RoastVia) => void }) {
   const own = ownAi(useSettings(), needs);
   const vision = 'Claude, GPT, Gemini, Grok or DeepSeek Flash';
   return <section className="roast-own" aria-labelledby="roast-own-title">
-    <p className="roast-kicker">Free roasts {reason === 'used' ? 'used for today' : 'paused for today'}</p>
-    <h3 id="roast-own-title">Keep going on your own AI.</h3>
+    <p className="roast-kicker">Runs on your AI</p>
+    <h3 id="roast-own-title">Connect your AI to run this roast.</h3>
     <p className="roast-own-lede">{needs === 'images'
-      ? 'Same roast, same reference data, run by your model. It reads your screens, so it needs a model that sees pictures.'
-      : 'Same roast, same reference data, run by your model. Any model works: this one reads text only.'}</p>
+      ? 'The roast and its reference data are free. Your model writes it: it reads your screens, so it needs a model that sees pictures.'
+      : 'The roast and its reference data are free. Your model writes it. Any model works: this one reads text only.'}</p>
     <div className="roast-own-options">
       <div className="roast-own-option">
         <b>Your ChatGPT, Claude or Grok plan</b>

@@ -2,21 +2,15 @@ import 'server-only';
 import { streamChat } from '../providers';
 import type { ImageAttachment } from '../chat-types';
 import type { ProviderId } from '../provider-catalog';
-import { FREE_MODEL, freeRoastKey, reserveToolRoast } from '../free-roast';
 
 /**
- * One vision-capable model per roast. DeepSeek Flash first (the model that read the
- * paywall library, and Sauce's default provider); otherwise the owner-funded OpenAI model
- * that already serves the free chat roast. Rates are integer nanodollars per token.
+ * The model that runs a roast on the server: always the visitor's own (their API key, sent per request).
+ * Sauce has no house model (Dave, 29 November 2026). Rates are integer nanodollars per token, 0 for a visitor's key.
  */
 export type RoastModel = { provider: ProviderId; model: string; apiKey: string; input: number; output: number };
-export function roastModel(): RoastModel | null {
-  const deepseek = process.env.SAUCE_ROAST_DEEPSEEK_KEY || process.env.DEEPSEEK_API_KEY;
-  if (deepseek) return { provider: 'deepseek', model: 'deepseek-flash', apiKey: deepseek, input: 300, output: 1200 };
-  const openai = freeRoastKey();
-  // gpt-6.1-sol: $2 input / $10 output per 1M tokens (see free-roast.ts).
-  return openai ? { provider: 'openai', model: FREE_MODEL, apiKey: openai, input: 2000, output: 10000 } : null;
-}
+
+/** Day key of the daily roast caches (peer sets, storefront reads): the calendar day in Dubai. */
+export const roastDay = (now = Date.now()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Dubai', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
 
 /** Worst-case input tokens: bytes / 2 for text, 1,500 per image. */
 export const estimateTokens = (text: string, images: number) => Math.ceil(new TextEncoder().encode(text).length / 2) + 1500 * images;
@@ -71,13 +65,14 @@ export async function roastJson(m: RoastModel | null, input: RoastInput): Promis
 }
 
 /**
- * Who pays for a roast. "free": Sauce's model under the shared daily cap. "key": the visitor's own API key,
- * sent per request like the chat and never stored. "device": the visitor's paired ChatGPT, Claude or Grok
- * plan (Sauce Connect): a first request returns the prompt for the browser to run locally, a second one
- * sends the device's raw reply back and the same code checks it. Only "free" spends the daily budget.
+ * Who runs a roast: always the visitor's own AI. "key": their API key, sent per request like the chat and
+ * never stored. "device": their paired ChatGPT, Claude or Grok plan (Sauce Connect): a first request returns
+ * the prompt for the browser to run locally, a second one sends the device's raw reply back and the same
+ * code checks it.
  */
-export type RoastRun = { mode: 'free' | 'key' | 'device'; model: RoastModel | null; deviceOutput?: string };
-export const FREE_RUN = (): RoastRun => ({ mode: 'free', model: roastModel() });
+export type RoastRun = { mode: 'key' | 'device'; model: RoastModel | null; deviceOutput?: string };
+/** A request that names no AI: the page shows the visitor how to connect theirs. */
+export const OWN_AI_REQUIRED = { error: 'Connect your ChatGPT, Claude or Grok plan, or add your API key, to run this roast.', status: 401, code: 'own-ai' as const };
 
 /** Thrown in the device's first pass: the route returns this prompt instead of a report. */
 export class DevicePrompt extends Error {
@@ -92,8 +87,3 @@ export async function roastCall(run: RoastRun, input: RoastInput): Promise<unkno
   return parseJsonObject(run.deviceOutput);
 }
 
-/** Only free runs spend the shared budget; the visitor's own key or plan pays for the others. */
-export const reserveRun = (run: RoastRun, request: Request, cost: number) => run.mode === 'free' ? reserveToolRoast(request, cost) : Promise.resolve('ok' as const);
-export const FREE_LIMIT = { used: 'You’ve used today’s free roasts.', paused: 'Today’s free roasts are used up for everyone.' };
-/** The error a free run returns when the cap is reached: the page offers the visitor's own AI instead. */
-export const limitError = (reserved: 'used' | 'unavailable') => ({ error: reserved === 'used' ? FREE_LIMIT.used : FREE_LIMIT.paused, status: reserved === 'used' ? 429 : 503, code: 'free-limit' as const });

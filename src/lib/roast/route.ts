@@ -3,7 +3,7 @@ import { rejectCrossOrigin, requestKey } from '../key-request';
 import { supportsImages } from '../chat-types';
 import { isProvider } from '../provider-catalog';
 import { describeError } from '../providers';
-import { DevicePrompt, FREE_RUN, type RoastRun } from './llm';
+import { DevicePrompt, OWN_AI_REQUIRED, type RoastRun } from './llm';
 import type { RoastError, RoastResult } from './types';
 
 const fail = (error: string, status: number, code?: string) => Response.json({ error, ...(code ? { code } : {}) }, { status, headers: { 'Cache-Control': 'no-store' } });
@@ -16,7 +16,7 @@ const MAX_DEVICE_OUTPUT = 60_000;
  */
 export function roastRunFor(request: Request, body: Record<string, unknown>, needsImages: boolean): RoastRun | RoastError {
   const mode = request.headers.get('x-sauce-run');
-  if (!mode) return FREE_RUN();
+  if (!mode) return OWN_AI_REQUIRED;
   if (mode === 'key') {
     const apiKey = requestKey(request), provider = request.headers.get('x-sauce-provider') ?? '', model = (request.headers.get('x-sauce-model') ?? '').trim();
     if (!apiKey || apiKey.length > 4096 || !isProvider(provider) || !model || model.length > 120) return { error: 'Add your API key and pick a model in Settings, then try again.', status: 400 };
@@ -53,7 +53,7 @@ export async function roastRoute(request: Request, maxBytes: number, run: (body:
   if (!body || typeof body !== 'object' || Array.isArray(body)) return fail('Invalid request.', 400);
   const fields = body as Record<string, unknown>;
   const mode = roastRunFor(request, fields, needsImages);
-  if ('error' in mode) return fail(mode.error, mode.status);
+  if ('error' in mode) return fail(mode.error, mode.status, mode.code);
   try {
     const result = await run(fields, request.signal, mode);
     if ('error' in result) return fail(result.error, result.status, result.code);
