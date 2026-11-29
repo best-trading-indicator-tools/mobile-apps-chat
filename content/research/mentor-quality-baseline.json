@@ -4146,6 +4146,30 @@
         "question": "How do I learn what bigger companies in my space did to grow? Is it worth paying a founder ahead of me for a consulting call?",
         "guidance": "Cite Vincent Alonzi: he asks founders ahead of him for their hourly rate and pays it (he mentions 1,000-2,000 and keeps a monthly amount for it), and says such calls shaped his launch process and the choice to deepen one channel; before a call he builds a dated file on the company from podcasts, tweets and stories, breaks down its funnel and uses the call to confirm. Note he sells such calls himself and names no adviser. Advise three written questions and one change per call, reviewed after 90 days.",
         "answerBoundary": "Self-reported by the founder of one bootstrapped B2B SaaS on a podcast that links its own affiliate offer for the product; dashboards shown, not audited; no per-channel split."
+      },
+      {
+        "sourceId": "vid-youtube-shorts-search-content-gaps-2026-11-28",
+        "sourceUrl": "https://x.com/MethodByVid/status/2126646287596720135",
+        "sourceTitle": "Pick Shorts from YouTube's content-gap list for long-lived search traffic",
+        "question": "My YouTube Shorts get views for two days and then die. How do I pick Shorts that keep getting views?",
+        "guidance": "Cite Vid (@MethodByVid): instead of copying this week's TikTok hit, use YouTube Studio Trends on the phone to save your audience's problem words and open the Content gaps list (searches with no good answer), cross-check with a 5x Outlier Score Short in Insights > Research, put the searched words verbatim in the title, description and first 2 seconds, and a week later check whether YouTube search traffic keeps climbing; if it does, make the next 5 questions on that topic.",
+        "answerBoundary": "Self-reported operator claims ($100k+/mo across ~20 faceless channels) with no figures shown; built for ad-revenue channels, not app installs."
+      },
+      {
+        "sourceId": "vid-youtube-shorts-search-content-gaps-2026-11-28",
+        "sourceUrl": "https://x.com/MethodByVid/status/2126646287596720135",
+        "sourceTitle": "Search-led Shorts for an app",
+        "question": "I want to use YouTube Shorts to get installs for my budgeting app. How do I find what to make Shorts about?",
+        "guidance": "Use Vid's content-gap method: save the money and problem words your users search on YouTube in Studio Trends, pick questions with no good Short answering them, check in incognito that no clean Short already answers it, and title the Short with the exact search. Judge it on YouTube-search views after a week and on installs. Note it is context-dependent with Victor Guo's copy-a-viral-format approach.",
+        "answerBoundary": "Sauce application of a self-reported method from ad-revenue channels; no app install results in the source."
+      },
+      {
+        "sourceId": "kyle-am-title-thumbnail-packaging-2026-11-28",
+        "sourceUrl": "https://x.com/KyleAM15/status/2126665333658251499",
+        "sourceTitle": "Title and thumbnail packaging framework",
+        "question": "My founder YouTube videos get a low click-through rate. How should I write the title and thumbnail?",
+        "guidance": "Cite Kyle (@KyleAM15): every package needs an outcome and an open loop; pick a thumbnail concept first (belief reversal, desired outcome, blind mechanism, before/after, escalation, freeze frame), build background, subject and text, make the text make the viewer need the title, and build titles from topic, outcome (so-what test), mechanism, proof and hook. Add Matt Epstein's rule that the title, thumbnail and opening keep one promise.",
+        "answerBoundary": "Strategist framework from education channels with no CTR results shown."
       }
     ]
   },

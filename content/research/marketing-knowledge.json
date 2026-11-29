@@ -31993,5 +31993,97 @@
     "summary": "Self-reported, part 7 of 7: finding the next plateau. He says the CEO's job is to know what comes after the current ceiling before the team hits it. Two habits. (1) Paid calls with founders ahead of him: ask their hourly rate and pay it (he mentions 1,000-2,000; he charges about $1,000 himself and caps it at two calls a week). The company keeps a monthly amount for this, co-founders call peers in their own job, and the company pays for training when someone wants to grow (copywriting, data). He kept some advice and dropped some; the launch process and the decision to deepen creators before adding channels came from such calls. (2) Investigating bigger companies himself (those at 10-20M MRR): he collects what the founder said in podcasts, tweets and stories with dates, breaks down their funnels on a board, estimates what they scaled and when, then books a call to confirm. He trades tips every 3-4 months with a mobile-app founder. He also tests things he does not believe in when the adviser has results he lacks. With his partners: a weekly \"what could happen to us\" talk with a response ready per scenario, and a quarterly mark out of 10 between partners (under 8 means a call). After $1M he asked each partner whether they truly wanted the next step before planning it. He now keeps one company and one customer for every product; a year earlier, on the same podcast, he planned several brands.",
     "application": "Sauce synthesis: once a quarter, pick the one bottleneck you cannot solve, find two founders one step ahead in the same model, and offer to pay for an hour with three written questions. Before the call, build a dated timeline of what they shipped and said in public, so the hour confirms or corrects it. Proposals.",
     "limits": "Self-reported and hard to check: he names no adviser or company studied, and nothing shows which decisions the calls changed beyond his own account. He sells such calls himself and the hosts announce a paid directory of their guests in the same episode. Estimating another company's revenue from public posts is guesswork until confirmed. His switch from several brands to one company is his later position (20 Nov 2026); the earlier episode is not in the library. Conflict of interest: the first link under the video is the podcast's own TrendTrack affiliate link with a discount code. Complementary with Growth Gems on benchmarking about five apps of similar size (growth-gems-strategy-coherent-model-and-focus) and Benny on keeping one focus. No conflict found. Proposed test: after each paid call write the one change you will make and its expected effect; after 90 days keep buying calls only if at least one in three changes paid for the calls. Not a Sauce mentor's own experience."
+  },
+  {
+    "id": "vid-youtube-shorts-search-content-gaps-2026-11-28",
+    "title": "Vid (faceless YouTube Shorts operator): pick Shorts from YouTube's \"content gaps\" list so they keep getting search traffic for months, then check a 5x outlier on the same topic",
+    "author": "Vid (@MethodByVid), runs about 20 faceless YouTube Shorts channels; says they make $100k+ a month",
+    "url": "https://x.com/MethodByVid/status/2126646287596720135",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-28",
+    "checkedAt": "2026-11-29",
+    "topics": [
+      "YouTube Shorts",
+      "YouTube search",
+      "content gaps",
+      "YouTube Studio Trends",
+      "outlier score",
+      "search traffic",
+      "evergreen short-form",
+      "faceless channel",
+      "video idea selection",
+      "vid methodbyvid"
+    ],
+    "activationTopics": [
+      "methodbyvid",
+      "content gap",
+      "content gaps"
+    ],
+    "activationPhrases": [
+      "youtube shorts",
+      "my shorts",
+      "pick shorts",
+      "shorts ideas",
+      "make shorts about",
+      "shorts that keep getting views",
+      "shorts get views",
+      "shorts die",
+      "shorts search",
+      "search traffic on youtube",
+      "youtube trends tab",
+      "outlier score",
+      "evergreen shorts"
+    ],
+    "coverage": "Single long text post read in full via the FxTwitter mirror on 2026-11-29. No image in the source.",
+    "summary": "Self-reported operator practice (X, 28 Nov 2026). His claim: Shorts picked by copying what went viral on TikTok this week compete with hundreds of copies and fade within days, while a Short that answers a question people type into YouTube and find no good answer to keeps getting search views for months. Steps: (1) on the phone, YouTube Studio app > Analytics > Trends (he says the laptop version moved to Insights > Research and lacks the list); search and Save boring money words your audience types when something costs them money, which fills the \"Content gaps for Shorts\" card; inside a search open \"Searched on YouTube\" > Content gaps; come back weekly. (2) On the laptop, Studio > Insights > Research, filter to Shorts, low subscriber counts, sort by Outlier Score (5x = five times that channel's normal views); this works for a brand-new channel. When a gap and an outlier share a topic, that is the next Short. (3) Search it in an incognito tab; skip it if a clean Short already answers it. (4) Write your own ~120-word, 45-second script (never reuse others' footage). (5) Put the searched words verbatim in the title, the first line of the description and the first 2 seconds (voice and captions); open on the costly mistake for the feed and hold the fix to the end. (6) A week later check traffic source: if YouTube search keeps rising, make the next 5 questions on that topic; feed-only traffic means the title did not match the search.",
+    "application": "Sauce synthesis for app makers: run the same check on your app's problem words (what users type before they would download you) and answer the gap with a Short that shows the fix, with the app as the tool; judge it on YouTube-search views a week later and on installs, not on day-one views. Proposals.",
+    "limits": "Self-reported: no channel, revenue or view figures are shown, he is 17 by his own account and the post funnels to his Telegram. The Studio menu paths are his description at publication and may change. Built for ad-revenue channels with finance and car topics, not app installs. New in the library: no note covered YouTube's content-gap list or search-led Shorts. Complementary with Briar Cochran (briar-cochran-ideas-first-audience-size-novelty-psychology: the idea decides most of the result; find proven ideas) and Matt Epstein (matt-epstein-video-hook-visuals: title, thumbnail and opening must match). Context-dependent with Victor Guo (victor-guo-viral-formats-2026-11-03: find a viral format and scale it): Vid argues copying this week's TikTok hit saturates fast; both can hold, formats for feed reach, search gaps for long-tail views. Proposed test: 10 Shorts from content gaps vs 10 from copied viral formats over 4 weeks; compare views in weeks 2 to 4 and the share from YouTube search. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "kyle-am-title-thumbnail-packaging-2026-11-28",
+    "title": "Kyle (YouTube strategist for education brands): packaging = outcome + open loop; 3 thumbnail elements, 7 thumbnail concepts, 9 thumbnail-text triggers and 5 title \"copy cogs\"",
+    "author": "Kyle (@KyleAM15), creative and YouTube strategist for education brands; bio says 13M+ long-form views for clients",
+    "url": "https://x.com/KyleAM15/status/2126665333658251499",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-28",
+    "checkedAt": "2026-11-29",
+    "topics": [
+      "YouTube titles",
+      "YouTube thumbnails",
+      "packaging",
+      "thumbnail text",
+      "open loops",
+      "belief reversal",
+      "unique mechanism",
+      "market sophistication",
+      "education content",
+      "founder YouTube channel",
+      "kyle kyleam15"
+    ],
+    "activationTopics": [
+      "kyleam15",
+      "copy cogs"
+    ],
+    "activationPhrases": [
+      "youtube title",
+      "youtube titles",
+      "title for my youtube video",
+      "thumbnail text",
+      "thumbnail idea",
+      "thumbnail concept",
+      "thumbnails that get clicks",
+      "title and thumbnail",
+      "packaging my video",
+      "low click-through rate on youtube",
+      "low ctr on youtube"
+    ],
+    "coverage": "Linked X article (\"The Art Of Titles And Thumbnails That (Force) People To Click\", ~19,000 characters) read in full via the FxTwitter mirror on 2026-11-29. Its images are other channels' thumbnails used as examples; none saved.",
+    "summary": "Self-reported strategist framework (X article, 28 Nov 2026). Two principles under every package: an outcome (the future state the viewer moves toward or away from) and an open loop (tension the viewer must resolve); a thumbnail missing either is design, not strategy. Three thumbnail elements: background (adds depth, never clutter), subject (the remarkable thing in the video, made to stand out by perspective, arrows, contrast, colour) and text (context that opens the loop). Pick a concept before designing: belief reversal, desired outcome, blind mechanism (hide the solution: \"EAT THIS\"), before/after, escalation (stages of the idea), freeze frame (the most curious moment), polarisation. Thumbnail-text triggers: belief reversal, binary statement, rhetorical question, proof, unique mechanism, outcome, announcement, hidden knowledge, identity. His test: the text with the image must make the viewer need the title or click. Five title cogs, used alone or stacked: topic, outcome (run the \"so what?\" test until you reach the outcome people want), mechanism (in a sophisticated market, a new named way to the outcome), proof (credentials, results, affiliations, experiments) and hook (audience call-out, open loop, belief reversal, loss aversion, forbidden knowledge, intensifiers). He adds that no formula saves weak market research.",
+    "application": "Sauce synthesis for app and SaaS founders on YouTube: write 3 packages per video from different concepts, put your strongest real proof (revenue, downloads) on the thumbnail or in the title, and keep the title, thumbnail and first seconds on one promise. Proposals.",
+    "limits": "Self-reported: his client view count is in his bio, with no per-video CTR or A/B results; examples are education, health and finance channels, not app channels. Complementary with Matt Epstein (matt-epstein-video-hook-visuals: title, thumbnail and opening consistency), Briar Cochran (briar-cochran-curiosity-open-loops-and-bridging-to-an-offer: curiosity as a withheld payoff) and Think Media's channel audit (think-media-youtube-channel-audit). No direct conflict found. Proposed test: use YouTube's title and thumbnail test on the next 3 uploads with one outcome-led and one mechanism-led package each; keep the pattern with the higher watch-time share after 7 days. Not a Sauce mentor's own experience.",
+    "visuals": []
   }
 ]

@@ -631,6 +631,7 @@ export const chapters: Chapter[] = [
           'A new website takes weeks or months to rank for anything competitive [hoffman-buyers]. Meanwhile, Rob publishes the same answer on sites assistants already trust: a rewritten article on the company’s LinkedIn page, titled as the buyer’s question and reposted by the founder, and a simple YouTube video with the exact search as its title and accurate captions uploaded, because crawlers read transcripts [hoffman-borrow][hoffman-youtube].',
           'He quotes a study, from a publisher he does not name, that gives YouTube about a 22% share of mentions in Google’s AI Overviews, and notes that many cited videos are stock footage with an AI voice, so a plain human video can beat them [hoffman-youtube]. For an app, that can be a screen recording of the app solving the exact problem in the title. The pages he says ranked within 24–48 hours are his own examples, not a forecast [hoffman-buyers].',
           'Publish a few pages and improve them rather than many weak ones. Rob expects about three of five pieces to rank, and checks on day three what the pages above his have that his lack [hoffman-48].',
+          'YouTube even lists the questions nobody answers well. Vid, who says he runs about 20 faceless Shorts channels, saves his audience’s problem words in the Trends tab of the YouTube Studio phone app and opens its “content gaps”: searches that found no good video. He picks a gap that also has a 5x outlier Short on the same topic, puts the exact search in the title, the first line of the description and the first 2 seconds, and a week later checks whether YouTube search traffic keeps climbing; if it does, he answers the next 5 questions on that topic. For an app, the gaps to look for are the problems users search before they would install you. His income figures are self-reported and his channels earn from ads, not installs [vid-gaps].',
         ],
       },
       {
@@ -653,6 +654,7 @@ export const chapters: Chapter[] = [
       'hoffman-agents': doc('rob-hoffman', 'rob-hoffman-meta-muse-agents-2026'),
       'hoffman-48': doc('rob-hoffman', 'rob-hoffman-rank-48-hours-2026'),
       'hoffman-youtube': doc('rob-hoffman', 'rob-hoffman-youtube-ai-citations-2026'),
+      'vid-gaps': note('vid-youtube-shorts-search-content-gaps-2026-11-28'),
       'hoffman-borrow': d('rob-hoffman', 'Our website has low domain authority'),
       'ilias-citations': doc('ilias-ism', 'ee508a30974af5f4'),
       'ilias-mentions': doc('ilias-ism', 'b6143b98f38b01f6'),

@@ -1,0 +1,131 @@
+{
+  "day": "2026-11-28",
+  "askedAt": "2026-11-29T05:20:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/MethodByVid/status/2126646287596720135",
+      "author": "@MethodByVid",
+      "verdict": "filed",
+      "reason": "Full long post: pick YouTube Shorts from the Studio Trends 'content gaps' list (phone app), cross-check with a 5x Outlier Score Short in Insights > Research, verify in incognito, put the exact search in title, description and first 2 seconds, check YouTube-search traffic a week later and answer the next 5 questions. No note covered search-led Shorts; complementary with Briar Cochran and Matt Epstein, context-dependent with Victor Guo's copy-a-viral-format approach (test proposed). Course: paragraph added to step 4, 'No authority yet: publish where answers already look'. Limits: no figures shown, Telegram funnel, ad-revenue channels not apps.",
+      "gate": "revenue:\"i'm 17 and run around 20 faceless Youtube Shorts channels making $100k+/mo\", stated in this post, self-reported",
+      "noteIds": [
+        "vid-youtube-shorts-search-content-gaps-2026-11-28"
+      ]
+    },
+    {
+      "url": "https://x.com/KyleAM15/status/2126665333658251499",
+      "author": "@KyleAM15",
+      "verdict": "filed",
+      "reason": "Full linked X article (~19,000 characters) on YouTube packaging: outcome + open loop, 3 thumbnail elements, thumbnail concepts, thumbnail-text triggers and 5 title copy cogs. Complementary with Matt Epstein (matt-epstein-video-hook-visuals), Briar Cochran (curiosity open loops) and Think Media's channel audit; no conflict. Images are other channels' thumbnails used as examples, none saved. Course: left out, the course has no YouTube packaging chapter and the framework comes from education channels without CTR results.",
+      "gate": "results:views on clients' content, '13M+ Long Form Views' for education brands in his bio, self-reported",
+      "noteIds": [
+        "kyle-am-title-thumbnail-packaging-2026-11-28"
+      ]
+    },
+    {
+      "url": "https://x.com/HHaandr/status/2126560575475900477",
+      "author": "@HHaandr",
+      "verdict": "duplicate",
+      "reason": "Qualified trials as the Meta optimisation event (send an event for trials not cancelled after 1-24 hours) is already in the library: adapty-meta-ads library (qualified trials still not cancelled 24 hours after starting, event ladder) and Mobile Takeaway daily items. New figure only: ~30% of trials cancelled within 12 hours across his employer's apps, a platform aggregate rather than his own work, and the post announces his employer's feature.",
+      "gate": "none: platform aggregate from his employer, not results of his own work",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/SebastianRoehl/status/2126590670014156979",
+      "author": "@SebastianRoehl",
+      "verdict": "lead",
+      "reason": "Own operator result (HabitKit App Store screenshot A/B test, ~10% more downloads) but a one-liner: he did not say what changed, how long it ran or the confidence, and did not answer the replies asking. Revisit if he publishes the variants; closest note david-razmadze-aso-localization-2026-11-24.",
+      "gate": "downloads:+10% downloads from an App Store screenshot test on HabitKit, stated in this post, self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/boomerrbryan/status/2126598974647964081",
+      "author": "@boomerrbryan",
+      "verdict": "lead",
+      "reason": "Five-file Claude 'content engine' (voice from spoken transcripts, banned phrases, proof vault, platform rules, outlier hooks) to repurpose one 20-minute recording. Useful for founder-led content, but the only result is a client's subscriber count (Brad Goh, 1.86M) and the '$500k a month' people are unnamed; sells done-for-you services. Revisit with view or lead figures.",
+      "gate": "none: client subscriber count only",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/__Soniiiaa/status/2126572959221362767",
+      "author": "@__Soniiiaa",
+      "verdict": "lead",
+      "reason": "Own campaign figures (4,000+ sign-ups, 230K+ impressions, 100+ pieces, 20 creators in one month) but the post is a pitch for her services with no reusable method or named project. Revisit if she details selection, briefs or incentives.",
+      "gate": "results:4,000+ sign-ups from an ambassador campaign she managed, stated in this post, self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/lewiswharf0/status/2126779167035289861",
+      "author": "@lewiswharf0",
+      "verdict": "lead",
+      "reason": "Day-3 build-in-public numbers for a sports app (~900 views per slideshow, ~10,000 views per install, 5 downloads, $8 MRR); a status update with no tactic yet. Revisit as the series matures.",
+      "gate": "revenue:$8 MRR, 5 downloads on his own app, stated in this post",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/ChadAppDev/status/2126720707060998360",
+      "author": "@ChadAppDev",
+      "verdict": "rejected",
+      "reason": "no own results: list of faceless channels to $10k MRR (SEO domain, Apple/Google/Bing search ads, TikTok slideshows, motion reels) with no figures of his own in the post or bio.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/k2_build/status/2126677398397567144",
+      "author": "@k2_build",
+      "verdict": "rejected",
+      "reason": "no own results: describes another app's onboarding review prompt (Peekly, '$700,000/mo', 57K+ reviews); replies flag App Review guideline risk of asking for a review before use.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/sixugc/status/2126625545408651618",
+      "author": "@sixugc",
+      "verdict": "rejected",
+      "reason": "no own results: one app demo combined with AI creator reactions and text hooks, no figures.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Tajudeen/status/2126667699438620792",
+      "author": "@Tajudeen",
+      "verdict": "rejected",
+      "reason": "no own results: summary of Swokei founders' eight channels to $46.5K MRR, someone else's results restated.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/stringers_cn/status/2126579352209113103",
+      "author": "@stringers_cn",
+      "verdict": "rejected",
+      "reason": "no own results: list of 10 research sites that promotes the author's own tool.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/suraj_sharma14/status/2126639744910041123",
+      "author": "@suraj_sharma14",
+      "verdict": "rejected",
+      "reason": "no own results: list of 12 'marketing engineering' project ideas.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/0xAIlabs/status/2126752912290226346",
+      "author": "@0xAIlabs",
+      "verdict": "rejected",
+      "reason": "Off topic (pre-launch QA with persona agents, not marketing) and no verifiable own result beyond an unnamed '47 bugs' claim.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/hamzabandz/status/2126677096550306246",
+      "author": "@hamzabandz",
+      "verdict": "rejected",
+      "reason": "Out of scope: e-commerce build-in-public day ($12,669 revenue, $6,045 Meta spend, 2.10 ROAS), not an app or SaaS, and no reusable tactic beyond duplicating campaigns to the US.",
+      "gate": "revenue:$12,669 revenue on $6,045 Meta spend, stated in this post (e-commerce)",
+      "noteIds": []
+    }
+  ]
+}
