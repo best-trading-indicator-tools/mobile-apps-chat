@@ -3,9 +3,9 @@ import { VOICE_SAMPLE_RATE } from './voice';
 
 // Keep the microphone open only while recording. Decoding, language detection
 // and transcription happen after Stop, entirely on the visitor’s device.
-export async function transcribeDictation(signal: AbortSignal, onRecording: (stop: () => void) => void, onProgress: (text: string) => void, language?: string) {
+export async function transcribeDictation(signal: AbortSignal, onRecording: (stop: () => void) => void, onProgress: (text: string) => void) {
   if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined' || typeof OfflineAudioContext === 'undefined') {
-    throw new Error('On-device recording is unavailable. Choose a language to use browser dictation.');
+    throw new Error('On-device recording is unavailable in this browser.');
   }
   signal.throwIfAborted();
   const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
@@ -49,7 +49,7 @@ export async function transcribeDictation(signal: AbortSignal, onRecording: (sto
     await transcriber.ready;
     signal.throwIfAborted();
     onProgress('Transcribing on your device…');
-    const text = (await transcriber.transcribe(samples, language)).trim();
+    const text = (await transcriber.transcribe(samples)).trim();
     if (!text || /^\[(?:blank_audio|silence|music)\]$/i.test(text)) throw new Error('No speech detected. Try again.');
     return text;
   } finally { signal.removeEventListener('abort', cancel); transcriber.dispose(); }

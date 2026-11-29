@@ -114,7 +114,7 @@ export default function TrustPage() {
         <dl className="mt-5 divide-y divide-line">
           {storage.map(([what, where]) => <div key={what} className="grid gap-2 py-4 sm:grid-cols-[1fr_2fr] sm:gap-6"><dt className="font-medium">{what}</dt><dd className="text-sm leading-relaxed text-muted">{where}</dd></div>)}
         </dl>
-        <p className="mt-4 text-xs leading-relaxed text-muted">Auto dictation downloads a multilingual speech model and transcribes recordings on your device. Selecting a specific language uses your browser’s speech service when available. That service may process audio remotely. Video transcription runs locally after downloading a model on first use. The promises here concern API keys entered in Settings and the application paths reviewed; they do not cover a key pasted into ordinary chat text.</p>
+        <p className="mt-4 text-xs leading-relaxed text-muted">Dictation downloads a multilingual speech model on first use. Your device detects the spoken language and transcribes each recording locally. Video transcription runs locally after downloading a model on first use. The promises here concern API keys entered in Settings and the application paths reviewed; they do not cover a key pasted into ordinary chat text.</p>
       </section>
 
       <section id="images" aria-labelledby="images-heading" className="mt-5 scroll-mt-6 rounded-3xl border border-line bg-panel p-6 sm:p-8">

@@ -257,7 +257,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const { scrollRef, contentRef, replySpaceRef, following, beginReply, jumpToLatest, scrollEvents } = useChatScroll(messages, error, streaming, linkedReply);
-  const { listening, toggle: toggleVoice, notice: voiceNotice, working: voiceWorking, language: voiceLanguage } = useDictation(inputRef, setInput);
+  const { listening, toggle: toggleVoice, notice: voiceNotice, working: voiceWorking } = useDictation(inputRef, setInput);
 
   useEffect(() => {
     let raw: string | null = null;
@@ -796,7 +796,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
                     : `Ask ${founder.name.split(" ")[0]} about your product…`
                 }
               />
-              {!streaming && <DictationButton listening={listening} toggle={toggleVoice} working={voiceWorking} language={voiceLanguage} label="Speak your message" disabled={preparing || transcribing || callOpen} />}
+              {!streaming && <DictationButton listening={listening} toggle={toggleVoice} working={voiceWorking} label="Speak your message" disabled={preparing || transcribing || callOpen} />}
               {streaming ? (
                 <button
                   type="button"
@@ -819,7 +819,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
             </form>
             </div>
             {voiceNotice && <p role="status" className="mt-2 text-center text-sm text-muted">{voiceNotice}</p>}
-            <p className={`${optionsPanel || listening ? 'block' : 'hidden'} mt-2 text-center text-[10px] text-dim sm:block`}>Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {"Auto detects your spoken language on this device. Review before sending."}</p>
+            <p className={`${optionsPanel || listening ? 'block' : 'hidden'} mt-2 text-center text-[10px] text-dim sm:block`}>Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB)</p>
             <div className="mt-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2">
               <p className="text-center text-[11px] text-dim">
                 {conn ? (
