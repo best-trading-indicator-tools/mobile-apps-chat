@@ -4,140 +4,160 @@
     "name": "Zach Yadegari",
     "handle": "zach_yadegari",
     "headline": "Persona founder · Cal AI co-founder",
-    "accent": "#ff6a2b"
+    "accent": "#ff6a2b",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "henry-langmack",
     "name": "Henry Langmack",
     "handle": "henrylangmack",
     "headline": "Co-founder of Cal AI, Rift",
-    "accent": "#f97316"
+    "accent": "#f97316",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "blake-anderson",
     "name": "Blake Anderson",
     "handle": "blakeandersonw",
     "headline": "Umax, RizzGPT, Cal AI",
-    "accent": "#38bdf8"
+    "accent": "#38bdf8",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "matt-moss",
     "name": "Matt Moss",
     "handle": "thefuturematt",
     "headline": "Founder of Locket",
-    "accent": "#facc15"
+    "accent": "#facc15",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "jake-mor",
     "name": "Jake Mor",
     "handle": "jakemor",
     "headline": "CEO of Superwall, the paywall company",
-    "accent": "#a78bfa"
+    "accent": "#a78bfa",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "roy-lee",
     "name": "Roy Lee",
     "handle": "im_roy_lee",
     "headline": "CEO of Cluely",
-    "accent": "#22d3ee"
+    "accent": "#22d3ee",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "alex-slater",
     "name": "Alex Slater",
     "handle": "aslater",
     "headline": "Co-founder of Quittr, Rift",
-    "accent": "#34d399"
+    "accent": "#34d399",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "connor-mclaren",
     "name": "Connor McLaren",
     "handle": "connormclarenn",
     "headline": "Co-founder of Quittr",
-    "accent": "#10b981"
+    "accent": "#10b981",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "sarah-perl",
     "name": "Sarah Perl",
     "handle": "hhpriestess",
     "headline": "Founder of Stella",
-    "accent": "#f472b6"
+    "accent": "#f472b6",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "nicole",
     "name": "Nicole",
     "handle": "madebycol",
     "headline": "Builds viral AI apps",
-    "accent": "#fb7185"
+    "accent": "#fb7185",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "lucas-carry",
     "name": "Lucas",
     "handle": "lukecarry_",
     "headline": "Consumer apps",
-    "accent": "#60a5fa"
+    "accent": "#60a5fa",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "aaron-paul",
     "name": "Aaron Paul",
     "handle": "_aaronpaul25",
     "headline": "Sprout co-founder & CEO · Early-stage UGC",
-    "accent": "#4ade80"
+    "accent": "#4ade80",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "ernesto-lopez",
     "name": "Ernesto Lopez",
     "handle": "ErnestoSOFTWARE",
     "headline": "Owns a portfolio of B2C apps",
-    "accent": "#fbbf24"
+    "accent": "#fbbf24",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "jay-raavi",
     "name": "Jay Raavi",
     "handle": "jayvraavi",
     "headline": "Solo founder of NomadTable",
-    "accent": "#2dd4bf"
+    "accent": "#2dd4bf",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "michael-que",
     "name": "Michael Que",
     "handle": "michaelque22",
     "headline": "1M+ downloads, #2 Health & Fitness UK",
-    "accent": "#818cf8"
+    "accent": "#818cf8",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "nikita-bier",
     "name": "Nikita Bier",
     "handle": "nikitabier",
     "headline": "Founder of tbh and Gas",
-    "accent": "#e879f9"
+    "accent": "#e879f9",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "jack-friks",
     "name": "Jack Friks",
     "handle": "jackfriks",
     "headline": "Post Bridge and indie apps",
-    "accent": "#a3e635"
+    "accent": "#a3e635",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "adam-lyttle",
     "name": "Adam Lyttle",
     "handle": "adamlyttleapps",
     "headline": "Indie app developer",
-    "accent": "#f59e0b"
+    "accent": "#f59e0b",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "george-lampropoulos",
     "name": "George Lampropoulos",
     "handle": "GeorgeLampro20",
     "headline": "Combat sports AI apps",
-    "accent": "#ef4444"
+    "accent": "#ef4444",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "max-hirsch",
     "name": "Max Hirsch",
     "handle": "MaxHirsch13",
     "headline": "Founder of Maxed AI",
-    "accent": "#94a3b8"
+    "accent": "#94a3b8",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "adapty",
@@ -147,7 +167,8 @@
     "headline": "Your paywall. The data. No sugarcoating.",
     "accent": "#a78bfa",
     "avatar": "/avatars/adapty.svg",
-    "specialty": "paywalls"
+    "specialty": "paywalls",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "adapty-paywall-compliance",
@@ -160,7 +181,8 @@
     },
     "headline": "Your paywall. The store rules. Before you submit.",
     "accent": "#a78bfa",
-    "avatar": "/avatars/adapty.svg"
+    "avatar": "/avatars/adapty.svg",
+    "addedAt": "2026-11-25T18:36:38Z"
   },
   {
     "slug": "adapty-onboarding",
@@ -173,21 +195,24 @@
     },
     "headline": "Your onboarding. The benchmarks. No sugarcoating.",
     "accent": "#a78bfa",
-    "avatar": "/avatars/adapty.svg"
+    "avatar": "/avatars/adapty.svg",
+    "addedAt": "2026-11-19T13:28:41Z"
   },
   {
     "slug": "marc-louvion",
     "name": "Marc Louvion",
     "handle": "marclou",
     "headline": "ShipFast, DataFast & bootstrapped SaaS",
-    "accent": "#fb923c"
+    "accent": "#fb923c",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "mau-baron",
     "name": "Mau Baron",
     "handle": "maubaron",
     "headline": "Prayer Lock · UGC & mobile-app growth",
-    "accent": "#fbbf24"
+    "accent": "#fbbf24",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "ilias-ism",
@@ -196,35 +221,40 @@
     "headline": "SEO, GEO & AEO · search that converts",
     "accent": "#22d3ee",
     "kind": "expert",
-    "specialty": "search"
+    "specialty": "search",
+    "addedAt": "2026-10-28T09:17:08Z"
   },
   {
     "slug": "hunter-isaacson",
     "name": "Hunter Isaacson",
     "headline": "NGL, Bags & viral consumer apps",
     "accent": "#f97316",
-    "handle": "hunterjisaacson"
+    "handle": "hunterjisaacson",
+    "addedAt": "2026-10-28T11:05:56Z"
   },
   {
     "slug": "josh-mohrer",
     "name": "Josh Mohrer",
     "headline": "Wave AI & solo AI-assisted building",
     "accent": "#38bdf8",
-    "handle": "joshmohrer"
+    "handle": "joshmohrer",
+    "addedAt": "2026-10-28T11:05:56Z"
   },
   {
     "slug": "jesse-venticinque",
     "name": "Jesse Venticinque",
     "headline": "Fitbod & retention-led product growth",
     "accent": "#ef4444",
-    "handle": "jventi"
+    "handle": "jventi",
+    "addedAt": "2026-10-28T11:05:56Z"
   },
   {
     "slug": "guillem-ros",
     "name": "Guillem Ros",
     "headline": "Hevy & community-driven fitness growth",
     "accent": "#60a5fa",
-    "handle": "theguiros"
+    "handle": "theguiros",
+    "addedAt": "2026-10-28T11:05:56Z"
   },
   {
     "slug": "patrick-stuart-constant",
@@ -234,7 +264,8 @@
     "profile": {
       "label": "LinkedIn profile",
       "url": "https://www.linkedin.com/in/patrick-stuart-constant"
-    }
+    },
+    "addedAt": "2026-10-28T11:05:56Z"
   },
   {
     "slug": "anada-lakra",
@@ -244,7 +275,8 @@
     "profile": {
       "label": "LinkedIn profile",
       "url": "https://www.linkedin.com/in/anadalakra/"
-    }
+    },
+    "addedAt": "2026-10-28T11:05:56Z"
   },
   {
     "slug": "luke-martin-fuller",
@@ -254,7 +286,8 @@
     "profile": {
       "label": "LinkedIn profile",
       "url": "https://www.linkedin.com/in/luke-martin-fuller/"
-    }
+    },
+    "addedAt": "2026-10-28T11:05:56Z"
   },
   {
     "slug": "yves-benchimol",
@@ -264,21 +297,24 @@
     "profile": {
       "label": "LinkedIn profile",
       "url": "https://www.linkedin.com/in/yvesbenchimol/"
-    }
+    },
+    "addedAt": "2026-10-28T11:05:56Z"
   },
   {
     "slug": "alex-vech",
     "name": "Alex Vech",
     "headline": "Boost App Social, ScreensDesign & exits",
     "accent": "#fb7185",
-    "handle": "VechAlex"
+    "handle": "VechAlex",
+    "addedAt": "2026-10-28T11:05:56Z"
   },
   {
     "slug": "lino-leighton",
     "name": "Lino Leighton",
     "handle": "LinoLeighton",
     "headline": "AbMaxx · niche apps & creator-led growth",
-    "accent": "#f59e0b"
+    "accent": "#f59e0b",
+    "addedAt": "2026-10-28T11:22:54Z"
   },
   {
     "slug": "julia-pintar",
@@ -287,7 +323,8 @@
     "name": "Julia Pintar",
     "handle": "juliapintar",
     "headline": "UGC · creators, content & app growth",
-    "accent": "#f472b6"
+    "accent": "#f472b6",
+    "addedAt": "2026-10-28T11:22:54Z"
   },
   {
     "slug": "matt-epstein",
@@ -296,21 +333,24 @@
     "headline": "Launch videos · apps, SaaS & products",
     "accent": "#fbbf24",
     "kind": "expert",
-    "specialty": "launch"
+    "specialty": "launch",
+    "addedAt": "2026-10-28T11:34:49Z"
   },
   {
     "slug": "tibo-maker",
     "name": "Tibo Maker",
     "handle": "tibo_maker",
     "headline": "SEO, SaaS growth & AI workflows",
-    "accent": "#fb923c"
+    "accent": "#fb923c",
+    "addedAt": "2026-10-28T11:51:20Z"
   },
   {
     "slug": "pieter-levels",
     "name": "Pieter Levels",
     "handle": "levelsio",
     "headline": "Bootstrapping, AI products & shipping fast",
-    "accent": "#38bdf8"
+    "accent": "#38bdf8",
+    "addedAt": "2026-10-28T11:51:20Z"
   },
   {
     "slug": "apple-reviewer",
@@ -323,7 +363,8 @@
     },
     "headline": "Independent App Store review guidance",
     "accent": "#6ee7b7",
-    "avatar": "/avatars/apple-reviewer.svg"
+    "avatar": "/avatars/apple-reviewer.svg",
+    "addedAt": "2026-10-28T15:51:34Z"
   },
   {
     "slug": "rob-hallam",
@@ -333,14 +374,16 @@
     "specialty": "x-growth",
     "headline": "X growth · Attention & virality",
     "accent": "#60a5fa",
-    "avatar": "/avatars/rob-hallam.png"
+    "avatar": "/avatars/rob-hallam.png",
+    "addedAt": "2026-10-28T16:37:25Z"
   },
   {
     "slug": "vahe-baghdasaryan",
     "name": "Vahe Baghdasaryan",
     "handle": "vahebagdasar",
     "headline": "Tangent founder · Subscription monetization",
-    "accent": "#818cf8"
+    "accent": "#818cf8",
+    "addedAt": "2026-10-28T17:58:33Z"
   },
   {
     "slug": "adapty-subscriptions",
@@ -353,21 +396,24 @@
     },
     "headline": "Pricing, trials and retention. Put your numbers in context.",
     "accent": "#a78bfa",
-    "avatar": "/avatars/adapty.svg"
+    "avatar": "/avatars/adapty.svg",
+    "addedAt": "2026-10-28T18:25:54Z"
   },
   {
     "slug": "nevo-david",
     "name": "Nevo David",
     "handle": "wickedguro",
     "headline": "Postiz founder · Distribution & AI automation",
-    "accent": "#a78bfa"
+    "accent": "#a78bfa",
+    "addedAt": "2026-10-28T21:19:29Z"
   },
   {
     "slug": "robby-frank",
     "name": "Robby Frank",
     "handle": "RobbyFrank",
     "headline": "1Lookup & VoiceDrop co-founder · AI & paid growth",
-    "accent": "#f59e0b"
+    "accent": "#f59e0b",
+    "addedAt": "2026-11-01T11:53:09Z"
   },
   {
     "slug": "joseph-choi",
@@ -375,21 +421,24 @@
     "handle": "JosephKChoi",
     "kind": "expert",
     "headline": "Consumer Club · Organic app growth & creator strategy",
-    "accent": "#38bdf8"
+    "accent": "#38bdf8",
+    "addedAt": "2026-10-28T23:28:39Z"
   },
   {
     "slug": "jacob-rodri",
     "name": "Jacob Rodri",
     "handle": "jacobrodri_",
     "headline": "AppKittie founder · Find viral app ideas",
-    "accent": "#60a5fa"
+    "accent": "#60a5fa",
+    "addedAt": "2026-10-28T23:43:54Z"
   },
   {
     "slug": "david-attias",
     "name": "David Attias",
     "handle": "david_attisaas",
     "headline": "App acquisitions & viral features · whatsthe.app co-builder",
-    "accent": "#fb923c"
+    "accent": "#fb923c",
+    "addedAt": "2026-10-29T02:50:21Z"
   },
   {
     "slug": "david-park",
@@ -398,7 +447,8 @@
     "kind": "founder",
     "headline": "Jenni AI · Influencer growth & focused AI products",
     "accent": "#60a5fa",
-    "avatar": "/avatars/david-park.jpg"
+    "avatar": "/avatars/david-park.jpg",
+    "addedAt": "2026-10-30T13:14:37Z"
   },
   {
     "slug": "matt-gittleson",
@@ -408,7 +458,8 @@
     "headline": "Jenni AI & HardLaunch · UGC systems that convert",
     "accent": "#fb923c",
     "specialty": "ugc",
-    "avatar": "/avatars/matt-gittleson.jpg"
+    "avatar": "/avatars/matt-gittleson.jpg",
+    "addedAt": "2026-10-30T13:14:37Z"
   },
   {
     "slug": "jake-motyl",
@@ -417,7 +468,8 @@
     "kind": "expert",
     "headline": "CampusLaunch · Sorority & campus launches",
     "accent": "#f472b6",
-    "avatar": "/avatars/jake-motyl.jpg"
+    "avatar": "/avatars/jake-motyl.jpg",
+    "addedAt": "2026-10-30T13:14:37Z"
   },
   {
     "slug": "oliver-brocato",
@@ -426,7 +478,8 @@
     "kind": "founder",
     "headline": "Bustem · Copycat protection & service-led growth",
     "accent": "#a78bfa",
-    "avatar": "/avatars/oliver-brocato.jpg"
+    "avatar": "/avatars/oliver-brocato.jpg",
+    "addedAt": "2026-10-30T13:14:37Z"
   },
   {
     "slug": "shamus-madan",
@@ -435,7 +488,8 @@
     "kind": "expert",
     "headline": "Dealroom Media · Founder copywriting & LinkedIn",
     "accent": "#34d399",
-    "avatar": "/avatars/shamus-madan.jpg"
+    "avatar": "/avatars/shamus-madan.jpg",
+    "addedAt": "2026-10-30T13:14:37Z"
   },
   {
     "slug": "david-im",
@@ -444,7 +498,8 @@
     "kind": "founder",
     "headline": "Sume · AI growth, fast experiments & challenger positioning",
     "accent": "#fbbf24",
-    "avatar": "/avatars/david-im.jpg"
+    "avatar": "/avatars/david-im.jpg",
+    "addedAt": "2026-10-30T13:14:37Z"
   },
   {
     "slug": "dawson-gibbs",
@@ -453,14 +508,16 @@
     "name": "Dawson Gibbs",
     "handle": "evodawson",
     "headline": "EVO Marketing founder · UGC agency expert",
-    "accent": "#22c55e"
+    "accent": "#22c55e",
+    "addedAt": "2026-11-02T18:17:14Z"
   },
   {
     "slug": "mauro-botanes",
     "name": "Mauro Botanes",
     "handle": "Mauro_Botanes",
     "headline": "Symmetry co-founder · Fitness app growth & product experiments",
-    "accent": "#38bdf8"
+    "accent": "#38bdf8",
+    "addedAt": "2026-11-02T20:01:05Z"
   },
   {
     "slug": "alexxgrowth",
@@ -468,14 +525,16 @@
     "name": "Alex (Content Rewards)",
     "handle": "alexxgrowth",
     "headline": "Mobile app clipper agency expert · Content Rewards CMO",
-    "accent": "#fb923c"
+    "accent": "#fb923c",
+    "addedAt": "2026-11-03T04:47:34Z"
   },
   {
     "slug": "jon-yongfook",
     "name": "Jon Yongfook",
     "handle": "yongfook",
     "headline": "Bannerbear founder · Bootstrapped SaaS and developer marketing",
-    "accent": "#fbbf24"
+    "accent": "#fbbf24",
+    "addedAt": "2026-11-03T07:40:05Z"
   },
   {
     "slug": "karol-zdebel",
@@ -483,7 +542,8 @@
     "name": "Karol Zdebel",
     "handle": "karolzdeb",
     "headline": "Account warm-up & mass posting · Pamba cofounder",
-    "accent": "#5eead4"
+    "accent": "#5eead4",
+    "addedAt": "2026-11-03T17:04:09Z"
   },
   {
     "slug": "yanme",
@@ -492,63 +552,72 @@
     "handle": "wbyanme",
     "headline": "iPhone farming · organic TikTok volume",
     "accent": "#7c4dcc",
-    "avatar": "/avatars/yanme.jpg"
+    "avatar": "/avatars/yanme.jpg",
+    "addedAt": "2026-11-24T07:56:57Z"
   },
   {
     "slug": "tyler-denk",
     "name": "Tyler Denk",
     "handle": "denk_tweets",
     "headline": "beehiiv co-founder · Newsletters, referrals and audience growth",
-    "accent": "#F4C94A"
+    "accent": "#F4C94A",
+    "addedAt": "2026-11-04T12:27:50Z"
   },
   {
     "slug": "luis-von-ahn",
     "name": "Luis von Ahn",
     "handle": "luisvonahn",
     "headline": "Duolingo co-founder · Retention, learning loops and experimentation",
-    "accent": "#58CC02"
+    "accent": "#58CC02",
+    "addedAt": "2026-11-04T12:27:50Z"
   },
   {
     "slug": "rahul-vohra",
     "name": "Rahul Vohra",
     "handle": "rahulvohra",
     "headline": "Superhuman founder · Product-market fit and product delight",
-    "accent": "#A78BFA"
+    "accent": "#A78BFA",
+    "addedAt": "2026-11-04T12:27:50Z"
   },
   {
     "slug": "brian-chesky",
     "name": "Brian Chesky",
     "handle": "bchesky",
     "headline": "Airbnb co-founder · Customer experience and product focus",
-    "accent": "#FF5A5F"
+    "accent": "#FF5A5F",
+    "addedAt": "2026-11-04T12:27:50Z"
   },
   {
     "slug": "jason-fried",
     "name": "Jason Fried",
     "handle": "jasonfried",
     "headline": "37signals co-founder · Calm SaaS, onboarding and pricing",
-    "accent": "#E7A56C"
+    "accent": "#E7A56C",
+    "addedAt": "2026-11-04T12:27:50Z"
   },
   {
     "slug": "dharmesh-shah",
     "name": "Dharmesh Shah",
     "handle": "dharmesh",
     "headline": "HubSpot co-founder · Customer success and inbound growth",
-    "accent": "#FF7A59"
+    "accent": "#FF7A59",
+    "addedAt": "2026-11-04T12:27:50Z"
   },
   {
     "slug": "guillermo-rauch",
     "name": "Guillermo Rauch",
     "handle": "rauchg",
     "headline": "Vercel founder · Developer experience and AI products",
-    "accent": "#60A5FA"
+    "accent": "#60A5FA",
+    "addedAt": "2026-11-04T12:27:50Z"
   },
   {
     "slug": "tobi-lutke",
     "name": "Tobi Lütke",
     "handle": "tobi",
     "headline": "Shopify co-founder · Product judgment, metrics and AI workflows",
-    "accent": "#95BF47"
+    "accent": "#95BF47",
+    "addedAt": "2026-11-04T12:27:50Z"
   },
   {
     "slug": "max-crakanthorp",
@@ -556,7 +625,8 @@
     "name": "Max Crakanthorp",
     "handle": "lifemaximised",
     "headline": "Kraken Digital founder · Google Ads & profitable acquisition",
-    "accent": "#4c8dff"
+    "accent": "#4c8dff",
+    "addedAt": "2026-11-04T12:50:44Z"
   },
   {
     "slug": "thomas-petit",
@@ -565,14 +635,16 @@
     "handle": "Thomasbcn",
     "headline": "Apple Ads · Structure, bids & breakeven",
     "accent": "#0a84ff",
-    "avatar": "/avatars/thomas-petit.jpg"
+    "avatar": "/avatars/thomas-petit.jpg",
+    "addedAt": "2026-11-12T19:17:31Z"
   },
   {
     "slug": "andrew-gazdecki",
     "name": "Andrew Gazdecki",
     "handle": "agazdecki",
     "headline": "Acquire.com founder · App & SaaS acquisitions",
-    "accent": "#60a5fa"
+    "accent": "#60a5fa",
+    "addedAt": "2026-11-06T07:34:09Z"
   },
   {
     "slug": "adapty-meta-ads",
@@ -585,7 +657,8 @@
     },
     "headline": "Know what your ads cost. Find what pays.",
     "accent": "#a78bfa",
-    "avatar": "/avatars/adapty.svg"
+    "avatar": "/avatars/adapty.svg",
+    "addedAt": "2026-11-06T13:28:07Z"
   },
   {
     "slug": "appsflyer",
@@ -598,7 +671,8 @@
     },
     "headline": "Pick the ad networks to test next. Ranked by AppsFlyer data.",
     "accent": "#5fd3a6",
-    "avatar": "/avatars/appsflyer.png"
+    "avatar": "/avatars/appsflyer.png",
+    "addedAt": "2026-11-10T11:49:01Z"
   },
   {
     "slug": "reddit-app-marketer",
@@ -611,7 +685,8 @@
     },
     "headline": "Get your first app users from Reddit without getting banned.",
     "accent": "#ff4500",
-    "avatar": "/avatars/reddit-app-marketer.svg"
+    "avatar": "/avatars/reddit-app-marketer.svg",
+    "addedAt": "2026-11-19T08:35:57Z"
   },
   {
     "slug": "mini-drama-director",
@@ -624,7 +699,8 @@
     },
     "headline": "AI mini-dramas, anime and story shorts that promote your app without looking like ads.",
     "accent": "#f43f5e",
-    "avatar": "/avatars/mini-drama-director.svg"
+    "avatar": "/avatars/mini-drama-director.svg",
+    "addedAt": "2026-11-24T08:27:46Z"
   },
   {
     "slug": "sean-cannell",
@@ -636,7 +712,8 @@
       "url": "https://www.youtube.com/@ThinkMediaPodcast"
     },
     "headline": "Think Media · YouTube channels and community",
-    "accent": "#ef6356"
+    "accent": "#ef6356",
+    "addedAt": "2026-11-07T11:06:18Z"
   },
   {
     "slug": "jack-hopkins",
@@ -648,7 +725,8 @@
     },
     "headline": "Personal brand & lifestyle design · YouTube creator",
     "accent": "#f97316",
-    "avatar": "/avatars/jack-hopkins.jpg"
+    "avatar": "/avatars/jack-hopkins.jpg",
+    "addedAt": "2026-11-07T18:51:41Z"
   },
   {
     "slug": "tim-gabe",
@@ -660,14 +738,16 @@
     },
     "headline": "Product Design · Zipzap",
     "accent": "#E89161",
-    "avatar": "/avatars/tim-gabe.jpg"
+    "avatar": "/avatars/tim-gabe.jpg",
+    "addedAt": "2026-11-08T06:42:26Z"
   },
   {
     "slug": "connor-burd",
     "name": "Connor Burd",
     "handle": "BusDownBonnor",
     "headline": "Payout co-founder · Creator partnerships & paid growth",
-    "accent": "#e1a34c"
+    "accent": "#e1a34c",
+    "addedAt": "2026-11-08T17:26:36Z"
   },
   {
     "slug": "mubbu",
@@ -676,7 +756,8 @@
     "handle": "wizofecom",
     "headline": "Founder-led content on X & LinkedIn · Mogul Media",
     "accent": "#22c55e",
-    "avatar": "/avatars/mubbu.jpg"
+    "avatar": "/avatars/mubbu.jpg",
+    "addedAt": "2026-11-15T19:06:40Z"
   },
   {
     "slug": "antoine-bouganne",
@@ -688,7 +769,8 @@
     },
     "headline": "Creator monetisation · TikTok, YouTube & brand deals",
     "accent": "#38bdf8",
-    "avatar": "/avatars/antoine-bouganne.jpg"
+    "avatar": "/avatars/antoine-bouganne.jpg",
+    "addedAt": "2026-11-16T14:50:23Z"
   },
   {
     "slug": "rob-hoffman",
@@ -700,7 +782,8 @@
     },
     "headline": "SEO, GEO & AEO · get recommended by Google and AI search",
     "accent": "#f97316",
-    "avatar": "/avatars/rob-hoffman.jpg"
+    "avatar": "/avatars/rob-hoffman.jpg",
+    "addedAt": "2026-11-17T09:10:34Z"
   },
   {
     "slug": "adam-mosseri",
@@ -712,7 +795,8 @@
     },
     "headline": "Instagram reach · how Reels, Feed and Explore rank your posts",
     "accent": "#e1306c",
-    "avatar": "/avatars/adam-mosseri.jpg"
+    "avatar": "/avatars/adam-mosseri.jpg",
+    "addedAt": "2026-11-18T09:59:10Z"
   },
   {
     "slug": "james-smith",
@@ -724,7 +808,8 @@
     },
     "headline": "Personal brand · content, leads & money",
     "accent": "#2f6fe4",
-    "avatar": "/avatars/james-smith.jpg"
+    "avatar": "/avatars/james-smith.jpg",
+    "addedAt": "2026-11-19T05:38:11Z"
   },
   {
     "slug": "sam-gaudet",
@@ -736,7 +821,8 @@
     },
     "headline": "Personal brand · content systems & creative direction",
     "accent": "#e4572e",
-    "avatar": "/avatars/sam-gaudet.jpg"
+    "avatar": "/avatars/sam-gaudet.jpg",
+    "addedAt": "2026-11-22T18:35:49Z"
   },
   {
     "slug": "alex-becker",
@@ -748,7 +834,8 @@
     },
     "headline": "Paid ads · Meta ads, offers & funnels that scale",
     "accent": "#f2c200",
-    "avatar": "/avatars/alex-becker.jpg"
+    "avatar": "/avatars/alex-becker.jpg",
+    "addedAt": "2026-11-25T16:59:35Z"
   },
   {
     "slug": "hamza-alsamraee",
@@ -757,7 +844,8 @@
     "handle": "HamzaAlsamraee",
     "headline": "Ad creative for apps · volume, testing & scaling on Meta",
     "accent": "#e4572e",
-    "avatar": "/avatars/hamza-alsamraee.jpg"
+    "avatar": "/avatars/hamza-alsamraee.jpg",
+    "addedAt": "2026-11-27T16:36:14Z"
   },
   {
     "slug": "alex-fedotoff",
@@ -769,7 +857,8 @@
     },
     "headline": "Paid ads · Meta creative, Andromeda & funnels that scale",
     "accent": "#ff9f1c",
-    "avatar": "/avatars/alex-fedotoff.jpg"
+    "avatar": "/avatars/alex-fedotoff.jpg",
+    "addedAt": "2026-11-28T15:06:42Z"
   },
   {
     "slug": "benny-glitchy",
@@ -778,7 +867,8 @@
     "handle": "GlitchCEO",
     "headline": "Affiliates & pay-per-result growth · original ad creative, test before you build",
     "accent": "#7c3aed",
-    "avatar": "/avatars/benny-glitchy.jpg"
+    "avatar": "/avatars/benny-glitchy.jpg",
+    "addedAt": "2026-11-28T06:20:49Z"
   },
   {
     "slug": "arnaud-labossiere",
@@ -790,7 +880,8 @@
     },
     "headline": "Business ideas & models · courses, communities & AI-era bets",
     "accent": "#c8a04a",
-    "avatar": "/avatars/arnaud-labossiere.jpg"
+    "avatar": "/avatars/arnaud-labossiere.jpg",
+    "addedAt": "2026-11-27T09:14:04Z"
   },
   {
     "slug": "alex-hormozi",
@@ -802,7 +893,8 @@
     },
     "headline": "Sales & marketing · offers, pricing, leads & closing",
     "accent": "#00c46a",
-    "avatar": "/avatars/alex-hormozi.jpg"
+    "avatar": "/avatars/alex-hormozi.jpg",
+    "addedAt": "2026-11-28T14:39:46Z"
   },
   {
     "slug": "ben-heath",
@@ -814,6 +906,7 @@
     },
     "headline": "Meta ads · structure, creative testing & scaling",
     "accent": "#1f6feb",
-    "avatar": "/avatars/ben-heath.jpg"
+    "avatar": "/avatars/ben-heath.jpg",
+    "addedAt": "2026-11-28T14:56:47Z"
   }
 ]

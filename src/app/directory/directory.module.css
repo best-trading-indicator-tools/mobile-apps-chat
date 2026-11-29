@@ -99,7 +99,7 @@
 .browse { padding-bottom: 44px; }
 .controls {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, .46fr);
+  grid-template-columns: minmax(0, 1fr) minmax(200px, .4fr) minmax(170px, .3fr);
   gap: 16px;
   padding-block: 22px 24px;
   border-block: 1px solid var(--line);
@@ -258,7 +258,8 @@
   .portraits { justify-content: flex-start; padding: 9px 10px 8px; }
   .cover { max-width: 107px; aspect-ratio: 1.16; border-width: 2px; }
   .cover:nth-child(2) { --lift: -3px; }
-  .controls { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 10px; padding-block: 16px; }
+  .controls { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; padding-block: 16px; }
+  .controls label:first-child { grid-column: 1 / -1; }
   .grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .card { gap: 12px; padding: 16px; }
   .avatar { width: 60px; height: 60px; }

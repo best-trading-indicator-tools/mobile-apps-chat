@@ -126,19 +126,19 @@ export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "ilias-ism": { topics: ["search"], products: ["mobile", "saas"], bestFor: "Improve SEO, search intent, and visibility in AI answers with clearer, useful content.", aliases: ["illyism", "seo expert"] },
 };
 
-export type DiscoverablePersona = Pick<Founder, "slug" | "name" | "handle" | "avatar" | "accent" | "kind" | "tags"> & Discovery & { apps: string[] };
+export type DiscoverablePersona = Pick<Founder, "slug" | "name" | "handle" | "avatar" | "accent" | "kind" | "tags" | "addedAt"> & Discovery & { apps: string[] };
 export function discoveryPersona(founder: Founder): DiscoverablePersona {
   const discovery = PERSONA_DISCOVERY[founder.slug] ?? { topics: [], products: [], bestFor: founder.bio };
   return { slug: founder.slug, name: founder.name, handle: founder.handle, avatar: founder.avatar,
-    accent: founder.accent, kind: founder.kind, tags: founder.tags, apps: founder.apps.map(app => app.name), ...discovery };
+    accent: founder.accent, kind: founder.kind, tags: founder.tags, addedAt: founder.addedAt, apps: founder.apps.map(app => app.name), ...discovery };
 }
-export type PersonaFilters = { q: string; topic: TopicId | "all"; product: ProductFocus | "all"; kind: "all" | "founder" | "expert"; sort: "popular" | "name" };
+export type PersonaFilters = { q: string; topic: TopicId | "all"; product: ProductFocus | "all"; kind: "all" | "founder" | "expert"; sort: "popular" | "name" | "newest" };
 export const DEFAULT_PERSONA_FILTERS: PersonaFilters = { q: "", topic: "all", product: "all", kind: "all", sort: "popular" };
 export function normalizePersonaFilters(value: unknown): PersonaFilters {
   const data = value && typeof value === "object" ? value as Record<string, unknown> : {};
   return { q: typeof data.q === "string" ? data.q.slice(0, 120) : "", topic: PERSONA_TOPICS.some(item => item.id === data.topic) ? data.topic as TopicId : "all",
     product: data.product === "mobile" || data.product === "saas" ? data.product : "all",
-    kind: data.kind === "founder" || data.kind === "expert" ? data.kind : "all", sort: data.sort === "name" ? "name" : "popular" };
+    kind: data.kind === "founder" || data.kind === "expert" ? data.kind : "all", sort: data.sort === "name" || data.sort === "newest" ? data.sort : "popular" };
 }
 function normalize(text: string): string {
   return text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
@@ -154,6 +154,8 @@ export function filterPersonas(personas: DiscoverablePersona[], filters: Persona
     return terms.every(term => search.includes(term));
   });
   if (filters.sort === "name") results.sort((a, b) => a.name.localeCompare(b.name));
+  // Newest first: most recently added mentors lead, nothing pinned. Ties keep roster order.
+  if (filters.sort === "newest") return results.sort((a, b) => Date.parse(b.addedAt) - Date.parse(a.addedAt));
   // Keep App Review first only when it matches the user's filters. Adapty experts are not pinned.
   const pin = results.findIndex(persona => persona.slug === "apple-reviewer");
   if (pin > 0) results.unshift(...results.splice(pin, 1));

@@ -25,6 +25,7 @@ for (const base of ROSTER) {
   if (personas[base.slug].length < 1000 || !meta.bio || !meta.starters?.length || !meta.sources?.length) throw new Error(`Incomplete research or metadata: ${base.slug}`);
   if (meta.mrr && (!Number.isFinite(meta.mrr.monthly) || !meta.mrr.source?.startsWith("https://"))) throw new Error(`Invalid revenue claim: ${base.slug}`);
   if (meta.mrr?.monthlyUpper !== undefined && (!Number.isFinite(meta.mrr.monthlyUpper) || meta.mrr.monthlyUpper <= meta.mrr.monthly)) throw new Error(`Invalid revenue range: ${base.slug}`);
+  if (!/^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}Z)?$/.test(base.addedAt || "")) throw new Error(`Missing addedAt (YYYY-MM-DD) in content/roster.json: ${base.slug}`);
   if (!base.handle && (!base.profile?.label || !base.profile?.url?.startsWith("https://"))) throw new Error(`Missing public profile: ${base.slug}`);
   const libraryPath = join(dir, "library.json");
   const library = existsSync(libraryPath) ? JSON.parse(readFileSync(libraryPath, "utf8")) : { version: 1, documents: [] };
@@ -63,6 +64,7 @@ for (const base of ROSTER) {
     profile: base.profile,
     headline: meta.headline || base.headline,
     accent: base.accent,
+    addedAt: base.addedAt,
     avatar: base.avatar || `/avatars/${base.slug}.jpg`,
     bio: meta.bio || "",
     apps: meta.apps || [],

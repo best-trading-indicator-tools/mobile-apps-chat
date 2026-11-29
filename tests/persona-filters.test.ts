@@ -78,3 +78,20 @@ test('blocked or malformed filter storage cannot prevent switching or clearing f
     state.reset(); assert.deepEqual(state.getSnapshot(),defaults);
   }
 });
+
+test('recently added sort puts the newest mentors first and is accepted from saved filters', () => {
+  const newest = filterPersonas(personas, { ...defaults, sort: 'newest' });
+  assert.equal(newest.length, personas.length);
+  for (let i = 1; i < newest.length; i++) assert.ok(Date.parse(newest[i - 1].addedAt) >= Date.parse(newest[i].addedAt), newest[i].slug);
+  const latest = Math.max(...PERSONA_ROSTER.map(persona => Date.parse(persona.addedAt)));
+  assert.equal(Date.parse(newest[0].addedAt), latest);
+  assert.equal(normalizePersonaFilters({ sort: 'newest' }).sort, 'newest');
+  assert.equal(normalizePersonaFilters({ sort: 'oldest' }).sort, 'popular');
+});
+
+test('the mentor directory leads the Mentors menu and is featured', async () => {
+  const { NAV_GROUPS } = await import('../src/lib/site-nav');
+  const first = NAV_GROUPS[0].links[0];
+  assert.equal(first.href, '/directory');
+  assert.equal(first.featured, true);
+});

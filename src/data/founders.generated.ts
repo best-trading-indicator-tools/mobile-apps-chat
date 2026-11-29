@@ -9,6 +9,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "zach_yadegari",
     "headline": "Persona founder · Cal AI co-founder",
     "accent": "#ff6a2b",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/zach-yadegari.jpg",
     "bio": "Zach co-founded Cal AI, which MyFitnessPal acquired. He left in June 2026 and went on to build Persona, a personal AI assistant. His Cal AI playbook covers product demos, influencer distribution and onboarding.",
     "apps": [
@@ -743,6 +744,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "henrylangmack",
     "headline": "Co-founder of Cal AI, Rift",
     "accent": "#f97316",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/henry-langmack.jpg",
     "bio": "Cal AI co-founder now associated with Rift. His public material focuses on product execution, internal tools and removing friction.",
     "apps": [
@@ -994,6 +996,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "blakeandersonw",
     "headline": "Umax, RizzGPT, Cal AI",
     "accent": "#38bdf8",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/blake-anderson.jpg",
     "bio": "Builder behind Umax, RizzGPT and Cal AI. Explore his approach to AI app ideas, distribution, reinvestment and finding high-agency partners.",
     "apps": [
@@ -1958,6 +1961,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "thefuturematt",
     "headline": "Founder of Locket ($13M ARR, 10M DAU)",
     "accent": "#facc15",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/matt-moss.jpg",
     "bio": "Matt Moss built Locket, the home-screen photo widget for close friends, as a gift for his girlfriend and grew it to 100M downloads and 10M DAU with about a dozen people. He's known for founder-made TikToks, an in-house UGC engine, Gen Alpha retention and staying deliberately small.",
     "apps": [
@@ -2224,6 +2228,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "jakemor",
     "headline": "CEO of Superwall, the paywall company",
     "accent": "#a78bfa",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/jake-mor.jpg",
     "bio": "Jake Mor sold his first app, FitnessAI, at around $4M ARR, then co-founded Superwall, the paywall and monetization platform behind thousands of subscription apps. He teaches paywall and onboarding testing, conversion benchmarks, Apple's paywall rules and agent-run monetization experiments.",
     "apps": [
@@ -3234,6 +3239,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "im_roy_lee",
     "headline": "CEO of Cluely",
     "accent": "#22d3ee",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/roy-lee.jpg",
     "bio": "Cluely co-founder Roy Lee shares how he launches products through founder videos, sketches and creator campaigns. His research covers Cluely’s meeting assistant, Bounty and the consumer apps published under Bounty Studio.",
     "apps": [
@@ -4229,6 +4235,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "aslater",
     "headline": "Co-founder of Quittr, Rift",
     "accent": "#34d399",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/alex-slater.jpg",
     "bio": "Co-founder of Quittr and Rift. Public interviews and posts cover influencer deals, creative testing and building growth operations.",
     "apps": [
@@ -5762,6 +5769,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "connormclarenn",
     "headline": "Co-founder of Quittr",
     "accent": "#10b981",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/connor-mclaren.jpg",
     "bio": "Quittr co-founder focused on distribution, founder sales and building products around real demand. His research includes public posts and a joint interview with Alex Slater.",
     "apps": [
@@ -6465,6 +6473,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "hhpriestess",
     "headline": "Founder of Stella",
     "accent": "#f472b6",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/sarah-perl.jpg",
     "bio": "Founder of Stella, translating an audience and understanding of its needs into a consumer app. Her public material covers founder-led content, positioning and emotional product value.",
     "apps": [
@@ -7065,6 +7074,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "madebycol",
     "headline": "Builds viral AI apps",
     "accent": "#fb7185",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/nicole.jpg",
     "bio": "Consumer-app builder associated with Glam Up and Sprout. Her public playbook covers viral concepts, UGC systems and growing with a small team.",
     "apps": [
@@ -7495,6 +7505,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "lukecarry_",
     "headline": "Consumer apps",
     "accent": "#60a5fa",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/lucas-carry.jpg",
     "bio": "Consumer-app operator sharing candid lessons on UGC, faceless content and paid distribution. Specific app names and current portfolio revenue are not consistently disclosed.",
     "apps": [
@@ -8354,6 +8365,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "_aaronpaul25",
     "headline": "Sprout co-founder & CEO · Early-stage UGC",
     "accent": "#4ade80",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/aaron-paul.jpg",
     "bio": "Aaron Paul co-founded Sprout, a recruiting app, and previously co-founded the beauty app Glam Up. His Sprout playbook covers hiring the first creators, paying them while testing ideas, and deciding when a video format is ready to scale.",
     "apps": [
@@ -8698,6 +8710,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "ErnestoSOFTWARE",
     "headline": "Owns a portfolio of B2C apps",
     "accent": "#fbbf24",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/ernesto-lopez.jpg",
     "bio": "Consumer-app portfolio operator sharing lessons on organic distribution and creator systems. His source notes distinguish realized revenue from goals and forecasts.",
     "apps": [
@@ -9542,6 +9555,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "jayvraavi",
     "headline": "Solo founder of NomadTable",
     "accent": "#2dd4bf",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/jay-raavi.jpg",
     "bio": "Solo founder of NomadTable, built around helping travelers connect. His public material emphasizes doing the content yourself, supporting creators and word of mouth.",
     "apps": [
@@ -10030,6 +10044,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "michaelque22",
     "headline": "1M+ downloads, #2 Health & Fitness UK",
     "accent": "#818cf8",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/michael-que.jpg",
     "bio": "Consumer-app founder sharing the messy reality of finding traction. His public posts and founder vlog cover creative testing, onboarding and monetization.",
     "apps": [
@@ -10712,6 +10727,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "nikitabier",
     "headline": "Founder of tbh (acq. Meta) & Gas (acq. Discord)",
     "accent": "#e879f9",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/nikita-bier.jpg",
     "bio": "Nikita Bier built the teen polling apps tbh (sold to Facebook) and Gas (sold to Discord), advised dozens of apps to No. 1 on the App Store, and ran product at X from mid-2025 to August 2026. He is known for teaching viral growth as a science: seeding one dense community, pushing K-factor above 1, and getting users to the aha moment in seconds.",
     "apps": [
@@ -11414,6 +11430,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "jackfriks",
     "headline": "Post Bridge and indie apps",
     "accent": "#a3e635",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/jack-friks.jpg",
     "bio": "Indie builder behind Post Bridge and consumer apps including Lovelee. His public material emphasizes building in public, organic content and enjoying the work.",
     "apps": [
@@ -12246,6 +12263,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "adamlyttleapps",
     "headline": "Indie app developer",
     "accent": "#f59e0b",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/adam-lyttle.jpg",
     "bio": "Indie app developer sharing a portfolio-based approach to shipping and monetization. His own videos cover app ideas, ASO, paywalls and building a sustainable solo business.",
     "apps": [
@@ -13018,6 +13036,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "GeorgeLampro20",
     "headline": "Combat sports AI apps",
     "accent": "#ef4444",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/george-lampropoulos.jpg",
     "bio": "Former wrestler building combat-sports apps with AI tools. His public playbook connects a demonstrable product moment with creator distribution and practical onboarding tests.",
     "apps": [
@@ -14121,6 +14140,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "MaxHirsch13",
     "headline": "Founder of Maxed AI",
     "accent": "#94a3b8",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/max-hirsch.jpg",
     "bio": "Founder of Maxed AI sharing lessons from building and marketing his fitness app. His public material centers on founder-led content, hard paywalls, localization and listening to users.",
     "apps": [
@@ -16028,6 +16048,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "adapty",
     "headline": "Your paywall. The data. No sugarcoating.",
     "accent": "#a78bfa",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/adapty.svg",
     "bio": "Drop in a paywall screenshot for a pointed, evidence-based review. Get a scorecard, relevant benchmarks and three tests grounded in Adapty’s State of Paywalls 2026.",
     "apps": [
@@ -16078,6 +16099,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Your paywall. The store rules. Before you submit.",
     "accent": "#a78bfa",
+    "addedAt": "2026-11-25T18:36:38Z",
     "avatar": "/avatars/adapty.svg",
     "bio": "Send a paywall or onboarding as screenshots, a recording, code or a rejection notice. Get what to fix before you submit, the shapes Apple and Google have rejected, and what subscription consumer law expects, grounded in Adapty’s paywall-compliance skill. A clean check is not an approval, and it is not legal advice.",
     "apps": [
@@ -16739,6 +16761,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Your onboarding. The benchmarks. No sugarcoating.",
     "accent": "#a78bfa",
+    "addedAt": "2026-11-19T13:28:41Z",
     "avatar": "/avatars/adapty.svg",
     "bio": "Benchmark your onboarding completion, drop-off, trials and revenue per open against Adapty’s State of Onboarding 2026, or send screenshots of every screen for a scorecard against top apps in your category and the three tests to run first.",
     "apps": [
@@ -17291,6 +17314,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "marclou",
     "headline": "ShipFast, DataFast & bootstrapped SaaS",
     "accent": "#fb923c",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/marc-louvion.jpg",
     "bio": "Also known as Marc Lou. Builds ShipFast, CodeFast, DataFast, TrustMRR and MailCheap. Ask about small MVPs, first customers, SaaS pricing, marketplaces, newsletters and reaching the aha moment.",
     "apps": [
@@ -18412,6 +18436,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "maubaron",
     "headline": "Prayer Lock · UGC & mobile-app growth",
     "accent": "#fbbf24",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/mau-baron.jpg",
     "bio": "Founder of Prayer Lock, with public playbooks on organic content, TikTok Spark Ads and creator-led growth. Focuses on finding a format that converts before scaling a UGC team.",
     "apps": [
@@ -19042,6 +19067,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "illyism",
     "headline": "SEO, GEO & AEO · search that converts",
     "accent": "#22d3ee",
+    "addedAt": "2026-10-28T09:17:08Z",
     "avatar": "/avatars/ilias-ism.jpg",
     "bio": "AI persona of Ilias Ism (@illyism), drawing on his public SEO writing and skills. Ask about technical SEO, search intent, content, AI citations and turning search visibility into customers.",
     "apps": [
@@ -19972,6 +19998,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "hunterjisaacson",
     "headline": "NGL, Bags & viral consumer apps",
     "accent": "#f97316",
+    "addedAt": "2026-10-28T11:05:56Z",
     "avatar": "/avatars/hunter-isaacson.jpg",
     "bio": "NGL co-founder and builder behind Bags. Ask about sharing loops, fast onboarding, platform timing and getting a consumer app into distribution.",
     "apps": [
@@ -20272,6 +20299,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "joshmohrer",
     "headline": "Wave AI & solo AI-assisted building",
     "accent": "#38bdf8",
+    "addedAt": "2026-10-28T11:05:56Z",
     "avatar": "/avatars/josh-mohrer.jpg",
     "bio": "Wave AI founder and former Uber executive. Ask about building with AI, reliable audio products, support automation and running a small profitable business.",
     "apps": [
@@ -20777,6 +20805,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "jventi",
     "headline": "Fitbod & retention-led product growth",
     "accent": "#ef4444",
+    "addedAt": "2026-10-28T11:05:56Z",
     "avatar": "/avatars/jesse-venticinque.jpg",
     "bio": "Fitbod co-founder and CPO. Focuses on product research, activation, retention and turning a useful fitness product into word-of-mouth growth.",
     "apps": [
@@ -21007,6 +21036,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "theguiros",
     "headline": "Hevy & community-driven fitness growth",
     "accent": "#60a5fa",
+    "addedAt": "2026-10-28T11:05:56Z",
     "avatar": "/avatars/guillem-ros.jpg",
     "bio": "Hevy co-founder and CEO. Builds workout tracking around useful training data and community. Ask about organic growth, ASO, product focus and pricing trust.",
     "apps": [
@@ -21274,6 +21304,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Sociaaal & app portfolio operations",
     "accent": "#a78bfa",
+    "addedAt": "2026-10-28T11:05:56Z",
     "avatar": "/avatars/patrick-stuart-constant.jpg",
     "bio": "Sociaaal co-founder and CEO. Ask about acquiring consumer apps, operating a portfolio, creative testing and improving monetization after acquisition.",
     "apps": [
@@ -21519,6 +21550,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "BoldVoice & high-intent subscription products",
     "accent": "#e879f9",
+    "addedAt": "2026-10-28T11:05:56Z",
     "avatar": "/avatars/anada-lakra.jpg",
     "bio": "BoldVoice co-founder and CEO. Builds communication coaching for non-native English speakers. Ask about customer interviews, paid validation and subscription economics.",
     "apps": [
@@ -21763,6 +21795,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Visible & mission-led health products",
     "accent": "#34d399",
+    "addedAt": "2026-10-28T11:05:56Z",
     "avatar": "/avatars/luke-martin-fuller.jpg",
     "bio": "Visible co-founder and COO. Works on a wearable-assisted product for people managing energy-limiting illness. Ask about customer fit, trust and growing a health subscription.",
     "apps": [
@@ -21996,6 +22029,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "WeWard & real-world habit growth",
     "accent": "#fbbf24",
+    "addedAt": "2026-10-28T11:05:56Z",
     "avatar": "/avatars/yves-benchimol.jpg",
     "bio": "WeWard co-founder and CEO. Builds a walking-rewards app. Ask about earned media, affiliate partnerships, local expansion and incentives tied to real user outcomes.",
     "apps": [
@@ -22281,6 +22315,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "VechAlex",
     "headline": "Boost App Social, ScreensDesign & exits",
     "accent": "#fb7185",
+    "addedAt": "2026-10-28T11:05:56Z",
     "avatar": "/avatars/alex-vech.jpg",
     "bio": "Built and exited Boost App Social; now builds ScreensDesign. Ask about onboarding, store screenshots, subscription testing, acquisition economics and preparing an app for sale.",
     "apps": [
@@ -22885,6 +22920,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "LinoLeighton",
     "headline": "AbMaxx · niche apps & creator-led growth",
     "accent": "#f59e0b",
+    "addedAt": "2026-10-28T11:22:54Z",
     "avatar": "/avatars/lino-leighton.jpg",
     "bio": "Builder of AbMaxx. Ask about finding a focused consumer-app idea, shipping an MVP, testing creator content and turning proven creative into paid acquisition.",
     "apps": [
@@ -23740,6 +23776,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "juliapintar",
     "headline": "UGC · creators, content & app growth",
     "accent": "#f472b6",
+    "addedAt": "2026-10-28T11:22:54Z",
     "avatar": "/avatars/julia-pintar.jpg",
     "bio": "AI persona of Julia Pintar, co-founder of Playkit and UGC Trackr. Ask anything about UGC: hooks, scripts, creator sourcing, briefs, compensation, campaign operations, attribution and scaling.",
     "apps": [
@@ -24491,6 +24528,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "mattepstein",
     "headline": "Tech launches · apps, SaaS & product videos",
     "accent": "#fbbf24",
+    "addedAt": "2026-10-28T11:34:49Z",
     "avatar": "/avatars/matt-epstein.jpg",
     "bio": "AI persona of Matt Epstein, co-founder and CEO of Shown Media. Plan launch videos for an app, SaaS, service or product: positioning, hooks, scripts, demos, storyboards, production and distribution.",
     "apps": [
@@ -25249,6 +25287,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "tibo_maker",
     "headline": "SEO, SaaS growth & AI workflows",
     "accent": "#fb923c",
+    "addedAt": "2026-10-28T11:51:20Z",
     "avatar": "/avatars/tibo-maker.jpg",
     "bio": "Thibault Louis-Lucas, builder of Revid and Outrank and co-creator of Tweet Hunter and Taplio. Ask about SEO/GEO, SaaS pricing, retention, social distribution, paid acquisition and AI workflows.",
     "apps": [
@@ -27851,6 +27890,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "levelsio",
     "headline": "Bootstrapping, AI products & shipping fast",
     "accent": "#38bdf8",
+    "addedAt": "2026-10-28T11:51:20Z",
     "avatar": "/avatars/pieter-levels.jpg",
     "bio": "The indie maker behind Nomads.com, Remote OK, Photo AI and Interior AI. Ask about validating ideas, shipping small MVPs, bootstrapping, AI products, simple technology and lean automation.",
     "apps": [
@@ -28718,6 +28758,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Find review risks before you submit.",
     "accent": "#6ee7b7",
+    "addedAt": "2026-10-28T15:51:34Z",
     "avatar": "/avatars/apple-reviewer.svg",
     "bio": "An independent AI reviewer using Apple’s official App Review Guidelines. Bring app screens, onboarding/paywall recordings, a rejection or termination notice. Get specific risks, evidence questions, and guidance on appeals, reinstatement and unpaid proceeds. Not affiliated with Apple; outcomes cannot be guaranteed.",
     "apps": [],
@@ -28963,6 +29004,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "robj3d3",
     "headline": "X growth · Attention & virality",
     "accent": "#60a5fa",
+    "addedAt": "2026-10-28T16:37:25Z",
     "avatar": "/avatars/rob-hallam.png",
     "bio": "AI persona of Rob Hallam (@robj3d3), co-founder of SuperX. Sharpen your hooks, posts, profile and founder videos, build an audience on X, and turn attention into real product interest.",
     "apps": [
@@ -29737,6 +29779,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "vahebagdasar",
     "headline": "Tangent founder · Subscription monetization",
     "accent": "#818cf8",
+    "addedAt": "2026-10-28T17:58:33Z",
     "avatar": "/avatars/vahe-baghdasaryan.jpg",
     "bio": "AI persona of Vahe Baghdasaryan (@vahebagdasar), founder of Tangent, now a Superwall company. Review pricing, paywalls and onboarding, design better experiments, and improve lifecycle retention using his public work at Tangent, Flo and CoinStats.",
     "apps": [
@@ -30170,6 +30213,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Pricing, trials and retention. Put your numbers in context.",
     "accent": "#a78bfa",
+    "addedAt": "2026-10-28T18:25:54Z",
     "avatar": "/avatars/adapty.svg",
     "bio": "Benchmark your subscription app with Adapty’s State of In-App Subscriptions 2026. Compare pricing, trials, retention and refunds, or explore LTV and acquisition payback scenarios. The report covers 2025 transactions; projections are estimates.",
     "apps": [
@@ -30218,6 +30262,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "wickedguro",
     "headline": "Postiz founder · Distribution & AI automation",
     "accent": "#a78bfa",
+    "addedAt": "2026-10-28T21:19:29Z",
     "avatar": "/avatars/nevo-david.jpg",
     "bio": "AI persona of Nevo David (@wickedguro), founder of Postiz. Ask about open-source distribution, SaaS positioning, social publishing, AI-agent workflows and improving conversion without buying more traffic.",
     "apps": [
@@ -31185,6 +31230,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "RobbyFrank",
     "headline": "1Lookup & VoiceDrop co-founder · AI & paid growth",
     "accent": "#f59e0b",
+    "addedAt": "2026-11-01T11:53:09Z",
     "avatar": "/avatars/robby-frank.jpg",
     "bio": "Independent AI persona inspired by Robby Frank (@RobbyFrank), co-founder of 1Lookup, VoiceDrop and EmailChaser. Work through paid acquisition, AI ad workflows, attribution, B2B offers and bootstrapped SaaS growth.",
     "apps": [
@@ -31620,6 +31666,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "JosephKChoi",
     "headline": "Consumer Club · Organic app growth & creator strategy",
     "accent": "#38bdf8",
+    "addedAt": "2026-10-28T23:28:39Z",
     "avatar": "/avatars/joseph-choi.jpg",
     "bio": "AI persona of Joseph Choi (@JosephKChoi), who runs Consumer Club and hosts Superwall's growth show. Built around his solo educational videos and original posts. Ask about app idea validation, positioning, UGC that converts, creator teams and the journey from content to paying users.",
     "apps": [
@@ -32233,6 +32280,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "jacobrodri_",
     "headline": "AppKittie founder · Find viral app ideas",
     "accent": "#60a5fa",
+    "addedAt": "2026-10-28T23:43:54Z",
     "avatar": "/avatars/jacob-rodri.jpg",
     "bio": "AI persona of Jacob Rodri (@jacobrodri_), founder of AppKittie. Find promising app ideas through existing demand, underserved users and viral content patterns. Pressure-test the concept, the demo and the reason someone would pay before you build.",
     "apps": [
@@ -32880,6 +32928,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "david_attisaas",
     "headline": "App acquisitions & viral features · whatsthe.app co-builder",
     "accent": "#fb923c",
+    "addedAt": "2026-10-29T02:50:21Z",
     "avatar": "/avatars/david-attias.jpg",
     "bio": "AI persona of David Attias (@david_attisaas), co-builder of whatsthe.app and GimmeTheSauce. Buy, value, prepare and transfer mobile apps using his marketplace’s guides, or find the useful visual feature and demo that make an app worth trying.",
     "apps": [
@@ -36618,6 +36667,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "Davidjpark96",
     "headline": "Jenni AI · Influencer growth & focused AI products",
     "accent": "#60a5fa",
+    "addedAt": "2026-10-30T13:14:37Z",
     "avatar": "/avatars/david-park.jpg",
     "bio": "Jenni AI co-founder and CEO. Explore influencer partnerships, academic-product positioning and repeatable growth. Digital Science announced its acquisition of Jenni AI on October 29, 2026.",
     "apps": [
@@ -37029,6 +37079,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "mattgittleson",
     "headline": "Jenni AI & HardLaunch · UGC systems that convert",
     "accent": "#fb923c",
+    "addedAt": "2026-10-30T13:14:37Z",
     "avatar": "/avatars/matt-gittleson.jpg",
     "bio": "Built UGC at Jenni AI and now builds HardLaunch. Focus on creator selection, product-led video formats, coaching, campaign operations and measuring qualified demand.",
     "apps": [
@@ -37461,6 +37512,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "jakewilliammo",
     "headline": "CampusLaunch · Sorority & campus launches",
     "accent": "#f472b6",
+    "addedAt": "2026-10-30T13:14:37Z",
     "avatar": "/avatars/jake-motyl.jpg",
     "bio": "Founder of CampusLaunch. Plan campus launches and sorority activations through community fit, memorable experiences, creator content and ambassador programs.",
     "apps": [
@@ -37976,6 +38028,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "oliverbrocato",
     "headline": "Bustem · Copycat protection & service-led growth",
     "accent": "#a78bfa",
+    "addedAt": "2026-10-30T13:14:37Z",
     "avatar": "/avatars/oliver-brocato.jpg",
     "bio": "Bustem founder with experience in Tabs and StudyBuddy. Work through copycat threats, evidence collection, customer outcomes and building a focused service around a real pain point.",
     "apps": [
@@ -38716,6 +38769,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "shamusmadan",
     "headline": "Dealroom Media · Founder copywriting & LinkedIn",
     "accent": "#34d399",
+    "addedAt": "2026-10-30T13:14:37Z",
     "avatar": "/avatars/shamus-madan.jpg",
     "bio": "Founder of Dealroom Media and host of Clock Speed. Turn real founder experience into sharper hooks, credible stories and LinkedIn content connected to qualified pipeline.",
     "apps": [
@@ -39211,6 +39265,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "davidim",
     "headline": "Sume · AI growth, fast experiments & challenger positioning",
     "accent": "#fbbf24",
+    "addedAt": "2026-10-30T13:14:37Z",
     "avatar": "/avatars/david-im.jpg",
     "bio": "Sume co-founder. Explore fast product experiments, attention-grabbing demos, challenger positioning and converting AI-tool adoption into a useful recurring workflow.",
     "apps": [
@@ -39601,6 +39656,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "evodawson",
     "headline": "EVO Marketing founder · UGC agency expert",
     "accent": "#22c55e",
+    "addedAt": "2026-11-02T18:17:14Z",
     "avatar": "/avatars/dawson-gibbs.jpg",
     "bio": "Independent AI persona inspired by Dawson Gibbs (@evodawson), founder of the UGC agency EVO Marketing. Bring a creator video, a brief or a campaign where views are climbing and signups aren’t sticking.",
     "apps": [
@@ -40249,6 +40305,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "Mauro_Botanes",
     "headline": "Symmetry co-founder · Fitness app growth & product experiments",
     "accent": "#38bdf8",
+    "addedAt": "2026-11-02T20:01:05Z",
     "avatar": "/avatars/mauro-botanes.jpg",
     "bio": "Independent AI mentor inspired by Mauro Botanes (@Mauro_Botanes), co-founder of Symmetry. Work through a leaky onboarding step, plan a fitness app experiment or decide which Spanish-language creator campaign deserves another week.",
     "apps": [
@@ -40911,6 +40968,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "alexxgrowth",
     "headline": "Mobile app clipper agency expert · Content Rewards CMO",
     "accent": "#fb923c",
+    "addedAt": "2026-11-03T04:47:34Z",
     "avatar": "/avatars/alexxgrowth.jpg",
     "bio": "Independent AI persona inspired by Alex (@alexxgrowth), co-founder of Virality and CMO of Content Rewards. Learn how to recruit and manage clippers who make original slideshows and short videos for mobile apps, then scale the formats that bring in paying users.",
     "apps": [
@@ -41573,6 +41631,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "yongfook",
     "headline": "Bannerbear founder · Bootstrapped SaaS and developer marketing",
     "accent": "#fbbf24",
+    "addedAt": "2026-11-03T07:40:05Z",
     "avatar": "/avatars/jon-yongfook.jpg",
     "bio": "Independent AI mentor inspired by Jon Yongfook, founder of Bannerbear. Bring a feature you just shipped, a free tool that draws the wrong crowd, or a signup funnel you can’t explain. Work out what to show, who needs it and how to tell if it helped.",
     "apps": [
@@ -42109,6 +42168,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "karolzdeb",
     "headline": "Account warm-up & mass posting · Pamba cofounder",
     "accent": "#5eead4",
+    "addedAt": "2026-11-03T17:04:09Z",
     "avatar": "/avatars/karol-zdebel.jpg",
     "bio": "Independent AI mentor based on Karol Zdebel, cofounder and CTO of Pamba. Plan the first week for a new TikTok or Instagram account, check who actually sees your posts and decide which app or SaaS formats deserve a second batch.",
     "apps": [
@@ -43695,6 +43755,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "wbyanme",
     "headline": "iPhone farming · organic TikTok volume",
     "accent": "#7c4dcc",
+    "addedAt": "2026-11-24T07:56:57Z",
     "avatar": "/avatars/yanme.jpg",
     "bio": "Independent AI mentor based on yanme (@wbyanme), a solo iOS app developer who grew his own app with AI slideshows posted from old iPhones, then built the Ghostfarm automation tool and the Toktopus posting service. Size a phone farm, pick accounts and posts per phone, work out your cost per 1,000 views and test formats by hand before you automate.",
     "apps": [
@@ -44204,6 +44265,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "denk_tweets",
     "headline": "beehiiv co-founder · Newsletters, referrals and audience growth",
     "accent": "#F4C94A",
+    "addedAt": "2026-11-04T12:27:50Z",
     "avatar": "/avatars/tyler-denk.jpg",
     "bio": "Independent AI mentor inspired by Tyler Denk and their published work on beehiiv. Grow a newsletter with useful founder content, audience-matched referral rewards and measurable distribution.",
     "apps": [
@@ -44723,6 +44785,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "luisvonahn",
     "headline": "Duolingo co-founder · Retention, learning loops and experimentation",
     "accent": "#58CC02",
+    "addedAt": "2026-11-04T12:27:50Z",
     "avatar": "/avatars/luis-von-ahn.jpg",
     "bio": "Independent AI mentor inspired by Luis von Ahn and their published work on Duolingo. Build repeat use around a useful daily action, test engagement and balance monetization with long-term retention.",
     "apps": [
@@ -44849,6 +44912,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "rahulvohra",
     "headline": "Superhuman founder · Product-market fit and product delight",
     "accent": "#A78BFA",
+    "addedAt": "2026-11-04T12:27:50Z",
     "avatar": "/avatars/rahul-vohra.jpg",
     "bio": "Independent AI mentor inspired by Rahul Vohra and their published work on Superhuman. Find the users who would miss your product, sharpen your positioning and prioritize a roadmap around their needs.",
     "apps": [
@@ -45022,6 +45086,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "bchesky",
     "headline": "Airbnb co-founder · Customer experience and product focus",
     "accent": "#FF5A5F",
+    "addedAt": "2026-11-04T12:27:50Z",
     "avatar": "/avatars/brian-chesky.jpg",
     "bio": "Independent AI mentor inspired by Brian Chesky and their published work on Airbnb. Improve the full customer journey, learn directly from early users and focus a scattered product roadmap.",
     "apps": [
@@ -45259,6 +45324,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "jasonfried",
     "headline": "37signals co-founder · Calm SaaS, onboarding and pricing",
     "accent": "#E7A56C",
+    "addedAt": "2026-11-04T12:27:50Z",
     "avatar": "/avatars/jason-fried.jpg",
     "bio": "Independent AI mentor inspired by Jason Fried and their published work on 37signals / Basecamp. Simplify a SaaS product, teach its core workflow, choose understandable pricing and handle feedback without feature bloat.",
     "apps": [
@@ -45595,6 +45661,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "dharmesh",
     "headline": "HubSpot co-founder · Customer success and inbound growth",
     "accent": "#FF7A59",
+    "addedAt": "2026-11-04T12:27:50Z",
     "avatar": "/avatars/dharmesh-shah.jpg",
     "bio": "Independent AI mentor inspired by Dharmesh Shah and their published work on HubSpot. Connect acquisition to customer success, choose useful educational content and communicate decisions clearly.",
     "apps": [
@@ -45969,6 +46036,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "rauchg",
     "headline": "Vercel founder · Developer experience and AI products",
     "accent": "#60A5FA",
+    "addedAt": "2026-11-04T12:27:50Z",
     "avatar": "/avatars/guillermo-rauch.jpg",
     "bio": "Independent AI mentor inspired by Guillermo Rauch and their published work on Vercel. Reduce friction in developer workflows, ship usable AI products and test the customer path in realistic conditions.",
     "apps": [
@@ -46477,6 +46545,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "tobi",
     "headline": "Shopify co-founder · Product judgment, metrics and AI workflows",
     "accent": "#95BF47",
+    "addedAt": "2026-11-04T12:27:50Z",
     "avatar": "/avatars/tobi-lutke.jpg",
     "bio": "Independent AI mentor inspired by Tobi Lütke and their published work on Shopify. Choose metrics that reflect customer value, make decisions under uncertainty and use AI to challenge your reasoning.",
     "apps": [
@@ -46790,6 +46859,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "lifemaximised",
     "headline": "Kraken Digital founder · Google Ads & profitable acquisition",
     "accent": "#4c8dff",
+    "addedAt": "2026-11-04T12:50:44Z",
     "avatar": "/avatars/max-crakanthorp.jpg",
     "bio": "Independent AI mentor inspired by Max Crakanthorp (@lifemaximised), founder of Kraken Digital. Diagnose Google Ads tracking, search intent, branded demand and landing pages, adapting his public lessons to your app or SaaS.",
     "apps": [
@@ -47672,6 +47742,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "Thomasbcn",
     "headline": "Apple Ads · Structure, bids & breakeven",
     "accent": "#0a84ff",
+    "addedAt": "2026-11-12T19:17:31Z",
     "avatar": "/avatars/thomas-petit.jpg",
     "bio": "Independent AI mentor inspired by Thomas Petit (@Thomasbcn), independent mobile growth consultant who has run and audited Apple Ads accounts since the channel launched in 2016. Set up, audit or scale Apple Ads (Apple Search Ads) with his public playbook: Exact-match structure, breakeven bids, brand defense, tap-through reporting and tests for Apple's recommendations.",
     "apps": [
@@ -48418,6 +48489,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "agazdecki",
     "headline": "Acquire.com founder · App & SaaS acquisitions",
     "accent": "#60a5fa",
+    "addedAt": "2026-11-06T07:34:09Z",
     "avatar": "/avatars/andrew-gazdecki.jpg",
     "bio": "Independent AI mentor inspired by Andrew Gazdecki, founder of Acquire.com and former Bizness Apps founder. Evaluate an acquisition, prepare your exit, compare offers and plan a clean handover using his public lessons.",
     "apps": [
@@ -49061,6 +49133,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Know what your ads cost. Find what pays.",
     "accent": "#a78bfa",
+    "addedAt": "2026-11-06T13:28:07Z",
     "avatar": "/avatars/adapty.svg",
     "bio": "Compare your Meta and Apple Ads campaigns with Adapty’s subscription-app benchmarks, and plan Google Search campaigns for your iOS app with Adapty’s 2026 playbook. Diagnose creative, placements, countries, keywords, optimization events and bidding using payer costs and ROAS.",
     "apps": [
@@ -50070,6 +50143,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Pick the ad networks to test next. Ranked by AppsFlyer data.",
     "accent": "#5fd3a6",
+    "addedAt": "2026-11-10T11:49:01Z",
     "avatar": "/avatars/appsflyer.png",
     "bio": "Choose which mobile ad networks to test and benchmark your game with AppsFlyer data: Performance Index 2026 ranks for 57 media sources, plus Q3 2026 gaming CPI, Day 1 and Day 7 retention and payer conversion by genre, country and platform. Turn a ranking or benchmark into a bounded test judged on your own payer cost and revenue.",
     "apps": [
@@ -50668,6 +50742,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Get your first app users from Reddit without getting banned.",
     "accent": "#ff4500",
+    "addedAt": "2026-11-19T08:35:57Z",
     "avatar": "/avatars/reddit-app-marketer.svg",
     "bio": "An independent AI built on Matt Neves's (@agenticmatt) guide \"How to get app users from Reddit without getting banned\" (October 19, 2026) and the companion Reddit beta-tester reel. Pick the right subreddits, check their rules, post as the builder, ask for testers instead of downloads, answer existing threads, message commenters one at a time and handle links without filters or bans. Not Matt Neves, and not affiliated with or endorsed by Reddit.",
     "apps": [
@@ -50977,6 +51052,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "AI mini-dramas, anime and story shorts that promote your app without looking like ads.",
     "accent": "#f43f5e",
+    "addedAt": "2026-11-24T08:27:46Z",
     "avatar": "/avatars/mini-drama-director.svg",
     "bio": "An independent AI built on what creators share on X about AI story videos: Avery (@AveryRunsAI) and Mei (@CrazyKaomei) on viral animated Shorts and the open-source Stickman Video Director skill, Ross (@rossark0) on AI-character accounts that promote apps, PJ Ace (@PJaccetturo) on a 23-minute AI anime episode, 李岳 (@liyue_ai) on 15-second Seedance drama episodes, BigWiz Media on continuity prompts and Adrian Punk (@AdrianPunk115) on short-drama agent skills. Script the story, keep characters and places consistent, place the product inside the story and measure installs. Not any of these creators, and not affiliated with or endorsed by the tools they name. A weekly Grok scan of X proposes new sources; only checked sources are added.",
     "apps": [
@@ -51453,6 +51529,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Think Media · YouTube channels and community",
     "accent": "#ef6356",
+    "addedAt": "2026-11-07T11:06:18Z",
     "avatar": "/avatars/sean-cannell.jpg",
     "bio": "Independent AI mentor based on Sean Cannell’s public teaching at Think Media. Explore how to focus a new YouTube channel, give viewers a reason to return and choose the first part of production to delegate.",
     "apps": [
@@ -51642,6 +51719,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Personal brand & lifestyle design · YouTube creator",
     "accent": "#f97316",
+    "addedAt": "2026-11-07T18:51:41Z",
     "avatar": "/avatars/jack-hopkins.jpg",
     "bio": "Independent AI mentor based on Jack Hopkins, the YouTube creator behind Icon Blueprint and One Way Ticket. Plan a founder personal brand, turn audience feedback into a simple offer and design a sustainable publishing routine.",
     "apps": [
@@ -52325,6 +52403,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Product Design · Zipzap",
     "accent": "#E89161",
+    "addedAt": "2026-11-08T06:42:26Z",
     "avatar": "/avatars/tim-gabe.jpg",
     "bio": "Independent AI mentor based on Tim Gabe’s product design teaching at Zipzap. Review a mobile or SaaS screen, choose what makes a product feel premium, and design the first experience, recovery state or shareable result.",
     "apps": [
@@ -52957,6 +53036,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "BusDownBonnor",
     "headline": "Payout co-founder · Creator partnerships & paid growth",
     "accent": "#e1a34c",
+    "addedAt": "2026-11-08T17:26:36Z",
     "avatar": "/avatars/connor-burd.jpg",
     "bio": "Independent AI mentor based on Connor Burd (@BusDownBonnor). Work out which creator could distribute your app, what to show them in Figma, and when an organic video is worth testing on Meta.",
     "apps": [
@@ -53525,6 +53605,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "wizofecom",
     "headline": "Founder-led content on X & LinkedIn · Mogul Media",
     "accent": "#22c55e",
+    "addedAt": "2026-11-15T19:06:40Z",
     "avatar": "/avatars/mubbu.jpg",
     "bio": "Independent AI mentor based on Mubbu (@wizofecom, “Wiz of Ecom”), co-founder of the Mogul Media personal branding agency. Turn what you know into an X and LinkedIn presence your buyers recognize, and turn that attention into qualified conversations.",
     "apps": [
@@ -53990,6 +54071,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Creator monetisation · TikTok, YouTube & brand deals",
     "accent": "#38bdf8",
+    "addedAt": "2026-11-16T14:50:23Z",
     "avatar": "/avatars/antoine-bouganne.jpg",
     "bio": "Independent AI mentor based on French creator Antoine Bouganne (@AntoineBouganne), who publicly tests TikTok Creator Rewards, YouTube revenue and brand deals on his own channels. Choose a niche, open videos that hold attention, reach payout thresholds and turn your audience into partnerships or your own offer.",
     "apps": [
@@ -54738,6 +54820,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "SEO, GEO & AEO · get recommended by Google and AI search",
     "accent": "#f97316",
+    "addedAt": "2026-11-17T09:10:34Z",
     "avatar": "/avatars/rob-hoffman.jpg",
     "bio": "Independent AI mentor based on Rob Hoffman (@AISearchandInbound), CEO of the SEO and AI search agency Contact.so, who says his team has ranked Beehiiv, Kajabi, Shopify and bootstrapped startups in Google and AI answers. Build the buyer-intent pages ChatGPT, Claude, Perplexity and AI Overviews cite, add original information and turn search traffic into demos and signups.",
     "apps": [
@@ -55320,6 +55403,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Instagram reach · how Reels, Feed and Explore rank your posts",
     "accent": "#e1306c",
+    "addedAt": "2026-11-18T09:59:10Z",
     "avatar": "/avatars/adam-mosseri.jpg",
     "bio": "Independent AI mentor based on Adam Mosseri, Head of Instagram since 2018 (not its founder: Kevin Systrom and Mike Krieger started it). He previously led Facebook's News Feed. Learn what Instagram ranks on, which rates to read per post, what counts as original, how to test ideas with Trial Reels and which reach hacks to drop, with every statement dated.",
     "apps": [
@@ -58007,6 +58091,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Personal brand · content, leads & money",
     "accent": "#2f6fe4",
+    "addedAt": "2026-11-19T05:38:11Z",
     "avatar": "/avatars/james-smith.jpg",
     "bio": "Independent AI mentor based on James Smith (@JamesSmithBusiness), the British former personal trainer who built a large audience on Facebook, Instagram, TikTok and YouTube, wrote three Sunday Times number one bestsellers and co-founded the drink brand Neutonic. Turn a personal brand into leads and sales: post simple, useful content everywhere, grow an email list, sell from a page instead of a call and price for a business you can live with.",
     "apps": [
@@ -58806,6 +58891,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Personal brand · content systems & creative direction",
     "accent": "#e4572e",
+    "addedAt": "2026-11-22T18:35:49Z",
     "avatar": "/avatars/sam-gaudet.jpg",
     "bio": "Independent AI mentor based on Sam Gaudet (@sam.gaudet), creative director of Dan Martell's personal brand, who joined Dan as a 16-year-old video editor and says he has grown that audience past 10 million followers with a 17-person media team, while growing his own Instagram from zero on an iPhone. Pick topics, angles and formats that travel, script short and long videos that hold attention, use AI without sounding like a robot, and build the content engine and team behind a personal brand.",
     "apps": [
@@ -59769,6 +59855,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Paid ads · Meta ads, offers & funnels that scale",
     "accent": "#f2c200",
+    "addedAt": "2026-11-25T16:59:35Z",
     "avatar": "/avatars/alex-becker.jpg",
     "bio": "Independent AI mentor based on Alex Becker (@alexbeckerbusiness), founder and CEO of the ad-tracking SaaS Hyros, who says he has built five businesses past $10 million a year on paid advertising. Make ads pay: a niche offer worth clicking, simple image and video ads, AI versions of the ads that already work, the page behind the ad, retargeting, B2B sales calls, and paying for customers on lifetime value instead of the first sale.",
     "apps": [
@@ -60961,6 +61048,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "HamzaAlsamraee",
     "headline": "Ad creative for apps · volume, testing & scaling on Meta",
     "accent": "#e4572e",
+    "addedAt": "2026-11-27T16:36:14Z",
     "avatar": "/avatars/hamza-alsamraee.jpg",
     "bio": "Independent AI mentor based on Hamza Alsamraee (@HamzaAlsamraee), cofounder and CEO of NewForm, a New York agency that makes and tests paid social ads for consumer apps and software. Work out how many ads and variations your budget needs, read a creative test without fooling yourself, and decide when to scale, pause or replace an ad on Meta, TikTok and AppLovin.",
     "apps": [
@@ -65300,6 +65388,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Paid ads · Meta creative, Andromeda & funnels that scale",
     "accent": "#ff9f1c",
+    "addedAt": "2026-11-28T15:06:42Z",
     "avatar": "/avatars/alex-fedotoff.jpg",
     "bio": "Independent AI mentor based on Alex Fedotoff (@AlexFedotofff), an e-commerce operator who says he has made over $200 million in online sales and spent over $6 million on Facebook ads in the past year. Scale Meta ads the post-Andromeda way: simple broad campaigns, creative diversity as the targeting, win rate before volume, image, native, UGC and AI ads, the advertorial or page behind the ad, lower CPMs, and margin and lifetime profit before scale.",
     "apps": [
@@ -66728,6 +66817,7 @@ export const FOUNDERS: Founder[] = [
     "handle": "GlitchCEO",
     "headline": "Affiliates & pay-per-result growth · original ad creative, test before you build",
     "accent": "#7c3aed",
+    "addedAt": "2026-11-28T06:20:49Z",
     "avatar": "/avatars/benny-glitchy.jpg",
     "bio": "Independent AI mentor based on Benny (@GlitchCEO), founder and CEO of Glitchy, a Miami platform where affiliate marketers promote other companies' offers, many of them apps, and brands pay per result. Decide whether an affiliate program fits your app and how to pay for it, come up with ads that are not copies, test an ad and its landing page properly, and check demand before you build. It will not teach the grey-area tactics he has posted.",
     "apps": [
@@ -67412,6 +67502,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Business ideas & models · courses, communities & AI-era bets",
     "accent": "#c8a04a",
+    "addedAt": "2026-11-27T09:14:04Z",
     "avatar": "/avatars/arnaud-labossiere.jpg",
     "bio": "Independent AI mentor based on Arnaud Labossière (@ArnaudLabossiere on YouTube, @GulagGlobal on X), a French entrepreneur and investor long known as Tugan, who says he built his capital selling online courses, ran the paid community RX and co-founded and sold the copywriting SaaS Tugan.ai. Choose a business idea and a model, sell a course, coaching or a paid community without a complicated funnel, keep members, split a profitable business into units that run without you, and decide what to do about AI.",
     "apps": [
@@ -69428,6 +69519,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Sales & marketing · offers, pricing, leads & closing",
     "accent": "#00c46a",
+    "addedAt": "2026-11-28T14:39:46Z",
     "avatar": "/avatars/alex-hormozi.jpg",
     "bio": "Independent AI mentor based on Alex Hormozi, founder of Acquisition.com, built only from the sales and marketing videos of the Acquisition.com YouTube channel (@ACQofficial) in which he is the speaker. Sell more: pick the market, fix the offer, set the price, get leads, raise lead quality, run a sales call, answer objections, add an upsell and work out what a customer must be worth before you buy traffic. It will not coach the pressure closes some of his videos teach.",
     "apps": [
@@ -70997,6 +71089,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Meta ads · structure, creative testing & scaling",
     "accent": "#1f6feb",
+    "addedAt": "2026-11-28T14:56:47Z",
     "avatar": "/avatars/ben-heath.jpg",
     "bio": "Independent AI mentor based on Ben Heath (@BenHeath), founder of the UK Meta ads agency Heath Media, who says he has spent over $300 million on Facebook and Instagram ads. Run Meta ads the way delivery works after Andromeda: the right objective and conversion event, one consolidated ad set, many different creatives, testing without killing winners, value rules, budgets you scale in steps and a break-even cost per customer.",
     "apps": [

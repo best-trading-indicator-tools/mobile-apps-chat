@@ -1,13 +1,14 @@
 // One navigation model for the header menus, the mobile menu and the footer,
 // so a new public page is added in one place and appears everywhere.
-export type NavLink = { href: string; label: string; note?: string };
+// featured: shown first in its menu with an orange label.
+export type NavLink = { href: string; label: string; note?: string; featured?: boolean };
 export type NavGroup = { id: string; label: string; links: NavLink[] };
 
 export const NAV_GROUPS: NavGroup[] = [
   {
     id: 'mentors', label: 'Mentors', links: [
+      { href: '/directory', label: 'Mentor directory', note: 'Every founder and specialist', featured: true },
       { href: '/start', label: 'Find my mentors', note: 'Describe a problem, get matched' },
-      { href: '/directory', label: 'Mentor directory', note: 'Every founder and specialist' },
       { href: '/debates', label: 'Mentor debates', note: 'Two founders, one decision' },
       { href: '/voice', label: 'Voice calls', note: 'Talk to one or several mentors' },
       { href: '/connect', label: 'Use Sauce in your AI', note: 'MCP for Claude, ChatGPT, Cursor, Codex' },

@@ -227,7 +227,7 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
               : chatRow(snapshot.conversations.find(chat => chat.slug === pin.slug && chat.id === pin.id)!, roster.find(persona => persona.slug === pin.slug)!, true))}
           </section>}
           <div className="flex items-center justify-between px-3 pb-2"><h2 className="text-[10px] font-medium uppercase tracking-[0.18em] text-dim">Your personas</h2><span className="text-[10px] text-dim">{visibleProjects.length} / {roster.length}</span></div>
-          <p className="px-3 pb-2 text-[10px] text-dim" title="Your pins come first. The remaining personas follow these filters and the selected sort order.">{filters.sort === "popular" ? "Review experts first · Popular founders next" : "Review experts first · Alphabetical"}</p>
+          <p className="px-3 pb-2 text-[10px] text-dim" title="Your pins come first. The remaining personas follow these filters and the selected sort order.">{filters.sort === "popular" ? "Review experts first · Popular founders next" : filters.sort === "newest" ? "Recently added first" : "Review experts first · Alphabetical"}</p>
           {!pins.items.length && <p className="px-3 pb-2 text-[10px] text-dim">Use ··· on a persona or chat to pin it here.</p>}
           {currentHidden && <p className="mx-1 mb-2 rounded-lg bg-panel px-2.5 py-2 text-[10px] leading-relaxed text-dim">{founder.name} is outside these filters. Your current chat stays open.</p>}
           <div className="space-y-1">{unpinnedProjects.map(personaProject)}</div>

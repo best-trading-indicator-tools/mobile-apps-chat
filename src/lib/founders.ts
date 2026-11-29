@@ -14,6 +14,8 @@ export type Founder = {
   profile?: { label: string; url: string };
   headline: string;
   accent: string;
+  // When the mentor joined the roster (ISO date or date-time, from content/roster.json).
+  addedAt: string;
   avatar: string;
   bio: string;
   apps: { name: string; note?: string }[];

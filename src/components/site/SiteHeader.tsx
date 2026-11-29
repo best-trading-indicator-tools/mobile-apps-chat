@@ -41,7 +41,7 @@ function Chevron({ open }: { open: boolean }) {
 function MenuLink({ link, active, onNavigate }: { link: NavLink; active: boolean; onNavigate: () => void }) {
   return <Link href={link.href} onClick={onNavigate} aria-current={active ? 'page' : undefined}
     className="block rounded-xl px-3 py-2.5 hover:bg-[#232329] focus-visible:outline-2 focus-visible:outline-sauce">
-    <span className={`block text-sm font-medium ${active ? 'text-sauce' : 'text-text'}`}>{link.label}</span>
+    <span className={`block text-sm font-medium ${active || link.featured ? 'text-sauce' : 'text-text'}`}>{link.label}</span>
     {link.note && <span className="mt-0.5 block text-xs text-muted">{link.note}</span>}
   </Link>;
 }
@@ -73,7 +73,7 @@ export function SiteHeader({ pageLinks = [], pageLabel, actions, primary, width 
   const ownMenu = pageLabel && pageLinks.length > 0;
   const groups: NavGroup[] = [
     ...(ownMenu ? [{ id: 'page', label: pageLabel, links: pageLinks }] : []),
-    { ...NAV_GROUPS[0], links: [...(ownMenu ? [] : pageLinks), ...NAV_GROUPS[0].links] },
+    { ...NAV_GROUPS[0], links: [...NAV_GROUPS[0].links.filter(link => link.featured), ...(ownMenu ? [] : pageLinks), ...NAV_GROUPS[0].links.filter(link => !link.featured)] },
     { id: 'tools', label: TOOLS_GROUP_LABEL, links: [...tools.map(t => ({ href: '/tools/' + t.slug, label: t.name, note: t.short })), { href: '/tools', label: 'All tools', note: 'Free calculators for makers' }] },
     ...NAV_GROUPS.slice(1),
   ];

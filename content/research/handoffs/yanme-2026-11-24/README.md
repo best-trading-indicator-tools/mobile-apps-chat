@@ -22,7 +22,7 @@ Collected on David's Mac in his signed-in Chrome, for the cloud session building
   - the WDA vs real-finger comparison;
   - the Toktopus price card.
   - Each file is named `<post id>_<index>.jpg`. Memes and Ghost Farm UI screenshots were left out, as was one image that belonged to someone else's quoted post.
-- `avatar.jpg`: removed from the repository on 24 November 2026 (a cartoon character, likely copyrighted, not his face; see `profile.json`). The persona uses a generated initial avatar.
+- `avatar.jpg`: removed from the repository on 24 November 2026 (a cartoon character, likely copyrighted, not his face; see `profile.json`). The persona first used a generated initial avatar; since 29 November 2026 `public/avatars/yanme.jpg` is his X profile picture again, at David's request (it is the picture he shows on X, not a photo of him).
 - `grok.md`: Grok's answer word for word, plus a check of every link and claim. Grok was wrong about PERMASLOP.TV, the Discord invite and the blogs.
 - `other-sources.md`: excerpts from toktopus.com, ghostfarm.io and their blogs. These are company marketing pages.
 

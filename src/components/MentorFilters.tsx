@@ -16,7 +16,7 @@ function groupFor(id: TopicId) {
 const facets = [
   { key: "product", title: "Product focus", choices: [["all", "Any product"], ["mobile", "Mobile apps"], ["saas", "SaaS & web"]] },
   { key: "kind", title: "Mentor type", choices: [["all", "Everyone"], ["founder", "Founders"], ["expert", "Specialists"]] },
-  { key: "sort", title: "Sort by", choices: [["popular", "Popular first"], ["name", "Name A–Z"]] },
+  { key: "sort", title: "Sort by", choices: [["popular", "Popular first"], ["newest", "Recently added"], ["name", "Name A–Z"]] },
 ] as const;
 
 export function FilterGlyph() {

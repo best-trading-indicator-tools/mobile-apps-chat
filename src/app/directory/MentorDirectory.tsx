@@ -12,13 +12,15 @@ import styles from "./directory.module.css";
 export function MentorDirectory({ mentors }: { mentors: DiscoverablePersona[] }) {
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState<PersonaFilters["topic"]>("all");
+  const [sort, setSort] = useState<PersonaFilters["sort"]>("popular");
   const input = useRef<HTMLInputElement>(null);
-  const matches = filterPersonas(mentors, { ...DEFAULT_PERSONA_FILTERS, q: query, topic });
-  const filtered = Boolean(query || topic !== "all");
+  const matches = filterPersonas(mentors, { ...DEFAULT_PERSONA_FILTERS, q: query, topic, sort });
+  const filtered = Boolean(query || topic !== "all" || sort !== "popular");
 
   function reset() {
     setQuery("");
     setTopic("all");
+    setSort("popular");
     input.current?.focus({ preventScroll: true });
   }
 
@@ -39,6 +41,14 @@ export function MentorDirectory({ mentors }: { mentors: DiscoverablePersona[] })
         <select value={topic} onChange={event => setTopic(event.target.value as PersonaFilters["topic"])}>
           <option value="all">All specialties</option>
           {PERSONA_TOPICS.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}
+        </select>
+      </label>
+      <label>
+        <span>Sort by</span>
+        <select value={sort} onChange={event => setSort(event.target.value as PersonaFilters["sort"])}>
+          <option value="popular">Popular first</option>
+          <option value="newest">Recently added</option>
+          <option value="name">Name A–Z</option>
         </select>
       </label>
     </div>

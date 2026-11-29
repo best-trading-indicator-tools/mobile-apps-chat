@@ -22,7 +22,8 @@
   "avatar": {
     "file": "avatar.jpg",
     "source": "https://pbs.twimg.com/profile_images/1874021409950986240/hk5heG7q_400x400.jpg",
-    "warning": "Not a photo of him: it is a cartoon character still (anime-style, resembles a character from Avatar: The Legend of Korra). Likely copyrighted artwork; do not present it as his likeness. A generic or initials avatar may be safer for the persona."
+    "warning": "Not a photo of him: it is a cartoon character still (anime-style, resembles a character from Avatar: The Legend of Korra). Likely copyrighted artwork; do not present it as his likeness. A generic or initials avatar may be safer for the persona.",
+    "usedSince": "2026-11-29: public/avatars/yanme.jpg is this X profile picture (David asked for his X PFP). Shown as the picture he uses on X, never described as his face."
   },
   "banner": "https://pbs.twimg.com/profile_banners/1706213808530915328/1735636593/1080x360",
   "productsAndServices": [
