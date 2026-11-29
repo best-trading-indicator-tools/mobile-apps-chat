@@ -42,6 +42,14 @@ const TERM_PATTERNS: Record<string, RegExp> = {
   'virality-coefficient': /k-factor|vira(?:l|lity) coefficient|invites? per user/gi,
   'generative-engine-optimization': /\bGEO\b|generative engine optimi[sz]ation|AI answers?|answer engines?/g,
   indexnow: /IndexNow/gi,
+  'app-review': /\bApp Review\b/g,
+  impressions: /\bimpressions?\b/gi,
+  cohort: /\bcohorts?\b/gi,
+  'introductory-offer': /introductory offers?|intro offers?/gi,
+  testflight: /TestFlight/g,
+  'google-play-testing-tracks': /testing tracks?|\b(?:internal|closed|open) test(?:ing|s)?\b/gi,
+  'past-due': /past[_ -]due/gi,
+  'google-search-console': /Search Console/g,
 };
 
 function patternFor(term: GlossaryTerm): RegExp {

@@ -17,6 +17,7 @@ export const PAGE_UPDATED: Record<string, string> = {
   '/advertise': '2026-11-16',
   '/benchmarks/check': '2026-11-16',
   '/connect': '2026-11-22',
+  '/course/certificate': '2026-11-28', // added with the course certificate (30d93266)
   '/connect/tools': '2026-11-16',
   '/directory': '2026-11-16',
   '/directory/privacy': '2026-11-16',
@@ -57,7 +58,7 @@ export type DataIndexPath = (typeof DATA_INDEX_PATHS)[number];
 
 /** Last material content change of sections whose pages are generated from code-defined data. */
 export const SECTION_UPDATED = {
-  glossary: '2026-11-27', // content/glossary.json; the term pages gained field-note and mentor links on Nov 27
+  glossary: '2026-11-29', // content/glossary.json; 8 terms added on Nov 29 (App Review, impressions, cohort, introductory offer, TestFlight, Google Play testing tracks, past due, Search Console)
   apps: '2026-11-28', // every app profile gained links to related app profiles on Nov 28; its sources and decisions carry their own dates
   playbooks: '2026-11-16', // src/lib/seo/playbooks.ts definitions; their decisions carry their own review date
   benchmarks: '2026-11-16', // src/lib/seo/benchmarks.ts and the Adapty report tables
