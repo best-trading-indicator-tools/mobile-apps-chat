@@ -50,6 +50,12 @@ export const PROBLEM_TOPICS: ProblemTopic[] = [
 const normalize = (value: string) => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 export function detectProblemTopics(text: string): ProblemTopic[] {
   const value = ` ${normalize(text)} `;
+  // Cross-border organic reach can depend on where someone posts and whom they want to reach.
+  const audienceByCountry = /\b(?:audience geography|audience location|audience country|viewers? abroad|audience etrangere|public etranger)\b/.test(value)
+    || (/\b(?:post(?:ing|ed)? from|poste (?:en|depuis)|account (?:created|based) in|compte cree (?:en|au|aux)|another country|un autre pays)\b/.test(value)
+      && /\b(?:reach|shown to|viewers?|audience|public|toucher|montre[es]* (?:a|aux)|diffuse[es]* (?:a|aux))\b/.test(value));
+  const socialGeography = audienceByCountry && /\b(?:tiktok|instagram|reels)\b/.test(value)
+    && !/\b(?:ads?|paid|publicites?|sponsorise[es]*)\b/.test(value);
   const symptoms: Record<string, RegExp> = {
     reddit: /\b(?:reddit|subreddits?|redditors?)\b/,
     'mini-drama': /\b(?:mini|micro|short) ?(?:dramas?|drames?)\b|\bmicrodramas?\b|\bai (?:anime|dramas?|story videos?|cartoons?)\b|\bstickman\b|\banimated (?:story )?shorts?\b/,
@@ -70,7 +76,12 @@ export function detectProblemTopics(text: string): ProblemTopic[] {
     'app-review': /(?:apple|app store).{0,30}(?:reject|terminat)|(?:reject|terminat).{0,30}(?:apple|app store)/,
     paywall: /(?:paywall|purchase screen).{0,45}(?:confus|broken|can t pay|cannot pay)/,
   };
-  return PROBLEM_TOPICS.map(topic => ({ topic, score: ((topic.id === 'product-design' ? isProductDesignQuestion(text) : symptoms[topic.id]?.test(value)) ? 6 : 0) + topic.signals.reduce((sum, signal) => sum + (value.includes(` ${normalize(signal)} `) ? signal.includes(' ') ? 3 : 2 : 0), 0) }))
+  return PROBLEM_TOPICS.map(topic => {
+    const geographicFit = socialGeography && (topic.id === 'account-warming' || (topic.id === 'instagram' && value.includes(' instagram ')));
+    const symptom = topic.id === 'product-design' ? isProductDesignQuestion(text) : symptoms[topic.id]?.test(value);
+    const keywordScore = topic.signals.reduce((sum, signal) => sum + (value.includes(` ${normalize(signal)} `) ? signal.includes(' ') ? 3 : 2 : 0), 0);
+    return { topic, score: (geographicFit || symptom ? 6 : 0) + keywordScore };
+  })
     .filter(match => match.score > 0).sort((a, b) => b.score - a.score).map(match => match.topic);
 }
 export type ProblemBrief = { problem: string; outcome: string; constraints: string; topicId: string; secondaryTopicId?: string; stage: string; product: 'mobile' | 'saas'; team: boolean };

@@ -3,7 +3,7 @@ import type { Founder } from './founders';
 import { instructionText } from './conversation-instructions';
 import { detectProblemTopics, inferProblemProduct, recommendMentors } from './problem-brief';
 
-export type QuestionMentor = { persona: Founder; reason: string };
+export type QuestionMentor<T extends Pick<Founder, 'slug'> = Founder> = { persona: T; reason: string };
 
 // Shortest draft worth matching: below this the topic guess is mostly noise.
 const MIN_QUESTION_LENGTH = 12;
@@ -17,7 +17,7 @@ export function questionText(text: string) {
  * Free, local and instant: the same topic matcher as the /start quick match, applied to the
  * question being written, so the chat and the call can suggest who to invite without a model call.
  */
-export function mentorsForQuestion(text: string, roster: Founder[], excluded: string[], productType?: AppProfile['productType'], limit = 3): QuestionMentor[] {
+export function mentorsForQuestion<T extends Pick<Founder, 'slug'>>(text: string, roster: T[], excluded: string[], productType?: AppProfile['productType'], limit = 3): QuestionMentor<T>[] {
   const problem = questionText(text);
   if (problem.length < MIN_QUESTION_LENGTH) return [];
   const [main, related] = detectProblemTopics(problem);

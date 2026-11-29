@@ -7,7 +7,7 @@ import { FREE_REPLIES_PER_DAY, FREE_TEAM_SIZE, freeAllowanceDay, readFreeAllowan
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from 'next/link';
 import { ChatSponsorPlacement } from './ChatSponsorPlacement';
-import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { SupportLink } from './SupportLink';
 import { MentorInviteDialog } from './MentorInviteDialog';
 import { ChatImageViewer, ImageZoom } from './ChatImageViewer';
@@ -75,29 +75,10 @@ import { useAccount } from './AccountState';
 import { currentWorkspaceId } from '@/lib/workspace/local-storage';
 import dynamic from 'next/dynamic';
 import { CallIcon } from './CallIcon';
+import { DictationButton, useDictation } from './Dictation';
 
 const ROAST_DRAFT_HINT = 'Fill in the brackets or replace the example with your own question.';
 const VoiceCallDialog = dynamic(() => import('./VoiceCallDialog').then(module => module.VoiceCallDialog), { ssr: false });
-
-// Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
-type Recognition = {
-  lang: string;
-  continuous: boolean;
-  interimResults: boolean;
-  start: () => void;
-  stop: () => void;
-  abort: () => void;
-  onresult: ((e: { resultIndex: number; results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null;
-  onerror: ((e: { error: string }) => void) | null;
-  onend: (() => void) | null;
-};
-
-const noopSubscribe = () => () => {};
-
-function getRecognition(): (new () => Recognition) | null {
-  const w = window as unknown as { SpeechRecognition?: new () => Recognition; webkitSpeechRecognition?: new () => Recognition };
-  return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
-}
 
 /** `about`: the server-rendered mentor profile (MentorAbout), shown under an empty chat so the page has crawlable text. */
 export function Chat({ founder, roster, attributionArticles = [], teamStarters = [], about }: { founder: Founder; roster: Founder[]; attributionArticles?: string[]; teamStarters?: TeamStarter[]; about?: ReactNode }) {
@@ -276,9 +257,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const { scrollRef, contentRef, replySpaceRef, following, beginReply, jumpToLatest, scrollEvents } = useChatScroll(messages, error, streaming, linkedReply);
-  const [listening, setListening] = useState(false);
-  const voiceSupported = useSyncExternalStore(noopSubscribe, () => !!getRecognition(), () => false);
-  const recognitionRef = useRef<Recognition | null>(null);
+  const { listening, toggle: toggleVoice, notice: voiceNotice } = useDictation(inputRef, setInput);
 
   useEffect(() => {
     let raw: string | null = null;
@@ -394,49 +373,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
     return () => { prepareAbort.current?.abort(); for (const url of urls) URL.revokeObjectURL(url); urls.clear(); };
   }, []);
 
-  function toggleVoice() {
-    if (recognitionRef.current) {
-      recognitionRef.current?.stop();
-      return;
-    }
-    const Ctor = getRecognition();
-    if (!Ctor) {
-      setError("Voice input isn't supported in this browser. Try Chrome, Edge or Safari.");
-      return;
-    }
-    const rec = new Ctor();
-    rec.lang = navigator.language || "en-US";
-    rec.continuous = true;
-    rec.interimResults = true;
-    const base = input.trim();
-    rec.onresult = (e) => {
-      const spoken = Array.from(e.results).map(r => r[0].transcript.trim()).join(" ").trim();
-      setInput(base && spoken ? `${base} ${spoken}` : base || spoken);
-    };
-    rec.onerror = (e) => {
-      if (e.error === "not-allowed" || e.error === "service-not-allowed") {
-        setError("Microphone access is blocked. Allow it in your browser's site settings to use voice.");
-      } else if (e.error !== "no-speech" && e.error !== "aborted") {
-        setError(`Voice input stopped (${e.error}).`);
-      }
-    };
-    rec.onend = () => {
-      setListening(false);
-      recognitionRef.current = null;
-      inputRef.current?.focus();
-    };
-    recognitionRef.current = rec;
-    setError(null);
-    setListening(true);
-    try { rec.start(); }
-    catch { recognitionRef.current = null; setListening(false); setError("Couldn't start voice input. Check microphone access and try again."); }
-  }
-
-  useEffect(() => () => {
-    abortRef.current?.abort();
-    const rec = recognitionRef.current;
-    if (rec) { rec.onresult = null; rec.onend = null; rec.onerror = null; rec.abort(); }
-  }, []);
+  useEffect(() => () => { abortRef.current?.abort(); }, []);
 
   const contentSource = useMemo(() => releasedContentAttribution(thread.contentSource, attributionArticles), [thread.contentSource, attributionArticles]);
   const latestConversation = useRef<ConversationChanges>({ messages: thread.messages, mode: thread.mode, draft: thread.draft, appProfileId: thread.appProfileId || null, mentorSlugs: thread.mentorSlugs });
@@ -464,7 +401,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
     async (text: string) => {
       const wanted = turnStoreMedia(text, mediaChoices);
       const hasMedia = images.length > 0 || Boolean(video && (!video.storePreviewUrl || wanted.preview)) || !!(appProfile && (wanted.screenshots || wanted.preview));
-      if ((!text.trim() && !hasMedia) || sendingRef.current || preparingRef.current || transcribing) return;
+      if ((!text.trim() && !hasMedia) || sendingRef.current || preparingRef.current || transcribing || listening) return;
       const content = thread.entry === ROAST_ENTRY && !messages.length ? roastOpeningMessage(text, hasMedia) : text.trim();
       if (content === null) {
         setError(ROAST_DRAFT_HINT);
@@ -497,10 +434,6 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
       const respondents = chatRespondents(content, team, lastSpeaker).slice(0, freeRoast && invited.length ? freeLeft : undefined);
       if (!respondents.length) { setError('Choose at least one mentor to answer.'); return; }
       if (messages.length + 1 + respondents.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
-      if (recognitionRef.current) {
-        recognitionRef.current.onresult = null;
-        recognitionRef.current.stop();
-      }
       setError(null);
       countUsage({ name: 'Message Sent', props: { persona: founder.slug, mode } });
       countUsage({ name: 'Mentor Round', props: { mentors: participants.length, attachment: video ? 'video' : images.length ? 'images' : 'none' } });
@@ -558,7 +491,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
         inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [thread.id, thread.entry, contentSource, conn, founder, roster, mentorSlugs, messages, mode, images, video, mediaChoices, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo, setError],
+    [thread.id, thread.entry, contentSource, conn, founder, roster, mentorSlugs, messages, mode, images, video, mediaChoices, transcribing, listening, appProfile, appProfileId, settings, beginReply, setImages, setVideo, setError],
   );
 
   // The homepage roast box already asked: send its question once, as soon as the team chat opens.
@@ -863,24 +796,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
                     : `Ask ${founder.name.split(" ")[0]} about your product…`
                 }
               />
-              {!streaming && (
-                <button
-                  type="button"
-                  onClick={toggleVoice}
-                  className={`relative grid h-10 w-10 shrink-0 place-items-center rounded-full transition ${
-                    listening ? "bg-red-600 text-white" : "text-muted hover:bg-panel-strong hover:text-text"
-                  }`}
-                  aria-label={listening ? "Stop voice input" : "Speak your message"}
-                  aria-pressed={listening}
-                  title={listening ? "Stop dictation" : "Voice: speak instead of typing"}
-                >
-                  {listening && <span className="absolute inset-0 animate-ping rounded-full bg-[#361f24]" />}
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" className="relative">
-                    <rect x="9" y="3" width="6" height="11" rx="3" stroke="currentColor" strokeWidth="1.8" />
-                    <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-                  </svg>
-                </button>
-              )}
+              {!streaming && <DictationButton listening={listening} toggle={toggleVoice} label="Speak your message" disabled={preparing || transcribing || callOpen} />}
               {streaming ? (
                 <button
                   type="button"
@@ -893,7 +809,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
               ) : (
                 <button
                   type="submit"
-                  disabled={(!input.trim() && !images.length && !video && !(appProfile && (media.screenshots || media.preview))) || preparing || transcribing}
+                  disabled={(!input.trim() && !images.length && !video && !(appProfile && (media.screenshots || media.preview))) || preparing || transcribing || listening}
                   className="chat-primary-action grid h-10 w-10 shrink-0 place-items-center rounded-xl"
                   aria-label="Send"
                 >
@@ -902,7 +818,8 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
               )}
             </form>
             </div>
-            <p className={`${optionsPanel || listening ? 'block' : 'hidden'} mt-2 text-center text-[10px] text-dim sm:block`}>Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
+            {voiceNotice && <p role="status" className="mt-2 text-center text-sm text-muted">{voiceNotice}</p>}
+            <p className={`${optionsPanel || listening ? 'block' : 'hidden'} mt-2 text-center text-[10px] text-dim sm:block`}>Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : "Dictate with your browser or keyboard. Review before sending."}</p>
             <div className="mt-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2">
               <p className="text-center text-[11px] text-dim">
                 {conn ? (

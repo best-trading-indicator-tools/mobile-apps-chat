@@ -36,3 +36,15 @@ test('mentions, quotes and links do not decide the topic', () => {
   assert.equal(questionText('@marc-louvion  what about "paywall" https://example.com/onboarding ?'), 'what about ?');
   assert.deepEqual(slugs('@adapty @jake-mor thoughts?'), []);
 });
+
+test('posting from one country to reach viewers elsewhere matches social distribution mentors in French and English', () => {
+  for (const question of [
+    'Je poste en France sur Instagram ou TikTok sur un compte créé en France. Si je parle en anglais, est-ce que ça va être montré à des Américains ?',
+    'If I post from Spain on TikTok and Instagram, will the video reach viewers in Mexico?',
+  ]) {
+    const team = slugs(question);
+    assert.equal(team[0], 'karol-zdebel');
+    assert.ok(team.includes('adam-mosseri'));
+  }
+  assert.ok(!slugs('My YouTube channel has viewers abroad. How do I improve retention?').includes('karol-zdebel'));
+});

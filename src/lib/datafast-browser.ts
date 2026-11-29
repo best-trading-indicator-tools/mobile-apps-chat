@@ -58,7 +58,7 @@ export function trackToolAction(goal:'tool_interacted'|'tool_saved'|'tool_export
 }
 
 export type HomeRoastGoal = 'home_roast_focus' | 'home_roast_submit';
-export type HomeRoastMetadata = { team: 'default' | 'custom'; mentors: string; starter: string; screenshots: string };
+export type HomeRoastMetadata = { team: 'default' | 'suggested' | 'custom'; mentors: string; starter: string; screenshots: string };
 
 /** Top of the homepage funnel. The chat adds chat_started, chat_first_reply and chat_continued (entry home_team_roast_v1). */
 export function trackHomeRoast(goal: HomeRoastGoal, metadata?: HomeRoastMetadata) {

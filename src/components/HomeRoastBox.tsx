@@ -1,14 +1,16 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
-import { useEffect, useRef, useState, type ClipboardEvent, type DragEvent, type FormEvent, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ClipboardEvent, type DragEvent, type FormEvent, type ReactNode } from 'react';
 import { Avatar } from '@/components/Avatar';
 import { trackHomeRoast } from '@/lib/datafast-browser';
 import { prepareImage } from '@/lib/images';
 import type { ImageAttachment } from '@/lib/chat-types';
 import { stashTeamRoast, TEAM_ROAST_MAX_IMAGES, TEAM_ROAST_MAX_LENGTH, TEAM_ROAST_MAX_MENTORS, teamRoastUrl } from '@/lib/roast-entry';
+import { mentorsForQuestion } from '@/lib/question-mentors';
 import { HOME_EXAMPLES } from '@/lib/home-examples';
 import { HOME_ROAST_EVENT, type HomeRoastRequest } from '@/lib/home-roast-events';
+import { DictationButton, useDictation } from './Dictation';
 import { HeroExampleRoast } from './HeroExampleRoast';
 import styles from './HomeRoastBox.module.css';
 
@@ -43,13 +45,16 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
   const [flash, setFlash] = useState(0);
   const [text, setText] = useState('');
   const [hint, setHint] = useState('');
+  const dictation = useDictation(field, value => { setText(value); setHint(''); });
   const [busy, setBusy] = useState(false);
-  const [team, setTeam] = useState<Mentor[]>(mentors);
-  const [custom, setCustom] = useState(false);
+  const [pickedTeam, setPickedTeam] = useState<Mentor[]>([]);
+  const custom = pickedTeam.length > 0;
+  const suggestions = useMemo(() => custom ? [] : mentorsForQuestion(text, roster, [], undefined, TEAM_ROAST_MAX_MENTORS), [custom, text, roster]);
+  const team = custom ? pickedTeam : suggestions.length ? suggestions.map(match => match.persona) : mentors;
   const [images, setImages] = useState<ImageAttachment[]>([]);
   const [preparing, setPreparing] = useState(false);
   const [dragging, setDragging] = useState(false);
-  const nextExample = useRef(0);
+  const [examplesTried, setExamplesTried] = useState(0);
   // Which example roast the side panel shows, and a counter that replays its entrance.
   const [example, setExample] = useState(0);
   const [replay, setReplay] = useState(0);
@@ -76,14 +81,25 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
     setText(value); setHint(''); focusEnd(value);
   }
 
-  const full = team.length >= TEAM_ROAST_MAX_MENTORS;
-  const inTeam = (slug: string) => team.some(mentor => mentor.slug === slug);
+  function tryExample() {
+    const index = examplesTried % EXAMPLES.length;
+    const value = EXAMPLES[index];
+    setText(value);
+    setHint('');
+    setExample(index);
+    setReplay(count => count + 1);
+    setExamplesTried(count => count + 1);
+    focusEnd(value);
+  }
+
+  const full = pickedTeam.length >= TEAM_ROAST_MAX_MENTORS;
+  const inTeam = (slug: string) => pickedTeam.some(mentor => mentor.slug === slug);
 
   // In the picker: a tap adds or removes; the box always shows who will answer.
   function toggle(founder: Mentor) {
-    setHint(''); setCustom(true);
-    if (inTeam(founder.slug)) { setTeam(team.filter(mentor => mentor.slug !== founder.slug)); return; }
-    if (!full) setTeam([...team, founder]);
+    setHint('');
+    if (inTeam(founder.slug)) { setPickedTeam(pickedTeam.filter(mentor => mentor.slug !== founder.slug)); return; }
+    if (!full) setPickedTeam([...pickedTeam, founder]);
   }
 
   function openPicker() {
@@ -93,37 +109,38 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
 
   function closePicker() {
     setPickerOpen(false);
-    if (!team.length) { setTeam(mentors); setCustom(false); }
   }
 
   // From the avatar row under the box: the founder goes into the box, which scrolls back into view.
   function addFromRow(founder: Mentor) {
     setHint('');
-    if (!custom) { setTeam([founder]); setCustom(true); }
-    else if (inTeam(founder.slug)) setTeam(team.length > 1 ? team.filter(mentor => mentor.slug !== founder.slug) : team);
-    else if (!full) setTeam([...team, founder]);
+    if (inTeam(founder.slug) || !full) toggle(founder);
     else { setHint(`Up to ${TEAM_ROAST_MAX_MENTORS} founders per roast. Remove one in the box to add ${firstName(founder.name)}.`); openPicker(); }
     setFlash(value => value + 1);
     boxRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
+
+  const cancelDictation = dictation.cancel;
 
   // Other homepage sections (a mentor team, the closing box, any Roast it button) send people back here.
   useEffect(() => {
     const onRequest = (event: Event) => {
       const { team: slugs, text: starterText } = (event as CustomEvent<HomeRoastRequest>).detail ?? {};
       const picked = (slugs ?? []).map(slug => roster.find(mentor => mentor.slug === slug)).filter(mentor => mentor !== undefined).slice(0, TEAM_ROAST_MAX_MENTORS);
-      if (picked.length) { setTeam(picked); setCustom(true); setFlash(value => value + 1); }
-      if (starterText) setText(starterText);
+      if (picked.length) { setPickedTeam(picked); setFlash(value => value + 1); }
+      if (starterText) { cancelDictation(); setText(starterText); }
       setHint('');
       boxRef.current?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
       window.setTimeout(() => field.current?.focus({ preventScroll: true }), 450);
     };
     window.addEventListener(HOME_ROAST_EVENT, onRequest);
     return () => window.removeEventListener(HOME_ROAST_EVENT, onRequest);
-  }, [roster]);
+  }, [roster, cancelDictation]);
 
   const search = query.trim().toLowerCase();
-  const options = search ? roster.filter(f => `${f.name} ${f.headline ?? ''}`.toLowerCase().includes(search)) : roster;
+  const reasons = new Map(suggestions.map(match => [match.persona.slug, match.reason]));
+  const options = search ? roster.filter(f => `${f.name} ${f.headline ?? ''}`.toLowerCase().includes(search))
+    : [...suggestions.map(match => match.persona), ...roster.filter(person => !reasons.has(person.slug))];
 
   async function addImages(files: File[]) {
     const pictures = files.filter(file => IMAGE_TYPES.includes(file.type));
@@ -153,8 +170,7 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
 
   function submit(event?: FormEvent) {
     event?.preventDefault();
-    if (busy || preparing) return;
-    if (!team.length) { setHint('Pick at least one founder.'); openPicker(); return; }
+    if (busy || preparing || dictation.listening) return;
     const words = (starter ? text.slice(starter.text.length) : text).trim();
     if (!words && !images.length) {
       setHint(starter ? 'Add a few words or a screenshot.' : 'Describe your app first: what it does and who it’s for.');
@@ -162,14 +178,14 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
     }
     setBusy(true);
     trackHomeRoast('home_roast_submit', {
-      team: custom ? 'custom' : 'default', mentors: String(team.length), starter: starter?.id ?? 'none', screenshots: String(images.length),
+      team: custom ? 'custom' : suggestions.length ? 'suggested' : 'default', mentors: String(team.length), starter: starter?.id ?? 'none', screenshots: String(images.length),
     });
     // Blocked storage still opens the team chat; the visitor sends from there.
-    stashTeamRoast(text.trim(), team.map(mentor => mentor.slug), images);
+    stashTeamRoast(text.trim() || 'Roast these screenshots.', team.map(mentor => mentor.slug), images);
     router.push(teamRoastUrl(team[0].slug));
   }
 
-  const selected = new Set(custom ? team.map(mentor => mentor.slug) : []);
+  const selected = new Set(pickedTeam.map(mentor => mentor.slug));
   const rows = [founders.slice(0, 12), founders.slice(12)].filter(row => row.length);
 
   return <>
@@ -181,15 +197,20 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
         onDrop={drop}>
         <div className={styles.top}>
           <label htmlFor="home-roast" className={styles.label}>Describe your app or SaaS</label>
-          <button type="button" className={styles.example}
-            onClick={() => { const index = nextExample.current++ % EXAMPLES.length; const value = EXAMPLES[index]; setText(value); setHint(''); setExample(index); setReplay(count => count + 1); focusEnd(value); }}>Try an example</button>
+          <button type="button" className={styles.example} disabled={dictation.listening} onClick={tryExample}>
+            {examplesTried === 0 ? 'Try an example' : 'Try another example'}
+          </button>
         </div>
-        <textarea id="home-roast" ref={field} className={styles.input} rows={3} maxLength={TEAM_ROAST_MAX_LENGTH} value={text}
+        <textarea id="home-roast" ref={field} className={styles.input} rows={3} readOnly={dictation.listening} maxLength={TEAM_ROAST_MAX_LENGTH} value={text}
           placeholder={`e.g. ${EXAMPLES[0]}`}
           onFocus={() => { if (!focused.current) { focused.current = true; trackHomeRoast('home_roast_focus'); } }}
           onPaste={paste}
           onChange={event => { setText(event.target.value); if (hint) setHint(''); }}
           onKeyDown={event => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) submit(event); }} />
+        <div className="mt-1 flex flex-wrap items-center gap-2">
+          <DictationButton listening={dictation.listening} toggle={dictation.toggle} label="Dictate your idea" showLabel disabled={busy} />
+          <span role="status" className="text-sm text-muted">{dictation.listening ? 'Listening…' : dictation.notice}</span>
+        </div>
         {(images.length > 0 || preparing) && <ul className={styles.shots} aria-label="Screenshots">
           {images.map(image => <li key={image.id}>
             {/* eslint-disable-next-line @next/next/no-img-element -- local data URL preview */}
@@ -199,7 +220,7 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
           {preparing && <li className={styles.shotLoading} aria-live="polite">Preparing…</li>}
         </ul>}
         <div className={styles.starters} role="group" aria-label="Start with">
-          {STARTERS.map(item => <button key={item.id} type="button" aria-pressed={starter?.id === item.id}
+          {STARTERS.map(item => <button key={item.id} type="button" disabled={dictation.listening} aria-pressed={starter?.id === item.id}
             className={`${styles.chip} ${starter?.id === item.id ? styles.chipOn : ''}`} onClick={() => applyStarter(item)}>{item.label}</button>)}
           <input ref={filePicker} type="file" accept={IMAGE_TYPES.join(',')} multiple hidden
             onChange={event => { void addImages([...(event.target.files ?? [])]); event.target.value = ''; }} />
@@ -215,9 +236,9 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
         {pickerOpen && <div className={styles.panel} role="group" aria-labelledby="home-roast-panel-title"
           onKeyDown={event => { if (event.key === 'Escape') { event.stopPropagation(); closePicker(); } }}>
           <div className={styles.panelHead}>
-            <p id="home-roast-panel-title"><b>Who roasts you?</b> <span>{team.length} of {TEAM_ROAST_MAX_MENTORS} picked{full ? ' · tap a name to remove it' : ''}</span></p>
+            <p id="home-roast-panel-title"><b>Who roasts you?</b> <span>{custom ? `${pickedTeam.length} of ${TEAM_ROAST_MAX_MENTORS} picked` : 'Auto · pick a name to choose your own'}</span></p>
             <div className={styles.panelActions}>
-              {team.length > 0 && <button type="button" className={styles.clear} onClick={() => { setTeam([]); setCustom(true); }}>Clear</button>}
+              {custom && <button type="button" className={styles.clear} onClick={() => { setPickedTeam([]); setHint(''); }}>Use auto</button>}
               <button type="button" className={styles.done} onClick={closePicker}>Done</button>
             </div>
           </div>
@@ -229,7 +250,7 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
               return <li key={founder.slug}>
                 <button type="button" aria-pressed={on} disabled={!on && full} className={`${styles.option} ${on ? styles.optionOn : ''}`} onClick={() => toggle(founder)}>
                   <Avatar src={founder.avatar} name={founder.name} size={36} accent="#1c1d21" ring />
-                  <span className={styles.optionText}><b>{founder.name}</b>{founder.headline && <span>{founder.headline}</span>}</span>
+                  <span className={styles.optionText}><b>{founder.name}</b>{(reasons.has(founder.slug) || founder.headline) && <span title={reasons.get(founder.slug)}>{reasons.has(founder.slug) ? 'Suggested for this question' : founder.headline}</span>}</span>
                   <span className={styles.check} aria-hidden="true">{on ? '✓' : '+'}</span>
                 </button>
               </li>;
@@ -243,11 +264,12 @@ export function HomeRoastBox({ mentors, founders, roster, children }: { mentors:
               {team.map(mentor => <Avatar key={mentor.slug} src={mentor.avatar} name={mentor.name} size={34} accent="#141416" ring eager />)}
             </span>
             <span aria-live="polite">
-              <b>{team.length ? teamLabel : 'Pick at least one founder'}</b>
+              {suggestions.length > 0 && <small>Suggested for your question</small>}
+              <b>{teamLabel}</b>
               {!pickerOpen && <button type="button" className={styles.change} aria-expanded={false} onClick={openPicker}>Change mentors</button>}
             </span>
           </p>
-          <button type="submit" className={styles.go} disabled={busy || preparing}>
+          <button type="submit" className={styles.go} disabled={busy || preparing || dictation.listening}>
             <span>{busy ? 'Opening…' : <>Roast <em>it</em></>}</span>
             <svg className={styles.arrow} width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true">
               <path d="M5 15 15 5M6 5h9v9" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
