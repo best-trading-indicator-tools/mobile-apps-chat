@@ -33,8 +33,11 @@ export function MentorList({ mentors }: { mentors: Founder[] }) {
 
 export function DecisionCards({ decisions }: { decisions: (MentorDecision & { founder: Founder })[] }) {
   return <div className="mt-6 space-y-4">{decisions.map(decision => <article key={decision.founder.slug + decision.question} className="rounded-2xl border border-line p-5">
-    <p className="text-xs text-dim"><Link href={'/chat/' + decision.founder.slug} className="hover:text-text">{decision.founder.name}</Link></p>
-    <h3 className="mt-1 font-semibold leading-snug">{decision.question}</h3>
+    <Link href={'/chat/' + decision.founder.slug} className="group inline-flex items-center gap-2.5 text-sm text-muted hover:text-text">
+      <Avatar src={decision.founder.avatar} name={decision.founder.name} size={32} accent={decision.founder.accent} />
+      <span>{decision.founder.name}{decision.founder.apps[0] ? <span className="text-dim"> · {decision.founder.apps[0].name}</span> : null}</span>
+    </Link>
+    <h3 className="mt-3 font-semibold leading-snug">{decision.question}</h3>
     <p className="mt-2 text-[0.975rem] leading-7 text-[#d8d7d5]">{decision.guidance}</p>
     {decision.answerBoundary && <p className="mt-2 text-sm leading-6 text-dim"><span className="text-muted">Limit:</span> {decision.answerBoundary}</p>}
     <a href={decision.sourceUrl} rel="nofollow noopener" target="_blank" className="mt-3 inline-block text-sm text-sauce underline underline-offset-4">{decision.sourceTitle} ↗</a>

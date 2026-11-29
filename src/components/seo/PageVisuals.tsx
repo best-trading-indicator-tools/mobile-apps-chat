@@ -5,6 +5,8 @@ import { EVIDENCE_LABEL } from '@/lib/knowledge';
 import { xPostReference, youtubeReference } from '@/lib/reply-visuals';
 import { XPostCard } from '@/components/XPostCard';
 import { YoutubeCard } from '@/components/YoutubeCard';
+import { BlogCover } from '@/components/BlogCover';
+import type { PlaybookVisual } from '@/lib/seo/playbook-visuals';
 import s from './PageVisuals.module.css';
 
 // Visuals for the reference pages (about, changelog, methodology, connect, debates, questions,
@@ -198,6 +200,41 @@ export function MentorPanel({ mentors, topic, decisions }: { mentors: Founder[];
       <span className={s.panelSub}>{mentors.length} {mentors.length === 1 ? 'mentor' : 'mentors'} with public {topic} material{decisions ? ` · ${decisions} sourced ${decisions === 1 ? 'decision' : 'decisions'} below` : ''}</span>
     </figcaption>
   </figure>;
+}
+
+const BASIS: Record<string, string> = { observed: 'Measured data', 'self-reported': 'Founder-reported', 'product-example': 'Real product', reference: 'Reference', conceptual: 'Framework', illustrative: 'Illustration' };
+
+/**
+ * Playbooks: a figure saved from a public source (chart, product screen, framework), shown with what it
+ * is, who published it and a link to the original. Clicking the image opens it full size.
+ */
+export function SourceFigure({ visual, lead }: { visual: PlaybookVisual; lead?: boolean }) {
+  return <figure className={lead ? s.figLead : s.fig}>
+    <a href={visual.src} target="_blank" className={s.figFrame} aria-label={`Open full size: ${visual.title}`}>
+      <img src={visual.src} alt={visual.title} width={visual.width} height={visual.height} loading={lead ? 'eager' : 'lazy'} decoding="async" />
+    </a>
+    <figcaption className={s.figCaption}>
+      {visual.basis && BASIS[visual.basis] && <span className={s.figBasis}>{BASIS[visual.basis]}</span>}
+      <span className={s.figText}>{visual.caption}</span>
+      <a href={visual.sourceUrl} rel="nofollow noopener" target="_blank" className={s.figCredit}>{visual.credit || 'Source'} ↗</a>
+    </figcaption>
+  </figure>;
+}
+
+export function FigurePair({ visuals }: { visuals: PlaybookVisual[] }) {
+  if (!visuals.length) return null;
+  return <div className={visuals.length > 1 ? s.figPair : s.figSingle}>{visuals.map(v => <SourceFigure key={v.id} visual={v} />)}</div>;
+}
+
+/** Playbooks: the related guides with their cover art instead of a bare link list. */
+export function GuideCards({ guides }: { guides: { slug: string; title: string; summary?: string; image?: { src: string; small: string; width: number; height: number }; imageAlt?: string }[] }) {
+  if (!guides.length) return null;
+  return <ul className={s.guideCards}>{guides.map(g => <li key={g.slug}>
+    <Link href={'/blog/' + g.slug} className={s.guideCard}>
+      {g.image && <BlogCover image={g.image} alt={g.imageAlt ?? ''} card />}
+      <span className={s.guideTitle}>{g.title}</span>
+    </Link>
+  </li>)}</ul>;
 }
 
 /** Tool cards with each calculator's own art, for pages that link released tools. */

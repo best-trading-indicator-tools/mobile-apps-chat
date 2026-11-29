@@ -22,7 +22,29 @@ function filter(){const values=Object.fromEntries(names.map(name=>[name,document
 form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('submit',event=>event.preventDefault());document.getElementById('reset').addEventListener('click',()=>{form.reset();filter();});filter();
 </script></body></html>\n`;
 const reviewedAt = notes.map(note => note.checkedAt).sort().at(-1);
-const outputs = { 'public/research/founder-visuals/catalog.json': JSON.stringify({ reviewedAt, count: visuals.length, notes }, null, 2) + '\n', 'public/research/founder-visuals/index.html': html };
+
+/** Pixel size of a saved WebP, PNG or JPEG (some .jpg files are PNG inside), read from its header, so pages can skip figures too wide or tall to read. */
+function imageSize(path) {
+  const b = readFileSync(path);
+  if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+    const chunk = b.toString('ascii', 12, 16);
+    if (chunk === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+    if (chunk === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+    if (chunk === 'VP8L') { const bits = b.readUInt32LE(21); return [(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]; }
+  }
+  if (b.toString('ascii', 1, 4) === 'PNG') return [b.readUInt32BE(16), b.readUInt32BE(20)];
+  if (b[0] === 0xff && b[1] === 0xd8) {
+    for (let i = 2; i < b.length - 9;) {
+      if (b[i] !== 0xff) { i++; continue; }
+      const marker = b[i + 1];
+      if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)];
+      i += 2 + b.readUInt16BE(i + 2);
+    }
+  }
+  throw new Error(`Unreadable image size: ${path}`);
+}
+const sizes = Object.fromEntries([...new Set(visuals.map(v => new URL(v.url).pathname))].sort().map(path => [path, imageSize('public' + path)]));
+const outputs = { 'public/research/founder-visuals/catalog.json': JSON.stringify({ reviewedAt, count: visuals.length, notes }, null, 2) + '\n', 'public/research/founder-visuals/index.html': html, 'src/data/research-visual-sizes.json': JSON.stringify(sizes) + '\n' };
 for (const [path, content] of Object.entries(outputs)) {
   if (process.argv.includes('--check')) { if (readFileSync(path, 'utf8') !== content) throw new Error(`Stale visual library: ${path}. Run npm run visuals:build.`); }
   else writeFileSync(path, content);

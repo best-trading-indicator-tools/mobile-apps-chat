@@ -7,6 +7,7 @@ import { TOOL_RELEASES } from '../src/lib/tool-calendar';
 import { PERSONA_ROSTER } from '../src/lib/founders';
 import { GLOSSARY, getTerm } from '../src/lib/seo/glossary';
 import { PLAYBOOKS, playbookDecisions, playbookMentors } from '../src/lib/seo/playbooks';
+import { playbookVisuals } from '../src/lib/seo/playbook-visuals';
 import { APP_ENTITIES } from '../src/lib/seo/apps';
 import { COMPARISONS } from '../src/lib/seo/comparisons';
 import { REVENUE_ROWS, revenueStats } from '../src/lib/seo/revenue-index';
@@ -39,6 +40,22 @@ test('playbooks have mentors, decisions and valid references', () => {
     for (const t of p.terms) assert.ok(getTerm(t), `${p.slug} → unknown term ${t}`);
     for (const t of p.tools) assert.ok(TOOLS.has(t), `${p.slug} → unknown tool ${t}`);
     assert.ok(p.description.length <= 200);
+  }
+});
+
+test('playbooks show readable, attributed source figures from several sources', () => {
+  const withFigures = ['paywalls', 'subscriptions', 'ugc', 'paid-acquisition', 'onboarding', 'organic-growth', 'seo-and-aso', 'bootstrapping'];
+  for (const p of PLAYBOOKS) {
+    const visuals = playbookVisuals(p, 7);
+    if (withFigures.includes(p.slug)) assert.ok(visuals.length >= 5, `${p.slug} needs source figures`);
+    unique(visuals.map(v => v.id));
+    for (const v of visuals) {
+      assert.ok(v.src.startsWith('/research/') && readFileSync('public' + v.src).length > 0, `${p.slug} → missing file ${v.src}`);
+      assert.match(v.sourceUrl, /^https?:\/\//, `${p.slug} → ${v.id} has no source link`);
+      assert.ok(v.credit && v.caption, `${p.slug} → ${v.id} needs a credit and caption`);
+      if (v.width && v.height) assert.ok(v.width / v.height <= 2.4 && v.width / v.height >= 0.45, `${p.slug} → ${v.id} is a strip`);
+      assert.doesNotMatch(v.title + v.caption, /gaming|\bgames?\b/i, `${p.slug} → ${v.id} is a game benchmark`);
+    }
   }
 });
 

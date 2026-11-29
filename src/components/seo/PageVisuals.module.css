@@ -121,6 +121,31 @@
 .panelNames { font-size: 15px; font-weight: 600; line-height: 1.4; color: #f1f3f5; }
 .panelSub { margin-top: 2px; font-size: 13px; line-height: 1.45; color: #9ba1aa; }
 
+/* Playbooks: figures saved from the sources */
+.figLead, .fig { display: flex; flex-direction: column; margin: 0; overflow: hidden; border: 1px solid #2a2c31; border-radius: 20px; background: #0e0f11; }
+.figLead { margin-top: 28px; animation: rise .6s 120ms cubic-bezier(.2, .7, .2, 1) both; }
+.figFrame { display: flex; align-items: center; justify-content: center; padding: 12px; background: #16171b; border-bottom: 1px solid #23252a; }
+.figFrame img { display: block; width: auto; max-width: 100%; height: auto; max-height: 420px; border-radius: 10px; transition: transform .25s cubic-bezier(.2, .7, .2, 1); }
+.figFrame:hover img, .figFrame:focus-visible img { transform: scale(1.015); }
+.figLead .figFrame { padding: 14px; }
+.figLead .figFrame img { max-height: 520px; }
+.fig .figFrame { flex: 1; min-height: 180px; }
+.figCaption { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; }
+.figBasis { align-self: flex-start; padding: 2px 8px; border: 1px solid #3a2a20; border-radius: 6px; background: #1d1611; font-size: 12px; font-weight: 600; letter-spacing: .02em; color: #ff8a52; }
+.figText { font-size: 14px; line-height: 1.5; color: #d8d7d5; }
+.figCredit { font-size: 13px; line-height: 1.4; color: #9ba1aa; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #3a3d43; }
+.figCredit:hover, .figCredit:focus-visible { color: #f1f3f5; text-decoration-color: #ff6b2c; }
+.figLead .figText { font-size: 15px; }
+.figPair { margin: 16px 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.figSingle { margin: 16px 0; }
+@media (max-width: 640px) { .figPair { grid-template-columns: 1fr; } }
+
+/* Playbooks: guide cards with cover art */
+.guideCards { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.guideCard { display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 8px 8px 14px; border: 1px solid #2c2f34; border-radius: 16px; background: #121316; transition: border-color .16s; }
+.guideCard:hover, .guideCard:focus-visible { border-color: #ff6b2c; }
+.guideTitle { padding: 0 6px; font-size: 15px; font-weight: 600; line-height: 1.35; color: #f1f3f5; }
+
 /* Tool art cards */
 .toolCards { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
 .toolCard { display: flex; flex-direction: column; height: 100%; overflow: hidden; border: 1px solid #2c2f34; border-radius: 16px; background: #121316; transition: border-color .16s; }
@@ -182,6 +207,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .wallItem, .stack i, .stage, .gate li, .mcpNode, .answerLines i, .faceLeft, .faceRight, .vs, .answerPhoto, .panelFaces li { animation: none; }
+  .wallItem, .stack i, .stage, .gate li, .mcpNode, .answerLines i, .faceLeft, .faceRight, .vs, .answerPhoto, .panelFaces li, .figLead { animation: none; }
   .mcpPacket { animation: none; opacity: 0; }
 }
