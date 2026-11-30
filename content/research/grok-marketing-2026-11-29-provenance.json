@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-30",
+  "label": "shared general knowledge / channel attribution and acquisition channels (NerdSip); shared general knowledge / organic short-form conversion (Jake Coppen) (Grok intake 2026-11-29)",
+  "requestedBy": "Daily Grok marketing intake for 2026-11-29 (docs/grok-marketing-daily.md).",
+  "coverage": "Two shared X sources: Curlheinz's post with its full linked X article (read via the FxTwitter mirror, 4 of 7 images saved) and Jake Coppen's 29:44 video post (audio transcribed in full with local faster-whisper medium.en; no image saved, the frames are iPad drawings and his own example posts).",
+  "notes": [
+    "nerdsip-how-did-you-find-us-paying-users-by-channel-2026-11-29",
+    "nerdsip-satellite-pages-press-paid-breakeven-2026-11-29",
+    "jake-coppen-bottom-of-funnel-bio-cta-screen-hard-soft-2026-11-29"
+  ],
+  "transcripts": [
+    {
+      "noteId": "jake-coppen-bottom-of-funnel-bio-cta-screen-hard-soft-2026-11-29",
+      "source": "https://x.com/jakecoppen/status/2127046675814310216",
+      "media": "https://video.twimg.com/amplify_video/2127037172259618816 (HLS audio, 128 kbps)",
+      "durationSeconds": 1784,
+      "method": "faster-whisper medium.en, int8, 13 chunks of 140 s, read in full",
+      "transcriptKeptLocally": false
+    }
+  ],
+  "assets": [
+    {
+      "visualId": "nerdsip-paying-users-by-channel",
+      "sourcePost": "https://x.com/Curlh1/status/2127135773807857667",
+      "originalFile": "https://pbs.twimg.com/media/HYUMtAHW4AAq_wl?format=jpg&name=orig",
+      "originalSha256": "9da38521cab27ef5000411f6a6031ff7df41de320cbd7bab192dc5e18b2d2a99",
+      "path": "public/research/nerdsip-channel-results/paying-users-by-channel.webp",
+      "width": 2400,
+      "height": 1354,
+      "savedSha256": "77f17aef174e393e66b8820ffced6e32ea534c98398c67bbe21a24888aca6972",
+      "decodedPixelsSha256": "cdd7246c2df97b701ca129fde978f62e716bca0d65c539f784a165471856621b",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup. English original, no redraw needed.",
+      "visualReview": "Inspected after saving: title \"Where our paying users came from\", subtitle \"336 from Google and AI chats. Every other channel together: 65.\", nine horizontal bars with values (Google search 216, AI chats 120, Reddit 14, App Store search 14, A friend 14, TikTok 11, YouTube 8, Newspapers 4, Launch directories 0), the author's handwritten note card (\"That's right. 38M views on TikTok have given us ~11 paying customers ?!\", \"exp. #3,083\") and the footer with the 22,540-answer denominator. All labels complete. No webcam, no photo.",
+      "reviewed": true
+    },
+    {
+      "visualId": "nerdsip-tiktok-views-vs-signups",
+      "sourcePost": "https://x.com/Curlh1/status/2127135773807857667",
+      "originalFile": "https://pbs.twimg.com/media/HYUO6lgWcAAMR57?format=png&name=orig",
+      "originalSha256": "5f73ec3e25e443075b5c78c1dcca15faa025dd5e1153351cc73fde3367a020cd",
+      "path": "public/research/nerdsip-channel-results/tiktok-views-vs-signups.webp",
+      "width": 1120,
+      "height": 904,
+      "savedSha256": "4129e5823b0cf85e604306d8e627425277780c6e97c8a7a297dea84858a71bd7",
+      "decodedPixelsSha256": "7244153eefce3b26ae92f93d632a19710ca113ffc4aecf1bf3a460b34b95249c",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded PNG. No AI cleanup. English original, no redraw needed.",
+      "visualReview": "Inspected after saving: four stat cards (TikTok accounts 14 as of Nov 28, 2026; posts 3,083; total views 37.8M; sign-ups 756, 11 paying today), a daily views bar chart (0-3M axis, \"3.1M views on Nov 7\") and a daily sign-ups bar chart (0-30 axis, \"26 sign-ups that day\") from Oct 20 to Nov 28, and the footer note. All labels complete. No webcam, no photo.",
+      "reviewed": true
+    },
+    {
+      "visualId": "nerdsip-channel-tier-list",
+      "sourcePost": "https://x.com/Curlh1/status/2127135773807857667",
+      "originalFile": "https://pbs.twimg.com/media/HYULZ4bW0AAU2oB?format=jpg&name=orig",
+      "originalSha256": "d7e7e1b69937f3ab3d3a02ca45fe0468d5b0b3bf5acebac0010ee22f51ee0041",
+      "path": "public/research/nerdsip-channel-results/channel-tier-list.webp",
+      "width": 2400,
+      "height": 1626,
+      "savedSha256": "d796bfdc4d9a0e223181fbbc7c8ab6b45201ea7588031aa6d6c894172569bd94",
+      "decodedPixelsSha256": "1ae1a97e4aef8db13a096ce3419164901cbbd40204e0b4a8df7c2b6d7be982eb",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup. English original, no redraw needed.",
+      "visualReview": "Inspected after saving: \"App marketing tier list (for us, this year)\", \"our real numbers, Nov 2026\", rows S to F with every card's label and figures readable (SEO + GEO 8,821 sign-ups to 336 paying; satellite pages; newspapers 2 articles, 96 sign-ups, 4 paying; awards, radio; Reddit 502 to 14; YouTube 186 to 8; App Store search 794 to 14; TikTok 37.8M views to 11 paying; launch directories 1 sign-up, 0 paying; paid ads 10 cents back per $1; bought reviews; shady link sellers) and the footer definition. Emoji icons only, no webcam, no photo.",
+      "reviewed": true
+    },
+    {
+      "visualId": "nerdsip-satellite-page-agent-loop",
+      "sourcePost": "https://x.com/Curlh1/status/2127135773807857667",
+      "originalFile": "https://pbs.twimg.com/media/HYUM2Z9WoAAz54-?format=png&name=orig",
+      "originalSha256": "94b930edfa92e1c9c1a2d0197046189449b4342e89de305f7008b0f625642036",
+      "path": "public/research/nerdsip-channel-results/satellite-page-agent-loop.webp",
+      "width": 2400,
+      "height": 940,
+      "savedSha256": "aa814d66eeda63bdf73e533076a7e9f86b24e46ed758dab0f73b3f8eb51ee088",
+      "decodedPixelsSha256": "c8f12fd2ddba7f1385fdc4cfdd2942cd7337646931e060903571c9f53a66a89b",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded PNG. No AI cleanup. English original, no redraw needed.",
+      "visualReview": "Inspected after saving: title \"Let an agent run your satellite pages\", subtitle, five step boxes (Brief, Research, Build, Deploy, Measure) with their descriptions and the return arrow \"refresh what slips, build the next page\". All labels complete. No webcam, no photo, no logo.",
+      "reviewed": true
+    }
+  ]
+}

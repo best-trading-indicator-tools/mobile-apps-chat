@@ -4170,6 +4170,38 @@
         "question": "My founder YouTube videos get a low click-through rate. How should I write the title and thumbnail?",
         "guidance": "Cite Kyle (@KyleAM15): every package needs an outcome and an open loop; pick a thumbnail concept first (belief reversal, desired outcome, blind mechanism, before/after, escalation, freeze frame), build background, subject and text, make the text make the viewer need the title, and build titles from topic, outcome (so-what test), mechanism, proof and hook. Add Matt Epstein's rule that the title, thumbnail and opening keep one promise.",
         "answerBoundary": "Strategist framework from education channels with no CTR results shown."
+      },
+      {
+        "sourceId": "nerdsip-how-did-you-find-us-paying-users-by-channel-2026-11-29",
+        "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+        "sourceTitle": "NerdSip: a \"How did you find us?\" screen ranks channels by paying users",
+        "question": "Our TikTok accounts have millions of views but almost no paying users. How do I find out which channel actually brings our paying users?",
+        "guidance": "Cite Curlheinz (NerdSip): add one shuffled \"How did you find us?\" screen at sign-up with an \"Other\" field, save the answer with the account and judge each channel by paying users. After 22,540 answers, Google search brought 216 payers and AI chats 120, while 37.8M TikTok views across 14 accounts brought 756 sign-ups and 11 payers. Track payers per 1,000 clicks and accounts per million views every month.",
+        "answerBoundary": "Self-reported, one low-priced micro-learning app with soft app mentions; self-reported attribution under-credits TikTok. Other app founders in the library report far better view-to-download rates when the app is on screen."
+      },
+      {
+        "sourceId": "nerdsip-how-did-you-find-us-paying-users-by-channel-2026-11-29",
+        "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+        "sourceTitle": "NerdSip: vanity numbers vs paying customers",
+        "question": "Our Google clicks keep going up but paying users are not. Are these vanity metrics, and what should we track instead?",
+        "guidance": "Report NerdSip's case: Google clicks climbed all year (168K), yet in early summer, with about a third of today's clicks, they won twice as many paying customers, a sixfold drop in click-to-customer the founder blames on broad off-topic pages and AI answers. Rank pages by sign-ups, track paying customers per 1,000 clicks and build more of what converts.",
+        "answerBoundary": "Self-reported single-app observation; the causes are the founder's hypotheses."
+      },
+      {
+        "sourceId": "nerdsip-satellite-pages-press-paid-breakeven-2026-11-29",
+        "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+        "sourceTitle": "NerdSip: break-even install price before paid ads",
+        "question": "Should I start running paid ads for my $5 a month learning app? How much can I pay per install?",
+        "guidance": "Give NerdSip's break-even maths: if 3 in 100 users pay and a payer brings about $25, an install is worth about $0.75, so any higher cost per install loses money. NerdSip spent about $4,000 across Reddit, Meta, Google, ChatGPT, Apple and TikTok and earned back about 10 cents per dollar. Compute your own break-even first, test search ads first with a small capped budget, judge on paying users and wait four days for late install reports.",
+        "answerBoundary": "Self-reported small test by one low-priced app; paid social can work when price and paying rate support the CPI."
+      },
+      {
+        "sourceId": "jake-coppen-bottom-of-funnel-bio-cta-screen-hard-soft-2026-11-29",
+        "sourceUrl": "https://x.com/jakecoppen/status/2127046675814310216",
+        "sourceTitle": "Jake Coppen: bio, CTA slide and hard vs soft CTAs",
+        "question": "My app's slideshows get views but nobody downloads. What should my bio and last slide say?",
+        "guidance": "Cite Jake Coppen (Scratch AI): a visitor gives your profile about 10 seconds, so keep the bio to one download line and the link (\"play better golf with Scratch.ai, download today\"). End slideshows on a CTA slide that shows the app on a phone, names it and adds the App Store badge and \"link in bio\"; hard CTAs convert more per 1,000 views while soft ones get more views, so mix them, and add a comment-to-DM keyword. Mention that endy and Matheus Gobbi place the app differently and suggest testing it.",
+        "answerBoundary": "Self-reported golf-app practice with no conversion data shown; he sells a content tool."
       }
     ]
   },

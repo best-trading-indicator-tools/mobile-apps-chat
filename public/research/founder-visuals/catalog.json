@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-28",
-  "count": 358,
+  "reviewedAt": "2026-11-30",
+  "count": 362,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -17351,6 +17351,167 @@
       "summary": "Self-reported, part 5 of 7: affiliates and budget. He shares his affiliate dashboard: $3,134,962 revenue generated, 21,012 referrals, 14,034 paying customers and 1,115 promoters since the project began, and says this leaves out paid creator placements. Commission is 20 to 30% (30% at the top). Some affiliates, he says, earn more from the program than from their own e-commerce. The share of revenue paid out falls with time: at first most sales carry a commission, then the brand gets known and more people come direct. What he credits: a product that converts, simple marketing, teaching each feature, training material for affiliates, and going to talk to every new e-commerce community (a call, a demo). On budget he cannot give a split (\"it comes in from everywhere\"): spend is steered in monthly envelopes per channel, as much as possible goes to creators, and one envelope pays for calls with experts. Attribution is messy: cookies double-count subscribers who later click an ad, and they tried tracking tools for it. Failed acquisition tests cost them about 20K each; he sees that as an edge over smaller rivals for whom it is a whole month's budget, and says the time to take such risks is once salaries and cash reserves are covered.",
       "application": "Sauce synthesis: open an affiliate program once the product converts cold visitors, with a recurring commission you can afford for the customer's lifetime, a page of ready material, and a personal demo for each community or creator who teaches your users. Review monthly what share of affiliate sales came from people who already knew you. Set a fixed monthly amount you are willing to lose on tests. Proposals.",
       "limits": "Self-reported: the dashboard was shown on screen and is not audited; \"revenue generated\" is what the tool attributes to affiliate links, not extra revenue, and he says himself that attribution double-counts. The captions name the tool as \"Force promoteur\", read here as FirstPromoter. The program sells to people who teach e-commerce for a living, an unusually motivated affiliate base. Conflict of interest: the first link under the video is the podcast's own TrendTrack affiliate link with a discount code. Complementary with Saurav (saurav-salesrobot-bootstrapped-saas-channels-2026-11-19: affiliates about 20% of new MRR) and Benny (give affiliates as much margin as you can at the start). Context-dependent with Tibo, who warns that coupon and brand-name placements claim buyers who were coming anyway, and with growth-gems-referral-programs-realistic (user referrals were about 2% of growth for one app: a different mechanism from paid affiliates). Proposed test: for one month, pay no commission on sales where the buyer had visited the site before the affiliate click, and see how much attributed revenue remains. Not a Sauce mentor's own experience."
+    },
+    {
+      "id": "nerdsip-how-did-you-find-us-paying-users-by-channel-2026-11-29",
+      "title": "NerdSip: a \"How did you find us?\" screen (22,540 answers) shows Google and AI chats brought 336 payers, 37.8M TikTok views brought 11",
+      "author": "Curlheinz (@Curlh1), founder of NerdSip, a micro-learning app (15,000+ users, \"a few thousand dollars\" a month)",
+      "url": "https://x.com/Curlh1/status/2127135773807857667",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "how did you find us",
+        "attribution survey",
+        "paying users per channel",
+        "vanity metrics",
+        "TikTok conversion",
+        "SEO vs TikTok",
+        "AI chat referrals",
+        "nerdsip"
+      ],
+      "activationTopics": [
+        "nerdsip",
+        "curlh1",
+        "curlheinz"
+      ],
+      "activationPhrases": [
+        "how did you find us",
+        "how did you hear about us",
+        "which channel actually brings",
+        "is tiktok worth it for my app",
+        "views but no paying",
+        "google clicks",
+        "traffic but no sales",
+        "vanity metrics"
+      ],
+      "coverage": "Post and full linked X article read via the FxTwitter mirror on 2026-11-30; split into two notes; 4 of 7 images saved uncropped.",
+      "summary": "Self-reported (X article, 29 Nov 2026). One sign-up screen asks \"How did you find NerdSip?\": channels plus \"Other\", order shuffled so the first option does not win, answer saved with the account, every channel judged by paying users. 22,540 answers. Sign-ups to payers: Google + AI chats 8,821 to 336 (Google 216, AI chats 120); App Store search 794 to 14; Reddit 502 to 14; YouTube 186 to 8; two local newspaper articles 96 to 4; TikTok 756 to 11; launch directories 0 payers. He says 3.9 of every 100 Google accounts pay against 1.5 from TikTok. TikTok: 14 faceless niche accounts, 3,083 posts since January, 37.8M views, best day 3.1M; about 112,000 views per new account over the last 40 days (~9 per million views). Vanity warning: Google clicks kept climbing (168K this year), yet in early summer, with a third of today's clicks, they won twice as many payers, a ~6x drop he blames on broad off-topic pages and AI answers. Rules: track payers per 1,000 clicks and accounts per million views monthly, rank pages by sign-ups. He keeps TikTok for brand recognition and fast idea tests, as a one-year, thousands-of-posts commitment.",
+      "application": "Sauce synthesis: add the shuffled question before judging any channel, and compare channels on payers per sign-up and per 1,000 visitors or million views, not on views or clicks.",
+      "limits": "Self-reported, own dashboards, not audited; self-reported attribution under-credits TikTok when viewers later search Google. One low-priced learning app, niche accounts not about the app, soft mention. Conflict of interest: none sold; he recommends two slideshow tools. Complementary with David Attias's attribution deck and Jake Mor (friends pay 2x). Context-dependent with Jake Coppen (jake-coppen-scratch-ai-outlier-multiple-organic-playbook-2026-11-26: 70K users from slideshows) and Vadim Savin (vadim-savin-per-post-funnel-2026-11-25: ~1 download per 1,000 views, ~100x NerdSip): their posts show the app to buyers. Proposed test: 4 weeks, app on screen as the fix in half of one account's slideshows vs soft mention; compare accounts per million views and payers, guardrail views above 70% of normal.",
+      "visuals": [
+        {
+          "id": "nerdsip-paying-users-by-channel",
+          "title": "NerdSip paying users by their answer to \"How did you find us?\" (22,540 answers, Nov 2026)",
+          "url": "https://gimmethesauce.com/research/nerdsip-channel-results/paying-users-by-channel.webp",
+          "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+          "basis": "self-reported",
+          "topics": [
+            "how did you find us",
+            "paying users per channel",
+            "SEO vs TikTok",
+            "AI chat referrals"
+          ],
+          "caption": "Curlheinz's chart: NerdSip paying users today by onboarding answer (22,540 answers, Nov 2026): Google search 216, AI chats 120, Reddit 14, App Store search 14, a friend 14, TikTok 11, YouTube 8, newspapers 4, launch directories 0. Self-reported, one app.",
+          "publisher": "Curlheinz (@Curlh1), NerdSip",
+          "speaker": "Curlheinz",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "Which channels bring paying users, judged by payers rather than views."
+        },
+        {
+          "id": "nerdsip-tiktok-views-vs-signups",
+          "title": "NerdSip TikTok: daily views across 14 accounts vs new accounts that answered \"TikTok\", Oct 20 to Nov 28, 2026",
+          "url": "https://gimmethesauce.com/research/nerdsip-channel-results/tiktok-views-vs-signups.webp",
+          "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+          "basis": "self-reported",
+          "topics": [
+            "TikTok conversion",
+            "vanity metrics",
+            "faceless TikTok accounts",
+            "views to sign-ups"
+          ],
+          "caption": "Curlheinz's dashboard, Oct 20 to Nov 28, 2026: 14 TikTok accounts, 3,083 posts, 37.8M views, 756 sign-ups, 11 paying; daily views peak at 3.1M on Nov 7 while TikTok sign-ups peak at 26. Self-reported, one app.",
+          "publisher": "Curlheinz (@Curlh1), NerdSip",
+          "speaker": "Curlheinz",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "Which channels bring paying users, judged by payers rather than views."
+        }
+      ]
+    },
+    {
+      "id": "nerdsip-satellite-pages-press-paid-breakeven-2026-11-29",
+      "title": "NerdSip: an AI agent that builds free-tool \"satellite\" pages daily, local press that beat 3,083 TikTok posts, and the break-even install price before paid ads",
+      "author": "Curlheinz (@Curlh1), founder of NerdSip, a micro-learning app (15,000+ users, \"a few thousand dollars\" a month)",
+      "url": "https://x.com/Curlh1/status/2127135773807857667",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "satellite pages",
+        "SEO free tools",
+        "AI agent SEO",
+        "local press",
+        "launch directories",
+        "paid backlinks",
+        "break-even CPI",
+        "nerdsip"
+      ],
+      "activationTopics": [
+        "nerdsip",
+        "curlh1",
+        "curlheinz"
+      ],
+      "activationPhrases": [
+        "satellite page",
+        "free tool pages",
+        "seo with an ai agent",
+        "get press for my app",
+        "pitch a journalist",
+        "launch directories",
+        "buy backlinks",
+        "pay per install",
+        "start running paid ads",
+        "break even cpi"
+      ],
+      "coverage": "Post and full linked X article read via the FxTwitter mirror on 2026-11-30; split into two notes; 4 of 7 images saved uncropped.",
+      "summary": "Self-reported (X article, 29 Nov 2026). Satellite pages: small useful pages beside the product (free tools, calculators, quizzes, interactive or 3D explainers) on topics an AI answer cannot satisfy, each linking to the app; NerdSip built 612 articles and 33 free tools this year. Setup: Cloudflare Pages, an API token so the agent deploys with Wrangler, a Search Console service account so it reads clicks, a written brief (goal, audience, quality bar, what needs approval), run daily with a short report. No thin \"10 facts\" pages. An August 2026 eclipse page got 1,500 Google clicks in four hours. Skip paid dofollow links (Google requires rel=\"sponsored\"); 20 to 30 launch directories brought almost nothing. Press: two local newspaper articles brought 96 accounts and 4 payers, about 200x TikTok per piece of work; pitch the person (local founder story, five sentences, one number, app named once), follow up once; free awards only. Paid ads: ~$4,000 on Reddit, Meta, Google, ChatGPT, Apple and TikTok earned back about 10 cents per dollar (Reddit ~EUR 73 per install, a Meta test 22 installs and no payer). Break-even: if 3 in 100 users pay and a payer brings ~$25, an install is worth ~$0.75; a $50/month tool can afford a $20 install, a $5 app cannot. Test search ads first, hard budget cap, judge on payers, wait 4 days for late reports.",
+      "application": "Sauce synthesis: before any paid test, compute break-even CPI = paying rate x revenue per payer; for SEO, prefer a few useful tools on your problem space over volume articles, judged by sign-ups.",
+      "limits": "Self-reported by one low-priced learning app in Germany; the ad result is a ~$4,000 test over three months. Conflict of interest: none sold. AI pages at volume can trip Google's scaled-content policies. Complementary with Vincent Alonzi (vincent-alonzi-trendtrack-1m-mrr-seo-free-tools-churn-ltv-2026-11-20: ~$100K MRR from SEO free tools), Steven (stevbuilds-answer-first-blog-6-week-wait-2026-11-26) and Adapty (adapty-apple-ads-2026-vs-other-paid: search installs pay ~2x). Context-dependent with the Meta playbooks: paid social works when price and paying rate support the CPI. No direct conflict found. Proposed test: Apple Ads on 5 exact problem keywords for 14 days, hard cap, stop if cost per payer exceeds revenue per payer at day 30.",
+      "visuals": [
+        {
+          "id": "nerdsip-channel-tier-list",
+          "title": "NerdSip's app marketing tier list for 2026, with sign-ups and paying users per channel",
+          "url": "https://gimmethesauce.com/research/nerdsip-channel-results/channel-tier-list.webp",
+          "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+          "basis": "self-reported",
+          "topics": [
+            "channel ranking",
+            "SEO free tools",
+            "local press",
+            "launch directories",
+            "paid ads break-even"
+          ],
+          "caption": "Curlheinz's tier list for NerdSip, Nov 2026: S SEO + GEO (8,821 sign-ups, 336 paying); A satellite pages, newspapers (96 sign-ups, 4 paying), awards; B Reddit (502, 14), YouTube (186, 8), App Store search (794, 14); C TikTok (37.8M views, 11 paying); D launch directories; F paid ads (10 cents back per $1), bought reviews, link sellers. Self-reported.",
+          "publisher": "Curlheinz (@Curlh1), NerdSip",
+          "speaker": "Curlheinz",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "Which acquisition channels to invest in first for a small, low-priced app."
+        },
+        {
+          "id": "nerdsip-satellite-page-agent-loop",
+          "title": "Let an agent run your satellite pages: brief, research, build, deploy, measure, every day",
+          "url": "https://gimmethesauce.com/research/nerdsip-channel-results/satellite-page-agent-loop.webp",
+          "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+          "basis": "conceptual",
+          "topics": [
+            "satellite pages",
+            "programmatic SEO with AI agents",
+            "Google Search Console",
+            "Cloudflare Pages"
+          ],
+          "caption": "Curlheinz's diagram: a daily agent loop for satellite pages: brief, research (Reddit, Substack, news), build (free tools, quizzes, 3D explainers), deploy (Cloudflare Pages via Wrangler), measure (Search Console), then refresh what slips. Conceptual, no results.",
+          "publisher": "Curlheinz (@Curlh1), NerdSip",
+          "speaker": "Curlheinz",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "How to set up an AI agent that builds and maintains free-tool SEO pages around an app."
+        }
+      ]
     },
     {
       "id": "tim-gabe-product-design-trust",

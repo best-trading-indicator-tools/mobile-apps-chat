@@ -32085,5 +32085,208 @@
     "application": "Sauce synthesis for app and SaaS founders on YouTube: write 3 packages per video from different concepts, put your strongest real proof (revenue, downloads) on the thumbnail or in the title, and keep the title, thumbnail and first seconds on one promise. Proposals.",
     "limits": "Self-reported: his client view count is in his bio, with no per-video CTR or A/B results; examples are education, health and finance channels, not app channels. Complementary with Matt Epstein (matt-epstein-video-hook-visuals: title, thumbnail and opening consistency), Briar Cochran (briar-cochran-curiosity-open-loops-and-bridging-to-an-offer: curiosity as a withheld payoff) and Think Media's channel audit (think-media-youtube-channel-audit). No direct conflict found. Proposed test: use YouTube's title and thumbnail test on the next 3 uploads with one outcome-led and one mechanism-led package each; keep the pattern with the higher watch-time share after 7 days. Not a Sauce mentor's own experience.",
     "visuals": []
+  },
+  {
+    "id": "nerdsip-how-did-you-find-us-paying-users-by-channel-2026-11-29",
+    "title": "NerdSip: a \"How did you find us?\" screen (22,540 answers) shows Google and AI chats brought 336 payers, 37.8M TikTok views brought 11",
+    "author": "Curlheinz (@Curlh1), founder of NerdSip, a micro-learning app (15,000+ users, \"a few thousand dollars\" a month)",
+    "url": "https://x.com/Curlh1/status/2127135773807857667",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-29",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "how did you find us",
+      "attribution survey",
+      "paying users per channel",
+      "vanity metrics",
+      "TikTok conversion",
+      "SEO vs TikTok",
+      "AI chat referrals",
+      "nerdsip"
+    ],
+    "activationTopics": [
+      "nerdsip",
+      "curlh1",
+      "curlheinz"
+    ],
+    "activationPhrases": [
+      "how did you find us",
+      "how did you hear about us",
+      "which channel actually brings",
+      "is tiktok worth it for my app",
+      "views but no paying",
+      "google clicks",
+      "traffic but no sales",
+      "vanity metrics"
+    ],
+    "coverage": "Post and full linked X article read via the FxTwitter mirror on 2026-11-30; split into two notes; 4 of 7 images saved uncropped.",
+    "summary": "Self-reported (X article, 29 Nov 2026). One sign-up screen asks \"How did you find NerdSip?\": channels plus \"Other\", order shuffled so the first option does not win, answer saved with the account, every channel judged by paying users. 22,540 answers. Sign-ups to payers: Google + AI chats 8,821 to 336 (Google 216, AI chats 120); App Store search 794 to 14; Reddit 502 to 14; YouTube 186 to 8; two local newspaper articles 96 to 4; TikTok 756 to 11; launch directories 0 payers. He says 3.9 of every 100 Google accounts pay against 1.5 from TikTok. TikTok: 14 faceless niche accounts, 3,083 posts since January, 37.8M views, best day 3.1M; about 112,000 views per new account over the last 40 days (~9 per million views). Vanity warning: Google clicks kept climbing (168K this year), yet in early summer, with a third of today's clicks, they won twice as many payers, a ~6x drop he blames on broad off-topic pages and AI answers. Rules: track payers per 1,000 clicks and accounts per million views monthly, rank pages by sign-ups. He keeps TikTok for brand recognition and fast idea tests, as a one-year, thousands-of-posts commitment.",
+    "application": "Sauce synthesis: add the shuffled question before judging any channel, and compare channels on payers per sign-up and per 1,000 visitors or million views, not on views or clicks.",
+    "limits": "Self-reported, own dashboards, not audited; self-reported attribution under-credits TikTok when viewers later search Google. One low-priced learning app, niche accounts not about the app, soft mention. Conflict of interest: none sold; he recommends two slideshow tools. Complementary with David Attias's attribution deck and Jake Mor (friends pay 2x). Context-dependent with Jake Coppen (jake-coppen-scratch-ai-outlier-multiple-organic-playbook-2026-11-26: 70K users from slideshows) and Vadim Savin (vadim-savin-per-post-funnel-2026-11-25: ~1 download per 1,000 views, ~100x NerdSip): their posts show the app to buyers. Proposed test: 4 weeks, app on screen as the fix in half of one account's slideshows vs soft mention; compare accounts per million views and payers, guardrail views above 70% of normal.",
+    "visuals": [
+      {
+        "id": "nerdsip-paying-users-by-channel",
+        "title": "NerdSip paying users by their answer to \"How did you find us?\" (22,540 answers, Nov 2026)",
+        "url": "https://gimmethesauce.com/research/nerdsip-channel-results/paying-users-by-channel.webp",
+        "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+        "basis": "self-reported",
+        "topics": [
+          "how did you find us",
+          "paying users per channel",
+          "SEO vs TikTok",
+          "AI chat referrals"
+        ],
+        "caption": "Curlheinz's chart: NerdSip paying users today by onboarding answer (22,540 answers, Nov 2026): Google search 216, AI chats 120, Reddit 14, App Store search 14, a friend 14, TikTok 11, YouTube 8, newspapers 4, launch directories 0. Self-reported, one app.",
+        "publisher": "Curlheinz (@Curlh1), NerdSip",
+        "speaker": "Curlheinz",
+        "stage": "acquisition",
+        "kind": "example",
+        "decision": "Which channels bring paying users, judged by payers rather than views."
+      },
+      {
+        "id": "nerdsip-tiktok-views-vs-signups",
+        "title": "NerdSip TikTok: daily views across 14 accounts vs new accounts that answered \"TikTok\", Oct 20 to Nov 28, 2026",
+        "url": "https://gimmethesauce.com/research/nerdsip-channel-results/tiktok-views-vs-signups.webp",
+        "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+        "basis": "self-reported",
+        "topics": [
+          "TikTok conversion",
+          "vanity metrics",
+          "faceless TikTok accounts",
+          "views to sign-ups"
+        ],
+        "caption": "Curlheinz's dashboard, Oct 20 to Nov 28, 2026: 14 TikTok accounts, 3,083 posts, 37.8M views, 756 sign-ups, 11 paying; daily views peak at 3.1M on Nov 7 while TikTok sign-ups peak at 26. Self-reported, one app.",
+        "publisher": "Curlheinz (@Curlh1), NerdSip",
+        "speaker": "Curlheinz",
+        "stage": "acquisition",
+        "kind": "example",
+        "decision": "Which channels bring paying users, judged by payers rather than views."
+      }
+    ]
+  },
+  {
+    "id": "nerdsip-satellite-pages-press-paid-breakeven-2026-11-29",
+    "title": "NerdSip: an AI agent that builds free-tool \"satellite\" pages daily, local press that beat 3,083 TikTok posts, and the break-even install price before paid ads",
+    "author": "Curlheinz (@Curlh1), founder of NerdSip, a micro-learning app (15,000+ users, \"a few thousand dollars\" a month)",
+    "url": "https://x.com/Curlh1/status/2127135773807857667",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-29",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "satellite pages",
+      "SEO free tools",
+      "AI agent SEO",
+      "local press",
+      "launch directories",
+      "paid backlinks",
+      "break-even CPI",
+      "nerdsip"
+    ],
+    "activationTopics": [
+      "nerdsip",
+      "curlh1",
+      "curlheinz"
+    ],
+    "activationPhrases": [
+      "satellite page",
+      "free tool pages",
+      "seo with an ai agent",
+      "get press for my app",
+      "pitch a journalist",
+      "launch directories",
+      "buy backlinks",
+      "pay per install",
+      "start running paid ads",
+      "break even cpi"
+    ],
+    "coverage": "Post and full linked X article read via the FxTwitter mirror on 2026-11-30; split into two notes; 4 of 7 images saved uncropped.",
+    "summary": "Self-reported (X article, 29 Nov 2026). Satellite pages: small useful pages beside the product (free tools, calculators, quizzes, interactive or 3D explainers) on topics an AI answer cannot satisfy, each linking to the app; NerdSip built 612 articles and 33 free tools this year. Setup: Cloudflare Pages, an API token so the agent deploys with Wrangler, a Search Console service account so it reads clicks, a written brief (goal, audience, quality bar, what needs approval), run daily with a short report. No thin \"10 facts\" pages. An August 2026 eclipse page got 1,500 Google clicks in four hours. Skip paid dofollow links (Google requires rel=\"sponsored\"); 20 to 30 launch directories brought almost nothing. Press: two local newspaper articles brought 96 accounts and 4 payers, about 200x TikTok per piece of work; pitch the person (local founder story, five sentences, one number, app named once), follow up once; free awards only. Paid ads: ~$4,000 on Reddit, Meta, Google, ChatGPT, Apple and TikTok earned back about 10 cents per dollar (Reddit ~EUR 73 per install, a Meta test 22 installs and no payer). Break-even: if 3 in 100 users pay and a payer brings ~$25, an install is worth ~$0.75; a $50/month tool can afford a $20 install, a $5 app cannot. Test search ads first, hard budget cap, judge on payers, wait 4 days for late reports.",
+    "application": "Sauce synthesis: before any paid test, compute break-even CPI = paying rate x revenue per payer; for SEO, prefer a few useful tools on your problem space over volume articles, judged by sign-ups.",
+    "limits": "Self-reported by one low-priced learning app in Germany; the ad result is a ~$4,000 test over three months. Conflict of interest: none sold. AI pages at volume can trip Google's scaled-content policies. Complementary with Vincent Alonzi (vincent-alonzi-trendtrack-1m-mrr-seo-free-tools-churn-ltv-2026-11-20: ~$100K MRR from SEO free tools), Steven (stevbuilds-answer-first-blog-6-week-wait-2026-11-26) and Adapty (adapty-apple-ads-2026-vs-other-paid: search installs pay ~2x). Context-dependent with the Meta playbooks: paid social works when price and paying rate support the CPI. No direct conflict found. Proposed test: Apple Ads on 5 exact problem keywords for 14 days, hard cap, stop if cost per payer exceeds revenue per payer at day 30.",
+    "visuals": [
+      {
+        "id": "nerdsip-channel-tier-list",
+        "title": "NerdSip's app marketing tier list for 2026, with sign-ups and paying users per channel",
+        "url": "https://gimmethesauce.com/research/nerdsip-channel-results/channel-tier-list.webp",
+        "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+        "basis": "self-reported",
+        "topics": [
+          "channel ranking",
+          "SEO free tools",
+          "local press",
+          "launch directories",
+          "paid ads break-even"
+        ],
+        "caption": "Curlheinz's tier list for NerdSip, Nov 2026: S SEO + GEO (8,821 sign-ups, 336 paying); A satellite pages, newspapers (96 sign-ups, 4 paying), awards; B Reddit (502, 14), YouTube (186, 8), App Store search (794, 14); C TikTok (37.8M views, 11 paying); D launch directories; F paid ads (10 cents back per $1), bought reviews, link sellers. Self-reported.",
+        "publisher": "Curlheinz (@Curlh1), NerdSip",
+        "speaker": "Curlheinz",
+        "stage": "acquisition",
+        "kind": "example",
+        "decision": "Which acquisition channels to invest in first for a small, low-priced app."
+      },
+      {
+        "id": "nerdsip-satellite-page-agent-loop",
+        "title": "Let an agent run your satellite pages: brief, research, build, deploy, measure, every day",
+        "url": "https://gimmethesauce.com/research/nerdsip-channel-results/satellite-page-agent-loop.webp",
+        "sourceUrl": "https://x.com/Curlh1/status/2127135773807857667",
+        "basis": "conceptual",
+        "topics": [
+          "satellite pages",
+          "programmatic SEO with AI agents",
+          "Google Search Console",
+          "Cloudflare Pages"
+        ],
+        "caption": "Curlheinz's diagram: a daily agent loop for satellite pages: brief, research (Reddit, Substack, news), build (free tools, quizzes, 3D explainers), deploy (Cloudflare Pages via Wrangler), measure (Search Console), then refresh what slips. Conceptual, no results.",
+        "publisher": "Curlheinz (@Curlh1), NerdSip",
+        "speaker": "Curlheinz",
+        "stage": "acquisition",
+        "kind": "framework",
+        "decision": "How to set up an AI agent that builds and maintains free-tool SEO pages around an app."
+      }
+    ]
+  },
+  {
+    "id": "jake-coppen-bottom-of-funnel-bio-cta-screen-hard-soft-2026-11-29",
+    "title": "Jake Coppen (Scratch AI): fix the funnel below the views: a download bio, a CTA slide with app name and store badge, hard CTAs for conversion and soft ones for reach",
+    "author": "Jake Coppen (@jakecoppen), co-founder of the golf app Scratch AI (70,000+ users, ~95% organic by his account) and of Volume, a content research tool",
+    "url": "https://x.com/jakecoppen/status/2127046675814310216",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-29",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "bottom of funnel",
+      "bio for app downloads",
+      "call to action slide",
+      "hard CTA vs soft CTA",
+      "watch time benchmark",
+      "comment to DM",
+      "Instagram stories",
+      "jake coppen"
+    ],
+    "activationTopics": [
+      "jakecoppen",
+      "coppen",
+      "bogey boys"
+    ],
+    "activationPhrases": [
+      "link in bio",
+      "bio for my app",
+      "what should my bio",
+      "cta slide",
+      "last slide say",
+      "hard cta",
+      "soft cta",
+      "app store badge",
+      "good watch time",
+      "nobody downloads"
+    ],
+    "coverage": "Post and full 29:44 video, transcribed with local faster-whisper and read in full on 2026-11-30. No image saved (iPad drawings, own example posts). Trial reels, copying and volume repeat his earlier notes.",
+    "summary": "Self-reported (X video, 29 Nov 2026). Funnel: views at the top, downloads at the bottom; a leak below the views (no link in the bio, nowhere obvious to go) can turn a billion views into $0. A visitor gives the profile about 10 seconds: Scratch AI's Instagram bio is only \"play better golf with Scratch.ai, download today\" plus the link; map every step from view to purchase and remove anything confusing. Integrated video ad: his \"POV: I broke 90\" Bogey Boys sketch reused a proven format, showed the app mid-round answering a pain point (no need to open the phone, home-screen widget) at the user's aha moment (a good club recommendation); he says it drove thousands of downloads. Slideshow anatomy: hook slide, middle that delivers the promise (a counterintuitive point with sound reasoning), CTA slide. His CTA slide shows the app on a phone, \"#1 AI golf caddy\" and \"link in bio\"; he would add the App Store badge and the app name so someone who cannot download now finds it later. Hard CTAs (\"download this\") convert more per 1,000 views; soft CTAs (the product shown in use) are better for views and mind share; use both. Benchmarks he uses: aim for 30-60% average watch time (his 1:44 video: 40 s average, 50% still watching at 15 s, 36% at 1:33). Also: a comment-to-DM keyword (\"comment GOLF\" sends the link), always keep a story up (the day's first story gets the most views), cross-post to Instagram, TikTok, YouTube Shorts and Facebook.",
+    "application": "Sauce synthesis: before posting more, audit the path below the views: bio with one download line and link, a last slide naming the app with a store badge, and a keyword DM. Test a hard-CTA version against a soft one on the same slideshow and judge downloads per 1,000 views, not views alone.",
+    "limits": "Self-reported: 70K users and \"thousands of downloads\" from one video are his claims, no conversion data; golf is a niche where viewers are buyers. Conflict of interest: he co-founded Volume and promotes it. Extends his earlier notes (jake-coppen-volume-305x-recipe-slideshow-breakdown); his 15 trial reels a day is context-dependent with one-a-day reports (instagram-trial-reels-spacing-judging-2026-11). Context-dependent with endy (endy-golf-app-organic-funnel-2026-11-19: hard CTAs tanked views) and Matheus Gobbi (matheus-gobbi-carousel-distribution-system-2026-11-18: app around slide 4, no pitch on the last slide). Proposed test: the same slideshow with a final CTA slide vs app only inside the story, alternating 2 weeks; compare downloads per 1,000 views, guardrail views per post.",
+    "visuals": []
   }
 ]

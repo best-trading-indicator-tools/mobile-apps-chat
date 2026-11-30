@@ -1,0 +1,76 @@
+{
+  "day": "2026-11-29",
+  "askedAt": "2026-11-30T06:05:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/Curlh1/status/2127135773807857667",
+      "author": "@Curlh1",
+      "verdict": "filed",
+      "reason": "Full linked X article (Part 2, ~18,500 characters, 7 images): a shuffled \"How did you find us?\" screen with 22,540 answers ranks NerdSip's channels by paying users (Google + AI chats 336 payers, TikTok 11 from 37.8M views), plus satellite free-tool pages run by an agent, local press, launch directories and break-even CPI maths for paid ads. Split into two notes, 4 images saved. Complementary with David Attias's attribution deck, Jake Mor, Vincent Alonzi's SEO free tools and Steven's answer-first blog; context-dependent with Jake Coppen, endy and Vadim Savin on TikTok conversion (test proposed). Course: attribution-signals (signal three) and search-and-ai-answers ('Measure installs, not visits') updated; the second note stays out (break-even bids already taught via Thomas Petit and Max Crakanthorp, SEO pages via Enhancv and Alonzi).",
+      "gate": "results:NerdSip 15,000+ registered users, 'a few thousand dollars every month', 37.8M TikTok views and 22,540 attribution answers, stated in this article, self-reported",
+      "noteIds": [
+        "nerdsip-how-did-you-find-us-paying-users-by-channel-2026-11-29",
+        "nerdsip-satellite-pages-press-paid-breakeven-2026-11-29"
+      ]
+    },
+    {
+      "url": "https://x.com/jakecoppen/status/2127046675814310216",
+      "author": "@jakecoppen",
+      "verdict": "filed",
+      "reason": "29:44 video transcribed in full. New for the library: the funnel below the views (one-line download bio, CTA slide with app name and store badge, hard CTAs convert more per 1,000 views while soft ones get reach, 30-60% watch-time target, comment-to-DM, keep a story up). Trial reels, copying formats and volume repeat his earlier notes and existing trial-reels notes, not refiled. Context-dependent with endy and Matheus Gobbi on CTA placement (test proposed). Course: one sentence added to formats-that-work ('Slideshows and carousels'). No image saved (iPad drawings). Conflict of interest: promotes his tool Volume.",
+      "gate": "results:Scratch AI 70,000+ users ~95% organic and a 650K-follower media brand, stated in this post, self-reported",
+      "noteIds": [
+        "jake-coppen-bottom-of-funnel-bio-cta-screen-hard-soft-2026-11-29"
+      ]
+    },
+    {
+      "url": "https://x.com/julscales/status/2127091829166489978",
+      "author": "@julscales",
+      "verdict": "duplicate",
+      "reason": "Own result ($0 to $4,917 revenue and 8,898 users in 40 days, $0 ads, 1.2M TikTok views in 60 days, first breakout after 20 slideshows), but the method repeats the library: clone apps already making money and read their 1-star reviews (jacob-pegs-swipefast-first-10-saas-customers-2026-11-23, robin-dormion-viral-formats-viral-product-before-views-2026-10-25), adapt viral slideshows with the app woven in mid-carousel (CTA on slide 3; matheus-gobbi-carousel-distribution-system-2026-11-18 already places the app around slide 4, endy-golf-app-organic-funnel-2026-11-19 the opposite), 2 accounts x 6 slideshows a day. Could become a product case if a later post adds the app name and funnel numbers.",
+      "gate": "revenue:'$0 to $4,917 in revenue and 8,898 users' in 40 days, stated in his linked article, self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/kodumunvibei/status/2127087606345109783",
+      "author": "@kodumunvibei",
+      "verdict": "rejected",
+      "reason": "no own results: Turkish thread pitching a Widgetable clone; revenue figures are third-party estimates for other apps and the funnel (0.5% search, 40% install, 7% subscribe) is a projection, not his own data.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/brestho/status/2126949295844630651",
+      "author": "@brestho",
+      "verdict": "rejected",
+      "reason": "no own results: 13-minute French video on flooding TikTok and Instagram with AI UGC for a SaaS; bio 'attention builder', no revenue, downloads or view results stated in the post, thread or bio. Video not transcribed.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/shubham_habib/status/2126978445951508691",
+      "author": "@shubham_habib",
+      "verdict": "rejected",
+      "reason": "no own results: 7-step zero-budget SEO plan for a new SaaS ('alternative'/'vs' keywords, first 30 pages, Bing and AI citations) from 11 years in SEO, with no figures from his own work; promotes his tool UpperSearch. Overlaps growth-gems-seo-for-app-companies and the NerdSip satellite-pages note.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/IanVanagas/status/2126969009102799343",
+      "author": "@IanVanagas",
+      "verdict": "rejected",
+      "reason": "no own results: '26 things I know about distribution' article from PostHog's editorial lead, principles without figures (he mentions inactive subscribers inflating their list but gives no numbers).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/jakecastilloooo/status/2127129261643346055",
+      "author": "@jakecastilloooo",
+      "verdict": "rejected",
+      "reason": "Standing exclusion: Jake Castillo requested removal on November 4, 2026; his kept research is not extended.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}
