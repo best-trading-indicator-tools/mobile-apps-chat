@@ -1,0 +1,921 @@
+{
+  "week": "2026-11-30",
+  "answers": [
+    {
+      "slug": "zach-yadegari",
+      "askedAt": "2026-11-30T07:28:06Z",
+      "urls": []
+    },
+    {
+      "slug": "henry-langmack",
+      "askedAt": "2026-11-30T07:28:38Z",
+      "urls": [
+        "https://x.com/henrylangmack/status/2125675672408318001"
+      ]
+    },
+    {
+      "slug": "blake-anderson",
+      "askedAt": "2026-11-30T07:29:14Z",
+      "urls": [
+        "https://x.com/blakeandersonw/status/2127224217511051706"
+      ]
+    },
+    {
+      "slug": "matt-moss",
+      "askedAt": "2026-11-30T07:30:46Z",
+      "urls": [
+        "https://x.com/locketcamera/status/2125064106533355882"
+      ]
+    },
+    {
+      "slug": "jake-mor",
+      "askedAt": "2026-11-30T07:31:00Z",
+      "urls": [
+        "https://x.com/jakemor/status/2125676670350675985",
+        "https://x.com/jakemor/status/2125305008120017093",
+        "https://x.com/jakemor/status/2126131762363330598",
+        "https://x.com/Superwall/status/2126376518733763036",
+        "https://x.com/jakemor/status/2127239432449429666"
+      ]
+    },
+    {
+      "slug": "roy-lee",
+      "askedAt": "2026-11-30T07:31:42Z",
+      "urls": [
+        "https://x.com/im_roy_lee/status/2126724048097054775",
+        "https://youtube.com/watch?v=BDJ5xKO3cko"
+      ]
+    },
+    {
+      "slug": "alex-slater",
+      "askedAt": "2026-11-30T07:31:46Z",
+      "urls": []
+    },
+    {
+      "slug": "connor-mclaren",
+      "askedAt": "2026-11-30T07:32:08Z",
+      "urls": [
+        "https://apps.apple.com/us/app/moment-urge-habit-control/id6791840322"
+      ]
+    },
+    {
+      "slug": "sarah-perl",
+      "askedAt": "2026-11-30T07:33:03Z",
+      "urls": [
+        "https://x.com/hhpriestess/status/2125494709808222547",
+        "https://x.com/hhpriestess/status/2125983396874932546"
+      ]
+    },
+    {
+      "slug": "nicole",
+      "askedAt": "2026-11-30T07:33:07Z",
+      "urls": [
+        "https://x.com/madebycol/status/2125257563772010862",
+        "https://x.com/madebycol/status/2125230200552317399",
+        "https://x.com/madebycol/status/2126862474628788688"
+      ]
+    },
+    {
+      "slug": "lucas-carry",
+      "askedAt": "2026-11-30T07:33:33Z",
+      "urls": [
+        "https://x.com/lukecarry_/status/2127279154445848684",
+        "https://x.com/lukecarry_/status/2125946011160072599",
+        "https://x.com/lukecarry_/status/2125665939144491284"
+      ]
+    },
+    {
+      "slug": "aaron-paul",
+      "askedAt": "2026-11-30T07:34:19Z",
+      "urls": []
+    },
+    {
+      "slug": "jay-raavi",
+      "askedAt": "2026-11-30T07:34:28Z",
+      "urls": [
+        "https://x.com/jayvraavi/status/2124994585793351881",
+        "https://x.com/jayvraavi/status/2126959231882637806"
+      ]
+    },
+    {
+      "slug": "nikita-bier",
+      "askedAt": "2026-11-30T07:35:15Z",
+      "urls": [
+        "https://x.com/nikitabier/status/2126938276804333736",
+        "https://x.com/nikitabier/status/2126734812371369984",
+        "https://x.com/nikitabier/status/2126848644020318491",
+        "https://x.com/nikitabier/status/2126824775368769840"
+      ]
+    },
+    {
+      "slug": "jack-friks",
+      "askedAt": "2026-11-30T07:35:25Z",
+      "urls": [
+        "https://x.com/jackfriks/status/2125587682013093902",
+        "https://x.com/jackfriks/status/2125587718776225930",
+        "https://x.com/jackfriks/status/2126701070957326439",
+        "https://x.com/jackfriks/status/2125938666279170175",
+        "https://x.com/jackfriks/status/2125705243170164754",
+        "https://x.com/jackfriks/status/2125705244768088192",
+        "https://x.com/jackfriks/status/2126439508585677298",
+        "https://x.com/jackfriks/status/2126337071539224748",
+        "https://x.com/jackfriks/status/2126670454408589821",
+        "https://x.com/jackfriks/status/2125706019867386334"
+      ]
+    },
+    {
+      "slug": "michael-que",
+      "askedAt": "2026-11-30T07:35:10Z",
+      "urls": [
+        "https://x.com/michaelque22/status/2126681084067029004",
+        "https://x.com/michaelque22/status/2126271086954439103"
+      ]
+    },
+    {
+      "slug": "george-lampropoulos",
+      "askedAt": "2026-11-30T07:36:20Z",
+      "urls": [
+        "https://x.com/GeorgeLampro20/status/2127293200553632032",
+        "https://x.com/GeorgeLampro20/status/2127291543333593349",
+        "https://x.com/GeorgeLampro20/status/2126225668333601098",
+        "https://x.com/GeorgeLampro20/status/2125326485217329474",
+        "https://x.com/GeorgeLampro20/status/2125321545560240545",
+        "https://x.com/GeorgeLampro20/status/2125457809105899645",
+        "https://x.com/GeorgeLampro20/status/2127195511077892537",
+        "https://x.com/GeorgeLampro20/status/2127186739785777177",
+        "https://x.com/GeorgeLampro20/status/2126050301404713086",
+        "https://x.com/GeorgeLampro20/status/2126051364102926682"
+      ]
+    },
+    {
+      "slug": "max-hirsch",
+      "askedAt": "2026-11-30T07:36:38Z",
+      "urls": [
+        "https://x.com/MaxHirsch13/status/2125585302643163284",
+        "https://x.com/MaxHirsch13/status/2125406036282499531",
+        "https://x.com/MaxHirsch13/status/2127248202105561388",
+        "https://x.com/MaxHirsch13/status/2126007577972773348",
+        "https://x.com/MaxHirsch13/status/2126394371679412489",
+        "https://x.com/MaxHirsch13/status/2127199933153583129",
+        "https://x.com/MaxHirsch13/status/2125758160036114592",
+        "https://x.com/MaxHirsch13/status/2125718577835639145",
+        "https://x.com/MaxHirsch13/status/2125637402408394813",
+        "https://x.com/MaxHirsch13/status/2125379994495160741",
+        "https://x.com/MaxHirsch13/status/2125298347632435347",
+        "https://x.com/MaxHirsch13/status/2125015934498664593",
+        "https://x.com/MaxHirsch13/status/2124986230903337156"
+      ]
+    },
+    {
+      "slug": "adam-lyttle",
+      "askedAt": "2026-11-30T07:36:55Z",
+      "urls": [
+        "https://x.com/adamlyttleapps/status/2127185288590147838",
+        "https://x.com/adamlyttleapps/status/2125783631385985196",
+        "https://youtube.com/watch?v=vLAfxiuZP4E"
+      ]
+    },
+    {
+      "slug": "adapty-paywall-compliance",
+      "askedAt": "2026-11-30T07:37:23Z",
+      "urls": [
+        "https://x.com/xburak/status/2125630621292679231",
+        "https://x.com/xburak/status/2125630903166845368",
+        "https://x.com/adapty/status/2125861031482372209",
+        "https://x.com/david_attisaas/status/2125861866564145286",
+        "https://x.com/adapty/status/2123340599373996506",
+        "https://adapty.io/docs/paywall-compliance-skill",
+        "https://github.com/adaptyteam/adapty-skills",
+        "https://youtube.com/watch?v=vt1UKA5jCaU"
+      ]
+    },
+    {
+      "slug": "adapty-onboarding",
+      "askedAt": "2026-11-30T07:37:48Z",
+      "urls": [
+        "https://x.com/david_attisaas/status/2125960267892699552",
+        "https://x.com/david_attisaas/status/2126685045540765830",
+        "https://x.com/david_attisaas/status/2126322654369955925",
+        "https://x.com/david_attisaas/status/2127047429958820267",
+        "https://x.com/adapty/status/2124824033455706468",
+        "https://x.com/david_attisaas/status/2125289596057456975"
+      ]
+    },
+    {
+      "slug": "marc-louvion",
+      "askedAt": "2026-11-30T07:38:14Z",
+      "urls": [
+        "https://x.com/marclou/status/2124869830280888751",
+        "https://x.com/marclou/status/2125194495545504131",
+        "https://x.com/marclou/status/2125579762769035505",
+        "https://x.com/marclou/status/2125919752631796083",
+        "https://x.com/marclou/status/2126331968292102498",
+        "https://x.com/marclou/status/2126661384800706993"
+      ]
+    },
+    {
+      "slug": "ilias-ism",
+      "askedAt": "2026-11-30T07:38:47Z",
+      "urls": [
+        "https://x.com/illyism/status/2125445695243207065",
+        "https://x.com/illyism/status/2126672198429491354",
+        "https://x.com/illyism/status/2126908736392622376",
+        "https://x.com/illyism/status/2127037929885401170",
+        "https://genppt.com/blog/genppt-full-bleed-slides-vs-editable-text-boxes",
+        "https://genppt.com/blog/editable-powerpoint-examples"
+      ]
+    },
+    {
+      "slug": "mau-baron",
+      "askedAt": "2026-11-30T07:38:29Z",
+      "urls": [
+        "https://x.com/maubaron/status/2127040973498654920",
+        "https://x.com/maubaron/status/2126518159158985123",
+        "https://x.com/maubaron/status/2126431353923408297"
+      ]
+    },
+    {
+      "slug": "hunter-isaacson",
+      "askedAt": "2026-11-30T07:39:10Z",
+      "urls": [
+        "https://x.com/hunterjisaacson/status/2126908182106869968",
+        "https://x.com/hunterjisaacson/status/2127275950098575816",
+        "https://x.com/hunterjisaacson/status/2127264820395425868",
+        "https://x.com/hunterjisaacson/status/2126916206439563455"
+      ]
+    },
+    {
+      "slug": "jesse-venticinque",
+      "askedAt": "2026-11-30T07:40:01Z",
+      "urls": []
+    },
+    {
+      "slug": "josh-mohrer",
+      "askedAt": "2026-11-30T07:40:19Z",
+      "urls": [
+        "https://x.com/joshmohrer/status/2127114425543057801",
+        "https://x.com/joshmohrer/status/2126870778583130309",
+        "https://x.com/joshmohrer/status/2127070383996109094"
+      ]
+    },
+    {
+      "slug": "guillem-ros",
+      "askedAt": "2026-11-30T07:40:23Z",
+      "urls": [
+        "https://x.com/HevyApp/status/2126352852545094039",
+        "https://hevyapp.com/features/hevy-claude",
+        "https://apps.apple.com/app/hevy-gym-tracker-workout-log/id1458862350"
+      ]
+    },
+    {
+      "slug": "patrick-stuart-constant",
+      "askedAt": "2026-11-30T07:41:19Z",
+      "urls": []
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "askedAt": "2026-11-30T07:41:45Z",
+      "urls": []
+    },
+    {
+      "slug": "anada-lakra",
+      "askedAt": "2026-11-30T07:41:40Z",
+      "urls": []
+    },
+    {
+      "slug": "yves-benchimol",
+      "askedAt": "2026-11-30T07:42:05Z",
+      "urls": [
+        "https://youtube.com/watch?v=LqJJVImTj5U"
+      ]
+    },
+    {
+      "slug": "lino-leighton",
+      "askedAt": "2026-11-30T07:42:47Z",
+      "urls": [
+        "https://x.com/LinoLeighton/status/2126341673932218401",
+        "https://x.com/LinoLeighton/status/2125021035439296669",
+        "https://x.com/LinoLeighton/status/2127131408409788888",
+        "https://x.com/LinoLeighton/status/2126531029649305783",
+        "https://x.com/LinoLeighton/status/2127216647173746794",
+        "https://x.com/LinoLeighton/status/2127151280028295625",
+        "https://x.com/LinoLeighton/status/2126398299762794981"
+      ]
+    },
+    {
+      "slug": "alex-vech",
+      "askedAt": "2026-11-30T07:43:04Z",
+      "urls": [
+        "https://x.com/screensdesign_/status/2125552319064383750",
+        "https://x.com/VechAlex/status/2124887429765382338",
+        "https://x.com/VechAlex/status/2125242257683124644",
+        "https://x.com/VechAlex/status/2125625611037380916",
+        "https://x.com/VechAlex/status/2126041094794396031",
+        "https://x.com/VechAlex/status/2126392761959973250",
+        "https://x.com/VechAlex/status/2126967795132825674",
+        "https://screensdesign.com/mcp"
+      ]
+    },
+    {
+      "slug": "julia-pintar",
+      "askedAt": "2026-11-30T07:43:08Z",
+      "urls": [
+        "https://x.com/juliapintar/status/2124573077015339469",
+        "https://x.com/juliapintar/status/2125462644366913870",
+        "https://x.com/juliapintar/status/2126353410903748839",
+        "https://x.com/juliapintar/status/2125669246441292286",
+        "https://x.com/juliapintar/status/2127056183592976518"
+      ]
+    },
+    {
+      "slug": "matt-epstein",
+      "askedAt": "2026-11-30T07:43:46Z",
+      "urls": [
+        "https://x.com/mattepstein/status/2125285291951030442",
+        "https://x.com/mattepstein/status/2125651455545589845",
+        "https://x.com/mattepstein/status/2126389010260275428",
+        "https://x.com/mattepstein/status/2126457621313970311",
+        "https://x.com/mattepstein/status/2126770469718171670",
+        "https://x.com/mattepstein/status/2127073751540040038"
+      ]
+    },
+    {
+      "slug": "tibo-maker",
+      "askedAt": "2026-11-30T07:44:06Z",
+      "urls": [
+        "https://x.com/tibo_maker/status/2125972340009816575",
+        "https://x.com/tibo_maker/status/2126248632748065127",
+        "https://x.com/tibo_maker/status/2126247771183145315",
+        "https://x.com/tibo_maker/status/2125175124907159730",
+        "https://x.com/tibo_maker/status/2125537520079241321",
+        "https://tmaker.io/blog/okay-i-ll-stop"
+      ]
+    },
+    {
+      "slug": "pieter-levels",
+      "askedAt": "2026-11-30T07:44:10Z",
+      "urls": [
+        "https://x.com/levelsio/status/2124823614968967584",
+        "https://x.com/levelsio/status/2124965636074012688",
+        "https://x.com/levelsio/status/2126664029938577795",
+        "https://x.com/levelsio/status/2125144248962162798",
+        "https://x.com/levelsio/status/2125896519740260431",
+        "https://x.com/levelsio/status/2126740332264198353",
+        "https://x.com/levelsio/status/2127077578100125985",
+        "https://levels.io/ai-labs-take-over-the-os",
+        "https://levels.io/replit-pivot-post-agi-era"
+      ]
+    },
+    {
+      "slug": "vahe-baghdasaryan",
+      "askedAt": "2026-11-30T07:45:09Z",
+      "urls": [
+        "https://x.com/vahebagdasar/status/2126423521832182229",
+        "https://x.com/vahebagdasar/status/2126415475680670134"
+      ]
+    },
+    {
+      "slug": "nevo-david",
+      "askedAt": "2026-11-30T07:45:14Z",
+      "urls": [
+        "https://x.com/wickedguro/status/2125220184948699631",
+        "https://x.com/wickedguro/status/2125925193625510364",
+        "https://x.com/wickedguro/status/2126334203004608804",
+        "https://x.com/wickedguro/status/2126550393505370395",
+        "https://youtube.com/watch?v=vjOq0j8jp6M",
+        "https://github.com/gitroomhq/postiz-content-skills"
+      ]
+    },
+    {
+      "slug": "rob-hallam",
+      "askedAt": "2026-11-30T07:45:05Z",
+      "urls": [
+        "https://x.com/robj3d3/status/2124872894639706159",
+        "https://x.com/robj3d3/status/2125330971977568313",
+        "https://x.com/robj3d3/status/2125976805094178945",
+        "https://x.com/robj3d3/status/2125989822712168508",
+        "https://x.com/robj3d3/status/2125914235276501045",
+        "https://x.com/robj3d3/status/2127049840907673935"
+      ]
+    },
+    {
+      "slug": "joseph-choi",
+      "askedAt": "2026-11-30T07:46:10Z",
+      "urls": [
+        "https://youtube.com/watch?v=9i-oiF7NRM4"
+      ]
+    },
+    {
+      "slug": "jacob-rodri",
+      "askedAt": "2026-11-30T07:46:15Z",
+      "urls": [
+        "https://x.com/jacobrodri_/status/2124903686581391380",
+        "https://x.com/Appkittie/status/2124926853953794349",
+        "https://x.com/Appkittie/status/2124963450858381727",
+        "https://x.com/jacobrodri_/status/2126728049098182827",
+        "https://x.com/jacobrodri_/status/2126381087249338807",
+        "https://x.com/jacobrodri_/status/2127042665875378258"
+      ]
+    },
+    {
+      "slug": "robby-frank",
+      "askedAt": "2026-11-30T07:46:35Z",
+      "urls": [
+        "https://x.com/RobbyFrank/status/2124584565507317904",
+        "https://x.com/RobbyFrank/status/2125007957674844182"
+      ]
+    },
+    {
+      "slug": "david-park",
+      "askedAt": "2026-11-30T07:47:13Z",
+      "urls": []
+    },
+    {
+      "slug": "david-attias",
+      "askedAt": "2026-11-30T07:47:09Z",
+      "urls": [
+        "https://x.com/david_attisaas/status/2124593765113290798",
+        "https://x.com/david_attisaas/status/2125680929410888069",
+        "https://x.com/david_attisaas/status/2126043316961661152",
+        "https://x.com/david_attisaas/status/2126405707151106316",
+        "https://x.com/david_attisaas/status/2126768094878081039",
+        "https://x.com/david_attisaas/status/2127130479262671359",
+        "https://x.com/david_attisaas/status/2127115377197117548",
+        "https://x.com/david_attisaas/status/2127070079540207735",
+        "https://x.com/david_attisaas/status/2127055306978939242"
+      ]
+    },
+    {
+      "slug": "matt-gittleson",
+      "askedAt": "2026-11-30T07:47:32Z",
+      "urls": []
+    },
+    {
+      "slug": "oliver-brocato",
+      "askedAt": "2026-11-30T07:48:14Z",
+      "urls": [
+        "https://x.com/oliverbrocato/status/2126782433114878096",
+        "https://x.com/oliverbrocato/status/2126691836299460712",
+        "https://x.com/oliverbrocato/status/2126844592318562455",
+        "https://x.com/oliverbrocato/status/2126057405729694090",
+        "https://x.com/oliverbrocato/status/2125605445805195726",
+        "https://x.com/oliverbrocato/status/2125032402624098432",
+        "https://x.com/oliverbrocato/status/2124305864333131877",
+        "https://x.com/oliverbrocato/status/2127205218928689492",
+        "https://youtube.com/watch?v=PoEJ9t9rUb4"
+      ]
+    },
+    {
+      "slug": "jake-motyl",
+      "askedAt": "2026-11-30T07:48:30Z",
+      "urls": [
+        "https://x.com/jakewilliammo/status/2125706259798339887",
+        "https://x.com/jakewilliammo/status/2124935176127926315",
+        "https://x.com/jakewilliammo/status/2125443246054953067",
+        "https://x.com/jakewilliammo/status/2127164500721750382"
+      ]
+    },
+    {
+      "slug": "shamus-madan",
+      "askedAt": "2026-11-30T07:48:34Z",
+      "urls": [
+        "https://x.com/shamusmadan/status/2124708949610111213",
+        "https://x.com/shamusmadan/status/2125328747545149565"
+      ]
+    },
+    {
+      "slug": "david-im",
+      "askedAt": "2026-11-30T07:49:02Z",
+      "urls": [
+        "https://x.com/davidim/status/2125658911114191265",
+        "https://x.com/davidim/status/2125658912498286921",
+        "https://x.com/sumelabs/status/2125673447540027723"
+      ]
+    },
+    {
+      "slug": "dawson-gibbs",
+      "askedAt": "2026-11-30T07:49:27Z",
+      "urls": [
+        "https://x.com/evodawson/status/2125364032160883151",
+        "https://x.com/evodawson/status/2125318644204712022",
+        "https://x.com/evodawson/status/2125621661898580415",
+        "https://x.com/evodawson/status/2125409351112233125",
+        "https://x.com/evodawson/status/2125696319838712206",
+        "https://x.com/evodawson/status/2125771802588725566",
+        "https://x.com/evodawson/status/2126103840361427151",
+        "https://x.com/evodawson/status/2126134065841532952",
+        "https://x.com/evodawson/status/2126451125654102143",
+        "https://x.com/evodawson/status/2126496419422908418",
+        "https://x.com/evodawson/status/2127116143999549550",
+        "https://x.com/evougc/status/2127175804211626376",
+        "https://x.com/evougc/status/2127221258928402689"
+      ]
+    },
+    {
+      "slug": "mauro-botanes",
+      "askedAt": "2026-11-30T07:49:31Z",
+      "urls": [
+        "https://x.com/Mauro_Botanes/status/2124421246737629304",
+        "https://x.com/Mauro_Botanes/status/2124866398489113082",
+        "https://x.com/Mauro_Botanes/status/2125424687916409232",
+        "https://x.com/Mauro_Botanes/status/2126534711740969426",
+        "https://x.com/Mauro_Botanes/status/2126983421230830039"
+      ]
+    },
+    {
+      "slug": "alexxgrowth",
+      "askedAt": "2026-11-30T07:49:47Z",
+      "urls": [
+        "https://x.com/alexxgrowth/status/2125301295091433610",
+        "https://x.com/alexxgrowth/status/2126138990596370923",
+        "https://contentrewards.com/articles/campaigns-for-content-creators"
+      ]
+    },
+    {
+      "slug": "jon-yongfook",
+      "askedAt": "2026-11-30T07:50:25Z",
+      "urls": [
+        "https://x.com/yongfook/status/2125062462219452857",
+        "https://x.com/yongfook/status/2125062588505657455",
+        "https://x.com/yongfook/status/2124440408684130814",
+        "https://x.com/yongfook/status/2126230735262810183",
+        "https://x.com/yongfook/status/2125041660363161794",
+        "https://bannerbear.com/changelog"
+      ]
+    },
+    {
+      "slug": "karol-zdebel",
+      "askedAt": "2026-11-30T07:50:30Z",
+      "urls": [
+        "https://pamba.app/changelog"
+      ]
+    },
+    {
+      "slug": "yanme",
+      "askedAt": "2026-11-30T07:50:49Z",
+      "urls": [
+        "https://x.com/wbyanme/status/2124550529569509845",
+        "https://x.com/wbyanme/status/2123698802993533174",
+        "https://x.com/wbyanme/status/2123738387182174523",
+        "https://x.com/wbyanme/status/2124741888448336156",
+        "https://x.com/wbyanme/status/2126949328061358095"
+      ]
+    },
+    {
+      "slug": "tyler-denk",
+      "askedAt": "2026-11-30T07:51:41Z",
+      "urls": [
+        "https://x.com/denk_tweets/status/2125032373675032950",
+        "https://x.com/denk_tweets/status/2125430216696963263",
+        "https://x.com/denk_tweets/status/2125429877734260824",
+        "https://x.com/denk_tweets/status/2125802923045335042",
+        "https://x.com/denk_tweets/status/2127225661559611895",
+        "https://x.com/denk_tweets/status/2127210131515732368",
+        "https://x.com/denk_tweets/status/2124886427171541011",
+        "https://x.com/denk_tweets/status/2125259988310602223"
+      ]
+    },
+    {
+      "slug": "luis-von-ahn",
+      "askedAt": "2026-11-30T07:51:46Z",
+      "urls": [
+        "https://x.com/duolingo/status/2124971445713563903"
+      ]
+    },
+    {
+      "slug": "rahul-vohra",
+      "askedAt": "2026-11-30T07:51:51Z",
+      "urls": [
+        "https://x.com/rahulvohra/status/2125681912522108988"
+      ]
+    },
+    {
+      "slug": "brian-chesky",
+      "askedAt": "2026-11-30T07:52:39Z",
+      "urls": [
+        "https://x.com/bchesky/status/2127201998948987101",
+        "https://x.com/bchesky/status/2127166703658524720",
+        "https://x.com/bchesky/status/2127097810977976798"
+      ]
+    },
+    {
+      "slug": "jason-fried",
+      "askedAt": "2026-11-30T07:52:44Z",
+      "urls": [
+        "https://x.com/jasonfried/status/2125321016771834176",
+        "https://x.com/jasonfried/status/2125339330625622149",
+        "https://podcasts.apple.com/us/podcast/jason-fried-everything-you-know-about-business-is-wrong/id6795101264"
+      ]
+    },
+    {
+      "slug": "dharmesh-shah",
+      "askedAt": "2026-11-30T07:53:00Z",
+      "urls": [
+        "https://x.com/dharmesh/status/2125751491634008548",
+        "https://x.com/dharmesh/status/2127163362471759925",
+        "https://simple.ai/p/same-models-different-results-the-harness-is-the-difference",
+        "https://hubspot.com/company-news/leadership-transition"
+      ]
+    },
+    {
+      "slug": "guillermo-rauch",
+      "askedAt": "2026-11-30T07:53:38Z",
+      "urls": [
+        "https://x.com/rauchg/status/2125057274213507253",
+        "https://x.com/rauchg/status/2125685667833520237",
+        "https://x.com/rauchg/status/2126359827849114040",
+        "https://x.com/rauchg/status/2125482861033824410",
+        "https://x.com/rauchg/status/2126416223592473046",
+        "https://x.com/rauchg/status/2127116788391616847",
+        "https://x.com/rauchg/status/2125282923213733941",
+        "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
+        "https://vercel.com/blog/kazunari-hanao-joins-vercel-as-country-manager-japan",
+        "https://vercel.com/changelog/workflows-speculative-execution",
+        "https://youtube.com/watch?v=Jd2RcTiZZBU",
+        "https://youtube.com/watch?v=qO_dA52Z5e0",
+        "https://youtube.com/watch?v=kggP6KwWVu0"
+      ]
+    },
+    {
+      "slug": "tobi-lutke",
+      "askedAt": "2026-11-30T07:53:43Z",
+      "urls": [
+        "https://x.com/tobi/status/2126118398203727896",
+        "https://x.com/Shopify/status/2126118903612850421",
+        "https://x.com/Shopify/status/2126429556504760740",
+        "https://x.com/tobi/status/2126679131991789975",
+        "https://x.com/tobi/status/2126679143970648476",
+        "https://x.com/tobi/status/2124565604216590342",
+        "https://youtube.com/watch?v=w0oOxs0WKNk"
+      ]
+    },
+    {
+      "slug": "max-crakanthorp",
+      "askedAt": "2026-11-30T07:53:55Z",
+      "urls": [
+        "https://x.com/lifemaximised/status/2125930453827834221",
+        "https://x.com/lifemaximised/status/2125567992989728938",
+        "https://x.com/lifemaximised/status/2125757242829861211",
+        "https://x.com/lifemaximised/status/2126119552513622019",
+        "https://x.com/lifemaximised/status/2126417130358710537",
+        "https://x.com/lifemaximised/status/2127128060591779877",
+        "https://youtube.com/watch?v=dxGO54aL-xE",
+        "https://youtube.com/watch?v=4H0A7yIO0XY"
+      ]
+    },
+    {
+      "slug": "adapty-meta-ads",
+      "askedAt": "2026-11-30T07:55:15Z",
+      "urls": [
+        "https://x.com/muratworks/status/2124864869015179289",
+        "https://x.com/menzilcim/status/2125132778047939019",
+        "https://x.com/xburak/status/2124310731243893045",
+        "https://x.com/xburak/status/2125457703782797622",
+        "https://adapty.io/google-playbook",
+        "https://adapty.io/apple-ads-for-subscription-apps"
+      ]
+    },
+    {
+      "slug": "thomas-petit",
+      "askedAt": "2026-11-30T07:55:00Z",
+      "urls": [
+        "https://x.com/Thomasbcn/status/2125165866278858839",
+        "https://x.com/Thomasbcn/status/2125964661707493730"
+      ]
+    },
+    {
+      "slug": "andrew-gazdecki",
+      "askedAt": "2026-11-30T07:55:15Z",
+      "urls": [
+        "https://x.com/agazdecki/status/2126768682508648623",
+        "https://x.com/agazdecki/status/2127124453025071108",
+        "https://x.com/agazdecki/status/2126382216720900176",
+        "https://x.com/agazdecki/status/2127037451101438283",
+        "https://x.com/agazdecki/status/2126669750487109993",
+        "https://x.com/agazdecki/status/2124848876209549703",
+        "https://x.com/agazdecki/status/2125580730621440352"
+      ]
+    },
+    {
+      "slug": "reddit-app-marketer",
+      "askedAt": "2026-11-30T07:56:50Z",
+      "urls": []
+    },
+    {
+      "slug": "appsflyer",
+      "askedAt": "2026-11-30T07:56:46Z",
+      "urls": [
+        "https://x.com/AppsFlyer/status/2125570476097323100"
+      ]
+    },
+    {
+      "slug": "sean-cannell",
+      "askedAt": "2026-11-30T07:56:54Z",
+      "urls": [
+        "https://x.com/seancannell/status/2127183510062432340",
+        "https://x.com/seancannell/status/2126821113543934424",
+        "https://youtube.com/watch?v=UfUAD9AEHrI",
+        "https://youtube.com/watch?v=jebi8qjcdyY"
+      ]
+    },
+    {
+      "slug": "jack-hopkins",
+      "askedAt": "2026-11-30T07:57:40Z",
+      "urls": [
+        "https://youtube.com/watch?v=bD5g5pVUccg"
+      ]
+    },
+    {
+      "slug": "tim-gabe",
+      "askedAt": "2026-11-30T07:58:24Z",
+      "urls": [
+        "https://x.com/thetimgabe/status/2126355934968459447"
+      ]
+    },
+    {
+      "slug": "connor-burd",
+      "askedAt": "2026-11-30T07:58:20Z",
+      "urls": [
+        "https://x.com/BusDownBonnor/status/2127206476720541757",
+        "https://x.com/BusDownBonnor/status/2126380560406954026",
+        "https://x.com/appcart_ai/status/2125081221848072536"
+      ]
+    },
+    {
+      "slug": "rob-hoffman",
+      "askedAt": "2026-11-30T07:59:32Z",
+      "urls": [
+        "https://x.com/RobHoffman_/status/2125736968273174822",
+        "https://x.com/RobHoffman_/status/2126530547266756808",
+        "https://x.com/RobHoffman_/status/2125634802292314474",
+        "https://x.com/RobHoffman_/status/2125246037170290960"
+      ]
+    },
+    {
+      "slug": "mubbu",
+      "askedAt": "2026-11-30T07:59:04Z",
+      "urls": [
+        "https://x.com/wizofecom/status/2124541174388064299",
+        "https://x.com/wizofecom/status/2125350801409200271",
+        "https://x.com/wizofecom/status/2126336862381810095",
+        "https://x.com/wizofecom/status/2125238608089018645",
+        "https://x.com/wizofecom/status/2126692096065053065",
+        "https://x.com/wizofecom/status/2126746535132381205",
+        "https://x.com/wizofecom/status/2127066458530168957",
+        "https://x.com/wizofecom/status/2127212359496151446",
+        "https://x.com/wizofecom/status/2126368778120237136",
+        "https://youtube.com/watch?v=Mre2w3WaoYU"
+      ]
+    },
+    {
+      "slug": "antoine-bouganne",
+      "askedAt": "2026-11-30T07:59:50Z",
+      "urls": [
+        "https://youtube.com/watch?v=82vgA0DLq98"
+      ]
+    },
+    {
+      "slug": "james-smith",
+      "askedAt": "2026-11-30T08:00:29Z",
+      "urls": []
+    },
+    {
+      "slug": "adam-mosseri",
+      "askedAt": "2026-11-30T08:00:48Z",
+      "urls": [
+        "https://instagram.com/p/DgFwoVckcDr",
+        "https://threads.com/@mosseri/post/DgIelvvmi00",
+        "https://facebook.com/reel/1100823489625500"
+      ]
+    },
+    {
+      "slug": "sam-gaudet",
+      "askedAt": "2026-11-30T08:01:50Z",
+      "urls": []
+    },
+    {
+      "slug": "hamza-alsamraee",
+      "askedAt": "2026-11-30T08:02:10Z",
+      "urls": [
+        "https://x.com/HamzaAlsamraee/status/2124882988764917798",
+        "https://x.com/HamzaAlsamraee/status/2125322146503365015",
+        "https://x.com/HamzaAlsamraee/status/2125692380531814611",
+        "https://x.com/HamzaAlsamraee/status/2126053028700852303",
+        "https://x.com/HamzaAlsamraee/status/2126694126204993707",
+        "https://x.com/HamzaAlsamraee/status/2127089989771042832",
+        "https://x.com/HamzaAlsamraee/status/2127135496815952363",
+        "https://x.com/HamzaAlsamraee/status/2127240344085450985"
+      ]
+    },
+    {
+      "slug": "alex-fedotoff",
+      "askedAt": "2026-11-30T08:02:49Z",
+      "urls": [
+        "https://x.com/FedotOff90/status/2126736145598001403",
+        "https://x.com/FedotOff90/status/2126700523059646683",
+        "https://x.com/FedotOff90/status/2123141610758402483",
+        "https://x.com/FedotOff90/status/2123082202254917967",
+        "https://x.com/FedotOff90/status/2122714926183743547",
+        "https://x.com/FedotOff90/status/2122351967003677136",
+        "https://x.com/FedotOff90/status/2122774014578012452",
+        "https://x.com/FedotOff90/status/2127117949916127616",
+        "https://apnews.com/press-release/marketersmedia/press-release-17f2182b4e28af93e5ea27f452408f25"
+      ]
+    },
+    {
+      "slug": "arnaud-labossiere",
+      "askedAt": "2026-11-30T08:03:31Z",
+      "urls": [
+        "https://x.com/GulagGlobal/status/2123133528988684621",
+        "https://x.com/GulagGlobal/status/2123464599060070615",
+        "https://x.com/GulagGlobal/status/2124841881053860238",
+        "https://x.com/GulagGlobal/status/2125326500820115459",
+        "https://x.com/GulagGlobal/status/2125674896726651295",
+        "https://x.com/GulagGlobal/status/2126003161315901645",
+        "https://x.com/GulagGlobal/status/2126033795367239960",
+        "https://x.com/GulagGlobal/status/2126365747311964161",
+        "https://read.arnaudlabossiere.com/p/arnaud-labossiere-my-career-ventures"
+      ]
+    },
+    {
+      "slug": "benny-glitchy",
+      "askedAt": "2026-11-30T08:03:51Z",
+      "urls": [
+        "https://x.com/GlitchCEO/status/2126426974851899853",
+        "https://x.com/GlitchCEO/status/2126470484644515936",
+        "https://x.com/GlitchCEO/status/2126302168764629107"
+      ]
+    },
+    {
+      "slug": "alex-hormozi",
+      "askedAt": "2026-11-30T08:04:51Z",
+      "urls": [
+        "https://x.com/AlexHormozi/status/2123551568813531408",
+        "https://x.com/AlexHormozi/status/2126771203742507086",
+        "https://x.com/AlexHormozi/status/2125722452491907388",
+        "https://x.com/AlexHormozi/status/2124542701848998228",
+        "https://youtube.com/watch?v=oVPXgRs0IdI",
+        "https://youtube.com/watch?v=oUmxbNB6BH0",
+        "https://youtube.com/watch?v=lAvm6SXDDBI",
+        "https://youtube.com/watch?v=sDKFOYmfO_s",
+        "https://youtube.com/watch?v=iyMyIzAXtEY"
+      ]
+    },
+    {
+      "slug": "ernesto-lopez",
+      "askedAt": "2026-11-30T08:05:11Z",
+      "urls": [
+        "https://x.com/ErnestoSOFTWARE/status/2125465716522381513",
+        "https://x.com/ErnestoSOFTWARE/status/2125466050242183267",
+        "https://x.com/ErnestoSOFTWARE/status/2125466316585025782",
+        "https://x.com/ErnestoSOFTWARE/status/2126813537544569263",
+        "https://x.com/ErnestoSOFTWARE/status/2126527049926148470"
+      ]
+    },
+    {
+      "slug": "alex-becker",
+      "askedAt": "2026-11-30T08:02:01Z",
+      "urls": [
+        "https://x.com/ZssBecker/status/2127111609088909392",
+        "https://x.com/ZssBecker/status/2125956460643496196",
+        "https://x.com/ZssBecker/status/2122026710879354908",
+        "https://youtube.com/watch?v=8kGZa25RVV0",
+        "https://youtube.com/watch?v=DfSGNTHQhH4",
+        "https://youtube.com/watch?v=UluhSbOzPVI"
+      ]
+    },
+    {
+      "slug": "ben-heath",
+      "askedAt": "2026-11-30T08:04:55Z",
+      "urls": [
+        "https://x.com/BHeathMarketing/status/2125183997345145149",
+        "https://x.com/BHeathMarketing/status/2125543542684885445",
+        "https://x.com/BHeathMarketing/status/2126284063938154636",
+        "https://youtube.com/watch?v=yrVkUnVxcDE",
+        "https://youtube.com/watch?v=wJTjW8DUj_8",
+        "https://youtube.com/watch?v=uVYIeoBjS50"
+      ]
+    },
+    {
+      "slug": "mini-drama-director",
+      "askedAt": "2026-11-30T08:07:32Z",
+      "urls": [
+        "https://x.com/AveryRunsAI/status/2126972686425309359",
+        "https://x.com/AveryRunsAI/status/2126610932449087560",
+        "https://x.com/PJaccetturo/status/2126685044114903217",
+        "https://x.com/PJaccetturo/status/2127047176673169428",
+        "https://x.com/seergioo_gil/status/2127026703503421651",
+        "https://x.com/AveryRunsAI/status/2126406836714705347",
+        "https://x.com/CrazyKaomei/status/2122863106825306166",
+        "https://x.com/CrazyKaomei/status/2124821277563351374",
+        "https://x.com/Bigwiz_media/status/2124886145578230270",
+        "https://x.com/goatlbs/status/2125928315978420532",
+        "https://x.com/AveryRunsAI/status/2126275931488571516",
+        "https://x.com/seergioo_gil/status/2125386486573154320",
+        "https://x.com/PJaccetturo/status/2125590344830169168",
+        "https://x.com/AveryRunsAI/status/2127024120617447592",
+        "https://github.com/kaomei/stickman-video-director"
+      ]
+    }
+  ]
+}
