@@ -153,10 +153,10 @@ export function subscriptionCases(scenario) {
     assert.equal(s.free.length,0);
   },{subscription:true});
 
-  scenario('subscription 7 - three included replies to an explicitly submitted paired draft',async s=>{
+  // Every reply runs on the visitor's own AI (Dave, 29 November 2026): a keyless send opens pairing,
+  // keeps the draft, and nothing is answered on a Sauce key.
+  scenario('subscription 7 - a keyless send opens pairing and keeps the draft through reload',async s=>{
     await s.chat(); const url=s.page.url();
-    for (let i=1;i<=3;i++) await s.send('Workout tracker question '+i, 'Included reply '+i+'.');
-    await s.page.getByText(/Keep going with your ChatGPT, Claude or Grok plan, or your API key/).waitFor();
     const draft='Jesse, which retention event should we measure next?';
     await s.composer.fill(draft); await s.button('Send').click();
     await s.page.getByRole('dialog').waitFor(); await s.pair();
@@ -165,13 +165,13 @@ export function subscriptionCases(scenario) {
     await s.page.reload(); await s.button('Product Workout tracker QA').waitFor();
     await s.button('Team 1 mentor').waitFor();
     assert.equal(await s.composer.inputValue(),draft); assert.equal(s.prepared.length,0);
-    assert.equal(await s.page.locator('[data-chat-message]').count(),6);
+    assert.equal(await s.page.locator('[data-chat-message]').count(),0);
     s.setAnswer('Measure completed workouts.');
     await s.send(draft,'Measure completed workouts.');
-    assert.equal(s.free.length,3); assert.equal(s.prepared.length,1);
+    assert.equal(s.free.length,0); assert.equal(s.prepared.length,1);
     const body=s.prepared[0], last=body.messages.findLast(m=>m.role==='user');
     assert.deepEqual(body.participants,[host]);assert.equal(last.appContext.id,product.id);
-    assert.equal(await s.page.locator('[data-chat-message]').count(),8);
+    assert.equal(await s.page.locator('[data-chat-message]').count(),2);
   },{subscription:true,product:true});
 
   scenario('subscription 8 - closing the connector mid-Rahul and retrying the same turn',async s=>{
