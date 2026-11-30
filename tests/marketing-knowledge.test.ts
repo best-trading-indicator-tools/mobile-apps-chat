@@ -718,7 +718,14 @@ test('yanme shared research mirrors his persona library: charts match provenance
   assert.equal(getFounder('yanme')?.handle, 'wbyanme');
   const library = KNOWLEDGE.yanme || [];
   const notes = sources.filter(n => n.id.startsWith('yanme-'));
-  assert.deepEqual(library.map(n => n.url).sort(), notes.map(n => n.url).sort());
+  // Every shared note stays in his persona library; the weekly founder refresh may add newer
+  // checked posts of his beside them (it did on 30 November 2026).
+  const libraryUrls = new Set(library.map(n => n.url));
+  for (const note of notes) assert.ok(libraryUrls.has(note.url), note.url);
+  for (const extra of library.filter(n => !notes.some(note => note.url === n.url))) {
+    assert.match(extra.url, /^https:\/\/x\.com\/wbyanme\/status\/\d{19}$/);
+    assert.equal(extra.evidence, 'verified');
+  }
   assert.deepEqual(notes.map(n => n.id).sort(), [...yanmeProvenance.notes].sort());
   for (const note of notes) {
     assert.match(note.author, /@wbyanme/);
