@@ -4170,6 +4170,30 @@
         "question": "My founder YouTube videos get a low click-through rate. How should I write the title and thumbnail?",
         "guidance": "Cite Kyle (@KyleAM15): every package needs an outcome and an open loop; pick a thumbnail concept first (belief reversal, desired outcome, blind mechanism, before/after, escalation, freeze frame), build background, subject and text, make the text make the viewer need the title, and build titles from topic, outcome (so-what test), mechanism, proof and hook. Add Matt Epstein's rule that the title, thumbnail and opening keep one promise.",
         "answerBoundary": "Strategist framework from education channels with no CTR results shown."
+      },
+      {
+        "sourceId": "khennavong-touchard-organic-or-paid-validation",
+        "sourceUrl": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=1027s",
+        "sourceTitle": "Organic outreach or a paid demand test? Choose by time, cash and what you need to learn",
+        "question": "Should I test demand with ads or organic outreach for my app idea if I have money but very little time?",
+        "guidance": "Compare the speed and cost of a capped paid demand test with founder conversations. Define one qualified action for the same promise and audience before spending. Keep validation separate from scaling.",
+        "answerBoundary": "Advice from high-ticket services. Neither channel has a guaranteed advantage for mobile apps."
+      },
+      {
+        "sourceId": "khennavong-touchard-true-cost-of-organic",
+        "sourceUrl": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=1492s",
+        "sourceTitle": "What does an organic customer really cost? Count production and follow-up",
+        "question": "How do I calculate organic CAC when I spend founder time and pay for editing but have zero ad spend?",
+        "guidance": "Count creator fees, editing and acquisition hours at a stated rate. Divide by new customers from the same cohort and window. Include creative labor when comparing with paid.",
+        "answerBoundary": "The source supplies the cost categories. The app calculation is a proposed application."
+      },
+      {
+        "sourceId": "khennavong-touchard-retargeting-or-cold-prospecting",
+        "sourceUrl": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=1871s",
+        "sourceTitle": "Retarget warm viewers or reach new people? Find the bottleneck before buying traffic",
+        "question": "My app gets organic views but few signups. Should I retarget warm viewers or run cold prospecting ads?",
+        "guidance": "Check whether viewers fit the buyer. Test proof against an untreated warm group when qualified visitors stall. If the warm audience already converts well, use cold discovery creative to find new people.",
+        "answerBoundary": "High-ticket lead generation. Compare incremental activations or payers and consider a consolidated Meta setup when volume is low."
       }
     ]
   },

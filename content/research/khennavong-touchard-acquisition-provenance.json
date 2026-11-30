@@ -1,0 +1,79 @@
+{
+  "sourceUrl": "https://www.youtube.com/watch?v=Hqafqu_YWmY",
+  "sourceTitle": "On a généré plusieurs millions : notre avis sur le marché de l’infopreneuriat en 2026",
+  "authors": [
+    "Terry Khennavong",
+    "Martin Touchard"
+  ],
+  "publishedAt": "2026-11-27",
+  "checkedAt": "2026-11-30",
+  "label": "Shared marketing knowledge / organic and paid acquisition / channel choice",
+  "review": "Read the original French automatic captions for the acquisition discussion at 16:50–39:13 and the sales-team example at 49:17–50:14. The title, collaboration credits and publication date were checked on the original video. The service providers promote a call and high-ticket work.",
+  "coverage": [
+    {
+      "time": "17:07–23:11",
+      "decision": "Test several angles. Choose direct conversations or buying a quicker response according to available time, expertise and loss budget."
+    },
+    {
+      "time": "24:52–25:36",
+      "decision": "Count filming, editing and sales labor in organic acquisition."
+    },
+    {
+      "time": "30:16–32:44 and 37:12–38:44",
+      "decision": "Diagnose conversion versus reach. Use warm retargeting or cold discovery according to the bottleneck."
+    }
+  ],
+  "images": {
+    "sampledAt": [
+      "17:33",
+      "24:52",
+      "31:11",
+      "37:06"
+    ],
+    "finding": "The frames sampled show the interview in a car. No decision diagram, product screenshot or performance table was identified in these samples.",
+    "saved": []
+  },
+  "limits": "Practitioner accounts of French high-ticket information businesses. No account exports, controlled lift measurement or app outcomes. Daily spend examples, revenue ceilings and warm closing rates are excluded as app benchmarks.",
+  "comparison": [
+    {
+      "title": "Thomas Petit on finding an angle organically",
+      "url": "https://www.youtube.com/watch?v=iD_YbEW0Y3w&t=1499s",
+      "verdict": "Complementary for a cash-limited founder. The interview adds a paid-first exception for a time-limited operator buying an early demand signal, before scaling."
+    },
+    {
+      "title": "Wispr Flow organic creator program, reported by Hector Serrano",
+      "url": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
+      "verdict": "Complementary. The program paid creators for views, attracted an audience with little buying intent and stopped. Reach, acquisition labor and customer outcomes are distinct."
+    },
+    {
+      "title": "Ben Heath on a consolidated Meta ad set, February 17, 2026",
+      "url": "https://www.youtube.com/watch?v=13s-G9Uj51A",
+      "verdict": "Context-dependent difference. Heath usually combines audiences unless the messages really differ. The interview starts with a distinct message for people already familiar with a high-ticket offer. Compare with a warm holdout and monitor new-user reach before keeping a dedicated campaign."
+    },
+    {
+      "title": "Alex Fedotoff on ecommerce acquisition, July 23, 2026",
+      "url": "https://www.youtube.com/watch?v=QgYAIPNvOYA",
+      "verdict": "Context-dependent difference. He favors broad acquisition and keeps a small optional retargeting budget at scale. His ecommerce budget split and the interview’s service funnel are not app benchmarks."
+    }
+  ],
+  "course": [
+    {
+      "note": "khennavong-touchard-organic-or-paid-validation",
+      "chapter": "paid/ready-to-pay",
+      "section": "Budget to learn, not to win",
+      "outcome": "updated"
+    },
+    {
+      "note": "khennavong-touchard-true-cost-of-organic",
+      "chapter": "paid/ready-to-pay",
+      "section": "What a paying customer is worth",
+      "outcome": "updated"
+    },
+    {
+      "note": "khennavong-touchard-retargeting-or-cold-prospecting",
+      "chapter": "paid/trustworthy-numbers",
+      "section": "Attributed is not incremental",
+      "outcome": "updated"
+    }
+  ]
+}
