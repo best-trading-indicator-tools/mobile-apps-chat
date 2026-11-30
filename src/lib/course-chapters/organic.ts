@@ -147,6 +147,7 @@ export const chapters: Chapter[] = [
       {
         h: 'Keep them after the hook',
         p: [
+          'Tuan Le gives the opening frame two jobs. Show enough of the setting and the person for a stranger to follow the action, and leave a specific outcome unresolved. A uniformed chef in a kitchen makes the question about the dish immediately legible. Try pausing your own clip on the first frame and asking someone what they expect to find out [tuan-stay].',
           'For every hook, Briar Cochran wants two answers written down: what is the viewer asking themselves after the first three seconds, and when do you answer it? Curiosity is a withheld payoff, but forced curiosity (“wait to the end for the best one”) burns trust, and the detour between question and answer has to be real context, not filler [briar-loop].',
           'He also says many videos lose viewers around the 40% mark and puts a re-hook there, such as “But here’s the part that took me too long to figure out”. Ernesto Lopez’s pack suggests a fresh reason to keep watching every 5–8 seconds. Both are style targets: open your own retention graph, find where it bends, and place a new question there that the next part really answers [briar-rehook][ernesto-retention].',
           'A better hook rate is not automatically a better business. In Adapty’s Q3 2026 Meta data, apps in the middle third for hook rate (about 28%) had the cheapest day-7 payers at $45, while the top third (about 34%) paid $58. Paid ads are another channel, but the lesson carries over: judge a hook by who it brings in, not only by how many people stop [meta-hooks].',
@@ -165,6 +166,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Name the subject in the first frame, hook the viewer you want rather than everyone, deliver what the hook promises, and test several hooks on the same body before you decide.',
     sources: {
+      'tuan-stay': note('tuan-le-storytelling-stay'),
       'hook-curve': visual('/research/founder-visuals/matt-strong-weak-hook.webp'), 'pitault-hooks': note('jeremy-pitault-1633-app-videos-viewer-first-hooks-2026-11-19'), 'epstein-hook': note('matt-epstein-video-hook-visuals'),
       'yanme-cold': note('yanme-tiktok-cold-start-more-posts'), ayo: note('ayo-tiktok-reverse-engineering-2026-11-03'),
       'ernesto-hooks': note('ernesto-viral-video-skills-hooks'), 'ernesto-retention': note('ernesto-viral-video-skills-retention'),
@@ -182,7 +184,7 @@ export const chapters: Chapter[] = [
       { q: 'Your reel loses viewers about halfway through. What do Briar Cochran and Ernesto Lopez suggest?', options: ['Cut the video at the halfway point', 'Repeat the opening hook at the end', 'Add louder music', 'Place a re-hook where the curve bends, with a question the next part answers'], answer: 3, why: 'Briar puts a re-hook where retention drops, often near the 40% mark; Ernesto treats the middle as a series of fresh reasons to keep watching [briar-rehook][ernesto-retention].' },
       { q: 'In Adapty’s Q3 2026 Meta data, which hook-rate third had the cheapest day-7 payers?', options: ['The middle third', 'The top third', 'The bottom third', 'All three cost the same'], answer: 0, why: 'The middle third (about 28% hook rate) paid $45 per day-7 payer, against $58 for the top third: hook rate alone does not predict payer cost [meta-hooks].' },
       { q: 'Why does Jonny UGC have every creator film every hook during the first week?', options: ['Platforms reward identical videos', 'Each hook gets several data points, so creator differences stop deciding the result', 'It saves filming time', 'Creators prefer not to write hooks'], answer: 1, why: 'With ten creators on the same hooks, each hook gets about ten data points, so a hook that flops for all of them is dead whoever filmed it [jonny].' },
-      { q: 'What should the first frame of an app video do, according to Ernesto Lopez?', options: ['Show the app logo', 'Show the App Store page', 'Communicate on mute, opening on a meaningful action or result', 'Stay dark to build suspense'], answer: 2, why: 'The visual opening should work on mute: a meaningful action or result, one focal point and short readable hook text [ernesto-hooks].' },
+      { q: 'A chef asks a mystery question in a dark, empty room. Which change would make the hook easier to follow?', options: ['Reveal the ending first', 'Add an animated logo', 'Show the chef at work and leave the dish a surprise', 'Remove all context'], answer: 2, why: 'The kitchen and the person make the scene clear even on mute, as Ernesto Lopez recommends. The unfinished dish gives the viewer a reason to watch [ernesto-hooks][tuan-stay].' },
     ],
   },
 
@@ -250,6 +252,15 @@ export const chapters: Chapter[] = [
         fig: { visual: '/research/avery-500-animated-shorts/five-beat-script.webp' },
       },
       {
+        h: 'Write the story someone will send to a friend',
+        p: [
+          'Tuan Le used a familiar request to a restaurant chef and kept the finished dish a surprise. Viewers understood the game before they knew the answer. For an app video, start by naming the familiar situation and the outcome that even a regular viewer cannot predict [tuan-stop].',
+          'Read the script aloud to someone with their eyes closed. If all they hear is a feature list, put a person in a situation where using the product changes what happens next. On the editing timeline, name the new fact each shot contributes. A complication or consequence earns the next shot, and the final shot should settle the question you opened [tuan-feel][tuan-finish].',
+          'Picture the message that would accompany the clip in a group chat. Who would send it, to whom, and what would the sender get to say about themselves? Ask a viewer to retell it without help. Compare shares per view as well as how many people reached the ending [tuan-send].',
+        ],
+        fig: { visual: '/research/tuan-le-storytelling/18-five-stages.webp' },
+      },
+      {
         h: 'Borrow why a format works, not its surface',
         p: [
           'Victor Guo describes three routes: execute an existing format better for its audience, bring a proven structure into a new niche (his $1 versus $1 million engineer video), or scale a working format through many creators. Formats decay as others copy them, so keep discovering new ones and retire those that fade [victor-formats].',
@@ -265,6 +276,10 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Start with a person talking or a cheap slideshow, make the product’s visible result the payoff, and copy the reason a format works, never its footage.',
     sources: {
+      'tuan-stop': note('tuan-le-storytelling-stop'),
+      'tuan-feel': note('tuan-le-storytelling-feel'),
+      'tuan-finish': note('tuan-le-storytelling-finish'),
+      'tuan-send': note('tuan-le-storytelling-send'),
       'sam-heit': doc('sam-gaudet', 'sam-gaudet-yap-method-heit-2026'),
       'dormion-research': note('robin-dormion-viral-formats-three-layer-format-research-2026-10-25'), holly: note('holly-frick-ugc-campaign-rules-2026-11-19'),
       'pitault-ad': note('jeremy-pitault-1633-app-videos-ad-like-videos-flop-2026-11-19'), 'pitault-film': note('jeremy-pitault-1633-app-videos-how-to-film-the-app-2026-11-19'),

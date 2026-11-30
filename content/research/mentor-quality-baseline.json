@@ -4242,6 +4242,38 @@
         "question": "How should I build a delivery dashboard and audit customers who dropped out?",
         "guidance": "Martin finds that the customer journey often exists only in the founder’s head. Document it so coaches and support recognize the same milestones. Interview people who dropped out as well as those who got results. Establish a baseline, then review weekly where customers stall, which metric moved and what was tested.",
         "answerBoundary": "Qualitative consulting method. The speakers provide no SaaS retention lift or numerical target."
+      },
+      {
+        "sourceId": "tuan-le-storytelling-stay",
+        "sourceUrl": "https://x.com/tuanle/status/2127094045239566601",
+        "sourceTitle": "Keep viewers past the hook by opening a question they can understand",
+        "question": "My first frame feels like an ad. How do I open a curiosity gap and orient the viewer?",
+        "guidance": "Sauce application: Storyboard the first frame sound-off. Ask a new viewer who is doing what, what they want to find out and what makes the person credible. Test an interface-led opening when the interaction is itself the question. Keep the rest of the edit and the promised reveal fixed.",
+        "answerBoundary": "The two-second mark is a writing target. The article supplies no controlled hook comparison. The plotted information gap is conceptual. Julia Pintar’s Parrot case illustrates when an app can credibly lead."
+      },
+      {
+        "sourceId": "tuan-le-storytelling-finish",
+        "sourceUrl": "https://x.com/tuanle/status/2127094045239566601",
+        "sourceTitle": "Edit for the payoff by linking each beat through an obstacle or consequence",
+        "question": "My short video loses people before the reveal. How do I check whether each setup pays off?",
+        "guidance": "Sauce application: List each clip, its new information and the question it resolves or opens. Rewrite a sequence of unrelated events around a genuine obstacle or consequence. Let the last shot answer the opening question visibly. Compare completion and drop-off at the reveal.",
+        "answerBoundary": "The reported views do not establish an optimal clip duration. The emotional-arc illustration draws on written stories and reader behavior. Its rankings are not short-video performance benchmarks."
+      },
+      {
+        "sourceId": "tuan-le-storytelling-send",
+        "sourceUrl": "https://x.com/tuanle/status/2127094045239566601",
+        "sourceTitle": "Design a video that one specific viewer would send to one specific friend",
+        "question": "People watch but never send my videos. How can I use a one-sentence retell to improve sharing?",
+        "guidance": "Sauce application: Write the message someone might send with the clip. Ask a viewer to retell it to a friend without prompting. If the explanation needs the brand backstory, simplify the premise. Compare shares per view alongside completion and qualified visits on comparable posts.",
+        "answerBoundary": "The research discussed concerns news articles. The pictured emotions are illustrative rather than a platform ranking formula. Shares do not establish installs, purchases or incremental growth."
+      },
+      {
+        "sourceId": "tuan-le-storytelling-paid-test",
+        "sourceUrl": "https://x.com/tuanle/status/2127094045239566601",
+        "sourceTitle": "Test a story-led video ad against a product demonstration on payer cost",
+        "question": "How do I test an organic story as a paid ad against a direct product demo?",
+        "guidance": "Sauce application: For one cold audience, compare a story opening with the strongest direct product demonstration. Use the same offer, payoff, CTA, placement, landing page and attribution window. Compare cost per paying customer and check activation or early retention. Use initial hold, completion and clicks to locate a difference. If the story earns more views but worsens payer cost, keep the direct creative for acquisition. With too few payers, leave the result open.",
+        "answerBoundary": "This is a Sauce test design inferred from organic practice. Tuan Le reports no paid test, CPA, ROAS or conversion lift. Parrot’s reported campaign downloads cannot be assigned to a single clip or used as a paid benchmark."
       }
     ]
   },

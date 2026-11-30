@@ -1,0 +1,365 @@
+{
+  "title": "A Masterclass On The Psychology Behind Addictive Storytelling",
+  "author": "Tuan Le (@tuanle), Shortscut",
+  "sourceUrl": "https://x.com/tuanle/status/2127094045239566601",
+  "publishedAt": "2026-11-29",
+  "reviewedAt": "2026-11-30",
+  "scope": [
+    "shared general marketing knowledge",
+    "organic content",
+    "paid creative testing"
+  ],
+  "articleImages": 18,
+  "knowledgeVisuals": 17,
+  "review": "Read the complete article in Chrome and checked all 18 illustrated pages in publication order. The English source files retain their framing, labels and credits. Each WebP losslessly reproduces the decoded RGB pixels of the extracted JPEG, verified with a pixel comparison.",
+  "linkedExamples": {
+    "Buldak 30.7M": "https://www.tiktok.com/@buldak_global/video/7646919866808601869",
+    "Buldak 12.2M": "https://www.tiktok.com/@buldak_global/video/7643233245282274573",
+    "Stan 1.1M": "https://www.tiktok.com/@jayhoovy/video/7459985620379749678"
+  },
+  "comparison": [
+    {
+      "source": "https://x.com/tuanle/status/2117796688278532144",
+      "finding": "Extends Le’s November 4 reference-breakdown method with a specific stop-to-send sequence and illustrated cases. No reversal found."
+    },
+    {
+      "source": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#hooks",
+      "finding": "Complements Ernesto Lopez on topic clarity and a truthful element of surprise."
+    },
+    {
+      "source": "https://x.com/juliapintar/status/2119461365652083025",
+      "finding": "Parrot is a context-dependent exception to the product-later advice. The interaction supplies the premise. Test the two openings at the same offer and audience."
+    },
+    {
+      "source": "https://x.com/jamilrashidd/status/2124537956710949194",
+      "finding": "Recognition helps explain a format. Saturation can still make the same execution less effective in paid distribution."
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=732s",
+      "finding": "A hook that increases reach or clicks can still miss the buyer. Paid adaptation is a proposed test at equal conditions judged by payer cost."
+    }
+  ],
+  "images": [
+    {
+      "name": "01.jpg",
+      "size": 198640,
+      "sha256": "4e8e2f79fd7dc7630adac57e216fa340b845f71dfb1eec459590203f2a205d3c",
+      "url": "https://pbs.twimg.com/media/HYT0tnka8AEPn-V?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127093988578750465",
+      "position": 1,
+      "title": "The psychology behind addictive storytelling",
+      "dimensions": [
+        2250,
+        900
+      ],
+      "caption": "Cover illustration.",
+      "disposition": "Cover preserved in the original-image archive; omitted from retrieval as decorative artwork."
+    },
+    {
+      "name": "02.jpg",
+      "size": 57880,
+      "sha256": "6f21292badad60d3ed2a46fcf847ab12a91d371d4863095304bac8e48db81807",
+      "url": "https://pbs.twimg.com/media/HYT0tx8aIAE3rVj?format=jpg&name=medium",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127093991363715073",
+      "position": 2,
+      "title": "Restaurant chef challenge",
+      "dimensions": [
+        800,
+        940
+      ],
+      "caption": "Screenshot of the restaurant clip labeled 1.8M. Le separately reports 2M for a second clip.",
+      "savedPath": "public/research/tuan-le-storytelling/02-chef-case.webp",
+      "savedSha256": "11386a6de4b67b46213f0d49f115064788f7f9c4adb9387bbb5b2818d4faa1a3",
+      "basis": "self-reported",
+      "knowledgeNote": "tuan-le-storytelling-stop"
+    },
+    {
+      "name": "03.jpg",
+      "size": 102450,
+      "sha256": "6486e07ad246ab5c87c4f8b52c82390291105d792ff9b31a62f6f579bf784e09",
+      "url": "https://pbs.twimg.com/media/HYT0t7GaQAA_VsU?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127093993821585408",
+      "position": 3,
+      "title": "Familiarity, surprise and relevance",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "Three overlapping cues give the intended viewer a reason to pause.",
+      "savedPath": "public/research/tuan-le-storytelling/03-stop-venn.webp",
+      "savedSha256": "2008ed7b4db15607923f20be702e103a48350c92d5a45041102b33c94ec57359",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-stop"
+    },
+    {
+      "name": "04.jpg",
+      "size": 107055,
+      "sha256": "bec841b354a06c1bfb77a20fbe67f040e8b8fc4e133528f85a2d7d39a34889e9",
+      "url": "https://pbs.twimg.com/media/HYT0uGCa4AA-vMu?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127093996757639168",
+      "position": 4,
+      "title": "Format recognition and repeated exposure",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "Conceptual curve depicting familiarity with a video format.",
+      "savedPath": "public/research/tuan-le-storytelling/04-mere-exposure.webp",
+      "savedSha256": "929f85ca5fba7cf5f7cfe9c7561eb048db56cd6a9e3acccfe7802e90ffa5a671",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-stop"
+    },
+    {
+      "name": "05.jpg",
+      "size": 112065,
+      "sha256": "309e2b92100dd442facf0e810fdd7dd93b7a44a4a906d3b2816aecd22ebd2188",
+      "url": "https://pbs.twimg.com/media/HYT0uQNawAATjVr?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127093999488122880",
+      "position": 5,
+      "title": "An expectation breaks",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "The predicted result and actual result diverge at the surprise. The attention trace is illustrative.",
+      "savedPath": "public/research/tuan-le-storytelling/05-prediction-break.webp",
+      "savedSha256": "2443d8d773cfcd67c5a06c9382cbc91eac7b99120cc3b1600503b70a45003bcd",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-stop"
+    },
+    {
+      "name": "06.jpg",
+      "size": 276271,
+      "sha256": "0bac6b586090062567a4a774cb103900c17ff64da95d68fbbd06c5020e6bd037",
+      "url": "https://pbs.twimg.com/media/HYT0ucjawAA65Iz?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094002801623040",
+      "position": 6,
+      "title": "Buldak TikTok examples",
+      "dimensions": [
+        1972,
+        1308
+      ],
+      "caption": "Two screenshots labeled 30.7M and 12.2M views. They show reach for different videos.",
+      "savedPath": "public/research/tuan-le-storytelling/06-buldak.webp",
+      "savedSha256": "6936daf0558599164f1004c4dfc5b74ee34fb5bd89ede8f2e01b40e76ca90a40",
+      "basis": "self-reported",
+      "knowledgeNote": "tuan-le-storytelling-stop"
+    },
+    {
+      "name": "07.jpg",
+      "size": 102779,
+      "sha256": "7270db9f57c73c74e895c901fd4a8bf1d9c6773b876aefa76493161dbfdfcf54",
+      "url": "https://pbs.twimg.com/media/HYT0usUacAAJWb-?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094007033655296",
+      "position": 7,
+      "title": "Stan office tour",
+      "dimensions": [
+        926,
+        1228
+      ],
+      "caption": "The screenshot labels John Hu’s office-tour clip 1.1M views.",
+      "savedPath": "public/research/tuan-le-storytelling/07-stan-office-tour.webp",
+      "savedSha256": "0c19924af2bf2bcd85cbdc2927dfd91b32bf880f4916f2d77d91f6fe21fa4b87",
+      "basis": "self-reported",
+      "knowledgeNote": "tuan-le-storytelling-stop"
+    },
+    {
+      "name": "08.jpg",
+      "size": 121672,
+      "sha256": "a03781f91f03e8492c940217566d617cba30a137ac7755089c3cfa96e7fcd58c",
+      "url": "https://pbs.twimg.com/media/HYT0u3JbQAAq3mT?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094009940361216",
+      "position": 8,
+      "title": "How much the viewer needs to know",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "The peak sits between a premise too confusing to follow and an answer already given away.",
+      "savedPath": "public/research/tuan-le-storytelling/08-information-gap.webp",
+      "savedSha256": "b403f8dbb728c4eaf64b3d342ebc9b553018e47e83c32a2106efd9a39432af79",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-stay"
+    },
+    {
+      "name": "09.jpg",
+      "size": 89135,
+      "sha256": "f113cd3ca5c32b9ecb4712dc8201364cce5df790777ae7456a79e89b431b1e0e",
+      "url": "https://pbs.twimg.com/media/HYT0vAaagAAR__P?format=jpg&name=4096x4096",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094012427534336",
+      "position": 9,
+      "title": "An early credential as a shortcut",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "A Thai chef label illustrates how a relevant credential can orient the viewer.",
+      "savedPath": "public/research/tuan-le-storytelling/09-authority.webp",
+      "savedSha256": "427f9e0f9a75c83f135329883141099ed403d87e5ca4a3f96f04adef1f9c7911",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-stay"
+    },
+    {
+      "name": "10.jpg",
+      "size": 95575,
+      "sha256": "8a59852bfc4a77608eca3518f6033963963ec4a840642fed0306bd5010a1c7d0",
+      "url": "https://pbs.twimg.com/media/HYT0vKXboAAO6Kt?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094015099379712",
+      "position": 10,
+      "title": "Responding to an argument or entering a story",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "Conceptual contrast between reacting to a claim and following a narrative.",
+      "savedPath": "public/research/tuan-le-storytelling/10-transportation.webp",
+      "savedSha256": "d15636d8d142bcaec6a77bbe24032db2014e4e6574db5fa65d7b781c6c564f78",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-feel"
+    },
+    {
+      "name": "11.jpg",
+      "size": 163359,
+      "sha256": "f01f56f915f30847790589299e0f1737d876ebdd1f2559dd5ae71a3079482bf4",
+      "url": "https://pbs.twimg.com/media/HYT0vU0bIAAHNNe?format=jpg&name=4096x4096",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094017905336320",
+      "position": 11,
+      "title": "Following a comprehensible story",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "Illustrative storyteller and listener traces for understood and unfamiliar speech. These are schematic lines.",
+      "savedPath": "public/research/tuan-le-storytelling/11-neural-coupling.webp",
+      "savedSha256": "3c2963db91eb96fc34a5a678fadd38a7b984c4ddeed92b890eb2ab445e63bddb",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-feel"
+    },
+    {
+      "name": "12.jpg",
+      "size": 107580,
+      "sha256": "d489d4adf8d2ffd7fed2d7b30d48c7bba35b603715470dbe17fdc6166ed21942",
+      "url": "https://pbs.twimg.com/media/HYT0ve9acAApv0K?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094020627394560",
+      "position": 12,
+      "title": "From product to consequence to value",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "AG1 illustrates three layers from a supplement to energy and mood to feeling in control of daily life.",
+      "savedPath": "public/research/tuan-le-storytelling/12-means-end.webp",
+      "savedSha256": "b77b22929d56eb8756a4e64b14a1ae292ad5418b8194c84044049f296a8f9987",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-feel"
+    },
+    {
+      "name": "13.jpg",
+      "size": 107412,
+      "sha256": "008c9e55ddb7a04029aa6bd92158e1d4078b043c8f98fe4ef9e004cdeb247c2d",
+      "url": "https://pbs.twimg.com/media/HYT0vpZa8AAv9Va?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094023429222400",
+      "position": 13,
+      "title": "Pay off what the opening sets up",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "The timeline links each setup to a later payoff and marks an unresolved detail.",
+      "savedPath": "public/research/tuan-le-storytelling/13-promises.webp",
+      "savedSha256": "02335f0ab6b0153ad06bf0c85cf3ec44e94cf0ef1132ac240045fd35696c8584",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-finish"
+    },
+    {
+      "name": "14.jpg",
+      "size": 117081,
+      "sha256": "5ae33ee3ace928e4026d9778417dcfa4ffe1d199d5c784a7fd88d7a78c94dd58",
+      "url": "https://pbs.twimg.com/media/HYT0vzma4AACOGP?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094026168098816",
+      "position": 14,
+      "title": "Link story beats through conflict and consequence",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "The upper timeline lists events. The lower sequence builds to a payoff through obstacles and consequences.",
+      "savedPath": "public/research/tuan-le-storytelling/14-causal-beats.webp",
+      "savedSha256": "1dc43eb842d5d380b2158d789df94ed4e6b880a356fda1a9cd2a3235f1ce78d1",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-finish"
+    },
+    {
+      "name": "15.jpg",
+      "size": 170120,
+      "sha256": "afb1591d825cb31ba2682f831f4c59ec889a81bd263487630db068c9943501d0",
+      "url": "https://pbs.twimg.com/media/HYT0v9Sa8AAbHJ_?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094028768571392",
+      "position": 15,
+      "title": "Six shapes a story can take",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "The six rise-and-fall sketches refer to 1,327 written stories. The orange selections concern readers, not short-form conversion.",
+      "savedPath": "public/research/tuan-le-storytelling/15-emotional-arcs.webp",
+      "savedSha256": "8f8bf72bf89432ca10c9e30443f5796c40120e9e6922f0644542a3ee09a12c2f",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-finish"
+    },
+    {
+      "name": "16.jpg",
+      "size": 89468,
+      "sha256": "4016d0760a1dc4ded7ff201fafeb170d03c320eb99ddf5b5ca83b0e60bcedcdd",
+      "url": "https://pbs.twimg.com/media/HYT0wHUbgAAdrWt?format=jpg&name=large",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094031461351424",
+      "position": 16,
+      "title": "The person who sends the video",
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "caption": "The sender gains social value by passing a one-sentence story to a friend.",
+      "savedPath": "public/research/tuan-le-storytelling/16-social-currency.webp",
+      "savedSha256": "4d06edc6e4c5a780694a14365f6bfca288418e7a5c52e933d9d110e9449fd3bc",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-send"
+    },
+    {
+      "name": "17.jpg",
+      "size": 91051,
+      "sha256": "e8b797a773fd009c1202e7d92e9a27212c59ce51d07046456513a700a11a70cd",
+      "url": "https://pbs.twimg.com/media/HYT0wRRbAAAQU9i?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094034133090304",
+      "position": 17,
+      "title": "Activation and sharing",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "The diagram places humor, awe, surprise, anger, anxiety and sadness by energy and valence. It supplies no video share rates.",
+      "savedPath": "public/research/tuan-le-storytelling/17-emotional-energy.webp",
+      "savedSha256": "89ba7030dac3e800041ef2841b5b239a90537d1f4e44b82df010a02125bf3242",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-send"
+    },
+    {
+      "name": "18.jpg",
+      "size": 103281,
+      "sha256": "c5119bc577ca504f895defa70732fd78c9aa72a56c120027b3b54ffb9eddf167",
+      "url": "https://pbs.twimg.com/media/HYT0wasa4AA7qNp?format=jpg&name=orig",
+      "permalink": "https://x.com/tuanle/article/2127094045239566601/media/2127094036662247424",
+      "position": 18,
+      "title": "Stop, Stay, Feel, Finish, Send",
+      "dimensions": [
+        2400,
+        1350
+      ],
+      "caption": "The recap places the five writing decisions along the watch and share sequence. It is a checklist, not a measured retention curve.",
+      "savedPath": "public/research/tuan-le-storytelling/18-five-stages.webp",
+      "savedSha256": "8028b2806a1f28c3413c2369a2253df7c5d98048feab8a6aaf2f210865938662",
+      "basis": "conceptual",
+      "knowledgeNote": "tuan-le-storytelling-send"
+    }
+  ]
+}

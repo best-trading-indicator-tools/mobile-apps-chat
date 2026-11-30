@@ -283,6 +283,7 @@ export const chapters: Chapter[] = [
       {
         h: 'Test concepts, not tiny variations',
         p: [
+          'A story that earns organic views is a candidate for a paid test. Compare it with a direct demonstration for the same cold audience. Keep the offer, payoff, call to action, landing page and attribution window fixed. If the story holds attention longer but the direct demonstration acquires paying customers more cheaply, keep the demonstration for acquisition. Tuan Le reports organic reach for his examples. This comparison is a proposed experiment [tuan-paid-test].',
           'George Lampropoulos starts with four genuinely different concepts and three to five variations of each: lessons, rankings, reveals or skits that earn the product demonstration [george]. Sometimes the plainest version wins: he reports a simple screen recording of a useful feature as one of his stronger ads [demo].',
           'Felix Boudreau maps ads on two axes, the angle (for Pok Pok: a calm travel tool, a non-addictive tool, an educational tool) and the format (UGC, Notes app, text wall), then fills the untested cells. BetterMe tests AI-generated visual hooks in front of one proven body video, a modular way to test many hooks [grid].',
           'Jamil Rashid, a creative strategist for large ecommerce advertisers, builds the same grid from one hero mechanism: the root cause your product fixes, spun into 10 to 20 angles, each a new pocket of buyers, instead of testing a new mechanism every week [mechanism]. Formats also wear out across a whole market: a format works, everyone copies it, results fade and you need the next one. He checks what is spending in your niche and in other niches you can borrow from first, such as the drama ads that followed Pixar-style story ads in ecommerce [formatcycle].',
@@ -321,6 +322,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Plan for most ads to fail, budget testing as a standing line, test distinct concepts, and judge every creative on cost per paying user, not on hook rate or cheap clicks.',
     sources: {
+      'tuan-paid-test': note('tuan-le-storytelling-paid-test'),
       'hamza-volume': note('hamza-newform-creative-calculator-ads-per-month-2025-10-28'), 'hamza-variations': note('hamza-newform-ad-variations-per-concept-2026-01-26'), 'hamza-hooks': note('hamza-newform-hook-rate-vs-winners-2026-05-12'),
       'becker-ai': doc('alex-becker', 'alex-becker-ai-video-ads-workflow-2026'),
       'heath-order': doc('ben-heath', 'ben-heath-test-order-offer-angle-style-hook-2026'),

@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-30",
-  "count": 362,
+  "count": 379,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -17510,6 +17510,500 @@
           "stage": "acquisition",
           "kind": "framework",
           "decision": "How to set up an AI agent that builds and maintains free-tool SEO pages around an app."
+        }
+      ]
+    },
+    {
+      "id": "tuan-le-storytelling-stop",
+      "title": "Stop the scroll with a familiar format and an unpredictable outcome",
+      "author": "Tuan Le (@tuanle), Shortscut",
+      "url": "https://x.com/tuanle/status/2127094045239566601",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "organic content",
+        "short-form video",
+        "format research",
+        "pattern break",
+        "TikTok",
+        "first frame"
+      ],
+      "activationPhrases": [
+        "familiar format",
+        "predictable ending",
+        "format steal"
+      ],
+      "coverage": "Full November 29 X article and all 18 images reviewed. Practitioner account of short-form brand videos. Counts are attributed to the author and the screenshots he selected.",
+      "summary": "Tuan Le says his polished Japanese restaurant clips received about 200–300 views. He reused a familiar request to a chef and left the dish a mystery. He reports 1.8 million views for the first version and 2 million for the next. He attributes recognition to repeated exposure and attention to a broken prediction. For Buldak, spicy challenges and reactions gave a familiar premise an uncertain human response. Its illustrated TikToks show 30.7M and 12.2M views. Le reports over 900M account views in 12 months. For Stan CEO John Hu, a familiar rent question led into an office tour that Le says reached 1.1M views.",
+      "application": "Sauce application: Choose a reference your intended viewers already recognize. Write down what they expect and which honest outcome they cannot predict. For a language app, a chef could try to follow an order in another language before the app reveals what it meant. Use original footage. Track early hold and whether the audience reaches the reveal.",
+      "limits": "The restaurant comparison changed the execution as well as the premise. Buldak’s account total covers many posts. These reported views do not establish incremental reach, spending, installs or purchases. Format familiarity can coexist with paid audience fatigue.",
+      "visuals": [
+        {
+          "id": "tuan-le-storytelling-chef-case",
+          "title": "Restaurant chef challenge",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/02-chef-case.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127093991363715073",
+          "sourceSlide": 2,
+          "basis": "self-reported",
+          "topics": [
+            "organic content",
+            "short-form video",
+            "format research",
+            "chef-case"
+          ],
+          "caption": "Screenshot of the restaurant clip labeled 1.8M. Le separately reports 2M for a second clip.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "Stop the scroll with a familiar format and an unpredictable outcome"
+        },
+        {
+          "id": "tuan-le-storytelling-stop-venn",
+          "title": "Familiarity, surprise and relevance",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/03-stop-venn.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127093993821585408",
+          "sourceSlide": 3,
+          "basis": "conceptual",
+          "topics": [
+            "organic content",
+            "short-form video",
+            "format research",
+            "stop-venn"
+          ],
+          "caption": "Three overlapping cues give the intended viewer a reason to pause.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Stop the scroll with a familiar format and an unpredictable outcome"
+        },
+        {
+          "id": "tuan-le-storytelling-mere-exposure",
+          "title": "Format recognition and repeated exposure",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/04-mere-exposure.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127093996757639168",
+          "sourceSlide": 4,
+          "basis": "conceptual",
+          "topics": [
+            "organic content",
+            "short-form video",
+            "format research",
+            "mere-exposure"
+          ],
+          "caption": "Conceptual curve depicting familiarity with a video format.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Stop the scroll with a familiar format and an unpredictable outcome"
+        },
+        {
+          "id": "tuan-le-storytelling-prediction-break",
+          "title": "An expectation breaks",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/05-prediction-break.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127093999488122880",
+          "sourceSlide": 5,
+          "basis": "conceptual",
+          "topics": [
+            "organic content",
+            "short-form video",
+            "format research",
+            "prediction-break"
+          ],
+          "caption": "The predicted result and actual result diverge at the surprise. The attention trace is illustrative.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Stop the scroll with a familiar format and an unpredictable outcome"
+        },
+        {
+          "id": "tuan-le-storytelling-buldak",
+          "title": "Buldak TikTok examples",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/06-buldak.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094002801623040",
+          "sourceSlide": 6,
+          "basis": "self-reported",
+          "topics": [
+            "organic content",
+            "short-form video",
+            "format research",
+            "buldak"
+          ],
+          "caption": "Two screenshots labeled 30.7M and 12.2M views. They show reach for different videos.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "Stop the scroll with a familiar format and an unpredictable outcome"
+        },
+        {
+          "id": "tuan-le-storytelling-stan-office-tour",
+          "title": "Stan office tour",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/07-stan-office-tour.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094007033655296",
+          "sourceSlide": 7,
+          "basis": "self-reported",
+          "topics": [
+            "organic content",
+            "short-form video",
+            "format research",
+            "stan-office-tour"
+          ],
+          "caption": "The screenshot labels John Hu’s office-tour clip 1.1M views.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "example",
+          "decision": "Stop the scroll with a familiar format and an unpredictable outcome"
+        }
+      ]
+    },
+    {
+      "id": "tuan-le-storytelling-stay",
+      "title": "Keep viewers past the hook by opening a question they can understand",
+      "author": "Tuan Le (@tuanle), Shortscut",
+      "url": "https://x.com/tuanle/status/2127094045239566601",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "curiosity gap",
+        "first two seconds",
+        "authority cue",
+        "hook",
+        "organic content",
+        "video ads"
+      ],
+      "activationPhrases": [
+        "curiosity gap and orientation",
+        "first frame feels like an ad",
+        "authority shortcut"
+      ],
+      "coverage": "Full November 29 X article and all 18 images reviewed. Practitioner account of short-form brand videos. Counts are attributed to the author and the screenshots he selected.",
+      "summary": "Le asks the opening to do two jobs in the first two seconds. Give the viewer enough context to want the missing answer, then establish the person, setting, tone and object of attention. The chef’s uniform and kitchen supply context in one shot. A relevant, genuine credential can do the same work. Le favors curiosity, disbelief or recognition over an opening product pitch. Revealing the answer immediately removes the viewer’s reason to stay. An unexplained mystery can lose them just as fast.",
+      "application": "Sauce application: Storyboard the first frame sound-off. Ask a new viewer who is doing what, what they want to find out and what makes the person credible. Test an interface-led opening when the interaction is itself the question. Keep the rest of the edit and the promised reveal fixed.",
+      "limits": "The two-second mark is a writing target. The article supplies no controlled hook comparison. The plotted information gap is conceptual. Julia Pintar’s Parrot case illustrates when an app can credibly lead.",
+      "visuals": [
+        {
+          "id": "tuan-le-storytelling-information-gap",
+          "title": "How much the viewer needs to know",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/08-information-gap.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094009940361216",
+          "sourceSlide": 8,
+          "basis": "conceptual",
+          "topics": [
+            "curiosity gap",
+            "first two seconds",
+            "authority cue",
+            "information-gap"
+          ],
+          "caption": "The peak sits between a premise too confusing to follow and an answer already given away.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Keep viewers past the hook by opening a question they can understand"
+        },
+        {
+          "id": "tuan-le-storytelling-authority",
+          "title": "An early credential as a shortcut",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/09-authority.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094012427534336",
+          "sourceSlide": 9,
+          "basis": "conceptual",
+          "topics": [
+            "curiosity gap",
+            "first two seconds",
+            "authority cue",
+            "authority"
+          ],
+          "caption": "A Thai chef label illustrates how a relevant credential can orient the viewer.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Keep viewers past the hook by opening a question they can understand"
+        }
+      ]
+    },
+    {
+      "id": "tuan-le-storytelling-feel",
+      "title": "Bring the product into a scene the viewer already cares about",
+      "author": "Tuan Le (@tuanle), Shortscut",
+      "url": "https://x.com/tuanle/status/2127094045239566601",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "narrative transportation",
+        "product placement",
+        "means-end chain",
+        "UGC script",
+        "organic content",
+        "brand storytelling"
+      ],
+      "activationPhrases": [
+        "feature to personal outcome",
+        "words people can picture",
+        "product feels bolted on",
+        "product placement",
+        "ugc script",
+        "feature list in my video"
+      ],
+      "coverage": "Full November 29 X article and all 18 images reviewed. Practitioner account of short-form brand videos. Counts are attributed to the author and the screenshots he selected.",
+      "summary": "Le recommends introducing the brand after the viewer understands the character’s situation. Read the script aloud with the listener’s eyes closed. Rewrite lines that produce no mental picture. For a supplement, he moves from the product to the difference in someone’s day and then to why that difference matters. His graphics use AG1 to illustrate energy, mood and feeling in control. He cites work on narrative transportation and neural coupling as possible explanations for engagement.",
+      "application": "Sauce application: Replace a feature list with a scene. For a calendar app, show the parent spotting a pickup conflict and changing plans before they leave home. Let the product perform the action that changes the situation. Ask viewers what mattered to the character.",
+      "limits": "The supplement example is illustrative. It provides no evidence of product efficacy. The neuroscience diagrams are conceptual, and the size of any persuasion effect depends on context. No paid or organic conversion lift is supplied.",
+      "visuals": [
+        {
+          "id": "tuan-le-storytelling-transportation",
+          "title": "Responding to an argument or entering a story",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/10-transportation.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094015099379712",
+          "sourceSlide": 10,
+          "basis": "conceptual",
+          "topics": [
+            "narrative transportation",
+            "product placement",
+            "means-end chain",
+            "transportation"
+          ],
+          "caption": "Conceptual contrast between reacting to a claim and following a narrative.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Bring the product into a scene the viewer already cares about"
+        },
+        {
+          "id": "tuan-le-storytelling-neural-coupling",
+          "title": "Following a comprehensible story",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/11-neural-coupling.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094017905336320",
+          "sourceSlide": 11,
+          "basis": "conceptual",
+          "topics": [
+            "narrative transportation",
+            "product placement",
+            "means-end chain",
+            "neural-coupling"
+          ],
+          "caption": "Illustrative storyteller and listener traces for understood and unfamiliar speech. These are schematic lines.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Bring the product into a scene the viewer already cares about"
+        },
+        {
+          "id": "tuan-le-storytelling-means-end",
+          "title": "From product to consequence to value",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/12-means-end.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094020627394560",
+          "sourceSlide": 12,
+          "basis": "conceptual",
+          "topics": [
+            "narrative transportation",
+            "product placement",
+            "means-end chain",
+            "means-end"
+          ],
+          "caption": "AG1 illustrates three layers from a supplement to energy and mood to feeling in control of daily life.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Bring the product into a scene the viewer already cares about"
+        }
+      ],
+      "activationTopics": [
+        "storytelling",
+        "narrative",
+        "UGC",
+        "means-end",
+        "shortscut"
+      ]
+    },
+    {
+      "id": "tuan-le-storytelling-finish",
+      "title": "Edit for the payoff by linking each beat through an obstacle or consequence",
+      "author": "Tuan Le (@tuanle), Shortscut",
+      "url": "https://x.com/tuanle/status/2127094045239566601",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "video editing",
+        "payoff",
+        "story beats",
+        "retention",
+        "emotional arcs",
+        "short-form storytelling"
+      ],
+      "activationPhrases": [
+        "but or therefore",
+        "setup never pays off",
+        "video loses people before the reveal"
+      ],
+      "coverage": "Full November 29 X article and all 18 images reviewed. Practitioner account of short-form brand videos. Counts are attributed to the author and the screenshots he selected.",
+      "summary": "Le treats an early detail as a promise to the viewer. Deliver the promised result, or remove the setup. In a video he says reached 2.2M views, he recalls that every short clip added information. He uses the South Park writers’ beat test: each scene should introduce a complication or follow from what just happened. His illustration of six emotional arcs distinguishes shapes such as a fall and recovery from a rise followed by a fall.",
+      "application": "Sauce application: List each clip, its new information and the question it resolves or opens. Rewrite a sequence of unrelated events around a genuine obstacle or consequence. Let the last shot answer the opening question visibly. Compare completion and drop-off at the reveal.",
+      "limits": "The reported views do not establish an optimal clip duration. The emotional-arc illustration draws on written stories and reader behavior. Its rankings are not short-video performance benchmarks.",
+      "visuals": [
+        {
+          "id": "tuan-le-storytelling-promises",
+          "title": "Pay off what the opening sets up",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/13-promises.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094023429222400",
+          "sourceSlide": 13,
+          "basis": "conceptual",
+          "topics": [
+            "video editing",
+            "payoff",
+            "story beats",
+            "promises"
+          ],
+          "caption": "The timeline links each setup to a later payoff and marks an unresolved detail.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Edit for the payoff by linking each beat through an obstacle or consequence"
+        },
+        {
+          "id": "tuan-le-storytelling-causal-beats",
+          "title": "Link story beats through conflict and consequence",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/14-causal-beats.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094026168098816",
+          "sourceSlide": 14,
+          "basis": "conceptual",
+          "topics": [
+            "video editing",
+            "payoff",
+            "story beats",
+            "causal-beats"
+          ],
+          "caption": "The upper timeline lists events. The lower sequence builds to a payoff through obstacles and consequences.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Edit for the payoff by linking each beat through an obstacle or consequence"
+        },
+        {
+          "id": "tuan-le-storytelling-emotional-arcs",
+          "title": "Six shapes a story can take",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/15-emotional-arcs.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094028768571392",
+          "sourceSlide": 15,
+          "basis": "conceptual",
+          "topics": [
+            "video editing",
+            "payoff",
+            "story beats",
+            "emotional-arcs"
+          ],
+          "caption": "The six rise-and-fall sketches refer to 1,327 written stories. The orange selections concern readers, not short-form conversion.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Edit for the payoff by linking each beat through an obstacle or consequence"
+        }
+      ]
+    },
+    {
+      "id": "tuan-le-storytelling-send",
+      "title": "Design a video that one specific viewer would send to one specific friend",
+      "author": "Tuan Le (@tuanle), Shortscut",
+      "url": "https://x.com/tuanle/status/2127094045239566601",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "organic shares",
+        "social currency",
+        "one-sentence retell",
+        "short-form storytelling",
+        "share rate"
+      ],
+      "activationPhrases": [
+        "people watch but never send",
+        "one-sentence retell",
+        "what does sharing say about me"
+      ],
+      "coverage": "Full November 29 X article and all 18 images reviewed. Practitioner account of short-form brand videos. Counts are attributed to the author and the screenshots he selected.",
+      "summary": "Le separates finishing a video from passing it on. A sender can appear funny, perceptive or first to find something. He asks who would receive the video and whether the sender can explain it in one sentence. In his brand work, humor and surprise give people a reason to send. He relates this to Berger and Milkman’s research on widely shared newspaper articles and their distinction between activating and low-energy emotions. His closing diagram brings Stop, Stay, Feel, Finish and Send together.",
+      "application": "Sauce application: Write the message someone might send with the clip. Ask a viewer to retell it to a friend without prompting. If the explanation needs the brand backstory, simplify the premise. Compare shares per view alongside completion and qualified visits on comparable posts.",
+      "limits": "The research discussed concerns news articles. The pictured emotions are illustrative rather than a platform ranking formula. Shares do not establish installs, purchases or incremental growth.",
+      "visuals": [
+        {
+          "id": "tuan-le-storytelling-social-currency",
+          "title": "The person who sends the video",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/16-social-currency.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094031461351424",
+          "sourceSlide": 16,
+          "basis": "conceptual",
+          "topics": [
+            "organic shares",
+            "social currency",
+            "one-sentence retell",
+            "social-currency"
+          ],
+          "caption": "The sender gains social value by passing a one-sentence story to a friend.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Design a video that one specific viewer would send to one specific friend"
+        },
+        {
+          "id": "tuan-le-storytelling-emotional-energy",
+          "title": "Activation and sharing",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/17-emotional-energy.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094034133090304",
+          "sourceSlide": 17,
+          "basis": "conceptual",
+          "topics": [
+            "organic shares",
+            "social currency",
+            "one-sentence retell",
+            "emotional-energy"
+          ],
+          "caption": "The diagram places humor, awe, surprise, anger, anxiety and sadness by energy and valence. It supplies no video share rates.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Design a video that one specific viewer would send to one specific friend"
+        },
+        {
+          "id": "tuan-le-storytelling-five-stages",
+          "title": "Stop, Stay, Feel, Finish, Send",
+          "url": "https://gimmethesauce.com/research/tuan-le-storytelling/18-five-stages.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2127094045239566601/media/2127094036662247424",
+          "sourceSlide": 18,
+          "basis": "conceptual",
+          "topics": [
+            "organic shares",
+            "social currency",
+            "one-sentence retell",
+            "five-stages"
+          ],
+          "caption": "The recap places the five writing decisions along the watch and share sequence. It is a checklist, not a measured retention curve.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Design a video that one specific viewer would send to one specific friend"
         }
       ]
     },
