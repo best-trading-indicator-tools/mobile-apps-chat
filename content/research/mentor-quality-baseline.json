@@ -4218,6 +4218,30 @@
         "question": "I have a learning budget and no time to post. Can I test my offer with cold traffic before I have an organic audience?",
         "guidance": "Cap the possible loss, test distinct promises with the same audience and conversion event, and look for repeatable conversions before scaling.",
         "answerBoundary": "Coaching and information-product practitioner advice. The app experiment is a Sauce proposal; no universal organic revenue ceiling or app CAC is established."
+      },
+      {
+        "sourceId": "khennavong-martin-warm-before-cold",
+        "sourceUrl": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=1848s",
+        "sourceTitle": "Retarget silent followers before adding a separate cold funnel",
+        "question": "Should I retarget silent followers before I buy cold traffic?",
+        "guidance": "For a business already selling steadily through organic, Martin starts with a small retargeting budget. Offer existing viewers a sales video or lead magnet with an opt-in so interested people can request contact. Once the creative, follow-up and conversion path work, introduce a separate cold funnel. Organic content continues between touches.",
+        "answerBoundary": "Advice for an established audience. Retargeting may claim sales that would have happened anyway. Their phone opt-in is for high-ticket sales."
+      },
+      {
+        "sourceId": "khennavong-martin-thin-sales-samples",
+        "sourceUrl": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=3300s",
+        "sourceTitle": "Too many closers can hide whether a campaign works",
+        "question": "We have too many closers and few appointments per closer. How do I tell if the ads or sales reps are the problem?",
+        "guidance": "They report 150 appointments in two weeks distributed across 15 closers, about ten each. With both lead mix and salesperson changing, it is hard to tell why sales differ. Martin proposes fewer closers relative to volume, with comparable assignments. Terry favors an internal sales lead who can coach, monitor and retain the team.",
+        "answerBoundary": "Reported counts, not a statistical minimum. Ten bookings are not necessarily ten attended calls; their follow-up rate examples are hypothetical."
+      },
+      {
+        "sourceId": "khennavong-martin-delivery-dashboard",
+        "sourceUrl": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=3535s",
+        "sourceTitle": "Audit customers who dropped out alongside those who succeeded",
+        "question": "How should I build a delivery dashboard and audit customers who dropped out?",
+        "guidance": "Martin finds that the customer journey often exists only in the founder’s head. Document it so coaches and support recognize the same milestones. Interview people who dropped out as well as those who got results. Establish a baseline, then review weekly where customers stall, which metric moved and what was tested.",
+        "answerBoundary": "Qualitative consulting method. The speakers provide no SaaS retention lift or numerical target."
       }
     ]
   },

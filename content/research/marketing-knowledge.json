@@ -32292,7 +32292,7 @@
   {
     "id": "terry-khennavong-ads-vs-organic-offer-validation",
     "title": "Ads vs organic: how to test an offer when time or money is scarce",
-    "author": "Terry Khennavong (YouTube channel), discussion with guest",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
     "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY",
     "type": "youtube",
     "evidence": "verified",
@@ -32314,9 +32314,312 @@
       "organique ou publicité"
     ],
     "coverage": "French auto-generated transcript, selected acquisition discussion at 16:52–23:02, 26:12–27:10 and 29:08–30:00. Evidence is the conversation.",
-    "summary": "At 19:05 the speakers describe direct outreach as an organic test: discuss the offer with likely customers to discover which problem and promise they recognize. At 22:05 they choose the channel by constraint. Someone with time and little cash can learn through conversations. Someone short on time who can absorb a failed test can buy cold traffic to get an answer sooner. At 29:08 they suggest clarifying the buyer and offer, then trying several angles through a simple funnel before increasing spend.",
+    "summary": "At 19:05 the speakers describe direct outreach as an organic test: discuss the offer with likely customers to discover which problem and promise they recognize. At 22:05 they choose the channel by constraint. Someone with time and little cash can learn through conversations. Someone short on time who can absorb a failed test can buy cold traffic to get an answer sooner. At 29:08 they suggest clarifying the buyer and offer, then trying several angles through a simple funnel before increasing spend. Around 21:00 Terry uses €50–100 per day without immediate return to illustrate loss tolerance. They also discuss launching with little social proof when a specific pain and promise already resonate. Neither is a universal requirement.",
     "application": "Sauce proposal for apps: hold the audience, demo and call to action steady. Compare promises on the share of visitors who reach the first meaningful product action. If the paid test reaches its pre-set loss limit before conversions repeat, stop and interview visitors about the offer.",
     "limits": "Practitioner opinions about coaching and information products. No controlled comparison, app CAC or time-to-validation data. The organic revenue ceiling discussed at 26:12 is one speaker’s opinion. An affordable message test can precede organic traction; scaling still requires repeatable conversions and viable economics. Complements Thomas Petit’s organic TikTok angle tests and Guillem Ros’s cautious paid acquisition at Hevy.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-hook-to-offer",
+    "title": "A viral hook can earn attention without selling the offer",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=732s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "viral hook",
+      "offer angle",
+      "cost per booked call",
+      "funnel diagnosis"
+    ],
+    "activationPhrases": [
+      "hook gets clicks",
+      "cost per booked call"
+    ],
+    "coverage": "French YouTube transcript, 12:12–16:52. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "Martin recalls stitching an unrelated stunt into an ad for a low-ticket product. He saw page clicks and add-to-cart activity but never scaled it. Later he advertised help with service delivery, a problem he saw other operators neglect. He recalls roughly €20 per booked call and signing clients.",
+    "application": "Sauce application: Trace each hook through landing, activation and payment. Compare a problem-specific demonstration with the attention hook at the same offer and price.",
+    "limits": "Separate launches with different offers. Booked-call cost is neither CAC nor proof that the creative caused the difference.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-organic-cost",
+    "title": "Calculate the fully loaded cost of organic acquisition",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=1492s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "organic CAC",
+      "fully loaded acquisition cost",
+      "content production"
+    ],
+    "activationPhrases": [
+      "organic cac",
+      "cost of organic content"
+    ],
+    "coverage": "French YouTube transcript, 24:52–27:28. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "Terry and Martin challenge counting organic acquisition as free. Filming, editing, people who contact prospects and people who close sales support every sale. They also distinguish a breakout organic month from repeating it consistently.",
+    "application": "Sauce application: Allocate production and sales labour, including founder hours at a stated rate, to a period. Divide by new paying customers and use the same cost categories and attribution window for paid.",
+    "limits": "They provide no audited channel P&L. The €100k discussion concerns stable monthly coaching revenue and is an opinion.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-capacity-before-scale",
+    "title": "Before more ad spend, check whether the next customers can be served",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=1680s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "delivery capacity",
+      "offer clarity",
+      "funnel readiness"
+    ],
+    "activationPhrases": [
+      "absorb more customers",
+      "delivery capacity"
+    ],
+    "coverage": "French YouTube transcript, 28:00–30:09. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "Martin asks whether the team could onboard and serve ten additional clients now. If not, he maps fulfilment first. Next he resolves conflicting buyer descriptions, prices and promises that passed in individual organic deals. Only then does he build a simple funnel and compare ads or sales videos for distinct angles.",
+    "application": "Sauce application: For a sales-assisted app, estimate implementation hours and support capacity for the next cohort; write down one buyer, outcome and price before the campaign.",
+    "limits": "Ten clients is a diagnostic example for services. A self-serve app may instead be limited by onboarding failures or support volume.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-warm-before-cold",
+    "title": "Retarget silent followers before adding a separate cold funnel",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=1848s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "retargeting",
+      "warm audience",
+      "lead magnet",
+      "cold acquisition"
+    ],
+    "activationPhrases": [
+      "retarget silent followers",
+      "warm audience first"
+    ],
+    "coverage": "French YouTube transcript, 30:48–32:49. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "For a business already selling steadily through organic, Martin starts with a small retargeting budget. Offer existing viewers a sales video or lead magnet with an opt-in so interested people can request contact. Once the creative, follow-up and conversion path work, introduce a separate cold funnel. Organic content continues between touches.",
+    "application": "Sauce application: Give engaged non-buyers a relevant walkthrough. Track opt-in through purchase; keep warm and cold cohorts separate and use a holdout where feasible.",
+    "limits": "Advice for an established audience. Retargeting may claim sales that would have happened anyway. Their phone opt-in is for high-ticket sales.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-silent-buyers",
+    "title": "Reach buyers who watch but avoid liking or replying",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=2014s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "silent audience",
+      "DM fatigue",
+      "assisted conversions"
+    ],
+    "activationPhrases": [
+      "people watch but never engage",
+      "dm fatigue"
+    ],
+    "coverage": "French YouTube transcript, 33:34–36:32. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "The speakers describe prospects avoiding likes and follows because visible engagement triggers sales DMs. Some will instead opt in privately, book a call, then watch YouTube before attending. Instagram replies capture only one route to purchase.",
+    "application": "Sauce application: Offer a private next step, such as a self-serve demo, next to the public CTA. Ask customers which content influenced the decision and compare qualified conversions.",
+    "limits": "Proposed explanation for quiet followers in their market; silence alone cannot establish intent.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-reach-or-conversion",
+    "title": "Choose ads for conversion or reach according to the bottleneck",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=2215s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "reach vs conversion",
+      "founder creative",
+      "UGC prospecting"
+    ],
+    "activationPhrases": [
+      "reach or conversion",
+      "convert existing viewers"
+    ],
+    "coverage": "French YouTube transcript, 36:55–39:05. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "Martin contrasts creators with broad views but little buyer intent with creators already earning well from modest reach. For the first, convert the relevant existing viewers. For the second, bring qualified new people into the funnel. He describes putting a recognizable creator’s face on warm static and video ads; using UGC to reach strangers was a future step.",
+    "application": "Sauce application: Compare qualified reach and sales per qualified visitor. Test founder recognition on warm viewers and a self-contained problem demonstration on cold viewers.",
+    "limits": "Some diagnoses are Martin’s hypotheses about other businesses. The UGC and new-country expansion were plans, not measured outcomes.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-founder-sales",
+    "title": "When the founder should keep selling and what to delegate first",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=2490s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "founder-led sales",
+      "offer positioning",
+      "sales delegation"
+    ],
+    "activationPhrases": [
+      "delegate closing",
+      "hire my first closer"
+    ],
+    "coverage": "French YouTube transcript, 41:30–44:10. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "Terry first checks the buyer’s starting situation, desired outcome and whether the content addresses the same buyer. Then he builds a repeatable content routine. He cautions against outsourcing closing too early: in his €15k monthly example the closer would earn roughly €1.5k. He would improve founder sales first, then delegate scheduling and editing and automate routine work.",
+    "application": "Sauce application: Keep the founder on discovery and sales calls while objections and buyer fit are still unclear. Delegate editing or booking first if they cost more founder time.",
+    "limits": "These economics describe his commission-based coaching business, not a hiring threshold for SaaS.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-next-offer",
+    "title": "Build the next offer around the customer’s next problem",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=2687s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "upsell",
+      "referrals",
+      "recurring revenue",
+      "offer ladder"
+    ],
+    "activationPhrases": [
+      "next problem after the upsell",
+      "next offer"
+    ],
+    "coverage": "French YouTube transcript, 44:47–48:21. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "After helping a client establish organic acquisition, Terry offers continued organic mentoring or a paid funnel according to the next constraint. He describes recurring agency work, upsells and referrals as sources of stability when new acquisition slows. The speakers advise building these over time.",
+    "application": "Sauce application: Identify what successful customers struggle with next. Offer an upgrade only to that cohort and compare expansion and retention with customers who stay on the base plan.",
+    "limits": "Self-reported service business economics. A natural next problem must exist; no measured uplift is provided.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-cold-close-rate",
+    "title": "Diagnose cold leads jointly with sales before blaming targeting",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=2926s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "cold close rate",
+      "lead quality",
+      "marketing sales handoff"
+    ],
+    "activationPhrases": [
+      "cold leads are unqualified",
+      "warm close rate"
+    ],
+    "coverage": "French YouTube transcript, 48:46–54:54. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "A closer reporting 30–40% on warm leads may struggle on cold calls because warm prospects already understand the offer. Terry and Martin describe a recurring dispute: marketing counts appointments while sales calls them unqualified. They prefer a joint review where either team can own the failure.",
+    "application": "Sauce application: Split results by audience temperature, attendance, qualification and close. Review lost calls alongside the ad promise; change the creative if it attracts the wrong buyer, or the handoff if suitable prospects arrive unprepared.",
+    "limits": "Warm percentages are illustrative; the episode supplies no matched cold conversion rate.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-thin-sales-samples",
+    "title": "Too many closers can hide whether a campaign works",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=3300s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "sample size",
+      "sales attribution",
+      "closer allocation"
+    ],
+    "activationPhrases": [
+      "too many closers",
+      "appointments per closer"
+    ],
+    "coverage": "French YouTube transcript, 55:00–58:43. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "They report 150 appointments in two weeks distributed across 15 closers, about ten each. With both lead mix and salesperson changing, it is hard to tell why sales differ. Martin proposes fewer closers relative to volume, with comparable assignments. Terry favors an internal sales lead who can coach, monitor and retain the team.",
+    "application": "Sauce application: Distribute similar leads between a small number of reps. Track booked, attended and closed by rep and source before changing the campaign budget.",
+    "limits": "Reported counts, not a statistical minimum. Ten bookings are not necessarily ten attended calls; their follow-up rate examples are hypothetical.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-delivery-dashboard",
+    "title": "Audit customers who dropped out alongside those who succeeded",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=3535s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "fulfilment",
+      "delivery dashboard",
+      "churn interviews"
+    ],
+    "activationPhrases": [
+      "delivery dashboard",
+      "audit customers who dropped out"
+    ],
+    "coverage": "French YouTube transcript, 58:55–62:56. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "Martin finds that the customer journey often exists only in the founder’s head. Document it so coaches and support recognize the same milestones. Interview people who dropped out as well as those who got results. Establish a baseline, then review weekly where customers stall, which metric moved and what was tested.",
+    "application": "Sauce application: Map the first promised outcome. Compare successful and stalled cohorts at each step, then assign an owner and one test to the largest observed drop.",
+    "limits": "Qualitative consulting method. The speakers provide no SaaS retention lift or numerical target.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-promise-and-reputation",
+    "title": "A missed outcome can still preserve a referral if the customer understands why",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=3776s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "reputation",
+      "promise delivery gap",
+      "referrals",
+      "offer fatigue"
+    ],
+    "activationPhrases": [
+      "missed client target",
+      "promise delivery gap"
+    ],
+    "coverage": "French YouTube transcript, 62:56–68:08. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "Terry defines good delivery as alignment between what was sold and what the client receives. They describe a former client explaining a missed target to a prospect who subsequently worked with them. Later they name two warning signs for an offer: exhaustion of credible marketing angles and a decline in the operator’s willingness to deliver.",
+    "application": "Sauce application: Write down what the ad promises, who owns each milestone and what can prevent it. Review a miss with the customer using the shared record before making a stronger promise.",
+    "limits": "Single referral anecdote. Explaining a miss does not remove responsibility for fixing the underlying issue.",
+    "visuals": []
+  },
+  {
+    "id": "khennavong-martin-portable-brand",
+    "title": "When a founder audience can carry over to the next product",
+    "author": "Terry Khennavong and guest Martin, on Terry Khennavong’s YouTube channel",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY&t=4290s",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "personal brand",
+      "adjacent offers",
+      "channel concentration"
+    ],
+    "activationPhrases": [
+      "audience follow my next product",
+      "portable founder brand"
+    ],
+    "coverage": "French YouTube transcript, 71:30–77:52. Practitioner discussion of info products, coaching and agency work.",
+    "summary": "The speakers connect durability to trust built over years. Their examples of founders changing business models retain a link to the audience’s original problem, such as moving into landing-page software. They also warn that a damaged reputation can travel with the founder and that relying on one Instagram account concentrates risk.",
+    "application": "Sauce application: Before a pivot, show existing buyers how the adjacent product solves a familiar problem. Measure activation from that audience separately from cold acquisition.",
+    "limits": "Practitioner observations. An unrelated pivot has no demonstrated transfer rate. Their closing advice to diversify is conditioned on already having an offer that works.",
     "visuals": []
   }
 ]

@@ -37,6 +37,7 @@ export const chapters: Chapter[] = [
       {
         h: 'Budget to learn, not to win',
         p: [
+          'Organic acquisition also has a cost. Count filming, editing, outreach and sales time when comparing it with a paid campaign. For an established audience that watches but rarely buys, Terry and Martin suggest a small retargeting test with a relevant walkthrough or opt-in. Keep results for these familiar viewers separate when you later introduce cold traffic [organic-cost] [warm-first].',
           'You can use ads to answer a narrower question before you are ready to scale: which promise makes a cold visitor try the product? In a discussion about coaching offers, Terry Khennavong and his guest describe two ways to find out. When cash is scarce, show the offer to likely buyers and listen to how they describe the problem. When time is scarce and you can afford to lose the test budget, try different promises through the same simple funnel. For an app, choose one meaningful action in advance and see whether visitors complete it repeatedly before increasing spend [offer-test].',
           'Ad platforms learn from conversions, and that learning costs money. On November 14, 2026 Thomas Petit put it plainly: if you cannot commit to 100+ conversions at a high CAC just for the machine to learn, and judge the result over the following weeks, better not even start [budget].',
           'The post he endorsed, by Matt Swulinski, expects a first paid CAC of $500 to $1K and about two months to go from really bad to worth scaling, so the whole test budget is walled off first. Those budgets describe a funded consumer brand, not an indie app, and Thomas endorses the logic rather than every figure [budget].',
@@ -55,6 +56,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Fix the weakest step of your funnel first, know what one paying customer is worth after costs, and start only when you can fund enough conversions for the platform to learn.',
     sources: {
+      'organic-cost': note('khennavong-martin-organic-cost'), 'warm-first': note('khennavong-martin-warm-before-cold'),
       'offer-test': note('terry-khennavong-ads-vs-organic-offer-validation'),
       'becker-ltv': doc('alex-becker', 'alex-becker-ads-ltv-niche-offer-brand-flywheel-2026'), 'hormozi-cac': doc('alex-hormozi', 'alex-hormozi-acq-cac-ltv-30-day-cash-2026'),
       kwakyi: note('growth-gems-product-before-paid-and-channel-fit'),
