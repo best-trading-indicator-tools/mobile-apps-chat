@@ -50,6 +50,21 @@ const TERM_PATTERNS: Record<string, RegExp> = {
   'google-play-testing-tracks': /testing tracks?|\b(?:internal|closed|open) test(?:ing|s)?\b/gi,
   'past-due': /past[_ -]due/gi,
   'google-search-console': /Search Console/g,
+  'utm-parameters': /\bUTMs?\b|\butm_[a-z]+/g,
+  'show-hn': /Show HN/g,
+  proration: /prorat(?:e|ed|es|ion|ions|ing)\b/gi,
+  'stripe-coupon': /\bcoupons?\b|promotion codes?/gi,
+  webhook: /\bwebhooks?\b/gi,
+  'idempotency-key': /idempoten(?:cy|t)\b/gi,
+  'magic-link': /magic[- ]links?/gi,
+  'email-link-scanning': /link scann(?:er|ers|ing)\b|(?:email|security) scanners?|Safe Links/gi,
+  'sign-in-with-google': /Sign in with Google|Google sign[- ]in|Google One Tap/gi,
+  'sign-in-with-apple': /Sign in with Apple/gi,
+  'account-deletion': /account deletion|delet(?:e|es|ing) (?:their|the|an|your|my) accounts?/gi,
+  'notification-permission': /notification permission|push permission|permission prompt|provisional (?:authori[sz]ation|notifications?)|requestAuthorization/gi,
+  'rating-prompt': /SKStoreReviewController|requestReview|rating (?:prompts?|requests?)|ratings? prompt/gi,
+  'app-store-keyword-field': /keywords? field/gi,
+  'in-app-events': /in-app events?/gi,
 };
 
 function patternFor(term: GlossaryTerm): RegExp {
