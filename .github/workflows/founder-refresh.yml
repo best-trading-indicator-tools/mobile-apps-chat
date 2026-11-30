@@ -37,7 +37,9 @@ jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # 90 minutes stopped the 30 November knowledge run at 87 of 90 founders (YouTube captions and
+    # Instagram reels added); people are checkpointed, so a stopped run resumes without paying twice.
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
