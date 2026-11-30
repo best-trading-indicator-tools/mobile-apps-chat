@@ -28,7 +28,11 @@ test('the three Adapty report personas answer partially and invite users to the 
   assert.match(readFileSync(new URL('../skills/sauce-mentors/SKILL.md', import.meta.url), 'utf8'), /https:\/\/bit\.ly\/4tdOIKS/);
 });
 
-test('the homepage lists all three Adapty report personas', () => {
+// Since Nov 29, 2026 (5a5a39f4) the homepage suggests people for subscriptions and the paywall roast; the
+// Adapty report personas stay reachable at their own chat pages.
+test('the homepage leads its mentor suggestions with people, not the Adapty report personas', () => {
   const page = readFileSync(new URL('../src/app/page.tsx', import.meta.url), 'utf8');
-  for (const slug of ['adapty?mode=roast', 'adapty-subscriptions', 'adapty-onboarding?mode=roast']) assert.ok(page.includes(`href: "/chat/${slug}"`), slug);
+  for (const slug of ['vahe-baghdasaryan', 'jake-mor?mode=roast']) assert.ok(page.includes(`href: "/chat/${slug}"`), slug);
+  for (const slug of ['adapty?mode=roast', 'adapty-subscriptions', 'adapty-onboarding?mode=roast']) assert.ok(!page.includes(`href: "/chat/${slug}"`), slug);
+  for (const slug of Object.keys(links)) assert.ok(getFounder(slug), slug);
 });
