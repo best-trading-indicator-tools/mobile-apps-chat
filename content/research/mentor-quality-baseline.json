@@ -4202,6 +4202,22 @@
         "question": "My app's slideshows get views but nobody downloads. What should my bio and last slide say?",
         "guidance": "Cite Jake Coppen (Scratch AI): a visitor gives your profile about 10 seconds, so keep the bio to one download line and the link (\"play better golf with Scratch.ai, download today\"). End slideshows on a CTA slide that shows the app on a phone, names it and adds the App Store badge and \"link in bio\"; hard CTAs convert more per 1,000 views while soft ones get more views, so mix them, and add a comment-to-DM keyword. Mention that endy and Matheus Gobbi place the app differently and suggest testing it.",
         "answerBoundary": "Self-reported golf-app practice with no conversion data shown; he sells a content tool."
+      },
+      {
+        "sourceId": "terry-khennavong-ads-vs-organic-offer-validation",
+        "sourceUrl": "https://www.youtube.com/watch?v=Hqafqu_YWmY",
+        "sourceTitle": "Ads vs organic: how to test an offer when time or money is scarce",
+        "question": "Should I test my offer with paid ads or organic outreach if I have time but little cash?",
+        "guidance": "Talk to likely customers first. Ask how they describe the problem, show the offer and see whether they try it.",
+        "answerBoundary": "Coaching and information-product practitioner advice. The app experiment is a Sauce proposal; no universal organic revenue ceiling or app CAC is established."
+      },
+      {
+        "sourceId": "terry-khennavong-ads-vs-organic-offer-validation",
+        "sourceUrl": "https://www.youtube.com/watch?v=Hqafqu_YWmY",
+        "sourceTitle": "Ads vs organic: how to test an offer when time or money is scarce",
+        "question": "I have a learning budget and no time to post. Can I test my offer with cold traffic before I have an organic audience?",
+        "guidance": "Cap the possible loss, test distinct promises with the same audience and conversion event, and look for repeatable conversions before scaling.",
+        "answerBoundary": "Coaching and information-product practitioner advice. The app experiment is a Sauce proposal; no universal organic revenue ceiling or app CAC is established."
       }
     ]
   },

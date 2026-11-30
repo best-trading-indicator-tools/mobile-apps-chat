@@ -32288,5 +32288,35 @@
     "application": "Sauce synthesis: before posting more, audit the path below the views: bio with one download line and link, a last slide naming the app with a store badge, and a keyword DM. Test a hard-CTA version against a soft one on the same slideshow and judge downloads per 1,000 views, not views alone.",
     "limits": "Self-reported: 70K users and \"thousands of downloads\" from one video are his claims, no conversion data; golf is a niche where viewers are buyers. Conflict of interest: he co-founded Volume and promotes it. Extends his earlier notes (jake-coppen-volume-305x-recipe-slideshow-breakdown); his 15 trial reels a day is context-dependent with one-a-day reports (instagram-trial-reels-spacing-judging-2026-11). Context-dependent with endy (endy-golf-app-organic-funnel-2026-11-19: hard CTAs tanked views) and Matheus Gobbi (matheus-gobbi-carousel-distribution-system-2026-11-18: app around slide 4, no pitch on the last slide). Proposed test: the same slideshow with a final CTA slide vs app only inside the story, alternating 2 weeks; compare downloads per 1,000 views, guardrail views per post.",
     "visuals": []
+  },
+  {
+    "id": "terry-khennavong-ads-vs-organic-offer-validation",
+    "title": "Ads vs organic: how to test an offer when time or money is scarce",
+    "author": "Terry Khennavong (YouTube channel), discussion with guest",
+    "url": "https://www.youtube.com/watch?v=Hqafqu_YWmY",
+    "type": "youtube",
+    "evidence": "verified",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "paid ads vs organic acquisition",
+      "offer validation",
+      "customer interviews",
+      "cold traffic",
+      "learning budget",
+      "message testing"
+    ],
+    "activationPhrases": [
+      "ads vs organic",
+      "paid ads or organic",
+      "ads ou organique",
+      "test my offer",
+      "validate my offer",
+      "organique ou publicité"
+    ],
+    "coverage": "French auto-generated transcript, selected acquisition discussion at 16:52–23:02, 26:12–27:10 and 29:08–30:00. Evidence is the conversation.",
+    "summary": "At 19:05 the speakers describe direct outreach as an organic test: discuss the offer with likely customers to discover which problem and promise they recognize. At 22:05 they choose the channel by constraint. Someone with time and little cash can learn through conversations. Someone short on time who can absorb a failed test can buy cold traffic to get an answer sooner. At 29:08 they suggest clarifying the buyer and offer, then trying several angles through a simple funnel before increasing spend.",
+    "application": "Sauce proposal for apps: hold the audience, demo and call to action steady. Compare promises on the share of visitors who reach the first meaningful product action. If the paid test reaches its pre-set loss limit before conversions repeat, stop and interview visitors about the offer.",
+    "limits": "Practitioner opinions about coaching and information products. No controlled comparison, app CAC or time-to-validation data. The organic revenue ceiling discussed at 26:12 is one speaker’s opinion. An affordable message test can precede organic traction; scaling still requires repeatable conversions and viable economics. Complements Thomas Petit’s organic TikTok angle tests and Guillem Ros’s cautious paid acquisition at Hevy.",
+    "visuals": []
   }
 ]
