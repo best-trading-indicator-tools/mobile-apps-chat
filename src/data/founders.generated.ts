@@ -58457,6 +58457,8 @@ export const FOUNDERS: Founder[] = [
         "publishedAt": "2024-03-12",
         "topics": [
           "personal brand",
+          "booking calls",
+          "likes to calls",
           "founder-led content",
           "X",
           "LinkedIn",

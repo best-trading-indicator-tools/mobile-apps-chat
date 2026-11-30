@@ -45592,6 +45592,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "topics": [
         "personal brand",
+        "booking calls",
+        "likes to calls",
         "founder-led content",
         "X",
         "LinkedIn",
