@@ -18,6 +18,9 @@ export function monthlyCap(env: Record<string, string | undefined> = process.env
 export class BudgetExhausted extends Error {}
 // The request was answered and settled earlier, but its reply was rejected, so no result was saved.
 export class SettledWithoutResult extends Error {}
+// A call reserved earlier whose result never came back (a run stopped mid-call): never bought twice,
+// and held for that one source instead of stopping every other founder.
+export class ReservedWithoutResult extends Error {}
 // DeepSeek Flash through its OpenAI-compatible Responses API, plus the standalone
 // DeepSeek Search API. Rates are the PEAK rates (off-peak is half), so every
 // estimate overcounts. Integer nanodollars per token / per search request.
@@ -104,7 +107,7 @@ export async function reserve(store: Store, id: string, kind: string, amount: nu
   for (let i = 0; i < 5; i++) {
     const { current, value } = await ledger(store, month);
     if (value.charges[id]?.status === 'settled') throw new SettledWithoutResult('Reply was rejected earlier this cycle; no automatic paid retry');
-    if (value.charges[id]) throw new Error('Request already reserved without a recoverable result; no automatic paid retry');
+    if (value.charges[id]) throw new ReservedWithoutResult('Request already reserved without a recoverable result; no automatic paid retry');
     if (spent(value) + amount > cap) throw new BudgetExhausted(`Monthly $${cap / 1e9} research cap reached; remaining work is deferred`);
     value.charges[id] = { reserved: amount, status: 'reserved', kind };
     if (await store.write(`research-budget/v1/${month}.json`, value, current?.etag)) return;

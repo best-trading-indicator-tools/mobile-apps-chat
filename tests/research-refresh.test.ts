@@ -206,7 +206,10 @@ test('DeepSeek provider failures retain the full reservation and never retry', a
   const call = createResearchClient(store, '2026-11-09', 'knowledge', { responses: fakeResponses([new Error('boom')]) });
   await assert.rejects(call('extract', 'text', schema), /reservation retained/);
   assert.equal(spent((await ledger(store)).value), reservation(false));
-  await assert.rejects(call('extract', 'text', schema), /already reserved/);
+  // 30 November 2026: a run stopped mid-call left this reservation, and the rerun stopped every founder on it.
+  // It is now a per-source ResearchReplyRejected (held for review), still never bought twice.
+  await assert.rejects(call('extract', 'text', schema), (e: Error) => e instanceof ResearchReplyRejected && /already reserved/.test(e.message));
+  assert.equal(spent((await ledger(store)).value), reservation(false));
   const images = createResearchClient(memoryStore(), 'c', 'knowledge', { responses: fakeResponses([{ ok: true }]) });
   assert.deepEqual((await images('frames', 'look', schema, false, ['data:image/jpeg;base64,AAAA'])).data, { ok: true });
 });
