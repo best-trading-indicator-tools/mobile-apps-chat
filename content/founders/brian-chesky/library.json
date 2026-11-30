@@ -151,6 +151,59 @@
         "COVID crisis",
         "loneliness"
       ]
+    },
+    {
+      "id": "394af8a9ecbaf943",
+      "url": "https://x.com/bchesky/status/2127201998948987101",
+      "title": "Brian Chesky: measure housing by units per household, not people; scarcity drives prices",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on X, Airbnb co-founder Brian Chesky argues that housing adequacy should be judged by housing units per household rather than by people, saying he had made this point earlier in the thread. He states there is a large housing shortfall and ties rising prices to that scarcity, reasoning that without scarcity, inflation-adjusted prices would not rise. The post offers a measurement lens and a stated opinion about prices; it does not present supporting data, define the shortfall's size, explain how to compute the ratio, or propose policies. It is also only a single post, and the broader thread it references was not available. Practical use: when evaluating housing supply, compare units against households; treat the scarcity explanation as the author's claim rather than demonstrated evidence.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only a single embedded X post was supplied; the referenced earlier thread, replies and linked media were not read. The post provides no data, dates, sources or size for the stated housing shortfall. The scarcity-to-price explanation is the author's assertion, not demonstrated evidence. No revenue or business figures appear in the post. Context of the thread this post responds to is unknown.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "housing supply",
+        "housing affordability",
+        "units per household",
+        "scarcity",
+        "price inflation",
+        "measurement metrics"
+      ]
+    },
+    {
+      "id": "fac062db6f044bb4",
+      "url": "https://x.com/bchesky/status/2127166703658524720",
+      "title": "Brian Chesky on declining US housing starts per capita across decades",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Brian Chesky shares a decade-by-decade series for average annual US housing starts per 1,000 people: 7.1 in the 1950s, 7.3 in the 1960s, 8.2 in the 1970s, 6.3 in the 1980s, 5.2 in the 1990s, 5.2 in the 2000s, 3.1 in the 2010s and 4.3 for 2020–25. His practical point is about measurement: he argues readers should look at homes started per household rather than only per capita, because more people are living alone. The supplied text is truncated after that sentence, so his supporting argument and any conclusion are not available. No product, policy proposal, framework or company data is stated. The figures are his shared examples, not an independently verified dataset, and the post gives no source, definition of housing starts or method for the 2020–25 figure.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; the argument after the per-household point was not read. No source, methodology or definition of housing starts is provided for the figures. The 2020–25 figure's partial-decade basis and averaging method are not explained. Figures were not independently verified against government data. Linked articles, media, threads and replies were not read. No product, company or revenue information appears in the supplied text.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "US housing starts",
+        "housing supply",
+        "per capita metrics",
+        "household formation",
+        "single-person households",
+        "measurement choices"
+      ]
+    },
+    {
+      "id": "1018cb684f98bb96",
+      "url": "https://x.com/bchesky/status/2127097810977976798",
+      "title": "Brian Chesky on NYC household size decline and housing demand",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short post, Brian Chesky argues that housing demand should be measured by households rather than individuals. He says New York City's average household size fell from 3.2 in 1950 to 2.48 today, and that housing the same population would therefore require 29% more homes. The post states the figures without sourcing or explaining how the 29% is calculated, and the supplied text does not connect the point to Airbnb's products or any company decision.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; linked articles, media, threads and replies were not read. The percentages and household-size figures are stated without cited sources or methodology. The post does not link the argument to Airbnb, product strategy or any founder decision.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "housing",
+        "New York City",
+        "household size",
+        "population",
+        "Airbnb"
+      ]
     }
   ]
 }

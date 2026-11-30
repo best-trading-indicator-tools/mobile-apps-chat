@@ -108,3 +108,19 @@ Google Play store listing for Wave AI, published by Mohrer Associates LLC (suppo
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Store listing text, not a founder-authored essay or interview; founder identity is inferred from the developer account name only. No revenue, pricing, or user figures beyond download tier and rating are disclosed. No audio/video watched; claims rest on listing copy and sample review replies. Reviewer complaints and any results described in reviews are third-party user claims, not verified founder statements. No explicit publication date for the listing body; dates appear only on individual replies.
 
 Source: https://play.google.com/store/apps/details?id=com.ma.waveapp
+
+
+### Checked source follow-up (2026-11-30)
+
+Josh Mohrer's short X post states he received his first $199 "Ultra" subscription that day and credits "Neon." He also describes a personal model rotation: a tool called Fable 5.2 remains in use, while Opus 5.5 was removed from his setup. Only the embedded post text was available, so the linked attachment, any thread, and the identities or products behind "Ultra," "Neon," "Fable 5.2," and "Opus 5.5" cannot be verified from this source. The post does not specify whether the $199 is a monthly or annual price, what product earned it, or whether it recurs, so no revenue figure is extracted.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X post's embedded text was supplied; the linked attachment, thread, and replies were not read. The post does not state the billing period for the $199 Ultra subscription, so it is not treated as MRR or ARR. The subscriber is the author himself, so the payment is a customer transaction of unstated product ownership, not company revenue. "Ultra," "Neon," "Fable 5.2," and "Opus 5.5" are not defined or linked to Wave AI in the available text. The post is very short and contains no methodology, failed experiments, or detailed tactics.
+
+Source: https://x.com/joshmohrer/status/2126870778583130309
+
+
+### Checked source follow-up (2026-11-30)
+
+Josh Mohrer published a short post reacting to a claim that combining a tool called herdr with "agy" violates a service's terms of use. He tags Google's Logan Kilpatrick asking for his view, attaching an image that was not read here. The post gives no technical detail about the two tools, no description of the breach, and no stated product decision, experiment or lesson. It is useful only as a question posed to a third party, not as evidence about how Mohrer builds with AI or about Wave AI. The underlying terms question remains unresolved in the supplied text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied content is only the embedded post text; the attached image and any linked material were not read. The post states a TOS concern as a question and gives no explanation of what herdr or agy are or which terms apply. No product, revenue, framework or concrete workflow is described, so no actionable building tactic can be extracted. Truncation is possible because only official X embedded text was available.
+
+Source: https://x.com/joshmohrer/status/2127070383996109094

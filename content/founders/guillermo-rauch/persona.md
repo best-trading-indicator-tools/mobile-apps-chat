@@ -152,3 +152,43 @@ Guillermo Rauch describes how Vercel first pitched itself broadly as cloud infra
 Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 56-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: YouTube caption text supplied was untimed and speakers not labeled; the uploader's captions and automatic captions are not distinguished, so host questions and Guillermo's answers were inferred from context. No video frames or audio were inspected; names and numbers may be misheard by captions (e.g., 'Vercel' rendered as 'Versel'/'sales'). The video description was treated as non-spoken metadata, not as statements Guillermo made. No revenue figures with currency, metric and month were present, so revenue is null. Some anecdotes (house fire, investments in autonomous companies) are personal recollections with few verifiable details. The Delphi host's claims about his own company's migration and results are the host's statements, not Guillermo's.
 
 Source: https://youtube.com/watch?v=W9YfKZaK7KI
+
+
+### Checked source follow-up (2026-11-30)
+
+Guillermo Rauch tells TWiST's Jason Calacanis that agents, not people, are now Vercel's main customer: deployments that were about 3% agent-driven early in the year are now roughly 60%. He frames Vercel as agentic infrastructure where teams can use many models instead of betting on one lab, and argues founders should own their agents and their intelligence rather than rent somebody else's agent. He describes giving an agent a reflective 'therapy session' about which tools and sessions were cumbersome, and says Vercel systematically asks models how the platform could improve. He shows a minimalist browser and a browser-embedded coding agent prompted into existence for clean screen shares, and a Shopify-backed agentic storefront with virtual try-on. On security he says everything hackable will be hacked, notes agent-driven sandbox research surfaced a Linux kernel flaw, and points to an agent that reviews code before merge. He demos Eve, an open-source personal shopping agent framework.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 40-minute video, fetched on 2026-11-30; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed, unlabeled by speaker and possibly automatic, so misheard names/terms (e.g., 'Versel', 'Eve/Eevee') cannot be fully verified. No audio or video frames were inspected; demos were not watched. The 3%-to-60% deployment figure comes from speech captions, not a published primary document, and describes agentic deployments, not revenue. The Linux kernel finding is summarized by the guest; the original write-up was not read. Questions from the host are interspersed; attributions rely on conversational position, not speaker labels.
+
+Source: https://youtube.com/watch?v=kggP6KwWVu0
+
+
+### Checked source follow-up (2026-11-30)
+
+In an embedded X post, Guillermo Rauch states that Vercel is increasing its commitment to Japan, accompanied by a Japan flag emoji. The post links out to an unread destination, so the specifics of what the expansion entails — offices, hiring, partnerships or product localization — are not established here. No tactics, metrics, failed experiments or tradeoffs are provided. The only actionable signal is the public commitment itself; treat the linked material as the place to look for operational detail, not this post.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text is short and may be truncated. The linked URL (t.co) was not followed, so the content of the announcement is unknown. No details on what 'doubling down' means operationally. Threads and replies were not read. No revenue, metrics or dates beyond the post date.
+
+Source: https://x.com/rauchg/status/2125057274213507253
+
+
+### Checked source follow-up (2026-11-30)
+
+In an X post from his own account, Guillermo Rauch says his team made workflows 10x faster again, while noting that workflows were already plenty fast. He frames the gain as material for harness durability across tools he lists (@eve, libfx, pi, opencode), because it sharply reduces latency between turns. The stated action is to upgrade to workflow@latest, which he says requires no code changes. The post supplies no benchmark, baseline latency, methodology or independent verification, so the 10x multiplier should be read as a first-party claim rather than a measured result; linked details and thread context were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; it may be truncated. Linked article, media, thread and replies were not read. The 10x speedup is an unverified first-party claim with no benchmark or methodology. No baseline latency numbers or measurement period are stated. The specific Vercel product and version behind 'workflows' is not fully specified.
+
+Source: https://x.com/rauchg/status/2125685667833520237
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Guillermo Rauch says he spent "just another weekend" serving brands including General Mills, Mango, Porsche, Nintendo, Under Armour, Crocs, Salomon, Fabletics and SSENSE. He frames the work as infrastructure that reaches "billions of shoppers worldwide" and thanks clients for the opportunity. The post names no product, deployment, performance result or technical method, and the attached link and image were not read. It functions as a customer-name signal rather than a tactical account: the only supported takeaway is that Rauch publicly positions Vercel's infrastructure as serving large consumer brands, not that any specific engineering practice was demonstrated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official embedded post text was available; the attached link, image and any thread or replies were not read. The post does not name a specific product, so the claim cannot be tied to Vercel versus another property. "Billions of shoppers" is a marketing claim without a stated metric, period or source. No revenue, pricing or customer-count figures are given. No technical tactic, failed experiment or tradeoff is described, so no actionable method can be extracted.
+
+Source: https://x.com/rauchg/status/2126359827849114040
+
+
+### Checked source follow-up (2026-11-30)
+
+Guillermo Rauch posted a short branded card video (about 15.5 seconds, no intelligible speech transcribed) whose frames read "BUILD FROM -1," "TO 0," "INAUGURAL MEMBER" and "COHORT 00" around an X-shaped mark. His post description states the motto for the linked site is helping people build from -1, and invites those without a crisp idea yet, or merely contemplating entrepreneurship, to apply. The concrete invitation is to apply to an inaugural cohort aimed at people at the pre-idea stage; the card gives no program mechanics, criteria, price or timeline. This is a recruiting pitch rather than a recounted tactic or experiment, so it yields little transferable sauce beyond the framing of supporting founders before they have a product concept.
+Coverage: No audio track available; 8 frames sampled at 0s, 2.1s, 4.3s, 6.4s, 8.6s, 10.7s, 12.8s, 15s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; statements come only from the post description and OCR wording. Only 8 frames sampled from a ~15.5s video; not a complete visual review. Linked site contents were not fetched, so program details are unknown. Evidence does not show results, pricing, cohort size or selection criteria. Speaker attribution rests on the @rauchg uploader account, not an independently verified identity.
+
+Source: https://x.com/rauchg/status/2125282923213733941

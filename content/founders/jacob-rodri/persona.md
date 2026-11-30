@@ -179,3 +179,19 @@ In a short post attributed to Jacob Rodri (@jacobrodri_), he tells readers to st
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is very short and may be truncated; linked media and thread replies were not read. The referenced 50 apps are not named, so the list and selection criteria cannot be verified. No tactics, revenue figures, timeframe or outcome evidence are provided. Earnings claim is promotional and unsupported by data in the post. No author republication or fuller primary transcript was available.
 
 Source: https://x.com/jacobrodri_/status/2124201224627212619
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short X post, Jacob Rodri states that a short drama app earning $9M per month was removed from the app store, and he draws a comparison to what he says happened to Cal AI. The post is his own first-party text, but it contains no verified company name, no evidence for the removal, no source for the revenue figure, and no details about the Cal AI comparison beyond the stated similarity. A linked image referenced by the post was not read, so any on-screen details or figures in it are unverified. The practical takeaway is limited: app store removals can affect high-revenue apps, and Rodri presents this comparison as evidence of that pattern, but he does not explain a method, decision or action founders should take. No product philosophy or causal explanation is attributed to him beyond the claim itself.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; linked media and any threads or replies were not read. The app is unnamed and the $9M/month figure has no stated source, period or methodology. The claim that the app was removed from the app store was not independently verified. The Cal AI comparison is asserted without details. The figure is third-party context about another app, not revenue for Jacob Rodri's products.
+
+Source: https://x.com/jacobrodri_/status/2124903686581391380
+
+
+### Checked source follow-up (2026-11-30)
+
+Jacob Rodri reposts a short clip of a Chicago "arguing club," captioned as a place where people are paired with strangers to debate assorted topics, with the on-screen text describing it as somewhat resetting for the nervous system. In his own post description he proposes that this concept could translate well into a mobile app and asks who is building it. The six-second clip has no transcribed speech; the substance is a founder-shared example of a real-world social format he flags as an app opportunity rather than any tested product, metric or plan. Actionable takeaway: treat the offline arguing-club format as a candidate for a mobile pairing/dated-debate app. Limits: no design, monetization or validation is described, and the on-screen claim is informal, not measured.
+Coverage: Full audio automatically transcribed; 4 frames sampled at 0s, 2.1s, 4.1s, 6.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The audio transcript contains no intelligible speech; all substance comes from the post description and on-screen text. Only 4 frames were sampled; the full video was not visually reviewed. On-screen caption text is OCR and may contain errors. The clip appears to be reposted third-party footage; the arguing-club example is not Jacob Rodri's own product or result. No revenue, metrics, timeline or validation evidence is present.
+
+Source: https://x.com/jacobrodri_/status/2127042665875378258

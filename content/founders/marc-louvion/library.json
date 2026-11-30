@@ -804,6 +804,96 @@
         "experiments",
         "startup portfolio"
       ]
+    },
+    {
+      "id": "3b3145d2f39b4cb4",
+      "url": "https://x.com/marclou/status/2125194495545504131",
+      "title": "Marc Lou on X: automations added to MailCheap — pick a trigger, drag emails and waits, branch on opened/clicked",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou announced via his own X account that MailCheap now has automations: emails he describes as going out on their own. The written description lays out the setup sequence — choose a start (a new subscriber or a link click), drag emails and waits onto a path, split it with conditions such as opened or clicked, then switch it on. The sampled frames show a builder with Email, Wait and Condition blocks; an example they shared is a 'Welcome to Field Notes' flow: joining the newsletter triggers an immediate welcome email, then a two-day wait, then a branch on whether the first email was opened — one follow-up with issues and links for openers, another reminder for the rest. The live screen shows 1,284 sent, 71% opened and 19% clicked, with 812 yes versus 472 no on the open branch. These are illustrative numbers from an on-screen example, not audited results; no spoken explanation exists because no audio was transcribed.\nCoverage: No audio track available; 6 frames sampled at 0s, 2.3s, 4.6s, 6.9s, 9.2s, 11.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible audio; all content comes from the post description and sampled OCR frames. OCR of frames is noisy and some labels are illegible; wording was cross-checked against images where possible. Screenshot figures (1,284 sent, 71% opened, 19% clicked) are example data, not audited business metrics. Not a complete video viewing; only 6 frames were sampled. No revenue, pricing or customer numbers are stated.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-24",
+      "topics": [
+        "MailCheap",
+        "email automations",
+        "welcome series",
+        "conditional branching",
+        "product launch",
+        "drip sequence"
+      ]
+    },
+    {
+      "id": "5a871c80602d4866",
+      "url": "https://x.com/marclou/status/2125579762769035505",
+      "title": "TrustMRR is a little over 1 year old and has the second-highest domain rating among Marc Lou's domains, after ShipFast (74)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Marc Lou marks TrustMRR's first birthday, noting the product is a little over one year old. He reports that TrustMRR's domain rating is the second-highest among the domains he owns, placing it behind ShipFast, which he states has a domain rating of 74. The post shares only this age and ranking observation; it gives no numeric domain rating for TrustMRR itself, no revenue, traffic, or growth figures, and no explanation of how ratings were obtained or measured. The only actionable detail is the comparative ranking: TrustMRR, roughly a year old, sits just below ShipFast on domain rating in his portfolio. Limits: this is a truncated embedded post, and the attached image, any thread, replies, and linked articles were not read, so the specific rating value and its source cannot be confirmed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text may be truncated; attached image and media not read. Only ShipFast's domain rating (74) is stated; TrustMRR's own rating value is not given. No revenue, traffic, or growth metrics are provided, so no revenue figure can be derived. Domain rating source and measurement method are not explained in the post. Thread, replies, and linked articles were not read.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "TrustMRR",
+        "ShipFast",
+        "domain rating",
+        "bootstrapped SaaS",
+        "product age"
+      ]
+    },
+    {
+      "id": "13a960eba1927212",
+      "url": "https://x.com/marclou/status/2125919752631796083",
+      "title": "Marc Lou contrasts running MailCheap ($3,500 MRR) with DataFast ($28,000 MRR)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an X post, Marc Lou states that running MailCheap, which he describes as a newsletter business at $3,500 MRR, is very different from running DataFast, a web analytics business at $28,000 MRR. He characterizes web analytics as perceived as \"nice\" and says he urges users to invest enough time to reach an \"aha\" moment and stay with the product, noting that adoption takes time. Both figures are labeled MRR but the post gives no stated measurement month, so they are recorded here only as stated self-reported MRR and not tied to a specific month. The post is truncated at the word \"takes,\" so the full adoption argument and any concrete tactics are not visible. No decision, framework or failed experiment is explicitly described in the available text; the only contrast offered is how he views the two businesses and the adoption friction in web analytics.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public post text is truncated; the argument after \"takes…\" is unavailable. No measurement month given for either MRR figure. Only the DataFast revenue figure is captured; the MailCheap number is not in this record. Figures are self-reported and unverified. Linked media, thread and replies were not read.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-26",
+      "topics": [
+        "MailCheap",
+        "DataFast",
+        "MRR",
+        "product adoption",
+        "aha moment",
+        "newsletter business",
+        "web analytics"
+      ]
+    },
+    {
+      "id": "572a953c3e07e951",
+      "url": "https://x.com/marclou/status/2126331968292102498",
+      "title": "Marc Lou announces a hackathon prize pool grew to $150K after a sponsor added $50K, with all cash prizes 50% larger",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post Marc Lou says the prize pool he called the $100K Hackathon is being renamed the $150K Hackathon. He attributes the increase to sponsor @higgsfield_ai adding another $50K for Black Friday to support solo builders shipping their own products. He states that every cash prize is now 50% bigger and lists tiered amounts: $45,000 for first, $30,000 for second and $15,000 for third, with the list cut off at the tenth-place reference. The post is sponsor-funded prize money for a hackathon, not revenue or a product metric, and the visible text does not describe judging rules, deadlines or the full prize list. Practical takeaway for someone weighing such a contest: treat the listed cash prizes as stated top-end awards and confirm eligibility and complete terms on the linked page, which was not read here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X embedded post text was read; the linked page, thread, replies and media were not read. The post text is truncated mid-list, so the tenth-place prize and any others are unverified. The $150K is hackathon prize money from a sponsor, not company or product revenue. No judging criteria, deadline, eligibility rules or submission requirements appear in the visible text. Black Friday timing and sponsor support are stated by the author but not independently verified here.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "hackathon",
+        "prize pool",
+        "sponsorship",
+        "solo builders",
+        "Black Friday",
+        "Marc Lou"
+      ]
+    },
+    {
+      "id": "7b3147f3f93997f0",
+      "url": "https://x.com/marclou/status/2126661384800706993",
+      "title": "BTS running a $100,000 → $150,000 hackathon with Jack Friks",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Louvion narrates a behind-the-scenes vlog about launching a 30-day hackathon with Jack Friks, pitching it as a prize for building a business rather than just an app. He states participants join free, that the leaderboard initially tracks revenue while the final ranking is meant to use profit, and that verification would involve asking top entrants for access to Stripe or analytics. Signup counts rise from roughly 2,000 to over 4,000 across 101 countries during the call, and he says about 10% had added a domain within 24 hours. He showcases example projects participants shared, including an SEO tool with one-time pricing, while cautioning that early traction does not prove a replicable result. He later reports his own email-newsletter alternative at 3K MRR and explains that it stayed flat for about two weeks because he rejected roughly half of signups to protect deliverability, screening contacts, file names and newsletter content with AI.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 72.5s, 145s, 217.5s, 290.1s, 362.6s, 435.1s, 507.6s, 580.1s, 652.6s, 725.2s, 797.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript without speaker diarization; some segments may be guest speech, though context suggests Marc narrating. Transcript contains errors (e.g., 'Beehive' likely misheard) and dropped words; exact wording uncertain. No explicit month given for the 3K MRR claim, so revenue period is not established. On-screen dashboard numbers were OCR-read from sampled frames only and may not match the spoken period. Frame at 72.5s shows 'Start from zero' rule text; its full context is not verified. Participant and country counts are self-reported live figures that changed during the call. No human review of full video; only 12 frames sampled.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-28",
+      "topics": [
+        "hackathon operations",
+        "profit verification",
+        "deliverability screening",
+        "MRR growth",
+        "vibe-coded SaaS",
+        "participant examples"
+      ]
     }
   ]
 }

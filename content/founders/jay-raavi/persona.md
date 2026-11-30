@@ -225,3 +225,11 @@ Short X post by Jay Raavi (@jayvraavi) whose visible text only partially survive
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only a public embedded excerpt of the post was available; context before the fragment and any follow-up thread are missing. Linked articles and media were not read. No product, platform, payout rate or metric is identified. No results, experiments or revenue figures are provided. Replies and quote posts, which might clarify meaning, were not reviewed.
 
 Source: https://x.com/jayvraavi/status/2123583612528583082
+
+
+### Checked source follow-up (2026-11-30)
+
+Jay Raavi argues on X that embarrassment or shyness about appearing on camera is not a legitimate reason for founders to avoid content. He says he has heard from many founders who refuse to use their face in content because they feel self-conscious. Rather than giving a detailed method, he frames the choice as a binary one: his position is that a founder unwilling to post a short 10-second TikTok daily does not deserve to succeed. The supported takeaway is a minimum-frequency action (a brief daily short video featuring your face) plus his hard-line limit that skipping it reflects insufficient commitment. No evidence is offered about channel performance, conversion, or how the content should be produced. Coverage was limited to the public embedded post text and may be truncated; linked media, threads and replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it may be truncated and linked media, threads and replies were not read. The post is an opinionated call to action, not a documented experiment or framework with evidence. No revenue, customer or growth figures are stated. The author's identity is tied to the X handle jayvraavi; no independent confirmation that this handle belongs to the NomadTable founder is provided here. NomadTable is not mentioned in the post.
+
+Source: https://x.com/jayvraavi/status/2124994585793351881

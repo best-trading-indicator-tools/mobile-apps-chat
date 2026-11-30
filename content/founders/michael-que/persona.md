@@ -147,3 +147,11 @@ Michael Que says his bootstrapped consumer app launched in late June and had rea
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date is shown in the provided text beyond '11mo'. Revenue is mentioned, but the page does not provide an explicit YYYY-MM measurement month, so it is not eligible as verified revenue. The post does not specify the app name, technical stack, or the exact TikTok UGC process used. Coverage is public page text only; no audio/video was watched.
 
 Source: https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK
+
+
+### Checked source follow-up (2026-11-30)
+
+Michael Que points to a "vibe coded" career-coach product that, in his account, makes millions annually by running users through a quiz funnel and then telling them which career suits them. He says he was surprised that people would not simply ask Claude or ChatGPT instead, describing himself as not SF-pilled. The post frames this as an example of a pattern he believes others can replicate, but the visible text is truncated at that point. The product is unnamed and not tied to Que's own apps, which include a height-prediction app. No quiz steps, funnel mechanics, pricing, conversion data or technical build details are given, and the revenue claim is about a third-party product without a source.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded text only; post is truncated mid-sentence, so the full point is unknown. Linked article, media and thread were not read. Revenue claim concerns an unnamed third-party product with no cited source. No specifics on quiz funnel structure, pricing, users or conversion. No connection between the described product and Que's own apps.
+
+Source: https://x.com/michaelque22/status/2126271086954439103

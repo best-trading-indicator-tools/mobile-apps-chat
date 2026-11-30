@@ -639,6 +639,80 @@
         "discipline and focus",
         "tools"
       ]
+    },
+    {
+      "id": "5cd671c325a5c81f",
+      "url": "https://x.com/lifemaximised/status/2125567992989728938",
+      "title": "Max | Google Ads on a 24–48 hour pre-Black Friday Google Ads launch checklist",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Crakanthorp shares a pre-launch \"gate\" he says his team runs 24–48 hours before Black Friday. The checklist he presents: confirm feed and Merchant Center approvals with no disapproved products; verify strike-through and promo pricing show and codes work; ensure landing pages match the feed on titles, descriptions and prices to avoid disapproval risk; and confirm structure and budgets are live, with new campaigns enabled, budgets raised and seasonality adjustment active. He explains that seasonality adjustment signals Google to expect a demand spike over Black Friday and Cyber Monday and lets campaigns account for it. His on-screen gate also lists ad countdowns and codes, conversion firing and GA4 tracking, and clicking every ad URL on mobile and desktop to check load speed. Action: use this as a pre-event readiness audit rather than a performance strategy. It is a short clip, so later steps he mentions are not covered here.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.2s, 10.5s, 15.7s, 20.9s, 26.2s, 31.4s, 36.6s, 41.9s, 47.1s, 52.3s, 57.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only, undiarized; wording may contain errors. Only 12 frames sampled and not all were verified; OCR text is fragmented and incomplete. On-screen \"Last Q4 this brand — 56.6K clicks\" is a clicked figure for an unnamed brand, not a revenue or performance result attributable to Crakanthorp. Clip is 58 seconds of an 18-minute video; only the gate stage is covered. No diarization, though the uploader presents the material in first person and is visible on camera. No revenue, MRR or ARR figures are stated.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "Google Ads",
+        "Black Friday/Cyber Monday",
+        "Google Merchant Center",
+        "feed compliance",
+        "seasonality adjustment",
+        "budget management",
+        "landing page QA"
+      ]
+    },
+    {
+      "id": "b477cc6e8a633acb",
+      "url": "https://x.com/lifemaximised/status/2125757242829861211",
+      "title": "X post: recalculating break-even ROAS at a discounted sale price",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Max Crakanthorp urges advertisers to recalculate break-even ROAS at the discounted sale price before a promotion. His illustrative example: a $100 product with $50 production and shipping cost breaks even at 2x ROAS; at 30% off it sells for $70, leaving $20, so break-even rises to 3.5x. He notes a campaign holding a 3x ROAS would then fall below break-even. The practical takeaway is to re-derive the target before the sale rather than carry over the full-price threshold. The post is truncated, so its conclusion is unavailable, and the figures are a hypothetical example, not reported results.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated ('That campaign sitting at a 3x you'd…'), so the full argument is unknown. Figures are a hypothetical pricing example, not actual campaign or business results. Only the embedded X text was available; linked media, threads and replies were not read. Revenue is null because the post discusses unit economics per product, not company revenue.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-26",
+      "topics": [
+        "Google Ads",
+        "ROAS",
+        "break-even analysis",
+        "discounting",
+        "ad campaign targets",
+        "ecommerce",
+        "profit margins"
+      ]
+    },
+    {
+      "id": "8c8d01fb542b8c9c",
+      "url": "https://x.com/lifemaximised/status/2126119552513622019",
+      "title": "X post: monitor Google Ads accounts hourly during BFCM when spending a few thousand a day",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post, Max Crakanthorp urges advertisers not to leave ad accounts unattended over the BFCM weekend, checking the situation hourly. His stated condition is spend level: at a few thousand a day, data arrives quickly enough to act on, so he says to capitalize on it. He also advises setting up alerts, though the post text is truncated mid-sentence and the specifics of the alerts are not shown. He gives no numbers beyond the rough spend threshold, no described results and no named account example. The advice is framed for high-spend BFCM monitoring rather than everyday optimization; without the full thread, the alert configuration and any measurement guidance remain unknown.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it is truncated mid-sentence and the rest of the thread, media and replies were not read. The alert recommendations are cut off, so their specifics cannot be assessed. No campaign results, account names or metrics are provided to support the advice. The 'few thousand a day' figure is a rough spend threshold, not a revenue or performance figure. Hourly monitoring applies only to high-spend BFCM periods as framed by the author; no broader test is described.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "Google Ads",
+        "BFCM",
+        "ad account monitoring",
+        "alerts",
+        "spend threshold",
+        "paid acquisition"
+      ]
+    },
+    {
+      "id": "9e268070de8598a0",
+      "url": "https://x.com/lifemaximised/status/2126417130358710537",
+      "title": "Max | Google Ads post on dropping low-leverage work through automation, delegation and time blocking",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this first-party X post, Max Crakanthorp argues that cutting low-leverage work is essential, framing it bluntly as \"Fuck off your low-leverage work.\" He reports that over the previous few months he has been aggressively automating tasks, delegating them, and time blocking his calendar in an effort to reclaim more time in his day, and he says this effort has produced an enormous return on investment. The visible text is truncated mid-sentence while beginning a point about spending only half of the newly freed time, so his full argument is unknown. No specific tools, delegation criteria, time-blocking method, failure, or measured figure is provided. Practical takeaway as stated: identify low-leverage tasks and remove them through automation, delegation or scheduling, but the post offers no auditable numbers or step-by-step method to replicate.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; it is truncated mid-sentence. No links, media, thread replies or linked articles were read. The claim of enormous ROI is qualitative; no amount, metric or measurement period is stated. No specific automation tools, delegation targets or time-blocking method are named. Published date is taken from the page (November 27, 2026); no separate timestamp verified.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "low-leverage work",
+        "automation",
+        "delegation",
+        "time blocking",
+        "time management",
+        "Google Ads operator"
+      ]
     }
   ]
 }

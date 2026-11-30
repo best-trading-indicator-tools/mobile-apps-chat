@@ -345,3 +345,35 @@ In an X post dated November 20, 2026, David Attias says readers told him they va
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text only; linked reports were not opened, so no findings or methodology could be verified. No mention of Meta Ads, ad benchmarks, sample counts or countries in the visible text. The post appears truncated (ends mid-media embed), so further content may exist unread. No revenue figures stated; nothing to report as revenue evidence.
 
 Source: https://x.com/david_attisaas/status/2123845578144497968
+
+
+### Checked source follow-up (2026-11-30)
+
+In this X post, Murat says he and others assembled a detailed playbook on running Google Search campaigns for iOS apps and offers it for free via a shortened link. The post names the channel (Google Search), the platform (iOS apps) and the format (a playbook), but supplies no tactics, steps, benchmarks, costs or results, and the linked asset was not read. The only actionable item is the pointer to the free playbook; whether it contains useful method is unverified here, so treat the recommendation as a promotion rather than evidence about what works. This is also an author post on the author's own account about Google Search, not the Meta Ads benchmark product, so it does not support any Meta Ads claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text is short; the linked playbook was not read. No tactics, benchmarks, costs or results are stated. Any media or thread content was inaccessible or unread. Post concerns Google Search, not the Meta Ads benchmark product. No revenue, customer or performance figures appear.
+
+Source: https://x.com/muratworks/status/2124864869015179289
+
+
+### Checked source follow-up (2026-11-30)
+
+Burak, posting on X, argues that app founders are underweighting Google Play. His stated observation is that Meta Ads cost per install on Android is almost one-third of the iOS figure, and that Android users nonetheless convert well. He frames this as notable while the App Store becomes more competitive (the post text is truncated there). The post gives no benchmark data source, sample size, time period, country or app category, and supplies no numbers beyond the relative cost comparison. Practical takeaway as stated: Play-install campaigns may offer cheaper Meta traffic with decent conversion, but the claim is a single practitioner's comparative comment, not a measured study, so teams should verify against their own tracked Android versus iOS CPI and post-install conversion before shifting budget.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post is truncated and linked media/thread were not read. No source, sample size, country, app category or measurement period is given for the CPI comparison. The Android conversion claim is unquantified. The post is closely tied to Adapty's Meta Ads benchmark product but is an individual founder's comment, not the report itself. No revenue figures are stated.
+
+Source: https://x.com/xburak/status/2124310731243893045
+
+
+### Checked source follow-up (2026-11-30)
+
+Burak, posting from his own X account, says 11k+ apps run Apple Ads campaigns through Adapty and that similar apps on the same budget can land anywhere from 0.5x to 2x ROAS. He frames his post as how he personally would build Apple Ads campaigns from scratch, beginning with campaign structure built around three campaigns. The embedded text is truncated at that point, so the specific three-campaign setup, targeting, bidding and measurement steps are not available. The only actionable content here is the premise: treat structure as the first decision before budget or scale, because comparable spend can produce a two-to-fourfold spread in return. Nothing in the visible text documents a test, failure, cost figure or step-by-step procedure, and no results are attributed to named apps. Useful only as a pointer to the fuller thread; verify details on the original post before acting.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text only; the post is truncated mid-sentence and the three-campaign breakdown is missing. Linked articles, media, thread replies and the full post were not read. No revenue or spend figures for Adapty or any named app are given; ROAS figures are anecdotal ranges without scope. No test design, dates or app names support the 0.5x versus 2x comparison. The 11k+ apps claim is self-reported and unaudited.
+
+Source: https://x.com/xburak/status/2125457703782797622
+
+
+### Checked source follow-up (2026-11-30)
+
+Adapty's own documentation covers wiring Meta Ads into Adapty Attribution for Facebook, Instagram, Messenger and Audience Network campaigns. Ads need a Sales objective with a per-destination tracking link and a Meta pixel; App promotion campaigns only show spend, not installs or revenue. Events map to Meta standard events by name, and a mistyped name such as Add to wishlist becomes a custom event. Optional features: a qualified trial delays Trial started up to 24 hours so only trials users keep are sent; predicted LTV attaches a value from the app's realized revenue, delivered 24 hours after the conversion. Revenue type options are gross, after store commission, or after commission and taxes; choosing proceeds can require lowering a minimum ROAS goal so ad sets keep delivering. Practical caution: recent spend is revised for three days, and spend versus revenue days use different time zones.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only extracted page text was supplied; no audio, video or linked benchmark report was reviewed. No explicit publication date appears on the page, so publishedAt is null. The page documents integration mechanics; it contains no first-party campaign results, spend data or tested outcomes. Time-zone and spend-revision guidance is described but not demonstrated with sample data. Predicted LTV unlock thresholds are described as product requirements, not measured outcomes.
+
+Source: https://adapty.io/docs/ua-facebook

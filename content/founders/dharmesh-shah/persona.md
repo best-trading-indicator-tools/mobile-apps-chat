@@ -112,3 +112,27 @@ In an a16z interview with Joe Schmidt, HubSpot co-founder and CTO Dharmesh Shah 
 Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 59-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel is untimed and speaker labels are absent; attributions may be imperfect. Captions may mishear names and numbers; no audio or frames were inspected. Revenue references to HubSpot are approximate and conversational, with no clear metric or measurement period. New-company-formation and one-person-company figures were quoted from memory and not verified.
 
 Source: https://youtube.com/watch?v=s4lXP9IuHjk
+
+
+### Checked source follow-up (2026-11-30)
+
+Dharmesh Shah posted a brief note from what he calls the HubSpot refounding, Day 14, dated Wednesday November 25 in the body and November 26, 2026 on the post. He says he spent much of that day thinking about strategy and market opportunity rather than announcing outcomes. The visible text states two things: agentic coding has been a major AI use case, and in his view it has produced substantial economic value. The embedded post text is truncated mid-sentence, so no conclusion, decision, number or next step is visible. This is a first-party fragment only, with no actionable tactic beyond the stated focus on strategy and market opportunity; nothing here should be treated as a framework or a result.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text is truncated; the sentence after 'economic' and any reply thread were not read. Linked articles and media were not read, so no details behind the strategy thinking are available. The body says Wednesday, Nov 25, while the post timestamp reads November 26, 2026; the date is reported as the explicit post timestamp. No decision, framework, failed experiment or measurable outcome is stated in the visible text. No revenue figures appear; none were inferred.
+
+Source: https://x.com/dharmesh/status/2125751491634008548
+
+
+### Checked source follow-up (2026-11-30)
+
+In a reply on his own X account, Dharmesh Shah thanks a user for returning and says the experience is better now. He attributes faster work on further simplifying that experience to @dlennox and the product team. He also notes that co-founder @bhalligan is doing hands-on testing of the new user experience and reporting back as a "secret shopper." The post shows a leadership practice of having a co-founder personally test a redesigned experience, but it gives no specifics on what was simplified, what Halligan found, or any measured outcome. The embedded text is partial (trailing ellipsis).
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the post appears truncated with an ellipsis. Linked articles, media, threads and replies were not read. No specifics on what was simplified or any quantitative results. The 'secret shopper' findings are not described.
+
+Source: https://x.com/dharmesh/status/2127163362471759925
+
+
+### Checked source follow-up (2026-11-30)
+
+On his own simple.ai newsletter, HubSpot co-founder Dharmesh Shah argues the software wrapping an AI model, which he calls the harness, drives results more than the model itself. He defines a harness by four things it provides: context, tools, skills and guardrails, and notes that ChatGPT and Claude are general-purpose harnesses. His contrast: an AI feature inside a normal CRM only sees the context the CRM chose to send, whereas a purpose-built harness lets the model draw on the full CRM. He presents YouSpot, a personal CRM he is building, as an example of an AI harness with a CRM inside, though he offers no measured results. He concedes a general harness can be configured to behave like a purpose-built one, but only with ongoing context upkeep. He recommends running both and connecting purpose-built tools via MCP; HubSpot's Breeze and opening its CRM infrastructure to third-party harnesses are framed as current direction, not outcomes.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Summary relies only on extracted page text; no audio, video or linked deep-dive post was reviewed. No quantitative or comparative test results are given for the same model under different harnesses. The 300,000+ figure refers to CRM customers, not revenue, and is not used as a revenue metric. YouSpot is work in progress; described architecture is not evidence of performance. Dharmesh's quotes of his earlier X post are not verified against the original platform. Breeze and Agentic Growth are described as current direction, not demonstrated outcomes.
+
+Source: https://simple.ai/p/same-models-different-results-the-harness-is-the-difference

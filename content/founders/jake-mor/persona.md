@@ -484,3 +484,19 @@ Jake Mor said he shipped his company's entire analytics feature using three prom
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text on X was available; media, thread and replies were not read. The claim of shipping an entire analytics feature in three prompts is self-reported and unverified. No details on prompts, tool mechanics, testing or resulting quality. No revenue figure, date beyond the post date, or actionable framework is provided.
 
 Source: https://x.com/jakemor/status/2123893448700834001
+
+
+### Checked source follow-up (2026-11-30)
+
+In this X post Jake Mor says he began a keyboard dictation app 25 days earlier out of frustration with Apple's offering. He counts 1,756 commits and claims the result, Function Voice 1, ranks first on an unnamed leaderboard link, ahead of Wispr Flow and Aqua Voice. He characterizes it as the most accurate dictation API. The post supplies no benchmark details, no methodology, no app-store or pricing data, and no revenue. The claim that Function Voice 1's ranking beats firms with cited funding ($280M for Wispr Flow) is the author's assertion from the post text; the linked leaderboard and attached image were not read, so the ranking and commit count could not be independently verified. Practical takeaway: this is a launch/positioning claim rather than a documented tactic; no actionable steps or failed experiments are described.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked leaderboard, media and thread were not accessed. Ranking and accuracy claims are self-reported with no stated methodology. 1,756 commits could not be verified against a repository. No revenue, pricing or user metrics are stated for Function Voice 1. Mention of Wispr Flow's $280M funding is the author's claim, not a revenue figure. Post text may be truncated, suggesting more content was not captured. Video/media attached to the post was inaccessible, so no on-screen evidence was reviewed. No explicit period month beyond the post date for the 25-day timeline.
+
+Source: https://x.com/jakemor/status/2125676670350675985
+
+
+### Checked source follow-up (2026-11-30)
+
+In an embedded X post dated November 27, 2026, Jake Mor listed what shipped in production version 1.3 of an unnamed product: German and Hebrew swipe typing, an option to skip the LLM rewrite pass, a smoother waveform, voice start that is twice as fast and more reliable, and use of the iPhone microphone even when headphones are connected. He also previewed v1.4, naming two work-in-progress items: preventing sleep while recording in the keyboard, and recording (text truncated). The post reads as a release-note changelog rather than a business narrative; it does not name the product, explain the reasoning behind the LLM-skip option, or give any outcome, metric or revenue. Nothing here ties to Superwall, FitnessAI, Magic Edit, Supervibes, speedflight.dev or HQuack, so product attribution should not be assumed from this snippet alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was covered; it appears truncated mid-sentence. The snippet does not name which product or app this version belongs to. No dates beyond the post date; version release dates are not stated. No metrics, outcomes, revenue or rationale are given. Linked media, threads and replies were not read, so linked context is unavailable.
+
+Source: https://x.com/jakemor/status/2126131762363330598

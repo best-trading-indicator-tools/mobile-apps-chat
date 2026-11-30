@@ -886,6 +886,25 @@
         "GPU nodes",
         "New York City"
       ]
+    },
+    {
+      "id": "b11a37fec255ede4",
+      "url": "https://x.com/blakeandersonw/status/2127224217511051706",
+      "title": "Blake Anderson on Eco acquiring its own compute and a 2027 goal of removing external dependencies",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-person post attributed to Blake Anderson, he says Eco has started acquiring computing resources to run agents and inference itself. The hardware he lists is five Mac mini M5 Pros with 64GB RAM and 2TB storage, plus twelve nodes of B300s. He states a 2027 goal of removing every external dependency — naming databases, analytics and spillover inference — with Cloudflare as the only exception. The concrete action is vertical integration of compute rather than relying on outside inference and data services; the stated boundary is that this is a goal for 2027, not a completed migration, and no costs, savings or performance results are given.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; may be truncated and linked media/threads were not read. No purchase costs, performance benchmarks or measured savings are provided. The dependency-removal target is a stated goal for 2027, not a reported outcome.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "self-hosted compute",
+        "agents",
+        "inference",
+        "Mac mini",
+        "B300",
+        "Cloudflare",
+        "infrastructure dependency"
+      ]
     }
   ]
 }

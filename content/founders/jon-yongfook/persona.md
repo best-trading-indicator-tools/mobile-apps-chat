@@ -98,3 +98,35 @@ Tutorial authored by Josephine Loo on Bannerbear's own blog describing a workflo
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page is authored by Josephine Loo, not Jon Yongfook; it is first-party Bannerbear content but not founder writing. Only extracted public page text was reviewed; embedded demo videos were not watched. The published date 'November 2026' is unusually forward-dated relative to related articles; treat with caution. No revenue, pricing or business-outcome figures are stated. Tutorial reflects the author's described setup; no measured performance results are reported.
 
 Source: https://bannerbear.com/blog/how-to-repurpose-blog-posts-into-tiktoks-reels-and-shorts-automatically-with-ai-and-bannerbear
+
+
+### Checked source follow-up (2026-11-30)
+
+In an X post, Jon Yongfook says his company's Google referrals had declined throughout the year. At the start of November he chose to actively work on reversing that trend, and he reports the line turning upward for the first time that year. He frames the lesson as "You can just do things" and begins listing what worked for him, with the first item about improving existing pages. The post is truncated after that first item, so the remaining tactics, the metrics behind the trend and which pages or product were affected are not visible in the covered text. The description is his own account; no data, timeframe for the reversal or verification is supplied.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; the post is truncated mid-list, so most of the tactics are missing. No traffic figures, baseline or measurement method for the referral trend are provided. Linked media, articles, threads and replies were not read. The product affected by the referral decline is not named in the visible text. No revenue figure or currency appears, so no revenue was extracted.
+
+Source: https://x.com/yongfook/status/2125062462219452857
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post dated November 24, 2026, Jon Yongfook writes that chat referrals are also up and links an image. The visible text gives no numbers, products, time period, baseline, or method, so the size and cause of the increase cannot be determined from this source. The word 'also' implies this is one of several metrics he is reporting, but the other posts and the chart image were not read. The only source-backed takeaway is that he publicly tracks chat referrals as a metric for his business; there is no stated tactic or decision to apply.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked image and chart were not read. No amounts, percentages, baseline, or measurement period are stated, so no revenue or growth figure can be extracted. The other metrics implied by 'also' are not in the supplied text. Coverage states the post text may be truncated and that linked content, threads, and replies were not read.
+
+Source: https://x.com/yongfook/status/2125062588505657455
+
+
+### Checked source follow-up (2026-11-30)
+
+Jon Yongfook reflected that he had just spent one of the most fun, prolific and creative weeks of his life building with AI, yet had not shipped anything. He wrote that he sensed a lesson in the contrast, but did not identify it or give any recommendation. The post is a short personal observation, not a case study: it supplies no product, tactic, metric, timeline or result, and the embedded text is the only coverage read, so any replies, threads or linked material are unknown. Practical reading supported by the text: enjoying fast, creative building is not the same as releasing it, and the author himself flags the gap without prescribing a fix.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text only; linked articles, media, threads and replies were not read. No specific product, tactic, metric or recommendation is given in the visible text. The 'lesson' the author hints at is not stated. No revenue or business figures appear in the post.
+
+Source: https://x.com/yongfook/status/2126230735262810183
+
+
+### Checked source follow-up (2026-11-30)
+
+Jon Yongfook posted that he reached $100K MRR in 30 days and said his top learnings were in an attached image. The embedded post text gives only that claim and the link to the image; the image, linked materials, thread and replies were not read. The post does not name which product or company the $100K MRR covers, does not give a measurement month, and does not explain what the learnings are. Because no usable tactic, step or failed experiment is visible in this text, the only source-backed action is to open and verify the attached image and any linked material before relying on the claim or treating it as a method. No product philosophy, causal explanation or revenue method should be inferred from this post alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; the attached image containing the claimed learnings was not read. The product or company behind the $100K MRR figure is not named. No explicit measurement month is given, only a relative '30 days'. Links, thread replies and media were not read. The screenshot reference (pic.twitter.com) is available only as an unread link.
+
+Source: https://x.com/yongfook/status/2125041660363161794

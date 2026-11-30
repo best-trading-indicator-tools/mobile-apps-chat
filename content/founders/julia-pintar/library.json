@@ -524,6 +524,61 @@
         "campaign diagnosis",
         "app marketing"
       ]
+    },
+    {
+      "id": "92eac1c7753e0cfd",
+      "url": "https://x.com/juliapintar/status/2125462644366913870",
+      "title": "Julia Pintar: Playkit shipment arrived, store opening in January",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia Pintar posted that a shipment had just arrived and that a Playkit store is opening in January. The post is a brief first-party announcement rather than advice or analysis: it gives no product details, store location, pricing, sales figures or explanation of what the shipment contained, and it includes a media link that was not opened for this review. No decision framework, tactic, failed experiment or measurement is stated, so there is no actionable sauce beyond the timing announcement itself. Treat the January opening as a stated future plan, not a confirmed launch, and do not infer revenue or traction from the shipment mention.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; linked media and threads were not read. The post does not identify what the shipment contained, the store's location, channel or pricing. The January opening is a future plan with no stated year or exact date. No revenue, usage or traction figures are given, so none can be inferred from the shipment.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "Playkit",
+        "store launch",
+        "product announcement",
+        "UGC"
+      ]
+    },
+    {
+      "id": "c8b03f62c99eb7c4",
+      "url": "https://x.com/juliapintar/status/2125669246441292286",
+      "title": "Julia Pintar - view based CPM bonuses are a misaligned incentives for both creator a...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia Pintar of Playkit gives a practical walkthrough of running a UGC program for an app, arguing contracts should not hinge on views if the goal is downloads. She says view bonuses reward creators who can go viral without driving installs; where the business result can be attributed to specific videos, bonus creators on downloads or revenue instead, using attribution links to tools like Mixpanel, App Store Connect or Stripe. Where a view-based CPM is unavoidable, she suggests gating the bonus on the creator replying to a set share of comments. Creator sourcing is manual: find 5–10 example TikTok creators matching criteria (she uses talking videos, under 10k followers, past brand deals), keep a founder-facing profile as a landing page, and use an assistant to find similar creators, contact them and book a call. She stresses prescriptive briefs, QA before posting, and a 90-day plan. She also reports Playkit did about 35 million views for client Pernify over seven months.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 90.8s, 181.6s, 272.4s, 363.3s, 454.1s, 544.9s, 635.7s, 726.5s, 817.3s, 908.1s, 999s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Auto-transcribed audio with possible errors and no speaker diarization; attribution to Julia Pintar rests on uploader and first-person claims. Only 12 frames sampled; OCR text is garbled except a few slides, and the full video was not visually watched. View and download figures for Playkit and Pernify are the speaker's unverified claims, not audited results. No revenue figure is stated with a currency and period. The speaker's reference to a client's performance is anecdotal rather than a controlled causal result.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "UGC",
+        "creator compensation",
+        "CPM incentives",
+        "creator sourcing",
+        "attribution",
+        "Playkit",
+        "briefs and QA",
+        "app downloads"
+      ]
+    },
+    {
+      "id": "21a4bcf01b1b87e5",
+      "url": "https://x.com/juliapintar/status/2127056183592976518",
+      "title": "Julia Pintar ranks UGC video formats based on her company's 200k+ posted videos",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short, Julia Pintar of @juliapintar presents a tier list of UGC formats, described as drawn from her company's \"200k+ videos posted.\" Her stated working ranking: hook-and-demo videos top tier, with the product itself acting as the hook; talking videos next, useful only if the product appears early and visually; comments seeded with product discussion also top-level; slideshows and Facebook Reels mid-tier, the latter mainly for older or hyper-specific audiences; long text videos kept for account health rather than as money-makers; many chat automations mid-tier for attribution but not on every video; posting from new accounts mid-tier; brand-account posting low, unless the company shows behind-the-scenes people. Practical action: for talking and demo formats, surface the product early and visibly so viewers can leave and buy. The 200k figure is an unverified self-report and the tiers are one company's opinion, not measured benchmarks.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 7.8s, 15.5s, 23.3s, 31s, 38.8s, 46.5s, 54.3s, 62s, 69.8s, 77.5s, 85.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatically transcribed audio without speaker diarization; wording and tier labels can err. The 200k+ videos posted and any view counts on screen are unverified self-reports/examples, not audited metrics. No conversion, revenue or test data is shown to support the tier rankings. Tiers are one company's opinion; format names (e.g., chat automations) are loosely described. Only 12 frames were sampled; the full video was not visually reviewed. The post description is not spoken audio and carries no additional evidence.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "UGC",
+        "short-form video",
+        "tier list",
+        "app marketing",
+        "comment seeding",
+        "brand accounts",
+        "Facebook Reels"
+      ]
     }
   ]
 }

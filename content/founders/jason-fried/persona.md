@@ -96,3 +96,11 @@ Official 37signals tutorial showing how to link Basecamp to Grok through Basecam
 Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 4-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: YouTube transcript panel is untimed and does not label speakers; the narrator is not confirmed to be Jason Fried. Only transcript text was supplied; no frames or audio were inspected. Automatic captions can mishear names and numbers. The final sentence of the transcript is truncated. No revenue figures appear in the source. Safety/security statements are narrator assertions, not independently tested.
 
 Source: https://youtube.com/watch?v=JP6PC_oCUtU
+
+
+### Checked source follow-up (2026-11-30)
+
+A short post from Jason Fried's own X account on November 24, 2026, rejecting unnamed outside figures about Basecamp and offering to walk readers through the product. The post says the reported numbers are wrong and claims to give the correct ones, but the official embedded text covers only that line plus a call to a Basecamp walkthrough. The image card was not read and no figures appear in the available text. No context identifies which numbers or who published them, so the post supports only that Fried publicly disputed an outside claim and offered a product walkthrough. It gives no tactic, pricing lesson, company decision or Basecamp revenue on its own.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The page is the official X post text only; the attached image card containing the 'right ones' was not read. The subject of 'their numbers' is unnamed in the available text. No specific number, metric, currency or period appears in the supplied post text. Links, replies and thread context were not read.
+
+Source: https://x.com/jasonfried/status/2125321016771834176

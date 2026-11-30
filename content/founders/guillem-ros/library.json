@@ -200,6 +200,23 @@
         "gym profiles",
         "workout notes"
       ]
+    },
+    {
+      "id": "a45b956227523309",
+      "url": "https://hevyapp.com/hevy-mcp",
+      "title": "Hevy MCP - Connect Hevy to Your AI Assistant",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "This is Hevy's official product page describing its MCP integration, which lets users connect a Hevy account to ChatGPT or Claude to read training history and create or update routines. Setup is a sign-in with Hevy credentials plus approval, then invoking the assistant (for example typing @hevy in ChatGPT, or including \"Use Hevy\" in Claude). The page states the connector can read training history, generate routines accounting for equipment, limitations, preferences and goals, create custom exercises when the library lacks a movement, update saved routines, and save new routines to the account. Stated best practices: supply details like injuries, aches, workout frequency and goals; keep logging workouts so the assistant has more context; and review suggested routines before following them. The page explicitly limits its claims, saying Hevy does not control AI answers and users should check results. It says the ChatGPT plugin and Claude connector work with free Hevy and free ChatGPT/Claude accounts. Developer use is steered to the public API and MCP docs. No founder is named or attributed; no usage numbers, revenue or measured outcomes are given.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Official product/marketing page, not founder-authored commentary; no individual speaker is named. No revenue, traction or usage figures are given. No publication or update date is visible, so publishedAt is null. Only extracted public page text was reviewed; no audio, video or linked setup guides were read. The page distinguishes plugin/connector from the underlying MCP but provides no technical implementation detail beyond links.",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "MCP integration",
+        "ChatGPT",
+        "Claude",
+        "workout routine generation",
+        "AI safety disclaimers",
+        "public API"
+      ]
     }
   ]
 }

@@ -279,3 +279,43 @@ Say these when they apply, each with where to check. Source: [screens-and-code.m
 - **Terms and Privacy linked in the store listing too**, not only in the app: the app's information page and the subscription group's metadata. Half of the 3.1.2 wording is about the metadata fields.
 - **Prices matching** the store listing and any marketing.
 - **Whether the reviewer reaches the paywall at all.**
+
+
+### Checked source follow-up (2026-11-30)
+
+An Adapty product-update video (host introduces himself as Freddy, a dev-rel manager) mostly covers Adapty tooling, not store-review compliance. The relevant piece: on iOS 26.4+ Apple allows a yearly subscription to be billed as 12 monthly payments while the commitment lasts a year, and cancelling only stops renewal of the next commitment. The host says such plans can be priced up to 50% above the upfront yearly price, and outlines Adapty steps: update to SDK 4.3, add the yearly product to a paywall, set billing plan to monthly. He frames monthly-looking billing as psychologically easier for users. The video also plugs agent/CLI features, a growth-advisor skill, Figma import, localization, flow metrics, attribution events and two reports. These are vendor claims from automatic captions, with misheard names and numbers and no speaker labels, so the specific figures (e.g. 50%, iOS 26.4) are unverified.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 7-minute video, fetched on 2026-11-30; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is auto/uploader captions with misheard names/numbers; no audio or frames inspected. Speaker labels absent; identity (Freddy) comes only from his own spoken introduction in captions. Video is mostly Adapty product promotion; store-review compliance is barely addressed. Claim of 50% higher pricing and iOS 26.4 requirement unverified. No revenue figures, decisions from failed experiments or compliance outcomes provided.
+
+Source: https://youtube.com/watch?v=vt1UKA5jCaU
+
+
+### Checked source follow-up (2026-11-30)
+
+Burak alerted app developers to the risk of Apple Developer account termination from small mistakes and described a tool they built: Claude Skills that check an app's paywalls against Apple's guidelines and suggest changes where something violates them, positioned as a pre-submission check. The public post only states what the skills are meant to do; it gives no example violations, no evidence of accuracy, no account-termination cases and no steps for running the check. The linked media and any follow-up replies were not read, so the claimed guideline coverage and suggested-change behavior are unverified beyond the author's assertion. Practical takeaway as stated: run a guideline-compliance review of paywall screens before submitting to Apple, while treating the tool's output as a self-check rather than a guarantee of approval.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X post text was available; it appears truncated at 'Before submitting…' and the attached media was not read. No guideline list, example violations, screenshots or accuracy evidence are included. Any claim that the tool prevents developer account termination is unsubstantiated in the supplied text. Replies, threads and linked material were not accessed.
+
+Source: https://x.com/xburak/status/2125630621292679231
+
+
+### Checked source follow-up (2026-11-30)
+
+Burak, posting from his own X account, gives a two-command routine for using Adapty's Claude skills: first register the Adapty skills marketplace from a terminal, then invoke the /paywall-compliance command to check a paywall. He frames the setup as minimal, saying it takes just two commands. The post does not explain what the compliance check inspects, what rules or jurisdictions it covers, how conflicts are resolved, or what the command outputs; the embedded text is short and may be truncated. Readers wanting the actual compliance logic should consult the linked documentation at the Adapty docs paywall-compliance skill page rather than relying on this post. Practical takeaway: add the marketplace, then run /paywall-compliance before submitting a paywall — but treat this as a pointer to the skill, not evidence of its coverage or accuracy.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; threads, replies, linked articles and media were not read and the text may be truncated. The post gives no detail on what the compliance check covers, its ruleset, jurisdictions, accuracy or outputs. No revenue, pricing or usage metrics are stated. The post is a product/usage pointer, not a case study or experiment report, so no failure or tradeoff evidence exists.
+
+Source: https://x.com/xburak/status/2125630903166845368
+
+
+### Checked source follow-up (2026-11-30)
+
+Adapty's X account posted a warning to app developers about losing their Apple Developer account over small mistakes, stating that Adapty built Claude Skills that check a paywall against Apple's guidelines and suggest changes for anything that violates them. The post frames the tool as something to run before submitting an app. The publicly embedded text is short and truncated (the visible copy ends at 'Before submitting…'), so it does not explain how the skills work, which specific App Store rules are checked, how suggestions are generated or verified, or whether any paywall was actually checked with it. It contains no reported results, failure cases, adoption numbers or pricing. Treat the claim as a product announcement from the vendor rather than verified performance evidence, and note that the linked documentation and any media in the post were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; it is truncated and ends mid-promise. Linked documentation, the embedded image and replies were not read. No evidence of the skills' rule coverage, accuracy or outcomes. The post is promotional by the tool's vendor; claims are unauthored beyond the account byline.
+
+Source: https://x.com/adapty/status/2125861031482372209
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias, an independent X user, says he understands a complaining user and claims that running the Adapty paywall-compliance skill (which he refers to as “tania”) would have caught the listed errors before submission. The visible text gives one concrete requirement: add a “restore purchases” link below the purchase button, arguing that a restore option only inside settings does not satisfy the rule, which he cites as App Store guideline 3.1.1. He frames the list as things to fix before submitting. The post is truncated, so later numbered items and any linked article or image are unseen; it does not establish that the skill was actually run or that it caught anything in practice. Practical takeaway limited to the visible item: expose restore purchases on the paywall itself, not just in a settings screen, pending verification against current App Store rules.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; post truncated after the second item and the linked article/media were not read. No evidence the skill was actually run or caught errors; the author only asserts it would have. The claim about App Store 3.1.1 is unverified against Apple's published guidelines. Speaker is an X user, not Adapty; no independent confirmation of the skill's behavior. “Restore purchases” is the only visible checklist item; remaining items are unseen.
+
+Source: https://x.com/david_attisaas/status/2125861866564145286

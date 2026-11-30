@@ -607,6 +607,57 @@
       "publishedAt": "2024-07-20",
       "checkedAt": "2026-11-28",
       "excerpt": "Test some shit"
+    },
+    {
+      "id": "c947bbc36532b3a0",
+      "url": "https://x.com/GlitchCEO/status/2126426974851899853",
+      "title": "@GlitchCEO post: timeline of sneaker reselling at 14, dropshipping at 17, free marketing Discord at 18, Glitchy at 20",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short first-party X post, Benny lays out a personal timeline: he began sneaker reselling at 14, moved into dropshipping at 17, launched a free marketing Discord at 18 that he says became the Glitchy community, and started Glitchy at 20, which he dates to three years before the post. The post is a career chronology only. It offers no tactics, tools, metrics, product philosophy, revenue figures or explanation of what worked and what failed, so it cannot support calls to test ad creative, buy traffic, build an audience first or any other method. Any takeaway is limited to the stated sequence and ages, which are self-reported and unverified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a bare chronology with no tactics, frameworks, metrics or reasoning. No revenue, sales or payout figures appear, so the self-reported $7M dropshipping and $100M+ payout claims are unsupported here. Ages and dates are self-reported and not independently verified. The Glitchy/Discord community link is the author's own description. Official embedded text only; linked media, threads and replies were not read. No date appears in the post text itself; the November 27, 2026 date comes from the page metadata.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "founder timeline",
+        "sneaker reselling",
+        "dropshipping",
+        "Glitchy community",
+        "Discord community",
+        "career history"
+      ]
+    },
+    {
+      "id": "bd974a59b810b28d",
+      "url": "https://x.com/GlitchCEO/status/2126470484644515936",
+      "title": "Benny - A month ago I asked someone on our team to drop everything and make P...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short X video post, Benny says he had asked a team member a month earlier to set aside other work and produce Pixar-style videos for Glitchy, and that the teammate later sent him the clip he shared. He describes the result as a cool use of AI. The footage is a stylized, animated-style hotel valet scene with an unrelated-looking character sequence, ending on a Glitchy logo; no spoken audio was transcribed and the on-screen text captured is mostly noise plus a name badge reading \"RAEL.\" The post is a demonstration of an internal creative experiment rather than a documented tactic: it gives no production steps, tooling, cost, timelines beyond the one-month framing, or performance results. Useful only as an example of a founder directing staff toward AI-generated ad-style creative; the post description is not spoken audio and no measurable outcome is stated.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.9s, 9.9s, 14.8s, 19.8s, 24.7s, 29.6s, 34.6s, 39.5s, 44.4s, 49.4s, 54.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; speakers are not diarized and no narration is attributable. OCR from sampled frames is mostly garbled; only the Glitchy logo and a badge reading 'RAEL' are legible. Frames were sampled at 12 timestamps, not a complete visual review. Post description states the assignment but not the production process, tooling or outcomes. No revenue, user or performance figures appear in the supplied text. Uploader identity confirms who posted, not who created or appears in the clip.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-28",
+      "topics": [
+        "AI creative",
+        "Pixar-style video",
+        "Glitchy brand content",
+        "team delegation",
+        "internal experiment"
+      ]
+    },
+    {
+      "id": "355dfa77b8d1b2f4",
+      "url": "https://x.com/GlitchCEO/status/2126302168764629107",
+      "title": "Post claiming value creation for thousands at age 23 and inviting entrepreneur questions",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "First-party X post by Benny (@GlitchCEO) dated November 27, 2026. He states that \"creating value for thousands of people\" at 23 years old is shown, apparently via an attached image that was not read. He offers to answer questions from entrepreneurs. The text contains no specifics: no product named, no numbers, no tactics, no framework, no decisions or failed experiments, and no revenue, sales or user figures. Nothing here substantiates the profile's self-reported Glitchy community size, affiliate-program count, payouts or dropshipping sales. The only concrete actionable element is his offer to take entrepreneur questions, which is an invitation rather than advice, and the visible text is explicitly noted as possibly truncated, with media, threads and replies unread.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official embedded post text only; may be truncated and the attached image was not read. No product, metric or dollar figure appears, so nothing here supports Glitchy user, payout or dropshipping revenue claims. The \"thousands of people\" claim is self-reported and undefined in scope. No tactics, framework, decision or experiment is described. Date taken from the visible post timestamp; no other dates are given.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "founder milestone",
+        "value creation",
+        "open Q&A",
+        "self-reported reach"
+      ]
     }
   ]
 }

@@ -272,3 +272,43 @@ In an interview on The Edward Show, Ilias Ism describes his link-building approa
 Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 81-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Revenue figure is relative ('tripled the MRR'), no absolute USD amount or measurement month, so revenue is null. Captions are unlabeled and automatic/uploader captions cannot be distinguished; some names and numbers may be misheard. No video frames or audio were inspected; only the transcript panel was read. The $2,000 figure is framing in the title/description, not a verified transaction. Acquisition price was explicitly withheld by the guest. Some creator results are described as only 'okayish', not as proven wins.
 
 Source: https://youtube.com/watch?v=5NRS4ibsMKg
+
+
+### Checked source follow-up (2026-11-30)
+
+Ilias Ism describes a decision to remove the third-party pptxgenjs library from GenPPT's PowerPoint exporter and replace it with their own Rust-based engine, pptx-rs, hosted in an isolated parser container that the exporter reaches over HTTP. He reports results on an 11-slide deck: compile time dropped from 50 ms to 34 ms, XML overhead fell from 91.7 KB to 18.5 KB (he calls this ~5x smaller), and he mentions 10 dangling slideMaster errors. The practical takeaway is that a self-built native exporter can cut latency and file bloat versus an off-the-shelf generator, but the post gives no benchmark methodology, no before/after error counts beyond the slideMaster note, and no deployment or regression detail. A separate on-screen demo in the video shows a pptx-rs session rendering a four-slide deck and a 4-slide compile-plus-PNG-preview comparison (pptx-rs vs pptxgenjs plus LibreOffice); these UI labels are demo examples, not verified benchmark claims about GenPPT.
+Coverage: No audio track available; 6 frames sampled at 0s, 2.3s, 4.6s, 6.9s, 9.2s, 11.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Video has no transcribed speech; only OCR of sampled frames and the post description are available. Frames were sampled at six timestamps; not a complete visual review. On-screen demo labels in the video are not confirmed against the founder's spoken explanation. Benchmark numbers (50→34 ms, 91.7→18.5 KB) lack stated methodology and sample size beyond one 11-slide deck. The '10 dangling slideMaster errors' is mentioned without stating whether they were fixed or pre-existing. OCR text is noisy and some frame text could not be reliably confirmed. No revenue or business metrics disclosed in this source.
+
+Source: https://x.com/illyism/status/2125445695243207065
+
+
+### Checked source follow-up (2026-11-30)
+
+In an original post on his own X account, Ilias Ism shared a search-traffic diagnostic from his SEO roast: PostPlanify has a Domain Rating of 60 and 717 referring domains, yet Ahrefs estimates only about eight US organic visits per month. He says that while recording the roast he found a single line in robots.txt that kept Googlebot from loading 31 scripts and three stylesheets. The practical takeaway is to audit robots.txt for accidental disallow rules when strong link metrics coincide with near-zero organic traffic. The post gives no evidence that fixing the line restored rankings or traffic, and the eight-visit figure is a third-party Ahrefs estimate of US traffic, not a verified analytics number.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; linked article, media (screenshot), thread and replies were not available. Video metadata was inaccessible or unsupported, so the roast recording itself was not verified. The eight-visit figure is an Ahrefs US organic traffic estimate, not the site's own analytics or revenue. No evidence that fixing the robots.txt line restored rankings or traffic. The technical finding is the founder's own description; the screenshot content could not be inspected.
+
+Source: https://x.com/illyism/status/2126672198429491354
+
+
+### Checked source follow-up (2026-11-30)
+
+Ilias Ism announces next-fast-i18n, a zero-dependency internationalization library for the Next.js App Router. In the post he states comparative figures against next-intl: rendering described as 27x to 39x faster, client JavaScript at 3.7 KB versus 16.9 KB gzip (stated as 82% smaller), and RSC payload at 0.5 KB versus 67 KB (stated as 99% smaller). He also states there are no runtime dependencies and no next.config plugin needed. These are the author's own launch claims; no benchmarks, methodology, repository or measurements are shown in the supplied text, and the linked resource was not read, so the comparisons are unverified. The post serves as product announcement rather than a tactical method; the only actionable item is checking the linked library before adopting, given the claims are self-reported.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked content, media and replies were not read. Performance and size comparisons (27x-39x, 82%, 99%) are self-reported with no methodology shown. The post is an announcement, not a detailed framework or experiment write-up; no failed experiments discussed. No revenue figures are stated in the source.
+
+Source: https://x.com/illyism/status/2126908736392622376
+
+
+### Checked source follow-up (2026-11-30)
+
+Ilias Ism wrote on X that he had a "big breakthrough" on data work that day and suggested he "might have just solved SEO," linking to an unspecified attachment. The post is a brief announcement: it names no product, method, metric, dataset or outcome, and the linked media was not read. The only actionable content is a self-reported, unverified claim of progress on data work; nothing about tactics, steps, failures or results can be extracted. Treat it as a signal of an announced SEO/data-work development attributed to this author, not as evidence of a working method or of product performance.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked attachment/media was not read. No product, method, dataset, metric or outcome is specified. The claim is self-reported and unverified. No replies or thread context were read.
+
+Source: https://x.com/illyism/status/2127037929885401170
+
+
+### Checked source follow-up (2026-11-30)
+
+On GenPPT's own blog, the first-person voice of the product owner explains that GenPPT offers two PowerPoint exports: an instant image file, and an Editable PowerPoint that rebuilds the deck with native text boxes, tables and Excel-backed charts over the original artwork, emailed in about an hour. The owner says GenPPT deliberately renders full-bleed slides because native AI text boxes suffer font substitution, overflow (pptxgenjs and python-pptx write XML without measuring text) and layout drift. A tested alternative, a single-shot LLM placing editable text boxes by coordinates, produced valid, editable, typo-free output but looked plainer, which the owner cites as the reason GenPPT stayed visual-first. Actionable boundary: choose image export when the deck goes straight to a screen as approved; choose Editable PowerPoint when someone downstream must change numbers or copy, and open it on the presenting laptop since installed fonts still matter. The owner sends teams locked to a company Slide Master to Plus AI or Copilot instead.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page text only was supplied; no audio, video, or interactive export was tested. The byline is not shown in the supplied text; attribution rests on the GenPPT product-owner voice and site identity, not an explicit author line. The tested single-shot LLM comparison is described in prose without methodology, sample size, or data. The '8 of 8 checked KPIs' figure refers to an internal Fernhollow PDF test deck, not GenPPT's revenue. Pricing and competitor prices are vendor claims captured in a stated date window and may change.
+
+Source: https://genppt.com/blog/genppt-full-bleed-slides-vs-editable-text-boxes

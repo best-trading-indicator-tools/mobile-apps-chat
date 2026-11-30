@@ -172,3 +172,67 @@ In a post on his own X account, Max Hirsch claims the "CORRECT answers" for gene
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it is truncated mid-list. The post is prescriptive and provides no data showing the tactics actually generated $15k/mo. The linked article, media, thread and replies were not read. No rationale, timeline or product details are given for the tactics.
 
 Source: https://x.com/MaxHirsch13/status/2122751981064171798
+
+
+### Checked source follow-up (2026-11-30)
+
+In a post on his own X account, Max Hirsch says he is hiring a 16-year-old from another country as CTO of Maxed AI and calls it potentially one of his crazier decisions. He frames the choice around not weighing age, origin, college or extracurricular prestige. The visible text is cut off after the start of his justification, so the full reasoning, hiring process, qualifications and outcome are not available. This is a stated decision rather than a reported result; no performance, revenue or retention evidence is given, and the post offers no reusable evaluation framework beyond the stated de-emphasis of credentials.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied text is a truncated X post; linked articles, media, threads and replies were not read. The rationale is cut off mid-sentence, so the full reasoning cannot be assessed. No evidence is provided about the hire's qualifications, process or results. No revenue, user or growth figures are stated. Publication date comes from the post metadata and should be treated as platform-supplied.
+
+Source: https://x.com/MaxHirsch13/status/2125585302643163284
+
+
+### Checked source follow-up (2026-11-30)
+
+Max Hirsch, founder of Maxed AI, posted in his own voice on X alleging that a new lifting app copied his company's advertising. He says the rival did not merely reuse an ad template but took a podcast video featuring @alexaaronlab and used AI to make the speaker say "Gymmetry" in place of Maxed AI. He further claims the competitor used his body-scan video as well. The post contains no specifics on the tooling used, no dates for the alleged copying, and no company filing or legal action; it is an accusation, not an established finding. The supplied text is truncated at the media reference, so the full thread and any linked video were not read. Nothing here documents a defensive tactic, takedown step, or outcome, so the post offers no verified playbook beyond the observation that founders should keep original recordings of their ad assets to support a copying claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post is truncated at a media link, and the linked video, article, thread and replies were not read. The copying and AI-alteration claims are Hirsch's own allegations; no independent evidence, dates or legal record was supplied. No tooling, process or defensive action is described, so no actionable framework can be drawn. No revenue, customer or growth figures appear in the text.
+
+Source: https://x.com/MaxHirsch13/status/2125406036282499531
+
+
+### Checked source follow-up (2026-11-30)
+
+Max Hirsch advises mobile-app founders to improve conversion by installing PostHog, watching where users abandon onboarding, and shortening the onboarding flow. He adds that some users hit genuine bugs on particular onboarding pathways, and that PostHog can surface those red flags. The post offers no metrics, examples, results or implementation steps, and the supplied text is truncated, so the full thread was not seen.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is available; it is truncated and replies, media and linked material were not read. No numbers, before/after results, or named product context are given. The advice is a general recommendation, not a documented experiment or outcome.
+
+Source: https://x.com/MaxHirsch13/status/2127248202105561388
+
+
+### Checked source follow-up (2026-11-30)
+
+Max Hirsch (@MaxHirsch13), identified in the post as the founder of Maxed AI, published a short post on how to create an ideal onboarding experience for a mobile app. The post text consists only of that framing line and an attached image, so no specific onboarding steps, tactics, examples or reasoning are visible. The post is directly attributable to Hirsch via his own account, but the embedded image could not be read here, meaning the actual advice or any concrete method it contains is unverified. The post makes no claims about results, revenue or product performance, so no actionable tactic can be extracted from the available text alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the attached image and any linked content were not read. No specific onboarding steps, tactics, examples or outcomes are present in the available text. The post makes no revenue or result claims; no figures could be extracted. Speaker identity is supported by the post's author handle but no other profile verification was performed.
+
+Source: https://x.com/MaxHirsch13/status/2126007577972773348
+
+
+### Checked source follow-up (2026-11-30)
+
+In a post on his own X account, Max Hirsch contrasts two ways of describing $100k: actual revenue versus $100k in monthly recurring revenue. He says he wants actual revenue and argues that MRR is inflated on RevCat. His stated reason is that he wants cash he can reinvest into the business to scale, rather than recurring subscriptions that churn quickly. The post is a short opinion/question rather than a detailed framework; it does not name a product, give a measured revenue figure for his own business, or define how he calculates actual revenue. Evidence is limited to the public post text; linked material, media, threads and replies were not read, and the post may be truncated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: $100k appears only as a hypothetical comparison, not a stated revenue figure for Max Hirsch or Maxed AI. The claim that MRR is inflated on RevCat is an assertion without supporting data in the post. No product, period, methodology or metric definition is given. Only the public embedded post text was supplied; linked articles, media, threads and replies were not read. The post may be truncated.
+
+Source: https://x.com/MaxHirsch13/status/2126394371679412489
+
+
+### Checked source follow-up (2026-11-30)
+
+In this roughly 69-second clip, Max Hirsch introduces his father, who argues that avoiding drugs and alcohol supports both financial and mental health. The father's stated reasoning is financial and health-based: bar spending (he cites New York cocktails around $18–$25) competes with wealth building, and late-night drinking or drug use leaves a person below their best and harms health. Asked what to tell a nervous friend who wants to approach a girl, he advises being brave without substances, saying courage should come from within and that walking up and introducing yourself works either way. No product, Maxed AI, company tactic, failed experiment or revenue figure is discussed. The concrete takeaway is the father's opinion that social courage can be practiced sober; its limit is that this is personal advice from a guest, not an experiment or measured result, and speakers are not diarized in the automatic transcript.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 6.2s, 12.4s, 18.7s, 24.9s, 31.1s, 37.3s, 43.6s, 49.8s, 56s, 62.2s, 68.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized, so attribution relies on the post description and context. Only 12 frames were sampled and OCR text was garbled; no full visual review was performed. No Maxed AI product tactics, metrics or revenue figures appear in the clip. The advice comes from Max's father as a guest, not Max himself. The published date is from page metadata; frames do not independently verify it.
+
+Source: https://x.com/MaxHirsch13/status/2125758160036114592
+
+
+### Checked source follow-up (2026-11-30)
+
+In a 12.7-second selfie video posted from his own X account, Max Hirsch records himself outdoors on a cold Wednesday morning, stating it is around 30 degrees, and argues for running anyway. He frames it as a general discipline point — that one must always get the run in, that doing hard things is worthwhile — and the post caption extends the same message to building an app. The clip contains no product explanation, no tactical steps, no example of a method applied, and no stated results. It is motivational framing rather than actionable founder guidance; the only concrete detail is the reported temperature, and the usefulness boundary is that nothing in it explains how to build or run anything. Identity as the speaker rests on the uploader account being his own; speakers were not diarized and the audio was auto-transcribed.
+Coverage: Full audio automatically transcribed; 7 frames sampled at 0s, 2s, 4.1s, 6.1s, 8.1s, 10.2s, 12.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No product details, tactics, or results are present; the clip is purely motivational. Audio was automatically transcribed and speakers were not diarized; identity relies on the uploader account context. OCR frames were sampled at seven timestamps, not a complete visual review. Only the post date (2026-11-25) is explicit; the year of the spoken Wednesday is not stated in the audio. No revenue, pricing, or business figures are mentioned.
+
+Source: https://x.com/MaxHirsch13/status/2125637402408394813
+
+
+### Checked source follow-up (2026-11-30)
+
+Max posts a short video in which he introduces his father, who offers three personal money-saving tips. The tips as transcribed: (1) prepaid cell plans, with a claim of paying about $80 a year and a mention of Infi Mobile on Verizon; (2) skip Starbucks and buy inexpensive, well-rated coffee on Amazon, comparing cost per ounce and brewing at home; (3) shop Amazon less lazily by sorting by price or using the price slider to see the cheapest versions of the same product, since the default 'Amazon's choice' is not necessarily the lowest-priced option. The practical action is to check unit price, switch to a prepaid plan, and filter Amazon results by price. Limits: these are savings anecdotes from the father, not verified figures or Max's own business decisions; the transcript is automatic and not diarized, so which lines belong to Max versus his father is uncertain, and no product (Maxed AI) or founder tactics are discussed. The on-screen OCR text is garbled and unusable.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8.8s, 17.6s, 26.4s, 35.3s, 44.1s, 52.9s, 61.7s, 70.5s, 79.3s, 88.2s, 97s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript is not diarized; speaker attribution between Max and his father is uncertain. Only 12 frames sampled; OCR text on frames is garbled and unusable. Savings figures ($80/year cell plan, thousands wasted) are the father's anecdotes and are unverified. No mention of Maxed AI or founder business decisions. Video contents were not fully visually reviewed; transcript may contain errors.
+
+Source: https://x.com/MaxHirsch13/status/2125379994495160741

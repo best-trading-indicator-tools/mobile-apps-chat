@@ -2483,15 +2483,16 @@
       "title": "Mosseri announces Instagram Effect Builder, a prompt-based way to create and publish effects",
       "type": "article",
       "evidence": "verified",
-      "summary": "In an Instagram post attributed to his own account, Adam Mosseri announced Effect Builder, a way for people to create their own Instagram effects by describing the effect they want. He says creators can test the result on different images until it looks right, then publish it so others can use it. He points readers to the link in his bio to try it and asks for feedback. The extractable guidance is a workflow: describe, iterate against varied images, then publish. It does not explain technical limits, availability, or how testing images should be chosen.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: No audio or video watched; original video metadata was inaccessible, so only the post text and visible comments were read. No revenue or usage figures were provided. The date November 9 appears without a year; the year is inferred from contextual clues and not explicit. The prompt-to-effect workflow's technical details, availability and reliability are not described. Commenters' messages and complaints are not Mosseri's statements.",
-      "checkedAt": "2026-11-24",
+      "summary": "In this spoken reel from his own account, Adam Mosseri announces a tool he calls Effects Builder, which lets people make Instagram effects by describing them. He says the rollout starts in the U.S. and that users reach it through edits.com. The workflow he describes: describe the effect, try it on several different images to see how it behaves, refine until it is right, then optionally publish to Instagram so others can apply it. He adds that the author is credited and visible as the effect's maker, framing credit and enabling human creativity as the reasons. The actionable takeaway is the test-and-iterate loop across multiple images before publishing; availability beyond the U.S., failure modes and quality limits are not discussed. An on-screen example shows an effect credited to another creator.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.5s, 9s, 13.5s, 18.1s, 22.6s, 27.1s, 31.6s, 36.1s, 40.6s, 45.2s, 49.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; not a human-verified transcript and speakers are not diarized, though the account and visuals indicate Mosseri speaking. On-screen OCR is largely garbled; only a few labels and an example effect screen were legible. Only 12 sampled frames; not a complete visual review of the video. Example effect usage figure on screen belongs to another creator's effect, not a Mosseri result. No technical limits, failure modes, pricing or availability timeline given. Tool referred to as 'Effects Builder' in audio and 'Effect Builder' in the post description.\n\nEarlier notes (checked 2026-11-24, retained as history): In an Instagram post attributed to his own account, Adam Mosseri announced Effect Builder, a way for people to create their own Instagram effects by describing the effect they want. He says creators can test the result on different images until it looks right, then publish it so others can use it. He points readers to the link in his bio to try it and asks for feedback. The extractable guidance is a workflow: describe, iterate against varied images, then publish. It does not explain technical limits, availability, or how testing images should be chosen.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: No audio or video watched; original video metadata was inaccessible, so only the post text and visible comments were read. No revenue or usage figures were provided. The date November 9 appears without a year; the year is inferred from contextual clues and not explicit. The prompt-to-effect workflow's technical details, availability and reliability are not described. Commenters' messages and complaints are not Mosseri's statements.",
+      "checkedAt": "2026-11-30",
       "topics": [
         "Instagram effects",
         "Effect Builder",
         "AI-assisted creation",
         "product launch",
         "creator tools"
-      ]
+      ],
+      "publishedAt": "2026-11-09"
     },
     {
       "id": "cf3aef1c751f6d95",
@@ -2508,6 +2509,22 @@
         "content preferences",
         "product settings",
         "social features"
+      ]
+    },
+    {
+      "id": "b22959dc2d6415c1",
+      "url": "https://threads.com/@mosseri/post/DgIelvvmi00",
+      "title": "Threads post: chatting with Instagram's Muse in DMs for post, place or product context",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Adam Mosseri announces on his own Threads account that Instagram has rolled out a Muse feature. Users can chat with Muse in a DM to get more context about a post, place or product they are seeing. He states that nothing is shared, published or sent without the user's approval, and that users can ask Muse to forget or undo things they previously asked it to do. He adds that more is to come. The post gives no product ranking advice, metrics or experimental detail.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date beyond a relative '5d' label, so publishedAt is null. Public page text only; no audio, video or full app walkthrough examined. No metrics, experiments or evidence of feature effectiveness provided. Relative timestamp would require the crawl date to map to a calendar date, which is not permitted.",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "Muse",
+        "Instagram DMs",
+        "post context",
+        "user approval",
+        "data control"
       ]
     }
   ]

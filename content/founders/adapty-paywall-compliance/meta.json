@@ -45,6 +45,31 @@
       "title": "Adapty: Apple Killed Toggle Paywalls on iOS",
       "url": "https://adapty.io/blog/your-toggle-paywall-is-about-to-get-rejected/",
       "type": "article"
+    },
+    {
+      "title": "We Studied 78,000 Paywalls. Here’s What to Ship This Quarter",
+      "url": "https://youtube.com/watch?v=vt1UKA5jCaU",
+      "type": "youtube"
+    },
+    {
+      "title": "Burak: Claude Skills that check paywalls against Apple's guidelines before submission",
+      "url": "https://x.com/xburak/status/2125630621292679231",
+      "type": "x"
+    },
+    {
+      "title": "Burak: install Adapty skills in Claude and run /paywall-compliance to check a paywall",
+      "url": "https://x.com/xburak/status/2125630903166845368",
+      "type": "x"
+    },
+    {
+      "title": "Adapty post: Claude Skills checking paywalls against Apple's guidelines before submission",
+      "url": "https://x.com/adapty/status/2125861031482372209",
+      "type": "x"
+    },
+    {
+      "title": "Post describing paywall errors an Adapty paywall-compliance skill would flag before store submission",
+      "url": "https://x.com/david_attisaas/status/2125861866564145286",
+      "type": "x"
     }
   ]
 }

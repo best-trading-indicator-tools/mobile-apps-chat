@@ -64,3 +64,27 @@ In this How I Built This interview with Guy Raz, Chesky frames himself as a natu
 Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 66-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed and speakers are not labeled; attribution of lines to Chesky versus Raz relies on context and can be imperfect. Captions may mishear names and numbers (e.g., company names, dates). No frames or audio were inspected; only the transcript panel was read, not a human-reviewed transcript. No revenue figure with metric, scope and measurement month is stated, so revenue is null. The $100 billion figure refers to Airbnb's IPO-day valuation, not revenue, and is not treated as revenue. Errors or omissions in the automatic/uploader captions cannot be verified against the source.
 
 Source: https://youtube.com/watch?v=ZYf-DfxJg1c
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on X, Airbnb co-founder Brian Chesky argues that housing adequacy should be judged by housing units per household rather than by people, saying he had made this point earlier in the thread. He states there is a large housing shortfall and ties rising prices to that scarcity, reasoning that without scarcity, inflation-adjusted prices would not rise. The post offers a measurement lens and a stated opinion about prices; it does not present supporting data, define the shortfall's size, explain how to compute the ratio, or propose policies. It is also only a single post, and the broader thread it references was not available. Practical use: when evaluating housing supply, compare units against households; treat the scarcity explanation as the author's claim rather than demonstrated evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only a single embedded X post was supplied; the referenced earlier thread, replies and linked media were not read. The post provides no data, dates, sources or size for the stated housing shortfall. The scarcity-to-price explanation is the author's assertion, not demonstrated evidence. No revenue or business figures appear in the post. Context of the thread this post responds to is unknown.
+
+Source: https://x.com/bchesky/status/2127201998948987101
+
+
+### Checked source follow-up (2026-11-30)
+
+In a post on his own X account, Brian Chesky shares a decade-by-decade series for average annual US housing starts per 1,000 people: 7.1 in the 1950s, 7.3 in the 1960s, 8.2 in the 1970s, 6.3 in the 1980s, 5.2 in the 1990s, 5.2 in the 2000s, 3.1 in the 2010s and 4.3 for 2020–25. His practical point is about measurement: he argues readers should look at homes started per household rather than only per capita, because more people are living alone. The supplied text is truncated after that sentence, so his supporting argument and any conclusion are not available. No product, policy proposal, framework or company data is stated. The figures are his shared examples, not an independently verified dataset, and the post gives no source, definition of housing starts or method for the 2020–25 figure.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; the argument after the per-household point was not read. No source, methodology or definition of housing starts is provided for the figures. The 2020–25 figure's partial-decade basis and averaging method are not explained. Figures were not independently verified against government data. Linked articles, media, threads and replies were not read. No product, company or revenue information appears in the supplied text.
+
+Source: https://x.com/bchesky/status/2127166703658524720
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short post, Brian Chesky argues that housing demand should be measured by households rather than individuals. He says New York City's average household size fell from 3.2 in 1950 to 2.48 today, and that housing the same population would therefore require 29% more homes. The post states the figures without sourcing or explaining how the 29% is calculated, and the supplied text does not connect the point to Airbnb's products or any company decision.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; linked articles, media, threads and replies were not read. The percentages and household-size figures are stated without cited sources or methodology. The post does not link the argument to Airbnb, product strategy or any founder decision.
+
+Source: https://x.com/bchesky/status/2127097810977976798

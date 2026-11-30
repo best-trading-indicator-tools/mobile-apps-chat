@@ -379,6 +379,42 @@
       "summary": "December 12, 2024: a 30-day recap of posting a new app with a scheduler (Post Bridge): 13 videos posted, 17 days missed, 703 TikTok views, 135 on Instagram, 16 on YouTube and 4 new subscribers ($120 MRR) — “chat am i cooked”. About a year before September 2026 he put five old iPhones from a drawer to work posting AI UGC slideshows as an internal tool; on July 30, 2026 he said he had automated only the posting step (browse TikTok 3 to 5 minutes, like some videos, post from 2 accounts per phone) and did account creation and warm-up by hand. He reports going from 40 to 2,500 new customers a day in four months (“nothing about the app changed. only how many times it got posted”). December 13, 2025: “at last, finally hit 10k mrr / quit my job in late november”; the attached screenshot shows $10,027 revenue from November 14 to December 12, 2025 and 14 to 20 transactions a day on December 10–12. October 12, 2026: $34K MRR. October 10, 2026: “build an app > discover nobody knows it exists > start making tiktoks > discover posting is now your second job > spend months teaching old iphones to do that job > accidentally build another business”. He then sold the automation (Ghostfarm, public beta September 2026) and, on November 23, 2026, a done-for-you posting service (Toktopus). Earlier he says he spent a year in M&A at Goldman Sachs (May 2025 post) and built his first app about ten years ago. Limits: Every revenue and user figure is self-reported; the app is never named and the screenshots are unaudited. The farm’s growth is not separated from content changes, seasonality or the number of accounts. He sells the tooling and service that grew out of this story.",
       "publishedAt": "2025-12-13",
       "checkedAt": "2026-11-24"
+    },
+    {
+      "id": "9611f0b50352c1d3",
+      "url": "https://x.com/wbyanme/status/2123698802993533174",
+      "title": "Ghostfarm V2.0 teaser: agent-first iPhone control, humanized gestures, decisions API",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, yanme previews Ghostfarm V2.0 as coming soon and describes three intended features: agent-first operation where, after setup, the website is never opened again and the user's AI drives their iPhones; gestures captured from real finger recordings, used for warmup and posting; and a decisions API aimed at fast popup-closing and account switching. This is a product announcement, so the capabilities are stated intentions, not verified behavior. Practical takeaway for anyone automating posting on physical iPhones: the author claims the operating loop is meant to run without the dashboard, which is a claim to test after release. The post carries no pricing, timelines, benchmarks or revenue figures, and the embedded text may be truncated; no launch date is given beyond 'soon'.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; linked media, replies and threads were not read. Announcement of forthcoming features, not demonstrated results or a shipped release. Post says 'launching soon' with no explicit launch date. No pricing, revenue, user counts or performance data in the text. Embedded post text may be truncated.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-20",
+      "topics": [
+        "iPhone farming",
+        "posting automation",
+        "agent-first tooling",
+        "humanized gestures",
+        "account switching",
+        "product launch teaser"
+      ]
+    },
+    {
+      "id": "d1a05e94a2e1187c",
+      "url": "https://x.com/wbyanme/status/2124741888448336156",
+      "title": "yanme announces managed TikTok/IG posting service at $60 per account, minimum five accounts",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an announcement post on X, yanme promotes a new done-for-you TikTok and Instagram posting service. He states that the service creates client accounts and warms them up at no charge, then posts to those accounts for under $1 per post. Pricing is stated as $60 per account with a minimum of five accounts, including unlimited posts per day. He adds that stock is limited and urges buyers to lock in the launch price. The post contains only the offer's stated terms; it gives no evidence about results, account survival, posting volume actually delivered, or why the warm-up step matters. A reader can act on the concrete terms — budget at least $300/month for five accounts under this plan — but nothing here verifies the service's effectiveness.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked media, threads and replies were not examined. No video metadata or transcript was accessible, so any video content is unverified. The post is promotional; no results, retention or account-health data are provided. 'Under $1 per post' and 'unlimited posts' are seller claims not independently verified. Limited stock is asserted without any quantity.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "TikTok posting service",
+        "Instagram accounts",
+        "account warm-up",
+        "done-for-you UGC",
+        "pricing",
+        "phone farming"
+      ]
     }
   ]
 }

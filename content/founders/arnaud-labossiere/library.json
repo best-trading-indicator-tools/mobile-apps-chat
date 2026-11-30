@@ -1515,6 +1515,92 @@
       ],
       "summary": "YouTube channel of Arnaud Labossière, a French entrepreneur and investor long known as Tugan (@GulagGlobal on X), about 34,600 subscribers at review time. He says he made his first millions selling low-priced online-marketing courses from 2014, ran the paid community RX from 2019, co-founded the copywriting SaaS Tugan.ai (60,000 paying clients by his count, sold in July 2024 at an undisclosed price) and now invests in and advises companies including ideas.xyz, whoscale.io and the newsletter The NBS; every figure is self-reported. The channel listed 25 videos and 19 lives on 27 November 2026; one live was unavailable and the 43 others (22 March 2023 to 24 November 2026, about 51 hours) were read in full through French automatic captions. 39 of them yielded 63 notes on choosing an idea, info-products, coaching and paid communities, subscription pricing and retention, newsletters, affiliates, hiring, structuring and selling a business, and what AI changes for small software and services. Four videos of political, historical or economic commentary were not used, and investment, tax, legal and political passages were left out of the notes. His lessons promote his own products and consulting calls, which are not evidence; many numbers are whiteboard examples; and several videos describe tactics Sauce does not advise (rage bait, undisclosed AI accounts, account farms, fake reviews, grey-zone offers). Captions garble names and numbers and do not label speakers.",
       "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "7c45a0cb04582116",
+      "url": "https://x.com/GulagGlobal/status/2123133528988684621",
+      "title": "Post on 20 consulting calls: K-shaped economy and lessons for video editors",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party X post, Arnaud Labossière says that after 20 consulting calls he is sharing lessons, and gives the first as his view that the economy is K-shaped: conditions keep improving for those doing well and worsening for those doing badly, which he says especially affects their fields. He cites video editors in the post-[AI?] era as an example, though the fetched text truncates mid-sentence. The post also references a consulting link in a reply. No specific tactics, steps, failed experiments or measured outcomes appear in the visible excerpt; the remaining numbered lessons, replies and any linked materials were not read. The text offers an opinion and a prompt to consider which side of the divide a role falls on, but the truncated example limits how far that takeaway can be applied.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available and it is truncated mid-sentence. The linked consulting page and reply thread were not read. Only lesson 1 is visible; other lessons are not present. No revenue, customer or outcome figures are given. The post's example about video editors is cut off before completion.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-18",
+      "topics": [
+        "K-shaped economy",
+        "consulting lessons",
+        "video editors",
+        "AI-era labor market"
+      ]
+    },
+    {
+      "id": "27371408537eaec0",
+      "url": "https://x.com/GulagGlobal/status/2123464599060070615",
+      "title": "Post on hunting a client business's \"extinction event\" for the Better Call Tugan format",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Arnaud Labossière describes what he says he and his team try to do in their \"better call tugan\" format: identify the \"extinction event\" of a client's business, then ask how that event could be accelerated. He frames this partly as game theory: one player may kill the whole market, and most of the market subconsciously knows what that player is doing. The post is cut off mid-sentence by X's embed, so the reasoning is incomplete. No clients, numbers or outcomes are named, and no concrete steps beyond the identification-then-acceleration question are given. Treat the extinction-event and game-theory framing as his stated approach, not a validated method; the linked content was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; it is truncated mid-sentence and the linked content was not read. No concrete clients, figures or results are given; the framing is unverified. The exact meaning of \"extinction event\" is not defined in the available text.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-19",
+      "topics": [
+        "business idea research",
+        "competitive strategy",
+        "game theory",
+        "Better Call Tugan"
+      ]
+    },
+    {
+      "id": "0a01b43707f913d8",
+      "url": "https://x.com/GulagGlobal/status/2125326500820115459",
+      "title": "Post by Arnaud Labossière announcing a Tugan live session",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "A post from Arnaud Labossière's own X account publicizes a live session labeled \"TUGAN LIVE\" and links to a destination that was not opened. The post contains no business advice, product detail, revenue figure or stated decision; it is promotion for a live broadcast. Because the linked material and any video were not read, nothing about the session's content, format, participation or outcomes can be attributed to him. Practical use is limited to noting that this specific date was used to announce or promote a Tugan-related live event; no takeaway about building or running a company can be drawn from it.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the post text was read; the t.co link was not followed. No video metadata or transcript was accessible, so any spoken content is unknown. Post text is promotional and contains no substantive claims, tactics or figures. No revenue, date of a decision, or product results are stated.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-24",
+      "topics": [
+        "Tugan.ai",
+        "live session",
+        "promotion"
+      ]
+    },
+    {
+      "id": "5da8469ef5eaba47",
+      "url": "https://x.com/GulagGlobal/status/2126003161315901645",
+      "title": "Arnaud Labossière - Le gars qui fait le marketing doit faire le boulot de 40 personnes",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Arnaud Labossière recounts a consulting call (dated 24 November in the post description) with two strong developers and a marketer who had spent roughly eight to nine months building a complex ad-tech product without marketing it at all. He argues they could have sold a flow of small AI-related tools while building, packaging extra ones as order bumps or upsells, and piggybacked on whatever tool is trending that week through videos and tweets. He also criticizes launching a waitlist when the product already draws interest: take the money, onboard people, and handle the awkwardness head-on, offering a refund or three free months if the early product underdelivers. He shares a second anecdote about a Y Combinator B2B SaaS founder who built a fear-based campaign around a trending model, using multiple accounts to amplify it and convert attention into trials. The practical action is to run marketing continuously alongside development and monetize interest early; his boundary is that he speaks vaguely and deliberately avoids naming the teams or the trend he references.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 32.6s, 65.3s, 97.9s, 130.5s, 163.1s, 195.8s, 228.4s, 261s, 293.7s, 326.3s, 358.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript with no speaker diarization; identity rests on the uploader account and video framing. Full audio was auto-transcribed but only 12 frames were sampled and not human-reviewed; OCR garbled. The eight/nine-month development figure is inconsistent within the transcript and refers to an unnamed third party. No revenue, pricing or conversion figures are given, so no revenue extraction is possible. The amounts and trend names cited are hypothetical suggestions by the founder, not measured results. Anecdotes about teammates and the YC founder are unnamed and unverifiable from this source.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-26",
+      "topics": [
+        "marketing during development",
+        "waitlists vs charging",
+        "trend-jacking",
+        "fear-based engagement campaigns",
+        "early-product refunds",
+        "consulting anecdotes",
+        "AI tool market"
+      ]
+    },
+    {
+      "id": "fbdd3ce98e81fa4b",
+      "url": "https://read.arnaudlabossiere.com/p/arnaud-labossiere-my-career-ventures",
+      "title": "Arnaud Labossière: My Career, Ventures, and Intellectual Journey",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a first-person career retrospective on his own site, Labossière traces his path from dropping out of HEC in 2013 through e-learning products, direct-response infoproducts, the R-X subscription community under the Tugan Bara pseudonym, the CheCoin memecoin, AI-era SaaS, and a 2025 CPM ad platform. He describes testing ideas quickly, building publicly, and coaching roughly twenty crypto teams. He says Tugan.ai, a ChatGPT-API copywriting tool he co-founded in 2023, grew using KOLs, affiliate marketing and churn reduction, reaching 60k paying users before an acquisition offer in July 2024. He frames the current market as saturated, notes that low-cost API and vibe-coding launches make software easy to ship while retention and pricing remain hard, and floats lifetime pricing as potentially more rational than MRR/ARR. His current \"One Person Conglomerate Funnel\" proposes building audience, running a cash-cow product, then taking equity via advising or distribution. Takeaway: pick blue oceans and move before they saturate — but his account is a self-reported narrative without financial detail.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Self-authored retrospective; claims are not independently verified. No explicit USD revenue figure with metric and month, so revenue is null; the >€10M sales and €1–10M cash-cow statements are aggregates/targets, not monthly or annual revenue measurements. 60k paying users and the July 2024 exit are user/exit figures, not revenue. No audio or video was watched; only page text was extracted. Crypto capitalization figures (e.g., $50M) are market cap, not revenue.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2025-09-09",
+      "topics": [
+        "career retrospective",
+        "infoproducts",
+        "copywriting",
+        "Tugan.ai",
+        "SaaS pricing",
+        "CheCoin",
+        "audience building",
+        "advertising"
+      ]
     }
   ]
 }

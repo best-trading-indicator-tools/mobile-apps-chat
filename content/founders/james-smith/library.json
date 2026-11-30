@@ -590,6 +590,43 @@
         "personal brand",
         "jiu-jitsu investing"
       ]
+    },
+    {
+      "id": "8f08cf28e614b2d1",
+      "url": "https://youtube.com/watch?v=JL8N1DUVkUY",
+      "title": "Helping This Business Owner Grow On YouTube (LIVE Call)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Uploaded by James Smith's channel, this is a mentorship call where he coaches guest Aaron (formerly a digital-footprint investigator, now running Barnveil) on building his own customer channel rather than relying on resellers. James recommends long-form YouTube videos on fearsome niches such as how hackers find where you live, and shares title ideas plus negative or loss-aversion framing; he suggests A/B testing \"How to be invisible online\" against an emotionally charged alternative. He proposes a GDPR-based free tool that tells people which regulation to cite when asking data brokers to delete their information. He tests an idea for a 10–15 second advert showing removal requests and a danger score. On his own business, James recalls interviewing candidates for paid-ads help and concluding he should have hired the specialist over two generalists. On cadence he advises uploading as often as possible while early, plus daily short-form screen recordings, and avoiding over-editing. Aaron notes his offer is £1,500 and a job takes about a day.\nCoverage: YouTube automatic captions of the full 54-minute video, fetched on 2026-11-30; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: YouTube automatic captions, untimed and without speaker labels; guest speech not marked, so quotes may be misattributed between James and Aaron. No frames or audio inspected; only the caption text and description were available. The £1,500 figure is Aaron's service price, in GBP, not James Smith's or Barnveil's revenue; no revenue metric is stated. Caption errors may distort names (e.g. Barnveil/Barnwell) and numbers. Only one video from James Smith's channel; no independent verification of business outcomes. The '28,000 views' example is hypothetical coaching advice, not reported performance.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-26",
+      "topics": [
+        "YouTube strategy",
+        "personal brand",
+        "lead magnets",
+        "GDPR",
+        "data privacy",
+        "thumbnail testing",
+        "content cadence",
+        "hiring"
+      ]
+    },
+    {
+      "id": "12ada032616a4497",
+      "url": "https://iheart.com/podcast/256-the-james-smith-show-30941148",
+      "title": "The James Smith Show | iHeart episode listing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "This is the iHeart listing page for The James Smith Show, hosted by James Smith, whose own description describes it as conversations with people he considers smarter than himself. The visible material is an episode index with host-voiced blurbs, not a transcript. One notable item for Smith's own channel economics: an episode featuring Olly Staniland, who works on James's YouTube, reportedly walks through real thumbnails and analytics from James's channel and contrasts a video with 80,000 views that made nothing against one with 60,000 views that made thousands. The page also links Smith's Neutonic, business mentoring and online coaching offers. No audio, video or full transcripts were reviewed, and the numbers are the listing's summary of a third-party discussion rather than figures Smith states directly here, so the revenue fields are left empty.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Listing page only; no audio, video or transcript watched or read. Episode dates in 2026 appear unusual and were not independently verified. The 80,000/60,000 view contrast is the listing's paraphrase of an episode featuring Olly Staniland, not a direct Smith statement. No explicit USD revenue figures, metric, scope or measurement period for Smith's business. Blurbs mix host voice, guest descriptions and promotional links; attribution to Smith is only clear where James is named as host. No specific tactics, failed experiments or decision frameworks are detailed in the visible text.",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "podcast index",
+        "host identity",
+        "YouTube analytics",
+        "content monetization",
+        "personal brand",
+        "video performance"
+      ]
     }
   ]
 }

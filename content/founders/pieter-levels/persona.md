@@ -272,3 +272,51 @@ In a self-shot walk-and-talk video on his own channel, Pieter Levels argues AI h
 Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 14-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions are YouTube's transcript panel (uploader or automatic), untimed and unlabeled; speakers are not distinguished, so some lines may be friend Antonio rather than Levels. No audio or frames were inspected; only the supplied transcript text was reviewed, not the full video visually. Nomad List signup figures (~3,000/month vs ~200) and "a few thousand" income are spoken approximations with no currency, period month or metric stated, so no revenue object is given. The $1 anti-spam membership charge is a price, not a revenue figure. Video description and chapter labels are not spoken audio and were not treated as quotes.
 
 Source: https://youtube.com/watch?v=B6FxojoTHCc
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short X post, Pieter Levels reports that his (unnamed in the text) system has produced five false positives so far, which he frames as a 0.01% error rate, or 99.99% success. He states those false positives were removed within hours on average. He also argues that critics have run out of other objections, so "false positive" has become the spammers' remaining argument. The post does not name the product, the total volume the error rate is computed against, or the removal process, so the rate cannot be independently checked from this text alone. The practical takeaway he offers is tracking false-positive counts and time-to-removal as the key reliability metrics rather than arguing about objections; the boundary is that no denominator or measurement method is given.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post does not name the product or system the filter protects. The denominator behind the 0.01% / 99.99% figures is not given, so the rate cannot be verified. "Removed within hours on average" has no stated sample or measurement method. Only the embedded post text was supplied; linked media, threads and replies were not read. No revenue or pricing information appears in the source.
+
+Source: https://x.com/levelsio/status/2126664029938577795
+
+
+### Checked source follow-up (2026-11-30)
+
+In this post Pieter Levels states he is convinced that AI prompting will create another nomad wave around 2028. His stated reasoning: many offices will again become obsolete because people can prompt from anywhere, and self-driving vehicles including vans and RVs will add to perpetual movement. This is a forward-looking opinion, not a decision, tactic, experiment or product change; no revenue, metrics or mechanics are given. Practical use is limited to his directional bet on remote, mobile living tied to AI tooling and autonomous vehicles.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; linked media and thread were not read. Post is a brief opinion with no metrics, experiments or operational detail. The 2028 timing is a stated hunch, not an evidence-backed forecast. No revenue figure appears, so revenue is null.
+
+Source: https://x.com/levelsio/status/2125144248962162798
+
+
+### Checked source follow-up (2026-11-30)
+
+In a first-party post on X, Pieter Levels argues that many business owners, founders and CEOs now face a difficult internal conversation about whether their business still has a reason to exist in what he calls this new era. He suggests the kinds of businesses, and people, that succeed in a post-AGI era may be a particular set, but the embedded post text is truncated before he names them. The post offers a framing question rather than a tested method: reconsider whether the underlying need for a business survives a shift in technology, rather than assuming the current operation remains justified. No tactics, examples, criteria or evidence of an experiment are given in the visible text, so the takeaway cannot be applied as a validated playbook.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; linked content, media, threads and replies were not read. The post is truncated (ends with 'might just be…' and a link), so the named types of businesses/people are unknown. No concrete tactics, criteria, examples or experimental evidence appear in the visible text. The quoted excerpt is only part of one sentence; surrounding context is limited to the supplied snippet.
+
+Source: https://x.com/levelsio/status/2125896519740260431
+
+
+### Checked source follow-up (2026-11-30)
+
+Pieter Levels shares a short screen recording of Hotelist, a hotel-rating site he presents as having no pay-to-play placement and using AI-generated scores. His post states the observation he wanted to test: hotels built within roughly the last five years tend to be the highest-rated ones when he books them. The frames show the site's filters, including an under-five-years construction filter, construction-year sort options, price-per-night histograms, AI photo and review scores, an aggregate consensus score, averages across booking sites, and a map of hotels. The post text frames the regularity as confirmed by his own rating data; the clip itself is a product walkthrough rather than a presented statistical analysis. Practical use: filter and sort by construction year on Hotelist to surface recently built hotels, while treating the correlation as his unverified personal observation. No spoken explanation was captured and the ratio of new-to-old construction among hotels is not shown.
+Coverage: No audio track available; 10 frames sampled at 0s, 2s, 4.1s, 6.1s, 8.2s, 10.2s, 12.3s, 14.3s, 16.4s, 18.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed; all information comes from post text and sampled frames. Only 10 frames were sampled from an 18.9-second video; not a complete visual review. OCR text is noisy and multilingual (Portuguese, German, Spanish, French, Italian), so some on-screen labels are unreliable. No methodology, sample size or statistical test is shown for the new-build/high-rating correlation. Hotelist score methodology details are only partially legible in the property-page footnote. Uploader identity does not verify every element in the screen recording.
+
+Source: https://x.com/levelsio/status/2126740332264198353
+
+
+### Checked source follow-up (2026-11-30)
+
+On his own site, Pieter Levels republishes and links to his original X post, dated 25 November 2026, in which he argues AI labs will try to take over the operating system so that the apps users run belong to the labs. He predicts the app layer will become personalized, dynamic, partly ephemeral and generated live by AI, citing Claude producing personalized MacOS apps as the trigger, with iOS apps a possible next step if Apple permits, plus Windows. As a stated action rather than a proven result, he says he is buying lots of Big Tech and Big AI stock to act as a co-owner and try to profit. He acknowledges that a month earlier this view was highly controversial and now calls it a reality. The republished page includes an on-site note, 'Software is dead and it's now the era of personal software'. This is an opinion and investment position, not evidence of returns.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Public page text only; no audio, video or full X thread was reviewed. Investment claim includes no amounts, tickers, dates of purchase or returns, so no revenue or profit can be inferred. Claude-generated MacOS apps are cited as a broad claim with no examples, links or technical detail on the page. Prediction about iOS apps is speculative and conditional on Apple's permission. The site page is a republication of an X post; the original thread and replies were not examined.
+
+Source: https://levels.io/ai-labs-take-over-the-os
+
+
+### Checked source follow-up (2026-11-30)
+
+Pieter Levels argues that many founders and CEOs must confront whether their business still has a reason to exist in the post-AGI era, and that the companies and people who succeed may be entirely different types than before. He points to Replit as an example: it began as a collaborative online IDE aimed at coders, grew among coding teachers, then in 2024 Amjad Masad pivoted it toward an AI app and site generator for non-coders, drawing backlash that Levels says nonetheless worked. His practical takeaway is conditional and cautionary: aggressively reset or rebuild a company when the underlying audience or technology shifts, since model-driven change can make last year's approach obsolete within a year; he offers no steps, metrics or framework beyond the Replit anecdote, and the ARR figure is a projection he attributes to Replit, not a measured result.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the public page text was supplied; no audio, video, scripts or navigation were reviewed. Revenue figure concerns Replit, not Pieter Levels' products, and is a projection attributed without a cited source. No financial or operational details are given about Levels' own apps (Nomads.com, Remote OK, Photo AI, etc.). The post is short opinion commentary; no tactics, steps, metrics or failed experiments are documented. Backlash around the Replit pivot is described only in general terms. The December 2026 period for the ARR figure is inferred from 'end of this year,' not stated as a month.
+
+Source: https://levels.io/replit-pivot-post-agi-era

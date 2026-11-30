@@ -334,3 +334,75 @@ A short first-party X post from George Lampropoulos asserts that apps are “gen
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; the linked article, image, thread and replies were not examined. No named app, technical detail, tactic or metric appears in the post text. The post offers no evidence for the “Ecom 2.0” characterization. The attached image content is unknown, so any on-screen claims cannot be verified.
 
 Source: https://x.com/GeorgeLampro20/status/2123239924950356388
+
+
+### Checked source follow-up (2026-11-30)
+
+George Lampropoulos posted a short update on his own X account stating he is on track to do $150k in November, contrasted with $17k/mo. The post does not name which app the figures cover, nor explain what changed to drive the projected increase. It also does not specify whether the $150k is revenue for the month, bookings, or another metric, and the embedded media was not read, so no technical or tactical detail about the projection is available. Treat the figure as an aspirational in-progress target rather than realized revenue: it is expressed as "on track to do," with no month-end confirmation. No concrete method, failed experiment or framework is described, so nothing actionable can be extracted beyond the stated projection and prior baseline.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; linked media and threads were not read. The post does not identify which app the $150k and $17k/mo figures refer to. The $150k is a projection ("on track to do"), not a confirmed realized result. Revenue metric (revenue vs. bookings or other) is not specified. No technical, tactical or decision detail is present in the text.
+
+Source: https://x.com/GeorgeLampro20/status/2127293200553632032
+
+
+### Checked source follow-up (2026-11-30)
+
+George Lampropoulos posted a brief revenue claim on X: 'Almost a $7k day,' dated November 30, 2026, accompanied only by a media link. The post gives no currency stated explicitly, no breakdown of which app (Wrestle AI, Brawler or Fight AI) generated the amount, and no details on the metric or measurement period beyond the implied single day. The attached image was not read, so any chart or dashboard behind the number is unverified. This is actionable only as a self-reported one-day figure, not as MRR, ARR or evidence of a repeatable business model; treat it as a directional data point pending the underlying media or a fuller breakdown.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is short and relies on an attached image that was not read. Currency (USD) is inferred from the '$' symbol, not explicitly stated. No product or app is named, so scope is ambiguous across three apps. Single-day figure cannot establish recurring revenue or sustainability. Post date November 30, 2026 is beyond the stated identity addition date; treated as given in the page. Threads, replies and linked articles were not read.
+
+Source: https://x.com/GeorgeLampro20/status/2127291543333593349
+
+
+### Checked source follow-up (2026-11-30)
+
+George Lampropoulos posted on X that his app had just crossed 300,000 downloads. The post does not identify which of the listed apps the figure refers to, does not give a timeframe over which the downloads accumulated, and provides no revenue or monetization details. The official embedded post text is short and may be truncated; linked media, threads and replies were not read. The only source-backed takeaway is the stated download milestone, not a tactic or growth method: the post offers no explanation of how the downloads were achieved, so no actionable acquisition approach can be extracted. Any broader interpretation beyond the download count would be unsupported by the visible text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Download count is not revenue; no subscription or revenue figures are given. The post does not name which product the 300k downloads belong to. No timeframe or starting point for the download count is stated. Embedded post text may be truncated; media and replies were not read. No method, tactic or causal explanation for the download growth is provided.
+
+Source: https://x.com/GeorgeLampro20/status/2126225668333601098
+
+
+### Checked source follow-up (2026-11-30)
+
+In an X post dated November 24, 2026, George Lampropoulos says that after he launched Wrestle AI, others tried to recreate it for boxing; when he made his own boxing version, he claims it outperformed those competitors and stayed consistently in the top 50 in sports for the month. He asks what the difference is and points to an article via link. The post states no revenue, user numbers, ranking platform, product name for the boxing app, technical details or explanation of the advantage; the linked article, media and replies were not read, so the comparison cannot be verified from this page.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked article and any media were not read. No revenue, user or ranking-source figures are stated, and the ranking platform and metric are unspecified. The boxing app is not named, and 'top 50 in sports' is self-reported and unverified. The claimed difference versus competitors is not explained in the post. No audience, retention or conversion data is provided.
+
+Source: https://x.com/GeorgeLampro20/status/2125326485217329474
+
+
+### Checked source follow-up (2026-11-30)
+
+In this post George Lampropoulos says one competitor raised 1 million dollars and then copied his idea, and that this competitor's app is now dead. He also says another competitor threatened to sue him and that this competitor's app is now dead too. He then offers a link promising to explain how to beat competitors that have more money. The post states no mechanics of how either app failed, no time frame, and does not identify the products or rivals. The promised method sits behind a link that was not read, so the post itself provides no concrete tactic beyond the framing that funding and legal threats did not translate into survival. Treat the competitor claims as his unverified assertion; the 1 million dollar figure is a competitor's raise, not his company's revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; the linked article, media, thread and replies were not. The 1 million dollar figure refers to a competitor's raise, not the author's revenue, so no revenue entry applies. Names of the competitors and their apps are not given, and their alleged failure is unsupported in the post. No dates, time frames or methods are stated for how either app failed. The promised how-to content is behind an unread link, so no tactic can be verified.
+
+Source: https://x.com/GeorgeLampro20/status/2125321545560240545
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, George Lampropoulos says a competitor raised $1m and then pivoted to copying his app. He contrasts review counts since then: 2 for the competitor and 3,000 for his own apps, which he says are currently top 60 in sports. His stated playbook for outcompeting a better-funded rival begins with understanding the user and building the best product, but the post is truncated at that first bullet, so the remaining steps are not visible. No revenue, naming of which app holds the top-60 ranking, or specifics of the copied features are disclosed. A concrete takeaway supported by the post is to compete on user understanding and product quality rather than funding; the boundary is that the post gives no mechanism, timeline or verification for the review comparison.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; it is truncated mid-list, so later steps are unread. The $1m refers to a competitor's fundraising, not revenue. The 3,000 and 2 figures are app review counts, not revenue or user numbers. The post does not specify which app is top 60 in sports or what ranking it refers to. Thread, replies, linked article and media were not read, so claims are unverified. No revenue figure is stated, so no revenue evidence is extracted.
+
+Source: https://x.com/GeorgeLampro20/status/2125457809105899645
+
+
+### Checked source follow-up (2026-11-30)
+
+George Lampropoulos posted a hiring call for a part-time role tied to his boxing app. The stated requirements are that the person be in New York, willing to appear on camera, and at least 18. He said the position is meant to grow over time and could become a higher-paying full-time job, and that the person would be pioneering a new marketing method for software. He asked interested people to direct message him. The post does not name the app, explain the marketing method, specify pay, hours or duties, or offer any result from testing the approach. The only source-backed action is to apply by DM if the listed criteria are met; the link between this role and his Wrestle AI, Brawler or Fight AI apps is not established.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embed text only; linked content, media and replies were not read. The post does not name which of his apps the role supports. No pay, hours, duties or results of the marketing method are stated. No revenue figures or business metrics are provided. The 'pioneering a new marketing method' claim is unelaborated and unverified.
+
+Source: https://x.com/GeorgeLampro20/status/2127195511077892537
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short X post George Lampropoulos lays out three approaches to producing AI-assisted ads. First, take a winning non-AI ad and use AI to change its look, which he says extends how long the concept lasts before it fatigues. Second, convert a viral video into an AI ad for your product. Third, write a script designed to hook viewers. The post is truncated and links to an external resource that was not read, so the third point and any further detail are incomplete. The framing is presented as general tactics; there are no reported tests, metrics, costs or results tied to his apps (Wrestle AI, Brawler, Fight AI).
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was read; the linked article, media and thread were not accessible. The post is truncated ('It's…'), so the remaining points are unknown. No metrics, tests, costs or results are given, and no figures are tied to Wrestle AI, Brawler or Fight AI. The advice is generic tactics rather than a described decision or failed experiment.
+
+Source: https://x.com/GeorgeLampro20/status/2126050301404713086
+
+
+### Checked source follow-up (2026-11-30)
+
+Posted by George Lampropoulos, this 36.6-second clip has no transcribed speech, so the content is carried by on-screen labels only. A headline frames a comparison of two ad approaches targeting a cost per acquisition above $20, with a "THEIRS" sample credited on-screen to TikTok account @santeluca (appearing to promote a clothing brand, Children of Khan) set against a "MINE" version. The shared opening hook in the second column is about being cropped out of a beach photo; later captions describe a person shown exactly which abdominal muscles were weak, workouts supplied, and a three-month transformation. Some frames include product UI and an App Store prompt. The caption offers to build a paid-ads system for others and says two clients were taken with capacity for one more. These are demonstration examples he presents, not proven results, and no audio, method detail, or outcomes are established.
+Coverage: No audio track available; 12 frames sampled at 0s, 3.3s, 6.6s, 9.8s, 13.1s, 16.4s, 19.7s, 23s, 26.2s, 29.5s, 32.8s, 36.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible audio was transcribed; content is inferred from OCR text on 12 sampled frames only. OCR is noisy and fragmentary; several captions are partially garbled or unreadable. The two-column ad examples are labeled only "THEIRS" and "MINE"; speaker attribution of each creative's origin is unclear. The example TikTok ad is credited on-screen to @santeluca, not to the founder. The cited CPA of $20 is a headline benchmark in the creative, not a measured result. No method details, client identities, or outcomes are stated; the caption only offers a service and mentions client capacity. Frames were sampled, not continuously watched; a full visual review was not performed.
+
+Source: https://x.com/GeorgeLampro20/status/2126051364102926682

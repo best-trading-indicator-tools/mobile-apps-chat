@@ -58,3 +58,11 @@ This Hevy author page for Guillem Ros lists an article titled “5×5 Program: S
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the supplied page text was available; the article body beyond the excerpt was not provided. No publication date was visible in the supplied text. No revenue information was present.
 
 Source: https://hevyapp.com/author/guillemros/page/3
+
+
+### Checked source follow-up (2026-11-30)
+
+This is Hevy's official product page describing its MCP integration, which lets users connect a Hevy account to ChatGPT or Claude to read training history and create or update routines. Setup is a sign-in with Hevy credentials plus approval, then invoking the assistant (for example typing @hevy in ChatGPT, or including "Use Hevy" in Claude). The page states the connector can read training history, generate routines accounting for equipment, limitations, preferences and goals, create custom exercises when the library lacks a movement, update saved routines, and save new routines to the account. Stated best practices: supply details like injuries, aches, workout frequency and goals; keep logging workouts so the assistant has more context; and review suggested routines before following them. The page explicitly limits its claims, saying Hevy does not control AI answers and users should check results. It says the ChatGPT plugin and Claude connector work with free Hevy and free ChatGPT/Claude accounts. Developer use is steered to the public API and MCP docs. No founder is named or attributed; no usage numbers, revenue or measured outcomes are given.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Official product/marketing page, not founder-authored commentary; no individual speaker is named. No revenue, traction or usage figures are given. No publication or update date is visible, so publishedAt is null. Only extracted public page text was reviewed; no audio, video or linked setup guides were read. The page distinguishes plugin/connector from the underlying MCP but provides no technical implementation detail beyond links.
+
+Source: https://hevyapp.com/hevy-mcp

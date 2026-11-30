@@ -361,6 +361,113 @@
         "sergio gil"
       ],
       "summary": "From Sergio Gil (@seergioo_gil), founder of CalliopeLabs, an AI content tool with an MCP server and rented GPU workspaces (conflict of interest: the workflow he gives is his product), X post of November 23, 2026 (23K views, 594 bookmarks at check). He points to a new 3D stickman YouTube Shorts channel, Afterhour Theory (@afterhourtheories; its owner replied under the post): 4.6M views in the past 8 days by his count; his screenshot shows 23.1K subscribers, 15 videos, and top Shorts at 3.3M, 2.2M and 1M views. His reading of why: a trending topic (news about tech CEOs and the AI race), a trending format (3D stickman animation, a niche he says one channel, Ricks Clips, dominated) and about 2-minute Shorts with storytelling and polished Blender animation. His workflow: have Claude analyze the winning Short through his MCP, write a brief and storyboard on another trending topic (his example: GTA 6), render in his GPU workspace (he claims about 14x faster than a MacBook CPU), and save it as a template to run a whole channel in that style. Coverage: post, thread replies and the channel screenshot read via the FxTwitter mirror on November 24, 2026; the 2.5-minute example video was not watched; the image was not saved (a screenshot of another creator's channel). Limits: view counts are his and a screenshot, not checked on YouTube; in the replies he says his own attempt to copy the channel was not as good yet, so the workflow is untested by his own account; no revenue, monetization or app result (one reply jokes it will get demonetized). Sauce boundary: the channel caricatures real public figures in 'affair' stories; for an app account, borrow the mechanics (trending topic, one recognizable 3D character style, story told in 1-2 minutes), not real people's likeness or claims about them."
+    },
+    {
+      "id": "4dba1f7013543def",
+      "url": "https://x.com/AveryRunsAI/status/2126610932449087560",
+      "title": "Avery (@AveryRunsAI): 20-minute stickman AI short on a cage-fight twist, using a shared 'A5' style prompt",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Avery (@AveryRunsAI) presents a sub-52-second stickman AI short that he says he made in under 20 minutes using the 'A5 style' from 'Stickman video director' with Claude Opus, inspired by a 1980s Rio cage fight, with a free prompt promised in the comments. The finished clip is a single-scene revenge story: a loser is sent to a mine beneath the cage; Elias takes a deal to win ten fights for his brother Sam's return, and on the tenth night Sam is brought up to fight him. Actionable structure to borrow: open with a hard rule and stake, explain the punishment, name the victim, state the deal, then end on a forced choice between two losses, closing with a direct 'WHAT WOULD YOU DO?' question. Sampled frames show consistent stickman characters and a lantern-lit mine set. Limits: the reusable prompt itself is not in the supplied text, so the style method and 20-minute claim cannot be verified here.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.7s, 9.4s, 14.1s, 18.9s, 23.6s, 28.3s, 33s, 37.7s, 42.4s, 47.1s, 51.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The promised free prompt appears only in comments, not in the supplied text. The 'under 20min' and 'A5 style' claims are self-reported by the uploader and unverified. Transcript is automatic and undiarized; only one continuous narration voice is audible. Only 12 frames sampled, so character and location consistency cannot be fully judged. No cost figures or mistakes are disclosed. Speaker identity rests on the uploader account, not independent verification.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-28",
+      "topics": [
+        "AI stickman short",
+        "story structure",
+        "hook and twist ending",
+        "character consistency",
+        "prompt workflow claim",
+        "Claude Opus"
+      ]
+    },
+    {
+      "id": "427f60186fde8832",
+      "url": "https://x.com/AveryRunsAI/status/2126406836714705347",
+      "title": "Avery (@AveryRunsAI): stickman short arguing simple characters beat fancy 3D AI models",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Avery (@AveryRunsAI) posted a roughly ten-second X clip with no intelligible spoken audio; the visible content is a three-tier stickman office cartoon on stacked floors: a sunglasses-wearing Boss with piles of coins, a smiling Manager, and a sweating Employee turning a flywheel that lifts coins upward. Across the sampled frames the employee's expression shifts from strain to wide-eyed delight after a single coin reaches him. The post text, which is not spoken audio, argues that creators chasing fancy 3D characters with the newest AI models end up with low views, and claims simple stickman animation is a route to monetization, pointing to another account. The clip illustrates a vertical-stack visual metaphor and simple-character style, but supplies no script structure, prompt, workflow, cost or verified performance data; the companion monetization claim is an unattributed pointer, not demonstrated here. Treat the stickman-over-3D advice as the author's opinion rather than a tested result.\nCoverage: Full audio automatically transcribed; 6 frames sampled at 0s, 1.9s, 3.8s, 5.7s, 7.6s, 9.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript found no intelligible speech, so there is no spoken explanation of method. Only six frames were sampled; the full clip was not visually reviewed. Post description carries the substantive claims and is explicitly not spoken audio. Monetization claim is an unattributed pointer to another account, not demonstrated results. No script, prompt, workflow, cost or continuity technique is provided. OCR of on-screen text was noisy and mostly unusable; only legible labels (Boss, Manager, Employee) were used.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "stickman animation",
+        "simple vs 3D AI characters",
+        "vertical visual metaphor",
+        "story Shorts",
+        "viral hooks (opinion)",
+        "X video post"
+      ]
+    },
+    {
+      "id": "a840f0b2989acd3f",
+      "url": "https://x.com/CrazyKaomei/status/2124821277563351374",
+      "title": "疯狂的烤妹儿 🩵 on a Codex-tested 'music → auto Japanese MV' stickman workflow in a Ghibli style (A8), crediting @AveryRunsAI",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Author 疯狂的烤妹儿 �5 (@CrazyKaomei@) posts a short X note about a new stickman \"Skill\" style labeled A8, described as Ghibli-style. The author credits @AveryRunsAI for the romantic/summer concept and says they tested, with Codex, a loop from music to a fully automatic Japanese-style MV: automatic storyboarding, image generation, beat-synced timing and Japanese subtitles. The author names Japanese healing/comedic and Lofi content as a good niche for starting an account. No script structure, prompt text, continuity method, cost, measured result or step-by-step workflow is given in the visible post text; the linked media and any longer article were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official embedded post text was read; linked media, article and replies were not read. Original video metadata was inaccessible or unsupported, so no frames or transcript were reviewed. No script, prompt, cost, character-consistency method or measured result appears in the visible text. The Ghibli-style concept is credited to another creator (@AveryRunsAI), not originated by this author. Post text may be truncated, so additional claims may exist. Character names or OCR labels mentioned in the post cannot be verified against images.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "stickman story videos",
+        "AI anime/MV",
+        "Codex workflow",
+        "automatic storyboarding",
+        "beat-synced subtitles",
+        "Ghibli-style aesthetic",
+        "niche selection for new accounts"
+      ]
+    },
+    {
+      "id": "5020309c13487697",
+      "url": "https://x.com/Bigwiz_media/status/2124886145578230270",
+      "title": "BigWiz Media: 3D historical map shorts workflow with a Gemini Neon skill and ElevenLabs",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "BigWiz Media demonstrates a narrated 3D historical-map short about Mansa Musa's 1324 pilgrimage, built around a downloadable skill used in Gemini's task mode with the Neon model. They upload the skill, type a historical title, and let it write a 60–90 second script and storyboard and generate map animation scenes; they ask for a voiceover script, paste it into ElevenLabs text-to-speech to pick a narrator voice, then upload the audio back so scenes and foley are retimed to the narration. They say captions can be removed on request and that the skill can be re-tagged in later chats instead of reinstalling. The claimed scale and speed are the creator's own assertions; the sample maps history as journey-and-consequence beats with on-screen labels, not a described persona or product-promo method.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 47.1s, 94.2s, 141.3s, 188.4s, 235.6s, 282.7s, 329.8s, 376.9s, 424s, 471.1s, 518.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Only an automatic transcript and 12 sampled frames were supplied; no full visual review or human transcript check. Speaker is identified only via the uploader account; no diarization, though the tutorial appears first-person. Virality and few-minutes runtime are the creator's unverified self-reported claims. The downloadable skill itself is not provided, so its prompts and internals cannot be verified. Historical facts and figures shown on screen were not independently checked. No revenue, cost, character-consistency or app-promotion evidence appears.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "historical map shorts",
+        "Gemini skill workflow",
+        "ElevenLabs narration",
+        "storyboard and script generation",
+        "audio retiming",
+        "faceless story videos"
+      ]
+    },
+    {
+      "id": "3d9bf0e91a486f7a",
+      "url": "https://x.com/AveryRunsAI/status/2126275931488571516",
+      "title": "Avery (@AveryRunsAI) launches 'B8: Ancient Myth' stickman style in their open-source Stickman Video Director skill, with a King Midas story demo",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Avery (@AveryRunsAI), an independent X creator, announces a new style called \"B8: Ancient Myth\" for their Stickman Video Director skill, saying they open-sourced it so people can tell stories without drawing skills and at zero cost. They credit inspiration to the YouTube channel HeyHistorically (1.65M subscribers, as self-reported in the post). The 20-second demo retells King Midas over Greek-myth settings: golden leaf and bread props, then a wine cup turning gold, ending on the line that he had all the gold in the world but nothing he could eat. The sample shows the target format — a short myth beat with a twist closing — rather than a written workflow. The takeaway is that a reusable style preset plus a public-domain-style myth can produce a full narrative short without illustration ability; the post gives no prompt text, shot list, tool costs or performance data, and the transcript is auto-generated and unverified against speech.\nCoverage: Full audio automatically transcribed; 11 frames sampled at 0s, 2s, 3.9s, 5.9s, 7.8s, 9.8s, 11.7s, 13.7s, 15.6s, 17.6s, 19.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Post description and auto-transcript only; no human review of the full video. No concrete workflow, prompt, or script structure is stated beyond the style name. Transcript is automatic and the demo's spoken lines are unverified. The 'without drawing skills and zero cost' claim is the author's own assertion with no breakdown. OCR of sampled frames was garbled and only partially usable. Subscriber count for HeyHistorically is self-reported in the post. Not a complete visual viewing; only 11 frames sampled.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "stickman story shorts",
+        "AI anime/myth shorts",
+        "style presets",
+        "open-source skill",
+        "script structure",
+        "zero-cost workflow"
+      ]
+    },
+    {
+      "id": "63ad5f38f67960a2",
+      "url": "https://x.com/PJaccetturo/status/2125590344830169168",
+      "title": "PJ Ace: draft-mode generations cut 30-second AI scene cost from about $40 to $2",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "PJ Ace (@PJaccetturo) describes spending 500K credits in a single day at 1080p, but reports using only 200K credits across a week after adopting a draft mode for testing scene versions. He puts the contrast at roughly $2 for a 30-second draft clip versus $40 for a 30-second final clip in the attached comparison image, which was not readable here. Practical takeaway: iterate on cheap early versions of each scene before spending on full-quality renders. Self-reported figures; the post gives no workflow, prompt or model details, and the weekly total's scene count is unknown.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Official embedded post text only; attached image could not be read. Linked articles, media, threads and replies were not read. Original video metadata was inaccessible, so no video content was reviewed. The 500K-per-day and 200K-per-week credit figures are self-reported and lack detail on model, duration or scene count. The $2 vs $40 contrast comes from the unread image and is reported only as the author's stated figures.",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "AI video drafting",
+        "generation costs",
+        "credit budgeting",
+        "scene iteration",
+        "mini-drama production"
+      ]
     }
   ]
 }

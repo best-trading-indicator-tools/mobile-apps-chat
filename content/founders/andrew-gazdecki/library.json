@@ -454,6 +454,123 @@
         "pricing changes",
         "bootstrapped exit"
       ]
+    },
+    {
+      "id": "6358a1b7931d5121",
+      "url": "https://x.com/agazdecki/status/2126768682508648623",
+      "title": "X post: unnamed German software engineering agency said to generate $12M revenue and $3.2M profit since 2024",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post, Andrew Gazdecki describes a company he does not name: a software engineering agency founded in Germany that helps large businesses develop software and modernize outdated systems. He says the agency generates $12M a year in revenue and $3.2M a year in profit, and that its founders started it in 2024. The post provides no evidence for the figures and no details on pricing, clients, team size, or how the company was built. The text was truncated by the embedded media, so any further explanation in the post or its thread is unknown. Practical use is limited: treat the numbers as an unverified secondhand example of an agency's scale, not as guidance to copy or proof that a method works.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; linked articles, media, thread and replies were not read. Company is unnamed and the revenue and profit figures are unverified secondhand claims. No measurement month or year is given, so the revenue figure cannot be tied to a specific period. No tactics, steps, pricing or operational details are provided. The $3.2M figure is profit, not revenue, and is kept separate.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-28",
+      "topics": [
+        "software agency",
+        "bootstrapped services business",
+        "agency profitability",
+        "Germany",
+        "startup acquisitions"
+      ]
+    },
+    {
+      "id": "c6d52705e89c8d2a",
+      "url": "https://x.com/agazdecki/status/2127124453025071108",
+      "title": "X post: unknown founders' WordPress login-security plugin reportedly earning $400K/year profit at ~84% margins",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short X post, Andrew Gazdecki describes, without naming it, a WordPress plugin he says someone built that blocks unauthorized login attempts and monitors something (text truncated) and that makes over $400K a year in profit at roughly 84% profit margins. The post frames it as a simple security tool; no tactics, pricing, customer counts, acquisition details or founder names are given. Exact stated facts: over $400K annual profit; approximately 84% profit margin; WordPress plugin blocking unauthorized logins and monitoring (sentence cut off). No revenue total, MRR or ARR is stated, so profit cannot be converted into revenue figures. The post is Gazdecki's commentary on an unnamed third-party business, not a description of Acquire.com or his own results, and the linked media card was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated mid-sentence and the embedded media card was not read. Business and founders are unnamed; no verification of the figures. Figure is annual profit, not revenue/ARR; no measurement month given. No tactics, pricing or operational detail beyond the plugin's category. Not about Acquire.com or Bizness Apps; unrelated to Gazdecki's own products.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "WordPress plugin",
+        "security tool",
+        "small profitable software business",
+        "profit margins",
+        "X post"
+      ]
+    },
+    {
+      "id": "ea09156d8c91fcbc",
+      "url": "https://x.com/agazdecki/status/2126382216720900176",
+      "title": "X post: AI startup generating $2.4M/year helping people write and publish books, launched April 2025",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Andrew Gazdecki describes a third-party AI startup whose software helps aspiring authors turn ideas into books, saying the company launched in April 2025 and generates $2.4M a year. He highlights the speed of the build (less than two years). The post is truncated after \"It…\"; the linked article and media were not read, and the founders or company are not named, so the revenue figure is his characterization of someone else's business, not a disclosed or verified result. No tactics, steps, tradeoffs or failed experiments are given in the visible text; no practical method is supported beyond the observation that a niche AI writing/publishing tool reportedly reached that revenue quickly.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated ('It…'); linked article, media and thread/replies were not read. Company and founders are unnamed, so the revenue cannot be traced to a primary disclosure. Only Gazdecki's public X text is available; no method, steps or failed experiments shown. No measurement month for the $2.4M figure; treat as annualized run-rate, not audited annual revenue.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "AI startup",
+        "books/publishing",
+        "revenue milestone",
+        "launch timing",
+        "Acquire.com founder commentary"
+      ]
+    },
+    {
+      "id": "f9e3229233df1ec2",
+      "url": "https://x.com/agazdecki/status/2127037451101438283",
+      "title": "Andrew Gazdecki: founders should celebrate a first serious acquisition offer, even without intent to sell",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short X post, Andrew Gazdecki argues that founders should mark the milestone of receiving their first serious acquisition offer, even when they have no intention of selling. He calls a $1M offer for a startup 'a pretty damn cool milestone' and ties it back to the early struggle of getting anyone to pay $50, noting founders probably spent significant effort to reach that first payment. The post is an opinion or encouragement rather than a tactical framework: it gives no guidance on how to solicit, evaluate, negotiate or respond to an offer, and no acquisition process. The post text is truncated at 'You probably spent…', so the rest of the argument is unavailable. The $1M figure is a hypothetical illustration of an offer size, not reported revenue, valuation or a completed sale.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; it is truncated mid-sentence ('You probably spent…'). Linked articles, media, threads and replies were not read. The $1M is a hypothetical offer illustration, not a reported transaction or revenue figure. The post offers encouragement rather than actionable acquisition or negotiation tactics.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "acquisition offers",
+        "founder milestones",
+        "startup exits",
+        "founder mindset"
+      ]
+    },
+    {
+      "id": "797bf6d40a500da0",
+      "url": "https://x.com/agazdecki/status/2126669750487109993",
+      "title": "Andrew Gazdecki: founders may decline acquisition offers out of fear of not building another successful startup",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Andrew Gazdecki argues that some founders reject acquisition offers because they fear they will never repeat their success, and he believes this occurs more often than commonly recognized. He notes that after seven years of building a profitable company, founders likely no longer recall how difficult the first two years were. The post is cut off mid-sentence, so his further reasoning is unknown. He offers no specific tactics, failed experiments, numbers or recommendations in the visible text; it is a stated observation and opinion rather than a decision framework.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was read; it is truncated mid-sentence after \"the first two…\". No linked article, media, thread or replies were read. No video or transcript was accessible, so no spoken content is attributed. No revenue figures, currency, metric or measurement month are stated. The post expresses an observation and opinion; it contains no specific tactics or decision framework.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-28",
+      "topics": [
+        "acquisition offers",
+        "founder psychology",
+        "fear of failure",
+        "startup exits"
+      ]
+    },
+    {
+      "id": "5fec03d8646c5f0f",
+      "url": "https://x.com/agazdecki/status/2124848876209549703",
+      "title": "Post on the personal aftermath of selling a startup",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Andrew Gazdecki reflects on what he calls the unprepared-for period after selling a startup. He describes the founder routine the sale displaces: waking up thinking about revenue, checking Slack before coffee, and spending weekends worrying about customers and payroll. The post names the emotional and habitual adjustment of post-exit life rather than offering a playbook. No specific sale terms, dollar figures, buyer details or steps are given; the text is an opener and is explicitly truncated, so the full argument is unknown. Practical takeaway is limited to anticipating that the habits and attention demands of running a company do not disappear automatically at closing; how one should prepare is not described in the available text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public X post text was available; the post is truncated and threaded content was not read. No specific transaction, sale price or timeline is stated. No concrete preparation framework, failed experiment or tactic is described in the visible text. Linked articles and media in the post were not read.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "startup exit",
+        "post-acquisition transition",
+        "founder psychology",
+        "founder routine",
+        "selling a company"
+      ]
+    },
+    {
+      "id": "5c87037502e87b59",
+      "url": "https://x.com/agazdecki/status/2125580730621440352",
+      "title": "Andrew Gazdecki: a startup can be worth more to a competitor than to its owner",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post, Andrew Gazdecki makes the case that an acquisition can be worth more to a strategic competitor than the business is to its own owner, because the buyer may value it differently than the founder does. He frames a hypothetical rather than a real deal: a SaaS company with 2,000 paying customers and $300K in annual profit. He notes that the founder knows how much the business makes and how fast it is growing, then appears to cut off mid-thought. The post text is truncated, so the underlying argument, any valuation method and any recommended actions are not in evidence; the $300K figure describes an example company's profit, not Gazdecki's own revenue.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the post is truncated mid-sentence. Linked articles, media, thread replies and video content were not read or watched. The $300K annual profit is a hypothetical example company, not a claim about Gazdecki's business or any actual deal. No methodology, valuation multiple, transaction terms or decision framework is stated in the available text. No independent confirmation of the post's date or full content beyond the supplied page.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "acquisitions",
+        "strategic buyers",
+        "SaaS valuation",
+        "startup exits",
+        "MicroAcquire/Acquire.com"
+      ]
     }
   ]
 }

@@ -868,6 +868,96 @@
         "ROAS",
         "custom product page"
       ]
+    },
+    {
+      "id": "5a9b9c4398822b98",
+      "url": "https://x.com/muratworks/status/2124864869015179289",
+      "title": "X post promoting a free Google Search campaigns playbook for iOS apps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post, Murat says he and others assembled a detailed playbook on running Google Search campaigns for iOS apps and offers it for free via a shortened link. The post names the channel (Google Search), the platform (iOS apps) and the format (a playbook), but supplies no tactics, steps, benchmarks, costs or results, and the linked asset was not read. The only actionable item is the pointer to the free playbook; whether it contains useful method is unverified here, so treat the recommendation as a promotion rather than evidence about what works. This is also an author post on the author's own account about Google Search, not the Meta Ads benchmark product, so it does not support any Meta Ads claim.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text is short; the linked playbook was not read. No tactics, benchmarks, costs or results are stated. Any media or thread content was inaccessible or unread. Post concerns Google Search, not the Meta Ads benchmark product. No revenue, customer or performance figures appear.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "Google Search campaigns",
+        "iOS apps",
+        "UA playbook",
+        "promotion"
+      ]
+    },
+    {
+      "id": "d23e95a0f3888472",
+      "url": "https://x.com/xburak/status/2124310731243893045",
+      "title": "Burak: Meta Ads Android CPI near one-third of iOS; founders underusing Google Play",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Burak, posting on X, argues that app founders are underweighting Google Play. His stated observation is that Meta Ads cost per install on Android is almost one-third of the iOS figure, and that Android users nonetheless convert well. He frames this as notable while the App Store becomes more competitive (the post text is truncated there). The post gives no benchmark data source, sample size, time period, country or app category, and supplies no numbers beyond the relative cost comparison. Practical takeaway as stated: Play-install campaigns may offer cheaper Meta traffic with decent conversion, but the claim is a single practitioner's comparative comment, not a measured study, so teams should verify against their own tracked Android versus iOS CPI and post-install conversion before shifting budget.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post is truncated and linked media/thread were not read. No source, sample size, country, app category or measurement period is given for the CPI comparison. The Android conversion claim is unquantified. The post is closely tied to Adapty's Meta Ads benchmark product but is an individual founder's comment, not the report itself. No revenue figures are stated.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-22",
+      "topics": [
+        "Meta Ads",
+        "cost per install",
+        "Android",
+        "iOS",
+        "Google Play",
+        "app user acquisition"
+      ]
+    },
+    {
+      "id": "4f4f57836f1740d3",
+      "url": "https://x.com/xburak/status/2125457703782797622",
+      "title": "Burak on X: how he would structure Apple Ads campaigns from scratch",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Burak, posting from his own X account, says 11k+ apps run Apple Ads campaigns through Adapty and that similar apps on the same budget can land anywhere from 0.5x to 2x ROAS. He frames his post as how he personally would build Apple Ads campaigns from scratch, beginning with campaign structure built around three campaigns. The embedded text is truncated at that point, so the specific three-campaign setup, targeting, bidding and measurement steps are not available. The only actionable content here is the premise: treat structure as the first decision before budget or scale, because comparable spend can produce a two-to-fourfold spread in return. Nothing in the visible text documents a test, failure, cost figure or step-by-step procedure, and no results are attributed to named apps. Useful only as a pointer to the fuller thread; verify details on the original post before acting.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text only; the post is truncated mid-sentence and the three-campaign breakdown is missing. Linked articles, media, thread replies and the full post were not read. No revenue or spend figures for Adapty or any named app are given; ROAS figures are anecdotal ranges without scope. No test design, dates or app names support the 0.5x versus 2x comparison. The 11k+ apps claim is self-reported and unaudited.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "Apple Ads",
+        "campaign structure",
+        "ROAS variance",
+        "subscription apps",
+        "Adapty"
+      ]
+    },
+    {
+      "id": "5ce18300ffce5c74",
+      "url": "https://adapty.io/google-playbook",
+      "title": "Google Search Ads Playbook for iOS Subscription Apps (2026), by Adapty",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Adapty's own 33-page playbook page sets out a Google Search strategy for iOS subscription apps, arguing Search returns query-level control that App Campaigns hide, so acquisition economics can be judged per search intent. Its stated rules: bid on one primary event that is fast, frequent and meaningful (often a trial start or Qualified Trial, keeping purchases for analysis only); compare keywords on cost per paid subscriber and cohort ROAS rather than trial cost; split brand from non-brand; hold the trial event until an early-cancellation window passes so Google learns from Qualified Trials; keep bidding value separate from net revenue; and expect extra budget to buy weaker auctions once profitable queries run out. The page also concedes limits: Search cannot target iOS specifically, so iPhone apps get some Android clicks, mitigated by device exclusions, ad wording, negatives and checking spend against attributed iOS installs. Revenue Override is described as a rule setting trial value at a percentage of price, not an LTV prediction. Fully reading the PDF was not verified.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Public page text only; the 33-page PDF, screenshots, worksheet and checklist were not read. No individual author is named, so attribution is to Adapty as publisher. Claims about Google's June 2026 and August 17, 2026 bidding changes are stated by Adapty and not independently verified. Worked examples use illustrative numbers; no performance data or benchmarks are given on this page. Page describes benefits of Qualified Trials and Revenue Override without disclosed test results.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "Google Search ads",
+        "iOS subscription apps",
+        "conversion event choice",
+        "Qualified Trials",
+        "Target ROAS",
+        "keyword-level ROAS",
+        "ad-to-App-Store funnel",
+        "scaling limits"
+      ]
+    },
+    {
+      "id": "5c8c8802029d4df4",
+      "url": "https://adapty.io/docs/ua-facebook",
+      "title": "Meta Ads integration | Adapty Attribution | Adapty Docs",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Adapty's own documentation covers wiring Meta Ads into Adapty Attribution for Facebook, Instagram, Messenger and Audience Network campaigns. Ads need a Sales objective with a per-destination tracking link and a Meta pixel; App promotion campaigns only show spend, not installs or revenue. Events map to Meta standard events by name, and a mistyped name such as Add to wishlist becomes a custom event. Optional features: a qualified trial delays Trial started up to 24 hours so only trials users keep are sent; predicted LTV attaches a value from the app's realized revenue, delivered 24 hours after the conversion. Revenue type options are gross, after store commission, or after commission and taxes; choosing proceeds can require lowering a minimum ROAS goal so ad sets keep delivering. Practical caution: recent spend is revised for three days, and spend versus revenue days use different time zones.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only extracted page text was supplied; no audio, video or linked benchmark report was reviewed. No explicit publication date appears on the page, so publishedAt is null. The page documents integration mechanics; it contains no first-party campaign results, spend data or tested outcomes. Time-zone and spend-revision guidance is described but not demonstrated with sample data. Predicted LTV unlock thresholds are described as product requirements, not measured outcomes.",
+      "checkedAt": "2026-11-30",
+      "topics": [
+        "Meta Ads",
+        "attribution",
+        "tracking links",
+        "pixels",
+        "event mapping",
+        "predicted LTV",
+        "qualified trials",
+        "ROAS"
+      ]
     }
   ]
 }

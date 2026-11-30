@@ -68,3 +68,43 @@ In a short first-party post on his own X account, Rob Hoffman marked reaching 3,
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is only a subscriber milestone and a question; it contains no tactics, frameworks or product/company facts. Subscriber count is an audience metric, not revenue. Embedded image and any thread replies were not read; post text may be truncated. Published date is as shown on the post (November 21, 2026) and was not independently verified.
 
 Source: https://x.com/RobHoffman_/status/2124153097672929702
+
+
+### Checked source follow-up (2026-11-30)
+
+Rob Hoffman hosts an interview with Barbara, founder of the one-person agency StartupCookie, who describes AI-assisted SEO/AEO workflows for her agency and clients. She says a backlink-outreach agent runs every weekday, handling both inbound and outbound link exchanges, publishing to the correct blog post and notifying the other party; she notes she trained it on her past emails and went through trial and error, and that for clients she starts with content and strategy plus a risk conversation before any backlink automation. She distinguishes her own site's "reckless mode" from client work: her autonomous publishing pulls from extensive context docs (strategy, writing style, NDA restrictions, an AEO strategy), while cautious clients review drafts and get case-study interviews with real users plus a long-form video and clips. Rob frames automation as an amplifier of existing quality and emphasizes doing pre-work. Concrete action: build context docs and a detailed prompt before letting an agent run; boundary: risk tolerance differs by client, and heavy human review slows output. Captions are unlabeled and may mishear names and numbers.
+Coverage: YouTube automatic captions of the full 54-minute video, fetched on 2026-11-30; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Automatic captions were unlabeled; speaker attribution between Rob and Barbara is inferred from context. No frames or audio inspected; on-screen prompts and examples not verified. The ~$1M revenue figure is in the description/opening intro, not tied to a measured month or currency, so no revenue object. Lead and signup counts are self-reported and untracked in part. Client identities are anonymized by the guest. Captions may mishear tool names and numbers.
+
+Source: https://youtube.com/watch?v=0R55_rzbUQU
+
+
+### Checked source follow-up (2026-11-30)
+
+Rob Hoffman, whose channel is linked to his SEO and AI search work, presents six keyword types he says produced the most client revenue across seven years of agency work: competitor alternatives, competitor-versus-competitor pages (with the seller inserted as a third option), competitor review pages, "best X for Y" queries, software export/switch "how" queries, and software-by-role or industry terms. He argues volume-led informational queries such as "why use a CRM" attract buyers too early, while alternatives searchers already know the category. He advises using a tool before reviewing it and adding screenshots, and interlinking these pages so AI systems can describe and compare options. He notes export-style "how" keywords mainly suit software companies and depend on actual switching intent. Stated results (over $1M from one page, $1.6M pipeline, and a client closing over half a million in ARR) are self-reported without documentation.
+Coverage: YouTube automatic captions of the full 13-minute video, fetched on 2026-11-30; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Revenue figures are self-reported by the uploader with no documentation, contract data or monthly period; they cannot be treated as the company's measured revenue. Automatic captions are untimed and unlabeled; speaker identity rests on the uploading channel and first-person delivery, not human review. No frames or audio were inspected; on-screen examples and any visuals are unverified. Example companies (HubSpot, Attio, Salesforce) are used hypothetically; figures are not tied to those companies. Search-volume and ranking claims reference Ahrefs but no data is shown in the captions.
+
+Source: https://youtube.com/watch?v=DPKODJx-vcM
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short X post Rob Hoffman says he is looking to hire a strong writer who does not use AI, asking candidates to direct-message him their best work. He mentions having been a journalist and claims he can quickly judge whether writing is good, bad, or AI-generated. The post is a recruiting call and provides no hiring process beyond the DM, no compensation figure, no product details and no stated content framework. Its practical signal, limited to what is written, is that he screens applicants on a direct sample of their writing and on the writer's own claim of not relying on AI.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The post is a recruiting call and offers no product, tactic or decision framework. No salary or compensation amount is stated; 'a lot of money' is not a revenue or pay figure. Only the embedded post text was available; media, links and replies were not read. The claim of having been a journalist is self-reported and unverified.
+
+Source: https://x.com/RobHoffman_/status/2125736968273174822
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short post, Rob Hoffman says he tested nine free GitHub repositories for marketing use with Claude, claiming they carry more than 140k combined stars, to separate what works from hype. The visible text lists only a partial chapter list: an intro, a market-research repository, free Claude skills, a CRO audit segment, and the start of a third repository entry. No individual tactics, tools, prompts, pass/fail judgments, or numbers per repository are visible, so the specific findings cannot be reported. His concrete stated approach is comparative testing of free repositories rather than adopting them on reputation; the caveat is that the post does not disclose test criteria, prompts, or outcomes for each repository.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; linked articles, media, threads and replies were not accessed. The post text is truncated, so the full chapter list and repository names are not visible. No per-repository findings, test methods, or quantitative results are stated. The 140k+ star figure is a combined claim for all nine repositories and is not verified against GitHub. No revenue, pricing, or business metrics are disclosed. The video's original metadata could not be accessed; no frames or transcript were reviewed.
+
+Source: https://x.com/RobHoffman_/status/2125634802292314474
+
+
+### Checked source follow-up (2026-11-30)
+
+In this post addressed to founders and marketers, Rob Hoffman recommends building bottom-of-funnel 'page clusters' on a company's own site using original information. He then suggests re-writing and publishing those pages as LinkedIn articles, and creating YouTube videos on the same topics and embedding them in the content. His stated expectation is that this approach will likely generate leads and customers from Agents. The post is a short prescriptive list and gives no case studies, metrics, experiments, or evidence of results; it also does not specify what counts as original information, how many pages a cluster should contain, or a timeframe for evaluating outcomes. The linked media was not read, so any detail in it is unverified. Treat the tactics as the author's suggestion rather than demonstrated performance.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; linked articles, media, threads and replies were not read. The post is a brief prescriptive list with no case studies, metrics, dates of testing, or outcome evidence. No definition of 'bottom-of-funnel', cluster size, or success criteria is given. The phrase 'leads & customers from Agents' is an expectation, not a reported result. No revenue figures appear in the post.
+
+Source: https://x.com/RobHoffman_/status/2125246037170290960

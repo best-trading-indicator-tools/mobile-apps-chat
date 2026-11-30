@@ -226,3 +226,27 @@ Tibo Maker's own newsletter-style life update covers product and channel shifts 
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No revenue, MRR/ARR or other financial figures appear on the page. 'growing again after a long flat stretch' is qualitative with no amounts or period. The linked UGC setup write-up was not fetched, so its tactics are unavailable. Feather impact is described only as an expectation, not a measured result. Sales team effort is in progress; no outcomes or process details are given. Page text was extracted; no audio or video content was watched.
 
 Source: https://tmaker.io/blog/life-update
+
+
+### Checked source follow-up (2026-11-30)
+
+This is an official embedded X post authored by Tibo (@tibo_maker) dated November 26, 2026, whose entire readable text is a pointer accompanied by a shortened link. The post directs readers to an external resource but does not name the product, describe its function, or state any result, tactic, price or metric. The supplied coverage includes only the post text; the shortened link's destination, any attached media and all thread replies were not read. Because no substance beyond the call-to-action is visible, this item supports no claim about Tibo's SaaS products (Revid, Outrank, SuperX, PostSyncer and others) or about his SEO and growth methods. Practical takeaway: treat this as a link announcement only, and verify the linked page separately before attributing any specific tactic, experiment or revenue figure to Tibo.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text is essentially only a link; the destination page was not accessed, so the subject of the post is unknown. Possible truncation of official X embedded content; thread, replies and media were not read. No product, tactic, result or metric is stated in the visible text. No revenue figure or measurement period appears, so no revenue record can be supported. Crawl date cannot be used to infer any reported period.
+
+Source: https://x.com/tibo_maker/status/2125972340009816575
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short X post, Tibo Maker states that money earned correlates with two things: the value provided and the difficulty of the problem. He then ties this to traffic, saying his team appears to have helped many people with the difficult issue of getting relevant traffic. The post is a brief opinion and does not name a specific product, describe a method, or report any earnings figures. It links to an image, but the linked media was not read, so its contents and any metrics shown there are unverified. The post offers no steps, examples, tradeoffs or limitations. Practical takeaway: treat value delivered and problem difficulty as stated factors in earning potential, a general claim only; nothing here documents an experiment, revenue result or specific traffic tactic.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was provided; linked media and any thread or replies were not read. The post is an opinion and gives no product-specific, financial or technical details. No revenue amount, currency, metric or measurement period is stated. No actionable tactic or process is described beyond the general value/difficulty claim.
+
+Source: https://x.com/tibo_maker/status/2126248632748065127
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Tibo says he runs an AI video company and wanted to measure how much viral TikTok content is actually AI-made. He reports that an AI was used to review 6,891 TikToks that each had 100k+ views and were posted between January 2025 and the time of writing. According to the post, 3.9% were AI-generated in 2025 and 6.8% in 2026, which he describes as nearly doubling in one year. He names an AI cat cartoon as the most-viewed example. The post is truncated and shows no links to the dataset, methodology, classification criteria, sample sizes per year or verification steps. No revenue figure is stated. The takeaway is a descriptive, self-reported share measured with an unspecified AI classification method, not an audited statistic or a growth tactic.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; media, linked articles, threads and replies were not read. The post is truncated, so the full thread and dataset details are unavailable. No methodology, classifier accuracy, per-year sample sizes or human verification are shown. The 2026 period is open-ended (posted to the date of the post), not a full calendar year. Shares are self-reported by a founder of an AI video company, a potentially interested party. The post states no revenue, ARR or MRR figure. The AI cat cartoon is described only as the most viewed; no metrics are given.
+
+Source: https://x.com/tibo_maker/status/2125537520079241321

@@ -213,3 +213,43 @@ The AbMaxx Google Play listing is attributed to developer Lino Leighton and desc
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Store listing copy is promotional and states no independently verifiable results or accuracy for the AI analysis. No revenue figures appear on the page; revenue is null. The 'Updated on Nov 17, 2026' date is implausible, so publishedAt is null. Developer account is NEXTGEN LABS LLC with an AppBaller email, so Lino Leighton's direct authorship is inferred from the listed developer name. No audio, video or founder interview content was available; only extracted page text was reviewed. The '1,000 core data points' claim is unsupported marketing language, not a documented technical fact.
 
 Source: https://play.google.com/store/apps/details?id=com.rork.abmaxx
+
+
+### Checked source follow-up (2026-11-30)
+
+Lino Leighton posted an update on his influencer marketing program, saying it is "starting to heat up." He reported 8–9 influencers currently working with him, all on either CPM or MVC (maximum view count) deal structures, and said he wants to scale to 30–50 creators very soon. The post gives no product attribution, revenue figures, conversion results, contract terms or timing for the planned expansion; a linked image was not viewable. The practical takeaway is the deal structures he is using (CPM or MVC) and the stated creator-count target, not a validated growth method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the X public embedded post text only; the linked image was not viewed. Post does not name a product or link the deals to AbMaxx. No revenue, spend, ROI or conversion data disclosed. No timeline given for reaching 30–50 creators. Date comes from the embedded post display (November 27, 2026).
+
+Source: https://x.com/LinoLeighton/status/2126341673932218401
+
+
+### Checked source follow-up (2026-11-30)
+
+Lino's post pitches a creator, Calvin, to VC-backed companies struggling with paid ads, saying he will work with one or two and build ad creative. In the post text Lino states AbMaxx reached $50K/month using eight creatives, with Calvin as the only creator. The linked video is a 51-second AbMaxx ad: it argues most viral ab routines are interchangeable, pitches snapping a photo for personalized abs analysis plus a routine and diet plan, and claims 30,000+ users; on-screen frames show that 30,000+ users label and photo-collage results. The spoken ad is presented in first person but the speaker is not identified in the supplied material, so it should not be attributed to Lino. Actionable takeaway: the cited tactic is concentrating a product's paid/creator ads in one creator across a small creative set. Limits: no spend, tracking window or attribution detail is given, and the only revenue claim is a self-reported line in the post description rather than third-party verified data.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.6s, 9.2s, 13.8s, 18.4s, 23s, 27.6s, 32.2s, 36.8s, 41.4s, 46s, 50.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Post description is promotional and not independently verified. The on-camera speaker in the ad is never named; attribution of the spoken claims to Lino is not established. No dates, spend, or attribution details support the $50K/month figure. The 30,000+ users and under-30-day transformation claims in the ad are unverified marketing claims. Automatic transcript and sampled OCR may contain errors; only 12 frames were sampled and no full human review is available. The '$50K/month' measurement month is inferred from publication date, not explicit in the text.
+
+Source: https://x.com/LinoLeighton/status/2125021035439296669
+
+
+### Checked source follow-up (2026-11-30)
+
+Lino posts a tactical claim that influencers' campaigns for an app can be made "literally 2X more profitable" by seeding comments. The stated method: immediately after an influencer posts, log into three different alternate accounts and comment on that post with lines implying the app is widely known or newly discovered — his examples reference Cal AI and someone just learning about the app. The post is truncated in the supplied embed, so the full comment script and any explanation of why it works are not visible, and no measurement, test result or case study backs the 2X figure. Practical takeaway as stated: use multiple separate accounts to post social-proof-style comments right after the influencer publishes. The boundary: the profitability multiple is an assertion, not demonstrated evidence, and the tactic relies on undisclosed alt accounts, which raises platform-manipulation and disclosure concerns the post does not address.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embed text is truncated; the rest of the thread and any media were not read. No measurement, experiment or data supports the "2X more profitable" claim. No revenue or business metric is stated, so revenue is null. The tactic involves undisclosed alt accounts; platform rules and disclosure ethics are not discussed. Published date relies on the embed's displayed timestamp (November 29, 2026).
+
+Source: https://x.com/LinoLeighton/status/2127131408409788888
+
+
+### Checked source follow-up (2026-11-30)
+
+In a first-party post, Lino argues that clipping campaigns should not grant creators creative freedom. He recommends supplying clippers with specific calls to action plus worked examples, and says that for his Content Rewards campaign he produced a three-page Google Doc detailing how the exact slideshows should be built. The practical action is to codify the desired output format and CTA in a short written guide before recruiting clippers; the scope is limited to clipping and Content Rewards campaign work, and the post truncates before the full workflow is shown.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; it is truncated with a media link. No revenue, payout, view or conversion figures are stated. The referenced Google Doc and the rest of the thread were not read. No evidence about whether this approach improved results.
+
+Source: https://x.com/LinoLeighton/status/2126531029649305783
+
+
+### Checked source follow-up (2026-11-30)
+
+Lino Leighton states on his own X account that user experience matters a lot for mobile apps, and says he enjoys receiving messages from people sharing their experience with his apps. The post attaches an image the author frames as such a message, but the embedded text available does not include the image contents or any measurable outcome. The only actionable claim is that the author regards mobile UX as high-impact; no specific design tactic, metric, revenue figure, failed experiment or decision process is stated, so it cannot support more than a general prioritization of UX here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked image was not read or verified. The post names no product, metric, timeframe or specific UX change. The user messages referenced are not visible, so their content cannot be assessed. No revenue, growth or retention figures are stated, so none can be attributed. Thread replies and other linked content were not read.
+
+Source: https://x.com/LinoLeighton/status/2127216647173746794

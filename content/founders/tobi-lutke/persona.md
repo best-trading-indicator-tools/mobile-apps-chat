@@ -88,3 +88,19 @@ In a Sources interview with Alex Heath, Tobi Lütke contrasts Shopify's approach
 Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 84-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel has no speaker labels, so attribution of lines to Lütke rests on the guest role and topic continuity, not explicit attributions. Automatic captions may mishear names ('Toby', 'Grockbot', 'Instinct') and numbers; no audio was reviewed. No frames were inspected, so only transcribed speech is evidence; the 3% take-rate figure is Heath's characterization, not a verified Shopify number. Video description and chapters were not spoken audio and were not treated as claims. No explicit revenue figure with currency, metric and measurement month appears, so revenue is null. Transcript is untimed, so specific timestamps for claims cannot be verified.
 
 Source: https://youtube.com/watch?v=r9SHzCW9zxo
+
+
+### Checked source follow-up (2026-11-30)
+
+In a post on his own X account, Shopify co-founder Tobi Lütke reported Black Friday figures for Shopify merchants: $7.6B in sales on Friday, with peak sales of $6.8M per minute. He also listed infrastructure peaks: edge at 13.1M requests per second, database queries at 71.2M per second, and Shopify Functions at 252K per second. The post gives headline numbers only; it does not state the currency, time zone, measurement window, whether figures are provisional, or how they were calculated. The practical takeaway is limited to a reporting snapshot of platform scale, not a tactic or framework.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: No currency is stated for the $7.6B figure, so it cannot be recorded as USD revenue. The $7.6B is merchant sales volume (GMV-like), not Shopify's own revenue. Published date is given only in the post's date line (November 28, 2026); no year-bearing timestamp beyond that. Post text may be truncated; linked articles, media, threads and replies were not read. No measurement window, time zone or methodology is provided for the peaks. Figures are a single-day snapshot and not comparable to MRR or ARR.
+
+Source: https://x.com/tobi/status/2126679131991789975
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Tobi Lütke states that people from 150 countries played the game, linking to an external URL. The post gives no product name, no timeframe, no definition of what counts as a player or a country, and no technical detail about the game or how the reach was achieved. It is therefore only a stated reach figure, not evidence of revenue, growth tactics or a product philosophy. Any practical takeaway would be invented; the only supported fact is the claimed 150-country reach attributed to Lütke's own account, with the linked material unread.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was available; the linked URL and any media were not read. The post does not name the game, the period, or how players/countries were counted. No video metadata was accessible, so no spoken content can be attributed. A single short post; no tactics, decisions or failed experiments are described. The 150-country figure is an unaudited self-reported claim by the author.
+
+Source: https://x.com/tobi/status/2126679143970648476

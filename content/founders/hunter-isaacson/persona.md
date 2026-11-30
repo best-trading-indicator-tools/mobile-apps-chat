@@ -83,3 +83,27 @@ A post from the official Bags X account states that Anthropic is live on BagsApp
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is from the Bags brand account, not an individually attributed Hunter Isaacson statement. Only the public embedded post text was supplied; linked media and threads were not read. No numeric figures, metrics, dates of results or outcomes are given beyond the post date. Revenue cannot be inferred from 'earn from every trade'. Product mechanics, fees and eligibility are unspecified.
 
 Source: https://x.com/BagsApp/status/2123502230963691838
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Hunter J. Isaacson claims he bootstrapped a business to $2M MRR by age 23 and that every VC wanted to invest, adding that he is grateful he declined all of them. The post names no company, gives no month for the METRIC, and offers no detail on how the revenue was built, which products contributed, or what the terms of the declined offers were. The revenue figure is repeated in the post title text; the attached media and any thread or replies were not read, so no additional figures, timelines or tactics can be attributed. Anyone using this as evidence should treat it as a founder's self-reported headline claim rather than an audited or independently confirmed number, and should not infer philosophy, tactics or causality beyond the explicit anti-VC stance.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked media, thread and replies were not read. The post names no company or product, so the $2M MRR cannot be attributed to NGL or Bags. No measurement month is stated, so the revenue period is unknown. Revenue is self-reported and unverified by any third party. The 'every VC' claim and the refusals have no names, terms or dates attached.
+
+Source: https://x.com/hunterjisaacson/status/2126908182106869968
+
+
+### Checked source follow-up (2026-11-30)
+
+A short first-party X post from Hunter J. Isaacson in which he states he built something, calls it amazing, and links to “Jarvis mode.” The text gives no product name, feature details, technical facts, launch date, metrics or explanation of how it works, so it is not usable as tactical evidence. The only actionable signal is that a “Jarvis mode” exists as a linked item; its behavior and scope were not read and cannot be assumed to belong to NGL or Bags.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is only a few words; embedded media and linked content were not read. No product is named or tied explicitly to NGL or Bags. No technical details, tactics, measurements or failures are described. “Jarvis mode” behavior cannot be determined from the text. Date is taken from the post display (November 30, 2026), not from verified platform metadata.
+
+Source: https://x.com/hunterjisaacson/status/2127275950098575816
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Hunter J. Isaacson says he built something for his own use and has been using it for several months. The post links out to a destination whose text was not available, so the product is unnamed and its function, results and any technical details are unknown. The only source-backed practice visible is building a tool around one's own sustained use before publicizing it; the post itself gives no onboarding steps, metrics, failed attempts or limits, and it should not be read as a claim about NGL or Bags performance. No revenue, customer or growth figures appear, and nothing on the page establishes which of his products, if any, the tool belongs to.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The page contains only a short post and a link; linked content, media and replies were not read. The product and any technical details are unnamed or absent. No dates beyond the post date, no metrics and no revenue figures are provided. The reference to NGL and Bags is not substantiated by the post text. Personal use over months is not evidence of commercial success or product-market fit.
+
+Source: https://x.com/hunterjisaacson/status/2127264820395425868

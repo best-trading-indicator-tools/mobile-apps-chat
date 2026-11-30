@@ -187,3 +187,19 @@ In a short X post, Lucas pushes back on the idea that volume makes up for qualit
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it appears truncated mid-sentence. The linked media/article and any thread replies were not read. No product names, metrics, revenue figures or measured results are given. The post is an opinion; no experimental data supports the conversion comparison.
 
 Source: https://x.com/lukecarry_/status/2122595900564591017
+
+
+### Checked source follow-up (2026-11-30)
+
+Lucas posted that he is in Bangkok for the next few weeks and invited people building in consumer to reach out and meet for a drink. The post is a personal travel and networking note; it names no products, metrics, decisions or tactics, and no revenue figure appears. The only actionable element is the stated meetup window and the audience he says he wants to meet (consumer builders), but no venue, dates, process or outcomes are given. The embedded image was not verified, and coverage was limited to the public embedded post text, which may be truncated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: No revenue, product metrics or technical details in the post. Only the official X public embedded post text was available; it may be truncated. Linked media and the attached image were not viewed or verified. Threads and replies were not read. No stated decisions, experiments or tradeoffs to extract.
+
+Source: https://x.com/lukecarry_/status/2125946011160072599
+
+
+### Checked source follow-up (2026-11-30)
+
+Lucas posted that people skilled at scraping at scale should consider launching a business now, arguing frontier labs are commoditizing software. He observes that many are building their own internal tools such as custom CRMs and outreach automations, and he begins listing what those builders need, starting with TikTok (the list is cut off in the public embed). The practical takeaway is his suggestion to target demand from companies building in-house tooling with scraping infrastructure; the post supplies no customer evidence, numbers or tested method to support the claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text is available; it is truncated mid-list. Linked articles, media, threads and replies were not read. No product, customer, pricing or traction details are provided. The opportunity is the poster's opinion, not an evidenced case study.
+
+Source: https://x.com/lukecarry_/status/2125665939144491284

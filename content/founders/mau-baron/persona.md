@@ -125,3 +125,19 @@ Mau Baron argues on his own X account that personal brands put you where busines
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is very short promotional content with a link; the linked article, media and replies were not read. No revenue, company name or outcome is given for the DM-started business. Follower count and contact are self-reported with no supporting detail. Date appears as shown on the post but may reflect display formatting; not independently verified. No actionable tactics or steps are provided beyond an encouragement to start a personal brand.
 
 Source: https://x.com/maubaron/status/2124611163724067135
+
+
+### Checked source follow-up (2026-11-30)
+
+In this X post, Mau Baron states that he spent $100,000 on UGC creators over three months and says he now mostly makes AI and Claude content. He pushes back on the claim that AI content does not convert, arguing that app operators serious about growth should keep testing. The post also advertises Arcads yearly plans at 50% off for Black Friday. The text is truncated by X's display and the linked media was not read, so no specifics are available on which apps, campaigns, metrics or conversion results the spend covered, and whether Arcads is an affiliate or paid promotion is not stated. The post offers a stance and a spend figure, not a tested method or outcome data.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; text is truncated and linked media/threads were not read. $100,000 is a spend figure, not revenue, so no revenue was extracted. No app-specific performance data or conversion metrics are given. The Arcads discount mention may be promotional; the relationship is not disclosed in the text. No details on which apps or campaigns the UGC spend covered.
+
+Source: https://x.com/maubaron/status/2126518159158985123
+
+
+### Checked source follow-up (2026-11-30)
+
+Mau Baron's own X post outlines a short list of actions for someone aiming to reach $10k per month: work on a single project at a time instead of several simultaneously; learn to build successful products while accepting that no product is truly original; and begin recording one video each day. The visible post truncates after the video point, so the remaining steps and any explanation are not available. The $10k/month is framed as a target, not a reported result, so it carries no revenue evidence. No specific tactics, examples, failed experiments or measurement details are given in the visible text. The takeaway is a focus-and-repetition routine — concentrate on one product and post daily video — but its boundaries are unclear because the post is cut off and provides no data on outcomes or how long to sustain the practice.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is available; the list is truncated after the daily-video item and the rest is unknown. $10k/month is stated as a goal, not as achieved revenue; no metric, period or currency details are reported. No linked articles, media, thread replies or follow-up posts were read. No concrete tactics, examples, failed experiments or measurement data appear in the visible text.
+
+Source: https://x.com/maubaron/status/2126431353923408297

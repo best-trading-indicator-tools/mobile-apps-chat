@@ -346,3 +346,59 @@ In a post on his own X account, David Attias shares a review-and-rejection exper
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the public embedded post text was available; the thread and linked article were not read. The post is truncated with an ellipsis and a t.co link. No app name, specific guideline violations, dates of the ban email or appeal outcome are given. Original media could not be downloaded, so any attached video/images were not reviewed. The claim reflects one founder's account, not an official Apple statement.
 
 Source: https://x.com/david_attisaas/status/2124071821519757802
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias announced a free tool he built: users upload a paywall screenshot and receive a score out of 100. Per his post, it places the paywall beside top-earning paywalls in the same category and compares plans, trial, price, proof and button copy. Outputs are one fix for today and one test to run. This is his own description of the tool's inputs and outputs; no scoring criteria, benchmark sources, results or evidence that the scoring is validated are supplied in the accessible post. The excerpt is truncated mid-sentence, so his reported use of the tool on an example paywall is unknown and cannot be credited. Practical takeaway for app makers: benchmark paywall copy and offer structure against category leaders and convert the comparison into a single prioritized change plus a test, rather than a broad redesign.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; it is truncated mid-sentence. No linked article, media, thread or replies were read. Scoring methodology, paywall benchmark set and validation are not disclosed. No revenue figure, user count or outcome from the example attempt is given. The tool's existence is self-reported with no independent verification.
+
+Source: https://x.com/david_attisaas/status/2125680929410888069
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias announced a free tool that asks users to paste the first line (hook) of a TikTok video so it can judge viral potential. Per the post, the tool compares the submitted hook with a reference set of 261 hooks drawn from app videos that already performed well, spanning 99 apps with a stated median of 2.6 million views. The output described is a score, the closest matching viral hooks, and three rewrite suggestions, positioned as part of Sauce and described as fully free. No workflow steps, failure modes or limits of the scoring method are given in the visible post text; the post ends mid-sentence, so the description may be incomplete. Treat the 261/99/2.6m figures as the author's description of the reference corpus, not as verified audited results, and the rewrite suggestions as a described feature rather than a tested outcome.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded text only; post is truncated mid-sentence and the linked media/article was not read. The corpus figures (261 hooks, 99 apps, 2.6m median views) are the author's stated description, not independently verified. No methodology, date range or selection criteria for the reference hooks are disclosed. No results, user feedback or evidence that scores or rewrites improve views. No revenue figures stated; none inferred.
+
+Source: https://x.com/david_attisaas/status/2126043316961661152
+
+
+### Checked source follow-up (2026-11-30)
+
+In this official X post, David Attias promotes a new free tool that accepts up to 24 onboarding screenshots, or a screen recording, and identifies reasons users drop off on day one. The tool counts every question, permission popup and paywall a user encounters before reaching real product value, then benchmarks the submitted onboarding against the top 50 apps in the same category. The practical takeaway: to diagnose day-1 churn, upload onboarding assets and tally the friction points blocking users from value, then compare with category leaders. Limits: this is a promotional post, not a case study; no measured results, methodology, data or privacy details are given, and the embedded media and any linked page were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X embedded post text only; the image, threads, replies and any linked article were not read. The post is promotional; no measured retention results, case studies, pricing or methodology are stated. The count of questions, popups and paywalls and the top-50 comparison are described features, not independently verified. Uploading screenshots or recordings may raise privacy concerns not addressed in the visible text. No revenue, user numbers or dates of tool operation are given.
+
+Source: https://x.com/david_attisaas/status/2126405707151106316
+
+
+### Checked source follow-up (2026-11-30)
+
+In a post on his own X account, David Attias announced a free tool for finding where users quit an app. The stated inputs are a product's day 1, day 7 and day 30 retention rates. The advertised outputs are: a comparison against the published benchmark for the product's category, the stage where the most users are lost, and three tests drawn from founders who fixed the same problem. The post also says the tool does not use AI. He frames it as a way to locate the biggest retention drop-off and borrow fixes from other founders, though the post gives no access link, calculation method, benchmark source or evidence that the suggested tests work. The linked media and thread were not read, so the tool itself could not be assessed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; no tool page, method or benchmark source was available. The linked media and replies were not read, so the tool's actual behavior and outputs are unverified. No user results, testimonials or evidence that the suggested tests improve retention are provided. The post ends mid-sentence ('no ai…'), so the full text may be truncated.
+
+Source: https://x.com/david_attisaas/status/2126768094878081039
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias's own X post recommends starting an app idea search from markets where people already spend money, rather than from unvalidated concepts. He says he compiled 15 app ideas, each accompanied by proof that money is being made, and that for every idea the material shows who already earns, how their apps currently rank, and what their users want (the last clause is cut off in the supplied text). The one example visible in the post is a top phone storage cleaner that he describes as making an estimated $1 million a month. His method, as stated, pairs niche selection with competitive evidence: identify an established paying category, then document incumbent earners, current store rankings and user needs before pursuing an idea. The concrete action is to begin ideation in a monetized category and validate it with revenue and ranking proof. Limits: the list, screenshots and thread are not in the captured text; the $1M cleaner figure is explicitly an estimate and applies to another developer's app, not Attias's own results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was captured; linked article, images, thread and replies were not read. The post appears truncated mid-sentence after 'what their users'. The ~$1M/month figure refers to a third-party phone storage cleaner and is explicitly an estimate, not Attias's revenue. No measurement month or exact metric definition is given, so the estimate cannot be structured as source-backed revenue for Attias. No revenue figure for Attias's own apps (STOPPR, GimmeTheSauce, whatsthe.app) appears.
+
+Source: https://x.com/david_attisaas/status/2127130479262671359
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias compares two videos for the same app: the screen demo recorded 47.7 million views, while a video of the founder speaking directly to camera got 2,655. He credits Jeremy Pitault and his team with reviewing 1,633 TikTok and Instagram videos that show an app and extracting 32 reasons those videos fail to get views; Attias says he turned that work into a page. The post gives no explanation for the gap, no tactic beyond the format contrast, and no confirmation that the linked page or underlying analysis was read. The figures are Attias's own account of the split, shared as a view-count comparison rather than a tested recommendation; the post does not state the video date range, platform split, or whether the two clips were promoted differently. The practical takeaway is the contrast between demonstrating the screen and speaking to camera, framed only as the post presents it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X text only; linked page, media, thread and replies were not read. The 32 reasons and Jeremy Pitault's methodology are unavailable; only Attias's description appears. No explanation or causal claim is given for the view difference. Dates of the two videos, platforms and promotion are unstated. View counts are self-reported in the post and unverified.
+
+Source: https://x.com/david_attisaas/status/2127115377197117548
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias posted a short claim on X telling app makers not to alter their paywall until they reach 100 downloads a day, adding that he would explain why in attached media. The only practical guidance visible in the post text is that threshold-based timing rule: wait for roughly 100 daily downloads before touching paywall monetization. The author did not state in the supplied text what the reasoning is, which product this comes from, how downloads are counted, or whether the threshold is a general heuristic or based on his own app results. Because the linked image and thread were not read, the supporting argument, any exceptions and any measured outcomes remain unknown; the rule should be treated as an unverified opinion rather than a tested benchmark.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the attached image, thread and replies were not read. No reasoning, data, product attribution or outcome is given in the visible text. The download threshold is an unsupported opinion in this coverage, not a tested benchmark. Date comes from the post timestamp; no separate verification was possible.
+
+Source: https://x.com/david_attisaas/status/2127070079540207735

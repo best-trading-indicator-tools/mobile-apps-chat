@@ -231,3 +231,11 @@ In a short hiring post attributed to Blake Anderson, he says he is hiring an eng
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the post may be truncated. No linked articles, media, threads or replies were read. The post does not name which product or company the 12 B300 nodes or 500k DAU refer to. No technical configuration, revenue, funding or performance details are provided. The 500k DAU figure is a usage metric, not revenue, and cannot be used to derive revenue.
 
 Source: https://x.com/blakeandersonw/status/2123846392204427716
+
+
+### Checked source follow-up (2026-11-30)
+
+In a first-person post attributed to Blake Anderson, he says Eco has started acquiring computing resources to run agents and inference itself. The hardware he lists is five Mac mini M5 Pros with 64GB RAM and 2TB storage, plus twelve nodes of B300s. He states a 2027 goal of removing every external dependency — naming databases, analytics and spillover inference — with Cloudflare as the only exception. The concrete action is vertical integration of compute rather than relying on outside inference and data services; the stated boundary is that this is a goal for 2027, not a completed migration, and no costs, savings or performance results are given.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; may be truncated and linked media/threads were not read. No purchase costs, performance benchmarks or measured savings are provided. The dependency-removal target is a stated goal for 2027, not a reported outcome.
+
+Source: https://x.com/blakeandersonw/status/2127224217511051706

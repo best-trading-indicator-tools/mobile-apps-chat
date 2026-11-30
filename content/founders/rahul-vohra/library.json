@@ -102,6 +102,23 @@
         "Inbox Zero",
         "agent identities"
       ]
+    },
+    {
+      "id": "f6609145f9cd1560",
+      "url": "https://x.com/rahulvohra/status/2125681912522108988",
+      "title": "Rahul Vohra on trying a front-door agent to reach him instead of email and text",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rahul Vohra posted that he has always wanted a \"front-door agent\" and is trying a new way for people to reach him that, in his words, cuts through email, text and other channels. He linked to the tool and credited @pilotprotocol. The post states no revenue, product metrics, pricing or technical details, and does not explain how the agent works or what results it produced. Only the public post text was available; the linked article, any thread or replies, and media were not read, so the mechanism and outcome of the experiment are unverified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public X post text was available; the linked page, thread, replies and media were not read. No product metrics, revenue, pricing or technical implementation details are given. The post does not describe outcomes, setup steps or limitations of the agent. The date comes from the post timestamp; no independent confirmation.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "front-door agent",
+        "contact channels",
+        "email",
+        "messaging",
+        "personal productivity"
+      ]
     }
   ]
 }

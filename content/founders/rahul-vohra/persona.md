@@ -40,3 +40,11 @@ Interview-style video with Rahul Vohra, founder of Superhuman, on AI handling em
 Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 27-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed and speakers are not labeled, so attributions rest on the surrounding Q&A flow. Transcript may be automatic captions and mishear names/numbers. No frames or audio were inspected. Savings figures (e.g., 4 hours weekly) are founder claims, not independently verified. MCP-derived new-user range (30–40%) is approximate and not dated. No revenue, pricing, or user-count figures reported. Video was captured at Web Summit; background noise reportedly affects audio.
 
 Source: https://youtube.com/watch?v=cHOnmpUNA1o
+
+
+### Checked source follow-up (2026-11-30)
+
+Rahul Vohra posted that he has always wanted a "front-door agent" and is trying a new way for people to reach him that, in his words, cuts through email, text and other channels. He linked to the tool and credited @pilotprotocol. The post states no revenue, product metrics, pricing or technical details, and does not explain how the agent works or what results it produced. Only the public post text was available; the linked article, any thread or replies, and media were not read, so the mechanism and outcome of the experiment are unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public X post text was available; the linked page, thread, replies and media were not read. No product metrics, revenue, pricing or technical implementation details are given. The post does not describe outcomes, setup steps or limitations of the agent. The date comes from the post timestamp; no independent confirmation.
+
+Source: https://x.com/rahulvohra/status/2125681912522108988

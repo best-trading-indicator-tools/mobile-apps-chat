@@ -220,3 +220,59 @@ In a first-person schedule post, Oliver Brocato outlines a workday at what he ca
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; it may be truncated after the 6:00pm line. No linked media, thread or article was read. $8M has no stated metric or measurement month and no product name is given. The post is a lifestyle/schedule summary, not a detailed operational case study. The quoted revenue framing may blend sales or valuation concepts; not verified. No explicit decisions, failed experiments or frameworks are described.
 
 Source: https://x.com/oliverbrocato/status/2122435037148873133
+
+
+### Checked source follow-up (2026-11-30)
+
+Oliver Brocato posts a short year-end reflection on learning to build a hiring process and says he made many mistakes. He reports having hired about 20 people, with five quitting within five months and five fired within four months. He estimates that each of these failures cost roughly $20k in payroll, $20k in lost potential and $20k of time, totaling roughly $1m in losses. The post offers no specific hiring steps, process design, candidate criteria or remedies, so the practical takeaway is limited: he frames rapid quits and early firings as expensive hiring-process failures, but the loss figures are his own rough estimates rather than measured or audited numbers. The embedded post text may be truncated, and linked media, threads and replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; it may be truncated. Linked articles, media, threads and replies were not read. The cost figures are the author's rough per-hire estimates and total losses, not verified financials. No revenue or MRR is stated, so no revenue figure is extracted. No concrete hiring tactics, steps or process details are given. Hiring dates and the specific roles or companies involved are not stated.
+
+Source: https://x.com/oliverbrocato/status/2126782433114878096
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short post, Oliver Brocato names slowing down and staying calm as his biggest learning, while still moving with speed rather than rushing. He argues a leader needs to be grounded, deliberate and confident, because rushed, anxious energy spreads through a team, whereas a relaxed, positive demeanor becomes a resource the team can draw on. The post offers personal reflection and advice rather than a specific tactic, experiment or step-by-step method, and contains typos that were not corrected. No product, revenue or Bustem-specific detail appears.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. Post contains spelling errors; paraphrase reflects intended meaning, quotes preserve original wording. No product, revenue or Bustem-specific evidence in this post. Date taken from the post's displayed timestamp (November 29, 2026).
+
+Source: https://x.com/oliverbrocato/status/2126844592318562455
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on X, Oliver Brocato (@oliverbrocato) maps stages of a company's growth to what the founder personally handles. He describes $0–$1m as doing everything himself, $1–$5m as handling growth, marketing and sales, and $5–$10m as managing some managers. For $10m and above he says he is still figuring it out and floats the idea of bringing in a CEO. The post gives no product name and no technical or operational detail behind the stages. It is a personal observation, not a tested framework, and the last stage is explicitly unresolved rather than a recommendation. The takeaway is the transition from doing the work to managing managers, with the CEO question left open.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; linked media, threads and replies were not read. No product or company is named, so the figures cannot be tied to Bustem, Tabs or StudyBuddy. The $0–$10m values describe founder role stages, not a measured company revenue with a stated metric or month. The top stage is explicitly undecided, so it is not a tested recommendation. No technical, operational or outcome details accompany the stages.
+
+Source: https://x.com/oliverbrocato/status/2126057405729694090
+
+
+### Checked source follow-up (2026-11-30)
+
+Oliver Brocato argues that moving between a high-level view and close detail is essential: staying too abstract can breed paranoia, fear and second-guessing, while staying too deep in the weeds can mean working on the wrong thing. He states that at the end of this year he will plan 2027 quarter by quarter, and the visible post text is cut off after noting a team onsite. The post gives no tactics, results or evidence for why this split works, and the quoted text ends mid-sentence, so his full plan and any team details are unknown.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; linked articles, media, threads and replies were not read. The post text is truncated mid-sentence, so the full plan and team details are unknown. No specific tactics, outcomes or evidence are given for the zoom-out/zoom-in advice. Revenue is not mentioned; no product or metric data is provided.
+
+Source: https://x.com/oliverbrocato/status/2125605445805195726
+
+
+### Checked source follow-up (2026-11-30)
+
+In this post, Oliver Brocato sets out a list of personal goals rather than describing Bustem or its business. The goals cover four areas: accumulating cash and recurring revenue toward eight figures, reaching under 12% body fat through a daily diet of eggs and meal prep, strength targets of a 225 bench and 405 deadlift with heavy lifting five times a week, and improving charisma by talking to experienced people in person. The post is cut off mid-sentence, so the full list is not visible. It contains no product tactics, steps, failed experiments, revenue figures or causal claims, and none of the targets are presented as achieved results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded X post text is truncated mid-sentence, so the full list is unknown. Linked articles, media, threads and replies were not read. The post gives no methods, timeframes, results or evidence that any target was achieved. The '8 figures' figure is an aspiration, with no currency, metric or measurement period stated. No Bustem, Tabs or StudyBuddy business specifics appear in the available text.
+
+Source: https://x.com/oliverbrocato/status/2125032402624098432
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on X, Oliver Brocato says he does not envy founders who sell one-time products, because their reported revenue returns to zero each month and they must start over. He contrasts that with a recurring revenue model where cash compounds, and states that the size of a founder's top-line figure does not change his view. The post does not name a company or product, give any sales figures, or describe a specific experiment or tactic; it offers a general preference for recurring models over one-time sales. The embedded text was marked as potentially truncated, and linked articles, media, threads and replies were not reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Author and date come from the embedded X post text, which was flagged as possibly truncated. No product, company or sales figure is named, so this cannot be tied to Bustem, Tabs or StudyBuddy. No linked articles, media, threads or replies were reviewed. The post is an opinion about business models, not a reported decision or experiment.
+
+Source: https://x.com/oliverbrocato/status/2124305864333131877
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short X post, Oliver Brocato lists team-bonding activities he values: five-star dinners, daytime video games, one-on-one lunches and sending memes. He jokes that these are not taught at Harvard, and asserts—without data or explanation—that they will literally increase revenue and profit. The post offers no figures, causal mechanism, product context, or implementation detail tying the practices to Bustem, Tabs or StudyBuddy; it is a generic opinion about culture rather than a documented tactic, experiment or result.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media, threads and replies were not read. No data, mechanism or product context supports the revenue and profit claim; it is an unsupported assertion. The evidence quote is a contiguous 9-word excerpt; total quoted words across summary and evidence remain within 25. The post does not connect the activities to Bustem specifically, so relevance to the founder's product work is loose.
+
+Source: https://x.com/oliverbrocato/status/2127205218928689492

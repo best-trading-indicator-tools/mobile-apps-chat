@@ -303,3 +303,67 @@ Jack Friks published a short post claiming he would show how to win $100,000 wit
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Transcription provider failed or timed out; reservation retained; no automatic paid retry; only the post text was read. Limits: Only the embedded post text was read; the attached image/video and any thread or replies were not read. The four steps are not in the supplied text, so the method cannot be described or evaluated. The $100,000 figure is a stated goal of a challenge, not company revenue; it must not be treated as revenue. The posted date is taken from the page text and may not reflect timezone or actual publication edits.
 
 Source: https://x.com/jackfriks/status/2122313749193195663
+
+
+### Checked source follow-up (2026-11-30)
+
+In a post on his own X account, Jack Friks says his startup surpassed $69k MRR, tying the milestone to Black Friday week. The post does not name which product the figure covers, give the metric definition or measurement period beyond the post date, or provide any cohort, churn or growth breakdown. A screenshot is referenced but not readable here. No operational decisions, tactics, failed experiments or limitations are stated beyond the revenue milestone. Only the post text was available, so this cannot support detailed claims about Post Bridge, Lovelee or Curiosity Quench, nor conclusions about how the revenue was achieved.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; linked articles, media, threads and replies were not read. The attached screenshot was not readable, so supporting details of the revenue claim are unverified. The post does not name which product or products the $69k MRR covers. MRR measurement method and exact time of measurement are unstated. No tactics, decisions or failed experiments are described. The single-post text is brief and may be truncated.
+
+Source: https://x.com/jackfriks/status/2125587682013093902
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Jack Friks announced that a sale had gone live on annual plans, offering 40% off, and linked to a page. The post identifies no product by name, so it cannot be tied specifically to Post Bridge, Lovelee or Curiosity Quench from this text alone. It gives no revenue figures, pricing baseline, sales volume, duration, plan tiers or outcome, and offers no explanation of why the discount was run or how it performed. The only concrete details are the sale status, that it applies to annual plans, and the 40% discount. The linked page, any thread, replies and attached media were not read, so the terms and checkout details remain unverified. Treat this as an announcement of a promotional decision rather than evidence of results, and do not infer revenue, conversion or retention from it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text only; linked page, thread, replies and media were not read. No product is named, so the sale cannot be attributed to a specific app. No revenue, sales volume, conversion or duration is stated. The 40% discount is a promotion detail, not a revenue metric. Single short post offers no explanation of rationale or outcomes.
+
+Source: https://x.com/jackfriks/status/2125587718776225930
+
+
+### Checked source follow-up (2026-11-30)
+
+In a post on his own X account, Jack Friks announced a Black Friday promotion for Post Bridge: 40% off the first year on yearly plans, priced at $234 for the year instead of $390, with no coupon required, ending December 2nd. He describes the product as scheduling posts to TikTok, Instagram, YouTube, X, LinkedIn and five more platforms from one place. The post also includes two t.co links whose destinations were not opened. Practical takeaway: the stated offer structure is a first-year-only yearly discount, which means the quoted $234 is a promotional plan price rather than a revenue figure. The text gives no customer, conversion or revenue data, and it does not establish the regular renewal price after year one beyond the $390 list figure.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X embedded post text was read; linked articles, media, threads, replies and the t.co destinations were not opened. The $234 and $390 figures are plan prices in a sale, not revenue, MRR or ARR, so no revenue figure was extracted. The post does not state what the review period is, so no measurement month can be supported. No subscriber count, conversion rate or sales results appear in the post. Renewal or post-promotion pricing is not stated.
+
+Source: https://x.com/jackfriks/status/2126701070957326439
+
+
+### Checked source follow-up (2026-11-30)
+
+Jack Friks wrote a short post saying he had changed his mind and that he is comfortable with an unspecified number shown in linked media. The post gives no product, currency, metric, period or explanation, and the linked image and destination were not read. It therefore does not establish any product decision, tactic or revenue figure; its only usable content is that Friks says he is content with a number he has not described in text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The number is only in an attached image and link that were not read. No product, currency, metric or period is stated in the post text. No tactics, experiments or reasoning are given. The post may be truncated. The date shown is in the future relative to typical crawl times and is taken as displayed.
+
+Source: https://x.com/jackfriks/status/2125938666279170175
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short video, Jack Friks recaps the $100K Hackathon he runs: after a review of the leaderboard, someone he calls Jackie was disqualified because the earlier product's work predated the start date, so he was asked to begin again. According to Friks and the on-screen leaderboard, that entrant returned with a new product and was again ranked first, with roughly $16.5K shown. Friks says several standings are unverified and will be audited when the event ends, and explains the revised prize structure (cash for the top ten, Apple devices for the next two) while inviting viewers to enter.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 6s, 11.9s, 17.9s, 23.8s, 29.8s, 35.7s, 41.7s, 47.6s, 53.6s, 59.5s, 65.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The $16K+ figure refers to another competitor (Jacky Chou) shown on-screen, not to Jack Friks or his apps. The transcript attributes the disqualification-rule explanation to Friks, but the OCR post is from Marc Lou, so speaker attribution for that rule is not fully clear. The leaderboard figures were described as not yet verified or audited. Numbers differ between the spoken audio (~$16,000) and OCR (~$16,562 / $16,004) and no measurement month is stated. Frames were sampled, not fully viewed, and OCR contains garbled text.
+
+Source: https://x.com/jackfriks/status/2125705243170164754
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short first-party X post, Jack Friks invites people to join for free and attempt to take "jacky's 1st place spot" in an unspecified competition. He states that places first through tenth pay out cash and thanks @higgsfield_ai, with a link that was not read. The post does not name the contest, its timeframe, the cash amounts, the scoring method, or the products involved, so no tactic or result can be drawn beyond the invitation and the stated prize structure. Because the linked material and any thread or replies were not reviewed, the competition's rules and any actual winnings or rankings remain unknown.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked content, media, thread and replies were not examined. No contest name, prize amounts, dates or rules appear in the post text. No revenue, product performance or founder tactics are stated, so no revenue figure can be supported. Whether Jack Friks currently holds first place is only implied by the post's wording.
+
+Source: https://x.com/jackfriks/status/2125705244768088192
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Jack Friks announced that the prize pool for a $100k hackathon had grown by 50% to $150,000, crediting sponsor @higgsfield. The post names no specific hackathon, product, judging criteria, timeline, or participant details, and it gives no information about how the additional prize money is allocated. It does not connect the hackathon to Post Bridge, Lovelee, or Curiosity Quench, nor does it describe his tactics, experiments, or decisions beyond the sponsorship arrangement itself. The practical takeaway is only that sponsorship can increase a prize pool; the text provides no actionable steps for securing such a sponsor or running a hackathon. Only the public embedded post text was available, so the linked media was not reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked media and any quoted post were not read. The hackathon's name, organizer, rules, and dates are not stated, so the event cannot be identified. No connection is drawn between the hackathon and Jack Friks's own products. The post gives no sponsor-acquisition tactics or operational details.
+
+Source: https://x.com/jackfriks/status/2126337071539224748
+
+
+### Checked source follow-up (2026-11-30)
+
+Jack Friks posted on his own X account that he is taking a break from Twitter and from public build-in-public updates for a while. He said he would return with an update once he feels there is something worth reporting. The post gives no reason for the pause, no app names, no metrics and no detailed tactics or outcome, and it commits to no schedule for resuming. Its practical takeaway is only that he chose to pause public posting and defer sharing until there is meaningful news. The only content available was the embedded post text; linked media, threads and any linked articles were not reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked media, articles, threads and replies were not examined. No products, revenue, tactics, failed experiments or outcomes were described. No reason was given for the posting pause and no resume date was set. The statement is about Twitter/build-in-public posting, not a product or business decision.
+
+Source: https://x.com/jackfriks/status/2125706019867386334

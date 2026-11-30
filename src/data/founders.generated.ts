@@ -816,6 +816,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Starter Story: I Spent 24 Hours With iOS Millionaires (Cal AI co-founders)",
         "url": "https://starterstory.com/stories/i-spent-24-hours-with-ios-millionaires",
         "type": "article"
+      },
+      {
+        "title": "Photo calorie app Cal AI, downloaded over a million times, was built by two teenagers",
+        "url": "https://techcrunch.com/2025/03/16/photo-calorie-app-cal-ai-downloaded-over-a-million-times-was-built-by-two-teenagers/?guccounter=1",
+        "type": "article"
       }
     ],
     "library": [
@@ -986,6 +991,28 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "acquisition"
         ]
+      },
+      {
+        "id": "767afed80e6a1145",
+        "title": "Photo calorie app Cal AI, downloaded over a million times, was built by two teenagers",
+        "url": "https://techcrunch.com/2025/03/16/photo-calorie-app-cal-ai-downloaded-over-a-million-times-was-built-by-two-teenagers/?guccounter=1",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2025-03-16",
+        "topics": [
+          "Cal AI",
+          "Henry Langmack",
+          "co-founder",
+          "photo calorie tracking",
+          "multi-model AI",
+          "RAG",
+          "teen founders",
+          "unverified revenue claims",
+          "ai",
+          "revenue",
+          "retention"
+        ]
       }
     ]
   },
@@ -1118,6 +1145,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "X post: hiring an engineer for RL environments and model deployments, citing 12 B300 nodes serving 500k DAU",
         "url": "https://x.com/blakeandersonw/status/2123846392204427716",
+        "type": "x"
+      },
+      {
+        "title": "Blake Anderson on Eco acquiring its own compute and a 2027 goal of removing external dependencies",
+        "url": "https://x.com/blakeandersonw/status/2127224217511051706",
         "type": "x"
       }
     ],
@@ -1951,6 +1983,24 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "b11a37fec255ede4",
+        "title": "Blake Anderson on Eco acquiring its own compute and a 2027 goal of removing external dependencies",
+        "url": "https://x.com/blakeandersonw/status/2127224217511051706",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "self-hosted compute",
+          "agents",
+          "inference",
+          "Mac mini",
+          "B300",
+          "Cloudflare",
+          "infrastructure dependency"
+        ]
       }
     ]
   },
@@ -2409,6 +2459,16 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Jake Mor: shipped full analytics feature in three prompts without running locally, crediting @boatdotdev",
         "url": "https://x.com/jakemor/status/2123893448700834001",
+        "type": "x"
+      },
+      {
+        "title": "Jake Mor on building Function Voice 1 and its #1 dictation API ranking",
+        "url": "https://x.com/jakemor/status/2125676670350675985",
+        "type": "x"
+      },
+      {
+        "title": "Jake Mor on X: version 1.3 and upcoming 1.4 changes for an unnamed function/app",
+        "url": "https://x.com/jakemor/status/2126131762363330598",
         "type": "x"
       }
     ],
@@ -3227,6 +3287,45 @@ export const FOUNDERS: Founder[] = [
           "prompt-based development",
           "no local testing",
           "Superwall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "d0a28b2177dd7a44",
+        "title": "Jake Mor on building Function Voice 1 and its #1 dictation API ranking",
+        "url": "https://x.com/jakemor/status/2125676670350675985",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "dictation app",
+          "Function Voice 1",
+          "product launch",
+          "competitive positioning",
+          "benchmark claim",
+          "Jake Mor",
+          "pricing",
+          "revenue",
+          "launch"
+        ]
+      },
+      {
+        "id": "d83ca9b4f920b149",
+        "title": "Jake Mor on X: version 1.3 and upcoming 1.4 changes for an unnamed function/app",
+        "url": "https://x.com/jakemor/status/2126131762363330598",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "product release notes",
+          "voice input",
+          "LLM rewrite pass",
+          "localization",
+          "keyboard recording",
+          "iOS",
+          "product",
           "revenue"
         ]
       }
@@ -4327,6 +4426,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Alex Slater on filming a 6+ hour video answering app-building and scaling questions",
         "url": "https://x.com/aslater/status/2122332049105104981",
         "type": "x"
+      },
+      {
+        "title": "Dazed interview: Alex Slater on founding Quittr, its self-designed features, a user-data breach and influencer marketing",
+        "url": "https://dazeddigital.com/life-culture/article/70018/1/quitting-porn-addiction-self-improvement-young-men-quittr-app",
+        "type": "article"
       }
     ],
     "library": [
@@ -5758,6 +5862,28 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "experiment",
           "product"
+        ]
+      },
+      {
+        "id": "59e46f625195733b",
+        "title": "Dazed interview: Alex Slater on founding Quittr, its self-designed features, a user-data breach and influencer marketing",
+        "url": "https://dazeddigital.com/life-culture/article/70018/1/quitting-porn-addiction-self-improvement-young-men-quittr-app",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-03-31",
+        "topics": [
+          "porn addiction recovery app",
+          "Quittr founding",
+          "app features",
+          "data breach response",
+          "influencer marketing",
+          "audience segmentation",
+          "subscriber growth",
+          "self-improvement culture",
+          "ai",
+          "creator",
+          "revenue"
         ]
       }
     ]
@@ -7609,6 +7735,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Lucas questions whether many low-view TikToks equal one high-view video in conversion",
         "url": "https://x.com/lukecarry_/status/2122595900564591017",
         "type": "x"
+      },
+      {
+        "title": "X post: Lucas in Bangkok meeting consumer builders",
+        "url": "https://x.com/lukecarry_/status/2125946011160072599",
+        "type": "x"
+      },
+      {
+        "title": "Lucas argues now is a good time to launch a business serving builders of internal tools",
+        "url": "https://x.com/lukecarry_/status/2125665939144491284",
+        "type": "x"
       }
     ],
     "library": [
@@ -8355,6 +8491,42 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "f8cd375775f1e927",
+        "title": "X post: Lucas in Bangkok meeting consumer builders",
+        "url": "https://x.com/lukecarry_/status/2125946011160072599",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "networking",
+          "meetups",
+          "Bangkok",
+          "consumer apps",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "24529bd1fb6e91c2",
+        "title": "Lucas argues now is a good time to launch a business serving builders of internal tools",
+        "url": "https://x.com/lukecarry_/status/2125665939144491284",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "scraping at scale",
+          "internal tools",
+          "custom CRM",
+          "outreach automation",
+          "startup timing",
+          "commoditization",
+          "product",
+          "pricing"
+        ]
       }
     ]
   },
@@ -8821,6 +8993,21 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Ernesto Lopez: 400k+ Instagram views in 30 days using Heygen Avatar 6 with no videos recorded",
         "url": "https://x.com/ErnestoSOFTWARE/status/2122740899696230513",
+        "type": "x"
+      },
+      {
+        "title": "Ernesto Lopez: UGC program produced 150M+ views in under 3 months, 18,000+ videos and $100,000 paid to creators (post truncated)",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2125465716522381513",
+        "type": "x"
+      },
+      {
+        "title": "Ernesto Lopez - step 1: open the ElevenLabs app and tap Add Captions on any video s...",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2125466316585025782",
+        "type": "x"
+      },
+      {
+        "title": "Ernesto Lopez - We are building a $5M/mo SAAS (post text: lost a $150k/mo app to an Apple ban; bought 8 phones, TikTok 60 and Instagram 40 accounts)",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2126813537544569263",
         "type": "x"
       }
     ],
@@ -9545,6 +9732,62 @@ export const FOUNDERS: Founder[] = [
           "product",
           "pricing"
         ]
+      },
+      {
+        "id": "d730b82450741e3c",
+        "title": "Ernesto Lopez: UGC program produced 150M+ views in under 3 months, 18,000+ videos and $100,000 paid to creators (post truncated)",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2125465716522381513",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "UGC program",
+          "virality",
+          "creator payouts",
+          "B2C apps",
+          "growth experiments",
+          "paid creators",
+          "creator",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "c642748d5c295e87",
+        "title": "Ernesto Lopez - step 1: open the ElevenLabs app and tap Add Captions on any video s...",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2125466316585025782",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "caption editing",
+          "ElevenLabs",
+          "A/B testing",
+          "video styles",
+          "short-form content",
+          "revenue"
+        ]
+      },
+      {
+        "id": "1de637bbc4a6c7fc",
+        "title": "Ernesto Lopez - We are building a $5M/mo SAAS (post text: lost a $150k/mo app to an Apple ban; bought 8 phones, TikTok 60 and Instagram 40 accounts)",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2126813537544569263",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "account scaling",
+          "TikTok",
+          "Instagram",
+          "multi-phone setup",
+          "Apple ban",
+          "self-reported revenue",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -9638,6 +9881,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Post fragment on paying creators by views while directing them to high-converting formats",
         "url": "https://x.com/jayvraavi/status/2123583612528583082",
+        "type": "x"
+      },
+      {
+        "title": "X post arguing founders shouldn't let shyness stop them from posting daily short video",
+        "url": "https://x.com/jayvraavi/status/2124994585793351881",
         "type": "x"
       }
     ],
@@ -10034,6 +10282,25 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "48679a59fe90c230",
+        "title": "X post arguing founders shouldn't let shyness stop them from posting daily short video",
+        "url": "https://x.com/jayvraavi/status/2124994585793351881",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "founder content",
+          "short-form video",
+          "TikTok",
+          "personal branding",
+          "fear of visibility",
+          "daily posting",
+          "experiment",
+          "revenue"
+        ]
       }
     ]
   },
@@ -10108,6 +10375,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Since launching in late June, my bootstrapped consumer app has gotten over 120K downloads and over $30K in revenue last month. Our main growth channel was through TikTok UGC",
         "url": "https://linkedin.com/posts/michael-que_since-launching-in-late-june-my-bootstrapped-activity-7399942606677536768-R0GK",
         "type": "article"
+      },
+      {
+        "title": "X post: vibe-coded career coach with quiz funnel allegedly makes millions; Que surprised users skip Claude/ChatGPT",
+        "url": "https://x.com/michaelque22/status/2126271086954439103",
+        "type": "x"
       }
     ],
     "library": [
@@ -10717,6 +10989,26 @@ export const FOUNDERS: Founder[] = [
           "ugc",
           "acquisition"
         ]
+      },
+      {
+        "id": "da589661a903f23a",
+        "title": "X post: vibe-coded career coach with quiz funnel allegedly makes millions; Que surprised users skip Claude/ChatGPT",
+        "url": "https://x.com/michaelque22/status/2126271086954439103",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "quiz funnel",
+          "AI career coach",
+          "consumer AI",
+          "vibe coding",
+          "distribution",
+          "third-party revenue claim",
+          "product",
+          "pricing",
+          "revenue"
+        ]
       }
     ]
   },
@@ -10824,6 +11116,16 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Nikita Bier: single-thread-of-the-economy comment on forgotten subscription cancellations and idle cash",
         "url": "https://x.com/nikitabier/status/2124613622588707018",
+        "type": "x"
+      },
+      {
+        "title": "Nikita Bier on agent apps being blocked because their browser emitted basic bot-detection signals",
+        "url": "https://x.com/nikitabier/status/2126734812371369984",
+        "type": "x"
+      },
+      {
+        "title": "Nikita Bier on finishing a Claude-built smart dog door",
+        "url": "https://x.com/nikitabier/status/2126848644020318491",
         "type": "x"
       }
     ],
@@ -11420,6 +11722,40 @@ export const FOUNDERS: Founder[] = [
           "product",
           "experiment"
         ]
+      },
+      {
+        "id": "4b4c648e0a3f51ab",
+        "title": "Nikita Bier on agent apps being blocked because their browser emitted basic bot-detection signals",
+        "url": "https://x.com/nikitabier/status/2126734812371369984",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "AI agents",
+          "bot detection",
+          "web browsing",
+          "anti-bot signals",
+          "debugging",
+          "revenue"
+        ]
+      },
+      {
+        "id": "2a638340169b0aaa",
+        "title": "Nikita Bier on finishing a Claude-built smart dog door",
+        "url": "https://x.com/nikitabier/status/2126848644020318491",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "hardware",
+          "smart home",
+          "dog door",
+          "Claude",
+          "build in public",
+          "revenue"
+        ]
       }
     ]
   },
@@ -11559,6 +11895,46 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Post promising a four-step method to win $100,000 in 30 days",
         "url": "https://x.com/jackfriks/status/2122313749193195663",
+        "type": "x"
+      },
+      {
+        "title": "Jack Friks on X: startup passed $69k MRR during Black Friday week",
+        "url": "https://x.com/jackfriks/status/2125587682013093902",
+        "type": "x"
+      },
+      {
+        "title": "X post: annual-plan sale is live at 40% off",
+        "url": "https://x.com/jackfriks/status/2125587718776225930",
+        "type": "x"
+      },
+      {
+        "title": "Jack Friks: Post Bridge Black Friday sale, 40% off first year ($234 vs $390), ends Dec 2",
+        "url": "https://x.com/jackfriks/status/2126701070957326439",
+        "type": "x"
+      },
+      {
+        "title": "Jack Friks post referencing an unspecified number",
+        "url": "https://x.com/jackfriks/status/2125938666279170175",
+        "type": "x"
+      },
+      {
+        "title": "jack friks - this guy made $16k in 4 days with a brand new business even though w...",
+        "url": "https://x.com/jackfriks/status/2125705243170164754",
+        "type": "x"
+      },
+      {
+        "title": "X post inviting people to join a free competition and try to beat Jacky's first place spot",
+        "url": "https://x.com/jackfriks/status/2125705244768088192",
+        "type": "x"
+      },
+      {
+        "title": "Hackathon prize pool raised to $150,000 with sponsorship from Higgsfield",
+        "url": "https://x.com/jackfriks/status/2126337071539224748",
+        "type": "x"
+      },
+      {
+        "title": "Jack Friks tweet: pausing Twitter and build-in-public posting until there is something worth sharing",
+        "url": "https://x.com/jackfriks/status/2125706019867386334",
         "type": "x"
       }
     ],
@@ -12253,6 +12629,146 @@ export const FOUNDERS: Founder[] = [
           "experiment",
           "revenue"
         ]
+      },
+      {
+        "id": "473e2ada9ef48979",
+        "title": "Jack Friks on X: startup passed $69k MRR during Black Friday week",
+        "url": "https://x.com/jackfriks/status/2125587682013093902",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "revenue milestone",
+          "MRR",
+          "indie startups",
+          "Black Friday",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "e687b7905cbdde36",
+        "title": "X post: annual-plan sale is live at 40% off",
+        "url": "https://x.com/jackfriks/status/2125587718776225930",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "annual plans",
+          "discount promotion",
+          "pricing",
+          "sale announcement",
+          "indie apps",
+          "product",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "23a0b16edb02ed13",
+        "title": "Jack Friks: Post Bridge Black Friday sale, 40% off first year ($234 vs $390), ends Dec 2",
+        "url": "https://x.com/jackfriks/status/2126701070957326439",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "Post Bridge",
+          "Black Friday pricing",
+          "annual plans",
+          "scheduling",
+          "social media",
+          "promotion",
+          "product",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "98f492f7eced392b",
+        "title": "Jack Friks post referencing an unspecified number",
+        "url": "https://x.com/jackfriks/status/2125938666279170175",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "unspecified metric",
+          "no actionable detail",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "03609bf4d005478f",
+        "title": "jack friks - this guy made $16k in 4 days with a brand new business even though w...",
+        "url": "https://x.com/jackfriks/status/2125705243170164754",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "$100K hackathon",
+          "competition rules",
+          "disqualification",
+          "leaderboard",
+          "prize structure",
+          "revenue verification",
+          "product"
+        ]
+      },
+      {
+        "id": "453c19e00ccbb6b4",
+        "title": "X post inviting people to join a free competition and try to beat Jacky's first place spot",
+        "url": "https://x.com/jackfriks/status/2125705244768088192",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "competition",
+          "cash prizes",
+          "higgsfield_ai",
+          "X post",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "275f1d3d22d05dcc",
+        "title": "Hackathon prize pool raised to $150,000 with sponsorship from Higgsfield",
+        "url": "https://x.com/jackfriks/status/2126337071539224748",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "hackathon",
+          "prize pool",
+          "sponsorship",
+          "Higgsfield",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "f376dcb40bc0cfeb",
+        "title": "Jack Friks tweet: pausing Twitter and build-in-public posting until there is something worth sharing",
+        "url": "https://x.com/jackfriks/status/2125706019867386334",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "build in public",
+          "Twitter break",
+          "posting cadence",
+          "communication hiatus",
+          "revenue",
+          "product"
+        ]
       }
     ]
   },
@@ -12417,6 +12933,21 @@ export const FOUNDERS: Founder[] = [
         "title": "You need an app store backup plan",
         "url": "https://youtube.com/watch?v=F0CfKsyNERY",
         "type": "youtube"
+      },
+      {
+        "title": "Did Apple kill app flipping?",
+        "url": "https://youtube.com/watch?v=vLAfxiuZP4E",
+        "type": "youtube"
+      },
+      {
+        "title": "X post questioning whether Apple ended app flipping and noting an inverse earnings-to-value pattern",
+        "url": "https://x.com/adamlyttleapps/status/2127185288590147838",
+        "type": "x"
+      },
+      {
+        "title": "Adam Lyttle: found a zero-competition keyword he won't disclose to avoid copycats",
+        "url": "https://x.com/adamlyttleapps/status/2125783631385985196",
+        "type": "x"
       }
     ],
     "mentoring": {
@@ -13026,6 +13557,67 @@ export const FOUNDERS: Founder[] = [
           "brand",
           "revenue"
         ]
+      },
+      {
+        "id": "4ea074a9f0fd7ca4",
+        "title": "Did Apple kill app flipping?",
+        "url": "https://youtube.com/watch?v=vLAfxiuZP4E",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "app flipping",
+          "acquisition multiples",
+          "due diligence",
+          "Apple App Store risk",
+          "AI competition",
+          "TrustMRR",
+          "Flippa",
+          "compliance",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "5f0a18dc235d83b0",
+        "title": "X post questioning whether Apple ended app flipping and noting an inverse earnings-to-value pattern",
+        "url": "https://x.com/adamlyttleapps/status/2127185288590147838",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "app flipping",
+          "app valuation",
+          "Apple policy",
+          "acquisition multiples",
+          "indie apps",
+          "experiment",
+          "pricing",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "d29f541a0195f2d3",
+        "title": "Adam Lyttle: found a zero-competition keyword he won't disclose to avoid copycats",
+        "url": "https://x.com/adamlyttleapps/status/2125783631385985196",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "keyword research",
+          "niche selection",
+          "competition",
+          "indie apps",
+          "secrecy",
+          "ads",
+          "revenue",
+          "product",
+          "experiment"
+        ]
       }
     ]
   },
@@ -13225,6 +13817,51 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Post: “Apps are genuinely Ecom 2.0”",
         "url": "https://x.com/GeorgeLampro20/status/2123239924950356388",
+        "type": "x"
+      },
+      {
+        "title": "Post projecting $150k in November versus a prior $17k/mo figure",
+        "url": "https://x.com/GeorgeLampro20/status/2127293200553632032",
+        "type": "x"
+      },
+      {
+        "title": "George Lampropoulos: 'Almost a $7k day' X post",
+        "url": "https://x.com/GeorgeLampro20/status/2127291543333593349",
+        "type": "x"
+      },
+      {
+        "title": "X post: just crossed 300k downloads",
+        "url": "https://x.com/GeorgeLampro20/status/2126225668333601098",
+        "type": "x"
+      },
+      {
+        "title": "Post: boxing version of Wrestle AI consistently in sports top 50",
+        "url": "https://x.com/GeorgeLampro20/status/2125326485217329474",
+        "type": "x"
+      },
+      {
+        "title": "Post claiming two competitors' apps failed, with a link to advice on beating better-funded rivals",
+        "url": "https://x.com/GeorgeLampro20/status/2125321545560240545",
+        "type": "x"
+      },
+      {
+        "title": "X post: competitor raised $1m then copied his app; his apps have 3000 reviews vs their 2",
+        "url": "https://x.com/GeorgeLampro20/status/2125457809105899645",
+        "type": "x"
+      },
+      {
+        "title": "X post hiring part-time on-camera help in NY for his boxing app",
+        "url": "https://x.com/GeorgeLampro20/status/2127195511077892537",
+        "type": "x"
+      },
+      {
+        "title": "Post listing three tactics for making AI-generated ads (X post)",
+        "url": "https://x.com/GeorgeLampro20/status/2126050301404713086",
+        "type": "x"
+      },
+      {
+        "title": "George Lampropoulos - Here’s some social proof to go with this advice 👇  Also if you want me m...",
+        "url": "https://x.com/GeorgeLampro20/status/2126051364102926682",
         "type": "x"
       }
     ],
@@ -14130,6 +14767,178 @@ export const FOUNDERS: Founder[] = [
           "brand",
           "paywall"
         ]
+      },
+      {
+        "id": "f15c0025b2300dea",
+        "title": "Post projecting $150k in November versus a prior $17k/mo figure",
+        "url": "https://x.com/GeorgeLampro20/status/2127293200553632032",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "revenue projection",
+          "combat sports AI",
+          "X post",
+          "baseline revenue",
+          "revenue",
+          "experiment"
+        ]
+      },
+      {
+        "id": "b2469b308550bfb4",
+        "title": "George Lampropoulos: 'Almost a $7k day' X post",
+        "url": "https://x.com/GeorgeLampro20/status/2127291543333593349",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "revenue",
+          "combat sports AI apps",
+          "self-reported metrics",
+          "X post",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "052ec50eaae45c8a",
+        "title": "X post: just crossed 300k downloads",
+        "url": "https://x.com/GeorgeLampro20/status/2126225668333601098",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "downloads milestone",
+          "combat sports AI apps",
+          "Wrestle AI",
+          "Brawler",
+          "Fight AI",
+          "X post",
+          "revenue",
+          "acquisition",
+          "product"
+        ]
+      },
+      {
+        "id": "6d5e76c8ddddc44d",
+        "title": "Post: boxing version of Wrestle AI consistently in sports top 50",
+        "url": "https://x.com/GeorgeLampro20/status/2125326485217329474",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Wrestle AI",
+          "boxing app",
+          "sports rankings",
+          "competitive positioning",
+          "app launch",
+          "ai",
+          "revenue",
+          "product",
+          "retention"
+        ]
+      },
+      {
+        "id": "7ff9464b474fd068",
+        "title": "Post claiming two competitors' apps failed, with a link to advice on beating better-funded rivals",
+        "url": "https://x.com/GeorgeLampro20/status/2125321545560240545",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "competitors",
+          "copycats",
+          "funding",
+          "legal threats",
+          "app failure",
+          "combat sports AI",
+          "revenue"
+        ]
+      },
+      {
+        "id": "d1b446940b6f81b9",
+        "title": "X post: competitor raised $1m then copied his app; his apps have 3000 reviews vs their 2",
+        "url": "https://x.com/GeorgeLampro20/status/2125457809105899645",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "competition",
+          "fundraising",
+          "product quality",
+          "user research",
+          "app reviews",
+          "sports apps",
+          "copycats",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "42119fa00a27d6d7",
+        "title": "X post hiring part-time on-camera help in NY for his boxing app",
+        "url": "https://x.com/GeorgeLampro20/status/2127195511077892537",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "hiring",
+          "part-time role",
+          "on-camera marketing",
+          "boxing app",
+          "New York",
+          "software marketing",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "578e43c7c328f640",
+        "title": "Post listing three tactics for making AI-generated ads (X post)",
+        "url": "https://x.com/GeorgeLampro20/status/2126050301404713086",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "AI ad creative",
+          "ad fatigue",
+          "viral video repurposing",
+          "ad scripts and hooks",
+          "paid social",
+          "ai",
+          "ads",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "c379345cb5183eea",
+        "title": "George Lampropoulos - Here’s some social proof to go with this advice 👇  Also if you want me m...",
+        "url": "https://x.com/GeorgeLampro20/status/2126051364102926682",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "paid ads",
+          "creative comparison",
+          "cost per acquisition",
+          "social proof",
+          "fitness app marketing",
+          "hook testing",
+          "acquisition",
+          "brand",
+          "product",
+          "ads"
+        ]
       }
     ]
   },
@@ -14258,6 +15067,46 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "X post listing \"correct answers\" for generating $15k/mo with apps",
         "url": "https://x.com/MaxHirsch13/status/2122751981064171798",
+        "type": "x"
+      },
+      {
+        "title": "Max Hirsch on hiring a 16-year-old from abroad as CTO of Maxed AI",
+        "url": "https://x.com/MaxHirsch13/status/2125585302643163284",
+        "type": "x"
+      },
+      {
+        "title": "Max Hirsch alleges a competitor copied Maxed AI ads and AI-altered a podcast video to say its name instead",
+        "url": "https://x.com/MaxHirsch13/status/2125406036282499531",
+        "type": "x"
+      },
+      {
+        "title": "Post: Use PostHog drop-off monitoring to shorten mobile onboarding",
+        "url": "https://x.com/MaxHirsch13/status/2127248202105561388",
+        "type": "x"
+      },
+      {
+        "title": "Post on creating a mobile app onboarding experience",
+        "url": "https://x.com/MaxHirsch13/status/2126007577972773348",
+        "type": "x"
+      },
+      {
+        "title": "Max Hirsch asks whether $100k means actual revenue or MRR, preferring real cash over cancellable subscriptions",
+        "url": "https://x.com/MaxHirsch13/status/2126394371679412489",
+        "type": "x"
+      },
+      {
+        "title": "max - There are two ways to go broke both financially and mentally: drugs a...",
+        "url": "https://x.com/MaxHirsch13/status/2125758160036114592",
+        "type": "x"
+      },
+      {
+        "title": "max - It’s a good day to be a bad motherfucker. Do hard shit. Build that app. You won’t regret it.",
+        "url": "https://x.com/MaxHirsch13/status/2125637402408394813",
+        "type": "x"
+      },
+      {
+        "title": "max - You are throwing your money in the trash. Today, my dad shares his SLEEPER ways to save money",
+        "url": "https://x.com/MaxHirsch13/status/2125379994495160741",
         "type": "x"
       }
     ],
@@ -16037,6 +16886,159 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "revenue"
         ]
+      },
+      {
+        "id": "b52ec526283f99ac",
+        "title": "Max Hirsch on hiring a 16-year-old from abroad as CTO of Maxed AI",
+        "url": "https://x.com/MaxHirsch13/status/2125585302643163284",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "hiring",
+          "CTO appointment",
+          "credentials",
+          "Maxed AI",
+          "founder decision-making",
+          "ai",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "ca063322317ef28d",
+        "title": "Max Hirsch alleges a competitor copied Maxed AI ads and AI-altered a podcast video to say its name instead",
+        "url": "https://x.com/MaxHirsch13/status/2125406036282499531",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "ad copying",
+          "AI voice alteration",
+          "Maxed AI",
+          "Gymmetry",
+          "founder accusation",
+          "brand assets",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "02121b8764eb3826",
+        "title": "Post: Use PostHog drop-off monitoring to shorten mobile onboarding",
+        "url": "https://x.com/MaxHirsch13/status/2127248202105561388",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "mobile onboarding",
+          "conversion optimization",
+          "PostHog",
+          "funnel drop-off",
+          "product analytics",
+          "onboarding",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "d27a7d005a0e01ee",
+        "title": "Post on creating a mobile app onboarding experience",
+        "url": "https://x.com/MaxHirsch13/status/2126007577972773348",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "mobile onboarding",
+          "mobile apps",
+          "product experience",
+          "ai",
+          "onboarding",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "b8c4b9d14c41170c",
+        "title": "Max Hirsch asks whether $100k means actual revenue or MRR, preferring real cash over cancellable subscriptions",
+        "url": "https://x.com/MaxHirsch13/status/2126394371679412489",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "actual revenue vs MRR",
+          "subscription churn skepticism",
+          "RevCat MRR",
+          "reinvestable cash",
+          "bootstrapped scaling",
+          "revenue",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "ed270a140680fc82",
+        "title": "max - There are two ways to go broke both financially and mentally: drugs a...",
+        "url": "https://x.com/MaxHirsch13/status/2125758160036114592",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "alcohol and drugs",
+          "personal finance",
+          "mental health",
+          "courage",
+          "family advice",
+          "father interview",
+          "product",
+          "ai",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a32be39bb6c6469e",
+        "title": "max - It’s a good day to be a bad motherfucker. Do hard shit. Build that app. You won’t regret it.",
+        "url": "https://x.com/MaxHirsch13/status/2125637402408394813",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "motivation",
+          "discipline",
+          "running",
+          "app building",
+          "short-form video",
+          "product",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "c8aa3d3768d7b761",
+        "title": "max - You are throwing your money in the trash. Today, my dad shares his SLEEPER ways to save money",
+        "url": "https://x.com/MaxHirsch13/status/2125379994495160741",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "personal finance",
+          "money saving",
+          "prepaid cell plans",
+          "coffee spending",
+          "Amazon price sorting",
+          "creator video",
+          "product",
+          "ai"
+        ]
       }
     ]
   },
@@ -16146,6 +17148,31 @@ export const FOUNDERS: Founder[] = [
         "title": "Adapty: Apple Killed Toggle Paywalls on iOS",
         "url": "https://adapty.io/blog/your-toggle-paywall-is-about-to-get-rejected/",
         "type": "article"
+      },
+      {
+        "title": "We Studied 78,000 Paywalls. Here’s What to Ship This Quarter",
+        "url": "https://youtube.com/watch?v=vt1UKA5jCaU",
+        "type": "youtube"
+      },
+      {
+        "title": "Burak: Claude Skills that check paywalls against Apple's guidelines before submission",
+        "url": "https://x.com/xburak/status/2125630621292679231",
+        "type": "x"
+      },
+      {
+        "title": "Burak: install Adapty skills in Claude and run /paywall-compliance to check a paywall",
+        "url": "https://x.com/xburak/status/2125630903166845368",
+        "type": "x"
+      },
+      {
+        "title": "Adapty post: Claude Skills checking paywalls against Apple's guidelines before submission",
+        "url": "https://x.com/adapty/status/2125861031482372209",
+        "type": "x"
+      },
+      {
+        "title": "Post describing paywall errors an Adapty paywall-compliance skill would flag before store submission",
+        "url": "https://x.com/david_attisaas/status/2125861866564145286",
+        "type": "x"
       }
     ],
     "library": [
@@ -16747,6 +17774,103 @@ export const FOUNDERS: Founder[] = [
           "paywall check",
           "paywall"
         ]
+      },
+      {
+        "id": "5ad8da4e29f8aa91",
+        "title": "We Studied 78,000 Paywalls. Here’s What to Ship This Quarter",
+        "url": "https://youtube.com/watch?v=vt1UKA5jCaU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "12-month commitment plans",
+          "Apple subscription billing",
+          "paywall setup",
+          "SDK 4.3",
+          "Adapty Flow Builder",
+          "vendor product claims",
+          "product",
+          "paywall",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "5119fbe926134b71",
+        "title": "Burak: Claude Skills that check paywalls against Apple's guidelines before submission",
+        "url": "https://x.com/xburak/status/2125630621292679231",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Apple App Store guidelines",
+          "paywall compliance",
+          "pre-submission review",
+          "Claude Skills",
+          "developer account risk",
+          "paywall"
+        ]
+      },
+      {
+        "id": "d06f2a1b152c5ad8",
+        "title": "Burak: install Adapty skills in Claude and run /paywall-compliance to check a paywall",
+        "url": "https://x.com/xburak/status/2125630903166845368",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Adapty skills",
+          "Claude plugins",
+          "paywall compliance",
+          "paywall review",
+          "developer tooling",
+          "pre-submission checks",
+          "paywall",
+          "revenue",
+          "pricing",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "7689905df10da727",
+        "title": "Adapty post: Claude Skills checking paywalls against Apple's guidelines before submission",
+        "url": "https://x.com/adapty/status/2125861031482372209",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywall compliance",
+          "App Store review",
+          "Claude Skills",
+          "Apple Developer account termination",
+          "pre-submission checks",
+          "Adapty",
+          "paywall",
+          "pricing",
+          "product"
+        ]
+      },
+      {
+        "id": "7b940a737b07b2ab",
+        "title": "Post describing paywall errors an Adapty paywall-compliance skill would flag before store submission",
+        "url": "https://x.com/david_attisaas/status/2125861866564145286",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "paywall compliance",
+          "restore purchases",
+          "App Store guideline 3.1.1",
+          "pre-submission review",
+          "Adapty paywall-compliance skill",
+          "paywall"
+        ]
       }
     ]
   },
@@ -16807,6 +17931,36 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "X post: category-specific share of top apps using a 'building your plan' onboarding screen",
         "url": "https://x.com/david_attisaas/status/2124193876390883339",
+        "type": "x"
+      },
+      {
+        "title": "X post: onboarding's biggest leak is screen 1, citing Adapty State of Onboarding 2026 median drop-off figures",
+        "url": "https://x.com/david_attisaas/status/2125960267892699552",
+        "type": "x"
+      },
+      {
+        "title": "David Attias: onboarding length vs. revenue per open and completion (State of Onboarding data)",
+        "url": "https://x.com/david_attisaas/status/2126685045540765830",
+        "type": "x"
+      },
+      {
+        "title": "X post: median-app onboarding funnel stats — 91.3% finish onboarding, 1.75% become paid",
+        "url": "https://x.com/david_attisaas/status/2126322654369955925",
+        "type": "x"
+      },
+      {
+        "title": "David Attias: apps collect onboarding goals then ignore them on the paywall (State of Onboarding 2026 teaser)",
+        "url": "https://x.com/david_attisaas/status/2127047429958820267",
+        "type": "x"
+      },
+      {
+        "title": "Adapty onboarding benchmarks: screen-1 dropoff, trial conversion, long flows and revenue per open",
+        "url": "https://x.com/adapty/status/2124824033455706468",
+        "type": "x"
+      },
+      {
+        "title": "X post on how onboarding length depends on app category and completion rates",
+        "url": "https://x.com/david_attisaas/status/2125289596057456975",
         "type": "x"
       }
     ],
@@ -17304,6 +18458,116 @@ export const FOUNDERS: Founder[] = [
           "utilities",
           "retention"
         ]
+      },
+      {
+        "id": "90884eb3a0ca8f93",
+        "title": "X post: onboarding's biggest leak is screen 1, citing Adapty State of Onboarding 2026 median drop-off figures",
+        "url": "https://x.com/david_attisaas/status/2125960267892699552",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "onboarding",
+          "drop-off benchmarks",
+          "first-screen friction",
+          "mobile apps",
+          "State of Onboarding 2026",
+          "funnel analysis",
+          "revenue"
+        ]
+      },
+      {
+        "id": "cf3faa7670592932",
+        "title": "David Attias: onboarding length vs. revenue per open and completion (State of Onboarding data)",
+        "url": "https://x.com/david_attisaas/status/2126685045540765830",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "onboarding",
+          "mobile apps",
+          "paywall",
+          "benchmarks",
+          "conversion",
+          "funnel metrics",
+          "monetization",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a8c6c676bf194861",
+        "title": "X post: median-app onboarding funnel stats — 91.3% finish onboarding, 1.75% become paid",
+        "url": "https://x.com/david_attisaas/status/2126322654369955925",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "onboarding",
+          "paywall",
+          "trial conversion",
+          "paid conversion",
+          "funnel metrics",
+          "mobile apps",
+          "revenue"
+        ]
+      },
+      {
+        "id": "82457d45f0c9c9b3",
+        "title": "David Attias: apps collect onboarding goals then ignore them on the paywall (State of Onboarding 2026 teaser)",
+        "url": "https://x.com/david_attisaas/status/2127047429958820267",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "onboarding",
+          "paywall personalization",
+          "goal-based messaging",
+          "benchmark report",
+          "mobile apps",
+          "paywall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "21122ccd2b64dade",
+        "title": "Adapty onboarding benchmarks: screen-1 dropoff, trial conversion, long flows and revenue per open",
+        "url": "https://x.com/adapty/status/2124824033455706468",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "onboarding",
+          "mobile apps",
+          "benchmarks",
+          "trial conversion",
+          "paywall",
+          "regional differences",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "599e0eea0bdf6268",
+        "title": "X post on how onboarding length depends on app category and completion rates",
+        "url": "https://x.com/david_attisaas/status/2125289596057456975",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "onboarding",
+          "mobile apps",
+          "health and fitness",
+          "utilities",
+          "funnel completion",
+          "benchmarks",
+          "revenue"
+        ]
       }
     ]
   },
@@ -17561,6 +18825,31 @@ export const FOUNDERS: Founder[] = [
         "title": "I've made $3M with my 36 startups",
         "url": "https://youtube.com/watch?v=RveQCVgxyjs",
         "type": "youtube"
+      },
+      {
+        "title": "Marc Lou on X: automations added to MailCheap — pick a trigger, drag emails and waits, branch on opened/clicked",
+        "url": "https://x.com/marclou/status/2125194495545504131",
+        "type": "x"
+      },
+      {
+        "title": "TrustMRR is a little over 1 year old and has the second-highest domain rating among Marc Lou's domains, after ShipFast (74)",
+        "url": "https://x.com/marclou/status/2125579762769035505",
+        "type": "x"
+      },
+      {
+        "title": "Marc Lou contrasts running MailCheap ($3,500 MRR) with DataFast ($28,000 MRR)",
+        "url": "https://x.com/marclou/status/2125919752631796083",
+        "type": "x"
+      },
+      {
+        "title": "Marc Lou announces a hackathon prize pool grew to $150K after a sponsor added $50K, with all cash prizes 50% larger",
+        "url": "https://x.com/marclou/status/2126331968292102498",
+        "type": "x"
+      },
+      {
+        "title": "BTS running a $100,000 → $150,000 hackathon with Jack Friks",
+        "url": "https://x.com/marclou/status/2126661384800706993",
+        "type": "x"
       }
     ],
     "library": [
@@ -18426,6 +19715,104 @@ export const FOUNDERS: Founder[] = [
           "product",
           "ai"
         ]
+      },
+      {
+        "id": "3b3145d2f39b4cb4",
+        "title": "Marc Lou on X: automations added to MailCheap — pick a trigger, drag emails and waits, branch on opened/clicked",
+        "url": "https://x.com/marclou/status/2125194495545504131",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "MailCheap",
+          "email automations",
+          "welcome series",
+          "conditional branching",
+          "product launch",
+          "drip sequence",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "5a871c80602d4866",
+        "title": "TrustMRR is a little over 1 year old and has the second-highest domain rating among Marc Lou's domains, after ShipFast (74)",
+        "url": "https://x.com/marclou/status/2125579762769035505",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "TrustMRR",
+          "ShipFast",
+          "domain rating",
+          "bootstrapped SaaS",
+          "product age",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "13a960eba1927212",
+        "title": "Marc Lou contrasts running MailCheap ($3,500 MRR) with DataFast ($28,000 MRR)",
+        "url": "https://x.com/marclou/status/2125919752631796083",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "MailCheap",
+          "DataFast",
+          "MRR",
+          "product adoption",
+          "aha moment",
+          "newsletter business",
+          "web analytics",
+          "product",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "572a953c3e07e951",
+        "title": "Marc Lou announces a hackathon prize pool grew to $150K after a sponsor added $50K, with all cash prizes 50% larger",
+        "url": "https://x.com/marclou/status/2126331968292102498",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "hackathon",
+          "prize pool",
+          "sponsorship",
+          "solo builders",
+          "Black Friday",
+          "Marc Lou",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "7b3147f3f93997f0",
+        "title": "BTS running a $100,000 → $150,000 hackathon with Jack Friks",
+        "url": "https://x.com/marclou/status/2126661384800706993",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "hackathon operations",
+          "profit verification",
+          "deliverability screening",
+          "MRR growth",
+          "vibe-coded SaaS",
+          "participant examples",
+          "revenue",
+          "seo",
+          "pricing",
+          "ai"
+        ]
       }
     ]
   },
@@ -18520,6 +19907,16 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "X post: personal brands enabling DM-started businesses, citing 300-follower starting point",
         "url": "https://x.com/maubaron/status/2124611163724067135",
+        "type": "x"
+      },
+      {
+        "title": "X post: $100,000 spent on UGC creators in three months; shift to AI/Claude content and an Arcads Black Friday promo",
+        "url": "https://x.com/maubaron/status/2126518159158985123",
+        "type": "x"
+      },
+      {
+        "title": "X post advising focus on one project, learning product building, and daily video posting toward a $10k/month goal",
+        "url": "https://x.com/maubaron/status/2126431353923408297",
         "type": "x"
       }
     ],
@@ -19056,6 +20453,47 @@ export const FOUNDERS: Founder[] = [
           "brand",
           "revenue"
         ]
+      },
+      {
+        "id": "48a25b1387fbce8f",
+        "title": "X post: $100,000 spent on UGC creators in three months; shift to AI/Claude content and an Arcads Black Friday promo",
+        "url": "https://x.com/maubaron/status/2126518159158985123",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "UGC creators",
+          "AI content",
+          "Claude content",
+          "app growth",
+          "content conversion",
+          "Arcads promotion",
+          "spend",
+          "ugc",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "55894952a957ba00",
+        "title": "X post advising focus on one project, learning product building, and daily video posting toward a $10k/month goal",
+        "url": "https://x.com/maubaron/status/2126431353923408297",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "focus",
+          "single project",
+          "product building",
+          "originality",
+          "daily video",
+          "audience growth",
+          "$10k/month goal",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -19267,6 +20705,31 @@ export const FOUNDERS: Founder[] = [
         "title": "The Backlinks Worth Paying $2,000 For (w/ Ilias ISM)",
         "url": "https://youtube.com/watch?v=5NRS4ibsMKg",
         "type": "youtube"
+      },
+      {
+        "title": "Ilias Ism: deleted pptxgenjs from GenPPT's PowerPoint exporter, swapped in Rust engine pptx-rs",
+        "url": "https://x.com/illyism/status/2125445695243207065",
+        "type": "x"
+      },
+      {
+        "title": "Ilias Ism: robots.txt line blocked Googlebot from 31 scripts and 3 stylesheets on PostPlanify",
+        "url": "https://x.com/illyism/status/2126672198429491354",
+        "type": "x"
+      },
+      {
+        "title": "Launch of next-fast-i18n, a zero-dependency i18n library for Next.js App Router",
+        "url": "https://x.com/illyism/status/2126908736392622376",
+        "type": "x"
+      },
+      {
+        "title": "Ilias Ism posts cryptic claim about a data-work breakthrough and \"solving SEO\" on X",
+        "url": "https://x.com/illyism/status/2127037929885401170",
+        "type": "x"
+      },
+      {
+        "title": "Can You Edit GenPPT Slides in PowerPoint? Honest Answer",
+        "url": "https://genppt.com/blog/genppt-full-bleed-slides-vs-editable-text-boxes",
+        "type": "article"
       }
     ],
     "tools": {
@@ -19988,6 +21451,104 @@ export const FOUNDERS: Founder[] = [
           "acquisition",
           "creator"
         ]
+      },
+      {
+        "id": "23e898c5c3b6ed02",
+        "title": "Ilias Ism: deleted pptxgenjs from GenPPT's PowerPoint exporter, swapped in Rust engine pptx-rs",
+        "url": "https://x.com/illyism/status/2125445695243207065",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "PowerPoint export",
+          "Rust",
+          "performance",
+          "build-vs-buy",
+          "GenPPT",
+          "error handling",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f688091f5a117f86",
+        "title": "Ilias Ism: robots.txt line blocked Googlebot from 31 scripts and 3 stylesheets on PostPlanify",
+        "url": "https://x.com/illyism/status/2126672198429491354",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "robots.txt",
+          "technical SEO",
+          "Googlebot",
+          "referring domains",
+          "Ahrefs estimates",
+          "SEO roast",
+          "crawl accessibility",
+          "seo",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f6c0afe7c3af1b29",
+        "title": "Launch of next-fast-i18n, a zero-dependency i18n library for Next.js App Router",
+        "url": "https://x.com/illyism/status/2126908736392622376",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "next-fast-i18n",
+          "Next.js App Router",
+          "internationalization",
+          "performance benchmarks",
+          "bundle size",
+          "product launch",
+          "launch",
+          "product",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f00258c8c6920ce3",
+        "title": "Ilias Ism posts cryptic claim about a data-work breakthrough and \"solving SEO\" on X",
+        "url": "https://x.com/illyism/status/2127037929885401170",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "SEO",
+          "data work",
+          "announcement",
+          "X post",
+          "seo",
+          "product"
+        ]
+      },
+      {
+        "id": "be6c56ae17af5342",
+        "title": "Can You Edit GenPPT Slides in PowerPoint? Honest Answer",
+        "url": "https://genppt.com/blog/genppt-full-bleed-slides-vs-editable-text-boxes",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-21",
+        "topics": [
+          "PowerPoint export",
+          "editable slides",
+          "font substitution",
+          "text-box overflow",
+          "AI presentation tools",
+          "positioning",
+          "product tradeoffs",
+          "product",
+          "ai",
+          "revenue",
+          "pricing"
+        ]
       }
     ]
   },
@@ -20070,6 +21631,21 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Bags announces Anthropic token launch on BagsApp",
         "url": "https://x.com/BagsApp/status/2123502230963691838",
+        "type": "x"
+      },
+      {
+        "title": "X post claiming $2M MRR bootstrapped at 23 and rejecting all VC funding",
+        "url": "https://x.com/hunterjisaacson/status/2126908182106869968",
+        "type": "x"
+      },
+      {
+        "title": "Tweet claiming completion of a build and referencing “Jarvis mode”",
+        "url": "https://x.com/hunterjisaacson/status/2127275950098575816",
+        "type": "x"
+      },
+      {
+        "title": "Hunter J. Isaacson post: says he built a tool for himself and has used it for months",
+        "url": "https://x.com/hunterjisaacson/status/2127264820395425868",
         "type": "x"
       }
     ],
@@ -20289,6 +21865,56 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "915a57b2dd9350f4",
+        "title": "X post claiming $2M MRR bootstrapped at 23 and rejecting all VC funding",
+        "url": "https://x.com/hunterjisaacson/status/2126908182106869968",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "bootstrapping",
+          "VC funding",
+          "MRR",
+          "founder claims",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "b4c78f9771bd58eb",
+        "title": "Tweet claiming completion of a build and referencing “Jarvis mode”",
+        "url": "https://x.com/hunterjisaacson/status/2127275950098575816",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "product launch",
+          "Jarvis mode",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "b0569dba0a54a031",
+        "title": "Hunter J. Isaacson post: says he built a tool for himself and has used it for months",
+        "url": "https://x.com/hunterjisaacson/status/2127264820395425868",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "self-built tool",
+          "product development",
+          "X post",
+          "limited evidence",
+          "product",
+          "onboarding",
+          "revenue"
+        ]
       }
     ]
   },
@@ -20385,6 +22011,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Wave AI Note Taker & Recorder — Google Play listing and developer replies",
         "url": "https://play.google.com/store/apps/details?id=com.ma.waveapp",
         "type": "article"
+      },
+      {
+        "title": "X post: first $199 Ultra subscription and AI model rotation (Neon, Fable 5.2, Opus 5.5)",
+        "url": "https://x.com/joshmohrer/status/2126870778583130309",
+        "type": "x"
+      },
+      {
+        "title": "Josh Mohrer questions a terms-of-service breach when using herdr with agy",
+        "url": "https://x.com/joshmohrer/status/2127070383996109094",
+        "type": "x"
       }
     ],
     "library": [
@@ -20795,6 +22431,46 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "pricing"
         ]
+      },
+      {
+        "id": "766c69fbc73023eb",
+        "title": "X post: first $199 Ultra subscription and AI model rotation (Neon, Fable 5.2, Opus 5.5)",
+        "url": "https://x.com/joshmohrer/status/2126870778583130309",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "Ultra subscription",
+          "AI model rotation",
+          "Fable 5.2",
+          "Opus 5.5",
+          "Neon",
+          "solo AI building",
+          "product",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "617f2993bea54a3f",
+        "title": "Josh Mohrer questions a terms-of-service breach when using herdr with agy",
+        "url": "https://x.com/joshmohrer/status/2127070383996109094",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "terms of service",
+          "AI tooling",
+          "herdr",
+          "agy",
+          "community question",
+          "product",
+          "experiment",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },
@@ -21086,6 +22762,11 @@ export const FOUNDERS: Founder[] = [
         "title": "5×5 Program: Schedule, Exercises, Progression & Expert Tips",
         "url": "https://hevyapp.com/author/guillemros/page/3",
         "type": "article"
+      },
+      {
+        "title": "Hevy MCP - Connect Hevy to Your AI Assistant",
+        "url": "https://hevyapp.com/hevy-mcp",
+        "type": "article"
       }
     ],
     "library": [
@@ -21290,6 +22971,25 @@ export const FOUNDERS: Founder[] = [
           "community",
           "gym profiles",
           "workout notes"
+        ]
+      },
+      {
+        "id": "a45b956227523309",
+        "title": "Hevy MCP - Connect Hevy to Your AI Assistant",
+        "url": "https://hevyapp.com/hevy-mcp",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "topics": [
+          "MCP integration",
+          "ChatGPT",
+          "Claude",
+          "workout routine generation",
+          "AI safety disclaimers",
+          "public API",
+          "product",
+          "ai",
+          "revenue"
         ]
       }
     ]
@@ -22428,6 +24128,36 @@ export const FOUNDERS: Founder[] = [
         "title": "ScreensDesign post announcing 20+ new app design drops, including new versions of MyFitnessPal, Calm, Airbrush and Fishbrain",
         "url": "https://x.com/screensdesign_/status/2123402336941088796",
         "type": "x"
+      },
+      {
+        "title": "ScreensDesign post announcing 20+ new app drops and third versions of some apps",
+        "url": "https://x.com/screensdesign_/status/2125552319064383750",
+        "type": "x"
+      },
+      {
+        "title": "X post urging founders to examine women's health apps, citing estimated revenue figures for a list of 20",
+        "url": "https://x.com/VechAlex/status/2124887429765382338",
+        "type": "x"
+      },
+      {
+        "title": "Post listing 20 women-focused apps with an estimated $50K+/month revenue",
+        "url": "https://x.com/VechAlex/status/2125242257683124644",
+        "type": "x"
+      },
+      {
+        "title": "Alex Vech remarks on an AI video app at $210K/mo two months after launch and suggests picking one genre",
+        "url": "https://x.com/VechAlex/status/2126041094794396031",
+        "type": "x"
+      },
+      {
+        "title": "Post asking what people want to stop doing, citing 20 apps built around habit change",
+        "url": "https://x.com/VechAlex/status/2126392761959973250",
+        "type": "x"
+      },
+      {
+        "title": "Alex Vech: habit apps must survive the motivation drop",
+        "url": "https://x.com/VechAlex/status/2126967795132825674",
+        "type": "x"
       }
     ],
     "library": [
@@ -22910,6 +24640,118 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product"
         ]
+      },
+      {
+        "id": "3e7e5d7b02f0fd8c",
+        "title": "ScreensDesign post announcing 20+ new app drops and third versions of some apps",
+        "url": "https://x.com/screensdesign_/status/2125552319064383750",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "ScreensDesign",
+          "product update",
+          "app design reference",
+          "app versions",
+          "revenue",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "ff876b1af76a2c53",
+        "title": "X post urging founders to examine women's health apps, citing estimated revenue figures for a list of 20",
+        "url": "https://x.com/VechAlex/status/2124887429765382338",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "women's health apps",
+          "niche app opportunities",
+          "estimated app revenue",
+          "market scanning",
+          "mobile apps",
+          "revenue",
+          "experiment"
+        ]
+      },
+      {
+        "id": "ba96c6af6b82379c",
+        "title": "Post listing 20 women-focused apps with an estimated $50K+/month revenue",
+        "url": "https://x.com/VechAlex/status/2125242257683124644",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "women-focused apps",
+          "app ideas",
+          "market research",
+          "dating apps",
+          "cycle tracking",
+          "revenue estimates",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "f2fed07b0d6b0bd6",
+        "title": "Alex Vech remarks on an AI video app at $210K/mo two months after launch and suggests picking one genre",
+        "url": "https://x.com/VechAlex/status/2126041094794396031",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "AI video app",
+          "monthly revenue claim",
+          "early-stage launch",
+          "niche selection",
+          "consumer app",
+          "ai",
+          "revenue",
+          "acquisition",
+          "pricing",
+          "retention",
+          "launch",
+          "experiment"
+        ]
+      },
+      {
+        "id": "70286aa313abf5e4",
+        "title": "Post asking what people want to stop doing, citing 20 apps built around habit change",
+        "url": "https://x.com/VechAlex/status/2126392761959973250",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "habit change apps",
+          "app ideas",
+          "founder brainstorming",
+          "quit behaviors",
+          "consumer apps",
+          "product"
+        ]
+      },
+      {
+        "id": "39bf8d4eceb00e39",
+        "title": "Alex Vech: habit apps must survive the motivation drop",
+        "url": "https://x.com/VechAlex/status/2126967795132825674",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "habit apps",
+          "retention",
+          "user motivation",
+          "product design",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -23065,6 +24907,31 @@ export const FOUNDERS: Founder[] = [
         "title": "AbMaxx: Become Shredded — Google Play listing by Lino Leighton",
         "url": "https://play.google.com/store/apps/details?id=com.rork.abmaxx",
         "type": "article"
+      },
+      {
+        "title": "Lino on influencer marketing deals: 8–9 influencers on CPM or MVC deals, targeting 30–50 creators",
+        "url": "https://x.com/LinoLeighton/status/2126341673932218401",
+        "type": "x"
+      },
+      {
+        "title": "Lino – AbMaxx creator ad: pitch to VCs and claim 8 creatives to $50K/month",
+        "url": "https://x.com/LinoLeighton/status/2125021035439296669",
+        "type": "x"
+      },
+      {
+        "title": "Lino: use alt-account comments after an influencer posts to boost app campaign profitability",
+        "url": "https://x.com/LinoLeighton/status/2127131408409788888",
+        "type": "x"
+      },
+      {
+        "title": "Lino advises giving clippers exact CTAs and slideshow examples instead of creative freedom",
+        "url": "https://x.com/LinoLeighton/status/2126531029649305783",
+        "type": "x"
+      },
+      {
+        "title": "Lino: UX matters a lot with mobile apps; sharing user texts as evidence",
+        "url": "https://x.com/LinoLeighton/status/2127216647173746794",
+        "type": "x"
       }
     ],
     "library": [
@@ -23765,6 +25632,102 @@ export const FOUNDERS: Founder[] = [
           "performance-based deals",
           "creator"
         ]
+      },
+      {
+        "id": "3970f2470cfd7195",
+        "title": "Lino on influencer marketing deals: 8–9 influencers on CPM or MVC deals, targeting 30–50 creators",
+        "url": "https://x.com/LinoLeighton/status/2126341673932218401",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "influencer marketing",
+          "creator deals",
+          "CPM",
+          "MVC",
+          "scaling creators",
+          "product",
+          "revenue",
+          "creator"
+        ]
+      },
+      {
+        "id": "50b061f96cc9f408",
+        "title": "Lino – AbMaxx creator ad: pitch to VCs and claim 8 creatives to $50K/month",
+        "url": "https://x.com/LinoLeighton/status/2125021035439296669",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "creator-led growth",
+          "paid ads",
+          "AbMaxx",
+          "ad creative testing",
+          "niche apps",
+          "self-reported revenue",
+          "creator",
+          "ads",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "62f3a8a623d4f7f6",
+        "title": "Lino: use alt-account comments after an influencer posts to boost app campaign profitability",
+        "url": "https://x.com/LinoLeighton/status/2127131408409788888",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "influencer marketing",
+          "app growth",
+          "social proof",
+          "comment seeding",
+          "alt accounts",
+          "creator-led growth",
+          "ai",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "7f7ebd9567662ee8",
+        "title": "Lino advises giving clippers exact CTAs and slideshow examples instead of creative freedom",
+        "url": "https://x.com/LinoLeighton/status/2126531029649305783",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "clipping campaigns",
+          "creator incentives",
+          "content rewards",
+          "briefs and CTAs",
+          "creative direction",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f34f35f0173b353f",
+        "title": "Lino: UX matters a lot with mobile apps; sharing user texts as evidence",
+        "url": "https://x.com/LinoLeighton/status/2127216647173746794",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "mobile apps",
+          "user experience",
+          "creator-led growth",
+          "user feedback",
+          "revenue",
+          "experiment",
+          "product",
+          "retention"
+        ]
       }
     ]
   },
@@ -23925,6 +25888,21 @@ export const FOUNDERS: Founder[] = [
         "title": "The Superhuman Podcast: The Videos That Go Viral Aren't the Ones That Sell | Julia Pintar",
         "url": "https://sites.libsyn.com/359585/the-videos-that-go-viral-arent-the-ones-that-sell-julia-pintar",
         "type": "article"
+      },
+      {
+        "title": "Julia Pintar: Playkit shipment arrived, store opening in January",
+        "url": "https://x.com/juliapintar/status/2125462644366913870",
+        "type": "x"
+      },
+      {
+        "title": "Julia Pintar - view based CPM bonuses are a misaligned incentives for both creator a...",
+        "url": "https://x.com/juliapintar/status/2125669246441292286",
+        "type": "x"
+      },
+      {
+        "title": "Julia Pintar ranks UGC video formats based on her company's 200k+ posted videos",
+        "url": "https://x.com/juliapintar/status/2127056183592976518",
+        "type": "x"
       }
     ],
     "library": [
@@ -24517,6 +26495,71 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "seo"
         ]
+      },
+      {
+        "id": "92eac1c7753e0cfd",
+        "title": "Julia Pintar: Playkit shipment arrived, store opening in January",
+        "url": "https://x.com/juliapintar/status/2125462644366913870",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Playkit",
+          "store launch",
+          "product announcement",
+          "UGC",
+          "product",
+          "pricing",
+          "experiment",
+          "launch",
+          "revenue"
+        ]
+      },
+      {
+        "id": "c8b03f62c99eb7c4",
+        "title": "Julia Pintar - view based CPM bonuses are a misaligned incentives for both creator a...",
+        "url": "https://x.com/juliapintar/status/2125669246441292286",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "UGC",
+          "creator compensation",
+          "CPM incentives",
+          "creator sourcing",
+          "attribution",
+          "Playkit",
+          "briefs and QA",
+          "app downloads",
+          "ugc",
+          "revenue",
+          "creator",
+          "brand"
+        ]
+      },
+      {
+        "id": "21a4bcf01b1b87e5",
+        "title": "Julia Pintar ranks UGC video formats based on her company's 200k+ posted videos",
+        "url": "https://x.com/juliapintar/status/2127056183592976518",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "UGC",
+          "short-form video",
+          "tier list",
+          "app marketing",
+          "comment seeding",
+          "brand accounts",
+          "Facebook Reels",
+          "ugc",
+          "product",
+          "brand",
+          "revenue"
+        ]
       }
     ]
   },
@@ -24633,6 +26676,26 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Matt Epstein post: birthdays at Shown Media framed as company culture",
         "url": "https://x.com/mattepstein/status/2123473814457659477",
+        "type": "x"
+      },
+      {
+        "title": "Matt Epstein on why commodity agencies selling labor lose to AI and how a hybrid agency/tech model differs",
+        "url": "https://x.com/mattepstein/status/2125651455545589845",
+        "type": "x"
+      },
+      {
+        "title": "Matt Epstein: five controversial lessons on going viral (X post, truncated)",
+        "url": "https://x.com/mattepstein/status/2126389010260275428",
+        "type": "x"
+      },
+      {
+        "title": "Matt Epstein on producing a viral tech show for $0 and hiring a full-time showrunner",
+        "url": "https://x.com/mattepstein/status/2126770469718171670",
+        "type": "x"
+      },
+      {
+        "title": "Matt Epstein on founder-led acquisition responding to public competitor complaints",
+        "url": "https://x.com/mattepstein/status/2127073751540040038",
         "type": "x"
       }
     ],
@@ -25277,6 +27340,77 @@ export const FOUNDERS: Founder[] = [
           "Shown Media",
           "launch"
         ]
+      },
+      {
+        "id": "bac21670f89f3980",
+        "title": "Matt Epstein on why commodity agencies selling labor lose to AI and how a hybrid agency/tech model differs",
+        "url": "https://x.com/mattepstein/status/2125651455545589845",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "agency business model",
+          "AI disruption",
+          "productized services",
+          "revenue",
+          "positioning",
+          "ai"
+        ]
+      },
+      {
+        "id": "6c3da6c9793e1c1b",
+        "title": "Matt Epstein: five controversial lessons on going viral (X post, truncated)",
+        "url": "https://x.com/mattepstein/status/2126389010260275428",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "virality",
+          "launch marketing",
+          "audience quality",
+          "social media",
+          "revenue",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "480bc08b0779af43",
+        "title": "Matt Epstein on producing a viral tech show for $0 and hiring a full-time showrunner",
+        "url": "https://x.com/mattepstein/status/2126770469718171670",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "launch",
+          "content production",
+          "hiring",
+          "tech media",
+          "low-budget production",
+          "show production",
+          "revenue"
+        ]
+      },
+      {
+        "id": "84f40e1ab57812bd",
+        "title": "Matt Epstein on founder-led acquisition responding to public competitor complaints",
+        "url": "https://x.com/mattepstein/status/2127073751540040038",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "founder-led sales",
+          "customer acquisition",
+          "competitor complaints",
+          "X strategy",
+          "support",
+          "acquisition",
+          "product"
+        ]
       }
     ]
   },
@@ -25484,6 +27618,21 @@ export const FOUNDERS: Founder[] = [
         "title": "Life update | Tibo Maker",
         "url": "https://tmaker.io/blog/life-update",
         "type": "article"
+      },
+      {
+        "title": "X post by Tibo linking to an unspecified resource (\"get it here\")",
+        "url": "https://x.com/tibo_maker/status/2125972340009816575",
+        "type": "x"
+      },
+      {
+        "title": "Tibo: earnings correlate with value provided and problem difficulty",
+        "url": "https://x.com/tibo_maker/status/2126248632748065127",
+        "type": "x"
+      },
+      {
+        "title": "Tibo: an AI reviewed 6,891 TikToks with 100k+ views; 3.9% were AI-made in 2025 vs 6.8% in 2026",
+        "url": "https://x.com/tibo_maker/status/2125537520079241321",
+        "type": "x"
       }
     ],
     "library": [
@@ -27880,6 +30029,61 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product"
         ]
+      },
+      {
+        "id": "26bd7e6110e055be",
+        "title": "X post by Tibo linking to an unspecified resource (\"get it here\")",
+        "url": "https://x.com/tibo_maker/status/2125972340009816575",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "link share",
+          "announcement",
+          "no substantive content",
+          "product",
+          "seo",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "83d40177abaa85fa",
+        "title": "Tibo: earnings correlate with value provided and problem difficulty",
+        "url": "https://x.com/tibo_maker/status/2126248632748065127",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "value and pricing",
+          "problem difficulty",
+          "traffic acquisition",
+          "founder opinion",
+          "short-form post",
+          "product",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f1434704ae2263b1",
+        "title": "Tibo: an AI reviewed 6,891 TikToks with 100k+ views; 3.9% were AI-made in 2025 vs 6.8% in 2026",
+        "url": "https://x.com/tibo_maker/status/2125537520079241321",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "AI-generated video",
+          "TikTok",
+          "content trends",
+          "AI cat cartoon",
+          "social media data",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },
@@ -28105,6 +30309,36 @@ export const FOUNDERS: Founder[] = [
         "title": "What's left to do when AI can build everything?",
         "url": "https://youtube.com/watch?v=B6FxojoTHCc",
         "type": "youtube"
+      },
+      {
+        "title": "Levelsio: five false positives so far, claims 0.01% error rate and removal within hours",
+        "url": "https://x.com/levelsio/status/2126664029938577795",
+        "type": "x"
+      },
+      {
+        "title": "Pieter Levels expects AI prompting to trigger another nomad wave around 2028",
+        "url": "https://x.com/levelsio/status/2125144248962162798",
+        "type": "x"
+      },
+      {
+        "title": "Pieter Levels: business owners must ask whether their business still has a reason to exist in a post-AGI era",
+        "url": "https://x.com/levelsio/status/2125896519740260431",
+        "type": "x"
+      },
+      {
+        "title": "@levelsio - Hotelist: newest hotels correlate with highest AI ratings",
+        "url": "https://x.com/levelsio/status/2126740332264198353",
+        "type": "x"
+      },
+      {
+        "title": "AI labs will take over the OS with personalized apps, so I'm buying Big Tech and Big AI stock",
+        "url": "https://levels.io/ai-labs-take-over-the-os",
+        "type": "article"
+      },
+      {
+        "title": "Replit's hard pivot to AI shows why many businesses must reset for the post-AGI era",
+        "url": "https://levels.io/replit-pivot-post-agi-era",
+        "type": "article"
       }
     ],
     "library": [
@@ -28744,6 +30978,123 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "revenue"
         ]
+      },
+      {
+        "id": "f95f04f43f013184",
+        "title": "Levelsio: five false positives so far, claims 0.01% error rate and removal within hours",
+        "url": "https://x.com/levelsio/status/2126664029938577795",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "false positives",
+          "error rate",
+          "spam moderation",
+          "reliability metrics",
+          "time to removal",
+          "X post",
+          "product",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "e95702486cfadd7d",
+        "title": "Pieter Levels expects AI prompting to trigger another nomad wave around 2028",
+        "url": "https://x.com/levelsio/status/2125144248962162798",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "nomad lifestyle",
+          "remote work",
+          "AI prompting",
+          "self-driving vehicles",
+          "future prediction",
+          "ai",
+          "experiment",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "51ea9e4a1e80a627",
+        "title": "Pieter Levels: business owners must ask whether their business still has a reason to exist in a post-AGI era",
+        "url": "https://x.com/levelsio/status/2125896519740260431",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "post-AGI",
+          "business relevance",
+          "founder reflection",
+          "AI disruption",
+          "opinion",
+          "experiment"
+        ]
+      },
+      {
+        "id": "8da5565c98cde06f",
+        "title": "@levelsio - Hotelist: newest hotels correlate with highest AI ratings",
+        "url": "https://x.com/levelsio/status/2126740332264198353",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "Hotelist",
+          "hotel ratings",
+          "AI scoring",
+          "construction year filter",
+          "product walkthrough",
+          "no pay-to-play",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "d02b2ad88f2f0ec2",
+        "title": "AI labs will take over the OS with personalized apps, so I'm buying Big Tech and Big AI stock",
+        "url": "https://levels.io/ai-labs-take-over-the-os",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "AI labs",
+          "personalized apps",
+          "operating systems",
+          "MacOS apps",
+          "iOS apps",
+          "investing",
+          "Big Tech",
+          "X repost",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "dd2781c725bedc46",
+        "title": "Replit's hard pivot to AI shows why many businesses must reset for the post-AGI era",
+        "url": "https://levels.io/replit-pivot-post-agi-era",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "post-AGI business strategy",
+          "pivoting",
+          "Replit",
+          "AI product repositioning",
+          "non-coder tools",
+          "SaaS",
+          "bootstrapping",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },
@@ -29200,6 +31551,31 @@ export const FOUNDERS: Founder[] = [
         "title": "Why I'm betting on attention to hit $100k/month",
         "url": "https://youtube.com/watch?v=Kyd3RTRnlKw",
         "type": "youtube"
+      },
+      {
+        "title": "X post announcing a $1,000/month sponsor for canivibecodeit and crediting ContextDev and Michael Chomsky",
+        "url": "https://x.com/robj3d3/status/2124872894639706159",
+        "type": "x"
+      },
+      {
+        "title": "SuperX extension priced at $19/mo for Black Friday",
+        "url": "https://x.com/robj3d3/status/2125976805094178945",
+        "type": "x"
+      },
+      {
+        "title": "Rob Hallam: Everything I know about growing on X (course walkthrough and Black Friday offer)",
+        "url": "https://x.com/robj3d3/status/2125989822712168508",
+        "type": "x"
+      },
+      {
+        "title": "Post: selling standalone software no longer works unless framed as a model connector",
+        "url": "https://x.com/robj3d3/status/2125914235276501045",
+        "type": "x"
+      },
+      {
+        "title": "Rob Hallam - Chiang Mai builder meetup invitation (X post video)",
+        "url": "https://x.com/robj3d3/status/2127049840907673935",
+        "type": "x"
       }
     ],
     "library": [
@@ -29767,6 +32143,101 @@ export const FOUNDERS: Founder[] = [
           "reply strategy on X",
           "founder content on X",
           "SuperX",
+          "product"
+        ]
+      },
+      {
+        "id": "a4abe3eecf6c88e4",
+        "title": "X post announcing a $1,000/month sponsor for canivibecodeit and crediting ContextDev and Michael Chomsky",
+        "url": "https://x.com/robj3d3/status/2124872894639706159",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "sponsorship",
+          "canivibecodeit",
+          "ContextDev",
+          "Michael Chomsky",
+          "X growth",
+          "ai",
+          "launch",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "82e0a1308b7e4382",
+        "title": "SuperX extension priced at $19/mo for Black Friday",
+        "url": "https://x.com/robj3d3/status/2125976805094178945",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "SuperX",
+          "pricing",
+          "Black Friday",
+          "extension",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "5130b68e1b26109c",
+        "title": "Rob Hallam: Everything I know about growing on X (course walkthrough and Black Friday offer)",
+        "url": "https://x.com/robj3d3/status/2125989822712168508",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "X growth",
+          "follower-stage playbook",
+          "post intention tracking",
+          "course pricing",
+          "video on X",
+          "virality",
+          "personal brand",
+          "launch",
+          "brand",
+          "ai",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "6d9ba16bb6db7d60",
+        "title": "Post: selling standalone software no longer works unless framed as a model connector",
+        "url": "https://x.com/robj3d3/status/2125914235276501045",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "software selling",
+          "AI model connector",
+          "pivot",
+          "X post",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "bea01ffba9623d96",
+        "title": "Rob Hallam - Chiang Mai builder meetup invitation (X post video)",
+        "url": "https://x.com/robj3d3/status/2127049840907673935",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "topics": [
+          "community meetups",
+          "Chiang Mai",
+          "X creators",
+          "event logistics",
+          "networking",
+          "personal revenue goal",
+          "revenue",
           "product"
         ]
       }
@@ -30493,6 +32964,41 @@ export const FOUNDERS: Founder[] = [
         "title": "Post encouraging founders to aim beyond $10k MRR, framed around flying first class",
         "url": "https://x.com/wickedguro/status/2123015378142130267",
         "type": "x"
+      },
+      {
+        "title": "We grew our SaaS (Postiz) to $5m ARR, here's our entire marketing playbook",
+        "url": "https://youtube.com/watch?v=vjOq0j8jp6M",
+        "type": "youtube"
+      },
+      {
+        "title": "Nevo David on Postiz content strategy after reaching $5M ARR",
+        "url": "https://x.com/wickedguro/status/2125220184948699631",
+        "type": "x"
+      },
+      {
+        "title": "Nevo David on Postiz's content playbook for reaching $5M ARR",
+        "url": "https://x.com/wickedguro/status/2125925193625510364",
+        "type": "x"
+      },
+      {
+        "title": "Post by Nevo David: '+$5k since last day, it's coming...' thanking @postiz",
+        "url": "https://x.com/wickedguro/status/2126334203004608804",
+        "type": "x"
+      },
+      {
+        "title": "Nevo David - This video is 100% AI-generated. insane ah?  That's my next step: get...",
+        "url": "https://x.com/wickedguro/status/2126550393505370395",
+        "type": "x"
+      },
+      {
+        "title": "GitHub - gitroomhq/postiz-content-skills: Claude Code skills that turn one article into an SEO blog post and a 30s Short with your AI twin, scheduled with Postiz",
+        "url": "https://github.com/gitroomhq/postiz-content-skills",
+        "type": "article"
+      },
+      {
+        "title": "How to Use Meta Muse for App Marketing: The WhatsApp Workflow Behind 1.1M TikTok Views",
+        "url": "https://postiz.com/blog/meta-muse-ai-agent-app-marketing",
+        "type": "article"
       }
     ],
     "library": [
@@ -31220,6 +33726,155 @@ export const FOUNDERS: Founder[] = [
           "short-form post",
           "revenue"
         ]
+      },
+      {
+        "id": "13054618505c1dcf",
+        "title": "We grew our SaaS (Postiz) to $5m ARR, here's our entire marketing playbook",
+        "url": "https://youtube.com/watch?v=vjOq0j8jp6M",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "content marketing",
+          "X articles",
+          "influencer partnerships",
+          "repurposing",
+          "SEO",
+          "lead magnets",
+          "AI avatar video",
+          "Postiz",
+          "ai",
+          "ugc",
+          "product",
+          "creator",
+          "seo",
+          "revenue"
+        ]
+      },
+      {
+        "id": "637c3c55b59a6f6e",
+        "title": "Nevo David on Postiz content strategy after reaching $5M ARR",
+        "url": "https://x.com/wickedguro/status/2125220184948699631",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "content marketing",
+          "influencer articles",
+          "paid reposts",
+          "AI avatars",
+          "lead magnets",
+          "SEO repurposing",
+          "bootstrapping",
+          "distribution",
+          "seo",
+          "ai"
+        ]
+      },
+      {
+        "id": "c93b0c6f424548f3",
+        "title": "Nevo David on Postiz's content playbook for reaching $5M ARR",
+        "url": "https://x.com/wickedguro/status/2125925193625510364",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "content marketing",
+          "social media growth",
+          "X articles",
+          "AI UGC",
+          "HeyGen avatars",
+          "SEO repurposing",
+          "lead magnets",
+          "paid creator partnerships",
+          "ai",
+          "ugc",
+          "seo",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f09ee69f2fda1746",
+        "title": "Post by Nevo David: '+$5k since last day, it's coming...' thanking @postiz",
+        "url": "https://x.com/wickedguro/status/2126334203004608804",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "Postiz",
+          "revenue update",
+          "social media scheduling",
+          "X post",
+          "revenue",
+          "product",
+          "distribution"
+        ]
+      },
+      {
+        "id": "09bd8dcfeea8d565",
+        "title": "Nevo David - This video is 100% AI-generated. insane ah?  That's my next step: get...",
+        "url": "https://x.com/wickedguro/status/2126550393505370395",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "Instagram trial reels",
+          "US audience targeting",
+          "content repurposing",
+          "app marketing",
+          "social scheduling",
+          "Postiz",
+          "distribution",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "9fd09f23a765e851",
+        "title": "GitHub - gitroomhq/postiz-content-skills: Claude Code skills that turn one article into an SEO blog post and a 30s Short with your AI twin, scheduled with Postiz",
+        "url": "https://github.com/gitroomhq/postiz-content-skills",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "topics": [
+          "Claude Code skills",
+          "AI content automation",
+          "SEO articles",
+          "short-form video",
+          "Postiz scheduling",
+          "HeyGen avatars",
+          "cost controls",
+          "seo",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "34931c51d46cbe57",
+        "title": "How to Use Meta Muse for App Marketing: The WhatsApp Workflow Behind 1.1M TikTok Views",
+        "url": "https://postiz.com/blog/meta-muse-ai-agent-app-marketing",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "Meta Muse",
+          "WhatsApp AI agent",
+          "TikTok slideshows",
+          "app marketing",
+          "Postiz scheduling",
+          "MCP connector",
+          "creative review",
+          "content variations",
+          "experiment",
+          "revenue",
+          "pricing"
+        ]
       }
     ]
   },
@@ -31809,6 +34464,11 @@ export const FOUNDERS: Founder[] = [
         "title": "I Studied 100+ Profitable Apps, Here’s What Actually Works",
         "url": "https://youtube.com/watch?v=2sLUhYP6a6k",
         "type": "youtube"
+      },
+      {
+        "title": "He Went From Broke College Student to an $84K/Month App (Full Story) — Superwall podcast hosted by Joseph Choi",
+        "url": "https://youtube.com/watch?v=9i-oiF7NRM4",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -32270,6 +34930,31 @@ export const FOUNDERS: Founder[] = [
           "pricing",
           "revenue"
         ]
+      },
+      {
+        "id": "1946000e673ab01a",
+        "title": "He Went From Broke College Student to an $84K/Month App (Full Story) — Superwall podcast hosted by Joseph Choi",
+        "url": "https://youtube.com/watch?v=9i-oiF7NRM4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "UGC app growth",
+          "creator briefs",
+          "organic-to-paid-ads pipeline",
+          "paywall A/B testing",
+          "onboarding",
+          "creator pay structure",
+          "pricing experiments",
+          "Joseph Choi hosting",
+          "ugc",
+          "product",
+          "creator",
+          "ads",
+          "revenue",
+          "paywall"
+        ]
       }
     ]
   },
@@ -32432,6 +35117,16 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "X post claiming studying 50 viral TikTok apps makes money likely",
         "url": "https://x.com/jacobrodri_/status/2124201224627212619",
+        "type": "x"
+      },
+      {
+        "title": "X post claiming a $9M/month short drama app was removed from the app store",
+        "url": "https://x.com/jacobrodri_/status/2124903686581391380",
+        "type": "x"
+      },
+      {
+        "title": "Jacob Rodri - this could work incredibly well as a mobile app who's building it?",
+        "url": "https://x.com/jacobrodri_/status/2127042665875378258",
         "type": "x"
       }
     ],
@@ -32918,6 +35613,42 @@ export const FOUNDERS: Founder[] = [
           "promotional post",
           "revenue"
         ]
+      },
+      {
+        "id": "39d4b0116fb1dd72",
+        "title": "X post claiming a $9M/month short drama app was removed from the app store",
+        "url": "https://x.com/jacobrodri_/status/2124903686581391380",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "app store removal",
+          "short drama apps",
+          "revenue claims",
+          "Cal AI comparison",
+          "ai",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "6f82ef0bc358a85a",
+        "title": "Jacob Rodri - this could work incredibly well as a mobile app who's building it?",
+        "url": "https://x.com/jacobrodri_/status/2127042665875378258",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "app idea sourcing",
+          "mobile app opportunity",
+          "social debate club",
+          "in-person social format",
+          "Chicago",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -33095,6 +35826,41 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "David Attias: Apple reviews marketing content, not just the app, in ban decisions",
         "url": "https://x.com/david_attisaas/status/2124071821519757802",
+        "type": "x"
+      },
+      {
+        "title": "David Attias: free paywall-scoring tool compares a screenshot against top-earning paywalls",
+        "url": "https://x.com/david_attisaas/status/2125680929410888069",
+        "type": "x"
+      },
+      {
+        "title": "Free TikTok hook-checking tool comparing hooks against 261 viral app-video hooks",
+        "url": "https://x.com/david_attisaas/status/2126043316961661152",
+        "type": "x"
+      },
+      {
+        "title": "New free tool audits onboarding screens to identify day-1 drop-off causes",
+        "url": "https://x.com/david_attisaas/status/2126405707151106316",
+        "type": "x"
+      },
+      {
+        "title": "David Attias announces a free retention-diagnosis tool on X",
+        "url": "https://x.com/david_attisaas/status/2126768094878081039",
+        "type": "x"
+      },
+      {
+        "title": "Post: seek app ideas where users already pay; 15 examples with revenue and ranking evidence",
+        "url": "https://x.com/david_attisaas/status/2127130479262671359",
+        "type": "x"
+      },
+      {
+        "title": "Same app, two video formats: screen demo 47.7M views vs founder talking to camera 2,655",
+        "url": "https://x.com/david_attisaas/status/2127115377197117548",
+        "type": "x"
+      },
+      {
+        "title": "X post: hold off changing your paywall until reaching 100 downloads per day",
+        "url": "https://x.com/david_attisaas/status/2127070079540207735",
         "type": "x"
       }
     ],
@@ -36657,6 +39423,141 @@ export const FOUNDERS: Founder[] = [
           "niche",
           "ai"
         ]
+      },
+      {
+        "id": "508a9d4f3492dade",
+        "title": "David Attias: free paywall-scoring tool compares a screenshot against top-earning paywalls",
+        "url": "https://x.com/david_attisaas/status/2125680929410888069",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "paywalls",
+          "pricing",
+          "conversion testing",
+          "mobile apps",
+          "benchmarking",
+          "free tools",
+          "monetization",
+          "paywall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0c92f70200bfeea6",
+        "title": "Free TikTok hook-checking tool comparing hooks against 261 viral app-video hooks",
+        "url": "https://x.com/david_attisaas/status/2126043316961661152",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "TikTok hooks",
+          "viral video analysis",
+          "app marketing",
+          "free tool",
+          "hook rewriting",
+          "Sauce",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0d6bd4da71fa942a",
+        "title": "New free tool audits onboarding screens to identify day-1 drop-off causes",
+        "url": "https://x.com/david_attisaas/status/2126405707151106316",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "onboarding",
+          "day-1 retention",
+          "churn diagnostics",
+          "paywall placement",
+          "permission prompts",
+          "category benchmarking",
+          "free tool",
+          "paywall",
+          "product",
+          "retention",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "368ec11ae532eb45",
+        "title": "David Attias announces a free retention-diagnosis tool on X",
+        "url": "https://x.com/david_attisaas/status/2126768094878081039",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "app retention",
+          "retention benchmarks",
+          "churn diagnosis",
+          "free tool",
+          "founder field tests",
+          "app growth",
+          "product",
+          "retention",
+          "ai"
+        ]
+      },
+      {
+        "id": "43180f8ee16ae035",
+        "title": "Post: seek app ideas where users already pay; 15 examples with revenue and ranking evidence",
+        "url": "https://x.com/david_attisaas/status/2127130479262671359",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "app idea validation",
+          "market research",
+          "app store rankings",
+          "monetized niches",
+          "competitive research",
+          "revenue estimates",
+          "revenue"
+        ]
+      },
+      {
+        "id": "eaca9da627d2fa1b",
+        "title": "Same app, two video formats: screen demo 47.7M views vs founder talking to camera 2,655",
+        "url": "https://x.com/david_attisaas/status/2127115377197117548",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "app marketing",
+          "short-form video",
+          "screen demos",
+          "founder video",
+          "TikTok",
+          "Instagram",
+          "view counts"
+        ]
+      },
+      {
+        "id": "0ab308e0737b9366",
+        "title": "X post: hold off changing your paywall until reaching 100 downloads per day",
+        "url": "https://x.com/david_attisaas/status/2127070079540207735",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "paywall timing",
+          "mobile app monetization",
+          "download thresholds",
+          "app growth tactics",
+          "early-stage apps",
+          "paywall",
+          "product"
+        ]
       }
     ]
   },
@@ -37598,6 +40499,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Jake Motyl - Last thanksgiving, I had to tell my grandma that I quit my finance jo...",
         "url": "https://x.com/jakewilliammo/status/2124678818380001601",
         "type": "x"
+      },
+      {
+        "title": "Jake Motyl - We’ve generated 200M views on campus for Nike, BodyArmor, FOX, and mo...",
+        "url": "https://x.com/jakewilliammo/status/2124935176127926315",
+        "type": "x"
+      },
+      {
+        "title": "Jake Motyl - This is how to become culturally relevant on campus  Our average soro...",
+        "url": "https://x.com/jakewilliammo/status/2125443246054953067",
+        "type": "x"
       }
     ],
     "library": [
@@ -38018,6 +40929,42 @@ export const FOUNDERS: Founder[] = [
           "social video",
           "revenue"
         ]
+      },
+      {
+        "id": "382890f9e5857ab4",
+        "title": "Jake Motyl - We’ve generated 200M views on campus for Nike, BodyArmor, FOX, and mo...",
+        "url": "https://x.com/jakewilliammo/status/2124935176127926315",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "campus marketing",
+          "experiential activation",
+          "user-generated content",
+          "TikTok trends",
+          "Instagram stories",
+          "brand campaigns",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "076df742e040df99",
+        "title": "Jake Motyl - This is how to become culturally relevant on campus  Our average soro...",
+        "url": "https://x.com/jakewilliammo/status/2125443246054953067",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "campus marketing",
+          "sorority activations",
+          "micro-influencers",
+          "TikTok distribution",
+          "product sampling",
+          "brand"
+        ]
       }
     ]
   },
@@ -38210,6 +41157,41 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Day-in-the-life post on running an $8M B2B ecommerce SaaS from NYC",
         "url": "https://x.com/oliverbrocato/status/2122435037148873133",
+        "type": "x"
+      },
+      {
+        "title": "Founder reflects on 2026 hiring process, mistakes and estimated costs of bad hires",
+        "url": "https://x.com/oliverbrocato/status/2126782433114878096",
+        "type": "x"
+      },
+      {
+        "title": "X post: leadership lesson on moving with speed without rushing",
+        "url": "https://x.com/oliverbrocato/status/2126844592318562455",
+        "type": "x"
+      },
+      {
+        "title": "Oliver Brocato's revenue-stage breakdown of founder roles, from $0 to $1m through $10m+",
+        "url": "https://x.com/oliverbrocato/status/2126057405729694090",
+        "type": "x"
+      },
+      {
+        "title": "X post on balancing abstract thinking with detail work and planning 2027 quarter by quarter",
+        "url": "https://x.com/oliverbrocato/status/2125605445805195726",
+        "type": "x"
+      },
+      {
+        "title": "Oliver Brocato lists personal goals for wealth, leanness, strength and charisma",
+        "url": "https://x.com/oliverbrocato/status/2125032402624098432",
+        "type": "x"
+      },
+      {
+        "title": "Oliver Brocato on the monthly reset problem for one-time-product founders",
+        "url": "https://x.com/oliverbrocato/status/2124305864333131877",
+        "type": "x"
+      },
+      {
+        "title": "Post listing team-bonding activities and claiming they raise revenue and profit",
+        "url": "https://x.com/oliverbrocato/status/2127205218928689492",
         "type": "x"
       }
     ],
@@ -38759,6 +41741,132 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "4c0a0498f3efa75e",
+        "title": "Founder reflects on 2026 hiring process, mistakes and estimated costs of bad hires",
+        "url": "https://x.com/oliverbrocato/status/2126782433114878096",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "hiring process",
+          "founder mistakes",
+          "cost of bad hires",
+          "team building",
+          "retention",
+          "hiring",
+          "revenue"
+        ]
+      },
+      {
+        "id": "57292237130b1bb5",
+        "title": "X post: leadership lesson on moving with speed without rushing",
+        "url": "https://x.com/oliverbrocato/status/2126844592318562455",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "leadership",
+          "speed vs rushing",
+          "team energy",
+          "self-regulation",
+          "experiment",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "262f97ccc396f686",
+        "title": "Oliver Brocato's revenue-stage breakdown of founder roles, from $0 to $1m through $10m+",
+        "url": "https://x.com/oliverbrocato/status/2126057405729694090",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "founder roles",
+          "growth stages",
+          "managing managers",
+          "hiring a CEO",
+          "sales and marketing",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "bd6ad5fd7be3544d",
+        "title": "X post on balancing abstract thinking with detail work and planning 2027 quarter by quarter",
+        "url": "https://x.com/oliverbrocato/status/2125605445805195726",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "planning",
+          "abstraction vs detail",
+          "focus",
+          "annual planning",
+          "quarterly planning",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "4237913546fde47e",
+        "title": "Oliver Brocato lists personal goals for wealth, leanness, strength and charisma",
+        "url": "https://x.com/oliverbrocato/status/2125032402624098432",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "personal goals",
+          "fitness",
+          "recurring revenue",
+          "charisma",
+          "self-improvement",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "728fe9c5b243430b",
+        "title": "Oliver Brocato on the monthly reset problem for one-time-product founders",
+        "url": "https://x.com/oliverbrocato/status/2124305864333131877",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "recurring revenue",
+          "one-time products",
+          "founder economics",
+          "business model choice",
+          "revenue",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "e88da3cdd72c1ca6",
+        "title": "Post listing team-bonding activities and claiming they raise revenue and profit",
+        "url": "https://x.com/oliverbrocato/status/2127205218928689492",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "team bonding",
+          "company culture",
+          "revenue claim",
+          "team rituals",
+          "revenue",
+          "product",
+          "experiment"
+        ]
       }
     ]
   },
@@ -38878,6 +41986,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Shamus Madan on emailing Mark Cuban at 16 and following up 8 months later about Cost Plus Drugs",
         "url": "https://x.com/shamusmadan/status/2124181939133252008",
         "type": "x"
+      },
+      {
+        "title": "Hard Knocks Business street interview: Shamus Madan on LinkedIn virality, his PR-agency failure and team advice",
+        "url": "https://instagram.com/hardknocksbusiness/reel/DfihHjhOqJT",
+        "type": "article"
       }
     ],
     "library": [
@@ -39255,6 +42368,25 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product"
         ]
+      },
+      {
+        "id": "fa6885948a4843ff",
+        "title": "Hard Knocks Business street interview: Shamus Madan on LinkedIn virality, his PR-agency failure and team advice",
+        "url": "https://instagram.com/hardknocksbusiness/reel/DfihHjhOqJT",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-09",
+        "topics": [
+          "LinkedIn content",
+          "virality",
+          "PR agency failure",
+          "founder story",
+          "hiring/team culture",
+          "college dropout",
+          "revenue",
+          "product"
+        ]
       }
     ]
   },
@@ -39364,6 +42496,16 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "David Im on zero-markup pricing: invitation to flag items not set to zero markup",
         "url": "https://x.com/davidim/status/2118973753971691773",
+        "type": "x"
+      },
+      {
+        "title": "David Im announces Sume crossing $10M ARR run rate in 32 days, with up to 30% off select models",
+        "url": "https://x.com/davidim/status/2125658911114191265",
+        "type": "x"
+      },
+      {
+        "title": "X post claiming a video-generation product is cheaper than Kie, mentioning Seedance and Kling",
+        "url": "https://x.com/davidim/status/2125658912498286921",
         "type": "x"
       }
     ],
@@ -39645,6 +42787,45 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product"
         ]
+      },
+      {
+        "id": "88dab61dd9d5a59e",
+        "title": "David Im announces Sume crossing $10M ARR run rate in 32 days, with up to 30% off select models",
+        "url": "https://x.com/davidim/status/2125658911114191265",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Sume",
+          "ARR run rate",
+          "milestone announcement",
+          "promotional discount",
+          "LLM model pricing",
+          "launch growth",
+          "launch",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "aeabd7c11f8afff6",
+        "title": "X post claiming a video-generation product is cheaper than Kie, mentioning Seedance and Kling",
+        "url": "https://x.com/davidim/status/2125658912498286921",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "video generation",
+          "pricing comparison",
+          "Seedance",
+          "Kling",
+          "Kie",
+          "product",
+          "experiment",
+          "pricing"
+        ]
       }
     ]
   },
@@ -39817,6 +42998,51 @@ export const FOUNDERS: Founder[] = [
         "title": "We Took 4 Completely Different Apps Viral. Here’s the Playbook for Each.",
         "url": "https://youtube.com/watch?v=Q-p1qEdqoGw",
         "type": "youtube"
+      },
+      {
+        "title": "EVO creator reliability Q&A clip: reliable creators beat one-time viral performers",
+        "url": "https://x.com/evodawson/status/2125621661898580415",
+        "type": "x"
+      },
+      {
+        "title": "Dawson Gibbs on reposting best-performing videos instead of making a quick lazy video",
+        "url": "https://x.com/evodawson/status/2125409351112233125",
+        "type": "x"
+      },
+      {
+        "title": "Dawson Gibbs: 40M views to $1.2M — volume-based creator testing for app growth",
+        "url": "https://x.com/evodawson/status/2125696319838712206",
+        "type": "x"
+      },
+      {
+        "title": "Dawson Gibbs - Stop making every video from scratch when your outliers are sitting r...",
+        "url": "https://x.com/evodawson/status/2125771802588725566",
+        "type": "x"
+      },
+      {
+        "title": "Dawson Gibbs: build a viral feature so your app fits inside a UGC video",
+        "url": "https://x.com/evodawson/status/2126103840361427151",
+        "type": "x"
+      },
+      {
+        "title": "Dawson Gibbs on talking-head UGC formats and aligning creator incentives with revenue",
+        "url": "https://x.com/evodawson/status/2126134065841532952",
+        "type": "x"
+      },
+      {
+        "title": "Dawson Gibbs - If you don't know where your customers are coming from, you're guessi...",
+        "url": "https://x.com/evodawson/status/2126496419422908418",
+        "type": "x"
+      },
+      {
+        "title": "Post on training brand-ready UGC creators, pointing to a new YouTube video",
+        "url": "https://x.com/evodawson/status/2127116143999549550",
+        "type": "x"
+      },
+      {
+        "title": "Dawson Gibbs shares a four-week UGC view benchmark framework",
+        "url": "https://x.com/evougc/status/2127221258928402689",
+        "type": "x"
       }
     ],
     "library": [
@@ -40295,6 +43521,189 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "d0ec1fd4786f776b",
+        "title": "EVO creator reliability Q&A clip: reliable creators beat one-time viral performers",
+        "url": "https://x.com/evodawson/status/2125621661898580415",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "creator reliability",
+          "UGC agency operations",
+          "creator management",
+          "incentives and culture",
+          "creator training",
+          "brand campaigns",
+          "creator",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "c730ecd5d504340c",
+        "title": "Dawson Gibbs on reposting best-performing videos instead of making a quick lazy video",
+        "url": "https://x.com/evodawson/status/2125409351112233125",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "UGC",
+          "short-form video",
+          "content iteration",
+          "reposting winners",
+          "creative variables",
+          "creator audits",
+          "creator"
+        ]
+      },
+      {
+        "id": "10d56d96758c697c",
+        "title": "Dawson Gibbs: 40M views to $1.2M — volume-based creator testing for app growth",
+        "url": "https://x.com/evodawson/status/2125696319838712206",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "UGC",
+          "creator recruitment",
+          "app marketing",
+          "content volume testing",
+          "Cal AI",
+          "creator briefs",
+          "paid acquisition",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f788d8033811c4e4",
+        "title": "Dawson Gibbs - Stop making every video from scratch when your outliers are sitting r...",
+        "url": "https://x.com/evodawson/status/2125771802588725566",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "UGC",
+          "creative testing",
+          "content repurposing",
+          "hooks",
+          "creator management",
+          "Instagram vs TikTok",
+          "video editing",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "81388ab06150716e",
+        "title": "Dawson Gibbs: build a viral feature so your app fits inside a UGC video",
+        "url": "https://x.com/evodawson/status/2126103840361427151",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "UGC",
+          "app marketing",
+          "viral features",
+          "creator content",
+          "Cal AI",
+          "product design",
+          "EVO Marketing",
+          "ugc",
+          "creator",
+          "brand",
+          "ai",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "e0c570b075b3df1a",
+        "title": "Dawson Gibbs on talking-head UGC formats and aligning creator incentives with revenue",
+        "url": "https://x.com/evodawson/status/2126134065841532952",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "talking-head UGC",
+          "conversion formats",
+          "creator compensation",
+          "uncapped CPM pitfalls",
+          "affiliate revenue share",
+          "EVO Marketing",
+          "ugc",
+          "revenue",
+          "experiment"
+        ]
+      },
+      {
+        "id": "ed06552223d10ba0",
+        "title": "Dawson Gibbs - If you don't know where your customers are coming from, you're guessi...",
+        "url": "https://x.com/evodawson/status/2126496419422908418",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "UGC attribution",
+          "app install tracking",
+          "link redirects",
+          "conversion friction",
+          "App Store marketing",
+          "sales attribution",
+          "TikTok/Instagram traffic",
+          "creator",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "8d2c7a55983872fd",
+        "title": "Post on training brand-ready UGC creators, pointing to a new YouTube video",
+        "url": "https://x.com/evodawson/status/2127116143999549550",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "UGC creators",
+          "creator training",
+          "brand-ready content",
+          "EVO Marketing",
+          "brand",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "9992c2b86957968d",
+        "title": "Dawson Gibbs shares a four-week UGC view benchmark framework",
+        "url": "https://x.com/evougc/status/2127221258928402689",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "UGC",
+          "view benchmarks",
+          "creator growth",
+          "four-week framework",
+          "breakout videos",
+          "TikTok views",
+          "EVO Marketing",
+          "creator",
+          "ugc",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -40472,6 +43881,26 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "X post: discomfort as a sign the business is moving at the right pace",
         "url": "https://x.com/Mauro_Botanes/status/2123425468523409422",
+        "type": "x"
+      },
+      {
+        "title": "Mauro Botanes on using AI to navigate Spanish polling-station duty while abroad in Bali",
+        "url": "https://x.com/Mauro_Botanes/status/2124421246737629304",
+        "type": "x"
+      },
+      {
+        "title": "Mauro Botanes on 13 hours of back-to-back meetings and the daily effort he says building something big requires",
+        "url": "https://x.com/Mauro_Botanes/status/2124866398489113082",
+        "type": "x"
+      },
+      {
+        "title": "Mauro Botanes: consumer-app product advice is scarce on X; recent YC batches skew B2B",
+        "url": "https://x.com/Mauro_Botanes/status/2126534711740969426",
+        "type": "x"
+      },
+      {
+        "title": "Post by Mauro Botanes on hiring exceptional talent alongside AI",
+        "url": "https://x.com/Mauro_Botanes/status/2126983421230830039",
         "type": "x"
       }
     ],
@@ -40958,6 +44387,80 @@ export const FOUNDERS: Founder[] = [
           "experiment",
           "revenue"
         ]
+      },
+      {
+        "id": "f799a2870b2e317d",
+        "title": "Mauro Botanes on using AI to navigate Spanish polling-station duty while abroad in Bali",
+        "url": "https://x.com/Mauro_Botanes/status/2124421246737629304",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "AI troubleshooting",
+          "Spanish bureaucracy",
+          "civic duty",
+          "polling station",
+          "personal anecdote",
+          "ai",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "76975e91c3af70f9",
+        "title": "Mauro Botanes on 13 hours of back-to-back meetings and the daily effort he says building something big requires",
+        "url": "https://x.com/Mauro_Botanes/status/2124866398489113082",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "workload",
+          "meetings",
+          "founder commitment",
+          "motivation",
+          "Symmetry",
+          "experiment",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "7a5f6ec19fac29aa",
+        "title": "Mauro Botanes: consumer-app product advice is scarce on X; recent YC batches skew B2B",
+        "url": "https://x.com/Mauro_Botanes/status/2126534711740969426",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "consumer apps",
+          "product advice",
+          "Y Combinator",
+          "B2B vs consumer",
+          "founder commentary",
+          "product",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0b9735af820217ce",
+        "title": "Post by Mauro Botanes on hiring exceptional talent alongside AI",
+        "url": "https://x.com/Mauro_Botanes/status/2126983421230830039",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "hiring",
+          "talent",
+          "AI adoption",
+          "team building",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },
@@ -41124,6 +44627,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "X post inviting followers to search “UGC campaigns” and comment on what they find",
         "url": "https://x.com/alexxgrowth/status/2123554593925710133",
+        "type": "x"
+      },
+      {
+        "title": "X post: Alex points to @contentrewards and its stated 3,000,000+ clipper supply",
+        "url": "https://x.com/alexxgrowth/status/2126138990596370923",
         "type": "x"
       }
     ],
@@ -41621,6 +45129,25 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product"
         ]
+      },
+      {
+        "id": "7aa0d7508f1d0042",
+        "title": "X post: Alex points to @contentrewards and its stated 3,000,000+ clipper supply",
+        "url": "https://x.com/alexxgrowth/status/2126138990596370923",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "Content Rewards",
+          "clipping platform",
+          "creator supply",
+          "distribution",
+          "promotion",
+          "pricing",
+          "brand",
+          "revenue"
+        ]
       }
     ]
   },
@@ -41772,6 +45299,26 @@ export const FOUNDERS: Founder[] = [
         "title": "How to Repurpose Blog Posts into TikToks, Reels and Shorts Automatically with AI and Bannerbear",
         "url": "https://bannerbear.com/blog/how-to-repurpose-blog-posts-into-tiktoks-reels-and-shorts-automatically-with-ai-and-bannerbear",
         "type": "article"
+      },
+      {
+        "title": "Jon Yongfook on reversing a year-long decline in Google referrals starting in November",
+        "url": "https://x.com/yongfook/status/2125062462219452857",
+        "type": "x"
+      },
+      {
+        "title": "X post: chat referrals also up, with an image link",
+        "url": "https://x.com/yongfook/status/2125062588505657455",
+        "type": "x"
+      },
+      {
+        "title": "Jon Yongfook: a fun, prolific AI-building week with nothing shipped",
+        "url": "https://x.com/yongfook/status/2126230735262810183",
+        "type": "x"
+      },
+      {
+        "title": "Jon Yongfook: post claiming $100K MRR in 30 days, with learnings in attached image",
+        "url": "https://x.com/yongfook/status/2125041660363161794",
+        "type": "x"
       }
     ],
     "library": [
@@ -42157,6 +45704,77 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "revenue",
           "pricing"
+        ]
+      },
+      {
+        "id": "83c2e2c8d5e8dd40",
+        "title": "Jon Yongfook on reversing a year-long decline in Google referrals starting in November",
+        "url": "https://x.com/yongfook/status/2125062462219452857",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Google referrals",
+          "organic traffic decline",
+          "SEO recovery",
+          "taking action on a trend",
+          "bootstrapped SaaS",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "cf53224296e04898",
+        "title": "X post: chat referrals also up, with an image link",
+        "url": "https://x.com/yongfook/status/2125062588505657455",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "chat referrals",
+          "growth metrics",
+          "Bannerbear",
+          "X post",
+          "revenue"
+        ]
+      },
+      {
+        "id": "67604493f36469e8",
+        "title": "Jon Yongfook: a fun, prolific AI-building week with nothing shipped",
+        "url": "https://x.com/yongfook/status/2126230735262810183",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "AI-assisted building",
+          "shipping vs building",
+          "bootstrapped SaaS",
+          "founder reflection",
+          "ai",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ff5ab4a984af42c8",
+        "title": "Jon Yongfook: post claiming $100K MRR in 30 days, with learnings in attached image",
+        "url": "https://x.com/yongfook/status/2125041660363161794",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Bannerbear",
+          "MRR",
+          "bootstrapped SaaS",
+          "revenue milestone",
+          "X post",
+          "product",
+          "experiment",
+          "revenue"
         ]
       }
     ]
@@ -43862,6 +47480,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Hit $10K MRR and quit his job",
         "url": "https://x.com/wbyanme/status/1999794051563016380",
         "type": "x"
+      },
+      {
+        "title": "Ghostfarm V2.0 teaser: agent-first iPhone control, humanized gestures, decisions API",
+        "url": "https://x.com/wbyanme/status/2123698802993533174",
+        "type": "x"
       }
     ],
     "library": [
@@ -44255,6 +47878,47 @@ export const FOUNDERS: Founder[] = [
           "ugc",
           "revenue"
         ]
+      },
+      {
+        "id": "9611f0b50352c1d3",
+        "title": "Ghostfarm V2.0 teaser: agent-first iPhone control, humanized gestures, decisions API",
+        "url": "https://x.com/wbyanme/status/2123698802993533174",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "iPhone farming",
+          "posting automation",
+          "agent-first tooling",
+          "humanized gestures",
+          "account switching",
+          "product launch teaser",
+          "ai",
+          "product",
+          "pricing",
+          "revenue",
+          "launch"
+        ]
+      },
+      {
+        "id": "d1a05e94a2e1187c",
+        "title": "yanme announces managed TikTok/IG posting service at $60 per account, minimum five accounts",
+        "url": "https://x.com/wbyanme/status/2124741888448336156",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "TikTok posting service",
+          "Instagram accounts",
+          "account warm-up",
+          "done-for-you UGC",
+          "pricing",
+          "phone farming",
+          "launch",
+          "retention"
+        ]
       }
     ]
   },
@@ -44391,6 +48055,36 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Tyler Denk: beehiiv updates #74–76 (AI image previews, UTM/device subscriber exports, ticket controls)",
         "url": "https://x.com/denk_tweets/status/2122809368051630215",
+        "type": "x"
+      },
+      {
+        "title": "Tyler Denk: beehiiv now available in Perplexity and Muse (backlog update #88-89)",
+        "url": "https://x.com/denk_tweets/status/2125032373675032950",
+        "type": "x"
+      },
+      {
+        "title": "Tyler Denk: reply that a feature request is in progress, timing before day 40 uncertain",
+        "url": "https://x.com/denk_tweets/status/2125429877734260824",
+        "type": "x"
+      },
+      {
+        "title": "Day 34 of shipping: beehiiv updates #94–100",
+        "url": "https://x.com/denk_tweets/status/2125802923045335042",
+        "type": "x"
+      },
+      {
+        "title": "Tyler Denk satirically rebuts 'newsletters are dead' with beehiiv growth figures",
+        "url": "https://x.com/denk_tweets/status/2127225661559611895",
+        "type": "x"
+      },
+      {
+        "title": "Tyler Denk disputes a story about beehiiv, citing steady open rates and no sale exploration",
+        "url": "https://x.com/denk_tweets/status/2127210131515732368",
+        "type": "x"
+      },
+      {
+        "title": "Tyler Denk on building an audience online and the backstory of Big Desk Energy",
+        "url": "https://x.com/denk_tweets/status/2124886427171541011",
         "type": "x"
       }
     ],
@@ -44775,6 +48469,116 @@ export const FOUNDERS: Founder[] = [
           "pricing",
           "revenue"
         ]
+      },
+      {
+        "id": "9933546f7c81fdc3",
+        "title": "Tyler Denk: beehiiv now available in Perplexity and Muse (backlog update #88-89)",
+        "url": "https://x.com/denk_tweets/status/2125032373675032950",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "beehiiv",
+          "Perplexity integration",
+          "Muse integration",
+          "AI distribution",
+          "product updates",
+          "ai",
+          "pricing",
+          "distribution",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "d1597f80f65f2275",
+        "title": "Tyler Denk: reply that a feature request is in progress, timing before day 40 uncertain",
+        "url": "https://x.com/denk_tweets/status/2125429877734260824",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "beehiiv",
+          "feature requests",
+          "product timelines",
+          "founder communication",
+          "product"
+        ]
+      },
+      {
+        "id": "ac35cfa6cf73bf41",
+        "title": "Day 34 of shipping: beehiiv updates #94–100",
+        "url": "https://x.com/denk_tweets/status/2125802923045335042",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "beehiiv",
+          "shipping cadence",
+          "product backlog",
+          "changelog",
+          "AI integration",
+          "automation triggers",
+          "podcasts",
+          "paywalls",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "f71a6db51615cfdb",
+        "title": "Tyler Denk satirically rebuts 'newsletters are dead' with beehiiv growth figures",
+        "url": "https://x.com/denk_tweets/status/2127225661559611895",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "newsletters",
+          "beehiiv",
+          "ARR growth",
+          "open rates",
+          "creator earnings",
+          "industry narrative",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "b8fbb128cd1d48e6",
+        "title": "Tyler Denk disputes a story about beehiiv, citing steady open rates and no sale exploration",
+        "url": "https://x.com/denk_tweets/status/2127210131515732368",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "beehiiv",
+          "newsletter open rates",
+          "company narrative",
+          "media rebuttal",
+          "acquisition denial",
+          "revenue"
+        ]
+      },
+      {
+        "id": "eb93222ad8b424d3",
+        "title": "Tyler Denk on building an audience online and the backstory of Big Desk Energy",
+        "url": "https://x.com/denk_tweets/status/2124886427171541011",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "audience building",
+          "personal publishing",
+          "Big Desk Energy",
+          "creator backstory",
+          "revenue"
+        ]
       }
     ]
   },
@@ -44969,6 +48773,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Will AI Agents Take Over Your Inbox?",
         "url": "https://youtube.com/watch?v=cHOnmpUNA1o",
         "type": "youtube"
+      },
+      {
+        "title": "Rahul Vohra on trying a front-door agent to reach him instead of email and text",
+        "url": "https://x.com/rahulvohra/status/2125681912522108988",
+        "type": "x"
       }
     ],
     "library": [
@@ -45076,6 +48885,26 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "pricing"
         ]
+      },
+      {
+        "id": "f6609145f9cd1560",
+        "title": "Rahul Vohra on trying a front-door agent to reach him instead of email and text",
+        "url": "https://x.com/rahulvohra/status/2125681912522108988",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "front-door agent",
+          "contact channels",
+          "email",
+          "messaging",
+          "personal productivity",
+          "revenue",
+          "product",
+          "pricing",
+          "experiment"
+        ]
       }
     ]
   },
@@ -45158,6 +48987,21 @@ export const FOUNDERS: Founder[] = [
         "title": "Airbnb CEO Brian Chesky: “I Was a Great Founder and a Terrible CEO”",
         "url": "https://youtube.com/watch?v=ZYf-DfxJg1c",
         "type": "youtube"
+      },
+      {
+        "title": "Brian Chesky: measure housing by units per household, not people; scarcity drives prices",
+        "url": "https://x.com/bchesky/status/2127201998948987101",
+        "type": "x"
+      },
+      {
+        "title": "Brian Chesky on declining US housing starts per capita across decades",
+        "url": "https://x.com/bchesky/status/2127166703658524720",
+        "type": "x"
+      },
+      {
+        "title": "Brian Chesky on NYC household size decline and housing demand",
+        "url": "https://x.com/bchesky/status/2127097810977976798",
+        "type": "x"
       }
     ],
     "library": [
@@ -45314,6 +49158,60 @@ export const FOUNDERS: Founder[] = [
           "loneliness",
           "revenue"
         ]
+      },
+      {
+        "id": "394af8a9ecbaf943",
+        "title": "Brian Chesky: measure housing by units per household, not people; scarcity drives prices",
+        "url": "https://x.com/bchesky/status/2127201998948987101",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "housing supply",
+          "housing affordability",
+          "units per household",
+          "scarcity",
+          "price inflation",
+          "measurement metrics",
+          "revenue"
+        ]
+      },
+      {
+        "id": "fac062db6f044bb4",
+        "title": "Brian Chesky on declining US housing starts per capita across decades",
+        "url": "https://x.com/bchesky/status/2127166703658524720",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "US housing starts",
+          "housing supply",
+          "per capita metrics",
+          "household formation",
+          "single-person households",
+          "measurement choices",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "1018cb684f98bb96",
+        "title": "Brian Chesky on NYC household size decline and housing demand",
+        "url": "https://x.com/bchesky/status/2127097810977976798",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "housing",
+          "New York City",
+          "household size",
+          "population",
+          "Airbnb",
+          "product"
+        ]
       }
     ]
   },
@@ -45416,6 +49314,11 @@ export const FOUNDERS: Founder[] = [
         "title": "How to connect Basecamp to Grok (via official plugin)",
         "url": "https://youtube.com/watch?v=JP6PC_oCUtU",
         "type": "youtube"
+      },
+      {
+        "title": "Jason Fried post disputing unnamed third-party numbers about Basecamp",
+        "url": "https://x.com/jasonfried/status/2125321016771834176",
+        "type": "x"
       }
     ],
     "library": [
@@ -45651,6 +49554,25 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "revenue"
         ]
+      },
+      {
+        "id": "8b330d9174703b75",
+        "title": "Jason Fried post disputing unnamed third-party numbers about Basecamp",
+        "url": "https://x.com/jasonfried/status/2125321016771834176",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Basecamp",
+          "37signals",
+          "revenue claims",
+          "product walkthrough",
+          "public correction",
+          "product",
+          "pricing",
+          "revenue"
+        ]
       }
     ]
   },
@@ -45763,6 +49685,21 @@ export const FOUNDERS: Founder[] = [
         "title": "Why HubSpot’s Co-Founder Is Betting Against the SaaSpocalypse (a16z, Dharmesh Shah interview)",
         "url": "https://youtube.com/watch?v=s4lXP9IuHjk",
         "type": "youtube"
+      },
+      {
+        "title": "Notes From the HubSpot Refounding, Day 14 (partial): strategy thinking and agentic coding",
+        "url": "https://x.com/dharmesh/status/2125751491634008548",
+        "type": "x"
+      },
+      {
+        "title": "Dharmesh Shah on HubSpot's product team simplifying the user experience, with Brian Halligan testing as a 'secret shopper'",
+        "url": "https://x.com/dharmesh/status/2127163362471759925",
+        "type": "x"
+      },
+      {
+        "title": "Same Models, Different Results: The Harness Is the Difference",
+        "url": "https://simple.ai/p/same-models-different-results-the-harness-is-the-difference",
+        "type": "article"
       }
     ],
     "library": [
@@ -46026,6 +49963,63 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "ea33f080de6d6159",
+        "title": "Notes From the HubSpot Refounding, Day 14 (partial): strategy thinking and agentic coding",
+        "url": "https://x.com/dharmesh/status/2125751491634008548",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "HubSpot refounding",
+          "AI strategy",
+          "agentic coding",
+          "market opportunity",
+          "founder notes",
+          "ai",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "08112970c108dd4c",
+        "title": "Dharmesh Shah on HubSpot's product team simplifying the user experience, with Brian Halligan testing as a 'secret shopper'",
+        "url": "https://x.com/dharmesh/status/2127163362471759925",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "HubSpot",
+          "product simplification",
+          "user experience",
+          "founder testing",
+          "secret shopper feedback",
+          "Brian Halligan",
+          "product"
+        ]
+      },
+      {
+        "id": "77131b49b471ec1f",
+        "title": "Same Models, Different Results: The Harness Is the Difference",
+        "url": "https://simple.ai/p/same-models-different-results-the-harness-is-the-difference",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "AI harnesses",
+          "context engineering",
+          "purpose-built vs general AI",
+          "HubSpot Breeze",
+          "YouSpot",
+          "MCP",
+          "agents",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },
@@ -46163,6 +50157,31 @@ export const FOUNDERS: Founder[] = [
         "title": "Vercel CEO: How 1 Person + AI Agents Could Build a $1T Company | Guillermo Rauch",
         "url": "https://youtube.com/watch?v=W9YfKZaK7KI",
         "type": "youtube"
+      },
+      {
+        "title": "Vercel's Founder: My Biggest Customer Isn't Human Anymore (TWiST AI Basics interview)",
+        "url": "https://youtube.com/watch?v=kggP6KwWVu0",
+        "type": "youtube"
+      },
+      {
+        "title": "Guillermo Rauch: Vercel is doubling down on Japan",
+        "url": "https://x.com/rauchg/status/2125057274213507253",
+        "type": "x"
+      },
+      {
+        "title": "Guillermo Rauch: workflows 10x faster with no code changes after upgrading to workflow@latest",
+        "url": "https://x.com/rauchg/status/2125685667833520237",
+        "type": "x"
+      },
+      {
+        "title": "Guillermo Rauch: weekend infrastructure work serving brands like General Mills, Porsche and Nintendo",
+        "url": "https://x.com/rauchg/status/2126359827849114040",
+        "type": "x"
+      },
+      {
+        "title": "Build from -1: inaugural member cohort",
+        "url": "https://x.com/rauchg/status/2125282923213733941",
+        "type": "x"
       }
     ],
     "library": [
@@ -46535,6 +50554,99 @@ export const FOUNDERS: Founder[] = [
           "brand",
           "revenue"
         ]
+      },
+      {
+        "id": "097115e8ac85e41e",
+        "title": "Vercel's Founder: My Biggest Customer Isn't Human Anymore (TWiST AI Basics interview)",
+        "url": "https://youtube.com/watch?v=kggP6KwWVu0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "agentic infrastructure",
+          "coding agents",
+          "model diversity",
+          "agent reflection",
+          "security",
+          "personal software",
+          "personal agents",
+          "open source",
+          "revenue"
+        ]
+      },
+      {
+        "id": "6afa422d5955610a",
+        "title": "Guillermo Rauch: Vercel is doubling down on Japan",
+        "url": "https://x.com/rauchg/status/2125057274213507253",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Vercel",
+          "Japan expansion",
+          "company strategy",
+          "hiring",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a747d568d4782823",
+        "title": "Guillermo Rauch: workflows 10x faster with no code changes after upgrading to workflow@latest",
+        "url": "https://x.com/rauchg/status/2125685667833520237",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Vercel",
+          "workflows",
+          "latency",
+          "harness durability",
+          "developer tooling",
+          "upgrades",
+          "product"
+        ]
+      },
+      {
+        "id": "6cf9d1c63c95a8fd",
+        "title": "Guillermo Rauch: weekend infrastructure work serving brands like General Mills, Porsche and Nintendo",
+        "url": "https://x.com/rauchg/status/2126359827849114040",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "Vercel infrastructure",
+          "enterprise customers",
+          "consumer brands",
+          "global scale",
+          "product",
+          "revenue",
+          "pricing",
+          "experiment"
+        ]
+      },
+      {
+        "id": "87f6de4cd9267c4f",
+        "title": "Build from -1: inaugural member cohort",
+        "url": "https://x.com/rauchg/status/2125282923213733941",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "build from -1",
+          "inaugural cohort",
+          "entrepreneurship",
+          "pre-idea stage",
+          "program application",
+          "experiment",
+          "product",
+          "pricing"
+        ]
       }
     ]
   },
@@ -46632,6 +50744,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Shopify CEO on why using AI isn’t optional (Sources with Alex Heath)",
         "url": "https://youtube.com/watch?v=r9SHzCW9zxo",
         "type": "youtube"
+      },
+      {
+        "title": "Tobi Lütke: Shopify Black Friday 2026 merchant sales and infrastructure peaks",
+        "url": "https://x.com/tobi/status/2126679131991789975",
+        "type": "x"
+      },
+      {
+        "title": "Tobi Lütke: players from 150 countries played the game",
+        "url": "https://x.com/tobi/status/2126679143970648476",
+        "type": "x"
       }
     ],
     "library": [
@@ -46849,6 +50971,39 @@ export const FOUNDERS: Founder[] = [
           "hiring",
           "revenue"
         ]
+      },
+      {
+        "id": "caebeaf71f662cd1",
+        "title": "Tobi Lütke: Shopify Black Friday 2026 merchant sales and infrastructure peaks",
+        "url": "https://x.com/tobi/status/2126679131991789975",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "Black Friday",
+          "merchant sales",
+          "infrastructure scale",
+          "Shopify Functions",
+          "platform reliability",
+          "revenue"
+        ]
+      },
+      {
+        "id": "36c1baa35b2ae791",
+        "title": "Tobi Lütke: players from 150 countries played the game",
+        "url": "https://x.com/tobi/status/2126679143970648476",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "international reach",
+          "game",
+          "X post",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -47057,6 +51212,26 @@ export const FOUNDERS: Founder[] = [
         "title": "Interview With Max (Founder at Kraken Digital Services)",
         "url": "https://linkedin.com/pulse/interview-max-founder-kraken-digital-services-omar-reyes-hvqte",
         "type": "article"
+      },
+      {
+        "title": "Max | Google Ads on a 24–48 hour pre-Black Friday Google Ads launch checklist",
+        "url": "https://x.com/lifemaximised/status/2125567992989728938",
+        "type": "x"
+      },
+      {
+        "title": "X post: recalculating break-even ROAS at a discounted sale price",
+        "url": "https://x.com/lifemaximised/status/2125757242829861211",
+        "type": "x"
+      },
+      {
+        "title": "X post: monitor Google Ads accounts hourly during BFCM when spending a few thousand a day",
+        "url": "https://x.com/lifemaximised/status/2126119552513622019",
+        "type": "x"
+      },
+      {
+        "title": "Max | Google Ads post on dropping low-leverage work through automation, delegation and time blocking",
+        "url": "https://x.com/lifemaximised/status/2126417130358710537",
+        "type": "x"
       }
     ],
     "library": [
@@ -47732,6 +51907,84 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "revenue"
         ]
+      },
+      {
+        "id": "5cd671c325a5c81f",
+        "title": "Max | Google Ads on a 24–48 hour pre-Black Friday Google Ads launch checklist",
+        "url": "https://x.com/lifemaximised/status/2125567992989728938",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Google Ads",
+          "Black Friday/Cyber Monday",
+          "Google Merchant Center",
+          "feed compliance",
+          "seasonality adjustment",
+          "budget management",
+          "landing page QA",
+          "launch",
+          "pricing",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "b477cc6e8a633acb",
+        "title": "X post: recalculating break-even ROAS at a discounted sale price",
+        "url": "https://x.com/lifemaximised/status/2125757242829861211",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "Google Ads",
+          "ROAS",
+          "break-even analysis",
+          "discounting",
+          "ad campaign targets",
+          "ecommerce",
+          "profit margins",
+          "product",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "8c8d01fb542b8c9c",
+        "title": "X post: monitor Google Ads accounts hourly during BFCM when spending a few thousand a day",
+        "url": "https://x.com/lifemaximised/status/2126119552513622019",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "Google Ads",
+          "BFCM",
+          "ad account monitoring",
+          "alerts",
+          "spend threshold",
+          "paid acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "9e268070de8598a0",
+        "title": "Max | Google Ads post on dropping low-leverage work through automation, delegation and time blocking",
+        "url": "https://x.com/lifemaximised/status/2126417130358710537",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "low-leverage work",
+          "automation",
+          "delegation",
+          "time blocking",
+          "time management",
+          "Google Ads operator"
+        ]
       }
     ]
   },
@@ -47829,6 +52082,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Post quoting Elena Verna's satirical list of growth playbook tropes",
         "url": "https://x.com/Thomasbcn/status/2123566213275988031",
+        "type": "x"
+      },
+      {
+        "title": "Thomas Petit: Apple Search Popularity may reflect term plus close-variant traffic, crediting @Sth1llay",
+        "url": "https://x.com/Thomasbcn/status/2125165866278858839",
         "type": "x"
       }
     ],
@@ -48479,6 +52737,25 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "revenue"
         ]
+      },
+      {
+        "id": "27995ded30ab95c7",
+        "title": "Thomas Petit: Apple Search Popularity may reflect term plus close-variant traffic, crediting @Sth1llay",
+        "url": "https://x.com/Thomasbcn/status/2125165866278858839",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Apple Ads",
+          "Search Popularity",
+          "keyword research",
+          "close variants",
+          "ASO/ASA metrics",
+          "ads",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -48651,6 +52928,41 @@ export const FOUNDERS: Founder[] = [
         "title": "How to Prepare Your Business for an Exit",
         "url": "https://youtube.com/watch?v=K2U08MwamME",
         "type": "youtube"
+      },
+      {
+        "title": "X post: unnamed German software engineering agency said to generate $12M revenue and $3.2M profit since 2024",
+        "url": "https://x.com/agazdecki/status/2126768682508648623",
+        "type": "x"
+      },
+      {
+        "title": "X post: unknown founders' WordPress login-security plugin reportedly earning $400K/year profit at ~84% margins",
+        "url": "https://x.com/agazdecki/status/2127124453025071108",
+        "type": "x"
+      },
+      {
+        "title": "X post: AI startup generating $2.4M/year helping people write and publish books, launched April 2025",
+        "url": "https://x.com/agazdecki/status/2126382216720900176",
+        "type": "x"
+      },
+      {
+        "title": "Andrew Gazdecki: founders should celebrate a first serious acquisition offer, even without intent to sell",
+        "url": "https://x.com/agazdecki/status/2127037451101438283",
+        "type": "x"
+      },
+      {
+        "title": "Andrew Gazdecki: founders may decline acquisition offers out of fear of not building another successful startup",
+        "url": "https://x.com/agazdecki/status/2126669750487109993",
+        "type": "x"
+      },
+      {
+        "title": "Post on the personal aftermath of selling a startup",
+        "url": "https://x.com/agazdecki/status/2124848876209549703",
+        "type": "x"
+      },
+      {
+        "title": "Andrew Gazdecki: a startup can be worth more to a competitor than to its owner",
+        "url": "https://x.com/agazdecki/status/2125580730621440352",
+        "type": "x"
       }
     ],
     "library": [
@@ -49119,6 +53431,131 @@ export const FOUNDERS: Founder[] = [
           "retention",
           "revenue"
         ]
+      },
+      {
+        "id": "6358a1b7931d5121",
+        "title": "X post: unnamed German software engineering agency said to generate $12M revenue and $3.2M profit since 2024",
+        "url": "https://x.com/agazdecki/status/2126768682508648623",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "software agency",
+          "bootstrapped services business",
+          "agency profitability",
+          "Germany",
+          "startup acquisitions",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "c6d52705e89c8d2a",
+        "title": "X post: unknown founders' WordPress login-security plugin reportedly earning $400K/year profit at ~84% margins",
+        "url": "https://x.com/agazdecki/status/2127124453025071108",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "WordPress plugin",
+          "security tool",
+          "small profitable software business",
+          "profit margins",
+          "X post",
+          "pricing",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ea09156d8c91fcbc",
+        "title": "X post: AI startup generating $2.4M/year helping people write and publish books, launched April 2025",
+        "url": "https://x.com/agazdecki/status/2126382216720900176",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "AI startup",
+          "books/publishing",
+          "revenue milestone",
+          "launch timing",
+          "Acquire.com founder commentary",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f9e3229233df1ec2",
+        "title": "Andrew Gazdecki: founders should celebrate a first serious acquisition offer, even without intent to sell",
+        "url": "https://x.com/agazdecki/status/2127037451101438283",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "acquisition offers",
+          "founder milestones",
+          "startup exits",
+          "founder mindset",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "797bf6d40a500da0",
+        "title": "Andrew Gazdecki: founders may decline acquisition offers out of fear of not building another successful startup",
+        "url": "https://x.com/agazdecki/status/2126669750487109993",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "acquisition offers",
+          "founder psychology",
+          "fear of failure",
+          "startup exits",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "5fec03d8646c5f0f",
+        "title": "Post on the personal aftermath of selling a startup",
+        "url": "https://x.com/agazdecki/status/2124848876209549703",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "startup exit",
+          "post-acquisition transition",
+          "founder psychology",
+          "founder routine",
+          "selling a company",
+          "revenue",
+          "experiment"
+        ]
+      },
+      {
+        "id": "5c87037502e87b59",
+        "title": "Andrew Gazdecki: a startup can be worth more to a competitor than to its owner",
+        "url": "https://x.com/agazdecki/status/2125580730621440352",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "acquisitions",
+          "strategic buyers",
+          "SaaS valuation",
+          "startup exits",
+          "MicroAcquire/Acquire.com",
+          "acquisition",
+          "revenue"
+        ]
       }
     ]
   },
@@ -49226,6 +53663,31 @@ export const FOUNDERS: Founder[] = [
         "title": "David Attias announces a third Adapty report, State of Onboarding, alongside existing in-app subscriptions and paywall reports",
         "url": "https://x.com/david_attisaas/status/2123845578144497968",
         "type": "x"
+      },
+      {
+        "title": "X post promoting a free Google Search campaigns playbook for iOS apps",
+        "url": "https://x.com/muratworks/status/2124864869015179289",
+        "type": "x"
+      },
+      {
+        "title": "Burak: Meta Ads Android CPI near one-third of iOS; founders underusing Google Play",
+        "url": "https://x.com/xburak/status/2124310731243893045",
+        "type": "x"
+      },
+      {
+        "title": "Burak on X: how he would structure Apple Ads campaigns from scratch",
+        "url": "https://x.com/xburak/status/2125457703782797622",
+        "type": "x"
+      },
+      {
+        "title": "Google Search Ads Playbook for iOS Subscription Apps (2026), by Adapty",
+        "url": "https://adapty.io/google-playbook",
+        "type": "article"
+      },
+      {
+        "title": "Meta Ads integration | Adapty Attribution | Adapty Docs",
+        "url": "https://adapty.io/docs/ua-facebook",
+        "type": "article"
       }
     ],
     "library": [
@@ -50128,6 +54590,105 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "ai",
           "revenue"
+        ]
+      },
+      {
+        "id": "5a9b9c4398822b98",
+        "title": "X post promoting a free Google Search campaigns playbook for iOS apps",
+        "url": "https://x.com/muratworks/status/2124864869015179289",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "Google Search campaigns",
+          "iOS apps",
+          "UA playbook",
+          "promotion",
+          "ads",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "d23e95a0f3888472",
+        "title": "Burak: Meta Ads Android CPI near one-third of iOS; founders underusing Google Play",
+        "url": "https://x.com/xburak/status/2124310731243893045",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "Meta Ads",
+          "cost per install",
+          "Android",
+          "iOS",
+          "Google Play",
+          "app user acquisition",
+          "ads",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "4f4f57836f1740d3",
+        "title": "Burak on X: how he would structure Apple Ads campaigns from scratch",
+        "url": "https://x.com/xburak/status/2125457703782797622",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Apple Ads",
+          "campaign structure",
+          "ROAS variance",
+          "subscription apps",
+          "Adapty",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "5ce18300ffce5c74",
+        "title": "Google Search Ads Playbook for iOS Subscription Apps (2026), by Adapty",
+        "url": "https://adapty.io/google-playbook",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "Google Search ads",
+          "iOS subscription apps",
+          "conversion event choice",
+          "Qualified Trials",
+          "Target ROAS",
+          "keyword-level ROAS",
+          "ad-to-App-Store funnel",
+          "scaling limits",
+          "acquisition",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "5c8c8802029d4df4",
+        "title": "Meta Ads integration | Adapty Attribution | Adapty Docs",
+        "url": "https://adapty.io/docs/ua-facebook",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "topics": [
+          "Meta Ads",
+          "attribution",
+          "tracking links",
+          "pixels",
+          "event mapping",
+          "predicted LTV",
+          "qualified trials",
+          "ROAS",
+          "ads",
+          "revenue",
+          "product"
         ]
       }
     ]
@@ -51132,6 +55693,36 @@ export const FOUNDERS: Founder[] = [
         "title": "Adrian Punk (@AdrianPunk115): five open-source short-drama skills",
         "url": "https://x.com/AdrianPunk115/status/2124744336655147379",
         "type": "x"
+      },
+      {
+        "title": "Avery (@AveryRunsAI): 20-minute stickman AI short on a cage-fight twist, using a shared 'A5' style prompt",
+        "url": "https://x.com/AveryRunsAI/status/2126610932449087560",
+        "type": "x"
+      },
+      {
+        "title": "Avery (@AveryRunsAI): stickman short arguing simple characters beat fancy 3D AI models",
+        "url": "https://x.com/AveryRunsAI/status/2126406836714705347",
+        "type": "x"
+      },
+      {
+        "title": "疯狂的烤妹儿 🩵 on a Codex-tested 'music → auto Japanese MV' stickman workflow in a Ghibli style (A8), crediting @AveryRunsAI",
+        "url": "https://x.com/CrazyKaomei/status/2124821277563351374",
+        "type": "x"
+      },
+      {
+        "title": "BigWiz Media: 3D historical map shorts workflow with a Gemini Neon skill and ElevenLabs",
+        "url": "https://x.com/Bigwiz_media/status/2124886145578230270",
+        "type": "x"
+      },
+      {
+        "title": "Avery (@AveryRunsAI) launches 'B8: Ancient Myth' stickman style in their open-source Stickman Video Director skill, with a King Midas story demo",
+        "url": "https://x.com/AveryRunsAI/status/2126275931488571516",
+        "type": "x"
+      },
+      {
+        "title": "PJ Ace: draft-mode generations cut 30-second AI scene cost from about $40 to $2",
+        "url": "https://x.com/PJaccetturo/status/2125590344830169168",
+        "type": "x"
       }
     ],
     "library": [
@@ -51514,6 +56105,114 @@ export const FOUNDERS: Founder[] = [
           "product",
           "creator",
           "revenue"
+        ]
+      },
+      {
+        "id": "4dba1f7013543def",
+        "title": "Avery (@AveryRunsAI): 20-minute stickman AI short on a cage-fight twist, using a shared 'A5' style prompt",
+        "url": "https://x.com/AveryRunsAI/status/2126610932449087560",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "AI stickman short",
+          "story structure",
+          "hook and twist ending",
+          "character consistency",
+          "prompt workflow claim",
+          "Claude Opus",
+          "ai"
+        ]
+      },
+      {
+        "id": "427f60186fde8832",
+        "title": "Avery (@AveryRunsAI): stickman short arguing simple characters beat fancy 3D AI models",
+        "url": "https://x.com/AveryRunsAI/status/2126406836714705347",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "stickman animation",
+          "simple vs 3D AI characters",
+          "vertical visual metaphor",
+          "story Shorts",
+          "viral hooks (opinion)",
+          "X video post",
+          "ai"
+        ]
+      },
+      {
+        "id": "a840f0b2989acd3f",
+        "title": "疯狂的烤妹儿 🩵 on a Codex-tested 'music → auto Japanese MV' stickman workflow in a Ghibli style (A8), crediting @AveryRunsAI",
+        "url": "https://x.com/CrazyKaomei/status/2124821277563351374",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "stickman story videos",
+          "AI anime/MV",
+          "Codex workflow",
+          "automatic storyboarding",
+          "beat-synced subtitles",
+          "Ghibli-style aesthetic",
+          "niche selection for new accounts",
+          "creator"
+        ]
+      },
+      {
+        "id": "5020309c13487697",
+        "title": "BigWiz Media: 3D historical map shorts workflow with a Gemini Neon skill and ElevenLabs",
+        "url": "https://x.com/Bigwiz_media/status/2124886145578230270",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "historical map shorts",
+          "Gemini skill workflow",
+          "ElevenLabs narration",
+          "storyboard and script generation",
+          "audio retiming",
+          "faceless story videos",
+          "creator",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "3d9bf0e91a486f7a",
+        "title": "Avery (@AveryRunsAI) launches 'B8: Ancient Myth' stickman style in their open-source Stickman Video Director skill, with a King Midas story demo",
+        "url": "https://x.com/AveryRunsAI/status/2126275931488571516",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "stickman story shorts",
+          "AI anime/myth shorts",
+          "style presets",
+          "open-source skill",
+          "script structure",
+          "zero-cost workflow",
+          "creator"
+        ]
+      },
+      {
+        "id": "63ad5f38f67960a2",
+        "title": "PJ Ace: draft-mode generations cut 30-second AI scene cost from about $40 to $2",
+        "url": "https://x.com/PJaccetturo/status/2125590344830169168",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "topics": [
+          "AI video drafting",
+          "generation costs",
+          "credit budgeting",
+          "scene iteration",
+          "mini-drama production"
         ]
       }
     ]
@@ -53189,6 +57888,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Connor on launching mobile first, with web to follow",
         "url": "https://x.com/BusDownBonnor/status/2123818277776298193",
         "type": "x"
+      },
+      {
+        "title": "Post on reworking app UI/UX and encouraging app sellers to try a linked tool",
+        "url": "https://x.com/BusDownBonnor/status/2126380560406954026",
+        "type": "x"
       }
     ],
     "library": [
@@ -53594,6 +58298,23 @@ export const FOUNDERS: Founder[] = [
           "product rollout sequencing",
           "product",
           "launch"
+        ]
+      },
+      {
+        "id": "bc3a651d016109e6",
+        "title": "Post on reworking app UI/UX and encouraging app sellers to try a linked tool",
+        "url": "https://x.com/BusDownBonnor/status/2126380560406954026",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "UI/UX redesign",
+          "app selling",
+          "tool recommendation",
+          "builder confidence",
+          "pricing",
+          "product"
         ]
       }
     ]
@@ -54954,6 +59675,31 @@ export const FOUNDERS: Founder[] = [
         "title": "Rob Hoffman celebrates 3k YouTube subscribers and asks viewers which videos to make next",
         "url": "https://x.com/RobHoffman_/status/2124153097672929702",
         "type": "x"
+      },
+      {
+        "title": "Meet The Woman Who Built a $1M Agency With 0 Employees",
+        "url": "https://youtube.com/watch?v=0R55_rzbUQU",
+        "type": "youtube"
+      },
+      {
+        "title": "6 Keywords That Rank #1 on Google (SEO Tutorial)",
+        "url": "https://youtube.com/watch?v=DPKODJx-vcM",
+        "type": "youtube"
+      },
+      {
+        "title": "Rob Hoffman hiring a writer: DM best work, non-AI writing only",
+        "url": "https://x.com/RobHoffman_/status/2125736968273174822",
+        "type": "x"
+      },
+      {
+        "title": "X post: testing 9 free GitHub marketing repos with Claude (140k+ stars combined)",
+        "url": "https://x.com/RobHoffman_/status/2125634802292314474",
+        "type": "x"
+      },
+      {
+        "title": "Rob Hoffman: page clusters, original info, LinkedIn republishing and YouTube embeds for AI-agent leads",
+        "url": "https://x.com/RobHoffman_/status/2125246037170290960",
+        "type": "x"
       }
     ],
     "library": [
@@ -55390,6 +60136,106 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "experiment"
         ]
+      },
+      {
+        "id": "acf76a6ced175fbb",
+        "title": "Meet The Woman Who Built a $1M Agency With 0 Employees",
+        "url": "https://youtube.com/watch?v=0R55_rzbUQU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "AEO/SEO workflows",
+          "backlink outreach agent",
+          "Claude/automation tooling",
+          "context docs and prompts",
+          "content review tradeoffs",
+          "case studies",
+          "one-person agency",
+          "ai",
+          "seo",
+          "revenue"
+        ]
+      },
+      {
+        "id": "b2de58e5f4c53284",
+        "title": "6 Keywords That Rank #1 on Google (SEO Tutorial)",
+        "url": "https://youtube.com/watch?v=DPKODJx-vcM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "SEO keyword strategy",
+          "bottom-of-funnel intent",
+          "competitor alternatives pages",
+          "comparison and review pages",
+          "AI search / ChatGPT recommendations",
+          "internal linking",
+          "software switching keywords",
+          "ICP-specific keywords",
+          "seo",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f3149376cd48860d",
+        "title": "Rob Hoffman hiring a writer: DM best work, non-AI writing only",
+        "url": "https://x.com/RobHoffman_/status/2125736968273174822",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "hiring",
+          "writing",
+          "AI-generated content",
+          "recruiting",
+          "ai",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a6aba0415d004cf1",
+        "title": "X post: testing 9 free GitHub marketing repos with Claude (140k+ stars combined)",
+        "url": "https://x.com/RobHoffman_/status/2125634802292314474",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "SEO and AI search",
+          "Claude",
+          "GitHub repositories",
+          "marketing tools",
+          "CRO audit",
+          "tool evaluation",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "e19545e74fbfad8b",
+        "title": "Rob Hoffman: page clusters, original info, LinkedIn republishing and YouTube embeds for AI-agent leads",
+        "url": "https://x.com/RobHoffman_/status/2125246037170290960",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "bottom-of-funnel content",
+          "page clusters",
+          "original information",
+          "LinkedIn articles",
+          "YouTube embeds",
+          "AI agents",
+          "lead generation",
+          "SEO/GEO",
+          "revenue"
+        ]
       }
     ]
   },
@@ -55560,6 +60406,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "AMA: removing the \"friendly viewer\" floating bubbles on Instagram posts",
         "url": "https://instagram.com/mosseri/reel/De_zru1htKe",
+        "type": "article"
+      },
+      {
+        "title": "Threads post: chatting with Instagram's Muse in DMs for post, place or product context",
+        "url": "https://threads.com/@mosseri/post/DgIelvvmi00",
         "type": "article"
       }
     ],
@@ -58051,13 +62902,16 @@ export const FOUNDERS: Founder[] = [
         "url": "https://instagram.com/mosseri/reel/DfhtfpMh2Hw",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-11-24",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-09",
         "topics": [
           "Instagram effects",
           "Effect Builder",
           "AI-assisted creation",
           "product launch",
           "creator tools",
+          "creator",
+          "pricing",
           "revenue"
         ]
       },
@@ -58077,6 +62931,22 @@ export const FOUNDERS: Founder[] = [
           "social features",
           "product",
           "revenue"
+        ]
+      },
+      {
+        "id": "b22959dc2d6415c1",
+        "title": "Threads post: chatting with Instagram's Muse in DMs for post, place or product context",
+        "url": "https://threads.com/@mosseri/post/DgIelvvmi00",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "topics": [
+          "Muse",
+          "Instagram DMs",
+          "post context",
+          "user approval",
+          "data control",
+          "product"
         ]
       }
     ]
@@ -58279,6 +63149,16 @@ export const FOUNDERS: Founder[] = [
         "title": "How I Built A $120,000,000 Energy Drink Brand",
         "url": "https://youtube.com/watch?v=RhmZig1Y7Nc",
         "type": "youtube"
+      },
+      {
+        "title": "Helping This Business Owner Grow On YouTube (LIVE Call)",
+        "url": "https://youtube.com/watch?v=JL8N1DUVkUY",
+        "type": "youtube"
+      },
+      {
+        "title": "The James Smith Show | iHeart episode listing",
+        "url": "https://iheart.com/podcast/256-the-james-smith-show-30941148",
+        "type": "article"
       }
     ],
     "library": [
@@ -58878,6 +63758,44 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "revenue"
         ]
+      },
+      {
+        "id": "8f08cf28e614b2d1",
+        "title": "Helping This Business Owner Grow On YouTube (LIVE Call)",
+        "url": "https://youtube.com/watch?v=JL8N1DUVkUY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "YouTube strategy",
+          "personal brand",
+          "lead magnets",
+          "GDPR",
+          "data privacy",
+          "thumbnail testing",
+          "content cadence",
+          "hiring",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "12ada032616a4497",
+        "title": "The James Smith Show | iHeart episode listing",
+        "url": "https://iheart.com/podcast/256-the-james-smith-show-30941148",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "topics": [
+          "podcast index",
+          "host identity",
+          "YouTube analytics",
+          "content monetization",
+          "personal brand",
+          "video performance",
+          "revenue"
+        ]
       }
     ]
   },
@@ -59104,6 +64022,36 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Video by sam.gaudet: content hook topics by audience",
         "url": "https://instagram.com/sam.gaudet/reel/Df4sETaS1m4",
+        "type": "article"
+      },
+      {
+        "title": "How to Make Killer Videos That Keep People Hooked",
+        "url": "https://youtube.com/watch?v=AOo9lh7Kk2c",
+        "type": "youtube"
+      },
+      {
+        "title": "Video by sam.gaudet: every big personal brand is hiring a head of content",
+        "url": "https://instagram.com/sam.gaudet/reel/DgSlw3UyhtU",
+        "type": "article"
+      },
+      {
+        "title": "Video by sam.gaudet",
+        "url": "https://instagram.com/sam.gaudet/reel/DgP9XC_yvCQ",
+        "type": "article"
+      },
+      {
+        "title": "Video by sam.gaudet: posting despite fear of judgment",
+        "url": "https://instagram.com/sam.gaudet/reel/DgNUe3DyGJz",
+        "type": "article"
+      },
+      {
+        "title": "Stop Creating Content (Build Containers) — Instagram reel",
+        "url": "https://instagram.com/sam.gaudet/reel/DgLBvBgyzu8",
+        "type": "article"
+      },
+      {
+        "title": "10 Creators You Should Be Studying in 2026",
+        "url": "https://instagram.com/sam.gaudet/reel/DfmrmaHSg3J",
         "type": "article"
       }
     ],
@@ -59842,6 +64790,130 @@ export const FOUNDERS: Founder[] = [
           "hook topics",
           "short-form video"
         ]
+      },
+      {
+        "id": "232200f79b277ef9",
+        "title": "How to Make Killer Videos That Keep People Hooked",
+        "url": "https://youtube.com/watch?v=AOo9lh7Kk2c",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "video retention",
+          "hook structure",
+          "content elements",
+          "script templates",
+          "call to action",
+          "lead magnets",
+          "content ideation",
+          "Dan Martell brand",
+          "retention",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "5c548ae75daec0fe",
+        "title": "Video by sam.gaudet: every big personal brand is hiring a head of content",
+        "url": "https://instagram.com/sam.gaudet/reel/DgSlw3UyhtU",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "personal brand",
+          "head of content",
+          "media company playbook",
+          "hiring editor/VA",
+          "creative director",
+          "channel ownership",
+          "content distribution",
+          "brand",
+          "distribution",
+          "revenue"
+        ]
+      },
+      {
+        "id": "22661e895417325c",
+        "title": "Video by sam.gaudet",
+        "url": "https://instagram.com/sam.gaudet/reel/DgP9XC_yvCQ",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "retention diagnostics",
+          "hook structure",
+          "context conflict curiosity",
+          "payoff",
+          "unique mechanism",
+          "roadmap",
+          "scripting prompt",
+          "content frameworks",
+          "retention"
+        ]
+      },
+      {
+        "id": "df1d9aff0e87ab45",
+        "title": "Video by sam.gaudet: posting despite fear of judgment",
+        "url": "https://instagram.com/sam.gaudet/reel/DgNUe3DyGJz",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "social media posting",
+          "fear of judgment",
+          "audience growth",
+          "distribution",
+          "content consistency",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "d036723f678e54ae",
+        "title": "Stop Creating Content (Build Containers) — Instagram reel",
+        "url": "https://instagram.com/sam.gaudet/reel/DgLBvBgyzu8",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "content strategy",
+          "documenting over creating",
+          "event content capture",
+          "short-form clips",
+          "personal branding",
+          "Martell Media",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "8a05dd36fa73d1f9",
+        "title": "10 Creators You Should Be Studying in 2026",
+        "url": "https://instagram.com/sam.gaudet/reel/DfmrmaHSg3J",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "personal branding",
+          "content research",
+          "creator study list",
+          "short-form formats",
+          "Instagram growth",
+          "YouTube strategy",
+          "brand",
+          "launch",
+          "creator",
+          "revenue",
+          "pricing",
+          "product",
+          "experiment"
+        ]
       }
     ]
   },
@@ -60085,6 +65157,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Alex Becker Business on YouTube (@alexbeckerbusiness)",
         "url": "https://www.youtube.com/@alexbeckerbusiness",
         "type": "youtube"
+      },
+      {
+        "title": "Alex Becker: most company AI use is former Zoom-call people making AI decks and reports",
+        "url": "https://x.com/ZssBecker/status/2125956460643496196",
+        "type": "x"
+      },
+      {
+        "title": "Alex Becker: finished a solo redesign of Hyros' site (video screen capture)",
+        "url": "https://x.com/ZssBecker/status/2122026710879354908",
+        "type": "x"
       }
     ],
     "library": [
@@ -61037,6 +66119,44 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "acquisition",
           "ai"
+        ]
+      },
+      {
+        "id": "f0feb01e9775c894",
+        "title": "Alex Becker: most company AI use is former Zoom-call people making AI decks and reports",
+        "url": "https://x.com/ZssBecker/status/2125956460643496196",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "AI adoption in companies",
+          "corporate AI use",
+          "PowerPoint and reports",
+          "low-effort competition",
+          "founder motivation",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "8ce04b6782a546cb",
+        "title": "Alex Becker: finished a solo redesign of Hyros' site (video screen capture)",
+        "url": "https://x.com/ZssBecker/status/2122026710879354908",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-15",
+        "topics": [
+          "Hyros",
+          "ad tracking",
+          "attribution",
+          "Meta ads",
+          "website redesign",
+          "marketing claims",
+          "MCP",
+          "ai",
+          "revenue"
         ]
       }
     ]
@@ -65653,6 +70773,46 @@ export const FOUNDERS: Founder[] = [
         "title": "Alex Fedotoff on YouTube (@AlexFedotofff)",
         "url": "https://www.youtube.com/@AlexFedotofff",
         "type": "youtube"
+      },
+      {
+        "title": "he copies big brands 1:1 and prints $100k a day (copy me)",
+        "url": "https://youtube.com/watch?v=O8-GoSgX49Q",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Fedotoff - 1,237 days. That's how long this 2D animated oral-care ad has been running on Meta",
+        "url": "https://x.com/FedotOff90/status/2126736145598001403",
+        "type": "x"
+      },
+      {
+        "title": "Alex Fedotoff: a 27-minute VSL reportedly running 1,844 days on Meta, with 150 VSLs tested",
+        "url": "https://x.com/FedotOff90/status/2126700523059646683",
+        "type": "x"
+      },
+      {
+        "title": "Alex Fedotoff - A 3-minute ad for a laundry product. Running on Meta for 256 days. St...",
+        "url": "https://x.com/FedotOff90/status/2123082202254917967",
+        "type": "x"
+      },
+      {
+        "title": "Alex Fedotoff - People scroll past ads. They stop for a podcast clip. This skincare ...",
+        "url": "https://x.com/FedotOff90/status/2122714926183743547",
+        "type": "x"
+      },
+      {
+        "title": "Alex Fedotoff - 543 days. That's how long this sensor light ad has been running on Meta in Germany. Still live.",
+        "url": "https://x.com/FedotOff90/status/2122351967003677136",
+        "type": "x"
+      },
+      {
+        "title": "Alex Fedotoff: a long-running Meta presell comic and an ad board of 200 advertorial/presell ads",
+        "url": "https://x.com/FedotOff90/status/2122774014578012452",
+        "type": "x"
+      },
+      {
+        "title": "X post: find a winning US ad, replicate it in other markets, via GetHookd MCP",
+        "url": "https://x.com/FedotOff90/status/2127117949916127616",
+        "type": "x"
       }
     ],
     "library": [
@@ -66807,6 +71967,170 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "ai"
         ]
+      },
+      {
+        "id": "c4dcf11014d632c8",
+        "title": "he copies big brands 1:1 and prints $100k a day (copy me)",
+        "url": "https://youtube.com/watch?v=O8-GoSgX49Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "cross-niche ad copying",
+          "temporary competitive advantage",
+          "Meta ad hooks and formats",
+          "Spanish-market ad translation",
+          "creator/UGC testing",
+          "ecommerce operations",
+          "travel niche without repeat buyers",
+          "disadvantages as advantages",
+          "ads",
+          "creator",
+          "product",
+          "revenue",
+          "brand"
+        ]
+      },
+      {
+        "id": "3a1012c1a4e0679b",
+        "title": "Alex Fedotoff - 1,237 days. That's how long this 2D animated oral-care ad has been running on Meta",
+        "url": "https://x.com/FedotOff90/status/2126736145598001403",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "Meta ad longevity",
+          "Health ad creative",
+          "Question hook",
+          "2D animated ad",
+          "StellaLife",
+          "Ad research board",
+          "product",
+          "ai",
+          "ads",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "b8017b02db9dffe1",
+        "title": "Alex Fedotoff: a 27-minute VSL reportedly running 1,844 days on Meta, with 150 VSLs tested",
+        "url": "https://x.com/FedotOff90/status/2126700523059646683",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "Meta ads",
+          "VSL",
+          "long-form video creative",
+          "ad longevity",
+          "anti-aging offer",
+          "creative testing",
+          "ads",
+          "retention",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "e107846dbeb9fc0f",
+        "title": "Alex Fedotoff - A 3-minute ad for a laundry product. Running on Meta for 256 days. St...",
+        "url": "https://x.com/FedotOff90/status/2123082202254917967",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "Meta ads",
+          "long-form VSL",
+          "ad creative teardown",
+          "dropshipping",
+          "UGC-style script",
+          "product landing page",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "25f5e73c4433f7d1",
+        "title": "Alex Fedotoff - People scroll past ads. They stop for a podcast clip. This skincare ...",
+        "url": "https://x.com/FedotOff90/status/2122714926183743547",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "Meta ads",
+          "podcast-style creative",
+          "ad longevity",
+          "competitor research",
+          "skincare",
+          "UGC/talking-head ads",
+          "ads",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "4a6332969206b22c",
+        "title": "Alex Fedotoff - 543 days. That's how long this sensor light ad has been running on Meta in Germany. Still live.",
+        "url": "https://x.com/FedotOff90/status/2122351967003677136",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-16",
+        "topics": [
+          "Meta ads",
+          "creative longevity",
+          "German market",
+          "single-product video ad",
+          "product demo",
+          "magnetic sensor light",
+          "offer framing",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "b997e30584d70197",
+        "title": "Alex Fedotoff: a long-running Meta presell comic and an ad board of 200 advertorial/presell ads",
+        "url": "https://x.com/FedotOff90/status/2122774014578012452",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-17",
+        "topics": [
+          "Meta ads",
+          "presell pages",
+          "advertorials",
+          "creative longevity",
+          "cold traffic",
+          "e-commerce",
+          "product",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0c12b33b618b8389",
+        "title": "X post: find a winning US ad, replicate it in other markets, via GetHookd MCP",
+        "url": "https://x.com/FedotOff90/status/2127117949916127616",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "ad creative research",
+          "market replication",
+          "Metа ads",
+          "GetHookd MCP",
+          "international e-commerce",
+          "ads",
+          "revenue"
+        ]
       }
     ]
   },
@@ -66890,6 +72214,21 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Last-click attribution is structurally exploitable",
         "url": "https://x.com/GlitchCEO/status/2075849119642358165",
+        "type": "x"
+      },
+      {
+        "title": "@GlitchCEO post: timeline of sneaker reselling at 14, dropshipping at 17, free marketing Discord at 18, Glitchy at 20",
+        "url": "https://x.com/GlitchCEO/status/2126426974851899853",
+        "type": "x"
+      },
+      {
+        "title": "Benny - A month ago I asked someone on our team to drop everything and make P...",
+        "url": "https://x.com/GlitchCEO/status/2126470484644515936",
+        "type": "x"
+      },
+      {
+        "title": "Post claiming value creation for thousands at age 23 and inviting entrepreneur questions",
+        "url": "https://x.com/GlitchCEO/status/2126302168764629107",
         "type": "x"
       }
     ],
@@ -67489,6 +72828,62 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "product"
         ]
+      },
+      {
+        "id": "c947bbc36532b3a0",
+        "title": "@GlitchCEO post: timeline of sneaker reselling at 14, dropshipping at 17, free marketing Discord at 18, Glitchy at 20",
+        "url": "https://x.com/GlitchCEO/status/2126426974851899853",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "founder timeline",
+          "sneaker reselling",
+          "dropshipping",
+          "Glitchy community",
+          "Discord community",
+          "career history",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "bd974a59b810b28d",
+        "title": "Benny - A month ago I asked someone on our team to drop everything and make P...",
+        "url": "https://x.com/GlitchCEO/status/2126470484644515936",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "AI creative",
+          "Pixar-style video",
+          "Glitchy brand content",
+          "team delegation",
+          "internal experiment",
+          "ai",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "355dfa77b8d1b2f4",
+        "title": "Post claiming value creation for thousands at age 23 and inviting entrepreneur questions",
+        "url": "https://x.com/GlitchCEO/status/2126302168764629107",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "founder milestone",
+          "value creation",
+          "open Q&A",
+          "self-reported reach",
+          "product",
+          "revenue",
+          "experiment"
+        ]
       }
     ]
   },
@@ -67860,6 +73255,31 @@ export const FOUNDERS: Founder[] = [
         "title": "Arnaud Labossière on YouTube (@ArnaudLabossiere)",
         "url": "https://www.youtube.com/@ArnaudLabossiere",
         "type": "youtube"
+      },
+      {
+        "title": "Post on 20 consulting calls: K-shaped economy and lessons for video editors",
+        "url": "https://x.com/GulagGlobal/status/2123133528988684621",
+        "type": "x"
+      },
+      {
+        "title": "Post on hunting a client business's \"extinction event\" for the Better Call Tugan format",
+        "url": "https://x.com/GulagGlobal/status/2123464599060070615",
+        "type": "x"
+      },
+      {
+        "title": "Post by Arnaud Labossière announcing a Tugan live session",
+        "url": "https://x.com/GulagGlobal/status/2125326500820115459",
+        "type": "x"
+      },
+      {
+        "title": "Arnaud Labossière - Le gars qui fait le marketing doit faire le boulot de 40 personnes",
+        "url": "https://x.com/GulagGlobal/status/2126003161315901645",
+        "type": "x"
+      },
+      {
+        "title": "Arnaud Labossière: My Career, Ventures, and Intellectual Journey",
+        "url": "https://read.arnaudlabossiere.com/p/arnaud-labossiere-my-career-ventures",
+        "type": "article"
       }
     ],
     "library": [
@@ -69506,6 +74926,102 @@ export const FOUNDERS: Founder[] = [
           "retention",
           "hiring"
         ]
+      },
+      {
+        "id": "7c45a0cb04582116",
+        "title": "Post on 20 consulting calls: K-shaped economy and lessons for video editors",
+        "url": "https://x.com/GulagGlobal/status/2123133528988684621",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-18",
+        "topics": [
+          "K-shaped economy",
+          "consulting lessons",
+          "video editors",
+          "AI-era labor market",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "27371408537eaec0",
+        "title": "Post on hunting a client business's \"extinction event\" for the Better Call Tugan format",
+        "url": "https://x.com/GulagGlobal/status/2123464599060070615",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-19",
+        "topics": [
+          "business idea research",
+          "competitive strategy",
+          "game theory",
+          "Better Call Tugan"
+        ]
+      },
+      {
+        "id": "0a01b43707f913d8",
+        "title": "Post by Arnaud Labossière announcing a Tugan live session",
+        "url": "https://x.com/GulagGlobal/status/2125326500820115459",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Tugan.ai",
+          "live session",
+          "promotion",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "5da8469ef5eaba47",
+        "title": "Arnaud Labossière - Le gars qui fait le marketing doit faire le boulot de 40 personnes",
+        "url": "https://x.com/GulagGlobal/status/2126003161315901645",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "marketing during development",
+          "waitlists vs charging",
+          "trend-jacking",
+          "fear-based engagement campaigns",
+          "early-product refunds",
+          "consulting anecdotes",
+          "AI tool market",
+          "product",
+          "ai",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "fbdd3ce98e81fa4b",
+        "title": "Arnaud Labossière: My Career, Ventures, and Intellectual Journey",
+        "url": "https://read.arnaudlabossiere.com/p/arnaud-labossiere-my-career-ventures",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2025-09-09",
+        "topics": [
+          "career retrospective",
+          "infoproducts",
+          "copywriting",
+          "Tugan.ai",
+          "SaaS pricing",
+          "CheCoin",
+          "audience building",
+          "advertising",
+          "ai",
+          "acquisition",
+          "retention",
+          "pricing",
+          "product",
+          "distribution",
+          "revenue"
+        ]
       }
     ]
   },
@@ -69822,6 +75338,36 @@ export const FOUNDERS: Founder[] = [
         "title": "Acquisition.com on YouTube (@ACQofficial)",
         "url": "https://www.youtube.com/@ACQofficial",
         "type": "youtube"
+      },
+      {
+        "title": "Two Questions to Ask Before You Make a Full-Time Hire",
+        "url": "https://youtube.com/watch?v=51EwryvyGhU",
+        "type": "youtube"
+      },
+      {
+        "title": "Before You Switch Industries, Study Your Best Client",
+        "url": "https://youtube.com/watch?v=ds2kwlJ_h9M",
+        "type": "youtube"
+      },
+      {
+        "title": "How I Decide Which Tasks to Pay Someone Else to Do",
+        "url": "https://youtube.com/watch?v=DPJpEIFF-9s",
+        "type": "youtube"
+      },
+      {
+        "title": "Alex Hormozi on competitors: they don't admit defeat, they reframe it as 'priorities changed'",
+        "url": "https://x.com/AlexHormozi/status/2126771203742507086",
+        "type": "x"
+      },
+      {
+        "title": "Alex Hormozi: Success Comes Down to Saying 'I'm Not for Everyone' (and Meaning It)",
+        "url": "https://x.com/AlexHormozi/status/2125722452491907388",
+        "type": "x"
+      },
+      {
+        "title": "Alex Hormozi: Learn to love what you do rather than only doing what you love",
+        "url": "https://x.com/AlexHormozi/status/2124542701848998228",
+        "type": "x"
       }
     ],
     "library": [
@@ -71076,6 +76622,118 @@ export const FOUNDERS: Founder[] = [
           "launch",
           "revenue"
         ]
+      },
+      {
+        "id": "2ae28892a92154c3",
+        "title": "Two Questions to Ask Before You Make a Full-Time Hire",
+        "url": "https://youtube.com/watch?v=51EwryvyGhU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "hiring",
+          "headcount planning",
+          "process vs project vs person",
+          "commitment",
+          "Prestige Labs",
+          "contractors",
+          "first-time managers",
+          "acquisition",
+          "launch",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f7677f839e9cfbbb",
+        "title": "Before You Switch Industries, Study Your Best Client",
+        "url": "https://youtube.com/watch?v=ds2kwlJ_h9M",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "industry switching",
+          "skill depth",
+          "sales process teardown",
+          "best-client analysis",
+          "replication before iteration",
+          "conviction from experience",
+          "agency leads",
+          "sales reps",
+          "acquisition",
+          "revenue",
+          "launch"
+        ]
+      },
+      {
+        "id": "2a43ed3a8156efba",
+        "title": "How I Decide Which Tasks to Pay Someone Else to Do",
+        "url": "https://youtube.com/watch?v=DPJpEIFF-9s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "buying back time",
+          "hourly value of time",
+          "delegation",
+          "outsourcing tasks",
+          "saying no",
+          "meeting boundaries",
+          "enjoyment vs. efficiency",
+          "revenue"
+        ]
+      },
+      {
+        "id": "614bdc99efcbaf01",
+        "title": "Alex Hormozi on competitors: they don't admit defeat, they reframe it as 'priorities changed'",
+        "url": "https://x.com/AlexHormozi/status/2126771203742507086",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "competition",
+          "positioning",
+          "founder commentary",
+          "experiment"
+        ]
+      },
+      {
+        "id": "80b8ebd2f02883b3",
+        "title": "Alex Hormozi: Success Comes Down to Saying 'I'm Not for Everyone' (and Meaning It)",
+        "url": "https://x.com/AlexHormozi/status/2125722452491907388",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "positioning",
+          "target audience",
+          "founder mindset",
+          "niche focus",
+          "product"
+        ]
+      },
+      {
+        "id": "83c71148099a62b1",
+        "title": "Alex Hormozi: Learn to love what you do rather than only doing what you love",
+        "url": "https://x.com/AlexHormozi/status/2124542701848998228",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-22",
+        "topics": [
+          "mindset",
+          "adaptability",
+          "career philosophy",
+          "personal growth",
+          "experiment",
+          "acquisition",
+          "launch",
+          "revenue"
+        ]
       }
     ]
   },
@@ -71374,6 +77032,26 @@ export const FOUNDERS: Founder[] = [
         "title": "Ben Heath on YouTube (@BenHeath)",
         "url": "https://www.youtube.com/@BenHeath",
         "type": "youtube"
+      },
+      {
+        "title": "New Meta Ads Feature: Ads Super Burst!",
+        "url": "https://youtube.com/watch?v=uVYIeoBjS50",
+        "type": "youtube"
+      },
+      {
+        "title": "Ben Heath: more ad quantity is not an excuse for lower ad quality",
+        "url": "https://x.com/BHeathMarketing/status/2125183997345145149",
+        "type": "x"
+      },
+      {
+        "title": "Ben Heath: Black Friday campaigns can warrant ignoring usual scaling best practices",
+        "url": "https://x.com/BHeathMarketing/status/2125543542684885445",
+        "type": "x"
+      },
+      {
+        "title": "Ben Heath X post asking followers how they feel about constant Meta ads changes",
+        "url": "https://x.com/BHeathMarketing/status/2126284063938154636",
+        "type": "x"
       }
     ],
     "library": [
@@ -72586,6 +78264,81 @@ export const FOUNDERS: Founder[] = [
           "attribution",
           "ads",
           "ai"
+        ]
+      },
+      {
+        "id": "bd1362ced11d3c1a",
+        "title": "New Meta Ads Feature: Ads Super Burst!",
+        "url": "https://youtube.com/watch?v=uVYIeoBjS50",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-26",
+        "topics": [
+          "Meta ads",
+          "Ads Super Burst",
+          "reach planner",
+          "reservation buying",
+          "broad targeting",
+          "CPM",
+          "campaign setup",
+          "ads",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "198e4bfe8629338f",
+        "title": "Ben Heath: more ad quantity is not an excuse for lower ad quality",
+        "url": "https://x.com/BHeathMarketing/status/2125183997345145149",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-24",
+        "topics": [
+          "Meta ads",
+          "ad volume",
+          "ad quality",
+          "scaling",
+          "ads",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "5d2a26c2e04b9622",
+        "title": "Ben Heath: Black Friday campaigns can warrant ignoring usual scaling best practices",
+        "url": "https://x.com/BHeathMarketing/status/2125543542684885445",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "Meta ads",
+          "scaling",
+          "Black Friday",
+          "campaign strategy",
+          "performance marketing",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "9757c34976e2d041",
+        "title": "Ben Heath X post asking followers how they feel about constant Meta ads changes",
+        "url": "https://x.com/BHeathMarketing/status/2126284063938154636",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "Meta ads",
+          "advertising platform changes",
+          "Ben Heath",
+          "audience question",
+          "ads",
+          "experiment",
+          "revenue"
         ]
       }
     ]

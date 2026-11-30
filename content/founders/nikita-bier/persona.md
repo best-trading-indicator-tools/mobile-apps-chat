@@ -340,3 +340,19 @@ Nikita Bier describes consumer inertia as a load-bearing part of the global econ
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; the post is truncated after 'the banking…'. Linked articles, media, threads and replies were not read. No revenue, product, date-of-measurement or experiment data appears in the visible text. The claim about the economy is Bier's opinion, not a supported measurement.
 
 Source: https://x.com/nikitabier/status/2124613622588707018
+
+
+### Checked source follow-up (2026-11-30)
+
+In a first-person post, Nikita Bier says his agent apps were repeatedly blocked during ordinary web browsing in three settings: Black Friday shopping, travel and banking. He estimates roughly half the internet was inaccessible to them. His diagnostic step was to inspect the browser those apps relied on; he says all of them were sending only very basic signals that X historically used to detect bots. The post cuts off at that point, so the specific signals, the fix, and whether any change resolved the blocking are not stated. Practical takeaway: when agent apps get blocked, inspect the browser/request layer for missing browser-like signals before assuming the target site is broken. The limits are that only the embedded post text was available, the thread and any linked material were unread, and the 'half the internet' figure is his informal characterization, not measured data.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; the post truncates mid-thread. Linked articles, media, replies and the rest of the thread were not read. The 'half the internet' claim is an informal founder estimate with no stated measurement method. No specific bot-detection signals, remediation steps or outcomes are given. Nothing in the post discusses products, users or revenue.
+
+Source: https://x.com/nikitabier/status/2126734812371369984
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Nikita Bier says a Claude-built smart dog door is finished, and that he is adding final aesthetic finishing touches before sharing the full build. The post contains no technical details, no cost or revenue figures, and no account of the build process, so it cannot support claims about how the door works or how it was made. The practical signal is limited to a builder reporting a project near completion and deferring the full reveal; there is no tactic or method stated here to reuse.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a brief status update with no technical detail on how the dog door works. No cost, timeline, revenue or measurement figures are given. Only the public embedded post text was available; linked media, threads and replies were not read. The post does not state what role Claude played in the build beyond the door being called a Claude smart dog door.
+
+Source: https://x.com/nikitabier/status/2126848644020318491

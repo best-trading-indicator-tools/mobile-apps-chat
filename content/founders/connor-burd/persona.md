@@ -47,3 +47,11 @@ A short first-party post from Connor (@BusDownBonnor) states a sequencing choice
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a single sentence with no product name, rationale, timeline or results. Coverage was limited to the embedded post text; linked media, threads and replies were not read, so context may be missing.
 
 Source: https://x.com/BusDownBonnor/status/2123818277776298193
+
+
+### Checked source follow-up (2026-11-30)
+
+Connor credits helpers, saying he spent the prior two days making UI/UX changes and now feels far more confident. He tells anyone wanting to sell their app to try a linked tool, presumably the one he used. The post gives no specifics about the app, the changes, the tool's mechanics, results or pricing, and the link was not followed. Treat this as a brief personal endorsement rather than a documented tactic; the only concrete detail is the two-day timeline for the redesign work.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is short and gives no product name, metrics, pricing or outcome details. The linked tool was not read, so its function and terms are unknown. Causal link between the two days of UI/UX work and the confidence increase is self-reported. Embedded post text may be truncated; threads and replies were not read.
+
+Source: https://x.com/BusDownBonnor/status/2126380560406954026

@@ -113,3 +113,19 @@ Uploader Jake Motyl's post contrasts a conventional path (high GPA, investment-b
 Coverage: Full audio automatically transcribed; 2 frames sampled at 0s, 2.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Video audio is a 2.6-second automatic transcript with one exclamation; no substantive speech captured. Speakers are not diarized and OCR of frames is garbled; on-screen claims cannot be confirmed. The post text is a truncated description, not a full written account. Only two frames were sampled; this is not a complete visual review. No revenue, metrics, tactics or outcomes are stated.
 
 Source: https://x.com/jakewilliammo/status/2124678818380001601
+
+
+### Checked source follow-up (2026-11-30)
+
+In a post caption by Jake Motyl (@jakewilliammo) accompanying an 8-second campus activation clip, he says his team has generated 200M views on campus for brands including Nike, BodyArmor and FOX. His stated main tactic is to design an experience students want to post about themselves; he says this specific activation produced 65+ TikToks and 150 Instagram stories, and advises flooding the feed so TikTok groups the content as a trend. The video itself contains no intelligible speech and the sampled frames are mostly blurred grounds and a branded drink cart, so the tactic rests on the caption, not the footage; the view and post-count figures are self-reported and unaudited.
+Coverage: Full audio automatically transcribed; 5 frames sampled at 0s, 1.9s, 3.8s, 5.7s, 7.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: View and post counts are self-reported in the author's own caption, with no analytics or methodology. The 8.1-second audio had no intelligible speech; the advice comes from the post description, not spoken content. Sampled OCR frames were largely unreadable; Nike branding is visible but frames were not fully reviewed. 200M views spans multiple named brands and an unspecified period, so it cannot be attributed to one campaign. No revenue, pricing or business model figure is stated.
+
+Source: https://x.com/jakewilliammo/status/2124935176127926315
+
+
+### Checked source follow-up (2026-11-30)
+
+Motyl's post presents a short campus activation clip: women in a sorority setting sample two BodyArmor Flash IV zero-sugar flavors (pineapple passionfruit and watermelon punch) and compare which they prefer. The spoken audio is the participants' taste-test chatter, such as asking which flavor is better and expressing a liking for pineapple. The post description claims an average sorority activation generates 50+ TikToks, 100 Instagram stories and 1.5 million views, framing sorority members as micro-influencers who can flood TikTok with a brand. The video itself only shows an example of the sampling format; it does not demonstrate or verify the claimed reach, and the audio is automatic and undiarized, so the speakers are not attributed.
+Coverage: Full audio automatically transcribed; 9 frames sampled at 0s, 2.1s, 4.2s, 6.2s, 8.3s, 10.4s, 12.5s, 14.6s, 16.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Video is 17 seconds; only 9 sampled frames reviewed, not a complete viewing. Automatic transcript is undiarized; speakers in the clip are not identified as Motyl. Post-description reach figures (50+ TikToks, 100 stories, 1.5M views) are unauthored claims with no measurement evidence. Video shows a sampling example, not proof the activation produced the claimed output. OCR frames are noisy and largely unreadable beyond confirmation of on-screen captions.
+
+Source: https://x.com/jakewilliammo/status/2125443246054953067

@@ -180,3 +180,43 @@ In this video Rob Hallam says SuperX, his X-growth tool, brings in over $20,000 
 Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 13-minute video, fetched on 2026-11-23; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Evidence comes only from YouTube captions, whose uploader vs automatic origin is unknown and which may mishear numbers and names. Speakers are not labeled in the transcript; self-referential first person is attributed to the uploader chart but not independently confirmed. No frames or audio were inspected. The measurement month for the $30K and $20K figures is not stated. Revenue split across products is not broken down beyond "a few other bits." Cited third-party figures ($400K/month for Postiz, ~$800K for a conference) are the speaker's claims, not verified. The $100K/month goal is aspirational, not achieved revenue.
 
 Source: https://youtube.com/watch?v=Kyd3RTRnlKw
+
+
+### Checked source follow-up (2026-11-30)
+
+Rob Hallam posted that canivibecodeit has a new sponsor worth an additional $1,000 per month. He thanked @getcontextdev, which he described in parentheses as a web scraping API for AI agents, and @michael_chomsky for being first on the new setup. The post frames this as a launch or restart with the phrase "We're so back." It does not explain how the sponsorship was negotiated, what the sponsor receives, what failed before, or whether the figure continues. No product philosophy, causal explanation or growth tactic is stated, so none is attributed. The only concrete facts are the sponsor amount, the sponsor identity and the product it is tied to.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; linked media (pic.twitter.com/fChHr1qh43), threads and replies were not read. Post is short and truncated; no detail on negotiation, sponsor deliverables or prior failures. $1,000/month is a sponsorship amount, not confirmed recurring product or subscription revenue. Sponsorship start month is not explicitly stated; period uses the post month. No growth tactic, framework or decision is described, so decision is null.
+
+Source: https://x.com/robj3d3/status/2124872894639706159
+
+
+### Checked source follow-up (2026-11-30)
+
+In this short post Rob Hallam states that SuperX's extension now costs $19 per month, framed as a Black Friday offer. The post supplies the price point and the product it applies to (the SuperX extension) but gives no details on what changed before, how the price was decided, conversion results, or how long the offer lasts. It is a pricing announcement only; the linked URL was not read and no performance claims are made. Supported takeaway: the announced extension price is $19/month, but the post does not establish whether this rate persists beyond the promotion. This is a price, not a revenue figure.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was read; linked URL, media, threads and replies were not. No prior price, promotion duration, or sales results are stated. The $19/mo is a price, not a revenue or MRR figure. No technical or product details about the extension are provided.
+
+Source: https://x.com/robj3d3/status/2125976805094178945
+
+
+### Checked source follow-up (2026-11-30)
+
+In this launch video for his Attention Playbook course, Rob Hallam says he started posting on X roughly two years ago with a few hundred followers and now has almost 70,000 after about 37,000 posts; he reports over 20 million impressions in the last three months, down from the prior quarter. He shares a follower-stage map in his post: find your circle from zero to 100, tell your story from 100 to 1,000, go viral on purpose from 1,000 to 10,000, then build your brand above 10,000. The course is described as 10 modules and 59 lessons totaling 8 hours 42 minutes, with an interactive sheet for logging each post's stated intention and reviewing impressions, likes, replies and bookmarks; video hosted via Cloudflare Stream, plus transcripts, AI features and a planned MCP/CLI. Stated price is $299 discounted to $199 through the stated Monday deadline, with lifetime access and a refund if under 10% watched. On-screen dashboard figures (e.g. 81.5M impressions, 246 sold) are product-page displays he showed, not independently verified results.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 29.1s, 58.2s, 87.2s, 116.3s, 145.4s, 174.5s, 203.6s, 232.7s, 261.7s, 290.8s, 319.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized beyond uploader context. Revenue null: only course price ($299/$199) and an on-screen '246 sold' label appear; no explicit monthly revenue figure or measurement month. On-screen dashboard counts (81.5M impressions, 37K, etc.) are unverified product-page displays; only 12 frames sampled, not a full visual review. Follower and impression claims are self-reported and not independently verified. Deadline time appears inconsistently OCR'd across frames (11:59pm vs 1:59pm Pacific). No detail on actual course content beyond module titles; transcript is largely promotional.
+
+Source: https://x.com/robj3d3/status/2125989822712168508
+
+
+### Checked source follow-up (2026-11-30)
+
+Rob Hallam states in a first-party X post that selling software on its own no longer works, and that it only makes sense if it is sold as a model connector. He frames this opinion as the driver of what he calls the biggest pivot of his life, planned for the following Tuesday. The post gives no product name, no explanation of why a connector framing would succeed, and no results or evidence for the claim. It is a short assertion plus a pivot announcement rather than a tactical playbook; the practical takeaway is limited to his stated repositioning signal and cannot be treated as validated advice.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; linked articles, media, threads and replies were not read. The full thread may continue beyond the visible post text. No product, numbers, evidence or outcome for the announced pivot is given. The claim that standalone software selling fails is an opinion, not a reported experiment. The post's date is 2026-11-26; the referenced Tuesday pivot and any results are not available in the source.
+
+Source: https://x.com/robj3d3/status/2125914235276501045
+
+
+### Checked source follow-up (2026-11-30)
+
+Rob Hallam announces a casual Chiang Mai meetup for creators, builders, founders and even lurkers on X, scheduled for Sunday 22 November at noon in a park with drinks and snack stalls nearby. He explains the plan: he shares a Google form link, closes it at noon that day, then emails the list the exact location, and he says he does not know how many people will attend. He notes the event is very last-minute and that those who cannot come should not worry because he intends to run more; he cites having run similar meetups in London and Colombia the previous year and says some attendees became lasting friends. He also mentions having publicly set a goal of $100,000 a month within six months and describes the process as isolating, which motivated outreach. The cited $100,000 is a personal target, not revenue.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 10.7s, 21.5s, 32.2s, 42.9s, 53.7s, 64.4s, 75.1s, 85.9s, 96.6s, 107.3s, 118.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The video is an invitation recorded before the event; no turnout or follow-up results are reported. The post description's claim of 20 attendees conflicts with the video's pre-event framing and is not verified in the audio. The $100,000/month figure is a personal goal, not company or product revenue, so no revenue entry is made. Automatic transcript and OCR may contain errors; speakers were not diarized. Only 12 frames were sampled; the video was not fully viewed. The title's publish date (2026-11-29) appears inconsistent with the stated meetup date (22 November).
+
+Source: https://x.com/robj3d3/status/2127049840907673935

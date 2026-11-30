@@ -94,3 +94,19 @@ In this short AMA reel answering a viewer's question, Adam Mosseri explains the 
 Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.3s, 8.5s, 12.8s, 17.1s, 21.3s, 25.6s, 29.9s, 34.1s, 38.4s, 42.6s, 46.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and OCR may contain recognition errors; no human review of full audio or video. Frames were sampled, so not every moment of the video was visually confirmed. Speaker identity rests on the uploader account (@mosseri) and page context, not speaker diarization. The content is a user-facing feature explanation, not founder growth or revenue advice.
 
 Source: https://instagram.com/mosseri/reel/De_zru1htKe
+
+
+### Checked source follow-up (2026-11-30)
+
+Adam Mosseri announces on his own Threads account that Instagram has rolled out a Muse feature. Users can chat with Muse in a DM to get more context about a post, place or product they are seeing. He states that nothing is shared, published or sent without the user's approval, and that users can ask Muse to forget or undo things they previously asked it to do. He adds that more is to come. The post gives no product ranking advice, metrics or experimental detail.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date beyond a relative '5d' label, so publishedAt is null. Public page text only; no audio, video or full app walkthrough examined. No metrics, experiments or evidence of feature effectiveness provided. Relative timestamp would require the crawl date to map to a calendar date, which is not permitted.
+
+Source: https://threads.com/@mosseri/post/DgIelvvmi00
+
+
+### Checked source follow-up (2026-11-30)
+
+In this spoken reel from his own account, Adam Mosseri announces a tool he calls Effects Builder, which lets people make Instagram effects by describing them. He says the rollout starts in the U.S. and that users reach it through edits.com. The workflow he describes: describe the effect, try it on several different images to see how it behaves, refine until it is right, then optionally publish to Instagram so others can apply it. He adds that the author is credited and visible as the effect's maker, framing credit and enabling human creativity as the reasons. The actionable takeaway is the test-and-iterate loop across multiple images before publishing; availability beyond the U.S., failure modes and quality limits are not discussed. An on-screen example shows an effect credited to another creator.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.5s, 9s, 13.5s, 18.1s, 22.6s, 27.1s, 31.6s, 36.1s, 40.6s, 45.2s, 49.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; not a human-verified transcript and speakers are not diarized, though the account and visuals indicate Mosseri speaking. On-screen OCR is largely garbled; only a few labels and an example effect screen were legible. Only 12 sampled frames; not a complete visual review of the video. Example effect usage figure on screen belongs to another creator's effect, not a Mosseri result. No technical limits, failure modes, pricing or availability timeline given. Tool referred to as 'Effects Builder' in audio and 'Effect Builder' in the post description.
+
+Source: https://instagram.com/mosseri/reel/DfhtfpMh2Hw

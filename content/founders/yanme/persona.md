@@ -50,3 +50,19 @@ Apply the recency rule to yanme's own statements. Accounts per phone: in July 20
 
 ## Evidence limits
 Every revenue, user and view figure is self-reported for an unnamed app, and he sells the automation and the service that grew out of it. His statements about how TikTok's app detects automation come from his own reading of its code and are not reproduced; how TikTok uses those signals server-side is unknown. His posts are dated July to November 2026 for farming (with a December 2024 recap and a December 2025 revenue post); his X videos (product demos) were not watched and no interview or podcast exists. Calls use a clearly labelled generic AI voice, not his voice.
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, yanme previews Ghostfarm V2.0 as coming soon and describes three intended features: agent-first operation where, after setup, the website is never opened again and the user's AI drives their iPhones; gestures captured from real finger recordings, used for warmup and posting; and a decisions API aimed at fast popup-closing and account switching. This is a product announcement, so the capabilities are stated intentions, not verified behavior. Practical takeaway for anyone automating posting on physical iPhones: the author claims the operating loop is meant to run without the dashboard, which is a claim to test after release. The post carries no pricing, timelines, benchmarks or revenue figures, and the embedded text may be truncated; no launch date is given beyond 'soon'.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; linked media, replies and threads were not read. Announcement of forthcoming features, not demonstrated results or a shipped release. Post says 'launching soon' with no explicit launch date. No pricing, revenue, user counts or performance data in the text. Embedded post text may be truncated.
+
+Source: https://x.com/wbyanme/status/2123698802993533174
+
+
+### Checked source follow-up (2026-11-30)
+
+In an announcement post on X, yanme promotes a new done-for-you TikTok and Instagram posting service. He states that the service creates client accounts and warms them up at no charge, then posts to those accounts for under $1 per post. Pricing is stated as $60 per account with a minimum of five accounts, including unlimited posts per day. He adds that stock is limited and urges buyers to lock in the launch price. The post contains only the offer's stated terms; it gives no evidence about results, account survival, posting volume actually delivered, or why the warm-up step matters. A reader can act on the concrete terms — budget at least $300/month for five accounts under this plan — but nothing here verifies the service's effectiveness.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked media, threads and replies were not examined. No video metadata or transcript was accessible, so any video content is unverified. The post is promotional; no results, retention or account-health data are provided. 'Under $1 per post' and 'unlimited posts' are seller claims not independently verified. Limited stock is asserted without any quantity.
+
+Source: https://x.com/wbyanme/status/2124741888448336156

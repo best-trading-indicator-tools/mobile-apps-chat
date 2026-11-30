@@ -152,3 +152,51 @@ In a first-party post on his own X account, Tyler Denk describes his "day 28" of
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; the third update (ticket controls) is incomplete and a linked article/thread was not read. Attached image and link content were not inspected, so details beyond the visible text are unverified. No metrics, dates of rollout, pricing or user results are provided in the visible text. No revenue, ARR or business performance figures appear.
 
 Source: https://x.com/denk_tweets/status/2122809368051630215
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post from his own X account, Tyler Denk says beehiiv is now live inside Perplexity and Muse, framing it as part of a running series of backlog-clearing updates labeled #88-89 and day 32. He opens with a quip that they are running out of AI apps to plug into. The post names the two integrations but gives no setup steps, pricing, usage numbers or results, and the attached image and thread were not read. Practical takeaway is limited to confirmation of two new distribution surfaces for beehiiv; it is a product announcement, not a stated tactic or tested method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; attached image, media and thread were not read. No setup instructions, pricing, adoption numbers or measured results are included. The "updates #88-89" and "day 32" references are unexplained without the surrounding series. No revenue figures or business metrics are stated.
+
+Source: https://x.com/denk_tweets/status/2125032373675032950
+
+
+### Checked source follow-up (2026-11-30)
+
+In a brief reply on X, beehiiv co-founder Tyler Denk says another person is already working on a request from the asker. He states it is uncertain whether it will ship before a "day 40" deadline, but calls it top of mind. The post contains no product details, numbers, tactics or explanation of the underlying request, so it shows only that Denk publicly acknowledged the ask and flagged timeline risk rather than committing to a ship date. Practical takeaway, limited to what is stated: when asked about a requested feature, name who owns it and separate intent from a firm deadline.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked content, media, threads and replies were not read. The post is a fragment of a conversation; the original request and 'day 40' reference are unexplained. No product specifics, metrics or dates beyond the post date are stated. Cannot confirm whether the referenced work ultimately shipped.
+
+Source: https://x.com/denk_tweets/status/2125429877734260824
+
+
+### Checked source follow-up (2026-11-30)
+
+Tyler Denk marked day 34 of what he calls crushing the backlog, with a run of daily product updates reaching 100. In this post he listed the beehiiv changes numbered 94 through 100: viewing the beehiiv app inside ChatGPT, an automation trigger for a tag being added, a trigger for a tip being received, swapping files on live digital products, importing podcast ad breaks, stats for metered paywalls, and allowing three ads per post. The post is a changelog-style list, not an explanation of why each feature was built or how well it performed. Concrete takeaway: shipping in small, numbered daily batches keeps a visible cadence and lets a team clear a feature backlog incrementally, though this post offers no measured outcomes for the features listed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; linked media, threads and replies were not read. The post is a feature list with no metrics, experiments or causal claims. Dates and feature names come from the post itself; no independent verification of the released features.
+
+Source: https://x.com/denk_tweets/status/2125802923045335042
+
+
+### Checked source follow-up (2026-11-30)
+
+Tyler Denk posts a sarcastic list arguing newsletters are not dead, pairing each claim with a counter-statistic: roughly 250,000 signups in 2026, a reported open-rate decline of 0.1%, creator earnings up 75% year over year, and beehiiv adding a record $6M ARR in Q4. He frames full-funnel or ecosystem growth (signups, earnings) alongside a tiny open-rate dip as rebuttal to the doom narrative. Limits: the figures appear only as a short embedded post, sources/definitions are not given, open-rate decline is only 0.1% on an unstated base, and the ARR figure is a quarterly addition, not total revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked media, thread replies and any sources were not read. Figures (250k signups, -0.1% open rates, +75% earnings, $6M ARR) are asserted without definitions, baselines or methodology. The post is satirical, so the framing is rhetorical rather than a documented analysis. $6M ARR is a quarterly addition, not total ARR or actual revenue, and no explicit measurement month is given. Creator earnings growth is company-reported with no sample or scope details.
+
+Source: https://x.com/denk_tweets/status/2127225661559611895
+
+
+### Checked source follow-up (2026-11-30)
+
+In a first-party post on his own X account, Tyler Denk pushes back on an unnamed story about beehiiv, listing three points he says the story got wrong or left out. He states that open rates on beehiiv have stayed steady, pointing to an attached image; that the company has not explored a sale; and that it is currently in its best quarter to date, which he says the story omitted because it did not fit the narrative. The post refers to a chart but does not include its figures in the text, so no specific open-rate numbers or quarter results can be verified from this page. It is a rebuttal with attributed claims rather than a tactics or framework post; the post text was the only content read, and any linked thread, media or replies were not examined.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was read; the attached image and its figures were not examined. The post responds to an unnamed story that was not read, so its claims cannot be balanced against it. No specific open-rate values, quarter results or revenue figures appear in the post text. Threaded replies and linked content were not read. The claim that beehiiv did not explore a sale is the founder's own assertion.
+
+Source: https://x.com/denk_tweets/status/2127210131515732368
+
+
+### Checked source follow-up (2026-11-30)
+
+Tyler Denk, posting from his own X account, says that building an audience and publishing his thoughts online has changed his life, and he points to a longer backstory of his Big Desk Energy project. The visible text is truncated and only hints at the thread's contents, including a personal anecdote about his early twenties and discovering music that fed into Big Desk Energy. No concrete tactics, growth steps, metrics or outcomes are visible in the captured portion. Actionable guidance cannot be drawn from the available text beyond the broad, explicitly stated view that publishing consistently online can have personal impact; that claim is his opinion, not a measured result, and the rest of the thread would need to be read to assess any specific method or evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is visible; the thread is truncated and any linked article or media was not read. No metrics, revenue, growth tactics or failed experiments appear in the captured text. The life-change claim is the founder's opinion, not a measured outcome. The mention of microdosing and music is an unverified personal anecdote in the visible snippet.
+
+Source: https://x.com/denk_tweets/status/2124886427171541011

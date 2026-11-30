@@ -165,3 +165,35 @@ Matt Epstein, posting from his own X account, shared a short note about birthday
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Transcription provider failed or timed out; reservation retained; no automatic paid retry; only the post text was read. Limits: Only the embedded post text was read; the attached media was not viewed. Media transcription failed, so any spoken content in the attachment is unknown. Replies and threads were not read. No operational details, numbers or decisions are stated in the post text.
 
 Source: https://x.com/mattepstein/status/2123473814457659477
+
+
+### Checked source follow-up (2026-11-30)
+
+In a post on his own X account, Matt Epstein tells readers not to listen to a critic and states that his hybrid agency/tech company does $13M per year. He argues the real mistake is treating all agencies as interchangeable: in his view, commodity agencies sell labor such as ad spend management, generic reports and cookie-cutter edits, a model he says is "cooked" and which AI kills. The extracted text cuts off before he describes what the hybrid model sells instead or what practical steps he recommends. Actionable takeaway as stated: don't compete on selling generic labor and reports; the limit is that the post snippet gives no numbers for the non-commodity side and no evidence for the AI displacement claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embed text is truncated; the full post, linked article, media, thread and replies were not read. Revenue figure is self-reported with no year label, breakdown or verification. The post does not explain what the tech half of the hybrid model is or how it is built or sold. Claim that AI kills commodity agency labor is asserted without supporting evidence.
+
+Source: https://x.com/mattepstein/status/2125651455545589845
+
+
+### Checked source follow-up (2026-11-30)
+
+In a first-person post, Matt Epstein says he worked with @harrygestetner1 to go viral and offers five "controversial lessons" for those who want the same. The embedded text is truncated at the first point: he frames virality as a spectrum and calls vanity views useless, using as an example a post that drew five million impressions from people without buying power or (text cuts off). No tactics beyond that first lesson were visible, so the remaining four lessons cannot be reported. Dates and attribution to Epstein are clear; the author's claim of having gone viral is self-reported and unverified, and no revenue, product or launch detail is stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied and it is truncated mid-sentence in lesson 1. Lessons 2–5, media, threads and replies were not available. The claim of having gone viral with @harrygestetner1 is self-reported with no data shown. No dates of the reported viral campaign or metrics beyond the truncated 5M impression example. No revenue, product or launch specifics appear in the visible text.
+
+Source: https://x.com/mattepstein/status/2126389010260275428
+
+
+### Checked source follow-up (2026-11-30)
+
+Matt Epstein announces he is building a tech show and says its first episode went viral after being shot in under 24 hours at $0 production cost. He frames that as the basis for now hiring a full-time person to run the show end to end, with roughly half each month spent traveling to interview guests he describes as especially sharp. The post is a hiring call rather than a how-to: it states a production constraint (cheap, fast) and the intent to staff the operation, but gives no steps, tools, budget breakdown or evidence of the virality. Treat the $0 and sub-24-hour figures as his self-reported claims, not verified results, and note the page may be truncated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it may be truncated and linked media, threads and replies were not read. The $0 production cost and under-24-hour shoot are self-reported by the author, not verified. The claim that episode 1 'went viral' is unsupported by any metrics on the page. No revenue figures are stated; this is not revenue evidence. The hiring role's duties are only loosely described, with the post text cut off mid-sentence.
+
+Source: https://x.com/mattepstein/status/2126770469718171670
+
+
+### Checked source follow-up (2026-11-30)
+
+Matt Epstein describes, as a scenario rather than a proven result, a founder-led acquisition play: a user publicly complains that a competitor's product is failing; the competitor's support responds roughly two days later with a Zendesk link; the founder then reaches out within about 12 minutes offering help. He frames this as support-style customer acquisition and calls it the next evolution of X. The post is a truncated embedded excerpt, and no case study, conversion data or outcome is given, so the timings and approach are illustrative tactics, not verified results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; it is truncated mid-thread and media/links were not read. The timings (48 hours, 12 minutes) are part of a hypothetical scenario, not measured data. No case study, metrics or outcomes are provided.
+
+Source: https://x.com/mattepstein/status/2127073751540040038

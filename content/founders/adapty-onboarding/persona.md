@@ -627,3 +627,51 @@ David Attias argues that before copying a top app's onboarding, teams should che
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; it is truncated and the linked image, thread and report were not read. No sample size, app ranking method, date range or geography is given for the percentages. The post does not establish that the screen causes conversion or retention gains. The speaker's affiliation with the referenced report is not confirmed in the supplied text.
 
 Source: https://x.com/david_attisaas/status/2124193876390883339
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias, posting from the Adapty report's account, argues the largest onboarding drop-off happens on the very first screen. For the median app in the State of Onboarding 2026 report he cites 10.2% of sessions ending on screen 1, with screen 2 losing 1.8%, screen 3 losing 1.5%, and each later screen losing 1.2% or less — making screen-1 loss roughly five times any other screen. Practical takeaway he implies: audit and prioritize screen 1 above later steps, since fixing later screens addresses a much smaller leak. The post is truncated and gives no methodology, sample definition, region or category breakdown, so the figures should be treated as the report's stated medians, not independently verified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the public X post text only; linked article, media and thread were not read. Post text is truncated at 'than on any…', so the full comparison and any additional advice are unknown. Figures are attributed to the State of Onboarding 2026 report but the underlying methodology and sample are not shown. Speaker identity rests on the X account attribution; the tweet image/alt content was not verified. No revenue figures are given, so revenue is null.
+
+Source: https://x.com/david_attisaas/status/2125960267892699552
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias shares median gross revenue per onboarding open by onboarding length across apps: one to five screens $0.36, six to ten $0.48, eleven to twenty $0.33, and 21+ $1.39. Completion moves inversely, from 89.7% for 1–5 screen flows down to 62.8% for 21+ screens. His framing is that longer onboardings lose more users yet still earn more per open. He flags an 'honest caveat' that is cut off in the embedded text, so the conditions behind the 21+ figure are not visible. Practical takeaway: before shortening a flow purely to lift completion, check revenue per onboarding open by length bucket, since higher completion did not coincide with the highest revenue per open in this table.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, images, threads and replies were not read, so the caveat is incomplete. Revenue figures are per onboarding open for a median app, not company-level MRR or ARR; no revenue object is warranted. No sample size, date range, regions or app categories were visible in the supplied text. The post attributes the numbers to no named study in the visible text, though the author appears associated with Adapty.
+
+Source: https://x.com/david_attisaas/status/2126685045540765830
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias posts a funnel breakdown for what he calls the median app: 91.3% of users finish onboarding, 81.5% see a paywall within one day, 4.45% start a trial within 30 days, and 1.75% become paid within 30 days. His practical point is that nearly everyone completing onboarding does not convert, so the drop between onboarding completion and paywall/trial/paid stages is where the gap lives. The post is truncated and links media/context that were not read, so the numbers cannot be traced to a stated dataset, sample or method. Action implied: measure each funnel stage separately (onboarding completion, paywall exposure, trial start, paid) over a fixed window rather than treating onboarding completion as success; the limits are that these are unverified aggregate figures for an undefined "median app" and windowed at 1 and 30 days.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; linked article, media and thread were not read. No speaker attribution of the underlying dataset; the numbers appear unprompted by any cited source. No sample size, region, category or date range for the "median app" figures. "Median app" is undefined; figures may be illustrative or hypothetical. Conversion windows (1 day, 30 days) are stated but cohort measurement method is not. Figures are percentages, not revenue; no MRR/ARR evidence exists. Author identity is a personal X account, not a verified Adapty report author in the page text.
+
+Source: https://x.com/david_attisaas/status/2126322654369955925
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias, posting on X about the Adapty State of Onboarding 2026 report, argues that apps ask users their goals during onboarding and then fail to use those answers on the paywall. His example: a user says they want to run a 10k by June, but the paywall just says "unlock premium" — a generic message that ignores the stated goal. He says the report examined the top 50 US apps in each of 7 categories; the post is truncated after the start of that finding. The actionable takeaway he implies is to carry onboarding goal answers into paywall copy so the offer reflects the user's stated intent. The concrete benchmark share/outcome, methodology details and any remedy data are not visible in the supplied text, so effectiveness of this change is unverified here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embeds' public post text was supplied; it is truncated mid-sentence and the rest of the thread, media and linked report were not read. No methodology, sample specifics beyond 'top 50 US apps in 7 categories', or quantitative findings are visible. The '10k by June' example is an illustration, not evidence about any specific app's results. No revenue or performance data is presented.
+
+Source: https://x.com/david_attisaas/status/2127047429958820267
+
+
+### Checked source follow-up (2026-11-30)
+
+Adapty's official X account posted a benchmark summary claiming four onboarding findings: 10.2% of sessions end on screen 1; users who complete onboarding start trials at 14x the rate; flows with 21+ screens earn almost 4x more per open; and US users finish least while paying most. The post points to the full State of Onboarding report for all benchmarks. These are aggregate benchmark claims, not attributed to a single app or decision, and the underlying report and any methodology were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded public X post text was available; the linked full report and its methodology were not read. Media in the post (the chart image) was not accessible, so exact sample and definitions behind the figures are unknown. Figures are aggregated cross-app benchmarks, not results for a named product. The 'almost 4x more per open' claim lacks currency and measurement definition, so no revenue figure is extracted. The 14x trial-rate claim does not specify the comparison baseline beyond onboarding completers versus non-completers. Regional claim about US users is unsupported by any disclosed data in the post. No video was watched.
+
+Source: https://x.com/adapty/status/2124824033455706468
+
+
+### Checked source follow-up (2026-11-30)
+
+David Attias argues that the right onboarding length is category-dependent rather than a single universal number. He cites median screen counts of 12 for health and fitness apps versus 4 for utilities, notes having seen health and fitness flows exceed 70 screens, and states that fewer users complete long flows, with 65.1% finishing the longest ones. Practical takeaway: benchmark onboarding length against your own category and weigh added screens against completion loss. The post is an embedded X text and is truncated, so the methodology, sample and the rest of the completion data are unavailable; treat the figures as his stated observations, not verified benchmarks.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is official X public embedded post text only; the post is truncated mid-sentence. Linked articles, media (including the attached image), threads and replies were not read. The underlying State of Onboarding dataset, sample size and methodology are not shown. Completion rate figures are incomplete; only two figures (12 screens, 4 screens) and one percentage (65.1%) are visible. No revenue information is present.
+
+Source: https://x.com/david_attisaas/status/2125289596057456975

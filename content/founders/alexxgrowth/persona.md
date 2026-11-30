@@ -86,3 +86,11 @@ In this short post, Alex issues a challenge to readers: search for “UGC campai
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; the linked article, image and replies were not read. The “something” Alex refers to is never described or verified. No revenue, product, tactic or outcome details are present. On-screen or linked images could not be inspected.
 
 Source: https://x.com/alexxgrowth/status/2123554593925710133
+
+
+### Checked source follow-up (2026-11-30)
+
+Alex, identified as CMO of Content Rewards, posted a short promotional note directing readers to the @contentrewards platform. The only substantive claim is a scale figure: he says the platform has over 3,000,000 clippers available who are ready to create clips for anything. The post does not describe pricing, campaign mechanics, payout structures, any workflow, a test or a result. The practical takeaway is a distribution claim — that a brand can route clipping work through a large existing pool of clippers rather than recruiting its own. Nothing in the visible text verifies the count, says how clippers are vetted, or shows any campaign outcome, so treat the number as the author's own marketing assertion. The embedded text may be truncated; no linked thread, article or media was read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Single short X post; embedded text may be truncated and links, media and replies were not read. The 3,000,000+ clipper figure is an unverified self-promotional claim with no methodology or date for the count. No pricing, payout, campaign mechanics, results or client examples are provided. No revenue figure is stated or supportable from the text.
+
+Source: https://x.com/alexxgrowth/status/2126138990596370923

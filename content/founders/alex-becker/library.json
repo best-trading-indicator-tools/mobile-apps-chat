@@ -864,6 +864,42 @@
       ],
       "summary": "Business channel of Alex Becker, founder and chief executive of Hyros, an ad-tracking and attribution SaaS sold to advertisers; about 150,000 subscribers at review time, channel description 'Alex Becker teaches you about SaaS and building software companies'. He says he built five businesses past $10 million a year on paid advertising, earlier selling SEO software, info products and courses, and that Hyros reached about $40 million of annual recurring revenue by late 2025; all revenue, spend, return and close-rate figures are self-reported. The 80 most recent uploads were listed on 25 November 2026; 39 videos about paid ads, offers, funnels, landing and sales pages, sales calls, SaaS customer acquisition and AI for ads, published from 29 September 2024 to 25 November 2026 (about 14 hours), were read in full through English automatic captions. The 41 not used are mostly motivation, wealth and lifestyle videos, plus four long SaaS-building videos. Every video pitches Hyros; its guarantee, uplift percentages and client names are not used as evidence. Video titles are packaging: most title figures do not appear in the transcripts. His videos contain constant swearing and crude jokes, which the notes do not reproduce, and several describe tactics (fake scarcity, webinars presented as live, ads disguised as news, undisclosed AI presenters) that Sauce does not advise. Captions mis-spell Hyros and Alex Hormozi and garble some numbers.",
       "checkedAt": "2026-11-25"
+    },
+    {
+      "id": "f0feb01e9775c894",
+      "url": "https://x.com/ZssBecker/status/2125956460643496196",
+      "title": "Alex Becker: most company AI use is former Zoom-call people making AI decks and reports",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short post on his own X account, Alex Becker argues that a large share of AI use inside companies is not transformative. In his account, roughly 90% comes from the same people who previously spent their days on Zoom calls; they now use AI to build PowerPoint decks and reports that then feed the same recurring Zoom discussions. He frames the bar for competing as unusually low and urges readers to take advantage of it. The post gives no data, sample or method behind the 90% figure, and no specific AI tools or workflows, so it is an opinion about low-effort corporate adoption rather than a tested tactic with measurable results. His practical point is directional: the baseline of effort in a market may be weak enough that simply producing substantive, non-deck output can differentiate. That reading is an inference from his framing, not a step-by-step procedure he lays out.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; it may be truncated. Linked articles, media, threads and replies were not read. The 90% figure is an unsupported assertion with no data, sample or methodology given. No specific AI tools, tactics, steps, failed experiments or revenue figures appear in the post. The 'raise' remark is rhetorical encouragement, not a concrete framework.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-26",
+      "topics": [
+        "AI adoption in companies",
+        "corporate AI use",
+        "PowerPoint and reports",
+        "low-effort competition",
+        "founder motivation"
+      ]
+    },
+    {
+      "id": "8ce04b6782a546cb",
+      "url": "https://x.com/ZssBecker/status/2122026710879354908",
+      "title": "Alex Becker: finished a solo redesign of Hyros' site (video screen capture)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Becker posted a short screen-capture video (no intelligible speech transcribed) saying he completed the Hyros site redesign himself and joked he may have 'AI psychosis.' The frames show a marketing page for Hyros ad tracking: a pixel-audit mockup contrasting platform-reported with tracked sales, a three-step 'process' (setup, better data, AI targeting) claiming client ROAS gains, an extension putting attribution inside Meta/Google ad managers, a customizable tracking app, an app store, an MCP for building custom attribution/reporting, and an 'Ad Growth Guaranteed' closing block. These are marketing claims and interface examples in the founder's own demo, not independently verified results; OCR is partial and no complete visual or spoken review was possible.\nCoverage: No audio track available; 12 frames sampled at 0s, 3.8s, 7.5s, 11.3s, 15.1s, 18.8s, 22.6s, 26.3s, 30.1s, 33.9s, 37.6s, 41.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in automatic transcript; speaker identity inferred from the uploader account, not diarized audio. Only 12 frames sampled; not a complete visual viewing or human review. OCR is partial and contains errors (e.g., 'PLATFORWM', 'Hyros'/'Myros'). On-screen ROAS/scale claims are marketing copy, not audited results. No revenue figure with explicit USD, metric and measurement month. Testimonials in frames are third-party customer quotes, not founder statements.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-15",
+      "topics": [
+        "Hyros",
+        "ad tracking",
+        "attribution",
+        "Meta ads",
+        "website redesign",
+        "marketing claims",
+        "MCP"
+      ]
     }
   ]
 }

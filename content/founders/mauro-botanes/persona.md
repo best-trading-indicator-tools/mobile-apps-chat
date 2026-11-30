@@ -100,3 +100,35 @@ Mauro Botanes posted a short opinion on X about pacing in business. He argues th
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post is a single aphorism with no supporting data, tactics or examples. No Symmetry-specific product, growth or revenue facts appear. Date is as shown on the post; no further context confirms it.
 
 Source: https://x.com/Mauro_Botanes/status/2123425468523409422
+
+
+### Checked source follow-up (2026-11-30)
+
+Mauro Botanes posted a short personal story on X about using AI to work through Spanish bureaucracy. The visible post says he was selected to preside over a polling station (presidente de mesa electoral) for Spain's November 29 elections, a civic duty he says requires attendance, while he was in Bali on a trip. The embedded text is truncated at that point, so neither the AI steps he took nor the outcome are visible. The intro does not name Symmetry, describe product or growth tactics, or report any business figure; it is personal bureaucracy anecdote rather than fitness-app growth or product evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the full thread and any media were not read. The text is truncated before the AI method or outcome is described. No connection to Symmetry or app growth/product experiments is stated in the visible text. No revenue, dates beyond the post date, or measurable results appear in the visible excerpt.
+
+Source: https://x.com/Mauro_Botanes/status/2124421246737629304
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Symmetry co-founder Mauro Botanes says he had just finished 13 hours of meetings back to back. He frames that workload as the amount of daily effort he believes someone must be willing to put in to build something big, and warns that people who are unwilling will be outworked by others who will beat them. The post is motivational framing rather than an account of a specific decision, experiment, tactic or measurable result. It gives no details on what the meetings covered, how they were sequenced, whether the schedule helped or hurt his work, or what he would change. It also names no product, revenue figure, customer outcome or method that could be tested. Treat it as an opinion about workload and commitment, not as evidence that long meeting days cause growth or that this schedule is recommended.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is motivational framing with no specific tactic, decision, experiment or result to extract. No details on the meetings' content, purpose or outcomes. No product, growth metric or revenue figure is mentioned; revenue is null. Only the public embedded post text was available; linked media, articles, threads and replies were not read. No basis to claim long meeting days cause growth or are a recommended practice.
+
+Source: https://x.com/Mauro_Botanes/status/2124866398489113082
+
+
+### Checked source follow-up (2026-11-30)
+
+Mauro Botanes, Symmetry co-founder, observes that X carries comparatively little product advice for consumer apps. He says recent Y Combinator batches are overwhelmingly B2B and that few founders are entering consumer space as they did in earlier batches. He expresses a wish for that to change. The post offers an observation and stated desire, not a tactic, framework, failed experiment or revenue claim; it names no specific batch, company or product beyond this general characterization.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked articles, media, threads and replies were not read. No specific YC batch, companies or evidence for the B2B/consumer split are cited. No tactical advice, framework, experiment or revenue figure is provided. Post does not reference Symmetry or its results.
+
+Source: https://x.com/Mauro_Botanes/status/2126534711740969426
+
+
+### Checked source follow-up (2026-11-30)
+
+Mauro Botanes says he regularly observes the benefits of hiring exceptional people, and he pushes back on the belief that AI removes the need to hire. His stated view is that exceptional talent combined with AI is the highest-value combination, illustrated only with an emoji. The post offers no specifics on how he hires, what Symmetry does differently, or any measured outcome, so it is an opinion rather than a tactical playbook. Applicable takeaway: he treats recruiting strong people as a continuing priority even in an AI-heavy workflow; the post provides no evidence of results or methods to replicate.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; media, replies, and linked content were not read. The post contains no concrete numbers, tactics, or failed experiments. No revenue or business metrics are stated. It is unclear whether the opinion is tied specifically to Symmetry.
+
+Source: https://x.com/Mauro_Botanes/status/2126983421230830039

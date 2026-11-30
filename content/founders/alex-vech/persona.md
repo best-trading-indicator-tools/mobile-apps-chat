@@ -155,3 +155,51 @@ The official ScreensDesign X account announced that more than twenty new app-des
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was read; attached image media was not accessible. No version numbers, dates per app or screenshots could be verified. The post contains no revenue, pricing or monetization claims. The X account is the ScreensDesign product account; the specific individual posting is not identified. Linked articles, replies and threads were not read.
 
 Source: https://x.com/screensdesign_/status/2123402336941088796
+
+
+### Checked source follow-up (2026-11-30)
+
+The ScreensDesign account announced that more than 20 new drops had been added to ScreensDesign, describing them as new apps plus updated versions of familiar ones. The post also says the team is already on third versions for some of the biggest names, framing this as more app history to explore. Featured apps named in the post include CHANI, Spoly, Deepstash and Astra, with 15+ more listed behind a link. No tactics, revenue figures, decisions or measured outcomes appear in the visible text; the announcement is a product-update notice only. Identity caveat: the post is published under the ScreensDesign brand handle, not a verified personal account for Alex Vech, so attribution to Alex Vech personally is not established by this page.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post is published under the ScreensDesign brand handle; no explicit statement ties it to Alex Vech personally. Only the embedded X post text was read; linked media, the pic.twitter.com attachment, threads and replies were not accessed. Text appears truncated by 'more', so the full post may contain additional claims. No revenue, metrics, tactics, failed experiments or decisions are stated. Limited to roughly one paraphrased sentence; the source contains no more substantive material.
+
+Source: https://x.com/screensdesign_/status/2125552319064383750
+
+
+### Checked source follow-up (2026-11-30)
+
+In this post Alex Vech repeats his advice to look at women's apps and points to a list of 20 such apps that he says are making an estimated $50K or more. He names categories in the list, including cycle tracking, pregnancy, fertility and workout programs, and says Flo leads it at $7.8M, while further down a contraction timer sits at $87K. The figures are presented as estimates, the unit and measurement period are not stated in the visible text, and the list itself is in a linked image that was not read. The actionable point is to scan underserved women's-health niches and judge specific apps by niche and scale; the only limits this post supplies are the category examples and the estimate caveat, so the numbers should not be treated as verified revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; the linked list image, article and replies were not read. Revenue figures are described as estimates and no unit (monthly or annual) or measurement period is given, so they cannot be recorded as revenue. The 20-app count and $50K+ threshold refer to a list not visible in the text; only Flo ($7.8M) and a contraction timer ($87K) are named. No methodology or data source for the figures is stated in the visible post. The post conveys a recommendation, not a detailed tactic, framework or failed experiment.
+
+Source: https://x.com/VechAlex/status/2124887429765382338
+
+
+### Checked source follow-up (2026-11-30)
+
+Alex Vech published a post sharing a set of 20 apps aimed at women, which he says have an estimated $50K or more in monthly revenue. The categories he names are dating, romance audio, cycle tracking and apps for making mom friendships. He frames the list as research material for people deciding what to build next and asks readers to save it. No specific app names, sources for the estimate, or method behind the revenue figure appear in the visible post text. The post is a recommendation to study these niches, not a record of a product he built or a test he ran.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked image and article were not read, so no specific apps can be named. The $50K+/month figure is an aggregate estimate for unnamed apps, not a measure of Alex Vech's own product revenue. No source or method for the revenue estimate is stated. The measurement month and scope are ambiguous, so no revenue object is extracted.
+
+Source: https://x.com/VechAlex/status/2125242257683124644
+
+
+### Checked source follow-up (2026-11-30)
+
+In a short post on his own X account, Alex Vech says a newly launched app is two months old and already at $210K/mo, framing it as a pick-a-story, choose-what-happens flow that turns into an AI video scene. The scope is the unnamed app shown in the attached media, not Boost App Social or ScreensDesign. No measurement month is given; the only timing signal is that the app launched roughly two months before the November 26, 2026 post. His one stated recommendation is to select a single genre to start from. He offers no explanation of how the revenue was generated and supplies no acquisition, pricing or retention detail. The excerpt is a public embedded post; linked media was not read and the figure is unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Scope covers only the public embedded post text; the attached image, links and replies were not read. The app behind the $210K/mo figure is not named, so it cannot be tied to Boost App Social or ScreensDesign. No measurement month is stated; only relative timing (two months since launch) is given. The revenue claim is unverified and the post gives no mechanism, pricing or customer detail. Only a single short recommendation (start with one genre) is present; no framework or failed experiment is described.
+
+Source: https://x.com/VechAlex/status/2126041094794396031
+
+
+### Checked source follow-up (2026-11-30)
+
+Alex Vech asks what people badly want to stop doing and says 20 apps were built around that question, naming scrolling, smoking, gambling and drinking as examples. He suggests saving the post for anyone considering building an app for changing habits. The post gives no product details, no app names, no metrics and no evidence that any listed app succeeded. The attached image was not read, so it is unclear whether the twenty examples appear there.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the attached image and any thread were not read. No product metrics, outcomes or evidence that any of the cited apps succeeded are provided. No explicit connection to Boost App Social or ScreensDesign is made in the text. The date is given only as November 27, 2026 in the page text.
+
+Source: https://x.com/VechAlex/status/2126392761959973250
+
+
+### Checked source follow-up (2026-11-30)
+
+Alex Vech posted a single short claim on X: habit apps need to survive the point where user motivation falls off. The post states no supporting framework, tactic, data, product example or explanation of how retention should be handled, so it is a general assertion rather than a documented approach. No revenue, exit or product metrics are mentioned, and neither Boost App Social nor ScreensDesign is named. The practical takeaway as stated is to judge habit-app design by whether it retains users once initial enthusiasm fades; the post gives no method for doing so, so no concrete action beyond that framing can be drawn from it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; it is a one-line statement and may be truncated. No linked article, thread, replies or media were read. No tactics, metrics, product examples or supporting data are given. No revenue figures are stated, and none should be inferred from the post.
+
+Source: https://x.com/VechAlex/status/2126967795132825674

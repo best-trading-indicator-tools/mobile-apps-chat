@@ -433,6 +433,26 @@
         "subscription pricing",
         "organic-to-paid ads"
       ]
+    },
+    {
+      "id": "1946000e673ab01a",
+      "url": "https://youtube.com/watch?v=9i-oiF7NRM4",
+      "title": "He Went From Broke College Student to an $84K/Month App (Full Story) — Superwall podcast hosted by Joseph Choi",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Joseph Choi hosts this Superwall interview with Kyan Santiago, founder of Tone Adapt, a guitar-tone matching app built in about three days. Santiago says he reached roughly $12K/month on his own UGC, then about $40K/month after adding three creators, and reports about $85K for October with around ten creators posting one to three videos daily. He describes copying existing educational guitar videos but substituting his product demo, a Notion brief of nine formats each with three example videos to mimic, a Discord channel where every video is reviewed publicly before posting, and a Google Drive folder where all creator videos are uploaded so they can be tested as paid ads; he estimates 75% of winning ads come from these organic posts. Pay is a $500–$850 monthly base for about 30 videos plus view bonuses, including a high $5,000 bonus at three million views. Joseph's own closing remarks claim his UGC campaign passed 10.4M views and adds $4K daily profitably; the revenue figures are guest-reported, not audited.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 44-minute video, fetched on 2026-11-30; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions do not identify speakers; Kyan Santiago is the primary interviewee and Joseph Choi is the host, inferred from context and the description, not labeled in the transcript. Numbers (e.g., $84K/$85K, 604K views, $12K/$40K) come from unrehearsed speech and automatic or uploader captions and could be misheard. Only the transcript panel was supplied; no audio or frames were inspected, so OCR-based claims (e.g., paywall conversion figures) cannot be verified. No exact measurement month is tied to a single unambiguous figure for a strict MRR entry; October is mentioned but amounts vary between $84K and $85K, so revenue is left null here. The video is a Superwall production; Joseph is host and producer, not the founder of Superwall or Tone Adapt.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-24",
+      "topics": [
+        "UGC app growth",
+        "creator briefs",
+        "organic-to-paid-ads pipeline",
+        "paywall A/B testing",
+        "onboarding",
+        "creator pay structure",
+        "pricing experiments",
+        "Joseph Choi hosting"
+      ]
     }
   ]
 }
