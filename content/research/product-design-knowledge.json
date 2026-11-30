@@ -501,5 +501,53 @@
     "application": "Sauce synthesis: first ask which number is weak. Few installs: build the viral aha. Users leave after week one: build something they make and keep. Both: combine them. Mix rules: the user makes it in under a minute from a strong default; the result is visual and personal; a stranger gets it in two seconds; it keeps growing with use. Examples: an AI redesign of the user’s own room they then tweak; a world, garden or pet that fills with items unlocked by real habits; a route or meal map that is theirs; a Wrapped-style recap of their own data. Share the built thing itself, not a counter. Measure the viral part by installs per 1,000 views and the build part by D30 retention.",
     "limits": "No source measured the combination. David’s posts give a definition and examples without install data; the IKEA research is lab bids for small objects and needs the build to be finished. The examples are illustrations, not proven winners. Never fake a result in a video: show the real feature.",
     "visuals": []
+  },
+  {
+    "id": "wyatt-feaster-15-rules-app-design",
+    "title": "Wyatt Feaster’s 15 rules for auditing a mobile app",
+    "author": "Wyatt Feaster",
+    "url": "https://www.youtube.com/watch?v=vOZ93oivUVQ",
+    "type": "youtube",
+    "evidence": "verified",
+    "attribution": "background",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-11-30",
+    "topics": [
+      "app design",
+      "mobile UX audit",
+      "progressive disclosure",
+      "first-run experience",
+      "thumb reach",
+      "visual hierarchy",
+      "whitespace",
+      "contrast",
+      "skeleton loaders",
+      "partial data",
+      "microinteractions",
+      "button labels"
+    ],
+    "activationTopics": [
+      "mobile UX audit",
+      "thumb reach",
+      "progressive disclosure",
+      "touch targets",
+      "skeleton loaders",
+      "button contrast",
+      "emotional design",
+      "interaction design"
+    ],
+    "activationPhrases": [
+      "app design audit",
+      "15 rules",
+      "audit mon interface",
+      "audit ux",
+      "audit my app design",
+      "design de mon app"
+    ],
+    "coverage": "Reviewed the English transcript in the original YouTube player from 0:00 through the closing remarks at 9:33. Times locate the spoken rules.",
+    "summary": "1 (0:14) Let newcomers preview the core result before asking for payment or personal details. 2 (0:43) Surface frequent controls first. A filter panel can show three common options and expand to reveal the rest. 3 (1:27) Bring information to the moment of need, like a boarding pass at the airport, a gate-change alert or an SMS code above the keyboard. 4 (2:07) Make the next step and the consequence of submitting predictable. 5 (2:29) Give the screen one goal and reserve the strongest CTA treatment for it. 6 (2:46) Put frequent taps and fields within natural thumb reach on large phones. 7 (3:29) Leave space between reading groups so the eye can pause. 8 (4:00) Split long menus and filter lists into related, collapsible sections. 9 (4:33) Design for the emotion of each step. Entering payment details, inviting a friend and connecting with a date each call for a different response. 10 (5:06) Check text and buttons against their actual background. Similar blue tones can obscure an action. 11 (5:41) Reuse a small set of type, border and color styles across screens. 12 (6:18) Reduce the underlying wait and use a skeleton or transition to show what is loading. 13 (6:57) Design the incomplete experience, including a missing avatar, absent email or only one of ten fields filled. 14 (7:44) Label a control with its actual action. A step that advances can simply say Next. 15 (8:08) Add feedback at meaningful moments. Feaster cites the Twitter heart animation, Uber’s moving car, Duolingo’s onboarding wave and subtle tap haptics.",
+    "application": "Sauce audit exercise: Walk through a first session on a phone with one hand. At each step ask the tester what they expect their next tap to do. Repeat with a sparse profile and a slow response. Record the first hesitation, its screen and one change to test. Use a timestamp when someone asks where a rule came from.",
+    "limits": "Practitioner heuristics and illustrative examples. The video gives no measured conversion lift or universal target for the number of choices.",
+    "visuals": []
   }
 ]
