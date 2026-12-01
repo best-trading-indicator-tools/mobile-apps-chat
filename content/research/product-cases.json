@@ -758,5 +758,76 @@
         "proposedTest": "4 weeks: half the posts chosen by multiple of the source account's usual views (5x+), half by raw views in the niche; metric installs per post, guardrail median views per post."
       }
     ]
+  },
+  {
+    "name": "Pikkit",
+    "niche": "Sports betting tracker: syncs bets across sportsbooks to show results",
+    "audience": "US sports bettors who want to know whether they are actually winning",
+    "platform": "Mobile app (works in all 50 US states, per its own wording)",
+    "businessModel": "Not stated in the source",
+    "stage": "Category leader in AI answers before the work started (public Jam case study, late September to October 2026)",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2026-11-29",
+      "signal": "Jam reports Pikkit first of 80 tracked brands in AI answers. Before the cleanup its own pages gave three user counts (100,000, 200,000, 600,000), so no verified user number is recorded here.",
+      "source": "https://openaeo.spreadjam.com/"
+    },
+    "cases": [
+      {
+        "id": "pikkit-ai-answers-fact-cleanup",
+        "funnel": "Acquisition",
+        "topics": [
+          "ai search",
+          "aeo",
+          "chatgpt recommendations",
+          "consistent facts",
+          "stale pages",
+          "llms.txt",
+          "job words",
+          "sports betting app"
+        ],
+        "date": "2026-11-30",
+        "source": "https://github.com/wespreadjam/openaeo/blob/7a580e6483da95d94522f4256ea52c9a9561b562/knowledge/case-studies/pikkit-category-leader-fixes-its-facts.md",
+        "attribution": "Jam (@spreadjam), Pikkit's AEO vendor, OpenAEO case study published November 30, 2026 (also on Jam's case studies page)",
+        "action": "After an audit of 190 questions on four AI engines, retired a stale 2023 sportsbook list, used one user count, one review count and one security wording on every page, added \"works in all 50 US states\", rewrote llms.txt to cover seven missing pages and named Pikkit inside a cited how-to post, all within about ten days. Proposed job pages in bettors' words were not shipped.",
+        "outcome": "Rerun nine days later on the same 190 questions: visibility about 27.6% to 29.0% of answers, still first of 80 tracked brands; the nearest rival held flat. One snapshot per run, reported by the vendor.",
+        "proposedTest": "Ship the bettor-words job pages (\"am I actually winning?\", tax-year totals) and rerun the 190 questions after 2 and 4 weeks; metric share of job-words answers naming Pikkit, guardrail its category-words share."
+      }
+    ]
+  },
+  {
+    "name": "Faithful Kids",
+    "niche": "Bible app for children",
+    "audience": "Parents, churches and homeschool families",
+    "platform": "Mobile app with a website blog (faithfulkids.app)",
+    "businessModel": "Priced; the price sat in a homepage block and one line of llms.txt (amount not stated in the source); free accounts for ministries",
+    "stage": "Small team with a blog of hundreds of posts, a large llms.txt and about twenty comparison pages (public Jam case study, November 2026)",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2026-11-30",
+      "signal": "Jam reports faithfulkids.app as the single most cited domain across category answers in its audit. No user or revenue figure.",
+      "source": "https://github.com/wespreadjam/openaeo/blob/7a580e6483da95d94522f4256ea52c9a9561b562/knowledge/case-studies/faithful-kids-strong-category-empty-jobs.md"
+    },
+    "cases": [
+      {
+        "id": "faithful-kids-comparison-pages-ai-answers",
+        "funnel": "Acquisition",
+        "topics": [
+          "ai search",
+          "aeo",
+          "comparison pages",
+          "blog content",
+          "job words",
+          "pricing page",
+          "kids app"
+        ],
+        "date": "2026-11-30",
+        "source": "https://github.com/wespreadjam/openaeo/blob/7a580e6483da95d94522f4256ea52c9a9561b562/knowledge/case-studies/faithful-kids-strong-category-empty-jobs.md",
+        "attribution": "Jam (@spreadjam), OpenAEO case study published November 30, 2026 (headline numbers also on Jam's case studies page)",
+        "action": "Built a large blog and about twenty comparison pages around the \"Bible app for kids\" category; had no pricing page or Offer schema.",
+        "outcome": "Audit snapshot: named in about 17% of category answers (24 of 60 on choosing a Bible app for kids) and in 1 of 360 answers to parents' job questions, where about 80% named no product; one engine invented a monthly and yearly price. Changes after the audit not yet measured.",
+        "proposedTest": "Add a pricing page with prices as text and Offer schema plus the six proposed job pages, then rerun the same questions after 4 weeks; metric job-words answers naming the app and invented-price answers, guardrail category share."
+      }
+    ]
   }
 ]

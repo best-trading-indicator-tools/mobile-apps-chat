@@ -1,0 +1,125 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-01",
+ "label": "shared general knowledge / AI search (AEO) / getting an app or product recommended by ChatGPT, Gemini, Perplexity, Copilot, Claude and Google AI",
+ "requestedBy": "David, 2026-12-01: \"general AEO knowledge :)? for gimmethesauce\" with the launch post link.",
+ "author": {
+  "name": "Jam",
+  "handle": "@spreadjam",
+  "profile": "https://x.com/spreadjam",
+  "description": "AI-search (AEO) tracking company (spreadjam.com); sells automated tracking ($144/mo per its November 27, 2026 post). OpenAEO is its free, MIT-licensed skill and knowledge base."
+ },
+ "sources": [
+  {
+   "url": "https://x.com/spreadjam/status/2127504549909078019",
+   "publishedAt": "2026-11-30T20:46:26Z",
+   "kind": "launch post with a 25-second promo video",
+   "reach": "229,665 views, 4,919 bookmarks at check",
+   "read": "Full text and the author's thread replies via the FxTwitter mirror (x.com returned HTTP 402 to automated fetches). The skill link is in the author's reply: https://openaeo.spreadjam.com/"
+  },
+  {
+   "url": "https://x.com/spreadjam/status/2126441489412808894",
+   "publishedAt": "2026-11-27T22:22:13Z",
+   "kind": "quoted backlog post",
+   "reach": "812,082 views at check",
+   "read": "Full text via the FxTwitter mirror."
+  },
+  {
+   "url": "https://openaeo.spreadjam.com/",
+   "kind": "landing page",
+   "read": "Full page text (headline figures: 29,025 AI answers across 40 customer audits; Pikkit #1 of 80, up 1.4 points in 9 days; as of 29 Nov 2026)."
+  },
+  {
+   "url": "https://github.com/wespreadjam/openaeo/tree/7a580e6483da95d94522f4256ea52c9a9561b562",
+   "kind": "repository",
+   "read": "Cloned at commit 7a580e6 (2026-12-01). Read in full: README, knowledge/method (README, prompt-research, engines-and-collection, scoring, site-readiness, deciding-what-to-fix, content-quality, measurement, tracking-over-time), knowledge/playbooks (common-findings-checklist, third-party-lists-and-listicles, buyer-question-answer-pages, comparison-and-alternatives-pages, fixing-wrong-facts), knowledge/case-studies (README, pikkit, faithful-kids, voiceos-and-home-game, self-ranked-listicles, what-moved-after-shipping). Listed but not read in full: the remaining case-study clusters, the devtool playbook, top-20-roi-pages, audit-report, templates, skills/openaeo/SKILL.md and its references and Python scripts (not executed)."
+  }
+ ],
+ "visuals": "None saved. The promo video uses a made-up demo (\"Keystone\", \"Lumen Auth\", 11 of 25) and the landing page shows customer logos only; the source's tables are text and their numbers are carried in the notes.",
+ "notes": [
+  "openaeo-jam-buyer-question-set-and-answer-collection-2026-11-30",
+  "openaeo-jam-category-words-vs-job-words-2026-11-30",
+  "openaeo-jam-mention-recommendation-citation-scoring-2026-11-30",
+  "openaeo-jam-fix-wrong-facts-first-pikkit-2026-11-30",
+  "openaeo-jam-site-readiness-ai-crawlers-2026-11-30",
+  "openaeo-jam-third-party-lists-comparison-pages-2026-11-30",
+  "openaeo-jam-buyer-question-pages-what-moved-2026-11-30"
+ ],
+ "productCases": [
+  "pikkit-ai-answers-fact-cleanup",
+  "faithful-kids-comparison-pages-ai-answers"
+ ],
+ "duplicateCheck": "No earlier note cites spreadjam, OpenAEO, Jam or either post ID.",
+ "comparison": [
+  {
+   "claim": "Track a fixed set of buyer questions across several assistants over time",
+   "closest": [
+    "ilias-ism 947428831947dfb6",
+    "tally-ai-search-discovery-playbook-2026-11-25"
+   ],
+   "verdict": "complementary",
+   "why": "Same decision; OpenAEO adds the panel shape, category vs job cohorts, consumer-app collection and noise-floor rules."
+  },
+  {
+   "claim": "Third-party 'best X' lists, Reddit and YouTube supply most AI citations; get onto them",
+   "closest": [
+    "ilias-ism ee508a30974af5f4 (six of twelve AI Overview citations were best-tools lists)",
+    "tibo-maker AI citations playbook (2026-10-11) and listicle buying post (2026-11-20)",
+    "rob-hoffman-youtube-ai-citations-2026"
+   ],
+   "verdict": "complementary",
+   "why": "OpenAEO quantifies it across audits (about half of unbranded citations; own site about 1%). Tibo found manual listicle outreach slow and low-yield; OpenAEO has no measured placement rate either. Same direction, no conflict."
+  },
+  {
+   "claim": "Build comparison and alternatives pages; answer in the first sentences; year and dates; honest facts for all",
+   "closest": [
+    "rob-hoffman-competitor-keywords-2026",
+    "rob-hoffman-alternatives-page-teardown-2026",
+    "rob-hoffman-ai-search-2026-steps"
+   ],
+   "verdict": "complementary, with one context-dependent difference",
+   "why": "Rob builds 'competitor vs competitor' pages with the seller added as a third option. OpenAEO measured that answers to two-rival questions rarely name a third product and should be capped in measurement. Rob's pages target Google ranking and traffic; OpenAEO's finding is about who AI answers name. Neither tests whether a third-option page gets the third product named.",
+   "nextStep": "For one app, publish a '<rival A> vs <rival B>' page that adds the app as a third option; for 4 weeks ask the same 5 A-vs-B questions weekly on ChatGPT and Google AI Mode (temporary chat, fixed country) and count answers naming the app, against 5 matched 'alternatives to <rival A>' questions. Keep the page if the app is named in more than its pre-launch baseline on the A-vs-B questions; guardrail: Search Console clicks to the page."
+  },
+  {
+   "claim": "llms.txt",
+   "closest": [
+    "tally-ai-search-discovery-playbook-2026-11-25 (Jake Ward lists Tally's llms.txt and AI info page)"
+   ],
+   "verdict": "context-dependent",
+   "why": "Tally lists llms.txt among its tactics without an isolated effect; OpenAEO saw it cited in about 0.2% of answers and says it helps coding agents more than chat answers. Both say keep it; neither measures its effect. Pikkit's rewrite was one of several simultaneous fixes."
+  },
+  {
+   "claim": "Avoid informational/problem content as a conversion lever",
+   "closest": [
+    "rob-hoffman-seo-ai-search-course-2026"
+   ],
+   "verdict": "complementary with nuance",
+   "why": "Rob skips informational posts; OpenAEO also finds problem-space content earns citations not names (133 of 185), but adds that problem questions are often unclaimed (63% to 80% vendorless) and are won through communities and authorities rather than own pages."
+  },
+  {
+   "claim": "Self-ranked 'best X' lists",
+   "closest": [
+    "ilias-ism experiment: a listicle ranking #7 brought 25 paying customers (2026-11-08)"
+   ],
+   "verdict": "context-dependent, unresolved",
+   "why": "Ilias reports a converting listicle in Google; it is not stated whether it ranked his own product first. OpenAEO reports self-ranked lists losing Google rank and being discounted by Claude. Disclosure plus facts for every entry is the overlap."
+  },
+  {
+   "claim": "AI-written content at volume",
+   "closest": [
+    "eric-cosulea-graceup-lab-notes-day-46-2026-11-21",
+    "stevbuilds-answer-first-blog-6-week-wait-2026-11-26"
+   ],
+   "verdict": "complementary / context-dependent timing",
+   "why": "GraceUp's daily AI blog lost impressions; OpenAEO's 32 articles were retrieved but not named. Steven saw no Google movement for 6 weeks, while OpenAEO's fastest case moved in 18 days, first in a live-reading engine: timing depends on engine and authority."
+  }
+ ],
+ "conflictVerdict": "No direct conflict found in the material checked.",
+ "evidenceLimits": "Vendor-authored; figures are Jam's own audits, rounded, one snapshot per engine per question, unrandomised and unaudited. Most audited companies are SaaS, developer tools and services; Pikkit and Faithful Kids are the consumer-app cases. Pikkit, Faithful Kids, VoiceOS and Home Game are named as public cases; the rest are anonymised.",
+ "course": {
+  "chapter": "organic / search-and-ai-answers",
+  "outcome": "updated",
+  "detail": "Added OpenAEO to the existing chapter: category versus job words with the Pikkit and Faithful Kids numbers, third-party lists, fixing your own facts first, llms.txt's limited role, recommendation versus mention and the noise floor, plus two quiz questions."
+ }
+}

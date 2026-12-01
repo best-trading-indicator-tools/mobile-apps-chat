@@ -31,6 +31,30 @@ No direct conflict was found. On pay, recruiting, creator fit and the drawbacks 
 
 The [AppMagic 10-Years Anniversary Report](https://appmagic.rocks/research/10years-industry-report) (published November 2, 2026) is filed as shared general knowledge for app market context, under IDs beginning with `appmagic-decade-2026-`. The report unlocks after a short quiz; the quiz was completed with arbitrary answers and its eleven answer explanations were read. The unlock form then asked for contact details. Nothing was submitted, and the same PDF was taken from the public file URL that the quiz page references. All 78 pages were read and inspected. Seven notes cover non-game apps overtaking games, AI assistants (ChatGPT, Gemini) in the charts, and dating, streaming, learning and social leaders. The remaining notes cover platform shifts (ATT, Google Play third-party stores and D2C), entering crowded game genres, hybridcasual and comebacks, and Steam friendslop. Nine charts are stored under `public/research/appmagic-decade-2026/`: five complete pages and four original quiz images, all uncropped. Hashes and the comparison verdict are recorded in `content/research/appmagic-decade-2026-provenance.json`. All figures are AppMagic estimates of app store purchases as of October 2026. Before this report, the library held no decade-level store data. As Dave requested, only additions that do not conflict with the library were filed. AppMagic’s claim that Homescapes’ misleading distress ads still work was excluded because it conflicts with the library’s guidance against deceptive marketing.
 
+## Jam's OpenAEO: getting recommended by AI assistants (1 December 2026)
+
+Filed as “shared general knowledge / AI search (AEO) / getting an app or product recommended by ChatGPT, Gemini, Perplexity, Copilot, Claude and Google AI”. The source is Jam's ([@spreadjam](https://x.com/spreadjam)) [launch post](https://x.com/spreadjam/status/2127504549909078019) of November 30, 2026, the [backlog post](https://x.com/spreadjam/status/2126441489412808894) it quotes (November 27), and the MIT-licensed [OpenAEO repository](https://github.com/wespreadjam/openaeo). The repository was read at commit 7a580e6: its method, the main playbooks and the named case studies, all in full. The skill was not run.
+
+Seven `verified` shared notes have IDs beginning `openaeo-jam-`:
+
+- Building and asking the buyer question set.
+- Category words versus the user's own job words (Pikkit, Faithful Kids, VoiceOS).
+- Mention, recommendation and citation scoring, the noise floor and AI referral tracking.
+- The 29-company findings checklist and fixing your own wrong facts first (Pikkit).
+- Site readiness: AI crawlers per host, Google-Extended and Gemini, JavaScript-only prices, and llms.txt cited in about 0.2% of answers.
+- Third-party lists and comparison pages, including self-ranked lists losing ground.
+- Buyer-question answer pages, and every rerun Jam has recorded.
+
+Two product cases were added: Pikkit (fact cleanup, about 27.6% to 29.0% visibility nine days later) and Faithful Kids (its comparison pages and missing pricing page). No visuals were saved: the promo video shows a made-up demo company, and the source's tables are text.
+
+Jam sells AEO tracking. Its figures come from its own audits, one snapshot per engine per question, and are not audited. No direct conflict was found:
+
+- **Complementary:** Rob Hoffman, Ilias Ism, Tibo Maker, Tally, GraceUp and Steven.
+- **Context-dependent: Rob Hoffman's third-option pages.** He builds rival-versus-rival pages that add the seller as a third option. Jam measured that two-rival answers rarely name a third product. The proposed test is in `content/research/openaeo-jam-provenance.json`.
+- **Context-dependent: llms.txt.** It is among Tally's tactics, while OpenAEO saw it rarely cited.
+
+The course chapter “Get found on Google and in ChatGPT answers” was updated, and four shared scenarios check retrieval.
+
 ## Alex Hormozi: sales and marketing from the Acquisition.com channel (28 November 2026)
 
 Filed as a mentor library, `content/founders/alex-hormozi/library.json`, under IDs beginning `alex-hormozi-acq-` (52 `verified` notes and one `curated` channel reference). Dave asked for a persona built only from the [Acquisition.com YouTube channel](https://www.youtube.com/@ACQofficial) and only from its sales and marketing videos. Of 346 long-form videos listed, the 96 with sales or marketing titles were read in full from the transcript panel (English automatic captions, about 19 hours). The channel mixes Alex Hormozi, Leila Hormozi and other partners without speaker labels: 52 videos with Alex as the speaker and a concrete decision became notes; 40 were left out for the speaker and 4 for the content. Each note starts with the video length and upload date, says when the recording is older than the upload, and ends with its limits.
