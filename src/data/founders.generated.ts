@@ -11780,8 +11780,13 @@ export const FOUNDERS: Founder[] = [
         "name": "Curiosity Quench"
       }
     ],
-    "mrr": null,
-    "revenueNote": "Claims $40K MRR in Oct 2026; currency is not explicit, so excluded from USD ranking.",
+    "mrr": {
+      "monthly": 49500,
+      "label": "≈$49,500 MRR · Post Bridge",
+      "asOf": "November 2026",
+      "source": "https://jackfriks.com/wiki"
+    },
+    "revenueNote": "Self-reported 2026-11 MRR for Post Bridge. Profile text describing TrustMRR Stripe-verified figures as of 2 November 2026; given as about, and the page itself is not live-updated. No audio or video was watched. Original source published 2026-11-01; checked 2026-12-01.",
     "exit": null,
     "tags": [
       "Build in public",
@@ -11936,6 +11941,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Jack Friks tweet: pausing Twitter and build-in-public posting until there is something worth sharing",
         "url": "https://x.com/jackfriks/status/2125706019867386334",
         "type": "x"
+      },
+      {
+        "title": "Jack Friks - Wiki (self-maintained encyclopedic profile on jackfriks.com)",
+        "url": "https://jackfriks.com/wiki",
+        "type": "article"
       }
     ],
     "library": [
@@ -12768,6 +12778,27 @@ export const FOUNDERS: Founder[] = [
           "communication hiatus",
           "revenue",
           "product"
+        ]
+      },
+      {
+        "id": "09e851aa55a2209e",
+        "title": "Jack Friks - Wiki (self-maintained encyclopedic profile on jackfriks.com)",
+        "url": "https://jackfriks.com/wiki",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-12-01",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "Post Bridge",
+          "indie SaaS",
+          "solo founder",
+          "organic marketing",
+          "product validation",
+          "pricing",
+          "AI agent integrations",
+          "project ledger",
+          "paywall",
+          "revenue"
         ]
       }
     ]

@@ -5608,6 +5608,12 @@
           "sourceUrl": "https://x.com/jackfriks/status/2125706019867386334",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "09e851aa55a2209e",
+          "sourceUrl": "https://jackfriks.com/wiki",
+          "checkedAt": "2026-12-01",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },

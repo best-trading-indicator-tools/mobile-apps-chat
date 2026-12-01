@@ -777,6 +777,26 @@
         "posting cadence",
         "communication hiatus"
       ]
+    },
+    {
+      "id": "09e851aa55a2209e",
+      "url": "https://jackfriks.com/wiki",
+      "title": "Jack Friks - Wiki (self-maintained encyclopedic profile on jackfriks.com)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Self-maintained wiki-style profile on Friks's own site, explicitly saying the subject maintains it; third-party figures are cited to interviews, his own videos, X posts and TrustMRR. It reports Post Bridge was built as an internal tool to solve his own posting workflow, validated with TikTok mockups before coding, built in about a month and launched October 2024 with a hard paywall and no free tier. It describes Post Bridge pricing by number of connected accounts rather than per channel, with grandfathered pricing for existing customers, and notes it runs on Next.js and Supabase with Friks handling support alone. Growth figures are attributed to interviews and his own posts: $7,000 MRR after 4.5 months, a declined $1M offer, June 2025 challenge updates, and about $49,500 MRR on TrustMRR as of 2 November 2026. Reported methods include organic short-video marketing about an hour a day, reusing proven formats and a repeated \"2x2\" template, and validating ideas with a landing page or short video. Revenue figures are as reported at cited dates and not updated live.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the extracted public page text was reviewed; no audio, video or full source interviews were watched or read. The page is maintained by its subject, so it is first-party but self-curated and not independent verification of claims. Revenue figures are reported as of cited dates and described as not updated live. Quotes attributed to interviews or videos could not be checked against those original transcripts. Third-party revenue estimates and press figures cited in the page were not verified in their original sources.",
+      "checkedAt": "2026-12-01",
+      "publishedAt": "2026-11-01",
+      "topics": [
+        "Post Bridge",
+        "indie SaaS",
+        "solo founder",
+        "organic marketing",
+        "product validation",
+        "pricing",
+        "AI agent integrations",
+        "project ledger"
+      ]
     }
   ]
 }

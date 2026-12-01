@@ -1,5 +1,12 @@
 # Verified revenue context — 28 October 2026
 
+<!-- automated-revenue:start -->
+Latest supported public revenue claim: ≈$49,500 MRR · Post Bridge, measured November 2026. Self-reported 2026-11 MRR for Post Bridge. Profile text describing TrustMRR Stripe-verified figures as of 2 November 2026; given as about, and the page itself is not live-updated. No audio or video was watched. Original source published 2026-11-01; checked 2026-12-01.
+Source: https://jackfriks.com/wiki
+Use this dated update for the current figure; older revenue statements below remain historical.
+<!-- automated-revenue:end -->
+
+
 Claims $40K MRR in Oct 2026; currency is not explicit, so excluded from USD ranking.
 
 These corrections take precedence over any conflicting secondary research below. Only cite direct quotations as verified if the original post text was actually captured.
