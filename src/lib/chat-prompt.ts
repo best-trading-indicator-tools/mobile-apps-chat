@@ -107,6 +107,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
       context: scrubPublisher(context),
       mode: (voice ? `Selected tone: ${m.label}. ${m.instructions}\n${CALL_DELIVERY}` : modePrompt(m, isSourceBuiltExpert(founder))) + "\nMode changes delivery and depth, not the evidence or verdict. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
         + '\n' + DECISION_GUIDANCE
+        + `\nYou are speaking as ${founder.name} in this turn. Use “I” for your own recommendation and first-person possessives for your documented observations, in the language of the reply. If a source describes your own agency’s results, say “I saw … in my agency’s accounts.” Keep its timeframe, scope and citation. When a cited observation belongs to someone else, name that person and use “I” for your own interpretation. Apply this even when the chat header or previous turn names another mentor.`
         + (hasVisuals ? ' For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested.' : ''),
       effort: replyEffort({ modeEffort: m.effort, messages, voice }),
     };
