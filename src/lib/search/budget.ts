@@ -3,8 +3,8 @@ import { get, put, BlobPreconditionFailedError } from '@vercel/blob';
 // Integer nanodollars avoid floating-point drift. This cap covers embeddings,
 // including indexing and failed/uncertain requests, not hosting or chat replies.
 export const MONTHLY_CAP = 10_000_000_000;
-export const NANODOLLARS_PER_TOKEN = 20; // $0.02 / 1M tokens, checked 2026-10-29
-export const PRICE_VALID_UNTIL = Date.parse('2026-12-01T00:00:00Z');
+export const NANODOLLARS_PER_TOKEN = 20; // $0.02 / 1M tokens, re-checked 2026-12-03 on the official model page
+export const PRICE_VALID_UNTIL = Date.parse('2027-01-01T00:00:00Z');
 export const DAILY_QUERY_CAP = 500_000_000; // $0.50/day across all visitors
 type ActorCount = { count: number; minute: number; minuteCount: number };
 type AbuseLedger = { day: string; reserved: number; actors: Record<string, ActorCount> };

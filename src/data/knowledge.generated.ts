@@ -52080,7 +52080,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Local automatic transcript of his 46-second X video, read in full, published 24 November 2026; on-screen visuals not seen. What NewForm looked at: which attribution model corresponds best to incrementality and conversion lift results. They compared seven day click, one day click, and seven day click plus one day view. The result he reports: the best was plain seven day click. His advice: (1) Many people will tell you to add one day engaged view or one day view to improve the signal, but 'more signal does not mean better signal', because you pass back conversions that might have happened anyway. (2) Seven day click is what you should optimize for, as a general rule of thumb. (3) He says this starts to really matter 'in that middle range around seven figures a month'. Related: 3 November 2026, turn view-through off (https://x.com/HamzaAlsamraee/status/2117706545526149453); 12 November 2026, click-only always (https://x.com/HamzaAlsamraee/status/2120896716585263611). Limits: he gives no sample size, no list of accounts and no numbers for how closely each setting matched the lift results. Self-reported and unaudited. The result comes from NewForm's client mix, mostly consumer apps, and may differ for other businesses.",
       "excerpt": "more signal does not mean better signal. You're ultimately passing back conversions that might've happened anyway.",
       "publishedAt": "2026-11-24",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-top-10-ads-half-of-spend-concentration-2026-11-22",
@@ -52324,7 +52325,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Local automatic transcript of his 113-second X video, read in full, published 13 November 2026; on-screen visuals not seen. He calls this the best Meta ad account structure for apps. (1) Scale campaign: one for each tier of country. Tier one is realistically US and Canada; he has seen UK included sometimes. (2) Make it ABO, with ad sets by persona or by month of winner. He recommends persona if your personas are established: they can convert differently down the funnel, and ABO gives better control of budget and user quality. With CBO one ad set naturally gets a lot of the budget. (3) Keep a separate testing campaign. Testing and scaling should optimize for the same down-funnel event, usually a trial or subscription: the most down-funnel event that gets at least 100 events a week per campaign and happens within the first day or two. (4) In testing, segment by concept. NewForm does around 10 variations per concept. 'Put each in its own ad set' with 10 times your KPI per day as the budget. I read 'each' as each concept, because a week earlier he called one ad per ad set a red flag. (5) Set concept kill rules: if the first few variations perform really badly, turn the whole concept off. (6) Meta has a five ad set limit for app campaigns, so you keep making new testing campaigns, with one or two active at a time. (7) Graduate winners automatically into the right ad set on scaling, and otherwise do not touch the account too much. Limits: his practice, no results data. Conflict of interest: he sells ad production (NewForm) and testing software (Framework), and this structure needs many variations.",
       "publishedAt": "2026-11-13",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-measurement-stack-for-apps-2026-11-12",
@@ -52468,7 +52470,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Local automatic transcript of his 33-second X video, read in full, published 4 November 2026; on-screen visuals not seen. For a subscription app that gets low quality trials, he gives two actions. (1) Pass back what NewForm calls a 'delayed trial event'. His claim: most trial cancellations happen in the first few hours. So a user who has not cancelled a few hours in is a higher quality user. Optimize for that event and you send higher quality signals to Meta without waiting seven days. (2) Apply bid multipliers by age range. What NewForm has seen: older audiences are usually higher converting. His example is conditional: if 50-year-olds convert at twice the rate that 18-year-olds do, you should tell Meta that. (3) His frame: Meta is a 'business results machine', but you need to feed it the right data and the right creative. Related: 19 November 2026 on bid multipliers (https://x.com/HamzaAlsamraee/status/2123433830879220154). Limits: he gives no exact number of hours, no share of cancellations, no sample, and no results from accounts that made the change. It is a self-reported observation from NewForm's client accounts. The age example is an 'if', not a benchmark.",
       "publishedAt": "2026-11-04",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-turn-off-view-through-attribution-meta-2026-11-03",
@@ -52527,7 +52530,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Local automatic transcript of his 70-second X video, read in full, published 2 November 2026; on-screen visuals not seen (he draws distributions that the transcript only partly describes). His argument, 'as proven by math': (1) Plot all ads by a performance metric such as ROAS. He describes a normal-type distribution where most ads are poor, and the ads you look for sit around two standard deviations away, 'one in 40, roughly'. (2) AI ads move the average down. His assumption: 'let's say the average AI ad is maybe 20 or 30% worse'. (3) These distributions are very sensitive to the mean. If you move the mean even 20%, the hit rate does not just get 20% worse. It goes from one in 40 to one in 100, and he adds that 'the actual number is a little bit higher'. (4) So even if you save a lot of money producing these hundred ads, the cost of testing outweighs the production savings. (5) Where it breaks: for anything above a '15 or $20' CAC target, the math breaks. If your CAC target is at 50 or a hundred, you lose more money testing the ads than you save on production. Limits: this is a model with assumed inputs (the 20 or 30% gap is 'let's say', not a measurement shown here), and the chart was not seen. By implication the math may hold below a 15 or 20 dollar CAC target. Conflict of interest: NewForm sells human-made ad production, so an argument against AI ads matches what he sells. A shorter version from 5 November 2024: https://x.com/HamzaAlsamraee/status/1853929347414962608.",
       "excerpt": "Your hit rate all of a sudden goes from one in 40 to one in 100.",
       "publishedAt": "2026-11-02",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-ai-tagging-replaces-naming-conventions-2026-10-30",
@@ -52893,7 +52897,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Local automatic transcript of his 53-second X video, read in full, published 1 October 2026; on-screen visuals not seen. He says NewForm has tested over 30,000 ads on Meta and lists its creative testing rules. (1) Separate testing and scaling. Without this you have no consistent system for learning from creative. (2) Test concept by concept in an ABO setup. This forces spend to new concepts. Otherwise you stay stuck with concepts that already work. (3) Do not test only unique ads. Test variations too, because Meta's algorithm is stochastic and should not be trusted blindly. (4) If something is not working, turn it off, even if Meta is spending on it. If something is working, turn it off in testing and move it to scale. (5) Look at leading indicators. They show that a creative is doing very badly before you have enough budget to call it a loser. (6) Test on a down-funnel event with a statistically meaningful budget. His rule of thumb is 10 times your KPI per day. (7) If the first few ads in a concept do not work, turn the whole concept off. It is probably the concept. More detail on budget and proxy events is in his video of 2 September 2026 (https://x.com/HamzaAlsamraee/status/2095154780695851318), and on leading indicators in his video of 12 August 2026 (https://x.com/HamzaAlsamraee/status/2087547151006220795). Limits: rules only, no results shown. The 30,000 figure is self-reported. Conflict of interest: he sells ad production (NewForm) and creative-testing software (Framework).",
       "excerpt": "Number two, test concept by concept in an ABO setup. You want to force spend to new concepts.",
       "publishedAt": "2026-10-01",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-turn-off-winning-ads-2026-09-30",
@@ -53172,7 +53177,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "X post read in full, published 26 August 2026. His rule for when not to scale: (1) If your breakeven CPA is 50 and your campaigns are at 48, you should not scale them. (2) As you scale, conversions get more expensive, so you will reach the 50 mark. (3) For the average to rise to 50, the next conversions must each cost more than 50. So the incremental conversions are unprofitable. (4) Always leave a buffer between your current CPA and your breakeven CPA. He repeated the idea in the text of a post on 20 October 2026 (https://x.com/HamzaAlsamraee/status/2112546961635311658; its attached 44-second video was not used here): when you scale, think about what the incremental CPA will be, not only what the current CPA is. Limits: this is arithmetic and opinion, not measured data. He does not say how large the buffer should be, and the rule assumes costs always rise with spend.",
       "excerpt": "If your breakeven CPA is 50 and your campaigns are at a 48 say, you should not scale your campaigns",
       "publishedAt": "2026-08-26",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-top-ad-competitor-logo-hook-dating-app-2026-08-25",
@@ -53818,7 +53824,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Essay read in full, with its two charts, published 12 May 2026. Data: 4,067 ads across 23 NewForm client accounts, all on Meta, tested through Framework between Q4 2024 and Q1 2026. Each metric is rank-normalized inside its own test batch. Winners are declared at 95% confidence against the batch control on conversion outcomes. (1) Measured: the within-batch correlation between hook rate and winner status is 0.036. (2) Measured: winners average 0.858 normalized hook rate and 0.694 hold rate. Losers average 0.853 and 0.680. (3) Measured by quartile, against a baseline winner rate of 8.5%: top-quartile hook rate ads win 10.0% of the time and bottom-quartile ads 6.0%, a ratio of 1.67x. For hold rate it is 9.7% against 7.1%, or 1.37x. (4) His reading: hook rate has a small directional signal, but filtering on it throws out roughly as many winners as it surfaces. (5) His explanation, as opinion: engagement is table stakes in 2026. Hook libraries are public and any competent ad hooks well. (6) Advice: use hook rate like bounce rate. A 5% hook rate probably means a broken ad. A 90% hook rate does not mean a winning ad. Limits: the headline says 10,000+ ads but the stated data set is 4,067. The scatter chart legend shows 578 winners and 3,489 losers, which does not fit an 8.5% winner rate, and the essay does not explain the gap. One agency's clients, unaudited. He sells ad production (NewForm), an AI agent (WillBot) and Framework, the testing software this essay promotes. Related: his 7 October 2024 essay (https://blog.newform.com/p/content-isn-t-composition) already called \"the hook is king\" an oversimplification.",
       "publishedAt": "2026-05-12",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-ctr-weak-but-usable-early-signal-2026-05-12",
@@ -53880,7 +53887,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Essay read in full, with its charts, tables and formula images, published 26 January 2026. Data: 2360 ads with significant spend, 365 concepts, N=31 clients, run through NewForm's Framework from late Q3 through Q4. (1) Measured: 131 concept batches had one or more winner and 234 had none. A winning concept has 2.16 winners on average. (2) Measured: inside a concept, the best and worst ad differ by 4.55x on average, or 1.96x KPI. His example: with a $50 KPI, the best variation may be at $40 and the worst at $138. (3) Measured: within winning concepts, roughly 25% of ads are winners. The chart gives a mean of 0.336 and a median of 0.273 over 131 concepts. (4) Model: at a 25% hit rate, testing one ad gives a 75% chance of wrongly killing a winning concept. With two ads it is 56.25%. (5) Model using each batch's own hit rate: catching 80% of winning concepts needs n=6-7 variations, 90% needs 11, 95% needs 16. NewForm makes ~9.7 ads per concept and catches 89%. (6) This assumes variations are distinct enough to be roughly independent. Less diverse variations mean you need more, not fewer. Limits: the recall numbers are model outputs. The data is from Meta tests at one agency, self-reported and unaudited. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so making more variations matches what he sells. An earlier essay (7 October 2024, https://blog.newform.com/p/content-isn-t-composition) made the same point with a smaller spread.",
       "publishedAt": "2026-01-26",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-meta-delivery-random-at-test-budgets-2026-01-26",
@@ -54021,7 +54029,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Essay read in full, with its charts and formula images, published 28 October 2025. This is a worked model, not a measured result. Goal: keep CAC flat at current spend by replacing winners that burn out. (1) Definition: a true winner is an ad with at least 2% SV (spend volume). Some take as much as 30% SV. (2) Measured at NewForm: about 15 assets are true winners at a given time, from their data over the last quarter. A chart of average spend share by ad rank shows the top ad at 11.5%, the top 5 ads at 34% and the top 10 ads at 50%, across 20 companies. (3) Model example: 500k/week at a CPM of 10 with an audience of 100m gives a 5% weekly fatigue rate and about 20% monthly decay. So 15 x 0.2 = 3 assets to replace per month. (4) Only 1.5 to 4% of ads become true winners at NewForm (see the hit-rate note from the same essay). So this account needs between 3/.04 = 75 and 3/.015 = 200 ads per month, just to maintain efficiency. (5) For aggressive scaling at the same CAC he says the number is ~double these ranges. The math is promised for a later essay. (6) Very high-scale advertisers need to replace all 15 true winners every month, except unicorns. Limits: 75 to 200 is a model output for one invented account, built on NewForm's own hit rates and on his fatigue formula. The average hides that some ads last years and others burn out within two weeks. Total spend behind the chart is masked. Unaudited. He sells ad production (NewForm), creative-testing software (Framework) and an AI agent (WillBot), so high volume targets match what he sells. The essay links a calculator.",
       "publishedAt": "2025-10-28",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-performance-before-brand-for-startups-2025-09-27",
@@ -54309,7 +54318,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "App Masters podcast, 'AI-Generated Content: The Future of Ad Creation' (host Steve P. Young). English automatic captions read in full (78:44), published 10 May 2025. Only Hamza's words are used. This note uses 23:24 to 26:26, 33:36 to 34:36, 40:38 to 44:42 and 54:52 to 60:00. (1) Before spending, study where competitors in your space put their money, because you have few shots. Tools he names: PiPiAds for TikTok, the free Meta Ad Library (he finds AdSpy, at 100 bucks, not much better), Foreplay, and Twitter. (2) Make the first ads yourself with a phone. He says he made a thousand ads at Faves. Do not start by paying an influencer a thousand dollars for a few ads. (3) Crack one channel first, two at most. If five creatives are far off on Meta, they will probably not work on TikTok. (4) Budget: aim for at least 30 installs a day, or you lack conversion data. At a $10 CPI, 10,000 buys a thousand installs. The low end is 'a thousand bucks a month'; below that he would not do paid at all. NewForm usually recommends 'closer to 10', 'around 10 a month' (thousand dollars, from context), and 15 or 20 for fintech. (5) If your CPI is above $10, something is probably wrong, even in fintech. (6) Low CPI apps reach younger or lower-income users (entertainment, wallpapers, step counters, rewarded gaming) and also have lower LTV. He would instead pick a category where a high-revenue app has stopped innovating; his example is Cal AI against MyFitnessPal. (7) NewForm's AI agent is not for beginners: under about 100k a month of spend it 'probably doesn't make sense'. Limits: rules of thumb, no data shown. He runs an agency (NewForm) and sells the agent (WillBot).",
       "excerpt": "What you're trying to go for I would say is at least like 30 installs a day, right?",
       "publishedAt": "2025-05-10",
-      "checkedAt": "2026-11-27"
+      "checkedAt": "2026-11-27",
+      "principle": true
     },
     {
       "id": "hamza-alsamraee-cost-per-creative-winner-count-testing-cost-2025-05-10",
