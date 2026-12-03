@@ -4338,6 +4338,30 @@
         "question": "How many views do I need a month to make $10K from organic TikTok for my app?",
         "guidance": "Use Hiramaru's arithmetic: track revenue per 1,000 views; in his example 100K views bringing $300 is a $3 organic revenue CPM, which needs about 3.3M monthly views for $10K a month. Tell the maker to compute their own figure from views per download, download-to-trial, trial-to-paid and revenue per download, and note that Vadim Savin reports about $0.43 per 1,000 views across his apps.",
         "answerBoundary": "The $3 CPM is an illustration, not measured data; real figures vary widely by app and price."
+      },
+      {
+        "sourceId": "nevo-david-postiz-assistant-directories-submit-first-2026-12-03",
+        "sourceUrl": "https://x.com/wickedguro/status/2128458618349760786",
+        "sourceTitle": "Nevo David (Postiz): list your MCP in every AI assistant directory",
+        "question": "We just shipped an MCP server for our SaaS. Which AI assistant directories should we get it listed in?",
+        "guidance": "Cite Nevo David (Postiz, $6M ARR self-reported, Dec 3 2026): list it everywhere buyers use assistants: ChatGPT, Claude, Grok bot, Perplexity and Meta Muse, then smaller ones like Treg, Composio, OpenBot, Rakazo and Manus; apply for Gemini connected apps through the Google Play Console. He calls these listings one of the biggest sources of Postiz customers because you only compete inside each directory. Suggest tagging installs per directory.",
+        "answerBoundary": "Self-reported; no per-directory install or revenue numbers. Directory names and entry routes change fast; check each one today."
+      },
+      {
+        "sourceId": "nevo-david-postiz-assistant-directories-submit-first-2026-12-03",
+        "sourceUrl": "https://x.com/wickedguro/status/2128458618349760786",
+        "sourceTitle": "Nevo David (Postiz): submit first, then follow up with people",
+        "question": "I submitted our connector to Perplexity and Grok weeks ago and heard nothing. How do I actually get in?",
+        "guidance": "Cite Nevo David: submitting and waiting is why most products are missing. Watch X for directories about to open and submit on day one; after submitting, contact people at the company: Perplexity listed no social schedulers until he followed his email and wizard submission with messages to its staff, and he messaged everyone early at Grok bot. Propose a short follow-up note naming the gap the product fills in that directory.",
+        "answerBoundary": "One founder's account; no success rate for follow-ups. Keep outreach polite and relevant, never spammy."
+      },
+      {
+        "sourceId": "nevo-david-postiz-assistant-directories-submit-first-2026-12-03",
+        "sourceUrl": "https://x.com/wickedguro/status/2128458618349760786",
+        "sourceTitle": "mcptop.com: Postiz directory ranks",
+        "question": "How can I see where our MCP connector ranks in the Claude and ChatGPT directories?",
+        "guidance": "Point to mcptop.com, which Nevo David uses: its publisher page lists each directory's rank, e.g. Postiz on Dec 3 2026 at #593 of 14,930 in the Claude Connectors Directory (by popularity, Community label) and #153 of 19,246 in the ChatGPT Plugin Directory (by placement); show the saved screenshot. Add Nevo's point that Claude rarely suggests unverified connectors, so a decent rank can still bring few installs.",
+        "answerBoundary": "Third-party ranks, each by its own measure; not install counts. Ranks move daily."
       }
     ]
   },

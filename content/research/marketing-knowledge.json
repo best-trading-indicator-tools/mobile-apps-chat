@@ -33889,5 +33889,75 @@
         "decision": "What a zero-ad first month can look like before choosing where to spend effort."
       }
     ]
+  },
+  {
+    "id": "nevo-david-postiz-assistant-directories-submit-first-2026-12-03",
+    "title": "Nevo David (Postiz): list your MCP connector in every AI assistant directory, submit on launch day, follow up with people and check where it ranks",
+    "author": "Nevo David (@wickedguro), founder of Postiz, an open-source social media scheduler",
+    "url": "https://x.com/wickedguro/status/2128458618349760786",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-03",
+    "topics": [
+      "MCP distribution",
+      "AI assistant directories",
+      "connector directory",
+      "Claude connectors",
+      "ChatGPT apps",
+      "submit first",
+      "verified connector",
+      "directory ranking",
+      "mcptop"
+    ],
+    "activationTopics": [
+      "postiz",
+      "mcptop"
+    ],
+    "activationPhrases": [
+      "mcp directory",
+      "mcp directories",
+      "connector directory",
+      "connectors directory",
+      "plugin directory",
+      "get my mcp listed",
+      "get our mcp listed",
+      "submit my mcp",
+      "submit our mcp",
+      "submit my connector",
+      "submitted our connector",
+      "listed in chatgpt",
+      "listed in claude",
+      "verified connector",
+      "gemini connected apps",
+      "ai assistant directories",
+      "mcp ranking",
+      "connector ranks",
+      "mcp connector ranks"
+    ],
+    "coverage": "Post and its 7:06 video (local transcript) read in full; mcptop.com page captured, all on 2026-12-03.",
+    "summary": "Self-reported (Dec 3, 2026, Postiz at $6M ARR): Nevo says AI assistant directory listings are one of Postiz's biggest customer sources: you compete only inside each directory. Postiz is in ChatGPT, Claude, Grok bot, Perplexity, Meta Muse, Treg, Composio, OpenBot, Rakazo and Manus. Most products miss out by submitting and waiting. He watches X for directory launches, submits on day one, then messages staff (that is how Postiz got into Perplexity). Next: Gemini connected apps (via Google Play Console), Canva apps, HubSpot agents. mcptop.com on Dec 3: #593 of 14,930 in Claude's directory (not verified), #153 of 19,246 in ChatGPT's; he says Claude rarely suggests unverified connectors.",
+    "application": "Sauce synthesis: list your MCP where your buyers' assistants are, submit to new directories on day one, follow up with a named person, and tag installs per directory. Proposals.",
+    "limits": "Self-reported; no per-directory installs or revenue; mcptop ranks are not installs. Conflict of interest: the video sells a Postiz trial. His open-source trick (self-hosters connect through the cloud connector, counting as cloud installs) fits only real open-source products, never a way to fake installs. Complementary with vincent-alonzi-trendtrack-1m-mrr-mcp-integration-as-distribution-2026-11-20; context-dependent with Ilias Ism's bulk web-directory submissions. Proposed test: tag installs by directory for 30 days, compare paid conversions.",
+    "visuals": [
+      {
+        "id": "postiz-mcptop-directory-ranks",
+        "title": "mcptop.com: Postiz ranks in the Claude and ChatGPT directories (Dec 3, 2026)",
+        "url": "https://gimmethesauce.com/research/nevo-david-mcp-directories/postiz-mcptop-directory-ranks.webp",
+        "sourceUrl": "https://mcptop.com/publisher/postiz.com",
+        "basis": "observed",
+        "topics": [
+          "connector directory",
+          "directory ranking",
+          "mcptop"
+        ],
+        "caption": "mcptop.com, Dec 3, 2026: Postiz #593 of 14,930 in the Claude Connectors Directory (by popularity, Community label) and #153 of 19,246 in the ChatGPT Plugin Directory (by placement). A rank is not an install count.",
+        "publisher": "mcptop.com (AI Marketplaces Leaderboard)",
+        "speaker": "Nevo David",
+        "stage": "acquisition",
+        "kind": "product screenshot",
+        "decision": "Which AI assistant directories list your MCP and where it ranks in each."
+      }
+    ]
   }
 ]

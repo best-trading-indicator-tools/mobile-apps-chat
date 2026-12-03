@@ -814,6 +814,35 @@
         "creative review",
         "content variations"
       ]
+    },
+    {
+      "id": "nevo-david-assistant-directories-6m-arr-2026-12-03",
+      "url": "https://x.com/wickedguro/status/2128458618349760786",
+      "title": "Nevo David: Postiz at $6M ARR and getting the MCP listed in every AI assistant directory (submit first, follow up with people, the self-hosting proxy)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Nevo David says Postiz passed $6M ARR (self-reported, December 3, 2026) and that \"one of the biggest things\" bringing customers is a niche kind of AEO: Postiz does not compete with the whole internet, only inside the AI assistants' app and connector directories, and it is listed in almost all of them. Big ones: ChatGPT, Claude (\"a very high ranking position\"), Grok bot, Perplexity and Meta Muse, which he says now sends \"tons\" of traffic. Smaller ones he says also bring traffic: Treg, Composio, OpenBot, Rakazo, Manus and Manus bot; the post adds Canva and Vercel. His main point: most founders are missing because they submit once and wait. Track who is about to open a directory, submit on day one (he submitted to one as soon as he saw its launch post on X), then push people: Perplexity listed no social schedulers, he submitted by email and through a wizard, then messaged people at Perplexity until Postiz appeared as one of the only schedulers; with Grok bot he messaged everybody early. Next targets: Gemini connected apps (he applied through the Google Play Console and asked people for the preview, betting that being first ranks him higher on every Android phone); Canva's new in-Canva apps, where users can already schedule to Postiz and Canva says it will recommend tools; HubSpot agents, which need active installs first. All of them run on MCP. He checks rankings on mcptop.com (in the video: #152 in ChatGPT, #599 in Claude). His ranking trick for an open-source product: self-hosted users connect their own instance through the cloud connector, entering their instance URL and API key, so every self-hoster counts as a cloud install; he says it is legitimate because it spares them a custom MCP setup, and that most products cannot copy it unless they are open source. Not yet in: Anthropic's verified connectors (Claude rarely suggests unverified connectors, so installs lag despite the rank), HubSpot agents, Paperclip, Kimi K3. His close: build for agents, the easiest traffic to get.\nCoverage: the post text read in full in Chrome on 2026-12-03, and the full 7-minute video (7:06) transcribed locally with Whisper large-v3-turbo; frames sampled around 0:05, 1:00, 1:35, 2:40, 4:05, 4:40, 4:45 and 5:00, and the mcptop.com publisher page for postiz.com checked the same day (Claude Connectors Directory #593 of 14,930 by popularity, Community label; ChatGPT Plugin Directory #153 of 19,246 by placement; Cursor #266 of 549 by join date). The automatic transcript mishears names (\"Posties\", \"Manos\"). Limits: self-reported; no install, signup or revenue figure per directory, so \"one of the biggest\" is his judgment, not a measured share. mcptop ranks are third-party ranks with each directory's own measure, not installs. The video is also an ad (7-day Postiz trial) and asks viewers to lobby Anthropic for him. Complements his November 26 content playbook (c93b0c6f424548f3) rather than replacing it: content and directory listings are two channels, both credited by him.",
+      "checkedAt": "2026-12-03",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "AI assistant directories",
+        "MCP distribution",
+        "connector directory",
+        "ChatGPT apps",
+        "Claude connectors",
+        "Perplexity",
+        "Grok",
+        "Gemini connected apps",
+        "Canva apps",
+        "AEO",
+        "submit first",
+        "verified connector",
+        "mcptop",
+        "self-hosting",
+        "open source",
+        "Postiz",
+        "ARR milestone"
+      ]
     }
   ]
 }

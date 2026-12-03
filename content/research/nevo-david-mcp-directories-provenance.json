@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-03",
+  "label": "mentor library / Nevo David / AI assistant directories as distribution (Postiz at $6M ARR), with one shared note for the tactic and its mcptop ranking screenshot",
+  "requestedBy": "David shared the post on 2026-12-03 (\"nevo david gimmethe sauce sauce\").",
+  "source": {
+    "url": "https://x.com/wickedguro/status/2128458618349760786",
+    "author": "Nevo David (@wickedguro)",
+    "publishedAt": "2026-12-03",
+    "quotedPost": "Nevo's December 1, 2026 X article on Postiz's $5M ARR content machine is quoted in the post; it was not read for this record (his November 24-26 content playbook posts are already in his library)."
+  },
+  "coverage": "Post text read in full in David's Chrome on 2026-12-03. The attached video (7:06, 1920x1080) was downloaded with yt-dlp and transcribed locally with mlx-whisper (whisper-large-v3-turbo), at no API cost; the whole transcript was read. Frames sampled at 0:05, 1:00, 1:35, 1:50, 2:40, 4:05, 4:40, 4:45, 4:56, 5:00 and 5:35. The automatic transcript mishears names (\"Posties\" for Postiz, \"Manos\" for Manus); no human transcript review.",
+  "transcript": {
+    "engine": "mlx-whisper 0.4.3, mlx-community/whisper-large-v3-turbo, language en",
+    "videoSha256": "c106641529a97ca8d725cca640e4e67c169f31fba0538c59e9887bee99d7a1cb",
+    "transcriptSha256": "da04169867ec7774b1ca37d1c4a852016e8694f5942fdd00c628a3c46b809956",
+    "stored": "Not committed: the transcript is the author's speech; the notes summarise it."
+  },
+  "mentorDocuments": [
+    "nevo-david-assistant-directories-6m-arr-2026-12-03"
+  ],
+  "notes": [
+    "nevo-david-postiz-assistant-directories-submit-first-2026-12-03"
+  ],
+  "assets": [
+    {
+      "visualId": "postiz-mcptop-directory-ranks",
+      "sourcePost": "https://x.com/wickedguro/status/2128458618349760786",
+      "originalFile": "https://mcptop.com/publisher/postiz.com",
+      "originalSha256": "894f8fc6c1b63425424749d4382d03fbb15f54e983069a1e749317f6a013d62b",
+      "originalSha256Of": "1512x796 JPEG browser screenshot of the live page, taken in Chrome on 2026-12-03",
+      "path": "public/research/nevo-david-mcp-directories/postiz-mcptop-directory-ranks.webp",
+      "width": 1100,
+      "height": 510,
+      "savedSha256": "09dd116fbb3771b64191d9362ae860ca6b13062ce0c56b9112a6b1bf28a5add4",
+      "decodedPixelsSha256": "c2ced5fe09545808c394f9fe755cdeed9118f86a1d9c8a3cd7477b701552d91f",
+      "transformation": "Cropped to the page body (x 205-1305, y 78-588 of the screenshot): the intro line, the Claude Connectors Directory and ChatGPT Plugin Directory sections. Site header, page title and the Cursor section left out; mouse pointer moved off the content first. Losslessly encoded to WebP; decoded pixels verified identical to the crop. No AI cleanup.",
+      "whyNotVideoFrame": "Nevo shows the same page at 4:40-4:45 of his video, but his overlay is clipped at the left edge (\"listings\", \"connector\" cut) and sits over his webcam with burned-in captions, so the live page was captured instead. The video frame read #591 of 14,597 (Claude) and #152 of 18,759 (ChatGPT) when recorded.",
+      "visualReview": "Inspected: \"3 listings across 3 directories, matched by the domain postiz.com. Each directory ranks things its own way, so every ranking below applies only within that directory.\" Claude Connectors Directory: \"1 connector, ranked by popularity among all 14,930 in the directory\", row #593 (down 2), Postiz, Community label, \"Postiz is the ultimate agentic social media scheduling tool\", author Postiz, 8 tools, rank 30D sparkline. ChatGPT Plugin Directory: \"1 plugin, ranked by placement among all 19,246 in the directory\", row #153 (down 1), Postiz, \"Schedule social media posts\", author Postiz, 30D sparkline. All labels complete. A real product page; no webcam, no person.",
+      "reviewed": true
+    }
+  ],
+  "comparison": {
+    "verdict": "Complementary; one context-dependent difference; no direct conflict found in the material checked.",
+    "checked": [
+      "vincent-alonzi-trendtrack-1m-mrr-mcp-integration-as-distribution-2026-11-20 (shared): an MCP as a launch angle with creators; complementary.",
+      "nevo-david mixergy-agents and c93b0c6f424548f3 (his library): agent access and his November 26 content playbook; complementary, two channels he both credits.",
+      "openaeo-jam-third-party-lists-comparison-pages-2026-11-30 and the other OpenAEO notes (shared): being cited inside answers, a different arena from ranking inside a directory; complementary.",
+      "ilias-ism 619605b770770fdd and 2f4ed11406cf3220: agent-run bulk submissions to open web directories; context-dependent with Nevo's curated assistant directories, which in his account needed an early submission plus personal follow-up.",
+      "tally-ai-search-discovery-playbook-2026-11-25 and hamza-alsamraee-inbound-leads-from-claude-2026-08-21: ask new users which assistant sent them; complementary with the per-directory tracking proposal."
+    ],
+    "nextStep": "Proposed test: tag every connector install by directory for 30 days and compare paid conversions per directory; spend follow-up time where installs turn into payers, with refunds and support load as the guardrail."
+  }
+}
