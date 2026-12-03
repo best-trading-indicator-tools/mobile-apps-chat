@@ -1,0 +1,106 @@
+# MCP and AI connector directory listings
+
+Where the GimmeTheSauce MCP server is listed, how each directory takes submissions, and what is left to do.
+Started 3 December 2026 from Nevo David's (Postiz) post on how getting Postiz's connector "listed everywhere" drives subscriptions: https://x.com/wickedguro/status/2128458618349760786.
+Rank tracker: https://mcptop.com/server/gimmethesauce (it follows the Claude directory, the ChatGPT plugin directory and the Cursor marketplace).
+
+## The listing (use the same text everywhere)
+
+| Field | Value |
+|---|---|
+| Name | GimmeTheSauce |
+| Developer | David Attias |
+| One-line pitch (≤ 80 chars) | Sourced founder advice for app and SaaS makers, with links to the sources |
+| Short pitch (≤ 160 chars) | Ask how real app and SaaS founders launched, priced and grew. Sourced notes, subscription benchmarks and App Store rules, free and with no sign-in. |
+| Categories | Education & Research; Sales & Marketing; Business / Productivity (pick the closest each directory offers) |
+| Tags | founders, startups, mobile apps, SaaS, growth, marketing, paywall, subscriptions, App Store, research |
+| Website | https://gimmethesauce.com |
+| Setup / docs | https://gimmethesauce.com/connect (tool reference: https://gimmethesauce.com/connect/tools) |
+| Support | https://gimmethesauce.com/directory/support |
+| Privacy policy | https://gimmethesauce.com/directory/privacy |
+| Terms | https://gimmethesauce.com/directory/terms |
+| Icon | https://gimmethesauce.com/brand/gimmethesauce-icon.png (512 × 512 PNG) |
+| Brand colour | #F97316 |
+| Demo video | https://gimmethesauce.com/directory/openai-walkthrough-1.0.1.mp4 |
+| Server card | https://gimmethesauce.com/.well-known/mcp/server-card.json |
+| Official registry name | `com.gimmethesauce/sauce` (`server.json` at the repo root) |
+
+### Endpoints
+
+| Endpoint | Use it for | Auth | Tools |
+|---|---|---|---|
+| `https://gimmethesauce.com/mcp/directory` | Strict app directories that review every tool (Claude, ChatGPT and anything that asks for a minimal, read-only scope) | None | `find_mentors`, `search_sources` |
+| `https://gimmethesauce.com/mcp` | Open MCP registries and tool marketplaces (Composio, Smithery-style catalogs, agent platforms) | None | 22 read-only tools (see below) |
+| `https://gimmethesauce.com/mcp/workspace` | Never submitted on its own; users add it from /connect | OAuth (Supabase, PKCE, dynamic registration) | the public tools + `list_workspace_products`, `save_experiment`, `set_test_checkins`, `record_test_result` |
+
+Transport: Streamable HTTP for all three. No API key. Read-only. Sauce makes no model call: the host's own AI writes the answer.
+
+### Long description
+
+> GimmeTheSauce is a research library of how app and SaaS founders actually launched, priced and grew their products, built from their public posts, videos and interviews, with a link and a date on every source.
+>
+> Ask your assistant who built a product, what a founder published about a decision (onboarding, paywalls, pricing, creator marketing, launches, paid ads, SEO), or to compare two founders' approaches. GimmeTheSauce returns the matching sources, short summaries and evidence limits, and your assistant writes the answer.
+>
+> The full server adds dated subscription-app benchmarks (paywall conversion, trial to paid, Meta ads ROAS by category and region), App Store, Google Play and Stripe rules with their official links, real viral app hooks with measured views, onboarding patterns of top apps, a retention diagnosis against published benchmarks and a step-by-step growth course.
+>
+> Free, read-only, no account or API key. GimmeTheSauce never calls an AI model itself and stores no conversation.
+
+### Tool list
+
+Directory endpoint (`/mcp/directory`):
+- `find_mentors`: find a founder by name, product or topic
+- `search_sources`: search one founder's public sources for a decision, with links and dates
+
+Full endpoint (`/mcp`), all read-only:
+`get_capabilities`, `list_personas`, `get_persona_context`, `search_sources`, `search_product_cases`, `search_marketing_knowledge`, `search_marketing_posts`, `search_visual_knowledge`, `get_review_guidance`, `get_apple_section`, `get_platform_rules`, `get_benchmark_quartiles`, `get_onboarding_benchmarks`, `get_viral_hooks`, `find_app_ideas`, `check_local_pricing`, `diagnose_retention`, `get_roast_checklist`, `get_course`, `list_prompt_examples`, `connect_workspace`, `get_sponsored_footer`.
+
+### Example prompts
+
+- Who built DataFast?
+- Find a source on activation from Marc Lou.
+- Compare Marc Lou and Pieter Levels on launch decisions using a source from each.
+- What paywall conversion should a health app expect in the US? (full endpoint)
+- Review my onboarding against what top fitness apps show. (full endpoint)
+
+## Status by directory
+
+Checked 3 December 2026. "Ready" means the form is filled out below and only waits for David's yes.
+
+| Directory | Status | Date | Link | Next step |
+|---|---|---|---|---|
+| Claude connectors directory | **Live** (Community badge), `/mcp/directory` | listed 2026-11-02 | https://claude.ai/directory/f317e6b4-5f84-4009-9331-e5e10994f5e1 | Nothing to submit. Climb the ranking by getting people to add it. |
+| Anthropic "verified" connector | **Blocked: no application exists.** Anthropic upgrades Community listings on its own. Escalations go to mcp-review@anthropic.com. | 2026-12-03 | https://claude.com/docs/connectors/verification.md | Optional: a short email to mcp-review@anthropic.com once usage grows (needs David's OK to send). |
+| ChatGPT plugin directory | **Blocked: OpenAI identity check.** The package is built (`node scripts/package-openai-plugin.mjs`), but platform.openai.com/plugins refuses any upload until the account owner completes "verified developer identity". | 2026-12-03 | https://platform.openai.com/plugins | David completes the ID check (government ID) on platform.openai.com. Then: upload the ZIP, add the domain token at `/.well-known/openai-apps-challenge`, pass the automated checks and submit for review (3–6+ weeks by forum reports). |
+| Official MCP Registry | **Live** as `io.github.best-trading-indicator-tools/gimmethesauce` (`/mcp/directory`) | before 2026-12-03 | https://registry.modelcontextprotocol.io/v0/servers?search=gimmethesauce | Nothing. HubSpot and several small directories copy this registry. |
+| Grok Bot / Cursor marketplace | **Ready** | 2026-12-03 | https://grok.com/marketplace/submit-a-plugin | Submit (accepts the Cursor Publisher Terms). |
+| Perplexity | **Ready, partners only.** A "connector proposal" is not a guarantee; users can already add the URL as a custom connector. | 2026-12-03 | https://www.perplexity.ai/help-center/en/articles/2026092501-submit-a-connector-proposal | Send the proposal. |
+| Meta Muse | **Ready, slow queue** (2,000+ submissions, onboarded in waves). Its auth options list API key / OAuth / Other; no-auth goes under "Other". | 2026-12-03 | https://platform.muse.ai/ | Log in with an email code (David types the code), then submit the connector. |
+| Rakazo | **Ready.** Needs a plugin GitHub URL: the public `gimmethesauce-mcp` repo already has a Cursor plugin. | 2026-12-03 | https://rakazo.com/plugins/submit/ | Submit. |
+| Composio | **Ready** (Toolkit Partnership form; "Remote MCP server" + "No authentication" are options) | 2026-12-03 | https://composio.dev/partnerships/toolkit | Submit. |
+| Treg | **Blocked: no listing route.** Treg resells data APIs; `catalog_request` only records demand. | 2026-12-03 | — | None for now. |
+| Manus / "Manusbot" | **Blocked: curated, no public submission.** Manus belongs to Meta now, so the Muse submission is the closest route. "Manusbot" not found. | 2026-12-03 | https://manus.im/docs/integrations/connectors | Covered by Muse. |
+| OpenBot | **Blocked: submission is inside the OpenBot desktop app** (Marketplace → Plugins → Submit), not installed here. | 2026-12-03 | https://github.com/nightly-labs/openbot | Install the app and submit there if worth it. |
+| Canva | **Blocked: closed.** Canva is not accepting third-party connectors in Canva AI. | 2026-12-03 | https://www.canva.dev/docs/mcp/canva-ai/ | Recheck in 2027. |
+| Vercel | **Blocked: not an MCP listing.** The Marketplace takes native integrations built on its API (Pro team). | 2026-12-03 | https://vercel.com/marketplace/program | Not a fit for Sauce. |
+| HubSpot Agents | **Blocked: needs user-level auth** with token refresh, a demo video and a security intake; no-auth servers don't qualify. | 2026-12-03 | https://developers.hubspot.com/docs/apps/developer-platform/list-apps/mcp-server-listing-requirements | Possible later with `/mcp/workspace` (OAuth). |
+| Paperclip | **Blocked: curated**, the waitlist is for users. | 2026-12-03 | https://docs.paperclip.ing/connectors/ | None. |
+| Kimi K3 | **Blocked: no connector directory**; the waitlist is model access, MCP is user-added in Kimi Code. | 2026-12-03 | — | None. |
+| Gemini connected apps | **Waitlist, US only, phased.** Needs a `/.well-known/google-connected-apps` file once the console issues it. | 2026-12-03 | https://connected.google.com/console | Join the waitlist. |
+
+## Ready-to-send form contents
+
+Same text for every form; only the fields each form asks for.
+
+- **Grok Bot / Cursor** (grok.com/marketplace/submit-a-plugin): First name David · Last name Attias · Work email (David's choice) · Organization GimmeTheSauce · Handle `gimmethesauce` · MCP server URL https://gimmethesauce.com/mcp/directory · Logo URL https://gimmethesauce.com/brand/gimmethesauce-icon.png · Website https://gimmethesauce.com · What it does: the short pitch · Listed on: Grok Bot, Cursor (Grok when available) · How to test: "No sign-in. Add the URL, then ask: 'Who built DataFast?' (find_mentors returns Marc Lou), 'Find a source on activation from Marc Lou.' (search_sources returns a dated, linked source), 'Compare Marc Lou and Pieter Levels on launch decisions using a source from each.'" · Tested checkbox.
+- **Rakazo**: Plugin GitHub URL https://github.com/best-trading-indicator-tools/gimmethesauce-mcp · Rakazo page URL rakazo.com/integrations/gimmethesauce/ · Name GimmeTheSauce · Description: the short pitch · Email (David's choice) · Website https://gimmethesauce.com.
+- **Composio** (Composio Toolkit Partnership): Full name David Attias · Work email (David's choice) · Company GimmeTheSauce · Role Founder · Website https://gimmethesauce.com · Description: the long description · Docs https://gimmethesauce.com/connect/tools · Logo URL as above · Technical contact: same email · Surface: Remote MCP server (HTTPS) https://gimmethesauce.com/mcp · Auth: No authentication · Test account: No (none needed) · Approval gating: No · Priority workflows: "Look up how a named founder handled a decision; pull dated subscription benchmarks (paywall conversion, trial to paid) by category; check App Store / Play / Stripe rules with official links."
+- **Meta Muse**: name, short and long description, icon (512 × 512), privacy and terms URLs, the five example prompts, "Existing MCP" endpoint https://gimmethesauce.com/mcp, auth "Other: none, public read-only data".
+- **Perplexity**: connector proposal with the name, short pitch, endpoint https://gimmethesauce.com/mcp, no auth, docs and privacy URLs.
+- **Gemini**: waitlist with the same name, pitch and website.
+
+
+## Ranking on mcptop.com
+
+| Date | Claude directory rank (popularity) | Education category | ChatGPT directory |
+|---|---|---|---|
+| 2026-12-03 (before) | #9,967 of 14,930 (▼614 in 7 days; popularity score 3,000) | 733rd of 1,022 | not listed |
