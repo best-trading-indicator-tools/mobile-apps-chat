@@ -41,7 +41,7 @@ Suppose fifty invitations each had one delivery attempt, a seven-day validity wi
 - **Delivered, no signed-in attempt.** With a willing tester, try the invitation on a separate device with a fresh browser. Follow the link through sign-in. Does it return to the intended invitation and identify the workspace? Use a test mailbox and avoid pasting a live token into a support ticket.
 - **Signed in, no membership.** Reproduce an expired invitation and a sign-in under the wrong account. The app should explain the next action and avoid granting membership to the wrong identity. Verify that an authorized reissue produces one membership, even when the recipient taps twice.
 
-Suppose four of the six failed attempts show that sign-in dropped the pending invitation, and replaying the path reproduces the bug. Fix that handoff first. Investigate the other two individually. For the 27 without an observed attempt, ask a small sample what they expected and whether they found the message. A second reminder to everyone would conceal the effect of the sign-in fix.
+Suppose four of the six failed attempts show that sign-in dropped the pending invitation, and replaying the path reproduces the bug. Fix that handoff first. Investigate the other two individually. For the 27 without an observed attempt, ask a small sample what they expected and whether they found the message. A second reminder to everyone would conceal the effect of the sign-in fix. When you do send reminders, [send each onboarding email only to the people stuck on its step](/blog/saas-onboarding-emails).
 
 ## Count the next shared task
 

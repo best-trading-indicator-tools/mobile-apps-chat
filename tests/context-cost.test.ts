@@ -109,7 +109,10 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // persona (total 86,455); context and mode are unchanged. No section budget was raised.
   // 86,700 (November 28, 2026): Alex Fedotoff's directory line adds about 200 characters to the
   // persona on top of Ben Heath's (total 86,672); context and mode are unchanged. No section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 86700);
+  // 87,300 (December 3, 2026): the December 2 rule that anchors first-person advice and sourced
+  // observations to the active mentor (c6e6eb49) adds about 500 characters to the context
+  // (total 87,175; persona unchanged at 43,569). No section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 87300);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });
