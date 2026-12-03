@@ -74,7 +74,7 @@ Recalculate arithmetic, direction of comparisons, units and denominators. Distin
 This is a model review using supplied evidence, not browsing or an independent factual audit. Never claim otherwise.`;
 
 // 'when-flagged' shows a clean draft at once and runs the model review only when the free checks find a problem.
-export type AnswerQualityOptions = { wordLimit?: number; voice?: boolean; onChecking?: () => void; stream?: typeof streamChat; review?: 'always' | 'when-flagged' };
+export type AnswerQualityOptions = { wordLimit?: number; voice?: boolean; speakerName?: string; onChecking?: () => void; stream?: typeof streamChat; review?: 'always' | 'when-flagged' };
 /** One or two bounded calls on the selected provider/model; no draft is exposed before the checks. */
 export async function* streamCheckedChat(provider: ProviderId, request: ChatRequest, options: AnswerQualityOptions = {}): AsyncGenerator<string> {
   const generate = options.stream || streamChat;
@@ -92,6 +92,8 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
   const question = knowledgeQuery(request.messages).focus;
   const allowedCallUrls = options.voice ? new Set(urls(evidence).map(normalized)) : undefined;
   const inspect = (text: string): Finding[] => [
+    ...(options.speakerName && splitReply(text).text.split('<display>')[0].toLowerCase().includes(options.speakerName.toLowerCase())
+      ? [{ kind: 'source' as const, detail: 'Speak in the first person for your own advice. Remove narration naming yourself from the spoken answer.' }] : []),
     ...(allowedCallUrls ? [...new Set(urls(splitReply(text).text))].filter(url => !allowedCallUrls.has(normalized(url)))
       .map(url => ({ kind: 'source' as const, detail: `The transcript URL ${url} is absent from the supplied evidence.` })) : []),
     ...answerFindings(text, evidence, options.wordLimit),

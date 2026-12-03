@@ -36,6 +36,9 @@ export class VoicePlayer {
   private disposed = false;
   constructor(private context: AudioContext) {}
   stop() { this.disposed = true; for (const source of this.sources) { try { source.stop(); } catch {} } this.sources.clear(); }
+  pauseBetweenPhrases(seconds: number) {
+    if (this.nextTime) this.nextTime += seconds;
+  }
   async play(response: Response, signal: AbortSignal, onSpeaking: () => void, onScheduled?: (start: number, duration: number, samples: Float32Array) => void) {
     if (!response.body) throw new Error('No audio was returned.');
     const reader = response.body.getReader(), decoder = new PCMDecoder();

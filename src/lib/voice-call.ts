@@ -491,7 +491,10 @@ export class MentorCall {
       liveSpeaker = new StreamingSpeaker(this.options.settings.fishKey!, this.options.settings.fishModel || 's2.1-pro-free', voice, speed, controller.signal, this.options.onUsage);
       livePlayback = player.play(liveSpeaker.response, controller.signal, speak, scheduled).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
     };
+    let paragraphBreak = false;
     const enqueue = (chunk: string) => {
+      const pause = spoken.text ? (paragraphBreak ? 0.55 : 0.18) : 0;
+      paragraphBreak = false;
       if (controller.signal.aborted || voiceError) return;
       const offset = spoken.text ? spoken.text.length + 1 : 0;
       spoken.text += (spoken.text ? ' ' : '') + chunk;
@@ -501,7 +504,7 @@ export class MentorCall {
       if (this.streaming) {
         if (!liveSpeaker) startLiveSpeaker();
         if (firstSpeechRequest === undefined) { firstSpeechRequest = performance.now(); this.state('synthesizing'); }
-        queue = queue.then(() => liveSpeaker!.text(chunk)).catch(error => { if (!controller.signal.aborted) voiceError = error; });
+        queue = queue.then(() => liveSpeaker!.text((pause ? (pause > 0.2 ? '[pause] ' : '[short pause] ') : '') + chunk)).catch(error => { if (!controller.signal.aborted) voiceError = error; });
         return;
       }
       // Prepare at most one phrase ahead while the current audio is playing.
@@ -522,6 +525,7 @@ export class MentorCall {
         if (controller.signal.aborted || voiceError) { await result.response?.body?.cancel().catch(() => {}); return; }
         if (result.error) throw result.error;
         if (!result.response) return;
+        player.pauseBetweenPhrases(pause);
         await player.play(result.response, controller.signal, speak, scheduled);
       }).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
     };
@@ -535,7 +539,12 @@ export class MentorCall {
           const speech = splitReply(reply.content).text;
           pending += speech.slice(spokenOffset); spokenOffset = speech.length;
           if (reply.replyStatus === 'error') replyError = reply.replyError || 'The mentor could not finish this reply.';
-          const split = speechChunks(pending, reply.replyStatus === 'complete'); pending = split.rest;
+          const paragraphs = pending.split(/\r?\n[ \t]*\r?\n+/);
+          for (const paragraph of paragraphs.slice(0, -1)) {
+            speechChunks(paragraph, true).chunks.forEach(enqueue);
+            paragraphBreak = true;
+          }
+          const split = speechChunks(paragraphs.at(-1)!, reply.replyStatus === 'complete'); pending = split.rest;
           split.chunks.forEach(enqueue);
         },
       });

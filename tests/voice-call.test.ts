@@ -353,11 +353,12 @@ test('fast replies play before completion through one TTS socket and release it 
   try {
     await session.start(); const sending = session.send('Comment gagner plus ?');
     await until(() => state === 'speaking');
-    output.enqueue(event({ type: 'delta', text: 'Mesure ensuite la conversion.' })); output.enqueue(event({ type: 'done' })); output.close();
+    output.enqueue(event({ type: 'delta', text: '\n\nMesure ensuite la conversion.' })); output.enqueue(event({ type: 'done' })); output.close();
     await sending;
     const speech = env.sockets.filter(socket => socket.mode === 'tts');
     assert.equal(speech.length, 1); assert.equal(speech[0].sent.filter(e => e.event === 'text').length, 2);
-    assert.equal(usage, new TextEncoder().encode('Commence par ton prix.Mesure ensuite la conversion.').length);
+    assert.deepEqual(speech[0].sent.filter(e => e.event === 'text').map(e => e.text), ['Commence par ton prix.', '[pause] Mesure ensuite la conversion.']);
+    assert.equal(usage, new TextEncoder().encode('Commence par ton prix.[pause] Mesure ensuite la conversion.').length);
     assert.equal(speech[0].readyState, 3); assert.equal(state, 'listening');
     session.stop(); assert.ok(env.sockets.every(socket => socket.readyState === 3));
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
@@ -418,7 +419,7 @@ for (const fast of [false, true]) {
 
       await session.send('And what should I try next?');
       assert.deepEqual(statuses, Array(10).fill(200));
-      assert.equal(providerCalls, 20);
+      assert.equal(providerCalls, 10);
       assert.equal(searches, 2);
       assert.deepEqual(errors, []);
       assert.deepEqual(requests.slice(5).map(r => r.slug), team);
@@ -882,7 +883,7 @@ test('retrying an earlier failed mentor reuses the original sources and speaks o
     assert.equal(new URL(String(input)).hostname, 'api.openai.com');
     aiCalls++;
     const final = `The publisher lists a monthly plan. <display>${table}\n\n[Pricing](${url})</display><followups>What should I compare next?||How often is this updated?</followups>`;
-    const text = String(init?.body).includes('FINAL ANSWER REVIEW') ? final : 'An unchecked draft.';
+    const text = String(init?.body).includes('FINAL ANSWER REVIEW') ? final : 'Marc Louvion recommends this plan.';
     return new Response([{ type: 'response.output_text.delta', delta: text }, { type: 'response.completed', response: { status: 'completed' } }]
       .map(e => 'data: ' + JSON.stringify(e) + '\n\n').join(''), { headers: { 'content-type': 'text/event-stream' } });
   };

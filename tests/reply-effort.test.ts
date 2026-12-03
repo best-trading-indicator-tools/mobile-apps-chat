@@ -27,8 +27,7 @@ test('simple questions stay fast, complex ones and Deep dive get medium', () => 
   for (const question of ['thanks!', 'what do you think of my hook?', 'planet names', 'cool, love it']) assert.ok(!complexQuestion(question), question);
 });
 
-test('the model review runs for calls and medium replies only', () => {
-  assert.equal(alwaysReview('low', false), false);
-  assert.equal(alwaysReview('medium', false), true);
-  assert.equal(alwaysReview('low', true), true);
+test('the model review runs by default only for medium effort', () => {
+  assert.equal(alwaysReview('low'), false);
+  assert.equal(alwaysReview('medium'), true);
 });

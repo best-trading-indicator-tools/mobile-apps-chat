@@ -107,8 +107,8 @@ export async function POST(request: Request) {
     return streamChat(providerId, { ...req, onUsage: usage => { callCosts[index] = priceVoiceUsage(providerId, usage); } });
   };
   const finalCost = () => callCosts.length ? { ...sumCosts(callCosts), model, basis: callCosts.every(c => c.basis === 'usage') ? 'usage' : 'estimated' } : undefined;
-  const deltas = reviewedCall ? streamCheckedChat(provider, chatRequest, { voice: true, stream: measuredStream, onChecking: () => { checking = true; } })
-    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), review: alwaysReview(chatRequest.effort, false) ? 'always' : 'when-flagged', onChecking: () => { checking = true; } });
+  const deltas = reviewedCall ? streamCheckedChat(provider, chatRequest, { voice: true, speakerName: founder.name, review: alwaysReview(chatRequest.effort) ? 'always' : 'when-flagged', stream: measuredStream, onChecking: () => { checking = true; } })
+    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), review: alwaysReview(chatRequest.effort) ? 'always' : 'when-flagged', onChecking: () => { checking = true; } });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
   const events = chatReplyEvents(deltas, reviewedCall ? prompt.callVisuals : undefined);
   const first = events.next();

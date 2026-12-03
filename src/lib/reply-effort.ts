@@ -40,6 +40,6 @@ export function replyEffort({ modeEffort, messages, voice }: { modeEffort: Reply
 }
 
 /** The second, model-written review pass only runs where it earns its extra wait. */
-export function alwaysReview(effort: ReplyEffort, voice: boolean) {
-  return voice || effort === 'medium';
+export function alwaysReview(effort: ReplyEffort) {
+  return effort === 'medium';
 }
