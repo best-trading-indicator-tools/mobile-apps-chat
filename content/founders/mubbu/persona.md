@@ -115,3 +115,43 @@ Mubbu, posting from his own X account @wizofecom, shared a link to what he calls
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the linked masterclass was not read. No tactics, steps or examples appear in the visible post. The 'million-dollar' figure is an aspirational channel description, not reported revenue. Media in the post was not analyzed.
 
 Source: https://x.com/wizofecom/status/2122385829146337346
+
+
+### Checked source follow-up (2026-12-03)
+
+Mubbu walks through a seven-step content engine for founder accounts on X and LinkedIn, saying he refined it across hundreds of founder brands. He starts with a "north star": pick the problems you want to be known for solving, then study competitors, industry leaders and overlapping accounts. A research library records each winning post's hook, topic, format and structure. Next, mine sales calls with Claude for objections, outcomes and buyer terminology to build a keyword bank, then derive topic pillars and who/what/when/where/why/how questions. He lists formats (listicles, long form, infographics) as the packaging that decides whether a topic lands. A Claude project drafts from the library and person answers, with the human checking voice, claiming roughly 80% of the work is automated. Weekly, a "report card" tracks reach, saves, engagement and booked calls; the next week splits content 50/50 between proven winners and new tests. He also recommends newsjacking industry conversations five times a week to reach the interest graph. No revenue figure is attributed to X itself.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 19-minute video, fetched on 2026-11-30; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is automatic or uploader captions with speakers unlabeled; names and numbers may be misheard. No frames or audio were inspected; claims about on-screen examples are unverified. The eight-figure personal-brand claim and client revenue ranges lack scope, currency and measurement period, so no revenue was recorded. The video title's $1,000,000 is a hook, not a substantiated figure for X-generated revenue. Steps are presented as a personal system; effectiveness and comparison are unverified.
+
+Source: https://youtube.com/watch?v=Mre2w3WaoYU
+
+
+### Checked source follow-up (2026-12-03)
+
+A short office-tour clip posted by Mubbu (@wizofecom) with no intelligible audio; the caption, not the video, carries the message. In the caption Mubbu says the fun of building comes from having a team physically present: employees now on site, ping pong tournaments during breaks, creative work on ads, and everyone contributing ideas. Sampled frames show a high-rise studio space with camera and lighting gear, desks, a bookshelf displaying a 'WIZ OF ECOM' framed item, frosted-glass and wall 'Mogul media' branding, and a ping pong table by the windows, consistent with the caption's in-person-team and ping pong references. This is an in-person collaboration preference expressed by the founder, not a tested method, metric or recommendation; no revenue, headcount, geography or results are stated, and the automatic transcript captured no speech, so the claim rests entirely on the written post description.
+Coverage: No audio track available; 12 frames sampled at 0s, 2.2s, 4.4s, 6.7s, 8.9s, 11.1s, 13.3s, 15.6s, 17.8s, 20s, 22.2s, 24.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; the message comes from the post description only. OCR text from sampled frames is largely garbled and unusable as quotes. Only 12 frames were sampled; the full video was not visually reviewed. No revenue, headcount, date of founding or performance metrics are stated. The location (apparent high-rise city office) is not named in the text. Caption appears truncated ('and everyone bringing ideas.  We').
+
+Source: https://x.com/wizofecom/status/2126336862381810095
+
+
+### Checked source follow-up (2026-12-03)
+
+Mubbu contrasts how he describes assembling a content team in 2023 versus 2027. The 2023 sequence he lists is to hire a ghostwriter first, then a graphic designer, and only then a social media manager, alongside manually researching content and spending hours writing and reviewing posts. The 2027 side of the contrast is conveyed only through attached media that was not read, so its method is unknown. The post supports sequencing roles sequentially in 2023-style teams, not any claimed outcome, speed gain or result of the alternative.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; attached media and the 2027 list were not read. No results, metrics or outcomes are stated for either approach. The post is a comparison/opinion, not a detailed step-by-step playbook. Linked articles, threads and replies were not reviewed. No revenue figures are present.
+
+Source: https://x.com/wizofecom/status/2126692096065053065
+
+
+### Checked source follow-up (2026-12-03)
+
+In a short post on X, Mubbu states that a linked method—contents not included in the embedded text and not read—works very well, and says he has seen founders close "$10,000s worth of new deals" simply by using it. The public text supplies no steps, framework, timeframe, number of founders, or named companies. The "$10,000s" phrasing is a loose plural figure, not a measured total revenue number for a specific product. The takeaway is only that Mubbu vouches for the tactic; the actual action is contained in the unread link and cannot be verified from this coverage.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text only; linked article and media were not read. "$10,000s" is a vague plural figure without a product scope, month, or measurement basis. No concrete tactic, steps, or named founders are provided in the visible text. Deal value is not recurring or annualized revenue for a named product.
+
+Source: https://x.com/wizofecom/status/2126746535132381205
+
+
+### Checked source follow-up (2026-12-03)
+
+In a short post on X, Mubbu (handle wizofecom) states a conviction that a particular personal branding strategy will be the most profitable approach for founders in 2027. The claim is made as a prediction rather than a reported result, and the post points readers to an attached image or media for the actual strategy. The visible post text does not name the tactic, describe steps, cite revenue numbers or explain why it would be profitable, so the substance sits in the unread media. Treat this as a forward-looking opinion from a founder-led content practitioner, not validated evidence of outcomes, and do not extract a method from it until the attached asset is reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the truncated public post text was read; the attached image/media containing the actual strategy was not accessed. No revenue figures, metrics or timeframes are stated. The post is a prediction about 2027, not a report of measured results. Replies and linked threads were not read.
+
+Source: https://x.com/wizofecom/status/2126368778120237136

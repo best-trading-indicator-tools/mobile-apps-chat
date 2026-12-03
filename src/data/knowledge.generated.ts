@@ -45991,6 +45991,93 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "newsjacking"
       ],
       "principle": true
+    },
+    {
+      "id": "7584834c4a2a63a4",
+      "url": "https://youtube.com/watch?v=Mre2w3WaoYU",
+      "title": "$1,000,000 From 𝕏 Is F*cking Easy",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Mubbu walks through a seven-step content engine for founder accounts on X and LinkedIn, saying he refined it across hundreds of founder brands. He starts with a \"north star\": pick the problems you want to be known for solving, then study competitors, industry leaders and overlapping accounts. A research library records each winning post's hook, topic, format and structure. Next, mine sales calls with Claude for objections, outcomes and buyer terminology to build a keyword bank, then derive topic pillars and who/what/when/where/why/how questions. He lists formats (listicles, long form, infographics) as the packaging that decides whether a topic lands. A Claude project drafts from the library and person answers, with the human checking voice, claiming roughly 80% of the work is automated. Weekly, a \"report card\" tracks reach, saves, engagement and booked calls; the next week splits content 50/50 between proven winners and new tests. He also recommends newsjacking industry conversations five times a week to reach the interest graph. No revenue figure is attributed to X itself.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 19-minute video, fetched on 2026-11-30; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is automatic or uploader captions with speakers unlabeled; names and numbers may be misheard. No frames or audio were inspected; claims about on-screen examples are unverified. The eight-figure personal-brand claim and client revenue ranges lack scope, currency and measurement period, so no revenue was recorded. The video title's $1,000,000 is a hook, not a substantiated figure for X-generated revenue. Steps are presented as a personal system; effectiveness and comparison are unverified.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "personal branding",
+        "X and LinkedIn content",
+        "founder-led content",
+        "content research library",
+        "keyword mining from sales calls",
+        "AI drafting with Claude",
+        "weekly content report card",
+        "newsjacking"
+      ]
+    },
+    {
+      "id": "157a95de0da443af",
+      "url": "https://x.com/wizofecom/status/2126336862381810095",
+      "title": "Mubbu - Honestly, I can't get over how fun it is building a business when you...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "A short office-tour clip posted by Mubbu (@wizofecom) with no intelligible audio; the caption, not the video, carries the message. In the caption Mubbu says the fun of building comes from having a team physically present: employees now on site, ping pong tournaments during breaks, creative work on ads, and everyone contributing ideas. Sampled frames show a high-rise studio space with camera and lighting gear, desks, a bookshelf displaying a 'WIZ OF ECOM' framed item, frosted-glass and wall 'Mogul media' branding, and a ping pong table by the windows, consistent with the caption's in-person-team and ping pong references. This is an in-person collaboration preference expressed by the founder, not a tested method, metric or recommendation; no revenue, headcount, geography or results are stated, and the automatic transcript captured no speech, so the claim rests entirely on the written post description.\nCoverage: No audio track available; 12 frames sampled at 0s, 2.2s, 4.4s, 6.7s, 8.9s, 11.1s, 13.3s, 15.6s, 17.8s, 20s, 22.2s, 24.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; the message comes from the post description only. OCR text from sampled frames is largely garbled and unusable as quotes. Only 12 frames were sampled; the full video was not visually reviewed. No revenue, headcount, date of founding or performance metrics are stated. The location (apparent high-rise city office) is not named in the text. Caption appears truncated ('and everyone bringing ideas.  We').",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "in-person team",
+        "company culture",
+        "office space",
+        "content agency",
+        "founder reflection"
+      ]
+    },
+    {
+      "id": "22ad16b8b69932dd",
+      "url": "https://x.com/wizofecom/status/2126692096065053065",
+      "title": "Post contrasting a 2023 content-team build (ghostwriter, designer, then social manager) with 2027",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mubbu contrasts how he describes assembling a content team in 2023 versus 2027. The 2023 sequence he lists is to hire a ghostwriter first, then a graphic designer, and only then a social media manager, alongside manually researching content and spending hours writing and reviewing posts. The 2027 side of the contrast is conveyed only through attached media that was not read, so its method is unknown. The post supports sequencing roles sequentially in 2023-style teams, not any claimed outcome, speed gain or result of the alternative.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; attached media and the 2027 list were not read. No results, metrics or outcomes are stated for either approach. The post is a comparison/opinion, not a detailed step-by-step playbook. Linked articles, threads and replies were not reviewed. No revenue figures are present.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-28",
+      "topics": [
+        "content team",
+        "hiring sequence",
+        "ghostwriter",
+        "social media manager",
+        "content operations",
+        "X post"
+      ]
+    },
+    {
+      "id": "8ea30db32311f1c3",
+      "url": "https://x.com/wizofecom/status/2126746535132381205",
+      "title": "Mubbu claims founders closed $10,000s in new deals using an unspecified method (linked article not read)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on X, Mubbu states that a linked method—contents not included in the embedded text and not read—works very well, and says he has seen founders close \"$10,000s worth of new deals\" simply by using it. The public text supplies no steps, framework, timeframe, number of founders, or named companies. The \"$10,000s\" phrasing is a loose plural figure, not a measured total revenue number for a specific product. The takeaway is only that Mubbu vouches for the tactic; the actual action is contained in the unread link and cannot be verified from this coverage.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text only; linked article and media were not read. \"$10,000s\" is a vague plural figure without a product scope, month, or measurement basis. No concrete tactic, steps, or named founders are provided in the visible text. Deal value is not recurring or annualized revenue for a named product.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-28",
+      "topics": [
+        "founder sales",
+        "deal closing",
+        "X content",
+        "unverified claim"
+      ]
+    },
+    {
+      "id": "65d4348ec1807dde",
+      "url": "https://x.com/wizofecom/status/2126368778120237136",
+      "title": "Mubbu: personal branding predicted to be founders' most profitable strategy in 2027",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on X, Mubbu (handle wizofecom) states a conviction that a particular personal branding strategy will be the most profitable approach for founders in 2027. The claim is made as a prediction rather than a reported result, and the post points readers to an attached image or media for the actual strategy. The visible post text does not name the tactic, describe steps, cite revenue numbers or explain why it would be profitable, so the substance sits in the unread media. Treat this as a forward-looking opinion from a founder-led content practitioner, not validated evidence of outcomes, and do not extract a method from it until the attached asset is reviewed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the truncated public post text was read; the attached image/media containing the actual strategy was not accessed. No revenue figures, metrics or timeframes are stated. The post is a prediction about 2027, not a report of measured results. Replies and linked threads were not read.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-27",
+      "topics": [
+        "personal branding",
+        "founder-led content",
+        "profitability prediction",
+        "X posts"
+      ]
     }
   ],
   "antoine-bouganne": [
@@ -56238,6 +56325,94 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "excerpt": "I recommend at least 1 creative per 3k of spend monthly, with ten creatives even at low spend",
       "publishedAt": "2023-06-28",
       "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "ba07af45b9a67e8e",
+      "url": "https://x.com/HamzaAlsamraee/status/2124882988764917798",
+      "title": "Hamza Alsamraee - How to find the right activation metric",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "This is a short clip posted to X by Hamza Alsamraee, labeled as being about finding the right activation metric, but the 18-second audio is spoken by the guest, Phil Carter (identified on screen as Founder & CEO of Elemental Growth), not by Alsamraee. Carter attributes trial cancellations to a mismatch: the promise made by the ad or onboarding flow is not ultimately fulfilled by the product experience. He says the top 10% of apps are better at delivering a unique and enduring core value promise, and argues that without that fulfillment, strong ads or onboarding do not help because the company is only selling dreams rather than keeping the promise. Actionable takeaway as stated: check whether the product actually delivers what the ad and onboarding claim, and treat that delivery gap as a likely driver of cancellations. Alsamraee appears on screen as a co-host/listener; the clip contains no tactic from him and no specific activation-metric method, despite the post title.\nCoverage: Full audio automatically transcribed; 10 frames sampled at 0s, 2s, 4s, 6s, 8.1s, 10.1s, 12.1s, 14.1s, 16.1s, 18.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Audio is by the on-screen guest Phil Carter, not Hamza Alsamraee; the uploader is a listener/co-host here. Only an 18.6-second automatic transcript; speakers not diarized and ASR may err. The post title promises guidance on finding an activation metric, but the clip gives no metric, method or data. OCR of overlay text is noisy; only legible captions and name cards were relied on. 10 frames sampled, not a complete visual review; no full conversation context available. No revenue, date-of-recording or company figures appear in the clip.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "activation metrics",
+        "trial cancellations",
+        "ad-to-product promise",
+        "onboarding",
+        "retention",
+        "core value proposition"
+      ]
+    },
+    {
+      "id": "e89e2f53e48bb9f9",
+      "url": "https://x.com/HamzaAlsamraee/status/2126694126204993707",
+      "title": "Meta ads: true or false? (82-second video on campaign structure and creative testing)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an 82-second true/false video on his own account, Hamza Alsamraee answers five Meta ads claims. He calls separate static and video campaigns false for scaling, preferring combined asset types so the system has more chances to win placements. He calls exclusive use of unique ads false, saying Meta's results are stochastic and that he has seen two- to four-fold gaps between a concept's best and worst variations, so concepts need multiple variations before being judged bad. He says separate testing and scaling campaigns is true, keeping structure clean by graduating winners. ABO for testing is true when budget allows; a very high CAC target may call for CBO, but ABO is the way to force spend into a concept, especially an unusual one. Creative volume, finally, he calls false: diversity matters more, since similar ads may yield winners that are not incremental.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 7.4s, 14.8s, 22.2s, 29.7s, 37.1s, 44.5s, 51.9s, 59.3s, 66.7s, 74.2s, 81.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of a short video; speakers not diarized, though the uploader is the founder and the narration is first-person. Only 12 frames sampled; OCR is noisy and not a full visual review. The 'two, three, fourx' variation gap is his anecdotal observation with no data shown. No revenue, spend or account metrics appear in this clip. Some phrasing suggests prepared answers rather than an extended case study; failed tests are not detailed.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-28",
+      "topics": [
+        "Meta ads",
+        "creative testing",
+        "campaign structure",
+        "ABO vs CBO",
+        "creative diversity",
+        "ad variations",
+        "static vs video"
+      ]
+    },
+    {
+      "id": "7fd4789546962423",
+      "url": "https://x.com/HamzaAlsamraee/status/2127089989771042832",
+      "title": "Agent use is mostly entertainment, not commerce, he argues — Black Friday growth called marginal",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short X post, Hamza Alsamraee argues that for most people the use case for AI agents is entertainment, like consumer technology generally, rather than commerce. He points to Black Friday as supporting evidence: agent-driven sales did grow, but he characterizes that growth as marginal next to the growth of random AI short-form content. He offers no figures and does not describe any test, tooling or methodology behind the claim, so it functions as an opinion backed by an assertion rather than a measured study. For paid-media work the implied read is that agent commerce traffic should not be assumed large; the post does not say how to verify this, and the embedded text is truncated, so the comparison may be incomplete.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only public embedded X post text was available; it is truncated mid-sentence and the full thread was not read. No data, figures or sources are cited for the Black Friday agent-sales claim. Linked media or articles, if any, were not read. No revenue, company metric or ad-spend figure appears in the text. The post is a stated opinion; no methodology or experiment is described.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "AI agents",
+        "agentic commerce",
+        "Black Friday",
+        "consumer AI",
+        "AI slop/short-form content"
+      ]
+    },
+    {
+      "id": "ea24fef333fc55a9",
+      "url": "https://x.com/HamzaAlsamraee/status/2127135496815952363",
+      "title": "Hamza Alsamraee: 'data driven content' claims are mostly BS",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short original X post, Hamza Alsamraee pushes back on the popular claim that creative content should be made by running a set variation, reading the data, extracting winning variables and iterating. He calls most people preaching this \"data driven content\" approach BS and says those who actually work this way do not understand how content works; he warns it will lead them to over-optimize into a dead end. His stated opinion is a rejection of variable-extraction iteration as a content method, but the visible post is truncated and does not explain his alternative process, name specific failed tests, or give numbers. Practical takeaway as stated: treat mechanical data-variable iteration on content with skepticism before adopting it. The limits of the method he proposes are not described in the available text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated; the full argument and any replies or thread were not read. No numbers, tests, failed experiments or named clients appear in the visible text. No alternative content methodology is described beyond rejecting the data-variable iteration loop. Linked media and articles in the post were not accessed.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "data-driven content",
+        "ad creative process",
+        "creative testing",
+        "over-optimization",
+        "Meta ads"
+      ]
+    },
+    {
+      "id": "054e586889b42924",
+      "url": "https://x.com/HamzaAlsamraee/status/2127240344085450985",
+      "title": "X post: UGC content coaches signal a market opportunity to make creators accountable through market dynamics",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Hamza Alsamraee argues that the very existence of and demand for UGC content coaches points to a large opportunity. His proposed angle is to let market dynamics regulate and reward the right creator behaviors, rather than relying on coaching to keep creators accountable. He reasons that if accountability has to be enforced this way, competition among creators is insufficient — drawing an analogy to Uber, which he says doesn't need such coaches. The post is a brief thesis, not a playbook: it names no specific tactics, metrics, products, experiments or results, and the text is truncated, so any further argument in the thread was not captured. Actionable content is limited to this framing of marketplace incentives as a lever for creator quality.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the post is truncated mid-sentence. No linked articles, media, threads or replies were read. The post contains no tactics, experiments, data or revenue figures. The Uber comparison is an analogy the author asserts; no supporting evidence is given.",
+      "checkedAt": "2026-11-30",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "UGC creators",
+        "creator accountability",
+        "marketplace incentives",
+        "content coaching",
+        "market dynamics"
+      ]
     }
   ],
   "alex-fedotoff": [

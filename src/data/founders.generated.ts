@@ -58538,6 +58538,31 @@ export const FOUNDERS: Founder[] = [
         "title": "Mubbu post promoting a masterclass on making X a million-dollar acquisition channel by 2027",
         "url": "https://x.com/wizofecom/status/2122385829146337346",
         "type": "x"
+      },
+      {
+        "title": "$1,000,000 From 𝕏 Is F*cking Easy",
+        "url": "https://youtube.com/watch?v=Mre2w3WaoYU",
+        "type": "youtube"
+      },
+      {
+        "title": "Mubbu - Honestly, I can't get over how fun it is building a business when you...",
+        "url": "https://x.com/wizofecom/status/2126336862381810095",
+        "type": "x"
+      },
+      {
+        "title": "Post contrasting a 2023 content-team build (ghostwriter, designer, then social manager) with 2027",
+        "url": "https://x.com/wizofecom/status/2126692096065053065",
+        "type": "x"
+      },
+      {
+        "title": "Mubbu claims founders closed $10,000s in new deals using an unspecified method (linked article not read)",
+        "url": "https://x.com/wizofecom/status/2126746535132381205",
+        "type": "x"
+      },
+      {
+        "title": "Mubbu: personal branding predicted to be founders' most profitable strategy in 2027",
+        "url": "https://x.com/wizofecom/status/2126368778120237136",
+        "type": "x"
       }
     ],
     "library": [
@@ -58874,6 +58899,96 @@ export const FOUNDERS: Founder[] = [
           "infovisuals",
           "newsjacking",
           "brand"
+        ]
+      },
+      {
+        "id": "7584834c4a2a63a4",
+        "title": "$1,000,000 From 𝕏 Is F*cking Easy",
+        "url": "https://youtube.com/watch?v=Mre2w3WaoYU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "personal branding",
+          "X and LinkedIn content",
+          "founder-led content",
+          "content research library",
+          "keyword mining from sales calls",
+          "AI drafting with Claude",
+          "weekly content report card",
+          "newsjacking",
+          "revenue",
+          "brand"
+        ]
+      },
+      {
+        "id": "157a95de0da443af",
+        "title": "Mubbu - Honestly, I can't get over how fun it is building a business when you...",
+        "url": "https://x.com/wizofecom/status/2126336862381810095",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "in-person team",
+          "company culture",
+          "office space",
+          "content agency",
+          "founder reflection",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "22ad16b8b69932dd",
+        "title": "Post contrasting a 2023 content-team build (ghostwriter, designer, then social manager) with 2027",
+        "url": "https://x.com/wizofecom/status/2126692096065053065",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "content team",
+          "hiring sequence",
+          "ghostwriter",
+          "social media manager",
+          "content operations",
+          "X post",
+          "revenue"
+        ]
+      },
+      {
+        "id": "8ea30db32311f1c3",
+        "title": "Mubbu claims founders closed $10,000s in new deals using an unspecified method (linked article not read)",
+        "url": "https://x.com/wizofecom/status/2126746535132381205",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "founder sales",
+          "deal closing",
+          "X content",
+          "unverified claim",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "65d4348ec1807dde",
+        "title": "Mubbu: personal branding predicted to be founders' most profitable strategy in 2027",
+        "url": "https://x.com/wizofecom/status/2126368778120237136",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "personal branding",
+          "founder-led content",
+          "profitability prediction",
+          "X posts",
+          "revenue"
         ]
       }
     ]
@@ -66356,6 +66471,31 @@ export const FOUNDERS: Founder[] = [
         "title": "Do not scale campaigns that sit just under breakeven CPA",
         "url": "https://x.com/HamzaAlsamraee/status/2092593016724709644",
         "type": "x"
+      },
+      {
+        "title": "Hamza Alsamraee - How to find the right activation metric",
+        "url": "https://x.com/HamzaAlsamraee/status/2124882988764917798",
+        "type": "x"
+      },
+      {
+        "title": "Meta ads: true or false? (82-second video on campaign structure and creative testing)",
+        "url": "https://x.com/HamzaAlsamraee/status/2126694126204993707",
+        "type": "x"
+      },
+      {
+        "title": "Agent use is mostly entertainment, not commerce, he argues — Black Friday growth called marginal",
+        "url": "https://x.com/HamzaAlsamraee/status/2127089989771042832",
+        "type": "x"
+      },
+      {
+        "title": "Hamza Alsamraee: 'data driven content' claims are mostly BS",
+        "url": "https://x.com/HamzaAlsamraee/status/2127135496815952363",
+        "type": "x"
+      },
+      {
+        "title": "X post: UGC content coaches signal a market opportunity to make creators accountable through market dynamics",
+        "url": "https://x.com/HamzaAlsamraee/status/2127240344085450985",
+        "type": "x"
       }
     ],
     "library": [
@@ -70590,6 +70730,100 @@ export const FOUNDERS: Founder[] = [
           "minimum number of ads",
           "100k ad spend creatives",
           "creative volume rule"
+        ]
+      },
+      {
+        "id": "ba07af45b9a67e8e",
+        "title": "Hamza Alsamraee - How to find the right activation metric",
+        "url": "https://x.com/HamzaAlsamraee/status/2124882988764917798",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "activation metrics",
+          "trial cancellations",
+          "ad-to-product promise",
+          "onboarding",
+          "retention",
+          "core value proposition",
+          "product",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "e89e2f53e48bb9f9",
+        "title": "Meta ads: true or false? (82-second video on campaign structure and creative testing)",
+        "url": "https://x.com/HamzaAlsamraee/status/2126694126204993707",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-28",
+        "topics": [
+          "Meta ads",
+          "creative testing",
+          "campaign structure",
+          "ABO vs CBO",
+          "creative diversity",
+          "ad variations",
+          "static vs video",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "7fd4789546962423",
+        "title": "Agent use is mostly entertainment, not commerce, he argues — Black Friday growth called marginal",
+        "url": "https://x.com/HamzaAlsamraee/status/2127089989771042832",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "AI agents",
+          "agentic commerce",
+          "Black Friday",
+          "consumer AI",
+          "AI slop/short-form content",
+          "ai",
+          "revenue",
+          "experiment"
+        ]
+      },
+      {
+        "id": "ea24fef333fc55a9",
+        "title": "Hamza Alsamraee: 'data driven content' claims are mostly BS",
+        "url": "https://x.com/HamzaAlsamraee/status/2127135496815952363",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-29",
+        "topics": [
+          "data-driven content",
+          "ad creative process",
+          "creative testing",
+          "over-optimization",
+          "Meta ads"
+        ]
+      },
+      {
+        "id": "054e586889b42924",
+        "title": "X post: UGC content coaches signal a market opportunity to make creators accountable through market dynamics",
+        "url": "https://x.com/HamzaAlsamraee/status/2127240344085450985",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-30",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "UGC creators",
+          "creator accountability",
+          "marketplace incentives",
+          "content coaching",
+          "market dynamics",
+          "ugc",
+          "creator",
+          "revenue"
         ]
       }
     ]

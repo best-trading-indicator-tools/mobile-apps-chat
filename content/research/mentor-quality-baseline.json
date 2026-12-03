@@ -12889,6 +12889,36 @@
           "sourceUrl": "https://x.com/wizofecom/status/2122385829146337346",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7584834c4a2a63a4",
+          "sourceUrl": "https://youtube.com/watch?v=Mre2w3WaoYU",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "157a95de0da443af",
+          "sourceUrl": "https://x.com/wizofecom/status/2126336862381810095",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "22ad16b8b69932dd",
+          "sourceUrl": "https://x.com/wizofecom/status/2126692096065053065",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "8ea30db32311f1c3",
+          "sourceUrl": "https://x.com/wizofecom/status/2126746535132381205",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "65d4348ec1807dde",
+          "sourceUrl": "https://x.com/wizofecom/status/2126368778120237136",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -14133,6 +14163,38 @@
           "answerBoundary": "This is Hamza Alsamraee's advice from a May 2025 interview, the most recent place he covers a first budget; it is a rule of thumb with no data. He runs an agency that usually works with funded apps and says it is 'not good at taking things from zero to one'. Thomas Petit sets a higher bar (fund 100+ conversions or do not start), Lino Leighton and David Attias would reach about 100 downloads a day organically first, and Hamza's own later rule is to optimize for the deepest event you can, not installs.",
           "sourceUrl": "https://www.youtube.com/watch?v=Q-6KQGbV3r0&t=1404",
           "sourceTitle": "Hamza Alsamraee: in the first 100 days study competitors, make the ads yourself, use one channel and budget for 30 installs a day (2025)"
+        }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "ba07af45b9a67e8e",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2124882988764917798",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "e89e2f53e48bb9f9",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2126694126204993707",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7fd4789546962423",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2127089989771042832",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ea24fef333fc55a9",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2127135496815952363",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "054e586889b42924",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2127240344085450985",
+          "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
