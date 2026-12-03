@@ -53,7 +53,7 @@ for (const provider of Object.keys(models) as ProviderId[]) {
             return new Response(wire, { status: response.status, headers: response.headers });
           },
         });
-        assert.equal(requests, limited ? 1 : 2, 'Only a completed draft starts its review');
+        assert.equal(requests, 1, 'Clean low-effort calls finish in one pass and incomplete drafts stop immediately');
         assert.equal(reply?.content, limited ? '' : text);
         assert.equal(reply?.replyStatus, limited ? 'error' : 'complete');
         if (limited) {
