@@ -255,7 +255,7 @@ export function VoiceCallDialog({ threadId, checkIn, initialText, founder, roste
             {active ? <>
               <Control label={muted ? 'Unmute' : 'Mute'} ariaLabel={muted ? 'Unmute microphone' : 'Mute microphone'} icon={muted ? 'mute' : 'mic'} pressed={muted} disabled={!connected} onClick={() => { const next = !muted; setMuted(next); void session.current?.setMuted(next).catch(() => setError('The microphone could not change state. End and reconnect the call.')); }} />
               <Control label={paused ? 'Resume' : 'Pause'} ariaLabel={paused ? 'Resume mentor' : 'Pause mentor'} icon={paused ? 'play' : 'pause'} pressed={paused} disabled={!connected || (!paused && !replying)} onClick={() => { void session.current?.setPaused(!paused).catch(() => setError('The mentor’s voice could not change state. End and reconnect the call.')); }} />
-              <button aria-label="End call" onClick={() => session.current?.stop()} className="group flex w-14 flex-col items-center gap-2 bg-[#0c0c0e] text-[10px] text-[#a1a1aa]">
+              <button aria-label="End call" onClick={close} className="group flex w-14 flex-col items-center gap-2 bg-[#0c0c0e] text-[10px] text-[#a1a1aa]">
                 <span className="grid h-14 w-14 place-items-center rounded-full bg-[#ed3b4d] text-white transition-colors group-hover:bg-[#ff5363]"><CallIcon name="hangup" size={22} /></span>End call
               </button>
             </> : <button onClick={() => setSetup(true)} className="flex h-11 items-center gap-2.5 rounded-full bg-[#f4f4f5] px-6 text-[13px] font-medium text-[#18181b] transition-colors hover:bg-white"><CallIcon size={16} />{ready ? state === 'ended' ? 'Call again' : 'Start call' : 'Set up call'}</button>}
