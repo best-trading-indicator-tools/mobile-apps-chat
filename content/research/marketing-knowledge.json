@@ -33632,5 +33632,78 @@
     "application": "Sauce synthesis: for an app, take the questions where answers name no app, write one page per question titled exactly as people ask it, answer in two sentences with the app named and one concrete fact, and rerun those questions after one, two and four weeks.",
     "limits": "Vendor material: Jam sells automated AEO tracking (its November 27 post prices it at $144/mo) and the knowledge base points to it. Figures come from Jam's own audits, one snapshot per engine per question, not randomised and not independently audited; most audited companies are SaaS, developer tools and services, with Pikkit and Faithful Kids as the consumer apps. Four reruns, each one snapshot; the fast case is a B2B messaging API, not a consumer app. Complementary to GraceUp's daily AI blog, which lost its Google impressions (eric-cosulea-graceup-lab-notes-day-46-2026-11-21), and context-dependent with Steven's six-week wait before answer-first articles moved in Google (stevbuilds-answer-first-blog-6-week-wait-2026-11-26): Jam's fast case was 18 days and showed first in an engine that reads pages live.",
     "visuals": []
+  },
+  {
+    "url": "https://x.com/janis_zi/status/2128185835811983721",
+    "type": "post",
+    "evidence": "verified",
+    "checkedAt": "2026-12-03",
+    "author": "Janis (@janis_zi)",
+    "coverage": "Full post text supplied by David on December 3, 2026; original X page, replies and media not independently accessed.",
+    "visuals": [],
+    "id": "janis-zi-tiktok-meta-channel-selection-2026-12-03",
+    "title": "Janis: TikTok versus Meta ads — creative testing speed versus operational stability",
+    "topics": [
+      "paid ads",
+      "TikTok Ads",
+      "Meta Ads",
+      "channel selection",
+      "creative testing",
+      "ROAS",
+      "budget"
+    ],
+    "activationTopics": [
+      "ads",
+      "paid acquisition",
+      "tiktok ads",
+      "meta ads"
+    ],
+    "activationPhrases": [
+      "tiktok or meta ads",
+      "which ad platform",
+      "where to start with paid ads",
+      "tiktok vs meta",
+      "first ad campaign"
+    ],
+    "summary": "Janis argues that ROAS can be similar but the operational tradeoff differs: TikTok allows faster creative iteration and aggressive scaling, with more disapprovals, account interruptions and funnel drop-off in his experience; Meta is slower and more consistent after sufficient optimization data. He favors Meta for lead generation and ecommerce and suggests at least $1,000 starting capital for either platform. He claims $0 to $10k/day in 48 hours is possible on TikTok, without specifying whether this is spend or revenue or supplying evidence.",
+    "application": "For subscription apps, choose a channel based on creative production capacity, conversion event volume, audience fit and tolerance for volatility. Compare cohort CAC, trial-to-paid, net revenue ROAS and payback at matched attribution windows; start with one channel if budget cannot support meaningful tests on both. Use compliant creatives and genuine authorized business accounts.",
+    "limits": "Practitioner opinion, apparently rewards/affiliate offers and ecommerce/leadgen rather than subscription apps. Equal ROAS, $1k minimum, Meta superiority and rapid scaling are unverified claims, not universal benchmarks. Post promotes Glitchy. Do not operationalize account-ban circumvention or identity/location misrepresentation."
+  },
+  {
+    "url": "https://x.com/janis_zi/status/2128185835811983721",
+    "type": "post",
+    "evidence": "verified",
+    "checkedAt": "2026-12-03",
+    "author": "Janis (@janis_zi)",
+    "coverage": "Full post text supplied by David on December 3, 2026; original X page, replies and media not independently accessed.",
+    "visuals": [],
+    "id": "janis-zi-tiktok-meta-testing-scaling-2026-12-03",
+    "title": "Janis: split-test TikTok creatives and funnel drop-off; give Meta learning time and scale gradually",
+    "topics": [
+      "creative testing",
+      "split testing",
+      "TikTok Ads",
+      "Meta Ads",
+      "pixel learning",
+      "budget scaling",
+      "campaign drop-off"
+    ],
+    "activationTopics": [
+      "ads",
+      "paid acquisition",
+      "tiktok ads",
+      "meta ads"
+    ],
+    "activationPhrases": [
+      "scale meta ads",
+      "fresh pixel",
+      "tiktok creative testing",
+      "increase ad budget",
+      "ad campaign drop off",
+      "meta learning phase"
+    ],
+    "summary": "Janis recommends splitting tests by creatives and campaigns to identify approval reliability and lower drop-off, then delegating repeatable operations to VAs or automation. On Meta he expects a new pixel to run around breakeven or slightly negative for at least a week and suggests limiting daily budget increases to 20–30%. He reports personal business setups lasting longer than agency or other setups, without comparative data.",
+    "application": "Test distinct creative hypotheses with sufficient exposure, monitor policy approvals and conversion funnel stage losses, standardize reporting and QA before delegating, and scale based on marginal CAC and conversion volume rather than a fixed calendar. For apps use appropriate SDK/MMP conversion events and cohort data rather than assuming a web pixel is the relevant setup. Use authorized business assets, resolve disapprovals through official review and follow platform rules.",
+    "limits": "One practitioner's heuristics, not verified platform rules; one week and 20–30% are context dependent. The post also discusses account churn, proxies and alternative account setups in the context of bans; these are not recommended operational tactics. No test sample sizes, conversion data or comparative results were provided; Glitchy promotion is a commercial incentive."
   }
 ]
