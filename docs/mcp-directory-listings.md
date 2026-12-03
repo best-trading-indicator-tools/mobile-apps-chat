@@ -64,7 +64,9 @@ Full endpoint (`/mcp`), all read-only:
 
 ## Status by directory
 
-Checked 3 December 2026. "Ready" means the form is filled out below and only waits for David's yes.
+Checked and submitted 3 December 2026 (David approved the batch in chat; contact email daveatt.attias@gmail.com).
+
+**Live:** Claude directory, official MCP Registry. **Pending:** Muse, Rakazo, Composio, Gemini/Search waitlist. **Blocked:** ChatGPT (OpenAI ID check), Grok Bot (work email), Perplexity (human check), and the directories with no route (Anthropic verified, Treg, Manus, OpenBot, Canva, Vercel, HubSpot, Paperclip, Kimi).
 
 | Directory | Status | Date | Link | Next step |
 |---|---|---|---|---|
@@ -72,11 +74,11 @@ Checked 3 December 2026. "Ready" means the form is filled out below and only wai
 | Anthropic "verified" connector | **Blocked: no application exists.** Anthropic upgrades Community listings on its own. Escalations go to mcp-review@anthropic.com. | 2026-12-03 | https://claude.com/docs/connectors/verification.md | Optional: a short email to mcp-review@anthropic.com once usage grows (needs David's OK to send). |
 | ChatGPT plugin directory | **Blocked: OpenAI identity check.** The package is built (`node scripts/package-openai-plugin.mjs`), but platform.openai.com/plugins refuses any upload until the account owner completes "verified developer identity". | 2026-12-03 | https://platform.openai.com/plugins | David completes the ID check (government ID) on platform.openai.com. Then: upload the ZIP, add the domain token at `/.well-known/openai-apps-challenge`, pass the automated checks and submit for review (3–6+ weeks by forum reports). |
 | Official MCP Registry | **Live** as `io.github.best-trading-indicator-tools/gimmethesauce` (`/mcp/directory`) | before 2026-12-03 | https://registry.modelcontextprotocol.io/v0/servers?search=gimmethesauce | Nothing. HubSpot and several small directories copy this registry. |
-| Grok Bot / Cursor marketplace | **Ready** | 2026-12-03 | https://grok.com/marketplace/submit-a-plugin | Submit (accepts the Cursor Publisher Terms). |
-| Perplexity | **Ready, partners only.** A "connector proposal" is not a guarantee; users can already add the URL as a custom connector. | 2026-12-03 | https://www.perplexity.ai/help-center/en/articles/2026092501-submit-a-connector-proposal | Send the proposal. |
-| Meta Muse | **Ready, slow queue** (2,000+ submissions, onboarded in waves). Its auth options list API key / OAuth / Other; no-auth goes under "Other". | 2026-12-03 | https://platform.muse.ai/ | Log in with an email code (David types the code), then submit the connector. |
-| Rakazo | **Ready.** Needs a plugin GitHub URL: the public `gimmethesauce-mcp` repo already has a Cursor plugin. | 2026-12-03 | https://rakazo.com/plugins/submit/ | Submit. |
-| Composio | **Ready** (Toolkit Partnership form; "Remote MCP server" + "No authentication" are options) | 2026-12-03 | https://composio.dev/partnerships/toolkit | Submit. |
+| Grok Bot / Cursor marketplace | **Blocked: needs a work email.** The form is filled in (Grok, Grok Bot, Cursor; `/mcp/directory`) but refuses Gmail addresses, and gimmethesauce.com has no known mailbox (Porkbun forwarding exists; the address behind it is unknown). | 2026-12-03 | https://grok.com/marketplace/submit-a-plugin | Create or confirm a forwarding address such as david@gimmethesauce.com in Porkbun, then resubmit with it. |
+| Perplexity | **Blocked: Cloudflare human check** on the proposal page. Partners only anyway: a proposal is no guarantee; users can already add the URL as a custom connector. | 2026-12-03 | https://www.perplexity.ai/help-center/en/articles/2026092501-submit-a-connector-proposal | David clicks the check, then the proposal is sent (or email connectors@perplexity.ai). |
+| Meta Muse | **Submitted, pending review** (`/mcp`, Existing MCP, no payments). Slow queue: 2,000+ submissions, onboarded in waves. Account: daveatt.attias@gmail.com. | 2026-12-03 | https://platform.muse.ai/submissions/b96a77ef-6d90-4b13-b0c7-07e5d37b8763/confirmation | Wait for Meta's email. |
+| Rakazo | **Submitted, pending review** (GitHub https://github.com/best-trading-indicator-tools/gimmethesauce-mcp; no Rakazo page existed to claim). | 2026-12-03 | https://rakazo.com/plugins/submit/ | Rakazo emails when reviewed. |
+| Composio | **Submitted, pending** (Toolkit Partnership application; remote MCP `/mcp`, no auth). | 2026-12-03 | https://composio.dev/partnerships/toolkit | Partnerships team replies by email. |
 | Treg | **Blocked: no listing route.** Treg resells data APIs; `catalog_request` only records demand. | 2026-12-03 | — | None for now. |
 | Manus / "Manusbot" | **Blocked: curated, no public submission.** Manus belongs to Meta now, so the Muse submission is the closest route. "Manusbot" not found. | 2026-12-03 | https://manus.im/docs/integrations/connectors | Covered by Muse. |
 | OpenBot | **Blocked: submission is inside the OpenBot desktop app** (Marketplace → Plugins → Submit), not installed here. | 2026-12-03 | https://github.com/nightly-labs/openbot | Install the app and submit there if worth it. |
@@ -85,9 +87,9 @@ Checked 3 December 2026. "Ready" means the form is filled out below and only wai
 | HubSpot Agents | **Blocked: needs user-level auth** with token refresh, a demo video and a security intake; no-auth servers don't qualify. | 2026-12-03 | https://developers.hubspot.com/docs/apps/developer-platform/list-apps/mcp-server-listing-requirements | Possible later with `/mcp/workspace` (OAuth). |
 | Paperclip | **Blocked: curated**, the waitlist is for users. | 2026-12-03 | https://docs.paperclip.ing/connectors/ | None. |
 | Kimi K3 | **Blocked: no connector directory**; the waitlist is model access, MCP is user-added in Kimi Code. | 2026-12-03 | — | None. |
-| Gemini connected apps | **Waitlist, US only, phased.** Needs a `/.well-known/google-connected-apps` file once the console issues it. | 2026-12-03 | https://connected.google.com/console | Join the waitlist. |
+| Gemini / Google Search connected apps | **Waitlist joined** (ticket submitted: Server-side MCP `/mcp`, Search + Gemini app, Business & CRM, text-only, read-only). Google replies only if selected. | 2026-12-03 | https://connected.google.com/console/help/?apply | If selected: add the `/.well-known/google-connected-apps` file the console issues. |
 
-## Ready-to-send form contents
+## Form contents used
 
 Same text for every form; only the fields each form asks for.
 
@@ -104,3 +106,4 @@ Same text for every form; only the fields each form asks for.
 | Date | Claude directory rank (popularity) | Education category | ChatGPT directory |
 |---|---|---|---|
 | 2026-12-03 (before) | #9,967 of 14,930 (▼614 in 7 days; popularity score 3,000) | 733rd of 1,022 | not listed |
+| 2026-12-03 (after submissions) | unchanged (mcptop snapshots once a day; recheck from 2026-12-04) | unchanged | not listed (blocked on the ID check) |
