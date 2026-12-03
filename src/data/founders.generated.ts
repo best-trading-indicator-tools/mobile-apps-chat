@@ -26591,6 +26591,37 @@ export const FOUNDERS: Founder[] = [
           "brand",
           "revenue"
         ]
+      },
+      {
+        "id": "julia-pintar-ugc-content-engine-playbook-2026-12-02",
+        "title": "Julia Pintar: the Playkit content-engine playbook with its numbers (vetting funnel, 0.14% of videos = 48% of views, view ladder, hit rollout, views to downloads, weekly ops)",
+        "url": "https://x.com/juliapintar/status/2128171088115044472",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-12-03",
+        "publishedAt": "2026-12-02",
+        "topics": [
+          "ugc",
+          "ugc creators",
+          "creator vetting",
+          "paid trial week",
+          "format testing",
+          "view ladder",
+          "outlier videos",
+          "hit rollout",
+          "reply videos",
+          "views to downloads",
+          "view-to-install rate",
+          "tiktok vs instagram conversion",
+          "weekly creator cuts",
+          "account ramp",
+          "ugc operations",
+          "playkit",
+          "brand",
+          "creator",
+          "product",
+          "ai"
+        ]
       }
     ]
   },
@@ -33905,6 +33936,38 @@ export const FOUNDERS: Founder[] = [
           "experiment",
           "revenue",
           "pricing"
+        ]
+      },
+      {
+        "id": "nevo-david-assistant-directories-6m-arr-2026-12-03",
+        "title": "Nevo David: Postiz at $6M ARR and getting the MCP listed in every AI assistant directory (submit first, follow up with people, the self-hosting proxy)",
+        "url": "https://x.com/wickedguro/status/2128458618349760786",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-12-03",
+        "publishedAt": "2026-12-03",
+        "topics": [
+          "AI assistant directories",
+          "MCP distribution",
+          "connector directory",
+          "ChatGPT apps",
+          "Claude connectors",
+          "Perplexity",
+          "Grok",
+          "Gemini connected apps",
+          "Canva apps",
+          "AEO",
+          "submit first",
+          "verified connector",
+          "mcptop",
+          "self-hosting",
+          "open source",
+          "Postiz",
+          "ARR milestone",
+          "ai",
+          "launch",
+          "product",
+          "revenue"
         ]
       }
     ]

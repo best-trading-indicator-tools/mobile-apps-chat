@@ -20873,7 +20873,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "title": "Julia Pintar: the UGC playbook now (product-forward talking videos and skits replace long text and hook + demo; pay for downloads; 90-day plan; fixing a campaign)",
       "type": "x",
       "evidence": "verified",
-      "summary": "Julia Pintar (Playkit) says her team did 1.5B views and 14M app downloads for consumer apps in two years (self-reported) and that \"the old UGC playbook of spamming long-text and hook + demo videos is dying out\". What works now: higher-production, product-forward talking videos and skits with more editing, the product as the hook; fewer views, more conversions (Printify: ~35M views in 7 months). Fit: Gen Z-facing and visually viral products; 60+ buyers are much harder. Sourcing: post a few videos on your own accounts first; pick 5-10 reference creators by searching the user's pain point, good lighting, strong talking videos, under 10K followers; a Claude skill DMs and emails matches a couple of times a week with product, pay, volume and a calendar link; call every creator. Pay: never purely on views or CPM; flat rate plus a bonus tied to downloads or revenue when you can attribute; otherwise flat plus a CPM bonus paid only if the creator replies to at least 75% of that video's comments. Prescriptive briefs (caption, lines, references, audio), QA every video. Formats: split tests across proven niche formats with the product plugged in, iterations of winners and formats from other verticals; check comments before doubling down. On a hit: have every creator recreate it closely, film replies to top comments, push winners to Meta ads, influencers and even the roadmap (an AI music app's text-to-song format became a feature). 90 days: week 0 recruit and warm accounts; week 1 test; week 2 recreate breakouts; month 2 reply to every comment; month 3+ add creators, move winners to paid. Fresh accounts: a couple of non-product videos first, then 1 video on day one, 2 on day two, never more than 3 a day, plus 1-2 non-product videos a week. Diagnosis: low views = content, hook or creator fit; high views, low conversion = product not shown in the first five seconds; product comments but few results = invest in ASO and SEO; still too expensive = cut low performers and pay only for top-converting formats.\nRecency: this updates her October 29, 2026 three-format video (https://x.com/juliapintar/status/2115912193460052034), where long text and hook + demo were core formats; treat that one as possibly outdated. Complementary to her UGC 101 talk (base plus bonus, 90 days, https://x.com/juliapintar/status/2118746247960084835) and Holly Frick's 18 rules (same agency; Holly still runs long-text and talking-demo slots in weeks 1-2, https://x.com/hollyfrick_/status/2123431173107954079).\nCoverage: full post and its 6 infographics read via FxTwitter on 2026-11-24 (infographics restate the text; not saved because mentor libraries carry no visuals). Limits: agency results, self-reported, clients mostly unnamed; she sells UGC services and the Trackr tool she mentions, a conflict of interest; the 75%-reply bonus rule and the 3-a-day cap are her operating rules, not tested benchmarks.",
+      "summary": "Julia Pintar (Playkit) says her team did 1.5B views and 14M app downloads for consumer apps in two years (self-reported) and that \"the old UGC playbook of spamming long-text and hook + demo videos is dying out\". What works now: higher-production, product-forward talking videos and skits with more editing, the product as the hook; fewer views, more conversions (Printify: ~35M views in 7 months). Fit: Gen Z-facing and visually viral products; 60+ buyers are much harder. Sourcing: post a few videos on your own accounts first; pick 5-10 reference creators by searching the user's pain point, good lighting, strong talking videos, under 10K followers; a Claude skill DMs and emails matches a couple of times a week with product, pay, volume and a calendar link; call every creator. Pay: never purely on views or CPM; flat rate plus a bonus tied to downloads or revenue when you can attribute; otherwise flat plus a CPM bonus paid only if the creator replies to at least 75% of that video's comments. Prescriptive briefs (caption, lines, references, audio), QA every video. Formats: split tests across proven niche formats with the product plugged in, iterations of winners and formats from other verticals; check comments before doubling down. On a hit: have every creator recreate it closely, film replies to top comments, push winners to Meta ads, influencers and even the roadmap (an AI music app's text-to-song format became a feature). 90 days: week 0 recruit and warm accounts; week 1 test; week 2 recreate breakouts; month 2 reply to every comment; month 3+ add creators, move winners to paid. Fresh accounts: a couple of non-product videos first, then 1 video on day one, 2 on day two, never more than 3 a day, plus 1-2 non-product videos a week. Diagnosis: low views = content, hook or creator fit; high views, low conversion = product not shown in the first five seconds; product comments but few results = invest in ASO and SEO; still too expensive = cut low performers and pay only for top-converting formats.\nRecency: this updates her October 29, 2026 three-format video (https://x.com/juliapintar/status/2115912193460052034), where long text and hook + demo were core formats; treat that one as possibly outdated. Complementary to her UGC 101 talk (base plus bonus, 90 days, https://x.com/juliapintar/status/2118746247960084835) and Holly Frick's 18 rules (same agency; Holly still runs long-text and talking-demo slots in weeks 1-2, https://x.com/hollyfrick_/status/2123431173107954079).\nCoverage: full post and its 6 infographics read via FxTwitter on 2026-11-24 (infographics restate the text; not saved because mentor libraries carry no visuals). Limits: agency results, self-reported, clients mostly unnamed; she sells UGC services and the Trackr tool she mentions, a conflict of interest; the 75%-reply bonus rule and the 3-a-day cap are her operating rules, not tested benchmarks.\nLater statement: her December 2, 2026 playbook (https://x.com/juliapintar/status/2128171088115044472) again runs four core formats evenly in weeks 1-2 (wall of text and hook + demo included) and ramps new accounts to 4 videos a day; where the two differ, the December post is her current position and the rules here may be outdated.",
       "checkedAt": "2026-11-24",
       "publishedAt": "2026-11-23",
       "topics": [
@@ -20947,6 +20947,34 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "comment seeding",
         "brand accounts",
         "Facebook Reels"
+      ]
+    },
+    {
+      "id": "julia-pintar-ugc-content-engine-playbook-2026-12-02",
+      "url": "https://x.com/juliapintar/status/2128171088115044472",
+      "title": "Julia Pintar: the Playkit content-engine playbook with its numbers (vetting funnel, 0.14% of videos = 48% of views, view ladder, hit rollout, views to downloads, weekly ops)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia Pintar (Playkit) gives the playbook behind a self-reported 1.5B+ organic views and 14M+ reported downloads (Cash App, Cantina, Quizlet, Printify). Creators: 10-25 who look and sound like the user, on new accounts; two sourcing sessions a week of ~50 personal messages (about 1 reply per 100); ~25 of 1,500 applicants pass an application (one past 10K+ video), an interview (why did a past video work, how would you adapt it) and a paid trial week of 15 videos. Formats: ~150 videos a week per app; of 201,420 videos, 272 (0.14%) made 48% of views, so weeks 1-2 hunt outliers: run talking videos, wall of text, hook + demo and carousels evenly, expect 300-1,000 views a video, study only the last 90 days and whoever markets your star feature, change one variable per brief. Account health: 200+ views in 24 h is healthy; under 20, check for a video under 5 s, a duplicate edit or a flagged word; under 25% watch time on a 60 s video stops the push. Ladder: under 100 views delete and repost; a format that cannot clear 1K on any account is killed; 10K+ gets three variations; week 3 the winner goes to 8 posts a week, others 2-3, talking videos never cut. A hit: 20K views add the brand account as collaborator; 25K the creator replies to 75% of the top 25 comments; 50K every creator remixes it and paid spend follows within 72 h; a format is repeatable after five 100K videos; 3-part series, reply videos, 5 niche videos per 10 product videos, cross-post to Instagram (one video: 4,717 views on TikTok, 1.66M on Instagram). AI music campaign: first 971 videos averaged 670 views, then 10M cumulative on July 8, 50M on August 6, 100M on September 23, 110M+ across 5,305 videos and 24 creators, top two creators 67%. Downloads: comment likes are the earliest signal; comment-reply videos get a median 1,080 views vs 461; name the app (\"ty Parrot\"), mistake-prevention hooks (1.9% save rate vs 0.53% and 0.47%), a 50/25/25 mix of talking, wall of text and hook + demo; Parrot 52M+ views, 90K reported downloads, $1.33 CPI in 120 days; one 20M-view video drove only 1,000 downloads. Budget 90 days: conversion goes from 0.2-0.5% in month one to 0.75-1%+ by month three; 1M views converts at roughly 1% on TikTok vs 0.05% on Instagram; a US-only app loses ~20% of viewers; paid goes to videos under 5K views with 2+ product questions, not to viral posts without buyer intent. Ops: cut the bottom 3 creators weekly (retest strong ones on a fresh account), ramp new accounts 1, 2, 4, 4 videos over four days, creators never follow each other, output cut from 15 to 10 videos a week, one UGC engineer per ~35 creators with reviews Monday, Wednesday, Friday. First make sure the product converts: six weeks of views for their own app brought zero buyers until the offer was fixed.\nRecency: this is later than her November 23 post (https://x.com/juliapintar/status/2124929749764239552), which called long text and hook + demo a dying playbook and capped new accounts at 3 videos a day; here both formats stay in the test mix and the ramp reaches 4 a day, so this post is her current position and the older figures are possibly outdated. Same agency rules as Holly Frick (https://x.com/hollyfrick_/status/2123431173107954079) and Alexis Hedley (https://x.com/alexishedley_/status/2117617839867642220), with a larger dataset.\nCoverage: full 10,657-character post and its chart read via the FxTwitter mirror on 2026-12-03; the chart is saved on the shared note julia-pintar-ugc-hit-rollout-ladder-2026-12-02. Limits: self-reported agency results, clients' downloads are \"reported\", no attribution method shown; she sells UGC services and the Trackr tool she cites, a conflict of interest; the 1% per 1M views base is undefined; her paid comment bounty and comment-like rewards are not adopted as guidance because undisclosed paid comments are an endorsement problem.",
+      "checkedAt": "2026-12-03",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "ugc",
+        "ugc creators",
+        "creator vetting",
+        "paid trial week",
+        "format testing",
+        "view ladder",
+        "outlier videos",
+        "hit rollout",
+        "reply videos",
+        "views to downloads",
+        "view-to-install rate",
+        "tiktok vs instagram conversion",
+        "weekly creator cuts",
+        "account ramp",
+        "ugc operations",
+        "playkit"
       ]
     }
   ],
@@ -26617,6 +26645,35 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "MCP connector",
         "creative review",
         "content variations"
+      ]
+    },
+    {
+      "id": "nevo-david-assistant-directories-6m-arr-2026-12-03",
+      "url": "https://x.com/wickedguro/status/2128458618349760786",
+      "title": "Nevo David: Postiz at $6M ARR and getting the MCP listed in every AI assistant directory (submit first, follow up with people, the self-hosting proxy)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Nevo David says Postiz passed $6M ARR (self-reported, December 3, 2026) and that \"one of the biggest things\" bringing customers is a niche kind of AEO: Postiz does not compete with the whole internet, only inside the AI assistants' app and connector directories, and it is listed in almost all of them. Big ones: ChatGPT, Claude (\"a very high ranking position\"), Grok bot, Perplexity and Meta Muse, which he says now sends \"tons\" of traffic. Smaller ones he says also bring traffic: Treg, Composio, OpenBot, Rakazo, Manus and Manus bot; the post adds Canva and Vercel. His main point: most founders are missing because they submit once and wait. Track who is about to open a directory, submit on day one (he submitted to one as soon as he saw its launch post on X), then push people: Perplexity listed no social schedulers, he submitted by email and through a wizard, then messaged people at Perplexity until Postiz appeared as one of the only schedulers; with Grok bot he messaged everybody early. Next targets: Gemini connected apps (he applied through the Google Play Console and asked people for the preview, betting that being first ranks him higher on every Android phone); Canva's new in-Canva apps, where users can already schedule to Postiz and Canva says it will recommend tools; HubSpot agents, which need active installs first. All of them run on MCP. He checks rankings on mcptop.com (in the video: #152 in ChatGPT, #599 in Claude). His ranking trick for an open-source product: self-hosted users connect their own instance through the cloud connector, entering their instance URL and API key, so every self-hoster counts as a cloud install; he says it is legitimate because it spares them a custom MCP setup, and that most products cannot copy it unless they are open source. Not yet in: Anthropic's verified connectors (Claude rarely suggests unverified connectors, so installs lag despite the rank), HubSpot agents, Paperclip, Kimi K3. His close: build for agents, the easiest traffic to get.\nCoverage: the post text read in full in Chrome on 2026-12-03, and the full 7-minute video (7:06) transcribed locally with Whisper large-v3-turbo; frames sampled around 0:05, 1:00, 1:35, 2:40, 4:05, 4:40, 4:45 and 5:00, and the mcptop.com publisher page for postiz.com checked the same day (Claude Connectors Directory #593 of 14,930 by popularity, Community label; ChatGPT Plugin Directory #153 of 19,246 by placement; Cursor #266 of 549 by join date). The automatic transcript mishears names (\"Posties\", \"Manos\"). Limits: self-reported; no install, signup or revenue figure per directory, so \"one of the biggest\" is his judgment, not a measured share. mcptop ranks are third-party ranks with each directory's own measure, not installs. The video is also an ad (7-day Postiz trial) and asks viewers to lobby Anthropic for him. Complements his November 26 content playbook (c93b0c6f424548f3) rather than replacing it: content and directory listings are two channels, both credited by him.",
+      "checkedAt": "2026-12-03",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "AI assistant directories",
+        "MCP distribution",
+        "connector directory",
+        "ChatGPT apps",
+        "Claude connectors",
+        "Perplexity",
+        "Grok",
+        "Gemini connected apps",
+        "Canva apps",
+        "AEO",
+        "submit first",
+        "verified connector",
+        "mcptop",
+        "self-hosting",
+        "open source",
+        "Postiz",
+        "ARR milestone"
       ]
     }
   ],
