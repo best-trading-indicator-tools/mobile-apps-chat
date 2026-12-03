@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-03",
+  "label": "mentor library / Julia Pintar / UGC content-engine playbook, with one shared note for its rollout chart; shared general knowledge / onboarding personalization before the paywall (Andi); shared general knowledge / demand validation and organic unit economics (Hiramaru) (Grok intake 2026-12-02)",
+  "requestedBy": "Daily Grok marketing intake for 2026-12-02 (docs/grok-marketing-daily.md).",
+  "coverage": "Three X posts read in full via the FxTwitter mirror on 2026-12-03: Julia Pintar's 10,657-character post with one chart, Andi's post with an 8.5-second silent screen recording (watched frame by frame, no speech to transcribe), Hiramaru's 3,533-character post with one revenue screenshot. All images are in English; no redraw needed.",
+  "mentorDocuments": [
+    "julia-pintar-ugc-content-engine-playbook-2026-12-02"
+  ],
+  "notes": [
+    "julia-pintar-ugc-hit-rollout-ladder-2026-12-02",
+    "andi-theme-picker-after-onboarding-trial-conversion-2026-12-02",
+    "hiramaru-zero-ad-launch-demand-check-3r-onboarding-organic-cpm-2026-12-02"
+  ],
+  "assets": [
+    {
+      "visualId": "julia-pintar-ai-music-campaign-cumulative-views",
+      "sourcePost": "https://x.com/juliapintar/status/2128171088115044472",
+      "originalFile": "https://pbs.twimg.com/media/HYjIUvjasAASS0j.jpg?name=orig",
+      "originalSha256": "06bbdbc92851ec644729ac306469ba5d56d9ca1b69763b8045e0cfa9d41cfc22",
+      "path": "public/research/grok-marketing-2026-12-02/ai-music-campaign-cumulative-views.webp",
+      "width": 2348,
+      "height": 1176,
+      "savedSha256": "47a1a982fb3ea0568daac6a1c8ded8a9da83a43a3e9fd80000fe9e4be26a5564",
+      "decodedPixelsSha256": "50ae4ed967fbf0c8d2b2280f4b00b193e3a74a57de3282dbf64d7c1eb8b76d10",
+      "transformation": "Full original post image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: title \"Daily Views Over Time\", subtitle \"Daily views for your campaign\", Daily/Total toggle on Total, y axis 0 to 125M, x axis Jun 15 to Oct 05, tooltip \"Jul 7, 2026, 4,288,265 total views, +2,972,063 views this day (breakout)\", markers \"10M · Jul 8\", \"50M · Aug 6\", \"100M · Sep 23\", footer \"Recreation from Trackr data · Oct 19, 2026\". All labels complete. No webcam, no photo.",
+      "reviewed": true
+    },
+    {
+      "visualId": "andi-theme-picker-after-onboarding",
+      "sourcePost": "https://x.com/andilosing/status/2128098377674211696",
+      "originalFile": "https://video.twimg.com/amplify_video/2128098151764459520/vid/avc1/1206x2622/194IZds60R6UfKfM.mp4?tag=29",
+      "originalSha256": "7ccb58dee7e2492d5e147d7b53fe2fb05f760b69f14cf4e12107fc5bd77bdd90",
+      "path": "public/research/grok-marketing-2026-12-02/theme-picker-after-onboarding.webp",
+      "width": 1206,
+      "height": 2622,
+      "savedSha256": "3a1405d1339df20a8713cf6f32d0198ed44d66f96e12ec155515f103cc8deacb",
+      "decodedPixelsSha256": "fce25a951ad7d244c10bd2d18b4c77f1199659aeb1e4ce4d18dc1c401fc0d801",
+      "transformation": "One full video frame at 0.4 s extracted with ffmpeg as PNG, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the extracted frame. No AI cleanup.",
+      "visualReview": "Inspected: iPhone screen recording, back arrow, \"Pick your look\", \"You can change your theme anytime in Settings.\", theme label \"Sky\", home screen preview (Screen time available 32 min, Apps locked, Today +18%, 8,256 steps of 10,000, hourly bars, 7d streak, 6.4 km, 420 kcal, 12 floors), neighbouring themes at the edges, blue \"Finish Setup\" button. A real product screen; no webcam, no person.",
+      "reviewed": true,
+      "sourceVideoSha256": "ad0acb041d661c2dfdee4f2c483f9849118562dd7ea154ea69749aa7cce0fbe1",
+      "frameTimestampSeconds": 0.4,
+      "originalSha256Of": "extracted PNG frame"
+    },
+    {
+      "visualId": "hiramaru-first-four-weeks-revenue",
+      "sourcePost": "https://x.com/Hiramarudesu/status/2128197107559604385",
+      "originalFile": "https://pbs.twimg.com/media/HYjf_KPX0AAB3gD.jpg?name=orig",
+      "originalSha256": "6fb965aa1feba962d5537e17bcdc9dd521cc9b6fca2f7933e40660e1b102dc5c",
+      "path": "public/research/grok-marketing-2026-12-02/first-four-weeks-revenue.webp",
+      "width": 1170,
+      "height": 1520,
+      "savedSha256": "c2c2ae0ff50e6d675031390e8ec9b88066bcef7aef51661c3e016e2223bac90c",
+      "decodedPixelsSha256": "0b82aefd2b2060060c66318025230eff91fdf0e510a8051c6a28571fa66f1925",
+      "transformation": "Full original post image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: dark dashboard screenshot, \"4 November – 2 December 2026\", \"€1 237 Revenue\", green daily line with y axis €0 to €200 and x labels 10 Nov, 17 Nov, 25 Nov, 2 Dec; flat near €0 until about 14 Nov, peak about €225 on 25 Nov, dotted last segment. All labels complete. No webcam, no photo.",
+      "reviewed": true
+    }
+  ]
+}

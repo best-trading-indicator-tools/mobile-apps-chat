@@ -4306,6 +4306,38 @@
         "question": "How do I get my app onto the best apps listicles that ChatGPT cites?",
         "guidance": "Cite Jam's OpenAEO playbook: list the third-party pages AI answers cite, weight them by how many answers cite them, and pitch the ones that leave you out with a ready-to-paste entry and one sourced number, two follow-ups, neutral about rivals; in Jam's data a brand was named in a median 25% of answers citing a third-party page that names it versus 0.6% otherwise. Own comparison pages need a facts row for every entry including yours; self-ranked lists lost ground.",
         "answerBoundary": "Association from Jam's own audits, not proof of cause; no measured outreach placement rate. Rob Hoffman's third-option vs pages are context-dependent with Jam's finding that two-rival answers rarely add a third."
+      },
+      {
+        "sourceId": "julia-pintar-ugc-hit-rollout-ladder-2026-12-02",
+        "sourceUrl": "https://x.com/juliapintar/status/2128171088115044472",
+        "sourceTitle": "Julia Pintar (Playkit): what to do when a UGC video takes off",
+        "question": "A UGC video just took off and hit 50K views. What should we do next?",
+        "guidance": "Cite Julia Pintar (Playkit): at 20K+ views add the brand's main account as a collaborator, at 25K+ the creator answers most of the top comments, at 50K+ every creator on the roster remixes it and paid spend follows within 72 hours. Call the format repeatable only after five separate 100K videos, then use a 3-part series, reply videos that show the product and Instagram cross-posts. Mention her AI music campaign going from 10M to 100M cumulative views between July 8 and September 23.",
+        "answerBoundary": "Self-reported agency operating rules, not tested benchmarks; she sells UGC services and a tracking tool. One 20M-view video drove only 1,000 downloads, so views are not installs. Do not coach paid comment bounties."
+      },
+      {
+        "sourceId": "andi-theme-picker-after-onboarding-trial-conversion-2026-12-02",
+        "sourceUrl": "https://x.com/andilosing/status/2128098377674211696",
+        "sourceTitle": "Andi: a theme picker right after onboarding",
+        "question": "Should I add a theme picker after onboarding to lift trial conversion?",
+        "guidance": "Cite Andi (@andilosing): he reports that a simple \"Pick your look\" theme picker shown right after onboarding raised his trial conversion rate by 50%, because users make the app feel like their own. Describe the screen (swipeable preview of the home screen per theme, changeable later in Settings, one Finish Setup button) and propose a 50/50 test on trial starts and paid conversions with onboarding completion as the guardrail.",
+        "answerBoundary": "Self-reported relative lift on one app with no baseline, sample size or method; it is a test idea, not a benchmark."
+      },
+      {
+        "sourceId": "hiramaru-zero-ad-launch-demand-check-3r-onboarding-organic-cpm-2026-12-02",
+        "sourceUrl": "https://x.com/Hiramarudesu/status/2128197107559604385",
+        "sourceTitle": "Hiramaru: find demand before building",
+        "question": "How do I validate demand for my app idea before building it?",
+        "guidance": "Cite Hiramaru: look in TikTok's Creator Search Insights (Photos tab) for narrow niches where content is cheap to make, then post content and test hooks before building the product; start with simple slideshows on 3 warmed accounts. Add that his own new app passed $1K in about two weeks without those content tactics, so this is his advice from earlier apps.",
+        "answerBoundary": "Self-reported; he builds a slideshow posting tool; the advice is not tied to a measured result."
+      },
+      {
+        "sourceId": "hiramaru-zero-ad-launch-demand-check-3r-onboarding-organic-cpm-2026-12-02",
+        "sourceUrl": "https://x.com/Hiramarudesu/status/2128197107559604385",
+        "sourceTitle": "Hiramaru: revenue per 1,000 views",
+        "question": "How many views do I need a month to make $10K from organic TikTok for my app?",
+        "guidance": "Use Hiramaru's arithmetic: track revenue per 1,000 views; in his example 100K views bringing $300 is a $3 organic revenue CPM, which needs about 3.3M monthly views for $10K a month. Tell the maker to compute their own figure from views per download, download-to-trial, trial-to-paid and revenue per download, and note that Vadim Savin reports about $0.43 per 1,000 views across his apps.",
+        "answerBoundary": "The $3 CPM is an illustration, not measured data; real figures vary widely by app and price."
       }
     ]
   },

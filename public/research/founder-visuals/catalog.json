@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-30",
-  "count": 379,
+  "reviewedAt": "2026-12-03",
+  "count": 382,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -18004,6 +18004,190 @@
           "stage": "acquisition",
           "kind": "framework",
           "decision": "Design a video that one specific viewer would send to one specific friend"
+        }
+      ]
+    },
+    {
+      "id": "julia-pintar-ugc-hit-rollout-ladder-2026-12-02",
+      "title": "Julia Pintar (Playkit): what to do when a UGC video takes off (20K, 25K and 50K view steps, five 100K videos before rollout, 10M to 100M views in 11 weeks)",
+      "author": "Julia Pintar (@juliapintar), co-founder of Playkit, a UGC agency for consumer apps",
+      "url": "https://x.com/juliapintar/status/2128171088115044472",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "topics": [
+        "ugc",
+        "viral video",
+        "hit rollout",
+        "view thresholds",
+        "reply videos",
+        "creator remix",
+        "cross-posting",
+        "playkit"
+      ],
+      "activationTopics": [
+        "playkit"
+      ],
+      "activationPhrases": [
+        "took off",
+        "taking off",
+        "takes off",
+        "went viral",
+        "goes viral",
+        "video just hit",
+        "hit 50k views",
+        "one hit into",
+        "breakout video",
+        "viral video"
+      ],
+      "coverage": "Full post and chart read via the FxTwitter mirror on 2026-12-03; part 3 (rollout) only, the rest is in her mentor library.",
+      "summary": "Self-reported (X post, 2 Dec 2026). When a video starts taking off: at 20K+ views add the brand's main account as a collaborator on the post; at 25K+ the creator replies to 75% of the top 25 comments (bonus-paid); at 50K+ every creator on the roster remixes it and paid spend goes behind it within 72 hours. A format counts as repeatable only after five separate videos on the same premise clear 100K views; then roll it out: split a hit into a 3-part cliffhanger series, film reply videos to comments (one 7M+ view video made twice that in replies), post 5 broad niche videos for every 10 product videos, and cross-post everything to Instagram (one identical video did 4,717 views on TikTok and 1.66M on Instagram). Case: an AI music app whose first 971 videos averaged 670 views until one creator's text-to-song family-drama format hit 10M; she turned viewer comments into seven more 1M+ videos in a week. Cumulative views: 10M on July 8, 50M on August 6, 100M on September 23, 110M+ across 5,305 videos and 24 creators, the top two creators at 67%. Views are not installs: one 20M-view video drove only 1,000 downloads.",
+      "application": "Sauce synthesis: write the three view steps into your creator brief before launch so nobody decides under pressure, and pair the rollout with reply videos that show the product.",
+      "limits": "Self-reported agency results, app unnamed; thresholds are operating rules, not tested benchmarks. Conflict of interest: she sells UGC services and the Trackr tool behind the chart. Complementary with Holly Frick (holly-frick-ugc-campaign-rules-2026-11-19, same agency). Proposed test: of the next two videos passing 50K, remix one across the roster within 72 hours and leave one alone; compare 14-day views and downloads, guardrail cost per download.",
+      "visuals": [
+        {
+          "id": "julia-pintar-ai-music-campaign-cumulative-views",
+          "title": "Playkit AI music app campaign: cumulative views from the Jul 7, 2026 breakout to 100M on Sep 23",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-02/ai-music-campaign-cumulative-views.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2128171088115044472",
+          "basis": "self-reported",
+          "topics": [
+            "ugc",
+            "hit rollout",
+            "viral video",
+            "cumulative views",
+            "breakout video"
+          ],
+          "caption": "Julia Pintar's chart (her recreation from Trackr data, Oct 19, 2026): total campaign views for an unnamed AI music app, flat from Jun 15 until a breakout on Jul 7, 2026 (4,288,265 total, +2,972,063 that day), then 10M on Jul 8, 50M on Aug 6 and 100M on Sep 23. Self-reported, one campaign.",
+          "publisher": "Julia Pintar (@juliapintar), Playkit",
+          "speaker": "Julia Pintar",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "How fast to roll a breakout UGC format across the creator roster."
+        }
+      ]
+    },
+    {
+      "id": "andi-theme-picker-after-onboarding-trial-conversion-2026-12-02",
+      "title": "Andi: a theme picker shown right after onboarding raised his trial conversion rate by 50% (self-reported)",
+      "author": "Andi (@andilosing), indie maker (bio: three products at $900, $3K and $45 a month)",
+      "url": "https://x.com/andilosing/status/2128098377674211696",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "topics": [
+        "theme picker",
+        "personalization",
+        "onboarding",
+        "trial conversion",
+        "paywall conversion",
+        "app customization"
+      ],
+      "activationTopics": [
+        "andilosing"
+      ],
+      "activationPhrases": [
+        "theme picker",
+        "pick a theme",
+        "choose a theme",
+        "pick their theme",
+        "app theme",
+        "color theme",
+        "customize the app",
+        "personalize the app",
+        "feel like their own",
+        "personalization step"
+      ],
+      "coverage": "Full post and its 8.5-second screen recording watched frame by frame via the FxTwitter mirror on 2026-12-03 (no speech); one frame saved.",
+      "summary": "Self-reported (X post, 2 Dec 2026, 13.5K views, 363 bookmarks): Andi says a simple theme picker \"increased my trial conversion rate by 50%\". He shows it right after users finish onboarding. The screen recording (a step-counting app that unlocks screen time) shows \"Pick your look\", \"You can change your theme anytime in Settings\", a swipeable carousel previewing the home screen in each colour theme (Sky, White, Coral, Blue, Graphite) and one \"Finish Setup\" button in the chosen colour. His reasoning: letting users make the app feel like their own makes a big difference. He gives no baseline rate, sample size, test length or revenue figure, and does not say whether it was an A/B test or a before-and-after comparison.",
+      "application": "Sauce synthesis: if your app has a home screen people look at daily, try one low-effort choice (theme, colour, icon) between the last onboarding question and the paywall, preview it on the user's own data, say it can be changed later, and A/B test it on trial starts and paid conversions.",
+      "limits": "Self-reported, one app, a relative lift with no baseline, sample or method; a 50% relative lift on a small base can be noise. Conflict of interest: none sold in the post. Complementary with Gabriel A. (gabriel-app-onboarding-length: a longer flow that gives a concrete benefit kept more trials) and Lea Samrani (growth-gems-onboarding-builds-value-paywall-shows-cost). No conflict found in the material checked; nothing in the library covered a theme picker. Proposed test: 50/50 split of new users with and without the step for two weeks; metric trial starts per onboarding completion and trial-to-paid, guardrail onboarding completion rate.",
+      "visuals": [
+        {
+          "id": "andi-theme-picker-after-onboarding",
+          "title": "Andi's \"Pick your look\" theme picker, the last step after onboarding",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-02/theme-picker-after-onboarding.webp",
+          "sourceUrl": "https://x.com/andilosing/status/2128098377674211696",
+          "basis": "product-example",
+          "topics": [
+            "theme picker",
+            "personalization",
+            "onboarding",
+            "trial conversion"
+          ],
+          "caption": "Frame from Andi's screen recording: \"Pick your look. You can change your theme anytime in Settings.\", a swipeable preview of the home screen in the Sky theme (32 min screen time available, 8,256 steps of 10,000) and a \"Finish Setup\" button in the theme colour. A product example; the 50% lift is his own claim.",
+          "publisher": "Andi (@andilosing)",
+          "speaker": "Andi",
+          "stage": "activation",
+          "kind": "product screenshot",
+          "decision": "Whether to add a personalization step between onboarding and the paywall."
+        }
+      ]
+    },
+    {
+      "id": "hiramaru-zero-ad-launch-demand-check-3r-onboarding-organic-cpm-2026-12-02",
+      "title": "Hiramaru: his restart plan for a new app (TikTok Creator Search Insights for demand, the 3 R's onboarding, 3 warmed accounts, revenue per 1,000 views)",
+      "author": "Hiramaru (@Hiramarudesu), app founder (bio: €500K made with mobile apps from slideshows), building the slideshow tool Farmiz",
+      "url": "https://x.com/Hiramarudesu/status/2128197107559604385",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "topics": [
+        "creator search insights",
+        "demand validation",
+        "niche selection",
+        "onboarding",
+        "3 R's",
+        "slideshows",
+        "account warm-up",
+        "revenue per 1,000 views",
+        "organic revenue CPM",
+        "small business program"
+      ],
+      "activationTopics": [
+        "hiramaru",
+        "hiramarudesu"
+      ],
+      "activationPhrases": [
+        "creator search insights",
+        "validate demand",
+        "validate my app idea",
+        "before building",
+        "revenue per 1,000 views",
+        "revenue per 1000 views",
+        "organic cpm",
+        "how many views do i need",
+        "views do i need",
+        "3 r's",
+        "three r's",
+        "small business program"
+      ],
+      "coverage": "Full post and revenue screenshot read via the FxTwitter mirror on 2026-12-03.",
+      "summary": "Self-reported (X post, 2 Dec 2026): two weeks after launching a new app he passed $1K in revenue (his screenshot: €1,237 from 4 November to 2 December 2026, first sales mid-November) with $0 on ads, no UGC creators and no slideshows posted; he does not say where the buyers came from. What he would do starting over: 1) find demand first in TikTok's Creator Search Insights, Photos tab, in niches where content is cheap to make, and go very narrow (\"a Pokédex for stamp collectors\"). 2) Post content and test hooks before building. 3) Make onboarding the first product priority with his 3 R's: Reassurance (users feel understood), Reward (something valuable before any payment: a personalized analysis, an insight, a free plan) and Result (a clear, credible promise); not 20 screens of questions then a paywall. 4) Keep content near free: Pinterest pictures, simple slideshows with strong hooks, on 3 TikTok accounts warmed up for 24-48 hours by watching and liking niche content. 5) Apply for Apple's Small Business Program: 15% commission, not 30%. 6) Track views per download, download-to-trial, trial-to-paid, revenue per download and revenue per 1,000 views: if 100K views bring $300, the organic revenue CPM is $3 and $10K a month needs about 3.3M monthly views. 7) Scale one winning format across more accounts.",
+      "application": "Sauce synthesis: compute your own revenue per 1,000 views from the first 100K views before adding accounts; it tells you whether to work on content volume or on the funnel.",
+      "limits": "Self-reported; the $1K came without the content tactics he lists, so the plan is advice from his earlier apps, not what produced this revenue. Conflict of interest: he builds Farmiz, a slideshow posting tool. The $3 CPM is an example; Vadim Savin reports about $0.43 per 1,000 views (vadim-savin-per-post-funnel-2026-11-25). Context-dependent warm-up: 24-48 hours here, 3 days for yanme (yanme-tiktok-cadence-accounts-warmup) and Alexis Hedley. Proposed test: 3 new accounts warmed 24-48 hours vs 3 warmed 3 days, same slideshows; metric median views on the first 10 posts, guardrail no account restriction.",
+      "visuals": [
+        {
+          "id": "hiramaru-first-four-weeks-revenue",
+          "title": "Hiramaru's new app: €1,237 revenue from 4 November to 2 December 2026",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-02/first-four-weeks-revenue.webp",
+          "sourceUrl": "https://x.com/Hiramarudesu/status/2128197107559604385",
+          "basis": "self-reported",
+          "topics": [
+            "launch revenue",
+            "first sales",
+            "no ads launch",
+            "daily revenue"
+          ],
+          "caption": "Hiramaru's dashboard screenshot: €1,237 revenue, 4 November to 2 December 2026; daily revenue is near €0 until about 14 November, then spikes between €20 and €225 a day. Self-reported, one app, source of buyers not stated.",
+          "publisher": "Hiramaru (@Hiramarudesu)",
+          "speaker": "Hiramaru",
+          "stage": "monetization",
+          "kind": "dashboard",
+          "decision": "What a zero-ad first month can look like before choosing where to spend effort."
         }
       ]
     },

@@ -1,0 +1,73 @@
+{
+  "day": "2026-12-02",
+  "askedAt": "2026-12-03T10:02:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/juliapintar/status/2128171088115044472",
+      "author": "@juliapintar",
+      "verdict": "filed",
+      "reason": "Roster mentor. Full 10,657-character playbook with numbers new to her library: vetting funnel (~25 of 1,500 applicants), 272 of 201,420 videos (0.14%) = 48% of views, view ladder, 20K/25K/50K rollout steps, AI music campaign 10M to 100M views, conversion ramp 0.2-0.5% to 0.75-1%+, weekly ops. Filed in her mentor library; the rollout part and its chart also as one shared note. Recency: later than her Nov 23 post on formats and the daily cap, so this one is her current position and the Nov 23 entry is marked. Complementary with Holly Frick and Alexis Hedley (same agency). Paid comment bounty not adopted. Course: organic > 'When something hits, repeat it the right way' updated.",
+      "gate": "mentor:julia-pintar",
+      "noteIds": [
+        "julia-pintar-ugc-content-engine-playbook-2026-12-02",
+        "julia-pintar-ugc-hit-rollout-ladder-2026-12-02"
+      ]
+    },
+    {
+      "url": "https://x.com/andilosing/status/2128098377674211696",
+      "author": "@andilosing",
+      "verdict": "filed",
+      "reason": "A theme picker shown right after onboarding, reported +50% trial conversion; post and 8.5 s silent screen recording, one frame saved. New to the library (nothing on a theme picker). Complementary with Gabriel A. (longer onboarding with a concrete benefit) and Lea Samrani (onboarding builds value); no conflict found. Weak evidence (relative lift, no baseline or sample): filed as a test idea with a proposed 50/50 test. Course: left out, a single unmeasured claim is too weak to teach.",
+      "gate": "results:trial conversion +50% stated in this post; bio lists own products at $900/m, $3k and $45, self-reported",
+      "noteIds": [
+        "andi-theme-picker-after-onboarding-trial-conversion-2026-12-02"
+      ]
+    },
+    {
+      "url": "https://x.com/Hiramarudesu/status/2128197107559604385",
+      "author": "@Hiramarudesu",
+      "verdict": "filed",
+      "reason": "Restart plan for a new app: TikTok Creator Search Insights for demand (new to the library), 3 R's onboarding, 3 accounts warmed 24-48 h, Small Business Program, revenue per 1,000 views arithmetic; revenue screenshot saved. The $1K came without the content tactics he lists, stated in the note. Context-dependent with yanme and Alexis Hedley on warm-up length (test proposed); his $3 example CPM vs Vadim Savin's ~$0.43 per 1,000 views is noted. Conflict of interest: he builds a slideshow tool. Course: left out, advice not tied to a measured result and its points are already taught (warm-up, slideshows, funnel tracking).",
+      "gate": "revenue:'I just crossed $1K in revenue' two weeks after launch, screenshot €1,237 for 4 Nov-2 Dec 2026, stated in this post; bio 'made 500k€ with mobile apps', self-reported",
+      "noteIds": [
+        "hiramaru-zero-ad-launch-demand-check-3r-onboarding-organic-cpm-2026-12-02"
+      ]
+    },
+    {
+      "url": "https://x.com/gvrizzo/status/2128105589368889656",
+      "author": "@gvrizzo",
+      "verdict": "lead",
+      "reason": "ASO-first app launched 10 days earlier: keyword research and 9-language localization through his own Asonix MCP, GEO-optimized description, Apple Ads at $2 a day (exact match on 2 keywords, Search Match off, US/CA/AU). Results are very small and early, and he sells the tool he recommends. Localization already covered by David Razmadze (david-razmadze-aso-localization-2026-11-24); kept as a lead to revisit if he posts results after a few months.",
+      "gate": "revenue:screenshot in this post shows $170 MRR, 6 active subscriptions, $80 revenue and 728 new customers in 28 days, self-reported"
+    },
+    {
+      "url": "https://x.com/samuel_yostt/status/2128227179880436023",
+      "author": "@samuel_yostt",
+      "verdict": "rejected",
+      "reason": "Own result but no reusable tactic: lists improved onboarding completion, paywall conversion, retention and marketing without saying what changed.",
+      "gate": "revenue:$335 to $975 MRR in 3 months, stated in this post, self-reported"
+    },
+    {
+      "url": "https://x.com/HHaandr/status/2128189303755038883",
+      "author": "@HHaandr",
+      "verdict": "rejected",
+      "reason": "no own results: advice to test Meta's 28-day optimisation window for apps with subscriptions and one-time purchases, from a platform employee, with no campaign figures of his own.",
+      "gate": "none"
+    },
+    {
+      "url": "https://x.com/pfernan95dev/status/2128121505997550031",
+      "author": "@pfernan95dev",
+      "verdict": "rejected",
+      "reason": "no own results: a list of App Store Connect Analytics features restated from Apple's documentation.",
+      "gate": "none"
+    },
+    {
+      "url": "https://x.com/jakecastilloooo/status/2128119926984442193",
+      "author": "@jakecastilloooo",
+      "verdict": "rejected",
+      "reason": "Standing exclusion: Jake Castillo asked for removal on November 4, 2026; his research is not extended.",
+      "gate": "none"
+    }
+  ]
+}
