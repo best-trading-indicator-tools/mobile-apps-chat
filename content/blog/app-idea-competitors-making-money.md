@@ -38,7 +38,7 @@ Suppose you’re choosing between a habit tracker and a recipe saver. Both are c
 
 The habit tracker faces eight large apps that all ship regularly, and their unhappy users don’t agree on what’s missing. You would be competing on taste. The recipe saver has fewer big apps, two of which haven’t shipped in three months, and 19 of 50 bad reviews describe the same failure, say saved recipes losing their ingredients when imported from a social video. That complaint is your first feature and your first screenshot.
 
-Neither column proves the idea will work. It tells you where a new app has a reason to exist. If you want ideas where the money is already visible, [app ideas with receipts](/ideas) lists who earns in each space, how its apps rank and what their users complain about.
+Neither column proves the idea will work. It tells you where a new app has a reason to exist. If you want ideas where the money is already visible, [app ideas with receipts](/ideas) lists who earns in each space, how its apps rank and what their users complain about. If the idea you’re weighing is a small utility, first [check that it is one job Apple still accepts new apps for](/blog/simple-app-ideas-people-pay-for).
 
 ## Turn the complaint into your search terms
 
