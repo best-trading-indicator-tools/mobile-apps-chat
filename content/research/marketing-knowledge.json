@@ -34654,5 +34654,58 @@
     "application": "Sauce application: For an app relying on organic sharing, prototype what recipients will see and why they would open it before building the full sharing flow.",
     "limits": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here.",
     "visuals": []
+  },
+  {
+    "id": "shaun-eng-four-creative-engines-inhouse-agencies-creators-bounties-2026-12-03",
+    "title": "Shaun Eng: four creative engines to add ad spend (in-house team, agencies, creators, bounties), with a 4.1% breakthrough hit rate from ~400 in-house ads a month (self-reported)",
+    "author": "Shaun Eng (@shauneng), DTC ecommerce operator; says his brands spend $500K+ a day on ads and runs the @ecombounty ad-bounty program (self-reported)",
+    "url": "https://x.com/shauneng/status/2128615404570398788",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Full X post read via the FxTwitter mirror on 2026-12-04 (11.5K views, 160 likes at check). Text only: the post has no image or chart, so no visual was saved. Replies not reviewed.",
+    "topics": [
+      "creative engines",
+      "in-house creative team",
+      "creative agencies",
+      "creator ads",
+      "bounty ads",
+      "ad bounties",
+      "breakthrough hit rate",
+      "creative volume",
+      "ai video editing",
+      "product seeding",
+      "scaling meta spend",
+      "creative sourcing"
+    ],
+    "activationTopics": [
+      "shauneng",
+      "bounty",
+      "bounties",
+      "engines"
+    ],
+    "activationPhrases": [
+      "creative engines",
+      "in-house team or agency",
+      "should i hire an agency",
+      "hire a creative agency",
+      "agency for ads",
+      "bounty ads",
+      "ad bounties",
+      "pay creators per spend",
+      "pay for ads that spend",
+      "creator ads at scale",
+      "hire more editors",
+      "more ad volume",
+      "breakthrough hit rate",
+      "product seeding creators",
+      "where to get more ads",
+      "scale creative production"
+    ],
+    "summary": "Self-reported (X post, 3 Dec 2026, 11.5K views): Shaun Eng says his in-house team makes only about 400 ads a month while his brands spend $500K+ a day, because in-house is one of four creative engines. 1) In-house team, to find winners: every ad starts from written research, not copying competitors; AI editing cut a long VSL from 6-14 hours to 1-2 hours, so the same team takes more shots; their breakthrough hit rate was 4.1% in October against under 1% at most brands he audits (he does not define a breakthrough); one designer who made ads from his own ideas got $531K of Meta spend on them in October. It is the safest engine, but the team is only as good as your own understanding of your marketing. 2) Agencies, for variety, not to fix positioning or an offer: use them for a format your team cannot make yet (UGC, VSL), a plateau, or a maxed-out team; get audits from several and never hire the first; run them in waves of a quarter or two; beware new pods after an agency scales; typical cost $3-10K+ a month, some $20K, often plus a % of ad spend. 3) Creators, for volume: send a framework with 4-6 ideas, not a script, and test raw videos as is; one creator found through product seeding added $500K a month in ad spend on 2-3 videos a week and was hired full-time; only works when the product suits filming. He cites Comfrt as on pace for $1B this year off creators (unverified). 4) Bounties, paying only for approved ads: 1,000+ marketers make ads for brands they pick; he says bounty ads added $100K+ a day in profitable spend; run them in their own CBO separate from in-house ads; brands must approve, launch and give feedback on time. Order: build and AI-enable the in-house team, crack winning angles yourself, then stack the other engines.",
+    "application": "Sauce synthesis for app makers: treat creative sourcing as engines with different jobs. Keep a small in-house loop (founder or one editor) that writes the angle before editing and owns the learnings; add creators for volume once a framework exists; use an agency only for a missing format or a plateau, in time-boxed waves; consider a pay-per-approved-ad or %-of-spend deal instead of paying for every edit. Report each engine in its own campaign so spend per engine is visible. Proposal; his numbers come from DTC ecommerce at very high spend.",
+    "limits": "Self-reported, DTC ecommerce brands at $500K+ a day, far above most app budgets; no app examples. Breakthrough is not defined, so 4.1% cannot be compared with other hit rates. Conflict of interest: he runs @ecombounty and names the creator platform Trybe; the bounty section promotes his own program. Comfrt's $1B pace is his claim, unchecked. Complementary with denis-kim-creative-team-pods-qc-weekly-cadence-2026-12-03 (strategist pods and internal plus external engines, judged on incremental spend), gessica-meta-2026-creative-capacity (plan creative capacity before raising spend) and growth-gems-creative-testing-volume-and-hit-rate (low hit rates, large test volumes). Context-dependent with hector-serrano-paid-ugc-roster-model, where paying creators for organic views brought few conversions: Eng tests creator videos as paid ads. No conflict found in the material checked. Proposed test: for one month route new ads into separate campaigns per engine (in-house, creators, agency or bounty); metric spend reaching target CPA per ad shipped and per dollar of production cost; guardrail blended CPA.",
+    "visuals": []
   }
 ]

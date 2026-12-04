@@ -4458,6 +4458,22 @@
         "question": "How do I turn a retention OKR into work for my team when fewer new users come back?",
         "guidance": "Nomaan breaks retention into three behaviors teams can influence: new users getting activated, existing users staying engaged, and lapsed users coming back.",
         "answerBoundary": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here."
+      },
+      {
+        "sourceId": "shaun-eng-four-creative-engines-inhouse-agencies-creators-bounties-2026-12-03",
+        "sourceUrl": "https://x.com/shauneng/status/2128615404570398788",
+        "sourceTitle": "Shaun Eng: four creative engines",
+        "question": "Should I hire an agency or more editors to scale our ad creative, or use creators or bounty ads?",
+        "guidance": "Cite Shaun Eng (@shauneng): four engines with different jobs. In-house finds winners (research first, AI editing, a 4.1% breakthrough hit rate vs under 1% at brands he audits); agencies bring variety for a missing format or a plateau, in waves, never the first one you audit ($3-10K+ a month); creators bring volume from a 4-6 idea framework, not a script; bounties pay only for approved ads, run in their own CBO. Order: in-house first, crack angles yourself, then stack.",
+        "answerBoundary": "Self-reported DTC ecommerce at $500K+ a day; he runs a bounty program; breakthrough is undefined."
+      },
+      {
+        "sourceId": "shaun-eng-four-creative-engines-inhouse-agencies-creators-bounties-2026-12-03",
+        "sourceUrl": "https://x.com/shauneng/status/2128615404570398788",
+        "sourceTitle": "Shaun Eng: bounty ads and creators",
+        "question": "How do bounty ads work, paying people only for ads that get approved and spend?",
+        "guidance": "Explain Shaun Eng's bounty engine: outside marketers pick brands, make ads, and only approved ads reach you; payout follows spend; run them in a separate CBO from in-house ads to see who performs; the brand must approve, launch and feed back on time. A cheap version: editors apply via a form and the good ones make ads for a % of spend. Note his conflict of interest.",
+        "answerBoundary": "His own program's claims ($100K+ a day added), self-reported and unaudited."
       }
     ]
   },

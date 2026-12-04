@@ -2178,3 +2178,16 @@ test('Denis Kim\'s creative-system notes answer their scenarios, stay labelled D
   for (const question of ['How do I write a cold email to investors?', 'What should my push notification strategy be?', 'How long should my app onboarding be?', 'How do I price a B2B SaaS annual plan?'])
     assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
 });
+
+test('Shaun Eng creative-engines note answers its scenarios, stays credited and keeps its conflict of interest', () => {
+  const id = 'shaun-eng-four-creative-engines-inhouse-agencies-creators-bounties-2026-12-03';
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId === id);
+  assert.equal(scenarios.length, 2);
+  for (const scenario of scenarios)
+    assert.ok(retrieveMarketingKnowledge(scenario.question).some(n => n.id === id), scenario.question);
+  const note = sources.find(n => n.id === id)!;
+  assert.match(note.summary, /^Self-reported/);
+  assert.match(note.limits, /Conflict of interest: he runs @ecombounty/);
+  assert.match(note.limits, /Proposed test/);
+  assert.equal(note.visuals.length, 0);
+});
